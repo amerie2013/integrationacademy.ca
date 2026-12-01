@@ -1,6 +1,7 @@
 // MHF4U 8.4 — Inequalities of Combined Functions (NEW): f(x) > g(x) as (f − g)(x) > 0, crossing points
 // found algebraically or graphically, interval tests, polynomial / exponential / trig / rational comparisons.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "8.4 Inequalities of Combined Functions";
 export const ID = "6d4f0008-0001-4001-8001-000000000804";
@@ -46,7 +47,7 @@ export const blocks = () => [
 
   section("📌 When algebra cannot find the crossings", S`
   <p>\(2^x=x^2\) cannot be solved with logarithms (the \(x\) is in an exponent and a base). A graph or table gives the crossings \(x\approx-0.77\), \(x=2\) and \(x=4\). Between them, the graph that is on top tells you the sign.</p>
-  ${plane({ view: { xmin: -2, xmax: 5.5, ymin: -1, ymax: 20 }, curves: [{ f: (x) => 2 ** x, color: "violet" }, { f: (x) => x * x, color: "blue" }], points: [{ x: -0.767, y: 0.588, label: "(−0.77, 0.59)", color: "amber" }, { x: 2, y: 4, label: "(2, 4)", color: "amber" }, { x: 4, y: 16, label: "(4, 16)", color: "amber" }], step: { x: 1, y: 2 } }, "Violet y = 2ˣ, blue y = x²: 2ˣ is on top for −0.77 < x < 2 and for x > 4.")}
+  ${plane({ view: { xmin: -2, xmax: 5.5, ymin: -1, ymax: 20 }, curves: [{ f: (x) => 2 ** x, color: "violet", label: "y = 2ˣ" }, { f: (x) => x * x, color: "blue", label: "y = x²" }], points: [{ x: -0.767, y: 0.588, label: "(−0.77, 0.59)", color: "amber" }, { x: 2, y: 4, label: "(2, 4)", color: "amber" }, { x: 4, y: 16, label: "(4, 16)", color: "amber" }], step: { x: 1, y: 2 } }, "Violet y = 2ˣ, blue y = x²: 2ˣ is on top for −0.77 < x < 2 and for x > 4.")}
   ${watchOut([
     "Do not divide or multiply both sides by an expression that might be negative (or zero).",
     "Never multiply both sides of a rational inequality by the denominator: subtract and use one fraction instead.",
@@ -61,44 +62,49 @@ export const blocks = () => [
         S`<b>Difference.</b> \(x^2-x-6>0\).`,
         S`<b>Crossings.</b> \(x^2-x-6=(x-3)(x+2)=0\), so \(x=-2\) and \(x=3\). These split the number line into three intervals.`,
         S`<b>Test one value in each interval.</b> \(x=-3\): \(9+3-6=6>0\) ✓. \(x=0\): \(-6<0\), so it fails. \(x=4\): \(16-4-6=6>0\) ✓`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(x^2\)`, S`\(x+6\)`, S`\(x^2>x+6\)?`], [[S`\(-3\)`, S`\(9\)`, S`\(3\)`, "yes"], [S`\(-2\)`, S`\(4\)`, S`\(4\)`, "equal"], [S`\(0\)`, S`\(0\)`, S`\(6\)`, "no"], [S`\(3\)`, S`\(9\)`, S`\(9\)`, "equal"], [S`\(4\)`, S`\(16\)`, S`\(10\)`, "yes"]], 3)}`,
         S`<b>Endpoints.</b> The inequality is strict, so \(x=-2\) and \(x=3\) are not included.`,
         S`<b>Check on the graph.</b> The parabola is above the line to the left of \((-2,\,4)\) and to the right of \((3,\,9)\) ✓`],
       S`\(x<-2\) or \(x>3\)`,
-      plane({ view: { xmin: -5, xmax: 6, ymin: -4, ymax: 16 }, curves: [{ f: (x) => x * x, color: "violet" }], lines: [{ m: 1, b: 6, color: "blue" }], points: [{ x: -2, y: 4, label: "(−2, 4)", color: "amber" }, { x: 3, y: 9, label: "(3, 9)", color: "amber" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -5, xmax: 6, ymin: -4, ymax: 16 }, curves: [{ f: (x) => x * x, color: "violet", label: "y = x²" }], lines: [{ m: 1, b: 6, color: "blue", label: "y = x + 6" }], points: [{ x: -2, y: 4, label: "(−2, 4)", color: "amber" }, { x: 3, y: 9, label: "(3, 9)", color: "amber" }], step: { x: 1, y: 2 } })],
     ["Exponential against a power", S`Solve \(2^x>x^2\).`,
       [S`<b>Why a graph?</b> In \(2^x=x^2\) the unknown is both an exponent and a base. Taking logs gives \(x\log2=2\log|x|\), which still has \(x\) in two places, so no algebraic method isolates it.`,
         S`<b>Crossings.</b> Two can be checked by hand: \(x=2\) gives \(4=4\), and \(x=4\) gives \(16=16\). The graph shows a third near \(x\approx-0.77\).`,
         S`<b>Test each interval.</b> \(x=-2\): \(0.25<4\), so it fails. \(x=0\): \(1>0\) ✓. \(x=3\): \(8<9\), so it fails. \(x=5\): \(32>25\) ✓`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(2^x\)`, S`\(x^2\)`, S`\(2^x>x^2\)?`], [[S`\(-2\)`, S`\(0.25\)`, S`\(4\)`, "no"], [S`\(-0.77\)`, S`\(0.59\)`, S`\(0.59\)`, "equal"], [S`\(0\)`, S`\(1\)`, S`\(0\)`, "yes"], [S`\(2\)`, S`\(4\)`, S`\(4\)`, "equal"], [S`\(3\)`, S`\(8\)`, S`\(9\)`, "no"], [S`\(4\)`, S`\(16\)`, S`\(16\)`, "equal"], [S`\(5\)`, S`\(32\)`, S`\(25\)`, "yes"]], 3)}`,
         S`<b>Answer.</b> \(-0.77<x<2\) or \(x>4\) (approximately at the left end).`,
         S`<b>Why no more crossings?</b> Beyond \(x=4\), the exponential doubles with each step of \(1\), while \(x^2\) grows by a smaller factor, so it stays ahead.`],
       S`\(-0.77<x<2\) or \(x>4\)`,
-      plane({ view: { xmin: -2, xmax: 5.5, ymin: -1, ymax: 20 }, curves: [{ f: (x) => 2 ** x, color: "violet" }, { f: (x) => x * x, color: "blue" }], points: [{ x: -0.767, y: 0.588, label: "(−0.77, 0.59)", color: "amber" }, { x: 2, y: 4, label: "(2, 4)", color: "amber" }, { x: 4, y: 16, label: "(4, 16)", color: "amber" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -2, xmax: 5.5, ymin: -1, ymax: 20 }, curves: [{ f: (x) => 2 ** x, color: "violet", label: "y = 2ˣ" }, { f: (x) => x * x, color: "blue", label: "y = x²" }], points: [{ x: -0.767, y: 0.588, label: "(−0.77, 0.59)", color: "amber" }, { x: 2, y: 4, label: "(2, 4)", color: "amber" }, { x: 4, y: 16, label: "(4, 16)", color: "amber" }], step: { x: 1, y: 2 } })],
     ["A cubic against a line", S`Solve \(x^3-4x\le x\).`,
       [S`<b>Move everything to one side.</b> Subtract \(x\): \(x^3-5x\le0\). Do not divide by \(x\), because its sign is unknown and a solution could be lost.`,
         S`<b>Factor.</b> \(x(x^2-5)\le0\).`,
         S`<b>Zeros.</b> \(x=0\) or \(x^2=5\), so \(x=0,\ \pm\sqrt5\approx\pm2.24\).`,
         S`<b>Test each interval.</b> \(x=-3\): \(-3(4)=-12\le0\) ✓. \(x=-1\): \(-1(-4)=4\), so it fails. \(x=1\): \(1(-4)=-4\le0\) ✓. \(x=3\): \(3(4)=12\), so it fails.`,
+        S`<b>Sign table.</b> ${mt(["interval", "test value", S`\(x(x^2-5)\)`, S`\(\le0\)?`], [[S`\(x<-\sqrt5\)`, S`\(-3\)`, S`\(-12\)`, "yes"], [S`\(-\sqrt5<x<0\)`, S`\(-1\)`, S`\(4\)`, "no"], [S`\(0<x<\sqrt5\)`, S`\(1\)`, S`\(-4\)`, "yes"], [S`\(x>\sqrt5\)`, S`\(3\)`, S`\(12\)`, "no"]], 3)}`,
         S`<b>Endpoints.</b> Because of \(\le\), the zeros are included. The answer is \(x\le-\sqrt5\) or \(0\le x\le\sqrt5\).`,
         S`<b>Check on the graph.</b> The cubic is on or below the line \(y=x\) in exactly these intervals ✓`],
       S`\(x\le-\sqrt5\) or \(0\le x\le\sqrt5\)`,
-      plane({ view: { xmin: -3.5, xmax: 3.5, ymin: -10, ymax: 10 }, curves: [{ f: (x) => x ** 3 - 4 * x, color: "violet" }], lines: [{ m: 1, b: 0, color: "blue" }], points: [{ x: -Math.sqrt(5), y: -Math.sqrt(5), label: "(−2.24, −2.24)", color: "amber" }, { x: 0, y: 0, label: "(0, 0)", color: "amber" }, { x: Math.sqrt(5), y: Math.sqrt(5), label: "(2.24, 2.24)", color: "amber" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -3.5, xmax: 3.5, ymin: -10, ymax: 10 }, curves: [{ f: (x) => x ** 3 - 4 * x, color: "violet", label: "y = x³ − 4x" }], lines: [{ m: 1, b: 0, color: "blue", label: "y = x" }], points: [{ x: -Math.sqrt(5), y: -Math.sqrt(5), label: "(−2.24, −2.24)", color: "amber" }, { x: 0, y: 0, label: "(0, 0)", color: "amber" }, { x: Math.sqrt(5), y: Math.sqrt(5), label: "(2.24, 2.24)", color: "amber" }], step: { x: 1, y: 2 } })],
     ["Two trigonometric functions", S`Solve \(\sin x>\cos x\) for \(0\le x\le2\pi\).`,
       [S`<b>Crossings.</b> Solve \(\sin x=\cos x\). Since \(\cos x\) is not \(0\) at a solution (otherwise \(\sin x\) would also be \(0\), which is impossible), divide by it: \(\tan x=1\).`,
         S`<b>Angles.</b> \(\tan x=1\) in quadrants I and III: \(x=\frac\pi4\) and \(x=\frac{5\pi}4\).`,
         S`<b>Test each interval.</b> \(x=0\): \(0>1\) fails. \(x=\frac\pi2\): \(1>0\) ✓. \(x=\frac{3\pi}2\): \(-1>0\) fails.`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(\sin x\)`, S`\(\cos x\)`, S`\(\sin x>\cos x\)?`], [[S`\(0\)`, S`\(0\)`, S`\(1\)`, "no"], [S`\(\frac\pi4\)`, S`\(0.71\)`, S`\(0.71\)`, "equal"], [S`\(\frac\pi2\)`, S`\(1\)`, S`\(0\)`, "yes"], [S`\(\pi\)`, S`\(0\)`, S`\(-1\)`, "yes"], [S`\(\frac{5\pi}4\)`, S`\(-0.71\)`, S`\(-0.71\)`, "equal"], [S`\(\frac{3\pi}2\)`, S`\(-1\)`, S`\(0\)`, "no"]], 3)}`,
         S`<b>Answer.</b> \(\frac\pi4<x<\frac{5\pi}4\), with the endpoints excluded because the inequality is strict.`,
         S`<b>Check on the graph.</b> The violet sine curve is above the blue cosine curve between the two marked crossings ✓`],
       S`\(\frac\pi4<x<\frac{5\pi}4\)`,
-      plane({ view: { xmin: -0.2, xmax: 6.5, ymin: -1.3, ymax: 1.3 }, curves: [{ f: Math.sin, a: 0, b: 2 * Math.PI, color: "violet" }, { f: Math.cos, a: 0, b: 2 * Math.PI, color: "blue" }], points: [{ x: Math.PI / 4, y: 0.707, label: "(π/4, 0.71)", color: "amber" }, { x: 5 * Math.PI / 4, y: -0.707, label: "(5π/4, −0.71)", color: "amber" }], step: { x: 0.5, y: 0.5 } })],
+      plane({ view: { xmin: -0.2, xmax: 6.5, ymin: -1.3, ymax: 1.3 }, curves: [{ f: Math.sin, a: 0, b: 2 * Math.PI, color: "violet", label: "y = sin x" }, { f: Math.cos, a: 0, b: 2 * Math.PI, color: "blue", label: "y = cos x" }], points: [{ x: Math.PI / 4, y: 0.707, label: "(π/4, 0.71)", color: "amber" }, { x: 5 * Math.PI / 4, y: -0.707, label: "(5π/4, −0.71)", color: "amber" }], step: { x: 0.5, y: 0.5 } })],
     ["Linear versus exponential growth", S`Town P has \(5000+300t\) people and town Q has \(4000(1.06)^t\), \(t\) in years. When is Q larger?`,
       [S`<b>Inequality.</b> \(4000(1.06)^t>5000+300t\).`,
         S`<b>Why a table?</b> \(t\) is in an exponent on one side and outside it on the other, so logarithms cannot isolate it.`,
         S`<b>Starting point.</b> At \(t=0\), Q has \(4000\) and P has \(5000\), so P starts ahead.`,
         S`<b>Table.</b> \(t=14\): Q \(\approx9044\), P \(=9200\). \(t=16\): Q \(\approx10\,161\), P \(=9800\). The crossing is between them, and refining gives \(t\approx14.66\).`,
+        S`<b>The full table.</b> ${mt([S`\(t\)`, S`P \(=5000+300t\)`, S`Q \(=4000(1.06)^t\)`, "larger"], [[S`\(0\)`, S`\(5000\)`, S`\(4000\)`, "P"], [S`\(10\)`, S`\(8000\)`, S`\(\approx7163\)`, "P"], [S`\(14\)`, S`\(9200\)`, S`\(\approx9044\)`, "P"], [S`\(14.66\)`, S`\(\approx9398\)`, S`\(\approx9398\)`, "equal"], [S`\(16\)`, S`\(9800\)`, S`\(\approx10\,161\)`, "Q"], [S`\(20\)`, S`\(11\,000\)`, S`\(\approx12\,829\)`, "Q"]], 3)}`,
         S`<b>Answer.</b> Q is larger for \(t>14.66\), so at every whole year from year \(15\) on.`,
         S`<b>Why it stays larger.</b> Q's yearly increase is \(6\%\) of a growing population, while P's stays at \(300\). The graph shows no later crossing.`],
       S`\(t>14.66\) (from year 15)`,
-      plane({ view: { xmin: 0, xmax: 25, ymin: 3000, ymax: 17000 }, curves: [{ f: (t) => 4000 * 1.06 ** t, a: 0, color: "violet" }], lines: [{ m: 300, b: 5000, color: "blue" }], points: [{ x: 14.66, y: 9398, label: "(14.66, 9398)", color: "amber" }], step: { x: 5, y: 2000 } })],
+      plane({ view: { xmin: 0, xmax: 25, ymin: 3000, ymax: 17000 }, curves: [{ f: (t) => 4000 * 1.06 ** t, a: 0, color: "violet", label: "Q = 4000(1.06)ᵗ" }], lines: [{ m: 300, b: 5000, color: "blue", label: "P = 5000 + 300t" }], points: [{ x: 14.66, y: 9398, label: "(14.66, 9398)", color: "amber" }], step: { x: 5, y: 2000 } })],
   ]),
 
   practice([
@@ -116,7 +122,7 @@ export const blocks = () => [
         S`<b>Sign:</b> the numerator is always negative, so the fraction is positive exactly when \(x+2<0\). It is never zero, and \(x=-2\) is excluded.`,
         S`<b>Answer:</b> \(x<-2\). <b>Check:</b> \(x=-3\): \(\frac{-4}{-1}=4\ge1\) ✓; \(x=0\): \(-\frac12\ge1\) ✗`],
       S`\(x<-2\)`,
-      plane({ view: { xmin: -8, xmax: 5, ymin: -5, ymax: 7 }, curves: [{ f: (x) => (x - 1) / (x + 2), b: -2.05, color: "violet" }, { f: (x) => (x - 1) / (x + 2), a: -1.95, color: "violet" }], lines: [{ m: 0, b: 1, color: "blue", dash: true }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -8, xmax: 5, ymin: -5, ymax: 7 }, curves: [{ f: (x) => (x - 1) / (x + 2), b: -2.05, color: "violet", label: "y = (x − 1)/(x + 2)" }, { f: (x) => (x - 1) / (x + 2), a: -1.95, color: "violet" }], lines: [{ m: 0, b: 1, color: "blue", dash: true, label: "y = 1" }], step: { x: 1, y: 1 } })],
     ["Increasing against decreasing", S`Solve \(2^x\le3-x\).`,
       [S`<b>Spot a crossing:</b> at \(x=1\), \(2^1=2\) and \(3-1=2\).`,
         S`<b>Only one crossing:</b> \(2^x\) is increasing and \(3-x\) is decreasing, so they can meet at most once.`,

@@ -1,6 +1,7 @@
 // MHF4U 8.5 — Modelling with Combined Functions (NEW): trend + cycle (sum), damped motion (product),
 // spreading area (composite), average cost (quotient), and choosing/interpreting a combined model.
 import { intro, section, keyIdea, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, mg } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "8.5 Modelling with Combined Functions";
 export const ID = "6d4f0008-0001-4001-8001-000000000805";
@@ -47,7 +48,7 @@ export const blocks = () => [
 
   section("📌 Reading a combined model", S`
   <p>In \(S(t)=200+15t+40\sin\left(\frac{\pi t}6\right)\): \(200\) is the starting level, \(15\) units per month is the trend, \(40\) is the seasonal swing and \(12\) months is its period. The sales are never more than \(40\) away from the trend line.</p>
-  ${plane({ view: { xmin: -1, xmax: 25, ymin: 100, ymax: 650 }, curves: [{ f: (t) => 200 + 15 * t, color: "gray" }, { f: (t) => 200 + 15 * t + 40 * Math.sin(Math.PI * t / 6), color: "violet" }], points: [{ x: 3, y: 285, label: "(3, 285)", color: "amber" }, { x: 9, y: 295, label: "(9, 295)", color: "amber" }], step: { x: 2, y: 50 } }, "Sales (violet) oscillate around the trend (gray).")}
+  ${plane({ view: { xmin: -1, xmax: 25, ymin: 100, ymax: 650 }, curves: [{ f: (t) => 200 + 15 * t, color: "gray", label: "trend 200 + 15t" }, { f: (t) => 200 + 15 * t + 40 * Math.sin(Math.PI * t / 6), color: "violet", label: "S(t) = 200 + 15t + 40 sin(πt/6)" }], points: [{ x: 3, y: 285, label: "(3, 285)", color: "amber" }, { x: 9, y: 295, label: "(9, 295)", color: "amber" }], step: { x: 2, y: 50 } }, "Sales (violet) oscillate around the trend (gray).")}
   ${watchOut([
     "Check the period of a seasonal term: 12 months means sin(πt/6), not sin(t).",
     "A damping envelope must decrease: a factor between 0 and 1, or a negative exponent.",
@@ -62,44 +63,49 @@ export const blocks = () => [
         S`<b>\(S(3)\).</b> Trend: \(200+45=245\). Season: \(40\sin\frac\pi2=40\). Total: \(285\).`,
         S`<b>\(S(9)\).</b> Trend: \(200+135=335\). Season: \(40\sin\frac{3\pi}2=-40\). Total: \(295\).`,
         S`<b>Interpret.</b> The trend adds \(90\) between months \(3\) and \(9\). But the season moves from its peak (\(+40\)) to its low (\(-40\)), which removes \(80\). The net change is only \(90-80=10\).`,
+        S`<b>Table.</b> The season adds to or takes from the trend; every \(12\) months it is back to \(0\). ${mt([S`\(t\)`, "trend", "season", S`\(S(t)\)`], [[S`\(0\)`, S`\(200\)`, S`\(0\)`, S`\(200\)`], [S`\(3\)`, S`\(245\)`, S`\(+40\)`, S`\(285\)`], [S`\(6\)`, S`\(290\)`, S`\(0\)`, S`\(290\)`], [S`\(9\)`, S`\(335\)`, S`\(-40\)`, S`\(295\)`], [S`\(12\)`, S`\(380\)`, S`\(0\)`, S`\(380\)`]], 3)}`,
         S`<b>Check.</b> \(295-285=10\) ✓. On the graph, month \(3\) is above the trend line and month \(9\) is below it ✓`],
       S`\(285\) and \(295\)`,
-      plane({ view: { xmin: -1, xmax: 25, ymin: 100, ymax: 650 }, curves: [{ f: (t) => 200 + 15 * t, color: "gray" }, { f: (t) => 200 + 15 * t + 40 * Math.sin(Math.PI * t / 6), color: "violet" }], points: [{ x: 3, y: 285, label: "(3, 285)", color: "amber" }, { x: 9, y: 295, label: "(9, 295)", color: "amber" }], step: { x: 2, y: 50 } })],
+      plane({ view: { xmin: -1, xmax: 25, ymin: 100, ymax: 650 }, curves: [{ f: (t) => 200 + 15 * t, color: "gray", label: "trend 200 + 15t" }, { f: (t) => 200 + 15 * t + 40 * Math.sin(Math.PI * t / 6), color: "violet", label: "S(t) = 200 + 15t + 40 sin(πt/6)" }], points: [{ x: 3, y: 285, label: "(3, 285)", color: "amber" }, { x: 9, y: 295, label: "(9, 295)", color: "amber" }], step: { x: 2, y: 50 } })],
     ["Damped pendulum", S`A pendulum's angle is \(\theta(t)=20(0.9)^t\cos(\pi t)\) degrees. Find its swing at \(t=2\) and when the swing first stays under \(5^\circ\).`,
       [S`<b>Read the parts.</b> This is a product. The envelope \(20(0.9)^t\) is the shrinking amplitude, losing \(10\%\) each second. The factor \(\cos(\pi t)\) has period \(\frac{2\pi}\pi=2\) s.`,
         S`<b>At \(t=2\).</b> \(\cos2\pi=1\), so \(\theta(2)=20(0.9)^2=20(0.81)=16.2^\circ\).`,
         S`<b>Set up the condition.</b> The swing stays under \(5^\circ\) once the envelope is below \(5\): \(20(0.9)^t<5\), so \(0.9^t<0.25\).`,
         S`<b>Solve.</b> Take logs: \(t\log0.9<\log0.25\). Since \(\log0.9<0\), dividing reverses the inequality: \(t>\dfrac{\log0.25}{\log0.9}\approx13.2\) s.`,
+        S`<b>Table.</b> ${mt([S`\(t\) (s)`, S`envelope \(20(0.9)^t\)`, S`\(\cos(\pi t)\)`, S`\(\theta(t)\)`], [[S`\(0\)`, S`\(20\)`, S`\(1\)`, S`\(20\)`], [S`\(1\)`, S`\(18\)`, S`\(-1\)`, S`\(-18\)`], [S`\(2\)`, S`\(16.2\)`, S`\(1\)`, S`\(16.2\)`], [S`\(10\)`, S`\(6.97\)`, S`\(1\)`, S`\(6.97\)`], [S`\(13.2\)`, S`\(4.98\)`, "", "under 5 from here on"]], 3)}`,
         S`<b>Check.</b> \(20(0.9)^{13.2}\approx4.98\), just under \(5\) ✓`],
       S`\(16.2^\circ\); after about \(13.2\) s`,
-      plane({ view: { xmin: -0.5, xmax: 16, ymin: -22, ymax: 22 }, curves: [{ f: (t) => 20 * 0.9 ** t, a: 0, color: "gray" }, { f: (t) => -20 * 0.9 ** t, a: 0, color: "gray" }, { f: (t) => 20 * 0.9 ** t * Math.cos(Math.PI * t), a: 0, color: "violet" }], lines: [{ m: 0, b: 5, color: "blue", dash: true }], points: [{ x: 2, y: 16.2, label: "(2, 16.2)", color: "amber" }], step: { x: 1, y: 5 } })],
+      plane({ view: { xmin: -0.5, xmax: 16, ymin: -22, ymax: 22 }, curves: [{ f: (t) => 20 * 0.9 ** t, a: 0, color: "gray", label: "envelope 20(0.9)ᵗ" }, { f: (t) => -20 * 0.9 ** t, a: 0, color: "gray", label: "−20(0.9)ᵗ" }, { f: (t) => 20 * 0.9 ** t * Math.cos(Math.PI * t), a: 0, color: "violet", label: "θ(t) = 20(0.9)ᵗ cos(πt)" }], lines: [{ m: 0, b: 5, color: "blue", dash: true, label: "θ = 5" }], points: [{ x: 2, y: 16.2, label: "(2, 16.2)", color: "amber" }], step: { x: 1, y: 5 } })],
     ["A spreading spill", S`An oil spill's radius is \(r(t)=3t+2\) m after \(t\) h, and its area is \(A(r)=\pi r^2\). Find \(A(r(t))\), the area after \(4\) h, and when the area reaches \(1000\ \text{m}^2\).`,
       [S`<b>Why a composite?</b> Area depends on radius, and radius depends on time, so substitute \(r(t)\) into \(A\).`,
         S`<b>Compose.</b> \(A(r(t))=\pi(3t+2)^2\).`,
         S`<b>After 4 h.</b> \(r(4)=14\) m, so \(A=\pi(14)^2=196\pi\approx615.8\ \text{m}^2\).`,
         S`<b>Area 1000: isolate the square.</b> \((3t+2)^2=\dfrac{1000}\pi\approx318.3\).`,
         S`<b>Take the root.</b> \(3t+2=\pm17.84\). The radius must be positive, so reject the negative root: \(3t+2\approx17.84\), \(3t\approx15.84\), \(t\approx5.28\) h.`,
+        S`<b>Table.</b> The radius grows steadily, but the area grows faster and faster. ${mt([S`\(t\) (h)`, S`\(r=3t+2\)`, S`\(A=\pi r^2\)`], [[S`\(0\)`, S`\(2\)`, S`\(12.6\)`], [S`\(2\)`, S`\(8\)`, S`\(201.1\)`], [S`\(4\)`, S`\(14\)`, S`\(615.8\)`], [S`\(5.28\)`, S`\(17.84\)`, S`\(1000\)`]])}`,
         S`<b>Check.</b> \(\pi(17.84)^2\approx1000\) ✓. The area curve bends upward, because the area grows faster as the radius grows ✓`],
       S`\(\pi(3t+2)^2\); \(615.8\ \text{m}^2\); about \(5.3\) h`,
-      plane({ view: { xmin: -0.3, xmax: 7, ymin: -50, ymax: 1600 }, curves: [{ f: (t) => Math.PI * (3 * t + 2) ** 2, a: 0, color: "violet" }], lines: [{ m: 0, b: 1000, color: "blue", dash: true }], points: [{ x: 4, y: 615.8, label: "(4, 615.8)", color: "amber" }, { x: 5.28, y: 1000, label: "(5.28, 1000)", color: "amber" }], step: { x: 1, y: 200 } })],
+      plane({ view: { xmin: -0.3, xmax: 7, ymin: -50, ymax: 1600 }, curves: [{ f: (t) => Math.PI * (3 * t + 2) ** 2, a: 0, color: "violet", label: "A = π(3t + 2)²" }], lines: [{ m: 0, b: 1000, color: "blue", dash: true, label: "A = 1000" }], points: [{ x: 4, y: 615.8, label: "(4, 615.8)", color: "amber" }, { x: 5.28, y: 1000, label: "(5.28, 1000)", color: "amber" }], step: { x: 1, y: 200 } })],
     ["Average cost", S`Making \(x\) items costs \(C(x)=2000+15x\) dollars. Find the average cost per item and how many items make it at most \(20\) dollars.`,
       [S`<b>Why a quotient?</b> "Per item" means total cost divided by the number of items: \(\bar C(x)=\dfrac{C(x)}x\), with \(x>0\).`,
         S`<b>Simplify.</b> Divide each term by \(x\): \(\bar C(x)=\dfrac{2000+15x}{x}=15+\dfrac{2000}x\).`,
         S`<b>Meaning.</b> \(15\) dollars is the cost of making each item. \(\frac{2000}x\) is the fixed cost shared among all the items.`,
         S`<b>Inequality.</b> \(15+\frac{2000}x\le20\), so \(\frac{2000}x\le5\). Multiplying by \(x\) is safe because \(x>0\): \(2000\le5x\), so \(x\ge400\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(C(x)\)`, S`\(\bar C(x)=C(x)/x\)`], [[S`\(100\)`, S`\(3500\)`, S`\(35\)`], [S`\(200\)`, S`\(5000\)`, S`\(25\)`], [S`\(400\)`, S`\(8000\)`, S`\(20\)`], [S`\(500\)`, S`\(9500\)`, S`\(19\)`], [S`\(1000\)`, S`\(17\,000\)`, S`\(17\)`]], 2)}`,
         S`<b>Long run.</b> As \(x\) grows, \(\frac{2000}x\to0\), so the average approaches \(15\) dollars: the horizontal asymptote in red.`,
         S`<b>Check.</b> \(\bar C(400)=15+5=20\) ✓. \(\bar C(500)=19\), which is lower ✓`],
       S`\(15+\frac{2000}x\); at least \(400\) items`,
-      plane({ view: { xmin: -20, xmax: 1000, ymin: 0, ymax: 60 }, curves: [{ f: (x) => 15 + 2000 / x, a: 40, color: "violet" }], lines: [{ m: 0, b: 15, color: "red", dash: true }, { m: 0, b: 20, color: "blue", dash: true }], points: [{ x: 400, y: 20, label: "(400, 20)", color: "amber" }], step: { x: 100, y: 5 } })],
+      plane({ view: { xmin: -20, xmax: 1000, ymin: 0, ymax: 60 }, curves: [{ f: (x) => 15 + 2000 / x, a: 40, color: "violet", label: "average cost 15 + 2000/x" }], lines: [{ m: 0, b: 15, color: "red", dash: true, label: "asymptote y = 15" }, { m: 0, b: 20, color: "blue", dash: true, label: "y = 20" }], points: [{ x: 400, y: 20, label: "(400, 20)", color: "amber" }], step: { x: 100, y: 5 } })],
     ["A rise-and-fall model", S`A drug's concentration is \(C(t)=10t(0.6)^t\) mg/L after \(t\) h. Use the model to find when it is above \(5\) mg/L and its peak.`,
       [S`<b>Read the parts.</b> This is a product. The factor \(10t\) makes the level rise at first as the drug is absorbed. The factor \((0.6)^t\) removes \(40\%\) each hour and eventually wins, so the level falls.`,
         S`<b>Table.</b> \(C(1)=6\), \(C(2)=7.2\), \(C(3)\approx6.48\), \(C(4)\approx5.18\), \(C(5)\approx3.89\).`,
+        S`<b>Table of the two factors.</b> ${mt([S`\(t\)`, S`\(10t\)`, S`\(0.6^t\)`, S`\(C(t)\)`], [[S`\(0.72\)`, S`\(7.2\)`, S`\(0.692\)`, S`\(\approx5.0\)`], [S`\(1\)`, S`\(10\)`, S`\(0.6\)`, S`\(6\)`], [S`\(2\)`, S`\(20\)`, S`\(0.36\)`, S`\(7.2\)`], [S`\(3\)`, S`\(30\)`, S`\(0.216\)`, S`\(6.48\)`], [S`\(4\)`, S`\(40\)`, S`\(0.1296\)`, S`\(5.18\)`], [S`\(5\)`, S`\(50\)`, S`\(0.0778\)`, S`\(3.89\)`]], 3)}`,
         S`<b>Why a graph?</b> \(10t(0.6)^t=5\) has \(t\) inside and outside an exponent, so logarithms cannot isolate it. Refine from a table or graph instead.`,
         S`<b>Crossings of \(C=5\).</b> The rise crosses between \(t=0\) and \(t=1\), at \(t\approx0.72\). The fall crosses between \(t=4\) and \(t=5\), at \(t\approx4.14\).`,
         S`<b>Answer.</b> The level is above \(5\) mg/L for about \(0.72<t<4.14\) h, roughly \(3.4\) h. The peak is about \(7.2\) mg/L near \(t\approx2\) h.`,
         S`<b>Check.</b> \(C(0.72)=7.2(0.6)^{0.72}\approx5.0\) ✓`],
       S`\(0.72<t<4.14\) h; peak \(\approx7.2\) mg/L near \(2\) h`,
-      plane({ view: { xmin: -0.3, xmax: 10, ymin: -0.5, ymax: 8.5 }, curves: [{ f: C, a: 0, color: "violet" }], lines: [{ m: 0, b: 5, color: "blue", dash: true }], points: [{ x: 1.96, y: 7.2, label: "(1.96, 7.2)", color: "amber" }, { x: 0.72, y: 5, label: "(0.72, 5)", color: "blue" }, { x: 4.14, y: 5, label: "(4.14, 5)", color: "blue" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -0.3, xmax: 10, ymin: -0.5, ymax: 8.5 }, curves: [{ f: C, a: 0, color: "violet", label: "C(t) = 10t(0.6)ᵗ" }], lines: [{ m: 0, b: 5, color: "blue", dash: true, label: "C = 5" }], points: [{ x: 1.96, y: 7.2, label: "(1.96, 7.2)", color: "amber" }, { x: 0.72, y: 5, label: "(0.72, 5)", color: "blue" }, { x: 4.14, y: 5, label: "(4.14, 5)", color: "blue" }], step: { x: 1, y: 1 } })],
   ]),
 
   practice([
@@ -123,7 +129,7 @@ export const blocks = () => [
         S`<b>Refine:</b> the crossing is at \(t\approx9.8\).`,
         S`<b>Answer:</b> spending exceeds the budget after about \(9.8\) years; since \(E\) rises and \(B\) falls, it never drops back.`],
       S`after about \(9.8\) years`,
-      plane({ view: { xmin: -0.5, xmax: 20, ymin: 0, ymax: 140 }, curves: [{ f: (t) => 50 + 4 * t, a: 0, color: "blue" }, { f: (t) => 120 * 0.97 ** t, a: 0, color: "violet" }], step: { x: 2, y: 10 } })],
+      plane({ view: { xmin: -0.5, xmax: 20, ymin: 0, ymax: 140 }, curves: [{ f: (t) => 50 + 4 * t, a: 0, color: "blue", label: "E(t) = 50 + 4t" }, { f: (t) => 120 * 0.97 ** t, a: 0, color: "violet", label: "B(t) = 120(0.97)ᵗ" }], step: { x: 2, y: 10 } })],
   ], [
     q("hard", S`\(\bar C(x)=15+\frac{2000}x\). What is the smallest whole number of items with \(\bar C\le18\)?`, num(667), "2000/x ≤ 3.", [S`\(x\ge666.7\), so \(667\).`], S`\(667\)`),
     q("hard", S`\(C(t)=10t(0.6)^t\). Find \(C(4)\) to two decimals.`, num(C(4), 0.01), "40 × 0.6⁴.", [S`\(40(0.1296)\approx5.18\).`], S`\(\approx5.18\)`),

@@ -1,6 +1,7 @@
 // MHF4U 7.5 — Exponential and Logarithmic Models (old 4.4, rebuilt): compound interest with periods,
 // half-life from data, a model through two data points, Newton cooling, and solving a logarithmic model.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "7.5 Exponential and Logarithmic Models";
 export const ID = "7fc06729-10aa-44ad-8e8c-bc705df618c2";
@@ -47,7 +48,7 @@ export const blocks = () => [
 
   section("📌 Reading a model's graph", S`
   <p>An exponential growth model curves upward ever faster; a decay model drops toward an asymptote (often \(0\), or the room temperature for cooling). A logarithmic model rises quickly and then flattens: each <b>multiplication</b> of the input adds the <b>same amount</b> to the output.</p>
-  ${plane({ view: { xmin: -2, xmax: 60, ymin: 0, ymax: 100 }, curves: [{ f: (t) => 20 + 30 * L(t + 1), a: 0, color: "violet" }], points: [{ x: 9, y: 50, label: "(9, 50)", color: "amber" }, { x: 30.6, y: 65, label: "(30.6, 65)", color: "blue" }], step: { x: 5, y: 10 }, xlabel: "t (weeks)", ylabel: "N (wpm)" }, "Typing speed N = 20 + 30 log(t + 1): the first 9 weeks add 30 wpm; the next 15 wpm takes about 21 more weeks.")}
+  ${plane({ view: { xmin: -2, xmax: 60, ymin: 0, ymax: 100 }, curves: [{ f: (t) => 20 + 30 * L(t + 1), a: 0, color: "violet", label: "N = 20 + 30 log(t + 1)" }], points: [{ x: 9, y: 50, label: "(9, 50)", color: "amber" }, { x: 30.6, y: 65, label: "(30.6, 65)", color: "blue" }], step: { x: 5, y: 10 }, xlabel: "t (weeks)", ylabel: "N (wpm)" }, "Typing speed N = 20 + 30 log(t + 1): the first 9 weeks add 30 wpm; the next 15 wpm takes about 21 more weeks.")}
   ${watchOut([
     "A loss of 12% gives a factor of 0.88, not 0.12.",
     "With monthly compounding the rate per period is r/12 and the number of periods is 12t.",
@@ -63,45 +64,50 @@ export const blocks = () => [
         S`<b>Isolate the power.</b> Set \(A=4000\) and divide by \(2500\): \(1.004^{12t}=\dfrac{4000}{2500}=1.6\).`,
         S`<b>Take logs.</b> \(12t\log1.004=\log1.6\), so \(12t=\dfrac{\log1.6}{\log1.004}\approx117.7\) months.`,
         S`<b>Interpret.</b> Interest is added once a month, so the balance first passes \(\$4000\) when the interest is added at the end of month \(118\). In years, \(t\approx9.81\).`,
+        S`<b>Table of balances.</b> ${mt(["months", "years", S`\(2500(1.004)^{\text{months}}\)`], [[S`\(0\)`, S`\(0\)`, S`\(\$2500\)`], [S`\(60\)`, S`\(5\)`, S`\(\approx\$3176\)`], [S`\(117\)`, S`\(9.75\)`, S`\(\approx\$3988\)`], [S`\(118\)`, S`\(9.83\)`, S`\(\approx\$4004\)` + " ✓"]])}`,
         S`<b>Check.</b> \(2500(1.004)^{117}\approx3988<4000\) and \(2500(1.004)^{118}\approx4004>4000\) ✓. The rule of 72 at \(4.8\%\) gives about \(15\) years to double, and growing by a factor of \(1.6\) should take less time ✓`],
       S`about \(9.8\) years (\(118\) months)`,
-      plane({ view: { xmin: 0, xmax: 15, ymin: 2000, ymax: 5500 }, curves: [{ f: (t) => 2500 * 1.004 ** (12 * t), a: 0, color: "violet" }], lines: [{ m: 0, b: 4000, color: "blue", dash: true }], points: [{ x: 9.81, y: 4000, label: "(9.81, 4000)", color: "amber" }], step: { x: 1, y: 500 } })],
+      plane({ view: { xmin: 0, xmax: 15, ymin: 2000, ymax: 5500 }, curves: [{ f: (t) => 2500 * 1.004 ** (12 * t), a: 0, color: "violet", label: "A = 2500(1.004)¹²ᵗ" }], lines: [{ m: 0, b: 4000, color: "blue", dash: true, label: "A = 4000" }], points: [{ x: 0, y: 2500, label: "(0, 2500)", color: "violet" }, { x: 5, y: 3176, label: "(5, 3176)", color: "violet" }, { x: 9.81, y: 4000, label: "(9.81, 4000)", color: "amber" }], step: { x: 1, y: 500 } })],
     ["Half-life from data", S`A drug dose of \(80\) mg falls to \(25\) mg in \(12\) hours. Find its half-life.`,
       [S`<b>Given and goal.</b> \(A_0=80\), and \(A=25\) when \(t=12\). The unknown is the half-life \(h\).`,
         S`<b>Model.</b> After \(t\) hours there have been \(\frac th\) halvings, so \(A=80\left(\tfrac12\right)^{t/h}\).`,
         S`<b>Substitute and isolate.</b> \(25=80\left(\tfrac12\right)^{12/h}\). Divide by \(80\): \(\left(\tfrac12\right)^{12/h}=0.3125\).`,
         S`<b>Take logs.</b> The exponent comes down: \(\dfrac{12}{h}\log0.5=\log0.3125\).`,
         S`<b>Solve for \(h\).</b> Multiply by \(h\) and divide by \(\log0.3125\): \(h=\dfrac{12\log0.5}{\log0.3125}\approx7.15\) h. Both logarithms are negative, so \(h\) is positive.`,
+        S`<b>Table.</b> Every half-life halves the amount, so count the halvings \(t/h\). ${mt([S`\(t\) (h)`, S`halvings \(t/h\)`, "amount (mg)"], [[S`\(0\)`, S`\(0\)`, S`\(80\)`], [S`\(7.15\)`, S`\(1\)`, S`\(40\)`], [S`\(12\)`, S`\(\approx1.68\)`, S`\(25\)`], [S`\(14.3\)`, S`\(2\)`, S`\(20\)`]])}`,
         S`<b>Check.</b> \(80(0.5)^{12/7.151}\approx25.0\) ✓. Reasonableness: \(25\) mg is between a half (\(40\)) and a quarter (\(20\)) of the dose, so \(12\) h is between \(1\) and \(2\) half-lives ✓. The graph passes through \((7.15,\,40)\).`],
       S`about \(7.15\) h`,
-      plane({ view: { xmin: -1, xmax: 25, ymin: 0, ymax: 90 }, curves: [{ f: (t) => 80 * 0.5 ** (t / 7.151), a: 0, color: "violet" }], points: [{ x: 0, y: 80, label: "(0, 80)", color: "blue" }, { x: 7.15, y: 40, label: "(7.15, 40)", color: "amber" }, { x: 12, y: 25, label: "(12, 25)", color: "blue" }], step: { x: 2, y: 10 } })],
+      plane({ view: { xmin: -1, xmax: 25, ymin: 0, ymax: 90 }, curves: [{ f: (t) => 80 * 0.5 ** (t / 7.151), a: 0, color: "violet", label: "A = 80(½)^(t/7.15)" }], points: [{ x: 0, y: 80, label: "(0, 80)", color: "blue" }, { x: 7.15, y: 40, label: "(7.15, 40)", color: "amber" }, { x: 12, y: 25, label: "(12, 25)", color: "blue" }], step: { x: 2, y: 10 } })],
     ["A model through two points", S`A bacteria count is \(300\) after \(2\) h and \(1200\) after \(5\) h. Find a model \(N=ab^t\) and when it reaches \(10\,000\).`,
       [S`<b>Set up two equations.</b> The points give \(ab^2=300\) and \(ab^5=1200\). There are two unknowns, \(a\) and \(b\).`,
         S`<b>Divide to remove \(a\).</b> \(\dfrac{ab^5}{ab^2}=\dfrac{1200}{300}\), so \(b^3=4\) and \(b=4^{1/3}\approx1.5874\).`,
         S`<b>Find \(a\).</b> Substitute into the first equation: \(a=\dfrac{300}{b^2}\approx\dfrac{300}{2.5198}\approx119.06\). The model is \(N\approx119.06(1.5874)^t\).`,
         S`<b>Isolate the power for \(N=10\,000\).</b> \(b^t=\dfrac{10\,000}{119.06}\approx83.99\).`,
         S`<b>Take logs.</b> \(t=\dfrac{\log83.99}{\log1.5874}\approx9.59\) h.`,
+        S`<b>Table.</b> Since \(b^3=4\), the count is multiplied by \(4\) every \(3\) hours. ${mt([S`\(t\) (h)`, S`\(N\)`, "source"], [[S`\(2\)`, S`\(300\)`, "given"], [S`\(5\)`, S`\(1200\)`, "given"], [S`\(8\)`, S`\(4800\)`, "×4"], [S`\(9.59\)`, S`\(10\,000\)`, "solved ✓"], [S`\(11\)`, S`\(19\,200\)`, "×4"]])}`,
         S`<b>Check.</b> The model gives \(300\) at \(t=2\) and \(1200\) at \(t=5\) ✓. The count quadruples every \(3\) h: \(1200\to4800\to19\,200\) at \(t=5,\,8,\,11\), so \(10\,000\) lies between \(8\) h and \(11\) h ✓`],
       S`\(N\approx119.06(1.5874)^t\); about \(9.6\) h`,
-      plane({ view: { xmin: -0.5, xmax: 11, ymin: -500, ymax: 12000 }, curves: [{ f: (t) => 119.06 * 1.5874 ** t, a: 0, color: "violet" }], lines: [{ m: 0, b: 10000, color: "blue", dash: true }], points: [{ x: 5, y: 1200, label: "(5, 1200)", color: "blue" }, { x: 9.59, y: 10000, label: "(9.59, 10 000)", color: "amber" }], step: { x: 1, y: 2000 } })],
+      plane({ view: { xmin: -0.5, xmax: 11, ymin: -500, ymax: 12000 }, curves: [{ f: (t) => 119.06 * 1.5874 ** t, a: 0, color: "violet", label: "N = 119(1.587)ᵗ" }], lines: [{ m: 0, b: 10000, color: "blue", dash: true, label: "N = 10 000" }], points: [{ x: 2, y: 300, label: "(2, 300)", color: "blue" }, { x: 5, y: 1200, label: "(5, 1200)", color: "blue" }, { x: 8, y: 4800, label: "(8, 4800)", color: "violet" }, { x: 9.59, y: 10000, label: "(9.59, 10 000)", color: "amber" }], step: { x: 1, y: 2000 } })],
     ["Newton's law of cooling", S`Coffee at \(90^\circ\)C is left in a \(20^\circ\)C room. The difference from room temperature halves every \(12\) minutes. When is the coffee \(45^\circ\)C?`,
       [S`<b>What decays?</b> Not the temperature itself, which stops at \(20^\circ\)C, but the difference from the room. It starts at \(90-20=70\).`,
         S`<b>Model.</b> Difference \(=70\left(\tfrac12\right)^{t/12}\), so \(T=20+70\left(\tfrac12\right)^{t/12}\).`,
         S`<b>Set \(T=45\) and isolate.</b> Subtract \(20\): \(70\left(\tfrac12\right)^{t/12}=25\). Divide by \(70\): \(\left(\tfrac12\right)^{t/12}=\dfrac{25}{70}\).`,
         S`<b>Take logs.</b> \(\dfrac t{12}\log0.5=\log\dfrac{25}{70}\), so \(t=\dfrac{12\log(25/70)}{\log0.5}\approx17.8\) min.`,
+        S`<b>Table.</b> Only the difference halves; add \(20\) back each time to get the temperature. ${mt([S`\(t\) (min)`, "difference from room", S`\(T\) (°C)`], [[S`\(0\)`, S`\(70\)`, S`\(90\)`], [S`\(12\)`, S`\(35\)`, S`\(55\)`], [S`\(17.8\)`, S`\(25\)`, S`\(45\)` + " ✓"], [S`\(24\)`, S`\(17.5\)`, S`\(37.5\)`]])}`,
         S`<b>Check with whole half-times.</b> After \(12\) min the difference is \(35\), so \(T=55\). After \(24\) min it is \(17.5\), so \(T=37.5\). \(45^\circ\)C lies between these, so \(t\) is between \(12\) and \(24\) ✓`,
         S`<b>Read the graph.</b> The curve approaches the red asymptote \(T=20\), the room temperature, and crosses \(T=45\) near \(t=18\) ✓`],
       S`about \(17.8\) min`,
-      plane({ view: { xmin: -2, xmax: 60, ymin: 0, ymax: 100 }, curves: [{ f: (t) => 20 + 70 * 0.5 ** (t / 12), a: 0, color: "violet" }], lines: [{ m: 0, b: 20, color: "red", dash: true }, { m: 0, b: 45, color: "blue", dash: true }], points: [{ x: 17.83, y: 45, label: "(17.8, 45)", color: "amber" }], step: { x: 5, y: 10 } })],
+      plane({ view: { xmin: -2, xmax: 60, ymin: 0, ymax: 100 }, curves: [{ f: (t) => 20 + 70 * 0.5 ** (t / 12), a: 0, color: "violet", label: "T = 20 + 70(½)^(t/12)" }], lines: [{ m: 0, b: 20, color: "red", dash: true, label: "room temperature T = 20" }, { m: 0, b: 45, color: "blue", dash: true, label: "T = 45" }], points: [{ x: 0, y: 90, label: "(0, 90)", color: "violet" }, { x: 12, y: 55, label: "(12, 55)", color: "violet" }, { x: 24, y: 37.5, label: "(24, 37.5)", color: "violet" }, { x: 17.83, y: 45, label: "(17.8, 45)", color: "amber" }], step: { x: 5, y: 10 } })],
     ["A logarithmic model", S`After \(t\) weeks of practice, a student types \(N=20+30\log(t+1)\) words per minute. When does the student reach \(50\) wpm? \(65\) wpm?`,
       [S`<b>Plan.</b> Here the unknown is inside a logarithm, so isolate the logarithm and rewrite in exponential form.`,
         S`<b>Target 50.</b> \(20+30\log(t+1)=50\). Subtract \(20\): \(30\log(t+1)=30\). Divide by \(30\): \(\log(t+1)=1\).`,
         S`<b>Exponential form.</b> \(t+1=10^1\), so \(t=9\) weeks.`,
         S`<b>Target 65.</b> \(30\log(t+1)=45\), so \(\log(t+1)=1.5\), \(t+1=10^{1.5}\approx31.6\), and \(t\approx30.6\) weeks.`,
         S`<b>Interpret.</b> The first \(30\) wpm of gain takes \(9\) weeks, but the next \(15\) wpm takes about \(21.6\) more weeks. In a logarithmic model, multiplying \(t+1\) by \(10\) always adds the same amount (\(30\)), so progress slows.`,
+        S`<b>Table.</b> Each time \(t+1\) is multiplied by \(10\), the speed goes up by the same \(30\) wpm. ${mt([S`\(t\) (weeks)`, S`\(t+1\)`, S`\(\log(t+1)\)`, S`\(N\) (wpm)`], [[S`\(0\)`, S`\(1\)`, S`\(0\)`, S`\(20\)`], [S`\(9\)`, S`\(10\)`, S`\(1\)`, S`\(50\)`], [S`\(30.6\)`, S`\(31.6\)`, S`\(1.5\)`, S`\(65\)`], [S`\(99\)`, S`\(100\)`, S`\(2\)`, S`\(80\)`]])}`,
         S`<b>Check.</b> \(20+30\log10=50\) ✓ and \(20+30\log31.6\approx65.0\) ✓. The flattening curve on the graph shows the same thing.`],
       S`\(9\) weeks; about \(30.6\) weeks`,
-      plane({ view: { xmin: -2, xmax: 60, ymin: 0, ymax: 100 }, curves: [{ f: (t) => 20 + 30 * L(t + 1), a: 0, color: "violet" }], lines: [{ m: 0, b: 50, color: "blue", dash: true }, { m: 0, b: 65, color: "blue", dash: true }], points: [{ x: 9, y: 50, label: "(9, 50)", color: "amber" }, { x: 30.6, y: 65, label: "(30.6, 65)", color: "amber" }], step: { x: 5, y: 10 } })],
+      plane({ view: { xmin: -2, xmax: 60, ymin: 0, ymax: 100 }, curves: [{ f: (t) => 20 + 30 * L(t + 1), a: 0, color: "violet", label: "N = 20 + 30 log(t + 1)" }], lines: [{ m: 0, b: 50, color: "blue", dash: true, label: "N = 50" }, { m: 0, b: 65, color: "blue", dash: true, label: "N = 65" }], points: [{ x: 9, y: 50, label: "(9, 50)", color: "amber" }, { x: 30.6, y: 65, label: "(30.6, 65)", color: "amber" }], step: { x: 5, y: 10 } })],
   ]),
 
   practice([
@@ -124,7 +130,7 @@ export const blocks = () => [
         S`<b>Take logs:</b> \(\dfrac{t}{5730}\log0.5=\log0.35\Rightarrow t=\dfrac{5730\log0.35}{\log0.5}\approx8679\) years.`,
         S`<b>Check:</b> \(35\%\) is between \(50\%\) (one half-life, \(5730\) years) and \(25\%\) (two, \(11\,460\) years) ✓`],
       S`about \(8700\) years`,
-      plane({ view: { xmin: -500, xmax: 20000, ymin: 0, ymax: 1.1 }, curves: [{ f: (t) => 0.5 ** (t / 5730), a: 0, color: "violet" }], lines: [{ m: 0, b: 0.35, color: "blue", dash: true }], points: [{ x: 8679, y: 0.35, label: "(8679, 0.35)", color: "amber" }, { x: 5730, y: 0.5, label: "(5730, 0.5)", color: "blue" }], step: { x: 2000, y: 0.1 } })],
+      plane({ view: { xmin: -500, xmax: 20000, ymin: 0, ymax: 1.1 }, curves: [{ f: (t) => 0.5 ** (t / 5730), a: 0, color: "violet", label: "A/A₀ = (½)^(t/5730)" }], lines: [{ m: 0, b: 0.35, color: "blue", dash: true, label: "A/A₀ = 0.35" }], points: [{ x: 8679, y: 0.35, label: "(8679, 0.35)", color: "amber" }, { x: 5730, y: 0.5, label: "(5730, 0.5)", color: "blue" }], step: { x: 2000, y: 0.1 } })],
   ], [
     q("hard", S`A fossil has \(60\%\) of its carbon-14 (half-life \(5730\) years). Find its age to the nearest year.`, num(5730 * L(0.6) / L(0.5), 1), "(1/2)^(t/5730) = 0.6.", [S`\(t=\frac{5730\log0.6}{\log0.5}\approx4223\).`], S`\(\approx4223\)`),
     q("hard", S`Tea at \(95^\circ\)C cools to \(70^\circ\)C in \(10\) min in a \(22^\circ\)C room. When is it \(40^\circ\)C? (minutes, two decimals)`, num(10 * L(18 / 73) / L(48 / 73), 0.02), "The difference goes 73 → 48 in 10 min.", [S`\(b^{10}=\frac{48}{73}\); solve \(\left(\frac{48}{73}\right)^{t/10}=\frac{18}{73}\): \(t\approx33.39\).`], S`\(\approx33.39\)`),

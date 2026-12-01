@@ -1,6 +1,7 @@
 // MHF4U 7.1 — Equivalent Forms of Exponential Equations (NEW): writing numbers as powers of a common base,
 // rewriting expressions with the exponent laws, and solving b^f(x) = b^g(x) by equating exponents.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, roots } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "7.1 Equivalent Forms of Exponential Equations";
 export const ID = "6d4f0007-0001-4001-8001-000000000701";
@@ -42,13 +43,13 @@ export const blocks = () => [
     ["\\(b^{m/n}=\\sqrt[n]{b^m}\\)", "root: fractional exponent", "\\(\\sqrt[3]{25}=5^{2/3}\\)"],
   ])}
   ${keyIdea(S`If \(b>0\) and \(b\ne1\), then \[b^m=b^n\iff m=n.\] The function \(y=b^x\) is one-to-one (it always increases or always decreases), so two equal outputs must come from equal inputs.`)}
-  ${plane({ view: { xmin: -3, xmax: 4, ymin: -1, ymax: 10 }, curves: [{ f: (x) => 2 ** x, color: "violet" }], lines: [{ m: 0, b: 8, color: "blue", dash: true }], points: [{ x: 3, y: 8, label: "(3, 8)", color: "amber" }], step: { x: 1, y: 1 } }, "y = 2ˣ meets the line y = 8 exactly once, so 2ˣ = 8 has the single solution x = 3.")}`),
+  ${plane({ view: { xmin: -3, xmax: 4, ymin: -1, ymax: 10 }, curves: [{ f: (x) => 2 ** x, color: "violet", label: "y = 2ˣ" }], lines: [{ m: 0, b: 8, color: "blue", dash: true, label: "y = 8" }], points: [{ x: 0, y: 1, label: "(0, 1)", color: "violet" }, { x: 1, y: 2, label: "(1, 2)", color: "violet" }, { x: 3, y: 8, label: "(3, 8)", color: "amber" }], step: { x: 1, y: 1 } }, "y = 2ˣ meets the line y = 8 exactly once, so 2ˣ = 8 has the single solution x = 3.")}`),
 
   widget("ibExpGraph", { init: [8, 2, 0, 0] }),
 
   section("📌 Equivalent forms of the same function", S`
   <p>Different-looking expressions can describe the same function. For example \(2^{x+3}=2^x\cdot2^3=8\cdot2^x\): a horizontal shift of \(3\) to the left is the same as a vertical stretch by \(8\). Try it in the explorer: set \(a=8\), then compare with \(a=1,\ h=-3\).</p>
-  ${plane({ view: { xmin: -5, xmax: 2, ymin: -1, ymax: 20 }, curves: [{ f: (x) => 2 ** x, color: "gray" }, { f: (x) => 2 ** (x + 3), color: "violet" }], points: [{ x: 0, y: 8, label: "(0, 8)", color: "amber" }, { x: -3, y: 1, label: "(−3, 1)", color: "blue" }], step: { x: 1, y: 2 } }, "y = 2ˣ⁺³ and y = 8·2ˣ are the same curve: both pass through (−3, 1) and (0, 8).")}
+  ${plane({ view: { xmin: -5, xmax: 2, ymin: -1, ymax: 20 }, curves: [{ f: (x) => 2 ** x, color: "gray", label: "y = 2ˣ" }, { f: (x) => 2 ** (x + 3), color: "violet", label: "y = 2ˣ⁺³ = 8·2ˣ" }], points: [{ x: 0, y: 8, label: "(0, 8)", color: "amber" }, { x: -3, y: 1, label: "(−3, 1)", color: "blue" }], step: { x: 1, y: 2 } }, "y = 2ˣ⁺³ and y = 8·2ˣ are the same curve: both pass through (−3, 1) and (0, 8).")}
   ${watchOut([
     "You can only equate exponents when both sides are single powers of the same base: 2ˣ + 2ˣ = 2⁵ cannot be solved by writing x + x = 5.",
     "4ˣ is (2²)ˣ = 2²ˣ, not 2ˣ⁺²: a power of a power multiplies.",
@@ -64,36 +65,40 @@ export const blocks = () => [
         S`<b>Fraction.</b> The denominator is a power of \(2\): \(16=2^4\). The number is the reciprocal of \(2^4\), and a reciprocal changes the sign of the exponent, so \(\frac1{16}=2^{-4}\).`,
         S`<b>Root.</b> First write the root as a power: \(\sqrt8=8^{1/2}\). Then write the base as a power of \(2\): \(8=2^3\). A power of a power multiplies the exponents: \((2^3)^{1/2}=2^{3\times\frac12}=2^{3/2}\).`,
         S`<b>Variable exponent.</b> The same law works with \(x\): \(4^x=(2^2)^x=2^{2x}\). The exponents multiply. They do not add, so \(4^x\) is not \(2^{x+2}\). Testing \(x=3\) shows this: \(4^3=64=2^6\), but \(2^{3+2}=32\).`,
+        S`<b>Table of powers of 2.</b> Each row pairs an exponent with the number it produces. Reading the table from right to left answers "2 to what power gives this number?" ${mt([S`exponent \(n\)`, S`\(2^n\)`, "meaning"], [[S`\(-4\)`, S`\(\frac1{16}\approx0.06\)`, "reciprocal of 2⁴"], [S`\(0\)`, S`\(1\)`, "any base to the power 0"], [S`\(1.5\)`, S`\(\sqrt8\approx2.83\)`, "square root of 2³"], [S`\(2x\)`, S`\(4^x\)`, "(2²)ˣ"], [S`\(5\)`, S`\(32\)`, "2·2·2·2·2"]])}`,
         S`<b>Check on the graph.</b> Every number here is a point on \(y=2^x\): the exponent is the \(x\)-coordinate and the number is the \(y\)-coordinate. The graph shows \((5,\,32)\), \(\left(1.5,\,2.83\right)\) and \(\left(-4,\,0.06\right)\), and \(\sqrt8\approx2.83\), \(\frac1{16}\approx0.06\) ✓`],
       S`\(32=2^5\), \(\frac1{16}=2^{-4}\), \(\sqrt8=2^{3/2}\), \(4^x=2^{2x}\)`,
-      plane({ view: { xmin: -5, xmax: 6, ymin: -2, ymax: 36 }, curves: [{ f: (x) => 2 ** x, color: "violet" }], points: [{ x: 5, y: 32, label: "(5, 32)", color: "amber" }, { x: 1.5, y: 2 ** 1.5, label: "(1.5, 2.83)", color: "amber" }, { x: -4, y: 1 / 16, label: "(−4, 0.06)", color: "amber" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -5, xmax: 6, ymin: -2, ymax: 36 }, curves: [{ f: (x) => 2 ** x, color: "violet", label: "y = 2ˣ" }], points: [{ x: 0, y: 1, label: "(0, 1)", color: "violet" }, { x: 5, y: 32, label: "(5, 32)", color: "amber" }, { x: 1.5, y: 2 ** 1.5, label: "(1.5, 2.83)", color: "amber" }, { x: -4, y: 1 / 16, label: "(−4, 0.06)", color: "amber" }], step: { x: 1, y: 4 } })],
     ["Simplify to a single power", S`Write \(\dfrac{9^{x}\cdot 27}{3^{x-1}}\) as a single power of \(3\).`,
       [S`<b>Goal and plan.</b> The exponent laws only combine powers with the same base. So first write every factor as a power of \(3\), then multiply, then divide.`,
         S`<b>Same base.</b> \(9^x=(3^2)^x=3^{2x}\) and \(27=3^3\). The denominator \(3^{x-1}\) already has base \(3\).`,
         S`<b>Multiply the top.</b> Multiplying powers with the same base adds the exponents: \(3^{2x}\cdot3^3=3^{2x+3}\).`,
         S`<b>Divide.</b> Dividing subtracts the exponents. The whole denominator exponent is subtracted, so it goes in brackets: \(3^{(2x+3)-(x-1)}\).`,
         S`<b>Simplify the exponent.</b> The minus sign changes both terms in the bracket: \(2x+3-x+1=x+4\), so the expression is \(3^{x+4}\).`,
+        S`<b>Table: original against simplified.</b> If the two forms are equivalent, they give the same output for every \(x\). ${mt([S`\(x\)`, S`\(\dfrac{9^x\cdot27}{3^{x-1}}\)`, S`\(3^{x+4}\)`], [[S`\(-1\)`, S`\(\frac{27/9}{1/9}=27\)`, S`\(3^3=27\)`], [S`\(0\)`, S`\(\frac{1\cdot27}{1/3}=81\)`, S`\(3^4=81\)`], [S`\(1\)`, S`\(\frac{9\cdot27}{1}=243\)`, S`\(3^5=243\)`]], 2)}`,
         S`<b>Check with two values.</b> At \(x=1\): the original is \(\dfrac{9\cdot27}{3^0}=243\), and \(3^{5}=243\) ✓. At \(x=-1\): the original is \(\dfrac{\frac19\cdot27}{3^{-2}}=3\times9=27\), and \(3^{3}=27\) ✓. The two forms give the same outputs, so the graph shows one curve.`],
       S`\(3^{x+4}\)`,
-      plane({ view: { xmin: -5, xmax: 1.5, ymin: -5, ymax: 260 }, curves: [{ f: (x) => 3 ** (x + 4), color: "violet" }], points: [{ x: -1, y: 27, label: "(−1, 27)", color: "amber" }, { x: 1, y: 243, label: "(1, 243)", color: "amber" }], step: { x: 1, y: 20 } })],
+      plane({ view: { xmin: -5, xmax: 1.5, ymin: -5, ymax: 260 }, curves: [{ f: (x) => 3 ** (x + 4), color: "violet", label: "y = 3ˣ⁺⁴" }], points: [{ x: -1, y: 27, label: "(−1, 27)", color: "amber" }, { x: 0, y: 81, label: "(0, 81)", color: "amber" }, { x: 1, y: 243, label: "(1, 243)", color: "amber" }], step: { x: 1, y: 20 } })],
     ["Solve by equating exponents", S`Solve \(2^{3x-1}=32\).`,
       [S`<b>Goal and rule.</b> The unknown is in an exponent. If both sides are powers of the same base \(b\) (with \(b>0\), \(b\ne1\)), then the exponents must be equal, because \(y=b^x\) never takes the same output twice.`,
         S`<b>Common base.</b> The left side already has base \(2\). Since \(2^5=32\), the equation becomes \(2^{3x-1}=2^5\).`,
         S`<b>Equate exponents.</b> Both sides are single powers of \(2\), so \(3x-1=5\). The exponential equation is now a linear equation.`,
         S`<b>Solve.</b> Add \(1\) to both sides: \(3x=6\). Divide by \(3\): \(x=2\).`,
         S`<b>Check by substituting.</b> Left side: \(2^{3(2)-1}=2^{5}=32\). Right side: \(32\) ✓`,
+        S`<b>Table.</b> Trying whole numbers shows the left side growing by a factor of \(2^3=8\) for each step in \(x\), and hitting \(32\) exactly at \(x=2\). ${mt([S`\(x\)`, S`\(3x-1\)`, S`\(2^{3x-1}\)`], [[S`\(1\)`, S`\(2\)`, S`\(4\)`], [S`\(2\)`, S`\(5\)`, S`\(32\) ✓`], [S`\(3\)`, S`\(8\)`, S`\(256\)`]])}`,
         S`<b>Check on the graph.</b> The curve \(y=2^{3x-1}\) always rises, so it can meet the line \(y=32\) only once. They meet at \((2,\,32)\), so \(x=2\) is the only solution ✓`],
       S`\(x=2\)`,
-      plane({ view: { xmin: -1, xmax: 3, ymin: -4, ymax: 40 }, curves: [{ f: (x) => 2 ** (3 * x - 1), color: "violet" }], lines: [{ m: 0, b: 32, color: "blue", dash: true }], points: [{ x: 2, y: 32, label: "(2, 32)", color: "amber" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -1, xmax: 3, ymin: -4, ymax: 40 }, curves: [{ f: (x) => 2 ** (3 * x - 1), color: "violet", label: "y = 2³ˣ⁻¹" }], lines: [{ m: 0, b: 32, color: "blue", dash: true, label: "y = 32" }], points: [{ x: 1, y: 4, label: "(1, 4)", color: "violet" }, { x: 2, y: 32, label: "(2, 32)", color: "amber" }], step: { x: 1, y: 4 } })],
     ["Different bases on each side", S`Solve \(4^{x+1}=8^{x-1}\).`,
       [S`<b>Goal and plan.</b> The bases differ, so the exponents cannot be compared yet. Both \(4\) and \(8\) are powers of \(2\), so \(2\) is the common base.`,
         S`<b>Rewrite the left side.</b> \(4^{x+1}=(2^2)^{x+1}=2^{2(x+1)}=2^{2x+2}\). The factor \(2\) multiplies the whole exponent, so both terms are doubled.`,
         S`<b>Rewrite the right side.</b> \(8^{x-1}=(2^3)^{x-1}=2^{3(x-1)}=2^{3x-3}\).`,
         S`<b>Equate exponents.</b> Now \(2^{2x+2}=2^{3x-3}\), and both sides are single powers of \(2\), so \(2x+2=3x-3\).`,
         S`<b>Solve.</b> Subtract \(2x\) from both sides: \(2=x-3\). Add \(3\): \(x=5\).`,
+        S`<b>Table.</b> Compare the two sides for whole numbers. The left side is bigger at first, but the right side grows faster (×8 per step against ×4), so they meet once. ${mt([S`\(x\)`, S`\(4^{x+1}\)`, S`\(8^{x-1}\)`, "larger side"], [[S`\(3\)`, S`\(256\)`, S`\(64\)`, "left"], [S`\(4\)`, S`\(1024\)`, S`\(512\)`, "left"], [S`\(5\)`, S`\(4096\)`, S`\(4096\)`, "equal ✓"], [S`\(6\)`, S`\(16\,384\)`, S`\(32\,768\)`, "right"]])}`,
         S`<b>Check by substituting.</b> Left side: \(4^{6}=4096\). Right side: \(8^{4}=4096\) ✓. On the graph, the two curves cross at \((5,\,4096)\) ✓`],
       S`\(x=5\)`,
-      plane({ view: { xmin: 0, xmax: 6.5, ymin: -200, ymax: 5000 }, curves: [{ f: (x) => 4 ** (x + 1), color: "violet" }, { f: (x) => 8 ** (x - 1), color: "blue" }], points: [{ x: 5, y: 4096, label: "(5, 4096)", color: "amber" }], step: { x: 1, y: 500 } })],
+      plane({ view: { xmin: 0, xmax: 6.5, ymin: -200, ymax: 5000 }, curves: [{ f: (x) => 4 ** (x + 1), color: "violet", label: "y = 4ˣ⁺¹" }, { f: (x) => 8 ** (x - 1), color: "blue", label: "y = 8ˣ⁻¹" }], points: [{ x: 4, y: 1024, label: "(4, 1024)", color: "violet" }, { x: 4, y: 512, label: "(4, 512)", color: "blue" }, { x: 5, y: 4096, label: "(5, 4096)", color: "amber" }], step: { x: 1, y: 500 } })],
     ["Fractions and roots", S`Solve \(\left(\tfrac19\right)^{x}=\sqrt{27}\).`,
       [S`<b>Goal and plan.</b> A fraction and a root can both be written as powers of \(3\): a reciprocal gives a negative exponent and a root gives a fractional exponent.`,
         S`<b>Rewrite the left side.</b> \(\frac19=\frac1{3^2}=3^{-2}\), so \(\left(\frac19\right)^x=(3^{-2})^x=3^{-2x}\).`,
@@ -101,9 +106,10 @@ export const blocks = () => [
         S`<b>Equate exponents.</b> \(3^{-2x}=3^{3/2}\) gives \(-2x=\frac32\).`,
         S`<b>Solve.</b> Divide both sides by \(-2\): \(x=\frac32\times\left(-\frac12\right)=-\frac34\).`,
         S`<b>Check by substituting.</b> A negative exponent flips the fraction: \(\left(\frac19\right)^{-3/4}=9^{3/4}=(3^2)^{3/4}=3^{3/2}=\sqrt{27}\) ✓`,
+        S`<b>Table.</b> The values of \(\left(\frac19\right)^x\) near the answer show \(\sqrt{27}\approx5.196\) is reached between \(x=-1\) and \(x=-0.5\). ${mt([S`\(x\)`, S`\(\left(\frac19\right)^x=3^{-2x}\)`, "value"], [[S`\(-1\)`, S`\(3^{2}\)`, S`\(9\)`], [S`\(-0.75\)`, S`\(3^{1.5}\)`, S`\(5.196\) ✓`], [S`\(-0.5\)`, S`\(3^{1}\)`, S`\(3\)`], [S`\(0\)`, S`\(3^{0}\)`, S`\(1\)`]])}`,
         S`<b>Does the sign make sense?</b> \(\sqrt{27}\approx5.2\) is greater than \(1\). The curve \(y=\left(\frac19\right)^x\) is decreasing and passes through \((0,\,1)\), so it is above \(1\) only for negative \(x\). The graph shows the crossing at \((-0.75,\,5.2)\) ✓`],
       S`\(x=-\frac34\)`,
-      plane({ view: { xmin: -1.5, xmax: 1, ymin: -1, ymax: 20 }, curves: [{ f: (x) => (1 / 9) ** x, color: "violet" }], lines: [{ m: 0, b: Math.sqrt(27), color: "blue", dash: true }], points: [{ x: -0.75, y: Math.sqrt(27), label: "(−0.75, 5.2)", color: "amber" }, { x: 0, y: 1, label: "(0, 1)", color: "gray" }], step: { x: 0.5, y: 2 } })],
+      plane({ view: { xmin: -1.5, xmax: 1, ymin: -1, ymax: 20 }, curves: [{ f: (x) => (1 / 9) ** x, color: "violet", label: "y = (1/9)ˣ" }], lines: [{ m: 0, b: Math.sqrt(27), color: "blue", dash: true, label: "y = √27" }], points: [{ x: -1, y: 9, label: "(−1, 9)", color: "violet" }, { x: -0.5, y: 3, label: "(−0.5, 3)", color: "violet" }, { x: -0.75, y: Math.sqrt(27), label: "(−0.75, 5.2)", color: "amber" }, { x: 0, y: 1, label: "(0, 1)", color: "gray" }], step: { x: 0.5, y: 2 } })],
   ]),
 
   practice([
@@ -121,7 +127,7 @@ export const blocks = () => [
         S`<b>Factor:</b> \((x-4)(x+2)=0\), so \(x=4\) or \(x=-2\).`,
         S`<b>Check \(x=4\):</b> \(3^{16}\) and \(9^{8}=3^{16}\) ✓. <b>Check \(x=-2\):</b> \(3^{4}=81\) and \(9^{2}=81\) ✓`],
       S`\(x=4\) or \(x=-2\)`,
-      plane({ view: { xmin: -4, xmax: 6, ymin: -10, ymax: 20 }, curves: [{ f: (x) => x * x, color: "violet" }], lines: [{ m: 2, b: 8, color: "blue" }], points: [{ x: 4, y: 16, label: "(4, 16)", color: "amber" }, { x: -2, y: 4, label: "(−2, 4)", color: "amber" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -4, xmax: 6, ymin: -10, ymax: 20 }, curves: [{ f: (x) => x * x, color: "violet", label: "y = x²" }], lines: [{ m: 2, b: 8, color: "blue", label: "y = 2x + 8" }], points: [{ x: 4, y: 16, label: "(4, 16)", color: "amber" }, { x: -2, y: 4, label: "(−2, 4)", color: "amber" }], step: { x: 1, y: 2 } })],
     ["Factor out a common power", S`Solve \(2^{x+3}-2^{x}=56\).`,
       [S`<b>Why not equate exponents?</b> The left side is a difference of two powers, not a single power, so first rewrite it.`,
         S`<b>Equivalent form:</b> \(2^{x+3}=2^x\cdot2^3=8\cdot2^x\).`,

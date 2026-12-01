@@ -1,6 +1,7 @@
 // MHF4U 7.4 — Solving Logarithmic Equations (NEW): log = number (rewrite in exponential form), log = log
 // (equate arguments), condensing with the product/quotient/power laws, and rejecting extraneous roots.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, roots } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "7.4 Solving Logarithmic Equations";
 export const ID = "6d4f0007-0001-4001-8001-000000000704";
@@ -46,7 +47,7 @@ export const blocks = () => [
 
   section("📌 Seeing an extraneous root", S`
   <p>Solve \(\log x+\log(x-3)=1\) graphically: the left side is only defined for \(x>3\), and its graph meets \(y=1\) once, at \(x=5\). The condensed equation \(x(x-3)=10\) also gives \(x=-2\), but no part of the original graph exists there.</p>
-  ${plane({ view: { xmin: -4, xmax: 10, ymin: -2, ymax: 2.5 }, curves: [{ f: (x) => L(x) + L(x - 3), a: 3.001, color: "violet" }, { f: (x) => L(x * (x - 3)), b: -0.0001, color: "gray" }], lines: [{ m: 0, b: 1, color: "blue", dash: true }], points: [{ x: 5, y: 1, label: "(5, 1)", color: "amber" }, { x: -2, y: 1, label: "(−2, 1) extraneous", color: "red" }], step: { x: 1, y: 0.5 } }, "Violet: log x + log(x − 3) (x > 3 only). Gray: the extra branch of log(x(x − 3)) for x < 0.")}
+  ${plane({ view: { xmin: -4, xmax: 10, ymin: -2, ymax: 2.5 }, curves: [{ f: (x) => L(x) + L(x - 3), a: 3.001, color: "violet", label: "y = log x + log(x − 3)" }, { f: (x) => L(x * (x - 3)), b: -0.0001, color: "gray", label: "y = log(x(x − 3))" }], lines: [{ m: 0, b: 1, color: "blue", dash: true, label: "y = 1" }], points: [{ x: 5, y: 1, label: "(5, 1)", color: "amber" }, { x: -2, y: 1, label: "(−2, 1) extraneous", color: "red" }], step: { x: 1, y: 0.5 } }, "Violet: log x + log(x − 3) (x > 3 only). Gray: the extra branch of log(x(x − 3)) for x < 0.")}
   ${watchOut([
     "log(x + 2) = 3 does not mean x + 2 = 3: rewrite as x + 2 = 10³.",
     "Do not cancel 'log': log A = log B gives A = B only when both sides are single logs with the same base.",
@@ -62,45 +63,50 @@ export const blocks = () => [
         S`<b>Exponential form.</b> The base is \(3\), the exponent is \(4\), and the argument is \(2x+1\): \(2x+1=3^4=81\).`,
         S`<b>Solve the linear equation.</b> Subtract \(1\): \(2x=80\). Divide by \(2\): \(x=40\).`,
         S`<b>Check the domain.</b> \(40>-\frac12\) ✓`,
+        S`<b>Table.</b> Choose \(x\)-values that make \(2x+1\) a power of \(3\). Each time the argument triples, the logarithm goes up by \(1\). ${mt([S`\(x\)`, S`\(2x+1\)`, S`\(\log_3(2x+1)\)`], [[S`\(1\)`, S`\(3\)`, S`\(1\)`], [S`\(4\)`, S`\(9\)`, S`\(2\)`], [S`\(13\)`, S`\(27\)`, S`\(3\)`], [S`\(40\)`, S`\(81\)`, S`\(4\) ✓`]])}`,
         S`<b>Check by substituting.</b> \(\log_3(2(40)+1)=\log_381=4\), because \(3^4=81\) ✓. The rising curve meets \(y=4\) once, at \((40,\,4)\).`],
       S`\(x=40\)`,
-      plane({ view: { xmin: -4, xmax: 60, ymin: -2, ymax: 5.5 }, curves: [{ f: (x) => Math.log(2 * x + 1) / Math.log(3), a: -0.49, color: "violet" }], lines: [{ m: 0, b: 4, color: "blue", dash: true }], points: [{ x: 40, y: 4, label: "(40, 4)", color: "amber" }], step: { x: 10, y: 1 } })],
+      plane({ view: { xmin: -4, xmax: 60, ymin: -2, ymax: 5.5 }, curves: [{ f: (x) => Math.log(2 * x + 1) / Math.log(3), a: -0.49, color: "violet", label: "y = log₃(2x + 1)" }], lines: [{ m: 0, b: 4, color: "blue", dash: true, label: "y = 4" }], points: [{ x: 40, y: 4, label: "(40, 4)", color: "amber" }], step: { x: 10, y: 1 } })],
     ["Logarithm equals logarithm", S`Solve \(\log(x+4)=\log(3x-6)\).`,
       [S`<b>Goal and rule.</b> Each side is one logarithm with the same base. Because \(y=\log x\) is one-to-one, equal logarithms must have equal arguments.`,
         S`<b>Domain.</b> \(x+4>0\) gives \(x>-4\), and \(3x-6>0\) gives \(x>2\). Both must hold, so \(x>2\).`,
         S`<b>Equate arguments.</b> \(x+4=3x-6\).`,
         S`<b>Solve.</b> Subtract \(x\): \(4=2x-6\). Add \(6\): \(10=2x\). So \(x=5\).`,
         S`<b>Check the domain.</b> \(5>2\) ✓`,
+        S`<b>Table.</b> Compare the two arguments. They are equal at exactly one \(x\), and after that \(3x-6\) grows faster. ${mt([S`\(x\)`, S`\(x+4\)`, S`\(3x-6\)`, "equal?"], [[S`\(3\)`, S`\(7\)`, S`\(3\)`, "no"], [S`\(5\)`, S`\(9\)`, S`\(9\)`, "yes ✓"], [S`\(7\)`, S`\(11\)`, S`\(15\)`, "no"]])}`,
         S`<b>Check by substituting.</b> Left: \(\log(5+4)=\log9\). Right: \(\log(15-6)=\log9\) ✓. The graph shows the curves crossing at \((5,\,0.95)\), and \(\log9\approx0.95\) ✓`],
       S`\(x=5\)`,
-      plane({ view: { xmin: -1, xmax: 10, ymin: -1, ymax: 2 }, curves: [{ f: (x) => L(x + 4), a: -3.9, color: "violet" }, { f: (x) => L(3 * x - 6), a: 2.02, color: "blue" }], points: [{ x: 5, y: L(9), label: "(5, 0.95)", color: "amber" }], step: { x: 1, y: 0.5 } })],
+      plane({ view: { xmin: -1, xmax: 10, ymin: -1, ymax: 2 }, curves: [{ f: (x) => L(x + 4), a: -3.9, color: "violet", label: "y = log(x + 4)" }, { f: (x) => L(3 * x - 6), a: 2.02, color: "blue", label: "y = log(3x − 6)" }], points: [{ x: 5, y: L(9), label: "(5, 0.95)", color: "amber" }], step: { x: 1, y: 0.5 } })],
     ["Condense, then reject a root", S`Solve \(\log x+\log(x-3)=1\).`,
       [S`<b>Domain first.</b> Both logarithms must exist: \(x>0\) and \(x-3>0\). Together, \(x>3\). Any answer must satisfy this.`,
         S`<b>Why condense?</b> The rewriting rule needs one logarithm. The product law gives it: \(\log x+\log(x-3)=\log\big(x(x-3)\big)\), so \(\log\big(x(x-3)\big)=1\).`,
         S`<b>Exponential form.</b> The base is \(10\): \(x(x-3)=10^1=10\).`,
         S`<b>Solve the quadratic.</b> \(x^2-3x-10=0\). Two numbers with product \(-10\) and sum \(-3\) are \(-5\) and \(2\): \((x-5)(x+2)=0\), so \(x=5\) or \(x=-2\).`,
         S`<b>Test each root against the domain.</b> \(5>3\) ✓. \(x=-2\) fails: the original equation needs \(\log(-2)\), which does not exist (no power of 10 is negative), so it is extraneous.`,
+        S`<b>Table: test each root in the original equation.</b> ${mt(["root", S`in domain \(x>3\)?`, S`\(\log x\)`, S`\(\log(x-3)\)`, "decision"], [[S`\(5\)`, "yes", S`\(\log5\)`, S`\(\log2\)`, "keep"], [S`\(-2\)`, "no", "not defined", "not defined", "reject"]])}`,
         S`<b>Check \(x=5\).</b> \(\log5+\log2=\log10=1\) ✓. The graph exists only for \(x>3\) and meets \(y=1\) once ✓`],
       S`\(x=5\) (reject \(x=-2\))`,
-      plane({ view: { xmin: 2, xmax: 9, ymin: -1, ymax: 2 }, curves: [{ f: (x) => L(x) + L(x - 3), a: 3.001, color: "violet" }], lines: [{ m: 0, b: 1, color: "blue", dash: true }], vlines: [{ x: 3, color: "red", dash: true }], points: [{ x: 5, y: 1, label: "(5, 1)", color: "amber" }], step: { x: 1, y: 0.5 } })],
+      plane({ view: { xmin: 2, xmax: 9, ymin: -1, ymax: 2 }, curves: [{ f: (x) => L(x) + L(x - 3), a: 3.001, color: "violet", label: "y = log x + log(x − 3)" }], lines: [{ m: 0, b: 1, color: "blue", dash: true, label: "y = 1" }], vlines: [{ x: 3, color: "red", dash: true, label: "x = 3" }], points: [{ x: 5, y: 1, label: "(5, 1)", color: "amber" }], step: { x: 1, y: 0.5 } })],
     ["A quotient", S`Solve \(\log_2(x+1)-\log_2(x-2)=2\).`,
       [S`<b>Domain.</b> \(x+1>0\) and \(x-2>0\). Together, \(x>2\).`,
         S`<b>Quotient law.</b> A difference of logarithms with the same base is the logarithm of a quotient: \(\log_2\dfrac{x+1}{x-2}=2\).`,
         S`<b>Exponential form.</b> \(\dfrac{x+1}{x-2}=2^2=4\).`,
         S`<b>Clear the fraction.</b> Since \(x-2\ne0\) in the domain, multiply both sides by it: \(x+1=4(x-2)=4x-8\).`,
         S`<b>Solve.</b> Subtract \(x\): \(1=3x-8\). Add \(8\): \(9=3x\). So \(x=3\).`,
+        S`<b>Table.</b> The quotient shrinks as \(x\) grows, so its logarithm falls and passes \(2\) only once. ${mt([S`\(x\)`, S`\(\dfrac{x+1}{x-2}\)`, S`\(\log_2\dfrac{x+1}{x-2}\)`], [[S`\(2.5\)`, S`\(7\)`, S`\(\approx2.81\)`], [S`\(3\)`, S`\(4\)`, S`\(2\) ✓`], [S`\(4\)`, S`\(2.5\)`, S`\(\approx1.32\)`], [S`\(6\)`, S`\(1.75\)`, S`\(\approx0.81\)`]])}`,
         S`<b>Check.</b> \(3>2\) ✓. Left side: \(\log_24-\log_21=2-0=2\) ✓. The curve falls from its asymptote at \(x=2\) and meets \(y=2\) once ✓`],
       S`\(x=3\)`,
-      plane({ view: { xmin: 1.5, xmax: 9, ymin: -1, ymax: 6 }, curves: [{ f: (x) => Math.log2(x + 1) - Math.log2(x - 2), a: 2.01, color: "violet" }], lines: [{ m: 0, b: 2, color: "blue", dash: true }], vlines: [{ x: 2, color: "red", dash: true }], points: [{ x: 3, y: 2, label: "(3, 2)", color: "amber" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: 1.5, xmax: 9, ymin: -1, ymax: 6 }, curves: [{ f: (x) => Math.log2(x + 1) - Math.log2(x - 2), a: 2.01, color: "violet", label: "y = log₂(x + 1) − log₂(x − 2)" }], lines: [{ m: 0, b: 2, color: "blue", dash: true, label: "y = 2" }], vlines: [{ x: 2, color: "red", dash: true, label: "x = 2" }], points: [{ x: 3, y: 2, label: "(3, 2)", color: "amber" }], step: { x: 1, y: 1 } })],
     ["A power law equation with two answers", S`Solve \(2\log x=\log(5x-4)\).`,
       [S`<b>Domain.</b> \(x>0\) and \(5x-4>0\). The second is stronger: \(x>0.8\).`,
         S`<b>Why use the power law?</b> To equate arguments, each side must be a single logarithm with coefficient \(1\): \(2\log x=\log x^2\). So \(\log x^2=\log(5x-4)\).`,
         S`<b>Equate arguments.</b> \(x^2=5x-4\).`,
         S`<b>Solve.</b> \(x^2-5x+4=0\). Two numbers with product \(4\) and sum \(-5\) are \(-1\) and \(-4\): \((x-1)(x-4)=0\), so \(x=1\) or \(x=4\).`,
         S`<b>Test the domain.</b> \(1>0.8\) and \(4>0.8\), so neither is extraneous. Not every quadratic produces a root to reject.`,
+        S`<b>Table.</b> Equal arguments mean equal logarithms. The table shows \(x^2\) and \(5x-4\) agree at \(x=1\) and \(x=4\) and nowhere between. ${mt([S`\(x\)`, S`\(x^2\)`, S`\(5x-4\)`, "equal?"], [[S`\(1\)`, S`\(1\)`, S`\(1\)`, "yes ✓"], [S`\(2\)`, S`\(4\)`, S`\(6\)`, "no"], [S`\(3\)`, S`\(9\)`, S`\(11\)`, "no"], [S`\(4\)`, S`\(16\)`, S`\(16\)`, "yes ✓"], [S`\(5\)`, S`\(25\)`, S`\(21\)`, "no"]])}`,
         S`<b>Check.</b> \(x=1\): \(2\log1=0\) and \(\log1=0\) ✓. \(x=4\): \(2\log4=\log16\) and \(\log(20-4)=\log16\) ✓. The graph shows two crossings.`],
       S`\(x=1\) or \(x=4\)`,
-      plane({ view: { xmin: 0, xmax: 6.5, ymin: -2, ymax: 2 }, curves: [{ f: (x) => 2 * L(x), a: 0.1, color: "violet" }, { f: (x) => L(5 * x - 4), a: 0.81, color: "blue" }], points: [{ x: 1, y: 0, label: "(1, 0)", color: "amber" }, { x: 4, y: L(16), label: "(4, 1.20)", color: "amber" }], step: { x: 1, y: 0.5 } })],
+      plane({ view: { xmin: 0, xmax: 6.5, ymin: -2, ymax: 2 }, curves: [{ f: (x) => 2 * L(x), a: 0.1, color: "violet", label: "y = 2 log x" }, { f: (x) => L(5 * x - 4), a: 0.81, color: "blue", label: "y = log(5x − 4)" }], points: [{ x: 1, y: 0, label: "(1, 0)", color: "amber" }, { x: 4, y: L(16), label: "(4, 1.20)", color: "amber" }], step: { x: 1, y: 0.5 } })],
   ]),
 
   practice([
@@ -118,7 +124,7 @@ export const blocks = () => [
         S`<b>Exponential form:</b> \(x=10\) or \(x=100\).`,
         S`<b>Check \(x=10\):</b> \(1-3+2=0\) ✓. <b>Check \(x=100\):</b> \(4-6+2=0\) ✓`],
       S`\(x=10\) or \(x=100\)`,
-      plane({ view: { xmin: -5, xmax: 120, ymin: -1, ymax: 3 }, curves: [{ f: (x) => L(x) ** 2 - 3 * L(x) + 2, a: 1, color: "violet" }], points: [{ x: 10, y: 0, label: "(10, 0)", color: "amber" }, { x: 100, y: 0, label: "(100, 0)", color: "amber" }], step: { x: 10, y: 0.5 } })],
+      plane({ view: { xmin: -5, xmax: 120, ymin: -1, ymax: 3 }, curves: [{ f: (x) => L(x) ** 2 - 3 * L(x) + 2, a: 1, color: "violet", label: "y = (log x)² − 3 log x + 2" }], points: [{ x: 10, y: 0, label: "(10, 0)", color: "amber" }, { x: 100, y: 0, label: "(100, 0)", color: "amber" }], step: { x: 10, y: 0.5 } })],
     ["Two different bases", S`Solve \(\log_2x+\log_4x=6\).`,
       [S`<b>Change to one base:</b> \(\log_4x=\dfrac{\log_2x}{\log_24}=\dfrac{\log_2x}{2}\).`,
         S`<b>Combine:</b> \(\log_2x+\tfrac12\log_2x=\tfrac32\log_2x=6\), so \(\log_2x=4\).`,
