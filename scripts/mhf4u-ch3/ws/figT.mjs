@@ -45,7 +45,8 @@ export const svgT = (svg, width = 6) => place(svg, width, "");
 /** curve pieces of a rational function, split at its vertical asymptotes */
 export const rat = (f, poles, view, color = "violet") => {
   const cuts = [view.xmin, ...poles.filter((p) => p > view.xmin && p < view.xmax).sort((a, b) => a - b), view.xmax];
-  return cuts.slice(0, -1).map((a, i) => ({ f, a: i === 0 ? a : a + 0.004, b: i === cuts.length - 2 ? cuts[i + 1] : cuts[i + 1] - 0.004, color }));
+  return cuts.slice(0, -1).map((a, i) => ({ f, a: i === 0 ? a : a + 0.004, b: i === cuts.length - 2 ? cuts[i + 1] : cuts[i + 1] - 0.004, color, ...(view.label && i === cuts.length - 2 ? { label: view.label } : {}) }));
 };
+const asy = (v) => String(Math.round(v * 100) / 100).replace(/-/g, "−");
 /** a rational function with dashed red asymptotes: R(f, poles, view, ha, points, extra) */
-export const R = (f, poles, view, ha = null, points = [], extra = {}) => F({ view, curves: rat(f, poles, view), vlines: poles.map((x) => ({ x, color: "red", dash: true })), lines: ha === null ? [] : [{ m: 0, b: ha, color: "red", dash: true }], points, ...extra });
+export const R = (f, poles, view, ha = null, points = [], extra = {}) => F({ view, curves: rat(f, poles, view), vlines: poles.map((x) => ({ x, color: "red", dash: true, label: `x = ${asy(x)}` })), lines: ha === null ? [] : [{ m: 0, b: ha, color: "red", dash: true, label: `y = ${asy(ha)}` }], points, ...extra });

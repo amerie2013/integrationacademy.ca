@@ -1,5 +1,6 @@
 // MHF4U Worksheet 4.2 — Trigonometric Ratios and Special Angles (teacher edition)
 import { F } from "./figT.mjs";
+import { mtT } from "../../mhf4u-ch6/extab.mjs";
 import { UC, ARM } from "../trigfig.mjs";
 import { tvT } from "../../mcr3u-extables.mjs";
 const S = String.raw;
@@ -9,18 +10,21 @@ const EXAMPLES = [
     steps: [S`\textbf{Locate:} $\frac{2\pi}3=\pi-\frac\pi3$, so it is in Q2 with reference angle $\frac\pi3$.`,
       S`\textbf{Size:} $\sin\frac\pi3=\frac{\sqrt3}2$.`,
       S`\textbf{Sign:} in Q2 the y-coordinate is positive, so sine is positive.`,
+      S`\textbf{Table:} ${mtT(["angle", "point", S`$\sin$`], [[S`$\frac\pi3$`, S`$\left(\frac12,\frac{\sqrt3}2\right)$`, S`$\frac{\sqrt3}2$`], [S`$\frac{2\pi}3$`, S`$\left(-\frac12,\frac{\sqrt3}2\right)$`, S`$\frac{\sqrt3}2$`]])}`,
       S`\textbf{Check:} the point on the circle is $\left(-\frac12,\frac{\sqrt3}2\right)$; its y-coordinate is the answer. \checkmark`],
     ans: S`$\frac{\sqrt3}2$` },
   { title: "Quadrant 3", q: S`Find the exact value of $\cos\dfrac{7\pi}6$.`, fig: F(UC(210, "(−√3/2, −1/2)")),
     steps: [S`\textbf{Locate:} $\frac{7\pi}6=\pi+\frac\pi6$, so it is in Q3 with reference angle $\frac\pi6$.`,
       S`\textbf{Size:} $\cos\frac\pi6=\frac{\sqrt3}2$.`,
       S`\textbf{Sign:} in Q3 the x-coordinate is negative, so cosine is negative.`,
+      S`\textbf{Table:} ${mtT(["angle", "point", S`$\cos$`], [[S`$\frac\pi6$`, S`$\left(\frac{\sqrt3}2,\frac12\right)$`, S`$\frac{\sqrt3}2$`], [S`$\frac{7\pi}6$`, S`$\left(-\frac{\sqrt3}2,-\frac12\right)$`, S`$-\frac{\sqrt3}2$`]])}`,
       S`\textbf{Check:} the point is $\left(-\frac{\sqrt3}2,-\frac12\right)$. \checkmark`],
     ans: S`$-\frac{\sqrt3}2$` },
   { title: "Quadrant 4", q: S`Find the exact value of $\tan\dfrac{5\pi}3$.`, fig: F(UC(300, "(1/2, −√3/2)")),
     steps: [S`\textbf{Locate:} $\frac{5\pi}3=2\pi-\frac\pi3$, so it is in Q4 with reference angle $\frac\pi3$.`,
       S`\textbf{Size:} $\tan\frac\pi3=\sqrt3$.`,
       S`\textbf{Sign:} in Q4, $x>0$ and $y\lt0$, so $\tan=\frac yx$ is negative.`,
+      S`\textbf{Table:} ${mtT(["angle", "point", S`$\tan$`], [[S`$\frac\pi3$`, S`$\left(\frac12,\frac{\sqrt3}2\right)$`, S`$\sqrt3$`], [S`$\frac{5\pi}3$`, S`$\left(\frac12,-\frac{\sqrt3}2\right)$`, S`$-\sqrt3$`]])}`,
       S`\textbf{Check:} from the point: $\frac{-\sqrt3/2}{1/2}=-\sqrt3$. \checkmark`],
     ans: S`$-\sqrt3$` },
   { title: "Reciprocal ratio", q: S`Find the exact value of $\sec\dfrac{3\pi}4$.`, fig: F(UC(135, "(−√2/2, √2/2)")),
@@ -28,12 +32,14 @@ const EXAMPLES = [
       S`\textbf{Cosine:} Q2, reference angle $\frac\pi4$: $\cos\frac{3\pi}4=-\frac{\sqrt2}2$.`,
       S`\textbf{Reciprocal:} $-\frac2{\sqrt2}$.`,
       S`\textbf{Rationalize:} $-\frac2{\sqrt2}\cdot\frac{\sqrt2}{\sqrt2}=-\sqrt2$.`,
+      S`\textbf{Table of all six ratios at $\frac{3\pi}4$:} ${mtT(["ratio", S`$\sin$`, S`$\cos$`, S`$\tan$`, S`$\csc$`, S`$\sec$`, S`$\cot$`], [["value", S`$\frac{\sqrt2}2$`, S`$-\frac{\sqrt2}2$`, S`$-1$`, S`$\sqrt2$`, S`$-\sqrt2$`, S`$-1$`]])}`,
       S`\textbf{Check:} $\left(-\frac{\sqrt2}2\right)\left(-\sqrt2\right)=1$. \checkmark`],
     ans: S`$-\sqrt2$` },
   { title: "On an axis", q: S`Evaluate $\csc\dfrac{3\pi}2$ and $\cot\dfrac{3\pi}2$.`, fig: F(UC(270, "(0, −1)")),
     steps: [S`\textbf{Point:} at $\frac{3\pi}2$ the point on the unit circle is $(0,-1)$, with $r=1$.`,
       S`\textbf{Cosecant:} $\csc=\frac ry=\frac1{-1}=-1$.`,
       S`\textbf{Cotangent:} $\cot=\frac xy=\frac0{-1}=0$. The zero is on top, so this has a value.`,
+      S`\textbf{Table of all six ratios at $\frac{3\pi}2$:} ${mtT(["ratio", S`$\sin$`, S`$\cos$`, S`$\tan$`, S`$\csc$`, S`$\sec$`, S`$\cot$`], [["value", S`$-1$`, S`$0$`, "none", S`$-1$`, "none", S`$0$`]])}`,
       S`\textbf{Check:} $\sin\frac{3\pi}2=-1$, and its reciprocal is $-1$. \checkmark`],
     ans: S`$-1$ and $0$` },
   { title: "An exact expression", q: S`Evaluate $\cos^2\dfrac\pi6-\sin\dfrac{3\pi}2$.`,
@@ -41,6 +47,7 @@ const EXAMPLES = [
     steps: [S`\textbf{First term:} $\cos\frac\pi6=\frac{\sqrt3}2$, and squaring gives $\frac34$.`,
       S`\textbf{Second term:} $\frac{3\pi}2$ is at $(0,-1)$, so $\sin\frac{3\pi}2=-1$.`,
       S`\textbf{Combine:} subtracting $-1$ adds 1: $\frac34+1=\frac74$.`,
+      S`\textbf{Table:} ${mtT(["term", "exact", "decimal"], [[S`$\cos^2\frac\pi6$`, S`$\frac34$`, S`$0.75$`], [S`$-\sin\frac{3\pi}2$`, S`$1$`, S`$1$`], ["total", S`$\frac74$`, S`$1.75$`]])}`,
       S`\textbf{Check:} decimals: $0.866^2+1\approx1.75$. \checkmark`],
     ans: S`$\frac74$` },
   { title: "A point on the arm", q: S`The terminal arm of $\theta$ passes through $(5,-12)$. Find all six ratios.`, fig: F(ARM(5, -12, "(5, −12)")),
@@ -53,6 +60,7 @@ const EXAMPLES = [
     steps: [S`\textbf{Coordinates:} $\tan\theta=\frac yx$. In Q2, $x\lt0$ and $y>0$, so take $x=-3$, $y=4$.`,
       S`\textbf{Radius:} $r=\sqrt{9+16}=5$.`,
       S`\textbf{Ratios:} $\sin\theta=\frac yr=\frac45$ and $\cos\theta=\frac xr=-\frac35$.`,
+      S`\textbf{Table:} ${mtT([S`$x$`, S`$y$`, S`$r$`, S`$\sin\theta$`, S`$\cos\theta$`, S`$\tan\theta$`], [[S`$-3$`, S`$4$`, S`$5$`, S`$\frac45$`, S`$-\frac35$`, S`$-\frac43$`]])}`,
       S`\textbf{Check:} $\frac{\sin\theta}{\cos\theta}=\frac{4/5}{-3/5}=-\frac43$. \checkmark`],
     ans: S`$\frac45$, $-\frac35$` },
   { title: "All angles", q: S`Find all $\theta$ in $[0,2\pi]$ with $\sin\theta=-\dfrac12$.`, fig: F(UC(210, "7π/6", [{ x: Math.cos((11 * Math.PI) / 6), y: Math.sin((11 * Math.PI) / 6), label: "11π/6", color: "red" }])),
@@ -60,6 +68,7 @@ const EXAMPLES = [
       S`\textbf{Quadrants:} sine is negative in Q3 and Q4.`,
       S`\textbf{Q3:} $\pi+\frac\pi6=\frac{7\pi}6$.`,
       S`\textbf{Q4:} $2\pi-\frac\pi6=\frac{11\pi}6$.`,
+      S`\textbf{Table:} ${mtT(["angle", "quadrant", "point", S`$\sin$`], [[S`$\frac{7\pi}6$`, "Q3", S`$\left(-\frac{\sqrt3}2,-\frac12\right)$`, S`$-\frac12$`], [S`$\frac{11\pi}6$`, "Q4", S`$\left(\frac{\sqrt3}2,-\frac12\right)$`, S`$-\frac12$`]])}`,
       S`\textbf{Check:} both points on the circle have y-coordinate $-\frac12$. \checkmark`],
     ans: S`$\frac{7\pi}6,\ \frac{11\pi}6$` },
 ];

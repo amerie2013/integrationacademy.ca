@@ -1,6 +1,7 @@
 // MHF4U 5.5 — Trigonometric Models and Rates of Change (NEW): building sinusoidal models, solving for times, and
 // average and instantaneous rates of change
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { PI } from "./trigfig.mjs";
 
 export const TITLE = "5.5 Trigonometric Models and Rates of Change";
@@ -8,7 +9,7 @@ export const ID = "6d4f0005-0001-4001-8001-000000000505";
 
 const S = String.raw;
 const lab = (x, y, label, color = "blue") => ({ x, y, label, color });
-const M = (f, view, step, points = [], labels = {}, more = []) => plane({ view, curves: [{ f, a: view.xmin, b: view.xmax, color: "violet" }, ...more], points, step, ...labels });
+const M = (f, view, step, points = [], labels = {}, more = []) => plane({ view, curves: [{ f, a: view.xmin, b: view.xmax, color: "violet", ...(view.label ? { label: view.label } : {}) }, ...more], points, step, ...labels });
 export const blocks = () => [
   intro({
     icon: "🎡",
@@ -42,7 +43,7 @@ export const blocks = () => [
     ["k", "2π/period", "π/30"],
     ["d", "time of a known point", "starts at the bottom: use −cos"],
   ])}
-  ${M((t) => -15 * Math.cos((PI / 30) * t) + 17, { xmin: 0, xmax: 120, ymin: 0, ymax: 35 }, { x: 15, y: 5 }, [lab(30, 32, "(30, 32)")], { xlabel: "t (s)", ylabel: "h (m)" })}
+  ${M((t) => -15 * Math.cos((PI / 30) * t) + 17, { xmin: 0, xmax: 120, ymin: 0, ymax: 35, label: "h(t) = −15 cos(πt/30) + 17" }, { x: 15, y: 5 }, [lab(30, 32, "(30, 32)")], { xlabel: "t (s)", ylabel: "h (m)" })}
   ${keyIdea(S`The rate of change of a sinusoid is greatest at the axis and 0 at each maximum and minimum. For \(y=a\sin(kt)+c\), the greatest rate is \(|a|k\).`)}`),
 
   section("📌 Explore", S`<p>Choose a data set and fit a sinusoid by adjusting the sliders. Decide on the axis and amplitude first, then the period, then the shift.</p>`),
@@ -66,38 +67,43 @@ export const blocks = () => [
         S`<b>Inequality.</b> \(3\sin\frac\pi6t+5\ge6.5\) gives \(\sin\frac\pi6t\ge\frac12\).`,
         S`<b>Angles.</b> Sine is at least \(\frac12\) from \(\frac\pi6\) to \(\frac{5\pi}6\): \(\frac\pi6\le\frac\pi6t\le\frac{5\pi}6\).`,
         S`<b>Solve.</b> Multiply by \(\frac6\pi\): \(1\le t\le5\).`,
+        S`<b>Table.</b> ${mt([S`\(t\) (h)`, S`\(0\)`, S`\(1\)`, S`\(3\)`, S`\(5\)`, S`\(6\)`, S`\(9\)`], [[S`\(d(t)\) (m)`, S`\(5\)`, S`\(6.5\)`, S`\(8\)`, S`\(6.5\)`, S`\(5\)`, S`\(2\)`]])}`,
         S`<b>Check.</b> \(d(3)=8\ge6.5\), and \(d(6)=5\lt6.5\) ✓`],
       S`8 m; 12 h; \(1\le t\le5\)`,
-      M((t) => 3 * Math.sin((PI / 6) * t) + 5, { xmin: 0, xmax: 24, ymin: 0, ymax: 10 }, { x: 3, y: 2 }, [lab(1, 6.5, "(1, 6.5)"), lab(5, 6.5, "(5, 6.5)")], { xlabel: "t (h)", ylabel: "d (m)" }, [{ f: () => 6.5, color: "green" }])],
+      M((t) => 3 * Math.sin((PI / 6) * t) + 5, { xmin: 0, xmax: 24, ymin: 0, ymax: 10, label: "d(t) = 3 sin(πt/6) + 5" }, { x: 3, y: 2 }, [lab(1, 6.5, "(1, 6.5)"), lab(5, 6.5, "(5, 6.5)")], { xlabel: "t (h)", ylabel: "d (m)" }, [{ f: () => 6.5, color: "green" }])],
     ["A Ferris wheel", S`A wheel of radius 20 m has its centre 22 m above ground, and turns once every 80 s. A rider starts at the bottom. Write \(h(t)\), and find \(h(20)\).`,
       [S`<b>Parameters.</b> Amplitude is the radius, 20. The axis is the centre height, 22.`,
         S`<b>k.</b> \(k=\frac{2\pi}{80}=\frac\pi{40}\).`,
         S`<b>Starting point.</b> The rider starts at a min, and \(-\cos\) starts at a min: \(h(t)=-20\cos\left(\frac\pi{40}t\right)+22\).`,
         S`<b>Evaluate.</b> \(h(20)=-20\cos\frac\pi2+22=22\) m.`,
+        S`<b>Table.</b> ${mt([S`\(t\) (s)`, S`\(0\)`, S`\(20\)`, S`\(40\)`, S`\(60\)`, S`\(80\)`], [[S`\(\frac\pi{40}t\)`, S`\(0\)`, S`\(\frac\pi2\)`, S`\(\pi\)`, S`\(\frac{3\pi}2\)`, S`\(2\pi\)`], [S`\(h(t)\) (m)`, S`\(2\)`, S`\(22\)`, S`\(42\)`, S`\(22\)`, S`\(2\)`]])}`,
         S`<b>Check.</b> \(h(0)=2\) is the bottom, and 20 s is a quarter turn, level with the centre ✓`],
       S`\(h(t)=-20\cos\left(\frac\pi{40}t\right)+22\); 22 m`,
-      M((t) => -20 * Math.cos((PI / 40) * t) + 22, { xmin: 0, xmax: 160, ymin: 0, ymax: 45 }, { x: 20, y: 5 }, [lab(20, 22, "(20, 22)")], { xlabel: "t (s)", ylabel: "h (m)" })],
+      M((t) => -20 * Math.cos((PI / 40) * t) + 22, { xmin: 0, xmax: 160, ymin: 0, ymax: 45, label: "h(t) = −20 cos(πt/40) + 22" }, { x: 20, y: 5 }, [lab(20, 22, "(20, 22)")], { xlabel: "t (s)", ylabel: "h (m)" })],
     ["Average rate of change", S`For \(d(t)=3\sin\left(\dfrac\pi6t\right)+5\), find the average rate of change on \([0,3]\) and on \([3,6]\).`,
       [S`<b>Values.</b> \(d(0)=5\), \(d(3)=3\sin\frac\pi2+5=8\), \(d(6)=3\sin\pi+5=5\).`,
         S`<b>First.</b> \(\frac{8-5}{3-0}=1\) m/h.`,
         S`<b>Second.</b> \(\frac{5-8}{6-3}=-1\) m/h.`,
+        S`<b>Table.</b> ${mt(["interval", S`\(\Delta d\)`, S`\(\Delta t\)`, "average rate"], [[S`\([0,3]\)`, S`\(3\)`, S`\(3\)`, S`\(1\)`], [S`\([3,6]\)`, S`\(-3\)`, S`\(3\)`, S`\(-1\)`]])}`,
         S`<b>Meaning.</b> The tide rises on average for 3 h and then falls at the same rate. The curve is symmetric about the peak ✓`],
       S`\(1\) m/h and \(-1\) m/h`,
-      M((t) => 3 * Math.sin((PI / 6) * t) + 5, { xmin: 0, xmax: 12, ymin: 0, ymax: 10 }, { x: 1, y: 2 }, [lab(0, 5, "(0, 5)"), lab(3, 8, "(3, 8)"), lab(6, 5, "(6, 5)")], { xlabel: "t (h)", ylabel: "d (m)", segs: [{ pts: [[0, 5], [3, 8]], color: "amber" }, { pts: [[3, 8], [6, 5]], color: "red" }] })],
+      M((t) => 3 * Math.sin((PI / 6) * t) + 5, { xmin: 0, xmax: 12, ymin: 0, ymax: 10, label: "d(t) = 3 sin(πt/6) + 5" }, { x: 1, y: 2 }, [lab(0, 5, "(0, 5)"), lab(3, 8, "(3, 8)"), lab(6, 5, "(6, 5)")], { xlabel: "t (h)", ylabel: "d (m)", segs: [{ pts: [[0, 5], [3, 8]], color: "amber" }, { pts: [[3, 8], [6, 5]], color: "red" }] })],
     ["Instantaneous rate", S`Estimate how fast the tide \(d(t)\) is rising at \(t=0\) and at \(t=2\).`,
       [S`<b>Method.</b> Use a very short interval, \(h=0.001\).`,
         S`<b>At \(t=0\).</b> \(\dfrac{d(0.001)-d(0)}{0.001}\approx1.57\) m/h.`,
         S`<b>At \(t=2\).</b> \(\dfrac{d(2.001)-d(2)}{0.001}\approx0.79\) m/h.`,
+        S`<b>Table.</b> The rate shrinks from the axis to the peak. ${mt([S`\(t\) (h)`, S`\(0\)`, S`\(1\)`, S`\(2\)`, S`\(3\)`], [["rate (m/h)", S`\(1.57\)`, S`\(1.36\)`, S`\(0.79\)`, S`\(0\)`]])}`,
         S`<b>Meaning.</b> The rate is greatest at the axis, \(t=0\). It shrinks towards the peak at \(t=3\) ✓`],
       S`about \(1.57\) m/h and \(0.79\) m/h`,
-      M((t) => 3 * Math.sin((PI / 6) * t) + 5, { xmin: 0, xmax: 12, ymin: 0, ymax: 10 }, { x: 1, y: 2 }, [lab(0, 5, "t = 0"), lab(2, 3 * Math.sin(PI / 3) + 5, "t = 2")], { xlabel: "t (h)", ylabel: "d (m)" })],
+      M((t) => 3 * Math.sin((PI / 6) * t) + 5, { xmin: 0, xmax: 12, ymin: 0, ymax: 10, label: "d(t) = 3 sin(πt/6) + 5" }, { x: 1, y: 2 }, [lab(0, 5, "t = 0"), lab(2, 3 * Math.sin(PI / 3) + 5, "t = 2")], { xlabel: "t (h)", ylabel: "d (m)" })],
     ["Daylight", S`Hours of daylight are \(L(n)=3.5\sin\left(\dfrac{2\pi}{365}(n-80)\right)+12\) on day \(n\). Find the longest day length and the day it occurs.`,
       [S`<b>Maximum.</b> Axis plus amplitude: \(12+3.5=15.5\) h.`,
         S`<b>When.</b> Sine is 1 when its input is \(\frac\pi2\): \(\frac{2\pi}{365}(n-80)=\frac\pi2\).`,
         S`<b>Solve.</b> \(n-80=\frac{365}4=91.25\), so \(n\approx171\).`,
+        S`<b>Table.</b> ${mt(["day", S`\(80\)`, S`\(171\)`, S`\(263\)`, S`\(354\)`], [["daylight (h)", S`\(12\)`, S`\(15.5\)`, S`\(12\)`, S`\(8.5\)`]])}`,
         S`<b>Check.</b> A sine peaks a quarter period after its start: \(80+91.25\approx171\), which is about June 20 ✓`],
       S`15.5 h, near day 171`,
-      M((n) => 3.5 * Math.sin(((2 * PI) / 365) * (n - 80)) + 12, { xmin: 0, xmax: 365, ymin: 6, ymax: 18 }, { x: 50, y: 2 }, [lab(171, 15.5, "(171, 15.5)")], { xlabel: "day", ylabel: "hours" })],
+      M((n) => 3.5 * Math.sin(((2 * PI) / 365) * (n - 80)) + 12, { xmin: 0, xmax: 365, ymin: 6, ymax: 18, label: "L(n) = 3.5 sin(2π(n − 80)/365) + 12" }, { x: 50, y: 2 }, [lab(171, 15.5, "(171, 15.5)")], { xlabel: "day", ylabel: "hours" })],
   ]),
 
   practice([
@@ -117,7 +123,7 @@ export const blocks = () => [
     ["Time above a height", S`A wheel has \(h(t)=-12\cos\left(\dfrac\pi{30}t\right)+14\) m. For how long in one 60 s turn is a rider above 20 m?`,
       [S`\(-12\cos\frac\pi{30}t+14>20\Rightarrow\cos\frac\pi{30}t\lt-\frac12\).`, S`\(\frac{2\pi}3\lt\frac\pi{30}t\lt\frac{4\pi}3\Rightarrow20\lt t\lt40\).`],
       S`20 s`,
-      M((t) => -12 * Math.cos((PI / 30) * t) + 14, { xmin: 0, xmax: 60, ymin: 0, ymax: 30 }, { x: 10, y: 5 }, [lab(20, 20, "(20, 20)"), lab(40, 20, "(40, 20)")], { xlabel: "t (s)", ylabel: "h (m)" }, [{ f: () => 20, color: "green" }])],
+      M((t) => -12 * Math.cos((PI / 30) * t) + 14, { xmin: 0, xmax: 60, ymin: 0, ymax: 30, label: "h(t) = −12 cos(πt/30) + 14" }, { x: 10, y: 5 }, [lab(20, 20, "(20, 20)"), lab(40, 20, "(40, 20)")], { xlabel: "t (s)", ylabel: "h (m)" }, [{ f: () => 20, color: "green" }])],
     ["Greatest rate", S`Find the greatest rate of change of \(y=8\sin\left(\dfrac\pi4t\right)+10\), and when it first occurs for \(t\ge0\). Check with a short interval.`,
       [S`Greatest at the axis going up: \(t=0\).`, S`Rate \(=|a|k=8\cdot\frac\pi4=2\pi\approx6.28\).`, S`Check: \(\frac{8\sin(\pi/4\cdot0.001)}{0.001}\approx6.28\).`],
       S`\(2\pi\approx6.28\) per unit time, at \(t=0\)`],

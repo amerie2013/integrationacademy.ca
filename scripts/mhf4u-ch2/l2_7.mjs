@@ -1,6 +1,7 @@
 // MHF4U 2.7 — Chapter 2 Review (NEW lesson): division and the remainder theorem, the factor theorem, polynomial
 // equations, families of polynomials, and polynomial inequalities (graphical and algebraic)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, roots, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "2.7 Chapter 2 Review";
@@ -55,29 +56,32 @@ export const blocks = () => [
         S`<b>Interpret.</b> A remainder of 0 means \(x-2\) is a factor, and \(x=2\) is a zero.`,
         S`<b>More information.</b> \(3x^2+x+4\) has discriminant \(1-48\lt0\), so 2 is the only real zero. The graph crosses once ✓`],
       S`\(3x^3-5x^2+2x-8=(x-2)(3x^2+x+4)\): \(x-2\) is a factor and \(x=2\) is a zero`,
-      plane({ view: { xmin: -1.5, xmax: 3, ymin: -16, ymax: 10 }, curves: [{ f: (x) => 3 * x ** 3 - 5 * x * x + 2 * x - 8, color: "violet" }], points: [{ x: 2, y: 0, label: "(2, 0)", color: "red" }], step: { x: 0.5, y: 2 } })],
+      plane({ view: { xmin: -1.5, xmax: 3, ymin: -16, ymax: 10 }, curves: [{ f: (x) => 3 * x ** 3 - 5 * x * x + 2 * x - 8, color: "violet", label: "P(x) = 3x³ − 5x² + 2x − 8" }], points: [{ x: 2, y: 0, label: "(2, 0)", color: "red" }], step: { x: 0.5, y: 2 } })],
     ["Factor fully", S`Factor \(x^3+4x^2+x-6\).`,
       [S`<b>Candidates.</b> Divisors of 6: \(\pm1,\pm2,\pm3,\pm6\).`,
         S`<b>Test.</b> \(P(1)=1+4+1-6=0\) ✓`,
+        S`<b>Table of candidates.</b> ${mt([S`\(x\)`, S`\(1\)`, S`\(-1\)`, S`\(2\)`, S`\(-2\)`, S`\(-3\)`], [[S`\(P(x)\)`, S`\(0\)`, S`\(-4\)`, S`\(20\)`, S`\(0\)`, S`\(0\)`]])}`,
         S`<b>Divide.</b> Dividing by \(x-1\) gives \(x^2+5x+6\).`,
         S`<b>Factor.</b> \((x+2)(x+3)\).`,
         S`<b>Check.</b> \(x=0\): \((-1)(2)(3)=-6\) ✓`],
       S`\((x-1)(x+2)(x+3)\)`,
-      plane({ view: { xmin: -4, xmax: 2, ymin: -8, ymax: 6 }, curves: [{ f: (x) => x ** 3 + 4 * x * x + x - 6, color: "violet" }], points: [{ x: -3, y: 0, label: "−3", color: "red" }, { x: -2, y: 0, label: "−2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -4, xmax: 2, ymin: -8, ymax: 6 }, curves: [{ f: (x) => x ** 3 + 4 * x * x + x - 6, color: "violet", label: "P(x) = x³ + 4x² + x − 6" }], points: [{ x: -3, y: 0, label: "−3", color: "red" }, { x: -2, y: 0, label: "−2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }], step: { x: 1, y: 2 } })],
     ["Solve with irrational roots", S`Solve \(x^3-5x^2+3x+1=0\).`,
       [S`<b>Find a zero.</b> \(P(1)=1-5+3+1=0\).`,
         S`<b>Divide.</b> The quotient is \(x^2-4x-1\), which has no integer factors.`,
         S`<b>Quadratic formula.</b> \(x=\dfrac{4\pm\sqrt{16+4}}{2}=\dfrac{4\pm2\sqrt5}{2}=2\pm\sqrt5\).`,
+        S`<b>Table of roots.</b> ${mt(["root", "decimal", S`\(P(\text{root})\)`], [[S`\(1\)`, S`\(1\)`, S`\(0\)`], [S`\(2+\sqrt5\)`, S`\(4.236\)`, S`\(0\)`], [S`\(2-\sqrt5\)`, S`\(-0.236\)`, S`\(0\)`]])}`,
         S`<b>Check.</b> The sum of the roots should be \(-\frac ba=5\): \(1+4=5\) ✓`],
       S`\(x=1\), \(2+\sqrt5\approx4.24\), \(2-\sqrt5\approx-0.24\)`,
-      plane({ view: { xmin: -1, xmax: 5, ymin: -10, ymax: 6 }, curves: [{ f: (x) => x ** 3 - 5 * x * x + 3 * x + 1, color: "violet" }], points: [{ x: 2 - Math.sqrt(5), y: 0, color: "red" }, { x: 1, y: 0, color: "red" }, { x: 2 + Math.sqrt(5), y: 0, color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -1, xmax: 5, ymin: -10, ymax: 6 }, curves: [{ f: (x) => x ** 3 - 5 * x * x + 3 * x + 1, color: "violet", label: "P(x) = x³ − 5x² + 3x + 1" }], points: [{ x: 2 - Math.sqrt(5), y: 0, color: "red" }, { x: 1, y: 0, color: "red" }, { x: 2 + Math.sqrt(5), y: 0, color: "red" }], step: { x: 1, y: 2 } })],
     ["Pick a member", S`A cubic has zeros \(0\), \(2\) and \(-3\) and passes through \((1,-8)\). Find its equation.`,
       [S`<b>Family.</b> The zero 0 gives the factor \(x\): \(y=kx(x-2)(x+3)\).`,
         S`<b>Use the point.</b> \(-8=k(1)(-1)(4)=-4k\).`,
         S`<b>Solve.</b> \(k=2\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(-3\)`, S`\(-1\)`, S`\(0\)`, S`\(1\)`, S`\(2\)`], [[S`\(y=2x(x-2)(x+3)\)`, S`\(0\)`, S`\(12\)`, S`\(0\)`, S`\(-8\)`, S`\(0\)`]])}`,
         S`<b>Check.</b> \(2(1)(-1)(4)=-8\) ✓`],
       S`\(y=2x(x-2)(x+3)\)`,
-      plane({ view: { xmin: -4, xmax: 3, ymin: -12, ymax: 22 }, curves: [{ f: (x) => 2 * x * (x - 2) * (x + 3), color: "violet" }], points: [{ x: -3, y: 0, label: "−3", color: "red" }, { x: 0, y: 0, label: "0", color: "red" }, { x: 2, y: 0, label: "2", color: "red" }, { x: 1, y: -8, label: "(1, −8)", color: "amber" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -4, xmax: 3, ymin: -12, ymax: 22 }, curves: [{ f: (x) => 2 * x * (x - 2) * (x + 3), color: "violet", label: "y = 2x(x − 2)(x + 3)" }], points: [{ x: -3, y: 0, label: "−3", color: "red" }, { x: 0, y: 0, label: "0", color: "red" }, { x: 2, y: 0, label: "2", color: "red" }, { x: 1, y: -8, label: "(1, −8)", color: "amber" }], step: { x: 1, y: 4 } })],
     ["Solve an inequality", S`Solve \(x^3-2x^2-3x\ge0\).`,
       [S`<b>Factor.</b> \(x(x^2-2x-3)=x(x-3)(x+1)\).`,
         S`<b>Critical values.</b> \(-1,0,3\).`,
@@ -85,7 +89,7 @@ export const blocks = () => [
         S`<b>Read.</b> We want \(\ge0\), so the + intervals with their zeros included.`,
         S`<b>Check.</b> \(x=1\): \(1-2-3=-4\lt0\), not included ✓`],
       S`\(x\in[-1,0]\cup[3,\infty)\)`,
-      plane({ view: { xmin: -2, xmax: 4, ymin: -8, ymax: 8 }, curves: [{ f: (x) => x ** 3 - 2 * x * x - 3 * x, color: "violet" }], points: [{ x: -1, y: 0, label: "−1", color: "red" }, { x: 0, y: 0, label: "0", color: "red" }, { x: 3, y: 0, label: "3", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -2, xmax: 4, ymin: -8, ymax: 8 }, curves: [{ f: (x) => x ** 3 - 2 * x * x - 3 * x, color: "violet", label: "y = x³ − 2x² − 3x" }], points: [{ x: -1, y: 0, label: "−1", color: "red" }, { x: 0, y: 0, label: "0", color: "red" }, { x: 3, y: 0, label: "3", color: "red" }], step: { x: 1, y: 2 } })],
   ]),
 
   practice([
@@ -116,7 +120,7 @@ export const blocks = () => [
     ["Two factors, then an inequality", S`Find \(a\) and \(b\) so that \(P(x)=x^3+ax^2+bx-8\) is divisible by both \(x-1\) and \(x+2\). Then solve \(P(x)\ge0\).`,
       [S`\(P(1)=1+a+b-8=0\Rightarrow a+b=7\). \(P(-2)=-8+4a-2b-8=0\Rightarrow2a-b=8\).`, S`Add: \(3a=15\Rightarrow a=5\), \(b=2\). \(P(x)=x^3+5x^2+2x-8=(x-1)(x+2)(x+4)\).`, S`Signs: −, +, −, +: \(P(x)\ge0\) on \([-4,-2]\cup[1,\infty)\).`],
       S`\(a=5\), \(b=2\); \(x\in[-4,-2]\cup[1,\infty)\)`,
-      plane({ view: { xmin: -5, xmax: 2, ymin: -12, ymax: 10 }, curves: [{ f: (x) => x ** 3 + 5 * x * x + 2 * x - 8, color: "violet" }], points: [{ x: -4, y: 0, label: "−4", color: "red" }, { x: -2, y: 0, label: "−2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -5, xmax: 2, ymin: -12, ymax: 10 }, curves: [{ f: (x) => x ** 3 + 5 * x * x + 2 * x - 8, color: "violet", label: "P(x) = x³ + 5x² + 2x − 8" }], points: [{ x: -4, y: 0, label: "−4", color: "red" }, { x: -2, y: 0, label: "−2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }], step: { x: 1, y: 2 } })],
     ["Enough volume", S`An open box is made from a 30 cm by 20 cm sheet by cutting squares of side \(x\) from the corners. For which \(x\) is the volume at least 1000 cm³?`,
       [S`\(V=x(30-2x)(20-2x)=4x(15-x)(10-x)\ge1000\Rightarrow x^3-25x^2+150x-250\ge0\).`, S`\(x=5\) works: \((x-5)(x^2-20x+50)\ge0\); \(x=10\pm\sqrt{50}\approx2.93\) or \(17.07\).`, S`Domain \(0\lt x\lt10\): signs on \((0,2.93)\): −, \((2.93,5)\): +, \((5,10)\): −.`],
       S`\(10-\sqrt{50}\le x\le5\), about \(2.93\le x\le5\)`],

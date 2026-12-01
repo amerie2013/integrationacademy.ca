@@ -1,5 +1,6 @@
 // MHF4U Worksheet 4.5 — Double Angle Formulas (teacher edition)
 import { F } from "./figT.mjs";
+import { mtT } from "../../mhf4u-ch6/extab.mjs";
 import { ARM, TG, UC } from "../trigfig.mjs";
 const S = String.raw;
 
@@ -8,6 +9,7 @@ const EXAMPLES = [
     steps: [S`\textbf{Cosine first:} a 5-12-13 triangle in Q2, where cosine is negative: $\cos x=-\frac{12}{13}$.`,
       S`\textbf{Sine:} $\sin2x=2\sin x\cos x=2\cdot\frac5{13}\left(-\frac{12}{13}\right)=-\frac{120}{169}$.`,
       S`\textbf{Cosine:} use the form with sine, which we were given: $\cos2x=1-2\sin^2x=1-2\cdot\frac{25}{169}=\frac{119}{169}$.`,
+      S`\textbf{Table:} ${mtT(["angle", S`$\sin$`, S`$\cos$`], [[S`$x$`, S`$\frac5{13}$`, S`$-\frac{12}{13}$`], [S`$2x$`, S`$-\frac{120}{169}$`, S`$\frac{119}{169}$`]])}`,
       S`\textbf{Check:} $120^2+119^2=14400+14161=28561=169^2$. \checkmark`],
     ans: S`$-\frac{120}{169},\ \frac{119}{169}$` },
   { title: "From cosine", q: S`$\cos x=\dfrac{8}{17}$ with $x$ in Q4. Find $\sin2x$ and $\tan2x$.`, fig: F(ARM(8, -15, "(8, −15)")),
@@ -15,6 +17,7 @@ const EXAMPLES = [
       S`\textbf{Sine of the double:} $2\left(-\frac{15}{17}\right)\frac8{17}=-\frac{240}{289}$.`,
       S`\textbf{Cosine of the double:} $2\cos^2x-1=2\cdot\frac{64}{289}-1=-\frac{161}{289}$.`,
       S`\textbf{Tangent:} $\frac{\sin2x}{\cos2x}=\frac{-240/289}{-161/289}=\frac{240}{161}$.`,
+      S`\textbf{Table:} ${mtT(["angle", S`$\sin$`, S`$\cos$`, S`$\tan$`], [[S`$x$`, S`$-\frac{15}{17}$`, S`$\frac8{17}$`, S`$-\frac{15}8$`], [S`$2x$`, S`$-\frac{240}{289}$`, S`$-\frac{161}{289}$`, S`$\frac{240}{161}$`]])}`,
       S`\textbf{Check:} $240^2+161^2=57600+25921=83521=289^2$. \checkmark`],
     ans: S`$-\frac{240}{289},\ \frac{240}{161}$` },
   { title: "From tangent", q: S`$\tan x=\dfrac34$ with $x$ in Q1. Find $\tan2x$ and $\sin2x$.`, fig: F(ARM(4, 3, "(4, 3)")),
@@ -22,6 +25,7 @@ const EXAMPLES = [
       S`\textbf{Simplify:} $\frac{3/2}{7/16}=\frac32\cdot\frac{16}7=\frac{24}7$.`,
       S`\textbf{Triangle:} $x=4$, $y=3$, $r=5$, so $\sin x=\frac35$, $\cos x=\frac45$.`,
       S`\textbf{Sine:} $\sin2x=2\cdot\frac35\cdot\frac45=\frac{24}{25}$.`,
+      S`\textbf{Table:} ${mtT(["angle", S`$\sin$`, S`$\cos$`, S`$\tan$`], [[S`$x$`, S`$\frac35$`, S`$\frac45$`, S`$\frac34$`], [S`$2x$`, S`$\frac{24}{25}$`, S`$\frac7{25}$`, S`$\frac{24}7$`]])}`,
       S`\textbf{Check:} a 7-24-25 triangle gives $\tan2x=\frac{24}7$ and $\sin2x=\frac{24}{25}$. \checkmark`],
     ans: S`$\frac{24}7,\ \frac{24}{25}$` },
   { title: "Condensing", q: S`Evaluate $2\sin\dfrac\pi{12}\cos\dfrac\pi{12}$.`,
@@ -29,6 +33,7 @@ const EXAMPLES = [
     steps: [S`\textbf{Pattern:} it matches $2\sin x\cos x=\sin2x$ with $x=\frac\pi{12}$.`,
       S`\textbf{Double:} $2\cdot\frac\pi{12}=\frac\pi6$.`,
       S`\textbf{Evaluate:} $\sin\frac\pi6=\frac12$.`,
+      S`\textbf{Table:} ${mtT(["piece", "decimal"], [[S`$\sin\frac\pi{12}$`, S`$0.2588$`], [S`$\cos\frac\pi{12}$`, S`$0.9659$`], [S`$2\sin\frac\pi{12}\cos\frac\pi{12}$`, S`$0.5$`], [S`$\sin\frac\pi6$`, S`$0.5$`]])}`,
       S`\textbf{Check:} $2(0.2588)(0.9659)\approx0.5$. \checkmark`],
     ans: S`$\frac12$` },
   { title: "Using another form", q: S`Evaluate $2\cos^2\dfrac\pi8-1$.`,
@@ -36,12 +41,14 @@ const EXAMPLES = [
     steps: [S`\textbf{Pattern:} it matches $2\cos^2x-1=\cos2x$ with $x=\frac\pi8$.`,
       S`\textbf{Double:} $2\cdot\frac\pi8=\frac\pi4$.`,
       S`\textbf{Evaluate:} $\cos\frac\pi4=\frac{\sqrt2}2$.`,
+      S`\textbf{Table:} ${mtT(["piece", "decimal"], [[S`$\cos\frac\pi8$`, S`$0.9239$`], [S`$2\cos^2\frac\pi8$`, S`$1.7071$`], [S`$2\cos^2\frac\pi8-1$`, S`$0.7071$`], [S`$\cos\frac\pi4$`, S`$0.7071$`]])}`,
       S`\textbf{Check:} $2(0.9239)^2-1\approx0.7071$. \checkmark`],
     ans: S`$\frac{\sqrt2}2$` },
-  { title: "A general double", q: S`Write $\cos^23x-\sin^23x$ and $4\sin2x\cos2x$ as single ratios.`, fig: F(TG([[(x) => Math.cos(6 * x), "violet"]], { xmin: -2, xmax: 2, ymin: -2, ymax: 2 })),
+  { title: "A general double", q: S`Write $\cos^23x-\sin^23x$ and $4\sin2x\cos2x$ as single ratios.`, fig: F(TG([[(x) => Math.cos(6 * x), "violet", "y = cos 6x"]], { xmin: -2, xmax: 2, ymin: -2, ymax: 2 })),
     steps: [S`\textbf{First:} it matches $\cos^2u-\sin^2u=\cos2u$ with $u=3x$, so it equals $\cos6x$.`,
       S`\textbf{Second:} we need a factor $2\sin u\cos u$, so split the 4: $4\sin2x\cos2x=2(2\sin2x\cos2x)$.`,
       S`\textbf{Apply:} with $u=2x$: $2\sin4x$.`,
+      S`\textbf{Table:} ${mtT(["expression", "pattern", "single ratio"], [[S`$\cos^23x-\sin^23x$`, S`$\cos^2A-\sin^2A$, $A=3x$`, S`$\cos6x$`], [S`$4\sin2x\cos2x$`, S`$2(2\sin A\cos A)$, $A=2x$`, S`$2\sin4x$`]])}`,
       S`\textbf{Check:} $x=\frac\pi8$: $4\sin\frac\pi4\cos\frac\pi4=2$, and $2\sin\frac\pi2=2$. \checkmark`],
     ans: S`$\cos6x$; $2\sin4x$` },
   { title: "A half angle", q: S`Find the exact value of $\sin\dfrac\pi{12}$ using $\cos\dfrac\pi6$.`,
@@ -50,12 +57,14 @@ const EXAMPLES = [
       S`\textbf{Set up:} $\frac{\sqrt3}2=1-2\sin^2\frac\pi{12}$.`,
       S`\textbf{Isolate:} $\sin^2\frac\pi{12}=\frac{1-\frac{\sqrt3}2}2=\frac{2-\sqrt3}4$.`,
       S`\textbf{Root:} $\frac\pi{12}$ is in Q1, so sine is positive: $\frac{\sqrt{2-\sqrt3}}2$.`,
+      S`\textbf{Table:} ${mtT(["angle", S`$\cos$`, S`$\sin$`], [[S`$\frac\pi6$`, S`$\frac{\sqrt3}2\approx0.866$`, S`$\frac12$`], [S`$\frac\pi{12}$`, S`$0.966$`, S`$\frac{\sqrt{2-\sqrt3}}2\approx0.259$`]])}`,
       S`\textbf{Check:} $\frac{\sqrt{0.268}}2\approx0.259$, and $\sin15^\circ\approx0.259$. \checkmark`],
     ans: S`$\frac{\sqrt{2-\sqrt3}}2$` },
-  { title: "A double-angle graph", q: S`Rewrite $y=\sin x\cos x$ as a single sine, and state its amplitude and period.`, fig: F(TG([[(x) => Math.sin(x) * Math.cos(x), "violet"]], { xmin: -6.5, xmax: 6.5, ymin: -1, ymax: 1 }, [], { step: { x: 1, y: 0.5 } })),
+  { title: "A double-angle graph", q: S`Rewrite $y=\sin x\cos x$ as a single sine, and state its amplitude and period.`, fig: F(TG([[(x) => Math.sin(x) * Math.cos(x), "violet", "y = sin x cos x"]], { xmin: -6.5, xmax: 6.5, ymin: -1, ymax: 1 }, [], { step: { x: 1, y: 0.5 } })),
     steps: [S`\textbf{Match:} the double-angle form needs a 2, so multiply and divide by 2: $\sin x\cos x=\frac12(2\sin x\cos x)$.`,
       S`\textbf{Apply:} $y=\frac12\sin2x$.`,
       S`\textbf{Read:} the coefficient gives amplitude $\frac12$. The period is $\frac{2\pi}2=\pi$.`,
+      S`\textbf{Table of tests:} ${mtT([S`$x$`, S`$\sin x\cos x$`, S`$\frac12\sin2x$`], [[S`$0$`, S`$0$`, S`$0$`], [S`$\frac\pi4$`, S`$0.5$`, S`$0.5$`], [S`$\frac\pi2$`, S`$0$`, S`$0$`], [S`$\frac{3\pi}4$`, S`$-0.5$`, S`$-0.5$`]], 2)}`,
       S`\textbf{Check:} $x=\frac\pi4$: $\frac{\sqrt2}2\cdot\frac{\sqrt2}2=\frac12$, the maximum on the graph. \checkmark`],
     ans: S`$y=\frac12\sin2x$; amplitude $\frac12$, period $\pi$` },
   { title: "Back to x", q: S`$\cos2x=\dfrac{1}{9}$ with $0\lt x\lt\dfrac\pi2$. Find $\sin x$ and $\cos x$ exactly.`,
@@ -63,6 +72,7 @@ const EXAMPLES = [
     steps: [S`\textbf{Sine:} $1-2\sin^2x=\frac19$ gives $2\sin^2x=\frac89$, so $\sin^2x=\frac49$.`,
       S`\textbf{Root:} $x$ is in Q1, so $\sin x=\frac23$.`,
       S`\textbf{Cosine:} $2\cos^2x-1=\frac19$ gives $2\cos^2x=\frac{10}9$, so $\cos^2x=\frac59$ and $\cos x=\frac{\sqrt5}3$.`,
+      S`\textbf{Table:} ${mtT(["quantity", "value"], [[S`$\cos2x$`, S`$\frac19$`], [S`$\sin^2x=\frac{1-\cos2x}2$`, S`$\frac49$`], [S`$\cos^2x=\frac{1+\cos2x}2$`, S`$\frac59$`], [S`$\sin x,\ \cos x$`, S`$\frac23,\ \frac{\sqrt5}3$`]])}`,
       S`\textbf{Check:} $\frac49+\frac59=1$. \checkmark`],
     ans: S`$\frac23,\ \frac{\sqrt5}3$` },
 ];
@@ -96,7 +106,7 @@ export const WS = {
 \par $\cos2x=\cos(x+x)=\cos^2x-\sin^2x$. Replacing $\sin^2x$ with $1-\cos^2x$ gives $2\cos^2x-1$; replacing $\cos^2x$ with $1-\sin^2x$ gives $1-2\sin^2x$.
 \par $\tan2x=\tan(x+x)=\frac{2\tan x}{1-\tan^2x}$.`],
     ["2. sin 2x is not 2 sin x", S`$\sin2x$ has half the period of $\sin x$ and the same height, while $2\sin x$ has the same period and twice the height.
-${F(TG([[(x) => Math.sin(2 * x), "violet"], [(x) => 2 * Math.sin(x), "green"]], { xmin: -6.5, xmax: 6.5, ymin: -3, ymax: 3 }), 6.5, "sin 2x (violet) and 2 sin x (green).")}`],
+${F(TG([[(x) => Math.sin(2 * x), "violet", "y = sin 2x"], [(x) => 2 * Math.sin(x), "green", "y = 2 sin x"]], { xmin: -6.5, xmax: 6.5, ymin: -3, ymax: 3 }), 6.5, "sin 2x (violet) and 2 sin x (green).")}`],
     ["3. Choosing a form", S`Given only $\sin x$, use $1-2\sin^2x$. Given only $\cos x$, use $2\cos^2x-1$. Given both, any form works. Find $\sin x$ and $\cos x$ using the quadrant of $x$, not of $2x$.`],
     ["4. Half angles", S`Rearranging: $\cos^2x=\frac{1+\cos2x}2$ and $\sin^2x=\frac{1-\cos2x}2$. Take the root whose sign fits the quadrant of $x$. For $\frac\pi8$ in Q1, both are positive.`],
   ],

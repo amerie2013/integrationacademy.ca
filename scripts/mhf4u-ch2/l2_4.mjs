@@ -1,6 +1,7 @@
 // MHF4U 2.4 — Families of Polynomial Functions (NEW): y = k(x − r₁)(x − r₂)…, choosing k from a point, zeros with
 // orders, irrational zeros as quadratic factors, and equations from graphs
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "2.4 Families of Polynomial Functions";
 export const ID = "6d4f0002-0001-4001-8001-000000000204";
@@ -33,7 +34,7 @@ export const blocks = () => [
   }),
 
   section("📌 One set of zeros, many curves", S`
-  ${plane({ view: { xmin: -3, xmax: 4.5, ymin: -16, ymax: 16 }, curves: [{ f: (x) => (x + 1) * (x - 1) * (x - 3), color: "blue" }, { f: (x) => 2 * (x + 1) * (x - 1) * (x - 3), color: "violet" }, { f: (x) => -0.5 * (x + 1) * (x - 1) * (x - 3), color: "red" }, { f: (x) => -2 * (x + 1) * (x - 1) * (x - 3), color: "amber" }], points: [{ x: -1, y: 0, color: "green" }, { x: 1, y: 0, color: "green" }, { x: 3, y: 0, color: "green" }], step: { x: 1, y: 4 } }, "y = k(x + 1)(x − 1)(x − 3) for k = 1 (blue), 2 (violet), −½ (red), −2 (amber).")}
+  ${plane({ view: { xmin: -3, xmax: 4.5, ymin: -16, ymax: 16 }, curves: [{ f: (x) => (x + 1) * (x - 1) * (x - 3), color: "blue", label: "k = 1" }, { f: (x) => 2 * (x + 1) * (x - 1) * (x - 3), color: "violet", label: "k = 2" }, { f: (x) => -0.5 * (x + 1) * (x - 1) * (x - 3), color: "red", label: "k = −0.5" }, { f: (x) => -2 * (x + 1) * (x - 1) * (x - 3), color: "amber", label: "k = −2" }], points: [{ x: -1, y: 0, color: "green" }, { x: 1, y: 0, color: "green" }, { x: 3, y: 0, color: "green" }], step: { x: 1, y: 4 } }, "y = k(x + 1)(x − 1)(x − 3) for k = 1 (blue), 2 (violet), −½ (red), −2 (amber).")}
   ${table(["Information", "Equation form", "Unknowns left"], [
     ["zeros \\(r_1, r_2, r_3\\)", "\\(y=k(x-r_1)(x-r_2)(x-r_3)\\)", "k"],
     ["a zero of order 2 at r", "include \\((x-r)^2\\)", "k"],
@@ -61,37 +62,42 @@ export const blocks = () => [
       [S`<b>Factors.</b> Each zero \(b\) gives a factor \(x-b\): \((x+1)(x-2)(x-4)\).`,
         S`<b>Family.</b> Any nonzero multiple has the same zeros: \(y=k(x+1)(x-2)(x-4)\), \(k\ne0\).`,
         S`<b>Members.</b> \(k=2\) gives \(y=2(x+1)(x-2)(x-4)\). \(k=-1\) gives \(y=-(x+1)(x-2)(x-4)\).`,
+        S`<b>Table.</b> Both members are \(0\) at the zeros; elsewhere the values are in the ratio \(2:(-1)\). ${mt([S`\(x\)`, S`\(-1\)`, S`\(0\)`, S`\(1\)`, S`\(2\)`, S`\(3\)`, S`\(4\)`], [[S`\(k=2\)`, S`\(0\)`, S`\(16\)`, S`\(12\)`, S`\(0\)`, S`\(-8\)`, S`\(0\)`], [S`\(k=-1\)`, S`\(0\)`, S`\(-8\)`, S`\(-6\)`, S`\(0\)`, S`\(4\)`, S`\(0\)`]])}`,
         S`<b>Check on the graph.</b> Both pass through the same three zeros. The second is reflected, since \(k\lt0\) ✓`],
       S`\(y=k(x+1)(x-2)(x-4)\)`,
-      plane({ view: { xmin: -2, xmax: 5, ymin: -20, ymax: 20 }, curves: [{ f: (x) => 2 * (x + 1) * (x - 2) * (x - 4), color: "violet" }, { f: (x) => -(x + 1) * (x - 2) * (x - 4), color: "red" }], points: [{ x: -1, y: 0, color: "green" }, { x: 2, y: 0, color: "green" }, { x: 4, y: 0, color: "green" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -2, xmax: 5, ymin: -20, ymax: 20 }, curves: [{ f: (x) => 2 * (x + 1) * (x - 2) * (x - 4), color: "violet", label: "k = 2" }, { f: (x) => -(x + 1) * (x - 2) * (x - 4), color: "red", label: "k = −1" }], points: [{ x: -1, y: 0, color: "green" }, { x: 2, y: 0, color: "green" }, { x: 4, y: 0, color: "green" }], step: { x: 1, y: 4 } })],
     ["The member through a point", S`Find the member of \(y=k(x+1)(x-2)(x-4)\) that passes through \((1,12)\).`,
       [S`<b>Idea.</b> The zeros are fixed, so one more point decides \(k\).`,
         S`<b>Substitute.</b> \(12=k(1+1)(1-2)(1-4)=k(2)(-1)(-3)\).`,
         S`<b>Solve.</b> \(12=6k\), so \(k=2\).`,
+        S`<b>Table.</b> At \(x=1\) every member gives \(6k\). ${mt([S`\(k\)`, S`\(1\)`, S`\(2\)`, S`\(3\)`], [[S`\(y(1)=6k\)`, S`\(6\)`, S`\(12\)`, S`\(18\)`]])}`,
         S`<b>Check.</b> \(2(2)(-1)(-3)=12\) ✓`],
       S`\(y=2(x+1)(x-2)(x-4)\)`,
-      plane({ view: { xmin: -2, xmax: 5, ymin: -20, ymax: 20 }, curves: [{ f: (x) => 2 * (x + 1) * (x - 2) * (x - 4), color: "violet" }], points: [{ x: 1, y: 12, label: "(1, 12)", color: "amber" }, { x: -1, y: 0, color: "green" }, { x: 2, y: 0, color: "green" }, { x: 4, y: 0, color: "green" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -2, xmax: 5, ymin: -20, ymax: 20 }, curves: [{ f: (x) => 2 * (x + 1) * (x - 2) * (x - 4), color: "violet", label: "y = 2(x + 1)(x − 2)(x − 4)" }], points: [{ x: 1, y: 12, label: "(1, 12)", color: "amber" }, { x: -1, y: 0, color: "green" }, { x: 2, y: 0, color: "green" }, { x: 4, y: 0, color: "green" }], step: { x: 1, y: 4 } })],
     ["Irrational zeros and a double zero", S`A quartic has zeros \(\pm\sqrt3\) and a double zero at \(1\), and its y-intercept is \(-6\). Find its equation.`,
       [S`<b>Combine the conjugates.</b> \((x-\sqrt3)(x+\sqrt3)=x^2-3\): a difference of squares removes the root.`,
         S`<b>Family.</b> A double zero gives a squared factor: \(y=k(x^2-3)(x-1)^2\).`,
         S`<b>Use the y-intercept.</b> At \(x=0\): \(k(-3)(1)=-3k=-6\), so \(k=2\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(-\sqrt3\)`, S`\(0\)`, S`\(1\)`, S`\(\sqrt3\)`, S`\(2\)`], [[S`\(y\)`, S`\(0\)`, S`\(-6\)`, S`\(0\)`, S`\(0\)`, S`\(2\)`]])}`,
         S`<b>Check.</b> Degree \(2+2=4\) ✓. The graph bounces at 1 and crosses at \(\pm\sqrt3\) ✓`],
       S`\(y=2(x^2-3)(x-1)^2\)`,
-      plane({ view: { xmin: -2.5, xmax: 2.5, ymin: -8, ymax: 6 }, curves: [{ f: (x) => 2 * (x * x - 3) * (x - 1) ** 2, color: "violet" }], points: [{ x: -Math.sqrt(3), y: 0, label: "−√3", color: "green" }, { x: 1, y: 0, label: "1", color: "amber" }, { x: Math.sqrt(3), y: 0, label: "√3", color: "green" }, { x: 0, y: -6, label: "(0, −6)", color: "blue" }], step: { x: 0.5, y: 2 } })],
+      plane({ view: { xmin: -2.5, xmax: 2.5, ymin: -8, ymax: 6 }, curves: [{ f: (x) => 2 * (x * x - 3) * (x - 1) ** 2, color: "violet", label: "y = 2(x² − 3)(x − 1)²" }], points: [{ x: -Math.sqrt(3), y: 0, label: "−√3", color: "green" }, { x: 1, y: 0, label: "1", color: "amber" }, { x: Math.sqrt(3), y: 0, label: "√3", color: "green" }, { x: 0, y: -6, label: "(0, −6)", color: "blue" }], step: { x: 0.5, y: 2 } })],
     ["From a graph", S`The cubic shown crosses the x-axis at \(-3\), touches it at \(1\), and has y-intercept \(-6\). Find its equation.`,
       [S`<b>Read the orders.</b> Crossing means odd order, so \(-3\) has order 1. Touching means even order, so \(1\) has order 2. These add to 3, as a cubic needs.`,
         S`<b>Family.</b> \(y=k(x+3)(x-1)^2\).`,
         S`<b>Use the y-intercept.</b> \(k(3)(1)=3k=-6\), so \(k=-2\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(-3\)`, S`\(-1\)`, S`\(0\)`, S`\(1\)`, S`\(2\)`], [[S`\(y\)`, S`\(0\)`, S`\(-16\)`, S`\(-6\)`, S`\(0\)`, S`\(-10\)`]])}`,
         S`<b>Check.</b> \(k\lt0\) means Q2 to Q4, as the graph shows ✓`],
       S`\(y=-2(x+3)(x-1)^2\)`,
-      plane({ view: { xmin: -4, xmax: 2.5, ymin: -14, ymax: 14 }, curves: [{ f: (x) => -2 * (x + 3) * (x - 1) ** 2, color: "violet" }], points: [{ x: -3, y: 0, label: "−3", color: "green" }, { x: 1, y: 0, label: "1", color: "amber" }, { x: 0, y: -6, label: "(0, −6)", color: "blue" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -4, xmax: 2.5, ymin: -14, ymax: 14 }, curves: [{ f: (x) => -2 * (x + 3) * (x - 1) ** 2, color: "violet", label: "y = −2(x + 3)(x − 1)²" }], points: [{ x: -3, y: 0, label: "−3", color: "green" }, { x: 1, y: 0, label: "1", color: "amber" }, { x: 0, y: -6, label: "(0, −6)", color: "blue" }], step: { x: 1, y: 2 } })],
     ["Conjugate zeros 2 ± √5", S`A cubic has zeros \(-1\) and \(2\pm\sqrt5\) and passes through \((1,8)\). Find its equation.`,
       [S`<b>Combine the conjugates.</b> \((x-2-\sqrt5)(x-2+\sqrt5)=(x-2)^2-5=x^2-4x-1\).`,
         S`<b>Family.</b> \(y=k(x+1)(x^2-4x-1)\).`,
         S`<b>Use the point.</b> At \(x=1\): \(k(2)(1-4-1)=-8k=8\), so \(k=-1\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(-1\)`, S`\(2-\sqrt5\approx-0.24\)`, S`\(0\)`, S`\(1\)`, S`\(2+\sqrt5\approx4.24\)`], [[S`\(y\)`, S`\(0\)`, S`\(0\)`, S`\(1\)`, S`\(8\)`, S`\(0\)`]])}`,
         S`<b>Check.</b> \(-(2)(-4)=8\) ✓. The quadratic formula on \(x^2-4x-1\) gives back \(2\pm\sqrt5\) ✓`],
       S`\(y=-(x+1)(x^2-4x-1)\)`,
-      plane({ view: { xmin: -2, xmax: 5, ymin: -12, ymax: 12 }, curves: [{ f: (x) => -(x + 1) * (x * x - 4 * x - 1), color: "violet" }], points: [{ x: -1, y: 0, color: "green" }, { x: 2 - Math.sqrt(5), y: 0, color: "green" }, { x: 2 + Math.sqrt(5), y: 0, color: "green" }, { x: 1, y: 8, label: "(1, 8)", color: "blue" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -2, xmax: 5, ymin: -12, ymax: 12 }, curves: [{ f: (x) => -(x + 1) * (x * x - 4 * x - 1), color: "violet", label: "y = −(x + 1)(x² − 4x − 1)" }], points: [{ x: -1, y: 0, color: "green" }, { x: 2 - Math.sqrt(5), y: 0, color: "green" }, { x: 2 + Math.sqrt(5), y: 0, color: "green" }, { x: 1, y: 8, label: "(1, 8)", color: "blue" }], step: { x: 1, y: 2 } })],
   ]),
 
   practice([
@@ -111,7 +117,7 @@ export const blocks = () => [
     ["A quartic with conjugate zeros", S`Write the family of quartics with a double zero at \(-1\) and zeros \(2\pm\sqrt3\). Find the member that passes through \((1,-8)\).`,
       [S`\((x-2)^2-3=x^2-4x+1\): \(y=k(x+1)^2(x^2-4x+1)\).`, S`At \(x=1\): \(k(4)(1-4+1)=-8k=-8\Rightarrow k=1\).`],
       S`\(y=(x+1)^2(x^2-4x+1)\)`,
-      plane({ view: { xmin: -2, xmax: 4.5, ymin: -20, ymax: 10 }, curves: [{ f: (x) => (x + 1) ** 2 * (x * x - 4 * x + 1), color: "violet" }], points: [{ x: -1, y: 0, label: "−1", color: "amber" }, { x: 2 - Math.sqrt(3), y: 0, color: "green" }, { x: 2 + Math.sqrt(3), y: 0, color: "green" }, { x: 1, y: -8, label: "(1, −8)", color: "blue" }], step: { x: 1, y: 5 } })],
+      plane({ view: { xmin: -2, xmax: 4.5, ymin: -20, ymax: 10 }, curves: [{ f: (x) => (x + 1) ** 2 * (x * x - 4 * x + 1), color: "violet", label: "y = (x + 1)²(x² − 4x + 1)" }], points: [{ x: -1, y: 0, label: "−1", color: "amber" }, { x: 2 - Math.sqrt(3), y: 0, color: "green" }, { x: 2 + Math.sqrt(3), y: 0, color: "green" }, { x: 1, y: -8, label: "(1, −8)", color: "blue" }], step: { x: 1, y: 5 } })],
     ["Same member or not?", S`In the family \(y=k(x+1)(x-1)(x-3)\), one member passes through \((0,6)\) and another through \((2,-6)\). Are they different functions?`,
       [S`\((0,6)\): \(k(1)(-1)(-3)=3k=6\Rightarrow k=2\).`, S`\((2,-6)\): \(k(3)(1)(-1)=-3k=-6\Rightarrow k=2\).`, S`Both give \(k=2\): the same function passes through both points.`],
       S`no — both are \(y=2(x+1)(x-1)(x-3)\)`],

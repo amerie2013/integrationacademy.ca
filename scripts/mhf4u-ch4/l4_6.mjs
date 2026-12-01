@@ -1,6 +1,7 @@
 // MHF4U 4.6 — Proving Trigonometric Identities: quotient, reciprocal and Pythagorean identities; working one side at a
 // time; proofs with compound and double angle formulas; disproving with a counterexample
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { TG } from "./trigfig.mjs";
 
 export const TITLE = "4.6 Proving Trigonometric Identities";
@@ -47,7 +48,7 @@ export const blocks = () => [
   widget("ibIdentity", { init: [2, 70] }),
 
   section("📌 Graph evidence", S`
-  ${plane(TG([[(x) => Math.tan(x) * Math.cos(x), "violet"], [Math.sin, "green"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }), "tan x cos x and sin x coincide, but tan x cos x is not defined where cos x = 0.")}
+  ${plane(TG([[(x) => Math.tan(x) * Math.cos(x), "violet", "y = tan x cos x"], [Math.sin, "green", "y = sin x"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }), "tan x cos x and sin x coincide, but tan x cos x is not defined where cos x = 0.")}
   ${watchOut([
     "Don't move terms across the equals sign in a proof.",
     "Don't square both sides: this can make a false statement look true.",
@@ -61,37 +62,42 @@ export const blocks = () => [
       [S`<b>Plan.</b> Work on the left side alone, and write everything using sine and cosine.`,
         S`<b>Rewrite.</b> \(\text{LS}=\dfrac{\sin x}{\cos x}\cdot\cos x\cdot\dfrac1{\sin x}\).`,
         S`<b>Cancel.</b> The \(\cos x\) factors cancel, and so do the \(\sin x\) factors: \(\text{LS}=1=\text{RS}\).`,
+        S`<b>Table of tests.</b> The left side is \(1\) at every allowed angle. ${mt([S`\(x\)`, S`\(\tan x\)`, S`\(\cos x\)`, S`\(\csc x\)`, "LS"], [[S`\(\frac\pi6\)`, S`\(0.577\)`, S`\(0.866\)`, S`\(2\)`, S`\(1\)`], [S`\(\frac\pi4\)`, S`\(1\)`, S`\(0.707\)`, S`\(1.414\)`, S`\(1\)`], [S`\(\frac\pi3\)`, S`\(1.732\)`, S`\(0.5\)`, S`\(1.155\)`, S`\(1\)`]], 4)}`,
         S`<b>Test.</b> \(x=\frac\pi4\): \(1\cdot\frac{\sqrt2}2\cdot\sqrt2=1\) ✓`],
       S`\(\text{LS}=\text{RS}\)`,
-      plane(TG([[(x) => Math.tan(x) * Math.cos(x) / Math.sin(x), "violet"]], { xmin: -6.5, xmax: 6.5, ymin: -1, ymax: 3 }))],
+      plane(TG([[(x) => Math.tan(x) * Math.cos(x) / Math.sin(x), "violet", "y = tan x cos x csc x"]], { xmin: -6.5, xmax: 6.5, ymin: -1, ymax: 3 }))],
     ["A Pythagorean identity", S`Prove \(\sec^2x-\sin^2x\sec^2x=1\).`,
       [S`<b>Factor.</b> Both terms contain \(\sec^2x\): \(\text{LS}=\sec^2x(1-\sin^2x)\).`,
         S`<b>Pythagorean identity.</b> \(1-\sin^2x=\cos^2x\), so \(\text{LS}=\sec^2x\cos^2x\).`,
         S`<b>Reciprocal.</b> \(\frac1{\cos^2x}\cos^2x=1=\text{RS}\).`,
+        S`<b>Table of tests.</b> ${mt([S`\(x\)`, S`\(\sec^2x\)`, S`\(\sin^2x\sec^2x\)`, "LS"], [[S`\(\frac\pi6\)`, S`\(\frac43\)`, S`\(\frac13\)`, S`\(1\)`], [S`\(\frac\pi4\)`, S`\(2\)`, S`\(1\)`, S`\(1\)`], [S`\(\frac\pi3\)`, S`\(4\)`, S`\(3\)`, S`\(1\)`]], 3)}`,
         S`<b>Test.</b> \(x=\frac\pi3\): \(4-\frac34\cdot4=1\) ✓`],
       S`\(\text{LS}=\text{RS}\)`,
-      plane(TG([[(x) => (1 / Math.cos(x) ** 2) * (1 - Math.sin(x) ** 2), "violet"]], { xmin: -6.5, xmax: 6.5, ymin: -1, ymax: 3 }))],
+      plane(TG([[(x) => (1 / Math.cos(x) ** 2) * (1 - Math.sin(x) ** 2), "violet", "y = sec²x(1 − sin²x)"]], { xmin: -6.5, xmax: 6.5, ymin: -1, ymax: 3 }))],
     ["A common denominator", S`Prove \(\dfrac1{1-\sin x}+\dfrac1{1+\sin x}=2\sec^2x\).`,
       [S`<b>Common denominator.</b> Add fractions using \((1-\sin x)(1+\sin x)\): \(\text{LS}=\dfrac{(1+\sin x)+(1-\sin x)}{(1-\sin x)(1+\sin x)}\).`,
         S`<b>Simplify.</b> The \(\sin x\) terms cancel on top, and the bottom is a difference of squares: \(\dfrac2{1-\sin^2x}\).`,
         S`<b>Pythagorean identity.</b> \(\dfrac2{\cos^2x}=2\sec^2x=\text{RS}\).`,
+        S`<b>Table of tests.</b> ${mt([S`\(x\)`, "LS", S`RS \(=2\sec^2x\)`], [[S`\(0\)`, S`\(2\)`, S`\(2\)`], [S`\(\frac\pi6\)`, S`\(\frac83\)`, S`\(\frac83\)`], [S`\(\frac\pi4\)`, S`\(4\)`, S`\(4\)`]], 2)}`,
         S`<b>Test.</b> \(x=\frac\pi6\): \(2+\frac23=\frac83\), and \(2\cdot\frac43=\frac83\) ✓`],
       S`\(\text{LS}=\text{RS}\)`,
-      plane(TG([[(x) => 1 / (1 - Math.sin(x)) + 1 / (1 + Math.sin(x)), "violet"]], { xmin: -1.2, xmax: 1.2, ymin: 0, ymax: 16 }, [{ x: Math.PI / 6, y: 8 / 3, label: "(π/6, 8/3)", color: "amber" }], { step: { x: 0.5, y: 2 } }))],
+      plane(TG([[(x) => 1 / (1 - Math.sin(x)) + 1 / (1 + Math.sin(x)), "violet", "y = 1/(1 − sin x) + 1/(1 + sin x)"]], { xmin: -1.2, xmax: 1.2, ymin: 0, ymax: 16 }, [{ x: Math.PI / 6, y: 8 / 3, label: "(π/6, 8/3)", color: "amber" }], { step: { x: 0.5, y: 2 } }))],
     ["Double angle", S`Prove \(\dfrac{\sin2x}{1+\cos2x}=\tan x\).`,
       [S`<b>Plan.</b> The right side has \(x\), so write the left side with \(x\) too. Choose \(\cos2x=2\cos^2x-1\), so that the 1s cancel.`,
         S`<b>Substitute.</b> \(\text{LS}=\dfrac{2\sin x\cos x}{1+(2\cos^2x-1)}=\dfrac{2\sin x\cos x}{2\cos^2x}\).`,
         S`<b>Cancel.</b> \(\dfrac{\sin x}{\cos x}=\tan x=\text{RS}\).`,
+        S`<b>Table of tests.</b> ${mt([S`\(x\)`, S`LS \(=\frac{\sin2x}{1+\cos2x}\)`, S`RS \(=\tan x\)`], [[S`\(\frac\pi6\)`, S`\(0.577\)`, S`\(0.577\)`], [S`\(\frac\pi4\)`, S`\(1\)`, S`\(1\)`], [S`\(\frac\pi3\)`, S`\(1.732\)`, S`\(1.732\)`]], 2)}`,
         S`<b>Test.</b> \(x=\frac\pi4\): \(\frac{1}{1+0}=1=\tan\frac\pi4\) ✓`],
       S`\(\text{LS}=\text{RS}\)`,
-      plane(TG([[(x) => Math.sin(2 * x) / (1 + Math.cos(2 * x)), "violet"]], { xmin: -1.4, xmax: 1.4, ymin: -4, ymax: 4 }))],
+      plane(TG([[(x) => Math.sin(2 * x) / (1 + Math.cos(2 * x)), "violet", "y = sin 2x/(1 + cos 2x)"]], { xmin: -1.4, xmax: 1.4, ymin: -4, ymax: 4 }))],
     ["A counterexample", S`Is \(\sin2x=2\sin x\) an identity?`,
       [S`<b>Idea.</b> An identity must hold for every allowed \(x\), so one failure disproves it. The graphs suggest they differ.`,
         S`<b>Try \(x=\frac\pi2\).</b> \(\text{LS}=\sin\pi=0\).`,
         S`<b>Right side.</b> \(\text{RS}=2\sin\frac\pi2=2\).`,
+        S`<b>Table.</b> The two sides agree at some angles, but not at all of them. ${mt([S`\(x\)`, S`\(\sin2x\)`, S`\(2\sin x\)`, "equal?"], [[S`\(0\)`, S`\(0\)`, S`\(0\)`, "yes"], [S`\(\frac\pi6\)`, S`\(0.866\)`, S`\(1\)`, "no"], [S`\(\frac\pi2\)`, S`\(0\)`, S`\(2\)`, "no"], [S`\(\pi\)`, S`\(0\)`, S`\(0\)`, "yes"]], 3)}`,
         S`<b>Conclude.</b> \(0\ne2\), so the statement is false. On the graph, the amplitudes and periods differ ✓`],
       S`not an identity`,
-      plane(TG([[(x) => Math.sin(2 * x), "violet"], [(x) => 2 * Math.sin(x), "green"]], { xmin: -6.5, xmax: 6.5, ymin: -3, ymax: 3 }))],
+      plane(TG([[(x) => Math.sin(2 * x), "violet", "y = sin 2x"], [(x) => 2 * Math.sin(x), "green", "y = 2 sin x"]], { xmin: -6.5, xmax: 6.5, ymin: -3, ymax: 3 }))],
   ]),
 
   practice([

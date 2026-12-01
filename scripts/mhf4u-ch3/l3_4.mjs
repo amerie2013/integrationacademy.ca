@@ -1,6 +1,7 @@
 // MHF4U 3.4 — Solving Rational Equations and Inequalities: restrictions, clearing denominators, extraneous roots,
 // rewriting an inequality as one fraction compared with 0, sign charts with excluded values, and graphical checks
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, roots, hard, plane, rat } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "3.4 Solving Rational Equations and Inequalities";
@@ -42,7 +43,7 @@ export const blocks = () => [
     ["4", "reject restricted values", "sign chart: zeros of numerator and denominator"],
     ["5", "check", "denominator zeros always excluded"],
   ])}
-  ${plane({ view: V, curves: [...rat((x) => (x - 4) / (x + 2), [-2], V)], vlines: [{ x: -2, color: "red", dash: true }], lines: [{ m: 0, b: 1, color: "red", dash: true }], points: [{ x: 4, y: 0, label: "(4, 0)", color: "blue" }], step: { x: 1, y: 1 } }, "(x − 4)/(x + 2) ≥ 0: positive for x < −2 and x > 4, zero at x = 4, not defined at x = −2.")}
+  ${plane({ view: V, curves: [...rat((x) => (x - 4) / (x + 2), [-2], { ...V, label: "y = (x − 4)/(x + 2)" })], vlines: [{ x: -2, color: "red", dash: true, label: "x = −2" }], lines: [{ m: 0, b: 1, color: "red", dash: true, label: "y = 1" }], points: [{ x: 4, y: 0, label: "(4, 0)", color: "blue" }], step: { x: 1, y: 1 } }, "(x − 4)/(x + 2) ≥ 0: positive for x < −2 and x > 4, zero at x = 4, not defined at x = −2.")}
   ${keyIdea(S`A rational expression can change sign only where its numerator is 0 (it crosses the axis) or its denominator is 0 (it jumps across an asymptote). Those critical values split the number line into intervals of constant sign.`)}`),
 
   section("📌 Explore", S`<p>Set \(f(x)=\frac{ax+b}{cx+d}\) and the value \(k\). Choose = or an inequality: the solution is shaded and written out. The asymptote is always excluded.</p>`),
@@ -64,25 +65,28 @@ export const blocks = () => [
       [S`<b>Restriction.</b> \(x\ne2\), since the denominator cannot be 0.`,
         S`<b>Clear the denominator.</b> Multiply both sides by \(x-2\): \(3=6(x-2)\).`,
         S`<b>Solve.</b> \(x-2=\frac12\), so \(x=2.5\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(1\)`, S`\(2.25\)`, S`\(2.5\)`, S`\(3\)`, S`\(5\)`], [[S`\(\frac3{x-2}\)`, S`\(-3\)`, S`\(12\)`, S`\(6\)`, S`\(3\)`, S`\(1\)`]])}`,
         S`<b>Check.</b> \(\frac3{0.5}=6\) ✓, and \(2.5\ne2\) ✓`],
       S`\(x=2.5\)`,
-      plane({ view: V, curves: rat((x) => 3 / (x - 2), [2], V), lines: [{ m: 0, b: 6, color: "green" }], vlines: [{ x: 2, color: "red", dash: true }], points: [{ x: 2.5, y: 6, label: "(2.5, 6)", color: "amber" }], step: { x: 1, y: 1 } })],
+      plane({ view: V, curves: rat((x) => 3 / (x - 2), [2], { ...V, label: "y = 3/(x − 2)" }), lines: [{ m: 0, b: 6, color: "green", label: "y = 6" }], vlines: [{ x: 2, color: "red", dash: true, label: "x = 2" }], points: [{ x: 2.5, y: 6, label: "(2.5, 6)", color: "amber" }], step: { x: 1, y: 1 } })],
     ["Cross-multiplying", S`Solve \(\dfrac{x+1}{x-3}=\dfrac{x-2}{x+1}\).`,
       [S`<b>Restrictions.</b> \(x\ne3\) and \(x\ne-1\).`,
         S`<b>Cross-multiply.</b> \((x+1)^2=(x-2)(x-3)\).`,
         S`<b>Expand.</b> \(x^2+2x+1=x^2-5x+6\). The \(x^2\) terms cancel, leaving a linear equation.`,
         S`<b>Solve.</b> \(7x=5\), so \(x=\frac57\). It is allowed.`,
+        S`<b>Table.</b> The two sides agree only at \(x=\frac57\). ${mt([S`\(x\)`, S`\(\frac{x+1}{x-3}\)`, S`\(\frac{x-2}{x+1}\)`], [[S`\(0\)`, S`\(-\frac13\)`, S`\(-2\)`], [S`\(\frac57\)`, S`\(-0.75\)`, S`\(-0.75\)`], [S`\(2\)`, S`\(-3\)`, S`\(0\)`]], 1)}`,
         S`<b>Check.</b> Left: \(\frac{12/7}{-16/7}=-\frac34\). Right: \(\frac{-9/7}{12/7}=-\frac34\) ✓`],
       S`\(x=\tfrac57\)`,
-      plane({ view: V, curves: [...rat((x) => (x + 1) / (x - 3), [3], V), ...rat((x) => (x - 2) / (x + 1), [-1], V).map((c) => ({ ...c, color: "blue" }))], points: [{ x: 5 / 7, y: -0.75, label: "(5/7, −3/4)", color: "amber" }], step: { x: 1, y: 1 } })],
+      plane({ view: V, curves: [...rat((x) => (x + 1) / (x - 3), [3], { ...V, label: "y = (x + 1)/(x − 3)" }), ...rat((x) => (x - 2) / (x + 1), [-1], { ...V, label: "y = (x − 2)/(x + 1)" }).map((c) => ({ ...c, color: "blue" }))], points: [{ x: 5 / 7, y: -0.75, label: "(5/7, −3/4)", color: "amber" }], step: { x: 1, y: 1 } })],
     ["A quadratic after clearing", S`Solve \(x+\dfrac6x=5\).`,
       [S`<b>Restriction.</b> \(x\ne0\).`,
         S`<b>Clear the denominator.</b> Multiply every term by \(x\): \(x^2+6=5x\).`,
         S`<b>Standard form.</b> \(x^2-5x+6=0\).`,
         S`<b>Factor.</b> \((x-2)(x-3)=0\), so \(x=2\) or \(x=3\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(1\)`, S`\(2\)`, S`\(2.5\)`, S`\(3\)`, S`\(6\)`], [[S`\(x+\frac6x\)`, S`\(7\)`, S`\(5\)`, S`\(4.9\)`, S`\(5\)`, S`\(7\)`]])}`,
         S`<b>Check.</b> \(2+3=5\) ✓ and \(3+2=5\) ✓. The curve meets the line \(y=5\) at both points.`],
       S`\(x=2\) or \(x=3\)`,
-      plane({ view: { xmin: -2, xmax: 7, ymin: -2, ymax: 10 }, curves: [...rat((x) => x + 6 / x, [0], { xmin: -2, xmax: 7 }), { f: () => 5, color: "green" }], vlines: [{ x: 0, color: "red", dash: true }], points: [{ x: 2, y: 5, label: "(2, 5)", color: "blue" }, { x: 3, y: 5, label: "(3, 5)", color: "blue" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -2, xmax: 7, ymin: -2, ymax: 10 }, curves: [...rat((x) => x + 6 / x, [0], { xmin: -2, xmax: 7, label: "y = x + 6/x" }), { f: () => 5, color: "green", label: "y = 5" }], vlines: [{ x: 0, color: "red", dash: true, label: "x = 0" }], points: [{ x: 2, y: 5, label: "(2, 5)", color: "blue" }, { x: 3, y: 5, label: "(3, 5)", color: "blue" }], step: { x: 1, y: 1 } })],
     ["A sign chart", S`Solve \(\dfrac{x-4}{x+2}\ge0\).`,
       [S`<b>Critical values.</b> The numerator's zero is 4, which is included because the fraction is 0 there. The denominator's zero is \(-2\), which is always excluded.`,
         S`<b>Chart.</b> ${tv(["interval", "\\(x\\lt-2\\)", "\\(-2\\lt x\\lt4\\)", "\\(x>4\\)"], ["\\(x-4\\)", "−", "−", "+"], ["\\(x+2\\)", "−", "+", "+"], ["quotient", "+", "−", "+"])}`,
@@ -90,15 +94,16 @@ export const blocks = () => [
         S`<b>Why no multiplying?</b> Multiplying by \(x+2\) would need a sign flip that depends on \(x\). A chart avoids this.`,
         S`<b>Check.</b> \(x=0\): \(\frac{-4}2=-2\lt0\), excluded ✓`],
       S`\(x\lt-2\) or \(x\ge4\)`,
-      plane({ view: V, curves: rat((x) => (x - 4) / (x + 2), [-2], V), vlines: [{ x: -2, color: "red", dash: true }], points: [{ x: 4, y: 0, label: "(4, 0)", color: "amber" }, { x: 0, y: -2, label: "(0, −2)" }], step: { x: 1, y: 1 } })],
+      plane({ view: V, curves: rat((x) => (x - 4) / (x + 2), [-2], { ...V, label: "y = (x − 4)/(x + 2)" }), vlines: [{ x: -2, color: "red", dash: true, label: "x = −2" }], points: [{ x: 4, y: 0, label: "(4, 0)", color: "amber" }, { x: 0, y: -2, label: "(0, −2)" }], step: { x: 1, y: 1 } })],
     ["Rewrite as one fraction", S`Solve \(\dfrac{2x+1}{x-1}\lt3\).`,
       [S`<b>One side zero.</b> \(\dfrac{2x+1}{x-1}-3\lt0\).`,
         S`<b>Common denominator.</b> \(\dfrac{2x+1-3(x-1)}{x-1}=\dfrac{-x+4}{x-1}\lt0\).`,
         S`<b>Tidy.</b> Multiply by \(-1\), flipping the sign: \(\dfrac{x-4}{x-1}>0\).`,
         S`<b>Chart.</b> Critical values 1 and 4 give signs \(+,-,+\). So \(x\lt1\) or \(x>4\).`,
+        S`<b>Table: test each interval in the original.</b> ${mt(["interval", "test", S`\(\frac{2x+1}{x-1}\)`, S`\(\lt3\)?`], [[S`\(x\lt1\)`, S`\(0\)`, S`\(-1\)`, "yes"], [S`\(1\lt x\lt4\)`, S`\(2\)`, S`\(5\)`, "no"], [S`\(x>4\)`, S`\(5\)`, S`\(2.75\)`, "yes"]], 3)}`,
         S`<b>Check.</b> \(x=2\): \(5\lt3\) is false ✓. \(x=5\): \(2.75\lt3\) ✓. \(x=0\): \(-1\lt3\) ✓`],
       S`\(x\lt1\) or \(x>4\)`,
-      plane({ view: V, curves: [...rat((x) => (2 * x + 1) / (x - 1), [1], V), { f: () => 3, color: "green" }], vlines: [{ x: 1, color: "red", dash: true }], points: [{ x: 4, y: 3, label: "(4, 3)", color: "blue" }], step: { x: 1, y: 1 } })],
+      plane({ view: V, curves: [...rat((x) => (2 * x + 1) / (x - 1), [1], { ...V, label: "y = (2x + 1)/(x − 1)" }), { f: () => 3, color: "green", label: "y = 3" }], vlines: [{ x: 1, color: "red", dash: true, label: "x = 1" }], points: [{ x: 4, y: 3, label: "(4, 3)", color: "blue" }], step: { x: 1, y: 1 } })],
   ]),
 
   practice([
@@ -121,7 +126,7 @@ export const blocks = () => [
     ["A quadratic over a linear", S`Solve \(\dfrac{x^2-9}{x-1}\le0\).`,
       [S`\(\dfrac{(x-3)(x+3)}{x-1}\le0\); critical values \(-3, 1, 3\) (1 excluded).`, S`Signs: \(x\lt-3\): −; \((-3,1)\): +; \((1,3)\): −; \(x>3\): +.`],
       S`\(x\le-3\) or \(1\lt x\le3\)`,
-      plane({ view: { xmin: -6, xmax: 6, ymin: -12, ymax: 12 }, curves: rat((x) => (x * x - 9) / (x - 1), [1], { xmin: -6, xmax: 6 }), vlines: [{ x: 1, color: "red", dash: true }], points: [{ x: -3, y: 0, label: "−3", color: "blue" }, { x: 3, y: 0, label: "3", color: "blue" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -6, xmax: 6, ymin: -12, ymax: 12 }, curves: rat((x) => (x * x - 9) / (x - 1), [1], { xmin: -6, xmax: 6, label: "y = (x² − 9)/(x − 1)" }), vlines: [{ x: 1, color: "red", dash: true, label: "x = 1" }], points: [{ x: -3, y: 0, label: "−3", color: "blue" }, { x: 3, y: 0, label: "3", color: "blue" }], step: { x: 1, y: 2 } })],
   ], [
     q("hard", S`Solve \(\dfrac2x+\dfrac3{x+1}=2\).`, roots(2, -0.5),
       "Multiply by x(x + 1).", [S`\(2(x+1)+3x=2x(x+1)\Rightarrow2x^2-3x-2=0\Rightarrow(2x+1)(x-2)=0\).`], S`\(2, -\tfrac12\)`),

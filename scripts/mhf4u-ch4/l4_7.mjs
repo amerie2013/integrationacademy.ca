@@ -1,6 +1,7 @@
 // MHF4U 4.7 — Chapter 4 Review (NEW lesson): radians, special angles, equivalent expressions, compound and double
 // angle formulas, and identities
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { UC, ARM, SECTOR, TG } from "./trigfig.mjs";
 
 export const TITLE = "4.7 Chapter 4 Review";
@@ -53,6 +54,7 @@ export const blocks = () => [
       [S`<b>Angle.</b> \(s=r\theta\), so \(\theta=\frac sr=\frac{6\pi}9=\frac{2\pi}3\).`,
         S`<b>Degrees.</b> \(\frac{2\pi}3\times\frac{180}\pi=120^\circ\).`,
         S`<b>Area.</b> \(A=\frac12r^2\theta=\frac12(81)\frac{2\pi}3=27\pi\) cm².`,
+        S`<b>Table.</b> ${mt(["quantity", "value"], [["angle", S`\(\frac{2\pi}3=120^\circ\)`], ["fraction of a turn", S`\(\frac13\)`], ["arc length", S`\(6\pi\approx18.85\) cm`], ["area", S`\(27\pi\approx84.8\) cm²`]])}`,
         S`<b>Check.</b> \(120^\circ\) is one-third of a turn, and \(\frac13\pi(9)^2=27\pi\) ✓`],
       S`\(\frac{2\pi}3\), \(120^\circ\), \(27\pi\) cm²`,
       plane(SECTOR(9, (2 * Math.PI) / 3))],
@@ -60,11 +62,13 @@ export const blocks = () => [
       [S`<b>Secant.</b> \(\frac{4\pi}3\) is in Q3 with reference angle \(\frac\pi3\), so \(\cos\frac{4\pi}3=-\frac12\). The reciprocal is \(-2\).`,
         S`<b>Tangent.</b> \(\frac{3\pi}4\) is in Q2 with reference angle \(\frac\pi4\), and tangent is negative there: \(-1\).`,
         S`<b>Add.</b> \(-2+(-1)=-3\).`,
+        S`<b>Table.</b> ${mt(["term", "quadrant", "reference angle", "value"], [[S`\(\sec\frac{4\pi}3\)`, "Q3", S`\(\frac\pi3\)`, S`\(-2\)`], [S`\(\tan\frac{3\pi}4\)`, "Q2", S`\(\frac\pi4\)`, S`\(-1\)`]])}`,
         S`<b>Check.</b> Decimals: \(\frac1{\cos240^\circ}+\tan135^\circ=-2-1\) ✓`],
       S`\(-3\)`,
       plane(UC(240, "4π/3"))],
     ["Compound angle with given ratios", S`\(\sin a=\dfrac{12}{13}\) in Q2 and \(\cos b=\dfrac45\) in Q4. Find \(\cos(a+b)\).`,
       [S`<b>Missing ratios.</b> \(a\) is in Q2, so \(\cos a=-\frac5{13}\). \(b\) is in Q4, so \(\sin b=-\frac35\).`,
+        S`<b>Table of the four ratios.</b> ${mt(["angle", "quadrant", S`\(\sin\)`, S`\(\cos\)`], [[S`\(a\)`, "Q2", S`\(\frac{12}{13}\)`, S`\(-\frac5{13}\)`], [S`\(b\)`, "Q4", S`\(-\frac35\)`, S`\(\frac45\)`]])}`,
         S`<b>Formula.</b> \(\cos(a+b)=\cos a\cos b-\sin a\sin b\).`,
         S`<b>Substitute.</b> \(\left(-\frac5{13}\right)\frac45-\frac{12}{13}\left(-\frac35\right)=-\frac{20}{65}+\frac{36}{65}\).`,
         S`<b>Combine.</b> \(\frac{16}{65}\).`,
@@ -75,6 +79,7 @@ export const blocks = () => [
       [S`<b>Sine first.</b> \(\sin^2x=1-\frac{49}{625}=\frac{576}{625}\). In Q3, sine is negative: \(\sin x=-\frac{24}{25}\).`,
         S`<b>Sine of the double.</b> \(2\left(-\frac{24}{25}\right)\left(-\frac7{25}\right)=\frac{336}{625}\).`,
         S`<b>Cosine of the double.</b> \(2\cos^2x-1=2\cdot\frac{49}{625}-1=\frac{98-625}{625}=-\frac{527}{625}\).`,
+        S`<b>Table.</b> ${mt(["angle", S`\(\sin\)`, S`\(\cos\)`], [[S`\(x\)`, S`\(-\frac{24}{25}\)`, S`\(-\frac7{25}\)`], [S`\(2x\)`, S`\(\frac{336}{625}\)`, S`\(-\frac{527}{625}\)`]])}`,
         S`<b>Check.</b> \(336^2+527^2=112896+277729=390625=625^2\) ✓`],
       S`\(\frac{336}{625},\ -\frac{527}{625}\)`,
       plane(ARM(-7, -24, "(−7, −24)"))],
@@ -82,9 +87,10 @@ export const blocks = () => [
       [S`<b>First fraction.</b> \(\dfrac{2\sin x\cos x}{\sin x}=2\cos x\).`,
         S`<b>Second fraction.</b> Use \(\cos2x=2\cos^2x-1\), since the result should contain only cosines: \(\text{LS}=2\cos x-\dfrac{2\cos^2x-1}{\cos x}\).`,
         S`<b>Common denominator.</b> \(\dfrac{2\cos^2x-2\cos^2x+1}{\cos x}=\dfrac1{\cos x}=\text{RS}\).`,
+        S`<b>Table of tests.</b> ${mt([S`\(x\)`, S`\(\frac{\sin2x}{\sin x}\)`, S`\(\frac{\cos2x}{\cos x}\)`, "LS", S`\(\sec x\)`], [[S`\(\frac\pi6\)`, S`\(1.732\)`, S`\(0.577\)`, S`\(1.155\)`, S`\(1.155\)`], [S`\(\frac\pi4\)`, S`\(1.414\)`, S`\(0\)`, S`\(1.414\)`, S`\(1.414\)`], [S`\(\frac\pi3\)`, S`\(1\)`, S`\(-1\)`, S`\(2\)`, S`\(2\)`]], 4)}`,
         S`<b>Test.</b> \(x=\frac\pi3\): \(\frac{\sqrt3/2}{\sqrt3/2}-\frac{-1/2}{1/2}=1+1=2=\sec\frac\pi3\) ✓`],
       S`\(\text{LS}=\text{RS}\)`,
-      plane(TG([[(x) => 1 / Math.cos(x), "violet"]], { xmin: -1.4, xmax: 1.4, ymin: -1, ymax: 6 }))],
+      plane(TG([[(x) => 1 / Math.cos(x), "violet", "y = sec x"]], { xmin: -1.4, xmax: 1.4, ymin: -1, ymax: 6 }))],
   ]),
 
   practice([

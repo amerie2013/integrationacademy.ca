@@ -1,6 +1,7 @@
 // MHF4U 4.2 — Trigonometric Ratios and Special Angles: exact values at special angles in radians, the CAST rule,
 // reciprocal ratios, and ratios from a point on the terminal arm
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { UC, ARM } from "./trigfig.mjs";
 import { tv } from "../mcr3u-extables.mjs";
 
@@ -63,6 +64,7 @@ export const blocks = () => [
         S`<b>Reference angle.</b> \(\pi-\frac{5\pi}6=\frac\pi6\).`,
         S`<b>Size.</b> \(\cos\frac\pi6=\frac{\sqrt3}2\).`,
         S`<b>Sign.</b> In Q2 the x-coordinate is negative, so cosine is negative.`,
+        S`<b>Table.</b> The Q2 angle has the same point as its reference angle, with the x-coordinate made negative. ${mt(["angle", S`point \((\cos\theta,\sin\theta)\)`, S`\(\cos\theta\)`], [[S`\(\frac\pi6\)`, S`\(\left(\frac{\sqrt3}2,\frac12\right)\)`, S`\(\frac{\sqrt3}2\)`], [S`\(\frac{5\pi}6\)`, S`\(\left(-\frac{\sqrt3}2,\frac12\right)\)`, S`\(-\frac{\sqrt3}2\)`]])}`,
         S`<b>Check.</b> The point on the circle is \(\left(-\frac{\sqrt3}2,\frac12\right)\), and its x-coordinate is the answer ✓`],
       S`\(-\dfrac{\sqrt3}2\)`,
       plane(UC(150, "(−√3/2, 1/2)"))],
@@ -70,6 +72,7 @@ export const blocks = () => [
       [S`<b>Locate.</b> \(\frac{5\pi}4=\pi+\frac\pi4\), so the angle is in Q3 with reference angle \(\frac\pi4\).`,
         S`<b>Size.</b> \(\tan\frac\pi4=1\).`,
         S`<b>Sign.</b> In Q3, both coordinates are negative, so \(\tan=\frac yx\) is positive.`,
+        S`<b>Table.</b> ${mt(["angle", "point", S`\(\tan\theta=\frac yx\)`], [[S`\(\frac\pi4\)`, S`\(\left(\frac{\sqrt2}2,\frac{\sqrt2}2\right)\)`, S`\(1\)`], [S`\(\frac{5\pi}4\)`, S`\(\left(-\frac{\sqrt2}2,-\frac{\sqrt2}2\right)\)`, S`\(1\)`]])}`,
         S`<b>Check.</b> The point is \(\left(-\frac{\sqrt2}2,-\frac{\sqrt2}2\right)\), and its ratio \(\frac yx=1\) ✓`],
       S`\(1\)`,
       plane(UC(225, "(−√2/2, −√2/2)"))],
@@ -78,6 +81,7 @@ export const blocks = () => [
         S`<b>Locate.</b> \(\frac{11\pi}6=2\pi-\frac\pi6\), so it is in Q4 with reference angle \(\frac\pi6\).`,
         S`<b>Sine.</b> \(\sin\frac\pi6=\frac12\), and sine is negative in Q4: \(\sin\frac{11\pi}6=-\frac12\).`,
         S`<b>Reciprocal.</b> \(\dfrac1{-1/2}=-2\).`,
+        S`<b>Table of all six ratios at \(\frac{11\pi}6\).</b> ${mt(["ratio", S`\(\sin\)`, S`\(\cos\)`, S`\(\tan\)`, S`\(\csc\)`, S`\(\sec\)`, S`\(\cot\)`], [["value", S`\(-\frac12\)`, S`\(\frac{\sqrt3}2\)`, S`\(-\frac{\sqrt3}3\)`, S`\(-2\)`, S`\(\frac{2\sqrt3}3\)`, S`\(-\sqrt3\)`]])}`,
         S`<b>Check.</b> \(\left(-\frac12\right)(-2)=1\) ✓`],
       S`\(-2\)`,
       plane(UC(330, "(√3/2, −1/2)"))],
@@ -85,6 +89,7 @@ export const blocks = () => [
       [S`<b>First term.</b> \(\sin\frac\pi3=\frac{\sqrt3}2\). The notation \(\sin^2\) means the square of the sine: \(\left(\frac{\sqrt3}2\right)^2=\frac34\).`,
         S`<b>Second term.</b> The angle \(\pi\) is at the point \((-1,0)\), so \(\cos\pi=-1\).`,
         S`<b>Add.</b> \(\frac34+(-1)=-\frac14\).`,
+        S`<b>Table.</b> ${mt(["term", "exact", "decimal"], [[S`\(\sin^2\frac\pi3\)`, S`\(\frac34\)`, S`\(0.75\)`], [S`\(\cos\pi\)`, S`\(-1\)`, S`\(-1\)`], ["sum", S`\(-\frac14\)`, S`\(-0.25\)`]])}`,
         S`<b>Check.</b> Decimals: \(0.866^2-1\approx-0.25\) ✓`],
       S`\(-\dfrac14\)`,
       plane(UC(60, "π/3"))],

@@ -1,6 +1,7 @@
 // MHF4U 2.3 — Polynomial Equations: solving by factoring (factor theorem, grouping, quadratic patterns, sum and
 // difference of cubes), irrational and non-real cases, reading solutions from graphs, and applications
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, roots, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "2.3 Polynomial Equations";
 export const ID = "341a8f21-903a-4d68-b771-ad26b2e3a31e";
@@ -41,7 +42,7 @@ export const blocks = () => [
     ["anything else", "factor theorem, then the quadratic formula", "\\(x^3-3x^2+x+1\\)"],
   ])}
   ${keyIdea(S`A degree-\(n\) equation has at most \(n\) real roots. Every real root is an x-intercept; a quadratic factor with negative discriminant gives no x-intercepts. Always move every term to one side before factoring.`)}
-  ${plane({ view: { xmin: -4, xmax: 4, ymin: -10, ymax: 14 }, curves: [{ f: (x) => x ** 3 - 7 * x, color: "violet" }], lines: [{ m: 0, b: 6, color: "green", label: "y = 6" }], points: [{ x: -2, y: 6, label: "−2", color: "red" }, { x: -1, y: 6, label: "−1", color: "red" }, { x: 3, y: 6, label: "3", color: "red" }], step: { x: 1, y: 2 } }, "x³ − 7x = 6 where the cubic meets y = 6: x = −2, −1, 3, the roots of (x + 2)(x + 1)(x − 3) = 0.")}`),
+  ${plane({ view: { xmin: -4, xmax: 4, ymin: -10, ymax: 14 }, curves: [{ f: (x) => x ** 3 - 7 * x, color: "violet", label: "y = x³ − 7x" }], lines: [{ m: 0, b: 6, color: "green", label: "y = 6" }], points: [{ x: -2, y: 6, label: "−2", color: "red" }, { x: -1, y: 6, label: "−1", color: "red" }, { x: 3, y: 6, label: "3", color: "red" }], step: { x: 1, y: 2 } }, "x³ − 7x = 6 where the cubic meets y = 6: x = −2, −1, 3, the roots of (x + 2)(x + 1)(x − 3) = 0.")}`),
 
   section("📌 Explore", S`<p>Choose the polynomial and the value \(k\). The solutions of \(f(x)=k\) are where the curve meets the dashed line; watch the number of solutions change as \(k\) moves past a turning point.</p>`),
 
@@ -63,40 +64,45 @@ export const blocks = () => [
         S`<b>Find a zero.</b> Candidates divide 10. \(P(1)=1-4-7+10=0\), so \(x-1\) is a factor.`,
         S`<b>Divide.</b> The quotient is \(x^2-3x-10\), which factors as \((x-5)(x+2)\).`,
         S`<b>Zero product.</b> \((x-1)(x-5)(x+2)=0\) gives \(x=1,5,-2\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(-2\)`, S`\(0\)`, S`\(1\)`, S`\(3\)`, S`\(5\)`], [[S`\(P(x)\)`, S`\(0\)`, S`\(10\)`, S`\(0\)`, S`\(-20\)`, S`\(0\)`]])}`,
         S`<b>Check.</b> \(P(5)=125-100-35+10=0\) ✓ and \(P(-2)=-8-16+14+10=0\) ✓`],
       S`\(x=1,\ 5,\ -2\)`,
-      plane({ view: { xmin: -3, xmax: 6, ymin: -40, ymax: 20 }, curves: [{ f: (x) => x ** 3 - 4 * x * x - 7 * x + 10, color: "violet" }], points: [{ x: -2, y: 0, label: "−2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }, { x: 5, y: 0, label: "5", color: "red" }], step: { x: 1, y: 10 } })],
+      plane({ view: { xmin: -3, xmax: 6, ymin: -40, ymax: 20 }, curves: [{ f: (x) => x ** 3 - 4 * x * x - 7 * x + 10, color: "violet", label: "P(x) = x³ − 4x² − 7x + 10" }], points: [{ x: -2, y: 0, label: "−2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }, { x: 5, y: 0, label: "5", color: "red" }], step: { x: 1, y: 10 } })],
     ["Grouping", S`Solve \(2x^3+x^2-8x-4=0\).`,
       [S`<b>Group.</b> \(x^2(2x+1)-4(2x+1)\). The brackets match.`,
         S`<b>Common factor.</b> \((2x+1)(x^2-4)\).`,
         S`<b>Difference of squares.</b> \((2x+1)(x-2)(x+2)=0\).`,
         S`<b>Solve each.</b> \(x=-\tfrac12\), \(x=2\), \(x=-2\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(-2\)`, S`\(-\frac12\)`, S`\(0\)`, S`\(1\)`, S`\(2\)`], [[S`\(P(x)\)`, S`\(0\)`, S`\(0\)`, S`\(-4\)`, S`\(-9\)`, S`\(0\)`]])}`,
         S`<b>Check.</b> \(x=-\tfrac12\): \(-\tfrac14+\tfrac14+4-4=0\) ✓`],
       S`\(x=-\tfrac12,\ 2,\ -2\)`,
-      plane({ view: { xmin: -3, xmax: 3, ymin: -8, ymax: 8 }, curves: [{ f: (x) => 2 * x ** 3 + x * x - 8 * x - 4, color: "violet" }], points: [{ x: -2, y: 0, label: "−2", color: "red" }, { x: -0.5, y: 0, label: "−½", color: "red" }, { x: 2, y: 0, label: "2", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -3, xmax: 3, ymin: -8, ymax: 8 }, curves: [{ f: (x) => 2 * x ** 3 + x * x - 8 * x - 4, color: "violet", label: "P(x) = 2x³ + x² − 8x − 4" }], points: [{ x: -2, y: 0, label: "−2", color: "red" }, { x: -0.5, y: 0, label: "−½", color: "red" }, { x: 2, y: 0, label: "2", color: "red" }], step: { x: 1, y: 2 } })],
     ["Irrational roots", S`Solve \(x^3-3x^2+x+1=0\).`,
       [S`<b>Find a zero.</b> \(P(1)=1-3+1+1=0\).`,
         S`<b>Divide.</b> Dividing by \(x-1\) gives \(x^2-2x-1\). It does not factor over the integers.`,
         S`<b>Quadratic formula.</b> \(x=\dfrac{2\pm\sqrt{4+4}}{2}=\dfrac{2\pm2\sqrt2}{2}=1\pm\sqrt2\).`,
+        S`<b>Table of roots.</b> ${mt(["root", "decimal", S`\(P(\text{root})\)`], [[S`\(1\)`, S`\(1\)`, S`\(0\)`], [S`\(1+\sqrt2\)`, S`\(2.414\)`, S`\(0\)`], [S`\(1-\sqrt2\)`, S`\(-0.414\)`, S`\(0\)`]])}`,
         S`<b>Check.</b> The sum of the roots should be \(-\frac ba=3\): \(1+(1+\sqrt2)+(1-\sqrt2)=3\) ✓`],
       S`\(x=1\), \(x=1+\sqrt2\approx2.41\), \(x=1-\sqrt2\approx-0.41\)`,
-      plane({ view: { xmin: -1.5, xmax: 3.5, ymin: -4, ymax: 4 }, curves: [{ f: (x) => x ** 3 - 3 * x * x + x + 1, color: "violet" }], points: [{ x: 1 - Math.SQRT2, y: 0, label: "1 − √2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }, { x: 1 + Math.SQRT2, y: 0, label: "1 + √2", color: "red" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -1.5, xmax: 3.5, ymin: -4, ymax: 4 }, curves: [{ f: (x) => x ** 3 - 3 * x * x + x + 1, color: "violet", label: "P(x) = x³ − 3x² + x + 1" }], points: [{ x: 1 - Math.SQRT2, y: 0, label: "1 − √2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }, { x: 1 + Math.SQRT2, y: 0, label: "1 + √2", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Difference of cubes", S`Solve \(8x^3-27=0\).`,
       [S`<b>Pattern.</b> \(8x^3=(2x)^3\) and \(27=3^3\). Use \(a^3-b^3=(a-b)(a^2+ab+b^2)\).`,
         S`<b>Factor.</b> \((2x-3)(4x^2+6x+9)=0\).`,
         S`<b>Linear factor.</b> \(x=\tfrac32\).`,
         S`<b>Quadratic factor.</b> Its discriminant is \(36-144=-108\lt0\), so it has no real roots.`,
+        S`<b>Table.</b> The value changes sign only once, at \(x=1.5\). ${mt([S`\(x\)`, S`\(0\)`, S`\(1\)`, S`\(1.5\)`, S`\(2\)`], [[S`\(8x^3-27\)`, S`\(-27\)`, S`\(-19\)`, S`\(0\)`, S`\(37\)`]])}`,
         S`<b>Check.</b> \(8\left(\tfrac{27}8\right)-27=0\) ✓. The graph crosses the axis once.`],
       S`\(x=\tfrac32\) (the only real root)`,
-      plane({ view: { xmin: -1, xmax: 2.5, ymin: -30, ymax: 50 }, curves: [{ f: (x) => 8 * x ** 3 - 27, color: "violet" }], points: [{ x: 1.5, y: 0, label: "3/2", color: "red" }], step: { x: 0.5, y: 10 } })],
+      plane({ view: { xmin: -1, xmax: 2.5, ymin: -30, ymax: 50 }, curves: [{ f: (x) => 8 * x ** 3 - 27, color: "violet", label: "y = 8x³ − 27" }], points: [{ x: 1.5, y: 0, label: "3/2", color: "red" }], step: { x: 0.5, y: 10 } })],
     ["A box", S`A box measures \(x\) by \(x+2\) by \(x+5\) cm and has volume \(56\) cm³. Find its dimensions.`,
       [S`<b>Model.</b> Volume is the product of the dimensions: \(x(x+2)(x+5)=56\).`,
         S`<b>Standard form.</b> Expand and collect: \(x^3+7x^2+10x-56=0\).`,
         S`<b>Find a zero.</b> \(P(2)=8+28+20-56=0\).`,
         S`<b>Other roots.</b> Dividing gives \(x^2+9x+28\). Its discriminant \(81-112\lt0\), so there are no more real roots.`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(x+2\)`, S`\(x+5\)`, "volume"], [[S`\(1\)`, S`\(3\)`, S`\(6\)`, S`\(18\)`], [S`\(2\)`, S`\(4\)`, S`\(7\)`, S`\(56\)`], [S`\(3\)`, S`\(5\)`, S`\(8\)`, S`\(120\)`]])}`,
         S`<b>Check.</b> \(2\times4\times7=56\) ✓`],
       S`\(2\) cm by \(4\) cm by \(7\) cm`,
-      plane({ view: { xmin: 0, xmax: 4, ymin: 0, ymax: 120 }, curves: [{ f: (x) => x * (x + 2) * (x + 5), a: 0, color: "violet" }], lines: [{ m: 0, b: 56, color: "amber", dash: true }], points: [{ x: 2, y: 56, label: "(2, 56)", color: "red" }], step: { x: 1, y: 20 }, xlabel: "x (cm)", ylabel: "V (cm³)" })],
+      plane({ view: { xmin: 0, xmax: 4, ymin: 0, ymax: 120 }, curves: [{ f: (x) => x * (x + 2) * (x + 5), a: 0, color: "violet", label: "V = x(x + 2)(x + 5)" }], lines: [{ m: 0, b: 56, color: "amber", dash: true, label: "V = 56" }], points: [{ x: 2, y: 56, label: "(2, 56)", color: "red" }], step: { x: 1, y: 20 }, xlabel: "x (cm)", ylabel: "V (cm³)" })],
   ]),
 
   practice([
@@ -116,7 +122,7 @@ export const blocks = () => [
     ["A quartic in two steps", S`Solve \(x^4+x^3-7x^2-x+6=0\).`,
       [S`\(P(1)=1+1-7-1+6=0\): divide by \(x-1\) → \(x^3+2x^2-5x-6\).`, S`That cubic has \(P(-1)=-1+2+5-6=0\): divide by \(x+1\) → \(x^2+x-6=(x+3)(x-2)\).`, S`\((x-1)(x+1)(x+3)(x-2)=0\).`],
       S`\(x=1,\ -1,\ -3,\ 2\)`,
-      plane({ view: { xmin: -4, xmax: 3, ymin: -20, ymax: 16 }, curves: [{ f: (x) => x ** 4 + x ** 3 - 7 * x * x - x + 6, color: "violet" }], points: [{ x: -3, y: 0, color: "red" }, { x: -1, y: 0, color: "red" }, { x: 1, y: 0, color: "red" }, { x: 2, y: 0, color: "red" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -4, xmax: 3, ymin: -20, ymax: 16 }, curves: [{ f: (x) => x ** 4 + x ** 3 - 7 * x * x - x + 6, color: "violet", label: "P(x) = x⁴ + x³ − 7x² − x + 6" }], points: [{ x: -3, y: 0, color: "red" }, { x: -1, y: 0, color: "red" }, { x: 1, y: 0, color: "red" }, { x: 2, y: 0, color: "red" }], step: { x: 1, y: 4 } })],
     ["Consecutive integers", S`The product of three consecutive integers is 504. Find them, and show there is no other set.`,
       [S`\(n(n+1)(n+2)=504\Rightarrow n^3+3n^2+2n-504=0\).`, S`Since \(8^3\approx504\), try \(n=7\): \(343+147+14-504=0\) ✓.`, S`Divide: \(n^2+10n+72\), discriminant \(100-288\lt0\): no other real roots.`],
       S`7, 8, 9`],

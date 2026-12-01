@@ -1,6 +1,7 @@
 // MHF4U 3.3 — Rational Functions of the Form (ax + b)/(cx + d): vertical asymptote x = −d/c, horizontal asymptote
 // y = a/c, intercepts, holes, transformations of 1/x, and equations from features
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, rat } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "3.3 Rational Functions of the Form (ax + b)/(cx + d)";
 export const ID = "ca90549b-bef4-485c-944d-874b3f2122c6";
@@ -41,7 +42,7 @@ export const blocks = () => [
     ["y-intercept", "f(0) = b/d", "y = −4"],
     ["domain / range", "x ≠ −d/c, y ≠ a/c", "x ≠ −1, y ≠ 2"],
   ])}
-  ${plane({ view: V, curves: rat((x) => (2 * x - 4) / (x + 1), [-1], V), vlines: [{ x: -1, color: "red", dash: true }], lines: [{ m: 0, b: 2, color: "red", dash: true }], points: [{ x: 2, y: 0, label: "(2, 0)", color: "blue" }, { x: 0, y: -4, label: "(0, −4)", color: "green" }], step: { x: 1, y: 1 } }, "y = (2x − 4)/(x + 1): asymptotes x = −1 and y = 2.")}
+  ${plane({ view: V, curves: rat((x) => (2 * x - 4) / (x + 1), [-1], { ...V, label: "y = (2x − 4)/(x + 1)" }), vlines: [{ x: -1, color: "red", dash: true, label: "x = −1" }], lines: [{ m: 0, b: 2, color: "red", dash: true, label: "y = 2" }], points: [{ x: 2, y: 0, label: "(2, 0)", color: "blue" }, { x: 0, y: -4, label: "(0, −4)", color: "green" }], step: { x: 1, y: 1 } }, "y = (2x − 4)/(x + 1): asymptotes x = −1 and y = 2.")}
   ${keyIdea(S`Divide to see the transformation: \(\dfrac{2x-4}{x+1}=2-\dfrac{6}{x+1}\): the graph of \(\frac1x\) stretched by 6, reflected in the x-axis, shifted 1 left and 2 up. If \(ad-bc=0\), the fraction simplifies to a constant and the graph is a line with a hole.`)}`),
 
   section("📌 Explore", S`<p>Change \(a\), \(b\), \(c\), \(d\). The dashed asymptotes move with \(-\frac dc\) and \(\frac ac\); try \(a=2\), \(b=4\), \(c=1\), \(d=2\) to see a hole.</p>`),
@@ -64,38 +65,43 @@ export const blocks = () => [
         S`<b>HA.</b> For large \(|x|\), \(\frac{x+2}{x-1}\approx\frac xx=1\). So \(y=1\), the ratio of the leading coefficients.`,
         S`<b>x-intercept.</b> The numerator is 0: \(x=-2\).`,
         S`<b>y-intercept.</b> \(f(0)=\frac2{-1}=-2\).`,
+        S`<b>Table.</b> Values near \(x=1\) are very large; far away they approach \(1\). ${mt([S`\(x\)`, S`\(-2\)`, S`\(0\)`, S`\(0.9\)`, S`\(1.1\)`, S`\(4\)`, S`\(100\)`], [[S`\(f(x)\)`, S`\(0\)`, S`\(-2\)`, S`\(-29\)`, S`\(31\)`, S`\(2\)`, S`\(1.03\)`]])}`,
         S`<b>Check.</b> \(f(4)=\frac63=2\), above the HA, on the upper-right branch ✓`],
       S`VA \(x=1\), HA \(y=1\), intercepts \((-2,0)\), \((0,-2)\)`,
-      plane({ view: V, curves: rat((x) => (x + 2) / (x - 1), [1], V), vlines: [{ x: 1, color: "red", dash: true }], lines: [{ m: 0, b: 1, color: "red", dash: true }], points: [{ x: -2, y: 0, label: "(−2, 0)", color: "blue" }, { x: 0, y: -2, label: "(0, −2)", color: "green" }], step: { x: 1, y: 1 } })],
+      plane({ view: V, curves: rat((x) => (x + 2) / (x - 1), [1], { ...V, label: "f(x) = (x + 2)/(x − 1)" }), vlines: [{ x: 1, color: "red", dash: true, label: "x = 1" }], lines: [{ m: 0, b: 1, color: "red", dash: true, label: "y = 1" }], points: [{ x: -2, y: 0, label: "(−2, 0)", color: "blue" }, { x: 0, y: -2, label: "(0, −2)", color: "green" }], step: { x: 1, y: 1 } })],
     ["A stretched horizontal asymptote", S`Find the asymptotes and intercepts of \(f(x)=\dfrac{3x-6}{x+2}\).`,
       [S`<b>VA.</b> \(x+2=0\) gives \(x=-2\).`,
         S`<b>HA.</b> The ratio of the leading coefficients: \(y=\frac31=3\).`,
         S`<b>x-intercept.</b> \(3x-6=0\) gives \(x=2\).`,
         S`<b>y-intercept.</b> \(f(0)=\frac{-6}2=-3\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(-2.1\)`, S`\(-1.9\)`, S`\(0\)`, S`\(2\)`, S`\(100\)`], [[S`\(f(x)\)`, S`\(123\)`, S`\(-117\)`, S`\(-3\)`, S`\(0\)`, S`\(2.88\)`]])}`,
         S`<b>Check.</b> \(f(100)=\frac{294}{102}\approx2.88\), which is close to 3 ✓`],
       S`VA \(x=-2\), HA \(y=3\), \((2,0)\), \((0,-3)\)`,
-      plane({ view: { xmin: -10, xmax: 8, ymin: -8, ymax: 12 }, curves: rat((x) => (3 * x - 6) / (x + 2), [-2], { xmin: -10, xmax: 8 }), vlines: [{ x: -2, color: "red", dash: true }], lines: [{ m: 0, b: 3, color: "red", dash: true }], points: [{ x: 2, y: 0, label: "(2, 0)", color: "blue" }, { x: 0, y: -3, label: "(0, −3)", color: "green" }], step: { x: 2, y: 2 } })],
+      plane({ view: { xmin: -10, xmax: 8, ymin: -8, ymax: 12 }, curves: rat((x) => (3 * x - 6) / (x + 2), [-2], { xmin: -10, xmax: 8, label: "f(x) = (3x − 6)/(x + 2)" }), vlines: [{ x: -2, color: "red", dash: true, label: "x = −2" }], lines: [{ m: 0, b: 3, color: "red", dash: true, label: "y = 3" }], points: [{ x: 2, y: 0, label: "(2, 0)", color: "blue" }, { x: 0, y: -3, label: "(0, −3)", color: "green" }], step: { x: 2, y: 2 } })],
     ["Negative c", S`Find the asymptotes of \(f(x)=\dfrac{2x+1}{4-x}\).`,
       [S`<b>VA.</b> \(4-x=0\) gives \(x=4\).`,
         S`<b>HA.</b> Use the leading coefficients with their signs: \(y=\frac2{-1}=-2\). Writing the denominator as \(-x+4\) helps.`,
         S`<b>Intercepts.</b> \(2x+1=0\) gives \(x=-\frac12\). \(f(0)=\frac14\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(-0.5\)`, S`\(0\)`, S`\(3\)`, S`\(5\)`, S`\(100\)`], [[S`\(f(x)\)`, S`\(0\)`, S`\(0.25\)`, S`\(7\)`, S`\(-11\)`, S`\(-2.09\)`]])}`,
         S`<b>Check.</b> \(f(100)=\frac{201}{-96}\approx-2.09\), close to \(-2\) ✓`],
       S`VA \(x=4\), HA \(y=-2\)`,
-      plane({ view: { xmin: -6, xmax: 12, ymin: -10, ymax: 6 }, curves: rat((x) => (2 * x + 1) / (4 - x), [4], { xmin: -6, xmax: 12 }), vlines: [{ x: 4, color: "red", dash: true }], lines: [{ m: 0, b: -2, color: "red", dash: true }], points: [{ x: -0.5, y: 0, color: "blue" }, { x: 0, y: 0.25, color: "green" }], step: { x: 2, y: 2 } })],
+      plane({ view: { xmin: -6, xmax: 12, ymin: -10, ymax: 6 }, curves: rat((x) => (2 * x + 1) / (4 - x), [4], { xmin: -6, xmax: 12, label: "f(x) = (2x + 1)/(4 − x)" }), vlines: [{ x: 4, color: "red", dash: true, label: "x = 4" }], lines: [{ m: 0, b: -2, color: "red", dash: true, label: "y = −2" }], points: [{ x: -0.5, y: 0, color: "blue" }, { x: 0, y: 0.25, color: "green" }], step: { x: 2, y: 2 } })],
     ["A hole", S`Describe the graph of \(f(x)=\dfrac{2x-4}{x-2}\).`,
       [S`<b>Factor.</b> \(2x-4=2(x-2)\), so \(f(x)=\dfrac{2(x-2)}{x-2}\).`,
         S`<b>Simplify.</b> For \(x\ne2\), the factor cancels, leaving \(f(x)=2\).`,
         S`<b>At \(x=2\).</b> Both top and bottom are 0, so the original has no value. Because the factor cancels, this is a hole, not an asymptote.`,
+        S`<b>Table.</b> Every allowed input gives \(2\); \(x=2\) gives \(\frac00\), which has no value. ${mt([S`\(x\)`, S`\(0\)`, S`\(1\)`, S`\(1.99\)`, S`\(2\)`, S`\(2.01\)`, S`\(3\)`], [[S`\(\frac{2x-4}{x-2}\)`, S`\(2\)`, S`\(2\)`, S`\(2\)`, "not defined", S`\(2\)`, S`\(2\)`]])}`,
         S`<b>Check.</b> \(f(3)=\frac21=2\) and \(f(0)=\frac{-4}{-2}=2\) ✓`],
       S`the line \(y=2\) with a hole at \((2,2)\)`,
-      plane({ view: { xmin: -4, xmax: 6, ymin: -1, ymax: 4 }, lines: [{ m: 0, b: 2, color: "violet" }], points: [{ x: 2, y: 2, label: "hole (2, 2)", color: "red" }, { x: 3, y: 2, label: "(3, 2)" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -4, xmax: 6, ymin: -1, ymax: 4 }, lines: [{ m: 0, b: 2, color: "violet", label: "y = 2" }], points: [{ x: 2, y: 2, label: "hole (2, 2)", color: "red" }, { x: 3, y: 2, label: "(3, 2)" }], step: { x: 1, y: 1 } })],
     ["Equation from features", S`Write a function of the form \(\dfrac{ax+b}{cx+d}\) with VA \(x=-3\), HA \(y=2\) and x-intercept \(1\).`,
       [S`<b>Denominator.</b> VA at \(-3\) means a factor \(x+3\). Take \(c=1\).`,
         S`<b>Leading coefficient.</b> The HA is \(\frac ac=2\), so \(a=2\).`,
         S`<b>Numerator.</b> An x-intercept at 1 means a factor \(x-1\). So the numerator is \(2(x-1)=2x-2\).`,
+        S`<b>Table: each feature fixes one part.</b> ${mt(["feature", "requires", "so"], [[S`VA \(x=-3\)`, S`factor \(x+3\) in the denominator`, S`\(cx+d=x+3\)`], [S`HA \(y=2\)`, S`\(\frac ac=2\)`, S`\(a=2\)`], [S`x-intercept \(1\)`, S`factor \(x-1\) in the numerator`, S`\(2(x-1)=2x-2\)`]])}`,
         S`<b>Check.</b> \(f(1)=0\) ✓. \(f(0)=\frac{-2}3\) lies on the curve ✓`],
       S`\(f(x)=\dfrac{2x-2}{x+3}\)`,
-      plane({ view: { xmin: -10, xmax: 6, ymin: -8, ymax: 12 }, curves: rat((x) => (2 * x - 2) / (x + 3), [-3], { xmin: -10, xmax: 6 }), vlines: [{ x: -3, color: "red", dash: true }], lines: [{ m: 0, b: 2, color: "red", dash: true }], points: [{ x: 1, y: 0, label: "(1, 0)", color: "blue" }], step: { x: 2, y: 2 } })],
+      plane({ view: { xmin: -10, xmax: 6, ymin: -8, ymax: 12 }, curves: rat((x) => (2 * x - 2) / (x + 3), [-3], { xmin: -10, xmax: 6, label: "f(x) = (2x − 2)/(x + 3)" }), vlines: [{ x: -3, color: "red", dash: true, label: "x = −3" }], lines: [{ m: 0, b: 2, color: "red", dash: true, label: "y = 2" }], points: [{ x: 1, y: 0, label: "(1, 0)", color: "blue" }], step: { x: 2, y: 2 } })],
   ]),
 
   practice([
@@ -115,7 +121,7 @@ export const blocks = () => [
     ["Three conditions", S`\(f(x)=\dfrac{ax+b}{x+d}\) has VA \(x=2\), HA \(y=-3\) and passes through \((1,5)\). Find \(a\), \(b\), \(d\).`,
       [S`VA \(x=2\Rightarrow d=-2\). HA \(y=\frac a1=-3\Rightarrow a=-3\).`, S`At \(x=1\): \(\frac{-3+b}{-1}=5\Rightarrow b=-2\).`],
       S`\(f(x)=\dfrac{-3x-2}{x-2}\)`,
-      plane({ view: { xmin: -6, xmax: 8, ymin: -14, ymax: 8 }, curves: rat((x) => (-3 * x - 2) / (x - 2), [2], { xmin: -6, xmax: 8 }), vlines: [{ x: 2, color: "red", dash: true }], lines: [{ m: 0, b: -3, color: "red", dash: true }], points: [{ x: 1, y: 5, label: "(1, 5)", color: "blue" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -6, xmax: 8, ymin: -14, ymax: 8 }, curves: rat((x) => (-3 * x - 2) / (x - 2), [2], { xmin: -6, xmax: 8, label: "f(x) = (−3x − 2)/(x − 2)" }), vlines: [{ x: 2, color: "red", dash: true, label: "x = 2" }], lines: [{ m: 0, b: -3, color: "red", dash: true, label: "y = −3" }], points: [{ x: 1, y: 5, label: "(1, 5)", color: "blue" }], step: { x: 1, y: 2 } })],
     ["As a transformation of 1/x", S`Show that \(\dfrac{2x+3}{x-1}=2+\dfrac5{x-1}\), and describe the graph as a transformation of \(y=\frac1x\).`,
       [S`\(2(x-1)+5=2x+3\), so \(\frac{2x+3}{x-1}=\frac{2(x-1)+5}{x-1}=2+\frac5{x-1}\).`, S`Vertical stretch by 5, translation 1 right and 2 up.`],
       S`stretch 5, right 1, up 2: asymptotes \(x=1\), \(y=2\)`],

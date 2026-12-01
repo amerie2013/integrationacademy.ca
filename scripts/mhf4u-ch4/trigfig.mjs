@@ -26,5 +26,5 @@ export const SECTOR = (r, th, label) => {
   return { view: { xmin: -m, xmax: m, ymin: -m, ymax: m }, step: { x: Math.max(1, Math.round(m / 5)), y: Math.max(1, Math.round(m / 5)) }, segs: [{ pts, color: "violet" }], points: label ? [{ x: r * Math.cos(th / 2), y: r * Math.sin(th / 2), label, color: "red" }] : [] };
 };
 /** radian-axis trig graph spec: curves on [a, b] with a grid step of 1 unless given */
-export const TG = (fs, view, points = [], extra = {}) => ({ view, curves: fs.map(([f, color = "violet"]) => ({ f, color })), points, step: { x: 1, y: 1 }, xlabel: "x (rad)", ...extra });
+export const TG = (fs, view, points = [], extra = {}) => ({ view, curves: fs.map(([f, color = "violet", label]) => ({ f, color, ...(label ? { label } : {}) })), points, step: { x: 1, y: 1 }, xlabel: "x (rad)", ...extra });
 export const PI = Math.PI;

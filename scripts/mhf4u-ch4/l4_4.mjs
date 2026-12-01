@@ -1,6 +1,7 @@
 // MHF4U 4.4 — Compound Angle Formulas: sum and difference formulas for sine, cosine and tangent; exact values;
 // simplifying; using given ratios in known quadrants
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { UC, ARM, TG } from "./trigfig.mjs";
 
 export const TITLE = "4.4 Compound Angle Formulas";
@@ -50,7 +51,7 @@ export const blocks = () => [
 
   section("📌 Reading a formula backwards", S`
   <p>An expression like \(\sin x\cos2x+\cos x\sin2x\) is an expanded sine formula: it equals \(\sin(x+2x)=\sin3x\). Look for mixed terms for sine and matching terms for cosine.</p>
-  ${plane(TG([[(x) => Math.sin(3 * x), "violet"]], { xmin: -3.5, xmax: 3.5, ymin: -2, ymax: 2 }), "sin x cos 2x + cos x sin 2x draws the same curve as sin 3x.")}
+  ${plane(TG([[(x) => Math.sin(3 * x), "violet", "y = sin 3x"]], { xmin: -3.5, xmax: 3.5, ymin: -2, ymax: 2 }), "sin x cos 2x + cos x sin 2x draws the same curve as sin 3x.")}
   ${watchOut([
     "Sine does not distribute: sin(a + b) ≠ sin a + sin b.",
     "The cosine formula flips the sign: cos(a + b) has a minus.",
@@ -65,6 +66,7 @@ export const blocks = () => [
         S`<b>Formula.</b> \(\cos(a-b)=\cos a\cos b+\sin a\sin b\).`,
         S`<b>Substitute.</b> \(\frac12\cdot\frac{\sqrt2}2+\frac{\sqrt3}2\cdot\frac{\sqrt2}2\).`,
         S`<b>Simplify.</b> \(\frac{\sqrt2}4+\frac{\sqrt6}4=\frac{\sqrt6+\sqrt2}4\).`,
+        S`<b>Table of the pieces.</b> ${mt(["piece", "exact", "decimal"], [[S`\(\cos\frac\pi3\)`, S`\(\frac12\)`, S`\(0.5\)`], [S`\(\cos\frac\pi4\)`, S`\(\frac{\sqrt2}2\)`, S`\(0.707\)`], [S`\(\sin\frac\pi3\)`, S`\(\frac{\sqrt3}2\)`, S`\(0.866\)`], [S`\(\sin\frac\pi4\)`, S`\(\frac{\sqrt2}2\)`, S`\(0.707\)`], [S`\(\cos\frac\pi{12}\)`, S`\(\frac{\sqrt6+\sqrt2}4\)`, S`\(0.966\)`]])}`,
         S`<b>Check.</b> \(\frac{\sqrt6+\sqrt2}4\approx0.966\), and \(\cos15^\circ\approx0.966\) ✓`],
       S`\(\dfrac{\sqrt6+\sqrt2}4\)`,
       plane(UC(15, "π/12"))],
@@ -73,6 +75,7 @@ export const blocks = () => [
         S`<b>Formula.</b> \(\sin(a+b)=\sin a\cos b+\cos a\sin b\).`,
         S`<b>Substitute.</b> \(\frac{\sqrt3}2\cdot\frac{\sqrt2}2+\frac12\cdot\frac{\sqrt2}2\).`,
         S`<b>Simplify.</b> \(\frac{\sqrt6}4+\frac{\sqrt2}4=\frac{\sqrt6+\sqrt2}4\).`,
+        S`<b>Table of the pieces.</b> ${mt(["piece", "exact", "decimal"], [[S`\(\sin\frac\pi3\cos\frac\pi4\)`, S`\(\frac{\sqrt6}4\)`, S`\(0.612\)`], [S`\(\cos\frac\pi3\sin\frac\pi4\)`, S`\(\frac{\sqrt2}4\)`, S`\(0.354\)`], [S`\(\sin\frac{7\pi}{12}\)`, S`\(\frac{\sqrt6+\sqrt2}4\)`, S`\(0.966\)`]])}`,
         S`<b>Check.</b> The angle is \(105^\circ\) in Q2, so sine is positive, and \(\sin105^\circ\approx0.966\) ✓`],
       S`\(\dfrac{\sqrt6+\sqrt2}4\)`,
       plane(UC(105, "7π/12"))],
@@ -81,20 +84,23 @@ export const blocks = () => [
         S`<b>Substitute.</b> \(\tan\frac\pi3=\sqrt3\) and \(\tan\frac\pi4=1\), so we get \(\dfrac{\sqrt3-1}{1+\sqrt3}\).`,
         S`<b>Rationalize.</b> Multiply by \(\frac{\sqrt3-1}{\sqrt3-1}\): \(\dfrac{(\sqrt3-1)^2}{3-1}=\dfrac{4-2\sqrt3}2\).`,
         S`<b>Simplify.</b> Divide by 2: \(2-\sqrt3\).`,
+        S`<b>Table of the pieces.</b> ${mt(["piece", "exact", "decimal"], [[S`\(\tan\frac\pi3-\tan\frac\pi4\)`, S`\(\sqrt3-1\)`, S`\(0.732\)`], [S`\(1+\tan\frac\pi3\tan\frac\pi4\)`, S`\(1+\sqrt3\)`, S`\(2.732\)`], ["quotient", S`\(2-\sqrt3\)`, S`\(0.268\)`]])}`,
         S`<b>Check.</b> \(2-\sqrt3\approx0.268\), and \(\tan15^\circ\approx0.268\) ✓`],
       S`\(2-\sqrt3\)`,
-      plane(TG([[Math.tan, "violet"]], { xmin: -1.4, xmax: 1.4, ymin: -4, ymax: 4 }, [{ x: Math.PI / 12, y: 2 - Math.sqrt(3), label: "(π/12, 2−√3)", color: "amber" }], { step: { x: 0.5, y: 1 } }))],
+      plane(TG([[Math.tan, "violet", "y = tan x"]], { xmin: -1.4, xmax: 1.4, ymin: -4, ymax: 4 }, [{ x: Math.PI / 12, y: 2 - Math.sqrt(3), label: "(π/12, 2−√3)", color: "amber" }], { step: { x: 0.5, y: 1 } }))],
     ["Condensing", S`Write \(\cos\dfrac{2\pi}9\cos\dfrac\pi9-\sin\dfrac{2\pi}9\sin\dfrac\pi9\) as one ratio, and evaluate it.`,
       [S`<b>Pattern.</b> A product of cosines minus a product of sines is \(\cos a\cos b-\sin a\sin b=\cos(a+b)\).`,
         S`<b>Match.</b> \(a=\frac{2\pi}9\) and \(b=\frac\pi9\).`,
         S`<b>Add.</b> \(\frac{2\pi}9+\frac\pi9=\frac{3\pi}9=\frac\pi3\).`,
         S`<b>Evaluate.</b> \(\cos\frac\pi3=\frac12\).`,
+        S`<b>Table.</b> ${mt(["piece", "decimal"], [[S`\(\cos40^\circ\cos20^\circ\)`, S`\(0.766\times0.940\approx0.720\)`], [S`\(\sin40^\circ\sin20^\circ\)`, S`\(0.643\times0.342\approx0.220\)`], ["difference", S`\(0.500\)`]])}`,
         S`<b>Check.</b> In degrees: \(\cos40^\circ\cos20^\circ-\sin40^\circ\sin20^\circ\approx0.720-0.220=0.5\) ✓`],
       S`\(\cos\dfrac\pi3=\dfrac12\)`,
       plane(UC(60, "π/3"))],
     ["Given ratios", S`\(\sin a=\dfrac35\) with \(a\) in Q1, and \(\cos b=-\dfrac5{13}\) with \(b\) in Q2. Find \(\sin(a+b)\).`,
       [S`<b>Missing ratios.</b> For \(a\) in Q1: the triangle is 3-4-5, so \(\cos a=\frac45\).`,
         S`<b>For \(b\).</b> The triangle is 5-12-13 in Q2, where sine is positive: \(\sin b=\frac{12}{13}\).`,
+        S`<b>Table of the four ratios.</b> ${mt(["angle", "quadrant", "triangle", S`\(\sin\)`, S`\(\cos\)`], [[S`\(a\)`, "Q1", "3-4-5", S`\(\frac35\)`, S`\(\frac45\)`], [S`\(b\)`, "Q2", "5-12-13", S`\(\frac{12}{13}\)`, S`\(-\frac5{13}\)`]])}`,
         S`<b>Formula.</b> \(\sin a\cos b+\cos a\sin b=\frac35\left(-\frac5{13}\right)+\frac45\cdot\frac{12}{13}\).`,
         S`<b>Combine.</b> \(\frac{-15+48}{65}=\frac{33}{65}\).`,
         S`<b>Check.</b> \(a\approx0.644\) and \(b\approx1.966\), so \(\sin2.61\approx0.507\), and \(\frac{33}{65}\approx0.508\) ✓`],
@@ -122,7 +128,7 @@ export const blocks = () => [
     ["Deriving a relation", S`Use a compound angle formula to prove \(\sin\left(x+\dfrac\pi2\right)=\cos x\). Then simplify \(\cos\left(x+\dfrac\pi4\right)+\cos\left(x-\dfrac\pi4\right)\).`,
       [S`\(\sin x\cos\frac\pi2+\cos x\sin\frac\pi2=\sin x\cdot0+\cos x\cdot1=\cos x\).`, S`\(\cos\left(x+\frac\pi4\right)+\cos\left(x-\frac\pi4\right)=2\cos x\cos\frac\pi4\): the \(\sin\) terms cancel.`, S`\(2\cos x\cdot\frac{\sqrt2}2=\sqrt2\cos x\).`],
       S`\(\sqrt2\cos x\)`,
-      plane(TG([[(x) => Math.SQRT2 * Math.cos(x), "violet"], [Math.cos, "gray"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }))],
+      plane(TG([[(x) => Math.SQRT2 * Math.cos(x), "violet", "y = √2 cos x"], [Math.cos, "gray", "y = cos x"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }))],
   ], [
     q("hard", S`\(\sin a=\dfrac8{17}\) in Q1 and \(\cos b=\dfrac35\) in Q4. Find \(\sin(a-b)\) (4 decimals).`, num(0.9882, 0.001),
       "sin b is negative.", [S`\(\cos a=\frac{15}{17}\), \(\sin b=-\frac45\). \(\frac8{17}\cdot\frac35+\frac{15}{17}\cdot\frac45=\frac{24+60}{85}=\frac{84}{85}\approx0.9882\).`], S`\(0.9882\)`),

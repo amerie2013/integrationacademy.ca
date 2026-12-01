@@ -1,6 +1,7 @@
 // MHF4U 4.1 — Radian Measure: arc length definition, converting between degrees and radians, arc length,
 // sector area and angular speed
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { UC, SECTOR } from "./trigfig.mjs";
 
 export const TITLE = "4.1 Radian Measure";
@@ -63,6 +64,7 @@ export const blocks = () => [
         S`<b>Multiply.</b> \(150\times\dfrac{\pi}{180}=\dfrac{150\pi}{180}\).`,
         S`<b>Simplify.</b> Divide the top and bottom by 30: \(\dfrac{5\pi}{6}\).`,
         S`<b>Decimal.</b> \(\dfrac{5\pi}6\approx2.62\).`,
+        S`<b>Table.</b> Every conversion multiplies by \(\frac\pi{180}\). ${mt(["degrees", "radians (exact)", "radians (decimal)"], [[S`\(30^\circ\)`, S`\(\frac\pi6\)`, S`\(0.52\)`], [S`\(90^\circ\)`, S`\(\frac\pi2\)`, S`\(1.57\)`], [S`\(150^\circ\)`, S`\(\frac{5\pi}6\)`, S`\(2.62\)`], [S`\(180^\circ\)`, S`\(\pi\)`, S`\(3.14\)`]])}`,
         S`<b>Check.</b> \(150^\circ\) is between \(90^\circ\) and \(180^\circ\), and \(2.62\) is between \(\frac\pi2\approx1.57\) and \(\pi\approx3.14\) ✓`],
       S`\(\dfrac{5\pi}6\approx2.62\)`,
       plane(UC(150, "5π/6"))],
@@ -70,6 +72,7 @@ export const blocks = () => [
       [S`<b>Rule.</b> Multiply by \(\dfrac{180}{\pi}\), so that the \(\pi\) cancels.`,
         S`<b>Multiply.</b> \(\dfrac{7\pi}4\times\dfrac{180}{\pi}=\dfrac{7\times180}4\).`,
         S`<b>Simplify.</b> \(7\times45=315\).`,
+        S`<b>Table.</b> Every conversion multiplies by \(\frac{180}\pi\). ${mt(["radians", "degrees"], [[S`\(\frac\pi4\)`, S`\(45^\circ\)`], [S`\(\pi\)`, S`\(180^\circ\)`], [S`\(\frac{7\pi}4\)`, S`\(315^\circ\)`], [S`\(2\pi\)`, S`\(360^\circ\)`]])}`,
         S`<b>Check.</b> \(\frac{7\pi}4=2\pi-\frac\pi4\), and \(360^\circ-45^\circ=315^\circ\) ✓`],
       S`\(315^\circ\)`,
       plane(UC(315, "7π/4"))],
@@ -77,6 +80,7 @@ export const blocks = () => [
       [S`<b>Rule.</b> The rule is the same, even with no \(\pi\) in the angle: multiply by \(\dfrac{180}{\pi}\).`,
         S`<b>Multiply.</b> \(2.5\times\dfrac{180}{\pi}=\dfrac{450}{\pi}\).`,
         S`<b>Decimal.</b> \(\dfrac{450}\pi\approx143.2\).`,
+        S`<b>Table.</b> ${mt(["radians", S`\(1\)`, S`\(2\)`, S`\(2.5\)`, S`\(\pi\approx3.14\)`], [["degrees", S`\(57.3^\circ\)`, S`\(114.6^\circ\)`, S`\(143.2^\circ\)`, S`\(180^\circ\)`]])}`,
         S`<b>Check.</b> One radian is about \(57.3^\circ\), and \(2.5\times57.3\approx143.3\) ✓`],
       S`\(143.2^\circ\)`,
       plane(UC(143.24, "2.5 rad"))],
@@ -84,6 +88,7 @@ export const blocks = () => [
       [S`<b>Rule.</b> With \(\theta\) in radians, \(s=r\theta\).`,
         S`<b>Substitute.</b> \(s=8\times\dfrac{3\pi}4\).`,
         S`<b>Simplify.</b> \(8\div4=2\), so \(s=2\times3\pi=6\pi\approx18.85\) cm.`,
+        S`<b>Table.</b> The arc is the same fraction of the circumference as the angle is of a full turn. ${mt(["angle", "fraction of a turn", "arc length"], [[S`\(2\pi\)`, S`\(1\)`, S`\(16\pi\)`], [S`\(\pi\)`, S`\(\frac12\)`, S`\(8\pi\)`], [S`\(\frac{3\pi}4\)`, S`\(\frac38\)`, S`\(6\pi\approx18.85\)`]])}`,
         S`<b>Check.</b> The whole circle is \(2\pi(8)=16\pi\). The angle is \(\frac38\) of a turn, and \(\frac38\times16\pi=6\pi\) ✓`],
       S`\(6\pi\approx18.85\) cm`,
       plane(SECTOR(8, (3 * Math.PI) / 4))],
@@ -91,6 +96,7 @@ export const blocks = () => [
       [S`<b>Revolutions to radians.</b> One revolution is \(2\pi\) rad: \(45\times2\pi=90\pi\) rad/min.`,
         S`<b>Minutes to seconds.</b> One minute is 60 s, so divide by 60: \(\dfrac{90\pi}{60}=\dfrac{3\pi}2\) rad/s.`,
         S`<b>Decimal.</b> \(\dfrac{3\pi}2\approx4.71\).`,
+        S`<b>Table of units.</b> ${mt(["unit", "value"], [["rev/min", S`\(45\)`], ["rad/min", S`\(90\pi\)`], ["rev/s", S`\(0.75\)`], ["rad/s", S`\(\frac{3\pi}2\approx4.71\)`]])}`,
         S`<b>Check.</b> 45 rev/min is \(\frac34\) of a revolution per second, and \(\frac34\times2\pi=\frac{3\pi}2\) ✓`],
       S`\(\dfrac{3\pi}2\approx4.71\) rad/s`,
       plane(SECTOR(3, (3 * Math.PI) / 2, "turned in 1 s"))],

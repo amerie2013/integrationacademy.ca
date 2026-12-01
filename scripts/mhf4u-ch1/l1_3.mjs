@@ -1,6 +1,7 @@
 // MHF4U 1.3 — Equations and Graphs of Polynomial Functions: factored form, zeros and their order (multiplicity),
 // sign intervals with test values, sketching, and writing equations from graphs and conditions
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, roots, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "1.3 Equations and Graphs of Polynomial Functions";
@@ -34,7 +35,7 @@ export const blocks = () => [
   }),
 
   section("📌 Behaviour at a zero", S`
-  ${plane({ view: { xmin: -4, xmax: 5, ymin: -10, ymax: 10 }, curves: [{ f: (x) => 0.5 * (x + 2) * (x - 1) ** 2 * (x - 3) ** 3 / 4, color: "violet" }], points: [{ x: -2, y: 0, label: "order 1: crosses", color: "red" }, { x: 1, y: 0, label: "order 2: bounces", color: "amber" }, { x: 3, y: 0, label: "order 3: flattens", color: "green" }], step: { x: 1, y: 2 } }, "One graph, three behaviours: y = ⅛(x + 2)(x − 1)²(x − 3)³.")}
+  ${plane({ view: { xmin: -4, xmax: 5, ymin: -10, ymax: 10 }, curves: [{ f: (x) => 0.5 * (x + 2) * (x - 1) ** 2 * (x - 3) ** 3 / 4, color: "violet", label: "y = (x + 2)(x − 1)²(x − 3)³ / 8" }], points: [{ x: -2, y: 0, label: "order 1: crosses", color: "red" }, { x: 1, y: 0, label: "order 2: bounces", color: "amber" }, { x: 3, y: 0, label: "order 3: flattens", color: "green" }], step: { x: 1, y: 2 } }, "One graph, three behaviours: y = ⅛(x + 2)(x − 1)²(x − 3)³.")}
   ${table(["Order of the zero", "What the graph does", "Shape near the zero"], [
     ["1", "crosses the x-axis", "like a line"],
     ["2 (any even)", "touches and turns back", "like a parabola"],
@@ -64,7 +65,7 @@ export const blocks = () => [
         S`<b>Sign chart.</b> ${tv(["interval", "\\(x\\lt-2\\)", "\\(-2\\lt x\\lt1\\)", "\\(1\\lt x\\lt3\\)", "\\(x>3\\)"], ["test \\(x\\)", "\\(-3\\)", "0", "2", "4"], ["sign of \\(f\\)", "−", "+", "−", "+"])}`,
         S`<b>Check.</b> \(f(2)=(4)(1)(-1)=-4\lt0\) ✓, which agrees with the chart and the graph.`],
       S`crosses at \(-2,1,3\); y-intercept 6`,
-      plane({ view: { xmin: -4, xmax: 5, ymin: -12, ymax: 12 }, curves: [{ f: (x) => (x + 2) * (x - 1) * (x - 3), color: "violet" }], points: [{ x: -2, y: 0, label: "−2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }, { x: 3, y: 0, label: "3", color: "red" }, { x: 0, y: 6, label: "(0, 6)", color: "blue" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -4, xmax: 5, ymin: -12, ymax: 12 }, curves: [{ f: (x) => (x + 2) * (x - 1) * (x - 3), color: "violet", label: "f(x) = (x + 2)(x − 1)(x − 3)" }], points: [{ x: -2, y: 0, label: "−2", color: "red" }, { x: 1, y: 0, label: "1", color: "red" }, { x: 3, y: 0, label: "3", color: "red" }, { x: 0, y: 6, label: "(0, 6)", color: "blue" }], step: { x: 1, y: 2 } })],
     ["A double zero", S`Sketch \(g(x)=-(x+1)^2(x-2)\).`,
       [S`<b>Zeros and their orders.</b> \(-1\) has order 2. A squared factor does not change sign, so the graph bounces. \(2\) has order 1, so it crosses.`,
         S`<b>End behaviour.</b> The leading term is \(-x^3\): degree 3, \(a=-1\). So Q2 to Q4.`,
@@ -72,28 +73,30 @@ export const blocks = () => [
         S`<b>Sign chart.</b> ${tv(["interval", "\\(x\\lt-1\\)", "\\(-1\\lt x\\lt2\\)", "\\(x>2\\)"], ["test \\(x\\)", "\\(-2\\)", "0", "3"], ["sign of \\(g\\)", "+", "+", "−"])}`,
         S`<b>Check.</b> The sign stays + across \(-1\) (bounce) and changes at 2 (cross) ✓`],
       S`bounces at \(-1\), crosses at \(2\); y-intercept 2`,
-      plane({ view: { xmin: -3.5, xmax: 3.5, ymin: -6, ymax: 8 }, curves: [{ f: (x) => -((x + 1) ** 2) * (x - 2), color: "violet" }], points: [{ x: -1, y: 0, label: "−1 (bounce)", color: "amber" }, { x: 2, y: 0, label: "2", color: "red" }, { x: 0, y: 2, label: "(0, 2)", color: "blue" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -3.5, xmax: 3.5, ymin: -6, ymax: 8 }, curves: [{ f: (x) => -((x + 1) ** 2) * (x - 2), color: "violet", label: "g(x) = −(x + 1)²(x − 2)" }], points: [{ x: -1, y: 0, label: "−1 (bounce)", color: "amber" }, { x: 2, y: 0, label: "2", color: "red" }, { x: 0, y: 2, label: "(0, 2)", color: "blue" }], step: { x: 1, y: 2 } })],
     ["Find a for a quartic", S`A quartic has a double zero at \(-2\), zeros at \(1\) and \(3\), and passes through \((0,-24)\). Find its equation.`,
       [S`<b>Build the family.</b> Each zero gives a factor, and a double zero gives a squared factor: \(y=a(x+2)^2(x-1)(x-3)\). The powers add to 4, as a quartic needs.`,
         S`<b>Use the point.</b> Substitute \((0,-24)\): \(-24=a(2)^2(-1)(-3)=12a\).`,
         S`<b>Solve.</b> \(a=-2\).`,
+        S`<b>Table.</b> The zeros give \(0\), and \((0,-24)\) is the point used to find \(a\). ${mt([S`\(x\)`, S`\((x+2)^2\)`, S`\((x-1)(x-3)\)`, S`\(y=-2(x+2)^2(x-1)(x-3)\)`], [[S`\(-2\)`, S`\(0\)`, S`\(15\)`, S`\(0\)`], [S`\(0\)`, S`\(4\)`, S`\(3\)`, S`\(-24\)`], [S`\(1\)`, S`\(9\)`, S`\(0\)`, S`\(0\)`], [S`\(2\)`, S`\(16\)`, S`\(-1\)`, S`\(32\)`], [S`\(3\)`, S`\(25\)`, S`\(0\)`, S`\(0\)`]], 3)}`,
         S`<b>Check.</b> \(a\lt0\) means both ends go down, as the graph shows. Also \(-2(4)(-1)(-3)=-24\) ✓`],
       S`\(y=-2(x+2)^2(x-1)(x-3)\)`,
-      plane({ view: { xmin: -4, xmax: 4, ymin: -40, ymax: 30 }, curves: [{ f: (x) => -2 * (x + 2) ** 2 * (x - 1) * (x - 3), color: "violet" }], points: [{ x: -2, y: 0, color: "amber" }, { x: 1, y: 0, color: "red" }, { x: 3, y: 0, color: "red" }, { x: 0, y: -24, label: "(0, −24)", color: "blue" }], step: { x: 1, y: 10 } })],
+      plane({ view: { xmin: -4, xmax: 4, ymin: -40, ymax: 30 }, curves: [{ f: (x) => -2 * (x + 2) ** 2 * (x - 1) * (x - 3), color: "violet", label: "y = −2(x + 2)²(x − 1)(x − 3)" }], points: [{ x: -2, y: 0, color: "amber" }, { x: 1, y: 0, color: "red" }, { x: 3, y: 0, color: "red" }, { x: 0, y: -24, label: "(0, −24)", color: "blue" }], step: { x: 1, y: 10 } })],
     ["Equation from a graph", S`The cubic shown crosses the x-axis at \(-3\), \(0\) and \(2\) and passes through \((1,-8)\). Find its equation.`,
       [S`<b>Build the family.</b> The zero 0 gives the factor \(x\). So \(y=ax(x+3)(x-2)\).`,
         S`<b>Use the point.</b> A zero cannot fix \(a\), so use \((1,-8)\): \(-8=a(1)(4)(-1)=-4a\).`,
         S`<b>Solve.</b> \(a=2\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(x\)`, S`\(x+3\)`, S`\(x-2\)`, S`\(y=2x(x+3)(x-2)\)`], [[S`\(-3\)`, S`\(-3\)`, S`\(0\)`, S`\(-5\)`, S`\(0\)`], [S`\(-1\)`, S`\(-1\)`, S`\(2\)`, S`\(-3\)`, S`\(12\)`], [S`\(0\)`, S`\(0\)`, S`\(3\)`, S`\(-2\)`, S`\(0\)`], [S`\(1\)`, S`\(1\)`, S`\(4\)`, S`\(-1\)`, S`\(-8\)`], [S`\(2\)`, S`\(2\)`, S`\(5\)`, S`\(0\)`, S`\(0\)`]], 4)}`,
         S`<b>Check with another point.</b> The graph is positive between \(-3\) and 0: at \(x=-1\): \(2(-1)(2)(-3)=12>0\) ✓`],
       S`\(y=2x(x+3)(x-2)\)`,
-      plane({ view: { xmin: -4, xmax: 3, ymin: -12, ymax: 22 }, curves: [{ f: (x) => 2 * x * (x + 3) * (x - 2), color: "violet" }], points: [{ x: -3, y: 0, label: "−3", color: "red" }, { x: 0, y: 0, color: "red" }, { x: 2, y: 0, label: "2", color: "red" }, { x: 1, y: -8, label: "(1, −8)", color: "blue" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -4, xmax: 3, ymin: -12, ymax: 22 }, curves: [{ f: (x) => 2 * x * (x + 3) * (x - 2), color: "violet", label: "y = 2x(x + 3)(x − 2)" }], points: [{ x: -3, y: 0, label: "−3", color: "red" }, { x: 0, y: 0, color: "red" }, { x: 2, y: 0, label: "2", color: "red" }, { x: 1, y: -8, label: "(1, −8)", color: "blue" }], step: { x: 1, y: 4 } })],
     ["Read everything", S`Describe \(f(x)=x^3(x-2)^2(x+1)\) without graphing technology.`,
       [S`<b>Zeros and orders.</b> \(0\) has order 3: it crosses and flattens. \(2\) has order 2: it bounces. \(-1\) has order 1: it crosses.`,
         S`<b>Degree and ends.</b> The orders add: \(3+2+1=6\), and \(a=1\). So both ends go up.`,
         S`<b>Sign chart.</b> ${tv(["interval", "\\(x\\lt-1\\)", "\\(-1\\lt x\\lt0\\)", "\\(0\\lt x\\lt2\\)", "\\(x>2\\)"], ["test \\(x\\)", "\\(-2\\)", "\\(-0.5\\)", "1", "3"], ["sign of \\(f\\)", "+", "−", "+", "+"])}`,
         S`<b>Check.</b> \(f(1)=(1)(1)(2)=2>0\) ✓. The sign does not change at the double zero 2 ✓`],
       S`degree 6, up at both ends; flat crossing at 0, bounce at 2, crossing at −1`,
-      plane({ view: { xmin: -1.6, xmax: 2.8, ymin: -2, ymax: 6 }, curves: [{ f: (x) => x ** 3 * (x - 2) ** 2 * (x + 1), color: "violet" }], points: [{ x: -1, y: 0, label: "−1", color: "red" }, { x: 0, y: 0, label: "0", color: "red" }, { x: 2, y: 0, label: "2", color: "amber" }, { x: 1, y: 2, label: "(1, 2)" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -1.6, xmax: 2.8, ymin: -2, ymax: 6 }, curves: [{ f: (x) => x ** 3 * (x - 2) ** 2 * (x + 1), color: "violet", label: "f(x) = x³(x − 2)²(x + 1)" }], points: [{ x: -1, y: 0, label: "−1", color: "red" }, { x: 0, y: 0, label: "0", color: "red" }, { x: 2, y: 0, label: "2", color: "amber" }, { x: 1, y: 2, label: "(1, 2)" }], step: { x: 0.5, y: 1 } })],
   ]),
 
   practice([
@@ -113,7 +116,7 @@ export const blocks = () => [
     ["A quintic with three intercepts", S`Write an equation for a polynomial of degree 5 that crosses the x-axis only at \(-4\), \(0\) and \(3\), has a positive leading coefficient, and flattens at \(0\). Sketch it.`,
       [S`Crossing at every zero means odd orders; the orders must add to 5.`, S`Flattening at 0 means order 3 there: orders \(1,3,1\).`, S`\(y=x^3(x+4)(x-3)\) (any positive multiple also works).`],
       S`\(y=x^3(x+4)(x-3)\)`,
-      plane({ view: { xmin: -5, xmax: 4, ymin: -80, ymax: 80 }, curves: [{ f: (x) => x ** 3 * (x + 4) * (x - 3), color: "violet" }], points: [{ x: -4, y: 0, label: "−4", color: "red" }, { x: 0, y: 0, label: "0", color: "green" }, { x: 3, y: 0, label: "3", color: "red" }], step: { x: 1, y: 20 } })],
+      plane({ view: { xmin: -5, xmax: 4, ymin: -80, ymax: 80 }, curves: [{ f: (x) => x ** 3 * (x + 4) * (x - 3), color: "violet", label: "y = x³(x + 4)(x − 3)" }], points: [{ x: -4, y: 0, label: "−4", color: "red" }, { x: 0, y: 0, label: "0", color: "green" }, { x: 3, y: 0, label: "3", color: "red" }], step: { x: 1, y: 20 } })],
     ["Where is it negative?", S`Find where \(f(x)=(x+1)(x-2)^2(x-5)\) is negative.`,
       [S`Zeros \(-1\) (order 1), \(2\) (order 2), \(5\) (order 1); degree 4, \(a>0\): positive for \(x>5\).`, S`Moving left: crosses at 5 → negative on \((2,5)\); no change at 2 → negative on \((-1,2)\); crosses at \(-1\) → positive for \(x\lt-1\).`],
       S`\(-1\lt x\lt2\) or \(2\lt x\lt5\)`],

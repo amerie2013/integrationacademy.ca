@@ -1,6 +1,7 @@
 // MHF4U 1.6 — Slopes of Tangents and Instantaneous Rate of Change: shrinking secants, difference quotients,
 // centred estimates, reading tangents from graphs, zero rate at turning points
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "1.6 Slopes of Tangents and Instantaneous Rate of Change";
@@ -34,7 +35,7 @@ export const blocks = () => [
   }),
 
   section("📌 From secants to a tangent", S`
-  ${plane({ view: { xmin: -0.3, xmax: 3, ymin: 0, ymax: 22 }, curves: [{ f: (t) => -5 * t * t + 20 * t, a: 0, b: 3, color: "violet" }], lines: [{ m: 5, b: 10, color: "amber", label: "secant h = 1" }, { m: 9.5, b: 5.5, color: "blue" }, { m: 10, b: 5, color: "green", label: "tangent" }], points: [{ x: 1, y: 15, label: "(1, 15)" }, { x: 2, y: 20 }, { x: 1.1, y: 15.95 }], xlabel: "t (s)", ylabel: "h (m)", step: { x: 0.5, y: 2 } }, "Secants from t = 1 to t = 2, then to t = 1.1, approach the tangent at t = 1 (slope 10).")}
+  ${plane({ view: { xmin: -0.3, xmax: 3, ymin: 0, ymax: 22 }, curves: [{ f: (t) => -5 * t * t + 20 * t, a: 0, b: 3, color: "violet", label: "h(t) = −5t² + 20t" }], lines: [{ m: 5, b: 10, color: "amber", label: "secant h = 1" }, { m: 9.5, b: 5.5, color: "blue", label: "secant h = 0.1" }, { m: 10, b: 5, color: "green", label: "tangent" }], points: [{ x: 1, y: 15, label: "(1, 15)" }, { x: 2, y: 20 }, { x: 1.1, y: 15.95 }], xlabel: "t (s)", ylabel: "h (m)", step: { x: 0.5, y: 2 } }, "Secants from t = 1 to t = 2, then to t = 1.1, approach the tangent at t = 1 (slope 10).")}
   ${table(["h", "1", "0.1", "0.01", "0.001"], [["\\(\\frac{h(1+h)-h(1)}{h}\\)", "5", "9.5", "9.95", "9.995"]])}
   ${keyIdea(S`The instantaneous rate of change at \(x=a\) is the slope of the tangent there. Estimate it with \(\dfrac{f(a+h)-f(a)}{h}\) for small \(h\) (the values approach a single number), or more accurately with the centred estimate \(\dfrac{f(a+h)-f(a-h)}{2h}\). A zero rate means a horizontal tangent: often a local maximum or minimum.`)}`),
 
@@ -59,37 +60,41 @@ export const blocks = () => [
         S`<b>Pattern.</b> Each step gets closer to 10, so the estimate is 10 m/s.`,
         S`<b>Check on the graph.</b> A line through \((1,15)\) with slope 10 just touches the curve there ✓`],
       S`about \(10\) m/s`,
-      plane({ view: { xmin: -0.5, xmax: 4.5, ymin: -2, ymax: 26 }, curves: [{ f: (t) => -5 * t * t + 20 * t, a: 0, b: 4, color: "violet" }], lines: [{ m: 10, b: 5, color: "green" }], points: [{ x: 1, y: 15, label: "(1, 15)", color: "amber" }], step: { x: 1, y: 2 }, xlabel: "t (s)", ylabel: "h (m)" })],
+      plane({ view: { xmin: -0.5, xmax: 4.5, ymin: -2, ymax: 26 }, curves: [{ f: (t) => -5 * t * t + 20 * t, a: 0, b: 4, color: "violet", label: "h(t) = −5t² + 20t" }], lines: [{ m: 10, b: 5, color: "green", label: "tangent at t = 1, slope 10" }], points: [{ x: 1, y: 15, label: "(1, 15)", color: "amber" }], step: { x: 1, y: 2 }, xlabel: "t (s)", ylabel: "h (m)" })],
     ["A centred estimate", S`Estimate the instantaneous rate of change of \(f(x)=x^3\) at \(x=2\).`,
       [S`<b>Method.</b> A centred quotient \(\frac{f(a+h)-f(a-h)}{2h}\) uses points on both sides. It is usually more accurate.`,
         S`<b>Values.</b> With \(h=0.001\): \(2.001^3\approx8.012006\) and \(1.999^3\approx7.988006\).`,
         S`<b>Difference.</b> \(\approx0.024\).`,
         S`<b>Divide.</b> \(\frac{0.024}{0.002}=12\).`,
+        S`<b>Table.</b> As \(h\) shrinks, the centred quotient settles at \(12\). ${mt([S`\(h\)`, S`\(\dfrac{(2+h)^3-(2-h)^3}{2h}\)`], [[S`\(0.1\)`, S`\(12.01\)`], [S`\(0.01\)`, S`\(12.0001\)`], [S`\(0.001\)`, S`\(12.000001\)`]])}`,
         S`<b>Check on the graph.</b> The green line through \((2,8)\) with slope 12 touches the curve ✓`],
       S`about \(12\)`,
-      plane({ view: { xmin: 0, xmax: 3, ymin: -2, ymax: 20 }, curves: [{ f: (x) => x ** 3, color: "violet" }], lines: [{ m: 12, b: -16, color: "green", label: "tangent, slope 12" }], points: [{ x: 2, y: 8, label: "(2, 8)" }], step: { x: 0.5, y: 2 } })],
+      plane({ view: { xmin: 0, xmax: 3, ymin: -2, ymax: 20 }, curves: [{ f: (x) => x ** 3, color: "violet", label: "f(x) = x³" }], lines: [{ m: 12, b: -16, color: "green", label: "tangent, slope 12" }], points: [{ x: 2, y: 8, label: "(2, 8)" }], step: { x: 0.5, y: 2 } })],
     ["Exponential growth", S`For \(P(t)=100(2)^t\), estimate the growth rate at \(t=2\).`,
       [S`<b>Value at the point.</b> \(P(2)=100(4)=400\).`,
         S`<b>A very short interval.</b> With \(h=0.001\): \(2^{2.001}\approx4.0027731\), so \(P(2.001)\approx400.27731\).`,
         S`<b>Quotient.</b> \(\frac{400.27731-400}{0.001}\approx277.3\).`,
+        S`<b>Table.</b> The quotients decrease towards about \(277\) as \(h\) shrinks. ${mt([S`\(h\)`, S`\(\dfrac{P(2+h)-P(2)}{h}\)`], [[S`\(0.1\)`, S`\(\approx287.1\)`], [S`\(0.01\)`, S`\(\approx278.2\)`], [S`\(0.001\)`, S`\(\approx277.3\)`]])}`,
         S`<b>Interpret.</b> At that instant, the colony is growing at about 277 per hour.`,
         S`<b>Sense check.</b> The average on \([1,3]\) is \(\frac{800-200}2=300\), a similar size ✓`],
       S`about \(277\) per hour`,
-      plane({ view: { xmin: -0.3, xmax: 3.5, ymin: -50, ymax: 1100 }, curves: [{ f: (t) => 100 * 2 ** t, a: 0, b: 3.4, color: "red" }], lines: [{ m: 277.3, b: 400 - 2 * 277.3, color: "green", label: "tangent" }], points: [{ x: 2, y: 400, label: "(2, 400)" }], xlabel: "t (h)", ylabel: "P", step: { x: 0.5, y: 100 } })],
+      plane({ view: { xmin: -0.3, xmax: 3.5, ymin: -50, ymax: 1100 }, curves: [{ f: (t) => 100 * 2 ** t, a: 0, b: 3.4, color: "red", label: "P(t) = 100(2)ᵗ" }], lines: [{ m: 277.3, b: 400 - 2 * 277.3, color: "green", label: "tangent" }], points: [{ x: 2, y: 400, label: "(2, 400)" }], xlabel: "t (h)", ylabel: "P", step: { x: 0.5, y: 100 } })],
     ["A zero rate", S`Estimate the instantaneous rate of change of \(f(x)=x^3-3x\) at \(x=1\). What does it tell you?`,
       [S`<b>Values.</b> Centred, \(h=0.01\): \(f(1.01)=1.030301-3.03=-1.999699\) and \(f(0.99)=0.970299-2.97=-1.999701\).`,
         S`<b>Quotient.</b> \(\frac{-1.999699-(-1.999701)}{0.02}=\frac{0.000002}{0.02}=0.0001\), which is about 0.`,
         S`<b>Meaning.</b> A rate of 0 means a horizontal tangent, so this may be a turning point.`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(0.9\)`, S`\(0.99\)`, S`\(1\)`, S`\(1.01\)`, S`\(1.1\)`], [[S`\(f(x)\)`, S`\(-1.971\)`, S`\(-1.9997\)`, S`\(-2\)`, S`\(-1.9997\)`, S`\(-1.969\)`]])}`,
         S`<b>Decide.</b> \(f(0.9)=-1.971\) and \(f(1.1)=-1.969\) are both above \(f(1)=-2\). So \((1,-2)\) is a local minimum ✓`],
       S`about 0: a horizontal tangent, a local minimum at \((1,-2)\)`,
-      plane({ view: { xmin: -2.5, xmax: 2.5, ymin: -4, ymax: 4 }, curves: [{ f: (x) => x ** 3 - 3 * x, color: "violet" }], lines: [{ m: 0, b: -2, color: "green", label: "tangent y = −2" }], points: [{ x: 1, y: -2, label: "(1, −2)" }, { x: -1, y: 2, label: "(−1, 2)" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -2.5, xmax: 2.5, ymin: -4, ymax: 4 }, curves: [{ f: (x) => x ** 3 - 3 * x, color: "violet", label: "f(x) = x³ − 3x" }], lines: [{ m: 0, b: -2, color: "green", label: "tangent y = −2" }], points: [{ x: 1, y: -2, label: "(1, −2)" }, { x: -1, y: 2, label: "(−1, 2)" }], step: { x: 1, y: 1 } })],
     ["A sinusoid", S`Estimate the instantaneous rate of change of \(y=3\sin x\) at \(x=\tfrac\pi3\).`,
       [S`<b>Set the point.</b> \(\frac\pi3\approx1.0472\). Work in radians, and \(3\sin(1.0472)\approx2.5981\).`,
         S`<b>Quotient.</b> With \(h=0.001\): \(\frac{3\sin(1.0482)-3\sin(1.0472)}{0.001}\approx1.499\).`,
+        S`<b>Table.</b> As \(h\) shrinks, the quotient approaches \(1.5\). ${mt([S`\(h\)`, S`\(\dfrac{3\sin(\frac\pi3+h)-3\sin\frac\pi3}{h}\)`], [[S`\(0.1\)`, S`\(\approx1.36\)`], [S`\(0.01\)`, S`\(\approx1.49\)`], [S`\(0.001\)`, S`\(\approx1.50\)`]])}`,
         S`<b>Interpret.</b> The curve rises about 1.5 units per radian at this point.`,
         S`<b>Sense check.</b> The rate at \(x=0\) is about 3, and at the peak \(x=\frac\pi2\) it is 0. A value between them fits ✓`],
       S`about \(1.5\)`,
-      plane({ view: { xmin: -0.3, xmax: 3.4, ymin: -1, ymax: 4 }, curves: [{ f: (x) => 3 * Math.sin(x), a: 0, b: Math.PI, color: "blue" }], lines: [{ m: 1.5, b: 3 * Math.sin(Math.PI / 3) - 1.5 * (Math.PI / 3), color: "green" }], points: [{ x: Math.PI / 3, y: 3 * Math.sin(Math.PI / 3), label: "(π/3, 2.60)", color: "amber" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -0.3, xmax: 3.4, ymin: -1, ymax: 4 }, curves: [{ f: (x) => 3 * Math.sin(x), a: 0, b: Math.PI, color: "blue", label: "y = 3 sin x" }], lines: [{ m: 1.5, b: 3 * Math.sin(Math.PI / 3) - 1.5 * (Math.PI / 3), color: "green", label: "tangent at π/3, slope 1.5" }], points: [{ x: Math.PI / 3, y: 3 * Math.sin(Math.PI / 3), label: "(π/3, 2.60)", color: "amber" }], step: { x: 0.5, y: 1 } })],
   ]),
 
   practice([
@@ -109,7 +114,7 @@ export const blocks = () => [
     ["An exact tangent slope", S`Show that the average rate of change of \(f(x)=x^2\) on \([a,a+h]\) is \(2a+h\). Use it to find the equation of the tangent at \(x=3\).`,
       [S`\(\frac{(a+h)^2-a^2}{h}=\frac{2ah+h^2}{h}=2a+h\).`, S`As \(h\to0\), the slope approaches \(2a\); at \(a=3\) it is 6.`, S`Through \((3,9)\): \(y-9=6(x-3)\Rightarrow y=6x-9\).`],
       S`\(y=6x-9\)`,
-      plane({ view: { xmin: -1, xmax: 5, ymin: -3, ymax: 20 }, curves: [{ f: (x) => x * x, color: "violet" }], lines: [{ m: 6, b: -9, color: "green", label: "y = 6x − 9" }], points: [{ x: 3, y: 9, label: "(3, 9)" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -1, xmax: 5, ymin: -3, ymax: 20 }, curves: [{ f: (x) => x * x, color: "violet", label: "f(x) = x²" }], lines: [{ m: 6, b: -9, color: "green", label: "y = 6x − 9" }], points: [{ x: 3, y: 9, label: "(3, 9)" }], step: { x: 1, y: 2 } })],
     ["Average equals instantaneous", S`At which point on \([1,5]\) is the instantaneous rate of change of \(f(x)=x^2\) equal to its average rate of change on \([1,5]\)?`,
       [S`Average: \(\frac{25-1}{4}=6\).`, S`Instantaneous at \(x=a\) is \(2a\) (challenge 1), so \(2a=6\Rightarrow a=3\).`],
       S`at \(x=3\): the tangent there is parallel to the secant`],

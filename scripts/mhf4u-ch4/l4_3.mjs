@@ -1,6 +1,7 @@
 // MHF4U 4.3 — Equivalent Trigonometric Expressions (NEW): cofunction, supplementary, opposite and half-turn relations
 // from the symmetry of the unit circle
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { UC, TG } from "./trigfig.mjs";
 
 export const TITLE = "4.3 Equivalent Trigonometric Expressions";
@@ -43,7 +44,7 @@ export const blocks = () => [
     ["π/2 − x", "cos x", "sin x", "cot x", "reflect in y = x"],
     ["π/2 + x", "cos x", "−sin x", "−cot x", "quarter-turn"],
   ])}
-  ${plane(TG([[Math.sin, "violet"], [Math.cos, "green"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }), "cos x (green) is sin x (violet) shifted π/2 left.")}
+  ${plane(TG([[Math.sin, "violet", "y = sin x"], [Math.cos, "green", "y = cos x"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }), "cos x (green) is sin x (violet) shifted π/2 left.")}
   ${keyIdea(S`You do not have to memorize the table. Picture \(x\) as a small angle in Q1, find where the new angle lands, read off the sign from CAST, and decide whether the name changes: it changes only with \(\frac\pi2\) or \(\frac{3\pi}2\).`)}`),
 
   section("📌 Explore", S`<p>Set the angle to \(30^\circ\) and note the coordinates. Move to \(150^\circ\), \(210^\circ\) and \(330^\circ\): the same two numbers appear with different signs. Now compare \(30^\circ\) and \(60^\circ\): the coordinates swap, which is the cofunction relation.</p>`),
@@ -65,6 +66,7 @@ export const blocks = () => [
       [S`<b>Look for the relation.</b> The angles might be complementary, so add them: \(\frac\pi5+\frac{3\pi}{10}=\frac{2\pi+3\pi}{10}=\frac\pi2\). They are.`,
         S`<b>Rewrite.</b> So \(\frac{3\pi}{10}=\frac\pi2-\frac\pi5\).`,
         S`<b>Apply.</b> \(\cos\left(\frac\pi2-x\right)=\sin x\), so \(\cos\frac{3\pi}{10}=\sin\frac\pi5\).`,
+        S`<b>Table.</b> The two angles add to \(\frac\pi2\), so the sine of one is the cosine of the other. ${mt(["angle", "degrees", "ratio", "value"], [[S`\(\frac\pi5\)`, S`\(36^\circ\)`, S`\(\sin\)`, S`\(0.5878\)`], [S`\(\frac{3\pi}{10}\)`, S`\(54^\circ\)`, S`\(\cos\)`, S`\(0.5878\)`]])}`,
         S`<b>Check.</b> In degrees, \(\cos54^\circ\approx0.5878\) ✓`],
       S`\(\approx0.5878\)`,
       T(54, "3π/10")],
@@ -72,13 +74,15 @@ export const blocks = () => [
       [S`<b>First term.</b> Reflecting across the y-axis changes the sign of the x-coordinate: \(\cos(\pi-x)=-\cos x\).`,
         S`<b>Second term.</b> Complementary angles swap the name: \(\sin\left(\frac\pi2-x\right)=\cos x\).`,
         S`<b>Add.</b> \(-\cos x+\cos x=0\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(\cos(\pi-x)\)`, S`\(\sin\left(\frac\pi2-x\right)\)`, "sum"], [[S`\(0\)`, S`\(-1\)`, S`\(1\)`, S`\(0\)`], [S`\(\frac\pi3\)`, S`\(-\frac12\)`, S`\(\frac12\)`, S`\(0\)`], [S`\(\frac\pi2\)`, S`\(0\)`, S`\(0\)`, S`\(0\)`]])}`,
         S`<b>Check.</b> \(x=0\): \(\cos\pi+\sin\frac\pi2=-1+1=0\) ✓`],
       S`\(0\)`,
-      plane(TG([[(x) => Math.cos(Math.PI - x), "violet"], [(x) => Math.sin(Math.PI / 2 - x), "green"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }))],
+      plane(TG([[(x) => Math.cos(Math.PI - x), "violet", "y = cos(π − x)"], [(x) => Math.sin(Math.PI / 2 - x), "green", "y = sin(π/2 − x)"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }))],
     ["A special value as 2π − x", S`Write \(\sin\dfrac{11\pi}6\) using \(2\pi-x\) and evaluate it.`,
       [S`<b>Rewrite.</b> \(2\pi=\frac{12\pi}6\), so \(\frac{11\pi}6=2\pi-\frac\pi6\).`,
         S`<b>Apply.</b> \(2\pi-x\) reflects \(x\) across the x-axis, so \(\sin(2\pi-x)=-\sin x\).`,
         S`<b>Evaluate.</b> \(-\sin\frac\pi6=-\frac12\).`,
+        S`<b>Table.</b> Reflecting in the x-axis keeps \(x\) and changes the sign of \(y\). ${mt(["angle", "quadrant", "point", S`\(\sin\)`], [[S`\(\frac\pi6\)`, "Q1", S`\(\left(\frac{\sqrt3}2,\frac12\right)\)`, S`\(\frac12\)`], [S`\(\frac{11\pi}6\)`, "Q4", S`\(\left(\frac{\sqrt3}2,-\frac12\right)\)`, S`\(-\frac12\)`]])}`,
         S`<b>Check.</b> The angle is in Q4, where sine is negative ✓`],
       S`\(-\dfrac12\)`,
       T(330, "11π/6")],
@@ -86,14 +90,16 @@ export const blocks = () => [
       [S`<b>First factor.</b> Complementary angles swap the name: \(\tan\left(\frac\pi2-x\right)=\cot x\).`,
         S`<b>Reciprocal.</b> \(\cot x=\dfrac1{\tan x}\).`,
         S`<b>Multiply.</b> \(\dfrac1{\tan x}\cdot\tan x=1\).`,
+        S`<b>Table.</b> ${mt([S`\(x\)`, S`\(\tan\left(\frac\pi2-x\right)\)`, S`\(\tan x\)`, "product"], [[S`\(\frac\pi6\)`, S`\(\sqrt3\)`, S`\(\frac{\sqrt3}3\)`, S`\(1\)`], [S`\(\frac\pi4\)`, S`\(1\)`, S`\(1\)`, S`\(1\)`], [S`\(\frac\pi3\)`, S`\(\frac{\sqrt3}3\)`, S`\(\sqrt3\)`, S`\(1\)`]])}`,
         S`<b>Check.</b> \(x=\frac\pi6\): \(\tan\frac\pi3\tan\frac\pi6=\sqrt3\cdot\frac1{\sqrt3}=1\) ✓`],
       S`the product is \(1\)`,
-      plane(TG([[(x) => Math.tan(Math.PI / 2 - x) * Math.tan(x), "violet"]], { xmin: -3, xmax: 3, ymin: -1, ymax: 3 }))],
+      plane(TG([[(x) => Math.tan(Math.PI / 2 - x) * Math.tan(x), "violet", "y = tan(π/2 − x)·tan x"]], { xmin: -3, xmax: 3, ymin: -1, ymax: 3 }))],
     ["A new relation", S`Find an equivalent expression for \(\cos\left(\dfrac{3\pi}2-x\right)\) from the circle, and test it.`,
       [S`<b>Sign.</b> Take \(x\) small in Q1. Then \(\frac{3\pi}2-x\) is in Q3, where cosine is negative.`,
         S`<b>Name.</b> An odd multiple of \(\frac\pi2\) swaps sine and cosine, so the result uses \(\sin x\).`,
         S`<b>Relation.</b> Together, these give \(-\sin x\).`,
-        S`<b>Test.</b> \(x=\frac\pi6\): \(\cos\frac{4\pi}3=-\frac12\) and \(-\sin\frac\pi6=-\frac12\) ✓`],
+        S`<b>Test.</b> \(x=\frac\pi6\): \(\cos\frac{4\pi}3=-\frac12\) and \(-\sin\frac\pi6=-\frac12\) ✓`,
+        S`<b>Table of tests.</b> ${mt([S`\(x\)`, S`\(\cos\left(\frac{3\pi}2-x\right)\)`, S`\(-\sin x\)`], [[S`\(\frac\pi6\)`, S`\(-\frac12\)`, S`\(-\frac12\)`], [S`\(\frac\pi4\)`, S`\(-\frac{\sqrt2}2\)`, S`\(-\frac{\sqrt2}2\)`], [S`\(\frac\pi3\)`, S`\(-\frac{\sqrt3}2\)`, S`\(-\frac{\sqrt3}2\)`]], 2)}`],
       S`\(-\sin x\)`,
       T(240, "4π/3")],
   ]),

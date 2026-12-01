@@ -1,6 +1,7 @@
 // MHF4U 1.1 — Power Functions: y = axⁿ, degree and leading coefficient, end behaviour, symmetry, domain and range,
 // comparing powers, and telling polynomial functions apart from exponential and sinusoidal ones
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "1.1 Power Functions";
@@ -35,7 +36,7 @@ export const blocks = () => [
   }),
 
   section("📌 Four families of end behaviour", S`
-  ${plane({ view: { xmin: -2.2, xmax: 2.2, ymin: -6, ymax: 6 }, curves: [{ f: (x) => x ** 4, color: "blue" }, { f: (x) => -(x ** 4), color: "red" }, { f: (x) => x ** 3, color: "green" }, { f: (x) => -(x ** 3), color: "amber" }], points: [{ x: 1.4, y: 3.84, label: "x⁴", color: "blue" }, { x: 1.4, y: -3.84, label: "−x⁴", color: "red" }, { x: 1.6, y: 4.1, label: "x³", color: "green" }, { x: -1.6, y: 4.1, label: "−x³", color: "amber" }], step: { x: 1, y: 1 } }, "Even degree: both ends the same way. Odd degree: ends in opposite directions. A negative a flips the graph.")}
+  ${plane({ view: { xmin: -2.2, xmax: 2.2, ymin: -6, ymax: 6 }, curves: [{ f: (x) => x ** 4, color: "blue", label: "y = x⁴" }, { f: (x) => -(x ** 4), color: "red", label: "y = −x⁴" }, { f: (x) => x ** 3, color: "green", label: "y = x³" }, { f: (x) => -(x ** 3), color: "amber", label: "y = −x³" }], points: [{ x: 1.4, y: 3.84, label: "x⁴", color: "blue" }, { x: 1.4, y: -3.84, label: "−x⁴", color: "red" }, { x: 1.6, y: 4.1, label: "x³", color: "green" }, { x: -1.6, y: 4.1, label: "−x³", color: "amber" }], step: { x: 1, y: 1 } }, "Even degree: both ends the same way. Odd degree: ends in opposite directions. A negative a flips the graph.")}
   ${table(["", "a > 0", "a < 0"], [
     ["n even", "Q2 → Q1: \\(y\\to+\\infty\\) at both ends", "Q3 → Q4: \\(y\\to-\\infty\\) at both ends"],
     ["n odd", "Q3 → Q1: falls left, rises right", "Q2 → Q4: rises left, falls right"],
@@ -63,39 +64,42 @@ export const blocks = () => [
         S`<b>(b)</b> In \(y=3^x\) the variable is in the exponent, so it is exponential, not a power function.`,
         S`<b>(c)</b> \(y=x^4+1\) has two terms. It is a polynomial of degree 4, but not a power function. Its graph is \(y=x^4\) moved up 1.`,
         S`<b>(d)</b> \(7=7x^0\), which fits the form with \(n=0\). So it is a power function of degree 0.`,
+        S`<b>Table.</b> A power function has one term, with the variable as the base and a whole-number exponent. ${mt(["function", "terms", "where is x?", "power function?"], [[S`\(y=-2x^5\)`, "1", "base", "yes, degree 5"], [S`\(y=3^x\)`, "1", "exponent", "no (exponential)"], [S`\(y=x^4+1\)`, "2", "base", "no (two terms)"], [S`\(y=7=7x^0\)`, "1", "base", "yes, degree 0"]])}`,
         S`<b>Check on the graph.</b> A power function with \(n\ge1\) passes through the origin. (a) does. (b) and (c) do not ✓`],
       S`(a) and (d) are power functions`,
-      plane({ view: { xmin: -2.5, xmax: 2.5, ymin: -3, ymax: 9 }, curves: [{ f: (x) => -2 * x ** 5, color: "violet" }, { f: (x) => 3 ** x, color: "red" }, { f: (x) => x ** 4 + 1, color: "blue" }], lines: [{ m: 0, b: 7, color: "green" }], points: [{ x: 0, y: 0, label: "(0, 0)", color: "violet" }, { x: 0, y: 1, label: "(0, 1)", color: "blue" }], step: { x: 1, y: 1 } }, "violet (a), red (b), blue (c), green (d)")],
+      plane({ view: { xmin: -2.5, xmax: 2.5, ymin: -3, ymax: 9 }, curves: [{ f: (x) => -2 * x ** 5, color: "violet", label: "(a) y = −2x⁵" }, { f: (x) => 3 ** x, color: "red", label: "(b) y = 3ˣ" }, { f: (x) => x ** 4 + 1, color: "blue", label: "(c) y = x⁴ + 1" }], lines: [{ m: 0, b: 7, color: "green", label: "(d) y = 7" }], points: [{ x: 0, y: 0, label: "(0, 0)", color: "violet" }, { x: 0, y: 1, label: "(0, 1)", color: "blue" }], step: { x: 1, y: 1 } }, "violet (a), red (b), blue (c), green (d)")],
     ["Even degree, negative a", S`Describe the end behaviour, symmetry, domain and range of \(y=-3x^4\).`,
       [S`<b>End behaviour.</b> For large \(|x|\), \(x^4\) is huge and positive whichever sign \(x\) has. Multiplying by \(-3\) makes it huge and negative. So both ends go down (Q3 and Q4).`,
         S`<b>Symmetry.</b> Test \(f(-x)\): \(f(-x)=-3(-x)^4=-3x^4=f(x)\). The function is even, so it is symmetric about the y-axis.`,
         S`<b>Domain.</b> Any real number can be raised to the fourth power, so the domain is all reals.`,
         S`<b>Range.</b> \(x^4\ge0\), so \(-3x^4\le0\). The value 0 occurs at \(x=0\), so the range is \(y\le0\).`,
+        S`<b>Table.</b> Opposite inputs give the same output, and every output is \(\le0\). ${mt([S`\(x\)`, S`\(-2\)`, S`\(-1\)`, S`\(0\)`, S`\(1\)`, S`\(2\)`], [[S`\(-3x^4\)`, S`\(-48\)`, S`\(-3\)`, S`\(0\)`, S`\(-3\)`, S`\(-48\)`]])}`,
         S`<b>Check.</b> \(f(1)=f(-1)=-3\): matching heights on both sides ✓`],
       S`\(y\to-\infty\) as \(x\to\pm\infty\); even; domain all reals; range \(y\le0\)`,
-      plane({ view: { xmin: -2, xmax: 2, ymin: -10, ymax: 2 }, curves: [{ f: (x) => -3 * x ** 4, color: "red" }], points: [{ x: 1, y: -3, label: "(1, −3)" }, { x: -1, y: -3, label: "(−1, −3)" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -2, xmax: 2, ymin: -10, ymax: 2 }, curves: [{ f: (x) => -3 * x ** 4, color: "red", label: "y = −3x⁴" }], points: [{ x: 1, y: -3, label: "(1, −3)" }, { x: -1, y: -3, label: "(−1, −3)" }], step: { x: 1, y: 2 } })],
     ["Odd degree, positive a", S`Describe \(y=0.5x^5\).`,
       [S`<b>End behaviour.</b> \(x^5\) keeps the sign of \(x\), and \(a=0.5\) is positive. So \(y\) is large and negative on the left, and large and positive on the right (Q3 to Q1).`,
         S`<b>Symmetry.</b> \(f(-x)=0.5(-x)^5=-0.5x^5=-f(x)\). The function is odd, so it has a half-turn symmetry about the origin.`,
         S`<b>Domain and range.</b> Every real input works, and the outputs take every real value, because an odd power runs from \(-\infty\) to \(\infty\).`,
         S`<b>Effect of \(a\).</b> \(0.5\) compresses \(y=x^5\) vertically. It changes neither the end behaviour nor the symmetry.`,
+        S`<b>Table.</b> Opposite inputs give opposite outputs. ${mt([S`\(x\)`, S`\(-2\)`, S`\(-1\)`, S`\(0\)`, S`\(1\)`, S`\(2\)`], [[S`\(0.5x^5\)`, S`\(-16\)`, S`\(-0.5\)`, S`\(0\)`, S`\(0.5\)`, S`\(16\)`]])}`,
         S`<b>Check.</b> \(f(1)=0.5\) and \(f(-1)=-0.5\): opposite heights ✓`],
       S`as \(x\to-\infty\), \(y\to-\infty\); as \(x\to\infty\), \(y\to\infty\); odd; domain and range all reals`,
-      plane({ view: { xmin: -2.2, xmax: 2.2, ymin: -10, ymax: 10 }, curves: [{ f: (x) => 0.5 * x ** 5, color: "green" }], points: [{ x: 1, y: 0.5, label: "(1, 0.5)" }, { x: -1, y: -0.5, label: "(−1, −0.5)" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -2.2, xmax: 2.2, ymin: -10, ymax: 10 }, curves: [{ f: (x) => 0.5 * x ** 5, color: "green", label: "y = 0.5x⁵" }], points: [{ x: 1, y: 0.5, label: "(1, 0.5)" }, { x: -1, y: -0.5, label: "(−1, −0.5)" }], step: { x: 1, y: 2 } })],
     ["Comparing powers", S`Compare \(y=x^2\), \(y=x^4\) and \(y=x^6\) at \(x=0.5\) and at \(x=2\).`,
       [S`<b>Table of values.</b> ${tv(["\\(x\\)", "\\(x^2\\)", "\\(x^4\\)", "\\(x^6\\)"], ["0.5", "0.25", "0.0625", "0.015625"], ["1", "1", "1", "1"], ["2", "4", "16", "64"])}`,
         S`<b>Between 0 and 1.</b> Multiplying by a number below 1 makes things smaller, so higher powers are smaller and the graphs are flatter near 0.`,
         S`<b>Above 1.</b> Multiplying by a number above 1 makes things larger, so higher powers grow much faster.`,
         S`<b>Common points.</b> \(1^n=1\), \((-1)^{\text{even}}=1\) and \(0^n=0\). So all three pass through \((-1,1)\), \((0,0)\) and \((1,1)\) ✓`],
       S`higher even powers are flatter near 0 and steeper beyond \(|x|=1\)`,
-      plane({ view: { xmin: -2, xmax: 2, ymin: -0.5, ymax: 6 }, curves: [{ f: (x) => x * x, color: "blue" }, { f: (x) => x ** 4, color: "green" }, { f: (x) => x ** 6, color: "red" }], points: [{ x: 1, y: 1, label: "(1, 1)" }, { x: -1, y: 1, label: "(−1, 1)" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -2, xmax: 2, ymin: -0.5, ymax: 6 }, curves: [{ f: (x) => x * x, color: "blue", label: "y = x²" }, { f: (x) => x ** 4, color: "green", label: "y = x⁴" }, { f: (x) => x ** 6, color: "red", label: "y = x⁶" }], points: [{ x: 1, y: 1, label: "(1, 1)" }, { x: -1, y: 1, label: "(−1, 1)" }], step: { x: 0.5, y: 1 } })],
     ["Polynomial, exponential or sinusoidal?", S`Match each graph's behaviour to \(y=x^3-4x\), \(y=2^x\) or \(y=2\sin x\).`,
       [S`<b>Polynomial.</b> \(y=x^3-4x\) is unbounded at both ends, in opposite directions, because its degree is odd. Degree 3 allows up to 2 turning points.`,
         S`<b>Exponential.</b> \(y=2^x\) is always positive. It has a horizontal asymptote \(y=0\) on the left and has no turning points.`,
         S`<b>Sinusoidal.</b> \(y=2\sin x\) repeats every \(2\pi\) and stays between \(-2\) and \(2\). A polynomial cannot do this, since it cannot have infinitely many turning points.`,
         S`<b>Summary.</b> ${tv(["function", "ends", "turning points"], ["\\(x^3-4x\\)", "unbounded, opposite", "2"], ["\\(2^x\\)", "asymptote on the left", "0"], ["\\(2\\sin x\\)", "bounded, repeating", "infinitely many"])}`],
       S`only \(y=x^3-4x\) is a polynomial`,
-      plane({ view: { xmin: -3.5, xmax: 3.5, ymin: -5, ymax: 6 }, curves: [{ f: (x) => x ** 3 - 4 * x, color: "violet" }, { f: (x) => 2 ** x, color: "red" }, { f: (x) => 2 * Math.sin(x), color: "blue" }], points: [{ x: 2.3, y: 4.9, label: "2ˣ", color: "red" }, { x: -2.7, y: -0.9, label: "2 sin x", color: "blue" }, { x: -2.2, y: -2.3, label: "x³ − 4x", color: "violet" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -3.5, xmax: 3.5, ymin: -5, ymax: 6 }, curves: [{ f: (x) => x ** 3 - 4 * x, color: "violet", label: "y = x³ − 4x" }, { f: (x) => 2 ** x, color: "red", label: "y = 2ˣ" }, { f: (x) => 2 * Math.sin(x), color: "blue", label: "y = 2 sin x" }], points: [{ x: 2.3, y: 4.9, label: "2ˣ", color: "red" }, { x: -2.7, y: -0.9, label: "2 sin x", color: "blue" }, { x: -2.2, y: -2.3, label: "x³ − 4x", color: "violet" }], step: { x: 1, y: 1 } })],
   ]),
 
   practice([
@@ -118,7 +122,7 @@ export const blocks = () => [
     ["Where one power beats another", S`For which values of \(x\) is \(x^4>x^2\)? Explain with the graphs.`,
       [S`\(x^4-x^2=x^2(x^2-1)\).`, S`\(x^2\ge0\), and \(x^2-1>0\) exactly when \(|x|>1\); at \(x=0\) the difference is 0.`],
       S`\(x\lt-1\) or \(x>1\): beyond \(|x|=1\) the higher power is above`,
-      plane({ view: { xmin: -1.8, xmax: 1.8, ymin: -0.3, ymax: 3 }, curves: [{ f: (x) => x * x, color: "blue" }, { f: (x) => x ** 4, color: "red" }], points: [{ x: 1, y: 1, label: "(1, 1)" }, { x: -1, y: 1, label: "(−1, 1)" }], step: { x: 0.5, y: 0.5 } })],
+      plane({ view: { xmin: -1.8, xmax: 1.8, ymin: -0.3, ymax: 3 }, curves: [{ f: (x) => x * x, color: "blue", label: "y = x²" }, { f: (x) => x ** 4, color: "red", label: "y = x⁴" }], points: [{ x: 1, y: 1, label: "(1, 1)" }, { x: -1, y: 1, label: "(−1, 1)" }], step: { x: 0.5, y: 0.5 } })],
   ], [
     q("hard", S`\(y=ax^n\) passes through \((1,5)\) and \((2,40)\). Find \(n\).`, num(3),
       "Divide the two equations.", [S`\(2^n=\frac{40}{5}=8\).`], S`\(3\)`),

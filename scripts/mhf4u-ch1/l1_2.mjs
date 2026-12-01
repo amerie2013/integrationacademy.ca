@@ -1,6 +1,7 @@
 // MHF4U 1.2 — Characteristics of Polynomial Functions: degree, leading coefficient, end behaviour, turning points,
 // zeros, finite differences (nth differences = a·n!), and even/odd symmetry
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "1.2 Characteristics of Polynomial Functions";
@@ -42,7 +43,7 @@ export const blocks = () => [
     ["4 (quartic)", "0 to 4", "1 or 3", "fourth: \\(24a\\)"],
     ["5 (quintic)", "1 to 5", "0, 2 or 4", "fifth: \\(120a\\)"],
   ])}
-  ${plane({ view: { xmin: -4, xmax: 4, ymin: -6, ymax: 8 }, curves: [{ f: (x) => 0.25 * (x + 3) * (x + 1) * (x - 1) * (x - 3), color: "violet" }], points: [{ x: -3, y: 0, label: "", color: "red" }, { x: -1, y: 0, color: "red" }, { x: 1, y: 0, color: "red" }, { x: 3, y: 0, color: "red" }, { x: 0, y: 2.25, label: "local max", color: "blue" }, { x: 2.236, y: -4, label: "local min", color: "blue" }, { x: -2.236, y: -4, color: "blue" }], step: { x: 1, y: 2 } }, "A quartic with the most it can have: 4 zeros and 3 turning points.")}
+  ${plane({ view: { xmin: -4, xmax: 4, ymin: -6, ymax: 8 }, curves: [{ f: (x) => 0.25 * (x + 3) * (x + 1) * (x - 1) * (x - 3), color: "violet", label: "y = 0.25(x + 3)(x + 1)(x − 1)(x − 3)" }], points: [{ x: -3, y: 0, label: "", color: "red" }, { x: -1, y: 0, color: "red" }, { x: 1, y: 0, color: "red" }, { x: 3, y: 0, color: "red" }, { x: 0, y: 2.25, label: "local max", color: "blue" }, { x: 2.236, y: -4, label: "local min", color: "blue" }, { x: -2.236, y: -4, color: "blue" }], step: { x: 1, y: 2 } }, "A quartic with the most it can have: 4 zeros and 3 turning points.")}
   ${keyIdea(S`Degree \(n\): at most \(n\) zeros and at most \(n-1\) turning points. Odd degree: at least one zero, and the number of turning points is even. Even degree: the number of turning points is odd. For equally spaced x-values, the \(n\)th differences are constant and equal to \(a\cdot n!\) (times \(\Delta x^n\) if the step is not 1).`)}`),
 
   section("📌 Explore", S`<p>Choose cubic or quartic and change the coefficients. Watch the count of zeros and turning points, and check that the last row of the difference table stays constant at \(a\cdot n!\).</p>`),
@@ -65,9 +66,10 @@ export const blocks = () => [
         S`<b>End behaviour.</b> For large \(|x|\), the term \(-2x^4\) dominates. Even degree with a negative \(a\) means both ends go down.`,
         S`<b>Zeros and turns.</b> A degree \(n\) polynomial has at most \(n\) real zeros and at most \(n-1\) turning points: at most 4 and at most 3 here.`,
         S`<b>y-intercept.</b> At \(x=0\), every term with \(x\) vanishes, leaving the constant: \(f(0)=5\).`,
+        S`<b>Table of values.</b> The sign changes between \(-2\) and \(-1\) and between \(1\) and \(2\), so there are zeros in those intervals. ${mt([S`\(x\)`, S`\(-2\)`, S`\(-1\)`, S`\(0\)`, S`\(1\)`, S`\(2\)`], [[S`\(f(x)\)`, S`\(-49\)`, S`\(1\)`, S`\(5\)`, S`\(5\)`, S`\(-5\)`]])}`,
         S`<b>Check on the graph.</b> The curve falls at both ends and crosses the y-axis at 5. It has 2 zeros and 1 or 3 turns, within the maximums ✓`],
       S`degree 4; \(a=-2\); \(y\to-\infty\) at both ends; ≤ 4 zeros, ≤ 3 turning points; y-intercept 5`,
-      plane({ view: { xmin: -2, xmax: 3, ymin: -8, ymax: 10 }, curves: [{ f: (x) => -2 * x ** 4 + 3 * x ** 3 - x + 5, color: "violet" }], points: [{ x: 0, y: 5, label: "(0, 5)", color: "amber" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -2, xmax: 3, ymin: -8, ymax: 10 }, curves: [{ f: (x) => -2 * x ** 4 + 3 * x ** 3 - x + 5, color: "violet", label: "f(x) = −2x⁴ + 3x³ − x + 5" }], points: [{ x: 0, y: 5, label: "(0, 5)", color: "amber" }], step: { x: 1, y: 2 } })],
     ["Degree from a table", S`Find the degree and leading coefficient of the polynomial with values \(f(0)=0\), \(f(1)=1\), \(f(2)=14\), \(f(3)=51\), \(f(4)=124\), \(f(5)=245\).`,
       [S`<b>Method.</b> With equal x-steps, keep taking differences. The degree is the order of the first constant row, and that constant is \(n!\,a\).`,
         S`<b>Differences.</b> ${tv(["\\(f\\)", "0", "1", "14", "51", "124", "245"], ["1st", "", "1", "13", "37", "73", "121"], ["2nd", "", "", "12", "24", "36", "48"], ["3rd", "", "", "", "12", "12", "12"])}`,
@@ -75,29 +77,32 @@ export const blocks = () => [
         S`<b>Leading coefficient.</b> \(3!\,a=12\), so \(6a=12\) and \(a=2\).`,
         S`<b>Check.</b> \(f(x)=2x^3-x\) fits: \(f(2)=16-2=14\) ✓ and \(f(5)=250-5=245\) ✓`],
       S`degree 3, \(a=2\) (in fact \(f(x)=2x^3-x\))`,
-      plane({ view: { xmin: -0.5, xmax: 5.5, ymin: -10, ymax: 260 }, curves: [{ f: (x) => 2 * x ** 3 - x, color: "violet", a: -0.5, b: 5.2 }], points: [[0, 0], [1, 1], [2, 14], [3, 51], [4, 124], [5, 245]].map(([x, y]) => ({ x, y, color: "red" })), step: { x: 1, y: 50 } })],
+      plane({ view: { xmin: -0.5, xmax: 5.5, ymin: -10, ymax: 260 }, curves: [{ f: (x) => 2 * x ** 3 - x, color: "violet", a: -0.5, b: 5.2, label: "f(x) = 2x³ − x" }], points: [[0, 0], [1, 1], [2, 14], [3, 51], [4, 124], [5, 245]].map(([x, y]) => ({ x, y, color: "red" })), step: { x: 1, y: 50 } })],
     ["Even, odd or neither", S`Classify \(f(x)=x^4-3x^2\), \(g(x)=x^3+2x\) and \(h(x)=x^3+1\).`,
       [S`<b>Tests.</b> Even means \(f(-x)=f(x)\). Odd means \(f(-x)=-f(x)\). Substitute \(-x\) and compare.`,
         S`<b>\(f\).</b> \(f(-x)=(-x)^4-3(-x)^2=x^4-3x^2=f(x)\): even.`,
         S`<b>\(g\).</b> \(g(-x)=-x^3-2x=-(x^3+2x)=-g(x)\): odd.`,
         S`<b>\(h\).</b> \(h(-x)=-x^3+1\). It is not \(h(x)\), and \(-h(x)=-x^3-1\) does not match either. So neither.`,
+        S`<b>Table.</b> Compare each output at \(x\) and at \(-x\). ${mt([S`\(x\)`, S`\(f(x)\)`, S`\(f(-x)\)`, S`\(g(x)\)`, S`\(g(-x)\)`, S`\(h(x)\)`, S`\(h(-x)\)`], [[S`\(1\)`, S`\(-2\)`, S`\(-2\)`, S`\(3\)`, S`\(-3\)`, S`\(2\)`, S`\(0\)`], [S`\(2\)`, S`\(4\)`, S`\(4\)`, S`\(12\)`, S`\(-12\)`, S`\(9\)`, S`\(-7\)`], ["result", "", "equal: even", "", "opposite: odd", "", "neither"]])}`,
         S`<b>Shortcut check.</b> All even powers gives even, and all odd powers gives odd. The constant in \(h\) counts as an even power, mixed with an odd one ✓`],
       S`even, odd, neither`,
-      plane({ view: { xmin: -2.5, xmax: 2.5, ymin: -4, ymax: 6 }, curves: [{ f: (x) => x ** 4 - 3 * x * x, color: "blue" }, { f: (x) => x ** 3 + 2 * x, color: "green" }, { f: (x) => x ** 3 + 1, color: "red" }], step: { x: 1, y: 1 } }, "blue f (mirror in the y-axis), green g (half-turn about the origin), red h")],
+      plane({ view: { xmin: -2.5, xmax: 2.5, ymin: -4, ymax: 6 }, curves: [{ f: (x) => x ** 4 - 3 * x * x, color: "blue", label: "f(x) = x⁴ − 3x²" }, { f: (x) => x ** 3 + 2 * x, color: "green", label: "g(x) = x³ + 2x" }, { f: (x) => x ** 3 + 1, color: "red", label: "h(x) = x³ + 1" }], step: { x: 1, y: 1 } }, "blue f (mirror in the y-axis), green g (half-turn about the origin), red h")],
     ["From a description", S`A polynomial has degree 5, a negative leading coefficient and 4 turning points. Describe its end behaviour and sketch a possible graph.`,
       [S`<b>End behaviour.</b> Odd degree means the ends go in opposite directions. With \(a\lt0\), it rises on the left (Q2) and falls on the right (Q4).`,
         S`<b>Turning points.</b> Degree 5 allows at most 4 turns, so this curve has the maximum.`,
         S`<b>Build the shape.</b> Coming from Q2, the curve goes down, up, down, up, down. That is 4 changes of direction.`,
+        S`<b>Table.</b> ${mt(["feature", "rule", "this polynomial"], [["degree 5 (odd)", "ends go opposite ways", "one end up, one end down"], [S`\(a\lt0\)`, "the right end falls", "Q2 → Q4"], ["turning points", S`at most \(n-1=4\)`, "exactly 4"], ["zeros", S`at most \(n=5\)`, "up to 5"]])}`,
         S`<b>Check.</b> The sketch has 5 zeros, the maximum for degree 5, which is consistent with 4 turns. Other sketches are possible, since the question does not fix the heights ✓`],
       S`Q2 → Q4 with 4 turning points (one possibility below)`,
-      plane({ view: { xmin: -3, xmax: 3, ymin: -6, ymax: 6 }, curves: [{ f: (x) => -0.3 * (x + 2.5) * (x + 1.2) * x * (x - 1.3) * (x - 2.4), color: "violet" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -3, xmax: 3, ymin: -6, ymax: 6 }, curves: [{ f: (x) => -0.3 * (x + 2.5) * (x + 1.2) * x * (x - 1.3) * (x - 2.4), color: "violet", label: "degree 5, a < 0, 4 turns" }], step: { x: 1, y: 1 } })],
     ["Least degree from a graph", S`The graph shown has 3 turning points and rises at both ends. What is the least possible degree, and the sign of the leading coefficient?`,
       [S`<b>From the turns.</b> A degree \(n\) polynomial has at most \(n-1\) turning points. So 3 turns need \(n-1\ge3\), which gives \(n\ge4\).`,
         S`<b>From the ends.</b> Both ends go the same way, so the degree is even. Degree 4 satisfies both conditions.`,
         S`<b>Sign of \(a\).</b> Both ends rise, so \(a>0\).`,
+        S`<b>Table.</b> ${mt(["clue", "what it means"], [["3 turning points", S`\(n-1\ge3\), so \(n\ge4\)`], ["both ends go the same way", "the degree is even"], ["both ends rise", S`\(a>0\)`], ["least degree meeting all of these", S`\(4\)`]])}`,
         S`<b>Check.</b> The curve in the figure, \(y=0.2(x+3)(x+1)(x-1)(x-3)+1\), has degree 4 and \(a=0.2>0\) ✓`],
       S`least degree 4; \(a>0\)`,
-      plane({ view: { xmin: -4, xmax: 4, ymin: -6, ymax: 8 }, curves: [{ f: (x) => 0.2 * (x + 3) * (x + 1) * (x - 1) * (x - 3) + 1, color: "violet" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -4, xmax: 4, ymin: -6, ymax: 8 }, curves: [{ f: (x) => 0.2 * (x + 3) * (x + 1) * (x - 1) * (x - 3) + 1, color: "violet", label: "y = 0.2(x + 3)(x + 1)(x − 1)(x − 3) + 1" }], step: { x: 1, y: 2 } })],
   ]),
 
   practice([
@@ -120,7 +125,7 @@ export const blocks = () => [
     ["Odd functions pass through the origin", S`Prove that the graph of every odd polynomial function passes through \((0,0)\), and decide whether every odd function must have at least one other zero.`,
       [S`Odd means \(f(-x)=-f(x)\) for every \(x\). At \(x=0\): \(f(0)=-f(0)\), so \(2f(0)=0\) and \(f(0)=0\).`, S`Other zeros are not guaranteed: \(f(x)=x^3+x=x(x^2+1)\) is odd and has only the zero 0.`],
       S`always through the origin; not necessarily any other zero`,
-      plane({ view: { xmin: -2, xmax: 2, ymin: -6, ymax: 6 }, curves: [{ f: (x) => x ** 3 + x, color: "green" }], points: [{ x: 0, y: 0, label: "(0, 0)" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -2, xmax: 2, ymin: -6, ymax: 6 }, curves: [{ f: (x) => x ** 3 + x, color: "green", label: "y = x³ + x" }], points: [{ x: 0, y: 0, label: "(0, 0)" }], step: { x: 1, y: 1 } })],
   ], [
     q("hard", S`A quartic has fourth differences of \(72\) (x-step 1). Find \(a\).`, num(3),
       "24a.", [S`\(72\div24\).`], S`\(3\)`),

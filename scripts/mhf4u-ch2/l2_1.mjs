@@ -1,6 +1,7 @@
 // MHF4U 2.1 — Dividing Polynomials and the Remainder Theorem: long and synthetic division, the division statement,
 // the remainder theorem for (x − b) and (ax − b), and unknown coefficients from given remainders
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, expr, hard, plane } from "./lib.mjs";
+import { mt } from "../mhf4u-ch6/extab.mjs";
 import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "2.1 Dividing Polynomials and the Remainder Theorem";
@@ -43,7 +44,7 @@ export const blocks = () => [
     ["Repeat until the degree is too small", "The last number is the remainder", "R has lower degree than x − b"],
   ])}
   ${keyIdea(S`<strong>Remainder theorem.</strong> When \(P(x)\) is divided by \(x-b\), the remainder is \(P(b)\). When it is divided by \(ax-b\), the remainder is \(P\!\left(\tfrac ba\right)\). Write zero coefficients for missing powers before dividing.`)}
-  ${plane({ view: { xmin: -4, xmax: 4, ymin: -12, ymax: 14 }, curves: [{ f: (x) => x ** 3 - 3 * x * x + 4, color: "violet" }], points: [{ x: 3, y: 4, label: "(3, 4): remainder 4", color: "red" }, { x: -1, y: 0, label: "(−1, 0): remainder 0", color: "green" }], step: { x: 1, y: 2 } }, "P(x) = x³ − 3x² + 4: dividing by x − 3 leaves 4 = P(3); dividing by x + 1 leaves 0 = P(−1).")}`),
+  ${plane({ view: { xmin: -4, xmax: 4, ymin: -12, ymax: 14 }, curves: [{ f: (x) => x ** 3 - 3 * x * x + 4, color: "violet", label: "P(x) = x³ − 3x² + 4" }], points: [{ x: 3, y: 4, label: "(3, 4): remainder 4", color: "red" }, { x: -1, y: 0, label: "(−1, 0): remainder 0", color: "green" }], step: { x: 1, y: 2 } }, "P(x) = x³ − 3x² + 4: dividing by x − 3 leaves 4 = P(3); dividing by x + 1 leaves 0 = P(−1).")}`),
 
   section("📌 Explore", S`<p>Change the coefficients and the divisor. Follow the three rows of the synthetic division, and check that the remainder equals the height of the graph at \(x=b\).</p>`),
 
@@ -65,38 +66,42 @@ export const blocks = () => [
         S`<b>First term.</b> \(2x^3\div x=2x^2\). Subtract \(2x^2(x+3)=2x^3+6x^2\), which leaves \(-3x^2-8x\).`,
         S`<b>Second term.</b> \(-3x^2\div x=-3x\). Subtract \(-3x(x+3)=-3x^2-9x\), which leaves \(x+5\).`,
         S`<b>Third term.</b> \(x\div x=1\). Subtract \(x+3\), which leaves the remainder \(2\).`,
+        S`<b>Table of the division.</b> ${mt(["step", "next quotient term", "subtract", "what remains"], [["1", S`\(2x^2\)`, S`\(2x^3+6x^2\)`, S`\(-3x^2-8x+5\)`], ["2", S`\(-3x\)`, S`\(-3x^2-9x\)`, S`\(x+5\)`], ["3", S`\(1\)`, S`\(x+3\)`, S`\(2\) (remainder)`]])}`,
         S`<b>Check with the remainder theorem.</b> \(P(-3)=-54+27+24+5=2\) ✓. The graph has height 2 at \(x=-3\).`],
       S`\(2x^3+3x^2-8x+5=(x+3)(2x^2-3x+1)+2\)`,
-      plane({ view: { xmin: -4.5, xmax: 2.5, ymin: -8, ymax: 26 }, curves: [{ f: (x) => 2 * x ** 3 + 3 * x * x - 8 * x + 5, color: "violet" }], points: [{ x: -3, y: 2, label: "(−3, 2)", color: "red" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -4.5, xmax: 2.5, ymin: -8, ymax: 26 }, curves: [{ f: (x) => 2 * x ** 3 + 3 * x * x - 8 * x + 5, color: "violet", label: "P(x) = 2x³ + 3x² − 8x + 5" }], points: [{ x: -3, y: 2, label: "(−3, 2)", color: "red" }], step: { x: 1, y: 4 } })],
     ["Synthetic division with a missing term", S`Divide \(x^4-5x^2+2x-7\) by \(x-2\).`,
       [S`<b>Set up.</b> List all coefficients, with a 0 for the missing \(x^3\) term: \(1,\ 0,\ -5,\ 2,\ -7\). The divisor \(x-2\) gives \(b=2\).`,
         S`<b>Multiply and add.</b> ${tv(["coefficients", "1", "0", "\\(-5\\)", "2", "\\(-7\\)"], ["multiply by 2", "", "2", "4", "\\(-2\\)", "0"], ["add", "1", "2", "\\(-1\\)", "0", "\\(-7\\)"])}`,
         S`<b>Read the result.</b> The last entry is the remainder. The others are the quotient, one degree lower: \(x^3+2x^2-x+0\).`,
         S`<b>Check.</b> \(P(2)=16-20+4-7=-7\) ✓, which is the point \((2,-7)\) on the graph.`],
       S`\(Q(x)=x^3+2x^2-x\), \(R=-7\)`,
-      plane({ view: { xmin: -3, xmax: 3, ymin: -16, ymax: 6 }, curves: [{ f: (x) => x ** 4 - 5 * x * x + 2 * x - 7, color: "violet" }], points: [{ x: 2, y: -7, label: "(2, −7)", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -3, xmax: 3, ymin: -16, ymax: 6 }, curves: [{ f: (x) => x ** 4 - 5 * x * x + 2 * x - 7, color: "violet", label: "P(x) = x⁴ − 5x² + 2x − 7" }], points: [{ x: 2, y: -7, label: "(2, −7)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Remainder without dividing", S`Find the remainder when \(x^3-4x^2+x+9\) is divided by \(x+1\).`,
       [S`<b>Remainder theorem.</b> Dividing \(P(x)\) by \(x-b\) leaves the remainder \(P(b)\), because \(P(x)=(x-b)Q(x)+R\) and the first part vanishes at \(x=b\).`,
         S`<b>Find \(b\).</b> \(x+1=x-(-1)\), so \(b=-1\).`,
         S`<b>Evaluate.</b> \(P(-1)=-1-4-1+9=3\).`,
-        S`<b>Check by synthetic division.</b> \(1,\ -5,\ 6,\ 3\): the last entry is 3 ✓`],
+        S`<b>Check by synthetic division.</b> \(1,\ -5,\ 6,\ 3\): the last entry is 3 ✓`,
+        S`<b>Synthetic division table</b> with \(-1\): ${mt(["row", S`\(x^3\)`, S`\(x^2\)`, S`\(x\)`, "constant"], [["coefficients", S`\(1\)`, S`\(-4\)`, S`\(1\)`, S`\(9\)`], [S`add \(-1\times\)`, "", S`\(-1\)`, S`\(5\)`, S`\(-6\)`], ["result", S`\(1\)`, S`\(-5\)`, S`\(6\)`, S`\(3\)`]])}`],
       S`remainder \(3\)`,
-      plane({ view: { xmin: -3, xmax: 5, ymin: -6, ymax: 14 }, curves: [{ f: (x) => x ** 3 - 4 * x * x + x + 9, color: "violet" }], points: [{ x: -1, y: 3, label: "(−1, 3)", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -3, xmax: 5, ymin: -6, ymax: 14 }, curves: [{ f: (x) => x ** 3 - 4 * x * x + x + 9, color: "violet", label: "P(x) = x³ − 4x² + x + 9" }], points: [{ x: -1, y: 3, label: "(−1, 3)", color: "red" }], step: { x: 1, y: 2 } })],
     ["A divisor of the form ax − b", S`Find the remainder when \(6x^3-x^2+4x+1\) is divided by \(2x-1\).`,
       [S`<b>Rule.</b> The remainder is the value of \(P\) where the divisor is 0.`,
         S`<b>Find the input.</b> \(2x-1=0\) gives \(x=\tfrac12\).`,
         S`<b>Evaluate.</b> \(P\!\left(\tfrac12\right)=6\cdot\tfrac18-\tfrac14+4\cdot\tfrac12+1=\tfrac34-\tfrac14+2+1\).`,
         S`<b>Simplify.</b> \(\tfrac12+3=\tfrac72\).`,
+        S`<b>Table of the terms at \(x=\tfrac12\).</b> ${mt(["term", S`\(6x^3\)`, S`\(-x^2\)`, S`\(4x\)`, S`\(1\)`, "total"], [["value", S`\(0.75\)`, S`\(-0.25\)`, S`\(2\)`, S`\(1\)`, S`\(3.5\)`]])}`,
         S`<b>Check on the graph.</b> The point \(\left(\tfrac12,3.5\right)\) is on the curve ✓`],
       S`remainder \(\tfrac72\)`,
-      plane({ view: { xmin: -1.5, xmax: 1.5, ymin: -8, ymax: 12 }, curves: [{ f: (x) => 6 * x ** 3 - x * x + 4 * x + 1, color: "violet" }], points: [{ x: 0.5, y: 3.5, label: "(½, 3.5)", color: "red" }], step: { x: 0.5, y: 2 } })],
+      plane({ view: { xmin: -1.5, xmax: 1.5, ymin: -8, ymax: 12 }, curves: [{ f: (x) => 6 * x ** 3 - x * x + 4 * x + 1, color: "violet", label: "P(x) = 6x³ − x² + 4x + 1" }], points: [{ x: 0.5, y: 3.5, label: "(½, 3.5)", color: "red" }], step: { x: 0.5, y: 2 } })],
     ["Find the unknown coefficient", S`When \(x^3+kx^2-3x+4\) is divided by \(x-2\), the remainder is \(10\). Find \(k\).`,
       [S`<b>Translate.</b> The remainder theorem says \(P(2)=10\). This gives an equation for \(k\).`,
         S`<b>Evaluate.</b> \(P(2)=8+4k-6+4=6+4k\).`,
         S`<b>Solve.</b> \(6+4k=10\), so \(4k=4\) and \(k=1\).`,
+        S`<b>Table.</b> Each step of \(1\) in \(k\) adds \(4\) to the remainder. ${mt([S`\(k\)`, S`\(0\)`, S`\(1\)`, S`\(2\)`], [[S`\(P(2)=6+4k\)`, S`\(6\)`, S`\(10\)`, S`\(14\)`]])}`,
         S`<b>Check.</b> With \(k=1\): \(8+4-6+4=10\) ✓`],
       S`\(k=1\)`,
-      plane({ view: { xmin: -3.5, xmax: 3, ymin: -6, ymax: 16 }, curves: [{ f: (x) => x ** 3 + x * x - 3 * x + 4, color: "violet" }], points: [{ x: 2, y: 10, label: "(2, 10)", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -3.5, xmax: 3, ymin: -6, ymax: 16 }, curves: [{ f: (x) => x ** 3 + x * x - 3 * x + 4, color: "violet", label: "P(x) = x³ + x² − 3x + 4" }], points: [{ x: 2, y: 10, label: "(2, 10)", color: "red" }], step: { x: 1, y: 2 } })],
   ]),
 
   practice([
@@ -116,7 +121,7 @@ export const blocks = () => [
     ["Two remainders, two unknowns", S`\(P(x)=x^3+ax^2+bx-6\) leaves a remainder of \(2\) when divided by \(x-1\) and \(-28\) when divided by \(x+2\). Find \(a\) and \(b\).`,
       [S`\(P(1)=1+a+b-6=2\Rightarrow a+b=7\).`, S`\(P(-2)=-8+4a-2b-6=-28\Rightarrow 4a-2b=-14\Rightarrow 2a-b=-7\).`, S`Add: \(3a=0\Rightarrow a=0\), so \(b=7\).`],
       S`\(a=0\), \(b=7\): \(P(x)=x^3+7x-6\)`,
-      plane({ view: { xmin: -3, xmax: 2.5, ymin: -32, ymax: 12 }, curves: [{ f: (x) => x ** 3 + 7 * x - 6, color: "violet" }], points: [{ x: 1, y: 2, label: "(1, 2)", color: "red" }, { x: -2, y: -28, label: "(−2, −28)", color: "red" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -3, xmax: 2.5, ymin: -32, ymax: 12 }, curves: [{ f: (x) => x ** 3 + 7 * x - 6, color: "violet", label: "P(x) = x³ + 7x − 6" }], points: [{ x: 1, y: 2, label: "(1, 2)", color: "red" }, { x: -2, y: -28, label: "(−2, −28)", color: "red" }], step: { x: 1, y: 4 } })],
     ["Dividing by a quadratic", S`When \(P(x)\) is divided by \(x-1\) the remainder is \(4\), and when divided by \(x+1\) the remainder is \(-2\). Find the remainder when \(P(x)\) is divided by \(x^2-1\).`,
       [S`Dividing by a quadratic leaves a remainder of degree at most 1: \(P(x)=(x^2-1)Q(x)+mx+n\).`, S`\(x=1\): \(m+n=4\). \(x=-1\): \(-m+n=-2\).`, S`So \(n=1\), \(m=3\).`],
       S`remainder \(3x+1\)`],
