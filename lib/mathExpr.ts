@@ -64,7 +64,8 @@ const FUNCS: Record<string, (x: number) => number> = {
 
 const CONSTS: Record<string, number> = { pi: Math.PI, e: Math.E };
 
-const PREC: Record<string, number> = { "+": 2, "-": 2, "*": 3, "/": 3, "^": 4, neg: 5 };
+// Unary minus binds looser than "^" (-x^2 is -(x^2)) but tighter than "*".
+const PREC: Record<string, number> = { "+": 2, "-": 2, "*": 3, "/": 3, neg: 3.5, "^": 4 };
 const RIGHT = new Set(["^", "neg"]);
 
 function tokenize(src: string): Token[] {
@@ -107,7 +108,8 @@ function toRPN(tokens: Token[]): Token[] {
     } else if (tk.t === "func") {
       stack.push(tk);
     } else if (tk.t === "op") {
-      while (stack.length) {
+      // A prefix minus has no left operand, so it never pops earlier operators.
+      while (tk.v !== "neg" && stack.length) {
         const top = stack[stack.length - 1];
         if (top.t === "func") {
           out.push(stack.pop()!);
@@ -138,9 +140,33 @@ function toRPN(tokens: Token[]): Token[] {
 
 export type CompiledExpr = (vars: Record<string, number>) => number;
 
+// The ")" matching the "(" at `open`, or -1.
+function matchParen(s: string, open: number): number {
+  let d = 0;
+  for (let i = open; i < s.length; i++) {
+    if (s[i] === "(") d++;
+    else if (s[i] === ")" && --d === 0) return i;
+  }
+  return -1;
+}
+
+// A log with any base, "log_(b)(u)", is evaluated as ln(u)/ln(b).
+function expandLogBase(s: string): string {
+  const at = s.indexOf("log_(");
+  if (at < 0) return s;
+  const baseOpen = at + 4;
+  const baseClose = matchParen(s, baseOpen);
+  if (baseClose < 0 || s[baseClose + 1] !== "(") throw new Error("log base needs an argument");
+  const argClose = matchParen(s, baseClose + 1);
+  if (argClose < 0) throw new Error("unclosed log");
+  const base = expandLogBase(s.slice(baseOpen + 1, baseClose));
+  const arg = expandLogBase(s.slice(baseClose + 2, argClose));
+  return s.slice(0, at) + `(ln(${arg})/ln(${base}))` + expandLogBase(s.slice(argClose + 1));
+}
+
 /** Compile an expression string into a fast evaluator. Throws on parse errors. */
 export function compileExpr(src: string): CompiledExpr {
-  const rpn = toRPN(tokenize(src));
+  const rpn = toRPN(tokenize(expandLogBase(src)));
   return (vars: Record<string, number>) => {
     const st: number[] = [];
     for (const tk of rpn) {

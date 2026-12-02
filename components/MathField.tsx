@@ -1,7 +1,7 @@
 "use client";
 
 import { createElement, useEffect, useMemo, useRef, useState } from "react";
-import { asciiToExpr, exprToLatex } from "../lib/mathInput";
+import { asciiToExpr, exprToLatex, liftLogBaseLatex } from "../lib/mathInput";
 import { kbStore, type FieldApi } from "./MathKeyboard";
 
 /**
@@ -215,6 +215,17 @@ function MathLiveField({ value, onChange, placeholder, style, ariaLabel, format 
       loadValue(el, value ?? "", ioFormat);
       lastValue.current = value ?? "";
       handler = () => {
+        if (format !== "latex") {
+          // "log_2(x)" typed straight through leaves "(x)" in the subscript;
+          // move it back out, keeping the caret where it was.
+          const latex = el.getValue("latex");
+          const fixed = liftLogBaseLatex(latex);
+          if (fixed !== latex) {
+            const pos = el.position;
+            el.setValue(fixed, { suppressChangeNotifications: true });
+            try { el.position = pos; } catch {}
+          }
+        }
         const out = fromField(el.getValue(ioFormat));
         lastValue.current = out;
         onChangeRef.current(out);

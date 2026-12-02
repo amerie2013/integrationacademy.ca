@@ -166,6 +166,27 @@ function isTrueDiscontinuity(evalX: (x: number) => number, xa: number, xb: numbe
   return Math.max(maxStep, Math.abs(yb - prev)) > 0.5 * total;
 }
 /**
+ * Extra points from the last defined sample toward where the function stops
+ * being defined, crowding in on that edge. Without them a log stops partway
+ * down its asymptote (the nearest pixel column is still far above -∞).
+ */
+function towardDomainEdge(evalX: (x: number) => number, xIn: number, xOut: number): [number, number][] {
+  let lo = xIn, hi = xOut;
+  for (let i = 0; i < 60; i++) {
+    const mid = (lo + hi) / 2;
+    if (Number.isFinite(evalX(mid))) lo = mid; else hi = mid;
+  }
+  const pts: [number, number][] = [];
+  for (let i = 1; i <= 40; i++) {
+    const x = lo + (xIn - lo) * Math.pow(2, -i);
+    const y = evalX(x);
+    if (Number.isFinite(y)) pts.push([x, y]);
+  }
+  const atEdge = evalX(lo);
+  if (Number.isFinite(atEdge)) pts.push([lo, atEdge]);
+  return pts;
+}
+/**
  * Indices k where the curve must not be joined from sample k-1 to k: a domain
  * edge (defined ↔ undefined), or a confirmed jump/asymptote. Cheap candidate
  * tests pick the suspicious gaps; only those pay for the re-sampling above.
@@ -452,12 +473,18 @@ export function Calculator({ initialData, initialState, initialId, embed = false
             const breakIdx = findCurveBreaks(evalX, xs, ys, zoomY);
             const isBreakAt = new Set(breakIdx);
             ctx.beginPath(); let pen = false;
+            const plot = (x: number, y: number) => {
+              const p = toPx(x, y);
+              if (!pen) { ctx.moveTo(p.px, p.py); pen = true; } else ctx.lineTo(p.px, p.py);
+            };
+            const inRange = (x: number) => { const y = evalX(x); return y < rMin || y > rMax ? NaN : y; };
             for (let k = 0; k <= N; k++) {
               const y = ys[k];
               if (!Number.isFinite(y)) { pen = false; continue; }
               if (isBreakAt.has(k)) pen = false;
-              const p = toPx(xs[k], y);
-              if (!pen) { ctx.moveTo(p.px, p.py); pen = true; } else ctx.lineTo(p.px, p.py);
+              if (k > 0 && !Number.isFinite(ys[k - 1])) for (const [x, ey] of towardDomainEdge(inRange, xs[k], xs[k - 1]).reverse()) plot(x, ey);
+              plot(xs[k], y);
+              if (k < N && !Number.isFinite(ys[k + 1])) for (const [x, ey] of towardDomainEdge(inRange, xs[k], xs[k + 1])) plot(x, ey);
             }
             ctx.stroke();
 
