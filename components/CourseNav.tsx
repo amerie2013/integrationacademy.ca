@@ -77,9 +77,15 @@ export function CourseNav({ courseId, type, id, classId: forcedClassId }: { cour
         ]);
         quizzes = qs ?? [];
         order = ord ?? [];
-        // Only hide locked items for the viewer's OWN class — never for a borrowed
-        // fallback class (admins/anonymous must see the full published sequence).
-        if (ownClass) (lk ?? []).forEach((r: any) => locked.add(`${r.item_type}:${r.item_id}`));
+        // Locks hide items from the class's STUDENTS only. A borrowed fallback
+        // class (admins/anonymous) and the class's own teacher see everything,
+        // so lesson → worksheet → assignment stays intact for them.
+        let teachesIt = false;
+        if (ownClass && uid) {
+          const t = await supabase.from("classes").select("id").eq("id", classId).eq("teacher_id", uid).limit(1);
+          teachesIt = !!t.data?.length;
+        }
+        if (ownClass && !teachesIt) (lk ?? []).forEach((r: any) => locked.add(`${r.item_type}:${r.item_id}`));
       }
 
       let def: NavItem[] = [
