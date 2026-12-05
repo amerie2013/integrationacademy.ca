@@ -1,6 +1,6 @@
 // MHF4U 7.4 — Solving Logarithmic Equations (NEW): log = number (rewrite in exponential form), log = log
 // (equate arguments), condensing with the product/quotient/power laws, and rejecting extraneous roots.
-import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, roots } from "./lib.mjs";
+import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, roots, form } from "./lib.mjs";
 import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "7.4 Solving Logarithmic Equations";
@@ -58,7 +58,8 @@ export const blocks = () => [
 
   examples([
     ["Logarithm equals a number", S`Solve \(\log_3(2x+1)=4\).`,
-      [S`<b>Goal and rule.</b> The unknown is inside a logarithm. A logarithm is an exponent, so \(\log_bA=c\) means exactly \(A=b^c\). Rewriting in this form removes the logarithm.`,
+      [form(S`To solve this, we put it in the <b>form</b> \(\log_bA=c\) (one log alone), then rewrite it in <b>exponential form</b> \(A=b^c\). The argument \(A\) must be positive.`),
+        S`<b>Why this form.</b> The unknown is inside a logarithm. A logarithm is an exponent, so \(\log_bA=c\) means exactly \(A=b^c\). Rewriting in this form removes the logarithm.`,
         S`<b>Domain.</b> The argument must be positive: \(2x+1>0\), so \(x>-\frac12\).`,
         S`<b>Exponential form.</b> The base is \(3\), the exponent is \(4\), and the argument is \(2x+1\): \(2x+1=3^4=81\).`,
         S`<b>Solve the linear equation.</b> Subtract \(1\): \(2x=80\). Divide by \(2\): \(x=40\).`,
@@ -68,7 +69,8 @@ export const blocks = () => [
       S`\(x=40\)`,
       plane({ view: { xmin: -4, xmax: 60, ymin: -2, ymax: 5.5 }, curves: [{ f: (x) => Math.log(2 * x + 1) / Math.log(3), a: -0.49, color: "violet", label: "y = log₃(2x + 1)" }], lines: [{ m: 0, b: 4, color: "blue", dash: true, label: "y = 4" }], points: [{ x: 40, y: 4, label: "(40, 4)", color: "amber" }], step: { x: 10, y: 1 } })],
     ["Logarithm equals logarithm", S`Solve \(\log(x+4)=\log(3x-6)\).`,
-      [S`<b>Goal and rule.</b> Each side is one logarithm with the same base. Because \(y=\log x\) is one-to-one, equal logarithms must have equal arguments.`,
+      [form(S`To solve this, we use the <b>equal-log form</b> \(\log_bA=\log_bB\). Since \(\log_b\) is one-to-one, this means \(A=B\). Every root must then make both arguments positive.`),
+        S`<b>It is in the form.</b> Each side is one logarithm with the same base. Because \(y=\log x\) is one-to-one, equal logarithms must have equal arguments.`,
         S`<b>Domain.</b> \(x+4>0\) gives \(x>-4\), and \(3x-6>0\) gives \(x>2\). Both must hold, so \(x>2\).`,
         S`<b>Equate arguments.</b> \(x+4=3x-6\).`,
         S`<b>Solve.</b> Subtract \(x\): \(4=2x-6\). Add \(6\): \(10=2x\). So \(x=5\).`,
@@ -78,8 +80,9 @@ export const blocks = () => [
       S`\(x=5\)`,
       plane({ view: { xmin: -1, xmax: 10, ymin: -1, ymax: 2 }, curves: [{ f: (x) => L(x + 4), a: -3.9, color: "violet", label: "y = log(x + 4)" }, { f: (x) => L(3 * x - 6), a: 2.02, color: "blue", label: "y = log(3x − 6)" }], points: [{ x: 5, y: L(9), label: "(5, 0.95)", color: "amber" }], step: { x: 1, y: 0.5 } })],
     ["Condense, then reject a root", S`Solve \(\log x+\log(x-3)=1\).`,
-      [S`<b>Domain first.</b> Both logarithms must exist: \(x>0\) and \(x-3>0\). Together, \(x>3\). Any answer must satisfy this.`,
-        S`<b>Why condense?</b> The rewriting rule needs one logarithm. The product law gives it: \(\log x+\log(x-3)=\log\big(x(x-3)\big)\), so \(\log\big(x(x-3)\big)=1\).`,
+      [form(S`To solve this, we put it in the <b>form</b> \(\log A=c\) (a single log) by condensing with the product law \(\log M+\log N=\log(MN)\). Then the exponential form \(A=10^c\) gives an ordinary equation, and the domain decides which roots to keep.`),
+        S`<b>Domain first.</b> Both logarithms must exist: \(x>0\) and \(x-3>0\). Together, \(x>3\). Any answer must satisfy this.`,
+        S`<b>Put it in the form.</b> The rewriting rule needs one logarithm. The product law gives it: \(\log x+\log(x-3)=\log\big(x(x-3)\big)\), so \(\log\big(x(x-3)\big)=1\).`,
         S`<b>Exponential form.</b> The base is \(10\): \(x(x-3)=10^1=10\).`,
         S`<b>Solve the quadratic.</b> \(x^2-3x-10=0\). Two numbers with product \(-10\) and sum \(-3\) are \(-5\) and \(2\): \((x-5)(x+2)=0\), so \(x=5\) or \(x=-2\).`,
         S`<b>Test each root against the domain.</b> \(5>3\) ✓. \(x=-2\) fails: the original equation needs \(\log(-2)\), which does not exist (no power of 10 is negative), so it is extraneous.`,
@@ -88,8 +91,9 @@ export const blocks = () => [
       S`\(x=5\) (reject \(x=-2\))`,
       plane({ view: { xmin: 2, xmax: 9, ymin: -1, ymax: 2 }, curves: [{ f: (x) => L(x) + L(x - 3), a: 3.001, color: "violet", label: "y = log x + log(x − 3)" }], lines: [{ m: 0, b: 1, color: "blue", dash: true, label: "y = 1" }], vlines: [{ x: 3, color: "red", dash: true, label: "x = 3" }], points: [{ x: 5, y: 1, label: "(5, 1)", color: "amber" }], step: { x: 1, y: 0.5 } })],
     ["A quotient", S`Solve \(\log_2(x+1)-\log_2(x-2)=2\).`,
-      [S`<b>Domain.</b> \(x+1>0\) and \(x-2>0\). Together, \(x>2\).`,
-        S`<b>Quotient law.</b> A difference of logarithms with the same base is the logarithm of a quotient: \(\log_2\dfrac{x+1}{x-2}=2\).`,
+      [form(S`To solve this, we put it in the <b>form</b> \(\log_2A=c\) (a single log) by condensing with the quotient law \(\log_2M-\log_2N=\log_2\frac MN\), then use the exponential form \(A=2^c\).`),
+        S`<b>Domain.</b> \(x+1>0\) and \(x-2>0\). Together, \(x>2\).`,
+        S`<b>Put it in the form (quotient law).</b> A difference of logarithms with the same base is the logarithm of a quotient: \(\log_2\dfrac{x+1}{x-2}=2\).`,
         S`<b>Exponential form.</b> \(\dfrac{x+1}{x-2}=2^2=4\).`,
         S`<b>Clear the fraction.</b> Since \(x-2\ne0\) in the domain, multiply both sides by it: \(x+1=4(x-2)=4x-8\).`,
         S`<b>Solve.</b> Subtract \(x\): \(1=3x-8\). Add \(8\): \(9=3x\). So \(x=3\).`,
@@ -98,8 +102,9 @@ export const blocks = () => [
       S`\(x=3\)`,
       plane({ view: { xmin: 1.5, xmax: 9, ymin: -1, ymax: 6 }, curves: [{ f: (x) => Math.log2(x + 1) - Math.log2(x - 2), a: 2.01, color: "violet", label: "y = log₂(x + 1) − log₂(x − 2)" }], lines: [{ m: 0, b: 2, color: "blue", dash: true, label: "y = 2" }], vlines: [{ x: 2, color: "red", dash: true, label: "x = 2" }], points: [{ x: 3, y: 2, label: "(3, 2)", color: "amber" }], step: { x: 1, y: 1 } })],
     ["A power law equation with two answers", S`Solve \(2\log x=\log(5x-4)\).`,
-      [S`<b>Domain.</b> \(x>0\) and \(5x-4>0\). The second is stronger: \(x>0.8\).`,
-        S`<b>Why use the power law?</b> To equate arguments, each side must be a single logarithm with coefficient \(1\): \(2\log x=\log x^2\). So \(\log x^2=\log(5x-4)\).`,
+      [form(S`To solve this, we put it in the <b>equal-log form</b> \(\log A=\log B\), then \(A=B\). The coefficient \(2\) is in the way, so the power law \(2\log x=\log x^2\) moves it into the argument.`),
+        S`<b>Domain.</b> \(x>0\) and \(5x-4>0\). The second is stronger: \(x>0.8\).`,
+        S`<b>Put it in the form.</b> To equate arguments, each side must be a single logarithm with coefficient \(1\): \(2\log x=\log x^2\). So \(\log x^2=\log(5x-4)\).`,
         S`<b>Equate arguments.</b> \(x^2=5x-4\).`,
         S`<b>Solve.</b> \(x^2-5x+4=0\). Two numbers with product \(4\) and sum \(-5\) are \(-1\) and \(-4\): \((x-1)(x-4)=0\), so \(x=1\) or \(x=4\).`,
         S`<b>Test the domain.</b> \(1>0.8\) and \(4>0.8\), so neither is extraneous. Not every quadratic produces a root to reject.`,
@@ -119,16 +124,18 @@ export const blocks = () => [
 
   ...hard([
     ["Quadratic in log x", S`Solve \((\log x)^2-3\log x+2=0\).`,
-      [S`<b>Substitute</b> \(u=\log x\): \(u^2-3u+2=0\Rightarrow(u-1)(u-2)=0\).`,
-        S`<b>So</b> \(\log x=1\) or \(\log x=2\).`,
-        S`<b>Exponential form:</b> \(x=10\) or \(x=100\).`,
+      [form(S`To solve this, we put it in the <b>quadratic form</b> \(a(\log x)^2+b\log x+c=0\), a quadratic in the single quantity \(\log x\). Then let \(u=\log x\), solve for \(u\), and go back with the exponential form \(x=10^u\).`),
+        S`<b>It is in the form</b> with \(a=1\), \(b=-3\), \(c=2\). Note that \((\log x)^2\) is the log squared; it is not \(\log x^2\), and it cannot be simplified.`,
+        S`<b>Substitute</b> \(u=\log x\): \(u^2-3u+2=0\). Two numbers with product \(2\) and sum \(-3\) are \(-1\) and \(-2\): \((u-1)(u-2)=0\), so \(u=1\) or \(u=2\). A logarithm can be any real number, so no value of \(u\) is rejected.`,
+        S`<b>Back-substitute (exponential form).</b> \(\log x=1\Rightarrow x=10^1=10\); \(\log x=2\Rightarrow x=10^2=100\). Both are positive, so both logs exist.`,
         S`<b>Check \(x=10\):</b> \(1-3+2=0\) ✓. <b>Check \(x=100\):</b> \(4-6+2=0\) ✓`],
       S`\(x=10\) or \(x=100\)`,
       plane({ view: { xmin: -5, xmax: 120, ymin: -1, ymax: 3 }, curves: [{ f: (x) => L(x) ** 2 - 3 * L(x) + 2, a: 1, color: "violet", label: "y = (log x)² − 3 log x + 2" }], points: [{ x: 10, y: 0, label: "(10, 0)", color: "amber" }, { x: 100, y: 0, label: "(100, 0)", color: "amber" }], step: { x: 10, y: 0.5 } })],
     ["Two different bases", S`Solve \(\log_2x+\log_4x=6\).`,
-      [S`<b>Change to one base:</b> \(\log_4x=\dfrac{\log_2x}{\log_24}=\dfrac{\log_2x}{2}\).`,
-        S`<b>Combine:</b> \(\log_2x+\tfrac12\log_2x=\tfrac32\log_2x=6\), so \(\log_2x=4\).`,
-        S`<b>Exponential form:</b> \(x=2^4=16\).`,
+      [form(S`To solve this, we put it in the <b>form</b> \(\log_2x=c\) (one log, one base). The change of base law \(\log_4x=\dfrac{\log_2x}{\log_24}\) rewrites the base-4 log in base 2.`),
+        S`<b>Change to one base.</b> \(\log_24=2\), so \(\log_4x=\dfrac{\log_2x}{\log_24}=\dfrac{\log_2x}{2}\).`,
+        S`<b>Put it in the form.</b> Collect like terms, just as \(u+\frac12u=\frac32u\): \(\log_2x+\tfrac12\log_2x=\tfrac32\log_2x=6\). Multiply by \(\frac23\): \(\log_2x=4\).`,
+        S`<b>Exponential form.</b> \(\log_2x=4\Rightarrow x=2^4=16\), which is positive.`,
         S`<b>Check:</b> \(\log_216+\log_416=4+2=6\) ✓`],
       S`\(x=16\)`],
   ], [

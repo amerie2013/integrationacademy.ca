@@ -1,6 +1,6 @@
 // MHF4U 7.1 — Equivalent Forms of Exponential Equations (NEW): writing numbers as powers of a common base,
 // rewriting expressions with the exponent laws, and solving b^f(x) = b^g(x) by equating exponents.
-import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, roots } from "./lib.mjs";
+import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, roots, form } from "./lib.mjs";
 import { mt } from "../mhf4u-ch6/extab.mjs";
 
 export const TITLE = "7.1 Equivalent Forms of Exponential Equations";
@@ -60,7 +60,8 @@ export const blocks = () => [
 
   examples([
     ["Rewrite with one base", S`Write each number as a power of \(2\): \(32\), \(\frac1{16}\), \(\sqrt{8}\), \(4^{x}\).`,
-      [S`<b>Goal.</b> For each quantity, find the exponent \(n\) so that \(2^n\) equals it. A negative exponent means a reciprocal, because \(b^{-n}=\frac1{b^n}\). A fractional exponent means a root, because \(b^{1/n}=\sqrt[n]{b}\).`,
+      [form(S`To write each one, we put it in the <b>single-power form</b> \(2^n\): find the exponent \(n\) that makes \(2^n\) equal to the quantity. The rules that do the rewriting are \(b^{-n}=\frac1{b^n}\), \(\ \sqrt[n]{b}=b^{1/n}\) and \((b^m)^n=b^{mn}\).`),
+        S`<b>What each rule means here.</b> For each quantity, find the exponent \(n\) so that \(2^n\) equals it. A negative exponent means a reciprocal, because \(b^{-n}=\frac1{b^n}\). A fractional exponent means a root, because \(b^{1/n}=\sqrt[n]{b}\).`,
         S`<b>Whole number.</b> Divide by \(2\) until \(1\) is reached: \(32\to16\to8\to4\to2\to1\). That is \(5\) divisions, so \(32=2^5\).`,
         S`<b>Fraction.</b> The denominator is a power of \(2\): \(16=2^4\). The number is the reciprocal of \(2^4\), and a reciprocal changes the sign of the exponent, so \(\frac1{16}=2^{-4}\).`,
         S`<b>Root.</b> First write the root as a power: \(\sqrt8=8^{1/2}\). Then write the base as a power of \(2\): \(8=2^3\). A power of a power multiplies the exponents: \((2^3)^{1/2}=2^{3\times\frac12}=2^{3/2}\).`,
@@ -70,8 +71,8 @@ export const blocks = () => [
       S`\(32=2^5\), \(\frac1{16}=2^{-4}\), \(\sqrt8=2^{3/2}\), \(4^x=2^{2x}\)`,
       plane({ view: { xmin: -5, xmax: 6, ymin: -2, ymax: 36 }, curves: [{ f: (x) => 2 ** x, color: "violet", label: "y = 2ˣ" }], points: [{ x: 0, y: 1, label: "(0, 1)", color: "violet" }, { x: 5, y: 32, label: "(5, 32)", color: "amber" }, { x: 1.5, y: 2 ** 1.5, label: "(1.5, 2.83)", color: "amber" }, { x: -4, y: 1 / 16, label: "(−4, 0.06)", color: "amber" }], step: { x: 1, y: 4 } })],
     ["Simplify to a single power", S`Write \(\dfrac{9^{x}\cdot 27}{3^{x-1}}\) as a single power of \(3\).`,
-      [S`<b>Goal and plan.</b> The exponent laws only combine powers with the same base. So first write every factor as a power of \(3\), then multiply, then divide.`,
-        S`<b>Same base.</b> \(9^x=(3^2)^x=3^{2x}\) and \(27=3^3\). The denominator \(3^{x-1}\) already has base \(3\).`,
+      [form(S`To simplify, we put every factor in the <b>form</b> \(3^{(\ldots)}\), then combine them with \(3^m\cdot3^n=3^{m+n}\) and \(\dfrac{3^m}{3^n}=3^{m-n}\). The exponent laws only combine powers with the <i>same</i> base, so the rewriting comes first.`),
+        S`<b>Put each factor in the form \(3^{(\ldots)}\).</b> \(9^x=(3^2)^x=3^{2x}\) and \(27=3^3\). The denominator \(3^{x-1}\) already has base \(3\).`,
         S`<b>Multiply the top.</b> Multiplying powers with the same base adds the exponents: \(3^{2x}\cdot3^3=3^{2x+3}\).`,
         S`<b>Divide.</b> Dividing subtracts the exponents. The whole denominator exponent is subtracted, so it goes in brackets: \(3^{(2x+3)-(x-1)}\).`,
         S`<b>Simplify the exponent.</b> The minus sign changes both terms in the bracket: \(2x+3-x+1=x+4\), so the expression is \(3^{x+4}\).`,
@@ -80,8 +81,8 @@ export const blocks = () => [
       S`\(3^{x+4}\)`,
       plane({ view: { xmin: -5, xmax: 1.5, ymin: -5, ymax: 260 }, curves: [{ f: (x) => 3 ** (x + 4), color: "violet", label: "y = 3ˣ⁺⁴" }], points: [{ x: -1, y: 27, label: "(−1, 27)", color: "amber" }, { x: 0, y: 81, label: "(0, 81)", color: "amber" }, { x: 1, y: 243, label: "(1, 243)", color: "amber" }], step: { x: 1, y: 20 } })],
     ["Solve by equating exponents", S`Solve \(2^{3x-1}=32\).`,
-      [S`<b>Goal and rule.</b> The unknown is in an exponent. If both sides are powers of the same base \(b\) (with \(b>0\), \(b\ne1\)), then the exponents must be equal, because \(y=b^x\) never takes the same output twice.`,
-        S`<b>Common base.</b> The left side already has base \(2\). Since \(2^5=32\), the equation becomes \(2^{3x-1}=2^5\).`,
+      [form(S`To solve this, we put it in the <b>common-base form</b> \(b^{M}=b^{N}\): one power of the same base on each side. Then \(M=N\), because for \(b>0\), \(b\ne1\) the function \(y=b^x\) never takes the same output twice (it is one-to-one).`),
+        S`<b>Put it in the form.</b> The left side already has base \(2\). Since \(2^5=32\), the equation becomes \[2^{3x-1}=2^5.\]`,
         S`<b>Equate exponents.</b> Both sides are single powers of \(2\), so \(3x-1=5\). The exponential equation is now a linear equation.`,
         S`<b>Solve.</b> Add \(1\) to both sides: \(3x=6\). Divide by \(3\): \(x=2\).`,
         S`<b>Check by substituting.</b> Left side: \(2^{3(2)-1}=2^{5}=32\). Right side: \(32\) ✓`,
@@ -90,9 +91,9 @@ export const blocks = () => [
       S`\(x=2\)`,
       plane({ view: { xmin: -1, xmax: 3, ymin: -4, ymax: 40 }, curves: [{ f: (x) => 2 ** (3 * x - 1), color: "violet", label: "y = 2³ˣ⁻¹" }], lines: [{ m: 0, b: 32, color: "blue", dash: true, label: "y = 32" }], points: [{ x: 1, y: 4, label: "(1, 4)", color: "violet" }, { x: 2, y: 32, label: "(2, 32)", color: "amber" }], step: { x: 1, y: 4 } })],
     ["Different bases on each side", S`Solve \(4^{x+1}=8^{x-1}\).`,
-      [S`<b>Goal and plan.</b> The bases differ, so the exponents cannot be compared yet. Both \(4\) and \(8\) are powers of \(2\), so \(2\) is the common base.`,
-        S`<b>Rewrite the left side.</b> \(4^{x+1}=(2^2)^{x+1}=2^{2(x+1)}=2^{2x+2}\). The factor \(2\) multiplies the whole exponent, so both terms are doubled.`,
-        S`<b>Rewrite the right side.</b> \(8^{x-1}=(2^3)^{x-1}=2^{3(x-1)}=2^{3x-3}\).`,
+      [form(S`To solve this, we put it in the <b>common-base form</b> \(b^{M}=b^{N}\), then set \(M=N\). The bases differ, so the exponents cannot be compared yet; but \(4=2^2\) and \(8=2^3\) are both powers of \(2\), so \(b=2\).`),
+        S`<b>Put the left side in the form.</b> \(4^{x+1}=(2^2)^{x+1}=2^{2(x+1)}=2^{2x+2}\). The factor \(2\) multiplies the whole exponent, so both terms are doubled.`,
+        S`<b>Put the right side in the form.</b> \(8^{x-1}=(2^3)^{x-1}=2^{3(x-1)}=2^{3x-3}\).`,
         S`<b>Equate exponents.</b> Now \(2^{2x+2}=2^{3x-3}\), and both sides are single powers of \(2\), so \(2x+2=3x-3\).`,
         S`<b>Solve.</b> Subtract \(2x\) from both sides: \(2=x-3\). Add \(3\): \(x=5\).`,
         S`<b>Table.</b> Compare the two sides for whole numbers. The left side is bigger at first, but the right side grows faster (×8 per step against ×4), so they meet once. ${mt([S`\(x\)`, S`\(4^{x+1}\)`, S`\(8^{x-1}\)`, "larger side"], [[S`\(3\)`, S`\(256\)`, S`\(64\)`, "left"], [S`\(4\)`, S`\(1024\)`, S`\(512\)`, "left"], [S`\(5\)`, S`\(4096\)`, S`\(4096\)`, "equal ✓"], [S`\(6\)`, S`\(16\,384\)`, S`\(32\,768\)`, "right"]])}`,
@@ -100,9 +101,9 @@ export const blocks = () => [
       S`\(x=5\)`,
       plane({ view: { xmin: 0, xmax: 6.5, ymin: -200, ymax: 5000 }, curves: [{ f: (x) => 4 ** (x + 1), color: "violet", label: "y = 4ˣ⁺¹" }, { f: (x) => 8 ** (x - 1), color: "blue", label: "y = 8ˣ⁻¹" }], points: [{ x: 4, y: 1024, label: "(4, 1024)", color: "violet" }, { x: 4, y: 512, label: "(4, 512)", color: "blue" }, { x: 5, y: 4096, label: "(5, 4096)", color: "amber" }], step: { x: 1, y: 500 } })],
     ["Fractions and roots", S`Solve \(\left(\tfrac19\right)^{x}=\sqrt{27}\).`,
-      [S`<b>Goal and plan.</b> A fraction and a root can both be written as powers of \(3\): a reciprocal gives a negative exponent and a root gives a fractional exponent.`,
-        S`<b>Rewrite the left side.</b> \(\frac19=\frac1{3^2}=3^{-2}\), so \(\left(\frac19\right)^x=(3^{-2})^x=3^{-2x}\).`,
-        S`<b>Rewrite the right side.</b> \(\sqrt{27}=27^{1/2}=(3^3)^{1/2}=3^{3/2}\).`,
+      [form(S`To solve this, we put it in the <b>common-base form</b> \(b^{M}=b^{N}\), then set \(M=N\). A fraction and a root can both be written as powers of \(3\): a reciprocal gives a negative exponent and a root gives a fractional exponent.`),
+        S`<b>Put the left side in the form.</b> \(\frac19=\frac1{3^2}=3^{-2}\), so \(\left(\frac19\right)^x=(3^{-2})^x=3^{-2x}\).`,
+        S`<b>Put the right side in the form.</b> \(\sqrt{27}=27^{1/2}=(3^3)^{1/2}=3^{3/2}\), so the equation is \(3^{-2x}=3^{3/2}\).`,
         S`<b>Equate exponents.</b> \(3^{-2x}=3^{3/2}\) gives \(-2x=\frac32\).`,
         S`<b>Solve.</b> Divide both sides by \(-2\): \(x=\frac32\times\left(-\frac12\right)=-\frac34\).`,
         S`<b>Check by substituting.</b> A negative exponent flips the fraction: \(\left(\frac19\right)^{-3/4}=9^{3/4}=(3^2)^{3/4}=3^{3/2}=\sqrt{27}\) ✓`,
@@ -122,17 +123,18 @@ export const blocks = () => [
 
   ...hard([
     ["A quadratic in the exponent", S`Solve \(3^{x^2}=9^{x+4}\).`,
-      [S`<b>Common base 3:</b> \(9^{x+4}=3^{2(x+4)}=3^{2x+8}\).`,
-        S`<b>Equate exponents:</b> \(x^2=2x+8\), so \(x^2-2x-8=0\).`,
-        S`<b>Factor:</b> \((x-4)(x+2)=0\), so \(x=4\) or \(x=-2\).`,
+      [form(S`To solve this, we put it in the <b>common-base form</b> \(b^{M}=b^{N}\) and set \(M=N\). Here the exponent \(M=x^2\) is quadratic, so \(M=N\) is a quadratic equation and can have two roots.`),
+        S`<b>Put it in the form.</b> The left side has base \(3\). Since \(9=3^2\), \(9^{x+4}=(3^2)^{x+4}=3^{2(x+4)}=3^{2x+8}\). The equation is \[3^{x^2}=3^{2x+8}.\]`,
+        S`<b>Equate exponents.</b> \(x^2=2x+8\). Move every term to one side to get the standard quadratic form: \(x^2-2x-8=0\).`,
+        S`<b>Factor and solve.</b> Two numbers with product \(-8\) and sum \(-2\) are \(-4\) and \(2\): \((x-4)(x+2)=0\), so \(x=4\) or \(x=-2\). A negative \(x\) is allowed here: the exponent \(x^2\) is defined for every \(x\).`,
         S`<b>Check \(x=4\):</b> \(3^{16}\) and \(9^{8}=3^{16}\) ✓. <b>Check \(x=-2\):</b> \(3^{4}=81\) and \(9^{2}=81\) ✓`],
       S`\(x=4\) or \(x=-2\)`,
       plane({ view: { xmin: -4, xmax: 6, ymin: -10, ymax: 20 }, curves: [{ f: (x) => x * x, color: "violet", label: "y = x²" }], lines: [{ m: 2, b: 8, color: "blue", label: "y = 2x + 8" }], points: [{ x: 4, y: 16, label: "(4, 16)", color: "amber" }, { x: -2, y: 4, label: "(−2, 4)", color: "amber" }], step: { x: 1, y: 2 } })],
     ["Factor out a common power", S`Solve \(2^{x+3}-2^{x}=56\).`,
-      [S`<b>Why not equate exponents?</b> The left side is a difference of two powers, not a single power, so first rewrite it.`,
-        S`<b>Equivalent form:</b> \(2^{x+3}=2^x\cdot2^3=8\cdot2^x\).`,
-        S`<b>Common factor:</b> \(8\cdot2^x-2^x=7\cdot2^x\), so \(7\cdot2^x=56\) and \(2^x=8=2^3\).`,
-        S`<b>Equate exponents:</b> \(x=3\).`,
+      [form(S`To solve this, we put it in the <b>form</b> \(k\cdot b^{x}=c\) (one power times a number) by factoring out the common power \(b^x\). Then \(b^x=\frac ck\), and the common-base form \(b^x=b^n\) gives \(x=n\).`),
+        S`<b>Why not equate exponents yet?</b> The left side is a difference of two powers, not a single power. \(2^{x+3}-2^x\) is not \(2^{3}\), so it must be rewritten first.`,
+        S`<b>Put it in the form \(k\cdot2^x=c\).</b> By the exponent law, \(2^{x+3}=2^x\cdot2^3=8\cdot2^x\). Collect like terms, just as \(8u-u=7u\): \(8\cdot2^x-2^x=7\cdot2^x\). The equation is \(7\cdot2^x=56\).`,
+        S`<b>Isolate the power, then use a common base.</b> Divide by \(7\): \(2^x=8=2^3\). Equate exponents: \(x=3\).`,
         S`<b>Check:</b> \(2^6-2^3=64-8=56\) ✓`],
       S`\(x=3\)`],
   ], [
