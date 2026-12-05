@@ -1,5 +1,7 @@
 // MTH1W 7.5 — Chapter 7 Review (NEW lesson, placed after 7.4)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice } from "./lib.mjs";
+import { formulaSteps } from "./formulaSteps.mjs";
+const { define, work, say } = formulaSteps("html");
 
 export const TITLE = "7.5 Chapter 7 Review";
 export const NEW = { id: "7c7e7c1a-0a75-4d1e-9c75-c7a9f0000705", position: 50 };
@@ -53,19 +55,30 @@ export const blocks = () => [
 
   examples([
     ["Discounts, tax and unit price", String.raw`A 6-pack of sports drinks costs \(\$7.49\); a 15-pack costs \(\$16.99\) but is on sale for \(15\%\) off. Which has the lower price per bottle including \(13\%\) HST?`,
-      [String.raw`6-pack: \(7.49\times1.13\div6\approx\$1.41\) per bottle.`, String.raw`15-pack: \(16.99\times0.85\times1.13\div15\approx\$1.09\) per bottle.`],
+      [define([["h", String.raw`13\%=0.13`, "HST"], ["d", String.raw`15\%=0.15`, "sale discount"]]),
+        work("Price per bottle, \\(U=\\frac{P(1-d)(1+h)}{k}\\), 6-pack (\\(P=7.49\\), \\(d=0\\), \\(k=6\\)):", [["U_6", String.raw`\frac{7.49(1-0)(1+0.13)}{6}`], ["U_6", String.raw`\frac{7.49(1.13)}{6}`], ["U_6", String.raw`\approx`, String.raw`\$1.41`]]),
+        work("15-pack (\\(P=16.99\\), \\(d=0.15\\), \\(k=15\\)):", [["U_{15}", String.raw`\frac{16.99(1-0.15)(1+0.13)}{15}`], ["U_{15}", String.raw`\frac{16.99(0.85)(1.13)}{15}`], ["U_{15}", String.raw`\approx`, String.raw`\$1.09`]])],
       "the 15-pack on sale"],
     ["Depreciation and a loan", String.raw`Sam buys a \(\$14\,000\) used car with a loan at \(7\%\) compounded yearly, paid in one lump sum after \(3\) years. The car depreciates \(15\%\) per year. Compare what Sam owes with what the car is worth after \(3\) years.`,
-      [String.raw`Owed: \(14\,000(1.07)^3\approx\$17\,150.60\).`, String.raw`Worth: \(14\,000(0.85)^3\approx\$8597.75\).`, "Sam owes about twice what the car is worth — borrowing for things that lose value is expensive."],
+      [define([["P", "14\\,000"], ["i", String.raw`7\%=0.07`, "loan rate"], ["r", String.raw`15\%=0.15`, "depreciation rate"], ["t", "3"]]),
+        work("Amount owed, compound interest (\\(n=1\\)):", [["A", String.raw`P(1+i)^t`], ["A", String.raw`14\,000(1+0.07)^{3}`], ["A", String.raw`14\,000(1.07)^{3}`], ["A", String.raw`\approx`, String.raw`14\,000(1.225043)`], ["A", String.raw`\approx`, String.raw`\$17\,150.60`]]),
+        work("Car's value, depreciation:", [["V", String.raw`P(1-r)^t`], ["V", String.raw`14\,000(1-0.15)^{3}`], ["V", String.raw`14\,000(0.85)^{3}`], ["V", String.raw`14\,000(0.614125)`], ["V", "8597.75"]]),
+        say("Compare:", "Sam owes about twice what the car is worth — borrowing for things that lose value is expensive.")],
       String.raw`owes \(\approx\$17\,151\); car worth \(\approx\$8598\)`],
     ["Saving with compound interest", String.raw`At age 16 Lee invests \(\$2000\) at \(5\%\) compounded yearly. How much will it be at age 30? At age 60?`,
-      [String.raw`Age 30 (\(14\) years): \(2000(1.05)^{14}\approx\$3959.86\).`, String.raw`Age 60 (\(44\) years): \(2000(1.05)^{44}\approx\$17\,114.30\).`],
+      [define([["P", "2000"], ["r", String.raw`5\%=0.05`], ["n", "1"], ["t", String.raw`30-16=14\text{ and }60-16=44`]]),
+        work("Compound interest formula, \\(t=14\\):", [["A", String.raw`P\left(1+\frac{r}{n}\right)^{nt}`], ["A", String.raw`2000\left(1+\frac{0.05}{1}\right)^{(1)(14)}`], ["A", String.raw`2000(1.05)^{14}`], ["A", String.raw`\approx`, "2000(1.97993)"], ["A", String.raw`\approx`, String.raw`\$3959.86`]]),
+        work("Same formula, \\(t=44\\):", [["A", String.raw`2000\left(1+\frac{0.05}{1}\right)^{(1)(44)}`], ["A", String.raw`2000(1.05)^{44}`], ["A", String.raw`\approx`, "2000(8.55715)"], ["A", String.raw`\approx`, String.raw`\$17\,114.30`]])],
       String.raw`\(\approx\$3960\) and \(\approx\$17\,114\)`],
     ["Inflation and wages", String.raw`Jo's pay rises \(2\%\) a year while prices rise \(3\%\) a year. After \(5\) years, by what percent has Jo's buying power changed?`,
-      [String.raw`Pay factor \(1.02^5\approx1.1041\); price factor \(1.03^5\approx1.1593\).`, String.raw`Buying power factor \(1.1041\div1.1593\approx0.9524\): a drop of about \(4.8\%\).`],
+      [define([["g", String.raw`2\%=0.02`, "pay growth"], ["i", String.raw`3\%=0.03`, "inflation"], ["t", "5"]]),
+        work("Buying-power factor = pay factor ÷ price factor:", [["B", String.raw`\frac{(1+g)^t}{(1+i)^t}`], ["B", String.raw`\frac{(1+0.02)^{5}}{(1+0.03)^{5}}`], ["B", String.raw`\frac{(1.02)^{5}}{(1.03)^{5}}`], ["B", String.raw`\approx`, String.raw`\frac{1.10408}{1.15927}`], ["B", String.raw`\approx`, "0.9524"]]),
+        say("Interpret:", String.raw`\(0.9524=1-0.0476\): a drop of about \(4.8\%\).`)],
       String.raw`about \(4.8\%\) less buying power`],
     ["Adjusting a budget", String.raw`A student's net income is \(\$1400\) a month with expenses of \(\$1310\). Her hours are cut, reducing income by \(12\%\). Find the new surplus or deficit, and suggest a fix.`,
-      [String.raw`New income: \(1400\times0.88=\$1232\).`, String.raw`\(1232-1310=-\$78\): a deficit.`, "Fix: cut wants by at least $78 (eating out, subscriptions) or pause a savings goal briefly."],
+      [define([["I", "1400"], ["c", String.raw`12\%=0.12`, "cut"], ["E", "1310"]]),
+        work("New surplus formula:", [["S", "I(1-c)-E"], ["S", "1400(1-0.12)-1310"], ["S", "1400(0.88)-1310"], ["S", "1232-1310"], ["S", "-78"]]) + "Negative, so a deficit.",
+        say("Fix:", "cut wants by at least $78 (eating out, subscriptions) or pause a savings goal briefly.")],
       String.raw`deficit of \(\$78\); reduce wants`],
   ]),
 
@@ -73,15 +86,15 @@ export const blocks = () => [
 
   practice([
     q("tax + discount", String.raw`A \(\$64\) game is \(25\%\) off. What is the price with \(13\%\) HST?`, num(54.24, 0.006),
-      "× 0.75 × 1.13.", [String.raw`\(64\times0.75=48\); \(48\times1.13=54.24\).`], String.raw`\(\$54.24\)`),
+      "× 0.75 × 1.13.", [define([["P", "64"], ["d", "0.25"], ["h", "0.13"]]), work("Formula:", [["F", "P(1-d)(1+h)"], ["F", "64(1-0.25)(1+0.13)"], ["F", "64(0.75)(1.13)"], ["F", "48(1.13)"], ["F", "54.24"]])], String.raw`\(\$54.24\)`),
     q("depreciation", String.raw`A \(\$1500\) e-bike depreciates \(22\%\) per year. What is it worth after \(2\) years (to the cent)?`, num(912.6, 0.006),
-      "× 0.78².", [String.raw`\(1500\times0.6084=912.60\).`], String.raw`\(\$912.60\)`),
+      "× 0.78².", [define([["V_0", "1500"], ["r", "0.22"], ["t", "2"]]), work("Formula:", [["V", String.raw`V_0(1-r)^t`], ["V", String.raw`1500(1-0.22)^{2}`], ["V", String.raw`1500(0.78)^{2}`], ["V", "1500(0.6084)"], ["V", "912.60"]])], String.raw`\(\$912.60\)`),
     q("compound", String.raw`\(\$3000\) at \(4\%\) compounded semi-annually for \(3\) years. Find the amount (to the cent).`, num(3378.49, 0.006),
-      "r/n = 0.02, nt = 6.", [String.raw`\(3000(1.02)^6\approx3378.49\).`], String.raw`\(\$3378.49\)`),
+      "r/n = 0.02, nt = 6.", [define([["P", "3000"], ["r", "0.04"], ["n", "2"], ["t", "3"]]), work("Formula:", [["A", String.raw`P\left(1+\frac{r}{n}\right)^{nt}`], ["A", String.raw`3000\left(1+\frac{0.04}{2}\right)^{(2)(3)}`], ["A", String.raw`3000(1.02)^{6}`], ["A", String.raw`\approx`, "3378.49"]])], String.raw`\(\$3378.49\)`),
     q("break-even", String.raw`A car rental costs \(\$45\) a day plus \(\$0.20\)/km, or \(\$70\) a day with unlimited km. Above how many km per day is the unlimited option cheaper?`, num(125),
-      "Set 45 + 0.2k = 70.", [String.raw`\(0.2k=25\Rightarrow k=125\).`], String.raw`\(125\) km`),
+      "Set 45 + 0.2k = 70.", [define([["k", String.raw`\text{km per day}`], ["C_1", "45+0.20k"], ["C_2", "70"]], "Define:"), work("Set the costs equal:", [["45+0.20k", "70"], ["0.20k", "25"], ["k", "125"]])], String.raw`\(125\) km`),
     q("budget", String.raw`Net income is \(\$2600\) a month. Using 50/30/20, how much should go to savings each year?`, num(6240),
-      "20% per month, then × 12.", [String.raw`\(0.2\times2600=520\); \(520\times12=6240\).`], String.raw`\(\$6240\)`),
+      "20% per month, then × 12.", [define([["I", "2600", "per month"], [String.raw`\text{savings share}`, "0.20"]]), work("Formula:", [["S", "0.20I(12)"], ["S", "0.20(2600)(12)"], ["S", "520(12)"], ["S", "6240"]])], String.raw`\(\$6240\)`),
   ]),
 
   section("📌 Am I ready for the test?", String.raw`<ul style="list-style:none;padding-left:0;">

@@ -1,6 +1,8 @@
 // MTH1W 7.2 — Appreciation & Depreciation (self-study format): percent change, growth and decay factors,
 // straight-line vs percentage depreciation, factors that affect value, doubling time
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { formulaSteps } from "./formulaSteps.mjs";
+const { define, work, say } = formulaSteps("html");
 
 export const TITLE = "7.2 Appreciation & Depreciation";
 
@@ -58,33 +60,41 @@ export const blocks = () => [
 
   examples([
     ["One year of appreciation", String.raw`A painting worth \(\$4500\) appreciates \(6\%\) in a year. Find its new value.`,
-      [String.raw`Growth factor \(1.06\).`, String.raw`\(4500\times1.06=\$4770\).`],
+      [define([["V_0", "4500", "starting value"], ["r", String.raw`6\%=0.06`], ["t", "1", "year"]]),
+        work("Appreciation formula:", [["V", String.raw`V_0(1+r)^t`], ["V", String.raw`4500(1+0.06)^{1}`], ["V", "4500(1.06)"], ["V", "4770"]])],
       String.raw`\(\$4770\)`],
     ["Several years of depreciation", String.raw`A new car costs \(\$32\,000\) and depreciates \(18\%\) per year. Find its value after \(4\) years.`,
-      [String.raw`Decay factor \(1-0.18=0.82\).`, String.raw`\(32\,000(0.82)^4\approx32\,000\times0.4521\approx\$14\,468\).`],
+      [define([["V_0", "32\\,000"], ["r", String.raw`18\%=0.18`], ["t", "4"]]),
+        work("Depreciation formula:", [["V", String.raw`V_0(1-r)^t`], ["V", String.raw`32\,000(1-0.18)^{4}`], ["V", String.raw`32\,000(0.82)^{4}`], ["V", String.raw`\approx`, String.raw`32\,000(0.45212)`], ["V", String.raw`\approx`, String.raw`\$14\,468`]])],
       String.raw`about \(\$14\,468\)`],
     ["Straight-line vs percentage", String.raw`A \(\$2400\) laptop loses value. Compare its value after \(3\) years (a) at \(\$600\) per year (straight-line), (b) at \(30\%\) per year.`,
-      [String.raw`(a) \(2400-3(600)=\$600\).`, String.raw`(b) \(2400(0.7)^3=2400\times0.343=\$823.20\).`, "Straight-line loses more by year 3 here, because 30% of a shrinking value becomes less than $600."],
+      [define([["V_0", "2400"], ["d", "600", "dollars lost per year"], ["r", String.raw`30\%=0.30`], ["t", "3"]]),
+        work("(a) Straight-line formula:", [["V", "V_0-dt"], ["V", "2400-600(3)"], ["V", "2400-1800"], ["V", "600"]]),
+        work("(b) Percentage formula:", [["V", String.raw`V_0(1-r)^t`], ["V", String.raw`2400(1-0.30)^{3}`], ["V", String.raw`2400(0.7)^{3}`], ["V", "2400(0.343)"], ["V", "823.20"]]),
+        say("Compare:", "straight-line loses more by year 3 here, because 30% of a shrinking value becomes less than $600 a year.")],
       String.raw`(a) \(\$600\) (b) \(\$823.20\)`],
     ["Finding the rate", String.raw`A house bought for \(\$400\,000\) is worth \(\$441\,000\) two years later. What constant yearly rate of appreciation is that?`,
-      [String.raw`\(400\,000(1+r)^2=441\,000\Rightarrow(1+r)^2=1.1025\).`, String.raw`\(1+r=\sqrt{1.1025}=1.05\), so \(r=5\%\).`],
+      [define([["V_0", "400\\,000"], ["V", "441\\,000"], ["t", "2"], ["r", "?"]]),
+        work("Substitute into the formula and solve for \\(r\\):", [["V", String.raw`V_0(1+r)^t`], [String.raw`441\,000`, String.raw`400\,000(1+r)^{2}`], [String.raw`(1+r)^2`, String.raw`\frac{441\,000}{400\,000}`], [String.raw`(1+r)^2`, "1.1025"], ["1+r", String.raw`\sqrt{1.1025}`], ["1+r", "1.05"], ["r", String.raw`0.05=5\%`]])],
       String.raw`\(5\%\) per year`],
     ["A decision", String.raw`You can buy a 2-year-old phone for \(\$480\) or a new one for \(\$900\). Phones depreciate about \(25\%\) a year. What would the new phone be worth when it is 2 years old, and what does that suggest?`,
-      [String.raw`\(900(0.75)^2=900\times0.5625=\$506.25\).`, String.raw`Buying new costs \(900-506.25=\$393.75\) in lost value over 2 years; the used phone has already absorbed that loss.`],
+      [define([["V_0", "900"], ["r", String.raw`25\%=0.25`], ["t", "2"]]),
+        work("Depreciation formula:", [["V", String.raw`V_0(1-r)^t`], ["V", String.raw`900(1-0.25)^{2}`], ["V", String.raw`900(0.75)^{2}`], ["V", "900(0.5625)"], ["V", "506.25"]]),
+        work("Value lost by buying new:", [["L", "V_0-V"], ["L", "900-506.25"], ["L", "393.75"]]) + "The used phone has already absorbed that loss."],
       String.raw`about \(\$506\) — buying used avoids the steepest depreciation`],
   ]),
 
   practice([
     q("appreciation", String.raw`A coin worth \(\$250\) appreciates \(4\%\) per year. Find its value after \(3\) years (to the cent).`, num(281.22, 0.006),
-      "Multiply by 1.04 three times.", [String.raw`\(250(1.04)^3=250\times1.124864\approx281.22\).`], String.raw`\(\$281.22\)`),
+      "Multiply by 1.04 three times.", [define([["V_0", "250"], ["r", "0.04"], ["t", "3"]]), work("Formula:", [["V", String.raw`V_0(1+r)^t`], ["V", String.raw`250(1+0.04)^{3}`], ["V", String.raw`250(1.04)^{3}`], ["V", "250(1.124864)"], ["V", String.raw`\approx`, "281.22"]])], String.raw`\(\$281.22\)`),
     q("depreciation", String.raw`A \(\$1200\) bike depreciates \(20\%\) per year. What is it worth after \(2\) years?`, num(768),
-      "Decay factor 0.8.", [String.raw`\(1200\times0.8^2=1200\times0.64=768\).`], String.raw`\(\$768\)`),
+      "Decay factor 0.8.", [define([["V_0", "1200"], ["r", "0.20"], ["t", "2"]]), work("Formula:", [["V", String.raw`V_0(1-r)^t`], ["V", String.raw`1200(1-0.20)^{2}`], ["V", String.raw`1200(0.8)^{2}`], ["V", "1200(0.64)"], ["V", "768"]])], String.raw`\(\$768\)`),
     q("factor", String.raw`Which factor gives a decrease of \(12\%\)?`, choice(["\\(0.88\\)", "\\(0.12\\)", "\\(1.12\\)", "\\(-0.12\\)"], 0),
       "1 − r.", [String.raw`\(1-0.12=0.88\).`], String.raw`\(0.88\)`),
     q("straight-line", String.raw`A \(\$9000\) machine loses \(\$1500\) per year (straight-line). How many years until it is worth \(\$0\)?`, num(6),
-      "Divide the value by the yearly loss.", [String.raw`\(9000\div1500=6\).`], String.raw`\(6\) years`),
+      "Divide the value by the yearly loss.", [define([["V_0", "9000"], ["d", "1500"], ["V", "0"]]), work("Straight-line formula, solve for \\(t\\):", [["V", "V_0-dt"], ["0", "9000-1500t"], ["1500t", "9000"], ["t", "6"]])], String.raw`\(6\) years`),
     q("net change", String.raw`A stock rises \(10\%\) one year and falls \(10\%\) the next. What is the net percent change? (Enter a negative number for a loss.)`, num(-1),
-      "Multiply the factors.", [String.raw`\(1.1\times0.9=0.99\): a \(1\%\) loss.`], "−1 (a 1% loss)"),
+      "Multiply the factors.", [work("Overall factor:", [["F", "(1+0.10)(1-0.10)"], ["F", "(1.1)(0.9)"], ["F", "0.99"]]), String.raw`\(0.99=1-0.01\): a \(1\%\) loss.`], "−1 (a 1% loss)"),
   ]),
 
   wrapUp({

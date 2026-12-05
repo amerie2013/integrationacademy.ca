@@ -34,7 +34,29 @@ function evalMath(src) {
   if (/[a-zA-Z\\{}_&]/.test(s.replace(/Math\.abs/g, ""))) return NaN;
   try { const v = Function(`"use strict"; return (${s});`)(); return typeof v === "number" && Number.isFinite(v) ? v : NaN; } catch { return NaN; }
 }
+// A multi-line "\begin{aligned} A&=… \\ A&=… \end{aligned}" chain: each line joined to the
+// one before by "=" must have the same value (lines joined by \approx are rounded steps).
+function checkChain(label, body) {
+  const lines = body.replace(/\\(begin|end)\{aligned\}/g, "").split(/\\\\/).map((l) => l.trim()).filter(Boolean);
+  let prev = NaN, prevLhs = null;
+  for (const line of lines) {
+    const m = /^(.*?)&\s*(=|\\approx)(.*)$/s.exec(line);
+    if (!m) { prev = NaN; prevLhs = null; continue; }
+    const v = evalMath(m[3].trim().replace(/[,.;]+$/, ""));
+    // Only lines that keep the same left side ("A = … ", "A = …") form one chain; solving an
+    // equation ("30+5n = 75", "5n = 45") changes both sides and is not compared.
+    const same = m[1].trim() === prevLhs;
+    prevLhs = m[1].trim();
+    if (!same) { prev = v; continue; }
+    if (m[2] === "=" && !Number.isNaN(v) && !Number.isNaN(prev)) {
+      eqChecked++;
+      if (Math.abs(v - prev) > 1e-6 * Math.max(1, Math.abs(prev))) fail(`${label}: chain "${line.slice(0, 80)}" -> ${prev} vs ${v}`);
+    }
+    prev = v;
+  }
+}
 function checkEqualities(label, span) {
+  if (span.includes("\\begin{aligned}")) return checkChain(label, span);
   if (!span.includes("=")) return;
   const stmts = span.split(/,(?![^()]*\))|\\Rightarrow|\\quad|\\text\{ and \}/);
   if (stmts.length > 1) { stmts.forEach((st) => checkEqualities(label, st)); return; }
@@ -146,6 +168,14 @@ for (const f of files) {
   // The old chapter 7 worksheets are being replaced; compare only once the new ones are uploaded (CHECK_WS=1).
   if (hitsW.length && process.env.CHECK_WS) fail(`shares expressions with worksheet ${code}: ${hitsW.slice(0, 6).join("  ")}`);
   if (hitsB.length) console.log(`  note: ${hitsB.length} expression(s) also appear in the bank: ${hitsB.slice(0, 5).join("  ")}`);
+}
+// --ws: also check the worksheet worked examples (formula chains in \( \) / \[ \]; old $…$ math is skipped)
+if (process.argv.includes("--ws")) {
+  for (const f of readdirSync(resolve(DIR, "ws")).filter((x) => /^w7_\d+\.mjs$/.test(x)).sort()) {
+    const W = (await import(pathToFileURL(resolve(DIR, "ws", f)).href)).WS;
+    console.log(`\nworksheet ${W.code}: ${W.examples.length} examples`);
+    W.examples.forEach((e, i) => e.steps.forEach((s, k) => mathCheck(`ws ${W.code} ex${i + 1} step${k + 1}`, s)));
+  }
 }
 console.log(`\narithmetic equalities verified: ${eqChecked}`);
 console.log(bad ? `${bad} PROBLEM(S)` : "ALL CHECKS PASSED");

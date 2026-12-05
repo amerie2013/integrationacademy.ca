@@ -1,6 +1,8 @@
 // MTH1W 7.4 — Budgets (self-study format): gross and net income, fixed and variable expenses, needs and wants,
 // 50/30/20 guideline, surplus and deficit, adjusting a budget when circumstances change, savings goals
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { formulaSteps } from "./formulaSteps.mjs";
+const { define, work, say } = formulaSteps("html");
 import { barChart } from "../mth1w-ch6/figs6.mjs";
 
 export const TITLE = "7.4 Budgets";
@@ -56,33 +58,43 @@ export const blocks = () => [
 
   examples([
     ["Net income and monthly pay", String.raw`Aisha earns \(\$18\) per hour and works \(25\) hours a week. About \(15\%\) of her pay goes to deductions. Find her monthly net income.`,
-      [String.raw`Weekly gross: \(18\times25=\$450\). Yearly: \(450\times52=\$23\,400\).`, String.raw`Monthly gross: \(23\,400\div12=\$1950\).`, String.raw`Net: \(1950\times0.85=\$1657.50\).`],
+      [define([["w", "18", "dollars per hour"], ["h", "25", "hours per week"], ["d", String.raw`15\%=0.15`, "deductions"]]),
+        work("Monthly net income formula (52 weeks, 12 months):", [["N", String.raw`\frac{w\,h\,(52)}{12}(1-d)`], ["N", String.raw`\frac{(18)(25)(52)}{12}(1-0.15)`], ["N", String.raw`\frac{23\,400}{12}(0.85)`], ["N", "1950(0.85)"], ["N", "1657.50"]])],
       String.raw`about \(\$1657.50\) per month`],
     ["Surplus or deficit", String.raw`Monthly net income \(\$2200\); expenses: rent \(\$850\), groceries \(\$340\), transit \(\$156\), phone \(\$65\), entertainment \(\$220\), clothing \(\$120\), savings \(\$300\). Find the surplus or deficit.`,
-      [String.raw`Total: \(850+340+156+65+220+120+300=\$2051\).`, String.raw`\(2200-2051=\$149\) surplus.`],
+      [define([["I", "2200", "net income"], ["E", String.raw`\text{total expenses}`]]),
+        work("Total expenses:", [["E", "850+340+156+65+220+120+300"], ["E", "2051"]]),
+        work("Surplus formula:", [["S", "I-E"], ["S", "2200-2051"], ["S", "149"]]) + "Positive, so it is a surplus."],
       String.raw`\(\$149\) surplus`],
     ["Checking against 50/30/20", String.raw`For the budget in Example 2, find the percent spent on needs (rent, groceries, transit, phone), wants (entertainment, clothing) and savings.`,
-      [String.raw`Needs: \(1411\div2200\approx64.1\%\). Wants: \(340\div2200\approx15.5\%\). Savings: \(300\div2200\approx13.6\%\).`, "Needs are well above 50%, mainly because of rent; wants are low. With the $149 surplus moved to savings, savings would be about 20%."],
+      [define([["I", "2200"], ["N", "850+340+156+65=1411", "needs"], ["W", "220+120=340", "wants"], ["S", "300", "savings"]]),
+        work("Percent formula, \\(\\text{part}\\div I\\times100\\%\\):", [[String.raw`\text{needs}`, String.raw`\frac{1411}{2200}\times100\%`], [String.raw`\text{needs}`, String.raw`\approx`, String.raw`64.1\%`], [String.raw`\text{wants}`, String.raw`\frac{340}{2200}\times100\%`], [String.raw`\text{wants}`, String.raw`\approx`, String.raw`15.5\%`], [String.raw`\text{savings}`, String.raw`\frac{300}{2200}\times100\%`], [String.raw`\text{savings}`, String.raw`\approx`, String.raw`13.6\%`]]),
+        say("Compare:", "needs are well above 50%, mainly because of rent; wants are low. With the $149 surplus moved to savings, savings would be about 20%.")],
       "needs 64.1%, wants 15.5%, savings 13.6%"],
     ["A change in circumstances", String.raw`In Example 2, rent rises by \(\$175\) and transit by \(\$20\). Adjust the budget without cutting needs or savings.`,
-      [String.raw`New expenses: \(2051+195=\$2246\); deficit \(2200-2246=-\$46\).`, String.raw`Cut wants by at least \(\$46\): e.g. entertainment \(220\to170\) (\(-\$50\)).`, String.raw`New surplus: \(2200-2196=\$4\).`],
+      [define([["I", "2200"], ["E", "2051+175+20=2246", "new expenses"]]),
+        work("Surplus formula:", [["S", "I-E"], ["S", "2200-2246"], ["S", "-46"]]) + String.raw`Negative, so a deficit of \(\$46\).`,
+        say("Fix:", String.raw`cut wants by at least \(\$46\), e.g. entertainment \(220\to170\) (\(-\$50\)).`),
+        work("New surplus:", [["E", "2246-50"], ["E", "2196"], ["S", "2200-2196"], ["S", "4"]])],
       String.raw`cut wants by \(\$50\); surplus \(\$4\)`],
     ["A savings goal", String.raw`Marco wants \(\$1500\) for a laptop in \(8\) months. He already has \(\$300\) and can save \(\$40\) a week. Will he reach his goal?`,
-      [String.raw`Weekly to monthly: \(40\times52\div12\approx\$173.33\).`, String.raw`In \(8\) months: \(300+8\times173.33\approx\$1686.67\).`],
+      [define([["G", "1500", "goal"], ["B", "300", "already saved"], ["w", "40", "per week"], ["m", "8", "months"]]),
+        work("Monthly savings (52 weeks, 12 months):", [["s", String.raw`\frac{w(52)}{12}`], ["s", String.raw`\frac{40(52)}{12}`], ["s", String.raw`\approx`, "173.33"]]),
+        work("Total after \\(m\\) months:", [["T", "B+sm"], ["T", String.raw`300+\frac{40(52)}{12}(8)`], ["T", String.raw`\approx`, "1686.67"]]) + String.raw`\(1686.67\gt1500\): yes.`],
       String.raw`yes, with about \(\$187\) to spare`],
   ]),
 
   practice([
     q("monthly income", String.raw`A job pays \(\$600\) every two weeks (bi-weekly). What is the monthly income?`, num(1300),
-      "26 pays a year, then ÷ 12.", [String.raw`\(600\times26=15600\); \(15600\div12=1300\).`], String.raw`\(\$1300\)`),
+      "26 pays a year, then ÷ 12.", [define([["p", "600", "per pay"], ["k", "26", "pays a year"]]), work("Formula:", [["M", String.raw`\frac{pk}{12}`], ["M", String.raw`\frac{600(26)}{12}`], ["M", String.raw`\frac{15\,600}{12}`], ["M", "1300"]])], String.raw`\(\$1300\)`),
     q("surplus", String.raw`Net income \(\$1850\); expenses total \(\$1720\). What is the surplus?`, num(130),
-      "Income − expenses.", [String.raw`\(1850-1720=130\).`], String.raw`\(\$130\)`),
+      "Income − expenses.", [define([["I", "1850"], ["E", "1720"]]), work("Formula:", [["S", "I-E"], ["S", "1850-1720"], ["S", "130"]])], String.raw`\(\$130\)`),
     q("50/30/20", String.raw`With a net income of \(\$2400\), how much does the 50/30/20 guideline suggest for wants?`, num(720),
-      "30% of income.", [String.raw`\(0.3\times2400=720\).`], String.raw`\(\$720\)`),
+      "30% of income.", [define([["I", "2400"], [String.raw`\text{wants share}`, String.raw`30\%=0.30`]]), work("Formula:", [["W", "0.30I"], ["W", "0.30(2400)"], ["W", "720"]])], String.raw`\(\$720\)`),
     q("classify", "Which expense is both variable and a want?", choice(["concert tickets", "rent", "a monthly bus pass", "home insurance"], 0),
       "Changes month to month and is not essential.", ["Concert spending varies and is optional."], "concert tickets"),
     q("savings goal", String.raw`To save \(\$900\) in \(6\) months, how much must be saved each month?`, num(150),
-      "Divide the goal by the months.", [String.raw`\(900\div6=150\).`], String.raw`\(\$150\)`),
+      "Divide the goal by the months.", [define([["G", "900"], ["m", "6"]]), work("Formula:", [["s", String.raw`\frac{G}{m}`], ["s", String.raw`\frac{900}{6}`], ["s", "150"]])], String.raw`\(\$150\)`),
   ]),
 
   wrapUp({

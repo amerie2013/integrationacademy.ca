@@ -1,6 +1,8 @@
 // MTH1W 7.1 — Making Financial Decisions (self-study format): unit price, discounts and sales tax,
 // comparing plans (break-even), paying over time, inflation and purchasing power, fraud awareness
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { formulaSteps } from "./formulaSteps.mjs";
+const { define, work, say } = formulaSteps("html");
 
 export const TITLE = "7.1 Making Financial Decisions";
 
@@ -67,31 +69,41 @@ export const blocks = () => [
 
   examples([
     ["Unit price", String.raw`A \(1.89\) L carton of juice costs \(\$4.29\) and a \(2.63\) L jug costs \(\$5.49\). Which is the better buy?`,
-      [String.raw`Carton: \(4.29\div1.89\approx\$2.27\)/L.`, String.raw`Jug: \(5.49\div2.63\approx\$2.09\)/L.`],
+      [define([["C_1", "4.29", "carton cost"], ["Q_1", "1.89", "litres"], ["C_2", "5.49", "jug cost"], ["Q_2", "2.63", "litres"]]),
+        work("Unit price formula, carton:", [["U_1", String.raw`\frac{C_1}{Q_1}`], ["U_1", String.raw`\frac{4.29}{1.89}`], ["U_1", String.raw`\approx`, String.raw`\$2.27\text{ per L}`]]),
+        work("Unit price formula, jug:", [["U_2", String.raw`\frac{C_2}{Q_2}`], ["U_2", String.raw`\frac{5.49}{2.63}`], ["U_2", String.raw`\approx`, String.raw`\$2.09\text{ per L}`]]),
+        say("Compare:", String.raw`\(2.09\lt2.27\), so the jug costs less per litre.`)],
       String.raw`the jug (about \(18\) cents less per litre)`],
     ["Discount and HST", String.raw`A \(\$120\) jacket is on sale for \(25\%\) off. Find the price including \(13\%\) HST.`,
-      [String.raw`Sale price: \(120\times0.75=\$90\).`, String.raw`With tax: \(90\times1.13=\$101.70\).`],
+      [define([["P", "120", "regular price"], ["d", String.raw`25\%=0.25`, "discount"], ["h", String.raw`13\%=0.13`, "HST"]]),
+        work("Final price formula:", [["F", "P(1-d)(1+h)"], ["F", "120(1-0.25)(1+0.13)"], ["F", "120(0.75)(1.13)"], ["F", "90(1.13)"], ["F", "101.70"]])],
       String.raw`\(\$101.70\)`],
     ["Break-even point", String.raw`Gym A charges \(\$30\) a month plus \(\$5\) per class; Gym B charges \(\$75\) a month for unlimited classes. When do they cost the same, and which is better for \(12\) classes a month?`,
-      [String.raw`\(30+5n=75\Rightarrow n=9\) classes.`, String.raw`For \(12\) classes: A costs \(30+60=\$90\); B costs \(\$75\).`],
+      [define([["n", String.raw`\text{classes per month}`], ["C_A", "30+5n"], ["C_B", "75"]], "Define the variables and cost formulas:"),
+        work("Break-even: set the costs equal.", [["C_A", "C_B"], ["30+5n", "75"], ["5n", "45"], ["n", "9"]]),
+        work("Substitute \\(n=12\\) into each formula:", [["C_A", "30+5n"], ["C_A", "30+5(12)"], ["C_A", "90"], ["C_B", "75"]])],
       String.raw`equal at \(9\) classes; B is cheaper for \(12\)`],
     ["Inflation", String.raw`A basket of groceries costs \(\$50\) today. If inflation averages \(2.5\%\) a year, what will it cost in \(10\) years?`,
-      [String.raw`\(50(1.025)^{10}\approx50\times1.280=\$64.00\).`, String.raw`The same \(\$50\) would then buy only about \(\frac{50}{64}\approx78\%\) as much.`],
+      [define([["P", "50", "cost today"], ["r", String.raw`2.5\%=0.025`, "inflation rate"], ["t", "10", "years"]]),
+        work("Growth formula:", [["C", String.raw`P(1+r)^t`], ["C", String.raw`50(1+0.025)^{10}`], ["C", String.raw`50(1.025)^{10}`], ["C", String.raw`\approx`, "50(1.28008)"], ["C", String.raw`\approx`, String.raw`\$64.00`]]),
+        work("Buying power of today's \\(\\$50\\):", [["B", String.raw`\frac{P}{C}`], ["B", String.raw`\approx`, String.raw`\frac{50}{64.00}`], ["B", String.raw`\approx`, String.raw`0.78=78\%`]])],
       String.raw`about \(\$64.00\)`],
     ["The cost of paying later", String.raw`A TV costs \(\$900\) cash, or \(12\) monthly payments of \(\$84.50\). How much extra does the payment plan cost, as a percent of the cash price?`,
-      [String.raw`Total of payments: \(12\times84.50=\$1014\).`, String.raw`Extra: \(1014-900=\$114\); \(\frac{114}{900}\approx12.7\%\).`],
+      [define([["C", "900", "cash price"], ["k", "12", "number of payments"], ["p", "84.50", "each payment"]]),
+        work("Total paid:", [["T", "kp"], ["T", "12(84.50)"], ["T", "1014"]]),
+        work("Extra cost and percent:", [["E", "T-C"], ["E", "1014-900"], ["E", "114"], [String.raw`\%\text{ extra}`, String.raw`\frac{E}{C}\times100\%`], [String.raw`\%\text{ extra}`, String.raw`\frac{114}{900}\times100\%`], [String.raw`\%\text{ extra}`, String.raw`\approx`, String.raw`12.7\%`]])],
       String.raw`\(\$114\) more, about \(12.7\%\)`],
   ]),
 
   practice([
     q("unit price", String.raw`Which is the better buy?`, choice(["\\(12\\) eggs for \\(\\$4.20\\)", "\\(30\\) eggs for \\(\\$10.80\\)", "they cost the same per egg", "cannot tell"], 0),
-      "Find the price per egg.", [String.raw`\(4.20\div12=\$0.35\); \(10.80\div30=\$0.36\).`], "12 for $4.20"),
+      "Find the price per egg.", [work("Unit price \\(U=\\frac{C}{Q}\\):", [["U_{12}", String.raw`\frac{4.20}{12}`], ["U_{12}", "0.35"], ["U_{30}", String.raw`\frac{10.80}{30}`], ["U_{30}", "0.36"]])], "12 for $4.20"),
     q("discount + tax", String.raw`Headphones cost \(\$150\). Find the price after a \(20\%\) discount and \(13\%\) HST (dollars).`, num(135.6, 0.006),
-      "Multiply by 0.80, then by 1.13.", [String.raw`\(150\times0.8=120\); \(120\times1.13=135.60\).`], String.raw`\(\$135.60\)`),
+      "Multiply by 0.80, then by 1.13.", [define([["P", "150"], ["d", "0.20"], ["h", "0.13"]]), work("Formula:", [["F", "P(1-d)(1+h)"], ["F", "150(1-0.20)(1+0.13)"], ["F", "150(0.80)(1.13)"], ["F", "120(1.13)"], ["F", "135.60"]])], String.raw`\(\$135.60\)`),
     q("break-even", String.raw`Plan A: \(\$25\) plus \(\$0.10\) per minute. Plan B: \(\$0.25\) per minute, no fee. For how many minutes do they cost the same?`, num(166.67, 0.01),
-      "Set the costs equal.", [String.raw`\(25+0.10m=0.25m\Rightarrow0.15m=25\Rightarrow m\approx166.67\).`], String.raw`\(\approx166.67\) min`),
+      "Set the costs equal.", [define([["m", String.raw`\text{minutes}`], ["C_A", "25+0.10m"], ["C_B", "0.25m"]], "Define:"), work("Set the costs equal:", [["C_A", "C_B"], ["25+0.10m", "0.25m"], ["25", "0.15m"], ["m", String.raw`\frac{25}{0.15}`], ["m", String.raw`\approx`, "166.67"]])], String.raw`\(\approx166.67\) min`),
     q("inflation", String.raw`A concert ticket costs \(\$80\). With \(3\%\) inflation a year, what will it cost in \(5\) years (to the cent)?`, num(92.74, 0.006),
-      "Multiply by 1.03 five times.", [String.raw`\(80(1.03)^5\approx80\times1.15927=92.74\).`], String.raw`\(\$92.74\)`),
+      "Multiply by 1.03 five times.", [define([["P", "80"], ["r", "0.03"], ["t", "5"]]), work("Formula:", [["C", String.raw`P(1+r)^t`], ["C", String.raw`80(1+0.03)^{5}`], ["C", String.raw`80(1.03)^{5}`], ["C", String.raw`\approx`, "80(1.15927)"], ["C", String.raw`\approx`, "92.74"]])], String.raw`\(\$92.74\)`),
     q("fraud", "Which message is most likely a scam?", choice(["“Your parcel is held. Pay a $2.99 fee with a gift card within 1 hour.”", "A receipt email for a purchase you made", "A letter from your school about report cards", "Your bank's app showing your balance"], 0),
       "Look for urgency and unusual payment methods.", ["Urgency plus gift-card payment are classic warning signs."], "the parcel message"),
   ]),
