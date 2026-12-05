@@ -1,6 +1,6 @@
 // MHF4U 6.2 — Logarithms (rebuilt from old 4.1): the definition log_b x = y ⇔ b^y = x, converting between forms,
 // exact values (powers, fractions, roots), the basic properties, common logarithms and estimating.
-import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, form } from "./lib.mjs";
 import { mt } from "./extab.mjs";
 
 export const TITLE = "6.2 Logarithms";
@@ -64,7 +64,8 @@ export const blocks = () => [
 
   examples([
     ["Convert between forms", S`Write \(4^3=64\) in logarithmic form and \(\log_5\frac1{125}=-3\) in exponential form.`,
-      [S`<b>Goal and plan.</b> A logarithm and a power say the same thing in two ways. Identify the base, the exponent and the result, then place each in the other form.`,
+      [form(S`To convert, we use the two <b>equivalent forms</b> \(b^y=x\iff\log_bx=y\): the base stays the base, the logarithm <i>is</i> the exponent, and the argument is the result.`),
+        S`<b>Goal and plan.</b> A logarithm and a power say the same thing in two ways. Identify the base, the exponent and the result, then place each in the other form.`,
         S`<b>Rule.</b> \(b^y=x\Longleftrightarrow\log_bx=y\). The base stays the base; the logarithm <i>is</i> the exponent; the argument is the result of the power.`,
         S`<b>Sort the parts in a table.</b> ${mt(["given", "base", "exponent", "result", "other form"], [[S`\(4^3=64\)`, S`\(4\)`, S`\(3\)`, S`\(64\)`, S`\(\log_464=3\)`], [S`\(\log_5\frac1{125}=-3\)`, S`\(5\)`, S`\(-3\)`, S`\(\frac1{125}\)`, S`\(5^{-3}=\frac1{125}\)`]])}`,
         S`<b>Read the logarithm aloud.</b> \(\log_464=3\) says "4 to the power 3 gives 64". \(\log_5\frac1{125}=-3\) says "5 to the power \(-3\) gives \(\frac1{125}\)".`,
@@ -72,7 +73,8 @@ export const blocks = () => [
       S`\(\log_4 64=3\); \(5^{-3}=\frac1{125}\)`,
       plane({ view: { xmin: -5, xmax: 70, ymin: -2, ymax: 4 }, curves: [{ f: lg(4), a: 0.02, color: "violet", label: "y = log₄ x" }], points: [{ x: 4, y: 1, label: "(4, 1)", color: "blue" }, { x: 16, y: 2, label: "(16, 2)", color: "blue" }, { x: 64, y: 3, label: "(64, 3)", color: "amber" }], step: { x: 10, y: 1 } })],
     ["Evaluate by matching powers", S`Evaluate \(\log_3 243\) and \(\log_2\frac1{16}\).`,
-      [S`<b>Goal and plan.</b> \(\log_3243\) asks "3 to what power is 243?". List powers of the base until the argument appears.`,
+      [form(S`To evaluate, we put each argument in the <b>power form</b> \(b^n\) of its base. Then \(\log_b\left(b^n\right)=n\).`),
+        S`<b>Goal and plan.</b> \(\log_3243\) asks "3 to what power is 243?". List powers of the base until the argument appears.`,
         S`<b>Rule.</b> If \(x=b^n\), then \(\log_bx=\log_bb^n=n\).`,
         S`<b>Powers of 3 and of 2.</b> ${mt([S`\(n\)`, S`\(3^n\)`, S`\(2^n\)`], [[S`\(-4\)`, S`\(\frac1{81}\)`, S`\(\frac1{16}\)`], [S`\(1\)`, S`\(3\)`, S`\(2\)`], [S`\(2\)`, S`\(9\)`, S`\(4\)`], [S`\(3\)`, S`\(27\)`, S`\(8\)`], [S`\(4\)`, S`\(81\)`, S`\(16\)`], [S`\(5\)`, S`\(243\)`, S`\(32\)`]])}`,
         S`<b>First.</b> 243 appears in the \(3^n\) column at \(n=5\): \(\log_3243=5\).`,
@@ -81,7 +83,8 @@ export const blocks = () => [
       S`\(5\) and \(-4\)`,
       plane({ view: { xmin: -1, xmax: 17, ymin: -5, ymax: 5 }, curves: [{ f: lg(2), a: 0.01, color: "violet", label: "y = log₂ x" }], points: [{ x: 1 / 16, y: -4, label: "(1/16, −4)", color: "amber" }, { x: 1, y: 0, label: "(1, 0)", color: "blue" }, { x: 16, y: 4, label: "(16, 4)", color: "blue" }], step: { x: 1, y: 1 } })],
     ["Roots and a base that is a power", S`Evaluate \(\log_7\sqrt7\) and \(\log_8 4\).`,
-      [S`<b>Goal and plan.</b> Neither argument is a whole-number power of its base. Rewrite roots as fractional exponents, and when both numbers are powers of 2, rewrite both with base 2.`,
+      [form(S`To evaluate, we put each one in <b>exponential form</b> (\(\log_bx=y\iff b^y=x\)), then in the <b>common-base form</b> \(c^{M}=c^{N}\), so \(M=N\). A root becomes a fractional exponent: \(\sqrt[n]a=a^{1/n}\).`),
+        S`<b>Goal and plan.</b> Neither argument is a whole-number power of its base. Rewrite roots as fractional exponents, and when both numbers are powers of 2, rewrite both with base 2.`,
         S`<b>Rule.</b> \(\sqrt[n]a=a^{1/n}\), and equal powers of the same base have equal exponents.`,
         S`<b>First.</b> \(\sqrt7=7^{1/2}\), so \(\log_7\sqrt7=\log_77^{1/2}=\frac12\).`,
         S`<b>Second.</b> Let \(\log_84=y\), so \(8^y=4\). Both 8 and 4 are powers of 2: \((2^3)^y=2^2\), so \(2^{3y}=2^2\). Matching exponents: \(3y=2\), \(y=\frac23\).`,
@@ -90,14 +93,16 @@ export const blocks = () => [
       S`\(\frac12\) and \(\frac23\)`,
       plane({ view: { xmin: -1, xmax: 17, ymin: -2, ymax: 3 }, curves: [{ f: lg(8), a: 0.01, color: "violet", label: "y = log₈ x" }], points: [{ x: 2, y: 1 / 3, label: "(2, 1/3)", color: "blue" }, { x: 4, y: 2 / 3, label: "(4, 2/3)", color: "amber" }, { x: 8, y: 1, label: "(8, 1)", color: "blue" }, { x: 16, y: 4 / 3, label: "(16, 4/3)", color: "blue" }], step: { x: 1, y: 1 } })],
     ["The four properties", S`Evaluate \(\log_6 1+\log_9 9+\log_4 4^{-3}+5^{\log_5 7}\).`,
-      [S`<b>Goal and plan.</b> Each term matches one basic property; evaluate them one at a time and add.`,
+      [form(S`To evaluate, we put each term in one of the four <b>property forms</b>: \(\log_b1=0\), \(\log_bb=1\), \(\log_b\left(b^x\right)=x\), \(b^{\log_bx}=x\).`),
+        S`<b>Goal and plan.</b> Each term matches one basic property; evaluate them one at a time and add.`,
         S`<b>The properties and why they hold.</b> ${mt(["property", "reason", "term here", "value"], [[S`\(\log_b1=0\)`, S`\(b^0=1\)`, S`\(\log_61\)`, S`\(0\)`], [S`\(\log_bb=1\)`, S`\(b^1=b\)`, S`\(\log_99\)`, S`\(1\)`], [S`\(\log_bb^x=x\)`, "the exponent that gives \\(b^x\\) is \\(x\\)", S`\(\log_44^{-3}\)`, S`\(-3\)`], [S`\(b^{\log_bx}=x\)`, "\\(\\log_bx\\) is the exponent that turns \\(b\\) into \\(x\\)", S`\(5^{\log_57}\)`, S`\(7\)`]])}`,
         S`<b>Add.</b> \(0+1+(-3)+7=5\).`,
         S`<b>Check the last term numerically.</b> \(\log_57\approx1.209\) and \(5^{1.209}\approx7.0\) ✓`],
       S`\(5\)`,
       plane({ view: { xmin: -1, xmax: 8, ymin: -2, ymax: 3 }, curves: [{ f: lg(6), a: 0.01, color: "violet", label: "y = log₆ x" }], points: [{ x: 1, y: 0, label: "(1, 0)", color: "amber" }, { x: 6, y: 1, label: "(6, 1)", color: "amber" }], step: { x: 1, y: 1 } })],
     ["Estimate, then use a calculator", S`Between which two integers is \(\log 450\)? Then evaluate it to three decimals.`,
-      [S`<b>Goal and plan.</b> \(\log\) with no base means base 10. Trap 450 between powers of 10 to get the integers, then use a calculator.`,
+      [form(S`To estimate, we put the argument between two numbers in <b>power form</b> \(10^n<450<10^{n+1}\). Because \(y=\log x\) increases, \(n<\log450<n+1\).`),
+        S`<b>Goal and plan.</b> \(\log\) with no base means base 10. Trap 450 between powers of 10 to get the integers, then use a calculator.`,
         S`<b>Powers of 10.</b> ${mt([S`\(n\)`, S`\(10^n\)`, S`\(\log10^n\)`], [[S`\(1\)`, S`\(10\)`, S`\(1\)`], [S`\(2\)`, S`\(100\)`, S`\(2\)`], [S`\(3\)`, S`\(1000\)`, S`\(3\)`]])}`,
         S`<b>Trap.</b> \(100<450<1000\). Because \(y=\log x\) increases, the logarithms keep this order: \(2<\log450<3\).`,
         S`<b>Calculator.</b> \(\log450\approx2.653\). The value is past halfway, since 450 is more than \(\sqrt{100\times1000}\approx316\), the number whose logarithm is 2.5.`,
@@ -117,14 +122,16 @@ export const blocks = () => [
 
   ...hard([
     ["A base that is a fraction", S`Evaluate \(\log_{1/4}32\) and explain the sign of the answer.`,
-      [S`<b>Rule.</b> Let \(\log_{1/4}32=y\), so \(\left(\frac14\right)^y=32\).`,
-        S`<b>Common base 2:</b> \(\frac14=2^{-2}\) and \(32=2^5\): \(2^{-2y}=2^5\).`,
+      [form(S`To evaluate, we put it in <b>exponential form</b>, then in the <b>common-base form</b> \(2^{M}=2^{N}\), so \(M=N\).`),
+        S`<b>Exponential form.</b> Let \(\log_{1/4}32=y\), so \(\left(\frac14\right)^y=32\).`,
+        S`<b>Put it in the common-base form.</b> \(\frac14=\frac1{2^2}=2^{-2}\) and \(32=2^5\), so \(\left(2^{-2}\right)^y=2^5\), that is \(2^{-2y}=2^5\).`,
         S`<b>Equate exponents:</b> \(-2y=5\), so \(y=-\frac52\).`,
         S`<b>Sign:</b> raising a number less than 1 to a positive power makes it smaller, so to reach \(32>1\) the exponent must be negative ✓`,
         S`<b>Check:</b> \(\left(\frac14\right)^{-5/2}=4^{5/2}=\left(\sqrt4\right)^5=32\) ✓`],
       S`\(-\frac52\)`],
     ["Nested logarithms", S`Evaluate \(\log_3\left(\log_2\left(\log_4 256\right)\right)\).`,
-      [S`<b>Rule.</b> Work from the inside out, like brackets.`,
+      [form(S`To evaluate, we put each layer in the <b>power form</b> \(b^n\) of its base, starting from the inside, because \(\log_b\left(b^n\right)=n\).`),
+        S`<b>Rule.</b> Work from the inside out, like brackets.`,
         S`<b>Innermost:</b> \(256=4^4\), so \(\log_4256=4\).`,
         S`<b>Middle:</b> \(\log_2 4=2\).`,
         S`<b>Outside:</b> \(\log_3 2\) is not a whole number: \(3^0=1\) and \(3^1=3\), and \(1<2<3\), so it is between \(0\) and \(1\); a calculator gives \(\approx0.631\).`,

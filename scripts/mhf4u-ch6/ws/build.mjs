@@ -7,6 +7,7 @@ import fs from "fs";
 import path from "path";
 import { execFileSync } from "child_process";
 import { pathToFileURL } from "url";
+import { splitForm, isForm, FORM } from "../../mhf4u-ch7/form.mjs";
 
 const HERE = path.resolve("scripts/mhf4u-ch6/ws");
 const OUT = path.join(HERE, "out");
@@ -55,7 +56,11 @@ const clean = (s) => String(s).replace(/(?<!\\)%/g, "\\%").replace(/→/g, "$\\t
 
 /** text (solution or work space) on the left, the figure on the right */
 const sideBySide = (left, fig, w) => String.raw`\par\smallskip\noindent\begin{minipage}[t]{${w}\linewidth}\vspace{0pt}${left}\end{minipage}\hfill\begin{minipage}[t]{${(0.98 - w).toFixed(2)}\linewidth}\vspace{0pt}${fig}\end{minipage}\par`;
-const stepsOf = (e) => e.steps.map((s, k) => String.raw`\step{${k + 1}}{${clean(s)}}`).join("\n");
+const stepsOf = (e) => {
+  const { head, rest } = splitForm(e.steps);
+  return [...head.map((h) => String.raw`\par\noindent\fcolorbox{black!25}{white}{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\textbf{The form.}\ ${clean(h)}}}\par\smallskip`),
+    ...rest.map((s, k) => String.raw`\step{${k + 1}}{${clean(s)}}`)].join("\n");
+};
 
 function texDoc(t) {
   const goals = t.goals.map((g) => String.raw`\item ${g}`).join("\n");
@@ -146,7 +151,7 @@ function contentOf(t) {
   return {
     grade: "MHF4U", title: t.title, intro: plain(t.bigideas),
     lesson: t.concepts.map(([h, b]) => [h, plain(b)]),
-    examples: t.examples.map((e, i) => [`Example ${i + 1}: ${e.title}`, plain(e.q), plain(e.steps.join(" ")) + " Answer: " + plain(e.ans)]),
+    examples: t.examples.map((e, i) => [`Example ${i + 1}: ${e.title}`, plain(e.q), plain(e.steps.map((x) => (isForm(x) ? "The form: " + x.slice(FORM.length) : x)).join(" ")) + " Answer: " + plain(e.ans)]),
     questions: [1, 2, 3].flatMap((lv) => t.problems.filter((p) => p.level === lv)).map((p) => [`Problem ${++n}`, plain(p.q), plain(p.ans)]),
   };
 }

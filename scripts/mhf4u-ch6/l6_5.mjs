@@ -1,6 +1,6 @@
 // MHF4U 6.5 — Logarithmic Scales (NEW): why logarithmic scales are used, pH, decibels and earthquake magnitude,
 // converting both ways, and comparing two values by the ratio 10^(difference).
-import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, form } from "./lib.mjs";
 import { mt } from "./extab.mjs";
 
 export const TITLE = "6.5 Logarithmic Scales";
@@ -59,7 +59,8 @@ export const blocks = () => [
 
   examples([
     ["pH from a concentration", S`Vinegar has \([\text{H}^+]=3.2\times10^{-4}\) mol/L. Find its pH and decide whether it is acidic.`,
-      [S`<b>Goal and plan.</b> pH compresses tiny concentrations into small, friendly numbers. Substitute into the formula, and use powers of 10 to predict the answer first.`,
+      [form(S`To find the pH, we use the <b>formula form</b> \(\text{pH}=-\log[\text{H}^+]\): define the value, then substitute it into the whole formula at once.`),
+        S`<b>Goal and plan.</b> pH compresses tiny concentrations into small, friendly numbers. Substitute into the formula, and use powers of 10 to predict the answer first.`,
         S`<b>Formula.</b> \(\text{pH}=-\log[\text{H}^+]\). Below 7 is acidic, 7 is neutral, above 7 is basic.`,
         S`<b>Predict with a table.</b> ${mt([S`\([\text{H}^+]\) (mol/L)`, S`\(\log[\text{H}^+]\)`, "pH"], [[S`\(10^{-3}\)`, S`\(-3\)`, S`\(3\)`], [S`\(3.2\times10^{-4}\)`, S`\(\approx-3.495\)`, S`\(\approx3.49\)`], [S`\(10^{-4}\)`, S`\(-4\)`, S`\(4\)`], [S`\(10^{-7}\)`, S`\(-7\)`, S`\(7\) (neutral)`]])} The concentration lies between \(10^{-4}\) and \(10^{-3}\), so the pH must lie between 3 and 4.`,
         S`<b>Substitute.</b> \(\text{pH}=-\log\left(3.2\times10^{-4}\right)\approx-(-3.495)\approx3.49\).`,
@@ -68,15 +69,17 @@ export const blocks = () => [
       S`pH \(\approx3.49\), acidic`,
       plane({ view: { xmin: -1, xmax: 14.5, ymin: -1, ymax: 1.5 }, points: [{ x: 3.49, y: 0, label: "vinegar 3.49", color: "amber" }, { x: 7, y: 0, label: "neutral 7", color: "green" }], lines: [{ m: 0, b: 0, color: "gray", label: "pH scale" }], step: { x: 1, y: 1 }, xlabel: "pH" })],
     ["Concentration from a pH", S`Orange juice has pH \(3.7\). Find \([\text{H}^+]\).`,
-      [S`<b>Goal and plan.</b> This is the inverse question: undo the logarithm with a power of 10.`,
-        S`<b>Rearrange.</b> \(\text{pH}=-\log[\text{H}^+]\), so \(\log[\text{H}^+]=-3.7\). By the definition of a logarithm, \([\text{H}^+]=10^{-3.7}\).`,
+      [form(S`To find the concentration, we put the formula in the <b>form</b> \(\log A=c\) (the log alone), then use the exponential form \(A=10^c\).`),
+        S`<b>Goal and plan.</b> This is the inverse question: undo the logarithm with a power of 10.`,
+        S`<b>Put it in the form.</b> \(3.7=-\log[\text{H}^+]\), so \(\log[\text{H}^+]=-3.7\). By the definition of a logarithm, \([\text{H}^+]=10^{-3.7}\).`,
         S`<b>Evaluate.</b> \(10^{-3.7}=10^{0.3}\times10^{-4}\approx1.995\times10^{-4}\approx2.0\times10^{-4}\) mol/L.`,
         S`<b>Table to place the answer.</b> ${mt(["pH", S`\([\text{H}^+]=10^{-\text{pH}}\)`], [[S`\(3\)`, S`\(1.0\times10^{-3}\)`], [S`\(3.7\)`, S`\(2.0\times10^{-4}\)`], [S`\(4\)`, S`\(1.0\times10^{-4}\)`]])}`,
         S`<b>Check.</b> \(-\log\left(2.0\times10^{-4}\right)\approx3.70\) ✓`],
       S`\(\approx2.0\times10^{-4}\) mol/L`,
       plane({ view: { xmin: 0, xmax: 6, ymin: 0, ymax: 1.2 }, curves: [{ f: (p) => 10 ** -(p - 3), a: 2.95, color: "violet", label: "[H⁺] in units of 10⁻³" }], points: [{ x: 3, y: 1, label: "(3, 1)", color: "blue" }, { x: 3.7, y: 10 ** -0.7, label: "(3.7, 0.20)", color: "amber" }, { x: 4, y: 0.1, label: "(4, 0.1)", color: "blue" }], step: { x: 1, y: 0.2 }, xlabel: "pH", ylabel: "[H⁺] ÷ 10⁻³" })],
     ["Comparing two acids", S`Lemon juice has pH \(2.3\) and a tomato has pH \(4.3\). How many times more acidic is lemon juice?`,
-      [S`<b>Goal and plan.</b> "How many times" asks for a ratio of concentrations. Write each concentration as a power of 10 and divide.`,
+      [form(S`To compare, we put each concentration in the <b>power form</b> \([\text{H}^+]=10^{-\text{pH}}\), then divide with \(\dfrac{10^m}{10^n}=10^{m-n}\).`),
+        S`<b>Goal and plan.</b> "How many times" asks for a ratio of concentrations. Write each concentration as a power of 10 and divide.`,
         S`<b>Concentrations.</b> \([\text{H}^+]=10^{-\text{pH}}\): lemon \(10^{-2.3}\), tomato \(10^{-4.3}\).`,
         S`<b>Divide with the quotient law for exponents.</b> \(\dfrac{10^{-2.3}}{10^{-4.3}}=10^{-2.3-(-4.3)}=10^{2}=100\).`,
         S`<b>Table: each pH step is a factor of 10.</b> ${mt(["pH", S`\([\text{H}^+]\)`, "compared with pH 4.3"], [[S`\(2.3\)`, S`\(\approx5.0\times10^{-3}\)`, S`\(100\) times`], [S`\(3.3\)`, S`\(\approx5.0\times10^{-4}\)`, S`\(10\) times`], [S`\(4.3\)`, S`\(\approx5.0\times10^{-5}\)`, S`\(1\) time`]])}`,
@@ -84,7 +87,8 @@ export const blocks = () => [
       S`\(100\) times`,
       scale([[2.3, "lemon 2.3", "amber"], [4.3, "tomato 4.3", "red"], [7, "neutral", "green"]], -0.5, 14.5, "Two pH units apart: a factor of 10² = 100.")],
     ["Sound level", S`A sound has intensity \(I=10^{-3}\) W/m². Find its level in decibels, with \(I_0=10^{-12}\) W/m².`,
-      [S`<b>Goal and plan.</b> The decibel scale compares a sound with the faintest audible sound \(I_0\). Find the ratio first, then its logarithm.`,
+      [form(S`To find the level, we use the <b>formula form</b> \(\beta=10\log\dfrac I{I_0}\): define the values, then substitute them into the whole formula at once.`),
+        S`<b>Goal and plan.</b> The decibel scale compares a sound with the faintest audible sound \(I_0\). Find the ratio first, then its logarithm.`,
         S`<b>Formula.</b> \(\beta=10\log\dfrac I{I_0}\).`,
         S`<b>Ratio.</b> \(\dfrac{10^{-3}}{10^{-12}}=10^{-3-(-12)}=10^9\): this sound is a billion times the threshold.`,
         S`<b>Logarithm.</b> \(\log10^9=9\), so \(\beta=10\times9=90\) dB.`,
@@ -93,7 +97,8 @@ export const blocks = () => [
       S`\(90\) dB`,
       plane({ view: { xmin: -13, xmax: 1, ymin: -10, ymax: 130 }, curves: [{ f: (e) => 10 * (e + 12), color: "violet", label: "β = 10 log(I / I₀)" }], points: [{ x: -12, y: 0, label: "(10⁻¹², 0)", color: "blue" }, { x: -3, y: 90, label: "(10⁻³, 90)", color: "amber" }, { x: 0, y: 120, label: "(1, 120)", color: "blue" }], step: { x: 1, y: 10 }, xlabel: "exponent of I", ylabel: "dB" })],
     ["Comparing earthquakes", S`One earthquake has magnitude \(7.2\) and another \(5.4\). How many times as intense is the first?`,
-      [S`<b>Goal and plan.</b> Each whole step of magnitude is a factor of 10 in intensity. Convert both magnitudes to intensities and divide.`,
+      [form(S`To compare, we put each intensity in the <b>power form</b> \(I=I_0\cdot10^{M}\), then divide with \(\dfrac{10^m}{10^n}=10^{m-n}\).`),
+        S`<b>Goal and plan.</b> Each whole step of magnitude is a factor of 10 in intensity. Convert both magnitudes to intensities and divide.`,
         S`<b>Rule.</b> \(I=I_0\cdot10^M\), so \(\dfrac{I_1}{I_2}=\dfrac{I_0\cdot10^{7.2}}{I_0\cdot10^{5.4}}=10^{7.2-5.4}=10^{1.8}\). \(I_0\) cancels.`,
         S`<b>Evaluate.</b> \(10^{1.8}\approx63.1\).`,
         S`<b>Table of magnitude differences.</b> ${mt(["difference in M", "intensity ratio"], [[S`\(1\)`, S`\(10\)`], [S`\(1.8\)`, S`\(\approx63.1\)`], [S`\(2\)`, S`\(100\)`]])}`,
@@ -112,13 +117,15 @@ export const blocks = () => [
 
   ...hard([
     ["Doubling a sound", S`(a) Show that doubling the intensity of a sound adds about \(3\) dB. (b) A rock concert is \(110\) dB and a busy street is \(80\) dB. How many times as intense is the concert?`,
-      [S`<b>(a)</b> From \(\beta=10\log\dfrac I{I_0}\): \(\dfrac I{I_0}=10^{\beta/10}\). Write \(2=10^{\log2}\); then \(\dfrac{2I}{I_0}=10^{\log2}\cdot10^{\beta/10}=10^{\beta/10+\log2}\) (exponent law), so the new level is \(10\left(\frac\beta{10}+\log2\right)=\beta+10\log2\).`,
+      [form(S`To answer both parts, we put the intensity in the <b>power form</b> \(\dfrac I{I_0}=10^{\beta/10}\) (the decibel formula in exponential form). A factor such as \(2\) is also written as a power of 10: \(2=10^{\log2}\).`),
+        S`<b>(a)</b> From \(\beta=10\log\dfrac I{I_0}\): \(\dfrac I{I_0}=10^{\beta/10}\). Write \(2=10^{\log2}\); then \(\dfrac{2I}{I_0}=10^{\log2}\cdot10^{\beta/10}=10^{\beta/10+\log2}\) (exponent law), so the new level is \(10\left(\frac\beta{10}+\log2\right)=\beta+10\log2\).`,
         S`<b>Value:</b> \(10\log2\approx3.01\) dB.`,
         S`<b>(b)</b> \(\dfrac{I_1}{I_2}=10^{(110-80)/10}=10^{3}=1000\).`,
         S`<b>Check (b):</b> each \(10\) dB is a factor of \(10\); three steps of \(10\) dB give \(10^3\) ✓`],
       S`(a) \(+3.01\) dB (b) \(1000\) times`],
     ["Diluting an acid", S`An acid has pH \(2.6\). It is diluted so that \([\text{H}^+]\) is divided by \(50\). Find the new pH.`,
-      [S`<b>Rule.</b> \([\text{H}^+]=10^{-\text{pH}}\). Write \(50=10^{\log50}\); then \(\dfrac{10^{-2.6}}{10^{\log50}}=10^{-(2.6+\log50)}\) (exponent law).`,
+      [form(S`To find the new pH, we put the concentration in the <b>power form</b> \([\text{H}^+]=10^{-\text{pH}}\), and the factor \(50\) as \(10^{\log50}\), so dividing is subtracting exponents.`),
+        S`<b>Rule.</b> \([\text{H}^+]=10^{-\text{pH}}\). Write \(50=10^{\log50}\); then \(\dfrac{10^{-2.6}}{10^{\log50}}=10^{-(2.6+\log50)}\) (exponent law).`,
         S`<b>So the new pH is</b> \(2.6+\log50\approx2.6+1.699=4.30\).`,
         S`<b>Check:</b> \([\text{H}^+]=10^{-2.6}\approx2.51\times10^{-3}\); divided by \(50\): \(5.02\times10^{-5}\); \(-\log(5.02\times10^{-5})\approx4.30\) ✓`],
       S`pH \(\approx4.30\)`],

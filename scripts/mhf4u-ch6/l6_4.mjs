@@ -1,6 +1,6 @@
 // MHF4U 6.4 — The Power Law of Logarithms (NEW): proof from the exponent laws, evaluating and simplifying,
 // the change-of-base formula, and solving b^x = c with logarithms.
-import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, form } from "./lib.mjs";
 import { mt } from "./extab.mjs";
 
 export const TITLE = "6.4 The Power Law of Logarithms";
@@ -55,7 +55,8 @@ export const blocks = () => [
 
   examples([
     ["Bring the exponent down", S`Evaluate \(\log_2\left(8^5\right)\) and \(\log\sqrt[4]{1000}\).`,
-      [S`<b>Goal and plan.</b> Both arguments are powers. The power law turns "log of a power" into "exponent times log", and the remaining logarithm is easy.`,
+      [form(S`To evaluate, we put each argument in the <b>power form</b> \(M^{n}\) (a root is a fractional power), so the power law \(\log_bM^n=n\log_bM\) brings the exponent down.`),
+        S`<b>Goal and plan.</b> Both arguments are powers. The power law turns "log of a power" into "exponent times log", and the remaining logarithm is easy.`,
         S`<b>Power law and why it holds.</b> \(\log_b(x^n)=n\log_bx\). If \(x=b^m\), then \(x^n=b^{mn}\), so \(\log_bx^n=mn=n\log_bx\).`,
         S`<b>First.</b> \(\log_2(8^5)=5\log_28=5\times3=15\).`,
         S`<b>Second.</b> A fourth root is the power \(\frac14\): \(\sqrt[4]{1000}=1000^{1/4}\). So \(\log1000^{1/4}=\frac14\log1000=\frac14\times3=\frac34\).`,
@@ -64,7 +65,8 @@ export const blocks = () => [
       S`\(15\) and \(\frac34\)`,
       plane({ view: { xmin: -1, xmax: 12, ymin: -1, ymax: 2 }, curves: [{ f: L, a: 0.05, color: "violet", label: "y = log x" }], points: [{ x: 1000 ** 0.25, y: 0.75, label: "(5.62, 0.75)", color: "amber" }, { x: 10, y: 1, label: "(10, 1)", color: "blue" }, { x: 1, y: 0, label: "(1, 0)", color: "blue" }], step: { x: 1, y: 0.5 } })],
     ["Simplify an expression", S`Write \(4\log_5 x-\log_5 x^3\) as a single multiple of \(\log_5 x\), then evaluate it for \(x=25\).`,
-      [S`<b>Goal and plan.</b> The two terms do not look alike yet. The power law makes them like terms, which can then be collected.`,
+      [form(S`To simplify, we put both terms in the <b>form</b> \(k\log_5x\) (a multiple of one log), using the power law \(\log_5x^n=n\log_5x\); then they are like terms.`),
+        S`<b>Goal and plan.</b> The two terms do not look alike yet. The power law makes them like terms, which can then be collected.`,
         S`<b>Power law on the second term.</b> \(\log_5x^3=3\log_5x\).`,
         S`<b>Collect like terms.</b> \(4\log_5x-3\log_5x=(4-3)\log_5x=\log_5x\).`,
         S`<b>Table: original against simplified.</b> ${mt([S`\(x\)`, S`\(4\log_5x\)`, S`\(\log_5x^3\)`, "original", S`\(\log_5x\)`], [[S`\(5\)`, S`\(4\)`, S`\(3\)`, S`\(1\)`, S`\(1\)`], [S`\(25\)`, S`\(8\)`, S`\(6\)`, S`\(2\)`, S`\(2\)`], [S`\(125\)`, S`\(12\)`, S`\(9\)`, S`\(3\)`, S`\(3\)`]])}`,
@@ -73,7 +75,8 @@ export const blocks = () => [
       S`\(\log_5x\); value \(2\)`,
       plane({ view: { xmin: -2, xmax: 130, ymin: -2, ymax: 4 }, curves: [{ f: (x) => Math.log(x) / Math.log(5), a: 0.05, color: "violet", label: "y = 4log₅x − log₅x³ = log₅ x" }], points: [{ x: 5, y: 1, label: "(5, 1)", color: "blue" }, { x: 25, y: 2, label: "(25, 2)", color: "amber" }, { x: 125, y: 3, label: "(125, 3)", color: "blue" }], step: { x: 10, y: 1 } })],
     ["Change of base", S`Evaluate \(\log_7 1000\) to four decimals and check the answer.`,
-      [S`<b>Goal and plan.</b> Calculators work in base 10. Rewrite \(\log_71000\) with common logarithms, after estimating the answer.`,
+      [form(S`To evaluate, we put it in the <b>change-of-base form</b> \(\log_bx=\dfrac{\log x}{\log b}\), because a calculator works in base 10.`),
+        S`<b>Goal and plan.</b> Calculators work in base 10. Rewrite \(\log_71000\) with common logarithms, after estimating the answer.`,
         S`<b>Estimate with a table of powers of 7.</b> ${mt([S`\(n\)`, S`\(7^n\)`], [[S`\(3\)`, S`\(343\)`], [S`\(3.5\)`, S`\(\approx907\)`], [S`\(4\)`, S`\(2401\)`]])} Since \(343<1000<2401\), the answer is between 3 and 4, and a little above 3.5.`,
         S`<b>Derive the formula.</b> Let \(y=\log_71000\), so \(7^y=1000\). Take \(\log\) of both sides: \(\log7^y=\log1000\). Power law: \(y\log7=3\). So \(y=\dfrac{3}{\log7}\).`,
         S`<b>Evaluate.</b> \(\log7\approx0.8451\), so \(y\approx\dfrac3{0.8451}\approx3.5499\).`,
@@ -81,7 +84,8 @@ export const blocks = () => [
       S`\(\approx3.5499\)`,
       plane({ view: { xmin: -1, xmax: 5, ymin: -100, ymax: 1400 }, lines: [{ m: 0, b: 1000, color: "blue", dash: true, label: "y = 1000" }], curves: [{ f: (x) => 7 ** x, b: 4.6, color: "violet", label: "y = 7ˣ" }], points: [{ x: 3.55, y: 1000, label: "(3.55, 1000)", color: "amber" }, { x: 3, y: 343, label: "(3, 343)", color: "blue" }], step: { x: 1, y: 200 } })],
     ["Solve an exponential equation", S`Solve \(2^x=50\) to four decimals.`,
-      [S`<b>Goal and plan.</b> The unknown is an exponent. Logarithms are the tool that brings exponents down.`,
+      [form(S`To solve this, we use the <b>form</b> \(b^{x}=c\), whose logarithmic form is \(x=\log_bc=\dfrac{\log c}{\log b}\).`),
+        S`<b>It is in the form.</b> \(2^x=50\) with \(b=2\), \(c=50\), so in logarithmic form \(x=\log_250\). The unknown is an exponent, and logarithms bring exponents down.`,
         S`<b>Take logs of both sides.</b> Equal numbers have equal logarithms: \(\log2^x=\log50\).`,
         S`<b>Power law.</b> \(x\log2=\log50\), so \(x=\dfrac{\log50}{\log2}\approx\dfrac{1.69897}{0.30103}\approx5.6439\).`,
         S`<b>Table to confirm.</b> ${mt([S`\(x\)`, S`\(2^x\)`, "compared with 50"], [[S`\(5\)`, S`\(32\)`, "too small"], [S`\(5.5\)`, S`\(45.25\)`, "too small"], [S`\(5.6439\)`, S`\(50.00\)`, "equal"], [S`\(6\)`, S`\(64\)`, "too big"]])}`,
@@ -89,8 +93,9 @@ export const blocks = () => [
       S`\(x\approx5.6439\)`,
       plane({ view: { xmin: -1, xmax: 7, ymin: -5, ymax: 70 }, lines: [{ m: 0, b: 50, color: "blue", dash: true, label: "y = 50" }], curves: [{ f: (x) => 2 ** x, color: "violet", label: "y = 2ˣ" }], points: [{ x: 5, y: 32, label: "(5, 32)", color: "blue" }, { x: 5.644, y: 50, label: "(5.644, 50)", color: "amber" }, { x: 6, y: 64, label: "(6, 64)", color: "blue" }], step: { x: 1, y: 10 } })],
     ["Doubling time", S`An investment grows by 5 percent a year: \(A=P(1.05)^t\). How many years until it doubles?`,
-      [S`<b>Goal and plan.</b> "Doubles" means \(A=2P\). Write the equation, remove \(P\), then solve for the exponent with logarithms.`,
-        S`<b>Model.</b> \(P(1.05)^t=2P\). Divide both sides by \(P\): \(1.05^t=2\). The starting amount cancels, so every amount doubles in the same time.`,
+      [form(S`To solve this, we put it in the <b>form</b> \(b^{t}=c\) (the power alone), then use \(t=\log_bc=\dfrac{\log c}{\log b}\).`),
+        S`<b>Goal and plan.</b> "Doubles" means \(A=2P\). Write the equation, remove \(P\), then solve for the exponent with logarithms.`,
+        S`<b>Put it in the form.</b> \(P(1.05)^t=2P\). Divide both sides by \(P\): \(1.05^t=2\). The starting amount cancels, so every amount doubles in the same time.`,
         S`<b>Take logs and use the power law.</b> \(t\log1.05=\log2\), so \(t=\dfrac{\log2}{\log1.05}\approx14.21\) years.`,
         S`<b>Table of growth factors.</b> ${mt([S`\(t\) (years)`, S`\(1.05^t\)`], [[S`\(10\)`, S`\(1.629\)`], [S`\(14\)`, S`\(1.980\)`], [S`\(14.21\)`, S`\(2.000\)`], [S`\(15\)`, S`\(2.079\)`]])}`,
         S`<b>Check.</b> The factor passes 2 between 14 and 15 years ✓. The quick "rule of 70" estimate, \(70\div5=14\), agrees.`],
@@ -109,13 +114,15 @@ export const blocks = () => [
 
   ...hard([
     ["Two different bases", S`Show that \(\log_8 x^3=\log_2 x\) for every \(x>0\).`,
-      [S`<b>Power law:</b> \(\log_8x^3=3\log_8x\).`,
+      [form(S`To show it, we put both sides in the <b>same-base form</b> \(\log_2(\ldots)\), using the power law and the change of base law \(\log_8x=\dfrac{\log_2x}{\log_28}\).`),
+        S`<b>Power law:</b> \(\log_8x^3=3\log_8x\).`,
         S`<b>Change to base 2:</b> \(\log_8x=\dfrac{\log_2x}{\log_28}=\dfrac{\log_2x}{3}\).`,
         S`<b>Combine:</b> \(3\cdot\dfrac{\log_2x}{3}=\log_2x\).`,
         S`<b>Check with \(x=4\):</b> \(\log_8 64=2\) and \(\log_24=2\) ✓`],
       S`both sides equal \(\log_2x\)`],
     ["Which power is bigger?", S`Without finding either number, decide which is larger: \(2^{100}\) or \(3^{63}\).`,
-      [S`<b>Idea.</b> \(\log\) is increasing, so the larger number has the larger logarithm.`,
+      [form(S`To compare, we put each number in the <b>logarithm form</b> \(\log(b^n)=n\log b\), which is easy to compute. Since \(\log\) is increasing, the larger number has the larger logarithm.`),
+        S`<b>Idea.</b> \(\log\) is increasing, so the larger number has the larger logarithm.`,
         S`<b>Power law:</b> \(\log2^{100}=100\log2\approx30.103\) and \(\log3^{63}=63\log3\approx30.059\).`,
         S`<b>Compare:</b> \(30.103>30.059\), so \(2^{100}>3^{63}\).`,
         S`<b>Meaning:</b> both numbers have \(31\) digits, because their logarithms are between \(30\) and \(31\).`],

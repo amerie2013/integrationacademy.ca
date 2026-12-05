@@ -1,6 +1,6 @@
 // MHF4U 6.3 — Transformations of Logarithmic Functions (rebuilt from old 4.2): key features of y = log_b x,
 // the four parameters of y = a log_b(k(x − d)) + c, the point mapping, and equations from graphs.
-import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, form } from "./lib.mjs";
 import { mt } from "./extab.mjs";
 
 export const TITLE = "6.3 Transformations of Logarithmic Functions";
@@ -61,7 +61,8 @@ export const blocks = () => [
 
   examples([
     ["Key features of a parent graph", S`State the domain, range, intercept, asymptote and key points of \(y=\log_3 x\), and sketch it.`,
-      [S`<b>Goal and plan.</b> We need every feature of \(y=\log_3x\). The fastest route is through its inverse, \(y=3^x\), whose features we already know: an inverse swaps every input with its output, so every feature of \(y=3^x\) reappears with \(x\) and \(y\) exchanged.`,
+      [form(S`To find the features, we put the function in <b>exponential form</b>: \(y=\log_3x\iff3^y=x\). So it is the inverse of \(y=3^x\), and every point and feature is the swap \((a,b)\to(b,a)\) of the exponential's.`),
+        S`<b>Goal and plan.</b> We need every feature of \(y=\log_3x\). The fastest route is through its inverse, \(y=3^x\), whose features we already know: an inverse swaps every input with its output, so every feature of \(y=3^x\) reappears with \(x\) and \(y\) exchanged.`,
         S`<b>Table of \(y=3^x\), then swap the columns.</b> Choose easy exponents and compute the powers of 3. Swapping the two columns gives points of \(y=\log_3x\), because \(\log_3x\) answers the question "3 to what power gives \(x\)?" ${mt([S`\(x\)`, S`\(y=3^x\)`, S`\(x\)`, S`\(y=\log_3x\)`], [[S`\(-1\)`, S`\(\frac13\)`, S`\(\frac13\)`, S`\(-1\)`], [S`\(0\)`, S`\(1\)`, S`\(1\)`, S`\(0\)`], [S`\(1\)`, S`\(3\)`, S`\(3\)`, S`\(1\)`], [S`\(2\)`, S`\(9\)`, S`\(9\)`, S`\(2\)`]], 2)}`,
         S`<b>Domain and range.</b> \(y=3^x\) accepts every real \(x\) and gives only positive outputs. After the swap, \(y=\log_3x\) accepts only positive inputs, \(x>0\), and gives every real number as output.`,
         S`<b>Intercept and asymptote.</b> The y-intercept \((0,1)\) of \(y=3^x\) becomes the x-intercept \((1,0)\). Its horizontal asymptote \(y=0\) becomes the vertical asymptote \(x=0\): as \(x\to0^+\), \(\log_3x\) falls without bound.`,
@@ -70,8 +71,9 @@ export const blocks = () => [
       S`domain \(x>0\), range \(\mathbb R\), x-intercept \(1\), VA \(x=0\); points \(\left(\frac13,-1\right),(1,0),(3,1),(9,2)\)`,
       plane({ view: { xmin: -3, xmax: 10, ymin: -3, ymax: 10 }, lines: [{ m: 1, b: 0, color: "gray", dash: true, label: "y = x" }], vlines: [va(0)], curves: [{ f: (x) => 3 ** x, b: 2.1, color: "blue", label: "y = 3ˣ" }, { f: lg(3), a: 0.01, color: "violet", label: "y = log₃ x" }], points: [{ x: 1 / 3, y: -1, label: "(⅓, −1)", color: "violet" }, { x: 1, y: 0, label: "(1, 0)", color: "violet" }, { x: 3, y: 1, label: "(3, 1)", color: "violet" }, { x: 9, y: 2, label: "(9, 2)", color: "violet" }, { x: 2, y: 9, label: "(2, 9)", color: "blue" }], step: st })],
     ["Two translations", S`Graph \(y=\log_2(x-3)+1\). Make a table for the parent and for the image, and state the asymptote, domain and range.`,
-      [S`<b>Goal and plan.</b> Start from the parent \(y=\log_2x\), find the parameters, write the mapping rule, and use it to move a table of key points.`,
-        S`<b>Parameters.</b> Compare with \(y=a\log_b\big(k(x-d)\big)+c\): \(a=1\), \(k=1\), \(d=3\), \(c=1\).`,
+      [form(S`To graph it, we put it in the <b>transformation form</b> \(y=a\log_b\big(k(x-d)\big)+c\). Each parent point then moves by the mapping rule \((x,y)\to\left(\frac xk+d,\ ay+c\right)\).`),
+        S`<b>Goal and plan.</b> Start from the parent \(y=\log_2x\), find the parameters, write the mapping rule, and use it to move a table of key points.`,
+        S`<b>Put it in the form.</b> \(y=1\cdot\log_2\big(1(x-3)\big)+1\), so \(a=1\), \(k=1\), \(d=3\), \(c=1\).`,
         S`<b>Why \(d=3\) means 3 to the right.</b> The parent reaches the value \(\log_2 1=0\) when its input is 1. The new function needs \(x-3=1\), that is \(x=4\), to reach the same value. Every input must be 3 larger to produce the same output, so every point moves 3 right. The \(+1\) is added after the logarithm, so every output is 1 larger: up 1.`,
         S`<b>Mapping rule.</b> \((x,\,y)\to(x+3,\ y+1)\).`,
         S`<b>Tables.</b> The parent's key points are powers of 2, so \(\log_2x\) is easy to read. Then add 3 to each \(x\) and 1 to each \(y\). ${mt([S`\(x\)`, S`\(y=\log_2x\)`, S`\(x+3\)`, S`\(y+1\)`], [[S`\(\frac12\)`, S`\(-1\)`, S`\(3.5\)`, S`\(0\)`], [S`\(1\)`, S`\(0\)`, S`\(4\)`, S`\(1\)`], [S`\(2\)`, S`\(1\)`, S`\(5\)`, S`\(2\)`], [S`\(4\)`, S`\(2\)`, S`\(7\)`, S`\(3\)`], [S`\(8\)`, S`\(3\)`, S`\(11\)`, S`\(4\)`]], 2)}`,
@@ -80,8 +82,9 @@ export const blocks = () => [
       S`VA \(x=3\); domain \(x>3\); range \(\mathbb R\); points \((3.5,0),(4,1),(5,2),(7,3),(11,4)\)`,
       plane({ view: { xmin: -1, xmax: 12, ymin: -3, ymax: 5 }, vlines: [{ x: 3, color: "red", dash: true, label: "x = 3" }], curves: [{ f: lg(2), a: 0.01, color: "gray", label: "y = log₂ x" }, { f: (x) => lg(2)(x - 3) + 1, a: 3.005, color: "violet", label: "y = log₂(x − 3) + 1" }], points: [{ x: 1, y: 0, label: "(1, 0)", color: "gray" }, { x: 2, y: 1, label: "(2, 1)", color: "gray" }, { x: 3.5, y: 0, label: "(3.5, 0)", color: "violet" }, { x: 4, y: 1, label: "(4, 1)", color: "violet" }, { x: 5, y: 2, label: "(5, 2)", color: "violet" }, { x: 7, y: 3, label: "(7, 3)", color: "violet" }, { x: 11, y: 4, label: "(11, 4)", color: "violet" }], step: st })],
     ["A reflection and a stretch", S`Describe and graph \(y=-2\log x\) with a table of values.`,
-      [S`<b>Goal and plan.</b> Identify what \(a=-2\) does, move the key points of \(y=\log x\) (base 10) with the mapping rule, and describe the new shape.`,
-        S`<b>Parameters.</b> \(a=-2\), \(k=1\), \(d=0\), \(c=0\). Only \(a\) changes the graph.`,
+      [form(S`To graph it, we put it in the <b>transformation form</b> \(y=a\log\big(k(x-d)\big)+c\), with mapping rule \((x,y)\to\left(\frac xk+d,\ ay+c\right)\).`),
+        S`<b>Goal and plan.</b> Identify what \(a=-2\) does, move the key points of \(y=\log x\) (base 10) with the mapping rule, and describe the new shape.`,
+        S`<b>Put it in the form.</b> \(y=-2\log\big(1(x-0)\big)+0\), so \(a=-2\), \(k=1\), \(d=0\), \(c=0\). Only \(a\) changes the graph.`,
         S`<b>Why \(a=-2\) is a stretch and a reflection.</b> The logarithm is computed first and then multiplied by \(-2\). Every output is doubled (vertical stretch by a factor of 2) and its sign is changed (reflection in the x-axis). Inputs are untouched, so x-coordinates stay the same.`,
         S`<b>Mapping rule.</b> \((x,\,y)\to(x,\ -2y)\).`,
         S`<b>Tables.</b> Powers of 10 make \(\log x\) easy. ${mt([S`\(x\)`, S`\(y=\log x\)`, S`\(x\)`, S`\(-2y\)`], [[S`\(0.1\)`, S`\(-1\)`, S`\(0.1\)`, S`\(2\)`], [S`\(1\)`, S`\(0\)`, S`\(1\)`, S`\(0\)`], [S`\(10\)`, S`\(1\)`, S`\(10\)`, S`\(-2\)`], [S`\(100\)`, S`\(2\)`, S`\(100\)`, S`\(-4\)`]], 2)}`,
@@ -90,8 +93,9 @@ export const blocks = () => [
       S`vertical stretch by 2 and reflection in the x-axis; \((0.1,2),(1,0),(10,-2),(100,-4)\); decreasing`,
       plane({ view: { xmin: -1, xmax: 12, ymin: -4, ymax: 4 }, vlines: [va(0)], curves: [{ f: Math.log10, a: 0.01, color: "gray", label: "y = log x" }, { f: (x) => -2 * Math.log10(x), a: 0.01, color: "violet", label: "y = −2 log x" }], points: [{ x: 10, y: 1, label: "(10, 1)", color: "gray" }, { x: 1, y: 0, label: "(1, 0)", color: "amber" }, { x: 10, y: -2, label: "(10, −2)", color: "violet" }, { x: 0.1, y: 2, label: "(0.1, 2)", color: "violet" }], step: st })],
     ["Factor before reading d", S`State the transformations, asymptote and domain of \(y=\log_2(4x-8)\), and graph it from a table.`,
-      [S`<b>Goal and plan.</b> The argument \(4x-8\) hides both a compression and a shift. Factor first, then read \(k\) and \(d\), map a table, and check.`,
-        S`<b>Factor.</b> \(4x-8=4(x-2)\), so \(y=\log_2\big(4(x-2)\big)\): \(a=1\), \(k=4\), \(d=2\), \(c=0\). Reading \(d=8\) from \(4x-8\) would be wrong, because \(d\) is only visible inside \((x-d)\).`,
+      [form(S`To read the transformations, we put it in the <b>transformation form</b> \(y=a\log_2\big(k(x-d)\big)+c\). The argument must be factored first, so that \(k\) multiplies \((x-d)\).`),
+        S`<b>Goal and plan.</b> The argument \(4x-8\) hides both a compression and a shift. Factor first, then read \(k\) and \(d\), map a table, and check.`,
+        S`<b>Put it in the form (factor).</b> \(4x-8=4(x-2)\), so \(y=\log_2\big(4(x-2)\big)\): \(a=1\), \(k=4\), \(d=2\), \(c=0\). Reading \(d=8\) from \(4x-8\) would be wrong, because \(d\) is only visible inside \((x-d)\).`,
         S`<b>Why the x-coordinates are divided by 4, then increased by 2.</b> A parent point has input \(x_0\). The new function gives the same output when \(4(x-2)=x_0\), that is \(x=\frac{x_0}4+2\). So the mapping rule is \((x,\,y)\to\left(\frac x4+2,\ y\right)\): a horizontal compression by a factor of \(\frac14\), then a shift 2 right.`,
         S`<b>Tables.</b> ${mt([S`\(x\)`, S`\(y=\log_2x\)`, S`\(\frac x4+2\)`, S`\(y\)`], [[S`\(1\)`, S`\(0\)`, S`\(2.25\)`, S`\(0\)`], [S`\(2\)`, S`\(1\)`, S`\(2.5\)`, S`\(1\)`], [S`\(4\)`, S`\(2\)`, S`\(3\)`, S`\(2\)`], [S`\(8\)`, S`\(3\)`, S`\(4\)`, S`\(3\)`], [S`\(16\)`, S`\(4\)`, S`\(6\)`, S`\(4\)`]], 2)}`,
         S`<b>Asymptote and domain.</b> The parent's asymptote \(x=0\) maps to \(\frac04+2=2\): \(x=2\). The argument must be positive: \(4(x-2)>0\), so \(x>2\). Range: all real numbers.`,
@@ -99,7 +103,8 @@ export const blocks = () => [
       S`compression by \(\frac14\), right 2; VA \(x=2\); domain \(x>2\); points \((2.25,0),(3,2),(4,3),(6,4)\)`,
       plane({ view: { xmin: -1, xmax: 17, ymin: -2, ymax: 5 }, vlines: [{ x: 2, color: "red", dash: true, label: "x = 2" }], curves: [{ f: lg(2), a: 0.01, color: "gray", label: "y = log₂ x" }, { f: (x) => lg(2)(4 * x - 8), a: 2.002, color: "violet", label: "y = log₂(4x − 8)" }], points: [{ x: 16, y: 4, label: "(16, 4)", color: "gray" }, { x: 2.25, y: 0, label: "(2.25, 0)", color: "violet" }, { x: 3, y: 2, label: "(3, 2)", color: "violet" }, { x: 6, y: 4, label: "(6, 4)", color: "violet" }], step: st })],
     ["An equation from a graph", S`A graph of the form \(y=\log_2(x-d)+c\) has asymptote \(x=-1\) and passes through \((0,-3)\) and \((3,-1)\). Find its equation.`,
-      [S`<b>Goal and plan.</b> Two unknowns, \(d\) and \(c\). The asymptote gives \(d\) directly; one point then gives \(c\); the second point is the check.`,
+      [form(S`To find the equation, we use the <b>form</b> \(y=\log_2(x-d)+c\): the asymptote fixes \(d\) (argument \(=0\)), and substituting one point fixes \(c\).`),
+        S`<b>Goal and plan.</b> Two unknowns, \(d\) and \(c\). The asymptote gives \(d\) directly; one point then gives \(c\); the second point is the check.`,
         S`<b>Asymptote gives \(d\).</b> The asymptote of \(y=\log_2(x-d)+c\) is where the argument is 0: \(x-d=0\), so \(x=d\). The graph shows \(x=-1\), so \(d=-1\) and the equation is \(y=\log_2(x+1)+c\).`,
         S`<b>A point gives \(c\).</b> Choose \((0,-3)\) because it makes the logarithm easy: \(-3=\log_2(0+1)+c=\log_21+c=0+c\), so \(c=-3\).`,
         S`<b>Table to confirm the shape.</b> The equation is \(y=\log_2(x+1)-3\). ${mt([S`\(x\)`, S`\(x+1\)`, S`\(\log_2(x+1)\)`, S`\(y\)`], [[S`\(0\)`, S`\(1\)`, S`\(0\)`, S`\(-3\)`], [S`\(1\)`, S`\(2\)`, S`\(1\)`, S`\(-2\)`], [S`\(3\)`, S`\(4\)`, S`\(2\)`, S`\(-1\)`], [S`\(7\)`, S`\(8\)`, S`\(3\)`, S`\(0\)`]])}`,
@@ -118,7 +123,8 @@ export const blocks = () => [
 
   ...hard([
     ["A reflection in the y-axis", S`For \(y=3\log_2(4-x)+1\): (a) write it in the form \(a\log_2\big(k(x-d)\big)+c\); (b) state the domain and asymptote; (c) find the image of \((2,1)\) and the x-intercept.`,
-      [S`<b>(a)</b> \(4-x=-(x-4)\): \(a=3,\ k=-1,\ d=4,\ c=1\).`,
+      [form(S`To analyse it, we put it in the <b>transformation form</b> \(y=a\log_2\big(k(x-d)\big)+c\), with mapping rule \((x,y)\to\left(\frac xk+d,\ ay+c\right)\). For the x-intercept we use the form \(\log_2A=c\iff A=2^c\).`),
+        S`<b>(a) Put it in the form.</b> Factor \(-1\) out of the argument: \(4-x=-(x-4)\), so \(y=3\log_2\big(-1(x-4)\big)+1\): \(a=3,\ k=-1,\ d=4,\ c=1\).`,
         S`<b>(b)</b> \(-(x-4)>0\Rightarrow x<4\); asymptote \(x=4\). The graph lies to the left of it.`,
         S`<b>(c)</b> mapping \((x,y)\to\left(\frac x{-1}+4,\ 3y+1\right)\): \((2,1)\to(2,4)\).`,
         S`<b>x-intercept:</b> \(3\log_2(4-x)+1=0\Rightarrow\log_2(4-x)=-\frac13\Rightarrow4-x=2^{-1/3}\approx0.794\Rightarrow x\approx3.206\).`,
@@ -126,7 +132,8 @@ export const blocks = () => [
       S`domain \(x<4\), VA \(x=4\); \((2,4)\); x-intercept \(\approx3.21\)`,
       plane({ view: { xmin: -6, xmax: 6, ymin: -6, ymax: 8 }, vlines: [va(4)], curves: [{ f: (x) => 3 * lg(2)(4 - x) + 1, b: 3.995, color: "violet" }], points: [{ x: 2, y: 4, label: "(2, 4)", color: "blue" }], step: st })],
     ["Find a and c from two points", S`\(y=a\log x+c\) passes through \((1,5)\) and \((100,9)\). Find \(a\) and \(c\), then find \(y\) at \(x=1000\).`,
-      [S`<b>Point \((1,5)\):</b> \(\log1=0\), so \(5=c\).`,
+      [form(S`To find \(a\) and \(c\), we put each point into the <b>form</b> \(y=a\log x+c\). Choosing a point where \(\log x\) is easy (\(\log1=0\), \(\log100=2\)) makes each equation simple.`),
+        S`<b>Point \((1,5)\):</b> \(\log1=0\), so \(5=a(0)+c\) and \(c=5\).`,
         S`<b>Point \((100,9)\):</b> \(9=a\log100+5=2a+5\), so \(a=2\).`,
         S`<b>Equation:</b> \(y=2\log x+5\). At \(x=1000\): \(2(3)+5=11\).`,
         S`<b>Check:</b> each factor of \(10\) in \(x\) adds \(a=2\) to \(y\): \(5\to7\to9\to11\) ✓`],
