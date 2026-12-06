@@ -1,6 +1,6 @@
 // MHF4U 5.4 — Solving Trigonometric Equations: linear and quadratic equations on [0, 2π], multiple angles, and
 // equations that need an identity first
-import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, rootsT, hard, plane, num } from "./lib.mjs";
+import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, rootsT, hard, plane, num, form } from "./lib.mjs";
 import { mt } from "../mhf4u-ch6/extab.mjs";
 import { TG, UC, PI } from "./trigfig.mjs";
 
@@ -63,7 +63,8 @@ export const blocks = () => [
 
   examples([
     ["A special value", S`Solve \(2\cos x+\sqrt3=0\) on \([0,2\pi]\).`,
-      [S`<b>Isolate.</b> \(2\cos x=-\sqrt3\), so \(\cos x=-\frac{\sqrt3}2\).`,
+      [form(S`To solve this, we put it in the <b>form</b> \(\cos x=c\) (the ratio alone). Then the reference angle comes from \(|c|\), and the quadrants come from the sign of \(c\).`),
+        S`<b>Put it in the form.</b> Subtract \(\sqrt3\): \(2\cos x=-\sqrt3\). Divide by \(2\): \(\cos x=-\frac{\sqrt3}2\).`,
         S`<b>Reference angle.</b> \(\cos\frac\pi6=\frac{\sqrt3}2\), so it is \(\frac\pi6\).`,
         S`<b>Quadrants.</b> Cosine is negative in Q2 and Q3: \(\pi-\frac\pi6=\frac{5\pi}6\) and \(\pi+\frac\pi6=\frac{7\pi}6\).`,
         S`<b>Table.</b> ${mt([S`\(x\)`, S`\(\cos x\)`, S`\(2\cos x+\sqrt3\)`], [[S`\(\frac\pi6\)`, S`\(0.866\)`, S`\(3.46\)`], [S`\(\frac{5\pi}6\)`, S`\(-0.866\)`, S`\(0\)`], [S`\(\frac{7\pi}6\)`, S`\(-0.866\)`, S`\(0\)`]], 2)}`,
@@ -71,7 +72,8 @@ export const blocks = () => [
       S`\(x=\frac{5\pi}6,\ \frac{7\pi}6\)`,
       plane(TG([[Math.cos, "violet", "y = cos x"], [() => -Math.sqrt(3) / 2, "green", "y = −√3/2"]], V, [lab((5 * PI) / 6, -Math.sqrt(3) / 2, "5π/6"), lab((7 * PI) / 6, -Math.sqrt(3) / 2, "7π/6")]))],
     ["A non-special value", S`Solve \(3\sin x-1=0\) on \([0,2\pi]\), to 2 decimals.`,
-      [S`<b>Isolate.</b> \(\sin x=\frac13\).`,
+      [form(S`To solve this, we put it in the <b>form</b> \(\sin x=c\) (the ratio alone). The reference angle is \(\sin^{-1}|c|\) (calculator in radians), and the quadrants come from the sign of \(c\).`),
+        S`<b>Put it in the form.</b> Add \(1\): \(3\sin x=1\). Divide by \(3\): \(\sin x=\frac13\).`,
         S`<b>Reference angle.</b> With the calculator in radians, \(\sin^{-1}\frac13\approx0.34\).`,
         S`<b>Quadrants.</b> Sine is positive in Q1 and Q2: \(x\approx0.34\) and \(x\approx\pi-0.34\approx2.80\).`,
         S`<b>Table.</b> ${mt([S`\(x\)`, S`\(\sin x\)`, S`\(3\sin x-1\)`], [[S`\(0.34\)`, S`\(0.333\)`, S`\(\approx0\)`], [S`\(\frac\pi2\)`, S`\(1\)`, S`\(2\)`], [S`\(2.80\)`, S`\(0.335\)`, S`\(\approx0\)`]], 2)}`,
@@ -79,16 +81,18 @@ export const blocks = () => [
       S`\(x\approx0.34,\ 2.80\)`,
       plane(TG([[Math.sin, "violet", "y = sin x"], [() => 1 / 3, "green", "y = ⅓"]], V, [lab(0.34, 1 / 3, "0.34"), lab(2.8, 1 / 3, "2.80")]))],
     ["Quadratic by factoring", S`Solve \(2\sin^2x-\sin x-1=0\) on \([0,2\pi]\).`,
-      [S`<b>Substitute.</b> Let \(u=\sin x\): \(2u^2-u-1=0\).`,
-        S`<b>Factor.</b> \((2u+1)(u-1)=0\), so \(\sin x=-\frac12\) or \(\sin x=1\).`,
-        S`<b>First.</b> \(\sin x=-\frac12\): reference \(\frac\pi6\), Q3 and Q4: \(x=\frac{7\pi}6,\ \frac{11\pi}6\).`,
-        S`<b>Second.</b> \(\sin x=1\): \(x=\frac\pi2\).`,
+      [form(S`To solve this, we put it in the <b>quadratic form</b> \(a\sin^2x+b\sin x+c=0\), a quadratic in the single quantity \(\sin x\). Then let \(u=\sin x\), solve for \(u\), keep only \(-1\le u\le1\), and solve each equation \(\sin x=u\).`),
+        S`<b>It is in the form</b> with \(a=2\), \(b=-1\), \(c=-1\) (\(\sin^2x\) means \((\sin x)^2\)).`,
+        S`<b>Substitute.</b> Let \(u=\sin x\): \(2u^2-u-1=0\). Factor by grouping: \(ac=-2\), and two numbers with product \(-2\) and sum \(-1\) are \(-2\) and \(1\): \(2u^2-2u+u-1=2u(u-1)+(u-1)=(2u+1)(u-1)=0\). So \(u=-\frac12\) or \(u=1\). Both lie between \(-1\) and \(1\), so both are kept.`,
+        S`<b>Back-substitute, first value.</b> \(\sin x=-\frac12\): the reference angle is \(\frac\pi6\), and sine is negative in Q3 and Q4: \(x=\pi+\frac\pi6=\frac{7\pi}6\) and \(x=2\pi-\frac\pi6=\frac{11\pi}6\).`,
+        S`<b>Back-substitute, second value.</b> \(\sin x=1\) only at the top of the unit circle: \(x=\frac\pi2\).`,
         S`<b>Table.</b> ${mt([S`\(u=\sin x\)`, "reference angle", "quadrants", "solutions"], [[S`\(-\frac12\)`, S`\(\frac\pi6\)`, "Q3, Q4", S`\(\frac{7\pi}6,\ \frac{11\pi}6\)`], [S`\(1\)`, "—", "top of the circle", S`\(\frac\pi2\)`]])}`,
         S`<b>Check.</b> \(x=\frac{7\pi}6\): \(2\cdot\frac14+\frac12-1=0\) ✓`],
       S`\(x=\frac\pi2,\ \frac{7\pi}6,\ \frac{11\pi}6\)`,
       plane(TG([[(x) => 2 * Math.sin(x) ** 2 - Math.sin(x) - 1, "violet", "y = 2sin²x − sin x − 1"]], { xmin: -0.5, xmax: 7, ymin: -2, ymax: 2 }, [lab(PI / 2, 0, "π/2"), lab((7 * PI) / 6, 0, "7π/6"), lab((11 * PI) / 6, 0, "11π/6")]))],
     ["A multiple angle", S`Solve \(\sin2x=\dfrac{\sqrt3}2\) on \([0,2\pi]\).`,
-      [S`<b>Range of the angle.</b> If \(0\le x\le2\pi\), then \(0\le2x\le4\pi\). So solve for \(2x\) over two turns.`,
+      [form(S`To solve this, we put it in the <b>form</b> \(\sin\theta=c\) with \(\theta=2x\). Solve for \(\theta\) over the whole range that \(\theta\) covers, then divide by \(2\).`),
+        S`<b>Range of \(\theta\).</b> If \(0\le x\le2\pi\), then \(0\le2x\le4\pi\). So solve for \(\theta=2x\) over two turns.`,
         S`<b>One turn.</b> \(2x=\frac\pi3\) or \(\frac{2\pi}3\).`,
         S`<b>Add a turn.</b> \(2x=\frac{7\pi}3\) or \(\frac{8\pi}3\).`,
         S`<b>Divide by 2.</b> \(x=\frac\pi6,\ \frac\pi3,\ \frac{7\pi}6,\ \frac{4\pi}3\).`,
@@ -97,8 +101,9 @@ export const blocks = () => [
       S`\(x=\frac\pi6,\ \frac\pi3,\ \frac{7\pi}6,\ \frac{4\pi}3\)`,
       plane(TG([[(x) => Math.sin(2 * x), "violet", "y = sin 2x"], [() => Math.sqrt(3) / 2, "green", "y = √3/2"]], V, [lab(PI / 6, Math.sqrt(3) / 2, "π/6"), lab(PI / 3, Math.sqrt(3) / 2, "π/3")]))],
     ["Using an identity", S`Solve \(\sin2x=\cos x\) on \([0,2\pi]\).`,
-      [S`<b>Identity.</b> \(\sin2x=2\sin x\cos x\), so \(2\sin x\cos x-\cos x=0\).`,
-        S`<b>Factor.</b> Do not divide by \(\cos x\), since that loses solutions: \(\cos x(2\sin x-1)=0\).`,
+      [form(S`To solve this, we put it in the <b>product form</b> \(A\cdot B=0\), so \(A=0\) or \(B=0\). The double-angle identity \(\sin2x=2\sin x\cos x\) creates a common factor \(\cos x\).`),
+        S`<b>Identity.</b> \(\sin2x=2\sin x\cos x\), so \(2\sin x\cos x-\cos x=0\).`,
+        S`<b>Put it in the product form.</b> Do not divide by \(\cos x\), since that loses solutions: \(\cos x(2\sin x-1)=0\).`,
         S`<b>First.</b> \(\cos x=0\): \(x=\frac\pi2,\ \frac{3\pi}2\).`,
         S`<b>Second.</b> \(\sin x=\frac12\): \(x=\frac\pi6,\ \frac{5\pi}6\).`,
         S`<b>Table.</b> ${mt(["factor", "equation", "solutions"], [[S`\(\cos x\)`, S`\(\cos x=0\)`, S`\(\frac\pi2,\ \frac{3\pi}2\)`], [S`\(2\sin x-1\)`, S`\(\sin x=\frac12\)`, S`\(\frac\pi6,\ \frac{5\pi}6\)`]])}`,
@@ -122,11 +127,19 @@ export const blocks = () => [
 
   ...hard([
     ["Double angle in cosine", S`Solve \(\cos2x+\sin x=0\) on \([0,2\pi]\).`,
-      [S`\(1-2\sin^2x+\sin x=0\Rightarrow2\sin^2x-\sin x-1=0\).`, S`\((2\sin x+1)(\sin x-1)=0\): \(\sin x=-\frac12\) or \(\sin x=1\).`],
+      [form(S`To solve this, we put it in the <b>quadratic form</b> \(a\sin^2x+b\sin x+c=0\) (one ratio only), using the identity \(\cos2x=1-2\sin^2x\). Then let \(u=\sin x\) and solve.`),
+        S`<b>Put it in the form.</b> Replace \(\cos2x\): \(1-2\sin^2x+\sin x=0\). Multiply by \(-1\) and order the terms: \(2\sin^2x-\sin x-1=0\), so \(a=2\), \(b=-1\), \(c=-1\).`,
+        S`<b>Substitute.</b> Let \(u=\sin x\): \(2u^2-u-1=0\), so \((2u+1)(u-1)=0\) and \(u=-\frac12\) or \(u=1\). Both lie in \([-1,1]\).`,
+        S`<b>Back-substitute.</b> \(\sin x=-\frac12\): reference \(\frac\pi6\), Q3 and Q4, so \(x=\frac{7\pi}6,\ \frac{11\pi}6\). \(\sin x=1\): \(x=\frac\pi2\).`,
+        S`<b>Check.</b> \(x=\frac\pi2\): \(\cos\pi+\sin\frac\pi2=-1+1=0\) ✓. \(x=\frac{7\pi}6\): \(\cos\frac{7\pi}3+\sin\frac{7\pi}6=\frac12-\frac12=0\) ✓`],
       S`\(x=\frac\pi2,\ \frac{7\pi}6,\ \frac{11\pi}6\)`,
       plane(TG([[(x) => Math.cos(2 * x) + Math.sin(x), "violet", "y = cos 2x + sin x"]], { xmin: -0.5, xmax: 7, ymin: -2, ymax: 2 }))],
     ["A reciprocal equation", S`Solve \(2\sec^2x-\tan^2x-5=0\) on \([0,2\pi]\), exactly.`,
-      [S`\(\sec^2x=1+\tan^2x\): \(2+2\tan^2x-\tan^2x-5=0\Rightarrow\tan^2x=3\).`, S`\(\tan x=\pm\sqrt3\): reference angle \(\frac\pi3\), one solution in each quadrant.`],
+      [form(S`To solve this, we put it in the <b>form</b> \(\tan^2x=c\) (one ratio only), using the Pythagorean identity \(\sec^2x=1+\tan^2x\). Then \(\tan x=\pm\sqrt c\).`),
+        S`<b>Put it in the form.</b> Replace \(\sec^2x\): \(2(1+\tan^2x)-\tan^2x-5=0\), so \(2+2\tan^2x-\tan^2x-5=0\) and \(\tan^2x=3\).`,
+        S`<b>Take square roots.</b> \(\tan x=\sqrt3\) or \(\tan x=-\sqrt3\). Since \(\tan\frac\pi3=\sqrt3\), the reference angle is \(\frac\pi3\).`,
+        S`<b>Quadrants.</b> \(\tan x>0\) in Q1 and Q3: \(\frac\pi3,\ \frac{4\pi}3\). \(\tan x<0\) in Q2 and Q4: \(\frac{2\pi}3,\ \frac{5\pi}3\). One solution in each quadrant.`,
+        S`<b>Check.</b> \(x=\frac\pi3\): \(\sec^2\frac\pi3=4\), \(\tan^2\frac\pi3=3\), and \(2(4)-3-5=0\) ✓`],
       S`\(x=\frac\pi3,\ \frac{2\pi}3,\ \frac{4\pi}3,\ \frac{5\pi}3\)`],
   ], [
     q("hard", S`Solve \(2\sin^2x+\sin x=0\) on \([0,2\pi)\). Enter decimals (2 places).`, rootsT(0.01, 0, 3.14, 3.67, 5.76),

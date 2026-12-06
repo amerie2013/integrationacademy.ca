@@ -1,6 +1,6 @@
 // MHF4U 5.1 — Graphs of Sine, Cosine and Tangent (NEW): key features in radians, intervals of increase and decrease,
 // asymptotes of tangent, and rates of change on the curves
-import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, form } from "./lib.mjs";
 import { mt } from "../mhf4u-ch6/extab.mjs";
 import { TG, PI } from "./trigfig.mjs";
 import { tv } from "../mcr3u-extables.mjs";
@@ -68,7 +68,8 @@ export const blocks = () => [
 
   examples([
     ["Reading sine", S`For \(y=\sin x\) on \([0,2\pi]\), list the zeros, the maximum and minimum points, and the intervals of increase.`,
-      [S`<b>Meaning.</b> \(\sin x\) is the height of the point on the unit circle at angle \(x\). So read heights around one turn.`,
+      [form(S`To read the graph, we use the <b>unit-circle form</b>: the point at angle \(x\) on the unit circle is \((\cos x,\sin x)\). So \(\sin x\) is its height, and the quarter turns \(0,\frac\pi2,\pi,\frac{3\pi}2,2\pi\) give the key points.`),
+        S`<b>Meaning.</b> \(\sin x\) is the height of the point on the unit circle at angle \(x\). So read heights around one turn.`,
         S`<b>Table.</b> ${tv(["\\(x\\)", "\\(0\\)", "\\(\\frac\\pi2\\)", "\\(\\pi\\)", "\\(\\frac{3\\pi}2\\)", "\\(2\\pi\\)"], ["\\(\\sin x\\)", "\\(0\\)", "\\(1\\)", "\\(0\\)", "\\(-1\\)", "\\(0\\)"])}`,
         S`<b>Zeros.</b> The height is 0 at \(0,\ \pi,\ 2\pi\).`,
         S`<b>Extremes.</b> Max \(\left(\frac\pi2,1\right)\) and min \(\left(\frac{3\pi}2,-1\right)\).`,
@@ -77,7 +78,8 @@ export const blocks = () => [
       S`increasing on \(\left[0,\frac\pi2\right)\) and \(\left(\frac{3\pi}2,2\pi\right]\)`,
       plane(TG([[Math.sin, "violet", "y = sin x"]], { xmin: -0.5, xmax: 7, ymin: -2, ymax: 2 }, [lab(PI / 2, 1, "(π/2, 1)"), lab((3 * PI) / 2, -1, "(3π/2, −1)", "red")]))],
     ["Reading cosine", S`For \(y=\cos x\) on \([0,2\pi]\), state where it is decreasing and where \(\cos x\lt0\).`,
-      [S`<b>Meaning.</b> \(\cos x\) is the x-coordinate of the point on the unit circle.`,
+      [form(S`To read the graph, we use the <b>unit-circle form</b> \((\cos x,\sin x)\): \(\cos x\) is the horizontal coordinate, negative on the left half of the circle (Q2 and Q3).`),
+        S`<b>Meaning.</b> \(\cos x\) is the x-coordinate of the point on the unit circle.`,
         S`<b>Table.</b> ${tv(["\\(x\\)", "\\(0\\)", "\\(\\frac\\pi2\\)", "\\(\\pi\\)", "\\(\\frac{3\\pi}2\\)", "\\(2\\pi\\)"], ["\\(\\cos x\\)", "\\(1\\)", "\\(0\\)", "\\(-1\\)", "\\(0\\)", "\\(1\\)"])}`,
         S`<b>Decreasing.</b> It falls from \(1\) at \(x=0\) to \(-1\) at \(x=\pi\).`,
         S`<b>Negative.</b> It is below the axis between its zeros \(\frac\pi2\) and \(\frac{3\pi}2\), which are Q2 and Q3.`,
@@ -85,7 +87,8 @@ export const blocks = () => [
       S`decreasing on \((0,\pi)\); negative on \(\left(\frac\pi2,\frac{3\pi}2\right)\)`,
       plane(TG([[Math.cos, "green", "y = cos x"]], { xmin: -0.5, xmax: 7, ymin: -2, ymax: 2 }, [lab(PI / 2, 0, "π/2"), lab((3 * PI) / 2, 0, "3π/2")]))],
     ["Tangent's asymptotes", S`State the asymptotes and zeros of \(y=\tan x\) on \([-\pi,\pi]\).`,
-      [S`<b>Rule.</b> \(\tan x=\dfrac{\sin x}{\cos x}\).`,
+      [form(S`To find them, we put tangent in the <b>quotient form</b> \(\tan x=\dfrac{\sin x}{\cos x}\): a zero denominator gives a vertical asymptote, and a zero numerator gives a zero.`),
+        S`<b>Rule.</b> \(\tan x=\dfrac{\sin x}{\cos x}\).`,
         S`<b>Asymptotes.</b> A zero denominator gives no value: \(\cos x=0\) at \(x=\pm\frac\pi2\).`,
         S`<b>Zeros.</b> A zero numerator gives 0: \(\sin x=0\) at \(x=-\pi,\ 0,\ \pi\).`,
         S`<b>Spacing.</b> Zeros are \(\pi\) apart, which matches tangent's period.`,
@@ -94,7 +97,8 @@ export const blocks = () => [
       S`asymptotes \(x=\pm\frac\pi2\); zeros \(-\pi,\ 0,\ \pi\)`,
       tanFig({ xmin: -3.5, xmax: 3.5, ymin: -5, ymax: 5, label: "y = tan x" }, [lab(PI / 4, 1, "(π/4, 1)")])],
     ["Where the curves meet", S`Use the graphs to find where \(\sin x=\cos x\) on \([0,2\pi]\).`,
-      [S`<b>Rewrite.</b> At a crossing, \(\cos x\ne0\), because sine and cosine are never 0 together. Divide: \(\tan x=1\).`,
+      [form(S`To solve this, we put it in the <b>form</b> \(\tan x=c\) (one ratio alone), then use the reference angle and the quadrants where \(\tan x\) has the sign of \(c\).`),
+        S`<b>Put it in the form.</b> At a crossing, \(\cos x\ne0\), because sine and cosine are never 0 together. Divide: \(\tan x=1\).`,
         S`<b>First crossing.</b> \(\tan\frac\pi4=1\), so \(x=\frac\pi4\).`,
         S`<b>Second crossing.</b> Tangent has period \(\pi\): \(x=\frac\pi4+\pi=\frac{5\pi}4\).`,
         S`<b>Table.</b> ${mt([S`\(x\)`, S`\(\sin x\)`, S`\(\cos x\)`, "equal?"], [[S`\(0\)`, S`\(0\)`, S`\(1\)`, "no"], [S`\(\frac\pi4\)`, S`\(0.707\)`, S`\(0.707\)`, "yes"], [S`\(\pi\)`, S`\(0\)`, S`\(-1\)`, "no"], [S`\(\frac{5\pi}4\)`, S`\(-0.707\)`, S`\(-0.707\)`, "yes"]], 3)}`,
@@ -102,7 +106,8 @@ export const blocks = () => [
       S`\(x=\frac\pi4,\ \frac{5\pi}4\)`,
       plane(TG([[Math.sin, "violet", "y = sin x"], [Math.cos, "green", "y = cos x"]], { xmin: -0.5, xmax: 7, ymin: -2, ymax: 2 }, [lab(PI / 4, Math.SQRT1_2, "π/4"), lab((5 * PI) / 4, -Math.SQRT1_2, "5π/4")]))],
     ["Average rate of change", S`Find the average rate of change of \(y=\sin x\) on \(\left[0,\frac\pi2\right]\) and on \(\left[\frac\pi2,\pi\right]\).`,
-      [S`<b>Rule.</b> The average rate is the slope of the secant: \(\dfrac{y_2-y_1}{x_2-x_1}\).`,
+      [form(S`To find it, we use the <b>secant-slope form</b> \(\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\): define the endpoints, evaluate \(f\) at each, then substitute into the whole formula at once.`),
+        S`<b>Rule.</b> The average rate is the slope of the secant: \(\dfrac{y_2-y_1}{x_2-x_1}\).`,
         S`<b>First.</b> \(\sin0=0\) and \(\sin\frac\pi2=1\): \(\dfrac{1-0}{\pi/2}=\frac2\pi\approx0.64\).`,
         S`<b>Second.</b> \(\sin\frac\pi2=1\) and \(\sin\pi=0\): \(\dfrac{0-1}{\pi/2}=-\frac2\pi\approx-0.64\).`,
         S`<b>Table.</b> ${mt(["interval", S`\(\Delta y\)`, S`\(\Delta x\)`, "average rate"], [[S`\(\left[0,\frac\pi2\right]\)`, S`\(1\)`, S`\(\frac\pi2\)`, S`\(\frac2\pi\approx0.64\)`], [S`\(\left[\frac\pi2,\pi\right]\)`, S`\(-1\)`, S`\(\frac\pi2\)`, S`\(-\frac2\pi\approx-0.64\)`]])}`,
@@ -126,11 +131,17 @@ export const blocks = () => [
 
   ...hard([
     ["Counting solutions", S`How many solutions does \(\sin x=0.3\) have on \([-2\pi,2\pi]\)? Explain with the graph, without solving.`,
-      [S`The line \(y=0.3\) lies between \(-1\) and \(1\), so it crosses each full cycle twice.`, S`\([-2\pi,2\pi]\) contains two full cycles.`],
+      [form(S`To count without solving, we use the <b>intersection form</b> \(f(x)=g(x)\) with \(f(x)=\sin x\) and \(g(x)=0.3\): every crossing of the curve and the horizontal line is one solution.`),
+        S`<b>Crossings per cycle.</b> One cycle of \(y=\sin x\) rises from \(-1\) to \(1\) and falls back. The line \(y=0.3\) lies strictly between \(-1\) and \(1\), so it is crossed once on the way up and once on the way down: two crossings per full cycle.`,
+        S`<b>Number of cycles.</b> The period is \(2\pi\), and \([-2\pi,2\pi]\) has length \(4\pi=2\times2\pi\): exactly two full cycles.`,
+        S`<b>Count.</b> \(2\) crossings per cycle \(\times\ 2\) cycles \(=4\) solutions. The endpoints do not add any, because \(\sin(\pm2\pi)=0\ne0.3\).`],
       S`\(4\) solutions`,
       plane(TG([[Math.sin, "violet", "y = sin x"], [() => 0.3, "green", "y = 0.3"]], W))],
     ["Slope at a point", S`Estimate the instantaneous rate of change of \(y=\sin x\) at \(x=0\), and of \(y=\tan x\) at \(x=\frac\pi4\), using a short interval.`,
-      [S`\(\frac{\sin0.001-\sin0}{0.001}\approx1\).`, S`\(\frac{\tan(\pi/4+0.001)-\tan(\pi/4)}{0.001}\approx2.00\).`],
+      [form(S`To estimate an instantaneous rate, we use the <b>secant-slope form</b> \(\dfrac{f(a+h)-f(a)}{h}\) with a very short interval, \(h=0.001\).`),
+        S`<b>Sine at \(x=0\).</b> Define \(a=0\), \(h=0.001\). Whole formula: \(\dfrac{\sin(0+0.001)-\sin0}{0.001}=\dfrac{0.0009999998-0}{0.001}\approx1\).`,
+        S`<b>Tangent at \(x=\frac\pi4\).</b> Define \(a=\frac\pi4\), \(h=0.001\). Whole formula: \(\dfrac{\tan\left(\frac\pi4+0.001\right)-\tan\frac\pi4}{0.001}\approx\dfrac{1.002002-1}{0.001}\approx2.00\).`,
+        S`<b>Check with the graphs.</b> \(y=\sin x\) leaves the origin at the same steepness as \(y=x\) (slope 1), and \(y=\tan x\) is already twice as steep at \(\frac\pi4\), where it is climbing toward its asymptote ✓`],
       S`about \(1\) and about \(2\)`,
       tanFig({ xmin: -1.4, xmax: 1.4, ymin: -3, ymax: 3, label: "y = tan x" }, [lab(PI / 4, 1, "(π/4, 1)")])],
   ], [

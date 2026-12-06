@@ -1,6 +1,6 @@
 // MHF4U 5.3 — Sinusoidal Functions: y = a sin(k(x − d)) + c and y = a cos(k(x − d)) + c in radians, features,
 // sketching, and equations from graphs
-import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
+import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, form } from "./lib.mjs";
 import { mt } from "../mhf4u-ch6/extab.mjs";
 import { TG, PI } from "./trigfig.mjs";
 import { tv } from "../mcr3u-extables.mjs";
@@ -64,7 +64,8 @@ export const blocks = () => [
 
   examples([
     ["Reading the features", S`State the amplitude, period, phase shift and range of \(y=-2\cos\left(\dfrac12x\right)+3\).`,
-      [S`<b>Form.</b> \(y=a\cos(k(x-d))+c\), with \(a=-2\), \(k=\frac12\), \(d=0\), \(c=3\).`,
+      [form(S`To read the features, we put it in the <b>sinusoidal form</b> \(y=a\cos\big(k(x-d)\big)+c\): amplitude \(|a|\), period \(\dfrac{2\pi}{|k|}\), phase shift \(d\), axis \(y=c\), range \([c-|a|,\ c+|a|]\).`),
+        S`<b>Put it in the form.</b> \(y=-2\cos\left(\frac12(x-0)\right)+3\), so \(a=-2\), \(k=\frac12\), \(d=0\), \(c=3\).`,
         S`<b>Amplitude.</b> \(|a|=2\). The negative sign reflects the curve, so it starts at a minimum.`,
         S`<b>Period.</b> \(\dfrac{2\pi}{k}=\dfrac{2\pi}{1/2}=4\pi\).`,
         S`<b>Axis and range.</b> The axis is \(y=3\), so \(3-2\le y\le3+2\).`,
@@ -73,7 +74,8 @@ export const blocks = () => [
       S`amplitude 2, period \(4\pi\), no shift, range \([1,5]\)`,
       G((x) => -2 * Math.cos(x / 2) + 3, { xmin: -1, xmax: 13, ymin: -1, ymax: 6, label: "y = −2 cos(x/2) + 3" }, [lab(0, 1, "(0, 1)"), lab(2 * PI, 5, "(2π, 5)")])],
     ["Factoring first", S`Find the phase shift of \(y=\sin(2x-\pi)\).`,
-      [S`<b>Rule.</b> The shift is read from the form \(k(x-d)\), so \(k\) must be factored out.`,
+      [form(S`To read the shift, we put it in the <b>sinusoidal form</b> \(y=a\sin\big(k(x-d)\big)+c\). The shift can only be read once \(k\) is factored out of the bracket.`),
+        S`<b>Rule.</b> The shift is read from the form \(k(x-d)\), so \(k\) must be factored out.`,
         S`<b>Factor.</b> \(2x-\pi=2\left(x-\frac\pi2\right)\), so \(d=\frac\pi2\).`,
         S`<b>Common error.</b> The shift is not \(\pi\). The \(\pi\) is divided by \(k\).`,
         S`<b>Table.</b> The inside \(2x-\pi\) runs through \(0\) to \(2\pi\) as \(x\) runs from \(\frac\pi2\) to \(\frac{3\pi}2\). ${mt([S`\(x\)`, S`\(2x-\pi\)`, S`\(y\)`], [[S`\(\frac\pi2\)`, S`\(0\)`, S`\(0\)`], [S`\(\frac{3\pi}4\)`, S`\(\frac\pi2\)`, S`\(1\)`], [S`\(\pi\)`, S`\(\pi\)`, S`\(0\)`], [S`\(\frac{5\pi}4\)`, S`\(\frac{3\pi}2\)`, S`\(-1\)`], [S`\(\frac{3\pi}2\)`, S`\(2\pi\)`, S`\(0\)`]], 2)}`,
@@ -81,14 +83,16 @@ export const blocks = () => [
       S`\(\frac\pi2\) right`,
       plane(TG([[Math.sin, "gray", "y = sin x"], [(x) => Math.sin(2 * x - PI), "violet", "y = sin(2x − π)"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }))],
     ["Key points", S`List the key points of one cycle of \(y=3\sin\left(x-\dfrac\pi2\right)+1\).`,
-      [S`<b>Features.</b> Amplitude 3, axis \(y=1\), period \(2\pi\), shift \(\frac\pi2\) right.`,
+      [form(S`To list the points, we put it in the <b>sinusoidal form</b> \(y=a\sin\big(k(x-d)\big)+c\); here \(a=3\), \(k=1\), \(d=\frac\pi2\), \(c=1\). One cycle starts at \(x=d\) on the axis, and the five key points are a quarter period apart.`),
+        S`<b>Features.</b> Amplitude 3, axis \(y=1\), period \(2\pi\), shift \(\frac\pi2\) right.`,
         S`<b>Step.</b> A quarter period is \(\frac\pi2\), starting at \(x=\frac\pi2\).`,
         S`<b>Table.</b> ${tv(["\\(x\\)", "\\(\\frac\\pi2\\)", "\\(\\pi\\)", "\\(\\frac{3\\pi}2\\)", "\\(2\\pi\\)", "\\(\\frac{5\\pi}2\\)"], ["position", "axis", "max", "axis", "min", "axis"], ["\\(y\\)", "\\(1\\)", "\\(4\\)", "\\(1\\)", "\\(-2\\)", "\\(1\\)"])}`,
         S`<b>Check.</b> \(x=\pi\): \(3\sin\frac\pi2+1=4\) ✓`],
       S`max \((\pi,4)\), min \((2\pi,-2)\)`,
       G((x) => 3 * Math.sin(x - PI / 2) + 1, { xmin: 0, xmax: 9, ymin: -3, ymax: 5, label: "y = 3 sin(x − π/2) + 1" }, [lab(PI, 4, "(π, 4)"), lab(2 * PI, -2, "(2π, −2)", "red")])],
     ["An equation from a graph", S`A sinusoid has a maximum at \(\left(\dfrac\pi4,5\right)\) and the next minimum at \(\left(\dfrac{3\pi}4,1\right)\). Write an equation using cosine.`,
-      [S`<b>Axis.</b> Halfway between the extremes: \(c=\frac{5+1}2=3\).`,
+      [form(S`To write it, we find each parameter of the <b>sinusoidal form</b> \(y=a\cos\big(k(x-d)\big)+c\) from the data: \(c=\frac{\max+\min}2\), \(a=\frac{\max-\min}2\), half a period from a maximum to the next minimum, and \(d\) at a maximum, because cosine starts at its maximum.`),
+        S`<b>Axis.</b> Halfway between the extremes: \(c=\frac{5+1}2=3\).`,
         S`<b>Amplitude.</b> \(a=\frac{5-1}2=2\).`,
         S`<b>Period.</b> Max to next min is half a period: \(\frac{3\pi}4-\frac\pi4=\frac\pi2\). So the period is \(\pi\) and \(k=\frac{2\pi}\pi=2\).`,
         S`<b>Shift.</b> Cosine starts at a max, so \(d=\frac\pi4\).`,
@@ -97,7 +101,8 @@ export const blocks = () => [
       S`\(y=2\cos\left(2\left(x-\frac\pi4\right)\right)+3\)`,
       G((x) => 2 * Math.cos(2 * (x - PI / 4)) + 3, { xmin: -1, xmax: 5, ymin: 0, ymax: 6, label: "y = 2 cos(2(x − π/4)) + 3" }, [lab(PI / 4, 5, "max"), lab((3 * PI) / 4, 1, "min", "red")])],
     ["A period without π", S`A wave has amplitude 4, period 12 and axis \(y=7\), and starts at the axis going up at \(x=0\). Write an equation.`,
-      [S`<b>k.</b> \(k=\dfrac{2\pi}{\text{period}}=\dfrac{2\pi}{12}=\dfrac\pi6\).`,
+      [form(S`To write it, we fill in the <b>sinusoidal form</b> \(y=a\sin\big(k(x-d)\big)+c\). Sine starts on the axis going up, which matches the description, so \(d=0\) and \(a>0\).`),
+        S`<b>k.</b> \(k=\dfrac{2\pi}{\text{period}}=\dfrac{2\pi}{12}=\dfrac\pi6\).`,
         S`<b>Which curve.</b> Sine starts at the axis going up, so no shift is needed.`,
         S`<b>Assemble.</b> \(a=4\), \(c=7\): \(y=4\sin\left(\frac\pi6x\right)+7\).`,
         S`<b>Table of key points.</b> ${mt([S`\(x\)`, S`\(0\)`, S`\(3\)`, S`\(6\)`, S`\(9\)`, S`\(12\)`], [[S`\(\frac\pi6x\)`, S`\(0\)`, S`\(\frac\pi2\)`, S`\(\pi\)`, S`\(\frac{3\pi}2\)`, S`\(2\pi\)`], [S`\(y\)`, S`\(7\)`, S`\(11\)`, S`\(7\)`, S`\(3\)`, S`\(7\)`]])}`,
@@ -121,11 +126,18 @@ export const blocks = () => [
 
   ...hard([
     ["Two equations for one wave", S`Write \(y=2\sin\left(x+\dfrac\pi6\right)\) as a cosine function.`,
-      [S`The sine's maximum is where \(x+\frac\pi6=\frac\pi2\): \(x=\frac\pi3\).`, S`A cosine with its max at \(x=\frac\pi3\) is \(2\cos\left(x-\frac\pi3\right)\).`, S`Check at \(x=0\): \(2\sin\frac\pi6=1\) and \(2\cos\frac\pi3=1\).`],
+      [form(S`To rewrite it, we keep the <b>sinusoidal form</b> \(y=a\,\text{(ratio)}\big(k(x-d)\big)+c\) and change only \(d\). A cosine starts at its maximum, so its \(d\) is the \(x\)-value of a maximum of the given curve.`),
+        S`<b>Put it in the form.</b> \(y=2\sin\left(x-\left(-\frac\pi6\right)\right)\): \(a=2\), \(k=1\), \(d=-\frac\pi6\), \(c=0\).`,
+        S`<b>Find a maximum.</b> \(\sin\theta\) is largest at \(\theta=\frac\pi2\). So \(x+\frac\pi6=\frac\pi2\), giving \(x=\frac\pi2-\frac\pi6=\frac\pi3\).`,
+        S`<b>Write the cosine.</b> Same \(a\), \(k\), \(c\), with \(d=\frac\pi3\): \(y=2\cos\left(x-\frac\pi3\right)\).`,
+        S`<b>Check.</b> At \(x=0\): \(2\sin\frac\pi6=2\cdot\frac12=1\) and \(2\cos\left(-\frac\pi3\right)=2\cdot\frac12=1\) ✓`],
       S`\(y=2\cos\left(x-\frac\pi3\right)\)`,
       G((x) => 2 * Math.sin(x + PI / 6), { xmin: -6.5, xmax: 6.5, ymin: -3, ymax: 3, label: "y = 2 sin(x + π/6)" }, [lab(PI / 3, 2, "(π/3, 2)")])],
     ["Features from conditions", S`\(y=a\sin(kx)+c\), with \(a,k>0\), has period \(\dfrac{2\pi}3\), range \([-1,7]\). Find \(a\), \(k\), \(c\) and the first positive \(x\) where \(y=7\).`,
-      [S`\(k=3\); \(c=3\); \(a=4\).`, S`Max where \(3x=\frac\pi2\): \(x=\frac\pi6\).`],
+      [form(S`To find the parameters, we use the <b>sinusoidal form</b> \(y=a\sin(kx)+c\): period \(=\dfrac{2\pi}k\), axis \(c=\frac{\max+\min}2\), amplitude \(a=\frac{\max-\min}2\).`),
+        S`<b>k from the period.</b> \(\dfrac{2\pi}{k}=\dfrac{2\pi}3\), so \(k=3\).`,
+        S`<b>c and a from the range.</b> The range \([-1,7]\) gives max \(7\) and min \(-1\): \(c=\frac{7+(-1)}2=3\) and \(a=\frac{7-(-1)}2=4\). So \(y=4\sin3x+3\).`,
+        S`<b>First maximum.</b> \(y=7\) when \(\sin3x=1\), first at \(3x=\frac\pi2\), so \(x=\frac\pi6\). Check: \(4\sin\frac\pi2+3=4+3=7\) ✓`],
       S`\(y=4\sin3x+3\); \(x=\frac\pi6\)`,
       G((x) => 4 * Math.sin(3 * x) + 3, { xmin: -1, xmax: 4.5, ymin: -2, ymax: 8, label: "y = 4 sin 3x + 3" }, [lab(PI / 6, 7, "(π/6, 7)")])],
   ], [
