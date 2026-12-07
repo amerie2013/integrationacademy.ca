@@ -14,7 +14,7 @@ const BIN = "C:\\Users\\am778\\tools\\tectonic\\tectonic.exe";
 const CID = "fef1dc8e-c6f7-4632-baa1-7eb940130557";
 const APPLY = process.argv.includes("--apply");
 let codes = process.argv.slice(2).filter((a) => !a.startsWith("--"));
-if (process.argv.includes("--all")) codes = ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7", "5.8"];
+if (process.argv.includes("--all")) codes = ["5.1", "5.2", "5.3", "5.4", "5.5", "5.6", "5.7", "5.8", "5.9"];
 
 const esc = (s) => String(s).replace(/&/g, "\\&");
 const PRE = String.raw`\documentclass[11pt]{article}
@@ -181,10 +181,10 @@ for (const code of codes) {
   const row = { worksheet_url: url, worksheet_name: `${code}_worksheet.pdf`, answers_url: null, answers_name: null, content: contentOf(t), title: t.title };
   const { data: have, error: e1 } = await sb.from("worksheets").select("id").eq("course_id", CID).eq("code", code);
   if (e1) throw e1;
-  // 2.3 has no row yet and 2.5 / 2.6 are new lessons: insert those rows (position 200 + lesson number)
+  // a topic with no worksheet row yet (5.9 is a new lesson): insert it after its chapter siblings (5.9 -> position 509)
   const r = have.length
     ? await sb.from("worksheets").update(row).eq("course_id", CID).eq("code", code)
-    : await sb.from("worksheets").insert({ ...row, course_id: CID, code, position: 200 + Number(code.split(".")[1]), published: true });
+    : await sb.from("worksheets").insert({ ...row, course_id: CID, code, position: 100 * Number(code.split(".")[0]) + Number(code.split(".")[1]), published: true });
   if (r.error) throw r.error;
   console.log(`  uploaded and ${have.length ? "linked" : "INSERTED as a new worksheet row"} (answer key is inside the same PDF)`);
 }

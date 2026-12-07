@@ -1,6 +1,7 @@
 // Chapter 5 assignments (homework): 10 questions each — Knowledge 1-3, Thinking 4-5, Communication 6-7, Application 8-10.
 // [[key|caption]] in a line is replaced by a figure (uploaded SVG) when published. Titles match the existing rows.
 import { figDoc, rightTri, polygon, rect, prism, triPrism, cylinder, cone, pyramid, sphere, prismNet } from "../figs5.mjs";
+import { pl, bend } from "../parallel.mjs";
 
 const P = (deg, r = 1) => [r * Math.cos((deg * Math.PI) / 180), r * Math.sin((deg * Math.PI) / 180)];
 const arc = (cx, cy, r, a0, a1, n = 30) => Array.from({ length: n + 1 }, (_, i) => { const t = ((a0 + ((a1 - a0) * i) / n) * Math.PI) / 180; return [cx + r * Math.cos(t), cy + r * Math.sin(t)]; });
@@ -151,5 +152,25 @@ export const ASSIGNMENTS = [
     String.raw`8. A can with no lid has radius \(5\) cm and height \(14\) cm. How much metal is used?`,
     String.raw`9. A room \(5\) m by \(4\) m with \(2.5\) m walls is painted (walls and ceiling). Paint covers \(10\) m² per litre and two coats are needed. How many litres are needed?`,
     String.raw`10. Two cubes have edges \(4\) cm and \(12\) cm. Compare their surface areas and their volumes, and explain the two ratios.`,
+  ] },
+  { code: "5.9", title: "Assignment 5.9 — Angles and Parallel Lines", figs: {
+      abc: doc(pl({ theta: 69, names: ["m", "ℓ"], ang: [["b", "ur", "69°"], ["t", "ll", "a", "blue"], ["t", "ul", "b", "violet"], ["b", "ll", "c", "green"]] }), 300),
+      eight: doc(pl({ theta: 57, names: ["m", "ℓ", "t"], ang: [["t", "ur", "1", "blue"], ["t", "ul", "2", "red"], ["t", "ll", "3", "blue"], ["t", "lr", "4", "red"], ["b", "ur", "5", "blue"], ["b", "ul", "6", "red"], ["b", "ll", "7", "blue"], ["b", "lr", "8", "red"]] }), 320),
+      bnd: doc(bend({ a: 31, c: 57, labels: ["31°", "88°", "?"] }), 280),
+      roof: doc([{ seg: [[-0.5, 0], [8.5, 0]], color: "ink" }, { seg: [[-0.5, 2.7], [8.5, 2.7]], color: "ink" }, { seg: [[0, 0], [4, 2.7]], color: "amber", width: 3 }, { arc: [[8.5, 0], [0, 0], [4, 2.7]], label: "34°", color: "red", r: 0.9, lr: 0.4 }, { arc: [[0, 0], [4, 2.7], [-0.5, 2.7]], label: "p", color: "blue", r: 0.7, lr: 0.35 }, { arc: [[8.5, 2.7], [4, 2.7], [0, 0]], label: "q", color: "violet", r: 0.6, lr: 0.35 }, { text: "ridge beam", at: [6.6, 3.05], size: 12 }, { text: "floor joist", at: [6.6, 0.35], size: 12 }, { text: "rafter", at: [1.6, 1.6], size: 12, color: "amber" }], 300) }, lines: [
+    "Knowledge & Understanding",
+    "1. In the figure ℓ ∥ m. Find a, b and c, and name the rule you used for each. [[abc|Parallel lines for question 1]]",
+    "2. Two straight lines cross. One of the angles is 5 times its neighbour. Find all four angles.",
+    "3. Use the figure (ℓ ∥ m). For each pair, name the relationship and say whether the angles are equal or add to 180°: (a) ∠3 and ∠7 (b) ∠2 and ∠4 (c) ∠4 and ∠5. [[eight|Eight angles for question 3]]",
+    "Thinking",
+    String.raw`4. Co-interior angles formed by parallel lines measure \((5x+6)^\circ\) and \((2x+6)^\circ\). Find \(x\), both angles, and then all eight angles of the figure.`,
+    "5. ℓ ∥ m. A path leaves ℓ at 31°, bends once between the lines with a bend angle of 88°, and meets m. Find the angle it makes with m. Draw the construction line you use and give a reason for each step. [[bnd|Bent path for question 5]]",
+    "Communication",
+    "6. Explain why alternate angles between parallel lines are equal. Use only corresponding angles and vertically opposite angles in your explanation, and draw a labelled figure.",
+    "7. A classmate measures co-interior angles of 91° and 91° and says: “The lines look parallel in my drawing, so they are parallel.” Explain the error.",
+    "Application",
+    "8. Two pairs of straight, parallel roads cross to form a plot of land shaped like a parallelogram. One corner of the plot measures 74°. Find the other three corners and explain how you know.",
+    "9. In a roof frame the ridge beam is parallel to the floor joist. A rafter makes 34° with the floor joist. Find p and q in the diagram and name the rule for each. [[roof|Roof frame for question 9]]",
+    "10. Design task: draw a design (a window, a logo or a tiled floor) with at least two parallel lines and two transversals. Mark one angle with its size and find every other angle in the design, naming the rule for each.",
   ] },
 ];

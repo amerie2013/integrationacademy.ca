@@ -17,7 +17,7 @@ const DIR = path.resolve("scripts/mth1w-ch5/bank");
 const OUT = path.join(DIR, "out");
 const APPLY = process.argv.includes("--apply");
 let names = process.argv.slice(2).filter((a) => !a.startsWith("--"));
-if (process.argv.includes("--all")) names = ["5_1", "5_2", "5_3", "5_4", "5_5", "5_6", "5_7", "5_8"];
+if (process.argv.includes("--all")) names = ["5_1", "5_2", "5_3", "5_4", "5_5", "5_6", "5_7", "5_8", "5_9"];
 
 let bad = 0;
 const fail = (m) => { bad++; console.log("  FAIL:", m); };

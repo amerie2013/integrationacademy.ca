@@ -6,10 +6,12 @@ import { createClient } from "@supabase/supabase-js";
 import { readFileSync } from "fs";
 import crypto from "crypto";
 import { figDoc, rightTri, polygon, rect, prism, cylinder, cone, pyramid } from "./figs5.mjs";
+import { pl } from "./parallel.mjs";
 
 const T = {
   1: "5.1 Geometry & Measurement Through History", 2: "5.2 Designs with Circle & Triangle Properties", 3: "5.3 Units & Unit Conversion",
   4: "5.4 The Pythagorean Theorem", 5: "5.5 Changing Dimensions: Perimeter", 6: "5.6 Changing Dimensions: Area", 7: "5.7 Volume", 8: "5.8 Surface Area",
+  9: "5.9 Angles and Parallel Lines",
 };
 const W = (t, difficulty, points, prompt, feedback, fig) => ({ topic: T[t], difficulty, points, prompt, feedback, kind: "long_answer", answer: null, choices: null, fig });
 const P = (deg, r = 1) => [r * Math.cos((deg * Math.PI) / 180), r * Math.sin((deg * Math.PI) / 180)];
@@ -53,6 +55,13 @@ export const WRITTEN = [
   W(8, "hard", 5, String.raw`A square pyramid has base $10$ cm and height $12$ cm. (a) Find the slant height. (b) Find the surface area. (c) Find the volume. (d) A similar pyramid has every length doubled. Find its surface area and volume and explain the factors.`,
     String.raw`(a) $\sqrt{144+25}=13$ cm. (b) $100+260=360$ cm$^2$. (c) $400$ cm$^3$. (d) $1440$ cm$^2$ ($\times4=2^2$) and $3200$ cm$^3$ ($\times8=2^3$). [1, 1, 1, 2.]`,
     doc(pyramid(10, 12, { lb: "10 cm", lh: "12 cm", ls: "s" }), 220)),
+  W(9, "medium", 4, String.raw`In the figure $\ell\parallel m$. (a) Find $x$, $y$ and $z$, giving a reason for each. (b) A third line $n$ crosses the same transversal and makes a $72^\circ$ angle in the position corresponding to $x$. Is $n$ parallel to $\ell$? Explain.`,
+    String.raw`(a) $x=106^\circ$ (corresponding to the $106^\circ$ angle), $y=74^\circ$ (co-interior with $106^\circ$), $z=106^\circ$ (vertically opposite the $106^\circ$ angle). (b) No: if $n\parallel\ell$, the corresponding angle would be $106^\circ$, but it is $72^\circ$. [3 for (a), 1 for (b).]`,
+    doc(pl({ theta: 74, names: ["m", "ℓ"], ang: [["b", "ul", "106°"], ["t", "ul", "x", "blue"], ["t", "ll", "y", "violet"], ["b", "lr", "z", "green"]] }), 300)),
+  W(9, "hard", 5, String.raw`$\ell\parallel m$. Points $A$ and $B$ are on $m$ and $C$ is on $\ell$. $\angle CAB=(2x+6)^\circ$, $\angle ACB=(x+22)^\circ$, and $CB$ makes $(3x-4)^\circ$ with $\ell$ on the right of $C$. (a) Explain why $\angle ABC=(3x-4)^\circ$. (b) Find $x$ and the three angles of the triangle. (c) Use a line through $C$ parallel to $AB$ to explain why any triangle's angles add to $180^\circ$.`,
+    String.raw`(a) Alternate angles on transversal $CB$ with $\ell\parallel m$. (b) $6x+24=180$, $x=26$: $58^\circ$, $74^\circ$, $48^\circ$ (check $180$). (c) The angles at $C$ beside the triangle equal $\angle A$ and $\angle B$ (two Z shapes); with $\angle C$ they form a straight line, so the sum is $180^\circ$. [1, 2, 2.]`,
+    (() => { const R = (d) => (d * Math.PI) / 180, ta = Math.tan(R(58)), tb = Math.tan(R(74)), x = (3 * tb - 2 * ta) / (ta + tb), C = [x, (x + 2) * ta], A = [-2, 0], B = [3, 0];
+      return doc([{ seg: [[-3.4, C[1]], [4.4, C[1]]], color: "ink" }, { seg: [[-3.4, 0], [4.4, 0]], color: "ink" }, ...polygon([A, B, C], { names: ["A", "B", "C"], fill: "blue" }), { arc: [B, A, C], label: "2x + 6", color: "red", r: 0.55, lr: 0.5 }, { arc: [A, C, B], label: "x + 22", color: "violet", r: 0.45, lr: 0.55 }, { arc: [B, C, [4.4, C[1]]], label: "3x − 4", color: "red", r: 0.55, lr: 0.5 }, { text: "ℓ", at: [4.75, C[1]], bold: true }, { text: "m", at: [4.75, 0], bold: true }], 320); })()),
 ];
 
 function up(it, dy) {

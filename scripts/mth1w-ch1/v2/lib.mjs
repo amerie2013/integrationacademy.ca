@@ -68,11 +68,11 @@ export const fig = (svg, caption) => `<div style="text-align:center;margin:12px 
 const CH = `style="background-color:#fdf2f8;border-left:5px solid #be185d;padding:10px 14px;margin:12px 0;border-radius:6px;"`;
 
 /** Hard level: `items` = worked challenges [title, question, steps[], conclusion, figure?]; `qs` = 5 checked hard questions. */
-export function hard(items, qs) {
+export function hard(items, qs, blurb = "These go beyond the examples: several laws in one question, negative exponents everywhere, and answers you have to tidy up.") {
   if (qs.length !== 5) throw new Error(`hard(): need 5 hard practice questions, got ${qs.length}`);
   return [
     html(`<div class="lecture-box"><h2>🔴 Hard level</h2>
-  <p>These go beyond the examples: several laws in one question, negative exponents everywhere, and answers you have to tidy up. Try each one on paper before you open the solution.</p>
+  <p>${blurb} Try each one on paper before you open the solution.</p>
   ${items.map(([t, q, s, c, fig], i) => `<div class="challenge-box" ${CH}><h3>Challenge ${i + 1}: ${t}</h3><p>${q}</p>${fig ?? ""}<details><summary><strong>Show solution</strong></summary><div class="solution">${s.map((x, k) => `<div class="step"><strong>Step ${k + 1}:</strong> ${x}</div>`).join("")}<em>Conclusion: ${c} ✓</em></div></details></div>`).join("\n")}
 </div>`),
     widget("practice", { questions: qs, title: "Hard-level practice" }),

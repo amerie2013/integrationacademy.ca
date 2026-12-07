@@ -2,13 +2,17 @@
 //   node scripts/mth1w-ch5/asg/publish.mjs            -> check only
 //   node scripts/mth1w-ch5/asg/publish.mjs --preview  -> upload figures + write .lesson-preview/<assignmentId>.json (dev server only)
 //   node scripts/mth1w-ch5/asg/publish.mjs --apply    -> upload figures + update assignments.description (old text backed up)
+//   node scripts/mth1w-ch5/asg/publish.mjs --apply --only=5.9  -> just one assignment (inserted if new)
 // --apply needs the AssignmentBody figure support to be deployed first, or live pages show raw ![..](..) text.
 import { createRequire } from "module";
 import { createClient } from "@supabase/supabase-js";
 import fs from "fs";
 import path from "path";
 import crypto from "crypto";
-import { ASSIGNMENTS } from "./assignments.mjs";
+import { ASSIGNMENTS as ALL } from "./assignments.mjs";
+// --only=5.9 publishes just that assignment (without it every chapter 5 assignment is rewritten)
+const ONLY = (process.argv.find((a) => a.startsWith("--only=")) ?? "").slice(7);
+const ASSIGNMENTS = ONLY ? ALL.filter((a) => ONLY.split(",").includes(a.code)) : ALL;
 
 const katex = createRequire(import.meta.url)("katex");
 const PREVIEW = process.argv.includes("--preview"), APPLY = process.argv.includes("--apply");

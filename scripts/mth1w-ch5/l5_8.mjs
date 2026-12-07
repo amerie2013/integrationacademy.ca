@@ -129,6 +129,6 @@ export const blocks = () => [
       "Pyramid b² + 2bs; cone πr² + πrs; sphere 4πr².",
       "Slant height from Pythagoras; scaling by k multiplies SA by k².",
     ],
-    next: "5.9 reviews the whole chapter.",
+    next: "5.9 finds the angles formed when a line crosses two parallel lines.",
   }),
 ];

@@ -12,7 +12,7 @@ import { DensityZoom, LimitSteps } from "./Density";
 import { PatternRule, AlgebraTiles, DistributiveArea, BalanceSolver, EquationGraph, FormulaRearrange } from "./Algebra";
 import { CodeTracer } from "./CodeTracer";
 import { SlopeExplorer, RelationTypes, LinePair, TwoPointLine, InequalityRegion, MotionStory } from "./Lines";
-import { PiPolygon, TriangleAngles, CircleAngles, UnitLadder, Pythagoras, ScaleShape, RectOptimizer, SolidVolume, NetExplorer } from "./Measure";
+import { PiPolygon, TriangleAngles, CircleAngles, UnitLadder, Pythagoras, ScaleShape, RectOptimizer, SolidVolume, NetExplorer, ParallelAngles } from "./Measure";
 import { SamplingLab, MisleadingGraph, StatsExplorer, HistogramBins, ScatterFit, ModelFit } from "./Data";
 import { PlanCompare, InflationCalc, ValueTimeline, InterestGrowth, CreditPayoff, BudgetBuilder } from "./Finance";
 import { StandardForm, SystemGraph, SubstitutionStepper, EliminationLab, SystemStory } from "./Systems";
@@ -105,6 +105,7 @@ const REGISTRY: Record<string, ComponentType<any>> = {
   piPolygon: PiPolygon,
   triangleAngles: TriangleAngles,
   circleAngles: CircleAngles,
+  parallelAngles: ParallelAngles,
   unitLadder: UnitLadder,
   pythagoras: Pythagoras,
   scaleShape: ScaleShape,

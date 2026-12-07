@@ -593,3 +593,99 @@ export function NetExplorer({ init = "prism" as NetSolid }: { init?: NetSolid })
     </WidgetCard>
   );
 }
+
+/* ---------------------------------------------------------------- 5.9 angles and parallel lines */
+
+type Corner = "ur" | "ul" | "ll" | "lr";
+type PairKind = "X" | "F" | "Z" | "C";
+
+export function ParallelAngles() {
+  const [theta, setTheta] = useState(62);
+  const [kind, setKind] = useState<PairKind>("Z");
+  const [parallel, setParallel] = useState(true);
+  const t = useT();
+  const tilt = parallel ? 0 : 12; // the top line turns by this many degrees when "not parallel"
+  const d = 2.4, Q1: [number, number] = [0, 0], Q2: [number, number] = [d / Math.tan(rad(theta)), d];
+  // ray directions (degrees) at each crossing: along the line (east/west) and along the transversal (up/down)
+  const dirs = (top: boolean) => ({ E: top ? tilt : 0, W: (top ? tilt : 0) + 180, U: theta, D: theta + 180 });
+  const corner = (top: boolean, c: Corner) => {
+    const r = dirs(top);
+    return { ur: [r.E, r.U], ul: [r.U, r.W], ll: [r.W, r.D], lr: [r.D, r.E + 360] }[c] as [number, number];
+  };
+  const size = (top: boolean, c: Corner) => { const [a, b] = corner(top, c); return Math.round(b - a); };
+  // the highlighted pair for each kind: [top?, corner] twice
+  const PAIRS: Record<PairKind, [[boolean, Corner], [boolean, Corner]]> = {
+    X: [[false, "ur"], [false, "ll"]],
+    F: [[false, "ur"], [true, "ur"]],
+    Z: [[false, "ur"], [true, "ll"]],
+    C: [[false, "ur"], [true, "lr"]],
+  };
+  const [p1, p2] = PAIRS[kind];
+  const a1 = size(...p1), a2 = size(...p2);
+  const isPair = (top: boolean, c: Corner) => [p1, p2].some(([tp, cc]) => tp === top && cc === c);
+  const pt = (q: [number, number], deg: number, r: number): [number, number] => [q[0] + r * Math.cos(rad(deg)), q[1] + r * Math.sin(rad(deg))];
+  const L = 3.6;
+  const view = { xmin: (Q1[0] + Q2[0]) / 2 - L - 0.4, xmax: (Q1[0] + Q2[0]) / 2 + L + 0.4, ymin: -1.9, ymax: d + 1.9 };
+  const names: Record<PairKind, [string, string, string]> = {
+    X: [t("vertically opposite angles", "angles opposés par le sommet"), t("equal", "égaux"), "X"],
+    F: [t("corresponding angles", "angles correspondants"), t("equal", "égaux"), "F"],
+    Z: [t("alternate angles", "angles alternes-internes"), t("equal", "égaux"), "Z"],
+    C: [t("co-interior angles", "angles internes du même côté"), t("supplementary (add to 180°)", "supplémentaires (somme de 180°)"), "C"],
+  };
+  const holds = kind === "C" ? a1 + a2 === 180 : a1 === a2;
+  // thick "letter" behind the pair: both rays of each highlighted angle
+  const shapeSegs: [[number, number], [number, number]][] = [];
+  for (const [top, c] of [p1, p2]) {
+    const q = top ? Q2 : Q1, other = top ? Q1 : Q2;
+    for (const deg of corner(top, c)) {
+      const dd = ((deg % 360) + 360) % 360;
+      const towardOther = (!top && Math.abs(dd - theta) < 1e-6) || (top && Math.abs(dd - ((theta + 180) % 360)) < 1e-6);
+      shapeSegs.push([q, towardOther ? other : pt(q, deg, 1.8)]);
+    }
+  }
+  // both lines span the same x-range, centred between the two crossings
+  const cx = (Q1[0] + Q2[0]) / 2;
+  const lineEnds = (q: [number, number], ang: number): [[number, number], [number, number]] => {
+    const c = Math.cos(rad(ang)) || 1;
+    return [pt(q, ang + 180, (q[0] - (cx - L)) / c), pt(q, ang, (cx + L - q[0]) / c)];
+  };
+  const corners: Corner[] = ["ur", "ul", "ll", "lr"];
+  return (
+    <WidgetCard title={t("Angles and parallel lines", "Angles et droites parallèles")} subtitle={t("a transversal crosses two lines and makes eight angles; when the lines are parallel the F, Z and C patterns appear", "une sécante coupe deux droites et forme huit angles; quand les droites sont parallèles, les figures F, Z et C apparaissent")}>
+      <Row>
+        <Slider label={t("transversal angle", "angle de la sécante")} value={theta} min={30} max={150} onChange={setTheta} color={C.blue} format={(v) => `${v}°`} />
+      </Row>
+      <Row style={{ justifyContent: "center", flexWrap: "wrap" }}>
+        <Segmented label={t("pair", "paire")} options={[{ value: "X", label: t("X: vertically opposite", "X : opposés") }, { value: "F", label: t("F: corresponding", "F : correspondants") }, { value: "Z", label: t("Z: alternate", "Z : alternes") }, { value: "C", label: t("C: co-interior", "C : internes") }]} value={kind} onChange={setKind} />
+        <Segmented options={[{ value: 1, label: t("parallel", "parallèles") }, { value: 0, label: t("not parallel", "non parallèles") }]} value={parallel ? 1 : 0} onChange={(v) => setParallel(v === 1)} />
+      </Row>
+      <Canvas view={view} label={t("Two lines cut by a transversal with the eight angles marked", "Deux droites coupées par une sécante, avec les huit angles marqués")}>
+        {(X, Y, s) => (
+          <>
+            {shapeSegs.map(([A, B], i) => <line key={`s${i}`} x1={X(A[0])} y1={Y(A[1])} x2={X(B[0])} y2={Y(B[1])} stroke="#fcd34d" strokeWidth={11} strokeLinecap="round" />)}
+            {[lineEnds(Q1, 0), lineEnds(Q2, tilt)].map(([A, B], i) => <line key={`l${i}`} x1={X(A[0])} y1={Y(A[1])} x2={X(B[0])} y2={Y(B[1])} stroke={C.ink} strokeWidth={2.4} />)}
+            {(() => { const A = pt(Q1, theta + 180, 1.7), B = pt(Q2, theta, 1.7); return <line x1={X(A[0])} y1={Y(A[1])} x2={X(B[0])} y2={Y(B[1])} stroke={C.violet} strokeWidth={2.4} />; })()}
+            {parallel && [Q1, Q2].map((q, i) => { const m: [number, number] = [cx - L + 0.7, q[1]]; return <path key={`m${i}`} d={`M${X(m[0]) - 6},${Y(m[1]) - 6} L${X(m[0]) + 2},${Y(m[1])} L${X(m[0]) - 6},${Y(m[1]) + 6}`} fill="none" stroke={C.ink} strokeWidth={2} />; })}
+            {[false, true].flatMap((top) => corners.map((c) => {
+              const q = top ? Q2 : Q1, [g1, g2] = corner(top, c), on = isPair(top, c);
+              const lp = pt(q, (g1 + g2) / 2, on ? 1.0 : 0.85);
+              return (
+                <g key={`${top}${c}`}>
+                  <path d={arcPath(X, Y, s, q, on ? 0.55 : 0.4, rad(g1), rad(g2 - g1))} fill="none" stroke={on ? C.red : C.faint} strokeWidth={on ? 3 : 1.6} />
+                  <Lbl x={X(lp[0])} y={Y(lp[1]) + 5} color={on ? C.red : C.muted} size={on ? 15 : 12}>{size(top, c)}°</Lbl>
+                </g>
+              );
+            }))}
+          </>
+        )}
+      </Canvas>
+      <Readout tone={holds ? "green" : "amber"}>
+        <MathText html={kind === "X"
+          ? t(`The highlighted angles are <strong>vertically opposite</strong> (an X): \\(${a1}^\\circ=${a2}^\\circ\\). They are always equal, parallel lines or not, because each one is \\(180^\\circ\\) minus the same neighbour.`, `Les angles en surbrillance sont <strong>opposés par le sommet</strong> (un X) : \\(${a1}^\\circ=${a2}^\\circ\\). Ils sont toujours égaux, droites parallèles ou non, car chacun vaut \\(180^\\circ\\) moins le même angle voisin.`)
+          : parallel
+            ? t(`The highlighted angles are <strong>${names[kind][0]}</strong> (a ${names[kind][2]} shape): ${kind === "C" ? `\\(${a1}^\\circ+${a2}^\\circ=180^\\circ\\)` : `\\(${a1}^\\circ=${a2}^\\circ\\)`}. With parallel lines they are always ${names[kind][1]}.`, `Les angles en surbrillance sont des <strong>${names[kind][0]}</strong> (une figure ${names[kind][2]}) : ${kind === "C" ? `\\(${a1}^\\circ+${a2}^\\circ=180^\\circ\\)` : `\\(${a1}^\\circ=${a2}^\\circ\\)`}. Avec des droites parallèles, ils sont toujours ${names[kind][1]}.`)
+            : t(`The lines are <strong>not parallel</strong>, so the ${names[kind][2]} rule fails: ${kind === "C" ? `\\(${a1}^\\circ+${a2}^\\circ=${a1 + a2}^\\circ\\ne180^\\circ\\)` : `\\(${a1}^\\circ\\ne${a2}^\\circ\\)`}. The F, Z and C rules only work for parallel lines — and if the rule holds, the lines must be parallel.`, `Les droites <strong>ne sont pas parallèles</strong>, donc la règle ${names[kind][2]} ne fonctionne pas : ${kind === "C" ? `\\(${a1}^\\circ+${a2}^\\circ=${a1 + a2}^\\circ\\ne180^\\circ\\)` : `\\(${a1}^\\circ\\ne${a2}^\\circ\\)`}. Les règles F, Z et C ne valent que pour des droites parallèles — et si la règle est vérifiée, les droites sont parallèles.`)} />
+      </Readout>
+    </WidgetCard>
+  );
+}
