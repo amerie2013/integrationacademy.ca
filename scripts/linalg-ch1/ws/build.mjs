@@ -106,7 +106,11 @@ ${list(ordered.map((p) => p.q))}
 \end{recapbox}
 \begin{recapbox}{$\checkmark$\ Answer Key}
 ${list(ordered.map((p) => p.ans))}
-\end{recapbox}`;
+\end{recapbox}`; // Level 3 problems with `sol` also get a full worked solution
+  const sols = ordered.map((p, i) => (p.sol && p.level === 3 ? String.raw`\begin{example}{lv3}{Problem ${i + 1} --- full solution}
+${p.sol.map((s, k) => String.raw`\step{${k + 1}}{${clean(s)}}`).join("\n")}
+\par\nopagebreak\smallskip\noindent\textbf{Answer:} ${clean(p.ans)}\par
+\end{example}` : "")).filter(Boolean).join("\n");
 
   return PRE + String.raw`\fancyhead[R]{\footnotesize LINALG1 \textperiodcentered{} ${t.code}}
 \begin{document}
@@ -149,6 +153,10 @@ ${practice}
 \clearpage
 \sech{Question Recap \& Answer Key}
 ${key}
+${sols ? String.raw`\clearpage
+\sech{Level 3 --- Full Solutions}
+Every hard problem worked in full. Try each one first.
+${sols}` : ""}
 \end{document}
 `;
 }

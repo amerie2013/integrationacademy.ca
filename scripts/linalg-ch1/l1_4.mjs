@@ -2,6 +2,7 @@
 // geometric form u·v = ‖u‖‖v‖cos θ from the law of cosines, angles in Rⁿ, orthogonality, the Pythagorean theorem,
 // and the Cauchy–Schwarz and triangle inequalities with proofs.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem } from "./lib.mjs";
+import { H14 } from "./hard1.mjs";
 import { vfig, scene3, a3, seg3 } from "./vecfig.mjs";
 
 export const TITLE = "1.4 The Dot Product, Angles and Orthogonality";
@@ -108,16 +109,9 @@ export const blocks = () => [
     ["Proving Cauchy–Schwarz", S`Prove \(|\vec u\cdot\vec v|\le\|\vec u\|\,\|\vec v\|\).`,
       [S`If \(\vec v=\vec 0\) both sides are 0. Otherwise, for every real \(t\): \(0\le\|\vec u+t\vec v\|^2=\|\vec v\|^2t^2+2(\vec u\cdot\vec v)t+\|\vec u\|^2\).`, S`A quadratic in \(t\) that is never negative has at most one real root, so its discriminant is \(\le0\): \(4(\vec u\cdot\vec v)^2-4\|\vec v\|^2\|\vec u\|^2\le0\).`, S`So \((\vec u\cdot\vec v)^2\le\|\vec u\|^2\|\vec v\|^2\); take square roots.`, S`Equality means the quadratic has a root \(t_0\), i.e. \(\vec u+t_0\vec v=\vec 0\): one vector is a multiple of the other.`],
       S`\(|\vec u\cdot\vec v|\le\|\vec u\|\|\vec v\|\), so \(-1\le\frac{\vec u\cdot\vec v}{\|\vec u\|\|\vec v\|}\le1\) and angles in \(\mathbb R^n\) are well defined`],
-    ["Orthogonal to two vectors", S`Find every unit vector in \(\mathbb R^3\) orthogonal to both \((1,1,0)\) and \((0,1,1)\).`,
-      [S`Let \(\vec x=(a,b,c)\): \(a+b=0\) and \(b+c=0\).`, S`So \(a=-b\) and \(c=-b\): \(\vec x=b(-1,1,-1)\), all multiples of \((1,-1,1)\).`, S`\(\|(1,-1,1)\|=\sqrt3\); normalise and allow both directions.`],
-      S`\(\pm\frac{1}{\sqrt3}(1,-1,1)\) — the cross product in 1.5 produces such a vector directly`],
+    H14.item,
   ], [
-    q("hard", S`\(\|\vec u\|=3\), \(\|\vec v\|=5\) and \(\|\vec u-\vec v\|=7\). Find \(\vec u\cdot\vec v\).`, num(-7.5),
-      "Expand ‖u − v‖².", [S`\(49=9-2\,\vec u\cdot\vec v+25\).`], S`\(-7.5\)`),
-    q("hard", S`Find the angle (degrees, 1 decimal) between \((1,2,3,4)\) and \((4,3,2,1)\).`, num(48.2, 0.06),
-      "Both norms are √30.", [S`Dot product \(4+6+6+4=20\); \(\cos\theta=\frac{20}{30}\).`], S`\(48.2\)`),
-    q("hard", S`\(\|\vec u\|=3\), \(\|\vec v\|=4\), \(\|\vec u+\vec v\|=6\). Find \(\|\vec u-\vec v\|^2\).`, num(14),
-      "Add the expansions of ‖u + v‖² and ‖u − v‖².", [S`\(\|\vec u+\vec v\|^2+\|\vec u-\vec v\|^2=2\|\vec u\|^2+2\|\vec v\|^2=50\).`, S`\(50-36\).`], S`\(14\)`),
+    ...H14.qs,
   ]),
 
   wrapUp({

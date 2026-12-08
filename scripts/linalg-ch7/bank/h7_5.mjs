@@ -1,12 +1,11 @@
 // 7.5 Composition and Inverse Transformations — 20 hard questions
 import { S, F, M, col, mc, num, tf, ms, compQ, invMapQ } from "./gen7.mjs";
+import { X7 } from "./x7.mjs";
 
 export const TOPIC = "7.5 Composition and Inverse Transformations";
 export const Q = [
   compQ([[1, 2, 0], [0, 1, 3]], [[2, 1], [0, -1], [1, 1]], 1, 1, F.row([[[[1, 2, 0], [0, 1, 3]], { label: "B (2 × 3)" }], [[[2, 1], [0, -1], [1, 1]], { label: "A (3 × 2)" }]])),
-  compQ([[2, 1], [0, -1], [1, 1]], [[1, 2, 0], [0, 1, 3]], 2, 2),
   invMapQ([[1, 2, 0], [0, 1, 1], [1, 3, 2]], [3, 2, 6], 0, F.mat([[1, 2, 0], [0, 1, 1], [1, 3, 2]], { label: "A" })),
-  invMapQ([[1, 2, 0], [0, 1, 1], [1, 3, 2]], [3, 2, 6], 2),
   invMapQ([[2, 0, 1], [1, 1, 0], [0, 1, 1]], [3, 2, 2], 1),
   num(S`$(S\circ T)^{-1}$ where $T$ has matrix $${M([[1, 1], [0, 1]])}$ and $S$ has $${M([[2, 0], [0, 3]])}$: find its $(1,2)$ entry. (Decimal.)`, -0.3333, S`$A^{-1}B^{-1}=${M([[1, -1], [0, 1]])}${M([["\\tfrac12", 0], [0, "\\tfrac13"]])}=${M([["\\tfrac12", "-\\tfrac13"], [0, "\\tfrac13"]])}$.`, undefined, 0.001),
   num(S`$R_{45^\circ}FR_{-45^\circ}$ with $F=${M([[1, 0], [0, -1]])}$: find its $(2,1)$ entry.`, 1, S`$\tfrac12${M([[1, 1], [1, -1]])}${M([[1, 1], [-1, 1]])}=${M([[0, 1], [1, 0]])}$.`, F.sq([[0, 1], [1, 0]])),
@@ -21,6 +20,6 @@ export const Q = [
   tf("(S ∘ T)⁻¹ = S⁻¹ ∘ T⁻¹ for invertible maps.", false, "It is T⁻¹ ∘ S⁻¹."),
   num(S`$T$ projects onto the $x_1$-axis and $S$ rotates by $90^\circ$. Find the $(2,1)$ entry of $S\circ T$.`, 1, S`$${M([[0, -1], [1, 0]])}${M([[1, 0], [0, 0]])}=${M([[0, 0], [1, 0]])}$.`),
   num(S`For the same maps, find the $(1,2)$ entry of $T\circ S$.`, -1, S`$${M([[1, 0], [0, 0]])}${M([[0, -1], [1, 0]])}=${M([[0, -1], [0, 0]])}$.`),
-  invMapQ([[1, 1], [1, 2]], [0, 1], 1),
   num(S`$T$ is a rotation by $\theta$ with $T\circ T\circ T\circ T=$ identity and $T\ne$ identity, $T\circ T\ne$ identity. Find $\theta$ in $(0^\circ,180^\circ)$.`, 90, "Order 4: 360/4.", F.sq([[0, -1], [1, 0]])),
+  ...X7["7_5"],
 ];

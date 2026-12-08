@@ -4,6 +4,7 @@
 // (lessons, worksheets and bank use their own).
 import { F } from "../bank/gen7.mjs";
 import { am } from "../bank/la.mjs";
+import { X7A } from "./x7a.mjs";
 
 const S = String.raw;
 const M = (m) => am(m, false);
@@ -29,7 +30,7 @@ export const ASSIGNMENTS = [
     S`10. Find the image of the line \(\vec x=(0,1)+t(1,2)\) under \(${M([[1, 1], [3, -1]])}\) and of the line along \((1,-1)\) under \(${M([[2, 2], [1, 1]])}\).`,
     "Hard Level",
     S`11. Prove that if \(A\vec x=\vec b\) has two different solutions, then it has infinitely many, using \(T(\vec u)=T(\vec v)\).`,
-    S`12. Find a \(3\times3\) matrix whose range is the plane \(x_1+x_2+x_3=0\), and prove your answer.`,
+    X7A["7.1"],
   ] },
 
   { code: "7.2", title: "Assignment 7.2 — Linear Transformations", figs: {
@@ -73,7 +74,7 @@ export const ASSIGNMENTS = [
     S`10. Find the standard matrix of \(T(\vec x)=\vec x-2(\vec u\cdot\vec x)\vec u\) for \(\vec u=\tfrac1{\sqrt2}(1,1)\), and identify the map.`,
     "Hard Level",
     S`11. Prove that if \(T\) is linear and \(T(\vec u_j)=\vec w_j\) for a basis \(\vec u_1,\dots,\vec u_n\), then \(A=WU^{-1}\), and explain what goes wrong without a basis.`,
-    S`12. Find all \(2\times2\) matrices \(A\) with \(A(1,1)=(1,1)\) and \(A(1,-1)=(-1,1)\), and describe the map geometrically.`,
+    X7A["7.3"],
   ] },
 
   { code: "7.4", title: "Assignment 7.4 — Geometric Transformations of the Plane", figs: {
@@ -139,7 +140,7 @@ export const ASSIGNMENTS = [
     S`10. Find two different inputs with the same image under \(${M([[2, -1, 1], [4, -2, 2]])}\).`,
     "Hard Level",
     S`11. Prove that \(\ker T\) and \(\operatorname{range}T\) are subspaces, and that \(T\) is one-to-one exactly when \(\ker T=\{\vec 0\}\).`,
-    S`12. Prove that if \(T:\mathbb R^n\to\mathbb R^m\) is onto and \(S:\mathbb R^m\to\mathbb R^p\) is onto, then \(S\circ T\) is onto. Is the same true for one-to-one?`,
+    X7A["7.6"],
   ] },
 
   { code: "7.7", title: "Assignment 7.7 — The Matrix of a Transformation Relative to a Basis", figs: {

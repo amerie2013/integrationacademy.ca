@@ -5,6 +5,7 @@ import { gridT, svgT } from "./figT.mjs";
 import { S, def, thm, side } from "./wkit.mjs";
 import { linesSvg, planesSvg, stairSvg, matSvg, flowSvg } from "./fig2.mjs";
 import { sys, am, steps } from "../bank/la.mjs";
+import { L3P } from "./l3_2.mjs";
 
 const F = (svg, w = 5.2) => svgT(svg, w);
 const sysT = (rows, names) => S`\left\{${sys(rows, names)}\right.`;
@@ -203,24 +204,11 @@ const PROBLEMS = [
     sol: [S`Each pivot uses its own row, so $r=\operatorname{rank}A\le m<n$.`,
       S`Consistent means $\operatorname{rank}A=\operatorname{rank}[A\mid\vec b]$; the solutions then have $n-r\ge1$ free variables.`,
       S`Each value of a free variable gives a different solution, so there are infinitely many.`] },
-  { level: 3, space: 5, q: S`Give an example of a $3\times2$ system that is consistent and one that is inconsistent, and explain with ranks why a $3\times2$ system cannot be consistent for every $\vec b$.`, ans: S`e.g. $x_1=1,x_2=1,x_1+x_2=2$ (consistent) and $\dots=3$ (inconsistent); $\operatorname{rank}A\le2<3=m$`,
-    fig: gridT({ xmin: -1, xmax: 3, ymin: -1, ymax: 3 }),
-    sol: [...steps([[1, 0, 1], [0, 1, 1], [1, 1, 2]], [[S`Consistent example: $x_1=1$, $x_2=1$, $x_1+x_2=2$.`, ["R3-R1", "R3-R2"]]]).steps,
-      S`Zero last row: both ranks 2, solution $(1,1)$ --- three lines through one point.`,
-      ...steps([[1, 0, 1], [0, 1, 1], [1, 1, 3]], [[S`Inconsistent example: change the last constant to $3$.`, ["R3-R1", "R3-R2"]]]).steps.slice(1),
-      S`Row $0=1$: no solution. In general $\operatorname{rank}A\le2<3=m$, so the REF of $A$ always has a zero row, and a $\vec b$ that puts a nonzero constant there makes the system inconsistent.`] },
   { level: 3, space: 5, q: S`Show that $\operatorname{rank}A=\operatorname{rank}A'$ when $A'$ is obtained from $A$ by a row operation, and deduce that row-equivalent matrices have equal rank.`, ans: S`$A$ and $A'$ have the same RREF (row equivalence is transitive and the RREF is unique), hence the same number of pivots`,
     sol: [S`$A'\sim A$, and $A\sim R$ where $R$ is the RREF of $A$. By transitivity $A'\sim R$, so $R$ is also the RREF of $A'$ (the RREF is unique).`,
       S`The rank is the number of pivots of the RREF, so $\operatorname{rank}A'=\operatorname{rank}A$.`,
       S`Row-equivalent matrices are linked by a chain of single operations, each preserving the rank; hence they have equal rank.`] },
-  { level: 3, space: 5, q: S`A factory makes 3 products from 2 raw materials; making $x_j$ units of product $j$ uses $A\vec x$ units of materials, where $A=${am([[1, 2, 1], [2, 1, 3]], false)}$. Can every supply vector $\vec b\in\mathbb R^2$ be used up exactly (ignoring signs)? Describe the production plans that use exactly $\vec b=(8,7)$.`, ans: S`yes, $\operatorname{rank}A=2=m$; $(2,3,0)+t(-\tfrac53,\tfrac13,1)$ (meaningful for $0\le t\le\tfrac65$)`,
-    sol: [S`The rows $(1,2,1)$ and $(2,1,3)$ are not proportional, so $\operatorname{rank}A=2=m$: consistent for every $\vec b$.`,
-      ...steps([[1, 2, 1, 8], [2, 1, 3, 7]], [
-        [S`For $\vec b=(8,7)$: clear the $2$.`, ["R2-2R1"]],
-        [S`Make the pivot $1$.`, ["R2*-1/3"]],
-        [S`Clear above it.`, ["R1-2R2"]],
-      ]).steps,
-      S`$x_3=t$: $x_1=2-\tfrac53t$, $x_2=3+\tfrac13t$. Production amounts must be $\ge0$: $t\ge0$ and $2-\tfrac53t\ge0$, i.e. $0\le t\le\tfrac65$. Check $t=0$: $2+6=8$ \checkmark,\ $4+3=7$ \checkmark.`] },
+  ...L3P["2.5"],
 ];
 
 export const WS = {

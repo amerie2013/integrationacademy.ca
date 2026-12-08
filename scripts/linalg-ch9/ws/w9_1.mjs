@@ -6,6 +6,7 @@ import { rowPic, matPic } from "./fig3.mjs";
 import { planeFig, lineFig } from "./fig5.mjs";
 import { projLine } from "./fig9.mjs";
 import { am, steps } from "../bank/la.mjs";
+import { L3P } from "./l3_9.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -82,9 +83,7 @@ const PROBLEMS = [
   { level: 2, q: S`Split \(\vec y=(4,3)\) along \(\operatorname{span}\{(1,2)\}\).`, ans: S`\((2,4)+(2,-1)\)`, fig: projLine([1, 2], [4, 3], { w: 3.2 }) },
   { level: 3, space: 5, q: S`Prove \(W\cap W^\perp=\{\vec 0\}\).`, ans: S`\(\vec x\cdot\vec x=0\Rightarrow\vec x=\vec 0\)` },
   { level: 3, space: 5, q: S`Prove \((\operatorname{Col}A)^\perp=\operatorname{Nul}A^T\).`, ans: S`\(A^T\vec x=\vec 0\iff\) each column \(\perp\vec x\)` },
-  { level: 3, space: 5, q: S`Find a \(3\times3\) matrix \(A\) with \(\operatorname{Nul}A=\operatorname{span}\{(1,1,1)\}\) and explain why its rows must satisfy \(a_{i1}+a_{i2}+a_{i3}=0\).`, ans: S`e.g. \(${M([[1, -1, 0], [0, 1, -1], [1, 0, -1]])}\); rows \(\perp(1,1,1)\)`, fig: P(matPic([[1, -1, 0], [0, 1, -1], [1, 0, -1]], { label: "one answer" }), 2) },
-  { level: 3, space: 5, q: S`Show that if \(\vec u\perp\vec v\) then \(|\vec u+\vec v|^2=|\vec u|^2+|\vec v|^2\).`, ans: S`expand \((\vec u+\vec v)^T(\vec u+\vec v)\)` },
-  { level: 3, space: 5, q: S`\(W=\operatorname{span}\{(1,0,1),(1,1,0)\}\). Find \(W^\perp\) and check the dimension count.`, ans: S`\(\operatorname{span}\{(-1,1,1)\}\); \(2+1=3\)`, fig: planeFig([1, 0, 1], [1, 1, 0], { lu: "(1,0,1)", lv: "(1,1,0)", more: [[[-1, 1, 1], "normal", "green"]], w: 3.2 }) },
+  ...L3P["9.1"],
 ];
 
 export const WS = {

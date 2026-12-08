@@ -2,6 +2,7 @@
 // testing whether a point is on a line, converting a 2-D line, vector equations of planes (point + two
 // non-parallel directions, three points), testing membership, and how two lines in R³ can meet, be parallel or skew.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, vec, dir, cv } from "./lib.mjs";
+import { H12 } from "./hard1.mjs";
 import { vfig, scene3, a3, pt3, line3, patch3 } from "./vecfig.mjs";
 
 export const TITLE = "1.2 Lines and Planes in Rⁿ";
@@ -103,12 +104,7 @@ export const blocks = () => [
       [S`The plane contains \(P(1,0,2)\) and the direction \(\vec u=(2,1,-1)\).`, S`A second direction: \(\vec v=\overrightarrow{PQ}=(2,4,-2)\).`, S`\(\vec v\) is not a multiple of \(\vec u\) (compare the first two components: \(2/2\ne4/1\)), so \(Q\) is not on the line and the plane is determined.`],
       S`\(\vec x=(1,0,2)+s(2,1,-1)+t(2,4,-2)\)`],
   ], [
-    q("hard", S`Classify \(L_1:\ (0,1,1)+t(1,2,-1)\) and \(L_2:\ (3,0,4)+s(-2,-4,2)\).`, choice(["parallel, distinct", "the same line", "intersecting", "skew"], 0),
-      "Compare the directions, then test a point.", [S`\((-2,-4,2)=-2(1,2,-1)\): parallel.`, S`Is \((3,0,4)\) on \(L_1\)? \(t=3\) gives \((3,7,-2)\ne(3,0,4)\).`], "parallel, distinct"),
-    q("hard", S`\((k,7,-2)\) lies on the line through \((1,1,1)\) and \((2,3,0)\). Find \(k\).`, num(4),
-      "Use the 2nd component to find t.", [S`\(\vec d=(1,2,-1)\); \(1+2t=7\Rightarrow t=3\).`, S`Check: \(1-3=-2\) ✓. \(k=1+3\).`], S`\(4\)`),
-    q("hard", S`The lines \((1,0,3)+t(2,1,1)\) and \((5,3,c)+s(1,1,0)\) intersect. Find \(c\).`, num(4),
-      "Solve the first two components for t and s.", [S`\(1+2t=5+s\) and \(t=3+s\) give \(s=-2\), \(t=1\).`, S`Third: \(3+1=c\).`], S`\(4\)`),
+    ...H12.qs,
   ]),
 
   wrapUp({

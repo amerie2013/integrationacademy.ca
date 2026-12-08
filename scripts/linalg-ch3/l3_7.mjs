@@ -2,6 +2,7 @@
 // distributive laws, scalars, the identity, (AB)ᵀ = BᵀAᵀ, powers Aᵏ (diagonal and nilpotent examples), and the
 // algebra that fails: (A + B)² ≠ A² + 2AB + B², (AB)² ≠ A²B² in general.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, vec } from "./lib.mjs";
+import { H37 } from "./hard3.mjs";
 import { rowPic, patternPic } from "./ws/fig3.mjs";
 
 export const TITLE = "3.7 Properties of Matrix Multiplication and Powers";
@@ -105,16 +106,9 @@ export const blocks = () => [
     ["AᵀA is symmetric", S`Prove that \(A^TA\) is symmetric for every matrix \(A\), and that its diagonal entries are the squared lengths of the columns of \(A\).`,
       [S`\((A^TA)^T=A^T(A^T)^T=A^TA\) by the reversal law.`, S`\((A^TA)_{jj}=(\text{row } j\text{ of }A^T)\cdot(\text{column } j\text{ of }A)=\vec a_j\cdot\vec a_j=\|\vec a_j\|^2\).`],
       S`\(A^TA\) is symmetric with diagonal \(\|\vec a_1\|^2,\dots,\|\vec a_n\|^2\)`],
-    ["When does the binomial formula work?", S`Prove: \((A+B)^2=A^2+2AB+B^2\) if and only if \(AB=BA\). Then find \(A^{10}\) for \(A=${M([[1, 1], [0, 1]])}\) by writing \(A=I+N\).`,
-      [S`\((A+B)^2=A^2+AB+BA+B^2\), which equals \(A^2+2AB+B^2\) exactly when \(BA=AB\).`, S`\(A=I+N\) with \(N=${M([[0, 1], [0, 0]])}\), \(N^2=0\), and \(I\) commutes with \(N\).`, S`So \(A^{10}=(I+N)^{10}=I+10N+(\text{terms with }N^2)=I+10N=${M([[1, 10], [0, 1]])}\).`],
-      S`\(A^{10}=${M([[1, 10], [0, 1]])}\)`, nilFig],
+    H37.item,
   ], [
-    q("hard", S`For \(A=${M([[1, 2], [0, 1]])}\), find the \((1,2)\)-entry of \(A^5\).`, num(10),
-      "A = I + N with N² = 0.", [S`\(A^5=I+5N\), and \(N\) has \((1,2)\)-entry 2.`], S`\(10\)`),
-    q("hard", S`\(A\) is \(3\times2\). What size is \(A^TA\)?`, choice([S`\(2\times2\)`, S`\(3\times3\)`, S`\(3\times2\)`, S`\(2\times3\)`], 0),
-      "(2 × 3)(3 × 2).", [S`\(A^T\) is \(2\times3\).`], S`\(2\times2\)`),
-    q("hard", S`Find \((A^TA)_{11}\) for \(A=${M([[1, 2], [2, 0], [2, -1]])}\).`, num(9),
-      "Squared length of column 1.", [S`\(1+4+4\).`], S`\(9\)`),
+    ...H37.qs,
   ]),
 
   wrapUp({

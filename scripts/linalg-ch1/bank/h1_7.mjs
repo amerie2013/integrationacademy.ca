@@ -1,5 +1,6 @@
 // 1.7 Projections and Distances — 20 hard questions
 import { mc, num, tf } from "./kit.mjs";
+import { X1 } from "./x1.mjs";
 import { dot, norm, sub, sc, add, proj, cross } from "./la.mjs";
 import { vdoc, scene3, pt3, seg3, line3, patch3 } from "../vecfig.mjs";
 
@@ -13,8 +14,6 @@ export const Q = [
   num(S`Find the distance between the skew lines $(1,0,0)+t(1,1,1)$ and $(0,0,1)+s(1,-1,0)$ (3 decimals).`, skew([1, 0, 0], [1, 1, 1], [0, 0, 1], [1, -1, 0]), "n = (1, 1, −2); PQ = (−1, 0, 1).", null, 0.002),
   num(S`Reflect $(3,1,4)$ in the plane $x_1+x_2+x_3=2$. Give the third component.`, reflPl([3, 1, 4], [1, 1, 1], 2)[2], "Move twice the normal part: (n·q − d)/n·n = 2."),
   num(S`Reflect $(0,5,1)$ in the plane $2x_2-x_3=1$. Give the second component.`, reflPl([0, 5, 1], [0, 2, -1], 1)[1], "(n·q − d)/n·n = 8/5; subtract 2 · 8/5 · (0, 2, −1).", null, 0.001),
-  num(S`Find the first component of the point of $3x_1+4x_2=25$ closest to the origin.`, 3, "Along the normal: (25/25)(3, 4, 0)."),
-  num(S`Find the third component of the point of $x_1-2x_2+2x_3=18$ closest to the origin.`, 4, "(18/9)(1, −2, 2)."),
   num(S`What is the minimum of $\|\vec u-t\vec v\|$ over all $t$, for $\vec u=(3,4,0)$ and $\vec v=(1,0,0)$?`, 4, "‖perp_v u‖ = ‖(0, 4, 0)‖."),
   num(S`For $\vec u=(2,1,2)$ and $\vec v=(1,1,0)$, which $t$ minimises $\|\vec u-t\vec v\|$?`, 1.5, "t = u·v / v·v = 3/2.", null, 0.001),
   num(S`The plane through $O$ is spanned by the orthogonal vectors $(1,0,1)$ and $(1,0,-1)$. Project $\vec x=(2,7,4)$ onto it and give the second component.`, add(proj([2, 7, 4], [1, 0, 1]), proj([2, 7, 4], [1, 0, -1]))[1], "The plane is x₂ = 0, so the projection is (2, 0, 4)."),
@@ -31,5 +30,5 @@ export const Q = [
   num(S`The sun's rays are vertical. A rod from $(0,0,0)$ to $(3,4,5)$ casts a shadow on the floor $x_3=0$. Find the shadow's length.`, 5, "Projection onto the floor: (3, 4, 0)."),
   num(S`Find the distance from $(1,1,1)$ to the plane $\vec x=s(1,0,0)+t(0,1,1)$ through the origin (3 decimals).`, Math.abs(dot([1, 1, 1], cross([1, 0, 0], [0, 1, 1]))) / norm(cross([1, 0, 0], [0, 1, 1])), "n = (0, −1, 1); n · q = 0, so the point is ON the plane.", null, 0.002),
   tf(S`If $\operatorname{proj}_{\vec v}\vec u=\vec 0$ with $\vec u\ne\vec 0$, then $\vec u\perp\vec v$.`, true, "The projection is zero exactly when u · v = 0."),
-  num(S`Find the distance from $(2,3,6)$ to the line $\vec x=t(2,3,6)$.`, 0, "The point is on the line (t = 1)."),
+  ...X1["1_7"],
 ];

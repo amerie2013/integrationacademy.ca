@@ -2,6 +2,7 @@
 // in y = ±x, in any line through 0), projections onto a line (uuᵀ), dilations and shears; each found column by
 // column from T(e₁), T(e₂) and applied in matrix form, with the reflection written as R = 2P − I.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H74 } from "./hard7.mjs";
 import { sqMap, shapeMap, ptMap } from "./ws/fig7.mjs";
 import { vecs2 } from "./ws/fig5.mjs";
 
@@ -121,12 +122,7 @@ export const blocks = () => [
         S`So \(R_{30^\circ}^{\,3}=R_{90^\circ}=${M([[0, -1], [1, 0]])}\).`],
       S`\(R_\alpha R_\beta=R_{\alpha+\beta}\); \(R_{30^\circ}^3=${M([[0, -1], [1, 0]])}\)`],
   ], [
-    q("hard", S`Find the \((1,2)\) entry of the projection matrix onto the line \(x_2=x_1\). (Decimal.)`, num(0.5),
-      "u = (1, 1)/√2.", [S`\(P=\tfrac12${M([[1, 1], [1, 1]])}\).`], S`\(0.5\)`),
-    q("hard", S`Reflect \((5,0)\) in the line \(x_2=2x_1\). Give the first entry.`, num(-3),
-      "R = (1/5)[−3 4; 4 3].", [S`\(\tfrac15${M([[-3, 4], [4, 3]])}${cv(5, 0)}=${cv(-3, 4)}\).`], S`\(-3\)`),
-    q("hard", S`For a projection matrix \(P\) onto a line, \(P^2=\)`, choice([S`\(P\)`, S`\(I\)`, S`\(0\)`, S`\(2P\)`], 0),
-      "Projecting twice changes nothing.", [S`\((\vec u\vec u^T)(\vec u\vec u^T)=\vec u(\vec u^T\vec u)\vec u^T=\vec u\vec u^T\).`], S`\(P\)`),
+    ...H74.qs,
   ]),
 
   wrapUp({

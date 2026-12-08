@@ -2,6 +2,7 @@
 // lower triangular matrices (aᵢⱼ = 0 for i > j, resp. i < j), how they behave under addition, scaling and the
 // transpose, triangular forms from row reduction, and the trace.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, sfig, steps } from "./lib.mjs";
+import { H33 } from "./hard3.mjs";
 import { rowPic, patternPic } from "./ws/fig3.mjs";
 
 export const TITLE = "3.3 Triangular, Diagonal and Other Special Matrices";
@@ -109,12 +110,7 @@ export const blocks = () => [
       [S`Skew-symmetric: \(a_{ii}=-a_{ii}\), so each \(a_{ii}=0\) and the trace is 0.`, S`\(A-A^T\) is skew-symmetric (\((A-A^T)^T=A^T-A\)), so its trace is 0. Or directly: \(\operatorname{tr}A-\operatorname{tr}A^T=0\).`],
       S`both traces are 0`],
   ], [
-    q("hard", S`\(A\) is \(3\times3\) upper triangular and \(B=A^T\). How many entries of \(A+B\) are forced to equal \(2a_{ii}\) for some \(i\)?`, num(3),
-      "The diagonal.", [S`Only diagonal entries combine \(a_{ii}+a_{ii}\); off-diagonal ones combine an entry with 0.`], S`\(3\)`),
-    q("hard", S`\(\operatorname{tr}A=4\), \(\operatorname{tr}B=1\) (both \(2\times2\)). Find \(\operatorname{tr}(3A^T-2B+I)\).`, num(12),
-      "Linearity.", [S`\(3(4)-2(1)+2\).`], S`\(12\)`),
-    q("hard", S`For which \(k\) is \(${M([[1, "k^2-4"], ["k-2", 3]])}\) diagonal?`, num(2),
-      "Both off-diagonal entries 0.", [S`\(k-2=0\) and \(k^2-4=0\): \(k=2\).`], S`\(2\)`),
+    ...H33.qs,
   ]),
 
   wrapUp({

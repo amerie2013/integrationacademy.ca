@@ -2,6 +2,7 @@
 // matrices, the sum and scalar multiple (entry by entry, same size only), linear combinations of matrices, and the
 // algebraic properties that make matrices behave like vectors.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, sfig } from "./lib.mjs";
+import { H31 } from "./hard3.mjs";
 import { matPic, rowPic } from "./ws/fig3.mjs";
 
 export const TITLE = "3.1 Matrices, Addition and Scalar Multiplication";
@@ -108,12 +109,7 @@ export const blocks = () => [
       [S`Both sides are \(m\times n\). Compare the \((i,j)\)-entries.`, S`\(((k+l)A)_{ij}=(k+l)a_{ij}=ka_{ij}+la_{ij}\) (distributive law for numbers).`, S`\((kA+lA)_{ij}=(kA)_{ij}+(lA)_{ij}=ka_{ij}+la_{ij}\). The entries agree for every \(i,j\).`],
       S`\((k+l)A=kA+lA\)`],
   ], [
-    q("hard", S`Solve \(3X-A=2X+B\) for \(X\) when \(A=${M([[1, 2], [3, 4]])}\), \(B=${M([[0, 1], [1, 0]])}\). Give the \((2,1)\)-entry of \(X\).`, num(4),
-      "X = A + B.", [S`Subtract \(2X\) and add \(A\): \(X=A+B=${M([[1, 3], [4, 4]])}\).`], S`\(4\)`),
-    q("hard", S`For which \(t\) is \(${M([["t^2", 1], [0, "t"]])}=${M([[4, 1], [0, -2]])}\)?`, num(-2),
-      "Both entries with t must match.", [S`\(t^2=4\) and \(t=-2\): only \(t=-2\).`], S`\(-2\)`),
-    q("hard", S`How many entries does a \(5\times7\) matrix have?`, num(35),
-      "rows × columns.", [S`\(5\cdot7\).`], S`\(35\)`),
+    ...H31.qs,
   ]),
 
   wrapUp({

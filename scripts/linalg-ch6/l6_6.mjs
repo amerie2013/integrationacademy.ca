@@ -1,6 +1,7 @@
 // LINALG1 6.6 — Properties of Determinants: how the three row operations change det, computing det by row
 // reduction, det A ≠ 0 ⇔ invertible, det(AB) = det A det B, det Aᵀ = det A, det A⁻¹ = 1/det A, det(kA) = kⁿ det A.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, sfig, steps } from "./lib.mjs";
+import { H66 } from "./hard6.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 import { vecs2 } from "./ws/fig5.mjs";
 
@@ -120,18 +121,9 @@ export const blocks = () => [
       ], { bar: false, intro: "Start with the matrix" }).steps,
         S`Only replacements: \(\det=1\cdot1\cdot6=6\).`, S`Formula: \((2-1)(4-1)(4-2)=1\cdot3\cdot2=6\) ✓. The matrix is invertible because \(1,2,4\) are distinct.`],
       S`\(6\)`],
-    ["Orthogonal-type matrices", S`Show that if \(Q^TQ=I\) then \(\det Q=\pm1\), and check it for \(Q=\tfrac15${M([[3, -4], [4, 3]])}\).`,
-      [S`\(1=\det I=\det(Q^TQ)=\det Q^T\det Q=(\det Q)^2\), so \(\det Q=\pm1\).`,
-        S`\[Q^TQ=\tfrac1{25}${M([[3, 4], [-4, 3]])}${M([[3, -4], [4, 3]])}=\tfrac1{25}${M([["9+16", "-12+12"], ["-12+12", "16+9"]])}=I.\]`,
-        S`\(\det Q=\tfrac1{25}(3\cdot3-(-4)\cdot4)=\tfrac{25}{25}=1\) ✓ (the factor \(\tfrac15\) scales both rows, giving \(\tfrac1{25}\)).`],
-      S`\(\det Q=\pm1\); here \(\det Q=1\)`],
+    H66.item,
   ], [
-    q("hard", S`\(\det${M([[2, 4, 6], [1, 5, 3], [0, 1, 2]])}=\)?`, num(12),
-      "Factor 2 from row 1, then reduce.", [S`\(2\det${M([[1, 2, 3], [1, 5, 3], [0, 1, 2]])}\); \(R_2-R_1=(0,3,0)\); then \(\det=1\cdot(3\cdot2-0\cdot1)=6\).`], S`\(12\)`),
-    q("hard", S`\(A\) is \(3\times3\), \(\det A=2\). \(\det(3A^{-1}A^T)=\)?`, num(27),
-      "3³ · (1/2) · 2.", [S`\(27\cdot\tfrac12\cdot2\).`], S`\(27\)`),
-    q("hard", S`\(A^2=A\) and \(A\) is invertible. \(\det A=\)?`, num(1),
-      "(det A)² = det A and det A ≠ 0.", [S`\(\det A(\det A-1)=0\), \(\det A\ne0\).`], S`\(1\)`),
+    ...H66.qs,
   ]),
 
   wrapUp({

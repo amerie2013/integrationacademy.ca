@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_3.mjs";
 import { rowPic, patternPic } from "./fig3.mjs";
 import { am } from "../bank/la.mjs";
 
@@ -89,10 +90,9 @@ const PROBLEMS = [
   { level: 2, q: S`Compute \(D^{10}\) for \(D=\operatorname{diag}(1,-1,2)\).`, ans: S`\(\operatorname{diag}(1,1,1024)\)` },
   { level: 2, q: S`Expand \((A-B)^2\) correctly. When does it equal \(A^2-2AB+B^2\)?`, ans: S`\(A^2-AB-BA+B^2\); when \(AB=BA\)`, fig: P(rowPic([[[["*", "*"], ["*", "*"]], { label: "A − B" }], [[["*", "*"], ["*", "*"]], { label: "A − B" }]]), 2.8) },
   { level: 3, space: 5, q: S`Prove that \(AA^T\) is symmetric for every \(A\).`, ans: S`\((AA^T)^T=(A^T)^TA^T=AA^T\)` },
-  { level: 3, space: 5, q: S`Find \(R^2\), \(R^3\), \(R^4\) for \(R=${M([[0, -1], [1, 0]])}\) and deduce \(R^{2026}\).`, ans: S`\(-I\), \(-R\), \(I\); \(R^{2026}=R^2=-I\)`, fig: P(rowPic([[[[0, -1], [1, 0]], { label: "R" }]]), 1.6) },
   { level: 3, space: 5, q: S`Prove: if \(A^2=A\), then \((I-A)^2=I-A\).`, ans: S`\(I-2A+A^2=I-2A+A=I-A\)` },
   { level: 3, space: 5, q: S`Prove: if \(N^3=0\), then \((I-N)(I+N+N^2)=I\).`, ans: S`\(I+N+N^2-N-N^2-N^3=I-N^3=I\)` },
-  { level: 3, space: 5, q: S`Show that if \(A\) is symmetric, then so is \(A^k\) for every \(k\ge1\).`, ans: S`\((A^k)^T=(A^T)^k=A^k\), by the reverse-order rule with equal factors` },
+  ...L3P["3.7"],
 ];
 
 export const WS = {

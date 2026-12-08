@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_4.mjs";
 import { vecs2, planeFig, vecs3 } from "./fig5.mjs";
 import { rowPic } from "./fig3.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -100,10 +101,9 @@ const PROBLEMS = [
   { level: 2, q: S`Test \((1,0,0,1)\), \((0,1,1,0)\), \((1,1,0,0)\).`, ans: S`independent (three pivots)` },
   { level: 2, q: S`Find a dependence relation among \((1,2)\), \((2,1)\), \((4,5)\).`, ans: S`\(2\vec v_1+\vec v_2-\vec v_3=\vec 0\)` },
   { level: 2, q: S`For which \(k\) is \(\{(2,k),(4,6)\}\) dependent?`, ans: S`\(k=3\)` },
-  { level: 3, space: 5, q: S`For which \(h\) is \(\{(1,h,2),(0,1,1),(1,0,h)\}\) dependent?`, ans: S`\(h=1\) (last pivot \(2h-2\))` },
   { level: 3, space: 5, q: S`Prove that any set of vectors containing \(\vec 0\) is linearly dependent.`, ans: S`weight 1 on \(\vec 0\), 0 on the others` },
   { level: 3, space: 5, q: S`\(\{\vec u,\vec v\}\) is independent but \(\{\vec u,\vec v,\vec w\}\) is dependent. Prove \(\vec w\in\operatorname{Span}\{\vec u,\vec v\}\).`, ans: S`in a relation the coefficient of \(\vec w\) is nonzero; solve for \(\vec w\)`, fig: planeFig([1, 0, 1], [0, 1, 1], { lu: "u", lv: "v", more: [[[1, 1, 2], "w", "green"]] }) },
-  { level: 3, space: 5, q: S`\(\{\vec u,\vec v,\vec w\}\) is independent. Prove \(\{\vec u,\ \vec u+\vec v,\ \vec u+\vec v+\vec w\}\) is independent.`, ans: S`\((a+b+c)\vec u+(b+c)\vec v+c\vec w=\vec 0\) forces \(c=b=a=0\)` },
+  ...L3P["4.3"],
   { level: 3, space: 5, q: S`Give three dependent vectors in \(\mathbb R^3\), no two parallel, with a relation.`, ans: S`e.g. \((1,0,0),(0,1,0),(1,1,0)\): \(\vec v_1+\vec v_2-\vec v_3=\vec 0\)`, fig: vecs3([[[1, 0, 0], "(1, 0, 0)"], [[0, 1, 0], "(0, 1, 0)"], [[1, 1, 0], "(1, 1, 0)"]], { len: 1.8 }) },
 ];
 

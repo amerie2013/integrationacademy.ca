@@ -5,6 +5,7 @@ import { S, def, thm } from "./wkit.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { eigLines } from "./fig8.mjs";
 import { am } from "../bank/la.mjs";
+import { L3P } from "./l3_8.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -79,9 +80,7 @@ const PROBLEMS = [
   { level: 2, q: S`Is \(${M([[1, 0, 0], [0, 2, 0], [3, 0, 1]])}\) diagonalisable?`, ans: S`no (\(\dim E_1=1\))`, fig: P(matPic([[0, 0, 0], [0, 1, 0], [3, 0, 0]], { label: "A − I" }), 2) },
   { level: 2, q: S`Find \(A\) with eigenvectors \((1,0)\), \((1,1)\) and eigenvalues \(2\), \(5\).`, ans: S`\(${M([[2, 3], [0, 5]])}\)` },
   { level: 3, space: 5, q: S`Prove: if \(A\) is diagonalisable and invertible, then \(A^{-1}\) is diagonalisable.`, ans: S`\(A^{-1}=PD^{-1}P^{-1}\)` },
-  { level: 3, space: 5, q: S`Show that \(${M([[1, "a"], [0, 2]])}\) is diagonalisable for every \(a\).`, ans: S`distinct eigenvalues 1, 2` },
-  { level: 3, space: 5, q: S`For which \(a\) is \(${M([[2, "a"], [0, 2]])}\) diagonalisable?`, ans: S`only \(a=0\)` },
-  { level: 3, space: 5, q: S`\(A\) is \(3\times3\) with eigenvalues \(1,2,2\) and \(\operatorname{rank}(A-2I)=1\). Is \(A\) diagonalisable? Explain.`, ans: S`yes: \(\dim E_2=2\), \(\dim E_1=1\)`, fig: P(matPic([["1 + 2 = 3"]], { label: "eigenvector count" }), 1.6) },
+  ...L3P["8.4"],
   { level: 3, space: 5, q: S`Prove that a diagonalisable \(A\) with only eigenvalue \(\lambda\) equals \(\lambda I\).`, ans: S`\(A=P(\lambda I)P^{-1}=\lambda I\)` },
 ];
 

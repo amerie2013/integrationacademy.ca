@@ -5,6 +5,7 @@ import { gridT, svgT } from "./figT.mjs";
 import { S, VF, def, thm, side } from "./wkit.mjs";
 import { linesSvg, planesSvg, stairSvg } from "./fig2.mjs";
 import { sys, am, steps } from "../bank/la.mjs";
+import { L3P } from "./l3_2.mjs";
 import { scene3, a3, pt3, line3, patch3 } from "../vecfig.mjs";
 
 const F = (svg, w = 5.2) => svgT(svg, w);
@@ -187,13 +188,7 @@ const PROBLEMS = [
   { level: 3, space: 5, q: S`Prove that the solution set of $A\vec x=\vec 0$ contains $\vec 0$ and is closed under addition and scalar multiplication, and that for $\vec b\ne\vec 0$ the solution set of $A\vec x=\vec b$ has none of these properties.`, ans: S`closure: linearity of each equation; for $\vec b\ne\vec 0$: $\vec 0$ fails, and sums or multiples give $2b_i$ or $cb_i$`,
     sol: [S`$A\vec 0=\vec 0$. If $A\vec u=\vec 0$ and $A\vec v=\vec 0$, then $A(\vec u+\vec v)=\vec 0+\vec 0=\vec 0$ and $A(c\vec u)=c\vec 0=\vec 0$.`,
       S`If $\vec b\ne\vec 0$: $A\vec 0=\vec 0\ne\vec b$, so $\vec 0$ is not a solution. If $A\vec u=A\vec v=\vec b$ then $A(\vec u+\vec v)=2\vec b\ne\vec b$, and $A(c\vec u)=c\vec b\ne\vec b$ for $c\ne1$.`] },
-  { level: 3, space: 5, q: S`Find a homogeneous system (one equation) whose solution set is the span of $(1,0,2)$ and $(0,1,-1)$.`, ans: S`$-2x_1+x_2+x_3=0$ (normal $(1,0,2)\times(0,1,-1)$)`,
-    sol: [S`We need $a x_1+bx_2+cx_3=0$ satisfied by both vectors: $a+2c=0$ and $b-c=0$. This is a homogeneous system for $(a,b,c)$: \[${am([[1, 0, 2, 0], [0, 1, -1, 0]])}\]`,
-      S`It is in RREF; $c=t$: $a=-2t$, $b=t$. Take $t=1$: $-2x_1+x_2+x_3=0$.`,
-      S`Check: $-2+0+2=0$ \checkmark,\ $0+1-1=0$ \checkmark. One equation in $\mathbb R^3$ has 2 free variables, so its solution set is exactly this plane.`] },
-  { level: 3, space: 5, q: S`$A\vec u=\vec b$ and $A\vec v=\vec c$. What do $\vec u+\vec v$, $2\vec u-3\vec v$ and $\vec u-\vec v$ solve? When is $\vec u-\vec v$ a homogeneous solution?`, ans: S`$\vec b+\vec c$; $2\vec b-3\vec c$; $\vec b-\vec c$, homogeneous exactly when $\vec b=\vec c$`,
-    sol: [S`By linearity $A(\vec u+\vec v)=\vec b+\vec c$, $A(2\vec u-3\vec v)=2\vec b-3\vec c$, $A(\vec u-\vec v)=\vec b-\vec c$.`,
-      S`$\vec u-\vec v$ is homogeneous exactly when $\vec b-\vec c=\vec 0$, i.e. $\vec b=\vec c$.`] },
+  ...L3P["2.6"],
   { level: 3, space: 5, q: S`In the closed network shown no traffic enters or leaves. Write the node equations (in = out) and find all possible flows. Which flows must be equal?`, ans: S`$x_1=x_2=s$, $x_5=t$, $x_3=x_4=s+t$: $s(1,1,1,1,0)+t(0,0,1,1,1)$; $x_1=x_2$ and $x_3=x_4$`, fig: NET,
     sol: [S`Node equations (in $=$ out): $A$: $x_4=x_1+x_5$; $B$: $x_1=x_2$; $C$: $x_2+x_5=x_3$; $D$: $x_3=x_4$. Move everything to the left.`,
       ...steps([[1, 0, 0, -1, 1, 0], [1, -1, 0, 0, 0, 0], [0, 1, -1, 0, 1, 0], [0, 0, 1, -1, 0, 0]], [

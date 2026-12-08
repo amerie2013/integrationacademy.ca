@@ -4,6 +4,7 @@
 // (lessons, worksheets and bank use their own).
 import { F } from "../bank/gen8.mjs";
 import { am } from "../bank/la.mjs";
+import { X8A } from "./x8a.mjs";
 
 const S = String.raw;
 const M = (m) => am(m, false);
@@ -28,7 +29,7 @@ export const ASSIGNMENTS = [
     S`10. Show that every row of \(${M([[0.2, 0.5, 0.3], [0.1, 0.6, 0.3], [0.4, 0.4, 0.2]])}\) sums to 1, and find an eigenvector with eigenvalue 1.`,
     "Hard Level",
     S`11. Prove that if \(A\vec x=\lambda\vec x\), then \(p(A)\vec x=p(\lambda)\vec x\) for every polynomial \(p\).`,
-    S`12. Prove that \(A\) and \(B^{-1}AB\) have the same eigenvalues, and describe how their eigenvectors are related.`,
+    X8A["8.1"],
   ] },
 
   { code: "8.2", title: "Assignment 8.2 — The Characteristic Equation", figs: {
@@ -50,7 +51,7 @@ export const ASSIGNMENTS = [
     S`10. Show that \(${M([[1, 2], [3, 4]])}\) and its transpose have the same characteristic polynomial.`,
     "Hard Level",
     S`11. Prove that the constant term of \(\det(A-\lambda I)\) is \(\det A\) and that the coefficient of \(\lambda^{n-1}\) is \((-1)^{n-1}\operatorname{tr}A\).`,
-    S`12. Find a \(3\times3\) matrix with characteristic polynomial \(-(\lambda-1)(\lambda-2)(\lambda-3)\) that is not triangular.`,
+    X8A["8.2"],
   ] },
 
   { code: "8.3", title: "Assignment 8.3 — Eigenspaces and Multiplicity", figs: {
@@ -72,7 +73,7 @@ export const ASSIGNMENTS = [
     S`10. Find an eigenbasis of \(${M([[0, 0, 1], [0, 1, 0], [1, 0, 0]])}\).`,
     "Hard Level",
     S`11. Prove that \(\dim E_\lambda\le\) algebraic multiplicity.`,
-    S`12. Prove that if \(A\) is \(n\times n\) with exactly one eigenvalue \(\lambda\) and \(\dim E_\lambda=n\), then \(A=\lambda I\).`,
+    X8A["8.3"],
   ] },
 
   { code: "8.4", title: "Assignment 8.4 — Diagonalisation", figs: {
@@ -94,7 +95,7 @@ export const ASSIGNMENTS = [
     S`10. Two matrices \(A=PD_1P^{-1}\), \(B=PD_2P^{-1}\) share \(P\). Show \(AB=BA\) and compute \(AB\) for \(P=${M([[1, 1], [0, 1]])}\), \(D_1=\operatorname{diag}(2,3)\), \(D_2=\operatorname{diag}(1,-1)\).`,
     "Hard Level",
     S`11. Prove that if \(A\) is diagonalisable then so is \(A^T\), and relate their eigenvectors.`,
-    S`12. Show that \(${M([[0, 1], [0, 0]])}\) is not diagonalisable, and prove that a nonzero matrix \(N\) with \(N^2=0\) never is.`,
+    X8A["8.4"],
   ] },
 
   { code: "8.5", title: "Assignment 8.5 — Powers and Dynamical Systems", figs: {
@@ -116,7 +117,7 @@ export const ASSIGNMENTS = [
     S`10. Customers switch between three plans with matrix \(${M([["0.8", "0.1", "0.1"], ["0.1", "0.8", "0.1"], ["0.1", "0.1", "0.8"]])}\). Find the steady state.`,
     "Hard Level",
     S`11. Compute \(A^k\) for \(A=${M([[2, 1], [0, 2]])}\) (not diagonalisable) and explain why diagonalisation fails here.`,
-    S`12. Prove that if all eigenvalues of a diagonalisable \(A\) have \(|\lambda|<1\), then \(A^k\to0\).`,
+    X8A["8.5"],
   ] },
 
   { code: "8.6", title: "Assignment 8.6 — Complex Eigenvalues", figs: {
@@ -160,6 +161,6 @@ export const ASSIGNMENTS = [
     S`10. Find the maximum and minimum of \(x_1^2+4x_1x_2+x_2^2\) on the unit circle and where they occur.`,
     "Hard Level",
     S`11. Prove that every eigenvalue of a real symmetric matrix is real.`,
-    S`12. Prove that a symmetric matrix with all eigenvalues positive satisfies \(\vec x^TA\vec x>0\) for all \(\vec x\ne\vec 0\).`,
+    X8A["8.7"],
   ] },
 ];

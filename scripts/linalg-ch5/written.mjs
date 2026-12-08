@@ -8,6 +8,7 @@ import { readFileSync } from "fs";
 import crypto from "crypto";
 import { F } from "./bank/gen5.mjs";
 import { am, solves, stepsLine } from "./bank/la.mjs";
+import { WX } from "./written5x.mjs";
 
 const T = {
   1: "5.1 Subspaces and the Subspace Test", 2: "5.2 Spans and Solution Sets as Subspaces", 3: "5.3 Bases of a Subspace", 4: "5.4 Dimension",
@@ -74,6 +75,7 @@ export const WRITTEN = [
   W(7, "hard", 5, S`Let $A=${am([[1, 2, 1], [2, "k", 2], [1, 2, "k"]], false)}$. (a) Reduce $A$ with $k$ kept as a letter. (b) Find the rank and nullity for every $k$. (c) For which $k$ is $A\vec x=\vec b$ uniquely solvable for every $\vec b$? (d) Prove the rank–nullity theorem.`,
     S`(a) $R_2\to R_2-2R_1$, $R_3\to R_3-R_1$: $${am([[1, 2, 1], [0, "k-4", 0], [0, 0, "k-1"]], false)}$. (b) $k\ne1,4$: rank 3, nullity 0. $k=4$ or $k=1$: rank 2, nullity 1. (c) Exactly when rank $=3$: $k\ne1$ and $k\ne4$. (d) In the RREF each of the $n$ columns is a pivot column (counted by the rank) or a free column (one null-space basis vector each). [1, 2, 1, 1.]`,
     F.line([1, 0, -1], { label: "Null A when k = 1" })),
+  ...WX,
 ];
 
 const APPLY = process.argv.includes("--apply");

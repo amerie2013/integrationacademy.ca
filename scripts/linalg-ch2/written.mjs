@@ -11,6 +11,7 @@ import { vdoc } from "./vecfig.mjs";
 import { linesSvg, planesSvg, stairSvg, matSvg } from "./ws/fig2.mjs";
 import { networkSvg, curveSvg } from "./bank/app27.mjs";
 import { am, sys, solve, solves, stepsLine } from "./bank/la.mjs";
+import { WX } from "./written2x.mjs";
 
 const T = {
   1: "2.1 Systems of Linear Equations", 2: "2.2 Augmented Matrices and Elementary Row Operations", 3: "2.3 Row Echelon Form and Reduced Row Echelon Form",
@@ -80,6 +81,7 @@ export const WRITTEN = [
   W(7, "hard", 5, S`Find the polynomial $p(x)=a_0+a_1x+a_2x^2$ with $p(1)=2$, $p(2)=3$ and $\int_0^2p(x)\,dx=5$. (a) Explain why each condition is a linear equation in $a_0,a_1,a_2$, and write the system. (b) Solve it with row operations, showing every matrix. (c) Check all three conditions.`,
     S`(a) Values and integrals of $p$ are linear combinations of the coefficients: $a_0+a_1+a_2=2$, $a_0+2a_1+4a_2=3$, $\int_0^2p=2a_0+2a_1+\tfrac83a_2=5$, i.e. $6a_0+6a_1+8a_2=15$. (b) ${stepsLine(SYS.s27h)} So $p(x)=4-\tfrac72x+\tfrac32x^2$. (c) $p(1)=4-3.5+1.5=2$ ✓; $p(2)=4-7+6=3$ ✓; $\int_0^2p=8-7+4=5$ ✓. [2, 2, 1.]`,
     curveSvg((x) => 4 - 3.5 * x + 1.5 * x * x, [[1, 2], [2, 3]], { xmin: -1, xmax: 3, ymin: -1, ymax: 9 })),
+  ...WX,
 ];
 
 const APPLY = process.argv.includes("--apply");

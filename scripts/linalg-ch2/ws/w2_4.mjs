@@ -5,6 +5,7 @@ import { gridT, svgT } from "./figT.mjs";
 import { S, def, thm, side } from "./wkit.mjs";
 import { linesSvg, planesSvg, stairSvg, matSvg, flowSvg } from "./fig2.mjs";
 import { sys, am, steps } from "../bank/la.mjs";
+import { L3P } from "./l3_2.mjs";
 
 const F = (svg, w = 5.2) => svgT(svg, w);
 const sysT = (rows, names) => S`\left\{${sys(rows, names)}\right.`;
@@ -222,15 +223,7 @@ const PROBLEMS = [
     ]).steps,
       S`Back substitution: $-x_4=-2$, so $x_4=2$; $x_3+x_4=1$, so $x_3=-1$; $x_2-2x_3-3x_4=-3$, so $x_2=-3-2+6=1$; $x_1+x_3+2x_4=4$, so $x_1=4+1-4=1$.`,
       S`Check: $2+1+0+2=5$ \checkmark,\ $1-1+4=4$ \checkmark,\ $1-1-2=-2$ \checkmark,\ $1+1=2$ \checkmark.`] },
-  { level: 3, space: 5, q: S`Solve $0.0002x_1+x_2=1$, $x_1-x_2=0$ with 3-significant-digit rounding, with and without swapping the rows. Which answer is right?`, ans: S`no swap: $x_2=1.00$, $x_1=0$ (wrong); swap: $x_1=x_2=1.00$ (right; exact $\approx0.9998$)`,
-    fig: gridT({ xmin: -1, xmax: 2, ymin: -1, ymax: 2 }),
-    sol: [S`No swap, $R_2\to R_2-5000R_1$: \[${am([["0.0002", 1, 1], [1, -1, 0]])}\ \longrightarrow\ ${am([["0.0002", 1, 1], [0, "-5001", "-5000"]])}\ \xrightarrow{\text{round}}\ ${am([["0.0002", 1, 1], [0, "-5000", "-5000"]])}\] so $x_2=1.00$ and $0.0002x_1=0$, $x_1=0$: wrong.`,
-      S`Swap, then $R_2\to R_2-0.0002R_1$: \[${am([[1, -1, 0], ["0.0002", 1, 1]])}\ \longrightarrow\ ${am([[1, -1, 0], [0, "1.0002", 1]])}\ \xrightarrow{\text{round}}\ ${am([[1, -1, 0], [0, "1.00", "1.00"]])}\] so $x_2=1.00$, $x_1=1.00$.`,
-      S`Exact: $x_1=x_2=1/1.0002\approx0.9998$. The swapped version is right to 3 digits.`] },
-  { level: 3, space: 5, q: S`Count the multiplications and divisions in the forward phase for a $3\times4$ augmented matrix with nonzero pivots (one division per multiplier, one multiplication per updated entry).`, ans: S`pass 1: $2\times(1+3)=8$; pass 2: $1\times(1+2)=3$; total 11`,
-    sol: [S`Pass 1 (column 1): rows 2 and 3 each need one division (the multiplier) and one multiplication for each of the 3 entries to the right of column 1: $2\times(1+3)=8$.`,
-      S`Pass 2 (column 2): row 3 needs one division and multiplications for the 2 entries right of column 2: $1\times(1+2)=3$.`,
-      S`Total $8+3=11$. (The entries in the pivot column become $0$ by design, so they are not computed.)`] },
+  ...L3P["2.4"],
   { level: 3, space: 5, q: S`Find all solutions of $x_1+x_2+x_3=10$, $x_1-x_2+2x_3=4$ in nonnegative integers.`, ans: S`$x_3=t$, $x_1=7-1.5t$, $x_2=3+0.5t$: $(7,3,0)$, $(4,4,2)$, $(1,5,4)$`,
     sol: [...steps([[1, 1, 1, 10], [1, -1, 2, 4]], [
       [S`Clear the $1$ below the leading $1$.`, ["R2-R1"]],

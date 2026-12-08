@@ -2,6 +2,7 @@
 // basis, the standard basis of Rⁿ, unique coordinates, and the two ways to find a basis: describe a general element
 // as a combination, or keep the pivot columns of the matrix whose columns span the subspace.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, cv, am, sys, steps, dir } from "./lib.mjs";
+import { H53 } from "./hard5.mjs";
 import { vfig, scene3, a3, pt3, patch3 } from "./vecfig.mjs";
 
 export const TITLE = "5.3 Bases of a Subspace";
@@ -143,22 +144,9 @@ export const blocks = () => [
     ["Unique representation ⇔ independence", S`Prove: \(\vec v_1,\dots,\vec v_k\) are linearly independent if and only if every vector of their span has only one representation as a combination of them.`,
       [S`(⇒) Two representations differ by a combination equal to \(\vec 0\); independence makes all differences 0 (the theorem above).`, S`(⇐) \(\vec 0\) has the representation \(0\vec v_1+\dots+0\vec v_k\). If it is the only one, then \(c_1\vec v_1+\dots+c_k\vec v_k=\vec 0\) forces all \(c_i=0\): independence.`],
       S`independence is exactly uniqueness of coordinates`],
-    ["A basis of a solution space in ℝ⁴", S`Find a basis of \(S=\{\vec x\in\mathbb R^4: x_1+x_2+x_3+x_4=0,\ x_1-x_4=0\}\).`,
-      [...steps([[1, 1, 1, 1], [1, 0, 0, -1]], [
-        [S`Clear column 1.`, ["R2-R1"]],
-        [S`Scale the second pivot to 1.`, ["R2*-1"]],
-        [S`Clear above it.`, ["R1-R2"]],
-      ], { bar: false, intro: "Reduce the coefficient matrix" }).steps,
-        S`Free: \(x_3=s\), \(x_4=t\). Row 1: \(x_1=t\). Row 2: \(x_2=-s-2t\). So \(\vec x=s(0,-1,1,0)+t(1,-2,0,1)\).`,
-        S`The vectors have 1 and 0 in the free positions 3 and 4, so they are independent. Check \((1,-2,0,1)\): \(1-2+0+1=0\) ✓, \(1-1=0\) ✓.`],
-      S`\(\{(0,-1,1,0),\ (1,-2,0,1)\}\)`],
+    H53.item,
   ], [
-    q("hard", S`For which \(k\) is \(\{(1,2),(3,k)\}\) <strong>not</strong> a basis of \(\mathbb R^2\)?`, num(6),
-      "The vectors must be parallel.", [S`\((3,k)=3(1,2)\) when \(k=6\).`], S`\(k=6\)`),
-    q("hard", S`How many vectors are in a basis of the plane \(x_1-x_2+2x_3=0\)?`, num(2),
-      "Count free variables.", [S`One pivot, two free variables.`], S`\(2\)`),
-    q("hard", S`Find the second coordinate of \((7,4)\) in the basis \(\{(1,1),(2,-1)\}\).`, num(1),
-      "c₁ + 2c₂ = 7, c₁ − c₂ = 4.", [S`Subtract: \(3c_2=3\).`], S`\(1\)`),
+    ...H53.qs,
   ]),
 
   wrapUp({

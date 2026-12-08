@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_7.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { sqMap, ptMap, shapeMap } from "./fig7.mjs";
 import { am } from "../bank/la.mjs";
@@ -78,11 +79,10 @@ const PROBLEMS = [
   { level: 2, q: S`\(T(\vec e_1)=(2,5)\), \(T(\vec e_2)=(-1,3)\). Find \(T(3,-2)\).`, ans: S`\((8,9)\)` },
   { level: 2, q: S`\(T(1,1)=(3,1)\), \(T(1,-1)=(1,3)\). Find \(A\).`, ans: S`\(${M([[2, 1], [2, -1]])}\)`, fig: P(rowPic([[[["A"]], {}], [[[1, 1], [1, -1]], { label: "U" }], "=", [[[3, 1], [1, 3]], { label: "W" }]]), 3) },
   { level: 2, q: S`\(T:\mathbb R^3\to\mathbb R\), \(T(\vec e_1)=1\), \(T(\vec e_2)=0\), \(T(\vec e_3)=-2\). Find \(T(5,1,2)\).`, ans: S`\(1\)` },
-  { level: 3, space: 5, q: S`Prove that the identity map has standard matrix \(I\).`, ans: S`\(T(\vec e_j)=\vec e_j\) is column \(j\) of \(I\)` },
   { level: 3, space: 5, q: S`Find every \(2\times2\) \(A\) with \(A(1,1)=(1,1)\).`, ans: S`\(${M([["a", "1-a"], ["c", "1-c"]])}\)` },
   { level: 3, space: 5, q: S`\(T(1,0,0)=(1,0)\), \(T(1,1,0)=(1,1)\), \(T(1,1,1)=(0,0)\). Find \(A\).`, ans: S`\(${M([[1, 0, -1], [0, 1, -1]])}\)`, fig: P(matPic([[1, 1, 1], [0, 1, 1], [0, 0, 1]], { label: "U" }), 1.8) },
   { level: 3, space: 5, q: S`Show that no linear \(T\) has \(T(1,2)=(0,1)\) and \(T(-2,-4)=(0,2)\).`, ans: S`linearity forces \(T(-2,-4)=-2(0,1)=(0,-2)\)` },
-  { level: 3, space: 5, q: S`Find the standard matrix of \(T(\vec x)=\vec a\cdot\vec x\) for \(\vec a=(3,0,-1,2)\).`, ans: S`\(${M([[3, 0, -1, 2]])}\)` },
+  ...L3P["7.3"],
 ];
 
 export const WS = {

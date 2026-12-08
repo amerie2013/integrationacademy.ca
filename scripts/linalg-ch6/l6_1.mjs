@@ -1,6 +1,7 @@
 // LINALG1 6.1 — The Inverse of a Matrix: AB = BA = I, uniqueness, the 2 × 2 formula with ad − bc, singular
 // matrices, solving Ax = b as x = A⁻¹b, and the rules (A⁻¹)⁻¹ = A, (AB)⁻¹ = B⁻¹A⁻¹, (Aᵀ)⁻¹ = (A⁻¹)ᵀ, (kA)⁻¹ = A⁻¹/k.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H61 } from "./hard6.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 import { vecs2 } from "./ws/fig5.mjs";
 
@@ -123,12 +124,7 @@ export const blocks = () => [
         S`\[X=${M([[2, 2], [2, 1]])}${M([["\\tfrac12", 0], [0, 1]])}=${M([[1, 2], [1, 1]])}.\] Check: \(AXB=${M([[1, 1], [0, 1]])}${M([[1, 2], [1, 1]])}${M([[2, 0], [0, 1]])}=${M([[2, 3], [1, 1]])}${M([[2, 0], [0, 1]])}=${M([[4, 3], [2, 1]])}=C\) ✓.`],
       S`\(X=A^{-1}CB^{-1}=${M([[1, 2], [1, 1]])}\)`],
   ], [
-    q("hard", S`\(A^2=I\) for an invertible \(A\). Then \(A^{-1}=\)`, choice([S`\(A\)`, S`\(I\)`, S`\(-A\)`, S`\(A^2\)`], 0),
-      "A·A = I.", [S`\(AA=I\), so \(A\) is its own inverse.`], S`\(A\)`),
-    q("hard", S`For which \(t\) is \(${M([["t", "t+1"], [2, "t+3"]])}\) singular? (Give the positive value.)`, num(1),
-      "ad − bc = t(t + 3) − 2(t + 1).", [S`\(t^2+3t-2t-2=t^2+t-2=(t+2)(t-1)\).`], S`\(1\)`),
-    q("hard", S`\(A^{-1}=${M([[2, 1], [1, 1]])}\). Find the \((2,1)\) entry of \(A\).`, num(-1),
-      "A = (A⁻¹)⁻¹; ad − bc = 1.", [S`\(A=${M([[1, -1], [-1, 2]])}\).`], S`\(-1\)`),
+    ...H61.qs,
   ]),
 
   wrapUp({

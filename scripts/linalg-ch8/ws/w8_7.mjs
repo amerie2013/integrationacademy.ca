@@ -6,6 +6,7 @@ import { rowPic, matPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { eigLines } from "./fig8.mjs";
 import { am } from "../bank/la.mjs";
+import { L3P } from "./l3_8.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -83,9 +84,8 @@ const PROBLEMS = [
   { level: 2, q: S`Write \(${M([[3, 1], [1, 3]])}\)'s spectral decomposition.`, ans: S`\(4\cdot\tfrac12${M([[1, 1], [1, 1]])}+2\cdot\tfrac12${M([[1, -1], [-1, 1]])}\)`, fig: eigLines([[3, 1], [1, 3]], [[[1, 1], 4], [[1, -1], 2]], { w: 3.2 }) },
   { level: 3, space: 5, q: S`Prove that \(QDQ^T\) is symmetric for every diagonal \(D\).`, ans: S`\((QDQ^T)^T=QDQ^T\)` },
   { level: 3, space: 5, q: S`Prove that an orthogonal matrix keeps lengths.`, ans: S`\(|Q\vec x|^2=\vec x^TQ^TQ\vec x=|\vec x|^2\)` },
-  { level: 3, space: 5, q: S`Find an orthonormal eigenbasis of \(${M([[2, 1, 1], [1, 2, 1], [1, 1, 2]])}\) different from \(\tfrac1{\sqrt2}(1,-1,0)\), \(\tfrac1{\sqrt6}(1,1,-2)\), \(\tfrac1{\sqrt3}(1,1,1)\).`, ans: S`e.g. \(\tfrac1{\sqrt2}(1,0,-1)\), \(\tfrac1{\sqrt6}(1,-2,1)\), \(\tfrac1{\sqrt3}(1,1,1)\)`, fig: P(matPic([[2, 1, 1], [1, 2, 1], [1, 1, 2]], { label: "A" }), 2) },
+  ...L3P["8.7"],
   { level: 3, space: 5, q: S`Show that the maximum of \(\vec x^TA\vec x\) on unit vectors is the largest eigenvalue.`, ans: S`\(\sum\lambda_iy_i^2\le\lambda_{\max}\sum y_i^2=\lambda_{\max}\)` },
-  { level: 3, space: 5, q: S`Show that \(${M([[1, 2], [0, 3]])}\) is diagonalisable but not orthogonally diagonalisable.`, ans: S`distinct eigenvalues; not symmetric`, fig: eigLines([[1, 2], [0, 3]], [[[1, 0], 1], [[1, 1], 3]], { w: 3.2 }) },
 ];
 
 export const WS = {

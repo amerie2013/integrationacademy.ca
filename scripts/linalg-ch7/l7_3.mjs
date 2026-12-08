@@ -2,6 +2,7 @@
 // a formula, from a geometric description, for a map into ℝ, and from the images of a non-standard basis via
 // A[u₁ u₂] = [w₁ w₂], A = W U⁻¹ — with every column and product written out.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H73 } from "./hard7.mjs";
 import { sqMap } from "./ws/fig7.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
@@ -116,12 +117,7 @@ export const blocks = () => [
         S`Second case: consistent, but not enough to decide \(T\). Every \(A\) with \(A${cv(1, 2)}=${cv(1, 1)}\) works, e.g. \[${M([[1, 0], [1, 0]])}${cv(1, 2)}=${cv(1, 1)},\qquad ${M([[-1, 1], [-1, 1]])}${cv(1, 2)}=${cv("-1+2", "-1+2")}=${cv(1, 1)}.\]`],
       S`first: no such \(T\); second: infinitely many`],
   ], [
-    q("hard", S`\(T\) is linear with \(T(1,1)=(2,2)\) and \(T(1,-1)=(0,4)\). Find the \((2,2)\) entry of its standard matrix.`, num(-1),
-      "T(e₂) = ½[T(1,1) − T(1,−1)].", [S`\(T(\vec e_2)=\tfrac12\big(${cv(2, 2)}-${cv(0, 4)}\big)=${cv(1, -1)}\).`], S`\(-1\)`),
-    q("hard", S`\(T:\mathbb R^2\to\mathbb R^2\) reflects in the line \(x_2=x_1\). Find \(T(5,-2)\)'s first entry.`, num(-2),
-      "Swap the coordinates.", [S`\(A=${M([[0, 1], [1, 0]])}\), \(A${cv(5, -2)}=${cv(-2, 5)}\).`], S`\(-2\)`),
-    q("hard", S`\(A\) is the standard matrix of \(T\) and \(T(\vec e_1+\vec e_2)=(3,1)\), \(T(\vec e_1-\vec e_2)=(1,-1)\). Find \(a_{11}\).`, num(2),
-      "Add and halve.", [S`\(T(\vec e_1)=\tfrac12\big(${cv(3, 1)}+${cv(1, -1)}\big)=${cv(2, 0)}\).`], S`\(2\)`),
+    ...H73.qs,
   ]),
 
   wrapUp({

@@ -2,6 +2,7 @@
 // spanning set; W⊥ = Nul Aᵀ for W = Col A and (Row A)⊥ = Nul A, computed by row reduction; dim W + dim W⊥ = n; the
 // decomposition y = ŷ + z for a line, and the consistency condition of Ax = b read from Nul Aᵀ.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H91 } from "./hard9.mjs";
 import { projLine } from "./ws/fig9.mjs";
 import { planeFig, lineFig } from "./ws/fig5.mjs";
 
@@ -117,12 +118,7 @@ export const blocks = () => [
         S`If \(\vec x\in W\cap W^\perp\), then \(\vec x\cdot\vec x=0\), i.e. \(\vec x^T\vec x=|\vec x|^2=0\), so \(\vec x=\vec 0\).`],
       S`rank–nullity for \(A^T\); \(\vec x^T\vec x=0\Rightarrow\vec x=\vec 0\)`],
   ], [
-    q("hard", S`\(A\) is \(5\times3\) of rank 2. Find \(\dim(\operatorname{Col}A)^\perp\).`, num(3),
-      "dim Nul Aᵀ = 5 − 2.", [S`\(\operatorname{Col}A\subseteq\mathbb R^5\), dimension 2.`], S`\(3\)`),
-    q("hard", S`For which \(k\) is \(\vec b=(2,k,1)\) in \(\operatorname{Col}${M([[1, 0], [1, 1], [0, 1]])}\)?`, num(3),
-      "b₁ − b₂ + b₃ = 0.", [S`\(2-k+1=0\).`], S`\(3\)`),
-    q("hard", S`\(W\subseteq\mathbb R^4\) has \(W^\perp=\operatorname{span}\{(1,0,1,0)\}\). Find \(\dim W\).`, num(3),
-      "4 − 1.", [S`\(\dim W=4-\dim W^\perp\).`], S`\(3\)`),
+    ...H91.qs,
   ]),
 
   wrapUp({

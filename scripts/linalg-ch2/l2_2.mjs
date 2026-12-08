@@ -2,6 +2,7 @@
 // elementary row operations and their inverses, why they preserve the solution set (with proof), row-equivalent
 // matrices, and solving small systems by reducing to triangular form.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem, vec, am, sys, steps } from "./lib.mjs";
+import { H22 } from "./hard2.mjs";
 import { vfig, lineSeg } from "./vecfig.mjs";
 
 export const TITLE = "2.2 Augmented Matrices and Elementary Row Operations";
@@ -114,15 +115,7 @@ export const blocks = () => [
       [S`Call the rows \(\vec a\) and \(\vec b\). \(R_1\to R_1+R_2\): rows \((\vec a+\vec b,\ \vec b)\).`, S`\(R_2\to R_2-R_1\): \((\vec a+\vec b,\ -\vec a)\). Then \(R_1\to R_1+R_2\): \((\vec b,\ -\vec a)\).`, S`Finally \(R_2\to(-1)R_2\): \((\vec b,\ \vec a)\).`],
       S`four operations of the other two kinds produce \(R_1\leftrightarrow R_2\)`],
   ], [
-    q("hard", S`After row operations a system reads \(${am([[1, 2, -1, 4], [0, 1, 3, 5], [0, 0, "k-1", "k+1"]])}\). For which \(k\) is it inconsistent?`, num(1),
-      "Which k makes the last row [0 0 0 | nonzero]?", [S`\(k=1\) gives \((0,0,0\mid2)\).`], S`\(1\)`),
-    q("hard", S`How many columns does the augmented matrix of 4 equations in 6 unknowns have?`, num(7),
-      "One per unknown plus the constants.", [S`\(6+1\).`], S`\(7\)`),
-    q("hard", S`Solve \(x_1+x_2+x_3=2,\ x_1+2x_2+3x_3=3,\ x_1+3x_2+6x_3=5\). Enter \((x_1,x_2,x_3)\).`, vec(2, -1, 1),
-      "Subtract row 1 from rows 2 and 3, then clear column 2.", [...steps([[1, 1, 1, 2], [1, 2, 3, 3], [1, 3, 6, 5]], [
-        [S`Subtract row 1 from rows 2 and 3.`, ["R2-R1", "R3-R1"]],
-        [S`Clear the 2 below the pivot of row 2.`, ["R3-2R2"]],
-      ]).steps, S`Back substitution: \(x_3=1\); \(x_2+2(1)=1\) gives \(x_2=-1\); \(x_1-1+1=2\) gives \(x_1=2\).`, S`Check row 3 of the original: \(2-3+6=5\) ✓.`], S`\((2,-1,1)\)`),
+    ...H22.qs,
   ]),
 
   wrapUp({

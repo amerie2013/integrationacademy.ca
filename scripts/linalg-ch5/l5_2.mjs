@@ -2,6 +2,7 @@
 // containing them), the solution set of a homogeneous system is a subspace and can be written as a span, testing
 // membership in a span by row reduction, describing a span by homogeneous equations, and removing redundant vectors.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, cv, am, sys, steps } from "./lib.mjs";
+import { H52 } from "./hard5.mjs";
 import { vfig, scene3, a3, pt3, line3, patch3 } from "./vecfig.mjs";
 
 export const TITLE = "5.2 Spans and Solution Sets as Subspaces";
@@ -134,12 +135,7 @@ export const blocks = () => [
         S`Consistent exactly when \(3b_1-2b_2+b_3=0\): a plane through the origin — the span of the columns of \(A\).`],
       S`\(\{\vec b: 3b_1-2b_2+b_3=0\}=\operatorname{Span}\{(1,2,1),(3,5,1)\}\)`],
   ], [
-    q("hard", S`For which \(h\) is \((1,h,5)\) in \(\operatorname{Span}\{(1,2,3),(0,1,1)\}\)?`, num(4),
-      "(1, h, 5) = a(1,2,3) + b(0,1,1).", [S`First entry: \(a=1\). Third: \(3+b=5\), so \(b=2\). Second: \(h=2a+b=4\).`], S`\(4\)`),
-    q("hard", S`How many vectors span the solution space of \(x_1+2x_2-x_3+x_4=0\) in \(\mathbb R^4\) (one per free variable)?`, num(3),
-      "One pivot.", [S`\(4-1\).`], S`\(3\)`),
-    q("hard", S`\(\operatorname{Span}\{(1,2),(2,4)\}\) is:`, choice([S`the line \(x_2=2x_1\)`, S`all of \(\mathbb R^2\)`, S`the two points \((1,2)\) and \((2,4)\)`, S`the line \(x_1=2x_2\)`], 0),
-      "The vectors are parallel.", [S`\((2,4)=2(1,2)\), so the span is all multiples of \((1,2)\).`], S`the line \(x_2=2x_1\)`),
+    ...H52.qs,
   ]),
 
   wrapUp({

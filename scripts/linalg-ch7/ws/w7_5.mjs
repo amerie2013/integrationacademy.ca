@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_7.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { sqMap, shapeMap } from "./fig7.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -86,8 +87,7 @@ const PROBLEMS = [
   { level: 3, space: 5, q: S`Prove \((S\circ T)^{-1}=T^{-1}\circ S^{-1}\).`, ans: S`\((BA)(A^{-1}B^{-1})=I\) both ways` },
   { level: 3, space: 5, q: S`Show that reflecting in the \(x_1\)-axis and then in \(x_2=x_1\) is a rotation, and find its angle.`, ans: S`\(${M([[0, 1], [1, 0]])}${M([[1, 0], [0, -1]])}=${M([[0, -1], [1, 0]])}=R_{90^\circ}\)`, fig: shapeMap([[0, -1], [1, 0]], L, { w: 3.4 }) },
   { level: 3, space: 5, q: S`Find the inverse of \(T(\vec x)=${M([[1, 0, 0], [2, 1, 0], [0, 3, 1]])}\vec x\).`, ans: S`\(${M([[1, 0, 0], [-2, 1, 0], [6, -3, 1]])}\)` },
-  { level: 3, space: 5, q: S`Find a \(2\times2\) \(A\ne\pm I\) with \(A\circ A=\) identity, and describe it.`, ans: S`e.g. \(${M([[1, 0], [0, -1]])}\), a reflection` },
-  { level: 3, space: 5, q: S`Prove that an invertible linear map is one-to-one.`, ans: S`\(T\vec u=T\vec v\Rightarrow\vec u=T^{-1}T\vec u=T^{-1}T\vec v=\vec v\)` },
+  ...L3P["7.5"],
 ];
 
 export const WS = {

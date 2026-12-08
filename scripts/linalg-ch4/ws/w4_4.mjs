@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, thm } from "./wkit.mjs";
+import { L3P } from "./l3_4.mjs";
 import { vecs2, planeFig, vecs3 } from "./fig5.mjs";
 import { rowPic } from "./fig3.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -100,9 +101,8 @@ const PROBLEMS = [
   { level: 2, q: S`Are \((1,2,1)\), \((1,0,1)\), \((2,2,2)\) independent?`, ans: S`no: \((2,2,2)=(1,2,1)+(1,0,1)\)`, fig: vecs3([[[1, 2, 1], "(1, 2, 1)"], [[1, 0, 1], "(1, 0, 1)"], [[2, 2, 2], "(2, 2, 2)"]]) },
   { level: 2, q: S`Is \(\{(1,0,0,0),(1,1,0,0),(1,1,1,0)\}\) independent?`, ans: S`yes` },
   { level: 2, q: S`\(\{\vec u,\vec v\}\) is independent. Is \(\{\vec u+\vec v,\ \vec u-\vec v\}\) independent?`, ans: S`yes: \(a+b=0\) and \(a-b=0\) force \(a=b=0\)` },
-  { level: 3, space: 5, q: S`For which \(c\) are \((1,0,c)\), \((0,1,1)\), \((c,1,2)\) dependent?`, ans: S`\(c=\pm1\) (last pivot \(1-c^2\))` },
   { level: 3, space: 5, q: S`Prove that every subset of an independent set is independent.`, ans: S`a relation in the subset extends by zero weights` },
-  { level: 3, space: 5, q: S`\(\{\vec u,\vec v,\vec w\}\) is independent. Prove \(\{\vec u,\ 2\vec u+\vec v,\ 3\vec u-\vec v+\vec w\}\) is independent.`, ans: S`\((a+2b+3c)\vec u+(b-c)\vec v+c\vec w=\vec 0\) gives \(c=0,b=0,a=0\)` },
+  ...L3P["4.4"],
   { level: 3, space: 5, q: S`Extend \(\{(1,1,0,0),(0,1,1,0)\}\) to four independent vectors in \(\mathbb R^4\). Justify.`, ans: S`e.g. add \((0,0,1,0),(0,0,0,1)\): the matrix has 4 pivots`, fig: P(rowPic([[[[1, 0, "?", "?"], [1, 1, "?", "?"], [0, 1, "?", "?"], [0, 0, "?", "?"]], { label: "add two columns" }]]), 2.8) },
   { level: 3, space: 5, q: S`Prove: if \(k\) vectors in \(\mathbb R^n\) are independent, then \(k\le n\).`, ans: S`a pivot in each of \(k\) columns, at most \(n\) pivots` },
 ];

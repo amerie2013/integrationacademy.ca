@@ -2,6 +2,7 @@
 // Application 8-10, Hard Level 11-12. [[key|caption]] in a line is replaced by a figure (uploaded SVG) when published.
 // Every assignment is a new row with a fixed id (publish.mjs NEWID).
 import { vdoc, scene3, a3, pt3, seg3, line3, patch3, tri3 } from "../vecfig.mjs";
+import { X1A } from "./x1a.mjs";
 
 const S = String.raw;
 const grid = (view) => vdoc({ view, step: 1 });
@@ -26,7 +27,7 @@ export const ASSIGNMENTS = [
     S`10. A drone starts at \((0,0,10)\) and makes the moves \((2,1,-1)\), \((-1,3,0)\) and \((4,0,-3)\). Find its final position and the single move that would have taken it there directly.`,
     "Hard Level",
     S`11. Prove that the midpoints of the four sides of any quadrilateral \(ABCD\) (in any \(\mathbb R^n\)) are the vertices of a parallelogram. [[q|A quadrilateral and the midpoint quadrilateral]]`,
-    S`12. Find every \((a,b,c)\) with \(a(1,0,1)+b(0,1,1)+c(1,1,2)=(2,3,5)\). Explain why there are infinitely many.`,
+    X1A["1.1"],
   ] },
 
   { code: "1.2", title: "Assignment 1.2 — Lines and Planes in Rⁿ", figs: {
@@ -112,7 +113,7 @@ export const ASSIGNMENTS = [
     S`10. Find the volume of the box with edges \((2,0,0)\), \((1,3,0)\) and \((0,1,2)\).`,
     "Hard Level",
     S`11. Prove from the component formula that \(\vec u\cdot(\vec u\times\vec v)=0\) for all \(\vec u,\vec v\in\mathbb R^3\).`,
-    S`12. For which \(k\) are \((1,1,k)\), \((2,0,1)\) and \((0,2,1)\) coplanar? Explain the method.`,
+    X1A["1.5"],
   ] },
 
   { code: "1.6", title: "Assignment 1.6 — Normal Vectors and Scalar Equations of Planes", figs: {
@@ -133,7 +134,7 @@ export const ASSIGNMENTS = [
     S`10. Where does the line \(\vec x=(1,-1,2)+t(2,1,-1)\) meet the plane \(x_1+x_2+x_3=8\)?`,
     "Hard Level",
     S`11. Find the plane through \((1,2,3)\) that contains the line of intersection of \(x_1+x_2=1\) and \(x_2-x_3=0\).`,
-    S`12. Show that \(x_1+x_2+x_3=1\), \(x_1-x_2=0\) and \(2x_1+x_3=1\) meet in a line, not a point, and describe it.`,
+    X1A["1.6"],
   ] },
 
   { code: "1.7", title: "Assignment 1.7 — Projections and Distances", figs: {

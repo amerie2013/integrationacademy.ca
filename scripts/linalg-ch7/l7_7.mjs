@@ -2,6 +2,7 @@
 // [T]_B = P⁻¹AP whose columns are [T(bⱼ)]_B, [T(x)]_B = [T]_B[x]_B, recovering A = P[T]_B P⁻¹, similar matrices
 // (same det and trace) and powers A^k = PD^kP⁻¹ — every change of coordinates done as a matrix product.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H77 } from "./hard7.mjs";
 import { vecs2 } from "./ws/fig5.mjs";
 import { flowSvg } from "./ws/fig2.mjs";
 
@@ -113,18 +114,9 @@ export const blocks = () => [
         S`\[[T]_{\mathcal B}=P^{-1}(AP)=${M([[0, -1], [1, 1]])}${M([[2, 3], [-2, -1]])}=${M([["0+2", "0+1"], ["2-2", "3-1"]])}=${M([[2, 1], [0, 2]])}.\]`,
         S`Column 1: \(T(\vec b_1)=2\vec b_1\). Column 2: \(T(\vec b_2)=\vec b_1+2\vec b_2\). Check: \(A${cv(1, 0)}=${cv(3, -1)}\) and \(${cv(1, -1)}+2${cv(1, 0)}=${cv(3, -1)}\) ✓. No basis makes this \(T\) diagonal (Chapter 8 explains why).`],
       S`\([T]_{\mathcal B}=${M([[2, 1], [0, 2]])}\)`],
-    ["Similar matrices share det and trace", S`Verify \(\det[T]_{\mathcal B}=\det A\) and \(\operatorname{tr}[T]_{\mathcal B}=\operatorname{tr}A\) for Example 2, and show \(${M([[1, 1], [0, 1]])}\) is not similar to \(I\) although both have det 1 and trace 2.`,
-      [S`Example 2: \(\det A=4(1)-(-2)(1)=6=\det${M([[2, 0], [0, 3]])}\); \(\operatorname{tr}A=4+1=5=2+3\) ✓.`,
-        S`If \(${M([[1, 1], [0, 1]])}=P^{-1}IP\), then \(P^{-1}IP=P^{-1}P=I\), but \(${M([[1, 1], [0, 1]])}\ne I\).`,
-        S`So the only matrix similar to \(I\) is \(I\) itself: equal det and trace are necessary for similarity but not sufficient.`],
-      S`det and trace agree for similar matrices; the converse fails`],
+    H77.item,
   ], [
-    q("hard", S`\(A=PDP^{-1}\) with \(D=\operatorname{diag}(1,0)\). Then \(A^2=\)`, choice([S`\(A\)`, S`\(I\)`, S`\(0\)`, S`\(2A\)`], 0),
-      "D² = D.", [S`\(A^2=PD^2P^{-1}=PDP^{-1}=A\): a projection.`], S`\(A\)`),
-    q("hard", S`\(A=PDP^{-1}\), \(D=\operatorname{diag}(-1,2)\). Find \(\det A^3\).`, num(-8),
-      "(det D)³.", [S`\(\det D=-2\), \((-2)^3=-8\).`], S`\(-8\)`),
-    q("hard", S`\(\mathcal B=\{(1,1),(1,-1)\}\) and \(T\) is the reflection in \(x_2=x_1\). Find the \((2,2)\) entry of \([T]_{\mathcal B}\).`, num(-1),
-      "(1,1) is fixed, (1,−1) reversed.", [S`\([T]_{\mathcal B}=${M([[1, 0], [0, -1]])}\).`], S`\(-1\)`),
+    ...H77.qs,
   ]),
 
   wrapUp({

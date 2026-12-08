@@ -2,6 +2,7 @@
 // coefficients, converting vector ↔ scalar equations (cross product one way, free variables the other),
 // intercepts, parallel/perpendicular planes and the angle between planes, lines in R² and hyperplanes in Rⁿ.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem, dir } from "./lib.mjs";
+import { H16 } from "./hard1.mjs";
 import { vfig, scene3, a3, pt3, tri3, patch3, line3 } from "./vecfig.mjs";
 
 export const TITLE = "1.6 Normal Vectors and Scalar Equations of Planes";
@@ -103,12 +104,7 @@ export const blocks = () => [
       S`\(\vec x=(3.5,2.5,0)+t(3,-1,-2)\)`,
       vfig(scene3(5, { polys: [patch3([2, 3, 1], [1, -1, 0], [1, 0, -1], 1.4, "#dbeafe", "blue", 0.6), patch3([2, 3, 1], [1, -1 / 3, -2 / 3], [1, 1, 0], 1.2, "#fde68a", "amber", 0.6)], segs: [line3([2, 3, 1], [3, -1, -2], -0.7, 0.7, "red", 3)] }))],
   ], [
-    q("hard", S`The plane through \((1,1,1)\) parallel to \(2x_1-x_2+3x_3=10\) is \(2x_1-x_2+3x_3=d\). Find \(d\).`, num(4),
-      "Same normal, new point.", [S`\(2-1+3\).`], S`\(4\)`),
-    q("hard", S`The plane through \(A(2,0,1)\), \(B(1,3,0)\), \(C(0,1,2)\) is \(4x_1+3x_2+5x_3=d\). Find \(d\).`, num(13),
-      "Substitute a point.", [S`\(\overrightarrow{AB}\times\overrightarrow{AC}=(4,3,5)\).`, S`\(d=8+0+5\).`], S`\(13\)`),
-    q("hard", S`Find the angle (degrees, 1 decimal) between \(x_1+2x_2+2x_3=1\) and \(4x_1-3x_3=7\).`, num(82.3, 0.06),
-      "Acute angle: use |n₁ · n₂|.", [S`\(|(1,2,2)\cdot(4,0,-3)|=2\); norms 3 and 5.`, S`\(\cos\theta=\tfrac2{15}\).`], S`\(82.3\)`),
+    ...H16.qs,
   ]),
 
   wrapUp({

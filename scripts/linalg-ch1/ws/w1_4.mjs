@@ -4,6 +4,7 @@
 import { gridT, planeT } from "./figT.mjs";
 import { scene3, a3, pt3, seg3, box3 } from "../vecfig.mjs";
 import { S, VF, def, thm, side, pr } from "./wkit.mjs";
+import { L3P } from "./l3_1.mjs";
 
 const D = Math.PI / 180;
 const at = (r, deg) => [r * Math.cos(deg * D), r * Math.sin(deg * D)];
@@ -126,8 +127,7 @@ const PROBLEMS = [
   { level: 3, space: 5, q: S`Prove: if $\vec w\perp\vec u$ and $\vec w\perp\vec v$, then $\vec w$ is orthogonal to every linear combination $s\vec u+t\vec v$. Interpret the result for a plane through the origin.`, ans: S`$\vec w\cdot(s\vec u+t\vec v)=s(\vec w\cdot\vec u)+t(\vec w\cdot\vec v)=0$; $\vec w$ is orthogonal to the whole plane spanned by $\vec u,\vec v$ (a normal vector)` },
   { level: 3, space: 5, q: S`In a cube, find the angle between a main diagonal and a diagonal of one face that starts at the same corner. (Place the cube with a corner at $O$ and edges along the axes.)`, ans: S`$(1,1,1)$ and $(1,1,0)$: $\cos\theta=\tfrac{2}{\sqrt6}$, $\theta\approx35.3^\circ$`,
     fig: VF(scene3(2.2, { segs: [...box3(1.6, 1.6, 1.6)], arrows: [a3([0, 0, 0], [1.6, 1.6, 1.6], { color: "red", w: 2.4 }), a3([0, 0, 0], [1.6, 1.6, 0], { color: "green", w: 2.4 })] }), 4.2) },
-  { level: 3, space: 5, q: S`Word counts of three documents are $D_1=(2,0,1,3)$, $D_2=(4,1,0,2)$, $D_3=(0,3,2,0)$. Find the cosine similarity of $D_1$ with $D_2$ and of $D_1$ with $D_3$. Which document is closer to $D_1$ in topic?`, ans: S`$\cos(D_1,D_2)=\tfrac{14}{\sqrt{294}}\approx0.816$ ($35.3^\circ$); $\cos(D_1,D_3)=\tfrac{2}{\sqrt{182}}\approx0.148$ ($81.5^\circ$): $D_2$` },
-  { level: 3, space: 5, q: S`$\|\vec u\|=3$, $\|\vec v\|=2$ and $\vec u\perp(\vec u+2\vec v)$. Find $\vec u\cdot\vec v$, the angle between $\vec u$ and $\vec v$, and $\|\vec u+2\vec v\|$.`, ans: S`$9+2\,\vec u\cdot\vec v=0$: $\vec u\cdot\vec v=-4.5$; $\cos\theta=-0.75$, $\theta\approx138.6^\circ$; $\|\vec u+2\vec v\|=\sqrt{9-18+16}=\sqrt7$` },
+  ...L3P["1.4"],
 ];
 
 export const WS = {

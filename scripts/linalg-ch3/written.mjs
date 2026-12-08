@@ -8,6 +8,7 @@ import { readFileSync } from "fs";
 import crypto from "crypto";
 import { F } from "./bank/gen3.mjs";
 import { am, solves, stepsLine } from "./bank/la.mjs";
+import { WX } from "./written3x.mjs";
 
 const T = {
   1: "3.1 Matrices, Addition and Scalar Multiplication", 2: "3.2 The Transpose and Symmetric Matrices", 3: "3.3 Triangular, Diagonal and Other Special Matrices",
@@ -69,6 +70,7 @@ export const WRITTEN = [
   W(7, "hard", 5, S`(a) Prove $(AB)^T=B^TA^T$ entry by entry. (b) Compute $A^TA$ and $AA^T$ for $A=${M([[2, 1], [-1, 3], [0, 2]])}$ and check both are symmetric. (c) Prove: if $N^3=0$ then $(I-N)(I+N+N^2)=I$.`,
     S`(a) $((AB)^T)_{ij}=(AB)_{ji}=\sum_k a_{jk}b_{ki}=\sum_k (B^T)_{ik}(A^T)_{kj}=(B^TA^T)_{ij}$. (b) $A^TA=${M([[5, -1], [-1, 14]])}$ (column dot products), $AA^T=${M([[5, 1, 2], [1, 10, 6], [2, 6, 4]])}$; both equal their transposes. (c) Expand: $I+N+N^2-N-N^2-N^3=I-N^3=I$. [2, 2, 1.]`,
     F.row([[[[2, -1, 0], [1, 3, 2]], { label: "Aᵀ" }], [[[2, 1], [-1, 3], [0, 2]], { label: "A" }]])),
+  ...WX,
 ];
 
 const APPLY = process.argv.includes("--apply");

@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_6.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { vecs2, vecs3 } from "./fig5.mjs";
 import { am } from "../bank/la.mjs";
@@ -76,9 +77,8 @@ const PROBLEMS = [
   { level: 2, q: S`Volume of the box on \((1,1,0)\), \((0,1,1)\), \((1,0,1)\)?`, ans: S`\(2\)`, fig: vecs3([[[1, 1, 0], "a₁"], [[0, 1, 1], "a₂"], [[1, 0, 1], "a₃"]]) },
   { level: 2, q: S`\(\det A=-3\). A region of area 4 is mapped by \(A\) to a region of area?`, ans: S`\(12\)` },
   { level: 2, q: S`Solve \(3x_1-x_2=5,\ x_1+2x_2=4\) by Cramer's rule.`, ans: S`\((2,1)\)` },
-  { level: 3, space: 5, q: S`For which \(k\) is Cramer's rule applicable to \(${M([["k", 1], [4, "k"]])}\vec x=\vec b\)? Find \(x_1\) for \(\vec b=(1,1)\).`, ans: S`\(k\ne\pm2\); \(x_1=\dfrac{k-1}{k^2-4}\)` },
+  ...L3P["6.7"],
   { level: 3, space: 5, q: S`Prove \(\det(\operatorname{adj}A)=(\det A)^{n-1}\) for invertible \(n\times n\) \(A\).`, ans: S`take determinants of \(A\operatorname{adj}A=(\det A)I\)` },
-  { level: 3, space: 5, q: S`Find the area of the triangle with vertices \((-1,0)\), \((3,2)\), \((1,5)\).`, ans: S`\(8\)`, fig: vecs2([[[3, 2], "", "blue", [-1, 0]], [[1, 5], "", "red", [-1, 0]]], { xmin: -2, xmax: 4, ymin: -1, ymax: 6 }, { segs: [{ pts: [[3, 2], [1, 5]], color: "#94a3b8", w: 1.5 }] }) },
   { level: 3, space: 5, q: S`Show that if \(A\) has integer entries and \(\det A=\pm1\), then \(A^{-1}\) has integer entries.`, ans: S`\(A^{-1}=\pm\operatorname{adj}A\), and cofactors are integers` },
   { level: 3, space: 5, q: S`Find the volume of the box on \((1,2,3)\), \((0,1,4)\), \((0,0,t)\), and the values of \(t\) making it flat.`, ans: S`\(|t|\); flat for \(t=0\)` },
 ];

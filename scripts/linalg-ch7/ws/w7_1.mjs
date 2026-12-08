@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_7.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { sqMap, ptMap, lineMap, shapeMap } from "./fig7.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -93,10 +94,9 @@ const PROBLEMS = [
   { level: 2, q: S`Find all \(\vec x\in\mathbb R^3\) with \(${M([[1, 2, 0], [0, 0, 1]])}\vec x=(4,-1)\).`, ans: S`\((4,0,-1)+t(-2,1,0)\)`, fig: P(matPic([[1, 2, 0, 4], [0, 0, 1, -1]], { label: "[A | b]" }), 2.6) },
   { level: 2, q: S`Find the image of the line \(t(1,2)\) under \(${M([[2, -1], [1, 1]])}\).`, ans: S`the line \(t(0,3)\), i.e. the \(x_2\)-axis`, fig: lineMap([[2, -1], [1, 1]], [0, 0], [1, 2], { w: 3.6 }) },
   { level: 3, space: 5, q: S`For which \(h\) is \((2,h)\) in the range of \(${M([[1, 3], [2, 6]])}\vec x\)? Describe the range.`, ans: S`\(h=4\); the range is the line \(x_2=2x_1\)` },
-  { level: 3, space: 5, q: S`Prove that the range of \(T(\vec x)=A\vec x\) contains \(\vec 0\) and is closed under addition.`, ans: S`\(A\vec 0=\vec 0\); \(A\vec u+A\vec v=A(\vec u+\vec v)\)` },
   { level: 3, space: 5, q: S`Show that \(A=${M([[1, 2], [3, 4]])}\) maps the square with corners \((0,0),(1,0),(1,1),(0,1)\) onto a parallelogram of area 2.`, ans: S`corners \((0,0),(1,3),(3,7),(2,4)\); area \(|1(4)-2(3)|=2\)` },
   { level: 3, space: 5, q: S`\(A\) is \(3\times3\) and \(A\vec x=\vec b\) has two different solutions. Show it has infinitely many.`, ans: S`\(\vec u-\vec v\ne\vec 0\) solves \(A\vec x=\vec 0\); \(\vec u+t(\vec u-\vec v)\) all work` },
-  { level: 3, space: 5, q: S`Find a \(2\times2\) matrix whose range is the line \(x_2=3x_1\).`, ans: S`e.g. \(${M([[1, 0], [3, 0]])}\)` },
+  ...L3P["7.1"],
 ];
 
 export const WS = {

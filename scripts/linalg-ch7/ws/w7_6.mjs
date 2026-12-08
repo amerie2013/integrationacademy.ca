@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_7.mjs";
 import { matPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { kernelLine, sqMap } from "./fig7.mjs";
@@ -93,11 +94,10 @@ const PROBLEMS = [
   { level: 2, q: S`\(A=${M([[1, 1], [1, 2], [1, 3]])}\). Is \(T\) one-to-one? Onto?`, ans: S`one-to-one, not onto` },
   { level: 2, q: S`\(A\) is \(3\times5\) with rank 3. Find \(\dim\ker T\).`, ans: S`\(2\)` },
   { level: 2, q: S`For which \(h\) is \(${M([[1, "h"], [3, 6]])}\vec x\) not one-to-one?`, ans: S`\(h=2\)`, fig: P(matPic([[1, "h"], [0, "6 − 3h"]], { label: "after R₂ − 3R₁" }), 1.8) },
-  { level: 3, space: 5, q: S`Prove that the range of a linear map is a subspace.`, ans: S`\(\vec 0=T\vec 0\); \(T\vec u+T\vec v=T(\vec u+\vec v)\); \(cT\vec u=T(c\vec u)\)` },
   { level: 3, space: 5, q: S`Prove: \(T\) is one-to-one \(\iff\ker T=\{\vec 0\}\).`, ans: S`\(T\vec u=T\vec v\iff\vec u-\vec v\in\ker T\)` },
   { level: 3, space: 5, q: S`Prove that if \(A\) is \(m\times n\) and \(T\) is onto, then \(n\ge m\).`, ans: S`a pivot in each of \(m\) rows needs \(m\) different columns` },
   { level: 3, space: 5, q: S`Find a \(3\times3\) matrix whose kernel is \(\operatorname{span}\{(1,1,1)\}\).`, ans: S`e.g. \(${M([[1, -1, 0], [0, 1, -1], [0, 0, 0]])}\)`, fig: P(matPic([[1, -1, 0], [0, 1, -1], [0, 0, 0]], { label: "one answer" }), 2) },
-  { level: 3, space: 5, q: S`\(T:\mathbb R^4\to\mathbb R^4\) has a 1-dimensional kernel. Is \(T\) onto? Explain.`, ans: S`no: range has dimension 3` },
+  ...L3P["7.6"],
 ];
 
 export const WS = {

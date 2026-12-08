@@ -5,6 +5,7 @@ import { S, def, thm } from "./wkit.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { lsqLine, projPlane } from "./fig9.mjs";
 import { am, steps, autoPlan } from "../bank/la.mjs";
+import { L3P } from "./l3_9.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -81,10 +82,8 @@ const PROBLEMS = [
   { level: 2, q: S`Fit \(y=\beta x\) (no intercept) to \((1,2),(2,3),(3,7)\).`, ans: S`\(\beta=\tfrac{2+6+21}{14}=\tfrac{29}{14}\)`, fig: P(matPic([[1], [2], [3]], { label: "X" }), 1.2) },
   { level: 2, q: S`Use \(R=${M([[2, 1], [0, 1]])}\), \(Q^T\vec b=(5,2)\) to find \(\hat x\).`, ans: S`\((\tfrac32,2)\)` },
   { level: 3, space: 5, q: S`Prove that a solution of the normal equations minimises \(|\vec b-A\vec x|\).`, ans: S`Pythagoras: \(|\vec b-A\vec x|^2=|\vec e|^2+|A(\hat x-\vec x)|^2\)` },
-  { level: 3, space: 5, q: S`Fit \(y=\beta_0+\beta_1x+\beta_2x^2\) to \((-1,2),(0,1),(1,2),(2,5)\).`, ans: S`\(y=1+0x+1x^2\) (exact)`, fig: P(matPic([[1, -1, 1], [1, 0, 0], [1, 1, 1], [1, 2, 4]], { label: "X" }), 2) },
   { level: 3, space: 5, q: S`Show that the least-squares line passes through \((\bar x,\bar y)\).`, ans: S`first normal equation: \(n\beta_0+\beta_1\sum x_i=\sum y_i\)` },
-  { level: 3, space: 5, q: S`Explain why \(\hat x\) is unique exactly when the columns of \(A\) are independent.`, ans: S`\(A^TA\) invertible \(\iff\) independent columns` },
-  { level: 3, space: 5, q: S`Derive \(R\hat x=Q^T\vec b\) from the normal equations when \(A=QR\).`, ans: S`\(R^TR\hat x=R^TQ^T\vec b\), cancel \(R^T\)`, fig: P(matPic([["RᵀR x̂ = RᵀQᵀb"]], {}), 2.2) },
+  ...L3P["9.7"],
 ];
 
 export const WS = {

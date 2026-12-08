@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_7.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { ptMap, sqMap } from "./fig7.mjs";
@@ -83,8 +84,7 @@ const PROBLEMS = [
   { level: 2, q: S`\(T:\mathbb R^2\to\mathbb R\) is linear, \(T(1,1)=3\), \(T(1,-1)=1\). Find \(T(x_1,x_2)\).`, ans: S`\(2x_1+x_2\)`, fig: vecs2([[[1, 1], "(1, 1)", "blue"], [[1, -1], "(1, −1)", "red"]], { xmin: -1, xmax: 2, ymin: -2, ymax: 2 }) },
   { level: 3, space: 5, q: S`Prove that \(T(-\vec u)=-T(\vec u)\) for linear \(T\).`, ans: S`\(T((-1)\vec u)=(-1)T(\vec u)\) by (ii)` },
   { level: 3, space: 5, q: S`Prove that if \(S,T\) are linear then \(S\circ T\) is linear.`, ans: S`\(S(T(\vec u+\vec v))=S(T\vec u+T\vec v)=S(T\vec u)+S(T\vec v)\); scalars likewise` },
-  { level: 3, space: 5, q: S`Prove: \(T(\vec x)=\vec x+\vec b\) is linear only if \(\vec b=\vec 0\).`, ans: S`\(T(\vec 0)=\vec b\) must be \(\vec 0\)` },
-  { level: 3, space: 5, q: S`Find every linear \(T:\mathbb R\to\mathbb R\).`, ans: S`\(T(x)=ax\) with \(a=T(1)\)` },
+  ...L3P["7.2"],
   { level: 3, space: 5, q: S`\(T\) is linear with \(T(1,2)=(0,1)\) and \(T(2,4)=(1,1)\). Explain why this is impossible.`, ans: S`\((2,4)=2(1,2)\) forces \(T(2,4)=(0,2)\)` },
 ];
 

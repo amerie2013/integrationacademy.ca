@@ -2,6 +2,7 @@
 // (one vector per free variable), of Col A (the pivot columns of A itself) and of Row A (the nonzero rows of the
 // RREF); dim Col A = dim Row A = rank A; rank A + dim Null A = n; and what this says about Ax = b.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, cv, am, steps } from "./lib.mjs";
+import { H57 } from "./hard5.mjs";
 import { vfig, scene3, a3, pt3, line3, patch3 } from "./vecfig.mjs";
 
 export const TITLE = "5.7 Bases for the Fundamental Subspaces and the Rank–Nullity Theorem";
@@ -67,6 +68,13 @@ export const blocks = () => [
   <div style="text-align:center;">${bar}</div>
   <p><strong>Consequences for \(A\vec x=\vec b\).</strong> Consistent for <em>every</em> \(\vec b\) ⇔ \(\operatorname{Col}A=\mathbb R^m\) ⇔ \(\operatorname{rank}A=m\). Solutions (when they exist) are unique ⇔ \(\operatorname{Null}A=\{\vec 0\}\) ⇔ \(\operatorname{rank}A=n\).</p>`),
 
+  section("📌 The fourth subspace: Null Aᵀ", S`
+  ${definition("left null space", S`For an (m	imes n) matrix (A), (operatorname{Null}A^T={ec yinmathbb R^m: A^Tec y=ec 0}). Transposing, (A^Tec y=ec 0) is the same as (ec y^{,T}A=ec 0^T): (ec y) lists the coefficients of a combination of the <em>rows</em> of (A) that gives zero.`)}
+  ${theorem("four subspaces", S`If (operatorname{rank}A=r), then (dimoperatorname{Row}A=dimoperatorname{Col}A=r), (dimoperatorname{Null}A=n-r) and (dimoperatorname{Null}A^T=m-r). Moreover (operatorname{Null}Aperpoperatorname{Row}A) (in (mathbb R^n)) and (operatorname{Null}A^Tperpoperatorname{Col}A) (in (mathbb R^m)).`, S`The first three are the theorems above. Rank–nullity for the (n	imes m) matrix (A^T), whose rank is also (r), gives (dimoperatorname{Null}A^T=m-r). If (Aec x=ec 0), every row dotted with (ec x) is 0; if (A^Tec y=ec 0), every column of (A) dotted with (ec y) is 0.`)}
+  <div style="text-align:center;"><svg viewBox="0 0 520 210" width="520" style="max-width:100%;" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif"><g><rect x="10" y="20" width="200" height="170" rx="10" fill="#f8fafc" stroke="#64748b"/><text x="110" y="42" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">ℝⁿ (inputs)</text><line x1="40" y1="170" x2="180" y2="170" stroke="#2563eb" stroke-width="4"/><text x="110" y="160" text-anchor="middle" font-size="13" fill="#1d4ed8">Row A: dim r</text><line x1="40" y1="170" x2="40" y2="60" stroke="#dc2626" stroke-width="4"/><text x="50" y="80" font-size="13" fill="#b91c1c">Null A: dim n − r</text><rect x="40" y="158" width="12" height="12" fill="none" stroke="#334155"/></g><g><rect x="310" y="20" width="200" height="170" rx="10" fill="#f8fafc" stroke="#64748b"/><text x="410" y="42" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">ℝᵐ (outputs)</text><line x1="340" y1="170" x2="480" y2="170" stroke="#2563eb" stroke-width="4"/><text x="410" y="160" text-anchor="middle" font-size="13" fill="#1d4ed8">Col A: dim r</text><line x1="340" y1="170" x2="340" y2="60" stroke="#dc2626" stroke-width="4"/><text x="350" y="80" font-size="13" fill="#b91c1c">Null Aᵀ: dim m − r</text><rect x="340" y="158" width="12" height="12" fill="none" stroke="#334155"/></g><defs><marker id="ar57" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#15803d"/></marker></defs><line x1="215" y1="105" x2="305" y2="105" stroke="#15803d" stroke-width="3" marker-end="url(#ar57)"/><text x="260" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#15803d">x ↦ Ax</text></svg></div>
+  <p><strong>To find a basis of (operatorname{Null}A^T):</strong> row reduce (A^T) and read off its null space exactly as for (A) (one vector per free column). Its dimension must come out as (m-r).</p>
+  <p><strong>Reading sizes from a function.</strong> If (f:mathbb R^9	omathbb R^6), (f(ec x)=Aec x), has (dimoperatorname{Null}A=4), then (A) is (6	imes9) (inputs are columns, outputs are rows), (r=9-4=5), so (dimoperatorname{Row}A=dimoperatorname{Col}A=5) and (dimoperatorname{Null}A^T=6-5=1). Since (r=5lt6), (Aec x=ec b) is inconsistent for some (ec b).</p>`),
+
   section("📌 Explore", S`<p>Choose a matrix and move \(k\). The explorer reads the pivot columns, takes the column-space basis from \(A\), the row-space basis from \(R\), builds a null-space basis from the free variables, and checks rank–nullity.</p>`),
   widget("laFundamental", { init: { set: "b" } }),
 
@@ -128,22 +136,12 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["A parameter changes the rank", S`For \(A=${am([[1, 1, 1, 1], [1, 2, 3, 4], [2, 3, 4, "k"]], false)}\), find the rank and nullity for every \(k\), and bases of \(\operatorname{Null}A\) when \(k=5\).`,
-      [S`\(R_2\to R_2-R_1\), \(R_3\to R_3-2R_1\): \[${am([[1, 1, 1, 1], [0, 1, 2, 3], [0, 1, 2, "k-2"]], false)}\]`,
-        S`\(R_3\to R_3-R_2\): \[\longrightarrow\ ${am([[1, 1, 1, 1], [0, 1, 2, 3], [0, 0, 0, "k-5"]], false)}\]`,
-        S`\(k\ne5\): three pivots, rank 3, nullity \(4-3=1\). \(k=5\): rank 2, nullity 2.`,
-        S`\(k=5\): \(R_1\to R_1-R_2\) gives \((1,0,-1,-2)\). Free \(x_3=s\), \(x_4=t\): \(x_1=s+2t\), \(x_2=-2s-3t\). Basis \(\{(1,-2,1,0),(2,-3,0,1)\}\); check \((1,1,1,1)\cdot(2,-3,0,1)=0\) ✓.`],
-      S`rank 3, nullity 1 for \(k\ne5\); rank 2, nullity 2 for \(k=5\)`],
+    H57.item,
     ["Wide and tall matrices", S`Use rank–nullity to prove: (a) if \(A\) is \(m\times n\) with \(m\lt n\), then \(A\vec x=\vec 0\) has nontrivial solutions; (b) if \(m\gt n\), then \(A\vec x=\vec b\) is inconsistent for some \(\vec b\).`,
       [S`(a) \(\operatorname{rank}A\le m\lt n\), so \(\dim\operatorname{Null}A=n-\operatorname{rank}A\ge1\).`, S`(b) \(\operatorname{rank}A\le n\lt m\), so \(\operatorname{Col}A\) has dimension less than \(m\) and is not all of \(\mathbb R^m\); any \(\vec b\) outside it gives an inconsistent system.`],
       S`wide matrices have nontrivial null spaces; tall matrices miss some right-hand sides`],
   ], [
-    q("hard", S`\(A\) is \(6\times9\) with \(\operatorname{rank}A=4\). Find \(\dim\operatorname{Null}A\).`, num(5),
-      "n − rank.", [S`\(9-4\).`], S`\(5\)`),
-    q("hard", S`\(A\) is \(7\times4\) and \(\operatorname{Null}A=\{\vec 0\}\). Find \(\operatorname{rank}A\).`, num(4),
-      "Nullity 0.", [S`\(\operatorname{rank}A=4-0\).`], S`\(4\)`),
-    q("hard", S`\(A\) is \(3\times5\) with \(\operatorname{rank}A=3\). Is \(A\vec x=\vec b\) consistent for every \(\vec b\in\mathbb R^3\)?`, choice(["yes", "no", "only for b = 0", "it depends on b"], 0),
-      "Compare the rank with m.", [S`\(\dim\operatorname{Col}A=3=m\), so \(\operatorname{Col}A=\mathbb R^3\).`], "yes"),
+    ...H57.qs,
   ]),
 
   wrapUp({
@@ -151,7 +149,7 @@ export const blocks = () => [
       ["How do I get a basis of Null A?", "Solve Ax = 0 from the RREF and split the general solution by free parameter — one vector per free variable."],
       ["How do I get a basis of Col A?", "Find the pivot columns of the RREF and take those columns of A itself."],
       ["How do I get a basis of Row A?", "Take the nonzero rows of the RREF."],
-      ["What is the rank–nullity theorem?", "rank A + dim Null A = n, the number of columns: every column is a pivot column or a free column."],
+      ["What is the rank–nullity theorem?", "rank A + dim Null A = n, the number of columns: every column is a pivot column or a free column. For Aᵀ it gives dim Null Aᵀ = m − rank A."],
       ["What do rank and nullity say about Ax = b?", "Consistent for every b exactly when rank A = m; unique solutions exactly when nullity is 0 (rank A = n)."],
     ],
     summary: [

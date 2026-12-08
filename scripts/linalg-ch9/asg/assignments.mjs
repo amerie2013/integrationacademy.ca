@@ -4,6 +4,7 @@
 // (lessons, worksheets and bank use their own).
 import { F } from "../bank/gen9.mjs";
 import { am } from "../bank/la.mjs";
+import { X9A } from "./x9a.mjs";
 
 const S = String.raw;
 const M = (m) => am(m, false);
@@ -28,7 +29,7 @@ export const ASSIGNMENTS = [
     S`10. Find the plane through the origin that is the orthogonal complement of the line through \((2,-1,4)\).`,
     "Hard Level",
     S`11. Prove that if \(W_1\subseteq W_2\), then \(W_2^\perp\subseteq W_1^\perp\).`,
-    S`12. Prove that \(\operatorname{Nul}(A^TA)=\operatorname{Nul}A\), and deduce that \(\operatorname{rank}(A^TA)=\operatorname{rank}A\).`,
+    X9A["9.1"],
   ] },
 
   { code: "9.2", title: "Assignment 9.2 — Orthogonal Matrices", figs: {
@@ -72,7 +73,7 @@ export const ASSIGNMENTS = [
     S`10. Normalise the basis of question 2, form \(UU^T\), and project \((0,5,5)\) with it.`,
     "Hard Level",
     S`11. Prove that \(\operatorname{proj}_W\) is linear and that \(\operatorname{proj}_W\vec y+\operatorname{proj}_{W^\perp}\vec y=\vec y\).`,
-    S`12. Prove that \(|\hat y|\le|\vec y|\), with equality exactly when \(\vec y\in W\).`,
+    X9A["9.3"],
   ] },
 
   { code: "9.4", title: "Assignment 9.4 — Projection Matrices and the Normal Equations", figs: {
@@ -94,7 +95,7 @@ export const ASSIGNMENTS = [
     S`10. Explain, with a count of operations, why solving the normal equations is cheaper than forming \(P\) when projecting one vector.`,
     "Hard Level",
     S`11. Prove that \(P=A(A^TA)^{-1}A^T\) does not change if \(A\) is replaced by \(AB\) for an invertible \(B\).`,
-    S`12. Prove that a matrix with \(P^2=P\) and \(P^T=P\) is the orthogonal projection onto \(\operatorname{Col}P\).`,
+    X9A["9.4"],
   ] },
 
   { code: "9.5", title: "Assignment 9.5 — The Gram–Schmidt Process", figs: {
@@ -116,7 +117,7 @@ export const ASSIGNMENTS = [
     S`10. Compare the outputs of Gram–Schmidt on \((1,0),(1,1)\) and on \((1,1),(1,0)\).`,
     "Hard Level",
     S`11. Prove by induction that Gram–Schmidt produces an orthogonal set with the same span at each stage.`,
-    S`12. Show that applying Gram–Schmidt to an orthonormal basis returns it unchanged, and that \(|\vec w_k|\le|\vec v_k|\).`,
+    X9A["9.5"],
   ] },
 
   { code: "9.6", title: "Assignment 9.6 — QR Factorisation", figs: {
@@ -160,6 +161,6 @@ export const ASSIGNMENTS = [
     S`10. Use QR to solve the least-squares problem of question 1, and compare with the normal equations.`,
     "Hard Level",
     S`11. Prove that every solution of the normal equations minimises \(|\vec b-A\vec x|\).`,
-    S`12. Prove that the least-squares line passes through \((\bar x,\bar y)\).`,
+    X9A["9.7"],
   ] },
 ];

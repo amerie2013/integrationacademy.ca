@@ -2,6 +2,7 @@
 // the geometry (parallel / coplanar), n vectors in ℝⁿ (independent ⇔ spanning), and extending an independent set by
 // a vector outside its span.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H44 } from "./hard4.mjs";
 import { planeFig, vecs3, vecs2 } from "./ws/fig5.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
@@ -135,12 +136,7 @@ export const blocks = () => [
       [S`Independent: a pivot in every one of the \(k\) columns, but at most \(n\) pivots fit (one per row), so \(k\le n\).`, S`Spanning: a pivot in every one of the \(n\) rows, but at most \(k\) pivots fit (one per column), so \(n\le k\).`, S`So in \(\mathbb R^n\): independent sets have \(\le n\) vectors, spanning sets \(\ge n\), and a set that is both has exactly \(n\).`],
       S`independent ⇒ \(k\le n\); spanning ⇒ \(k\ge n\)`],
   ], [
-    q("hard", S`For which \(c\) are \((1,1,0)\), \((1,0,1)\), \((0,1,c)\) dependent?`, num(-1),
-      "Reduce with c as a letter.", [S`Columns \(${M([[1, 1, 0], [1, 0, 1], [0, 1, "c"]])}\): \(R_2-R_1\to(0,-1,1)\); \(R_3+R_2\to(0,0,c+1)\).`], S`\(-1\)`),
-    q("hard", S`\(\{\vec v_1,\dots,\vec v_7\}\subseteq\mathbb R^5\). At least how many free variables does \(A\vec c=\vec 0\) have?`, num(2),
-      "At most 5 pivots for 7 columns.", [S`\(7-5=2\).`], S`\(2\)`),
-    q("hard", S`\(\{\vec u,\vec v\}\) is independent. Is \(\{\vec u-\vec v,\ 2\vec v-2\vec u\}\) independent?`, choice(["no", "yes"], 0),
-      "Compare the two vectors.", [S`\(2\vec v-2\vec u=-2(\vec u-\vec v)\): parallel.`], S`no`),
+    ...H44.qs,
   ]),
 
   wrapUp({

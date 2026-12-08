@@ -2,6 +2,7 @@
 // the geometry (lines in R², planes in R³), the 0 / 1 / infinitely-many theorem with proof, consistent and
 // inconsistent systems, and triangular systems solved by back substitution.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem, vec, sys, am, cv, steps } from "./lib.mjs";
+import { H21 } from "./hard2.mjs";
 import { vfig, scene3, patch3, line3, pt3 } from "./vecfig.mjs";
 
 export const TITLE = "2.1 Systems of Linear Equations";
@@ -150,12 +151,7 @@ export const blocks = () => [
         S`If \(a=2\) the matrix is \[${am([[1, 2, 2], [0, 0, "b-6"]])}\] Row 2 reads 0 equals \(b-6\): no solution when \(b\ne6\); when \(b=6\) it is a zero row, \(x_2\) is free, and there are infinitely many solutions.`],
       S`\(a\ne2\): one; \(a=2,\ b\ne6\): none; \(a=2,\ b=6\): infinitely many`],
   ], [
-    q("hard", S`The lines \(x_1+x_2=5\), \(x_1-x_2=1\) and \(2x_1+cx_2=10\) pass through one common point. Find \(c\).`, num(2),
-      "Find where the first two lines meet.", [S`The first two give \((3,2)\).`, S`\(6+2c=10\).`], S`\(2\)`),
-    q("hard", "Can a system of 2 linear equations in 3 unknowns have exactly one solution?", choice(["no", "yes, always", "yes, if the planes are not parallel", "only if both constants are 0"], 0),
-      "Two planes in ℝ³ meet in a line, coincide, or are parallel.", ["Two planes never meet in a single point, so the answer is 0 or infinitely many."], "no"),
-    q("hard", S`In \(x_1+x_2+x_3=6,\ x_2+x_3=5,\ x_3=k\), for which \(k\) is \(x_1=x_2\)?`, num(4),
-      "Back substitute in terms of k.", [S`\(x_2=5-k\) and \(x_1=6-5=1\).`, S`\(1=5-k\).`], S`\(4\)`),
+    ...H21.qs,
   ]),
 
   wrapUp({

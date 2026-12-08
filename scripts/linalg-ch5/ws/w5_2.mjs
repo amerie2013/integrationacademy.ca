@@ -3,6 +3,7 @@
 // equations for a span, redundant vectors), 9 worked examples with figures, 13 problems with full solutions.
 import { gridT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_5.mjs";
 import { planeFig, lineFig, vecs3, vecs2 } from "./fig5.mjs";
 import { am, steps } from "../bank/la.mjs";
 
@@ -133,12 +134,9 @@ const PROBLEMS = [
     ], { bar: false, intro: "Reduce the coefficient matrix" }).steps, S`\(x_2=t\): \(x_1=-2t\), \(x_3=0\).`] },
   { level: 3, space: 5, q: S`Prove that \(\operatorname{Span}\{\vec u,\vec v\}=\operatorname{Span}\{\vec u+\vec v,\ \vec u-\vec v\}\).`, ans: S`each spanning vector of one set is a combination of the other set`,
     sol: [S`\(\vec u+\vec v\) and \(\vec u-\vec v\) are combinations of \(\vec u,\vec v\), so the right span is inside the left.`, S`\(\vec u=\tfrac12(\vec u+\vec v)+\tfrac12(\vec u-\vec v)\) and \(\vec v=\tfrac12(\vec u+\vec v)-\tfrac12(\vec u-\vec v)\), so the left span is inside the right.`] },
-  { level: 3, space: 5, q: S`For which \(h\) is \((1,h,3)\) in \(\operatorname{Span}\{(1,1,0),(0,1,1)\}\)?`, ans: S`\(h=4\)`,
-    sol: [S`\(a(1,1,0)+b(0,1,1)=(a,\ a+b,\ b)\). Matching: \(a=1\), \(b=3\), so \(h=a+b=4\).`] },
+  ...L3P["5.2"],
   { level: 3, space: 5, q: S`Prove: if \(\vec w\in\operatorname{Span}\{\vec v_1,\dots,\vec v_k\}\), then \(\operatorname{Span}\{\vec v_1,\dots,\vec v_k,\vec w\}=\operatorname{Span}\{\vec v_1,\dots,\vec v_k\}\).`, ans: S`substitute \(\vec w=\sum d_i\vec v_i\) into any combination`,
     sol: [S`"\(\supseteq\)": take the coefficient of \(\vec w\) to be 0.`, S`"\(\subseteq\)": write \(\vec w=\sum d_i\vec v_i\); then \(\sum c_i\vec v_i+t\vec w=\sum(c_i+td_i)\vec v_i\).`] },
-  { level: 3, space: 5, q: S`Find a spanning set for \(\{\vec x\in\mathbb R^4: x_1+x_2=x_3+x_4,\ x_1=x_2\}\).`, ans: S`\(\{(1,1,2,0),(0,0,-1,1)\}\)`,
-    sol: [S`Let \(x_1=x_2=s\) and \(x_4=t\). Then \(x_3=x_1+x_2-x_4=2s-t\).`, S`\(\vec x=(s,s,2s-t,t)=s(1,1,2,0)+t(0,0,-1,1)\). Check \((1,1,2,0)\): \(2=2\) ✓.`] },
   { level: 3, space: 5, q: S`For which \(b\) is \(\operatorname{Span}\{(1,b),(b,4)\}\) only a line in \(\mathbb R^2\)? Sketch the case \(b=2\).`, ans: S`\(b=\pm2\)`, fig: gridT({ xmin: -3, xmax: 5, ymin: -2, ymax: 5 }),
     sol: [S`Reduce \(${am([[1, "b"], ["b", 4]], false)}\) with \(R_2\to R_2-bR_1\): second row \((0,\ 4-b^2)\).`, S`Only one pivot exactly when \(4-b^2=0\), i.e. \(b=\pm2\). For \(b=2\): \((2,4)=2(1,2)\), the line \(y=2x\).`] },
 ];

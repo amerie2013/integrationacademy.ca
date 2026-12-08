@@ -4,6 +4,7 @@
 // (lessons, worksheets and bank use their own).
 import { F } from "../bank/gen3.mjs";
 import { am } from "../bank/la.mjs";
+import { X3A } from "./x3a.mjs";
 
 const S = String.raw;
 const M = (m) => am(m, false);
@@ -50,7 +51,7 @@ export const ASSIGNMENTS = [
     S`10. How many free entries does a \(5\times5\) symmetric matrix have? Use the pattern in the figure. [[p|Free entries of a symmetric matrix: on and above the diagonal]]`,
     "Hard Level",
     S`11. Prove that the decomposition of a square matrix into symmetric + skew-symmetric parts is unique.`,
-    S`12. Find all \(2\times2\) matrices \(X\) with \(X^T=3X-${M([[2, 4], [0, 2]])}\).`,
+    X3A["3.2"],
   ] },
 
   { code: "3.3", title: "Assignment 3.3 — Triangular, Diagonal and Other Special Matrices", figs: {
@@ -94,7 +95,7 @@ export const ASSIGNMENTS = [
     S`10. A mixing matrix \(${M([[0.7, 0.2], [0.3, 0.8]])}\) moves populations between a city and its suburbs each year. Starting from \((500,300)\) thousand, compute the populations after one and two years.`,
     "Hard Level",
     S`11. Prove: if \(A\vec x=\vec 0\) for every \(\vec x\in\mathbb R^n\), then \(A=0\). Then prove: if \(A\vec x=B\vec x\) for every \(\vec x\), then \(A=B\).`,
-    S`12. \(A\) is \(3\times3\) with \(A(1,1,1)=(2,0,1)\), \(A(1,1,0)=(1,1,1)\), \(A(1,0,0)=(0,2,1)\). Find \(A\) and check your answer on all three vectors.`,
+    X3A["3.4"],
   ] },
 
   { code: "3.5", title: "Assignment 3.5 — Linear Systems as Ax = b", figs: {
@@ -138,7 +139,7 @@ export const ASSIGNMENTS = [
     S`10. Compute \(\vec u^T\vec v\) and \(\vec u\vec v^T\) for \(\vec u=(2,-1,3)\), \(\vec v=(1,4,0)\), and explain why one is a number and the other a matrix of rank at most 1.`,
     "Hard Level",
     S`11. Prove: if \(B\) has a zero column, so does \(AB\); if \(A\) has a zero row, so does \(AB\). Give an example where \(B\) has a zero row but \(AB\) does not.`,
-    S`12. Prove that \(\operatorname{tr}(AB)=\operatorname{tr}(BA)\) for \(A\) \(m\times n\) and \(B\) \(n\times m\) (sizes may differ), and check it for \(A=${M([[1, 2, 0], [3, -1, 1]])}\), \(B=${M([[2, 1], [0, 1], [1, -2]])}\).`,
+    X3A["3.6"],
   ] },
 
   { code: "3.7", title: "Assignment 3.7 — Properties of Matrix Multiplication and Powers", figs: {

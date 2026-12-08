@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_3.mjs";
 import { matPic, rowPic, patternPic } from "./fig3.mjs";
 import { am, steps } from "../bank/la.mjs";
 
@@ -91,9 +92,8 @@ const PROBLEMS = [
   { level: 2, q: S`For which \(k\) is \(${M([[1, "k^2-1", 0], [0, 2, "k+1"], [0, 0, 3]])}\) diagonal?`, ans: S`\(k=-1\)`, fig: P(patternPic("diag", 3), 2.6) },
   { level: 3, space: 5, q: S`Prove that the transpose of a lower triangular matrix is upper triangular.`, ans: S`\((A^T)_{ij}=a_{ji}=0\) whenever \(j\lt i\)` },
   { level: 3, space: 5, q: S`Prove that a matrix that is both upper triangular and skew-symmetric is the zero matrix.`, ans: S`entries below vanish; skew-symmetry forces the mirrored ones above to vanish; the diagonal is 0` },
-  { level: 3, space: 5, q: S`Prove that \(\operatorname{tr}(kA+lB)=k\operatorname{tr}A+l\operatorname{tr}B\).`, ans: S`add the diagonal entries \(ka_{ii}+lb_{ii}\)`, fig: P(matPic([["a₁₁", "·"], ["·", "a₂₂"]], { cells: [[0, 0], [1, 1]] }), 2) },
   { level: 3, space: 5, q: S`Show that every square matrix is the sum of a lower triangular and an upper triangular matrix. Is this splitting unique?`, ans: S`yes, e.g. put the diagonal in either part; not unique (the diagonal can be shared in any way)` },
-  { level: 3, space: 5, q: S`An \(n\times n\) matrix has \(\operatorname{tr}A=0\) and is diagonal with entries \(1,2,\dots,n-1,x\). Find \(x\) in terms of \(n\).`, ans: S`\(x=-\tfrac{(n-1)n}{2}\)`, fig: P(patternPic("diag", 4), 2.6) },
+  ...L3P["3.3"],
 ];
 
 export const WS = {

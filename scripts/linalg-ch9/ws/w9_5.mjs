@@ -6,6 +6,7 @@ import { rowPic, matPic } from "./fig3.mjs";
 import { vecs3 } from "./fig5.mjs";
 import { gsPlane } from "./fig9.mjs";
 import { am } from "../bank/la.mjs";
+import { L3P } from "./l3_9.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -82,9 +83,7 @@ const PROBLEMS = [
   { level: 2, q: S`Orthogonalise \((2,1,2)\), \((1,1,1)\), \((0,1,0)\).`, ans: S`\((2,1,2)\), \((-1,4,-1)\) (scaled), \(\vec w_3=\vec 0\)`, fig: P(matPic([["third input dependent"]], {}), 2) },
   { level: 3, space: 5, q: S`Prove that \(\vec w_2\perp\vec w_1\).`, ans: S`\(\vec w_1^T\vec v_2-c\,\vec w_1^T\vec w_1=0\)` },
   { level: 3, space: 5, q: S`Show that Gram–Schmidt leaves an orthogonal input unchanged.`, ans: S`all coefficients are 0` },
-  { level: 3, space: 5, q: S`Orthonormalise \((1,1,1,1)\), \((1,1,-1,-1)\), \((1,-1,1,-1)\) and explain the result.`, ans: S`already orthogonal: divide each by 2` },
-  { level: 3, space: 5, q: S`Find an orthonormal basis of \(\operatorname{Nul}${M([[1, 1, 1, 1]])}\).`, ans: S`e.g. \(\tfrac1{\sqrt2}(1,-1,0,0)\), \(\tfrac1{\sqrt6}(1,1,-2,0)\), \(\tfrac1{\sqrt{12}}(1,1,1,-3)\)`, fig: P(matPic([[1, 1, 1, 1]], { label: "A" }), 1.8) },
-  { level: 3, space: 5, q: S`Explain why Gram–Schmidt on \(p\) independent vectors never produces a zero vector.`, ans: S`\(\vec v_k\notin W_{k-1}\), so \(\vec v_k\ne\operatorname{proj}\)` },
+  ...L3P["9.5"],
 ];
 
 export const WS = {

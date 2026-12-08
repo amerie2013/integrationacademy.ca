@@ -2,6 +2,7 @@
 // of the others; removing such a vector keeps the span; reading every relation from the RREF; the pivot columns of
 // the original matrix form an independent subset with the same span.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H45 } from "./hard4.mjs";
 import { planeFig, vecs2 } from "./ws/fig5.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
@@ -116,22 +117,12 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["A relation with a parameter", S`For which \(k\) is \((1,k,3)\) redundant in \(\{(1,0,1),(0,1,1),(1,k,3)\}\)? Give the relation.`,
-      [S`Columns with \(k\) kept as a letter: \[${am([[1, 0, 1], [0, 1, "k"], [1, 1, 3]], false)}\]`,
-        S`Clear column 1. Operation: \(R_3\to R_3-R_1\). \[\longrightarrow\ ${am([[1, 0, 1], [0, 1, "k"], [0, 1, 2]], false)}\]`,
-        S`Clear column 2 below its pivot. Operation: \(R_3\to R_3-R_2\). \[\longrightarrow\ ${am([[1, 0, 1], [0, 1, "k"], [0, 0, "2-k"]], false)}\]`,
-        S`Column 3 has no pivot exactly when \(2-k=0\): \(k=2\). Then the RREF column \((1,2)\) gives \(${cv(1, 2, 3)}=1${cv(1, 0, 1)}+2${cv(0, 1, 1)}\) ✓.`],
-      S`\(k=2\): \((1,2,3)=\vec v_1+2\vec v_2\)`],
+    H45.item,
     ["Why row operations keep column relations", S`Explain why \(A\) and its RREF \(R\) satisfy exactly the same column relations \(c_1\vec a_1+\dots+c_k\vec a_k=\vec 0\).`,
       [S`A column relation with weights \(\vec c\) says exactly \(A\vec c=\vec 0\).`, S`Row operations do not change the solution set of a homogeneous system, so \(A\vec c=\vec 0\iff R\vec c=\vec 0\).`, S`Hence the weights that kill the columns of \(A\) are exactly those that kill the columns of \(R\), where they are easy to read.`],
       S`both are the solutions of the same homogeneous system`],
   ], [
-    q("hard", S`RREF of \([\,\vec v_1\ \cdots\ \vec v_5\,]\) has pivots in columns 1, 2 and 4. How many vectors are redundant?`, num(2),
-      "Non-pivot columns.", [S`Columns 3 and 5.`], S`\(2\)`),
-    q("hard", S`\(\vec v_1=(2,4)\), \(\vec v_2=(1,2)\), \(\vec v_3=(3,7)\). In the relation \(\vec v_1+c\vec v_2+0\vec v_3=\vec 0\), find \(c\).`, num(-2),
-      "v₁ = 2v₂.", [S`\((2,4)-2(1,2)=(0,0)\).`], S`\(-2\)`),
-    q("hard", S`Can \(\vec v_3=(3,7)\) be removed from \(\{(2,4),(1,2),(3,7)\}\) without changing the span?`, choice(["no", "yes"], 0),
-      "The first two are parallel.", [S`Without \(\vec v_3\) the span is a line; with it, all of \(\mathbb R^2\).`], S`no`),
+    ...H45.qs,
   ]),
 
   wrapUp({

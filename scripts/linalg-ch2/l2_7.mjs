@@ -2,6 +2,7 @@
 // (conservation at every node, free flows and their limits), balancing chemical equations (homogeneous systems),
 // electrical circuits (Kirchhoff's laws) and steady-state temperatures (the averaging rule).
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem, vec, am, sys, steps } from "./lib.mjs";
+import { H27 } from "./hard2.mjs";
 import { vfig } from "./vecfig.mjs";
 
 export const TITLE = "2.7 Applications of Linear Systems";
@@ -181,12 +182,7 @@ export const blocks = () => [
         S`Clear the fraction with \(t=5\): \(\vec x=(2,16,2,2,8,5)\). Check every element: K \(2=2\), Mn \(2=2\), O \(8=8\), H \(16=16\), Cl \(16=2+4+10\) ✓.`],
       S`\(2\,\mathrm{KMnO_4}+16\,\mathrm{HCl}\to2\,\mathrm{KCl}+2\,\mathrm{MnCl_2}+8\,\mathrm{H_2O}+5\,\mathrm{Cl_2}\)`],
   ], [
-    q("hard", S`In the traffic network of Example 2, the flow on \(DA\) is \(x_4=50\). Find \(x_3\).`, num(250),
-      "x₃ = 200 + t with t = x₄.", [S`\(t=50\).`], S`\(250\)`),
-    q("hard", S`The plate of Example 5 has its top edge at 80° and the other three edges at 0°. Find \(T_1\).`, num(30),
-      "Use the symmetry T₁ = T₂, T₃ = T₄.", [S`\(3T_1-T_3=80\) and \(3T_3-T_1=0\).`, S`\(T_1=3T_3\), so \(8T_3=80\): \(T_3=10\), \(T_1=30\).`], S`\(30\)`),
-    q("hard", "How many points (with different x-coordinates) determine a unique polynomial of degree at most 4?", num(5),
-      "Count the unknown coefficients.", [S`\(a_0,\dots,a_4\): five unknowns, five equations.`], S`\(5\)`),
+    ...H27.qs,
   ]),
 
   wrapUp({

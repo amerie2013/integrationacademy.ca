@@ -2,6 +2,7 @@
 // elementary matrices, recording a reduction as E_k···E_1A = I so A⁻¹ = E_k···E_1, and A as a product of
 // elementary matrices.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H63 } from "./hard6.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
 export const TITLE = "6.3 Elementary Matrices";
@@ -124,12 +125,7 @@ export const blocks = () => [
         S`Left multiplication by \(E\) acts on rows; right multiplication acts on columns (with the "transposed" pattern).`],
       S`\(EA\): a row operation; \(AE\): a column operation`],
   ], [
-    q("hard", S`How many elementary matrices are used to reduce \(${M([[2, 0], [0, 3]])}\) to \(I\)?`, num(2),
-      "Two scalings.", [S`\(R_1\to\tfrac12R_1\), \(R_2\to\tfrac13R_2\).`], S`\(2\)`),
-    q("hard", S`\(E_2E_1=${M([[1, -3], [-2, 7]])}\) reduces \(A\) to \(I\). Find \(a_{12}\).`, num(3),
-      "A = (E₂E₁)⁻¹; ad − bc = 1.", [S`\(A=${M([[7, 3], [2, 1]])}\).`], S`\(3\)`),
-    q("hard", S`Is the product of two elementary matrices always elementary?`, choice(["no", "yes"], 0),
-      "Try two operations on different rows.", [S`\(${M([[1, 0], [2, 1]])}${M([[1, 3], [0, 1]])}=${M([[1, 3], [2, 7]])}\) changes two rows of \(I\).`], S`no`),
+    ...H63.qs,
   ]),
 
   wrapUp({

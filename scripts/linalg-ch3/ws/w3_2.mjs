@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_3.mjs";
 import { matPic, rowPic, transPic } from "./fig3.mjs";
 import { am } from "../bank/la.mjs";
 
@@ -81,9 +82,8 @@ const PROBLEMS = [
   { level: 2, q: S`Fill in the missing entries so that the matrix is skew-symmetric: \(${M([["?", 4, "?"], ["?", "?", -1], [7, "?", "?"]])}\).`, ans: S`\(${M([[0, 4, -7], [-4, 0, -1], [7, 1, 0]])}\)`, fig: P(matPic([["?", 4, "?"], ["?", "?", -1], [7, "?", "?"]], { label: "skew-symmetric" }), 3.4) },
   { level: 3, space: 5, q: S`Prove that \((A^T)^T=A\) and \((kA)^T=kA^T\).`, ans: S`compare \((i,j)\)-entries` },
   { level: 3, space: 5, q: S`Prove that \(A-A^T\) is skew-symmetric for every square matrix \(A\).`, ans: S`\((A-A^T)^T=A^T-A=-(A-A^T)\)` },
-  { level: 3, space: 5, q: S`How many entries of an \(n\times n\) symmetric matrix can be chosen freely? Of a skew-symmetric one?`, ans: S`\(\tfrac{n(n+1)}2\) and \(\tfrac{n(n-1)}2\)`, fig: P(matPic([["a", "b", "c"], ["b", "d", "e"], ["c", "e", "f"]], { label: "3 × 3 symmetric: 6 free" }), 3.4) },
   { level: 3, space: 5, q: S`Prove that the symmetric/skew-symmetric splitting of a square matrix is unique.`, ans: S`if \(S+K=S'+K'\), \(S-S'=K'-K\) is symmetric and skew, hence 0` },
-  { level: 3, space: 5, q: S`Find all \(2\times2\) matrices \(A\) with \(A^T=2A\).`, ans: S`only \(A=0\) (\(a_{11}=2a_{11}\Rightarrow a_{11}=0\); \(a_{12}=2a_{21}\), \(a_{21}=2a_{12}\Rightarrow a_{12}=a_{21}=0\))`, fig: P(matPic([["a", "b"], ["c", "d"]], { label: "Aᵀ = 2A?" }), 2.4) },
+  ...L3P["3.2"],
 ];
 
 export const WS = {

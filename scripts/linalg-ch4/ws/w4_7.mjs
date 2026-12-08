@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_4.mjs";
 import { vecs2, vecs3 } from "./fig5.mjs";
 import { rowPic } from "./fig3.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -103,8 +104,7 @@ const PROBLEMS = [
   { level: 2, q: S`\(\mathcal B=\{(1,-1,0),(0,1,1),(1,0,1)\}\), \([\vec x]_{\mathcal B}=(1,2,-1)\). Find \(\vec x\).`, ans: S`\((0,1,1)\)` },
   { level: 2, q: S`\([\vec x]_{\mathcal B}=(1,2)\), \([\vec y]_{\mathcal B}=(0,-1)\). Find \([\vec x+3\vec y]_{\mathcal B}\).`, ans: S`\((1,-1)\)` },
   { level: 2, q: S`\(\mathcal B=\{(1,2),(2,1)\}\). Find \([(1,-1)]_{\mathcal B}\).`, ans: S`\((-1,1)\)`, fig: skew([1, 2], [2, 1], [-1, 1], { xmin: -2, xmax: 3, ymin: -3, ymax: 3 }, "(1, −1)") },
-  { level: 3, space: 5, q: S`\(\vec b_1=(1,0)\). Find \(\vec b_2\) so that \([(4,6)]_{\mathcal B}=(2,2)\) for \(\mathcal B=\{\vec b_1,\vec b_2\}\), and check it is a basis.`, ans: S`\(\vec b_2=(1,3)\); not parallel to \((1,0)\)` },
-  { level: 3, space: 5, q: S`\(\mathcal B=\{(1,2),(0,1)\}\), \(\mathcal C=\{(1,1),(1,0)\}\), \([\vec x]_{\mathcal B}=(2,-1)\). Find \([\vec x]_{\mathcal C}\).`, ans: S`\(\vec x=(2,3)\); \([\vec x]_{\mathcal C}=(3,-1)\)` },
+  ...L3P["4.7"],
   { level: 3, space: 5, q: S`Prove \([\vec x+\vec y]_{\mathcal B}=[\vec x]_{\mathcal B}+[\vec y]_{\mathcal B}\) and \([c\vec x]_{\mathcal B}=c[\vec x]_{\mathcal B}\).`, ans: S`add/scale the representations; use uniqueness` },
   { level: 3, space: 5, q: S`Explain why "coordinates" with respect to \(\{(1,1),(2,2),(0,1)\}\) are not well defined.`, ans: S`the set is dependent: e.g. \((2,2)\) has weights \((2,0,0)\) and \((0,1,0)\)` },
   { level: 3, space: 5, q: S`\(\mathcal B=\{(2,1),(1,0)\}\). For which \(k\) does \((k,1)\) have \([\,(k,1)\,]_{\mathcal B}=(1,1)\)?`, ans: S`\(k=3\)`, fig: skew([2, 1], [1, 0], [1, 1], { xmin: -1, xmax: 4, ymin: -1, ymax: 2 }, "(k, 1)") },

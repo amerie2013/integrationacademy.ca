@@ -4,6 +4,7 @@
 import { gridT } from "./figT.mjs";
 import { scene3, a3, pt3, seg3, patch3, line3 } from "../vecfig.mjs";
 import { S, VF, def, thm, side, pr } from "./wkit.mjs";
+import { L3P } from "./l3_1.mjs";
 
 // ── notes figures ──
 const F_LINE = VF({ view: { xmin: -2.5, xmax: 7, ymin: -1.5, ymax: 4.5 }, step: 1, segs: [{ pts: [[-2.5, -0.75], [7, 4]], color: "violet", w: 2.4 }], arrows: [{ from: [1, 1], to: [3, 2], color: "red", vl: "d", off: 16 }, { from: [0, 0], to: [1, 1], color: "gray", w: 1.8, vl: "p", off: -14 }], points: [{ x: -1, y: 0, label: "t = −1", dx: -4, dy: -10, anchor: "end" }, { x: 1, y: 1, label: "P (t = 0)", dx: -6, dy: -10, anchor: "end" }, { x: 3, y: 2, label: "t = 1", dx: -6, dy: -10, anchor: "end" }, { x: 5, y: 3, label: "t = 2", dx: -6, dy: -10, anchor: "end" }] }, 6);
@@ -136,8 +137,7 @@ const PROBLEMS = [
     fig: VF(scene3(4.5, { points: [pt3([1, 0, 2], "P", { color: "black" }), pt3([3, 1, 1], "Q", { color: "black" }), pt3([0, 2, 5], "R", { color: "black" }), pt3([4, -1, 0], "S?", { color: "red" })] }), 4.6) },
   { level: 2, q: S`Are $L_1:\ \vec x=(1,2,3)+t(2,-1,4)$ and $L_2:\ \vec x=(5,0,11)+s(-4,2,-8)$ the same line, parallel but different, or not parallel?`, ans: S`The same line: the directions are parallel and $(5,0,11)$ is on $L_1$ ($t=2$)` },
   { level: 2, space: 4, q: S`Parametrize the segment from $A(-2,1)$ to $B(4,4)$ and plot the points with $t=0,\tfrac13,\tfrac23,1$ on the grid.`, ans: S`$\vec x=(-2,1)+t(6,3)$, $0\le t\le1$; $(-2,1)$, $(0,2)$, $(2,3)$, $(4,4)$`, fig: gridT({ xmin: -3, xmax: 5, ymin: -1, ymax: 5 }) },
-  { level: 3, space: 5, q: S`Decide whether $L_1:\ \vec x=(1,0,-1)+t(1,1,2)$ and $L_2:\ \vec x=(2,3,0)+s(-1,1,1)$ intersect, are parallel, or are skew. Show all three equations.`, ans: S`Skew: the first two equations give $t=2$, $s=-1$, but the third fails ($3\ne-1$)` },
-  { level: 3, space: 5, q: S`For which value of $k$ do $L_1:\ \vec x=(1,2,k)+t(1,0,1)$ and $L_2:\ \vec x=(3,-2,4)+s(0,2,1)$ intersect? Find the point.`, ans: S`$k=4$; they meet at $(3,2,6)$` },
+  ...L3P["1.2"],
   { level: 3, space: 5, q: S`Show that $A(1,2,0)$, $B(3,3,1)$, $C(0,1,2)$ and $D(4,3,4)$ lie in one plane, and write $\overrightarrow{AD}$ as a combination of $\overrightarrow{AB}$ and $\overrightarrow{AC}$.`, ans: S`$\overrightarrow{AD}=2\overrightarrow{AB}+\overrightarrow{AC}$, so $D$ is on the plane through $A$, $B$, $C$`,
     fig: VF(scene3(4.5, { points: [pt3([1, 2, 0], "A", { color: "black" }), pt3([3, 3, 1], "B", { color: "black" }), pt3([0, 1, 2], "C", { color: "black" }), pt3([4, 3, 4], "D", { color: "red" })] }), 4.6) },
   { level: 3, space: 5, q: S`The plane $\Pi$ is $\vec x=\vec p+s\vec u+t\vec v$. Prove that if two different points $A$ and $B$ lie in $\Pi$, then every point of the line $AB$ lies in $\Pi$.`, ans: S`$\vec a=\vec p+s_1\vec u+t_1\vec v$, $\vec b=\vec p+s_2\vec u+t_2\vec v$; then $\vec a+r(\vec b-\vec a)=\vec p+(s_1+r(s_2-s_1))\vec u+(t_1+r(t_2-t_1))\vec v\in\Pi$` },

@@ -9,6 +9,7 @@ import { readFileSync } from "fs";
 import crypto from "crypto";
 import { F } from "./bank/gen8.mjs";
 import { am, solves, stepsLine } from "./bank/la.mjs";
+import { WX } from "./written8x.mjs";
 
 const T = {
   1: "8.1 Eigenvectors and Eigenvalues", 2: "8.2 The Characteristic Equation", 3: "8.3 Eigenspaces and Multiplicity", 4: "8.4 Diagonalisation",
@@ -71,6 +72,7 @@ export const WRITTEN = [
   W(7, "hard", 5, S`(a) Write \(Q(\vec x)=2x_1^2+2x_1x_2+2x_2^2\) as \(\vec x^TA\vec x\) and find the principal axes. (b) Find the maximum and minimum of \(Q\) on the unit circle. (c) Prove that the eigenvalues of a real symmetric matrix are real.`,
     S`(a) \(A=${M([[2, 1], [1, 2]])}\): eigenvalues 3 (\(\tfrac1{\sqrt2}(1,1)\)) and 1 (\(\tfrac1{\sqrt2}(1,-1)\)); with \(\vec x=Q\vec y\), \(Q(\vec x)=3y_1^2+y_2^2\). (b) Max 3 at \(\pm\tfrac1{\sqrt2}(1,1)\), min 1 at \(\pm\tfrac1{\sqrt2}(1,-1)\). (c) If \(A\vec v=\lambda\vec v\), then \(\bar{\vec v}^TA\vec v=\lambda|\vec v|^2\); its conjugate is \(\vec v^TA\bar{\vec v}=\bar\lambda|\vec v|^2\), and these numbers are equal because \(A\) is real symmetric (transpose of a \(1\times1\) matrix). So \(\lambda=\bar\lambda\). [2, 1, 2.]`,
     F.eig([[2, 1], [1, 2]], [[[1, 1], 3], [[1, -1], 1]])),
+  ...WX,
 ];
 
 const APPLY = process.argv.includes("--apply");

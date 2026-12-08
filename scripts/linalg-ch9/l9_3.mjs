@@ -2,6 +2,7 @@
 // with an orthogonal basis (coefficients uᵢᵀy / uᵢᵀuᵢ, assembled as ŷ = Uc), the best-approximation theorem and the
 // distance to W, and ŷ = UUᵀy for an orthonormal basis — with every dot product and product written out.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, frac, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H93 } from "./hard9.mjs";
 import { projPlane, projLine } from "./ws/fig9.mjs";
 
 export const TITLE = "9.3 Orthogonal Projection onto a Subspace";
@@ -112,12 +113,7 @@ export const blocks = () => [
         S`\(\tfrac43+\tfrac{50}3=18\) ✓: \(|\vec y-\vec v|^2=|\vec y-\hat y|^2+|\hat y-\vec v|^2\) because \(\vec y-\hat y\perp\hat y-\vec v\).`],
       S`\(18=\tfrac43+\tfrac{50}3\)`],
   ], [
-    q("hard", S`Distance from \((1,2,3)\) to \(W=\operatorname{span}\{(1,0,0),(0,1,0)\}\)?`, num(3),
-      "Only x₃ remains.", [S`\(\vec z=(0,0,3)\).`], S`\(3\)`),
-    q("hard", S`\(W=\operatorname{span}\{(1,1)\}\), \(\vec y=(5,1)\). Find the second entry of \(\vec z=\vec y-\hat y\).`, num(-2),
-      "ŷ = (3, 3).", [S`\(c=\tfrac62=3\); \(\vec z=(2,-2)\).`], S`\(-2\)`),
-    q("hard", S`\(U\) has orthonormal columns spanning \(W\). Then \((UU^T)^2=\)`, choice([S`\(UU^T\)`, S`\(I\)`, S`\(U^TU\)`, S`\(0\)`], 0),
-      "Projecting twice changes nothing.", [S`\(UU^TUU^T=U(U^TU)U^T=UU^T\).`], S`\(UU^T\)`),
+    ...H93.qs,
   ]),
 
   wrapUp({

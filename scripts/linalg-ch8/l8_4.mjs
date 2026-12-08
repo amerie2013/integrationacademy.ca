@@ -1,6 +1,7 @@
 // LINALG1 8.4 — Diagonalisation: A = PDP⁻¹ with eigenvectors as the columns of P; the theorem (n independent
 // eigenvectors), verifying AP = PD column by column, distinct eigenvalues, repeated eigenvalues that do and do not
 // allow it, and building a matrix from prescribed eigenvectors.
+import { H84 } from "./hard8.mjs";
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
 import { eigLines } from "./ws/fig8.mjs";
 import { rowPic } from "./ws/fig3.mjs";
@@ -107,23 +108,14 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["Building a matrix from its eigenvectors", S`Find the \(2\times2\) matrix with eigenvector \((1,1)\) for \(\lambda=2\) and eigenvector \((1,-1)\) for \(\lambda=-1\).`,
-      [S`\(P=${M([[1, 1], [1, -1]])}\), \(D=${M([[2, 0], [0, -1]])}\), \(\det P=-2\), \(P^{-1}=\tfrac1{-2}${M([[-1, -1], [-1, 1]])}=\tfrac12${M([[1, 1], [1, -1]])}\).`,
-        S`\[A=PDP^{-1}=${M([[1, 1], [1, -1]])}${M([[2, 0], [0, -1]])}\cdot\tfrac12${M([[1, 1], [1, -1]])}=\tfrac12${M([[2, -1], [2, 1]])}${M([[1, 1], [1, -1]])}=\tfrac12${M([["2-1", "2+1"], ["2+1", "2-1"]])}=\tfrac12${M([[1, 3], [3, 1]])}.\]`,
-        S`Check: \(\tfrac12${M([[1, 3], [3, 1]])}${cv(1, 1)}=${cv(2, 2)}\) ✓ and \(\tfrac12${M([[1, 3], [3, 1]])}${cv(1, -1)}=${cv(-1, 1)}\) ✓.`],
-      S`\(A=\tfrac12${M([[1, 3], [3, 1]])}\)`, buildFig],
+    H84.item,
     ["Never diagonalisable", S`Show that \(A=${M([[1, 1, 0], [0, 1, 0], [0, 0, "k"]])}\) is not diagonalisable for any \(k\).`,
       [S`Eigenvalues \(1,1,k\) (triangular). \(A-I=${M([[0, 1, 0], [0, 0, 0], [0, 0, "k-1"]])}\).`,
         S`If \(k\ne1\): rank 2, \(\dim E_1=1<2\) = algebraic multiplicity of 1.`,
         S`If \(k=1\): rank 1, \(\dim E_1=2<3\) = algebraic multiplicity. In both cases the eigenvectors cannot fill \(\mathbb R^3\).`],
       S`\(\dim E_1<\) algebraic multiplicity for every \(k\)`],
   ], [
-    q("hard", S`\(A=\tfrac12${M([[1, 3], [3, 1]])}\). Find \(A\)'s eigenvalue for \((1,1)\).`, num(2),
-      "A(1,1).", [S`\(\tfrac12(4,4)=(2,2)\).`], S`\(2\)`),
-    q("hard", S`How many of these are diagonalisable: \(${M([[1, 1], [0, 1]])}\), \(${M([[1, 0], [0, 0]])}\), \(${M([[2, 1], [0, 3]])}\)?`, num(2),
-      "Check each.", [S`The first is defective; the second is diagonal; the third has distinct eigenvalues.`], S`\(2\)`),
-    q("hard", S`\(A\) is \(4\times4\) with eigenvalues \(2,2,5,5\), \(\dim E_2=2\), \(\dim E_5=1\). Is \(A\) diagonalisable?`, choice(["no", "yes"], 0),
-      "2 + 1 = 3 < 4.", [S`Only 3 independent eigenvectors.`], S`no`),
+    ...H84.qs,
   ]),
 
   wrapUp({

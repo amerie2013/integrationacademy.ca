@@ -5,6 +5,7 @@
 import { vdoc } from "../vecfig.mjs";
 import { F } from "../bank/gen5.mjs";
 import { am } from "../bank/la.mjs";
+import { X5A } from "./x5a.mjs";
 
 const S = String.raw;
 const grid = (view) => vdoc({ width: 300, view, step: 1 });
@@ -73,7 +74,7 @@ export const ASSIGNMENTS = [
     S`10. The vectors \((1,0,1)\), \((0,1,1)\), \((1,1,0)\) give "colour mixes". Find how much of each produces \((4,6,8)\).`,
     "Hard Level",
     S`11. Prove: if \(\{\vec v_1,\dots,\vec v_k\}\) is independent and \(\vec w\notin\operatorname{Span}\{\vec v_i\}\), then \(\{\vec v_1,\dots,\vec v_k,\vec w\}\) is independent.`,
-    S`12. Find all \((a,b)\) for which \(\{(1,a,0),(0,1,b),(1,0,1)\}\) is NOT a basis of \(\mathbb R^3\).`,
+    X5A["5.3"],
   ] },
 
   { code: "5.4", title: "Assignment 5.4 — Dimension", figs: {
@@ -95,7 +96,7 @@ export const ASSIGNMENTS = [
     S`10. Find \(\dim\{(a+b,\ b+c,\ a+2b+c,\ c-a)\}\).`,
     "Hard Level",
     S`11. Prove: if \(U\) and \(W\) are subspaces of \(\mathbb R^3\) of dimension 2, then \(U\cap W\ne\{\vec 0\}\).`,
-    S`12. For which \(k\) is \(\dim\operatorname{Span}\{(1,k,1),(k,1,1),(1,1,k)\}\) equal to 1, 2, 3?`,
+    X5A["5.4"],
   ] },
 
   { code: "5.5", title: "Assignment 5.5 — Orthogonal and Orthonormal Bases", figs: {
@@ -117,7 +118,7 @@ export const ASSIGNMENTS = [
     S`10. In an orthonormal basis, \(\vec x\) has coordinates \((1,-2,2)\) and \(\vec y\) has \((2,0,1)\). Find \(\|\vec x\|\), \(\|\vec y\|\) and \(\vec x\cdot\vec y\).`,
     "Hard Level",
     S`11. Prove: if \(\{\vec w_1,\dots,\vec w_k\}\) is orthonormal and \(\vec x\in\mathbb R^n\), then \(\sum_i(\vec x\cdot\vec w_i)^2\le\|\vec x\|^2\).`,
-    S`12. Find an orthonormal basis of the plane \(x_1+x_2+x_3=0\).`,
+    X5A["5.5"],
   ] },
 
   { code: "5.6", title: "Assignment 5.6 — Null Space, Column Space and Row Space", figs: {
@@ -139,7 +140,7 @@ export const ASSIGNMENTS = [
     S`10. Show that \(A\) and its RREF have the same null space and row space for \(A=${am([[2, 4, 2], [1, 3, 2]], false)}\), and compare the column spaces.`,
     "Hard Level",
     S`11. Prove that \(\operatorname{Null}A\cap\operatorname{Row}A=\{\vec 0\}\).`,
-    S`12. Find a \(3\times3\) matrix whose column space is the plane \(x_1-x_2+x_3=0\) and whose null space is the line spanned by \((1,1,1)\).`,
+    X5A["5.6"],
   ] },
 
   { code: "5.7", title: "Assignment 5.7 — Bases for the Fundamental Subspaces and Rank–Nullity", figs: {
@@ -161,6 +162,6 @@ export const ASSIGNMENTS = [
     S`10. Find the rank of \(A^T\) for \(A=${am([[1, 1, 2], [2, 3, 5], [1, 2, 3], [0, 1, 1]], false)}\) without row reducing \(A^T\).`,
     "Hard Level",
     S`11. Prove that for every \(m\times n\) matrix \(A\), \(\dim\operatorname{Null}A+\dim\operatorname{Col}A^T=n\).`,
-    S`12. Construct a \(3\times4\) matrix with \(\operatorname{Null}A=\operatorname{Span}\{(1,0,1,0),(0,1,0,1)\}\). What is its rank?`,
+    X5A["5.7"],
   ] },
 ];

@@ -2,6 +2,7 @@
 // vector, vectors between points, addition and scalar multiples (algebra and geometry), the vector-space
 // properties, linear combinations, the standard basis, and deciding whether a vector is a combination of others.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem, vec, cv } from "./lib.mjs";
+import { H11 } from "./hard1.mjs";
 import { vfig, scene3, a3, pt3, seg3 } from "./vecfig.mjs";
 
 export const TITLE = "1.1 Vectors in Rⁿ and Linear Combinations";
@@ -116,12 +117,7 @@ export const blocks = () => [
       S`2.75 batches of A and 2.5 batches of B`,
       vfig({ view: { xmin: -2, xmax: 52, ymin: -3, ymax: 40 }, grid: false, width: 380, arrows: [{ from: [0, 0], to: [33, 11], label: "2.75A", off: 14 }, { from: [33, 11], to: [48, 36], color: "red", label: "2.5B", off: -14 }, { from: [0, 0], to: [48, 36], color: "green", label: "(48, 36)", off: -16 }] })],
   ], [
-    q("hard", S`For which \(h\) is \((2,h,5)\) in the span of \((1,1,1)\) and \((0,1,3)\)?`, num(3),
-      "The first component fixes the first coefficient.", [S`\(s=2\); third: \(2+3t=5\Rightarrow t=1\).`, S`Second: \(h=s+t\).`], S`\(3\)`),
-    q("hard", S`\(A(1,2,3)\), \(B(3,6,4)\) and \(C(5,10,c)\) lie on one line. Find \(c\).`, num(5),
-      "AC must be a multiple of AB.", [S`\(\overrightarrow{AB}=(2,4,1)\), \(\overrightarrow{AC}=(4,8,c-3)=2\overrightarrow{AB}\).`], S`\(5\)`),
-    q("hard", S`\(a(1,-1,2,0)+b(2,1,0,-1)=(4,5,-4,-3)\). Find \(a\).`, num(-2),
-      "Use the last component first.", [S`Fourth: \(-b=-3\), so \(b=3\).`, S`Third: \(2a=-4\). Check the first two: \(-2+6=4\), \(2+3=5\).`], S`\(-2\)`),
+    ...H11.qs,
   ]),
 
   wrapUp({

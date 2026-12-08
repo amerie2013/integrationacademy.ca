@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_4.mjs";
 import { vecs2, planeFig, vecs3 } from "./fig5.mjs";
 import { rowPic } from "./fig3.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -89,10 +90,9 @@ const PROBLEMS = [
   { level: 2, q: S`Find a basis of \(\mathbb R^2\) inside \(\{(1,0),(2,0),(1,1),(0,3)\}\).`, ans: S`\(\{(1,0),(1,1)\}\) (pivot columns)` },
   { level: 2, q: S`Extend \(\{(1,0,1)\}\) to a basis of \(\mathbb R^3\).`, ans: S`e.g. \(\{(1,0,1),(1,0,0),(0,1,0)\}\)`, fig: vecs3([[[1, 0, 1], "(1, 0, 1)"]], { len: 1.6 }) },
   { level: 2, q: S`For which \(k\) is \(\{(k,1),(4,k)\}\) NOT a basis of \(\mathbb R^2\)?`, ans: S`\(k=\pm2\)` },
-  { level: 3, space: 5, q: S`For which \(t\) is \(\{(1,t,0),(0,1,t),(t,0,1)\}\) a basis of \(\mathbb R^3\)?`, ans: S`every \(t\ne-1\) (last pivot \(1+t^3\))` },
   { level: 3, space: 5, q: S`Prove: \(n\) independent vectors in \(\mathbb R^n\) span \(\mathbb R^n\).`, ans: S`\(n\) pivot columns in an \(n\times n\) matrix put a pivot in every row` },
   { level: 3, space: 5, q: S`Prove that removing any vector from a basis of \(\mathbb R^n\) leaves a set that does not span \(\mathbb R^n\).`, ans: S`\(n-1\) vectors cannot span \(\mathbb R^n\)` },
-  { level: 3, space: 5, q: S`\(\{\vec u,\vec v,\vec w\}\) is a basis of \(\mathbb R^3\). Prove \(\{\vec u-\vec v,\ \vec v,\ \vec w+\vec u\}\) is also a basis.`, ans: S`\((a+c)\vec u+(b-a)\vec v+c\vec w=\vec 0\Rightarrow a=b=c=0\); three independent vectors` },
+  ...L3P["4.6"],
   { level: 3, space: 5, q: S`Find a basis of \(\mathbb R^3\) that contains \((1,2,3)\) and \((3,2,1)\).`, ans: S`e.g. add \(\vec e_1\): pivots in columns 1, 2, 3`, fig: vecs3([[[1, 2, 3], "(1, 2, 3)"], [[3, 2, 1], "(3, 2, 1)"]]) },
 ];
 

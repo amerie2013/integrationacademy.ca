@@ -1,5 +1,6 @@
 // 4.2 Spanning Sets of ℝⁿ — 20 hard questions
 import { S, F, mc, num, tf, ms, spansQ } from "./gen4.mjs";
+import { X4 } from "./x4.mjs";
 
 export const TOPIC = "4.2 Spanning Sets of ℝⁿ";
 export const Q = [
@@ -16,11 +17,9 @@ export const Q = [
   num(S`For which $k$ is $(1,k,k^2)$ in $\operatorname{Span}\{(1,1,1),(0,1,2)\}$?`, 1, "The span is x₁ − 2x₂ + x₃ = 0 (both vectors satisfy it): 1 − 2k + k² = (k − 1)² = 0 forces k = 1."),
   spansQ([[1, 0, 0, 0], [1, 1, 0, 0], [1, 1, 1, 0]], F.row([[[[1, 1, 1], [0, 1, 1], [0, 0, 1], [0, 0, 0]], { label: "4 × 3" }]])),
   mc(S`$A$ is $m\times n$ and its columns span $\mathbb R^m$. Which must be true?`, S`$m\le n$`, [S`$m\ge n$`, S`$m=n$`, S`$A$ is square`], "A pivot in each of m rows, at most n pivots."),
-  num(S`The columns of a $3\times5$ matrix span $\mathbb R^3$. How many free variables does $A\vec x=\vec 0$ have?`, 2, "3 pivots, 5 columns: 2 free."),
   tf(S`If the columns of $A$ span $\mathbb R^m$, then $A\vec x=\vec b$ has exactly one solution for every $\vec b$.`, false, "Spanning gives at least one solution; uniqueness needs a pivot in every column too."),
-  num(S`For which $t$ is $(t,1,1)$ in $\operatorname{Span}\{(1,0,1),(1,1,0),(2,1,1)\}$?`, 2, "(2, 1, 1) = (1, 0, 1) + (1, 1, 0), so the span is the plane x₁ − x₂ − x₃ = 0; (t, 1, 1) is in it only for t = 2.", F.plane([1, 0, 1], [1, 1, 0], { lu: "(1, 0, 1)", lv: "(1, 1, 0)", more: [[[2, 1, 1], "(2, 1, 1)", "green"]] })),
   tf(S`Removing one vector from a spanning set of $\mathbb R^n$ with $n+1$ vectors always leaves a spanning set.`, false, "Not if the removed vector is essential: {e₁, e₂, e₁} without e₂ spans only a line."),
   mc("Which statement is equivalent to 'Ax = b is consistent for every b'?", "every row of an echelon form of A has a pivot", ["every column of A has a pivot", "A has no zero entries", "A is symmetric"], "This is the spanning test."),
   num(S`$\vec v_1,\dots,\vec v_6\in\mathbb R^4$ span $\mathbb R^4$. At least how many of them can be removed while keeping the span?`, 2, "Keep the 4 pivot columns; 6 − 4 = 2 are redundant."),
-  tf(S`$\{(1,1),(1,-1)\}$ and $\{(2,0),(0,2)\}$ span the same set.`, true, "Both are pairs of non-parallel vectors in ℝ²: both span ℝ²."),
+  ...X4["4_2"],
 ];

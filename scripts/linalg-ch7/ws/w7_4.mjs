@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_7.mjs";
 import { matPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { sqMap, ptMap, shapeMap } from "./fig7.mjs";
@@ -83,8 +84,7 @@ const PROBLEMS = [
   { level: 2, q: S`Apply the horizontal shear \(${M([[1, -2], [0, 1]])}\) to \((1,3)\).`, ans: S`\((-5,3)\)` },
   { level: 2, q: S`Describe \(${M([[-1, 0], [0, -1]])}\) in two ways.`, ans: S`rotation by \(180^\circ\); reflection through the origin` },
   { level: 3, space: 5, q: S`Prove \(R_\theta^TR_\theta=I\) and deduce that rotations keep lengths.`, ans: S`entries \(\cos^2+\sin^2=1\), off-diagonal 0; \(|R\vec x|^2=\vec x^TR^TR\vec x=|\vec x|^2\)` },
-  { level: 3, space: 5, q: S`Prove \(R^2=I\) for \(R=2P-I\) with \(P^2=P\).`, ans: S`\(4P^2-4P+I=I\)` },
-  { level: 3, space: 5, q: S`Show that \(R_\alpha R_\beta=R_\beta R_\alpha\).`, ans: S`both equal \(R_{\alpha+\beta}\)` },
+  ...L3P["7.4"],
   { level: 3, space: 5, q: S`Show every shear \(${M([[1, "k"], [0, 1]])}\) keeps areas, and find its inverse.`, ans: S`\(\det=1\); inverse \(${M([[1, "-k"], [0, 1]])}\)`, fig: sqMap([[1, 1.5], [0, 1]], { w: 3.4 }) },
   { level: 3, space: 5, q: S`Find the matrix of the reflection in the line through \(\vec 0\) at angle \(30^\circ\).`, ans: S`\(${M([["\\tfrac12", "\\tfrac{\\sqrt3}2"], ["\\tfrac{\\sqrt3}2", "-\\tfrac12"]])}\)` },
 ];

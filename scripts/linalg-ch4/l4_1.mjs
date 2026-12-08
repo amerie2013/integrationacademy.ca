@@ -2,6 +2,7 @@
 // two vectors (a line, a plane or all of ℝ²), testing membership b ∈ Span{v₁, …, vₖ} by row reducing [v₁ … vₖ | b],
 // and the basic facts Span is closed under linear combinations and always contains 0.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps, vec } from "./lib.mjs";
+import { H41 } from "./hard4.mjs";
 import { vecs2, planeFig, lineFig } from "./ws/fig5.mjs";
 
 export const TITLE = "4.1 Linear Combinations and Span";
@@ -136,12 +137,7 @@ export const blocks = () => [
       [S`\(\subseteq\): \(a\vec u+b\vec v=(a-b)\vec u+b(\vec u+\vec v)\), a combination of \(\vec u\) and \(\vec u+\vec v\).`, S`\(\supseteq\): \(a\vec u+b(\vec u+\vec v)=(a+b)\vec u+b\vec v\), a combination of \(\vec u\) and \(\vec v\).`, S`Each set is inside the other, so they are equal.`],
       S`each span contains the other`],
   ], [
-    q("hard", S`For which \(k\) is \((1,k,5)\) in \(\operatorname{Span}\{(1,2,3),(0,1,1)\}\)?`, num(4),
-      "c₁ = 1 from entry 1; then entry 3 fixes c₂.", [S`\(c_1=1\), \(3+c_2=5\Rightarrow c_2=2\), entry 2: \(2+2=4\).`], S`\(4\)`),
-    q("hard", S`\(\vec b=c_1(1,-1)+c_2(2,1)\) with \(\vec b=(0,6)\). Find \(c_2\).`, num(2),
-      "Add the equations after scaling.", [S`\(c_1+2c_2=0\), \(-c_1+c_2=6\): add, \(3c_2=6\).`], S`\(2\)`),
-    q("hard", S`How many vectors are in \(\operatorname{Span}\{\vec 0\}\)?`, num(1),
-      "Every combination of the zero vector is zero.", [S`\(c\vec 0=\vec 0\) for every \(c\).`], S`\(1\)`),
+    ...H41.qs,
   ]),
 
   wrapUp({

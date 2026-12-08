@@ -2,6 +2,7 @@
 // lengths, dot products and angles, square orthogonal matrices (Q⁻¹ = Qᵀ, det Q = ±1), solving Qx = b by Qᵀb,
 // normalising an orthogonal set, and completing an orthonormal basis — every check a displayed product.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H92 } from "./hard9.mjs";
 import { sqMap } from "./ws/fig7.mjs";
 import { vecs3 } from "./ws/fig5.mjs";
 
@@ -112,12 +113,7 @@ export const blocks = () => [
         S`With \(\vec y=\vec x\): \(|U\vec x|=|\vec x|\). Then \(\cos\angle(U\vec x,U\vec y)=\dfrac{(U\vec x)\cdot(U\vec y)}{|U\vec x||U\vec y|}=\dfrac{\vec x\cdot\vec y}{|\vec x||\vec y|}=\cos\angle(\vec x,\vec y)\).`],
       S`\(\vec x^TU^TU\vec y=\vec x^T\vec y\)`],
   ], [
-    q("hard", S`\(Q_1,Q_2\) are orthogonal with \(\det Q_1=-1\), \(\det Q_2=-1\). Find \(\det(Q_1Q_2)\).`, num(1),
-      "(−1)(−1).", [S`Two reflections compose to a rotation.`], S`\(1\)`),
-    q("hard", S`For \(U=\tfrac13${M([[1, 2], [2, 1], [2, -2]])}\), find the \((3,3)\) entry of \(UU^T\). (Decimal.)`, num(0.8889),
-      "(4 + 4)/9.", [S`Row 3 of \(U\) dotted with itself: \(\tfrac{4+4}9\).`], S`\(\tfrac89\)`),
-    q("hard", S`Is \(${M([[1, 1], [-1, 1]])}\) orthogonal?`, choice(["no", "yes"], 0),
-      "Column lengths.", [S`Columns are orthogonal but have length \(\sqrt2\): \(Q^TQ=2I\).`], S`no`),
+    ...H92.qs,
   ]),
 
   wrapUp({

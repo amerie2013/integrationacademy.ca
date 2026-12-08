@@ -4,6 +4,7 @@
 // (lessons, worksheets and bank use their own).
 import { F } from "../bank/gen6.mjs";
 import { am } from "../bank/la.mjs";
+import { X6A } from "./x6a.mjs";
 
 const S = String.raw;
 const M = (m) => am(m, false);
@@ -51,7 +52,7 @@ export const ASSIGNMENTS = [
     S`10. Invert the \(4\times4\) matrix \(${M([[1, 0, 0, 0], [2, 1, 0, 0], [0, 3, 1, 0], [0, 0, 4, 1]])}\) and describe the pattern.`,
     "Hard Level",
     S`11. Prove that if a square matrix has integer entries and its inverse also has integer entries, then \(\det A=\pm1\). (Use 6.6 if needed.)`,
-    S`12. Explain why the number of arithmetic operations to invert an \(n\times n\) matrix by row reduction grows like \(n^3\).`,
+    X6A["6.2"],
   ] },
 
   { code: "6.3", title: "Assignment 6.3 — Elementary Matrices", figs: {
@@ -73,7 +74,7 @@ export const ASSIGNMENTS = [
     S`10. Show that \(${M([[1, 2], [3, 4]])}\) is a product of four elementary matrices.`,
     "Hard Level",
     S`11. Prove that the product of two lower triangular matrices with 1s on the diagonal is again of that form, using elementary matrices.`,
-    S`12. Prove that \(E^T\) is elementary whenever \(E\) is, and describe its operation.`,
+    X6A["6.3"],
   ] },
 
   { code: "6.4", title: "Assignment 6.4 — The Invertible Matrix Theorem", figs: {
@@ -139,7 +140,7 @@ export const ASSIGNMENTS = [
     S`10. Use determinants to decide for which \(k\) the vectors \((1,2,k)\), \((2,k,1)\), \((k,1,2)\) are independent (hint: add all rows to the first).`,
     "Hard Level",
     S`11. Prove that if \(A\) is \(n\times n\) with \(n\) odd and \(A^T=-A\), then \(\det A=0\).`,
-    S`12. Prove \(\det(A^{-1}BA)=\det B\), and explain what it says about "similar" matrices.`,
+    X6A["6.6"],
   ] },
 
   { code: "6.7", title: "Assignment 6.7 — Cramer's Rule, the Adjugate and Volume", figs: {
@@ -161,6 +162,6 @@ export const ASSIGNMENTS = [
     S`10. Use Cramer's rule to show that the solution of an integer system with \(\det A=\pm1\) has integer entries, and illustrate with \(A=${M([[2, 3], [1, 2]])}\), \(\vec b=(5,4)\).`,
     "Hard Level",
     S`11. Prove \(\det(\operatorname{adj}A)=(\det A)^{n-1}\) for invertible \(A\).`,
-    S`12. Prove Cramer's rule using the matrix \(I_i(\vec x)\) (the identity with column \(i\) replaced by \(\vec x\)).`,
+    X6A["6.7"],
   ] },
 ];

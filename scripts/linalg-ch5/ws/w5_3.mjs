@@ -2,6 +2,7 @@
 // Self-contained: complete notes (linear independence and its row-reduction test, bases, the standard basis, unique
 // coordinates, two ways to find a basis), 9 worked examples with figures, 13 problems with full solutions.
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_5.mjs";
 import { planeFig, vecs3, vecs2 } from "./fig5.mjs";
 import { am, steps } from "../bank/la.mjs";
 
@@ -146,14 +147,7 @@ const PROBLEMS = [
     sol: [S`\(a(\vec u+\vec v)+b(\vec u-\vec v)=(a+b)\vec u+(a-b)\vec v=\vec 0\).`, S`Independence gives \(a+b=0\) and \(a-b=0\), so \(a=b=0\).`] },
   { level: 3, space: 5, q: S`For which \(a\) is \(\{(1,1,1),(1,a,1),(1,1,a)\}\) a basis of \(\mathbb R^3\)?`, ans: S`\(a\ne1\)`,
     sol: [S`Columns \(${am([[1, 1, 1], [1, "a", 1], [1, 1, "a"]], false)}\); \(R_2\to R_2-R_1\), \(R_3\to R_3-R_1\): \(${am([[1, 1, 1], [0, "a-1", 0], [0, 0, "a-1"]], false)}\).`, S`Three pivots iff \(a-1\ne0\).`] },
-  { level: 3, space: 5, q: S`Extend \(\{(1,1,0),(0,1,1)\}\) to a basis of \(\mathbb R^3\) by adding one standard basis vector. Justify.`, ans: S`add \(\vec e_1\) (or \(\vec e_3\))`,
-    sol: [...steps([[1, 0, 1], [1, 1, 0], [0, 1, 0]], [
-      [S`Try \(\vec e_1\) as the third column. Clear column 1.`, ["R2-R1"]],
-      [S`Clear column 2.`, ["R3-R2"]],
-    ], { bar: false, intro: "Columns (1,1,0), (0,1,1), (1,0,0)" }).steps, S`Three pivots: independent, so a basis of \(\mathbb R^3\).`] },
-  { level: 3, space: 5, q: S`\(\{(1,-1,0),(0,1,-1)\}\) is a basis of the plane \(x_1+x_2+x_3=0\). Find the coordinates of \((2,1,-3)\).`, ans: S`\((2,3)\)`,
-    fig: planeFig([1, -1, 0], [0, 1, -1], { lu: "b₁", lv: "b₂", more: [[[2, 1, -3], "(2, 1, −3)", "green"]], len: 3.6 }),
-    sol: [S`\(c_1(1,-1,0)+c_2(0,1,-1)=(c_1,\ c_2-c_1,\ -c_2)\).`, S`Matching: \(c_1=2\); \(-c_2=-3\) gives \(c_2=3\); middle: \(3-2=1\) ✓.`] },
+  ...L3P["5.3"],
 ];
 
 export const WS = {

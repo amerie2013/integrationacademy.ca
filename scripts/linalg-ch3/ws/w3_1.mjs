@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_3.mjs";
 import { matPic, rowPic } from "./fig3.mjs";
 import { am } from "../bank/la.mjs";
 import { steps } from "../bank/la.mjs";
@@ -89,9 +90,8 @@ const PROBLEMS = [
   { level: 2, q: S`Is \(${M([[2, 1], [1, 2]])}\) a combination of \(${M([[1, 0], [0, 1]])}\) and \(${M([[0, 1], [1, 0]])}\)? If so, give the coefficients.`, ans: S`yes: \(2I+1\cdot${M([[0, 1], [1, 0]])}\)`, fig: P(rowPic([[[[2, 1], [1, 2]], {}], "=", [[[1, 0], [0, 1]], {}], "·2 +", [[[0, 1], [1, 0]], {}]]), 4.6) },
   { level: 2, q: S`A shop records weekly sales of 3 products in 2 stores as \(2\times3\) matrices: week 1 \(${M([[12, 5, 8], [7, 9, 3]])}\), week 2 \(${M([[10, 6, 9], [8, 8, 4]])}\). Find the total for both weeks and the average per week.`, ans: S`total \(${M([[22, 11, 17], [15, 17, 7]])}\); average \(${M([[11, 5.5, 8.5], [7.5, 8.5, 3.5]])}\)`, fig: P(matPic([[12, 5, 8], [7, 9, 3]], { label: "week 1: stores × products" }), 3.6) },
   { level: 3, space: 5, q: S`Prove that \((k+l)A=kA+lA\) and \(k(lA)=(kl)A\).`, ans: S`compare \((i,j)\)-entries using the laws for real numbers` },
-  { level: 3, space: 5, q: S`Find all \(a,b,c\) with \(a${M([[1, 1], [0, 0]])}+b${M([[0, 1], [1, 0]])}+c${M([[0, 0], [1, 1]])}=${M([[2, 5], [3, 0]])}\).`, ans: S`\(a=2\), \(b=3\), \(c=0\)` },
   { level: 3, space: 5, q: S`Show that every \(2\times2\) matrix is a combination of \(E_{11},E_{12},E_{21},E_{22}\) (the matrices with a single 1), in exactly one way.`, ans: S`\(${M([["a", "b"], ["c", "d"]])}=aE_{11}+bE_{12}+cE_{21}+dE_{22}\); the coefficients are forced to be the entries`, fig: P(rowPic([[[[1, 0], [0, 0]], { label: "E₁₁" }], " ", [[[0, 1], [0, 0]], { label: "E₁₂" }], " ", [[[0, 0], [1, 0]], { label: "E₂₁" }], " ", [[[0, 0], [0, 1]], { label: "E₂₂" }]]), 5) },
-  { level: 3, space: 5, q: S`For which \(t\) is \(${M([["t^2", "t"], [1, "2t"]])}=${M([[9, 3], [1, 6]])}\)?`, ans: S`\(t=3\)` },
+  ...L3P["3.1"],
   { level: 3, space: 5, q: S`Prove that if \(kA=0\) then \(k=0\) or \(A=0\).`, ans: S`if \(k\ne0\), every \(ka_{ij}=0\) forces \(a_{ij}=0\)`, fig: P(matPic([[0, 0], [0, 0]], { label: "kA = 0" }), 2) },
 ];
 

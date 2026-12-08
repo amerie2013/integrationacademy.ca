@@ -4,6 +4,7 @@
 import { gridT, planeT } from "./figT.mjs";
 import { scene3, a3, pt3, seg3, line3 } from "../vecfig.mjs";
 import { S, VF, def, thm, side, pr } from "./wkit.mjs";
+import { L3P } from "./l3_1.mjs";
 
 /** points of a circle (for outlines) */
 const ring = (cx, cy, r, a0 = 0, a1 = 360) => Array.from({ length: 73 }, (_, i) => { const t = ((a0 + ((a1 - a0) * i) / 72) * Math.PI) / 180; return [cx + r * Math.cos(t), cy + r * Math.sin(t)]; });
@@ -120,13 +121,12 @@ const PROBLEMS = [
     fig: VF(scene3(4, { segs: [seg3([[1, 2, -1], [3, 3, 1], [2, 0, -1], [1, 2, -1]], { color: "blue", w: 2 })], points: [pt3([1, 2, -1], "A", { color: "black" }), pt3([3, 3, 1], "B", { color: "black" }), pt3([2, 0, -1], "C", { color: "black" })] }), 4.4) },
   { level: 2, q: S`Find every point on the $x_3$-axis at distance $5$ from $P(3,4,2)$. Explain why there is only one.`, ans: S`$(0,0,2)$ only: $9+16+(z-2)^2=25$ forces $z=2$ (the axis just touches the sphere)` },
   { level: 2, space: 4, q: S`Find the unit vector at $225^\circ$ from the positive $x_1$-axis and the vector of length $4$ in that direction. Draw both.`, ans: S`$\left(-\tfrac{\sqrt2}2,-\tfrac{\sqrt2}2\right)$; $(-2\sqrt2,-2\sqrt2)$`, fig: gridT({ xmin: -4, xmax: 2, ymin: -4, ymax: 2 }) },
-  { level: 3, space: 5, q: S`Prove that $\hat x=\vec x/\|\vec x\|$ is a unit vector, and that it is the \emph{only} unit vector of the form $c\vec x$ with $c>0$.`, ans: S`$\|\hat x\|=\tfrac1{\|\vec x\|}\|\vec x\|=1$; if $\|c\vec x\|=c\|\vec x\|=1$ with $c>0$ then $c=1/\|\vec x\|$` },
   { level: 3, space: 5, q: S`On the line $L:\ \vec x=(1,2,0)+t(1,0,1)$, find the points at distance $\sqrt{20}$ from $Q(2,0,5)$. Then find the point of $L$ closest to $Q$ by minimising the squared distance.`, ans: S`$\|\cdot\|^2=2t^2-12t+30$: $t=1,5$ give $(2,2,1)$ and $(6,2,5)$; minimum at $t=3$: $(4,2,3)$, distance $\sqrt{12}$`,
     fig: VF(scene3(5, { segs: [line3([1, 2, 0], [1, 0, 1], -0.5, 6, "violet", 2.2)], points: [pt3([2, 0, 5], "Q", { color: "red" })] }), 4.6) },
   { level: 3, space: 5, q: S`Prove the \emph{parallelogram law} $\|\vec x+\vec y\|^2+\|\vec x-\vec y\|^2=2\|\vec x\|^2+2\|\vec y\|^2$ in $\mathbb R^n$, and say what it means for the diagonals and sides of a parallelogram.`, ans: S`Componentwise $(x_i+y_i)^2+(x_i-y_i)^2=2x_i^2+2y_i^2$; sum over $i$. The squares of the diagonals add up to the squares of the four sides`,
     fig: VF({ view: { xmin: -0.5, xmax: 6.5, ymin: -0.5, ymax: 3.6 }, grid: false, axes: false, polys: [{ pts: [[0, 0], [4, 0.5], [5.5, 3.2], [1.5, 2.7]], fill: "#ecfdf5", stroke: "green" }], arrows: [{ from: [0, 0], to: [4, 0.5], vl: "x", off: 16 }, { from: [0, 0], to: [1.5, 2.7], color: "red", vl: "y", off: -16 }], segs: [{ pts: [[0, 0], [5.5, 3.2]], color: "gray", dash: true }, { pts: [[4, 0.5], [1.5, 2.7]], color: "gray", dash: true }] }, 4.4) },
   { level: 3, space: 5, q: S`Find every unit vector $\vec u\in\mathbb R^2$ with $\|\vec u-(1,0)\|=1$. (Write $\vec u=(\cos\theta,\sin\theta)$.) Sketch the two circles involved.`, ans: S`$2-2\cos\theta=1$, $\cos\theta=\tfrac12$: $\vec u=\left(\tfrac12,\pm\tfrac{\sqrt3}2\right)$`, fig: gridT({ xmin: -2, xmax: 3, ymin: -2, ymax: 2 }) },
-  { level: 3, space: 5, q: S`A new customer rates four films $\vec x=(3,1,4,2)$. Customers $A(4,1,5,1)$, $B(1,2,4,4)$, $C(3,3,2,2)$ rated the same films. Which customer is the nearest neighbour of $\vec x$? Show all three distances.`, ans: S`$d_A=\sqrt3$, $d_B=3$, $d_C=\sqrt8$: nearest is $A$` },
+  ...L3P["1.3"],
 ];
 
 export const WS = {

@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_7.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { am } from "../bank/la.mjs";
@@ -78,10 +79,9 @@ const PROBLEMS = [
   { level: 2, q: S`Find \(A=PDP^{-1}\) for \(P=${M([[1, 1], [1, 2]])}\), \(D=\operatorname{diag}(1,2)\).`, ans: S`\(${M([[0, 1], [-2, 3]])}\)` },
   { level: 2, q: S`\(A\) is similar to \(\operatorname{diag}(4,-1)\). Find \(\operatorname{tr}A\) and \(\det A\).`, ans: S`\(3\) and \(-4\)` },
   { level: 2, q: S`\(T(\vec b_1)=2\vec b_1-\vec b_2\), \(T(\vec b_2)=\vec b_1\). Write \([T]_{\mathcal B}\).`, ans: S`\(${M([[2, 1], [-1, 0]])}\)` },
-  { level: 3, space: 5, q: S`Prove that similar matrices have the same determinant.`, ans: S`\(\det(P^{-1}AP)=\det A\)` },
   { level: 3, space: 5, q: S`Prove \(A^k=PD^kP^{-1}\) when \(A=PDP^{-1}\).`, ans: S`induction: \(A^{k+1}=PD^kP^{-1}PDP^{-1}=PD^{k+1}P^{-1}\)` },
   { level: 3, space: 5, q: S`Compute \(A^{10}\) for \(A=${M([[1, 2], [2, 1]])}\).`, ans: S`\(${M([[29525, 29524], [29524, 29525]])}\)`, fig: P(matPic([["3¹⁰", 0], [0, 1]], { label: "D¹⁰" }), 1.6) },
-  { level: 3, space: 5, q: S`Show that if \(B=P^{-1}AP\) then \(A=QBQ^{-1}\) for some invertible \(Q\).`, ans: S`\(Q=P\)` },
+  ...L3P["7.7"],
   { level: 3, space: 5, q: S`Show that \(${M([[0, 1], [0, 0]])}\) is not similar to the zero matrix.`, ans: S`\(P^{-1}0P=0\ne${M([[0, 1], [0, 0]])}\)`, fig: P(matPic([[0, 1], [0, 0]], { label: "N" }), 1.4) },
 ];
 

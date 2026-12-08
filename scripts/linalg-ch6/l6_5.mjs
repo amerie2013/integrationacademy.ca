@@ -2,6 +2,7 @@
 // expansion along any row or column, the checkerboard of signs, choosing a row with zeros, triangular matrices,
 // and det A ≠ 0 ⇔ A invertible.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H65 } from "./hard6.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 import { vecs2 } from "./ws/fig5.mjs";
 
@@ -118,12 +119,7 @@ export const blocks = () => [
         S`\[\det${M([[4, 1], [1, 3]])}=4(3)-1(1)=11.\]`, S`Area \(=\tfrac12|11|=\tfrac{11}2\).`],
       S`\(\tfrac{11}2\)`],
   ], [
-    q("hard", S`\(\det${M([[1, 2, 3], [0, 4, 5], [1, 0, 6]])}=\)?`, num(22),
-      "Expand along column 1.", [S`\(1(24-0)-0+1(10-12)=24-2\).`], S`\(22\)`),
-    q("hard", S`For which \(x\) is \(${D([["x", 2], [8, "x"]])}=0\) with \(x\gt0\)?`, num(4),
-      "x² − 16.", [S`\(x^2=16\).`], S`\(4\)`),
-    q("hard", S`\(\det\operatorname{diag}(2,3,-1,4)=\)?`, num(-24),
-      "Product of the diagonal.", [S`\(2\cdot3\cdot(-1)\cdot4\).`], S`\(-24\)`),
+    ...H65.qs,
   ]),
 
   wrapUp({

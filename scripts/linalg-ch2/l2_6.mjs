@@ -3,6 +3,7 @@
 // spanning vectors (closed under addition and scaling), and every solution of a non-homogeneous system as one
 // particular solution plus a homogeneous solution.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem, vec, dir, am, sys, steps, cv } from "./lib.mjs";
+import { H26 } from "./hard2.mjs";
 import { vfig, scene3, a3, pt3, line3, patch3 } from "./vecfig.mjs";
 
 export const TITLE = "2.6 Homogeneous Systems and the Structure of Solutions";
@@ -116,19 +117,12 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["Closure, from the equations", S`Prove: if \(\vec u\) and \(\vec v\) are solutions of a homogeneous system, then every linear combination \(s\vec u+t\vec v\) is a solution. Use the form \(a_{i1}x_1+\dots+a_{in}x_n=0\).`,
-      [S`Fix row \(i\): \(\sum_j a_{ij}u_j=0\) and \(\sum_j a_{ij}v_j=0\).`, S`\(\sum_j a_{ij}(su_j+tv_j)=s\sum_j a_{ij}u_j+t\sum_j a_{ij}v_j=0\).`, S`This holds for every row \(i\).`],
-      S`\(s\vec u+t\vec v\) solves the system, so the solution set is closed under linear combinations`],
+    H26.item,
     ["Differences of solutions", S`Prove that if \(\vec x_1\) and \(\vec x_2\) both solve \(A\vec x=\vec b\), then \(\vec x_1-\vec x_2\) solves \(A\vec x=\vec 0\). Deduce that \(A\vec x=\vec b\) has at most one solution when \(A\vec x=\vec 0\) has only the trivial solution.`,
       [S`For each equation, \(\vec a\cdot(\vec x_1-\vec x_2)=b_i-b_i=0\).`, S`If the only homogeneous solution is \(\vec 0\), then \(\vec x_1-\vec x_2=\vec 0\), so \(\vec x_1=\vec x_2\).`],
       S`uniqueness for \(A\vec x=\vec b\) is decided by \(A\vec x=\vec 0\)`],
   ], [
-    q("hard", S`For which <strong>positive</strong> \(k\) does \(x_1+kx_2=0,\ kx_1+4x_2=0\) have nontrivial solutions?`, num(2),
-      "The rows must be proportional.", [S`\(R_2\to R_2-kR_1\): \((0,\ 4-k^2)\). Nontrivial solutions need \(4-k^2=0\).`], S`\(2\)`),
-    q("hard", S`How many free parameters does the solution set of the single equation \(x_1+x_2+x_3+x_4=0\) have?`, num(3),
-      "One pivot, four unknowns.", [S`\(4-1\).`], S`\(3\)`),
-    q("hard", S`\(A\vec x=\vec b\) has the solution \(\vec p=(1,0,2)\), and the homogeneous solutions are \(t(1,1,-1)\). Find the solution of \(A\vec x=\vec b\) with \(x_2=3\).`, vec(4, 3, -1),
-      "x = p + t(1, 1, −1) with t chosen from x₂.", [S`\(x_2=t=3\).`, S`\((1,0,2)+3(1,1,-1)\).`], S`\((4,3,-1)\)`),
+    ...H26.qs,
   ]),
 
   wrapUp({

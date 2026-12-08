@@ -5,6 +5,7 @@ import { S, def, thm } from "./wkit.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { projPlane, projLine } from "./fig9.mjs";
 import { am } from "../bank/la.mjs";
+import { L3P } from "./l3_9.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -81,10 +82,8 @@ const PROBLEMS = [
   { level: 2, q: S`With \(\vec u_1=(1,1,1)\), \(\vec u_2=(1,-1,0)\), project \(\vec y=(1,0,0)\).`, ans: S`\(\tfrac13(1,1,1)+\tfrac12(1,-1,0)=(\tfrac56,-\tfrac16,\tfrac13)\)`, fig: projPlane([1, 1, 1], [1, -1, 0], [1, 0, 0], [5 / 6, -1 / 6, 1 / 3], { w: 3.2 }) },
   { level: 2, q: S`Find \(UU^T\) for \(U=\tfrac1{\sqrt2}${M([[1], [1]])}\).`, ans: S`\(\tfrac12${M([[1, 1], [1, 1]])}\)` },
   { level: 3, space: 5, q: S`Prove that \(\hat y\) is the closest point of \(W\) to \(\vec y\).`, ans: S`Pythagoras with \(\vec y-\hat y\perp\hat y-\vec v\)` },
-  { level: 3, space: 5, q: S`Find the distance from \((1,1,1,1)\) to \(W=\operatorname{span}\{(1,0,0,0),(0,1,1,0)\}\).`, ans: S`\(\hat y=(1,1,1,0)\), distance 1` },
   { level: 3, space: 5, q: S`Show that \((UU^T)^2=UU^T\) when \(U^TU=I\).`, ans: S`\(U(U^TU)U^T=UU^T\)` },
-  { level: 3, space: 5, q: S`Explain why \(\operatorname{proj}_W\vec y+\operatorname{proj}_{W^\perp}\vec y=\vec y\).`, ans: S`they are \(\hat y\) and \(\vec z\)`, fig: projLine([2, 1], [1, 3], { w: 3.2 }) },
-  { level: 3, space: 5, q: S`The projection of \(\vec y\) onto \(W\) is \(\vec 0\). What can you say about \(\vec y\)?`, ans: S`\(\vec y\in W^\perp\)` },
+  ...L3P["9.3"],
 ];
 
 export const WS = {

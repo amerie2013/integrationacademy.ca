@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_6.mjs";
 import { rowPic, matPic, patternPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { am } from "../bank/la.mjs";
@@ -80,9 +81,8 @@ const PROBLEMS = [
   { level: 2, q: S`Compute \(\det${M([[1, 0, 2, 1], [0, 3, 0, 0], [2, 1, 1, 0], [1, 0, 0, 1]])}\).`, ans: S`\(-12\)`, fig: P(matPic([[1, 0, 2, 1], [0, 3, 0, 0], [2, 1, 1, 0], [1, 0, 0, 1]], { row: 1, label: "row 2 helps" }), 2.6) },
   { level: 2, q: S`For which \(t\) is \(${M([["t", 3], [3, "t"]])}\) singular?`, ans: S`\(t=\pm3\)` },
   { level: 3, space: 5, q: S`For which \(k\) is \(${M([[1, 0, "k"], [2, 1, 0], [0, 1, 1]])}\) singular?`, ans: S`\(k=-\tfrac12\) (\(\det=1+2k\))` },
-  { level: 3, space: 5, q: S`Find the area of the triangle with vertices \((0,0)\), \((4,1)\), \((2,5)\).`, ans: S`\(9\)`, fig: vecs2([[[4, 1], "", "blue"], [[2, 5], "", "red"]], { xmin: -1, xmax: 5, ymin: -1, ymax: 6 }, { segs: [{ pts: [[4, 1], [2, 5]], color: "#94a3b8", w: 1.5 }] }) },
+  ...L3P["6.5"],
   { level: 3, space: 5, q: S`Show that a \(3\times3\) matrix with two equal rows has determinant 0 by expanding along the third row.`, ans: S`each \(2\times2\) minor has two equal rows, so it is 0` },
-  { level: 3, space: 5, q: S`Prove \(\det(kA)=k^2\det A\) for \(2\times2\) matrices.`, ans: S`\((ka)(kd)-(kb)(kc)=k^2(ad-bc)\)` },
   { level: 3, space: 5, q: S`Compute \(${D([["x", 1, 1], [1, "x", 1], [1, 1, "x"]])}\) and factor it.`, ans: S`\(x^3-3x+2=(x-1)^2(x+2)\)` },
 ];
 

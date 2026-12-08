@@ -1,6 +1,7 @@
 // LINALG1 6.7 — Cramer's Rule, the Adjugate and Volume: the cofactor matrix and adj A = Cᵀ, A·adj A = (det A)I and
 // A⁻¹ = adj A / det A, Cramer's rule xᵢ = det Aᵢ(b) / det A, and |det| as area/volume and as an area scale factor.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H67 } from "./hard6.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 import { vecs2, vecs3 } from "./ws/fig5.mjs";
 
@@ -110,22 +111,13 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["Cramer's rule with a parameter", S`For which \(k\) does \(kx_1+x_2=1,\ x_1+kx_2=2\) have a unique solution? Find \(x_1\) in terms of \(k\).`,
-      [S`\(\det A=${D([["k", 1], [1, "k"]])}=k^2-1\). Unique solution \(\iff k\ne\pm1\).`,
-        S`\[x_1=\frac{${D([[1, 1], [2, "k"]])}}{k^2-1}=\frac{k-2}{k^2-1},\qquad x_2=\frac{${D([["k", 1], [1, 2]])}}{k^2-1}=\frac{2k-1}{k^2-1}.\]`,
-        S`Check \(k=2\): \(x_1=0\), \(x_2=1\): \(2(0)+1=1\) ✓ and \(0+2(1)=2\) ✓.`],
-      S`unique for \(k\ne\pm1\); \(x_1=\dfrac{k-2}{k^2-1}\)`],
+    H67.item,
     ["The determinant of the adjugate", S`Show that for an invertible \(n\times n\) matrix \(\det(\operatorname{adj}A)=(\det A)^{n-1}\), and check it for \(A=${M([[2, 0, 1], [1, 1, 0], [0, 1, 3]])}\).`,
       [S`Take determinants of \(A\operatorname{adj}A=(\det A)I\): \(\det A\cdot\det(\operatorname{adj}A)=(\det A)^n\). Divide by \(\det A\ne0\).`,
         S`For the example \(\det A=7\), so \(\det(\operatorname{adj}A)\) should be \(7^2=49\). Directly: \[${D([[3, 1, -1], [-3, 6, 1], [1, -2, 2]])}=3(12+2)-1(-6-1)+(-1)(6-6)=42+7+0=49\ \checkmark\]`],
       S`\(\det(\operatorname{adj}A)=(\det A)^{n-1}\); here 49`],
   ], [
-    q("hard", S`Area of the triangle with vertices \((0,0)\), \((3,1)\), \((1,4)\)?`, num(5.5),
-      "½ |det|.", [S`\(\tfrac12|12-1|\).`], S`\(5.5\)`),
-    q("hard", S`By Cramer's rule, \(x_2\) for \(${M([[2, 1, 0], [0, 1, 1], [1, 0, 1]])}\vec x=(3,2,2)\) is:`, num(1),
-      "det A = 3; det A₂(b) = 3.", [S`\(\det A=2(1)-1(-1)+0=3\); \(\det A_2=2(2-2)-3(0-1)+0=3\).`], S`\(1\)`),
-    q("hard", S`\(A\) is \(3\times3\) with \(\det A=2\). \(\det(\operatorname{adj}A)=\)?`, num(4),
-      "(det A)^{n−1}.", [S`\(2^2\).`], S`\(4\)`),
+    ...H67.qs,
   ]),
 
   wrapUp({

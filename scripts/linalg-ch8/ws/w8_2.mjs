@@ -6,6 +6,7 @@ import { matPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { eigLines } from "./fig8.mjs";
 import { am } from "../bank/la.mjs";
+import { L3P } from "./l3_8.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -81,10 +82,8 @@ const PROBLEMS = [
   { level: 2, q: S`Find the eigenvalues of \(${M([[1, 0, 0], [2, 3, 0], [4, 5, 6]])}\).`, ans: S`\(1,3,6\)` },
   { level: 2, q: S`Find the eigenvalues of \(${M([[2, 1, 0], [1, 2, 0], [0, 0, 4]])}\).`, ans: S`\(1,3,4\)`, fig: P(matPic([[2, 1, 0], [1, 2, 0], [0, 0, 4]], { label: "block form" }), 2) },
   { level: 2, q: S`\(\det(A-\lambda I)=(2-\lambda)^2(-1-\lambda)\). Give each eigenvalue's multiplicity and \(\det A\).`, ans: S`\(2\) (twice), \(-1\) (once); \(\det A=-4\)` },
-  { level: 3, space: 5, q: S`For which \(k\) is 0 an eigenvalue of \(${M([["k", 1], [1, "k"]])}\)?`, ans: S`\(k=\pm1\)` },
-  { level: 3, space: 5, q: S`Show that \(${M([["a", "b"], ["-b", "a"]])}\) has non-real eigenvalues when \(b\ne0\).`, ans: S`\((a-\lambda)^2+b^2=0\Rightarrow\lambda=a\pm bi\)` },
+  ...L3P["8.2"],
   { level: 3, space: 5, q: S`Prove that \(\det A\) is the product of the eigenvalues of a \(2\times2\) matrix.`, ans: S`compare \(\lambda^2-(\operatorname{tr}A)\lambda+\det A=(\lambda-\lambda_1)(\lambda-\lambda_2)\)` },
-  { level: 3, space: 5, q: S`Give a non-diagonal \(2\times2\) matrix with eigenvalues 2 and 3.`, ans: S`e.g. \(${M([[2, 1], [0, 3]])}\)`, fig: P(matPic([[2, 1], [0, 3]], { label: "one answer" }), 1.6) },
   { level: 3, space: 5, q: S`Prove that similar matrices have the same eigenvalues.`, ans: S`\(\det(P^{-1}AP-\lambda I)=\det(P^{-1}(A-\lambda I)P)=\det(A-\lambda I)\)` },
 ];
 

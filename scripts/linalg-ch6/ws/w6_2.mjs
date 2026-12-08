@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_6.mjs";
 import { rowPic, matPic, patternPic } from "./fig3.mjs";
 import { am, steps } from "../bank/la.mjs";
 
@@ -108,8 +109,7 @@ const PROBLEMS = [
   { level: 2, q: S`Using \(A^{-1}=${M([[1, 0, 2], [0, 1, 1], [1, 1, 0]])}\), solve \(A\vec x=(1,1,1)\) and \(A\vec x=(2,0,-1)\).`, ans: S`\((3,2,2)\) and \((0,-1,2)\)` },
   { level: 3, space: 5, q: S`For which \(a\) is \(${M([[1, 2, 1], [2, "a", 1], [1, 1, 1]])}\) invertible? Invert it for \(a=0\).`, ans: S`for every \(a\) (the reduction leaves the last pivot \(-1\)); \(a=0\): \(${M([[1, 1, -2], [1, 0, -1], [-2, -1, 4]])}\)`, fig: P(matPic([[1, 2, 1], [2, "a", 1], [1, 1, 1]], { cells: [[1, 1]], label: "A" }), 2.2) },
   { level: 3, space: 5, q: S`Prove that the inverse of an invertible upper triangular \(3\times3\) matrix is upper triangular.`, ans: S`reducing \([\,U\mid I\,]\) needs only scalings and upward replacements, which keep the right block upper triangular` },
-  { level: 3, space: 5, q: S`Column 1 of \(A^{-1}\) is \((2,1,0)\). Which system does it solve?`, ans: S`\(A\vec x=\vec e_1\)` },
-  { level: 3, space: 5, q: S`Find \(A\) if \(A^{-1}=${M([[1, 0, 0], [1, 1, 0], [1, 1, 1]])}\).`, ans: S`\(A=${M([[1, 0, 0], [-1, 1, 0], [0, -1, 1]])}\)`, fig: P(matPic([[1, 0, 0], [1, 1, 0], [1, 1, 1]], { label: "A⁻¹" }), 2.2) },
+  ...L3P["6.2"],
   { level: 3, space: 5, q: S`Explain why the row reduction of \([\,A\mid I\,]\) for a \(2\times2\) matrix with \(a\ne0\) reproduces the formula \(A^{-1}=\tfrac1{ad-bc}${M([["d", "-b"], ["-c", "a"]])}\).`, ans: S`\(R_2-\tfrac caR_1\) gives pivot \(\tfrac{ad-bc}a\); finishing the reduction gives exactly that matrix` },
 ];
 

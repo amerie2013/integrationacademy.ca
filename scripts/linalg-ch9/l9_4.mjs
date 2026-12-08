@@ -2,6 +2,7 @@
 // (solved by row reducing [AᵀA | Aᵀy]), the projection matrix P = A(AᵀA)⁻¹Aᵀ with P² = P and Pᵀ = P, the line case
 // aaᵀ/aᵀa, and I − P as the projection onto the complement — every product written out.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, frac, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H94 } from "./hard9.mjs";
 import { projPlane, projLine } from "./ws/fig9.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
@@ -112,12 +113,7 @@ export const blocks = () => [
         S`If \(P\vec v=\lambda\vec v\) with \(\vec v\ne\vec 0\): \(\lambda\vec v=P\vec v=P^2\vec v=\lambda^2\vec v\), so \(\lambda^2=\lambda\), \(\lambda\in\{0,1\}\). Vectors in \(\operatorname{Col}A\) have \(\lambda=1\); vectors in \(\operatorname{Nul}A^T\) have \(\lambda=0\).`],
       S`\(P^2=P\), \(P^T=P\), eigenvalues 0 and 1`],
   ], [
-    q("hard", S`\(P\) projects \(\mathbb R^4\) onto a 2-dimensional subspace. Find \(\operatorname{tr}P\).`, num(2),
-      "Eigenvalues 1, 1, 0, 0.", [S`Trace = sum of eigenvalues.`], S`\(2\)`),
-    q("hard", S`Project \((1,1,1)\) onto \(\operatorname{Col}${M([[1], [2], [2]])}\). Give the first entry.`, frac(5, 9),
-      "aᵀy / aᵀa = 5/9.", [S`\(\tfrac59(1,2,2)\).`], S`\(\tfrac59\)`),
-    q("hard", S`Is \(${M([[1, 1], [0, 0]])}\) an orthogonal projection matrix?`, choice(["no", "yes"], 0),
-      "Check Pᵀ = P.", [S`\(P^2=P\) but \(P^T\ne P\): a non-orthogonal (oblique) projection.`], S`no`),
+    ...H94.qs,
   ]),
 
   wrapUp({

@@ -6,6 +6,7 @@ import { vdoc } from "../vecfig.mjs";
 import { linesSvg, planesSvg, stairSvg, matSvg } from "../ws/fig2.mjs";
 import { networkSvg, circuitSvg, plateSvg, curveSvg } from "../bank/app27.mjs";
 import { am, sys } from "../bank/la.mjs";
+import { X2A } from "./x2a.mjs";
 
 const S = String.raw;
 const grid = (view) => vdoc({ view, step: 1 });
@@ -75,7 +76,7 @@ export const ASSIGNMENTS = [
     S`10. Reduce \(${am([[3, 0, 6, 9], [1, 2, 0, 5], [0, 1, -1, 1]])}\) to RREF. What does the result say about the three planes in \(\mathbb R^3\)?`,
     "Hard Level",
     S`11. For which \(a\) is the RREF of \(${am([[1, "a", 1], ["a", 1, 1], [1, 1, "a"]], false)}\) the identity matrix? Find the RREF for each remaining value of \(a\).`,
-    S`12. Suppose \(R\) is the RREF of \(A\) and has a zero last row. Prove that some row of \(A\) is a linear combination of the other rows. (Hint: row operations combine rows.)`,
+    X2A["2.3"],
   ] },
 
   { code: "2.4", title: "Assignment 2.4 — Gaussian and Gauss–Jordan Elimination", figs: {
@@ -141,7 +142,7 @@ export const ASSIGNMENTS = [
     S`10. Balance \(x_1\,\mathrm{NH_3}+x_2\,\mathrm{O_2}\to x_3\,\mathrm{NO}+x_4\,\mathrm{H_2O}\) by solving a homogeneous system, showing every matrix.`,
     "Hard Level",
     S`11. Prove: a homogeneous system with more unknowns than equations has infinitely many solutions. Then show that a homogeneous system with more equations than unknowns may still have nontrivial solutions.`,
-    S`12. Suppose \(A\vec x=\vec b\) has the solutions \((1,1,0,2)\), \((2,0,1,3)\) and \((0,3,-1,1)\). Find three solutions of \(A\vec x=\vec 0\), and decide whether the homogeneous solution set must contain a plane.`,
+    X2A["2.6"],
   ] },
 
   { code: "2.7", title: "Assignment 2.7 — Applications of Linear Systems", figs: {

@@ -2,6 +2,7 @@
 // subspace by subtracting projections, in ℝ², ℝ³ and ℝ⁴; scaling to clear fractions; detecting dependence (a zero
 // vector); checking with WᵀW diagonal — every dot product and combination written out.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, frac, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H95 } from "./hard9.mjs";
 import { gsPlane } from "./ws/fig9.mjs";
 import { vecs3 } from "./ws/fig5.mjs";
 
@@ -102,22 +103,13 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["An orthogonal basis of a plane given by an equation", S`Find an orthonormal basis of the plane \(W:\ x_1+x_2-x_3=0\) in \(\mathbb R^3\).`,
-      [S`A basis: \(x_2=s\), \(x_3=t\), \(x_1=-s+t\): \(\vec v_1=(-1,1,0)\), \(\vec v_2=(1,0,1)\).`,
-        S`\(\vec w_1=(-1,1,0)\). \(\dfrac{\vec v_2^T\vec w_1}{\vec w_1^T\vec w_1}=\dfrac{-1+0+0}{2}=-\tfrac12\): \(\vec w_2=${cv(1, 0, 1)}+\tfrac12${cv(-1, 1, 0)}=${cv("\\tfrac12", "\\tfrac12", 1)}\); rescale \((1,1,2)\).`,
-        S`Check: \((-1,1,0)\cdot(1,1,2)=0\) ✓, and \(1+1-2=0\) ✓ (in \(W\)). Orthonormal: \(\tfrac1{\sqrt2}(-1,1,0)\), \(\tfrac1{\sqrt6}(1,1,2)\).`],
-      S`\(\tfrac1{\sqrt2}(-1,1,0)\), \(\tfrac1{\sqrt6}(1,1,2)\)`],
+    H95.item,
     ["Why each new vector is perpendicular", S`Prove that \(\vec w_2=\vec v_2-\dfrac{\vec v_2^T\vec w_1}{\vec w_1^T\vec w_1}\vec w_1\) is orthogonal to \(\vec w_1\), and that \(\vec w_2\ne\vec 0\) when \(\vec v_1,\vec v_2\) are independent.`,
       [S`\(\vec w_1^T\vec w_2=\vec w_1^T\vec v_2-\dfrac{\vec v_2^T\vec w_1}{\vec w_1^T\vec w_1}\vec w_1^T\vec w_1=\vec w_1^T\vec v_2-\vec v_2^T\vec w_1=0\).`,
         S`If \(\vec w_2=\vec 0\), then \(\vec v_2=c\vec w_1=c\vec v_1\), contradicting independence.`],
       S`\(\vec w_1^T\vec w_2=0\); \(\vec w_2=\vec 0\) would make \(\vec v_2\) a multiple of \(\vec v_1\)`],
   ], [
-    q("hard", S`Gram–Schmidt on \((1,0,1),(1,1,1)\): find the second entry of \(\vec w_2\).`, num(1),
-      "Coefficient 2/2 = 1.", [S`\(\vec w_2=(1,1,1)-(1,0,1)=(0,1,0)\).`], S`\(1\)`),
-    q("hard", S`Gram–Schmidt on \((1,1,1,1),(1,1,0,0)\): \(\vec w_2=(a,a,-a,-a)\). Find \(a\). (Decimal.)`, num(0.5),
-      "Coefficient 2/4.", [S`\((1,1,0,0)-\tfrac12(1,1,1,1)\).`], S`\(\tfrac12\)`),
-    q("hard", S`Gram–Schmidt on \(p\) vectors spanning a 2-dimensional subspace produces how many nonzero \(\vec w\)'s?`, num(2),
-      "One per dimension.", [S`The others become \(\vec 0\).`], S`\(2\)`),
+    ...H95.qs,
   ]),
 
   wrapUp({

@@ -2,6 +2,7 @@
 // (A + B)ᵀ = Aᵀ + Bᵀ, (kA)ᵀ = kAᵀ), symmetric matrices (Aᵀ = A, necessarily square), skew-symmetric matrices, and
 // writing any square matrix as symmetric + skew-symmetric.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, sfig } from "./lib.mjs";
+import { H32 } from "./hard3.mjs";
 import { matPic, rowPic, transPic } from "./ws/fig3.mjs";
 
 export const TITLE = "3.2 The Transpose and Symmetric Matrices";
@@ -107,12 +108,7 @@ export const blocks = () => [
       [S`\(S-S'=K'-K\). The left side is symmetric and the right side is skew-symmetric (closure).`, S`So \(S-S'\) is both symmetric and skew-symmetric, hence 0 (Challenge 1). Then \(K'-K=0\) too.`],
       S`the symmetric/skew-symmetric decomposition is unique`, decFig],
   ], [
-    q("hard", S`Find \(x\) so that \(${M([[2, "x^2"], ["3x+4", 1]])}\) is symmetric with \(x\gt0\).`, num(4),
-      "x² = 3x + 4.", [S`\(x^2-3x-4=(x-4)(x+1)=0\); positive root \(x=4\).`], S`\(4\)`),
-    q("hard", S`\(A\) is \(3\times3\) symmetric with \(a_{12}=5\), \(a_{13}=-1\), \(a_{23}=2\). Find \(a_{31}+a_{32}\).`, num(1),
-      "aⱼᵢ = aᵢⱼ.", [S`\(a_{31}=a_{13}=-1\), \(a_{32}=a_{23}=2\).`], S`\(1\)`),
-    q("hard", S`For \(A=${M([[3, 1], [5, 2]])}\), find the \((1,2)\)-entry of the skew-symmetric part \(\tfrac12(A-A^T)\).`, num(-2),
-      "½(a₁₂ − a₂₁).", [S`\(\tfrac12(1-5)\).`], S`\(-2\)`),
+    ...H32.qs,
   ]),
 
   wrapUp({

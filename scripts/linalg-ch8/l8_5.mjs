@@ -1,6 +1,7 @@
 // LINALG1 8.5 — Powers and Dynamical Systems: A^k = PD^kP⁻¹; a closed formula for A^k; x_k = A^k x₀ written as
 // c₁λ₁^k v₁ + … + cₙλₙ^k vₙ with the weights found from Pc = x₀; Markov chains and steady states; growth and decay
 // along eigen-directions; linear recurrences as matrix systems.
+import { H85 } from "./hard8.mjs";
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
 import { orbit } from "./ws/fig8.mjs";
 
@@ -105,11 +106,7 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["The limit of the powers", S`For \(M=${M([["0.9", "0.2"], ["0.1", "0.8"]])}\), find \(\lim_{k\to\infty}M^k\) and interpret it.`,
-      [S`\(M=PDP^{-1}\) with \(P=${M([[2, 1], [1, -1]])}\), \(D=\operatorname{diag}(1,\ 0.7)\), \(\det P=-3\), \(P^{-1}=\tfrac13${M([[1, 1], [1, -2]])}\).`,
-        S`\(D^k\to\operatorname{diag}(1,0)\), so \[M^k\to P${M([[1, 0], [0, 0]])}P^{-1}=${M([[2, 0], [1, 0]])}\cdot\tfrac13${M([[1, 1], [1, -2]])}=\tfrac13${M([[2, 2], [1, 1]])}.\]`,
-        S`Every column is the steady state \((\tfrac23,\tfrac13)\): whatever the starting split, the market ends at two thirds X, one third Y.`],
-      S`\(\lim M^k=\tfrac13${M([[2, 2], [1, 1]])}\)`],
+    H85.item,
     ["A recurrence as a matrix system", S`Solve \(a_{k+2}=3a_{k+1}-2a_k\) with \(a_0=1\), \(a_1=3\) by writing \(\vec x_k=(a_k,a_{k+1})\).`,
       [S`\(\vec x_{k+1}=${cv("a_{k+1}", "a_{k+2}")}=${M([[0, 1], [-2, 3]])}${cv("a_k", "a_{k+1}")}=A\vec x_k\), \(\vec x_0=(1,3)\).`,
         S`\(p(\lambda)=\lambda^2-3\lambda+2=(\lambda-1)(\lambda-2)\). \(\lambda=1\): \(A-I=${M([[-1, 1], [-2, 2]])}\): \((1,1)\). \(\lambda=2\): \(A-2I=${M([[-2, 1], [-2, 1]])}\): \((1,2)\).`,
@@ -117,12 +114,7 @@ export const blocks = () => [
         S`Check: \(a_0=1\), \(a_1=3\), \(a_2=3(3)-2(1)=7=2^3-1\), \(a_3=3(7)-2(3)=15=2^4-1\) ✓.`],
       S`\(a_k=2^{k+1}-1\)`],
   ], [
-    q("hard", S`\(a_k=2^{k+1}-1\) solves \(a_{k+2}=3a_{k+1}-2a_k\). Find \(a_5\).`, num(63),
-      "2⁶ − 1.", [S`\(64-1\).`], S`\(63\)`),
-    q("hard", S`\(A=P\operatorname{diag}(1,\tfrac12)P^{-1}\) with \(P=${M([[1, 1], [1, -1]])}\). Find the \((1,1)\) entry of \(\lim A^k\). (Decimal.)`, num(0.5, 0.001),
-      "P diag(1,0) P⁻¹.", [S`\(${M([[1, 0], [1, 0]])}\cdot\tfrac12${M([[1, 1], [1, -1]])}=\tfrac12${M([[1, 1], [1, 1]])}\).`], S`\(\tfrac12\)`),
-    q("hard", S`\(\vec x_k=c_1(1.1)^k\vec v_1+c_2(0.9)^k\vec v_2\) with \(c_1=0\), \(c_2\ne0\). Then \(\vec x_k\):`, choice(["tends to 0", "grows", "is constant", "oscillates"], 0),
-      "Only the 0.9 term.", [S`\(0.9^k\to0\).`], S`tends to 0`),
+    ...H85.qs,
   ]),
 
   wrapUp({

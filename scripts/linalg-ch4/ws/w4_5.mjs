@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, thm } from "./wkit.mjs";
+import { L3P } from "./l3_4.mjs";
 import { vecs2, planeFig, vecs3 } from "./fig5.mjs";
 import { rowPic } from "./fig3.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -91,11 +92,10 @@ const PROBLEMS = [
   { level: 2, q: S`Find a relation among \((1,-1,0)\), \((0,1,-1)\), \((1,0,-1)\).`, ans: S`\(\vec v_1+\vec v_2-\vec v_3=\vec 0\)` },
   { level: 2, q: S`Which vectors can be removed from \(\{(1,0),(3,0),(0,2)\}\) without changing the span?`, ans: S`\((1,0)\) or \((3,0)\)` },
   { level: 2, q: S`\([\,\vec v_1\ \vec v_2\ \vec v_3\ \vec v_4\,]\) has RREF \(${M([[1, 0, 2, -1], [0, 1, 1, 3]])}\). State the relations.`, ans: S`\(\vec v_3=2\vec v_1+\vec v_2\), \(\vec v_4=-\vec v_1+3\vec v_2\)`, fig: P(rowPic([[[[1, 0, 2, -1], [0, 1, 1, 3]], { col: 3, label: "RREF" }]]), 2.6) },
-  { level: 3, space: 5, q: S`For which \(h\) is \((1,h,4)\) redundant in \(\{(1,1,2),(0,1,1),(1,h,4)\}\)?`, ans: S`\(h=3\): \((1,3,4)=(1,1,2)+2(0,1,1)\)` },
   { level: 3, space: 5, q: S`Prove that removing a vector that is a combination of the others does not change the span.`, ans: S`substitute it into every combination` },
   { level: 3, space: 5, q: S`Prove: if \(\{\vec v_1,\dots,\vec v_k\}\) is dependent and \(\vec v_1\ne\vec 0\), then some \(\vec v_j\) (\(j\ge2\)) is a combination of \(\vec v_1,\dots,\vec v_{j-1}\).`, ans: S`take the largest \(j\) with \(c_j\ne0\) in a relation; \(j\ge2\) since \(\vec v_1\ne\vec 0\)` },
   { level: 3, space: 5, q: S`Explain with \(A=${M([[1, 2], [2, 4]])}\) why the columns of the RREF cannot replace the original pivot columns.`, ans: S`RREF column \((1,0)\) is not in \(\operatorname{Col}A=\operatorname{Span}\{(1,2)\}\)`, fig: vecs2([[[1, 2], "(1, 2)", "blue"], [[1, 0], "(1, 0)", "red"]], { xmin: -1, xmax: 2, ymin: -1, ymax: 3 }) },
-  { level: 3, space: 5, q: S`Seven vectors span \(\mathbb R^4\). How many of them are removed to reach an independent spanning subset? Justify.`, ans: S`3: an independent spanning set of \(\mathbb R^4\) has 4 vectors` },
+  ...L3P["4.5"],
 ];
 
 export const WS = {

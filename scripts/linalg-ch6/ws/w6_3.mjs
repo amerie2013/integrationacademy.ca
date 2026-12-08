@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_6.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { am, steps } from "../bank/la.mjs";
 
@@ -83,9 +84,8 @@ const PROBLEMS = [
   { level: 2, q: S`Write \(${M([[1, 0], [3, 1]])}${M([[1, 2], [0, 1]])}\) as one matrix and say whether it is elementary.`, ans: S`\(${M([[1, 2], [3, 7]])}\): not elementary (two rows of \(I\) changed)` },
   { level: 2, q: S`Write \(${M([[3, 0], [0, 1]])}\) and \(${M([[1, 0], [0, -1]])}\) as operations, and find their product's inverse.`, ans: S`\(R_1\to3R_1\), \(R_2\to-R_2\); inverse \(\operatorname{diag}(\tfrac13,-1)\)`, fig: P(rowPic([[[[3, 0], [0, 1]], {}], [[[1, 0], [0, -1]], {}]]), 2.6) },
   { level: 2, q: S`Compute \(AE\) for \(A=${M([[2, 1], [0, 3]])}\), \(E=${M([[0, 1], [1, 0]])}\). What happened?`, ans: S`\(${M([[1, 2], [3, 0]])}\): the columns were swapped` },
-  { level: 3, space: 5, q: S`Write \(${M([[1, 2], [3, 4]])}\) as a product of elementary matrices.`, ans: S`e.g. \(${M([[1, 0], [3, 1]])}${M([[1, 0], [0, -2]])}${M([[1, 2], [0, 1]])}\)`, fig: P(matPic([[1, 2], [3, 4]], { label: "A" }), 1.6) },
+  ...L3P["6.3"],
   { level: 3, space: 5, q: S`Prove that the product of two invertible matrices is a product of elementary matrices.`, ans: S`each factor is such a product; concatenate` },
-  { level: 3, space: 5, q: S`Show that \(E^T\) is elementary whenever \(E\) is.`, ans: S`swap and scaling matrices are symmetric; the transpose of "\(R_i+cR_j\)" is "\(R_j+cR_i\)"` },
   { level: 3, space: 5, q: S`\(E_2E_1A=I\) with \(E_1=${M([[1, 0], [-2, 1]])}\), \(E_2=${M([[1, -4], [0, 1]])}\). Find \(A\).`, ans: S`\(A=E_1^{-1}E_2^{-1}=${M([[1, 4], [2, 9]])}\)` },
   { level: 3, space: 5, q: S`Explain why a singular matrix cannot be written as a product of elementary matrices.`, ans: S`such a product is invertible`, fig: P(matPic([[1, 2], [2, 4]], { label: "singular" }), 1.6) },
 ];

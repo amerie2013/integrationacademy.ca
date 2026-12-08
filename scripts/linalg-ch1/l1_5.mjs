@@ -2,6 +2,7 @@
 // algebra (anticommutative, distributive, not associative), the length ‖u‖‖v‖sin θ and parallelogram/triangle
 // areas, the parallel test, and the scalar triple product as a volume (hard level).
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, hard, definition, theorem, vec, dir } from "./lib.mjs";
+import { H15 } from "./hard1.mjs";
 import { vfig, scene3, a3, pt3, seg3 } from "./vecfig.mjs";
 
 export const TITLE = "1.5 The Cross Product";
@@ -106,12 +107,7 @@ export const blocks = () => [
       S`volume \(=13\)`,
       vfig(scene3(4.5, { segs: [[[1, 0, 2], [3, 1, 2], [3, 4, 3], [1, 3, 3], [1, 0, 2]], [[2, 1, 0], [2, 4, 1], [0, 3, 1]], [[2, 1, 0], [3, 1, 2]], [[2, 4, 1], [3, 4, 3]], [[0, 3, 1], [1, 3, 3]]].map((e) => seg3(e, { color: "gray", w: 1.2 })), arrows: [a3([0, 0, 0], [1, 0, 2], { color: "blue", vl: "u", off: 14 }), a3([0, 0, 0], [2, 1, 0], { color: "red", vl: "v", off: 16 }), a3([0, 0, 0], [0, 3, 1], { color: "green", vl: "w", off: -14 })] }))],
   ], [
-    q("hard", S`Find the volume of the parallelepiped with edges \((1,1,0)\), \((0,2,1)\), \((3,0,1)\).`, num(5),
-      "|u · (v × w)|.", [S`\((0,2,1)\times(3,0,1)=(2,3,-6)\).`, S`\((1,1,0)\cdot(2,3,-6)=5\).`], S`\(5\)`),
-    q("hard", S`Find the area of the triangle \(O(0,0,0)\), \(B(2,1,2)\), \(C(-1,2,2)\) (3 decimals).`, num(Math.sqrt(65) / 2, 0.002),
-      "Half the length of b × c.", [S`\(\vec b\times\vec c=(-2,-6,5)\), length \(\sqrt{65}\).`], S`\(\tfrac{\sqrt{65}}2\approx4.031\)`),
-    q("hard", S`For which \(k\) do \((1,2,k)\), \((0,1,1)\) and \((2,1,0)\) lie in one plane through \(O\)?`, num(1.5),
-      "Coplanar ⇔ zero volume.", [S`\((0,1,1)\times(2,1,0)=(-1,2,-2)\).`, S`\(-1+4-2k=0\).`], S`\(1.5\)`),
+    ...H15.qs,
   ]),
 
   wrapUp({

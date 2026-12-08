@@ -2,6 +2,7 @@
 // (positivity, scaling, triangle inequality stated), distance between points, normalising, vectors of a given
 // length in a given direction, and distance as a measure of similarity for data vectors.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, vec, vecT } from "./lib.mjs";
+import { H13 } from "./hard1.mjs";
 import { vfig, scene3, a3, pt3, seg3 } from "./vecfig.mjs";
 
 export const TITLE = "1.3 Length, Distance and Unit Vectors";
@@ -97,17 +98,9 @@ export const blocks = () => [
     ["Norm facts from the definition", S`Prove that \(\|c\vec x\|=|c|\,\|\vec x\|\) and that \(\|\vec x\|=0\) only when \(\vec x=\vec 0\). Then show that \(\left\|\dfrac{\vec x}{\|\vec x\|}\right\|=1\) for every \(\vec x\ne\vec 0\).`,
       [S`\(\|c\vec x\|^2=\sum(cx_i)^2=c^2\sum x_i^2=c^2\|\vec x\|^2\); take square roots, using \(\sqrt{c^2}=|c|\).`, S`If \(\sum x_i^2=0\), each \(x_i^2\ge0\) must be 0, so every \(x_i=0\).`, S`With \(c=\frac1{\|\vec x\|}\gt0\): \(\|c\vec x\|=\frac1{\|\vec x\|}\|\vec x\|=1\).`],
       S`normalising always produces a unit vector`],
-    ["Points at a given distance", S`Find every point on the \(x_1\)-axis at distance 7 from \(P(2,3,6)\).`,
-      [S`A point on the \(x_1\)-axis is \((t,0,0)\).`, S`\((t-2)^2+3^2+6^2=49\Rightarrow(t-2)^2=4\).`, S`\(t-2=\pm2\), so \(t=0\) or \(t=4\).`],
-      S`\((0,0,0)\) and \((4,0,0)\)`,
-      vfig(scene3(5, { segs: [seg3([[0, 0, 0], [2, 3, 6]], { color: "red", dash: true, w: 1.8 }), seg3([[4, 0, 0], [2, 3, 6]], { color: "red", dash: true, w: 1.8 })], points: [pt3([2, 3, 6], "P(2, 3, 6)", { color: "blue" }), pt3([0, 0, 0], "", { color: "red" }), pt3([4, 0, 0], "(4, 0, 0)", { color: "red" })] }))],
+    H13.item,
   ], [
-    q("hard", S`Find \(c\gt0\) with \(\|(c,c,c,c)\|=10\) in \(\mathbb R^4\).`, num(5),
-      "The norm is √(4c²).", [S`\(2c=10\).`], S`\(5\)`),
-    q("hard", S`Find the point at distance 6 from \(O\) along the ray from \(O\) through \(P(1,2,2)\).`, vec(2, 4, 4),
-      "Unit vector toward P, times 6.", [S`\(\|\vec p\|=3\); \(6\cdot\frac13(1,2,2)\).`], S`\((2,4,4)\)`),
-    q("hard", S`Triangle \(A(1,0,2)\), \(B(3,4,-2)\), \(C(5,2,0)\): where is its right angle?`, choice(["at C", "at A", "at B", "there is none"], 0),
-      "Compare the squared side lengths.", [S`\(AB^2=36\), \(AC^2=24\), \(BC^2=12\), and \(36=24+12\).`, S`The longest side \(AB\) is opposite \(C\).`], "at C"),
+    ...H13.qs,
   ]),
 
   wrapUp({

@@ -2,6 +2,7 @@
 // the three fundamental subspaces of an m × n matrix, why each is a subspace, membership tests (compute Ax; solve
 // [A | b]; solve [Aᵀ | x]), Ax = b consistent ⇔ b ∈ Col A, row operations preserve the row space, and Null A ⊥ Row A.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, cv, am, steps } from "./lib.mjs";
+import { H56 } from "./hard5.mjs";
 import { vfig, scene3, a3, pt3, line3, patch3 } from "./vecfig.mjs";
 
 export const TITLE = "5.6 Null Space, Column Space and Row Space";
@@ -141,12 +142,7 @@ export const blocks = () => [
       [S`Let \(\vec x\) be in both. By the theorem, \(\vec x\) is orthogonal to every vector of \(\operatorname{Row}A\) — including itself.`, S`So \(\vec x\cdot\vec x=\|\vec x\|^2=0\), hence \(\vec x=\vec 0\).`],
       S`the only common vector is \(\vec 0\)`, nullRow],
   ], [
-    q("hard", S`For which \(k\) is \((1,1,k)\) in the null space of \(${am([[1, -3, 2]], false)}\)?`, num(1),
-      "Multiply.", [S`\(1-3+2k=0\).`], S`\(1\)`),
-    q("hard", S`For which \(h\) is \((1,2,h)\) in the column space of \(${am([[1, 1], [1, 2], [1, 3]], false)}\)?`, num(3),
-      "c₁ + c₂ = 1, c₁ + 2c₂ = 2.", [S`\(c_2=1\), \(c_1=0\); third entry \(0+3=3\).`], S`\(3\)`),
-    q("hard", S`\(A\) is \(5\times3\). In which \(\mathbb R^k\) does \(\operatorname{Col}A\) live? Give \(k\).`, num(5),
-      "One entry per row.", [S`The columns have 5 entries.`], S`\(5\)`),
+    ...H56.qs,
   ]),
 
   wrapUp({

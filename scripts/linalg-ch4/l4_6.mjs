@@ -2,6 +2,7 @@
 // vectors, the n-vector test (one property suffices), shrinking a spanning set and extending an independent set to
 // a basis.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, sfig, steps } from "./lib.mjs";
+import { H46 } from "./hard4.mjs";
 import { vecs2, vecs3 } from "./ws/fig5.mjs";
 
 export const TITLE = "4.6 Bases of ℝⁿ";
@@ -125,12 +126,7 @@ export const blocks = () => [
       [S`Existence: the basis spans \(\mathbb R^n\).`, S`Uniqueness: if \(\sum c_i\vec v_i=\vec x=\sum d_i\vec v_i\), subtract: \(\sum(c_i-d_i)\vec v_i=\vec 0\).`, S`Independence forces \(c_i-d_i=0\) for every \(i\).`],
       S`spanning gives existence, independence gives uniqueness`],
   ], [
-    q("hard", S`For which \(t\) is \(\{(1,0,1),(0,1,t),(1,1,2)\}\) NOT a basis of \(\mathbb R^3\)?`, num(1),
-      "Reduce: third pivot.", [S`Columns \(${M([[1, 0, 1], [0, 1, 1], [1, "t", 2]])}\): \(R_3-R_1\to(0,t,1)\), \(R_3-tR_2\to(0,0,1-t)\).`], S`\(1\)`),
-    q("hard", S`A spanning set of \(\mathbb R^4\) has 7 vectors. How many must be removed to get a basis?`, num(3),
-      "A basis of ℝ⁴ has 4 vectors.", [S`\(7-4=3\).`], S`\(3\)`),
-    q("hard", S`An independent set in \(\mathbb R^6\) has 2 vectors. How many must be added to get a basis?`, num(4),
-      "6 − 2.", [S`A basis of \(\mathbb R^6\) has 6 vectors.`], S`\(4\)`),
+    ...H46.qs,
   ]),
 
   wrapUp({

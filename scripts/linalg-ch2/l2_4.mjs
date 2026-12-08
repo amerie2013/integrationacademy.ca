@@ -2,6 +2,7 @@
 // backward phase to RREF, choosing pivots (swaps, avoiding fractions, partial pivoting), solving systems with a
 // unique solution, free variables or no solution, and a system whose type depends on a parameter.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem, vec, am, sys, steps } from "./lib.mjs";
+import { H24 } from "./hard2.mjs";
 import { vfig, scene3, patch3, pt3 } from "./vecfig.mjs";
 
 export const TITLE = "2.4 Gaussian and Gauss–Jordan Elimination";
@@ -131,29 +132,12 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["A 4 × 4 system", S`Solve \[${sys([[1, 1, 1, 1, 2], [1, -1, 2, -1, 6], [2, 1, -1, 3, -1], [1, 2, 1, 2, 1]])}\]`,
-      [...steps([[1, 1, 1, 1, 2], [1, -1, 2, -1, 6], [2, 1, -1, 3, -1], [1, 2, 1, 2, 1]], [
-        [S`<strong>Column 1.</strong> Clear below the pivot 1 of row 1.`, ["R2-R1", "R3-2R1", "R4-R1"]],
-        [S`<strong>Column 2.</strong> Row 4 has a 1 in column 2; swap it into row 2.`, ["R2<->R4"]],
-        [S`Clear column 2 below the new pivot.`, ["R3+R2", "R4+2R2"]],
-        [S`<strong>Column 3.</strong> Row 4 has a 1 in column 3; swap rows 3 and 4.`, ["R3<->R4"]],
-        [S`Clear the −3 below the pivot of row 3. The matrix is in REF.`, ["R4+3R3"]],
-      ]).steps, S`<strong>Back substitution.</strong> Row 4: \(2x_4=0\), so \(x_4=0\). Row 3: \(x_3=2\). Row 2: \(x_2+x_4=-1\), so \(x_2=-1\). Row 1: \(x_1+x_2+x_3+x_4=2\), so \(x_1=2+1-2-0=1\).`, S`<strong>Check</strong> in the original: \(1-1+2+0=2\) ✓, \(1+1+4-0=6\) ✓, \(2-1-2+0=-1\) ✓, \(1-2+2+0=1\) ✓.`],
-      S`\((x_1,x_2,x_3,x_4)=(1,-1,2,0)\)`],
+    H24.item,
     ["A parameter decides the case", S`For which \(k\) does \(x+y+kz=1,\ x+ky+z=1,\ kx+y+z=1\) have one solution, none, or infinitely many?`,
       [S`Write the augmented matrix: \[${am([[1, 1, "k", 1], [1, "k", 1, 1], ["k", 1, 1, 1]])}\]`, S`<strong>Column 1.</strong> Subtract row 1 from row 2 and \(k\) times row 1 from row 3: \[\xrightarrow{\ R_2\to R_2-R_1,\ R_3\to R_3-kR_1\ }\ ${am([[1, 1, "k", 1], [0, "k-1", "1-k", 0], [0, "1-k", "1-k^2", "1-k"]])}\]`, S`<strong>Column 2.</strong> Add row 2 to row 3 (this needs no division, so it is valid for every \(k\)). Since \(1-k^2+1-k=-(k-1)(k+2)\): \[\xrightarrow{\ R_3\to R_3+R_2\ }\ ${am([[1, 1, "k", 1], [0, "k-1", "1-k", 0], [0, 0, "-(k-1)(k+2)", "1-k"]])}\]`, S`<strong>Case \(k=1\):</strong> rows 2 and 3 are zero; only \(x+y+z=1\) remains — infinitely many solutions (two free variables).`, S`<strong>Case \(k=-2\):</strong> row 3 is \([\,0\ 0\ 0\mid3\,]\) — no solution.`, S`<strong>Otherwise</strong> all three pivots \(1,\ k-1,\ -(k-1)(k+2)\) are nonzero — exactly one solution. Row 3 gives \(z=\frac{1-k}{-(k-1)(k+2)}=\frac1{k+2}\); row 2 gives \(y=z\); row 1 gives \(x=1-y-kz=\frac1{k+2}\).`],
       S`\(k=1\): infinitely many; \(k=-2\): none; otherwise exactly one, \(x=y=z=\frac1{k+2}\)`],
   ], [
-    q("hard", S`For the system of the second challenge with \(k=2\), find \(x\).`, num(0.25),
-      "x = y = z = 1/(k + 2).", [S`\(\frac{1}{2+2}\).`], S`\(0.25\)`),
-    q("hard", "A system of 4 equations in 4 unknowns has exactly one solution. What is the coefficient part of the RREF of its augmented matrix?", choice(["the 4 × 4 identity matrix", "a matrix with a zero row", "any upper triangular matrix", "it depends on b"], 0),
-      "Every column must hold a leading 1.", ["Four pivots in four columns, each alone in its column: the identity."], "the 4 × 4 identity matrix"),
-    q("hard", S`Solve \(x_1-x_2+x_3=2,\ 2x_1+x_2-x_3=1,\ x_1+2x_2+3x_3=9\). Enter \((x_1,x_2,x_3)\).`, vec(1, 1, 2),
-      "Clear column 1, then column 2.", [...steps([[1, -1, 1, 2], [2, 1, -1, 1], [1, 2, 3, 9]], [
-        [S`Clear column 1 below the pivot 1.`, ["R2-2R1", "R3-R1"]],
-        [S`Divide row 2 by 3 to make its pivot 1.`, ["R2*1/3"]],
-        [S`Clear the 3 below the pivot of row 2.`, ["R3-3R2"]],
-      ]).steps, S`Back substitution: \(5x_3=10\) gives \(x_3=2\); \(x_2-2=-1\) gives \(x_2=1\); \(x_1-1+2=2\) gives \(x_1=1\).`], S`\((1,1,2)\)`),
+    ...H24.qs,
   ]),
 
   wrapUp({

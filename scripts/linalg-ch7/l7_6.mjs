@@ -2,6 +2,7 @@
 // ⇔ a pivot in every column, onto ⇔ a pivot in every row; the square case (both ⇔ invertible); T(u) = T(v) ⇔ u − v in
 // ker T; dim ker T + dim range T = n. Every test is a row reduction written out in full.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H76 } from "./hard7.mjs";
 import { kernelLine } from "./ws/fig7.mjs";
 import { vecs2 } from "./ws/fig5.mjs";
 
@@ -121,22 +122,9 @@ export const blocks = () => [
         S`Column 3 has a pivot unless \(3-h=0\). So \(T\) fails to be one-to-one exactly when \(h=3\).`,
         S`For \(h=3\): \(x_3=t\), \(x_2=-t\), \(x_1=-2x_2-3x_3=2t-3t=-t\): \(\ker T=\operatorname{span}\{(-1,-1,1)\}\). Check: \[${M([[1, 2, 3], [0, 1, 1], [1, 3, 4]])}${cv(-1, -1, 1)}=${cv("-1-2+3", "0-1+1", "-1-3+4")}=${cv(0, 0, 0)}\ \checkmark\]`],
       S`\(h=3\); then \(\ker T=\operatorname{span}\{(-1,-1,1)\}\)`],
-    ["Wide maps are never one-to-one", S`Prove that a linear \(T:\mathbb R^n\to\mathbb R^m\) with \(n>m\) is not one-to-one, and find a nonzero kernel vector of \(A=${M([[1, 2, 3], [4, 5, 6]])}\).`,
-      [S`\(A\) is \(m\times n\) with at most \(m\) pivots (one per row). Since \(n>m\), some column has no pivot, giving a free variable and a nonzero solution of \(A\vec x=\vec 0\).`,
-        ...steps([[1, 2, 3], [4, 5, 6]], [
-          [S`Clear column 1.`, ["R2-4R1"]],
-          [S`Scale the pivot.`, ["R2*-1/3"]],
-          [S`Clear column 2 above its pivot.`, ["R1-2R2"]],
-        ], { bar: false, intro: S`For the example, row reduce \(A\)` }).steps,
-        S`\(x_3=t\), \(x_2=-2t\), \(x_1=t\). Check: \(${M([[1, 2, 3], [4, 5, 6]])}${cv(1, -2, 1)}=${cv("1-4+3", "4-10+6")}=${cv(0, 0)}\) ✓.`],
-      S`more columns than pivots ⇒ a free variable; e.g. \((1,-2,1)\in\ker T\)`],
+    H76.item,
   ], [
-    q("hard", S`\(A\) is \(4\times3\) with rank 3. \(T(\vec x)=A\vec x\) is:`, choice(["one-to-one but not onto", "onto but not one-to-one", "both", "neither"], 0),
-      "Pivots: every column, not every row.", [S`3 pivots in 3 columns; 4 rows.`], "one-to-one but not onto"),
-    q("hard", S`\(\dim\) of the range of \(T(\vec x)=${M([[1, 2], [2, 4], [3, 6]])}\vec x\)?`, num(1),
-      "Column 2 = 2 × column 1.", [S`One pivot.`], S`\(1\)`),
-    q("hard", S`\(T:\mathbb R^6\to\mathbb R^4\) is onto. Find \(\dim\ker T\).`, num(2),
-      "Range = ℝ⁴.", [S`\(6-4=2\).`], S`\(2\)`),
+    ...H76.qs,
   ]),
 
   wrapUp({

@@ -9,6 +9,7 @@ import { readFileSync } from "fs";
 import crypto from "crypto";
 import { F } from "./bank/gen9.mjs";
 import { am, solves, stepsLine } from "./bank/la.mjs";
+import { WX } from "./written9x.mjs";
 
 const T = {
   1: "9.1 Orthogonal Complements", 2: "9.2 Orthogonal Matrices", 3: "9.3 Orthogonal Projection onto a Subspace",
@@ -74,6 +75,7 @@ export const WRITTEN = [
   W(7, "hard", 5, S`Fit \(y=\beta_0+\beta_1x+\beta_2x^2\) to \((-2,6),(-1,5),(0,1),(1,-1),(2,4)\). (a) Write \(X\), \(X^TX\) and \(X^T\vec y\). (b) Solve the normal equations by row reduction. (c) Find the residuals and SSE, verify \(X^T\vec e=\vec 0\), and explain why no other parabola has a smaller SSE.`,
     S`(a) Rows of \(X\): \((1,x_i,x_i^2)\). \(X^TX=${M([[5, 0, 10], [0, 10, 0], [10, 0, 34]])}\) (\(\sum x=0\), \(\sum x^2=10\), \(\sum x^3=0\), \(\sum x^4=34\)); \(X^T\vec y=(6+5+1-1+4,\ -12-5+0-1+8,\ 24+5+0-1+16)=(15,-10,44)\). (b) ${stepsLine(SYS.par)} \(y=1-x+x^2\). (c) Predictions \(7,3,1,1,3\); \(\vec e=(-1,2,0,-2,1)\), SSE \(=1+4+0+4+1=10\). \(X^T\vec e=(-1+2+0-2+1,\ 2-2+0-2+2,\ -4+2+0-2+4)=(0,0,0)\) ✓. \(X\hat\beta\) is the projection of \(\vec y\) onto \(\operatorname{Col}X\), the closest point, so SSE \(=|\vec y-X\vec\beta|^2\) is minimal at \(\hat\beta\). [1.5, 2, 1.5.]`,
     F.mat([[5, 0, 10], [0, 10, 0], [10, 0, 34]], { label: "XᵀX" })),
+  ...WX,
 ];
 
 const APPLY = process.argv.includes("--apply");

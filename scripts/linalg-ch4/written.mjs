@@ -8,6 +8,7 @@ import { readFileSync } from "fs";
 import crypto from "crypto";
 import { F } from "./bank/gen4.mjs";
 import { am, solves, stepsLine } from "./bank/la.mjs";
+import { WX } from "./written4x.mjs";
 
 const T = {
   1: "4.1 Linear Combinations and Span", 2: "4.2 Spanning Sets of ℝⁿ", 3: "4.3 Linear Dependence and Independence",
@@ -73,6 +74,7 @@ export const WRITTEN = [
   W(7, "hard", 5, S`\(\mathcal B=\{(1,2),(1,3)\}\), \(\mathcal C=\{(1,1),(0,1)\}\). (a) If \([\vec x]_{\mathcal B}=(3,1)\), find \([\vec x]_{\mathcal C}\). (b) Prove that \([\vec x+\vec y]_{\mathcal B}=[\vec x]_{\mathcal B}+[\vec y]_{\mathcal B}\) for any basis \(\mathcal B\).`.replace(/\\\(|\\\)/g, "$"),
     S`(a) Rebuild: \(\vec x=3(1,2)+(1,3)=(4,9)\). In \(\mathcal C\): \(c_1(1,1)+c_2(0,1)=(4,9)\) gives \(c_1=4\), \(c_1+c_2=9\), \(c_2=5\). So \([\vec x]_{\mathcal C}=(4,5)\); check \(4(1,1)+5(0,1)=(4,9)\) ✓. (b) If \(\vec x=\sum c_i\vec b_i\) and \(\vec y=\sum d_i\vec b_i\), then \(\vec x+\vec y=\sum(c_i+d_i)\vec b_i\); by uniqueness of coordinates these weights are \([\vec x+\vec y]_{\mathcal B}\). [3, 2.]`.replace(/\\\(|\\\)/g, "$"),
     F.v2([[[1, 2], "b₁", "blue"], [[1, 3], "b₂", "red"], [[4, 9], "x", "green"]], { xmin: -1, xmax: 5, ymin: -1, ymax: 10 })),
+  ...WX,
 ];
 
 const APPLY = process.argv.includes("--apply");

@@ -5,6 +5,7 @@ import { S, def, thm } from "./wkit.mjs";
 import { matPic } from "./fig3.mjs";
 import { eigLines } from "./fig8.mjs";
 import { am, steps } from "../bank/la.mjs";
+import { L3P } from "./l3_8.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -81,10 +82,8 @@ const PROBLEMS = [
   { level: 2, q: S`\(A\) is \(3\times3\) with eigenvalues \(1,1,4\) and \(\operatorname{rank}(A-I)=2\). Is there an eigenbasis?`, ans: S`no (\(\dim E_1=1\))` },
   { level: 2, q: S`Find \(\dim E_2\) for \(${M([[3, 1, 1], [1, 3, 1], [1, 1, 3]])}\).`, ans: S`\(2\)`, fig: P(matPic([[1, 1, 1], [1, 1, 1], [1, 1, 1]], { label: "A − 2I" }), 2) },
   { level: 3, space: 5, q: S`Prove that if every nonzero vector of \(\mathbb R^2\) is an eigenvector of \(A\), then \(A=cI\).`, ans: S`\(\vec e_1,\vec e_2,\vec e_1+\vec e_2\) eigenvectors force equal eigenvalues` },
-  { level: 3, space: 5, q: S`For which \(a,b\) is \(${M([[2, "a", "b"], [0, 2, 0], [0, 0, 3]])}\) not defective?`, ans: S`\(a=0\) (any \(b\))` },
-  { level: 3, space: 5, q: S`Show that a \(2\times2\) matrix with a repeated eigenvalue \(\lambda\) is defective unless it equals \(\lambda I\).`, ans: S`\(\dim E_\lambda=2\iff A-\lambda I=0\)` },
+  ...L3P["8.3"],
   { level: 3, space: 5, q: S`Prove that the union of bases of \(E_{\lambda_1}\) and \(E_{\lambda_2}\) (\(\lambda_1\ne\lambda_2\)) is independent.`, ans: S`\(\vec w_1+\vec w_2=\vec 0\) with \(\vec w_i\in E_{\lambda_i}\) forces \(\vec w_1=\vec w_2=\vec 0\)`, fig: eigLines([[2, 3], [3, 2]], [[[1, 1], 5], [[1, -1], -1]], { w: 3.2 }) },
-  { level: 3, space: 5, q: S`Give a \(3\times3\) matrix with one eigenvalue of algebraic multiplicity 3 and geometric multiplicity 1.`, ans: S`e.g. \(${M([[1, 1, 0], [0, 1, 1], [0, 0, 1]])}\)` },
 ];
 
 export const WS = {

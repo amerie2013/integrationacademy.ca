@@ -1,6 +1,7 @@
 // LINALG1 8.3 — Eigenspaces and Multiplicity: a full eigen-analysis (eigenvalues, then a basis of each eigenspace by
 // row reducing A − λI), geometric multiplicity dim E_λ ≤ algebraic multiplicity, defective matrices, and the
 // independence of eigenvectors from different eigenspaces — every reduction written out.
+import { H83 } from "./hard8.mjs";
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
 import { autoPlan } from "./bank/la.mjs";
 import { eigLines } from "./ws/fig8.mjs";
@@ -114,23 +115,14 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["A parameter that splits an eigenspace", S`For which \(a\) does \(A=${M([[1, 0, 0], ["a", 1, 0], [0, 0, 2]])}\) have an eigenbasis? Give the eigenspaces in each case.`,
-      [S`Eigenvalues \(1,1,2\) (triangular). \(E_2\): \(A-2I=${M([[-1, 0, 0], ["a", -1, 0], [0, 0, 0]])}\) gives \(x_1=0\), \(x_2=0\): \(E_2=\operatorname{span}\{(0,0,1)\}\) for every \(a\).`,
-        S`\(E_1\): \(A-I=${M([[0, 0, 0], ["a", 0, 0], [0, 0, 1]])}\). If \(a\ne0\): rank 2, \(E_1=\operatorname{span}\{(0,1,0)\}\), total \(1+1=2\): no eigenbasis.`,
-        S`If \(a=0\): \(A-I=\operatorname{diag}(0,0,1)\), rank 1, \(E_1=\operatorname{span}\{(1,0,0),(0,1,0)\}\), total 3: eigenbasis \(\{(1,0,0),(0,1,0),(0,0,1)\}\).`],
-      S`only for \(a=0\)`],
+    H83.item,
     ["Three eigenvectors are independent", S`Prove that eigenvectors \(\vec v_1,\vec v_2,\vec v_3\) for distinct eigenvalues \(\lambda_1,\lambda_2,\lambda_3\) are linearly independent.`,
       [S`Suppose \(c_1\vec v_1+c_2\vec v_2+c_3\vec v_3=\vec 0\) (1). Apply \(A\): \(c_1\lambda_1\vec v_1+c_2\lambda_2\vec v_2+c_3\lambda_3\vec v_3=\vec 0\) (2).`,
         S`(2) \(-\lambda_3\)(1): \(c_1(\lambda_1-\lambda_3)\vec v_1+c_2(\lambda_2-\lambda_3)\vec v_2=\vec 0\). Two eigenvectors for distinct eigenvalues are independent (8.1), so \(c_1(\lambda_1-\lambda_3)=c_2(\lambda_2-\lambda_3)=0\), hence \(c_1=c_2=0\).`,
         S`Then (1) gives \(c_3\vec v_3=\vec 0\) with \(\vec v_3\ne\vec 0\), so \(c_3=0\).`],
       S`apply \(A\), subtract \(\lambda_3\) times the relation, use the two-vector case`],
   ], [
-    q("hard", S`Find \(\dim E_3\) for \(${M([[3, 1, 0], [0, 3, 1], [0, 0, 3]])}\).`, num(1),
-      "A − 3I has rank 2.", [S`\(${M([[0, 1, 0], [0, 0, 1], [0, 0, 0]])}\): one free variable.`], S`\(1\)`),
-    q("hard", S`For which \(k\) does \(${M([[2, "k"], [0, 2]])}\) have a 2-dimensional \(E_2\)?`, num(0),
-      "A − 2I must be 0.", [S`\(${M([[0, "k"], [0, 0]])}=0\iff k=0\).`], S`\(0\)`),
-    q("hard", S`A \(3\times3\) matrix has eigenvalues \(1,4,4\) and \(\operatorname{rank}(A-4I)=1\). Does it have an eigenbasis?`, choice(["yes", "no"], 0),
-      "dim E₄ = 2.", [S`\(1+2=3\).`], S`yes`),
+    ...H83.qs,
   ]),
 
   wrapUp({

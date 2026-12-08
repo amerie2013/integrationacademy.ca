@@ -4,6 +4,7 @@
 // (lessons, worksheets and bank use their own).
 import { F } from "../bank/gen4.mjs";
 import { am } from "../bank/la.mjs";
+import { X4A } from "./x4a.mjs";
 
 const S = String.raw;
 const M = (m) => am(m, false);
@@ -28,7 +29,7 @@ export const ASSIGNMENTS = [
     S`10. Write \((5,1,4)\) as a combination of \((1,1,1)\), \((1,0,1)\), \((0,1,0)\) in two different ways, and explain why this is possible.`,
     "Hard Level",
     S`11. Prove: \(\operatorname{Span}\{\vec u,\vec v,\vec w\}=\operatorname{Span}\{\vec u,\ \vec u+\vec v,\ \vec u+\vec v+\vec w\}\).`,
-    S`12. Find all \((a,b)\) for which \((a,b,1)\in\operatorname{Span}\{(1,2,1),(2,1,-1)\}\), and describe the answer geometrically.`,
+    X4A["4.1"],
   ] },
 
   { code: "4.2", title: "Assignment 4.2 — Spanning Sets of ℝⁿ", figs: {
@@ -50,7 +51,7 @@ export const ASSIGNMENTS = [
     S`10. Add one vector to \(\{(1,2,0),(2,4,1)\}\) so that the set spans \(\mathbb R^3\). Justify.`,
     "Hard Level",
     S`11. Prove: if \(\{\vec v_1,\vec v_2,\vec v_3\}\) spans \(\mathbb R^3\), then \(\{\vec v_1,\ \vec v_1+\vec v_2,\ \vec v_1+\vec v_2+\vec v_3\}\) spans \(\mathbb R^3\).`,
-    S`12. For which \(a\) do \((1,a,a^2)\), \((1,2,4)\), \((1,3,9)\) span \(\mathbb R^3\)? (Hint: reduce, and factor the last pivot.)`,
+    X4A["4.2"],
   ] },
 
   { code: "4.3", title: "Assignment 4.3 — Linear Dependence and Independence", figs: {
@@ -138,7 +139,7 @@ export const ASSIGNMENTS = [
     S`10. Give two different bases of \(\mathbb R^2\) that both contain \((1,2)\).`,
     "Hard Level",
     S`11. \(\{\vec u,\vec v,\vec w\}\) is a basis of \(\mathbb R^3\). Prove \(\{\vec u+\vec v,\ \vec v+\vec w,\ \vec u+\vec w\}\) is a basis.`,
-    S`12. Prove that any independent set in \(\mathbb R^n\) can be extended to a basis.`,
+    X4A["4.6"],
   ] },
 
   { code: "4.7", title: "Assignment 4.7 — Coordinates with Respect to a Basis", figs: {

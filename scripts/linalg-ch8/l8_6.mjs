@@ -1,6 +1,7 @@
 // LINALG1 8.6 — Complex Eigenvalues: complex roots of the characteristic polynomial, complex eigenvectors from
 // A − λI, conjugate pairs, the rotation–scaling matrix C = [a −b; b a] = r R_φ, the factorisation A = PCP⁻¹ with
 // P = [Re v  Im v] (checked as AP = PC), and spirals in x_{k+1} = Ax_k.
+import { H86 } from "./hard8.mjs";
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
 import { orbit } from "./ws/fig8.mjs";
 import { sqMap } from "./ws/fig7.mjs";
@@ -118,12 +119,7 @@ export const blocks = () => [
         S`Hence \(\vec x,\vec y\) are independent and \(P=[\vec x\ \vec y]\) is invertible.`],
       S`dependence would make \(\lambda\) real`],
   ], [
-    q("hard", S`\(A=${M([[3, -5], [1, -1]])}\). Find \(|\lambda|^2\) for its eigenvalues.`, num(2),
-      "|λ|² = det A for a 2 × 2 with complex eigenvalues.", [S`\(\lambda\bar\lambda=\det A=2\).`], S`\(2\)`),
-    q("hard", S`\(C=${M([["a", "-b"], ["b", "a"]])}\) with \(a=0\), \(b=2\). Find the smallest \(k\ge1\) with \(C^k=cI\) for a real \(c\).`, num(2),
-      "Rotation by 90°.", [S`\(C^2=${M([[-4, 0], [0, -4]])}\).`], S`\(2\)`),
-    q("hard", S`Find the \((1,1)\) entry of \(C^4\) for \(C=${M([[1, -1], [1, 1]])}\).`, num(-4),
-      "(√2)⁴ R₁₈₀.", [S`\(C^4=4R_{180^\circ}=-4I\).`], S`\(-4\)`),
+    ...H86.qs,
   ]),
 
   wrapUp({

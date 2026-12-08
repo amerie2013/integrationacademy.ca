@@ -5,6 +5,7 @@ import { S, def, thm } from "./wkit.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { eigLines, notEig } from "./fig8.mjs";
 import { am, steps } from "../bank/la.mjs";
+import { L3P } from "./l3_8.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -82,9 +83,7 @@ const PROBLEMS = [
   { level: 2, q: S`\((1,-1)\) is an eigenvector of \(${M([[4, 2], [1, 3]])}\). Find \(\lambda\).`, ans: S`\(2\)`, fig: notEig([[4, 2], [1, 3]], [1, 0], { w: 3.4 }) },
   { level: 3, space: 5, q: S`Prove that if \(A\vec x=\lambda\vec x\) then \(A^k\vec x=\lambda^k\vec x\) for every \(k\ge1\).`, ans: S`induction: \(A^{k+1}\vec x=A(\lambda^k\vec x)=\lambda^{k+1}\vec x\)` },
   { level: 3, space: 5, q: S`Prove that \(0\) is an eigenvalue of \(A\) exactly when \(A\) is singular.`, ans: S`\(A\vec x=\vec 0\) has a nonzero solution \(\iff\) singular` },
-  { level: 3, space: 5, q: S`\(P^2=P\). Prove every eigenvalue of \(P\) is 0 or 1.`, ans: S`\(\lambda\vec x=P\vec x=P^2\vec x=\lambda^2\vec x\Rightarrow\lambda^2=\lambda\)` },
-  { level: 3, space: 5, q: S`Show that \(A+cI\) has eigenvalue \(\lambda+c\) whenever \(A\) has eigenvalue \(\lambda\), with the same eigenvector.`, ans: S`\((A+cI)\vec x=\lambda\vec x+c\vec x\)`, fig: P(matPic([["a + c", "b"], ["c₂", "d + c"]], { label: "A + cI" }), 2) },
-  { level: 3, space: 5, q: S`Show that the rotation by \(90^\circ\) has no real eigenvectors.`, ans: S`\(R(x_1,x_2)=(-x_2,x_1)=\lambda(x_1,x_2)\) forces \(\lambda^2=-1\)` },
+  ...L3P["8.1"],
 ];
 
 export const WS = {

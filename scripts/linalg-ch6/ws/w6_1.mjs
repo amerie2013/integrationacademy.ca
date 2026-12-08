@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_6.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -81,9 +82,8 @@ const PROBLEMS = [
   { level: 2, q: S`For which \(k\) is \(${M([["k", 3], [3, "k"]])}\) singular?`, ans: S`\(k=\pm3\)` },
   { level: 2, q: S`\(A^{-1}=${M([[1, 1], [0, 1]])}\), \(B^{-1}=${M([[1, 0], [1, 1]])}\). Find \((AB)^{-1}\).`, ans: S`\(B^{-1}A^{-1}=${M([[1, 1], [1, 2]])}\)`, fig: P(rowPic([[[[1, 0], [1, 1]], { label: "B⁻¹" }], [[[1, 1], [0, 1]], { label: "A⁻¹" }]]), 2.8) },
   { level: 3, space: 5, q: S`Prove that \((A^{-1})^{-1}=A\).`, ans: S`\(A^{-1}A=AA^{-1}=I\): \(A\) is an inverse of \(A^{-1}\)` },
-  { level: 3, space: 5, q: S`Solve \(AX=B\) for \(A=${M([[1, 2], [1, 3]])}\), \(B=${M([[1, 0], [2, 1]])}\).`, ans: S`\(X=A^{-1}B=${M([[-1, -2], [1, 1]])}\)` },
+  ...L3P["6.1"],
   { level: 3, space: 5, q: S`Prove: if \(A^2=I\), then \(A\) is invertible with \(A^{-1}=A\). Give an example with \(A\ne\pm I\).`, ans: S`\(AA=I\); e.g. \(${M([[0, 1], [1, 0]])}\)`, fig: P(matPic([[0, 1], [1, 0]], { label: "swap" }), 1.6) },
-  { level: 3, space: 5, q: S`Prove \((kA)^{-1}=\tfrac1kA^{-1}\) for \(k\ne0\).`, ans: S`\((kA)(\tfrac1kA^{-1})=AA^{-1}=I\)` },
   { level: 3, space: 5, q: S`Prove that a square matrix with a zero column is not invertible.`, ans: S`if column \(j\) is 0, \(A\vec e_j=\vec 0\) with \(\vec e_j\ne\vec 0\)` },
 ];
 

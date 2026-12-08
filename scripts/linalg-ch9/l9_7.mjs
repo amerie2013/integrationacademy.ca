@@ -2,6 +2,7 @@
 // AᵀAx̂ = Aᵀb (row reduced in full), the least-squares error |b − Ax̂|, fitting lines and parabolas to data, and the
 // QR route Rx̂ = Qᵀb — every product and reduction written out.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, frac, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H97 } from "./hard9.mjs";
 import { autoPlan } from "./bank/la.mjs";
 import { lsqLine, projPlane } from "./ws/fig9.mjs";
 
@@ -54,6 +55,7 @@ export const blocks = () => [
   ${theorem("least squares by QR", S`If \(A=QR\), the least-squares solution is the solution of \(R\hat x=Q^T\vec b\).`, S`\(A^TA=R^TR\) and \(A^T\vec b=R^TQ^T\vec b\); since \(R^T\) is invertible, \(R^TR\hat x=R^TQ^T\vec b\iff R\hat x=Q^T\vec b\).`)}
   ${lineFig}`),
 
+  H97.matlab,
   section("📌 Explore", S`<p>Pick a data set. Drag the intercept and slope to fit a line by eye and watch the sum of squared residuals; then reveal the least-squares line computed from the normal equations and compare the two totals.</p>`),
   widget("laLsq", { init: { set: "a" } }),
 
@@ -107,22 +109,13 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["Fitting a parabola", S`Fit \(y=\beta_0+\beta_1x+\beta_2x^2\) to \((-1,3),(0,0),(1,1),(2,5)\).`,
-      [S`\(X=${M([[1, -1, 1], [1, 0, 0], [1, 1, 1], [1, 2, 4]])}\): \(X^TX=${M([[4, 2, 6], [2, 6, 8], [6, 8, 18]])}\), \(X^T\vec y=${cv("3+0+1+5", "-3+0+1+10", "3+0+1+20")}=${cv(9, 8, 24)}\).`,
-        ...steps(N3, autoPlan(N3, { cols: 3 }), { intro: S`Solve the normal equations` }).steps,
-        S`\(\vec\beta=(0.15,-1.05,1.75)\): \(y=0.15-1.05x+1.75x^2\). Predictions \((2.95,0.15,0.85,5.05)\), residuals \((0.05,-0.15,0.15,-0.05)\), SSE \(=0.05\).`],
-      S`\(y=0.15-1.05x+1.75x^2\)`],
+    H97.item,
     ["Why x̂ is the best", S`Prove that a solution \(\hat x\) of \(A^TA\hat x=A^T\vec b\) satisfies \(|\vec b-A\hat x|\le|\vec b-A\vec x|\) for every \(\vec x\).`,
       [S`Write \(\vec b-A\vec x=(\vec b-A\hat x)+A(\hat x-\vec x)\). The first part \(\vec e\) satisfies \(A^T\vec e=\vec 0\), so it is orthogonal to \(A(\hat x-\vec x)\in\operatorname{Col}A\): \(\big(A(\hat x-\vec x)\big)^T\vec e=(\hat x-\vec x)^TA^T\vec e=0\).`,
         S`Pythagoras: \(|\vec b-A\vec x|^2=|\vec e|^2+|A(\hat x-\vec x)|^2\ge|\vec e|^2\).`],
       S`orthogonal split and Pythagoras`],
   ], [
-    q("hard", S`Least-squares line through \((1,1),(2,2),(3,2)\): find the slope. (Decimal.)`, num(0.5),
-      "Normal equations.", [S`\(X^TX=${M([[3, 6], [6, 14]])}\), \(X^T\vec y=(5,11)\): \(\beta_1=\tfrac{3\cdot11-6\cdot5}{3\cdot14-36}=\tfrac36\).`], S`\(0.5\)`),
-    q("hard", S`Same data: find the intercept. (Decimal.)`, num(0.6667),
-      "β₀ = (5 − 6β₁)/3.", [S`\(\tfrac{5-3}{3}\).`], S`\(\tfrac23\)`),
-    q("hard", S`\(\vec b\) lies in \(\operatorname{Col}A\). The least-squares error is`, num(0),
-      "Exact solution exists.", [S`\(A\hat x=\vec b\).`], S`\(0\)`),
+    ...H97.qs,
   ]),
 
   wrapUp({

@@ -2,6 +2,7 @@
 // than equations), so all bases of a subspace have the same size; the dimension; dim {0} = 0, dim Rⁿ = n; the
 // dimension of a solution space is n − rank; and the counting theorem for a k-dimensional subspace.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sys, steps } from "./lib.mjs";
+import { H54 } from "./hard5.mjs";
 import { vfig, scene3, a3, pt3, line3, patch3 } from "./vecfig.mjs";
 
 export const TITLE = "5.4 Dimension";
@@ -138,12 +139,7 @@ export const blocks = () => [
         S`\(k\ne1,-2\): three pivots, dimension 3. \(k=1\): rows 2 and 3 vanish, dimension 1 (all three vectors are \((1,1,1)\)). \(k=-2\): two pivots, dimension 2.`],
       S`dimension 1 for \(k=1\), dimension 2 for \(k=-2\), otherwise 3`],
   ], [
-    q("hard", S`Find \(\dim\{\vec x\in\mathbb R^5: x_1=x_2=x_3\}\).`, num(3),
-      "Two equations: x₁ − x₂ = 0, x₂ − x₃ = 0.", [S`Rank 2, so \(5-2=3\).`], S`\(3\)`),
-    q("hard", S`What is the largest number of linearly independent vectors in the plane \(x_1+x_2+x_3=0\)?`, num(2),
-      "Its dimension.", [S`The plane has dimension 2.`], S`\(2\)`),
-    q("hard", S`\(A\) is \(4\times7\) with \(\operatorname{rank}A=3\). Find the dimension of the solution space of \(A\vec x=\vec 0\).`, num(4),
-      "n − rank A.", [S`\(7-3\).`], S`\(4\)`),
+    ...H54.qs,
   ]),
 
   wrapUp({

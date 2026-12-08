@@ -3,6 +3,7 @@
 // 13 practice problems at three levels, answer key.
 import { scene3, a3, pt3, seg3, tri3 } from "../vecfig.mjs";
 import { S, VF, def, thm, side, pr } from "./wkit.mjs";
+import { L3P } from "./l3_1.mjs";
 
 const add = (...vs) => vs.reduce((s, v) => s.map((x, i) => x + v[i]), [0, 0, 0]);
 /** the 12 edges of the parallelepiped on u, v, w (from the origin) */
@@ -127,9 +128,8 @@ const PROBLEMS = [
   { level: 2, q: S`$\|\vec u\|=3$, $\|\vec v\|=4$ and $\vec u\cdot\vec v=6$. Find $\|\vec u\times\vec v\|$ and the angle between $\vec u$ and $\vec v$.`, ans: S`$\sqrt{144-36}=6\sqrt3$; $60^\circ$` },
   { level: 3, space: 5, q: S`Find the volume of the parallelepiped with edges $(1,2,0)$, $(0,1,3)$ and $(2,0,1)$, and the volume of the tetrahedron with the same three edges from one corner.`, ans: S`$|(1,2,0)\cdot(1,6,-2)|=13$; tetrahedron $\tfrac{13}6$`,
     fig: VF(scene3(3.5, { segs: pped([1, 2, 0], [0, 1, 3], [2, 0, 1]) }), 4.4) },
-  { level: 3, space: 5, q: S`For which values of $k$ do the vectors $(1,k,2)$, $(2,1,1)$ and $(0,1,k)$ lie in one plane through the origin?`, ans: S`$(1,k,2)\cdot(k-1,-2k,2)=-2k^2+k+3=0$: $k=\tfrac32$ or $k=-1$` },
   { level: 3, space: 5, q: S`Prove that $(\vec u+\vec v)\times(\vec u-\vec v)=-2(\vec u\times\vec v)$. Use it to compare the area of a parallelogram with the area of the parallelogram built on its two diagonals.`, ans: S`Expand: $\vec u\times\vec u-\vec u\times\vec v+\vec v\times\vec u-\vec v\times\vec v=-2(\vec u\times\vec v)$; the diagonal parallelogram has twice the area` },
-  { level: 3, space: 5, q: S`Find every vector $\vec x$ with $(1,1,0)\times\vec x=(2,-2,1)$. Describe the set geometrically and explain why there is more than one answer.`, ans: S`$\vec x=(a,a+1,2)=(0,1,2)+a(1,1,0)$: a line; adding a multiple of $(1,1,0)$ does not change the cross product` },
+  ...L3P["1.5"],
   { level: 3, space: 5, q: S`A door hinge is at $O$. A force $\vec F=(0,0,-50)$ N is applied at $\vec r=(0.3,0.4,0)$ m. Find the torque and its magnitude. At what point of the line through $O$ and $\vec r$ would the same force give half the torque?`, ans: S`$\vec\tau=(-20,15,0)$, $25$ N\,m; at $\tfrac12\vec r=(0.15,0.2,0)$`,
     fig: VF(scene3(3, { segs: [seg3([[0, 0, 0], [0.3 * 6, 0.4 * 6, 0]], { color: "gray", w: 5 })], arrows: [a3([1.8, 2.4, 0], [1.8, 2.4, -1.6], { color: "red", label: "F", off: 14 })], points: [pt3([0, 0, 0], "O", { color: "black", dx: -14 })] }), 4.2) },
 ];

@@ -2,6 +2,7 @@
 // orthogonal bases, coordinates by dot products (cᵢ = x·vᵢ / ‖vᵢ‖²), orthonormal sets and bases (cᵢ = x·vᵢ),
 // normalising, and completing an orthogonal set in ℝ³.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, cv, am, steps } from "./lib.mjs";
+import { H55 } from "./hard5.mjs";
 import { vfig, scene3, a3, pt3, patch3 } from "./vecfig.mjs";
 
 export const TITLE = "5.5 Orthogonal and Orthonormal Bases";
@@ -142,12 +143,7 @@ export const blocks = () => [
         S`Orthogonal, each of length 3. Divide by 3: \(\{\tfrac13(2,2,1),\ \tfrac13(1,-2,2),\ \tfrac13(2,-1,-2)\}\).`],
       S`\(k=1\); orthonormal basis \(\{\tfrac13(2,2,1),\tfrac13(1,-2,2),\tfrac13(2,-1,-2)\}\)`],
   ], [
-    q("hard", S`\(\{(1,2),(2,-1)\}\) is an orthogonal basis of \(\mathbb R^2\). Find the second coordinate of \(\vec x=(5,5)\).`, num(1),
-      "x·v₂ / ‖v₂‖².", [S`\(\frac{10-5}{5}\).`], S`\(1\)`),
-    q("hard", S`For which \(k\) is \((1,k,2)\) orthogonal to \((3,1,-1)\)?`, num(-1),
-      "Dot product 0.", [S`\(3+k-2=0\).`], S`\(-1\)`),
-    q("hard", S`\(\{\vec w_1,\vec w_2,\vec w_3\}\) is orthonormal and \(\vec x=2\vec w_1-\vec w_2+2\vec w_3\). Find \(\|\vec x\|\).`, num(3),
-      "Sum of squares of coordinates.", [S`\(\sqrt{4+1+4}\).`], S`\(3\)`),
+    ...H55.qs,
   ]),
 
   wrapUp({

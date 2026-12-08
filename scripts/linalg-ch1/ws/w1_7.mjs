@@ -4,6 +4,7 @@
 import { gridT } from "./figT.mjs";
 import { scene3, a3, pt3, seg3, patch3, line3 } from "../vecfig.mjs";
 import { S, VF, def, thm, side, pr } from "./wkit.mjs";
+import { L3P } from "./l3_1.mjs";
 
 /** small right-angle marker at corner c between unit directions a and b (2-D) */
 const rmark = (c, a, b, s = 0.3) => ({ pts: [[c[0] + s * a[0], c[1] + s * a[1]], [c[0] + s * (a[0] + b[0]), c[1] + s * (a[1] + b[1])], [c[0] + s * b[0], c[1] + s * b[1]]], color: "gray", w: 1.2 });
@@ -124,8 +125,7 @@ const PROBLEMS = [
   { level: 3, space: 5, q: S`For $\vec v\ne\vec 0$, expand $f(t)=\|\vec u-t\vec v\|^2$ as a quadratic in $t$. Show that it is smallest at $t=\dfrac{\vec u\cdot\vec v}{\|\vec v\|^2}$ and that the minimum value is $\|\operatorname{perp}_{\vec v}\vec u\|^2$.`, ans: S`$f(t)=\|\vec v\|^2t^2-2(\vec u\cdot\vec v)t+\|\vec u\|^2$; vertex at $t=\tfrac{\vec u\cdot\vec v}{\|\vec v\|^2}$; $f=\|\vec u\|^2-\tfrac{(\vec u\cdot\vec v)^2}{\|\vec v\|^2}=\|\operatorname{perp}\|^2$` },
   { level: 3, space: 5, q: S`Reflect $Q(3,0,2)$ in the plane $2x_1-x_2+2x_3=1$. Also give the foot of the perpendicular and the distance from $Q$ to the plane.`, ans: S`foot $(1,1,0)$, distance $3$, reflection $(-1,2,-2)$`,
     fig: VF(scene3(3.5, { polys: [patch3([1, 1, 0], [1, 2, 0], [0, 2, 1], 1.1, "#dbeafe", "blue", 0.55)], points: [pt3([3, 0, 2], "Q", { color: "red" })] }), 4.2) },
-  { level: 3, space: 5, q: S`Find the distance between the skew lines $L_1:\ \vec x=(1,0,0)+t(1,1,1)$ and $L_2:\ \vec x=(0,2,1)+s(1,-1,0)$.`, ans: S`$\vec m=(1,1,-2)$, $\overrightarrow{PQ}\cdot\vec m=-1$: $\tfrac1{\sqrt6}\approx0.408$` },
-  { level: 3, space: 5, q: S`Prove that projection onto $\vec v$ is linear --- $\operatorname{proj}_{\vec v}(\vec u+\vec w)=\operatorname{proj}_{\vec v}\vec u+\operatorname{proj}_{\vec v}\vec w$ and $\operatorname{proj}_{\vec v}(c\vec u)=c\operatorname{proj}_{\vec v}\vec u$ --- and that projecting twice changes nothing: $\operatorname{proj}_{\vec v}(\operatorname{proj}_{\vec v}\vec u)=\operatorname{proj}_{\vec v}\vec u$.`, ans: S`Use the linearity of the dot product in the coefficient $\tfrac{\vec u\cdot\vec v}{\|\vec v\|^2}$; for the last part, $\operatorname{proj}_{\vec v}(k\vec v)=k\vec v$` },
+  ...L3P["1.7"],
   { level: 3, space: 5, q: S`A drone flies along $\vec x=(0,0,100)+t(2,2,-1)$ (metres, $t$ in seconds). A camera sits at $C(70,50,70)$. When is the drone closest to the camera, where is it then, and how far away is it?`, ans: S`$t=30$ s, at $(60,60,70)$, distance $\|(10,-10,0)\|=10\sqrt2\approx14.1$ m`,
     fig: VF(scene3(80, { segs: [line3([0, 0, 100], [2, 2, -1], 0, 45, "blue", 2.4)], points: [pt3([70, 50, 70], "camera", { color: "red" })] }), 4.4) },
 ];

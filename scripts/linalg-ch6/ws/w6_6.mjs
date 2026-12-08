@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, thm } from "./wkit.mjs";
+import { L3P } from "./l3_6.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -92,9 +93,8 @@ const PROBLEMS = [
   { level: 2, q: S`For which \(k\) is \(${M([[1, 2, 1], [2, 5, 3], [1, 3, "k"]])}\) singular?`, ans: S`\(k=2\)` },
   { level: 3, space: 5, q: S`Prove \(\det(kA)=k^n\det A\) for \(n\times n\) \(A\).`, ans: S`each of the \(n\) rows is scaled by \(k\)` },
   { level: 3, space: 5, q: S`\(Q^TQ=I\). Prove \(\det Q=\pm1\).`, ans: S`\((\det Q)^2=\det(Q^TQ)=1\)`, fig: P(matPic([["3/5", "−4/5"], ["4/5", "3/5"]], { label: "an example Q" }), 2) },
-  { level: 3, space: 5, q: S`Give \(2\times2\) matrices with \(\det(A+B)\ne\det A+\det B\).`, ans: S`e.g. \(A=B=I\): \(4\ne2\)` },
+  ...L3P["6.6"],
   { level: 3, space: 5, q: S`\(A\) is \(3\times3\) and \(A^3=2A\). Find all possible values of \(\det A\).`, ans: S`\((\det A)^3=8\det A\): \(0\) or \(\pm2\sqrt2\)` },
-  { level: 3, space: 5, q: S`Compute \(${D([[1, 1, 1], [1, 2, 4], [1, 3, 9]])}\) by row reduction and compare with \((b-a)(c-a)(c-b)\).`, ans: S`\(2=(1)(2)(1)\)`, fig: P(matPic([[1, 1, 1], [1, 2, 4], [1, 3, 9]], { label: "Vandermonde" }), 2.2) },
 ];
 
 export const WS = {

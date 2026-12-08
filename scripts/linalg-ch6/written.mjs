@@ -9,6 +9,7 @@ import { readFileSync } from "fs";
 import crypto from "crypto";
 import { F } from "./bank/gen6.mjs";
 import { am, solves, stepsLine } from "./bank/la.mjs";
+import { WX } from "./written6x.mjs";
 
 const T = {
   1: "6.1 The Inverse of a Matrix", 2: "6.2 Computing Inverses by Row Reduction", 3: "6.3 Elementary Matrices", 4: "6.4 The Invertible Matrix Theorem",
@@ -72,6 +73,7 @@ export const WRITTEN = [
   W(7, "hard", 5, S`(a) Find \(\operatorname{adj}A\) and \(A^{-1}\) for \(A=${M([[1, 0, 2], [2, 1, 0], [0, 1, 1]])}\). (b) Find the volume of the box on the columns of \(A\), and the volume of the image of the unit cube under \(A^{-1}\).`,
     S`(a) \(\det A=1(1-0)-0+2(2-0)=5\). Cofactors: \(C_{11}=1\), \(C_{12}=-2\), \(C_{13}=2\); \(C_{21}=-(0-2)=2\), \(C_{22}=1\), \(C_{23}=-(1-0)=-1\); \(C_{31}=0-2=-2\), \(C_{32}=-(0-4)=4\), \(C_{33}=1\). \(\operatorname{adj}A=${M([[1, 2, -2], [-2, 1, 4], [2, -1, 1]])}\), \(A^{-1}=\tfrac15\operatorname{adj}A\). Check row 1 of \(A\operatorname{adj}A\): \((1,0,2)\cdot(1,-2,2)=5\), \((1,0,2)\cdot(2,1,-1)=0\), \((1,0,2)\cdot(-2,4,1)=0\) ✓. (b) Volume \(|\det A|=5\); under \(A^{-1}\) the unit cube has volume \(1/5\). [3, 2.]`,
     F.v3([[[1, 2, 0], "a₁"], [[0, 1, 1], "a₂"], [[2, 0, 1], "a₃"]])),
+  ...WX,
 ];
 
 const APPLY = process.argv.includes("--apply");

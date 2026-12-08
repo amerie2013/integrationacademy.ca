@@ -1,6 +1,7 @@
 // LINALG1 3.4 — Matrix–Vector Multiplication: Ax as a combination of the columns of A, the row (dot-product) view,
 // the size rule, linearity (A(x + y) = Ax + Ay, A(kx) = kAx, (A + B)x = Ax + Bx), Aeⱼ = column j, and Ix = x.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, vec } from "./lib.mjs";
+import { H34 } from "./hard3.mjs";
 import { vfig } from "./vecfig.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
@@ -106,12 +107,7 @@ export const blocks = () => [
       [S`\(A=${M([[1, 0], [0, 0]])}\), \(B=${M([[1, 0], [0, 5]])}\), \(\vec x=(1,0)\): both give \((1,0)\).`, S`If \(A\vec x=B\vec x\) for every \(\vec x\), take \(\vec x=\vec e_j\): column \(j\) of \(A\) equals column \(j\) of \(B\), for every \(j\).`],
       S`one vector is not enough; all vectors (or just \(\vec e_1,\dots,\vec e_n\)) force \(A=B\)`],
   ], [
-    q("hard", S`\(A\vec x=(2,1)\) and \(A\vec y=(0,-3)\). Find \(A(3\vec x-2\vec y)\).`, vec(6, 9),
-      "Linearity.", [S`\(3(2,1)-2(0,-3)=(6,3+6)\).`], S`\((6,9)\)`),
-    q("hard", S`For which \(k\) is \(${M([[1, "k"], [2, 6]])}${cv(3, -1)}=${cv(0, 0)}\)?`, num(3),
-      "Row 1 gives 3 − k = 0.", [S`Row 2: \(6-6=0\) ✓ for any \(k\); row 1 needs \(k=3\).`], S`\(3\)`),
-    q("hard", S`\(A\) is \(2\times3\) with \(A\vec e_1=(1,0)\), \(A\vec e_2=(2,1)\), \(A\vec e_3=(0,4)\). Find \(A(1,1,1)\).`, vec(3, 5),
-      "Sum of the columns.", [S`\((1,0)+(2,1)+(0,4)\).`], S`\((3,5)\)`),
+    ...H34.qs,
   ]),
 
   wrapUp({

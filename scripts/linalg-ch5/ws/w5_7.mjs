@@ -2,6 +2,7 @@
 // Self-contained: complete notes (three bases from one RREF, why the pivot columns of A, the row-space basis, rank
 // and rank–nullity, consequences for Ax = b), 9 worked examples with figures, 13 problems with full solutions.
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_5.mjs";
 import { svgT } from "./figT.mjs";
 import { stairSvg, matSvg, flowSvg } from "./fig2.mjs";
 import { planeFig, lineFig, vecs3 } from "./fig5.mjs";
@@ -141,13 +142,9 @@ const PROBLEMS = [
     sol: [S`Suppose \(c_1\vec r_1+\dots+c_k\vec r_k=\vec 0\). In the pivot column of \(\vec r_i\), row \(i\) has a 1 and every other row has 0.`, S`So that entry of the combination is \(c_i\cdot1=0\): every \(c_i=0\).`] },
   { level: 3, space: 5, q: S`Prove that \(\operatorname{rank}A\le\min(m,n)\) for an \(m\times n\) matrix.`, ans: S`each pivot needs its own row and its own column`,
     sol: [S`Pivots lie in different rows (at most \(m\)) and different columns (at most \(n\)).`] },
-  { level: 3, space: 5, q: S`For which \(k\) does \(${am([[1, 2, 3], [2, 4, "k"]], false)}\) have nullity 2?`, ans: S`\(k=6\)`,
-    sol: [S`\(R_2\to R_2-2R_1\): second row \((0,0,k-6)\).`, S`Nullity 2 means rank 1: \(k-6=0\).`] },
+  ...L3P["5.7"],
   { level: 3, space: 5, q: S`Prove: if \(A\) is \(n\times n\) and \(\operatorname{Null}A=\{\vec 0\}\), then \(\operatorname{Col}A=\mathbb R^n\).`, ans: S`rank–nullity gives rank \(n\)`,
     sol: [S`Nullity 0, so \(\operatorname{rank}A=n\). Then \(\operatorname{Col}A\) is an \(n\)-dimensional subspace of \(\mathbb R^n\), hence \(\mathbb R^n\).`] },
-  { level: 3, space: 5, q: S`Find a \(2\times4\) matrix of rank 2 whose null space contains \((1,1,1,1)\). What is its nullity?`, ans: S`e.g. rows \((1,-1,0,0)\), \((0,0,1,-1)\); nullity 2`,
-    fig: vecs3([[[1, -1, 0], "row 1 (first 3 entries)"], [[1, 1, 1], "(1, 1, 1, ·)", "green"]]),
-    sol: [S`Rows orthogonal to \((1,1,1,1)\) and independent: \((1,-1,0,0)\) and \((0,0,1,-1)\).`, S`Check: \(1-1=0\), \(1-1=0\) ✓. Nullity \(4-2=2\).`] },
 ];
 
 export const WS = {

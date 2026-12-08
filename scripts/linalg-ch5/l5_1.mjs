@@ -2,6 +2,7 @@
 // scalar multiplication), why every subspace contains 0, the trivial subspaces {0} and Rⁿ, and the typical
 // non-examples (lines missing the origin, unions of lines, quadrants, curves).
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, cv, am, steps } from "./lib.mjs";
+import { H51 } from "./hard5.mjs";
 import { vfig, scene3, a3, pt3, line3, patch3 } from "./vecfig.mjs";
 
 export const TITLE = "5.1 Subspaces and the Subspace Test";
@@ -144,12 +145,7 @@ export const blocks = () => [
       [S`\((1,0)\in U\), \((0,1)\in W\), but \((1,1)\) is in neither.`, S`For the general claim, suppose neither contains the other: pick \(\vec u\in U\setminus W\) and \(\vec w\in W\setminus U\).`, S`If \(\vec u+\vec w\in U\), then \(\vec w=(\vec u+\vec w)-\vec u\in U\), a contradiction; if \(\vec u+\vec w\in W\), then \(\vec u=(\vec u+\vec w)-\vec w\in W\), a contradiction.`, S`So \(\vec u+\vec w\notin U\cup W\) and the union is not closed under addition.`],
       S`a union of subspaces is a subspace only when one contains the other`, axesFig],
   ], [
-    q("hard", S`For which \(k\) is \(S=\{\vec x\in\mathbb R^3: x_1+x_2=k^2-4,\ x_3=k+2\}\) a subspace?`, num(-2),
-      "Both constants must be 0.", [S`\(k^2-4=0\) and \(k+2=0\) give \(k=-2\).`], S`\(k=-2\)`),
-    q("hard", S`Which of these is a subspace of \(\mathbb R^3\)?`, choice([S`\(\{(a,\,a+b,\,b): a,b\in\mathbb R\}\)`, S`\(\{(a,\,1,\,b): a,b\in\mathbb R\}\)`, S`\(\{(a,\,a^2,\,0): a\in\mathbb R\}\)`, S`\(\{(a,\,b,\,c): a\le b\}\)`], 0),
-      "Look for a span.", [S`\((a,a+b,b)=a(1,1,0)+b(0,1,1)\): a plane through \(\vec 0\).`], S`\(\{(a,a+b,b)\}\)`),
-    q("hard", S`\(S\) is a subspace containing \(\vec u=(1,0,2)\) and \(\vec v=(0,1,-1)\). Find \(x\) so that \((3,-2,x)\) must be in \(S\).`, num(8),
-      "Write it as su + tv.", [S`\((3,-2,x)=3\vec u-2\vec v=(3,-2,6+2)\).`], S`\(8\)`),
+    ...H51.qs,
   ]),
 
   wrapUp({

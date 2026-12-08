@@ -2,6 +2,7 @@
 // images, finding every x with T(x) = b by row reducing [A | b], deciding whether b is in the range, and the image
 // of the unit square computed all at once as A times the matrix of corners.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H71 } from "./hard7.mjs";
 import { sqMap, ptMap, lineMap } from "./ws/fig7.mjs";
 
 export const TITLE = "7.1 Matrix Transformations";
@@ -129,12 +130,7 @@ export const blocks = () => [
         S`For \(B=${M([[1, 1], [2, 2]])}\) and the direction \(\vec d=(1,-1)\): \[B\vec d=${M([[1, 1], [2, 2]])}${cv(1, -1)}=${cv("1-1", "2-2")}=${cv(0, 0)},\] so the line \(\vec p+t\vec d\) goes to the single point \(B\vec p\).`],
       S`the line \((1,0)+t(3,1)\); under \(B\) the line along \((1,-1)\) collapses to a point`, lineFig],
   ], [
-    q("hard", S`\(A=${M([[1, 0, 2], [0, 1, -1]])}\). Find \(t\) so that \(T(t,1,1)=(5,0)\).`, num(3),
-      "Row 1: t + 2.", [S`\(${M([[1, 0, 2], [0, 1, -1]])}${cv("t", 1, 1)}=${cv("t+2", "1-1")}\), so \(t+2=5\).`], S`\(3\)`),
-    q("hard", S`For \(A=${M([[1, 2], [3, 6]])}\), the range of \(T\) is a line \(y=mx\). Find \(m\).`, num(3),
-      "Both columns are multiples of (1, 3).", [S`\(\operatorname{Col}A=\operatorname{span}\{(1,3)\}\): the line \(y=3x\).`], S`\(3\)`),
-    q("hard", S`\(T(\vec x)=A\vec x\) with \(A\) a \(3\times3\) matrix whose RREF has a zero row. Then the range of \(T\) is:`, choice([S`a proper subset of \(\mathbb R^3\)`, S`all of \(\mathbb R^3\)`, S`only \(\{\vec 0\}\)`, S`impossible to tell`], 0),
-      "Some b makes [A | b] inconsistent.", [S`With fewer than 3 pivots, some \(\vec b\) gives a row \([\,0\ 0\ 0\mid c\,]\), \(c\ne0\).`], S`a proper subset of \(\mathbb R^3\)`),
+    ...H71.qs,
   ]),
 
   wrapUp({

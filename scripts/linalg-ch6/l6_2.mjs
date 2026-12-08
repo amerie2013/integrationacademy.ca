@@ -2,6 +2,7 @@
 // block is A⁻¹, and if a zero row appears on the left A is singular. Solving several systems at once with A⁻¹,
 // inverses of triangular matrices, and a parameter that destroys invertibility.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H62 } from "./hard6.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
 export const TITLE = "6.2 Computing Inverses by Row Reduction";
@@ -135,12 +136,7 @@ export const blocks = () => [
         S`\(U^{-1}=${M([[1, -2, 5], [0, 1, -4], [0, 0, 1]])}\): again upper triangular with 1s on the diagonal, because only upward clearing operations were needed.`],
       S`\(U^{-1}=${M([[1, -2, 5], [0, 1, -4], [0, 0, 1]])}\), upper triangular`],
   ], [
-    q("hard", S`For which \(a\) is \(${M([[1, 1, 1], [1, 2, 3], [1, 3, "a"]])}\) singular?`, num(5),
-      "R₂ − R₁, R₃ − R₁, then R₃ − 2R₂.", [S`Last pivot \((a-1)-2\cdot2=a-5\).`], S`\(5\)`),
-    q("hard", S`The inverse of \(${M([[2, 0, 0], [1, 1, 0], [0, 0, 3]])}\) has \((2,1)\) entry:`, num(-0.5),
-      "Reduce [A | I].", [S`\(R_1\to\tfrac12R_1\), then \(R_2-R_1\): row 2 of the right block is \((-\tfrac12,1,0)\).`], S`\(-\tfrac12\)`),
-    q("hard", S`\(A\vec x=\vec e_1\) has solution \((2,1,0)\), \(A\vec x=\vec e_2\) has \((0,1,1)\), \(A\vec x=\vec e_3\) has \((1,0,1)\). Find the \((3,2)\) entry of \(A^{-1}\).`, num(1),
-      "Column j of A⁻¹ solves Ax = eⱼ.", [S`\(A^{-1}=${M([[2, 0, 1], [1, 1, 0], [0, 1, 1]])}\).`], S`\(1\)`),
+    ...H62.qs,
   ]),
 
   wrapUp({

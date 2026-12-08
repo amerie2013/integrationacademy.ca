@@ -7,6 +7,7 @@ import { createClient } from "@supabase/supabase-js";
 import { readFileSync } from "fs";
 import crypto from "crypto";
 import { vdoc, scene3, a3, pt3, seg3, line3, patch3, tri3 } from "./vecfig.mjs";
+import { WX } from "./written1x.mjs";
 
 const T = {
   1: "1.1 Vectors in Rⁿ and Linear Combinations", 2: "1.2 Lines and Planes in Rⁿ", 3: "1.3 Length, Distance and Unit Vectors",
@@ -58,6 +59,7 @@ export const WRITTEN = [
   W(7, "hard", 4, S`$Q(3,1,4)$ and the plane $2x_1-x_2+2x_3=5$. (a) Find the distance from $Q$ to the plane. (b) Find the point of the plane closest to $Q$. (c) Find the reflection of $Q$ in the plane.`,
     S`(a) $\frac{|6-1+8-5|}{3}=\tfrac83$. (b) $\frac{\vec n\cdot\vec q-d}{\vec n\cdot\vec n}=\tfrac89$: $\vec q-\tfrac89(2,-1,2)=\left(\tfrac{11}9,\tfrac{17}9,\tfrac{20}9\right)$. (c) $\vec q-\tfrac{16}9(2,-1,2)=\left(-\tfrac59,\tfrac{25}9,\tfrac49\right)$. [1, 1.5, 1.5.]`,
     vdoc(scene3(4.5, { polys: [patch3([11 / 9, 17 / 9, 20 / 9], [1, 2, 0], [1, 0, -1], 1.3, "#ede9fe", "violet", 0.7)], segs: [seg3([[3, 1, 4], [-5 / 9, 25 / 9, 4 / 9]], { color: "amber", dash: true, w: 2 })], points: [pt3([3, 1, 4], "Q", { color: "blue" }), pt3([11 / 9, 17 / 9, 20 / 9], "foot", { color: "red" }), pt3([-5 / 9, 25 / 9, 4 / 9], "Q′", { color: "blue" })] }))),
+  ...WX,
 ];
 
 const APPLY = process.argv.includes("--apply");

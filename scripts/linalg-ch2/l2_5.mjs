@@ -2,6 +2,7 @@
 // theorem (inconsistent / unique / infinitely many with n − rank parameters / solvable for every b), what it says
 // about wide, tall and square systems, conditions on b, and systems whose type depends on parameters.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem, vec, am, sys, steps } from "./lib.mjs";
+import { H25 } from "./hard2.mjs";
 
 export const TITLE = "2.5 Rank and the Number of Solutions";
 export const ID = "11a10001-0001-4001-8001-000000000205";
@@ -124,12 +125,7 @@ export const blocks = () => [
       [S`Write the augmented matrix: \[${am([[1, 1, 1, 1], [1, 2, "a", 2], [1, 4, "a^2", "b"]])}\]`, S`Clear column 1. Operations: \(R_2\to R_2-R_1,\quad R_3\to R_3-R_1\). \[\longrightarrow\ ${am([[1, 1, 1, 1], [0, 1, "a-1", 1], [0, 3, "a^2-1", "b-1"]])}\]`, S`Clear column 2. Operation: \(R_3\to R_3-3R_2\); the third entry becomes \(a^2-1-3(a-1)=a^2-3a+2=(a-1)(a-2)\) and the constant \(b-1-3=b-4\). \[\longrightarrow\ ${am([[1, 1, 1, 1], [0, 1, "a-1", 1], [0, 0, "(a-1)(a-2)", "b-4"]])}\]`, S`\(a\ne1,2\): rank 3 = n, one solution. \(a=1\) or \(a=2\): the row is \([0\ 0\ 0\mid b-4]\) — infinitely many if \(b=4\), none otherwise.`],
       S`\(a\ne1,2\): one; \(a\in\{1,2\}\): infinitely many if \(b=4\), none if \(b\ne4\)`],
   ], [
-    q("hard", S`In the second challenge take \(a=3\), \(b=8\). Find \(x_3\).`, num(2),
-      "Use the last row of the echelon form.", [S`\((9-9+2)x_3=8-4\), so \(2x_3=4\).`], S`\(2\)`),
-    q("hard", S`For \(A=${am([[1, 1], [1, 2], [1, 3]], false)}\), find \(b_3\) so that \(A\vec x=(2,3,b_3)\) is consistent.`, num(4),
-      "Solve the first two equations, then evaluate the third.", [S`\(x_1+x_2=2,\ x_1+2x_2=3\) give \(x_2=1\), \(x_1=1\).`, S`\(b_3=1+3(1)\).`], S`\(4\)`),
-    q("hard", S`What is the largest possible rank of a \(4\times6\) matrix?`, num(4),
-      "rank ≤ min(m, n).", [S`\(\min(4,6)\).`], S`\(4\)`),
+    ...H25.qs,
   ]),
 
   wrapUp({

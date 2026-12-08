@@ -4,6 +4,7 @@
 import { gridT } from "./figT.mjs";
 import { scene3, a3, pt3, seg3, patch3, lattice } from "../vecfig.mjs";
 import { S, VF, def, thm, side } from "./wkit.mjs";
+import { L3P } from "./l3_1.mjs";
 
 // ── notes figures ──
 const F_R3 = VF(scene3(4.5, { arrows: [a3([0, 0, 0], [2, 4, 3], { color: "blue", vl: "x", off: -16 })], segs: [seg3([[2, 0, 0], [2, 4, 0], [0, 4, 0]], { dash: true, w: 1.1 }), seg3([[2, 4, 0], [2, 4, 3]], { dash: true, w: 1.1 })], points: [pt3([2, 4, 3], "(2, 4, 3)", { color: "blue" })] }), 6.2);
@@ -146,10 +147,9 @@ const PROBLEMS = [
     fig: VF(scene3(5, { segs: [seg3([[-2, 1, 4], [6, -3, 0]], { dash: true })], points: [pt3([-2, 1, 4], "A", { color: "black" }), pt3([6, -3, 0], "B", { color: "black" })] }), 5) },
   { level: 2, q: S`Is $(3,0,5)$ a linear combination of $(1,2,1)$ and $(1,-1,2)$? If it is, give the coefficients and check all three components.`, ans: S`Yes: $(3,0,5)=1(1,2,1)+2(1,-1,2)$` },
   { level: 2, space: 4, q: S`$ABCD$ is a parallelogram with $A(1,2)$, $B(4,3)$ and $D(2,5)$, where $B$ and $D$ are the neighbours of $A$. Find $C$ and draw the parallelogram.`, ans: S`$C(5,6)$`, fig: gridT({ xmin: -1, xmax: 7, ymin: -1, ymax: 7 }) },
-  { level: 3, space: 5, q: S`For which values of $h$ and $k$ is $(h,3,k)$ a linear combination of $(1,1,0)$ and $(0,1,1)$? Describe the answer as a condition on $h$ and $k$.`, ans: S`exactly when $h+k=3$ (then $s=h$, $t=k$)` },
   { level: 3, space: 5, q: S`$ABCD$ is any parallelogram. Use vectors to prove that its diagonals $AC$ and $BD$ bisect each other (that is, they have the same midpoint).`, ans: S`$\vec c=\vec b+\vec d-\vec a$, so the midpoint of $AC$ is $\tfrac12(\vec a+\vec c)=\tfrac12(\vec b+\vec d)$, the midpoint of $BD$`,
     fig: VF({ view: { xmin: -0.6, xmax: 7.6, ymin: -0.6, ymax: 4.6 }, grid: false, axes: false, polys: [{ pts: [[0, 0], [5, 1], [7, 4], [2, 3]], fill: "#ecfdf5", stroke: "green" }], segs: [{ pts: [[0, 0], [7, 4]], dash: true, color: "blue" }, { pts: [[5, 1], [2, 3]], dash: true, color: "red" }], points: [{ x: 0, y: 0, label: "A", dx: -14, dy: 4 }, { x: 5, y: 1, label: "B", dx: 6, dy: 14 }, { x: 7, y: 4, label: "C" }, { x: 2, y: 3, label: "D", dx: -14, dy: -4 }, { x: 3.5, y: 2, label: "?", color: "violet" }] }, 5) },
-  { level: 3, space: 5, q: S`Find every triple $(s,t,r)$ with $s(1,0,1)+t(0,1,1)+r(1,1,2)=(2,3,5)$. Explain why there are infinitely many.`, ans: S`$s=2-r$, $t=3-r$, $r$ any real; there are infinitely many because $(1,1,2)=(1,0,1)+(0,1,1)$` },
+  ...L3P["1.1"],
   { level: 3, space: 5, q: S`Using only the vector-space properties of Section 5, prove: if $c\vec x=\vec 0$ and $c\ne0$, then $\vec x=\vec 0$. (First show $c\vec 0=\vec 0$.)`, ans: S`$c\vec 0=c(\vec 0+\vec 0)=c\vec 0+c\vec 0$, so $c\vec 0=\vec 0$; then $\vec x=1\vec x=(\tfrac1c c)\vec x=\tfrac1c(c\vec x)=\tfrac1c\vec 0=\vec 0$` },
   { level: 3, space: 5, q: S`Foods $F_1$, $F_2$, $F_3$ give (protein, carbohydrate, fat) in grams per serving of $(10,20,5)$, $(25,5,10)$ and $(5,30,0)$. How many servings of each give exactly $(65,60,25)$? Is the answer unique?`, ans: S`1 serving of $F_1$, 2 of $F_2$, 1 of $F_3$; yes, unique` },
 ];

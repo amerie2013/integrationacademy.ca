@@ -2,6 +2,7 @@
 // across different spaces, invertible linear maps and T⁻¹(x) = A⁻¹x, inverting by row reducing [A | I], and why
 // projections cannot be undone — every product and inverse written out in matrix form.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, frac, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H75 } from "./hard7.mjs";
 import { shapeMap } from "./ws/fig7.mjs";
 import { flowSvg } from "./ws/fig2.mjs";
 
@@ -124,12 +125,7 @@ export const blocks = () => [
         S`Check: \[BA=${M([[2, 1], [1, 1]])}${M([[1, 0], [1, 1]])}=${M([["2+1", "0+1"], ["1+1", "0+1"]])}=${M([[3, 1], [2, 1]])}=C\ \checkmark\]`],
       S`\(A=${M([[1, 0], [1, 1]])}\) (a vertical shear)`],
   ], [
-    q("hard", S`\(T\) has matrix \(${M([[1, 1], [0, 1]])}\) and \(S\) has matrix \(${M([[2, 0], [0, 3]])}\). Find the \((1,2)\) entry of the matrix of \((S\circ T)^{-1}\).`, frac(-1, 3),
-      "(BA)⁻¹ = A⁻¹B⁻¹.", [S`\(A^{-1}B^{-1}=${M([[1, -1], [0, 1]])}${M([["\\tfrac12", 0], [0, "\\tfrac13"]])}=${M([["\\tfrac12", "-\\tfrac13"], [0, "\\tfrac13"]])}\).`], S`\(-\tfrac13\)`),
-    q("hard", S`\(S\circ T=T\circ S\) for every rotation \(T\) exactly when \(S\) is:`, choice(["a rotation or a multiple of I (among these maps)", "a reflection", "a shear", "a projection"], 0),
-      "Rotations commute with rotations.", [S`\(R_\alpha R_\beta=R_{\alpha+\beta}=R_\beta R_\alpha\); reflections and shears do not commute with all rotations.`], "a rotation"),
-    q("hard", S`\(T\) reflects in \(x_2=x_1\). Find \(\det\) of the matrix of \(T\circ T\circ T\).`, num(-1),
-      "T∘T = identity.", [S`\(A^3=A\), \(\det A=0-1=-1\).`], S`\(-1\)`),
+    ...H75.qs,
   ]),
 
   wrapUp({

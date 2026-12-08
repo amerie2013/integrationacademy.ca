@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_4.mjs";
 import { vecs2, planeFig, lineFig, vecs3 } from "./fig5.mjs";
 import { rowPic } from "./fig3.mjs";
 import { am, steps } from "../bank/la.mjs";
@@ -94,8 +95,7 @@ const PROBLEMS = [
   { level: 2, q: S`For which \(k\) do \((1,k)\) and \((2,4)\) fail to span \(\mathbb R^2\)?`, ans: S`\(k=2\)` },
   { level: 2, q: S`Do \((1,2,3)\), \((2,4,6)\), \((0,0,1)\) span \(\mathbb R^3\)?`, ans: S`no (two pivots: a plane)` },
   { level: 2, q: S`\(A\) is \(3\times5\) and has 3 pivots. Do its columns span \(\mathbb R^3\)?`, ans: S`yes`, fig: P(rowPic([[[["■", "*", "*", "*", "*"], [0, 0, "■", "*", "*"], [0, 0, 0, "■", "*"]], { label: "3 pivots" }]]), 3.2) },
-  { level: 3, space: 5, q: S`For which \(a\) do \((1,2,a)\), \((0,1,1)\), \((1,a,0)\) span \(\mathbb R^3\)?`, ans: S`every \(a\ne1\) (last pivot \(2-2a\))` },
-  { level: 3, space: 5, q: S`\(\{\vec v_1,\vec v_2,\vec v_3\}\) spans \(\mathbb R^3\). Explain why removing any one vector leaves a set that does not span \(\mathbb R^3\).`, ans: S`two vectors give at most two pivots` },
+  ...L3P["4.2"],
   { level: 3, space: 5, q: S`Find an equation for \(\operatorname{Span}\{(1,-1,0),(0,1,-1)\}\).`, ans: S`\(x_1+x_2+x_3=0\)`, fig: planeFig([1, -1, 0], [0, 1, -1], { lu: "(1, −1, 0)", lv: "(0, 1, −1)" }) },
   { level: 3, space: 5, q: S`Prove: if the columns of an \(m\times n\) matrix span \(\mathbb R^m\), then \(m\le n\).`, ans: S`a pivot in each of \(m\) rows, at most \(n\) pivots` },
   { level: 3, space: 5, q: S`Give three vectors in \(\mathbb R^3\), no two parallel, that do not span \(\mathbb R^3\). Justify.`, ans: S`e.g. \((1,0,0),(0,1,0),(1,1,0)\): all in the plane \(x_3=0\)`, fig: vecs3([[[1, 0, 0], "(1, 0, 0)"], [[0, 1, 0], "(0, 1, 0)"], [[1, 1, 0], "(1, 1, 0)"]], { len: 1.8 }) },

@@ -1,6 +1,7 @@
 // LINALG1 8.7 — Symmetric Matrices: real eigenvalues and orthogonal eigenvectors, orthogonal diagonalisation
 // A = QDQᵀ (QᵀQ = I), choosing an orthonormal basis inside a repeated eigenspace, the spectral decomposition
 // A = Σ λᵢuᵢuᵢᵀ, and quadratic forms on principal axes — every product written out.
+import { H87 } from "./hard8.mjs";
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
 import { eigLines } from "./ws/fig8.mjs";
 import { vecs2 } from "./ws/fig5.mjs";
@@ -105,22 +106,13 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["Orthogonal diagonalisation with checks", S`Orthogonally diagonalise \(A=${M([[5, -2], [-2, 2]])}\) and verify \(AQ=QD\).`,
-      [S`\(\operatorname{tr}A=7\), \(\det A=10-4=6\): \(\lambda^2-7\lambda+6=(\lambda-1)(\lambda-6)\).`,
-        S`\(\lambda=6\): \(A-6I=${M([[-1, -2], [-2, -4]])}\xrightarrow{R_2\to R_2-2R_1}${M([[-1, -2], [0, 0]])}\): \((2,-1)\). \(\lambda=1\): \(A-I=${M([[4, -2], [-2, 1]])}\xrightarrow{R_2\to R_2+\frac12R_1}${M([[4, -2], [0, 0]])}\): \((1,2)\).`,
-        S`\(Q=\tfrac1{\sqrt5}${M([[2, 1], [-1, 2]])}\), \(D=\operatorname{diag}(6,1)\). \[AQ=\tfrac1{\sqrt5}${M([[5, -2], [-2, 2]])}${M([[2, 1], [-1, 2]])}=\tfrac1{\sqrt5}${M([["10+2", "5-4"], ["-4-2", "-2+4"]])}=\tfrac1{\sqrt5}${M([[12, 1], [-6, 2]])}=QD\ \checkmark\]`],
-      S`\(Q=\tfrac1{\sqrt5}${M([[2, 1], [-1, 2]])}\), \(D=\operatorname{diag}(6,1)\)`],
+    H87.item,
     ["Every QDQᵀ is symmetric, and a non-example", S`Prove that \(QDQ^T\) is symmetric, and explain why \(${M([[1, 1], [0, 2]])}\) is diagonalisable but not orthogonally diagonalisable.`,
       [S`\((QDQ^T)^T=(Q^T)^TD^TQ^T=QDQ^T\) because \(D\) is diagonal.`,
         S`\(${M([[1, 1], [0, 2]])}\) has distinct eigenvalues 1, 2 (eigenvectors \((1,0)\) and \((1,1)\)), so it is diagonalisable; but it is not symmetric, so by the first part it cannot equal any \(QDQ^T\). Indeed \((1,0)\cdot(1,1)=1\ne0\): its eigenvectors are not perpendicular.`],
       S`\((QDQ^T)^T=QDQ^T\); a non-symmetric matrix cannot be \(QDQ^T\)`],
   ], [
-    q("hard", S`\(A\) is symmetric with eigenvalues \(3\) and \(-1\). Is \(\vec x^TA\vec x>0\) for every \(\vec x\ne\vec 0\)?`, choice(["no", "yes"], 0),
-      "A negative eigenvalue.", [S`At an eigenvector for \(-1\): \(\vec x^TA\vec x=-|\vec x|^2<0\).`], S`no`),
-    q("hard", S`Find the larger eigenvalue of \(${M([[5, -2], [-2, 2]])}\).`, num(6),
-      "λ² − 7λ + 6.", [S`Roots 1, 6.`], S`\(6\)`),
-    q("hard", S`\(A=4\vec u_1\vec u_1^T+2\vec u_2\vec u_2^T\) with \(\vec u_1=\tfrac1{\sqrt2}(1,1)\), \(\vec u_2=\tfrac1{\sqrt2}(1,-1)\). Find \(a_{12}\).`, num(1),
-      "2 − 1.", [S`\(${M([[2, 2], [2, 2]])}+${M([[1, -1], [-1, 1]])}\).`], S`\(1\)`),
+    ...H87.qs,
   ]),
 
   wrapUp({

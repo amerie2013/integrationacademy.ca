@@ -1,6 +1,7 @@
 // LINALG1 8.1 — Eigenvectors and Eigenvalues: Ax = λx with x ≠ 0; verifying eigenvectors by one product; testing a
 // candidate λ through A − λI; the eigenspace Nul(A − λI) by row reduction; triangular matrices; eigenvalue 0 and
 // invertibility; geometric meaning for projections, reflections and rotations.
+import { H81 } from "./hard8.mjs";
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
 import { eigLines, notEig } from "./ws/fig8.mjs";
 
@@ -109,23 +110,14 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["A parameter and an eigenvector", S`For which \(k\) is \((1,2)\) an eigenvector of \(A=${M([[1, "k"], [3, 2]])}\)? What is the eigenvalue?`,
-      [S`\[A${cv(1, 2)}=${M([[1, "k"], [3, 2]])}${cv(1, 2)}=${cv("1+2k", "3+4")}=${cv("1+2k", 7)}.\]`,
-        S`This must be \(\lambda${cv(1, 2)}=${cv("\\lambda", "2\\lambda")}\). The second entry gives \(\lambda=\tfrac72\); then \(1+2k=\tfrac72\), so \(k=\tfrac54\).`,
-        S`Check: \(${M([[1, "\\tfrac54"], [3, 2]])}${cv(1, 2)}=${cv("1+\\tfrac52", 7)}=${cv("\\tfrac72", 7)}=\tfrac72${cv(1, 2)}\) ✓.`],
-      S`\(k=\tfrac54\), \(\lambda=\tfrac72\)`],
+    H81.item,
     ["Eigenvalues of A² and A⁻¹", S`Prove: if \(A\vec x=\lambda\vec x\), then \(A^2\vec x=\lambda^2\vec x\), and if \(A\) is invertible, \(A^{-1}\vec x=\lambda^{-1}\vec x\). Check both for \(A=${M([[3, 1], [2, 2]])}\), \(\vec x=(1,1)\).`,
       [S`\(A^2\vec x=A(\lambda\vec x)=\lambda A\vec x=\lambda^2\vec x\). If \(A\) is invertible, \(\lambda\ne0\) and \(\vec x=A^{-1}A\vec x=\lambda A^{-1}\vec x\), so \(A^{-1}\vec x=\lambda^{-1}\vec x\).`,
         S`Here \(\lambda=4\). \[A^2=${M([[3, 1], [2, 2]])}${M([[3, 1], [2, 2]])}=${M([["9+2", "3+2"], ["6+4", "2+4"]])}=${M([[11, 5], [10, 6]])},\qquad A^2${cv(1, 1)}=${cv(16, 16)}=16${cv(1, 1)}.\]`,
         S`\(\det A=6-2=4\), \(A^{-1}=\tfrac14${M([[2, -1], [-2, 3]])}\): \(A^{-1}${cv(1, 1)}=\tfrac14${cv(1, 1)}\) ✓.`],
       S`\(A^2\vec x=\lambda^2\vec x\), \(A^{-1}\vec x=\lambda^{-1}\vec x\); here \(16\) and \(\tfrac14\)`],
   ], [
-    q("hard", S`\(A\vec x=3\vec x\). Find the eigenvalue of \(\vec x\) for \(A^3-2A\).`, num(21),
-      "λ³ − 2λ.", [S`\(27-6=21\).`], S`\(21\)`),
-    q("hard", S`Find \(\dim E_1\) for \(A=${M([[1, 0, 0], [0, 1, 0], [0, 0, 5]])}\).`, num(2),
-      "Nul(A − I).", [S`\(A-I=\operatorname{diag}(0,0,4)\): two free variables.`], S`\(2\)`),
-    q("hard", S`\((1,k)\) is an eigenvector of \(${M([[2, 1], [4, 2]])}\) with eigenvalue 4. Find \(k\).`, num(2),
-      "Row 1: 2 + k = 4.", [S`\(${cv("2+k", "4+2k")}=${cv(4, "4k")}\) gives \(k=2\); row 2: \(8=8\) ✓.`], S`\(2\)`),
+    ...H81.qs,
   ]),
 
   wrapUp({

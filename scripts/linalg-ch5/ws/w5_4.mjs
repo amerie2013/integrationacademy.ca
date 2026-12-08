@@ -3,6 +3,7 @@
 // dimension, computing dimensions, the counting theorem, subspaces inside subspaces), 9 worked examples with
 // figures, 13 problems with full solutions.
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_5.mjs";
 import { svgT } from "./figT.mjs";
 import { stairSvg, matSvg } from "./fig2.mjs";
 import { planeFig, lineFig, vecs3, vecs2 } from "./fig5.mjs";
@@ -138,13 +139,10 @@ const PROBLEMS = [
     sol: [S`Suppose some \(\vec w\in S\) is not in \(\operatorname{Span}\{\vec v_i\}\).`, S`Then \(\vec v_1,\dots,\vec v_k,\vec w\) are independent (a relation with a nonzero coefficient on \(\vec w\) would put \(\vec w\) in the span; one with zero coefficient on \(\vec w\) contradicts independence of the \(\vec v_i\)).`, S`That is \(k+1\) independent vectors in a \(k\)-dimensional subspace, impossible.`] },
   { level: 3, space: 5, q: S`Prove that the solution set of one equation \(a_1x_1+\dots+a_nx_n=0\) with not all \(a_i=0\) has dimension \(n-1\).`, ans: S`rank 1, so \(n-1\) free variables`,
     sol: [S`The coefficient matrix \([a_1\ \cdots\ a_n]\) has one nonzero row: rank 1.`, S`The solution space has dimension \(n-1\) (the number of free variables).`] },
-  { level: 3, space: 5, q: S`For which \(k\) is \(\dim\operatorname{Span}\{(k,1,1),(1,k,1)\}=1\)?`, ans: S`\(k=1\)`,
-    sol: [S`Dimension 1 means the vectors are parallel: \((1,k,1)=c(k,1,1)\).`, S`Third entries: \(c=1\); then \(1=k\) and \(k=1\). So \(k=1\) (both are \((1,1,1)\)).`] },
+  ...L3P["5.4"],
   { level: 3, space: 5, q: S`Let \(U\) be the plane \(x_1+x_2+x_3=0\) and \(W=\operatorname{Span}\{(1,-1,0),(1,0,-1)\}\). Show \(U=W\) using dimension.`, ans: S`\(W\subseteq U\) and both have dimension 2`,
     fig: planeFig([1, -1, 0], [1, 0, -1], { lu: "(1, −1, 0)", lv: "(1, 0, −1)" }),
     sol: [S`Both spanning vectors satisfy \(x_1+x_2+x_3=0\), so \(W\subseteq U\).`, S`They are independent, so \(\dim W=2\); \(\dim U=3-1=2\).`, S`Nested subspaces of equal dimension are equal.`] },
-  { level: 3, space: 5, q: S`List the possible subspaces of \(\mathbb R^2\) by dimension, and justify that there are no others.`, ans: S`dim 0: \(\{\vec 0\}\); dim 1: lines through \(\vec 0\); dim 2: \(\mathbb R^2\)`,
-    sol: [S`A subspace of \(\mathbb R^2\) has dimension 0, 1 or 2.`, S`Dimension 0: \(\{\vec 0\}\). Dimension 1: spanned by one nonzero vector --- a line through \(\vec 0\). Dimension 2: inside \(\mathbb R^2\) with equal dimension, so it is \(\mathbb R^2\).`] },
 ];
 
 export const WS = {

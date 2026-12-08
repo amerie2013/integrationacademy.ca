@@ -1,6 +1,7 @@
 // LINALG1 4.7 — Coordinates with Respect to a Basis: the coordinate vector [x]_B, finding it by solving
 // P_B c = x with P_B = [b₁ … bₙ], rebuilding x = P_B [x]_B, linearity of coordinates, and comparing two bases.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps, vec } from "./lib.mjs";
+import { H47 } from "./hard4.mjs";
 import { vecs2, vecs3 } from "./ws/fig5.mjs";
 
 export const TITLE = "4.7 Coordinates with Respect to a Basis";
@@ -138,12 +139,7 @@ export const blocks = () => [
         S`\([\vec x]_{\mathcal C}=(\tfrac52,\tfrac12)\). Check: \(${am([[1, 1], [0, 2]], false)}${cv("\\tfrac52", "\\tfrac12")}=${cv("\\tfrac52+\\tfrac12", "0+1")}=${cv(3, 1)}\) ✓.`],
       S`\([\vec x]_{\mathcal C}=(\tfrac52,\tfrac12)\)`],
   ], [
-    q("hard", S`\(\mathcal B=\{(1,2),(3,5)\}\). Find the second coordinate of \(\vec x=(1,1)\).`, num(1),
-      "Solve c₁ + 3c₂ = 1, 2c₁ + 5c₂ = 1.", [S`\(R_2-2R_1\): \(-c_2=-1\).`], S`\(1\)`),
-    q("hard", S`\(\mathcal B=\{(1,0,0),(1,1,0),(1,1,1)\}\). Find \([(4,3,2)]_{\mathcal B}\).`, vec(1, 1, 2),
-      "Work from the last entry up.", [S`\(c_3=2\), \(c_2+c_3=3\Rightarrow c_2=1\), \(c_1+c_2+c_3=4\Rightarrow c_1=1\).`], S`\((1,1,2)\)`),
-    q("hard", S`\([\vec x]_{\mathcal B}=(1,2)\) and \([\vec y]_{\mathcal B}=(3,-1)\). Find \(a\) with \([\vec x+a\vec y]_{\mathcal B}=(7,0)\).`, num(2),
-      "Linearity.", [S`\((1+3a,\ 2-a)=(7,0)\Rightarrow a=2\).`], S`\(2\)`),
+    ...H47.qs,
   ]),
 
   wrapUp({

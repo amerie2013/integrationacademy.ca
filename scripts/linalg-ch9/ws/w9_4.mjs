@@ -5,6 +5,7 @@ import { S, def, thm } from "./wkit.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { projPlane, projLine } from "./fig9.mjs";
 import { am, steps } from "../bank/la.mjs";
+import { L3P } from "./l3_9.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -82,9 +83,7 @@ const PROBLEMS = [
   { level: 2, q: S`\(P\) projects \(\mathbb R^5\) onto a 3-dimensional subspace. Find \(\operatorname{tr}P\) and \(\operatorname{tr}(I-P)\).`, ans: S`\(3\) and \(2\)`, fig: P(matPic([["tr P = 3"], ["tr(I − P) = 2"]], {}), 1.8) },
   { level: 3, space: 5, q: S`Prove that \(P=A(A^TA)^{-1}A^T\) is symmetric.`, ans: S`\(P^T=A((A^TA)^{-1})^TA^T=P\)` },
   { level: 3, space: 5, q: S`Prove \(A^TA\) is invertible when \(A\) has independent columns.`, ans: S`\(A^TA\vec x=\vec 0\Rightarrow|A\vec x|^2=0\)` },
-  { level: 3, space: 5, q: S`Show that the eigenvalues of a projection matrix are 0 or 1.`, ans: S`\(\lambda^2=\lambda\)` },
-  { level: 3, space: 5, q: S`Find the projection matrix onto the plane \(x_1+x_2+x_3=0\).`, ans: S`\(\tfrac13${M([[2, -1, -1], [-1, 2, -1], [-1, -1, 2]])}\)`, fig: P(matPic([[2, -1, -1], [-1, 2, -1], [-1, -1, 2]], { label: "3P" }), 2) },
-  { level: 3, space: 5, q: S`Is \(${M([[1, 0], [1, 0]])}\) an orthogonal projection matrix? Explain.`, ans: S`no: \(P^2=P\) but \(P^T\ne P\)` },
+  ...L3P["9.4"],
 ];
 
 export const WS = {

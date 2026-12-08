@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_3.mjs";
 import { rowPic, prodPic } from "./fig3.mjs";
 import { am } from "../bank/la.mjs";
 
@@ -82,8 +83,7 @@ const PROBLEMS = [
   { level: 2, q: S`Find column 3 of \(AB\) for \(A=${M([[1, 2], [3, 0]])}\), \(B=${M([[0, 1, 4], [5, 2, -1]])}\).`, ans: S`\((2,12)\)` },
   { level: 2, q: S`Compute \(\vec x^T\vec y\) and \(\vec x\vec y^T\) for \(\vec x=(2,-1)\), \(\vec y=(1,3)\).`, ans: S`\(-1\); \(${M([[2, 6], [-1, -3]])}\)`, fig: P(rowPic([[[[2], [-1]], { label: "x" }], [[[1, 3]], { label: "yᵀ" }]]), 2.6) },
   { level: 3, space: 5, q: S`Prove that row \(i\) of \(AB\) equals (row \(i\) of \(A\))\(\,B\).`, ans: S`entry \(j\) of both is \(\sum_k a_{ik}b_{kj}\)` },
-  { level: 3, space: 5, q: S`Find \(A^2\) for \(A=${M([[0, 1], [0, 0]])}\). What does this say about \(A^2=0\)?`, ans: S`\(A^2=0\) although \(A\ne0\)` },
-  { level: 3, space: 5, q: S`Find all \(2\times2\) matrices commuting with \(${M([[0, 1], [1, 0]])}\).`, ans: S`\(${M([["a", "b"], ["b", "a"]])}\)`, fig: P(rowPic([[[[0, 1], [1, 0]], { label: "swap" }]]), 1.8) },
+  ...L3P["3.6"],
   { level: 3, space: 5, q: S`Prove: if \(AB\) and \(BA\) are both defined and have the same size, then \(A\) and \(B\) are square of the same size.`, ans: S`\(A\) \(m\times n\), \(B\) \(n\times m\); \(m\times m=n\times n\Rightarrow m=n\)` },
   { level: 3, space: 5, q: S`Prove \(\operatorname{tr}(AB)=\operatorname{tr}(BA)\) for \(2\times2\) matrices.`, ans: S`both equal \(a_{11}b_{11}+a_{12}b_{21}+a_{21}b_{12}+a_{22}b_{22}\)` },
 ];

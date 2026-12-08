@@ -2,6 +2,7 @@
 // decomposition and why the projection is the closest point, projection onto a plane (subtract the normal part),
 // distances from a point to a line and to a plane, closest points, and reflections / skew-line distance (hard).
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, hard, definition, theorem, vec, vecT } from "./lib.mjs";
+import { H17 } from "./hard1.mjs";
 import { vfig, scene3, a3, pt3, seg3, patch3, line3 } from "./vecfig.mjs";
 
 export const TITLE = "1.7 Projections and Distances";
@@ -99,12 +100,7 @@ export const blocks = () => [
       S`\(\tfrac1{\sqrt3}\approx0.577\)`,
       vfig(scene3(4, { segs: [line3([1, 0, 0], [1, 1, 0], -1, 2.5, "violet"), line3([0, 0, 2], [0, 1, 1], -1, 2, "blue")] }))],
   ], [
-    q("hard", S`Find the point of the line \(\vec x=t(1,2,2)\) closest to \(Q(9,0,0)\).`, vec(1, 2, 2),
-      "Project q onto the direction.", [S`\(\tfrac{9}{9}(1,2,2)\).`], S`\((1,2,2)\)`),
-    q("hard", S`Find the distance between the parallel planes \(2x_1-x_2+2x_3=1\) and \(2x_1-x_2+2x_3=13\).`, num(4),
-      "Take a point on one and measure to the other.", [S`\(\tfrac{|13-1|}{3}\).`], S`\(4\)`),
-    q("hard", S`Reflect \(Q(5,0,1)\) in the plane \(x_1+x_3=2\).`, vec(1, 0, -3),
-      "Move twice the normal part.", [S`\(\vec n\cdot\vec q-d=4\), \(\vec n\cdot\vec n=2\): \(\operatorname{proj}=2(1,0,1)\).`, S`\(\vec q-2\cdot2(1,0,1)\).`], S`\((1,0,-3)\)`),
+    ...H17.qs,
   ]),
 
   wrapUp({

@@ -1,6 +1,7 @@
 // LINALG1 8.2 — The Characteristic Equation: det(A − λI) = 0; the 2 × 2 shortcut λ² − (tr A)λ + det A; 3 × 3
 // characteristic polynomials by cofactor expansion; algebraic multiplicity; complex roots; trace = sum and
 // det = product of eigenvalues; similar matrices share the characteristic polynomial.
+import { H82 } from "./hard8.mjs";
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
 import { eigLines } from "./ws/fig8.mjs";
 import { vecs2 } from "./ws/fig5.mjs";
@@ -106,22 +107,13 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["A parameter that creates an eigenvalue", S`For which \(k\) is \(5\) an eigenvalue of \(A=${M([[3, "k"], [1, 3]])}\)? Find the other eigenvalue and an eigenvector for each.`,
-      [S`\(\det(A-5I)=${D([[-2, "k"], [1, -2]])}=4-k=0\iff k=4\).`,
-        S`Then \(\operatorname{tr}A=6\), so the other eigenvalue is \(6-5=1\); check the product \(5\cdot1=5=\det A=9-4\) ✓.`,
-        S`\(\lambda=5\): \(A-5I=${M([[-2, 4], [1, -2]])}\xrightarrow{R_2\to R_2+\frac12R_1}${M([[-2, 4], [0, 0]])}\): \((2,1)\). \(\lambda=1\): \(A-I=${M([[2, 4], [1, 2]])}\xrightarrow{R_2\to R_2-\frac12R_1}${M([[2, 4], [0, 0]])}\): \((-2,1)\). Check \(${M([[3, 4], [1, 3]])}${cv(2, 1)}=${cv(10, 5)}\) ✓.`],
-      S`\(k=4\); eigenvalues \(5\) (\((2,1)\)) and \(1\) (\((-2,1)\))`],
+    H82.item,
     ["Why trace and determinant work", S`Prove that a \(2\times2\) matrix with eigenvalues \(\lambda_1,\lambda_2\) has \(\operatorname{tr}A=\lambda_1+\lambda_2\) and \(\det A=\lambda_1\lambda_2\), and that similar matrices have the same characteristic polynomial.`,
       [S`\(p(\lambda)=\lambda^2-(\operatorname{tr}A)\lambda+\det A\) has roots \(\lambda_1,\lambda_2\), so \(p(\lambda)=(\lambda-\lambda_1)(\lambda-\lambda_2)=\lambda^2-(\lambda_1+\lambda_2)\lambda+\lambda_1\lambda_2\). Compare coefficients.`,
         S`If \(B=P^{-1}AP\): \(B-\lambda I=P^{-1}AP-\lambda P^{-1}IP=P^{-1}(A-\lambda I)P\), so \(\det(B-\lambda I)=\tfrac1{\det P}\det(A-\lambda I)\det P=\det(A-\lambda I)\).`],
       S`compare coefficients of \((\lambda-\lambda_1)(\lambda-\lambda_2)\); \(\det(P^{-1}(A-\lambda I)P)=\det(A-\lambda I)\)`],
   ], [
-    q("hard", S`Find the larger eigenvalue of \(${M([[0, 1], [-6, 5]])}\).`, num(3),
-      "λ² − 5λ + 6.", [S`\((\lambda-2)(\lambda-3)\).`], S`\(3\)`),
-    q("hard", S`\(A\) is \(2\times2\) with \(\operatorname{tr}A=7\) and \(\det A=10\). Find its smaller eigenvalue.`, num(2),
-      "λ² − 7λ + 10.", [S`Roots 2 and 5.`], S`\(2\)`),
-    q("hard", S`For which \(k\) is \(0\) an eigenvalue of \(${M([[1, "k"], [2, 4]])}\)?`, num(2),
-      "det = 0.", [S`\(4-2k=0\).`], S`\(2\)`),
+    ...H82.qs,
   ]),
 
   wrapUp({

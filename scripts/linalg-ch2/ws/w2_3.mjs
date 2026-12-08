@@ -5,6 +5,7 @@ import { gridT, svgT } from "./figT.mjs";
 import { S, def, thm, side } from "./wkit.mjs";
 import { linesSvg, planesSvg, stairSvg, matSvg, flowSvg } from "./fig2.mjs";
 import { sys, am, steps } from "../bank/la.mjs";
+import { L3P } from "./l3_2.mjs";
 
 const F = (svg, w = 5.2) => svgT(svg, w);
 const V = (xmin, xmax, ymin, ymax) => ({ xmin, xmax, ymin, ymax });
@@ -180,12 +181,6 @@ const PROBLEMS = [
     sol: [...steps([[3, 6, 9], [1, 4, 5]], [[S`\textbf{REF 1.} Clear the $1$ below the pivot $3$.`, ["R2-1/3R1"]]], { intro: "Start from the matrix" }).steps,
       ...steps([[3, 6, 9], [1, 4, 5]], [[S`\textbf{REF 2.} Start again: swap the rows,`, ["R1<->R2"]], [S`then clear the $3$ below the leading $1$.`, ["R2-3R1"]]]).steps.slice(1),
       ...steps([[3, 6, 9], [0, 2, 2]], [[S`\textbf{RREF} (from REF 1). Make both leading entries $1$,`, ["R1*1/3", "R2*1/2"]], [S`then clear the $2$ above the second pivot.`, ["R1-2R2"]]]).steps.slice(1)] },
-  { level: 3, space: 5, q: S`List all possible RREF patterns (use $*$ for an arbitrary entry) of a $2\times3$ matrix. How many are there?`, ans: S`7: pivots in columns $\{1,2\},\{1,3\},\{2,3\}$, one pivot in column 1, 2 or 3, or the zero matrix`,
-    fig: F(stairSvg([["?", "?", "?"], ["?", "?", "?"]], false), 2.8),
-    sol: [S`An RREF is decided by its pivot columns. A $2\times3$ matrix has 0, 1 or 2 pivots.`,
-      S`Two pivots: columns $\{1,2\}$, $\{1,3\}$, $\{2,3\}$: \[${am([[1, 0, "*"], [0, 1, "*"]], false)},\quad ${am([[1, "*", 0], [0, 0, 1]], false)},\quad ${am([[0, 1, 0], [0, 0, 1]], false)}\]`,
-      S`One pivot, in column 1, 2 or 3: \[${am([[1, "*", "*"], [0, 0, 0]], false)},\quad ${am([[0, 1, "*"], [0, 0, 0]], false)},\quad ${am([[0, 0, 1], [0, 0, 0]], false)}\]`,
-      S`No pivot: the zero matrix. Total $3+3+1=7$ patterns.`] },
   { level: 3, space: 5, q: S`Prove: if the coefficient part of the RREF of $[A\mid\vec b]$ has a pivot in every column, the system has at most one solution.`, ans: S`No free variables: each unknown is a basic variable equal to a constant of the RREF (or a row $0=1$ shows there is none)`,
     sol: [S`If the RREF has a row $[\,0\ \cdots\ 0\mid1\,]$, there is no solution, and "at most one" holds.`,
       S`Otherwise every column $j$ of the coefficient part has a pivot, so every unknown is basic. In the RREF the pivot of column $j$ is the only nonzero entry of that column, and its row contains no other nonzero coefficient (all other columns are pivot columns too, cleared in that row). So that row reads $x_j=d_j$.`,
@@ -199,10 +194,7 @@ const PROBLEMS = [
     sol: [S`The parameters sit in positions 3 and 4 ($x_3=s$, $x_4=t$), so $x_3,x_4$ are free and $x_1,x_2$ are basic: pivots in columns 1 and 2.`,
       S`Read off: $x_1=1-s+2t=1-x_3+2x_4$ and $x_2=2+s=2+x_3$. Move the free variables left: $x_1+x_3-2x_4=1$, $x_2-x_3=2$.`,
       S`These two equations are already in RREF: \[${am([[1, 0, 1, -2, 1], [0, 1, -1, 0, 2]])}\] Check $s=t=1$, $\vec x=(2,3,1,1)$: $2+1-2=1$ \checkmark,\ $3-1=2$ \checkmark.`] },
-  { level: 3, space: 5, q: S`A consistent system in 5 unknowns has an RREF with pivots in columns 1, 3, 4. Can the value of $x_2$ be determined from the system? Can $x_3$? Explain.`, ans: S`$x_2$ is free, so no; $x_3$ is basic, but it may depend on the free variable $x_5$, so it is determined only once $x_5$ is chosen (unless its row has 0 in column 5)`,
-    sol: [S`Free variables are columns without a pivot: $x_2$ and $x_5$. A free variable can take any value, so $x_2$ is not determined.`,
-      S`$x_3$ is basic; its row reads $x_3+c\,x_5=d$ (columns 1, 2 and 4 are zero there: 1 and 4 are pivot columns, and column 2 lies left of this pivot). So $x_3=d-cx_5$.`,
-      S`If $c=0$, $x_3=d$ is determined; if $c\ne0$, $x_3$ changes with $x_5$ and is not determined by the system alone.`] },
+  ...L3P["2.3"],
 ];
 
 export const WS = {

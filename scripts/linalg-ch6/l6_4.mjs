@@ -2,6 +2,7 @@
 // RREF = I, only the trivial solution of Ax = 0, independent columns, spanning columns, Ax = b always (uniquely)
 // solvable, being a product of elementary matrices, invertibility of Aᵀ, and a one-sided inverse.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H64 } from "./hard6.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 import { vecs3, planeFig } from "./ws/fig5.mjs";
 
@@ -141,12 +142,7 @@ export const blocks = () => [
         S`One pivot: \(A(2,1)=\vec 0\), so (d) fails and \(A\) is singular.`],
       S`\(A^2=0\Rightarrow A\) singular`],
   ], [
-    q("hard", S`\(A\) and \(B\) are \(3\times3\), \(AB=I\). How many solutions does \(B\vec x=\vec 0\) have?`, num(1),
-      "B has a left inverse.", [S`\(\vec x=AB\vec x=\vec 0\).`], S`\(1\)`),
-    q("hard", S`For which \(a\) is \(${M([["a", 1, 0], [1, "a", 1], [0, 1, "a"]])}\) singular? (Give the positive value, rounded to 3 decimals.)`, num(1.414, 0.001),
-      "Determinant-free: reduce, or use the pattern a(a² − 2).", [S`The last pivot vanishes when \(a(a^2-2)=0\): \(a=0,\pm\sqrt2\).`], S`\(\sqrt2\approx1.414\)`),
-    q("hard", S`\(A\) is \(n\times n\) and \(A^3=I\). Then \(A^{-1}=\)`, choice([S`\(A^2\)`, S`\(A\)`, S`\(I\)`, "it may not exist"], 0),
-      "A·A² = I.", [S`\(A\cdot A^2=A^3=I\).`], S`\(A^2\)`),
+    ...H64.qs,
   ]),
 
   wrapUp({

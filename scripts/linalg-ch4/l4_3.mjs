@@ -2,6 +2,7 @@
 // trivial solution, the test (row reduce [v₁ … vₖ]; independent ⇔ a pivot in every column), sets of one or two
 // vectors, sets containing 0, and finding a dependence relation from the free variables.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, steps } from "./lib.mjs";
+import { H43 } from "./hard4.mjs";
 import { vecs2, planeFig, vecs3 } from "./ws/fig5.mjs";
 
 export const TITLE = "4.3 Linear Dependence and Independence";
@@ -116,19 +117,12 @@ export const blocks = () => [
   ]),
 
   ...hard([
-    ["A parameter that makes a set dependent", S`For which \(h\) is \(\{(1,2,h),(0,1,1),(2,3,1)\}\) dependent?`,
-      [S`Columns: \(${M([[1, 0, 2], [2, 1, 3], ["h", 1, 1]])}\).`, S`\(R_2-2R_1\): \((0,1,-1)\). \(R_3-hR_1\): \((0,1,1-2h)\).`, S`\(R_3-R_2\): \((0,0,2-2h)\).`, S`No pivot in column 3 exactly when \(2-2h=0\): \(h=1\).`, S`Check \(h=1\): \(2(1,2,1)-(0,1,1)=(2,3,1)\) ✓, a dependence relation.`],
-      S`\(h=1\)`],
+    H43.item,
     ["Independence is inherited", S`Prove: if \(\{\vec u,\vec v,\vec w\}\) is independent, then so is \(\{\vec u,\vec v\}\); and if \(\{\vec u,\vec v\}\) is dependent, so is \(\{\vec u,\vec v,\vec w\}\).`,
       [S`Suppose \(a\vec u+b\vec v=\vec 0\). Then \(a\vec u+b\vec v+0\vec w=\vec 0\); independence of the three forces \(a=b=0\). So \(\{\vec u,\vec v\}\) is independent.`, S`If \(a\vec u+b\vec v=\vec 0\) with \(a,b\) not both 0, then \(a\vec u+b\vec v+0\vec w=\vec 0\) is a nontrivial relation for the larger set.`],
       S`subsets of independent sets are independent; supersets of dependent sets are dependent`],
   ], [
-    q("hard", S`For which \(t\) are \((1,t,0)\), \((0,1,t)\), \((1,0,-1)\) dependent? (Give the positive value.)`, num(1),
-      "Reduce with t as a letter.", [S`Columns \(${M([[1, 0, 1], ["t", 1, 0], [0, "t", -1]])}\). \(R_2-tR_1\): \((0,1,-t)\). \(R_3-tR_2\): \((0,0,t^2-1)\). No third pivot when \(t^2=1\).`], S`\(1\)`),
-    q("hard", S`\(2\vec v_1-\vec v_2+4\vec v_3=\vec 0\). Write \(\vec v_2\) as \(a\vec v_1+b\vec v_3\) and give \(b\).`, num(4),
-      "Solve for v₂.", [S`\(\vec v_2=2\vec v_1+4\vec v_3\).`], S`\(4\)`),
-    q("hard", S`Are \((1,1,1)\), \((1,2,3)\), \((2,3,4)\) independent?`, choice(["no", "yes"], 0),
-      "Look at the sum of the first two.", [S`\((1,1,1)+(1,2,3)=(2,3,4)\).`], S`no`),
+    ...H43.qs,
   ]),
 
   wrapUp({

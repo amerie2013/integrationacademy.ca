@@ -1,6 +1,7 @@
 // LINALG1 9.6 — QR Factorisation: A = QR from Gram–Schmidt, R = QᵀA (upper triangular with positive diagonal),
 // 2 × 2, 3 × 2, 3 × 3 and 4 × 2 examples, solving Ax = b as Rx = Qᵀb by back substitution — every product written out.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, frac, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H96 } from "./hard9.mjs";
 import { gsPlane } from "./ws/fig9.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
@@ -111,12 +112,7 @@ export const blocks = () => [
         S`\(A^TA=(QR)^T(QR)=R^TQ^TQR=R^TIR=R^TR\).`],
       S`\(\det R=\prod r_{kk}>0\); \(A^TA=R^TR\)`],
   ], [
-    q("hard", S`For \(A=${M([[1, 1], [1, 2], [1, 0], [1, 1]])}\), \(\det(A^TA)=(\det R)^2\). Find it.`, num(8),
-      "(2√2)².", [S`\(\det R=2\sqrt2\).`], S`\(8\)`),
-    q("hard", S`\(A=QR\) with \(R=${M([[3, 1], [0, 2]])}\). Find \(\det(A^TA)\).`, num(36),
-      "(det R)².", [S`\(6^2\).`], S`\(36\)`),
-    q("hard", S`\(A\) is square and \(A=QR\). Then \(|\det A|=\)`, choice([S`\(r_{11}\cdots r_{nn}\)`, S`\(1\)`, S`\(r_{11}+\dots+r_{nn}\)`, S`\(\det Q\)`], 0),
-      "|det Q| = 1.", [S`\(\det A=\det Q\det R\).`], S`\(r_{11}\cdots r_{nn}\)`),
+    ...H96.qs,
   ]),
 
   wrapUp({

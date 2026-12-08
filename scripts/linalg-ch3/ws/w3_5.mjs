@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_3.mjs";
 import { rowPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { am, sys, steps } from "../bank/la.mjs";
@@ -99,9 +100,8 @@ const PROBLEMS = [
   { level: 2, q: S`For which \(\vec b\) is \(${M([[1, 3], [-2, -6]])}\vec x=\vec b\) consistent?`, ans: S`\(b_2=-2b_1\)`, fig: vecs2([[[1, -2], "a₁", "blue"], [[3, -6], "a₂", "red", null, true]], { xmin: -1, xmax: 4, ymin: -7, ymax: 1 }) },
   { level: 2, q: S`\(A\vec p=\vec b\) and \(A\vec h=\vec 0\). Which of \(\vec p+2\vec h\), \(2\vec p\), \(\vec p-\vec h\) solve \(A\vec x=\vec b\) (assume \(\vec b\ne\vec 0\))?`, ans: S`\(\vec p+2\vec h\) and \(\vec p-\vec h\)` },
   { level: 3, space: 5, q: S`Prove: if \(\vec u\) and \(\vec v\) solve \(A\vec x=\vec b\), then \(\vec u-\vec v\) solves \(A\vec x=\vec 0\).`, ans: S`\(A(\vec u-\vec v)=\vec b-\vec b=\vec 0\)` },
-  { level: 3, space: 5, q: S`Prove the matrices-equal theorem.`, ans: S`test on \(\vec e_1,\dots,\vec e_n\): the columns agree` },
   { level: 3, space: 5, q: S`For which \(k\) is \(${M([[1, "k"], [2, 4]])}\vec x=\vec b\) consistent for every \(\vec b\)?`, ans: S`\(k\ne2\)`, fig: vecs2([[[1, 2], "a₁", "blue"], [[2, 4], "a₂ when k = 2", "red", null, true]], { xmin: -1, xmax: 3, ymin: -1, ymax: 5 }) },
-  { level: 3, space: 5, q: S`Find a \(2\times2\) matrix \(A\ne0\) and \(\vec b\ne\vec 0\) such that \(A\vec x=\vec b\) has no solution.`, ans: S`e.g. \(A=${M([[1, 1], [1, 1]])}\), \(\vec b=(1,0)\)` },
+  ...L3P["3.5"],
   { level: 3, space: 5, q: S`\(A\) is \(3\times2\) and \(A\vec x=\vec b\) has exactly one solution for some \(\vec b\). Explain why \(A\vec x=\vec 0\) has only \(\vec 0\), and why \(A\vec x=\vec c\) has no solution for some \(\vec c\).`, ans: S`uniqueness forces trivial null solutions; two columns span at most a plane in \(\mathbb R^3\)`, fig: P(rowPic([[[["*", "*"], ["*", "*"], ["*", "*"]], { label: "3 × 2" }]]), 1.8) },
 ];
 

@@ -2,6 +2,7 @@
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { svgT } from "./figT.mjs";
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_3.mjs";
 import { rowPic } from "./fig3.mjs";
 import { vecs2 } from "./fig5.mjs";
 import { am } from "../bank/la.mjs";
@@ -86,9 +87,8 @@ const PROBLEMS = [
   { level: 2, q: S`A \(2\times2\) matrix has \(A\vec e_1=(4,-1)\), \(A\vec e_2=(0,2)\). Find \(A\) and \(A(1,3)\).`, ans: S`\(${M([[4, 0], [-1, 2]])}\); \((4,5)\)`, fig: P(rowPic([[[[4, 0], [-1, 2]], { label: "A" }]]), 2) },
   { level: 2, q: S`Draw \(\vec a_1=(2,1)\), \(\vec a_2=(-1,1)\) and \(A\vec x\) for \(\vec x=(1,2)\), where \(A=[\vec a_1\ \vec a_2]\).`, ans: S`\(A\vec x=(0,3)\)`, fig: vecs2([[[2, 1], "a₁", "blue"], [[-1, 1], "a₂", "red"]], { xmin: -2, xmax: 3, ymin: -1, ymax: 4 }) },
   { level: 3, space: 5, q: S`Prove that \(A(\vec x+\vec y)=A\vec x+A\vec y\) from the column definition.`, ans: S`\(\sum(x_j+y_j)\vec a_j=\sum x_j\vec a_j+\sum y_j\vec a_j\)` },
-  { level: 3, space: 5, q: S`Prove that \((A+B)\vec x=A\vec x+B\vec x\).`, ans: S`the columns of \(A+B\) are \(\vec a_j+\vec b_j\)` },
   { level: 3, space: 5, q: S`Find all \(\vec x\) with \(${M([[1, 2], [2, 4]])}\vec x=\vec 0\).`, ans: S`\(\vec x=t(-2,1)\)`, fig: vecs2([[[1, 2], "a₁", "blue"], [[2, 4], "a₂ = 2a₁", "red", null, true]], { xmin: -3, xmax: 3, ymin: -1, ymax: 5 }) },
-  { level: 3, space: 5, q: S`A \(2\times2\) matrix has \(A(1,0)=(2,1)\) and \(A(1,1)=(3,3)\). Find \(A\).`, ans: S`\(${M([[2, 1], [1, 2]])}\)` },
+  ...L3P["3.4"],
   { level: 3, space: 5, q: S`Prove: if \(A\vec x=\vec 0\) for every \(\vec x\in\mathbb R^n\), then \(A\) is the zero matrix.`, ans: S`take \(\vec x=\vec e_j\): every column is \(\vec 0\)`, fig: P(rowPic([[[[0, 0], [0, 0]], { label: "A = 0" }]]), 1.8) },
 ];
 

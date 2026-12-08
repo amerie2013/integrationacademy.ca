@@ -2,6 +2,7 @@
 // why fewer than n vectors never span ℝⁿ, describing a smaller span by equations (row reduce with a general b),
 // and how adding or removing vectors changes a span.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, sfig, steps } from "./lib.mjs";
+import { H42 } from "./hard4.mjs";
 import { planeFig, vecs3 } from "./ws/fig5.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
@@ -122,12 +123,7 @@ export const blocks = () => [
       [S`Let \(A=[\,\vec v_1\ \cdots\ \vec v_k\,]\), an \(n\times k\) matrix.`, S`Each pivot sits in its own column, so an echelon form has at most \(k\lt n\) pivots.`, S`Some row has no pivot, so by the spanning test the vectors do not span \(\mathbb R^n\).`],
       S`at most \(k\lt n\) pivots, so some row has none`],
   ], [
-    q("hard", S`For which \(h\) do \((1,0,h)\), \((0,1,2)\), \((1,1,5)\) fail to span \(\mathbb R^3\)?`, num(3),
-      "The third column becomes (1, 1, 5 − h) after clearing; compare with column 2.", [S`\(R_3-hR_1\), \(R_3-2R_2\): last pivot \(5-h-2=3-h\).`], S`\(3\)`),
-    q("hard", S`\(\operatorname{Span}\{(1,2,0),(0,1,1)\}\) has equation \(ax_1-x_2+x_3=0\). Find \(a\).`, num(2),
-      "Plug in both vectors.", [S`\((1,2,0)\): \(a-2=0\). \((0,1,1)\): \(-1+1=0\) ✓.`], S`\(2\)`),
-    q("hard", S`\(A\) is \(4\times6\) and \(A\vec x=\vec b\) is consistent for every \(\vec b\). How many pivots does \(A\) have?`, num(4),
-      "A pivot in every row.", [S`4 rows, one pivot each.`], S`\(4\)`),
+    ...H42.qs,
   ]),
 
   wrapUp({

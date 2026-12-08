@@ -5,6 +5,7 @@ import { S, def, thm } from "./wkit.mjs";
 import { rowPic, matPic } from "./fig3.mjs";
 import { orbit } from "./fig8.mjs";
 import { am } from "../bank/la.mjs";
+import { L3P } from "./l3_8.mjs";
 
 const P = (svg, w = 4.4) => svgT(svg, w);
 const M = (m) => am(m, false);
@@ -78,11 +79,9 @@ const PROBLEMS = [
   { level: 2, q: S`\(\vec x_{k+1}=${M([["1.5", 0], [0, "0.5"]])}\vec x_k\), \(\vec x_0=(1,1)\). Find \(\vec x_4\).`, ans: S`\((5.0625,\ 0.0625)\)`, fig: orbit([[1.5, 0], [0, 0.5]], [1, 1], 4, { w: 3.2 }) },
   { level: 2, q: S`Solve \(a_{k+2}=5a_{k+1}-6a_k\), \(a_0=0\), \(a_1=1\).`, ans: S`\(a_k=3^k-2^k\)` },
   { level: 2, q: S`\(A\) has eigenvalues \(1.1\) and \(0.4\). Describe \(\vec x_k\) for a typical \(\vec x_0\).`, ans: S`grows like \(1.1^k\) along the first eigenvector` },
-  { level: 3, space: 5, q: S`Find a formula for \(A^k\), \(A=${M([[3, 1], [0, 2]])}\).`, ans: S`\(${M([["3^k", "3^k-2^k"], [0, "2^k"]])}\)`, fig: P(matPic([[3, 1], [0, 2]], { label: "A" }), 1.6) },
+  ...L3P["8.5"],
   { level: 3, space: 5, q: S`Prove that every \(2\times2\) stochastic matrix has eigenvalue 1.`, ans: S`\(M^T(1,1)=(1,1)\); \(M\), \(M^T\) share eigenvalues` },
-  { level: 3, space: 5, q: S`Find \(\lim A^k\) for \(A=${M([["0.7", "0.2"], ["0.3", "0.8"]])}\).`, ans: S`\(${M([["0.4", "0.4"], ["0.6", "0.6"]])}\)` },
   { level: 3, space: 5, q: S`Show that if all eigenvalues of a diagonalisable \(A\) satisfy \(|\lambda|<1\), then \(A^k\to0\).`, ans: S`\(D^k\to0\), so \(PD^kP^{-1}\to0\)` },
-  { level: 3, space: 5, q: S`Solve \(a_{k+2}=a_{k+1}+a_k\) (Fibonacci, \(a_0=0\), \(a_1=1\)) in closed form.`, ans: S`\(a_k=\tfrac1{\sqrt5}\big(\varphi^k-\psi^k\big)\), \(\varphi,\psi=\tfrac{1\pm\sqrt5}2\)`, fig: P(matPic([[0, 1], [1, 1]], { label: "companion matrix" }), 1.6) },
 ];
 
 export const WS = {

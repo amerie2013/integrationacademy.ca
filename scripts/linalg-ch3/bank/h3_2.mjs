@@ -1,5 +1,6 @@
 // 3.2 The Transpose and Symmetric Matrices — 20 hard questions
 import { S, F, M, mc, num, tf, ms } from "./gen3.mjs";
+import { X3 } from "./x3.mjs";
 
 export const TOPIC = "3.2 The Transpose and Symmetric Matrices";
 export const Q = [
@@ -14,13 +15,11 @@ export const Q = [
   num(S`Find $t$ so that $${M([[1, "t^2-1"], ["2t+2", 0]])}$ is symmetric and $t\ne-1$.`, 3, "t² − 1 = 2t + 2 → t² − 2t − 3 = 0 → (t − 3)(t + 1) = 0; t ≠ −1 leaves t = 3."),
   mc(S`$A$ is skew-symmetric and $3\times3$. Which could be $A$?`, S`$${M([[0, 2, -1], [-2, 0, 4], [1, -4, 0]])}$`, [S`$${M([[0, 2, -1], [2, 0, 4], [-1, 4, 0]])}$`, S`$${M([[1, 2, -1], [-2, 1, 4], [1, -4, 1]])}$`, S`$${M([[0, 2, -1], [-2, 0, 4], [1, 4, 0]])}$`], "Zero diagonal and aⱼᵢ = −aᵢⱼ for every pair; the last option fails at (3, 2)."),
   num(S`Solve $X+2X^T=${M([[3, 5], [4, 6]])}$ and give $X_{12}$.`, 1, "Entry (1, 2): x₁₂ + 2x₂₁ = 5; entry (2, 1): x₂₁ + 2x₁₂ = 4. Solving: x₁₂ = 1, x₂₁ = 2. (Diagonal: 3x₁₁ = 3, 3x₂₂ = 6.)"),
-  num(S`Solve $X+2X^T=${M([[3, 5], [4, 6]])}$ and give $X_{22}$.`, 2, "On the diagonal x₂₂ + 2x₂₂ = 6, so x₂₂ = 2."),
-  tf(S`If $A$ is symmetric, then $A^T$ is symmetric.`, true, "Aᵀ = A, which is symmetric."),
   tf(S`The set of $n\times n$ matrices with $A^T=2A$ contains a nonzero matrix.`, false, "Aᵀ = 2A gives A = (Aᵀ)ᵀ = 2Aᵀ = 4A, so 3A = 0 and A = 0."),
   num(S`$A$ is $3\times3$ with $a_{ij}=i^2+j^2$. Is $A$ symmetric? Give the number of distinct entries of $A$.`, 6, "aᵢⱼ = aⱼᵢ, so it is symmetric; values: 2, 5, 10, 8, 13, 18 — six distinct numbers.", F.mat([[2, 5, 10], [5, 8, 13], [10, 13, 18]], { label: "aᵢⱼ = i² + j²" })),
   num(S`$A$ is $4\times4$ with $a_{ij}=i-j$. Give the $(4,1)$ entry of $A+A^T$.`, 0, "aᵢⱼ = i − j is skew-symmetric, so A + Aᵀ = 0.", F.mat([[0, -1, -2, -3], [1, 0, -1, -2], [2, 1, 0, -1], [3, 2, 1, 0]], { label: "aᵢⱼ = i − j" })),
   mc(S`Which identity is FALSE in general?`, S`$(A-B)^T=B^T-A^T$`, [S`$(A-B)^T=A^T-B^T$`, S`$(kA)^T=kA^T$`, S`$(A^T)^T=A$`], "Transposing a difference keeps the order: (A − B)ᵀ = Aᵀ − Bᵀ."),
-  tf(S`If $A$ is skew-symmetric, then so is $5A$.`, true, "(5A)ᵀ = 5Aᵀ = −5A."),
   num(S`The entries of a $3\times3$ symmetric matrix are chosen from $\{0,1\}$. How many such matrices are there?`, 64, "6 free entries (3 diagonal + 3 above), each 0 or 1: 2⁶ = 64."),
   tf(S`A matrix that is both upper triangular and symmetric must be diagonal.`, true, "Entries below the diagonal are 0, and symmetry copies them above: all off-diagonal entries are 0.", F.pat("diag", 4)),
+  ...X3["3_2"],
 ];

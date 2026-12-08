@@ -2,6 +2,7 @@
 // of the columns, solutions as weights, the general solution p + h through linearity, and the matrices-equal theorem
 // (Ax = Bx for every x forces A = B).
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sys, steps, sfig, vec } from "./lib.mjs";
+import { H35 } from "./hard3.mjs";
 import { vfig } from "./vecfig.mjs";
 import { rowPic } from "./ws/fig3.mjs";
 
@@ -119,12 +120,7 @@ export const blocks = () => [
       [S`If \(A\vec u=A\vec v=\vec b\), then \(A(\vec u-\vec v)=\vec 0\), so \(\vec u-\vec v=\vec 0\).`, S`For \(${M([[1, 2], [3, 4]])}\): \(R_2-3R_1\) gives \((0,-2)\), two pivots, so \(A\vec x=\vec 0\) has only \(\vec 0\) — and every \(A\vec x=\vec b\) has exactly one solution.`],
       S`at most one solution`],
   ], [
-    q("hard", S`\(A\vec x=(1,2)\) has the solution \((3,0,1)\), and \(A(1,1,-1)=\vec 0\). Give the solution of \(A\vec x=(1,2)\) whose first entry is 5.`, vec(5, 2, -1),
-      "p + t h.", [S`\((3,0,1)+t(1,1,-1)\) with \(3+t=5\): \(t=2\).`], S`\((5,2,-1)\)`),
-    q("hard", S`\(A\) and \(B\) are \(2\times2\), \(A\vec e_1=B\vec e_1\) and \(A\vec e_2=B\vec e_2\). Must \(A=B\)?`, choice(["yes", "no"], 0),
-      "Columns.", [S`Equal first and second columns.`], "yes"),
-    q("hard", S`For which \(h\) is \(${M([[1, 2], [2, 4]])}\vec x=${cv(3, "h")}\) consistent?`, num(6),
-      "Row 2 is twice row 1.", [S`\(\vec b\) must be a multiple of \((1,2)\): \(h=6\).`], S`\(6\)`),
+    ...H35.qs,
   ]),
 
   wrapUp({

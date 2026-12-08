@@ -9,6 +9,7 @@ import { readFileSync } from "fs";
 import crypto from "crypto";
 import { F } from "./bank/gen7.mjs";
 import { am, solves, stepsLine } from "./bank/la.mjs";
+import { WX } from "./written7x.mjs";
 
 const T = {
   1: "7.1 Matrix Transformations", 2: "7.2 Linear Transformations", 3: "7.3 The Standard Matrix", 4: "7.4 Geometric Transformations of the Plane",
@@ -71,6 +72,7 @@ export const WRITTEN = [
   W(7, "hard", 5, S`(a) Using \(A=PDP^{-1}\) from the previous question's \(A=${M([[2, 1], [1, 2]])}\), compute \(A^5\). (b) Prove that similar matrices have the same trace. (c) Show that \(${M([[3, 1], [0, 3]])}\) is not similar to \(3I\).`,
     S`(a) \(D^5=\operatorname{diag}(243,1)\); \(PD^5=${M([[243, 1], [243, -1]])}\); \(A^5=\tfrac12${M([[243, 1], [243, -1]])}${M([[1, 1], [1, -1]])}=\tfrac12${M([["243+1", "243-1"], ["243-1", "243+1"]])}=${M([[122, 121], [121, 122]])}\). (b) \(\operatorname{tr}(XY)=\operatorname{tr}(YX)\), so \(\operatorname{tr}(P^{-1}(AP))=\operatorname{tr}((AP)P^{-1})=\operatorname{tr}A\). (c) \(P^{-1}(3I)P=3I\ne${M([[3, 1], [0, 3]])}\) for every \(P\). [2, 2, 1.]`,
     F.mat([[122, 121], [121, 122]], { label: "A⁵" })),
+  ...WX,
 ];
 
 const APPLY = process.argv.includes("--apply");

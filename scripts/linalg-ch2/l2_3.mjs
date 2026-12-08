@@ -2,6 +2,7 @@
 // positions and pivot columns, uniqueness of the RREF (REF is not unique), and reading every solution from the
 // RREF: basic and free variables, parametric and vector form, and the inconsistency test.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, definition, theorem, vec, am, steps } from "./lib.mjs";
+import { H23 } from "./hard2.mjs";
 
 export const TITLE = "2.3 Row Echelon Form and Reduced Row Echelon Form";
 export const ID = "11a10001-0001-4001-8001-000000000203";
@@ -135,12 +136,7 @@ export const blocks = () => [
       [S`If the last column holds a pivot, that row is \([\,0\ \cdots\ 0\mid1\,]\), the equation \(0x_1+\dots+0x_n=1\): no solution.`, S`If not, every nonzero row has its leading 1 in the coefficient part. Set every free variable to 0; each row then gives its basic variable equal to the constant in that row.`, S`That vector satisfies every equation of the RREF, hence of the original system (same solution set).`],
       S`consistent \(\iff\) no pivot in the constant column`],
   ], [
-    q("hard", S`The RREF of a system is \(${am([[1, 0, -2, 3], [0, 1, 4, -1], [0, 0, 0, 0]])}\). Find the solution with \(x_3=2\).`, vec(7, -9, 2),
-      "x₁ = 3 + 2x₃, x₂ = −1 − 4x₃.", [S`\(x_1=3+4=7\), \(x_2=-1-8=-9\).`], S`\((7,-9,2)\)`),
-    q("hard", S`How many different RREF <em>patterns</em> (with \(*\) for an arbitrary entry) can a \(2\times2\) matrix have?`, num(4),
-      "List them by the number and position of the pivots.", [S`Two pivots: \(${am([[1, 0], [0, 1]], false)}\). One pivot: \(${am([[1, "*"], [0, 0]], false)}\) or \(${am([[0, 1], [0, 0]], false)}\). None: the zero matrix.`], S`\(4\)`),
-    q("hard", S`A consistent system has a \(3\times5\) coefficient matrix whose RREF has 3 pivots. How many free variables does it have?`, num(2),
-      "Unknowns minus pivots.", [S`\(5-3\).`], S`\(2\)`),
+    ...H23.qs,
   ]),
 
   wrapUp({

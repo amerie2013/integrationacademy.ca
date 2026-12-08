@@ -2,6 +2,7 @@
 // the size rule, column j of AB = A·(column j of B), row i of AB = (row i of A)·B, AB ≠ BA in general, and AB = 0
 // without A = 0 or B = 0.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig, vec } from "./lib.mjs";
+import { H36 } from "./hard3.mjs";
 import { rowPic, prodPic } from "./ws/fig3.mjs";
 
 export const TITLE = "3.6 Matrix Multiplication";
@@ -102,16 +103,9 @@ export const blocks = () => [
     ["Matrices that commute with A", S`Find all \(2\times2\) matrices \(B\) with \(AB=BA\), where \(A=${M([[1, 1], [0, 1]])}\).`,
       [S`Let \(B=${M([["a", "b"], ["c", "d"]])}\). Then \(AB=${M([["a+c", "b+d"], ["c", "d"]])}\) and \(BA=${M([["a", "a+b"], ["c", "c+d"]])}\).`, S`Compare entries: \((1,1)\): \(a+c=a\), so \(c=0\). \((1,2)\): \(b+d=a+b\), so \(d=a\). \((2,2)\): \(d=c+d\) ✓ with \(c=0\).`, S`So \(B=${M([["a", "b"], [0, "a"]])}\) for any \(a,b\) — e.g. \(I\) and \(A\) itself.`],
       S`\(B=${M([["a", "b"], [0, "a"]])}\)`],
-    ["When are AB and BA both defined?", S`For which sizes of \(B\) are both \(AB\) and \(BA\) defined if \(A\) is \(m\times n\)? When are they the same size?`,
-      [S`\(AB\) needs \(B\) to have \(n\) rows; \(BA\) needs \(B\) to have \(m\) columns. So \(B\) must be \(n\times m\).`, S`Then \(AB\) is \(m\times m\) and \(BA\) is \(n\times n\): the same size only when \(m=n\).`],
-      S`\(B\) must be \(n\times m\); equal sizes only for square matrices`, sizeFig],
+    H36.item,
   ], [
-    q("hard", S`How many multiplications of entries are needed to compute \(AB\) for a \(2\times3\) matrix \(A\) and a \(3\times4\) matrix \(B\)?`, num(24),
-      "Entries × terms per entry.", [S`8 entries, 3 products each.`], S`\(24\)`),
-    q("hard", S`For \(A=${M([[1, 1], [1, 0]])}\), find the \((1,1)\)-entry of \(A^2=AA\).`, num(2),
-      "Row 1 · column 1.", [S`\(1\cdot1+1\cdot1\).`], S`\(2\)`),
-    q("hard", S`Find row 2 of \(AB\) for \(A=${M([[1, 0], [2, -1]])}\), \(B=${M([[3, 1, 0], [1, 4, 2]])}\).`, vec(5, -2, -2),
-      "Row 2 of A times B.", [S`\(2(3,1,0)-1(1,4,2)\).`], S`\((5,-2,-2)\)`),
+    ...H36.qs,
   ]),
 
   wrapUp({

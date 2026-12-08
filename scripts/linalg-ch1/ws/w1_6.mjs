@@ -3,6 +3,7 @@
 // 13 practice problems at three levels, answer key.
 import { scene3, a3, pt3, seg3, patch3, tri3, line3 } from "../vecfig.mjs";
 import { S, VF, def, thm, side, pr } from "./wkit.mjs";
+import { L3P } from "./l3_1.mjs";
 
 // ── notes figures ──
 const F_NORMAL = VF(scene3(3.5, { polys: [patch3([1.5, 1.5, 1], [1, 0, 0], [0, 1, 0.3], 1.4, "#dbeafe", "blue", 0.6)], arrows: [a3([1.5, 1.5, 1], [2.4, 2.6, 1.33], { color: "green", w: 2.4, label: "x − p", off: 14 }), a3([1.5, 1.5, 1], [1.5, 0.96, 2.8], { color: "red", w: 3, vl: "n", off: -14 })], points: [pt3([1.5, 1.5, 1], "P", { color: "black", dx: -14, dy: 14 }), pt3([2.4, 2.6, 1.33], "X", { color: "black" })] }), 5.6);
@@ -127,10 +128,9 @@ const PROBLEMS = [
     fig: VF(scene3(3.6, {}), 4) },
   { level: 2, q: S`Find the plane through $(3,-1,2)$ parallel to $x_1+4x_2-x_3=7$.`, ans: S`$x_1+4x_2-x_3=-3$` },
   { level: 2, q: S`Find the angle between the planes $x_1+x_2+x_3=1$ and $2x_1+x_2-2x_3=5$.`, ans: S`$\cos\theta=\tfrac{1}{3\sqrt3}\approx0.192$, $\theta\approx78.9^\circ$` },
-  { level: 3, space: 5, q: S`Find a vector equation of the line of intersection of $x_1+2x_2-x_3=1$ and $2x_1-x_2+x_3=4$. Check your point in both equations.`, ans: S`$\vec x=(0,5,9)+t(1,-3,-5)$ (other points are possible)` },
   { level: 3, space: 5, q: S`Show that the line $\vec x=(2,0,1)+t(1,1,-1)$ never meets the plane $x_1+2x_2+3x_3=13$. For which value of $d$ does the line lie in the plane $x_1+2x_2+3x_3=d$?`, ans: S`Substituting gives $5=13$ for every $t$ (the line is parallel); $d=5$`,
     fig: VF(scene3(4, { segs: [line3([2, 0, 1], [1, 1, -1], -1.5, 2, "violet", 2.4)] }), 4) },
-  { level: 3, space: 5, q: S`Find the scalar equation of the plane that contains the line $\vec x=(1,0,-1)+t(1,2,1)$ and is perpendicular to the plane $x_1-x_2+x_3=3$.`, ans: S`$\vec n=(1,2,1)\times(1,-1,1)=(3,0,-3)$: $x_1-x_3=2$` },
+  ...L3P["1.6"],
   { level: 3, space: 5, q: S`Prove: if $P$ and $Q$ both lie on the plane $\vec n\cdot\vec x=d$, then $\overrightarrow{PQ}\perp\vec n$. Explain why this shows that $(a,b,c)$ is a normal to $ax_1+bx_2+cx_3=d$.`, ans: S`$\vec n\cdot(\vec q-\vec p)=d-d=0$; every vector in the plane is such a difference, so $\vec n$ is orthogonal to all of them` },
   { level: 3, space: 5, q: S`In $\mathbb R^4$, the hyperplane $H:\ 2x_1+x_2+3x_3+x_4=60$ describes the purchases that cost exactly \$60. Is $(10,10,10,10)$ on $H$? Find the point of $H$ on each axis, and write $H$ in vector form with three parameters.`, ans: S`No (cost 70); $(30,0,0,0)$, $(0,60,0,0)$, $(0,0,20,0)$, $(0,0,0,60)$; $\vec x=(0,60,0,0)+r(1,-2,0,0)+s(0,-3,1,0)+t(0,-1,0,1)$` },
 ];

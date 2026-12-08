@@ -3,6 +3,7 @@
 // the row space and row operations, null space ⊥ row space), 9 worked examples with figures, 13 problems with full
 // solutions.
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_5.mjs";
 import { svgT } from "./figT.mjs";
 import { stairSvg } from "./fig2.mjs";
 import { planeFig, lineFig, vecs3, vecs2 } from "./fig5.mjs";
@@ -145,11 +146,7 @@ const PROBLEMS = [
     sol: [S`\(A\vec x=x_1\vec a_1+\dots+x_n\vec a_n\) is a combination of the columns; conversely \(c_1\vec a_1+\dots+c_n\vec a_n=A(c_1,\dots,c_n)\).`] },
   { level: 3, space: 5, q: S`Prove: \(A\vec x=\vec b\) has a solution for every \(\vec b\in\mathbb R^m\) if and only if the columns of \(A\) span \(\mathbb R^m\).`, ans: S`both say \(\operatorname{Col}A=\mathbb R^m\)`,
     sol: [S`\(A\vec x=\vec b\) consistent \(\iff\vec b\in\operatorname{Col}A\). So "consistent for all \(\vec b\)" \(\iff\operatorname{Col}A=\mathbb R^m\iff\) the columns span \(\mathbb R^m\).`] },
-  { level: 3, space: 5, q: S`Give a \(2\times2\) example showing that a row operation can change the column space, and check that the null space did not change.`, ans: S`e.g. \(${am([[1, 1], [1, 1]], false)}\to${am([[1, 1], [0, 0]], false)}\)`,
-    sol: [S`\(A=${am([[1, 1], [1, 1]], false)}\): \(\operatorname{Col}A=\operatorname{Span}\{(1,1)\}\). After \(R_2\to R_2-R_1\): \(${am([[1, 1], [0, 0]], false)}\), column space \(\operatorname{Span}\{(1,0)\}\) --- a different line.`, S`Null spaces: both are \(\{x_1+x_2=0\}=\operatorname{Span}\{(1,-1)\}\).`] },
-  { level: 3, space: 5, q: S`Find a \(2\times3\) matrix \(A\) with \(\operatorname{Null}A=\operatorname{Span}\{(1,1,1)\}\).`, ans: S`e.g. rows \((1,-1,0)\) and \((0,1,-1)\)`,
-    fig: lineFig([1, 1, 1], { label: "(1, 1, 1)" }),
-    sol: [S`The rows must be orthogonal to \((1,1,1)\) and independent (rank 2, so nullity 1). Take \((1,-1,0)\), \((0,1,-1)\).`, S`\(A=${am([[1, -1, 0], [0, 1, -1]], false)}\): \(x_1=x_2=x_3\), so \(\operatorname{Null}A=\operatorname{Span}\{(1,1,1)\}\) ✓.`] },
+  ...L3P["5.6"],
 ];
 
 export const WS = {

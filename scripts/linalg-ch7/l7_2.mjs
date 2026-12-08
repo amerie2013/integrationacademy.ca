@@ -2,6 +2,7 @@
 // transformation is linear (A(u + v) = Au + Av, A(cu) = cAu), proving a formula map linear by writing it as Ax,
 // counterexamples for maps that are not linear, and computing T(cu + dv) as [T(u) T(v)] times the weights.
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, hard, definition, theorem, am, cv, sfig } from "./lib.mjs";
+import { H72 } from "./hard7.mjs";
 
 import { vecs2 } from "./ws/fig5.mjs";
 
@@ -115,12 +116,7 @@ export const blocks = () => [
         S`So \(T(\vec x)=${M([[3, 6], [-1, -2]])}\vec x\), a matrix transformation, hence linear. Check \(\vec x=(2,1)\): \(\vec a\cdot\vec x=4\) and \(4\vec b=(12,-4)\); \[${M([[3, 6], [-1, -2]])}${cv(2, 1)}=${cv("6+6", "-2-2")}=${cv(12, -4)}\ \checkmark\]`],
       S`\(T(\vec x)=${M([[3, 6], [-1, -2]])}\vec x\), so \(T\) is linear`],
   ], [
-    q("hard", S`\(T:\mathbb R^2\to\mathbb R\) is linear, \(T(1,2)=5\), \(T(0,1)=1\). Find \(T(1,0)\).`, num(3),
-      "(1, 0) = (1, 2) − 2(0, 1).", [S`\(T(1,0)=5-2(1)=3\).`], S`\(3\)`),
-    q("hard", S`\(T(\vec x)=A\vec x+\vec b\) is linear exactly when:`, choice([S`\(\vec b=\vec 0\)`, S`\(A=I\)`, S`\(A\) is invertible`, S`always`], 0),
-      "T(0) = b.", [S`\(T(\vec 0)=\vec b\) must be \(\vec 0\); if \(\vec b=\vec 0\), \(T=A\vec x\) is linear.`], S`\(\vec b=\vec 0\)`),
-    q("hard", S`\(T(x_1,x_2)=(x_1^2,\ x_2)\) and \(\vec u=(1,0)\). Find the first entry of \(T(2\vec u)-2T(\vec u)\).`, num(2),
-      "4 − 2.", [S`\(T(2,0)=(4,0)\), \(2T(1,0)=(2,0)\); the difference \((2,0)\ne\vec 0\).`], S`\(2\)`),
+    ...H72.qs,
   ]),
 
   wrapUp({

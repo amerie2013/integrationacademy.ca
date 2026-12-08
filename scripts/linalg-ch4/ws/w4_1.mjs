@@ -1,6 +1,7 @@
 // LINALG1 Worksheet 4.1 — Linear Combinations and Span
 // Self-contained: complete notes, 9 worked examples with figures, 13 problems with an answer key.
 import { S, def, thm } from "./wkit.mjs";
+import { L3P } from "./l3_4.mjs";
 import { vecs2, planeFig, lineFig, vecs3 } from "./fig5.mjs";
 import { am, steps } from "../bank/la.mjs";
 
@@ -108,11 +109,10 @@ const PROBLEMS = [
   { level: 2, q: S`Is \((1,1,1)\in\operatorname{Span}\{(1,2,0),(0,1,1)\}\)?`, ans: S`no (the system is inconsistent)`, fig: planeFig([1, 2, 0], [0, 1, 1], { lu: "(1, 2, 0)", lv: "(0, 1, 1)", more: [[[1, 1, 1], "(1, 1, 1)", "amber"]] }) },
   { level: 2, q: S`Find an equation of the plane \(\operatorname{Span}\{(2,0,1),(0,1,3)\}\).`, ans: S`\(x_1+6x_2-2x_3=0\)` },
   { level: 2, q: S`For which \(k\) is \((3,k)\in\operatorname{Span}\{(1,2)\}\)?`, ans: S`\(k=6\)`, fig: vecs2([[[1, 2], "(1, 2)", "blue"]], { xmin: -1, xmax: 4, ymin: -1, ymax: 7 }, { segs: [{ pts: [[-0.5, -1], [3.5, 7]], color: "violet", w: 2.5 }] }) },
-  { level: 3, space: 5, q: S`For which \(h\) is \((h,2,5)\in\operatorname{Span}\{(1,1,1),(0,1,2)\}\)?`, ans: S`\(h=-1\) (weights \(-1,3\))` },
   { level: 3, space: 5, q: S`Show that \(\operatorname{Span}\{(1,1),(1,-1)\}=\mathbb R^2\) by finding the weights for a general \((x,y)\).`, ans: S`\(c_1=\tfrac{x+y}2,\ c_2=\tfrac{x-y}2\)`, fig: vecs2([[[1, 1], "(1, 1)", "blue"], [[1, -1], "(1, −1)", "red"]], { xmin: -2, xmax: 2, ymin: -2, ymax: 2 }) },
   { level: 3, space: 5, q: S`Prove that \(\operatorname{Span}\{\vec v_1,\dots,\vec v_k\}\) contains \(\vec 0\) and every linear combination of its own vectors.`, ans: S`all weights 0; combine the weights linearly` },
   { level: 3, space: 5, q: S`Prove that \(\operatorname{Span}\{\vec u,\vec v\}=\operatorname{Span}\{\vec u+\vec v,\ \vec u-\vec v\}\).`, ans: S`\(\vec u=\tfrac12[(\vec u+\vec v)+(\vec u-\vec v)]\), \(\vec v=\tfrac12[(\vec u+\vec v)-(\vec u-\vec v)]\)` },
-  { level: 3, space: 5, q: S`Find a vector not in \(\operatorname{Span}\{(1,0,1),(0,1,1)\}\) and prove it is not.`, ans: S`e.g. \((0,0,1)\): the span is \(x_1+x_2-x_3=0\), and \(0+0-1\ne0\)` },
+  ...L3P["4.1"],
 ];
 
 export const WS = {
