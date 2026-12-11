@@ -1,0 +1,342 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,top=2.1cm,bottom=1.9cm,left=1.6cm,right=1.6cm,headheight=28pt,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage{xcolor}\usepackage[most]{tcolorbox}\usepackage{enumitem}\usepackage{array}\usepackage{booktabs}\usepackage{fancyhdr}\usepackage{tabularx}\usepackage{needspace}\usepackage{upquote}
+\definecolor{titleblue}{HTML}{1D4ED8}\definecolor{iagreen}{HTML}{14653B}\definecolor{keygray}{HTML}{475569}\definecolor{keybg}{HTML}{F1F5F9}
+\definecolor{tipred}{HTML}{B91C1C}\definecolor{hookviolet}{HTML}{6D28D9}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize NAME: \underline{\hspace{3.4cm}}}
+\fancyhead[C]{\textbf{Integration Academy}\\[-2pt]{\scriptsize Math Simplified \textperiodcentered{} Success Amplified}}
+\fancyhead[R]{\footnotesize LINALG1 \textperiodcentered{} Course Summary}
+\fancyfoot[L]{\scriptsize IntegrationAcademy.ca}\fancyfoot[C]{\scriptsize\thepage}
+\renewcommand{\headrulewidth}{1.2pt}\renewcommand{\footrulewidth}{0.4pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\renewcommand{\arraystretch}{1.3}
+\setlist{nosep,leftmargin=1.4em}
+\newtcolorbox{fmbox}[1]{colframe=titleblue,colback=titleblue!4,coltitle=white,colbacktitle=titleblue,fonttitle=\bfseries,title={#1},arc=3pt,breakable,boxrule=0.9pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newtcolorbox{howto}[1]{colframe=iagreen,colback=iagreen!4,coltitle=white,colbacktitle=iagreen,fonttitle=\bfseries,title={How to: #1},arc=3pt,breakable,boxrule=0.9pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newtcolorbox{tipbox}{colframe=tipred,colback=tipred!4,coltitle=white,colbacktitle=tipred,fonttitle=\bfseries,title={Common Mistakes},arc=3pt,breakable,boxrule=0.9pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newcommand{\sech}[1]{\par\needspace{14\baselineskip}\vspace{8pt}{\Large\bfseries\color{iagreen}#1}\par\nobreak\vspace{2pt}{\color{black!20}\hrule height1pt}\vspace{5pt}}
+\newcommand{\vv}[1]{\vec{#1}}
+\newcommand{\proj}{\operatorname{proj}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Null}{\operatorname{Null}}
+\newcommand{\Col}{\operatorname{Col}}
+\newcommand{\Row}{\operatorname{Row}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\adj}{\operatorname{adj}}
+
+\begin{document}
+
+{\centering{\LARGE\bfseries\color{titleblue} Linear Algebra I --- Course Summary}\par\vspace{2pt}
+{\large Formulas, facts and step-by-step methods for all nine chapters}\par}
+\vspace{6pt}
+\begin{tcolorbox}[colframe=hookviolet,colback=hookviolet!5,arc=3pt,boxrule=0.9pt]
+\textbf{How to use this sheet.} Blue boxes hold the formulas and facts. Green boxes are the
+step-by-step methods. Red boxes are the errors that cost the most marks. The last page matches common exam
+questions to the method that solves them. \textbf{Always check your answer}: substitute it back, or display the
+product $A\vv x$, $AP=PD$, or $AA^{-1}=I$.
+\end{tcolorbox}
+
+%==================================================================
+\sech{1 \quad Vectors, Lines and Planes}
+\begin{fmbox}{Formulas}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.1cm}X@{}}
+Length / unit vector & $\|\vv v\|=\sqrt{v_1^2+\dots+v_n^2}=\sqrt{\vv v\cdot\vv v}$, \quad $\hat{\vv v}=\dfrac{\vv v}{\|\vv v\|}$ \\
+Distance & $d(\vv u,\vv v)=\|\vv u-\vv v\|$ \\
+Dot product & $\vv u\cdot\vv v=u_1v_1+\dots+u_nv_n=\|\vv u\|\,\|\vv v\|\cos\theta$ \\
+Angle & $\cos\theta=\dfrac{\vv u\cdot\vv v}{\|\vv u\|\,\|\vv v\|}$, \quad $0\le\theta\le\pi$;\quad $\vv u\perp\vv v\iff\vv u\cdot\vv v=0$ \\
+Cross product ($\mathbb R^3$) & $\vv u\times\vv v=(u_2v_3-u_3v_2,\ u_3v_1-u_1v_3,\ u_1v_2-u_2v_1)$, perpendicular to both; \\
+& $\|\vv u\times\vv v\|=$ area of the parallelogram; triangle area $=\tfrac12\|\vv u\times\vv v\|$ \\
+Line & $\vv x=\vv p+t\vv d$ \quad (point $\vv p$, direction $\vv d$) \\
+Plane & vector form $\vv x=\vv p+s\vv u+t\vv v$; \quad scalar form $\vv n\cdot(\vv x-\vv p)=0\iff ax+by+cz=d$, with $\vv n=(a,b,c)=\vv u\times\vv v$ \\
+Projection & $\proj_{\vv v}\vv u=\dfrac{\vv u\cdot\vv v}{\vv v\cdot\vv v}\,\vv v$, \qquad $\operatorname{perp}_{\vv v}\vv u=\vv u-\proj_{\vv v}\vv u$ \\
+Point to plane & $D=\dfrac{|ax_0+by_0+cz_0-d|}{\|\vv n\|}$; \quad point to line: $D=\|\operatorname{perp}_{\vv d}(\vv q-\vv p)\|$ \\
+\end{tabularx}
+\end{fmbox}
+\begin{howto}{find an unknown from a given angle}
+\begin{enumerate}
+\item Write $\vv u\cdot\vv v=\|\vv u\|\,\|\vv v\|\cos\theta$ with the parameter in place (e.g.\ $\cos\frac{\pi}{3}=\frac12$).
+\item Note the \textbf{sign} the left side must have ($\cos\theta>0$ for an acute angle), then square both sides.
+\item Solve the polynomial equation.
+\item \textbf{Reject} any root that gives the wrong sign of $\vv u\cdot\vv v$ (squaring adds extraneous roots). Check the kept root in the original equation.
+\end{enumerate}
+\end{howto}
+
+%==================================================================
+\sech{2 \quad Systems of Linear Equations}
+\begin{fmbox}{Facts}
+\begin{itemize}
+\item \textbf{Row operations} (do not change the solutions): swap $R_i\leftrightarrow R_j$; scale $kR_i$ ($k\ne0$); replace $R_i\to R_i+kR_j$.
+\item \textbf{REF}: zero rows at the bottom, each leading entry to the right of the one above. \textbf{RREF}: also every pivot is 1 and is the only nonzero entry in its column.
+\item $\rank A=$ number of pivots. For $[A\mid\vv b]$ with $n$ unknowns:
+ \textbf{no solution} if a row reads $[\,0\ \cdots\ 0\mid c\,]$ with $c\ne0$;
+ \textbf{exactly one} if consistent and $\rank A=n$;
+ \textbf{infinitely many} if consistent and $\rank A<n$ (there are $n-\rank A$ free variables).
+\item \textbf{Homogeneous} $A\vv x=\vv 0$ is always consistent. General solution of $A\vv x=\vv b$ $=$ one particular solution $+$ the general solution of $A\vv x=\vv 0$.
+\end{itemize}
+\end{fmbox}
+\begin{howto}{solve a system by Gauss--Jordan and write it in vector form}
+\begin{enumerate}
+\item Write the augmented matrix $[A\mid\vv b]$.
+\item Forward: make a pivot in column 1 (swap if needed), clear everything \textbf{below} it; move to the next column. Write every matrix.
+\item Backward: scale each pivot to 1 and clear everything \textbf{above} it (this gives RREF).
+\item Pivot columns $\to$ leading variables; other columns $\to$ free variables $s,t,\dots$
+\item Solve each leading variable in terms of the free ones and write
+ $\vv x=\vv p+s\vv v_1+t\vv v_2$. Then $\vv p$ solves $A\vv x=\vv b$ and $s\vv v_1+t\vv v_2$ is the solution of $A\vv x=\vv 0$ (\emph{no further elimination needed}); its dimension is the number of free variables.
+\item Check: compute $A\vv p=\vv b$ and $A\vv v_i=\vv 0$.
+\end{enumerate}
+\end{howto}
+\begin{howto}{a system with a parameter $k$}
+Reduce $[A\mid\vv b]$ with $k$ in place, keeping $k$ out of pivots as long as possible. The last row becomes $[\,0\ 0\ f(k)\mid g(k)\,]$:
+$f(k)\ne0\Rightarrow$ one solution; $f(k)=0,\ g(k)=0\Rightarrow$ infinitely many; $f(k)=0,\ g(k)\ne0\Rightarrow$ none.
+\end{howto}
+
+%==================================================================
+\sech{3 \quad Matrices and Matrix Algebra}
+\begin{fmbox}{Formulas}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.1cm}X@{}}
+Product & $(m\times n)(n\times p)=m\times p$; \ $(AB)_{ij}=(\text{row } i\text{ of }A)\cdot(\text{column } j\text{ of }B)$ \\
+Matrix--vector & $A\vv x=x_1\vv a_1+x_2\vv a_2+\dots+x_n\vv a_n$ (a combination of the columns) \\
+Columns / rows of $AB$ & column $j$ of $AB=A\,\vv b_j$; \ row $i$ of $AB=(\text{row } i\text{ of }A)\,B$ \\
+Order matters & $AB\ne BA$ in general; $(A+B)^2=A^2+AB+BA+B^2$ \\
+Transpose & $(A^T)^T=A$, $(A+B)^T=A^T+B^T$, $(kA)^T=kA^T$, $\mathbf{(AB)^T=B^TA^T}$ \\
+Symmetric / skew & $A^T=A$ / $A^T=-A$; \ $A=S+K$ with $S=\tfrac12(A+A^T)$, $K=\tfrac12(A-A^T)$ \\
+Always symmetric & $A^TA$ and $AA^T$; \ $\tr(A^TA)=\tr(AA^T)=$ sum of squares of all entries \\
+Trace & $\tr A=$ sum of the diagonal; $\tr(AB)=\tr(BA)$ \\
+Diagonal $D$ & $DA$ scales the \textbf{rows} of $A$; $AD$ scales the \textbf{columns}; $D^k=\operatorname{diag}(d_1^k,\dots,d_n^k)$ \\
+Powers & if $N^3=0$: $(I+N)^n=I+nN+\tfrac{n(n-1)}2N^2$ \\
+\end{tabularx}
+\end{fmbox}
+
+%==================================================================
+\sech{4 \quad Span, Independence, Bases of $\mathbb R^n$}
+\begin{fmbox}{Facts}
+\begin{itemize}
+\item $\vv b\in\operatorname{span}\{\vv v_1,\dots,\vv v_k\}\iff[\,\vv v_1\ \cdots\ \vv v_k\mid\vv b\,]$ is consistent.
+\item $\{\vv v_1,\dots,\vv v_k\}$ spans $\mathbb R^n\iff$ the matrix $[\,\vv v_1\ \cdots\ \vv v_k\,]$ has a pivot in \textbf{every row} ($\rank=n$).
+\item Independent $\iff c_1\vv v_1+\dots+c_k\vv v_k=\vv 0$ only for $c_i=0\iff$ a pivot in \textbf{every column}. More than $n$ vectors in $\mathbb R^n$ are always dependent.
+\item A \textbf{basis} of $\mathbb R^n$ is $n$ independent vectors ($\iff\det[\,\vv v_1\cdots\vv v_n\,]\ne0$).
+\item Coordinates: $[\vv x]_{\mathcal B}=(c_1,\dots,c_n)$ where $\vv x=c_1\vv b_1+\dots+c_n\vv b_n$: reduce $[\,\vv b_1\ \cdots\ \vv b_n\mid\vv x\,]$.
+\end{itemize}
+\end{fmbox}
+\begin{howto}{reduce a spanning set to a basis and find the dependence relations}
+\begin{enumerate}
+\item Put the vectors as \textbf{columns}: $A=[\,\vv v_1\ \cdots\ \vv v_k\,]$, and row reduce to RREF.
+\item The vectors in the \textbf{pivot columns of the original} $A$ form a basis of the span.
+\item Each non-pivot column of the RREF gives the dependence: e.g.\ column 3 $=(2,-1)$ means $\vv v_3=2\vv v_1-\vv v_2$.
+\end{enumerate}
+\end{howto}
+
+%==================================================================
+\sech{5 \quad Subspaces and Dimension}
+\begin{fmbox}{Facts}
+\begin{itemize}
+\item \textbf{Subspace test}: contains $\vv 0$; closed under addition; closed under scalar multiplication. (A set not containing $\vv 0$ is never a subspace.)
+\item \textbf{Dimension} $=$ number of vectors in any basis. \textbf{Basis} $=$ independent spanning set.
+\item For $A$ ($m\times n$), with $r=\rank A$:
+\begin{center}
+\begin{tabular}{@{}llll@{}}\toprule
+Subspace & Lives in & Basis & Dimension \\\midrule
+$\Null A$ (solutions of $A\vv x=\vv 0$) & $\mathbb R^n$ & vectors of the vector-form solution & $n-r$ \\
+$\Col A$ (range) & $\mathbb R^m$ & pivot columns of the \textbf{original} $A$ & $r$ \\
+$\Row A$ & $\mathbb R^n$ & nonzero rows of the RREF & $r$ \\
+$\Null A^T$ & $\mathbb R^m$ & solve $A^T\vv y=\vv 0$ & $m-r$ \\\bottomrule
+\end{tabular}
+\end{center}
+\item \textbf{Rank--Nullity}: $\rank A+\dim\Null A=n$ (number of \textbf{columns}). Also $\dim\Row A=\dim\Col A=\rank A$.
+\item A map $f:\mathbb R^n\to\mathbb R^m$ has an $m\times n$ matrix ($m$ rows, $n$ columns).
+\item Orthonormal basis $\{\vv u_i\}$: coordinates are dot products, $c_i=\vv x\cdot\vv u_i$.
+\end{itemize}
+\end{fmbox}
+\begin{howto}{a subspace given by a formula like $(2a+b-c,\ a-b,\ 3a+c)$}
+\begin{enumerate}
+\item Split by parameter: $a(2,1,3)+b(1,-1,0)+c(-1,0,1)$. These vectors form a \textbf{spanning set}.
+\item Put them as columns and row reduce; keep the vectors of the pivot columns: that is a \textbf{basis}.
+\item Dimension $=$ number of basis vectors.
+\end{enumerate}
+\end{howto}
+\begin{howto}{dimension questions for $f:\mathbb R^n\to\mathbb R^m$}
+Size of $A$: $m\times n$. Given one of $\rank$, $\dim\Row$, $\dim\Col$, $\dim\Null A$: use
+$\rank=\dim\Row=\dim\Col$, $\dim\Null A=n-\rank$, $\dim\Null A^T=m-\rank$.
+Example: $f:\mathbb R^{9}\to\mathbb R^6$, $\dim\Null A=4$: $A$ is $6\times9$, $\rank=9-4=5$, $\dim\Row A=\dim\Col A=5$, $\dim\Null A^T=6-5=1$.
+\end{howto}
+
+%==================================================================
+\sech{6 \quad Inverses and Determinants}
+\begin{fmbox}{Formulas}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.1cm}X@{}}
+$2\times2$ & $\begin{bmatrix}a&b\\c&d\end{bmatrix}^{-1}=\dfrac1{ad-bc}\begin{bmatrix}d&-b\\-c&a\end{bmatrix}$, \quad $\det=ad-bc$ \\
+Rules & $(AB)^{-1}=B^{-1}A^{-1}$, \ $(A^T)^{-1}=(A^{-1})^T$, \ $(kA)^{-1}=\tfrac1kA^{-1}$ \\
+Cofactor & $C_{ij}=(-1)^{i+j}M_{ij}$ ($M_{ij}=\det$ after deleting row $i$, column $j$); signs $\begin{bmatrix}+&-&+\\-&+&-\\+&-&+\end{bmatrix}$ \\
+Expansion & $\det A=a_{i1}C_{i1}+\dots+a_{in}C_{in}$ along any row (or column) --- pick the one with most zeros \\
+Triangular & $\det=$ product of the diagonal entries \\
+Properties & $\det(AB)=\det A\det B$, \ $\det A^T=\det A$, \ $\det A^{-1}=\dfrac1{\det A}$, \ $\det(kA)=k^n\det A$ \\
+Adjugate & $\adj A=C^T$ (transpose of the cofactor matrix), \quad $A^{-1}=\dfrac{1}{\det A}\adj A$ \\
+Cramer's rule & $x_i=\dfrac{\det A_i}{\det A}$ ($A_i$: column $i$ replaced by $\vv b$) \\
+Area / volume & $|\det[\,\vv u\ \vv v\,]|$ (parallelogram), $|\det[\,\vv u\ \vv v\ \vv w\,]|$ (parallelepiped) \\
+\end{tabularx}
+\textbf{Invertible Matrix Theorem} ($n\times n$): $A$ invertible $\iff\det A\ne0\iff\rank A=n\iff A\vv x=\vv 0$ has only $\vv x=\vv 0\iff$ the columns form a basis of $\mathbb R^n\iff$ $0$ is not an eigenvalue.
+\end{fmbox}
+\begin{fmbox}{Row operations and determinants}
+\begin{tabular}{@{}ll@{}}
+Swap two rows & $\det$ changes sign ($\times(-1)$)\\
+Multiply a row by $k$ & $\det$ is multiplied by $k$\\
+Add a multiple of one row to another & $\det$ unchanged\\
+\end{tabular}
+\end{fmbox}
+\begin{howto}{find $A^{-1}$ by Gauss--Jordan}
+Reduce $[\,A\mid I\,]$ until the left block is $I$; the right block is $A^{-1}$. If a zero row appears on the left, $A$ is not invertible. \textbf{Check} $AA^{-1}=I$.
+\end{howto}
+\begin{howto}{find $A^{-1}$ with cofactors}
+\begin{enumerate}
+\item Compute all nine cofactors $C_{ij}$ (watch the sign pattern) $\to$ the \textbf{matrix of cofactors} $C$.
+\item $\det A=$ row 1 of $A$ times row 1 of $C$: $a_{11}C_{11}+a_{12}C_{12}+a_{13}C_{13}$.
+\item $\adj A=C^T$, then $A^{-1}=\frac1{\det A}\adj A$. Check $AA^{-1}=I$.
+\end{enumerate}
+\end{howto}
+\begin{howto}{determinants through a chain of row operations}
+Work \textbf{backwards} from the matrix you know. If $X\to Y$ uses: a swap, then $\det Y=-\det X$; $kR_i$, then $\det Y=k\det X$; $R_i+cR_j$, no change. So $\det X=\det Y$ divided by every factor used. Example: $B\xrightarrow{R_1\leftrightarrow R_2}C$ gives $\det B=-\det C$; $A\xrightarrow{\frac12R_2,\ 3R_3}B$ gives $\det A=\det B/(\tfrac12\cdot3)$.
+\end{howto}
+\begin{howto}{for which $a$ is $A$ invertible?}
+Compute $\det A$ with $a$ in place (expand along a row with zeros), set $\det A=0$, solve. $A$ is invertible for every other $a$.
+\end{howto}
+
+%==================================================================
+\sech{7 \quad Linear Transformations}
+\begin{fmbox}{Facts}
+\begin{itemize}
+\item $T$ is \textbf{linear} if $T(\vv u+\vv v)=T(\vv u)+T(\vv v)$ and $T(c\vv v)=cT(\vv v)$. Quick test: $T(\vv 0)$ must be $\vv 0$.
+\item \textbf{Standard matrix}: $A=[\,T(\vv e_1)\ T(\vv e_2)\ \cdots\ T(\vv e_n)\,]$. From a formula, row $i$ of $A$ is the coefficients of output $i$.
+\item Plane maps: rotation $\begin{bmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{bmatrix}$; reflection in $x$-axis $\begin{bmatrix}1&0\\0&-1\end{bmatrix}$, in $y=x$ $\begin{bmatrix}0&1\\1&0\end{bmatrix}$; projection onto the line along unit $\vv u$: $\vv u\vv u^T$.
+\item Composition: first $T$ (matrix $A$), then $S$ (matrix $B$): $[S\circ T]=BA$. Inverse map: $A^{-1}$.
+\item $\ker T=\Null A$, \ range $=\Col A$. \textbf{One-to-one} $\iff\ker T=\{\vv 0\}\iff$ pivot in every column. \textbf{Onto} $\iff$ pivot in every row.
+\item Matrix relative to a basis $\mathcal B$, $P=[\,\vv b_1\cdots\vv b_n\,]$: $[T]_{\mathcal B}=P^{-1}AP$. If $\mathcal B$ is an \textbf{eigenbasis}, $[T]_{\mathcal B}=D$ (eigenvalues on the diagonal, same order).
+\end{itemize}
+\end{fmbox}
+\begin{howto}{find $A$ when $T$ is given on non-standard vectors}
+If $T(\vv x_i)=\vv y_i$, then $AX=Y$ with $X=[\,\vv x_1\cdots\vv x_n\,]$, $Y=[\,\vv y_1\cdots\vv y_n\,]$, so $A=YX^{-1}$. Or reduce $[\,X^T\mid Y^T\,]\to[\,I\mid A^T\,]$. Or write each $\vv e_j$ as a combination of the $\vv x_i$ and use linearity. Check $A\vv x_i=\vv y_i$.
+\end{howto}
+
+%==================================================================
+\sech{8 \quad Eigenvalues and Diagonalisation}
+\begin{fmbox}{Facts}
+\begin{itemize}
+\item $A\vv v=\lambda\vv v$ with $\vv v\ne\vv 0$. Eigenvalues solve $\det(A-\lambda I)=0$; for a $2\times2$: $\lambda^2-(\tr A)\lambda+\det A=0$.
+\item Triangular matrix: eigenvalues $=$ diagonal entries. \ $\lambda_1+\dots+\lambda_n=\tr A$, \ $\lambda_1\cdots\lambda_n=\det A$.
+\item \textbf{Eigenspace} $E_\lambda=\Null(A-\lambda I)$. \ $1\le$ geometric multiplicity ($\dim E_\lambda$) $\le$ algebraic multiplicity.
+\item \textbf{Diagonalisable} $\iff$ $n$ independent eigenvectors $\iff$ geometric $=$ algebraic multiplicity for every $\lambda$. $n$ distinct eigenvalues $\Rightarrow$ diagonalisable.
+\item $A=PDP^{-1}$ ($P^{-1}AP=D$): columns of $P$ are eigenvectors, $D$ has the matching eigenvalues \textbf{in the same order}. \ $A^k=PD^kP^{-1}$.
+\item \textbf{Symmetric} $A$: real eigenvalues, eigenvectors of different eigenvalues are orthogonal, $A=QDQ^T$ with $Q$ orthogonal ($Q^{-1}=Q^T$).
+\item Complex eigenvalues ($2\times2$): $\lambda=a\pm bi$, $|\lambda|=\sqrt{a^2+b^2}=\sqrt{\det A}$ (a rotation combined with a scaling).
+\end{itemize}
+\end{fmbox}
+\begin{howto}{find eigenvalues, eigenvectors and diagonalise}
+\begin{enumerate}
+\item Characteristic polynomial $\det(A-\lambda I)$; solve $=0$. (If eigenvalues are given, skip.)
+\item For each $\lambda$: row reduce $A-\lambda I$, solve $(A-\lambda I)\vv v=\vv 0$ in vector form; the vectors are a basis of $E_\lambda$. (``All eigenvectors'' $=$ every nonzero vector of $E_\lambda$.)
+\item Count: if the eigenspace dimensions add up to $n$, then $P=[\,\vv v_1\cdots\vv v_n\,]$, $D=\operatorname{diag}(\lambda_1,\dots,\lambda_n)$. Otherwise not diagonalisable.
+\item Check $AP=PD$ column by column ($A\vv v_i=\lambda_i\vv v_i$).
+\end{enumerate}
+\end{howto}
+\begin{howto}{a parameter $a$: for which $a$ is $A$ diagonalisable?}
+Find the eigenvalues (often the diagonal of a triangular matrix). For a \textbf{repeated} eigenvalue $\lambda$ (multiplicity 2), compute $\rank(A-\lambda I)$ with $a$ in place: diagonalisable exactly when $\dim E_\lambda=n-\rank(A-\lambda I)=2$, i.e.\ when $\rank(A-\lambda I)=n-2$. Solve for $a$.
+\end{howto}
+\begin{howto}{given an eigenvector, find its eigenvalue}
+Compute $A\vv v$ and compare with $\vv v$: $A\vv v=\lambda\vv v$ gives $\lambda$ (every entry must give the same $\lambda$).
+\end{howto}
+\begin{howto}{Markov chain (transition matrix $M$, $\vv x_{k+1}=M\vv x_k$)}
+\begin{enumerate}
+\item Column $j$ of $M$ = where state $j$ goes (each column sums to 1). E.g.\ 80\% stay in state 1, 20\% move to state 2: column 1 $=(0.8,0.2)$.
+\item Eigenvalues: $\lambda_1=1$ and the others have $|\lambda|<1$ (for $2\times2$: $\lambda_2=\tr M-1$). Eigenvectors give $M=PDP^{-1}$.
+\item $\vv x_k=M^k\vv x_0=PD^kP^{-1}\vv x_0$, or $\vv x_k=c_1\vv v_1+c_2\lambda_2^k\vv v_2$ with $P\vv c=\vv x_0$.
+\item \textbf{Limit} $\lim M^k=P\operatorname{diag}(1,0,\dots)P^{-1}$: every column equals the steady-state vector $\vv q$ ($\lambda=1$ eigenvector scaled so its entries sum to 1).
+\item Long-term numbers $=$ (total) $\times\,\vv q$.
+\end{enumerate}
+\end{howto}
+\begin{howto}{orthogonally diagonalise a symmetric matrix ($Q^TAQ=D$)}
+\begin{enumerate}
+\item Eigenvalues and a basis of each eigenspace (as above).
+\item Inside an eigenspace of dimension $\ge2$, make the basis orthogonal with \textbf{Gram--Schmidt} (chapter 9). Different eigenspaces are already orthogonal.
+\item Normalise every vector: $\vv u_i=\vv v_i/\|\vv v_i\|$. Then $Q=[\,\vv u_1\cdots\vv u_n\,]$, $D=\operatorname{diag}(\lambda_i)$ in the same order, and $A=QDQ^T$.
+\item If the eigenvectors are given and already orthogonal (e.g.\ $(1,2,2),(2,1,-2),(2,-2,1)$, each of length 3), just divide by their lengths.
+\end{enumerate}
+\end{howto}
+
+%==================================================================
+\sech{9 \quad Orthogonality and Least Squares}
+\begin{fmbox}{Formulas}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{4.1cm}X@{}}
+Orthogonal complement & $W^\perp=\{\vv x:\vv x\cdot\vv w=0\ \forall\vv w\in W\}$; \ $(\Row A)^\perp=\Null A$; \ $\dim W+\dim W^\perp=n$ \\
+Orthogonal matrix & $Q^TQ=I$ ($Q^{-1}=Q^T$); columns orthonormal; $\|Q\vv x\|=\|\vv x\|$; $\det Q=\pm1$ \\
+Projection (orthogonal basis) & $\proj_W\vv x=\dfrac{\vv x\cdot\vv w_1}{\vv w_1\cdot\vv w_1}\vv w_1+\dots+\dfrac{\vv x\cdot\vv w_k}{\vv w_k\cdot\vv w_k}\vv w_k$ \\
+Projection (any basis) & $\proj_W\vv x=A(A^TA)^{-1}A^T\vv x$ ($A$: basis as columns); distance $=\|\vv x-\proj_W\vv x\|$ \\
+Gram--Schmidt & $\vv w_1=\vv v_1$, \quad $\vv w_2=\vv v_2-\dfrac{\vv v_2\cdot\vv w_1}{\vv w_1\cdot\vv w_1}\vv w_1$, \\
+& $\vv w_3=\vv v_3-\dfrac{\vv v_3\cdot\vv w_1}{\vv w_1\cdot\vv w_1}\vv w_1-\dfrac{\vv v_3\cdot\vv w_2}{\vv w_2\cdot\vv w_2}\vv w_2$; \quad then $\vv u_i=\vv w_i/\|\vv w_i\|$ \\
+QR & $A=QR$: $Q$ from Gram--Schmidt (orthonormal columns), $R=Q^TA$ (upper triangular) \\
+Normal equations & $A^TA\,\hat{\vv x}=A^T\vv b$ \ (least-squares solution of $A\vv x\approx\vv b$) \\
+\end{tabularx}
+\end{fmbox}
+\begin{howto}{orthonormal basis of a span (Gram--Schmidt)}
+\begin{enumerate}
+\item Apply the formulas to $\vv v_1,\vv v_2,\vv v_3$ in order. Scaling a $\vv w_i$ to clear fractions is allowed.
+\item If some $\vv w_k=\vv 0$, the vectors were \textbf{dependent}: drop it and carry on (the dimension is smaller).
+\item Check $\vv w_i\cdot\vv w_j=0$, then normalise each one.
+\end{enumerate}
+\end{howto}
+\begin{howto}{least-squares line $y=c_0+c_1x$}
+\begin{enumerate}
+\item $A=\begin{bmatrix}1&x_1\\1&x_2\\\vdots&\vdots\\1&x_n\end{bmatrix}$, \ $\vv b=\begin{bmatrix}y_1\\\vdots\\y_n\end{bmatrix}$.
+\item $A^TA=\begin{bmatrix}n&\sum x_i\\\sum x_i&\sum x_i^2\end{bmatrix}$, \quad $A^T\vv b=\begin{bmatrix}\sum y_i\\\sum x_iy_i\end{bmatrix}$.
+\item Solve $A^TA\begin{bmatrix}c_0\\c_1\end{bmatrix}=A^T\vv b$ (row reduce or use the $2\times2$ inverse). The line is $y=c_0+c_1x$.
+\item Use it: for ``$y=0$'' solve $x=-c_0/c_1$; for a target $y$ solve $x=(y-c_0)/c_1$.
+\end{enumerate}
+\textbf{MATLAB / Octave:}\quad \texttt{x = [1;2;3;4;5]; y = [2.1;3.9;6.2;7.8;10.1];}\\
+\hspace*{3.2cm}\texttt{A = [ones(5,1) x]; c = (A\textquotesingle{}*A)\textbackslash(A\textquotesingle{}*y)} \quad (or \texttt{c = A\textbackslash y})
+\end{howto}
+
+%==================================================================
+\begin{tipbox}
+\begin{itemize}
+\item Basis of $\Col A$ from the \textbf{original} columns, not the RREF columns. Basis of $\Row A$ from the RREF rows.
+\item Rank--nullity uses the number of \textbf{columns} $n$; $\dim\Null A^T$ uses the number of \textbf{rows} $m$.
+\item $(AB)^T=B^TA^T$ and $(AB)^{-1}=B^{-1}A^{-1}$: the order reverses.
+\item Cofactor signs alternate; $A^{-1}$ uses the \textbf{transpose} of the cofactor matrix.
+\item Row swap flips the sign of $\det$; scaling a row scales $\det$; the replacement operation changes nothing.
+\item $P$ and $D$ must list eigenvectors and eigenvalues in the \textbf{same order}. An eigenvector is never $\vv 0$.
+\item Markov matrices: \textbf{columns} sum to 1 (column $=$ from, row $=$ to).
+\item Squaring an angle equation adds false roots --- check the sign.
+\item Gram--Schmidt: subtract projections onto the new $\vv w$'s, not the old $\vv v$'s; normalise at the end.
+\end{itemize}
+\end{tipbox}
+
+\newpage
+\sech{Which method? Exam question $\to$ tool}
+{\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{6.6cm}>{\raggedright\arraybackslash}X@{}}\toprule
+\textbf{The question says\dots} & \textbf{Do this} \\\midrule
+Solve the system / Gauss--Jordan / vector form & RREF of $[A\mid\vv b]$; free variables $s,t$; $\vv x=\vv p+s\vv v_1+t\vv v_2$ (Ch.\,2) \\
+Homogeneous system ``without further elimination'' & Drop $\vv p$: $s\vv v_1+t\vv v_2$; dimension $=$ number of free variables \\
+Angle between vectors / find $a$ from an angle & $\cos\theta=\frac{\vv u\cdot\vv v}{\|\vv u\|\|\vv v\|}$; square, solve, reject wrong-sign roots (Ch.\,1) \\
+Spanning set, basis, dimension of a subspace & Split by parameters; vectors as columns; pivot columns (Ch.\,4--5) \\
+$f:\mathbb R^n\to\mathbb R^m$: size, $\dim\Row$, $\dim\Col$, $\dim\Null$, $\dim\Null A^T$ & $A$ is $m\times n$; rank--nullity (Ch.\,5) \\
+Find $A$ with $f(\vv x)=A\vv x$ & Coefficients of each output form a row (Ch.\,7) \\
+Find all $\vv x$ with $f(\vv x)=\vv b$ & Reduce $[A\mid\vv b]$, vector form \\
+Basis of the range / kernel & Pivot columns of $A$ / vector-form solution of $A\vv x=\vv 0$ \\
+$A^{-1}$ by Gauss--Jordan & $[A\mid I]\to[I\mid A^{-1}]$ (Ch.\,6) \\
+Matrix of cofactors / $A^{-1}$ by cofactors & $C_{ij}=(-1)^{i+j}M_{ij}$; $A^{-1}=\frac1{\det A}C^T$ \\
+For which $a$ is $A$ invertible? & $\det A\ne0$ \\
+Determinants along a chain of row operations & Swap $\times(-1)$, scale $\times k$, replace $\times1$; work backwards \\
+Eigenvectors given the eigenvalues & $\Null(A-\lambda I)$ for each $\lambda$ (Ch.\,8) \\
+Characteristic polynomial & $\det(A-\lambda I)$; triangular $\Rightarrow$ product of $(a_{ii}-\lambda)$ \\
+Is it diagonalisable? $P$ and $D$? & Eigenspace dimensions add to $n$; $P=$ eigenvectors, $D=$ eigenvalues \\
+Diagonalisable for which $a$? & Repeated $\lambda$: need $\dim E_\lambda=$ multiplicity \\
+Orthonormal basis of a span & Gram--Schmidt, drop zero vectors, normalise (Ch.\,9) \\
+Symmetric $A$: orthonormal eigenbasis, $Q^TAQ=D$ & Eigenspaces; Gram--Schmidt inside repeated ones; normalise \\
+$[A]_{\mathcal B}$ for an eigenbasis $\mathcal B$ & $D$ (eigenvalues in the order of $\mathcal B$) (Ch.\,7.7) \\
+Transition matrix, $\vv x$ after $k$ steps, limit, long term & Columns $=$ from; $M^k=PD^kP^{-1}$; limit columns $=$ steady state (Ch.\,8.5) \\
+Least-squares line / MATLAB code & $A=[\,\mathbf 1\ \vv x\,]$, $A^TA\vv c=A^T\vv y$; \texttt{c=(A\textquotesingle{}*A)\textbackslash(A\textquotesingle{}*y)} \\
+\bottomrule
+\end{tabularx}}
+
+\end{document}
