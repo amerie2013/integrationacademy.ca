@@ -1,0 +1,309 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,top=2.1cm,bottom=1.9cm,left=1.6cm,right=1.6cm,headheight=28pt,footskip=24pt]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{lmodern}
+\usepackage{xcolor}\usepackage[most]{tcolorbox}\usepackage{enumitem}\usepackage{array}\usepackage{booktabs}\usepackage{fancyhdr}\usepackage{tabularx}\usepackage{needspace}\usepackage{upquote}
+\definecolor{titleblue}{HTML}{1D4ED8}\definecolor{iagreen}{HTML}{14653B}\definecolor{keygray}{HTML}{475569}\definecolor{keybg}{HTML}{F1F5F9}
+\definecolor{tipred}{HTML}{B91C1C}\definecolor{hookviolet}{HTML}{6D28D9}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize NAME: \underline{\hspace{3.4cm}}}
+\fancyhead[C]{\textbf{Integration Academy}\\[-2pt]{\scriptsize Math Simplified \textperiodcentered{} Success Amplified}}
+\fancyhead[R]{\footnotesize LINALG1 \textperiodcentered{} Practice Final Exam}
+\fancyfoot[L]{\scriptsize IntegrationAcademy.ca}\fancyfoot[C]{\scriptsize\thepage}
+\renewcommand{\headrulewidth}{1.2pt}\renewcommand{\footrulewidth}{0.4pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\renewcommand{\arraystretch}{1.3}
+\setlist{nosep,leftmargin=1.4em}
+\newtcolorbox{fmbox}[1]{colframe=titleblue,colback=titleblue!4,coltitle=white,colbacktitle=titleblue,fonttitle=\bfseries,title={#1},arc=3pt,breakable,boxrule=0.9pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newtcolorbox{howto}[1]{colframe=iagreen,colback=iagreen!4,coltitle=white,colbacktitle=iagreen,fonttitle=\bfseries,title={How to: #1},arc=3pt,breakable,boxrule=0.9pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newtcolorbox{tipbox}{colframe=tipred,colback=tipred!4,coltitle=white,colbacktitle=tipred,fonttitle=\bfseries,title={Common Mistakes},arc=3pt,breakable,boxrule=0.9pt,left=5pt,right=5pt,top=3pt,bottom=3pt}
+\newcommand{\sech}[1]{\par\needspace{14\baselineskip}\vspace{8pt}{\Large\bfseries\color{iagreen}#1}\par\nobreak\vspace{2pt}{\color{black!20}\hrule height1pt}\vspace{5pt}}
+\newcommand{\vv}[1]{\vec{#1}}
+\newcommand{\proj}{\operatorname{proj}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Null}{\operatorname{Null}}
+\newcommand{\Col}{\operatorname{Col}}
+\newcommand{\Row}{\operatorname{Row}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\adj}{\operatorname{adj}}
+
+\newtcolorbox{solbox}[1]{colframe=iagreen,colback=iagreen!3,coltitle=white,colbacktitle=iagreen,fonttitle=\bfseries,title={#1},arc=3pt,breakable,boxrule=0.9pt,left=6pt,right=6pt,top=4pt,bottom=4pt}
+\newcommand{\mk}[1]{\textbf{(#1 marks)}}
+\newcommand{\ans}[1]{\par\smallskip\colorbox{keybg}{\parbox{\dimexpr\linewidth-2\fboxsep}{\textbf{Answer.} #1}}\par}
+\newcommand{\rop}[1]{\xrightarrow{\;#1\;}}
+\setlength{\arraycolsep}{4pt}
+\begin{document}
+
+{\centering{\LARGE\bfseries\color{titleblue} Linear Algebra I --- Practice Final Exam}\par\vspace{2pt}
+{\large 8 questions \textperiodcentered{} 100 marks \textperiodcentered{} full solutions start on page \pageref{sol}}\par}
+\vspace{6pt}
+\begin{tcolorbox}[colframe=hookviolet,colback=hookviolet!5,arc=3pt,boxrule=0.9pt]
+\textbf{Instructions.} Show all your work. Write every matrix in a row reduction and name each row operation.
+Check your answers where you can: substitute back, or display the product.
+Try the whole exam before you look at the solutions.
+\end{tcolorbox}
+
+%==================================================================
+\sech{Questions}
+
+\textbf{1.}\ Let $f:\mathbb R^4\to\mathbb R^4$ be the function
+\[f(x_1,x_2,x_3,x_4)=(x_1+2x_2+x_3+x_4,\ \ 2x_1+4x_2+x_3,\ \ x_1+2x_2-x_3-3x_4,\ \ 3x_1+6x_2+2x_3+x_4).\]
+\begin{enumerate}[label=\alph*)]
+\item \mk3 Find the matrix $A$ for which $f(\vv x)=A\vv x$.
+\item \mk5 Find all vectors $(x_1,x_2,x_3,x_4)$ in $\mathbb R^4$ for which $f(x_1,x_2,x_3,x_4)=(2,3,0,5)$.
+\item \mk3 State a basis for the column space of $A$ (the range of $f$). What is the dimension of the range of $f$?
+\item \mk3 State a basis for the null space of $A$ (the kernel of $f$). What is the dimension of the kernel of $f$?
+\end{enumerate}
+
+\medskip
+\textbf{2.}\ Let $f:\mathbb R^7\to\mathbb R^{10}$ be a linear transformation with matrix $A$ (so $f(\vv x)=A\vv x$).
+Suppose the dimension of the \textbf{column space} of $A$ is $4$.
+\begin{enumerate}[label=\alph*)]
+\item \mk2 What size is the matrix $A$ (how many rows and how many columns)?
+\item \mk3 What is the dimension of the null space of $A$?
+\item \mk2 What is the dimension of the row space of $A$?
+\item \mk3 What is the dimension of the null space of $A^T$?
+\end{enumerate}
+
+\medskip
+\textbf{3.}\ Let $A=\begin{bmatrix}2&-1&a\\1&3&1\\3&1&3\end{bmatrix}$.
+\begin{enumerate}[label=\alph*)]
+\item \mk4 For which values of $a$ is $A$ invertible?
+\item \mk7 Suppose $a$ is such that $A$ is invertible. Compute $A^{-1}$ with the cofactor (adjugate) formula.
+\end{enumerate}
+
+\medskip
+\textbf{4.}\ For the matrix $A=\begin{bmatrix}2&0&0\\a&5&0\\3&a&2\end{bmatrix}$:
+\begin{enumerate}[label=\alph*)]
+\item \mk3 Find the characteristic polynomial $\det(A-\lambda I)$.
+\item \mk5 For which value(s) of $a$ is $A$ diagonalisable?
+\end{enumerate}
+
+\medskip
+\textbf{5.}\ In this question $s$ is a real number.
+\begin{enumerate}[label=\alph*)]
+\item \mk8 If $s\ne0$, find an \textbf{orthonormal} basis for the subspace
+\[(x_1,x_2,x_3,x_4)=a(2,-1,2,4)+b(3,1,6,2)+c(1+2s,\ -3+4s,\ -2-2s,\ 6+s).\]
+\item \mk2 Find an orthonormal basis for the subspace when $s=0$.
+\end{enumerate}
+
+\medskip
+\textbf{6.}\ Let $A$ be the symmetric matrix $A=\begin{bmatrix}5&2&-4\\2&2&-2\\-4&-2&5\end{bmatrix}$.
+\begin{enumerate}[label=\alph*)]
+\item \mk2 Show that $\vv v_3=\begin{bmatrix}2\\1\\-2\end{bmatrix}$ is an eigenvector of $A$ and find its eigenvalue.
+\item \mk7 The other eigenvalues of $A$ are $1,1$. Find all eigenspaces of $A$ (you may use part a).
+\item \mk5 Find an orthonormal basis of $\mathbb R^3$ consisting of eigenvectors of $A$.
+\item \mk2 State an orthogonal matrix $Q$ and a diagonal matrix $D$ with $Q^TAQ=D$.
+\end{enumerate}
+
+\medskip
+\textbf{7.}\ Silo $A$ starts with $3$ tonnes of grain and silo $B$ starts with $1$ tonne. Each day $30\%$ of the grain in
+silo $A$ is moved to silo $B$, while $20\%$ of the grain in silo $B$ is moved to silo $A$.
+\begin{enumerate}[label=\alph*)]
+\item \mk2 Write the daily transition matrix $T$ that maps the amounts in silos $A$ and $B$ on one day to the amounts the next day.
+\item \mk4 The eigenvectors of $T$ are $(2,3)$ and $(-1,1)$. Find the eigenvalue of each one.
+\item \mk2 State a matrix $P$ and a diagonal matrix $D$ with $T=PDP^{-1}$.
+\item \mk7 Find the limiting matrix $\displaystyle\lim_{n\to\infty}T^n$.
+\item \mk3 What is the long-term amount of grain in each silo?
+\end{enumerate}
+
+\needspace{12\baselineskip}
+\textbf{8.}\ A small bakery tracks how many social-media posts it makes in a week and how many custom-cake orders it gets that week.
+\begin{center}
+\begin{tabular}{l|cccccc}
+Week & 1 & 2 & 3 & 4 & 5 & 6\\\hline
+Posts, $x$ & 1 & 3 & 4 & 6 & 8 & 8\\
+Cake orders, $y$ & 2 & 4 & 5 & 8 & 4 & 7\\
+\end{tabular}
+\end{center}
+\begin{enumerate}[label=\alph*)]
+\item \mk{10} Use the method of least squares to find the line $y=c_0+c_1x$ that best fits the data.
+\item \mk3 Based on your model, how many posts should the bakery make to expect $6$ cake orders in a week?
+\end{enumerate}
+
+%==================================================================
+\newpage
+\sech{Full Solutions}\label{sol}
+
+\begin{solbox}{Question 1}
+\textbf{a)} Row $i$ of $A$ holds the coefficients of output $i$:
+\[A=\begin{bmatrix}1&2&1&1\\2&4&1&0\\1&2&-1&-3\\3&6&2&1\end{bmatrix}.\]
+\textbf{b)} Solve $A\vv x=\vv b$ with $\vv b=(2,3,0,5)$. Row reduce $[A\mid\vv b]$:
+\[
+\left[\begin{array}{cccc|c}1&2&1&1&2\\2&4&1&0&3\\1&2&-1&-3&0\\3&6&2&1&5\end{array}\right]
+\xrightarrow[\substack{R_3-R_1\\R_4-3R_1}]{R_2-2R_1}
+\left[\begin{array}{cccc|c}1&2&1&1&2\\0&0&-1&-2&-1\\0&0&-2&-4&-2\\0&0&-1&-2&-1\end{array}\right]
+\xrightarrow[R_4-R_2]{R_3-2R_2}
+\left[\begin{array}{cccc|c}1&2&1&1&2\\0&0&-1&-2&-1\\0&0&0&0&0\\0&0&0&0&0\end{array}\right]
+\]
+\[
+\xrightarrow{-R_2}
+\left[\begin{array}{cccc|c}1&2&1&1&2\\0&0&1&2&1\\0&0&0&0&0\\0&0&0&0&0\end{array}\right]
+\xrightarrow{R_1-R_2}
+\left[\begin{array}{cccc|c}1&2&0&-1&1\\0&0&1&2&1\\0&0&0&0&0\\0&0&0&0&0\end{array}\right]\ (\text{RREF}).
+\]
+Pivots in columns 1 and 3, so $x_2=s$ and $x_4=t$ are free:
+$x_1=1-2s+t$, \ $x_3=1-2t$.
+\[\vv x=\begin{bmatrix}1\\0\\1\\0\end{bmatrix}+s\begin{bmatrix}-2\\1\\0\\0\end{bmatrix}+t\begin{bmatrix}1\\0\\-2\\1\end{bmatrix},\qquad s,t\in\mathbb R.\]
+\textbf{Check:}
+$A\begin{bmatrix}1\\0\\1\\0\end{bmatrix}=\begin{bmatrix}2\\3\\0\\5\end{bmatrix}$, \
+$A\begin{bmatrix}-2\\1\\0\\0\end{bmatrix}=\begin{bmatrix}0\\0\\0\\0\end{bmatrix}$, \
+$A\begin{bmatrix}1\\0\\-2\\1\end{bmatrix}=\begin{bmatrix}0\\0\\0\\0\end{bmatrix}$. \checkmark
+
+\textbf{c)} The pivot columns of the \textbf{original} $A$ (columns 1 and 3) form a basis of the range:
+$\left\{(1,2,1,3),\ (1,1,-1,2)\right\}$. \ $\dim(\text{range})=\rank A=2$.
+
+\textbf{d)} The vectors of the homogeneous part of b) form a basis of the kernel:
+$\left\{(-2,1,0,0),\ (1,0,-2,1)\right\}$. \ $\dim(\ker f)=2$.
+\ \textbf{Check:} $\rank A+\dim\Null A=2+2=4=$ number of columns. \checkmark
+\end{solbox}
+
+\begin{solbox}{Question 2}
+$f:\mathbb R^7\to\mathbb R^{10}$, so $A$ takes vectors with $7$ entries to vectors with $10$ entries.
+\begin{enumerate}[label=\alph*)]
+\item $A$ is $10\times7$: $10$ rows and $7$ columns.
+\item $\rank A=\dim\Col A=4$. Rank--nullity: $\dim\Null A=n-\rank A=7-4=3$.
+\item $\dim\Row A=\rank A=4$.
+\item $\dim\Null A^T=m-\rank A=10-4=6$.
+\end{enumerate}
+\end{solbox}
+
+\begin{solbox}{Question 3}
+\textbf{a)} Expand along row 1:
+\[\det A=2\begin{vmatrix}3&1\\1&3\end{vmatrix}-(-1)\begin{vmatrix}1&1\\3&3\end{vmatrix}+a\begin{vmatrix}1&3\\3&1\end{vmatrix}
+=2(8)+1(0)+a(-8)=16-8a=-8(a-2).\]
+$A$ is invertible $\iff\det A\ne0\iff a\ne2$.
+
+\textbf{b)} Cofactors $C_{ij}=(-1)^{i+j}M_{ij}$:
+\[
+\begin{array}{lll}
+C_{11}=+\begin{vmatrix}3&1\\1&3\end{vmatrix}=8, & C_{12}=-\begin{vmatrix}1&1\\3&3\end{vmatrix}=0, & C_{13}=+\begin{vmatrix}1&3\\3&1\end{vmatrix}=-8,\\[10pt]
+C_{21}=-\begin{vmatrix}-1&a\\1&3\end{vmatrix}=3+a, & C_{22}=+\begin{vmatrix}2&a\\3&3\end{vmatrix}=6-3a, & C_{23}=-\begin{vmatrix}2&-1\\3&1\end{vmatrix}=-5,\\[10pt]
+C_{31}=+\begin{vmatrix}-1&a\\3&1\end{vmatrix}=-1-3a, & C_{32}=-\begin{vmatrix}2&a\\1&1\end{vmatrix}=a-2, & C_{33}=+\begin{vmatrix}2&-1\\1&3\end{vmatrix}=7.
+\end{array}
+\]
+\[
+C=\begin{bmatrix}8&0&-8\\3+a&6-3a&-5\\-1-3a&a-2&7\end{bmatrix},\qquad
+\adj A=C^T=\begin{bmatrix}8&3+a&-1-3a\\0&6-3a&a-2\\-8&-5&7\end{bmatrix}.
+\]
+\[
+A^{-1}=\frac{1}{\det A}\adj A=\frac{1}{16-8a}\begin{bmatrix}8&3+a&-1-3a\\0&6-3a&a-2\\-8&-5&7\end{bmatrix},\qquad a\ne2.
+\]
+(Row 2 simplifies to $\left(0,\ \tfrac38,\ -\tfrac18\right)$, since $6-3a=3(2-a)$ and $16-8a=8(2-a)$.)
+
+\textbf{Check} (row 1 of $A$ times each column of $\adj A$):
+$2(8)-1(0)+a(-8)=16-8a$, \ $2(3+a)-1(6-3a)+a(-5)=0$, \ $2(-1-3a)-1(a-2)+7a=0$.
+The full product is
+\[A\,\adj A=\begin{bmatrix}16-8a&0&0\\0&16-8a&0\\0&0&16-8a\end{bmatrix}=(\det A)\,I.\ \checkmark\]
+\end{solbox}
+
+\begin{solbox}{Question 4}
+\textbf{a)} $A-\lambda I$ is lower triangular, so its determinant is the product of the diagonal:
+\[\det(A-\lambda I)=\begin{vmatrix}2-\lambda&0&0\\a&5-\lambda&0\\3&a&2-\lambda\end{vmatrix}=(2-\lambda)^2(5-\lambda)=-\lambda^3+9\lambda^2-24\lambda+20.\]
+\textbf{b)} Eigenvalues: $\lambda=5$ (multiplicity 1) and $\lambda=2$ (multiplicity 2).
+$\lambda=5$ always gives a 1-dimensional eigenspace, so $A$ is diagonalisable exactly when $\dim E_2=2$, i.e.\ $\rank(A-2I)=3-2=1$.
+\[A-2I=\begin{bmatrix}0&0&0\\a&3&0\\3&a&0\end{bmatrix}.\]
+Column 3 is zero, so the rank is 1 exactly when rows 2 and 3 are proportional:
+$\begin{vmatrix}a&3\\3&a\end{vmatrix}=a^2-9=0\iff a=3$ or $a=-3$.
+\begin{itemize}
+\item $a=3$: rows $(3,3,0),(3,3,0)$, rank 1, $E_2=\operatorname{span}\{(-1,1,0),(0,0,1)\}$. Diagonalisable.
+\item $a=-3$: rows $(-3,3,0),(3,-3,0)$, rank 1, $E_2=\operatorname{span}\{(1,1,0),(0,0,1)\}$. Diagonalisable.
+\item Any other $a$: rank 2, $\dim E_2=1<2$. Not diagonalisable.
+\end{itemize}
+\ans{$A$ is diagonalisable only for $a=3$ and $a=-3$.}
+\end{solbox}
+
+\begin{solbox}{Question 5}
+Let $\vv v_1=(2,-1,2,4)$, $\vv v_2=(3,1,6,2)$, $\vv v_3=(1+2s,\,-3+4s,\,-2-2s,\,6+s)$. Apply Gram--Schmidt.
+
+\textbf{Step 1.} $\vv w_1=\vv v_1=(2,-1,2,4)$, \quad $\vv w_1\cdot\vv w_1=4+1+4+16=25$.
+
+\textbf{Step 2.} $\vv v_2\cdot\vv w_1=6-1+12+8=25$, so
+\[\vv w_2=\vv v_2-\frac{25}{25}\vv w_1=(3,1,6,2)-(2,-1,2,4)=(1,2,4,-2),\qquad \vv w_2\cdot\vv w_2=1+4+16+4=25.\]
+\textbf{Check:} $\vv w_1\cdot\vv w_2=2-2+8-8=0$. \checkmark
+
+\textbf{Step 3.}
+$\vv v_3\cdot\vv w_1=2(1+2s)-(-3+4s)+2(-2-2s)+4(6+s)=25$, \
+$\vv v_3\cdot\vv w_2=(1+2s)+2(-3+4s)+4(-2-2s)-2(6+s)=-25$.
+\[\vv w_3=\vv v_3-\frac{25}{25}\vv w_1-\frac{-25}{25}\vv w_2=\vv v_3-\vv w_1+\vv w_2=(2s,\ 4s,\ -2s,\ s)=s\,(2,4,-2,1).\]
+\textbf{Check:} $(2,4,-2,1)\cdot\vv w_1=4-4-4+4=0$, \ $(2,4,-2,1)\cdot\vv w_2=2+8-8-2=0$. \checkmark
+
+\textbf{a)} For $s\ne0$, $\vv w_3\ne\vv 0$; use $(2,4,-2,1)$ (a nonzero multiple of $\vv w_3$). All three vectors have length $5$:
+\[\left\{\tfrac15(2,-1,2,4),\ \ \tfrac15(1,2,4,-2),\ \ \tfrac15(2,4,-2,1)\right\}.\]
+\textbf{b)} For $s=0$, $\vv w_3=\vv 0$: the third vector $(1,-3,-2,6)=2\vv v_1-\vv v_2$ is dependent on the first two, so drop it. The subspace is 2-dimensional:
+\[\left\{\tfrac15(2,-1,2,4),\ \ \tfrac15(1,2,4,-2)\right\}.\]
+\end{solbox}
+
+\begin{solbox}{Question 6}
+\textbf{a)}
+\[A\vv v_3=\begin{bmatrix}5&2&-4\\2&2&-2\\-4&-2&5\end{bmatrix}\begin{bmatrix}2\\1\\-2\end{bmatrix}=\begin{bmatrix}10+2+8\\4+2+4\\-8-2-10\end{bmatrix}=\begin{bmatrix}20\\10\\-20\end{bmatrix}=10\begin{bmatrix}2\\1\\-2\end{bmatrix}.\]
+So $\vv v_3$ is an eigenvector with eigenvalue $\lambda=10$.
+(Check: $10+1+1=12=\tr A$. \checkmark)
+
+\textbf{b)} $\lambda=1$: row reduce $A-I$:
+\[
+A-I=\begin{bmatrix}4&2&-4\\2&1&-2\\-4&-2&4\end{bmatrix}
+\xrightarrow[R_3+R_1]{R_2-\frac12R_1}
+\begin{bmatrix}4&2&-4\\0&0&0\\0&0&0\end{bmatrix}
+\xrightarrow{\frac14R_1}
+\begin{bmatrix}1&\frac12&-1\\0&0&0\\0&0&0\end{bmatrix}.
+\]
+$x_2=s$, $x_3=t$ free, $x_1=-\tfrac12s+t$:
+$\vv x=s\left(-\tfrac12,1,0\right)+t(1,0,1)$.
+\[E_1=\operatorname{span}\{(-1,2,0),\ (1,0,1)\},\qquad E_{10}=\operatorname{span}\{(2,1,-2)\}.\]
+\textbf{c)} $E_{10}$ is already orthogonal to $E_1$ ($A$ is symmetric). Make the basis of $E_1$ orthogonal with Gram--Schmidt:
+\[\vv w_1=(-1,2,0),\qquad \vv w_2=(1,0,1)-\frac{(1,0,1)\cdot(-1,2,0)}{(-1,2,0)\cdot(-1,2,0)}(-1,2,0)=(1,0,1)-\frac{-1}{5}(-1,2,0),\]
+\[\vv w_2=(1,0,1)+\left(-\tfrac15,\tfrac25,0\right)=\left(\tfrac45,\tfrac25,1\right)\ \to\ (4,2,5)\quad(\text{scaled by }5).\]
+Check: $(4,2,5)\cdot(-1,2,0)=0$, \ $(4,2,5)\cdot(2,1,-2)=0$, \ $(-1,2,0)\cdot(2,1,-2)=0$. \checkmark\
+Lengths: $\sqrt5$, \ $\sqrt{45}=3\sqrt5$, \ $3$.
+\[\left\{\ \tfrac1{\sqrt5}(-1,2,0),\ \ \tfrac1{3\sqrt5}(4,2,5),\ \ \tfrac13(2,1,-2)\ \right\}.\]
+\textbf{d)}
+\[Q=\begin{bmatrix}-\frac1{\sqrt5}&\frac4{3\sqrt5}&\frac23\\[3pt]\frac2{\sqrt5}&\frac2{3\sqrt5}&\frac13\\[3pt]0&\frac5{3\sqrt5}&-\frac23\end{bmatrix},\qquad
+D=\begin{bmatrix}1&0&0\\0&1&0\\0&0&10\end{bmatrix}.\]
+\textbf{Check} $AQ=QD$ column by column:
+$A(-1,2,0)=(-1,2,0)$, \ $A(4,2,5)=(20+4-20,\ 8+4-10,\ -16-4+25)=(4,2,5)$, \ $A(2,1,-2)=10(2,1,-2)$. \checkmark
+\end{solbox}
+
+\begin{solbox}{Question 7}
+\textbf{a)} Column 1 says where silo $A$'s grain goes ($70\%$ stays, $30\%$ to $B$); column 2 does the same for silo $B$:
+\[T=\begin{bmatrix}0.7&0.2\\0.3&0.8\end{bmatrix},\qquad \begin{bmatrix}A_{k+1}\\B_{k+1}\end{bmatrix}=T\begin{bmatrix}A_k\\B_k\end{bmatrix}.\]
+\textbf{b)}
+\[T\begin{bmatrix}2\\3\end{bmatrix}=\begin{bmatrix}1.4+0.6\\0.6+2.4\end{bmatrix}=\begin{bmatrix}2\\3\end{bmatrix}\Rightarrow\lambda_1=1,\qquad
+T\begin{bmatrix}-1\\1\end{bmatrix}=\begin{bmatrix}-0.7+0.2\\-0.3+0.8\end{bmatrix}=\begin{bmatrix}-0.5\\0.5\end{bmatrix}\Rightarrow\lambda_2=\tfrac12.\]
+(Check: $1+\tfrac12=1.5=\tr T$. \checkmark)
+
+\textbf{c)} $P=\begin{bmatrix}2&-1\\3&1\end{bmatrix}$, \ $D=\begin{bmatrix}1&0\\0&\frac12\end{bmatrix}$ (same order).
+
+\textbf{d)} $T^n=PD^nP^{-1}$ and $D^n=\begin{bmatrix}1&0\\0&(\frac12)^n\end{bmatrix}\to\begin{bmatrix}1&0\\0&0\end{bmatrix}$.
+With $\det P=2+3=5$, \ $P^{-1}=\frac15\begin{bmatrix}1&1\\-3&2\end{bmatrix}$:
+\[\lim_{n\to\infty}T^n=\begin{bmatrix}2&-1\\3&1\end{bmatrix}\begin{bmatrix}1&0\\0&0\end{bmatrix}\frac15\begin{bmatrix}1&1\\-3&2\end{bmatrix}
+=\begin{bmatrix}2&0\\3&0\end{bmatrix}\frac15\begin{bmatrix}1&1\\-3&2\end{bmatrix}=\begin{bmatrix}\frac25&\frac25\\[3pt]\frac35&\frac35\end{bmatrix}.\]
+Check: $PP^{-1}=\frac15\begin{bmatrix}2+3&2-2\\3-3&3+2\end{bmatrix}=I$; each column of the limit is the steady state $\tfrac15(2,3)$. \checkmark
+
+\textbf{e)}
+\[\lim_{n\to\infty}T^n\begin{bmatrix}3\\1\end{bmatrix}=\begin{bmatrix}\frac25(3)+\frac25(1)\\[3pt]\frac35(3)+\frac35(1)\end{bmatrix}=\begin{bmatrix}1.6\\2.4\end{bmatrix}.\]
+\ans{In the long run silo $A$ holds $1.6$ tonnes and silo $B$ holds $2.4$ tonnes (total still $4$ tonnes).}
+\end{solbox}
+
+\begin{solbox}{Question 8}
+\textbf{a)} We want $c_0+c_1x_i\approx y_i$, i.e.\ $A\vv c\approx\vv y$ with
+\[A=\begin{bmatrix}1&1\\1&3\\1&4\\1&6\\1&8\\1&8\end{bmatrix},\qquad \vv c=\begin{bmatrix}c_0\\c_1\end{bmatrix},\qquad \vv y=\begin{bmatrix}2\\4\\5\\8\\4\\7\end{bmatrix}.\]
+Normal equations $A^TA\,\vv c=A^T\vv y$:
+\[A^TA=\begin{bmatrix}6&\sum x_i\\\sum x_i&\sum x_i^2\end{bmatrix}=\begin{bmatrix}6&30\\30&190\end{bmatrix},\qquad
+A^T\vv y=\begin{bmatrix}\sum y_i\\\sum x_iy_i\end{bmatrix}=\begin{bmatrix}30\\170\end{bmatrix}\]
+($\sum x_i^2=1+9+16+36+64+64=190$, \ $\sum x_iy_i=2+12+20+48+32+56=170$). Row reduce:
+\[
+\left[\begin{array}{cc|c}6&30&30\\30&190&170\end{array}\right]
+\xrightarrow{R_2-5R_1}
+\left[\begin{array}{cc|c}6&30&30\\0&40&20\end{array}\right]
+\xrightarrow[\frac1{40}R_2]{\frac16R_1}
+\left[\begin{array}{cc|c}1&5&5\\0&1&\frac12\end{array}\right]
+\xrightarrow{R_1-5R_2}
+\left[\begin{array}{cc|c}1&0&\frac52\\0&1&\frac12\end{array}\right].
+\]
+\textbf{Check:} $\begin{bmatrix}6&30\\30&190\end{bmatrix}\begin{bmatrix}5/2\\1/2\end{bmatrix}=\begin{bmatrix}15+15\\75+95\end{bmatrix}=\begin{bmatrix}30\\170\end{bmatrix}$. \checkmark
+\ans{$y=\dfrac52+\dfrac12x$.}
+\textbf{b)} Set $y=6$: \ $6=\tfrac52+\tfrac12x\ \Rightarrow\ \tfrac12x=\tfrac72\ \Rightarrow\ x=7$.
+\ans{About $7$ posts in the week.}
+\end{solbox}
+
+\end{document}
