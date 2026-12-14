@@ -1,10 +1,24 @@
 // MPM2D 7.2 — The Cosine Law (self-study format): development from an altitude and the Pythagorean theorem,
 // SAS (third side), SSS (an angle), the largest angle, and a distance problem — acute triangles only
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, fig, atri, polygon } from "./lib.mjs";
+import { routine, routineBox, triSAS, triSSS, hintSideCos, hintAngleCos } from "./routine.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "7.2 The Cosine Law";
 
 const S = String.raw;
+const RT = routine("html");
+const e1 = RT.sideCos({ x: "a", X: "A", ax: 50, s1: "b", v1: 8, s2: "c", v2: 11 });
+const e2 = RT.sideCos({ x: "c", X: "C", ax: 58, s1: "a", v1: 12, s2: "b", v2: 10 });
+const e3 = RT.angleCos({ X: "A", x: "a", vx: 7, s1: "b", v1: 8, s2: "c", v2: 9 });
+const e4 = RT.angleCos({ X: "C", x: "c", vx: 13, s1: "a", v1: 9, s2: "b", v2: 11 });
+const e5 = RT.sideCos({ x: "a", X: "A", ax: 64, s1: "b", v1: 3.2, s2: "c", v2: 4.5 });
+const p1 = RT.sideCos({ x: "a", X: "A", ax: 60, s1: "b", v1: 5, s2: "c", v2: 7 });
+const p2 = RT.sideCos({ x: "c", X: "C", ax: 45, s1: "a", v1: 9, s2: "b", v2: 12 });
+const p3 = RT.angleCos({ X: "A", x: "a", vx: 5, s1: "b", v1: 6, s2: "c", v2: 7 });
+const p4 = RT.angleCos({ X: "C", x: "c", vx: 10, s1: "a", v1: 8, s2: "b", v2: 9 });
+const p5 = RT.sideCos({ x: "a", X: "A", ax: 70, s1: "b", v1: 120, s2: "c", v2: 150, dp: 1 });
+const T1 = triSAS(8, 11, 50), T2 = triSAS(12, 10, 58), T3 = triSSS(7, 8, 9), T4 = triSSS(9, 11, 13), T5 = triSAS(3.2, 4.5, 64);
 export const blocks = () => [
   intro({
     icon: "📏",
@@ -44,47 +58,50 @@ export const blocks = () => [
 
   widget("cosineDerive", { init: [8, 10, 60] }),
 
-  section("📌 Using it", S`
+  section("📌 The routine — the same steps every time", S`
+  ${routineBox("cosine")}
   ${watchOut([
+    "Write the unknown first: a² = … to find a side, cos A = … to find an angle.",
     "The angle in the formula must be the one between the two sides you use.",
     "Work out 2bc cos A as one product before subtracting — don't subtract 2bc first.",
     "Take the square root at the end to get the side, not its square.",
-    "For SSS, find the largest angle first (opposite the longest side).",
-    "In this course every triangle is acute: each cos value you get should be positive.",
+    "For SSS, find the largest angle first (opposite the longest side); every cos value should be positive in an acute triangle.",
   ])}`),
 
   examples([
     ["SAS: the third side", S`In acute \(\triangle ABC\), \(b=8\), \(c=11\) and \(\angle A=50^\circ\). Find \(a\).`,
-      [S`\(a^2=8^2+11^2-2(8)(11)\cos50^\circ=185-176\cos50^\circ\approx71.87\).`, S`\(a\approx8.48\).`],
-      S`\(a\approx8.5\)`,
-      fig({ w: 320, items: atri(50, 46.3, 11, { b: "8", c: "11", a: "a", A: "50°" }) })],
+      e1.steps, S`\(a\approx${e1.v.toFixed(1)}\)`,
+      fig({ w: 320, items: atri(50, T1.B, 11, { b: "b = 8", c: "c = 11", a: "a = ?", A: "50°" }) })],
     ["SAS with a different angle", S`In acute \(\triangle ABC\), \(a=12\), \(b=10\) and \(\angle C=58^\circ\). Find \(c\).`,
-      [S`\(c^2=12^2+10^2-2(12)(10)\cos58^\circ=244-240\cos58^\circ\approx116.82\).`, S`\(c\approx10.81\).`],
-      S`\(c\approx10.8\)`],
+      [S`The known angle \(\angle C\) is between \(a\) and \(b\), so the unknown side is \(c\).`, ...e2.steps], S`\(c\approx${e2.v.toFixed(1)}\)`,
+      fig({ w: 320, items: atri(180 - 58 - triSAS(10, 12, 58).B, triSAS(10, 12, 58).B, e2.v, { a: "a = 12", b: "b = 10", c: "c = ?", C: "58°" }) })],
     ["SSS: an angle", S`An acute triangle has sides \(a=7\), \(b=8\) and \(c=9\). Find \(\angle A\).`,
-      [S`\(\cos A=\frac{8^2+9^2-7^2}{2(8)(9)}=\frac{96}{144}\approx0.667\).`, S`\(\angle A\approx48.2^\circ\).`],
-      S`\(\angle A\approx48.2^\circ\)`],
+      e3.steps, S`\(\angle A\approx${e3.v}^\circ\)`,
+      fig({ w: 320, items: atri(T3.A, T3.B, 9, { a: "7", b: "8", c: "9", A: "?" }) })],
     ["The largest angle", S`A triangle has sides \(9\), \(11\) and \(13\). Find its largest angle and confirm the triangle is acute.`,
-      [S`The largest angle is opposite \(13\): \(\cos\theta=\frac{9^2+11^2-13^2}{2(9)(11)}=\frac{33}{198}\).`, S`\(\theta\approx80.4^\circ\lt90^\circ\), so all angles are acute.`],
-      S`about \(80.4^\circ\); acute`],
+      [S`The largest angle is opposite the longest side: label \(c=13\), \(a=9\), \(b=11\); find \(\angle C\).`, ...e4.steps, S`\(${e4.v}^\circ\lt90^\circ\): the largest angle is acute, so all three are ✓.`],
+      S`about \(${e4.v}^\circ\); acute`,
+      fig({ w: 320, items: atri(T4.A, T4.B, 13, { a: "9", b: "11", c: "13", C: "?" }) })],
     ["Distance between hikers", S`Two hikers leave a trailhead along straight paths that are \(64^\circ\) apart. One walks \(3.2\) km and the other \(4.5\) km. How far apart are they?`,
-      [S`SAS: \(d^2=3.2^2+4.5^2-2(3.2)(4.5)\cos64^\circ\approx17.86\).`, S`\(d\approx4.23\).`],
-      S`about \(4.2\) km`,
-      fig({ w: 320, items: atri(64, 42.8, 4.5, { c: "4.5 km", b: "3.2 km", a: "d", A: "64°", names: ["T", "", ""], fill: "green", color: "green" }) })],
+      [S`Label: \(A\) is the trailhead, \(b=3.2\), \(c=4.5\), and \(a\) is the distance between the hikers (opposite \(\angle A\)).`, ...e5.steps],
+      S`about \(${e5.v.toFixed(1)}\) km`,
+      fig({ w: 320, items: atri(64, T5.B, 4.5, { c: "4.5 km", b: "3.2 km", a: "a = ?", A: "64°", names: ["A (trailhead)", "", ""], fill: "green", color: "green" }) })],
   ]),
 
   practice([
     q("SAS", S`In acute \(\triangle ABC\), \(b=5\), \(c=7\) and \(\angle A=60^\circ\). Find \(a\) to one decimal place.`, num(6.2, 0.06),
-      "a² = 25 + 49 − 70 cos 60°.", [S`\(a^2=74-35=39\).`, S`\(a=\sqrt{39}\approx6.24\).`], S`\(6.2\)`),
+      hintSideCos("a", "A", "b", "c"), p1.steps, S`\(6.2\)`),
     q("SAS", S`In acute \(\triangle ABC\), \(a=9\), \(b=12\) and \(\angle C=45^\circ\). Find \(c\) to one decimal place.`, num(8.5, 0.06),
-      "c² = a² + b² − 2ab cos C.", [S`\(c^2=225-216\cos45^\circ\approx72.27\).`], S`\(8.5\)`),
+      hintSideCos("c", "C", "a", "b"), p2.steps, S`\(8.5\)`),
     q("SSS", S`A triangle has sides \(5\), \(6\) and \(7\). Find the angle opposite \(5\) to one decimal place.`, num(44.4, 0.06),
-      "cos θ = (36 + 49 − 25)/(2·6·7).", [S`\(\cos\theta=\frac{60}{84}\approx0.714\).`], S`\(44.4^\circ\)`),
+      hintAngleCos("A", "a", "b", "c") + " Here a = 5.", p3.steps, S`\(44.4^\circ\)`),
     q("largest angle", S`A triangle has sides \(8\), \(9\) and \(10\). Find its largest angle to one decimal place.`, num(71.8, 0.06),
-      "Opposite the side 10.", [S`\(\cos\theta=\frac{64+81-100}{144}=\frac{45}{144}\).`], S`\(71.8^\circ\)`),
+      "Opposite the side 10. " + hintAngleCos("C", "c", "a", "b"), p4.steps, S`\(71.8^\circ\)`),
     q("park", S`Two straight paths meet at \(70^\circ\). Their far ends are \(120\) m and \(150\) m from the corner. How far apart are the ends, to the nearest metre?`, num(157, 0.6),
-      "SAS.", [S`\(d^2=120^2+150^2-2(120)(150)\cos70^\circ\approx24\,587\).`], S`\(157\) m`),
+      "SAS. " + hintSideCos("a", "A", "b", "c"), p5.steps, S`\(157\) m`),
   ]),
+
+  ...hardFor("7.2"),
 
   wrapUp({
     qas: [

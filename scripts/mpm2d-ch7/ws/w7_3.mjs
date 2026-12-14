@@ -1,32 +1,49 @@
 // MPM2D Worksheet 7.3 — Choosing the Right Law (teacher edition)
 import { atriT, rtA, sceneT, polygon } from "./figT.mjs";
+import { routine, triSAS, triSSS, sinD, cosD, fx } from "../routine.mjs";
+const RT = routine("tex");
+const R_ = String.raw;
+
 
 const r = Math.PI / 180;
 const sas = (b, c, A, l = {}) => { const C = [b * Math.cos(A * r), b * Math.sin(A * r)]; return sceneT(polygon([[0, 0], [c, 0], C], { sides: [l.c ?? "", l.a ?? "", l.b ?? ""], names: ["A", "B", "C"], angles: l.A ? [[0, l.A]] : [] }), 5.5, 340); };
 
+const z1 = RT.sideSine({ x: "b", X: "B", ax: 70, k: "a", K: "A", ak: 55, vk: 13 });
+const z2 = RT.sideCos({ x: "a", X: "A", ax: 58, s1: "b", v1: 8, s2: "c", v2: 10 });
+const z3 = RT.angleCos({ X: "A", x: "a", vx: 9, s1: "b", v1: 11, s2: "c", v2: 12 });
+const z5 = RT.angleSine({ X: "A", x: "a", vx: 10, K: "B", k: "b", ak: 74, vk: 12 }), z5C = RT.third({ X: "C", a1: 74, a2: z5.v, dp: 1 });
+const z6a = RT.sideCos({ x: "a", X: "A", ax: 49, s1: "b", v1: 11, s2: "c", v2: 13 });
+const z6B = RT.angleSine({ X: "B", x: "b", vx: 11, K: "A", k: "a", ak: 49, vk: z6a.v }), z6C = RT.third({ X: "C", a1: 49, a2: z6B.v, dp: 1 });
+const z7C = RT.third({ X: "C", a1: 62, a2: 48 });
+const z7a = RT.sideSine({ x: "a", X: "A", ax: 62, k: "c", K: "C", ak: 70, vk: 16 }), z7b = RT.sideSine({ x: "b", X: "B", ax: 48, k: "c", K: "C", ak: 70, vk: 16 });
 const EXAMPLES = [
-  { title: "AAS → sine law", q: String.raw`In acute $\triangle ABC$, $\angle A=55^\circ$, $\angle B=70^\circ$ and $a=13$. Which law? Find $b$.`,
-    steps: [String.raw`$a$ and $\angle A$ are a pair: sine law.`, String.raw`$b=\frac{13\sin70^\circ}{\sin55^\circ}\approx14.91$.`], ans: String.raw`$b\approx14.9$` },
-  { title: "SAS → cosine law", q: String.raw`In acute $\triangle ABC$, $b=8$, $c=10$ and $\angle A=58^\circ$. Find $a$.`,
-    fig: sas(8, 10, 58, { b: "8", c: "10", a: "a", A: "58°" }),
-    steps: [String.raw`No pair: cosine law.`, String.raw`$a^2=64+100-160\cos58^\circ\approx79.21$, $a\approx8.90$.`], ans: String.raw`$a\approx8.9$` },
-  { title: "SSS → cosine law", q: String.raw`A triangle has sides $9$, $11$ and $12$. Find its smallest angle.`,
-    steps: [String.raw`Opposite $9$: $\cos\theta=\frac{121+144-81}{2(11)(12)}=\frac{184}{264}$.`, String.raw`$\theta\approx45.8^\circ$.`], ans: String.raw`$\approx45.8^\circ$` },
-  { title: "Right triangle → ratios", q: String.raw`A right triangle has hypotenuse $14$ and a $36^\circ$ angle. Find the side opposite it.`,
+  { title: "AAS: sine law", q: R_`In acute $\triangle ABC$, $\angle A=55^\circ$, $\angle B=70^\circ$ and $a=13$. Which law? Find $b$.`,
+    fig: atriT(55, 70, 13 * sinD(55) / sinD(55), { a: "a = 13", b: "b = ?", A: "55°", B: "70°" }),
+    steps: [R_`$a$ and $\angle A$ are a known pair: sine law.`, ...z1.steps], ans: R_`$b\approx${fx(z1.v, 1)}$` },
+  { title: "SAS: cosine law", q: R_`In acute $\triangle ABC$, $b=8$, $c=10$ and $\angle A=58^\circ$. Find $a$.`,
+    fig: sas(8, 10, 58, { b: "b = 8", c: "c = 10", a: "a = ?", A: "58°" }),
+    steps: [R_`No known pair: cosine law.`, ...z2.steps], ans: R_`$a\approx${fx(z2.v, 1)}$` },
+  { title: "SSS: cosine law", q: R_`A triangle has sides $9$, $11$ and $12$. Find its smallest angle.`,
+    fig: atriT(triSSS(9, 11, 12).A, triSSS(9, 11, 12).B, 12, { a: "9", b: "11", c: "12", A: "?" }),
+    steps: [R_`No known angle: cosine law. The smallest angle is opposite $9$: label $a=9$, $b=11$, $c=12$.`, ...z3.steps], ans: R_`$\approx${z3.v}^\circ$` },
+  { title: "Right triangle: ratios", q: R_`A right triangle has hypotenuse $14$ and a $36^\circ$ angle. Find the side opposite it.`,
     fig: rtA(36, { hyp: "14", opp: "x", theta: "36°" }),
-    steps: [String.raw`No law needed: $x=14\sin36^\circ\approx8.23$.`], ans: String.raw`$\approx8.2$` },
-  { title: "SSA → sine law", q: String.raw`In acute $\triangle ABC$, $a=10$, $b=12$ and $\angle B=74^\circ$. Find $\angle A$ and $\angle C$.`,
-    steps: [String.raw`$b$ and $\angle B$ are a pair: $\sin A=\frac{10\sin74^\circ}{12}\approx0.801$.`, String.raw`$\angle A\approx53.2^\circ$; $\angle C\approx52.8^\circ$.`], ans: String.raw`$53.2^\circ$ and $52.8^\circ$` },
-  { title: "Both laws", q: String.raw`In acute $\triangle ABC$, $b=11$, $c=13$ and $\angle A=49^\circ$. Solve the triangle.`,
-    fig: sas(11, 13, 49, { b: "11", c: "13", a: "a", A: "49°" }),
-    steps: [String.raw`Cosine law: $a^2=121+169-286\cos49^\circ\approx102.37$, $a\approx10.12$.`, String.raw`Sine law: $\sin B=\frac{11\sin49^\circ}{10.12}$, $\angle B\approx55.1^\circ$; $\angle C\approx75.9^\circ$.`], ans: String.raw`$a\approx10.1$, $\angle B\approx55.1^\circ$, $\angle C\approx75.9^\circ$` },
-  { title: "ASA with the side between", q: String.raw`In acute $\triangle ABC$, $\angle A=62^\circ$, $\angle B=48^\circ$ and $c=16$. Find $a$ and $b$.`,
-    fig: atriT(62, 48, 16, { c: "16", A: "62°", B: "48°", a: "a", b: "b" }),
-    steps: [String.raw`$\angle C=70^\circ$ — now $c$ and $\angle C$ are a pair.`, String.raw`$a=\frac{16\sin62^\circ}{\sin70^\circ}\approx15.03$; $b=\frac{16\sin48^\circ}{\sin70^\circ}\approx12.65$.`], ans: String.raw`$a\approx15.0$, $b\approx12.7$` },
-  { title: "Spot the case", q: String.raw`Which law is needed first? (a) $a$, $b$, $\angle C$ (b) $\angle A$, $\angle B$, $c$ (c) $a$, $b$, $c$ (d) $a$, $\angle A$, $b$.`,
-    steps: [String.raw`(a) SAS: cosine. (b) ASA: sine (after $\angle C$). (c) SSS: cosine. (d) SSA: sine.`], ans: "cosine, sine, cosine, sine" },
-  { title: "A common mix-up", q: String.raw`A student uses the cosine law with $b=9$, $c=12$ and $\angle B=50^\circ$. Why is that not SAS, and what should be used?`,
-    steps: [String.raw`$\angle B$ is opposite $b$, not between $b$ and $c$.`, String.raw`$b$ and $\angle B$ are a pair: use the sine law to find $\angle C$.`], ans: "it is SSA; use the sine law" },
+    steps: [R_`A right angle: no law needed.`, R_`Unknown first: $\sin36^\circ=\dfrac{x}{14}$.`, R_`Move $14$ to the other side: $x=14\sin36^\circ\approx${fx(14 * sinD(36), 2)}$.`], ans: R_`$\approx${fx(14 * sinD(36), 1)}$` },
+  { title: "SSA: sine law", q: R_`In acute $\triangle ABC$, $a=10$, $b=12$ and $\angle B=74^\circ$. Find $\angle A$ and $\angle C$.`,
+    fig: atriT(z5.v, 74, 12 * sinD(z5C.v) / sinD(74), { a: "a = 10", b: "b = 12", B: "74°", A: "?" }),
+    steps: [R_`$b$ and $\angle B$ are a known pair: sine law.`, ...z5.steps, ...z5C.steps], ans: R_`$${z5.v}^\circ$ and $${z5C.v}^\circ$` },
+  { title: "Both laws", q: R_`In acute $\triangle ABC$, $b=11$, $c=13$ and $\angle A=49^\circ$. Solve the triangle.`,
+    fig: sas(11, 13, 49, { b: "b = 11", c: "c = 13", a: "a = ?", A: "49°" }),
+    steps: [R_`SAS: cosine law first.`, ...z6a.steps, R_`Now $a$ and $\angle A$ are a pair: sine law.`, ...z6B.steps, ...z6C.steps], ans: R_`$a\approx${fx(z6a.v, 1)}$, $\angle B\approx${z6B.v}^\circ$, $\angle C\approx${z6C.v}^\circ$` },
+  { title: "ASA with the side between", q: R_`In acute $\triangle ABC$, $\angle A=62^\circ$, $\angle B=48^\circ$ and $c=16$. Find $a$ and $b$.`,
+    fig: atriT(62, 48, 16, { c: "c = 16", A: "62°", B: "48°", a: "a = ?", b: "b = ?" }),
+    steps: [...z7C.steps, R_`Now $c$ and $\angle C$ are a pair: sine law.`, ...z7a.steps, ...z7b.steps], ans: R_`$a\approx${fx(z7a.v, 1)}$, $b\approx${fx(z7b.v, 1)}$` },
+  { title: "Spot the case", q: R_`Which law is needed first? (a) $a$, $b$, $\angle C$ (b) $\angle A$, $\angle B$, $c$ (c) $a$, $b$, $c$ (d) $a$, $\angle A$, $b$.`,
+    fig: atriT(58, 64, 9, { a: "a", b: "b", c: "c" }, 4.5),
+    steps: [R_`(a) SAS: cosine. (b) ASA: sine (after $\angle C$). (c) SSS: cosine. (d) SSA: sine.`], ans: "cosine, sine, cosine, sine" },
+  { title: "A common mix-up", q: R_`A student uses the cosine law with $b=9$, $c=12$ and $\angle B=50^\circ$. Why is that not SAS, and what should be used?`,
+    fig: atriT(55, 50, 12, { b: "b = 9", c: "c = 12", B: "50°" }),
+    steps: [R_`$\angle B$ is opposite $b$, not between $b$ and $c$.`, R_`$b$ and $\angle B$ are a pair: use the sine law, unknown first, $\dfrac{\sin C}{c}=\dfrac{\sin B}{b}$.`], ans: "it is SSA; use the sine law" },
 ];
 
 const PROBLEMS = [
@@ -57,7 +74,7 @@ export const WS = {
     ["1. The key question", String.raw`Is a side known with its opposite angle?`],
     ["2. Decision", String.raw`Right angle → ratios; pair → sine; SAS/SSS → cosine.
 ${atriT(58, 64, 9, { a: "a", b: "b", c: "c" }, 4.5)}`],
-    ["3. Finishing", String.raw`Cosine law first, then the sine law, then $180^\circ$.`],
+    ["3. Finishing", String.raw`Cosine law first, then the sine law, then $180^\circ$. Every law is used the same way: unknown first, substitute, move the left denominator to the right numerator, calculate.`],
   ],
   tips: ["Included angle for SAS.", "Third angle first in ASA.", "Unrounded values.", "Check the angle sum.", "Right angle: no law needed."],
   examples: EXAMPLES,

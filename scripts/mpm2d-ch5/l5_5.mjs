@@ -1,6 +1,7 @@
 // MPM2D 5.5 — Quadratic Word Problems (self-study format): maximum height and landing time, interval questions
 // (when is the height above H?), maximum area with fixed fencing, maximum revenue, and a border/deck problem
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, roots } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "5.5 Quadratic Word Problems";
@@ -86,6 +87,8 @@ export const blocks = () => [
     q("numbers", S`The sum of a number and its square is \(56\). Find both possible numbers.`, roots(7, -8),
       "x² + x = 56.", [S`\(x^2+x-56=0\Rightarrow(x+8)(x-7)=0\).`], S`\(7\) or \(-8\)`),
   ]),
+
+  ...hardFor("5.5"),
 
   wrapUp({
     qas: [

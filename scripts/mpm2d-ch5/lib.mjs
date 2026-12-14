@@ -9,3 +9,6 @@ export const fexpr = (value) => ({ kind: "expr", value, factored: true });
 export const roots = (...value) => ({ kind: "roots", value });
 /** rounded roots, accepted within tol: rootsT(0.01, 1.41, -1.41) */
 export const rootsT = (tol, ...value) => ({ kind: "roots", value, tol });
+
+/** Hard level (as in MHF4U): 2 worked challenges [title, question, steps[], conclusion, figure?] + 3 checked hard questions. */
+export { hard } from "../mhf4u-ch1/lib.mjs";

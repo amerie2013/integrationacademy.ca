@@ -1,6 +1,7 @@
 // MPM2D 4.3 — Transformations & Vertex Form (self-study format): y = a(x − h)² + k as transformations of
 // y = x²; reading the vertex, axis and optimal value; writing equations from a description or a point
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "4.3 Transformations & Vertex Form";
@@ -113,6 +114,8 @@ export const blocks = () => [
     q("range", String.raw`What is the range of \(y=-4(x+1)^2+6\)?`, choice(["y ≤ 6", "y ≥ 6", "y ≤ −1", "all real numbers"], 0),
       "Opens down; maximum k.", [String.raw`\(a<0\), \(k=6\).`], String.raw`\(y\le6\)`),
   ]),
+
+  ...hardFor("4.3"),
 
   wrapUp({
     qas: [

@@ -1,6 +1,7 @@
 // MPM2D 2.5 — Verifying Geometric Properties (self-study format): which tool proves which property,
 // classifying triangles and quadrilaterals on a grid, diagonals, and the midsegment of a triangle
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "2.5 Verifying Geometric Properties";
@@ -91,6 +92,8 @@ export const blocks = () => [
     q("classify", "A quadrilateral has four equal sides but no right angles. It is a…", choice(["rhombus", "square", "rectangle", "trapezoid"], 0),
       "Equal sides, no right angle.", ["A square would need right angles."], "rhombus"),
   ]),
+
+  ...hardFor("2.5"),
 
   wrapUp({
     qas: [

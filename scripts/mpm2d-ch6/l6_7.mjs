@@ -1,5 +1,6 @@
 // MPM2D 6.7 — Chapter 6 Review (NEW lesson, placed after 6.6)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, fig, rt, polygon } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "6.7 Chapter 6 Review";
 export const NEW = { id: "2d1e7c1a-0a17-4d1e-9c17-d1a9f0000607", position: 41 };
@@ -102,6 +103,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("sideFinder", { init: [32, 15] }),
+
+  ...hardFor("6.7"),
 
   wrapUp({
     qas: [

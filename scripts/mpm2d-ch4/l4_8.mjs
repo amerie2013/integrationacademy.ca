@@ -1,5 +1,6 @@
 // MPM2D 4.8 — Chapter 4 Review (NEW lesson, placed after 4.7)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "4.8 Chapter 4 Review";
@@ -126,6 +127,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("parabolaFeatures", { init: [-1, 4, 5] }),
+
+  ...hardFor("4.8"),
 
   wrapUp({
     qas: [

@@ -1,6 +1,7 @@
 // MPM2D 5.2 — Completing the Square (solving): square-root principle with ±, (x − h)² = k, completing the
 // square to solve, exact and approximate roots, dividing out an even common factor, no real roots, zeros from vertex form
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, roots, rootsT } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "5.2 Completing the Square";
@@ -82,6 +83,8 @@ export const blocks = () => [
     q("vertex form", String.raw`Find the zeros of \(y=3(x-1)^2-12\).`, roots(3, -1),
       "Set y = 0 and isolate the square.", [String.raw`\((x-1)^2=4\Rightarrow x-1=\pm2\).`], String.raw`\(x=3\) or \(x=-1\)`),
   ]),
+
+  ...hardFor("5.2"),
 
   wrapUp({
     qas: [

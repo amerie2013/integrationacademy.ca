@@ -1,6 +1,7 @@
 // MPM2D 2.4 — Medians, Right Bisectors & Altitudes (self-study format): definitions, the recipe for each
 // equation, where each set of three lines meets (centroid, circumcentre, orthocentre)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "2.4 Medians, Right Bisectors & Altitudes";
@@ -92,6 +93,8 @@ export const blocks = () => [
     q("vocabulary", "The point where the three altitudes of a triangle meet is the…", choice(["orthocentre", "centroid", "circumcentre", "midpoint"], 0),
       "Altitudes → ortho (right angle).", ["Medians → centroid; right bisectors → circumcentre."], "orthocentre"),
   ]),
+
+  ...hardFor("2.4"),
 
   wrapUp({
     qas: [

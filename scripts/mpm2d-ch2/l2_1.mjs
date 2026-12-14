@@ -1,6 +1,7 @@
 // MPM2D 2.1 — Midpoint of a Line Segment (self-study format): averaging coordinates, the midpoint formula,
 // missing endpoints, centres of circles and the diagonals of a parallelogram
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "2.1 Midpoint of a Line Segment";
@@ -82,6 +83,8 @@ export const blocks = () => [
     q("midpoint", String.raw`Which point is the midpoint of \((0,0)\) and \((6,-4)\)?`, choice(["(3, −2)", "(6, −4)", "(−3, 2)", "(3, 2)"], 0),
       "Half of each coordinate.", [String.raw`\(\left(\frac62,\frac{-4}{2}\right)\).`], String.raw`\((3,-2)\)`),
   ]),
+
+  ...hardFor("2.1"),
 
   wrapUp({
     qas: [

@@ -1,6 +1,7 @@
 // MPM2D 5.4 — The Discriminant & the Number of Roots (self-study format): D > 0, D = 0, D < 0 (non-real roots),
 // rational vs irrational, connection to the vertex and the x-intercepts, and finding k for a given number of roots
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "5.4 The Discriminant & the Number of Roots";
@@ -88,6 +89,8 @@ export const blocks = () => [
     q("find k", S`Find the positive value of \(k\) for which \(x^2-kx+25=0\) has exactly one root.`, num(10),
       "Set D = 0.", [S`\(k^2-100=0\Rightarrow k=\pm10\).`], S`\(k=10\)`),
   ]),
+
+  ...hardFor("5.4"),
 
   wrapUp({
     qas: [

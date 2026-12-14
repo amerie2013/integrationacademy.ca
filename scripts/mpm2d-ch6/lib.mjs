@@ -17,3 +17,6 @@ export const rt = (adj, opp, l = {}) => {
   const items = _poly([[0, 0], [adj, 0], [adj, opp]], { sides: [l.adj ?? "", l.opp ?? "", l.hyp ?? ""], names: l.names ?? [], rightAt: [1], angles: [...(l.theta ? [[0, l.theta]] : []), ...(l.other ? [[2, l.other]] : [])], fill: l.fill ?? "blue" });
   return items;
 };
+
+/** Hard level (as in MHF4U): 2 worked challenges [title, question, steps[], conclusion, figure?] + 3 checked hard questions. */
+export { hard } from "../mhf4u-ch1/lib.mjs";

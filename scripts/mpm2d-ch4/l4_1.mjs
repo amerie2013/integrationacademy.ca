@@ -2,6 +2,7 @@
 // linear, quadratic and other relations apart, missing table values, finding a from the second difference,
 // collecting data and fitting a curve of best fit
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "4.1 Introducing Quadratic Relations";
@@ -109,6 +110,8 @@ export const blocks = () => [
     q("second difference", String.raw`What is the constant second difference of \(y=-4x^2+x\) for \(x=0,1,2,\ldots\)?`, num(-8),
       "Second difference = 2a.", [String.raw`\(2(-4)=-8\).`], String.raw`\(-8\)`),
   ]),
+
+  ...hardFor("4.1"),
 
   wrapUp({
     qas: [

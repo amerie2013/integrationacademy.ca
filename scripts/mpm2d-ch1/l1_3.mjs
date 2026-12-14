@@ -1,6 +1,7 @@
 // MPM2D 1.3 — Solving by Substitution (self-study format): isolate, substitute, solve, back-substitute,
 // check; choosing the variable; fractions; special cases
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "1.3 Solving by Substitution";
@@ -84,6 +85,8 @@ export const blocks = () => [
     q("special case", String.raw`Substituting \(y=2x+1\) into \(6x-3y=-3\) gives…`, choice(["\\(-3=-3\\): infinitely many solutions", "0 = 4: no solution", "\\(x=1\\): one solution", "\\(x=0\\): one solution"], 0),
       "Substitute and simplify.", [String.raw`\(6x-3(2x+1)=-3\Rightarrow-3=-3\): true always; the lines are the same.`], "infinitely many"),
   ]),
+
+  ...hardFor("1.3"),
 
   wrapUp({
     qas: [

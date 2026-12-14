@@ -1,6 +1,7 @@
 // MPM2D 4.4 — Graphing from Vertex Form (self-study format): the 1-4-9 step pattern scaled by a, symmetry,
 // the y-intercept, zeros from vertex form, and how many zeros a parabola has
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "4.4 Graphing from Vertex Form";
@@ -103,6 +104,8 @@ export const blocks = () => [
     q("zeros", String.raw`Find the smaller zero of \(y=2(x+1)^2-18\).`, num(-4),
       "Isolate the square.", [String.raw`\((x+1)^2=9\Rightarrow x=-1\pm3\).`], String.raw`\(-4\)`),
   ]),
+
+  ...hardFor("4.4"),
 
   wrapUp({
     qas: [

@@ -1,6 +1,7 @@
 // MPM2D 1.4 — Solving by Elimination (self-study format): equivalent systems, adding and subtracting
 // equations, multiplying one or both equations, rearranging first, choosing a method
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "1.4 Solving by Elimination";
@@ -85,6 +86,8 @@ export const blocks = () => [
     q("method", String.raw`Which method is most efficient for \(y=5x-3\) and \(2x+3y=8\)?`, choice(["substitution", "elimination", "graphing", "none works"], 0),
       "Is a variable already isolated?", ["y is already isolated."], "substitution"),
   ]),
+
+  ...hardFor("1.4"),
 
   wrapUp({
     qas: [

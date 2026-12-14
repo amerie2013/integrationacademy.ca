@@ -1,6 +1,7 @@
 // MPM2D 4.5 — Factored Form & the Zeros (self-study format): reading zeros, axis halfway between, vertex by
 // substitution, factoring standard form first, writing equations from zeros and a point, an arch problem
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "4.5 Factored Form & the Zeros";
@@ -104,6 +105,8 @@ export const blocks = () => [
     q("find a", String.raw`A parabola has zeros \(1\) and \(5\) and passes through \((0,10)\). Find \(a\).`, num(2),
       "y = a(x − 1)(x − 5).", [String.raw`\(10=a(-1)(-5)=5a\).`], String.raw`\(a=2\)`),
   ]),
+
+  ...hardFor("4.5"),
 
   wrapUp({
     qas: [

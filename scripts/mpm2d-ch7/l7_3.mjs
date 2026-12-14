@@ -1,10 +1,25 @@
 // MPM2D 7.3 — Choosing the Right Law (self-study format): right triangle vs sine law vs cosine law from the given
 // parts (AAS/ASA, SAS, SSS, SSA in acute triangles), and solving a whole triangle with both laws
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, fig, atri, rt } from "./lib.mjs";
+import { routine, routineBox, triSAS, triSSS, hintSideCos, hintAngleCos, hintSideSine, hintAngleSine } from "./routine.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "7.3 Choosing the Right Law";
 
 const S = String.raw;
+const RT = routine("html");
+const e1 = RT.sideSine({ x: "a", X: "A", ax: 72, k: "c", K: "C", ak: 46, vk: 10 });
+const e2a = RT.sideCos({ x: "a", X: "A", ax: 55, s1: "b", v1: 9, s2: "c", v2: 12 });
+const e2B = RT.angleSine({ X: "B", x: "b", vx: 9, K: "A", k: "a", ak: 55, vk: e2a.v });
+const e2C = RT.third({ X: "C", a1: 55, a2: e2B.v, dp: 1 });
+const e3 = RT.angleCos({ X: "C", x: "c", vx: 8, s1: "a", v1: 6, s2: "b", v2: 7 });
+const e5B = RT.angleSine({ X: "B", x: "b", vx: 10, K: "A", k: "a", ak: 64, vk: 12 });
+const e5C = RT.third({ X: "C", a1: 64, a2: e5B.v, dp: 1 });
+const p2 = RT.sideCos({ x: "a", X: "A", ax: 48, s1: "b", v1: 7, s2: "c", v2: 9 });
+const p3 = RT.angleCos({ X: "A", x: "a", vx: 11, s1: "b", v1: 12, s2: "c", v2: 13 });
+const p4 = RT.sideSine({ x: "b", X: "B", ax: 60, k: "a", K: "A", ak: 40, vk: 8 });
+const p5 = RT.angleSine({ X: "B", x: "b", vx: 12, K: "A", k: "a", ak: 70, vk: 15 });
+const T2 = triSAS(9, 12, 55), T3 = triSSS(6, 7, 8);
 export const blocks = () => [
   intro({
     icon: "🧭",
@@ -46,6 +61,8 @@ export const blocks = () => [
   widget("lawChooser", { init: "aas" }),
 
   section("📌 Finishing a triangle", S`
+  <p>Whichever law you choose, the steps are the same every time:</p>
+  ${routineBox("both")}
   ${watchOut([
     "A triangle with a right angle doesn't need either law.",
     "SAS means the angle is between the two sides; if it isn't, the case is SSA.",
@@ -56,36 +73,41 @@ export const blocks = () => [
 
   examples([
     ["Two angles and a side", S`In acute \(\triangle ABC\), \(\angle A=72^\circ\), \(\angle C=46^\circ\) and \(c=10\). Which law? Find \(a\).`,
-      [S`\(c\) and \(\angle C\) are a side–angle pair: sine law.`, S`\(a=\frac{10\sin72^\circ}{\sin46^\circ}\approx13.22\).`],
-      S`sine law; \(a\approx13.2\)`],
+      [S`\(c\) and \(\angle C\) are a known side–angle pair: sine law.`, ...e1.steps],
+      S`sine law; \(a\approx${e1.v.toFixed(1)}\)`,
+      fig({ w: 320, items: atri(72, 62, 10, { c: "c = 10", a: "a = ?", A: "72°", C: "46°" }) })],
     ["Two sides and the included angle", S`In acute \(\triangle ABC\), \(b=9\), \(c=12\) and \(\angle A=55^\circ\). Solve the triangle.`,
-      [S`SAS → cosine law: \(a^2=81+144-216\cos55^\circ\approx101.11\), \(a\approx10.06\).`, S`Now \(a\) and \(\angle A\) are a pair: \(\sin B=\frac{9\sin55^\circ}{10.06}\), \(\angle B\approx47.2^\circ\).`, S`\(\angle C\approx180^\circ-55^\circ-47.2^\circ=77.8^\circ\).`],
-      S`\(a\approx10.1\), \(\angle B\approx47.2^\circ\), \(\angle C\approx77.8^\circ\)`,
-      fig({ w: 320, items: atri(55, 47.2, 12, { b: "9", c: "12", a: "a", A: "55°" }) })],
+      [S`SAS — no known pair: cosine law first.`, ...e2a.steps, S`Now \(a\) and \(\angle A\) are a pair: the sine law for \(\angle B\) (opposite the shorter side \(b\)).`, ...e2B.steps, ...e2C.steps],
+      S`\(a\approx${e2a.v.toFixed(1)}\), \(\angle B\approx${e2B.v}^\circ\), \(\angle C\approx${e2C.v}^\circ\)`,
+      fig({ w: 320, items: atri(55, T2.B, 12, { b: "b = 9", c: "c = 12", a: "a = ?", A: "55°" }) })],
     ["Three sides", S`A triangle has sides \(6\), \(7\) and \(8\). Which law? Find its largest angle.`,
-      [S`SSS → cosine law, largest angle opposite \(8\).`, S`\(\cos\theta=\frac{36+49-64}{2(6)(7)}=\frac{21}{84}=0.25\), \(\theta\approx75.5^\circ\).`],
-      S`cosine law; about \(75.5^\circ\)`],
+      [S`SSS — no known angle: cosine law. Label \(c=8\) (longest), \(a=6\), \(b=7\); the largest angle is \(\angle C\).`, ...e3.steps],
+      S`cosine law; about \(${e3.v}^\circ\)`,
+      fig({ w: 320, items: atri(T3.A, T3.B, 8, { a: "6", b: "7", c: "8", C: "?" }) })],
     ["A right triangle", S`A right triangle has hypotenuse \(10\) and an acute angle of \(35^\circ\). Find the side opposite that angle.`,
-      [S`A right angle: no law needed.`, S`\(x=10\sin35^\circ\approx5.74\).`],
+      [S`A right angle: no law needed — use a primary ratio.`, S`The unknown first: \(\sin35^\circ=\dfrac{x}{10}\).`, S`Move \(10\) to the other side: \(x=10\sin35^\circ\approx5.74\).`],
       S`about \(5.7\)`,
       fig({ w: 300, items: rt(10 * Math.cos((35 * Math.PI) / 180), 10 * Math.sin((35 * Math.PI) / 180), { hyp: "10", opp: "x", theta: "35°" }) })],
     ["Two sides and an opposite angle", S`In acute \(\triangle ABC\), \(a=12\), \(\angle A=64^\circ\) and \(b=10\). Find \(\angle B\) and \(\angle C\).`,
-      [S`\(a\) and \(\angle A\) are a pair: sine law.`, S`\(\sin B=\frac{10\sin64^\circ}{12}\approx0.749\), \(\angle B\approx48.5^\circ\).`, S`\(\angle C\approx67.5^\circ\).`],
-      S`\(\angle B\approx48.5^\circ\), \(\angle C\approx67.5^\circ\)`],
+      [S`\(a\) and \(\angle A\) are a known pair: sine law.`, ...e5B.steps, ...e5C.steps],
+      S`\(\angle B\approx${e5B.v}^\circ\), \(\angle C\approx${e5C.v}^\circ\)`,
+      fig({ w: 320, items: atri(64, e5B.v, 12 * Math.sin((e5C.v * Math.PI) / 180) / Math.sin((64 * Math.PI) / 180), { a: "a = 12", b: "b = 10", A: "64°", B: "?" }) })],
   ]),
 
   practice([
     q("which law", "You know all three sides of a triangle and want an angle. Which tool?", choice(["the cosine law", "the sine law", "SOH CAH TOA", "the Pythagorean theorem"], 0),
       "No side–angle pair.", ["SSS → cosine law."], "cosine law"),
     q("SAS", S`In acute \(\triangle ABC\), \(b=7\), \(c=9\) and \(\angle A=48^\circ\). Find \(a\) to one decimal place.`, num(6.8, 0.06),
-      "Cosine law.", [S`\(a^2=49+81-126\cos48^\circ\approx45.69\).`], S`\(6.8\)`),
+      "SAS → cosine law. " + hintSideCos("a", "A", "b", "c"), p2.steps, S`\(6.8\)`),
     q("SSS", S`A triangle has sides \(11\), \(12\) and \(13\). Find its smallest angle to one decimal place.`, num(52.0, 0.06),
-      "Opposite the side 11.", [S`\(\cos\theta=\frac{144+169-121}{2(12)(13)}=\frac{192}{312}\).`], S`\(52.0^\circ\)`),
+      "Opposite the side 11. " + hintAngleCos("A", "a", "b", "c"), p3.steps, S`\(52.0^\circ\)`),
     q("AAS", S`In acute \(\triangle ABC\), \(\angle A=40^\circ\), \(\angle B=60^\circ\) and \(a=8\). Find \(b\) to one decimal place.`, num(10.8, 0.06),
-      "Sine law.", [S`\(b=\frac{8\sin60^\circ}{\sin40^\circ}\approx10.78\).`], S`\(10.8\)`),
+      "Sine law. " + hintSideSine("b", "B", "a", "A"), p4.steps, S`\(10.8\)`),
     q("SSA", S`In acute \(\triangle ABC\), \(a=15\), \(\angle A=70^\circ\) and \(b=12\). Find \(\angle B\) to one decimal place.`, num(48.7, 0.06),
-      "sin B = 12 sin 70° ÷ 15.", [S`\(\sin B\approx0.752\).`], S`\(48.7^\circ\)`),
+      "Sine law. " + hintAngleSine("B", "b", "A", "a"), p5.steps, S`\(48.7^\circ\)`),
   ]),
+
+  ...hardFor("7.3"),
 
   wrapUp({
     qas: [

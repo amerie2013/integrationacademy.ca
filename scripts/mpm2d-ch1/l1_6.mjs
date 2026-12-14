@@ -1,6 +1,7 @@
 // MPM2D 1.6 — Number of Solutions (self-study format): one, none or infinitely many; slopes and intercepts;
 // coefficient ratios; consistent/inconsistent; finding parameter values
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "1.6 Number of Solutions";
@@ -84,6 +85,8 @@ export const blocks = () => [
     q("vocabulary", "A system whose lines are parallel and distinct is called…", choice(["inconsistent", "consistent and dependent", "consistent and independent", "equivalent"], 0),
       "It has no solution.", ["No solution: inconsistent."], "inconsistent"),
   ]),
+
+  ...hardFor("1.6"),
 
   wrapUp({
     qas: [

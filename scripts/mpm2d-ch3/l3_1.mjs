@@ -1,6 +1,7 @@
 // MPM2D 3.1 — Expanding & Multiplying Polynomials (self-study format): the distributive property, the area
 // model for binomials, squares of binomials, sum × difference, simplifying multi-step expressions
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, expr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "3.1 Expanding & Multiplying Polynomials";
@@ -91,6 +92,8 @@ export const blocks = () => [
     q("area", String.raw`A rectangle is \(2x+1\) long and \(x+3\) wide. Write its area as a simplified polynomial.`, expr("2x^2+7x+3"),
       "Area = length × width.", [String.raw`\(2x^2+6x+x+3\).`], String.raw`\(2x^2+7x+3\)`),
   ]),
+
+  ...hardFor("3.1"),
 
   wrapUp({
     qas: [

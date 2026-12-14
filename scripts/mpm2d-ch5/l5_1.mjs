@@ -1,6 +1,7 @@
 // MPM2D 5.1 — Solving Quadratic Equations by Factoring (self-study format): zero product property, standard
 // form first, common factors, a ≠ 1, never dividing by x, and an area problem with a rejected root
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, roots } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "5.1 Solving Quadratic Equations by Factoring";
@@ -81,6 +82,8 @@ export const blocks = () => [
     q("difference of squares", String.raw`Solve \(9x^2-16=0\).`, roots(4 / 3, -4 / 3),
       "a² − b² = (a − b)(a + b).", [String.raw`\((3x-4)(3x+4)=0\).`], String.raw`\(x=\pm\tfrac43\)`),
   ]),
+
+  ...hardFor("5.1"),
 
   wrapUp({
     qas: [

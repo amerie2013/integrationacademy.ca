@@ -1,5 +1,6 @@
 // MPM2D 5.7 — Chapter 5 Review (NEW lesson, placed after 5.6)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, roots, rootsT } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "5.7 Chapter 5 Review";
@@ -102,6 +103,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("formulaLab", { init: [1, 2, -4] }),
+
+  ...hardFor("5.7"),
 
   wrapUp({
     qas: [

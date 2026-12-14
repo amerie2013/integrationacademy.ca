@@ -1,6 +1,7 @@
 // MPM2D 1.2 — Solving Linear Systems by Graphing (self-study format): what a solution is, checking a point,
 // graphing both lines, reading and verifying the intersection, comparing plans, limits of graphing
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "1.2 Solving Linear Systems by Graphing";
@@ -86,6 +87,8 @@ export const blocks = () => [
     q("compare", String.raw`Plan A: \(C=20+0.5m\). Plan B: \(C=35+0.2m\). For how many minutes \(m\) are they equal?`, num(50),
       "Set them equal.", [String.raw`\(0.3m=15\Rightarrow m=50\).`], String.raw`\(50\) min`),
   ]),
+
+  ...hardFor("1.2"),
 
   wrapUp({
     qas: [

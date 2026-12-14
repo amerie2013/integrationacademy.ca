@@ -1,6 +1,7 @@
 // MPM2D 1.1 — Review of Linear Relations (self-study format): slope, the three forms of a line,
 // graphing from intercepts, writing equations, solving linear equations (including fractions)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "1.1 Review of Linear Relations";
@@ -89,6 +90,8 @@ export const blocks = () => [
     q("solve", String.raw`Solve \(\dfrac{2x}{3}-\dfrac{x+4}{2}=1\).`, num(18),
       "Multiply every term by 6.", [String.raw`\(4x-3(x+4)=6\Rightarrow x-12=6\Rightarrow x=18\).`], String.raw`\(x=18\)`),
   ]),
+
+  ...hardFor("1.1"),
 
   wrapUp({
     qas: [

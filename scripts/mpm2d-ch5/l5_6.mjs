@@ -1,6 +1,7 @@
 // MPM2D 5.6 — Linear–Quadratic Systems (enrichment: beyond the MPM2D expectations, extends 1.x linear systems
 // and 5.4): solving by substitution, two/one/no intersections, tangent lines, finding k, and an applied problem
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice, roots } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "5.6 Linear–Quadratic Systems";
@@ -80,6 +81,8 @@ export const blocks = () => [
     q("tangent k", S`For what value of \(k\) is \(y=4x+k\) tangent to \(y=x^2\)?`, num(-4),
       "x² − 4x − k = 0 needs D = 0.", [S`\(16+4k=0\).`], S`\(k=-4\)`),
   ]),
+
+  ...hardFor("5.6"),
 
   wrapUp({
     qas: [

@@ -1,6 +1,7 @@
 // MPM2D 6.6 — Solving Right Triangles & Applications (self-study format): solving a whole triangle, from two legs,
 // angles of elevation and depression, and a two-triangle problem
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, fig, rt } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "6.6 Solving Right Triangles & Applications";
 
@@ -81,6 +82,8 @@ export const blocks = () => [
     q("guy wire", S`A \(12\) m guy wire is attached \(9\) m up a pole. What angle does it make with the ground, to one decimal place (degrees)?`, num(48.6, 0.06),
       "sin θ = 9/12.", [S`\(\theta=\sin^{-1}0.75\approx48.59^\circ\).`], S`\(48.6^\circ\)`),
   ]),
+
+  ...hardFor("6.6"),
 
   wrapUp({
     qas: [

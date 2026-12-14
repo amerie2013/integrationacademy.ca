@@ -1,6 +1,7 @@
 // MPM2D 3.3 — Factoring Simple Trinomials (x² + bx + c) (self-study format): sum and product, sign patterns,
 // common factor first, trinomials that do not factor, factors and the zeros of the graph
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, choice, fexpr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "3.3 Factoring Simple Trinomials (x² + bx + c)";
@@ -84,6 +85,8 @@ export const blocks = () => [
     q("does it factor?", "Which trinomial does NOT factor over the integers?", choice(["x² + 4x + 6", "x² + 5x + 6", "x² − 5x + 6", "x² + x − 6"], 0),
       "Look for a pair with product 6 and the right sum.", ["Pairs of 6 sum to 5, 7, −5, −7 — never 4."], "x² + 4x + 6"),
   ]),
+
+  ...hardFor("3.3"),
 
   wrapUp({
     qas: [

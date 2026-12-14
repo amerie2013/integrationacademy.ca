@@ -1,5 +1,6 @@
 // MPM2D 1.7 — Chapter 1 Review (NEW lesson, placed after 1.6)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "1.7 Chapter 1 Review";
 export const NEW = { id: "2d1e7c1a-0a17-4d1e-9c17-d1a9f0000107", position: 6 };
@@ -98,6 +99,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("eliminationLab"),
+
+  ...hardFor("1.7"),
 
   wrapUp({
     qas: [

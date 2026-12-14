@@ -25,3 +25,6 @@ export const atri = (A, B, c, l = {}) => {
   const angles = [...(l.A ? [[0, l.A]] : []), ...(l.B ? [[1, l.B]] : []), ...(l.C ? [[2, l.C]] : [])];
   return _poly(pts, { sides: [l.c ?? "", l.a ?? "", l.b ?? ""], names: l.names ?? ["A", "B", "C"], angles, fill: l.fill ?? "blue", color: l.color ?? "blue" });
 };
+
+/** Hard level (as in MHF4U): 2 worked challenges [title, question, steps[], conclusion, figure?] + 3 checked hard questions. */
+export { hard } from "../mhf4u-ch1/lib.mjs";

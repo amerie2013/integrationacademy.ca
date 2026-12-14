@@ -2,6 +2,7 @@
 // the shortest distance from a point to a line (perpendicular → intersection → length), equidistant points,
 // chords of a circle
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "2.6 Problems Involving Lines & Line Segments";
@@ -87,6 +88,8 @@ export const blocks = () => [
     q("chord", String.raw`The line \(y=6\) cuts \(x^2+y^2=100\). How long is the chord?`, num(16),
       "Substitute y = 6.", [String.raw`\(x^2=64\Rightarrow x=\pm8\); length \(16\).`], String.raw`\(16\)`),
   ]),
+
+  ...hardFor("2.6"),
 
   wrapUp({
     qas: [

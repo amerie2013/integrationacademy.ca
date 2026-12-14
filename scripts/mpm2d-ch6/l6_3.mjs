@@ -1,6 +1,7 @@
 // MPM2D 6.3 — The Primary Trigonometric Ratios (self-study format): defining sin, cos, tan through similar right
 // triangles, labelling opposite/adjacent/hypotenuse from an angle, exact ratios, calculator values
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, fig, rt } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "6.3 The Primary Trigonometric Ratios";
 
@@ -87,6 +88,8 @@ export const blocks = () => [
     q("which ratio", S`Which ratio is \(\dfrac{\text{opposite}}{\text{adjacent}}\)?`, choice(["tangent", "sine", "cosine", "hypotenuse"], 0),
       "TOA.", ["tan = opposite ÷ adjacent."], "tangent"),
   ]),
+
+  ...hardFor("6.3"),
 
   wrapUp({
     qas: [

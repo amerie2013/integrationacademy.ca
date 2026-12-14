@@ -1,6 +1,7 @@
 // MPM2D 3.5 — Special Products (self-study format): difference of squares, perfect-square trinomials,
 // common factor first, recognizing the patterns, mental-math applications
 import { plane } from "../mth1w-ch4/figs4.mjs";
+import { hardFor } from "./hard.mjs";
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, choice, fexpr } from "./lib.mjs";
 
 export const TITLE = "3.5 Special Products";
@@ -82,6 +83,8 @@ export const blocks = () => [
     q("pattern", "Which expression does NOT factor over the integers?", choice(["x² + 9", "x² − 9", "x² + 6x + 9", "x² − 6x + 9"], 0),
       "Look for the sum of squares.", ["x² + 9 is a sum of squares."], "x² + 9"),
   ]),
+
+  ...hardFor("3.5"),
 
   wrapUp({
     qas: [

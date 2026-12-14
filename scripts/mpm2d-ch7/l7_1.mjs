@@ -1,10 +1,31 @@
 // MPM2D 7.1 — The Sine Law (self-study format): development from an altitude, AAS and ASA (find a side),
 // finding an angle in an acute triangle, solving a triangle, and a surveying problem
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, fig, atri } from "./lib.mjs";
+import { routine, hintSideSine, hintAngleSine, sinD } from "./routine.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "7.1 The Sine Law";
 
 const S = String.raw;
+const RT = routine("html");
+// worked examples, all in the same routine
+const e1 = RT.sideSine({ x: "b", X: "B", ax: 67, k: "a", K: "A", ak: 48, vk: 12 });
+const e2C = RT.third({ X: "C", a1: 52, a2: 71 });
+const e2a = RT.sideSine({ x: "a", X: "A", ax: 52, k: "c", K: "C", ak: 57, vk: 15 });
+const e2b = RT.sideSine({ x: "b", X: "B", ax: 71, k: "c", K: "C", ak: 57, vk: 15 });
+const e3A = RT.angleSine({ X: "A", x: "a", vx: 9, K: "B", k: "b", ak: 72, vk: 11 });
+const e3C = RT.third({ X: "C", a1: 72, a2: e3A.v, dp: 1 });
+const e4R = RT.third({ X: "R", a1: 55, a2: 60 });
+const e4q = RT.sideSine({ x: "q", X: "Q", ax: 60, k: "p", K: "P", ak: 55, vk: 20 });
+const e4r = RT.sideSine({ x: "r", X: "R", ax: 65, k: "p", K: "P", ak: 55, vk: 20 });
+const e5C = RT.third({ X: "C", a1: 62, a2: 54 });
+const e5 = RT.sideSine({ x: "AC", X: "B", ax: 54, k: "AB", K: "C", ak: 64, vk: 200 });
+// practice
+const p1 = RT.sideSine({ x: "b", X: "B", ax: 75, k: "a", K: "A", ak: 40, vk: 10 });
+const p2 = RT.sideSine({ x: "b", X: "B", ax: 50, k: "a", K: "A", ak: 70, vk: 14 });
+const p3 = RT.angleSine({ X: "A", x: "a", vx: 8, K: "B", k: "b", ak: 80, vk: 10 });
+const p4C = RT.third({ X: "C", a1: 50, a2: 62 });
+const p4 = RT.sideSine({ x: "a", X: "A", ax: 50, k: "c", K: "C", ak: 68, vk: 20 });
 export const blocks = () => [
   intro({
     icon: "📐",
@@ -44,53 +65,74 @@ export const blocks = () => [
 
   widget("sineDerive", { init: [55, 65, 8] }),
 
-  section("📌 Using it", S`
+  section("📌 The routine — the same steps every time", S`
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:10px 0;">
+    <div style="border:2px solid #1e40af;border-radius:8px;padding:10px 14px;background:#eff6ff;"><strong>To find a SIDE</strong> (e.g. \(b\))
+      <ol style="margin:6px 0 0 18px;line-height:1.9">
+        <li>Write the law with the unknown side first: \(\dfrac{b}{\sin B}=\dfrac{a}{\sin A}\)</li>
+        <li>Substitute the numbers.</li>
+        <li>Move the left denominator \(\sin B\) to the right numerator: \(b=\dfrac{a\sin B}{\sin A}\)</li>
+        <li>Calculate.</li>
+      </ol></div>
+    <div style="border:2px solid #be123c;border-radius:8px;padding:10px 14px;background:#fff1f2;"><strong>To find an ANGLE</strong> (e.g. \(\angle A\))
+      <ol style="margin:6px 0 0 18px;line-height:1.9">
+        <li>Write the law with the unknown angle first: \(\dfrac{\sin A}{a}=\dfrac{\sin B}{b}\)</li>
+        <li>Substitute the numbers.</li>
+        <li>Move the left denominator \(a\) to the right numerator: \(\sin A=\dfrac{a\sin B}{b}\)</li>
+        <li>Calculate \(\sin A\), then \(\angle A=\sin^{-1}(\dots)\).</li>
+      </ol></div>
+  </div>
   ${watchOut([
     "Each side is paired with the angle opposite it — a with A, b with B.",
     "Find the third angle first when two angles are known: they add to 180°.",
-    "To find an angle, solve for sin A, then use sin⁻¹.",
+    "The pair on the right must be a side and its opposite angle that are BOTH known.",
     "Keep the calculator in degree mode and round only at the end.",
     "Check: the largest side is opposite the largest angle.",
   ])}`),
 
   examples([
     ["Find a side (AAS)", S`In acute \(\triangle ABC\), \(\angle A=48^\circ\), \(\angle B=67^\circ\) and \(a=12\). Find \(b\).`,
-      [S`\(b\) is opposite \(\angle B\): \(\frac b{\sin67^\circ}=\frac{12}{\sin48^\circ}\).`, S`\(b=\frac{12\sin67^\circ}{\sin48^\circ}\approx14.86\).`],
-      S`\(b\approx14.9\)`,
-      fig({ w: 320, items: atri(48, 67, 14.63, { a: "12", b: "b", A: "48°", B: "67°" }) })],
+      e1.steps,
+      S`\(b\approx${e1.v.toFixed(1)}\)`,
+      fig({ w: 320, items: atri(48, 67, 12 * sinD(65) / sinD(48), { a: "a = 12", b: "b = ?", A: "48°", B: "67°" }) })],
     ["Third angle first (ASA)", S`In acute \(\triangle ABC\), \(\angle A=52^\circ\), \(\angle B=71^\circ\) and \(c=15\). Find \(a\) and \(b\).`,
-      [S`\(\angle C=180^\circ-52^\circ-71^\circ=57^\circ\).`, S`\(a=\frac{15\sin52^\circ}{\sin57^\circ}\approx14.09\); \(b=\frac{15\sin71^\circ}{\sin57^\circ}\approx16.91\).`],
-      S`\(a\approx14.1\), \(b\approx16.9\)`],
+      [...e2C.steps, S`<em>Find \(a\).</em>`, ...e2a.steps, S`<em>Find \(b\).</em>`, ...e2b.steps],
+      S`\(a\approx${e2a.v.toFixed(1)}\), \(b\approx${e2b.v.toFixed(1)}\)`,
+      fig({ w: 320, items: atri(52, 71, 15, { c: "c = 15", a: "a = ?", b: "b = ?", A: "52°", B: "71°", C: "57°" }) })],
     ["Find an angle", S`In acute \(\triangle ABC\), \(a=9\), \(b=11\) and \(\angle B=72^\circ\). Find \(\angle A\) and \(\angle C\).`,
-      [S`\(\frac{\sin A}9=\frac{\sin72^\circ}{11}\Rightarrow\sin A=\frac{9\sin72^\circ}{11}\approx0.778\).`, S`\(\angle A\approx51.1^\circ\); \(\angle C\approx180^\circ-72^\circ-51.1^\circ=56.9^\circ\).`],
-      S`\(\angle A\approx51.1^\circ\), \(\angle C\approx56.9^\circ\)`],
+      [...e3A.steps, ...e3C.steps],
+      S`\(\angle A\approx${e3A.v.toFixed(1)}^\circ\), \(\angle C\approx${e3C.v.toFixed(1)}^\circ\)`,
+      fig({ w: 320, items: atri(e3A.v, 72, 11 * sinD(e3C.v) / sinD(72), { a: "a = 9", b: "b = 11", A: "?", B: "72°" }) })],
     ["Solve a triangle", S`In acute \(\triangle PQR\), \(\angle P=55^\circ\), \(\angle Q=60^\circ\) and \(p=20\). Solve the triangle.`,
-      [S`\(\angle R=65^\circ\).`, S`\(q=\frac{20\sin60^\circ}{\sin55^\circ}\approx21.1\); \(r=\frac{20\sin65^\circ}{\sin55^\circ}\approx22.1\).`, S`Check: the longest side \(r\) is opposite the largest angle \(R\) ✓.`],
-      S`\(\angle R=65^\circ\), \(q\approx21.1\), \(r\approx22.1\)`],
+      [...e4R.steps, S`<em>Find \(q\).</em>`, ...e4q.steps, S`<em>Find \(r\).</em>`, ...e4r.steps, S`Check: the longest side \(r\) is opposite the largest angle \(\angle R\) ✓.`],
+      S`\(\angle R=65^\circ\), \(q\approx${e4q.v.toFixed(1)}\), \(r\approx${e4r.v.toFixed(1)}\)`,
+      fig({ w: 320, items: atri(55, 60, e4r.v, { names: ["P", "Q", "R"], a: "p = 20", b: "q = ?", c: "r = ?", A: "55°", B: "60°" }) })],
     ["Across a river", S`Points \(A\) and \(B\) are \(200\) m apart on one bank. A tree \(C\) on the far bank makes \(\angle CAB=62^\circ\) and \(\angle CBA=54^\circ\). How far is the tree from \(A\)?`,
-      [S`\(\angle C=180^\circ-62^\circ-54^\circ=64^\circ\).`, S`\(AC\) is opposite \(\angle B\): \(AC=\frac{200\sin54^\circ}{\sin64^\circ}\approx180.0\).`],
-      S`about \(180\) m`,
-      fig({ w: 360, items: atri(62, 54, 200, { c: "200 m", b: "?", A: "62°", B: "54°", names: ["A", "B", "C (tree)"], fill: "green", color: "green" }) })],
+      [...e5C.steps, S`\(AC\) is opposite \(\angle B\); \(AB=200\) is opposite \(\angle C\).`, ...e5.steps],
+      S`about \(${e5.v.toFixed(0)}\) m`,
+      fig({ w: 360, items: atri(62, 54, 200, { c: "200 m", b: "AC = ?", A: "62°", B: "54°", names: ["A", "B", "C (tree)"], fill: "green", color: "green" }) })],
   ]),
 
   practice([
     q("side", S`In acute \(\triangle ABC\), \(\angle A=40^\circ\), \(\angle B=75^\circ\) and \(a=10\). Find \(b\) to one decimal place.`, num(15.0, 0.06),
-      "b/sin 75° = 10/sin 40°.", [S`\(b=\frac{10\sin75^\circ}{\sin40^\circ}\approx15.03\).`], S`\(15.0\)`),
+      hintSideSine("b", "B", "a", "A"), p1.steps, S`\(15.0\)`),
     q("side", S`In acute \(\triangle ABC\), \(a=14\), \(\angle A=70^\circ\) and \(\angle B=50^\circ\). Find \(b\) to one decimal place.`, num(11.4, 0.06),
-      "Pair b with B.", [S`\(b=\frac{14\sin50^\circ}{\sin70^\circ}\approx11.41\).`], S`\(11.4\)`),
+      hintSideSine("b", "B", "a", "A"), p2.steps, S`\(11.4\)`),
     q("angle", S`In acute \(\triangle ABC\), \(a=8\), \(b=10\) and \(\angle B=80^\circ\). Find \(\angle A\) to one decimal place.`, num(52.0, 0.06),
-      "sin A = 8 sin 80° ÷ 10.", [S`\(\sin A\approx0.788\Rightarrow A\approx52.0^\circ\).`], S`\(52.0^\circ\)`),
+      hintAngleSine("A", "a", "B", "b"), p3.steps, S`\(52.0^\circ\)`),
     q("ASA", S`In acute \(\triangle ABC\), \(\angle A=50^\circ\), \(\angle B=62^\circ\) and \(c=20\). Find \(a\) to one decimal place.`, num(16.5, 0.06),
-      "Find ∠C first.", [S`\(\angle C=68^\circ\).`, S`\(a=\frac{20\sin50^\circ}{\sin68^\circ}\approx16.52\).`], S`\(16.5\)`),
+      "Find ∠C first, then start with a/sin A = c/sin C.", [...p4C.steps, ...p4.steps], S`\(16.5\)`),
     q("ratio", S`In a triangle, \(a=12\) and \(\angle A=40^\circ\). Find the common ratio \(\frac a{\sin A}\) to one decimal place.`, num(18.7, 0.06),
-      "12 ÷ sin 40°.", [S`\(\frac{12}{0.6428}\approx18.67\).`], S`\(18.7\)`),
+      "Substitute a = 12 and A = 40°.", [S`\(\dfrac{a}{\sin A}=\dfrac{12}{\sin40^\circ}\).`, S`Calculate: \(\dfrac{12}{0.6428}\approx18.67\).`], S`\(18.7\)`),
   ]),
+
+  ...hardFor("7.1"),
 
   wrapUp({
     qas: [
       ["Where does the sine law come from?", "An altitude splits the triangle into two right triangles. The altitude equals b sin A and also a sin B; setting them equal gives a/sin A = b/sin B."],
       ["When can I use the sine law?", "When you know one side and the angle opposite it, plus one more side or angle — for example AAS, ASA (after finding the third angle), or two sides with an angle opposite one of them."],
-      ["Which form should I use?", "Put the unknown in the numerator: a/sin A = b/sin B to find a side, sin A/a = sin B/b to find an angle."],
+      ["Which form should I use?", "Always write the unknown first: b/sin B = a/sin A to find side b, sin A/a = sin B/b to find angle A. Then move the left denominator to the right numerator."],
       ["Does it work in right triangles?", "Yes — with C = 90°, sin C = 1 and c/sin C = c, so a/sin A = c gives sin A = a/c, the usual ratio."],
       ["How do I check an answer?", "The angles must add to 180°, and the order of the sides must match the order of their opposite angles."],
     ],

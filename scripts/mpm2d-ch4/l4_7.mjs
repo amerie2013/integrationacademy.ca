@@ -1,6 +1,7 @@
 // MPM2D 4.7 — Comparing y = x² and y = 2ˣ (NEW lesson): quadratic vs exponential tables and graphs, the meaning
 // of zero and negative exponents, evaluating powers, exponent laws with negative results, growth in context
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "4.7 Comparing y = x² and y = 2ˣ";
@@ -106,6 +107,8 @@ export const blocks = () => [
     q("exponent laws", String.raw`Evaluate \(5^3\times5^{-5}\) as a decimal.`, num(0.04),
       "Add the exponents.", [String.raw`\(5^{-2}=\frac{1}{25}=0.04\).`], String.raw`\(0.04\)`),
   ]),
+
+  ...hardFor("4.7"),
 
   wrapUp({
     qas: [

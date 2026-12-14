@@ -1,6 +1,7 @@
 // MPM2D 6.1 — Congruence & Similar Triangles (self-study format): congruent vs similar, conditions (SSS, SAS, ASA;
 // AA, SSS~, SAS~), scale factor, missing sides, and nested triangles with a parallel side
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, fig, polygon } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "6.1 Congruence & Similar Triangles";
 
@@ -89,6 +90,8 @@ export const blocks = () => [
     q("nested", S`\(DE\parallel BC\) in \(\triangle ABC\) with \(D\) on \(AB\). \(AD=3\), \(AB=9\) and \(DE=4\). Find \(BC\).`, num(12),
       "△ADE ∼ △ABC.", [S`\(k=\frac93=3\); \(BC=3\times4\).`], S`\(12\)`),
   ]),
+
+  ...hardFor("6.1"),
 
   wrapUp({
     qas: [

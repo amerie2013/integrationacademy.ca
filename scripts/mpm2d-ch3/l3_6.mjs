@@ -1,5 +1,6 @@
 // MPM2D 3.6 — Chapter 3 Review (NEW lesson, placed after 3.5)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, choice, expr, fexpr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "3.6 Chapter 3 Review";
 export const NEW = { id: "2d1e7c1a-0a17-4d1e-9c17-d1a9f0000306", position: 19 };
@@ -97,6 +98,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("decompositionLab", { init: [4, 4, -15] }),
+
+  ...hardFor("3.6"),
 
   wrapUp({
     qas: [

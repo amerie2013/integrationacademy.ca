@@ -1,6 +1,7 @@
 // MPM2D 2.3 — Equation of a Circle (centre at the origin) (self-study format): deriving x² + y² = r²,
 // radius from the equation or a point, on/inside/outside, points with a given x, a context problem
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "2.3 Equation of a Circle (centre at the origin)";
@@ -83,6 +84,8 @@ export const blocks = () => [
     q("points", String.raw`Find the positive \(y\)-value of the point on \(x^2+y^2=65\) with \(x=4\).`, num(7),
       "Substitute x = 4.", [String.raw`\(16+y^2=65\Rightarrow y^2=49\).`], String.raw`\(7\)`),
   ]),
+
+  ...hardFor("2.3"),
 
   wrapUp({
     qas: [

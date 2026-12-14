@@ -1,6 +1,7 @@
 // MPM2D 4.6 — Standard Form & Converting Between Forms (self-study format): expanding vertex and factored form,
 // completing the square (no fractions), partial factoring for sketching, choosing the best form
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "4.6 Standard Form & Converting Between Forms";
@@ -108,6 +109,8 @@ export const blocks = () => [
     q("best form", "Which form shows the zeros of a parabola directly?", choice(["factored form", "vertex form", "standard form", "none of them"], 0),
       "Which form has brackets equal to zero?", [String.raw`\(y=a(x-r)(x-s)\).`], "factored form"),
   ]),
+
+  ...hardFor("4.6"),
 
   wrapUp({
     qas: [

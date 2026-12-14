@@ -1,34 +1,50 @@
 // MPM2D Worksheet 7.2 — The Cosine Law (teacher edition)
 import { atriT, sceneT, polygon } from "./figT.mjs";
+import { routine, triSAS, triSSS, sinD, cosD, fx } from "../routine.mjs";
+const RT = routine("tex");
+const R_ = String.raw;
+
 
 const r = Math.PI / 180;
 // triangle from SAS: sides b (AC) and c (AB) with angle A between them
 const sas = (b, c, A, l = {}) => { const C = [b * Math.cos(A * r), b * Math.sin(A * r)]; return sceneT(polygon([[0, 0], [c, 0], C], { sides: [l.c ?? "", l.a ?? "", l.b ?? ""], names: l.names ?? ["A", "B", "C"], angles: l.A ? [[0, l.A]] : [] }), l.width ?? 5.5, 340); };
 const sss = (a, b, c, l = {}) => { const A = Math.acos((b * b + c * c - a * a) / (2 * b * c)) / r; return sas(b, c, A, { a: l.a ?? String(a), b: l.b ?? String(b), c: l.c ?? String(c), A: l.A, names: l.names }); };
 
+const y1 = RT.sideCos({ x: "a", X: "A", ax: 52, s1: "b", v1: 8, s2: "c", v2: 9 });
+const y2 = RT.sideCos({ x: "c", X: "C", ax: 72, s1: "a", v1: 12, s2: "b", v2: 15 });
+const y3 = RT.sideCos({ x: "p", X: "P", ax: 55, s1: "q", v1: 20, s2: "r", v2: 17 });
+const y4 = RT.angleCos({ X: "A", x: "a", vx: 8, s1: "b", v1: 9, s2: "c", v2: 10 });
+const y5 = RT.angleCos({ X: "C", x: "c", vx: 15, s1: "a", v1: 10, s2: "b", v2: 13 });
+const y8 = RT.sideCos({ x: "a", X: "A", ax: 62, s1: "b", v1: 250, s2: "c", v2: 180, dp: 1 });
+const y9 = RT.sideCos({ x: "a", X: "A", ax: 66, s1: "b", v1: 30, s2: "c", v2: 24 });
 const EXAMPLES = [
-  { title: "SAS: third side", q: String.raw`In acute $\triangle ABC$, $b=8$, $c=9$ and $\angle A=52^\circ$. Find $a$.`,
-    fig: sas(8, 9, 52, { b: "8", c: "9", a: "a", A: "52°" }),
-    steps: [String.raw`$a^2=64+81-144\cos52^\circ\approx56.34$.`, String.raw`$a\approx7.51$.`], ans: String.raw`$a\approx7.5$` },
-  { title: "SAS: third side", q: String.raw`In acute $\triangle ABC$, $a=12$, $b=15$ and $\angle C=72^\circ$. Find $c$.`,
-    steps: [String.raw`$c^2=144+225-360\cos72^\circ\approx257.75$.`, String.raw`$c\approx16.05$.`], ans: String.raw`$c\approx16.1$` },
-  { title: "SAS with larger sides", q: String.raw`In acute $\triangle PQR$, $q=20$, $r=17$ and $\angle P=55^\circ$. Find $p$.`,
-    steps: [String.raw`$p^2=400+289-680\cos55^\circ\approx298.97$.`, String.raw`$p\approx17.29$.`], ans: String.raw`$p\approx17.3$` },
-  { title: "SSS: an angle", q: String.raw`A triangle has sides $8$, $9$ and $10$. Find the angle opposite $8$.`,
-    fig: sss(8, 9, 10, { A: "θ" }),
-    steps: [String.raw`$\cos\theta=\frac{81+100-64}{2(9)(10)}=\frac{117}{180}=0.65$.`, String.raw`$\theta\approx49.5^\circ$.`], ans: String.raw`$\approx49.5^\circ$` },
-  { title: "SSS: the largest angle", q: String.raw`A triangle has sides $10$, $12$ and $14$. Find its largest angle. Is it acute?`,
-    steps: [String.raw`Opposite $14$: $\cos\theta=\frac{100+144-196}{240}=0.2$.`, String.raw`$\theta\approx78.5^\circ$: acute.`], ans: String.raw`$\approx78.5^\circ$; yes` },
-  { title: "Developing the law", q: String.raw`The altitude from $C$ meets $AB$ at a point $x$ from $A$. Show that $a^2=b^2+c^2-2bc\cos A$.`,
+  { title: "SAS: third side", q: R_`In acute $\triangle ABC$, $b=8$, $c=9$ and $\angle A=52^\circ$. Find $a$.`,
+    fig: sas(8, 9, 52, { b: "b = 8", c: "c = 9", a: "a = ?", A: "52°" }),
+    steps: y1.steps, ans: R_`$a\approx${fx(y1.v, 1)}$` },
+  { title: "SAS: third side", q: R_`In acute $\triangle ABC$, $a=12$, $b=15$ and $\angle C=72^\circ$. Find $c$.`,
+    fig: atriT(180 - 72 - triSAS(15, 12, 72).B, triSAS(15, 12, 72).B, y2.v, { a: "a = 12", b: "b = 15", c: "c = ?", C: "72°" }),
+    steps: [R_`$\angle C$ is between $a$ and $b$, so the unknown side is $c$.`, ...y2.steps], ans: R_`$c\approx${fx(y2.v, 1)}$` },
+  { title: "SAS with larger sides", q: R_`In acute $\triangle PQR$, $q=20$, $r=17$ and $\angle P=55^\circ$. Find $p$.`,
+    fig: sas(20, 17, 55, { b: "q = 20", c: "r = 17", a: "p = ?", A: "55°", names: ["P", "Q", "R"] }),
+    steps: y3.steps, ans: R_`$p\approx${fx(y3.v, 1)}$` },
+  { title: "SSS: an angle", q: R_`A triangle has sides $8$, $9$ and $10$. Find the angle opposite $8$.`,
+    fig: sss(8, 9, 10, { A: "?" }),
+    steps: [R_`Label $a=8$ (opposite the angle we want), $b=9$, $c=10$.`, ...y4.steps], ans: R_`$\approx${y4.v}^\circ$` },
+  { title: "SSS: the largest angle", q: R_`A triangle has sides $10$, $13$ and $15$. Find its largest angle. Is it acute?`,
+    fig: atriT(triSSS(10, 13, 15).A, triSSS(10, 13, 15).B, 15, { a: "10", b: "13", c: "15", C: "?" }),
+    steps: [R_`The largest angle is opposite the longest side: label $c=15$, $a=10$, $b=13$.`, ...y5.steps, R_`$${y5.v}^\circ<90^\circ$: acute.`], ans: R_`$\approx${y5.v}^\circ$; yes` },
+  { title: "Developing the law", q: R_`The altitude from $C$ meets $AB$ at a point $x$ from $A$. Show that $a^2=b^2+c^2-2bc\cos A$.`,
     fig: sceneT([...polygon([[0, 0], [10, 0], [4, 6.5]], { names: ["A", "B", "C"], sides: ["", "a", "b"], angles: [[0, "A"]] }), { seg: [[4, 0], [4, 6.5]], color: "red", dash: true }, { text: "h", at: [4.5, 3.2], color: "red", bold: true }, { text: "x", at: [2, -0.7], color: "green", bold: true }, { text: "c − x", at: [7, -0.7], color: "green", bold: true }], 5.5, 340),
-    steps: [String.raw`$h^2=b^2-x^2$ and $a^2=h^2+(c-x)^2=b^2+c^2-2cx$.`, String.raw`$x=b\cos A$, so $a^2=b^2+c^2-2bc\cos A$.`], ans: "the cosine law" },
-  { title: "Back to Pythagoras", q: String.raw`What does the cosine law become when $\angle A=90^\circ$? Why?`,
-    steps: [String.raw`$\cos90^\circ=0$, so $a^2=b^2+c^2$.`], ans: "the Pythagorean theorem" },
-  { title: "A pilot's route", q: String.raw`A pilot flies $250$ km, turns, and flies $180$ km. The angle between the two legs at the turn is $62^\circ$. How far is the plane from the start?`,
-    fig: sas(250, 180, 62, { b: "250 km", c: "180 km", a: "d", A: "62°", names: ["turn", "", ""] }),
-    steps: [String.raw`$d^2=250^2+180^2-2(250)(180)\cos62^\circ\approx52\,646$.`, String.raw`$d\approx229.4$.`], ans: String.raw`about $229$ km` },
-  { title: "Across a pool", q: String.raw`From one corner, two sides of a triangular pool are $30$ m and $24$ m with a $66^\circ$ angle between them. How long is the third side?`,
-    steps: [String.raw`$c^2=900+576-1440\cos66^\circ\approx890.3$.`, String.raw`$c\approx29.84$.`], ans: String.raw`about $29.8$ m` },
+    steps: [R_`$h^2=b^2-x^2$ and $a^2=h^2+(c-x)^2=b^2+c^2-2cx$.`, R_`$x=b\cos A$, so $a^2=b^2+c^2-2bc\cos A$.`], ans: "the cosine law" },
+  { title: "Back to Pythagoras", q: R_`What does the cosine law become when $\angle A=90^\circ$? Why?`,
+    fig: sas(6, 8, 90, { b: "b", c: "c", a: "a", A: "90°" }),
+    steps: [R_`$a^2=b^2+c^2-2bc\cos90^\circ$.`, R_`$\cos90^\circ=0$, so $a^2=b^2+c^2$.`], ans: "the Pythagorean theorem" },
+  { title: "A pilot's route", q: R_`A pilot flies $250$ km, turns, and flies $180$ km. The angle between the two legs at the turn is $62^\circ$. How far is the plane from the start?`,
+    fig: sas(250, 180, 62, { b: "b = 250 km", c: "c = 180 km", a: "a = ?", A: "62°", names: ["A (turn)", "", ""] }),
+    steps: [R_`Label: $A$ is the turn, $b=250$, $c=180$, and $a$ is the distance from the start.`, ...y8.steps], ans: R_`about $${fx(y8.v, 0)}$ km` },
+  { title: "Across a pool", q: R_`From one corner, two sides of a triangular pool are $30$ m and $24$ m with a $66^\circ$ angle between them. How long is the third side?`,
+    fig: sas(30, 24, 66, { b: "30 m", c: "24 m", a: "a = ?", A: "66°", fill: "blue" }),
+    steps: [R_`Label: $A$ is the corner, $b=30$, $c=24$, and $a$ is the third side.`, ...y9.steps], ans: R_`about $${fx(y9.v, 1)}$ m` },
 ];
 
 const PROBLEMS = [
@@ -58,8 +74,8 @@ export const WS = {
   concepts: [
     ["1. Development", String.raw`Pythagoras twice with an altitude.
 ${sceneT([...polygon([[0, 0], [10, 0], [4, 6.5]], { names: ["A", "B", "C"], sides: ["c", "a", "b"] }), { seg: [[4, 0], [4, 6.5]], color: "red", dash: true }], 5, 320)}`],
-    ["2. SAS", String.raw`$a^2=b^2+c^2-2bc\cos A$, then $\sqrt{\ }$.`],
-    ["3. SSS", String.raw`$\cos A=\frac{b^2+c^2-a^2}{2bc}$; largest angle first.`],
+    ["2. SAS (a side)", String.raw`Unknown first: $a^2=b^2+c^2-2bc\cos A$. Substitute, simplify to $a^2=\dots$, then $a=\sqrt{\dots}$.`],
+    ["3. SSS (an angle)", String.raw`Unknown first: $\cos A=\dfrac{b^2+c^2-a^2}{2bc}$. Substitute, simplify, then $\angle A=\cos^{-1}(\dots)$. Largest angle first.`],
   ],
   tips: ["Use the included angle.", "Multiply 2bc cos A first.", "Take the square root.", "Largest angle first in SSS.", "At 90°: Pythagoras."],
   examples: EXAMPLES,

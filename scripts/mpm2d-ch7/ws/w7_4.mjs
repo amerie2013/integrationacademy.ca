@@ -1,31 +1,53 @@
 // MPM2D Worksheet 7.4 — Applications of the Sine & Cosine Laws (teacher edition)
 import { atriT, sceneT, polygon } from "./figT.mjs";
+import { atri } from "../lib.mjs";
+import { routine, triSAS, triSSS, sinD, cosD, fx } from "../routine.mjs";
+const RT = routine("tex");
+const R_ = String.raw;
+
 
 const r = Math.PI / 180;
 const sas = (b, c, A, l = {}) => { const C = [b * Math.cos(A * r), b * Math.sin(A * r)]; return sceneT(polygon([[0, 0], [c, 0], C], { sides: [l.c ?? "", l.a ?? "", l.b ?? ""], names: l.names ?? ["A", "B", "C"], angles: l.A ? [[0, l.A]] : [], fill: l.fill ?? "blue", color: l.color ?? "blue" }), 5.5, 340); };
 
+const u1 = RT.sideCos({ x: "AB", X: "C", ax: 64, s1: "CA", v1: 450, s2: "CB", v2: 380, dp: 1 });
+const u2F = RT.third({ X: "F", a1: 52, a2: 57 });
+const u2a = RT.sideSine({ x: "AF", X: "B", ax: 57, k: "AB", K: "F", ak: 71, vk: 15 }), u2b = RT.sideSine({ x: "BF", X: "A", ax: 52, k: "AB", K: "F", ak: 71, vk: 15 });
+const u3C = RT.angleCos({ X: "C", x: "c", vx: 9, s1: "a", v1: 6, s2: "b", v2: 8 }), u3B = RT.angleCos({ X: "B", x: "b", vx: 8, s1: "a", v1: 6, s2: "c", v2: 9 }), u3A = RT.third({ X: "A", a1: u3C.v, a2: u3B.v, dp: 1 });
+const u4C = RT.third({ X: "C", a1: 64, a2: 59 }), u4 = RT.sideSine({ x: "AC", X: "B", ax: 59, k: "AB", K: "C", ak: 57, vk: 120 });
+const u5K = RT.third({ X: "K", a1: 48, a2: 57 }), u5 = RT.sideSine({ x: "PK", X: "Q", ax: 57, k: "PQ", K: "K", ak: 75, vk: 60 });
+const u6T = RT.third({ X: "T", a1: 49, a2: 58 }), u6 = RT.sideSine({ x: "PT", X: "Q", ax: 58, k: "PQ", K: "T", ak: 73, vk: 70 });
+const u7 = RT.sideCos({ x: "a", X: "A", ax: 58, s1: "b", v1: 25, s2: "c", v2: 30 });
+const u8 = RT.sideCos({ x: "a", X: "A", ax: 72, s1: "b", v1: 120, s2: "c", v2: 95, dp: 1 });
+const u9B = RT.third({ X: "B", a1: 64, a2: 71 }), u9 = RT.sideSine({ x: "PB", X: "Q", ax: 71, k: "PQ", K: "B", ak: 45, vk: 500, dp: 1 });
+const hgt = (v, ang) => fx(v * sinD(ang), 1);
 const EXAMPLES = [
-  { title: "Length of a lake", q: String.raw`From point $C$, the ends of a lake are $450$ m and $380$ m away, with a $64^\circ$ angle between the sightlines. How long is the lake?`,
-    fig: sas(450, 380, 64, { b: "450 m", c: "380 m", a: "?", A: "64°", names: ["C", "", ""] }),
-    steps: [String.raw`SAS: $d^2=450^2+380^2-2(450)(380)\cos64^\circ\approx196\,975$.`, String.raw`$d\approx443.8$.`], ans: String.raw`about $444$ m` },
-  { title: "Locating a fire", q: String.raw`Ranger towers $A$ and $B$ are $15$ km apart. A fire is seen at $52^\circ$ from $A$ and $57^\circ$ from $B$ (angles to the line $AB$). How far is it from each tower?`,
-    fig: atriT(52, 57, 15, { c: "15 km", A: "52°", B: "57°", names: ["A", "B", "F"], fill: "red", color: "red" }),
-    steps: [String.raw`$\angle F=71^\circ$.`, String.raw`$AF=\frac{15\sin57^\circ}{\sin71^\circ}\approx13.30$; $BF=\frac{15\sin52^\circ}{\sin71^\circ}\approx12.50$.`], ans: String.raw`$13.3$ km from $A$, $12.5$ km from $B$` },
-  { title: "A truss", q: String.raw`A triangular truss has sides $6$, $7$ and $8$ m. Find its angles.`,
-    steps: [String.raw`Opposite $8$: $\cos\theta=\frac{36+49-64}{84}=0.25$, $\theta\approx75.5^\circ$.`, String.raw`Opposite $7$: $\approx57.9^\circ$; opposite $6$: $\approx46.6^\circ$.`], ans: String.raw`$75.5^\circ$, $57.9^\circ$, $46.6^\circ$` },
-  { title: "Width of a canyon", q: String.raw`Points $A$ and $B$ on one rim are $120$ m apart. A point $C$ on the far rim makes $\angle CAB=64^\circ$ and $\angle CBA=59^\circ$. Find the width of the canyon.`,
-    steps: [String.raw`$\angle C=57^\circ$; $AC=\frac{120\sin59^\circ}{\sin57^\circ}\approx122.6$.`, String.raw`Width $=AC\sin64^\circ\approx110.2$.`], ans: String.raw`about $110$ m` },
-  { title: "A kite", q: String.raw`Two people $60$ m apart, on opposite sides of a kite, see it at angles of elevation of $48^\circ$ and $57^\circ$. How high is the kite?`,
-    fig: atriT(48, 57, 60, { c: "60 m", A: "48°", B: "57°", names: ["P", "Q", "K"], fill: "amber", color: "amber" }),
-    steps: [String.raw`$\angle K=75^\circ$; $PK=\frac{60\sin57^\circ}{\sin75^\circ}\approx52.1$.`, String.raw`Height $=52.1\sin48^\circ\approx38.7$.`], ans: String.raw`about $38.7$ m` },
-  { title: "Sightings from both sides", q: String.raw`Two people $70$ m apart, on opposite sides of a tower, see its top at angles of elevation of $49^\circ$ and $58^\circ$. Find the tower's height.`,
-    steps: [String.raw`Angle at the top $=180^\circ-49^\circ-58^\circ=73^\circ$; distance from the first person $=\frac{70\sin58^\circ}{\sin73^\circ}\approx62.08$.`, String.raw`Height $=62.08\sin49^\circ\approx46.9$.`], ans: String.raw`about $46.9$ m` },
-  { title: "Ships", q: String.raw`Two ships leave port on courses $58^\circ$ apart and sail $25$ km and $30$ km. How far apart are they?`,
-    steps: [String.raw`$d^2=625+900-1500\cos58^\circ\approx730.1$.`, String.raw`$d\approx27.0$.`], ans: String.raw`about $27.0$ km` },
-  { title: "A triangular park", q: String.raw`Two sides of a triangular park are $120$ m and $95$ m with a $72^\circ$ angle between them. Find the length of fencing needed for the whole perimeter.`,
-    steps: [String.raw`Third side: $\sqrt{120^2+95^2-2(120)(95)\cos72^\circ}\approx128.0$.`, String.raw`Perimeter $\approx120+95+128.0=343.0$.`], ans: String.raw`about $343$ m` },
-  { title: "A hot-air balloon", q: String.raw`Two observers $500$ m apart, on opposite sides of a balloon, measure angles of elevation of $64^\circ$ and $71^\circ$. How high is the balloon?`,
-    steps: [String.raw`Angle at the balloon $=45^\circ$; distance from the first observer $=\frac{500\sin71^\circ}{\sin45^\circ}\approx668.6$.`, String.raw`Height $\approx668.6\sin64^\circ\approx600.9$.`], ans: String.raw`about $601$ m` },
+  { title: "Length of a lake", q: R_`From point $C$, the ends of a lake are $450$ m and $380$ m away, with a $64^\circ$ angle between the sightlines. How long is the lake?`,
+    fig: sas(450, 380, 64, { b: "CA = 450 m", c: "CB = 380 m", a: "AB = ?", A: "64°", names: ["C", "B", "A"] }),
+    steps: [R_`SAS: cosine law, unknown $AB$ first.`, ...u1.steps], ans: R_`about $${fx(u1.v, 0)}$ m` },
+  { title: "Locating a fire", q: R_`Ranger towers $A$ and $B$ are $15$ km apart. A fire is seen at $52^\circ$ from $A$ and $57^\circ$ from $B$ (angles to the line $AB$). How far is it from each tower?`,
+    fig: atriT(52, 57, 15, { c: "15 km", b: "AF = ?", a: "BF = ?", A: "52°", B: "57°", names: ["A", "B", "F"], fill: "red", color: "red" }),
+    steps: [...u2F.steps, ...u2a.steps, ...u2b.steps], ans: R_`$${fx(u2a.v, 1)}$ km from $A$, $${fx(u2b.v, 1)}$ km from $B$` },
+  { title: "A truss", q: R_`A triangular truss has sides $6$, $8$ and $9$ m. Find its angles.`,
+    fig: atriT(triSSS(6, 8, 9).A, triSSS(6, 8, 9).B, 9, { a: "6 m", b: "8 m", c: "9 m", A: "?", B: "?", C: "?", fill: "amber", color: "amber" }),
+    steps: [R_`SSS: label $a=6$, $b=8$, $c=9$; largest angle first.`, ...u3C.steps, ...u3B.steps, ...u3A.steps], ans: R_`$${u3C.v}^\circ$, $${u3B.v}^\circ$, $${u3A.v}^\circ$` },
+  { title: "Width of a canyon", q: R_`Points $A$ and $B$ on one rim are $120$ m apart. A point $C$ on the far rim makes $\angle CAB=64^\circ$ and $\angle CBA=59^\circ$. Find the width of the canyon.`,
+    fig: sceneT([...atri(64, 59, 120, { c: "120 m", b: "AC = ?", A: "64°", B: "59°", fill: "amber", color: "amber" }), { seg: [[u4.v * cosD(64), 0], [u4.v * cosD(64), u4.v * sinD(64)]], color: "red", dash: true }, { text: "w", at: [u4.v * cosD(64) + 6, u4.v * sinD(64) / 2], color: "red", bold: true }], 5.5, 340),
+    steps: [...u4C.steps, ...u4.steps, R_`Width: $w=AC\sin64^\circ=${u4.v}\sin64^\circ\approx${hgt(u4.v, 64)}$.`], ans: R_`about $${fx(u4.v * sinD(64), 0)}$ m` },
+  { title: "A kite", q: R_`Two people $P$ and $Q$, $60$ m apart on opposite sides of a kite $K$, see it at angles of elevation of $48^\circ$ and $57^\circ$. How high is the kite?`,
+    fig: atriT(48, 57, 60, { c: "60 m", b: "PK = ?", A: "48°", B: "57°", names: ["P", "Q", "K"], fill: "amber", color: "amber" }),
+    steps: [...u5K.steps, ...u5.steps, R_`Height: $h=PK\sin48^\circ=${u5.v}\sin48^\circ\approx${hgt(u5.v, 48)}$.`], ans: R_`about $${hgt(u5.v, 48)}$ m` },
+  { title: "Sightings from both sides", q: R_`Two people $P$ and $Q$, $70$ m apart on opposite sides of a tower, see its top $T$ at angles of elevation of $49^\circ$ and $58^\circ$. Find the tower's height.`,
+    fig: atriT(49, 58, 70, { c: "70 m", b: "PT = ?", A: "49°", B: "58°", names: ["P", "Q", "T"] }),
+    steps: [...u6T.steps, ...u6.steps, R_`Height: $h=PT\sin49^\circ=${u6.v}\sin49^\circ\approx${hgt(u6.v, 49)}$.`], ans: R_`about $${hgt(u6.v, 49)}$ m` },
+  { title: "Ships", q: R_`Two ships leave port on courses $58^\circ$ apart and sail $25$ km and $30$ km. How far apart are they?`,
+    fig: sas(25, 30, 58, { b: "b = 25 km", c: "c = 30 km", a: "a = ?", A: "58°", names: ["A (port)", "", ""], fill: "green", color: "green" }),
+    steps: [R_`Label: $A$ is the port, $b=25$, $c=30$, and $a$ is the distance between the ships.`, ...u7.steps], ans: R_`about $${fx(u7.v, 1)}$ km` },
+  { title: "A triangular park", q: R_`Two sides of a triangular park are $120$ m and $95$ m with a $72^\circ$ angle between them. Find the length of fencing needed for the whole perimeter.`,
+    fig: sas(120, 95, 72, { b: "120 m", c: "95 m", a: "a = ?", A: "72°", fill: "green", color: "green" }),
+    steps: [R_`Label: $b=120$, $c=95$, $\angle A=72^\circ$ between them; $a$ is the third side.`, ...u8.steps, R_`Perimeter $\approx120+95+${u8.v}=${fx(215 + u8.v, 1)}$.`], ans: R_`about $${fx(215 + u8.v, 0)}$ m` },
+  { title: "A hot-air balloon", q: R_`Two observers $P$ and $Q$, $500$ m apart on opposite sides of a balloon $B$, measure angles of elevation of $64^\circ$ and $71^\circ$. How high is the balloon?`,
+    fig: atriT(64, 71, 500, { c: "500 m", b: "PB = ?", A: "64°", B: "71°", names: ["P", "Q", "B"], fill: "violet", color: "violet" }),
+    steps: [...u9B.steps, ...u9.steps, R_`Height: $h=PB\sin64^\circ=${u9.v}\sin64^\circ\approx${hgt(u9.v, 64)}$.`], ans: R_`about $${fx(u9.v * sinD(64), 0)}$ m` },
 ];
 
 const PROBLEMS = [
@@ -55,7 +77,7 @@ export const WS = {
   concepts: [
     ["1. Triangulation", String.raw`Baseline + two angles → sine law.
 ${atriT(62, 54, 200, { c: "baseline", A: "62°", B: "54°", fill: "green", color: "green" }, 5)}`],
-    ["2. Distances", String.raw`Two distances + included angle → cosine law.`],
+    ["2. Distances", String.raw`Two distances + included angle → cosine law: unknown first, $a^2=b^2+c^2-2bc\cos A$, substitute, simplify, square root. With a known side–angle pair → sine law: unknown first, then move the left denominator to the right numerator.`],
     ["3. Heights", String.raw`Drop a perpendicular: height $=$ side $\times\sin$.`],
   ],
   tips: ["Sketch first.", "Use angles inside the triangle.", "Third angle first.", "Perpendicular for heights.", "Units in the answer."],

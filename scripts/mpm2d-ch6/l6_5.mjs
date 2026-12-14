@@ -1,6 +1,7 @@
 // MPM2D 6.5 — Finding Angles (self-study format): inverse sine, cosine and tangent, choosing the ratio from two
 // known sides, both acute angles, and a ramp-slope check
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, fig, rt } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "6.5 Finding Angles";
 
@@ -81,6 +82,8 @@ export const blocks = () => [
     q("special", S`\(\tan\theta=1\). Find \(\theta\) in degrees.`, num(45, 0.01),
       "Equal legs.", [S`\(\tan^{-1}1=45^\circ\).`], S`\(45^\circ\)`),
   ]),
+
+  ...hardFor("6.5"),
 
   wrapUp({
     qas: [

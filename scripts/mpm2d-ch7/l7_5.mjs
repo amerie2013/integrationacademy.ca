@@ -1,10 +1,29 @@
 // MPM2D 7.5 — Chapter 7 Review (NEW lesson, placed after 7.4)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, fig, atri, polygon } from "./lib.mjs";
+import { routine, routineBox, triSAS, triSSS, sinD, fx, hintSideCos, hintAngleCos, hintSideSine, hintAngleSine } from "./routine.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "7.5 Chapter 7 Review";
 export const NEW = { id: "2d1e7c1a-0a17-4d1e-9c17-d1a9f0000705", position: 46 };
 
 const S = String.raw;
+const RT = routine("html");
+const e1C = RT.angleCos({ X: "C", x: "c", vx: 11, s1: "a", v1: 9, s2: "b", v2: 10 });
+const e1A = RT.angleCos({ X: "A", x: "a", vx: 9, s1: "b", v1: 10, s2: "c", v2: 11 });
+const e1B = RT.third({ X: "B", a1: e1C.v, a2: e1A.v, dp: 1 });
+const e2a = RT.sideCos({ x: "a", X: "A", ax: 52, s1: "b", v1: 6, s2: "c", v2: 8 });
+const e2B = RT.angleSine({ X: "B", x: "b", vx: 6, K: "A", k: "a", ak: 52, vk: e2a.v });
+const e3 = RT.sideCos({ x: "d", X: "B", ax: 65, s1: "a", v1: 8, s2: "c", v2: 12 });
+const e4d = RT.sideCos({ x: "SE", X: "T", ax: 75, s1: "ST", v1: 150, s2: "TE", v2: 200, dp: 1 });
+const e4S = RT.angleSine({ X: "S", x: "TE", vx: 200, K: "T", k: "SE", ak: 75, vk: e4d.v });
+const e5T = RT.third({ X: "T", a1: 41, a2: 53 });
+const e5 = RT.sideSine({ x: "PT", X: "Q", ax: 53, k: "PQ", K: "T", ak: 86, vk: 120 });
+const m1 = RT.sideCos({ x: "c", X: "C", ax: 40, s1: "a", v1: 8, s2: "b", v2: 10 });
+const m2 = RT.angleCos({ X: "C", x: "c", vx: 10, s1: "a", v1: 7, s2: "b", v2: 8 });
+const m3 = RT.sideSine({ x: "b", X: "B", ax: 70, k: "a", K: "A", ak: 55, vk: 9 });
+const m4 = RT.angleSine({ X: "B", x: "b", vx: 9, K: "A", k: "a", ak: 66, vk: 11 });
+const m5 = RT.sideCos({ x: "a", X: "A", ax: 40, s1: "b", v1: 8, s2: "c", v2: 10 });
+const T1 = triSSS(9, 10, 11), T2 = triSAS(6, 8, 52), T4 = triSAS(150, 200, 75);
 export const blocks = () => [
   intro({
     icon: "🧩",
@@ -31,13 +50,13 @@ export const blocks = () => [
   }),
 
   section("📌 The chapter on one page", table(["Lesson", "Key idea", "Example", "Watch out"], [
-    ["7.1 Sine law", "altitude: \\(b\\sin A=a\\sin B\\)", "\\(b=\\frac{12\\sin67^\\circ}{\\sin48^\\circ}\\)", "pair sides with opposite angles"],
+    ["7.1 Sine law", "altitude: \\(b\\sin A=a\\sin B\\)", "\\(\\frac{b}{\\sin B}=\\frac{a}{\\sin A}\\Rightarrow b=\\frac{a\\sin B}{\\sin A}\\)", "pair sides with opposite angles"],
     ["7.2 Cosine law", "Pythagoras twice with an altitude", "\\(a^2=b^2+c^2-2bc\\cos A\\)", "multiply 2bc cos A first"],
     ["7.3 Choosing", "pair known → sine; SAS/SSS → cosine", "SAS: cosine, then sine", "SAS needs the included angle"],
     ["7.4 Applications", "sketch, label, choose", "triangulation", "perpendicular for heights"],
   ])),
 
-  section("📌 Which law?", keyIdea(S`<strong>Right angle?</strong> SOH CAH TOA. <strong>A side and its opposite angle known?</strong> Sine law. <strong>Two sides and the angle between them, or three sides?</strong> Cosine law — then finish with the sine law.`)),
+  section("📌 Which law?", keyIdea(S`<strong>Right angle?</strong> SOH CAH TOA. <strong>A side and its opposite angle known?</strong> Sine law. <strong>Two sides and the angle between them, or three sides?</strong> Cosine law — then finish with the sine law.`) + S`<p>And every time, the same steps — unknown first, substitute, move the left denominator to the right numerator, calculate:</p>${routineBox("both")}`),
 
   practice([
     q("law", S`Given \(\angle A\), \(\angle B\) and side \(a\). Which law finds \(b\)?`, choice(["the sine law", "the cosine law", "SOH CAH TOA", "neither"], 0),
@@ -54,38 +73,43 @@ export const blocks = () => [
 
   examples([
     ["Solve with SSS", S`Solve the triangle with sides \(9\), \(10\) and \(11\).`,
-      [S`Largest angle (opposite \(11\)): \(\cos C=\frac{81+100-121}{180}=\frac13\), \(C\approx70.5^\circ\).`, S`Opposite \(9\): \(\cos A=\frac{100+121-81}{220}\), \(A\approx50.5^\circ\).`, S`\(B\approx180^\circ-70.5^\circ-50.5^\circ=59.0^\circ\).`],
-      S`\(50.5^\circ\), \(59.0^\circ\), \(70.5^\circ\)`,
-      fig({ w: 320, items: atri(50.5, 59, 11, { c: "11", a: "9", b: "10" }) })],
+      [S`SSS: cosine law. Label \(a=9\), \(b=10\), \(c=11\); largest angle first.`, ...e1C.steps, S`<em>Next, \(\angle A\) (opposite \(9\)).</em>`, ...e1A.steps, ...e1B.steps],
+      S`\(\angle A\approx${e1A.v}^\circ\), \(\angle B\approx${e1B.v}^\circ\), \(\angle C\approx${e1C.v}^\circ\)`,
+      fig({ w: 320, items: atri(T1.A, T1.B, 11, { c: "11", a: "9", b: "10", A: "?", B: "?", C: "?" }) })],
     ["SAS then sine", S`In acute \(\triangle ABC\), \(b=6\), \(c=8\) and \(\angle A=52^\circ\). Find \(a\) and \(\angle B\).`,
-      [S`\(a^2=36+64-96\cos52^\circ\approx40.90\), \(a\approx6.40\).`, S`\(\sin B=\frac{6\sin52^\circ}{6.40}\approx0.739\), \(B\approx47.6^\circ\).`],
-      S`\(a\approx6.4\), \(\angle B\approx47.6^\circ\)`],
+      [S`SAS: cosine law first.`, ...e2a.steps, S`Now \(a\) and \(\angle A\) are a pair: sine law for \(\angle B\).`, ...e2B.steps],
+      S`\(a\approx${e2a.v.toFixed(1)}\), \(\angle B\approx${e2B.v}^\circ\)`,
+      fig({ w: 320, items: atri(52, T2.B, 8, { b: "b = 6", c: "c = 8", a: "a = ?", A: "52°", B: "?" }) })],
     ["A parallelogram", S`A parallelogram has sides \(8\) cm and \(12\) cm with a \(65^\circ\) angle between them. Find the shorter diagonal.`,
-      [S`The diagonal opposite the \(65^\circ\) angle: \(d^2=64+144-192\cos65^\circ\approx126.86\).`, S`\(d\approx11.26\).`],
-      S`about \(11.3\) cm`,
-      fig({ w: 340, items: [...polygon([[0, 0], [12, 0], [15.38, 7.25], [3.38, 7.25]], { sides: ["12", "8", "", ""] }), { seg: [[12, 0], [3.38, 7.25]], color: "red", dash: true }, { arc: [[12, 0], [0, 0], [3.38, 7.25]], label: "65°", color: "amber" }] })],
-    ["A flight", S`A plane flies \(150\) km, turns, and flies \(200\) km; the angle between the two legs at the turn is \(75^\circ\). How far is it from the start, and at what angle to its first leg must it fly back?`,
-      [S`\(d^2=150^2+200^2-2(150)(200)\cos75^\circ\approx46\,970\), \(d\approx216.7\) km.`, S`At the start, the angle opposite the \(200\) km leg: \(\sin\theta=\frac{200\sin75^\circ}{216.7}\) gives about \(63.0^\circ\).`],
-      S`about \(216.7\) km; about \(63^\circ\) to the first leg`],
-    ["Sightings from both sides", S`Two observers \(120\) m apart, on opposite sides of a hill, see its top \(T\) at angles of elevation of \(41^\circ\) and \(53^\circ\). Find the height of the hill.`,
-      [S`In the acute triangle formed by the observers and \(T\): \(\angle T=180^\circ-41^\circ-53^\circ=86^\circ\).`, S`Distance from the first observer: \(\frac{120\sin53^\circ}{\sin86^\circ}\approx96.07\).`, S`Height \(=96.07\sin41^\circ\approx63.0\).`],
-      S`about \(63.0\) m`],
+      [S`The shorter diagonal \(d\) is opposite the \(65^\circ\) angle: a triangle with sides \(a=8\), \(c=12\) and \(\angle B=65^\circ\) between them.`, ...e3.steps],
+      S`about \(${e3.v.toFixed(1)}\) cm`,
+      fig({ w: 340, items: [...polygon([[0, 0], [12, 0], [15.38, 7.25], [3.38, 7.25]], { sides: ["12", "8", "", "8"] }), { seg: [[12, 0], [3.38, 7.25]], color: "red", dash: true }, { text: "d = ?", at: [8.6, 4.4], color: "red", bold: true }, { arc: [[12, 0], [0, 0], [3.38, 7.25]], label: "65°", color: "amber" }] })],
+    ["A flight", S`A plane flies \(150\) km from \(S\) to \(T\), turns, and flies \(200\) km to \(E\); the angle between the two legs at the turn is \(75^\circ\). How far is it from the start, and at what angle to its first leg must it fly back?`,
+      [S`<em>Distance \(SE\): SAS → cosine law.</em>`, ...e4d.steps, S`<em>Angle at \(S\) (opposite \(TE=200\)): now \(SE\) and \(\angle T\) are a pair → sine law.</em>`, ...e4S.steps],
+      S`about \(${fx(e4d.v, 1)}\) km; about \(${fx(e4S.v, 0)}^\circ\) to the first leg`,
+      fig({ w: 320, items: atri(e4S.v, 75, 150, { c: "150 km", a: "200 km", b: "SE = ?", B: "75°", A: "?", names: ["S", "T", "E"], fill: "green", color: "green" }) })],
+    ["Sightings from both sides", S`Two observers \(P\) and \(Q\), \(120\) m apart on opposite sides of a hill, see its top \(T\) at angles of elevation of \(41^\circ\) and \(53^\circ\). Find the height of the hill.`,
+      [...e5T.steps, S`<em>\(PT\) is opposite \(\angle Q\).</em>`, ...e5.steps, S`Height: \(h=PT\sin41^\circ=${e5.v}\sin41^\circ\approx${fx(e5.v * sinD(41), 1)}\).`],
+      S`about \(${fx(e5.v * sinD(41), 1)}\) m`,
+      fig({ w: 340, items: atri(41, 53, 120, { c: "120 m", b: "PT = ?", A: "41°", B: "53°", names: ["P", "Q", "T"], fill: "amber", color: "amber" }) })],
   ]),
 
   section("📌 Mixed review", S`<p>Each question uses one lesson's skill — decide which first.</p>`),
 
   practice([
     q("SAS", S`In acute \(\triangle ABC\), \(a=8\), \(b=10\) and \(\angle C=40^\circ\). Find \(c\) to one decimal place.`, num(6.4, 0.06),
-      "Cosine law.", [S`\(c^2=164-160\cos40^\circ\approx41.43\).`], S`\(6.4\)`),
+      hintSideCos("c", "C", "a", "b"), m1.steps, S`\(6.4\)`),
     q("SSS", S`A triangle has sides \(7\), \(8\) and \(10\). Find its largest angle to one decimal place.`, num(83.3, 0.06),
-      "Opposite 10.", [S`\(\cos\theta=\frac{49+64-100}{112}=\frac{13}{112}\).`], S`\(83.3^\circ\)`),
+      "Opposite 10. " + hintAngleCos("C", "c", "a", "b"), m2.steps, S`\(83.3^\circ\)`),
     q("AAS", S`In acute \(\triangle ABC\), \(\angle A=55^\circ\), \(\angle B=70^\circ\) and \(a=9\). Find \(b\) to one decimal place.`, num(10.3, 0.06),
-      "Sine law.", [S`\(b=\frac{9\sin70^\circ}{\sin55^\circ}\approx10.32\).`], S`\(10.3\)`),
+      hintSideSine("b", "B", "a", "A"), m3.steps, S`\(10.3\)`),
     q("SSA", S`In acute \(\triangle ABC\), \(a=11\), \(\angle A=66^\circ\) and \(b=9\). Find \(\angle B\) to one decimal place.`, num(48.4, 0.06),
-      "sin B = 9 sin 66° ÷ 11.", [S`\(\sin B\approx0.747\).`], S`\(48.4^\circ\)`),
+      hintAngleSine("B", "b", "A", "a"), m4.steps, S`\(48.4^\circ\)`),
     q("ships", S`Two boats leave a dock on paths \(40^\circ\) apart and travel \(8\) km and \(10\) km. How far apart are they, to one decimal place (km)?`, num(6.4, 0.06),
-      "SAS.", [S`\(d^2=164-160\cos40^\circ\).`], S`\(6.4\) km`),
+      "SAS. " + hintSideCos("a", "A", "b", "c"), [S`Label: \(A\) is the dock, \(b=8\), \(c=10\), and \(a\) is the distance between the boats.`, ...m5.steps], S`\(6.4\) km`),
   ]),
+
+  ...hardFor("7.5"),
 
   section("📌 Am I ready for the test?", S`<ul style="list-style:none;padding-left:0;">
     ${[

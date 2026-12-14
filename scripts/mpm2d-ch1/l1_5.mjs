@@ -1,6 +1,7 @@
 // MPM2D 1.5 — Solving Problems with Linear Systems (self-study format): defining variables, writing two
 // equations, mixtures, interest, rates (wind/current), costs and break-even, interpreting answers
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "1.5 Solving Problems with Linear Systems";
@@ -85,6 +86,8 @@ export const blocks = () => [
     q("interest", String.raw`\(\$5000\) is split between accounts paying \(4\%\) and \(6\%\). The yearly interest is \(\$260\). How much is in the \(6\%\) account?`, num(3000),
       "x + y = 5000 and 0.04x + 0.06y = 260.", [String.raw`\(0.04(5000-y)+0.06y=260\Rightarrow0.02y=60\Rightarrow y=3000\).`], String.raw`\(\$3000\)`),
   ]),
+
+  ...hardFor("1.5"),
 
   wrapUp({
     qas: [

@@ -3,3 +3,6 @@
 import { intro as baseIntro } from "../mth1w-ch2/lib.mjs";
 export * from "../mth1w-ch2/lib.mjs";
 export const intro = (o) => baseIntro({ course: "MPM2D", ...o });
+
+/** Hard level (as in MHF4U): 2 worked challenges [title, question, steps[], conclusion, figure?] + 3 checked hard questions. */
+export { hard } from "../mhf4u-ch1/lib.mjs";

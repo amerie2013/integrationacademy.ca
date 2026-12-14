@@ -1,5 +1,6 @@
 // MPM2D 2.7 — Chapter 2 Review (NEW lesson, placed after 2.6)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "2.7 Chapter 2 Review";
@@ -100,6 +101,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("shapeProver", { init: 2 }),
+
+  ...hardFor("2.7"),
 
   wrapUp({
     qas: [

@@ -1,6 +1,7 @@
 // MPM2D 3.4 — Factoring Complex Trinomials (ax² + bx + c) (self-study format): decomposition (split the middle
 // term using a·c), sign patterns, common factor first, two-variable trinomials, checking by expanding
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, fexpr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { areaModel } from "./l3_1.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
@@ -80,6 +81,8 @@ export const blocks = () => [
     q("fully", String.raw`Factor fully: \(6x^2+15x+9\).`, fexpr("3(2x+3)(x+1)"),
       "Common factor 3 first.", [String.raw`\(3(2x^2+5x+3)\); \(a\cdot c=6\), sum 5: 2 and 3.`], String.raw`\(6x^2+15x+9=3(2x+3)(x+1)\)`, { placeholder: "a product, like (x+a)(x-b)" }),
   ]),
+
+  ...hardFor("3.4"),
 
   wrapUp({
     qas: [

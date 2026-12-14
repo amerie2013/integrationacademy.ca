@@ -1,6 +1,7 @@
 // MPM2D 5.3 — The Quadratic Formula (self-study format): where the formula comes from (completing the square
 // in general), rational and irrational roots, rearranging first, a decimal model, and no real roots
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, roots, rootsT } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "5.3 The Quadratic Formula";
@@ -88,6 +89,8 @@ export const blocks = () => [
     q("none", S`Solve \(x^2+3x+4=0\). (Type “no real roots” if there are none.)`, roots(),
       "Look at b² − 4ac.", [S`\(9-16=-7\lt0\).`], "no real roots"),
   ]),
+
+  ...hardFor("5.3"),
 
   wrapUp({
     qas: [

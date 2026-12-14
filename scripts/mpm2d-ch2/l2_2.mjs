@@ -1,6 +1,7 @@
 // MPM2D 2.2 — Length of a Line Segment (self-study format): the distance formula from the Pythagorean theorem,
 // horizontal and vertical segments, exact and decimal lengths, perimeters, comparing distances, unknown coordinates
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "2.2 Length of a Line Segment";
@@ -81,6 +82,8 @@ export const blocks = () => [
     q("compare", String.raw`Which is longer: \(AB\) with \(A(0,0)\), \(B(4,4)\), or \(CD\) with \(C(1,1)\), \(D(7,1)\)?`, choice(["CD", "AB", "they are equal", "cannot tell"], 0),
       "Find both lengths.", [String.raw`\(AB=\sqrt{32}\approx5.66\); \(CD=6\).`], String.raw`\(CD\)`),
   ]),
+
+  ...hardFor("2.2"),
 
   wrapUp({
     qas: [

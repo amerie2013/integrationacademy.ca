@@ -1,6 +1,7 @@
 // MPM2D 6.4 — Finding Side Lengths (self-study format): choosing sin/cos/tan from the known and unknown sides,
 // unknown in the numerator (multiply) or denominator (divide), and a ladder problem
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, fig, rt } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "6.4 Finding Side Lengths";
 
@@ -82,6 +83,8 @@ export const blocks = () => [
     q("ramp", S`A ramp \(4\) m long rises at \(6^\circ\) to the ground. How high does it rise, to two decimal places (m)?`, num(0.42, 0.006),
       "height = 4 sin 6°.", [S`\(4\sin6^\circ\approx0.418\).`], S`\(0.42\) m`),
   ]),
+
+  ...hardFor("6.4"),
 
   wrapUp({
     qas: [

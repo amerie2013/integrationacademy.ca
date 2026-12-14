@@ -1,6 +1,7 @@
 // MPM2D 4.2 — Key Features of a Parabola (self-study format): vertex, axis of symmetry, zeros, y-intercept,
 // maximum/minimum, domain and range, from graphs and from y = ax² + bx + c
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
 export const TITLE = "4.2 Key Features of a Parabola";
@@ -107,6 +108,8 @@ export const blocks = () => [
     q("context", String.raw`A ball's height is \(h=-5t^2+30t+2\). What is its maximum height (m)?`, num(47),
       "Find t at the vertex first.", [String.raw`\(t=3\); \(-45+90+2=47\).`], String.raw`\(47\) m`),
   ]),
+
+  ...hardFor("4.2"),
 
   wrapUp({
     qas: [

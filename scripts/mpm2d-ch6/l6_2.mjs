@@ -1,6 +1,7 @@
 // MPM2D 6.2 — Solving Problems with Similar Triangles (self-study format): shadows, mirrors, river widths,
 // slopes along a ramp, and a lamp-post shadow that needs an equation
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, num, fig, polygon } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "6.2 Solving Problems with Similar Triangles";
 
@@ -84,6 +85,8 @@ export const blocks = () => [
     q("lamp post", S`A \(1.8\) m tall person stands \(3\) m from a \(5.4\) m lamp post. How long is the shadow (m)?`, num(1.5),
       "s/1.8 = (s + 3)/5.4.", [S`\(5.4s=1.8s+5.4\Rightarrow3.6s=5.4\).`], S`\(1.5\) m`),
   ]),
+
+  ...hardFor("6.2"),
 
   wrapUp({
     qas: [

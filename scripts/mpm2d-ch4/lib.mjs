@@ -5,3 +5,6 @@ export * from "../mth1w-ch2/lib.mjs";
 export const intro = (o) => baseIntro({ course: "MPM2D", ...o });
 /** answer that must be typed fully factored, e.g. fexpr("2(x+1)(x+3)") */
 export const fexpr = (value) => ({ kind: "expr", value, factored: true });
+
+/** Hard level (as in MHF4U): 2 worked challenges [title, question, steps[], conclusion, figure?] + 3 checked hard questions. */
+export { hard } from "../mhf4u-ch1/lib.mjs";

@@ -1,6 +1,7 @@
 // MPM2D 3.2 — Common Factoring & Factoring by Grouping (self-study format): the greatest common factor
 // (numbers and variables), negative common factors, binomial common factors, grouping four terms
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, q, choice, fexpr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { areaModel } from "./l3_1.mjs";
 
 export const TITLE = "3.2 Common Factoring & Factoring by Grouping";
@@ -79,6 +80,8 @@ export const blocks = () => [
     q("GCF", String.raw`What is the GCF of \(18x^3y\) and \(24x^2y^2\)?`, choice(["6x²y", "6x³y²", "72x³y²", "3xy"], 0),
       "Greatest number, lowest powers.", [String.raw`GCF(18, 24) = 6; \(x^2\); \(y\).`], String.raw`\(6x^2y\)`),
   ]),
+
+  ...hardFor("3.2"),
 
   wrapUp({
     qas: [
