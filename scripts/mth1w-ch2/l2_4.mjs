@@ -1,6 +1,7 @@
 // MTH1W 2.4 — Creating & Solving Equations (self-study format): inverse operations, balance model,
 // working backward, equations from words and from linear relations / graphs
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { balance, flow, lineGraph } from "./figs.mjs";
 
 export const TITLE = "2.4 Creating & Solving Equations";
@@ -104,6 +105,8 @@ export const blocks = () => [
     q("linear relation", String.raw`A plumber's bill is \(C=65+45h\) dollars for \(h\) hours. A bill was \(290\) dollars. How many hours did the plumber work?`, num(5),
       String.raw`Set \(65+45h=290\) and solve.`, [String.raw`\(45h=225\).`, String.raw`\(h=5\).`], String.raw`\(5\) hours`),
   ]),
+
+  ...hardFor("2.4"),
 
   wrapUp({
     qas: [

@@ -1,5 +1,6 @@
 // MTH1W 4.7 — Finding the Equation of a Line (self-study format)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, expr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.7 Finding the Equation of a Line";
@@ -71,6 +72,8 @@ export const blocks = () => [
     q("model", String.raw`A candle is \(18\) cm tall after \(2\) h and \(12\) cm tall after \(5\) h, burning at a constant rate. How tall was it at the start?`, num(22),
       "Find the rate, then work back to t = 0.", [String.raw`\(m=\frac{12-18}{5-2}=-2\) cm/h.`, String.raw`\(18=-2(2)+b\Rightarrow b=22\).`], String.raw`\(22\) cm`),
   ]),
+
+  ...hardFor("4.7"),
 
   wrapUp({
     qas: [

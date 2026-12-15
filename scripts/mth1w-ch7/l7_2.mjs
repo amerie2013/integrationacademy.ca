@@ -1,6 +1,7 @@
 // MTH1W 7.2 — Appreciation & Depreciation (self-study format): percent change, growth and decay factors,
 // straight-line vs percentage depreciation, factors that affect value, doubling time
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { formulaSteps } from "./formulaSteps.mjs";
 const { define, work, say } = formulaSteps("html");
 
@@ -96,6 +97,8 @@ export const blocks = () => [
     q("net change", String.raw`A stock rises \(10\%\) one year and falls \(10\%\) the next. What is the net percent change? (Enter a negative number for a loss.)`, num(-1),
       "Multiply the factors.", [work("Overall factor:", [["F", "(1+0.10)(1-0.10)"], ["F", "(1.1)(0.9)"], ["F", "0.99"]]), String.raw`\(0.99=1-0.01\): a \(1\%\) loss.`], "−1 (a 1% loss)"),
   ]),
+
+  ...hardFor("7.2"),
 
   wrapUp({
     qas: [

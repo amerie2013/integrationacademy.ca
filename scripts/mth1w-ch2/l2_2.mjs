@@ -1,5 +1,6 @@
 // MTH1W 2.2 — Equivalent Expressions (self-study format): polynomials, like terms, adding and subtracting
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, expr, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { tiles, tileLegend, polygon } from "./figs.mjs";
 
 export const TITLE = "2.2 Equivalent Expressions";
@@ -107,6 +108,8 @@ export const blocks = () => [
     q("equivalence", String.raw`Which expression is equivalent to \(3-(x-4)\)?`, choice([String.raw`\(7-x\)`, String.raw`\(-1-x\)`, String.raw`\(7+x\)`, String.raw`\(-x-1\)`], 0),
       "The minus sign in front of the bracket changes the sign of both terms inside.", [String.raw`\(3-(x-4)=3-x+4\).`, String.raw`\(=7-x\). Test \(x=2\): \(3-(-2)=5\) and \(7-2=5\) ✓`], String.raw`\(7-x\)`),
   ]),
+
+  ...hardFor("2.2"),
 
   wrapUp({
     qas: [

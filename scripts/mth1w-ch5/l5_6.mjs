@@ -1,6 +1,7 @@
 // MTH1W 5.6 — Changing Dimensions: Area (self-study format): area formulas, composite area,
 // changing one or all dimensions (k²), maximum area for a given perimeter
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { fig, rect, polygon } from "./figs5.mjs";
 
 export const TITLE = "5.6 Changing Dimensions: Area";
@@ -117,6 +118,8 @@ export const blocks = () => [
     q("max area with wall", String.raw`\(40\) m of fence encloses a rectangle against a wall (three sides fenced). What is the greatest area?`, num(200),
       "w = P/4 and l = P/2.", [String.raw`\(w=10\), \(l=20\); \(10\times20=200\).`], String.raw`\(200\ \text{m}^2\)`),
   ]),
+
+  ...hardFor("5.6"),
 
   wrapUp({
     qas: [

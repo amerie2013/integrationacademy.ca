@@ -1,5 +1,6 @@
 // MTH1W 5.1 — Geometry & Measurement Through History (self-study format)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { fig, rightTri, polygon } from "./figs5.mjs";
 
 export const TITLE = "5.1 Geometry & Measurement Through History";
@@ -116,6 +117,8 @@ export const blocks = () => [
     q("Archimedes", String.raw`Archimedes' lower bound for π was \(\tfrac{223}{71}\). Write it as a decimal to \(4\) decimal places.`, num(3.1408, 0.00006),
       "Divide 223 by 71.", [String.raw`\(223\div71\approx3.14085\).`], String.raw`\(3.1408\)`),
   ]),
+
+  ...hardFor("5.1"),
 
   wrapUp({
     qas: [

@@ -1,6 +1,7 @@
 // MTH1W 7.1 — Making Financial Decisions (self-study format): unit price, discounts and sales tax,
 // comparing plans (break-even), paying over time, inflation and purchasing power, fraud awareness
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { formulaSteps } from "./formulaSteps.mjs";
 const { define, work, say } = formulaSteps("html");
 
@@ -107,6 +108,8 @@ export const blocks = () => [
     q("fraud", "Which message is most likely a scam?", choice(["“Your parcel is held. Pay a $2.99 fee with a gift card within 1 hour.”", "A receipt email for a purchase you made", "A letter from your school about report cards", "Your bank's app showing your balance"], 0),
       "Look for urgency and unusual payment methods.", ["Urgency plus gift-card payment are classic warning signs."], "the parcel message"),
   ]),
+
+  ...hardFor("7.1"),
 
   wrapUp({
     qas: [

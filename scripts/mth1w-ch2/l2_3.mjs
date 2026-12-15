@@ -1,6 +1,7 @@
 // MTH1W 2.3 — Simplifying Expressions (self-study format): distributive property, monomial × polynomial,
 // expand and simplify, common factoring
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, expr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { area, rect } from "./figs.mjs";
 
 export const TITLE = "2.3 Simplifying Expressions";
@@ -102,6 +103,8 @@ export const blocks = () => [
     q("factor", String.raw`Factor \(14a^3-21a^2+7a\) completely.`, expr("7a(2a^2-3a+1)", false),
       String.raw`GCF of \(14, 21, 7\) and the lowest power of \(a\).`, [String.raw`GCF \(=7a\).`, String.raw`\(14a^3\div7a=2a^2\), \(-21a^2\div7a=-3a\), \(7a\div7a=1\).`], String.raw`\(7a(2a^2-3a+1)\)`, { placeholder: "a product, like 3x(x - 2)" }),
   ]),
+
+  ...hardFor("2.3"),
 
   wrapUp({
     qas: [

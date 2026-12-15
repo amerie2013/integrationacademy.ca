@@ -1,5 +1,6 @@
 // MTH1W 5.7 — Volume (self-study format): prisms, cylinders, pyramids, cones, spheres, composite solids, k³
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { fig, prism, triPrism, cylinder, cone, pyramid, sphere } from "./figs5.mjs";
 
 export const TITLE = "5.7 Volume";
@@ -127,6 +128,8 @@ export const blocks = () => [
     q("scaling", String.raw`Every edge of a box is doubled. By what number is the volume multiplied?`, num(8),
       "Volume factor = k³.", [String.raw`\(2^3=8\).`], String.raw`\(8\)`),
   ]),
+
+  ...hardFor("5.7"),
 
   wrapUp({
     qas: [

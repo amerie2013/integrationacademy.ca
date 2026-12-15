@@ -1,6 +1,7 @@
 // MTH1W 6.1 — Big Data & Its Implications (self-study format): data types, populations and samples,
 // sampling methods and bias, big data and its implications, misleading graphs
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { barChart } from "./figs6.mjs";
 
 export const TITLE = "6.1 Big Data & Its Implications";
@@ -127,6 +128,8 @@ export const blocks = () => [
     q("misleading", String.raw`A graph's axis starts at \(40\). Bar A reaches \(45\) and bar B reaches \(60\). How many times as tall does bar B look?`, num(4),
       "Measure the visible part of each bar from 40.", [String.raw`\(\frac{60-40}{45-40}=\frac{20}{5}=4\).`], String.raw`\(4\) times`),
   ]),
+
+  ...hardFor("6.1"),
 
   wrapUp({
     qas: [

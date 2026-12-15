@@ -1,6 +1,7 @@
 // MTH1W 5.5 — Changing Dimensions: Perimeter (self-study format): perimeter/circumference, composite shapes,
 // changing one or all dimensions, minimum perimeter for a given area
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { fig, rect } from "./figs5.mjs";
 
 export const TITLE = "5.5 Changing Dimensions: Perimeter";
@@ -111,6 +112,8 @@ export const blocks = () => [
     q("scale factor", String.raw`After every length of a figure is multiplied by \(k\), its perimeter grows from \(36\) cm to \(54\) cm. Find \(k\).`, num(1.5),
       "k = new ÷ old.", [String.raw`\(54\div36=1.5\).`], String.raw`\(k=1.5\)`),
   ]),
+
+  ...hardFor("5.5"),
 
   wrapUp({
     qas: [

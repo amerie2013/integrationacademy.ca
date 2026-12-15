@@ -1,5 +1,6 @@
 // MTH1W 2.6 — Rearranging Formulas (NEW lesson): isolating any variable with inverse operations
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, expr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { flow, polygon } from "./figs.mjs";
 
 export const TITLE = "2.6 Rearranging Formulas";
@@ -101,6 +102,8 @@ export const blocks = () => [
     q("use it", String.raw`A phone plan costs \(C=25+0.15k\) dollars, where \(k\) is the number of extra megabytes. Solve for \(k\), then find \(k\) when the bill is \(61\) dollars.`, num(240),
       String.raw`\(k=\dfrac{C-25}{0.15}\).`, [String.raw`\(C-25=0.15k\), so \(k=\dfrac{C-25}{0.15}\).`, String.raw`\(k=\dfrac{36}{0.15}=240\).`], String.raw`\(240\) MB`),
   ]),
+
+  ...hardFor("2.6"),
 
   wrapUp({
     qas: [

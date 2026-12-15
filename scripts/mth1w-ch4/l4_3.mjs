@@ -1,5 +1,6 @@
 // MTH1W 4.3 — Representing Linear and Non-Linear Relations (self-study format; focus: y = mx + b)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.3 Representing Linear and Non-Linear Relations";
@@ -85,6 +86,8 @@ export const blocks = () => [
     q("rise over run", String.raw`A line passes through \((-1,4)\) and \((3,-2)\). What is its slope? (Give a decimal.)`, num(-1.5),
       "rise ÷ run from the first point to the second.", [String.raw`rise \(-2-4=-6\); run \(3-(-1)=4\).`, String.raw`\(\frac{-6}{4}=-1.5\).`], String.raw`\(-1.5\)`),
   ]),
+
+  ...hardFor("4.3"),
 
   wrapUp({
     qas: [

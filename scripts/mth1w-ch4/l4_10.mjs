@@ -1,5 +1,6 @@
 // MTH1W 4.10 — Chapter 4 Review (NEW lesson, placed after 4.9)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, expr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.10 Chapter 4 Review";
@@ -101,6 +102,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("inequalityRegion", { initM: -0.5, initB: 3 }),
+
+  ...hardFor("4.10"),
 
   wrapUp({
     qas: [

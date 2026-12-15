@@ -1,5 +1,6 @@
 // MTH1W 4.6 — Transformations of Lines (self-study format): effects of changing m and b
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.6 Transformations of Lines";
@@ -78,6 +79,8 @@ export const blocks = () => [
     q("families", "Which lines are parallel to each other?", choice([String.raw`\(y=3x-1\) and \(y=3x+4\)`, String.raw`\(y=3x-1\) and \(y=-3x-1\)`, String.raw`\(y=3x\) and \(y=x+3\)`, String.raw`\(y=-x\) and \(y=x\)`], 0),
       "Parallel lines have equal slopes.", ["Only the first pair share a slope (3)."], String.raw`\(y=3x-1\) and \(y=3x+4\)`),
   ]),
+
+  ...hardFor("4.6"),
 
   wrapUp({
     qas: [

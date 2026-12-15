@@ -1,5 +1,6 @@
 // MTH1W 2.7 — Chapter 2 Review (NEW lesson, placed after 2.6)
 import { intro, section, keyIdea, examples, practice, wrapUp, table, q, num, expr, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "2.7 Chapter 2 Review";
 export const NEW = { id: "2b5e7c1a-0a27-4d1e-9c27-c2a9f0000207", position: 17 };
@@ -117,6 +118,8 @@ export const blocks = () => [
       ["2.6", "I can rearrange a formula for any variable and use it."],
     ].map(([c, t]) => `<li style="margin:6px 0;"><label><input type="checkbox"> <strong>${c}</strong> — ${t}</label></li>`).join("")}
   </ul>`),
+
+  ...hardFor("2.7"),
 
   wrapUp({
     qas: [

@@ -1,5 +1,6 @@
 // MTH1W 4.1 — Relations (self-study format)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.1 Relations";
@@ -89,6 +90,8 @@ export const blocks = () => [
     q("story", "A distance–time graph has a segment that goes DOWN. What does it mean?", choice(["the person is moving back toward the starting point", "the person is slowing down while moving away", "the person has stopped", "time is going backward"], 0),
       "The vertical axis is distance from the start.", ["Distance from the start is decreasing, so they are returning."], "moving back toward the start"),
   ]),
+
+  ...hardFor("4.1"),
 
   wrapUp({
     qas: [

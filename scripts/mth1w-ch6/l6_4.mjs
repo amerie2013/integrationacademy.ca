@@ -1,6 +1,7 @@
 // MTH1W 6.4 — The Mathematical Modelling Process (self-study format): the modelling cycle, assumptions,
 // linear and exponential models from data, testing and refining a model
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { scatter } from "./figs6.mjs";
 
 export const TITLE = "6.4 The Mathematical Modelling Process";
@@ -132,6 +133,8 @@ export const blocks = () => [
     q("assumption", "A model predicts next year's school enrolment from this year's growth rate. Which is an assumption of the model?", choice(["the growth rate stays the same", "enrolment is a whole number", "the school has a name", "students attend classes"], 0),
       "What is being taken as true about the future?", ["The model assumes the past rate continues."], "the rate stays the same"),
   ]),
+
+  ...hardFor("6.4"),
 
   wrapUp({
     qas: [

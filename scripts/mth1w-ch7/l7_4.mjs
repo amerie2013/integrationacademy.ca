@@ -1,6 +1,7 @@
 // MTH1W 7.4 — Budgets (self-study format): gross and net income, fixed and variable expenses, needs and wants,
 // 50/30/20 guideline, surplus and deficit, adjusting a budget when circumstances change, savings goals
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { formulaSteps } from "./formulaSteps.mjs";
 const { define, work, say } = formulaSteps("html");
 import { barChart } from "../mth1w-ch6/figs6.mjs";
@@ -96,6 +97,8 @@ export const blocks = () => [
     q("savings goal", String.raw`To save \(\$900\) in \(6\) months, how much must be saved each month?`, num(150),
       "Divide the goal by the months.", [define([["G", "900"], ["m", "6"]]), work("Formula:", [["s", String.raw`\frac{G}{m}`], ["s", String.raw`\frac{900}{6}`], ["s", "150"]])], String.raw`\(\$150\)`),
   ]),
+
+  ...hardFor("7.4"),
 
   wrapUp({
     qas: [

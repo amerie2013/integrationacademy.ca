@@ -1,5 +1,6 @@
 // MTH1W 3.3 — Reading, Predicting & Altering Code (self-study format, Python)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, txt, choice, py, ic, out, err, shell } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "3.3 Reading, Predicting & Altering Code";
 
@@ -151,6 +152,8 @@ export const blocks = () => [
     q("off-by-one", String.raw`How many numbers does ${ic("for i in range(0, 10, 2): print(i)")} print?`, num(out(`for i in range(0, 10, 2):\n    print(i)`).split("\n").length),
       "List them; the range stops before 10.", [String.raw`\(0, 2, 4, 6, 8\).`], String.raw`\(5\)`),
   ]),
+
+  ...hardFor("3.3"),
 
   wrapUp({
     qas: [

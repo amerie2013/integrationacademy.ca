@@ -1,5 +1,6 @@
 // MTH1W 3.1 — Coding Algebraic Concepts (self-study format, Python)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, txt, choice, py, ic, out, shell } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "3.1 Coding Algebraic Concepts";
 
@@ -161,6 +162,8 @@ print(3 * 4 - 5 > 9)      # does x = 4 satisfy 3x - 5 > 9 ?`)}
     q("inequality", String.raw`How many integers does this program count?${py(P5)}`, num(Number(out(P5))),
       String.raw`Solve \(4x+3\le31\), then count the integers from \(0\) up to the answer.`, [String.raw`\(4x\le28\Rightarrow x\le7\).`, String.raw`Integers \(0,1,\dots,7\): eight of them.`], String.raw`\(${out(P5)}\)`),
   ]),
+
+  ...hardFor("3.1"),
 
   wrapUp({
     qas: [

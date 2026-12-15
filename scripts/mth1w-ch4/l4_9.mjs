@@ -1,5 +1,6 @@
 // MTH1W 4.9 — Parallel and Perpendicular Lines (self-study format)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.9 Parallel and Perpendicular Lines";
@@ -73,6 +74,8 @@ export const blocks = () => [
     q("perpendicular line", String.raw`Write the equation of the line perpendicular to \(y=2x+7\) through \((4,1)\).`, expr("-0.5x+3"),
       "Slope −½, then find b.", [String.raw`\(1=-\tfrac12(4)+b\Rightarrow b=3\).`], String.raw`\(y=-\tfrac12x+3\)`, { placeholder: "y = …" }),
   ]),
+
+  ...hardFor("4.9"),
 
   wrapUp({
     qas: [

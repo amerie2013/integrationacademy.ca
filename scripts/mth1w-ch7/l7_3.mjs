@@ -1,6 +1,7 @@
 // MTH1W 7.3 — Interest & Borrowing (self-study format): simple and compound interest, compounding periods,
 // saving vs borrowing, credit cards, comparing loans
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { formulaSteps } from "./formulaSteps.mjs";
 const { define, work, say } = formulaSteps("html");
 
@@ -96,6 +97,8 @@ export const blocks = () => [
     q("better option", String.raw`Which grows \(\$1000\) more in \(10\) years?`, choice(["\\(5\\%\\) compounded yearly", "\\(5.5\\%\\) simple interest", "they grow the same", "cannot tell"], 0),
       "Compute both.", [work("Compound, n = 1:", [["A", String.raw`1000\left(1+\frac{0.05}{1}\right)^{(1)(10)}`], ["A", String.raw`1000(1.05)^{10}`], ["A", String.raw`\approx`, "1628.89"]]), work("Simple:", [["A", "P(1+rt)"], ["A", String.raw`1000(1+(0.055)(10))`], ["A", "1000(1.55)"], ["A", "1550"]])], "5% compounded yearly"),
   ]),
+
+  ...hardFor("7.3"),
 
   wrapUp({
     qas: [

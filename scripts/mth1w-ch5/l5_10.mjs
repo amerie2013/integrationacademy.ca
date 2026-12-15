@@ -1,5 +1,6 @@
 // MTH1W 5.10 — Chapter 5 Review (placed after 5.9; was 5.9 until the parallel-lines topic was added)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { fig, cylinder, cone, polygon } from "./figs5.mjs";
 
 export const TITLE = "5.10 Chapter 5 Review";
@@ -127,6 +128,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("solidVolume", { init: "sphere" }),
+
+  ...hardFor("5.10"),
 
   wrapUp({
     qas: [

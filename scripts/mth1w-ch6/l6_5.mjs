@@ -1,5 +1,6 @@
 // MTH1W 6.5 — Chapter 6 Review (NEW lesson, placed after 6.4)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { boxPlot, scatter } from "./figs6.mjs";
 
 export const TITLE = "6.5 Chapter 6 Review";
@@ -112,6 +113,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("statsExplorer"),
+
+  ...hardFor("6.5"),
 
   wrapUp({
     qas: [

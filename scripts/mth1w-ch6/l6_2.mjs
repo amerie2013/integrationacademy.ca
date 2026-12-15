@@ -1,6 +1,7 @@
 // MTH1W 6.2 — One-Variable Data & Statistics (self-study format): mean, median, mode, range, quartiles,
 // IQR, box plots, outliers, frequency tables and histograms
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { boxPlot, dotPlot, histogram, barChart } from "./figs6.mjs";
 
 export const TITLE = "6.2 One-Variable Data & Statistics";
@@ -119,6 +120,8 @@ export const blocks = () => [
     q("outlier", String.raw`For data with \(Q_1=40\) and \(Q_3=56\), which value is an outlier?`, choice(["\\(85\\)", "\\(75\\)", "\\(20\\)", "\\(60\\)"], 0),
       "Fences: Q1 − 1.5·IQR and Q3 + 1.5·IQR.", [String.raw`IQR \(=16\); fences \(40-24=16\) and \(56+24=80\). Only \(85\) is outside.`], String.raw`\(85\)`),
   ]),
+
+  ...hardFor("6.2"),
 
   wrapUp({
     qas: [

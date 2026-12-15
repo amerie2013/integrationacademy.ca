@@ -107,7 +107,10 @@ for (const f of files) {
   console.log(`  blocks ${blocks.length} | examples ${exN} | practice ${prac.map((p) => p.props.questions.length).join("+") || 0} | Q&A ${qaN} | explorers ${explorers.join(", ") || "none"} | svg ${(all.match(/<svg/g) || []).length}`);
   if (exN !== 5) fail(`examples = ${exN}`);
   if (qaN !== 5) fail(`Q&A = ${qaN}`);
-  if (!prac.length || prac.some((p) => p.props.questions.length !== 5)) fail("every practice widget needs exactly 5 questions");
+  const hardP = prac.filter((p) => p.props.title === "Hard-level practice"), mainP = prac.filter((p) => p.props.title !== "Hard-level practice");
+  if (!mainP.length || mainP.some((p) => p.props.questions.length !== 5)) fail("every practice widget needs exactly 5 questions");
+  if (hardP.length !== 1 || ![3, 5].includes(hardP[0].props.questions.length)) fail("need one Hard-level practice widget (3 questions)");
+  if (!/🔴 Hard level/.test(all) || (all.match(/class="challenge-box"/g) || []).length < 2) fail("missing hard-level section with 2 challenges");
   if (!explorers.length && !/Review/.test(M.TITLE)) fail("no interactive explorer");
   // template bugs show up as a bare NaN/undefined; the word "undefined" in prose (÷0) is fine
   const prose = all.replace(/(is|are|be) (<strong>)?undefined/gi, "").replace(/>Undefined</g, "><")

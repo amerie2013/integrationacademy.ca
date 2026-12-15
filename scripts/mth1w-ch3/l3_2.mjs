@@ -1,5 +1,6 @@
 // MTH1W 3.2 — Building Code from Steps (self-study format, Python)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, txt, choice, py, ic, out, shell } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "3.2 Building Code from Steps";
 
@@ -166,6 +167,8 @@ export const blocks = () => [
     q("range", "Which loop prints 10, 8, 6, 4, 2?", choice([ic("for i in range(10, 0, -2):"), ic("for i in range(10, 2, -2):"), ic("for i in range(2, 10, 2):"), ic("for i in range(10, 1, 2):")], 0),
       "Count backward by 2 and stop before 0.", [String.raw`${ic("range(10, 2, -2)")} stops before \(2\); ${ic("range(10, 1, 2)")} is empty.`], ic("range(10, 0, -2)")),
   ]),
+
+  ...hardFor("3.2"),
 
   wrapUp({
     qas: [

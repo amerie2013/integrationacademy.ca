@@ -1,5 +1,6 @@
 // MTH1W 2.1 — From Words to Algebraic Expressions (self-study format)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, expr, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { timeline, pattern, rect } from "./figs.mjs";
 
 export const TITLE = "2.1 From Words to Algebraic Expressions";
@@ -116,6 +117,8 @@ export const blocks = () => [
     q("consecutive integers", String.raw`The middle one of three consecutive even integers is \(m\). Write a simplified expression for their sum.`, expr("3m"),
       String.raw`Consecutive even integers differ by \(2\): the three are \(m-2,\ m,\ m+2\).`, [String.raw`\((m-2)+m+(m+2)\).`, String.raw`The \(-2\) and \(+2\) make a zero pair: \(3m\).`], String.raw`\(3m\)`),
   ]),
+
+  ...hardFor("2.1"),
 
   wrapUp({
     qas: [

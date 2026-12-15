@@ -1,5 +1,6 @@
 // MTH1W 4.5 — Graphing Special Lines (self-study format): horizontal, vertical, through the origin, inequalities
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.5 Graphing Special Lines";
@@ -88,6 +89,8 @@ export const blocks = () => [
     q("budget", String.raw`Is \((2,9)\) a solution of \(3x+y\le15\)? Type 1 for yes, 0 for no.`, num(1),
       "Substitute and compare.", [String.raw`\(3(2)+9=15\le15\) ✓ (on the solid boundary).`], "yes (1)"),
   ]),
+
+  ...hardFor("4.5"),
 
   wrapUp({
     qas: [

@@ -1,5 +1,6 @@
 // MTH1W 7.5 — Chapter 7 Review (NEW lesson, placed after 7.4)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { formulaSteps } from "./formulaSteps.mjs";
 const { define, work, say } = formulaSteps("html");
 
@@ -107,6 +108,8 @@ export const blocks = () => [
   </ul>`),
 
   widget("interestGrowth"),
+
+  ...hardFor("7.5"),
 
   wrapUp({
     qas: [

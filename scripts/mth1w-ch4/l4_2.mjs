@@ -1,5 +1,6 @@
 // MTH1W 4.2 — Linear vs Non-Linear Relations (self-study format)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.2 Linear vs Non-Linear Relations";
@@ -85,6 +86,8 @@ export const blocks = () => [
     q("inverse", String.raw`\(y\) varies inversely as \(x\). When \(x=4\), \(y=9\). Find \(y\) when \(x=6\).`, num(6),
       String.raw`The product \(xy\) stays the same.`, [String.raw`\(k=4\times9=36\).`, String.raw`\(y=\frac{36}{6}=6\).`], String.raw`\(6\)`),
   ]),
+
+  ...hardFor("4.2"),
 
   wrapUp({
     qas: [

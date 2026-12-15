@@ -1,5 +1,6 @@
 // MTH1W 4.4 — Comparing Lines (self-study format): rates, initial values, point of intersection
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.4 Comparing Lines";
@@ -84,6 +85,8 @@ export const blocks = () => [
     q("break-even", String.raw`Company A charges \(C=40+25h\); company B charges \(C=70+15h\). For how many hours \(h\) do they cost the same?`, num(3),
       "Set the costs equal.", [String.raw`\(40+25h=70+15h\Rightarrow10h=30\Rightarrow h=3\).`], String.raw`\(3\) hours`),
   ]),
+
+  ...hardFor("4.4"),
 
   wrapUp({
     qas: [

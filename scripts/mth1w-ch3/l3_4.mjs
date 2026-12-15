@@ -1,5 +1,6 @@
 // MTH1W 3.4 — Chapter 3 Review (NEW lesson, placed after 3.3)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, txt, choice, py, ic, out, shell } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 
 export const TITLE = "3.4 Chapter 3 Review";
 export const NEW = { id: "3c4e7c1a-0a34-4d1e-9c34-c3a9f0000304", position: 21 };
@@ -151,6 +152,8 @@ export const blocks = () => [
       ["3.3", "I can trace code with a table, find syntax, runtime and logic errors, and alter code for a new situation."],
     ].map(([c, t]) => `<li style="margin:6px 0;"><label><input type="checkbox"> <strong>${c}</strong> — ${t}</label></li>`).join("")}
   </ul>`),
+
+  ...hardFor("3.4"),
 
   wrapUp({
     qas: [

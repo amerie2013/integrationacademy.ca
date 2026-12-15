@@ -1,6 +1,7 @@
 // MTH1W 6.3 — Scatter Plots & Correlation (self-study format): scatter plots, correlation, line of best fit,
 // interpolation/extrapolation, correlation vs causation, describing graphs that tell a story
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { scatter } from "./figs6.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
@@ -125,6 +126,8 @@ export const blocks = () => [
     q("story", String.raw`On a distance–time graph, a walker goes from \(0\) m to \(450\) m in \(5\) minutes. What is the speed in m/min?`, num(90),
       "Speed = distance ÷ time.", [String.raw`\(450\div5=90\).`], String.raw`\(90\) m/min`),
   ]),
+
+  ...hardFor("6.3"),
 
   wrapUp({
     qas: [

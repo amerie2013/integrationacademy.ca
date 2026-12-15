@@ -1,5 +1,6 @@
 // MTH1W 5.4 — The Pythagorean Theorem (self-study format): hypotenuse, legs, converse, distance, 3-D diagonals
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { fig, rightTri, prism } from "./figs5.mjs";
 import { plane } from "../mth1w-ch4/figs4.mjs";
 
@@ -109,6 +110,8 @@ export const blocks = () => [
     q("diagonal", String.raw`Find the length of a diagonal of an \(8\) cm by \(15\) cm rectangle.`, num(17),
       "The diagonal is the hypotenuse of a right triangle with legs 8 and 15.", [String.raw`\(64+225=289\); \(\sqrt{289}=17\).`], String.raw`\(17\) cm`),
   ]),
+
+  ...hardFor("5.4"),
 
   wrapUp({
     qas: [

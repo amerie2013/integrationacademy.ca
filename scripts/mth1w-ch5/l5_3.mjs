@@ -1,5 +1,6 @@
 // MTH1W 5.3 — Units & Unit Conversion (self-study format): metric, imperial, area/volume units, rates
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { fig, rect, prism } from "./figs5.mjs";
 
 export const TITLE = "5.3 Units & Unit Conversion";
@@ -110,6 +111,8 @@ export const blocks = () => [
     q("capacity", String.raw`A jug holds \(1.8\) L. What volume is that in \(\text{cm}^3\)?`, num(1800),
       "1 L = 1000 cm³.", [String.raw`\(1.8\times1000=1800\).`], String.raw`\(1800\ \text{cm}^3\)`),
   ]),
+
+  ...hardFor("5.3"),
 
   wrapUp({
     qas: [

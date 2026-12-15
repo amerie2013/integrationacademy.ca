@@ -1,5 +1,6 @@
 // MTH1W 5.2 — Designs with Circle & Triangle Properties (self-study format)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { fig, polygon } from "./figs5.mjs";
 
 export const TITLE = "5.2 Designs with Circle & Triangle Properties";
@@ -141,6 +142,8 @@ export const blocks = () => [
     q("tangent", String.raw`A tangent touches a circle with centre \(O\) at \(A\). Point \(T\) is on the tangent and \(\angle AOT=52^\circ\). Find \(\angle ATO\).`, num(38),
       "The tangent meets the radius OA at 90°.", [String.raw`\(\angle OAT=90^\circ\); \(180-90-52=38\).`], String.raw`\(38^\circ\)`),
   ]),
+
+  ...hardFor("5.2"),
 
   wrapUp({
     qas: [

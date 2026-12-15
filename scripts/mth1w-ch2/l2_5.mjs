@@ -1,6 +1,7 @@
 // MTH1W 2.5 — Solving Multi-Step Equations (NEW lesson): brackets, variables on both sides, fractions,
 // no solution / every number, word problems
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { balance, rect, straightAngle } from "./figs.mjs";
 
 export const TITLE = "2.5 Solving Multi-Step Equations";
@@ -104,6 +105,8 @@ export const blocks = () => [
     q("ages", String.raw`Mia is three times as old as her brother. In \(6\) years the sum of their ages will be \(44\). How old is Mia now?`, num(24),
       String.raw`Let the brother be \(b\) now, so Mia is \(3b\). Add \(6\) to each age.`, [String.raw`\((3b+6)+(b+6)=44\).`, String.raw`\(4b+12=44\), so \(b=8\).`, String.raw`Mia: \(3(8)=24\). Check: \(30+14=44\) ✓`], String.raw`\(24\) years old`),
   ]),
+
+  ...hardFor("2.5"),
 
   wrapUp({
     qas: [

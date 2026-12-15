@@ -1,5 +1,6 @@
 // MTH1W 5.8 — Surface Area (self-study format): nets, prisms, cylinders, pyramids, cones (slant height), spheres
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { fig, prism, triPrism, cone, pyramid, prismNet, cylinderNet } from "./figs5.mjs";
 
 export const TITLE = "5.8 Surface Area";
@@ -114,6 +115,8 @@ export const blocks = () => [
     q("scaling", String.raw`Every length of a solid is tripled. By what number is its surface area multiplied?`, num(9),
       "Surface area is an area: factor k².", [String.raw`\(3^2=9\).`], String.raw`\(9\)`),
   ]),
+
+  ...hardFor("5.8"),
 
   wrapUp({
     qas: [

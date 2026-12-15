@@ -1,5 +1,6 @@
 // MTH1W 4.8 — General Form vs Slope-Intercept Form (self-study format)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice } from "./lib.mjs";
+import { hardFor } from "./hard.mjs";
 import { plane } from "./figs4.mjs";
 
 export const TITLE = "4.8 General Form vs Slope-Intercept Form";
@@ -76,6 +77,8 @@ export const blocks = () => [
     q("situation", String.raw`Pens cost \(4\) dollars and binders \(6\) dollars; \(4x+6y=72\) describes spending exactly \(72\) dollars. How many binders can be bought with no pens?`, num(12),
       "That is the intercept on the binders axis (x = 0).", [String.raw`\(6y=72\Rightarrow y=12\).`], String.raw`\(12\)`),
   ]),
+
+  ...hardFor("4.8"),
 
   wrapUp({
     qas: [
