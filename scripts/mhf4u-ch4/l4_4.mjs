@@ -3,6 +3,10 @@
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { mt } from "../mhf4u-ch6/extab.mjs";
 import { UC, ARM, TG } from "./trigfig.mjs";
+import { locate } from "./nl.mjs";
+
+// number-line locations (owner's handwritten method)
+const L712 = locate(7, 12);
 
 export const TITLE = "4.4 Compound Angle Formulas";
 export const ID = "3a974f23-b5d5-486d-b62b-ea1ef205bc87";
@@ -62,30 +66,35 @@ export const blocks = () => [
 
   examples([
     ["A difference", S`Find the exact value of \(\cos\dfrac\pi{12}\).`,
-      [S`<b>Plan.</b> Write the angle using special angles: \(\frac\pi3-\frac\pi4=\frac{4\pi-3\pi}{12}=\frac\pi{12}\).`,
-        S`<b>Formula.</b> \(\cos(a-b)=\cos a\cos b+\sin a\sin b\).`,
-        S`<b>Substitute.</b> \(\frac12\cdot\frac{\sqrt2}2+\frac{\sqrt3}2\cdot\frac{\sqrt2}2\).`,
-        S`<b>Simplify.</b> \(\frac{\sqrt2}4+\frac{\sqrt6}4=\frac{\sqrt6+\sqrt2}4\).`,
+      [S`<b>Locate.</b> \(\frac\pi{12}=\frac\pi{12}\times\frac{180^\circ}\pi=15^\circ\). It is in Q1, so cosine is positive, but it is not a special angle.`,
+        S`<b>Plan.</b> Write it as a difference of special angles over the same denominator 12: \(\frac\pi3-\frac\pi4=\frac{4\pi}{12}-\frac{3\pi}{12}=\frac\pi{12}\) (that is, \(60^\circ-45^\circ=15^\circ\)).`,
+        S`<b>Formula.</b> \(\cos(a-b)=\cos a\cos b+\sin a\sin b\), with \(a=\frac\pi3\) and \(b=\frac\pi4\): \(\cos\frac\pi{12}=\cos\frac\pi3\cos\frac\pi4+\sin\frac\pi3\sin\frac\pi4\).`,
+        S`<b>Substitute the special values.</b> \(\frac12\cdot\frac{\sqrt2}2+\frac{\sqrt3}2\cdot\frac{\sqrt2}2\).`,
+        S`<b>Multiply.</b> \(\frac{\sqrt2}4+\frac{\sqrt6}4\).`,
+        S`<b>Same denominator, add.</b> \(\frac{\sqrt6+\sqrt2}4\).`,
         S`<b>Table of the pieces.</b> ${mt(["piece", "exact", "decimal"], [[S`\(\cos\frac\pi3\)`, S`\(\frac12\)`, S`\(0.5\)`], [S`\(\cos\frac\pi4\)`, S`\(\frac{\sqrt2}2\)`, S`\(0.707\)`], [S`\(\sin\frac\pi3\)`, S`\(\frac{\sqrt3}2\)`, S`\(0.866\)`], [S`\(\sin\frac\pi4\)`, S`\(\frac{\sqrt2}2\)`, S`\(0.707\)`], [S`\(\cos\frac\pi{12}\)`, S`\(\frac{\sqrt6+\sqrt2}4\)`, S`\(0.966\)`]])}`,
-        S`<b>Check.</b> \(\frac{\sqrt6+\sqrt2}4\approx0.966\), and \(\cos15^\circ\approx0.966\) ✓`],
+        S`<b>Calculator check (radian mode).</b> \(\cos\frac\pi{12}\approx0.9659\), and \(\frac{\sqrt6+\sqrt2}4\approx\frac{2.449+1.414}4\approx0.9659\) ✓`],
       S`\(\dfrac{\sqrt6+\sqrt2}4\)`,
       plane(UC(15, "π/12"))],
     ["A sum", S`Find the exact value of \(\sin\dfrac{7\pi}{12}\).`,
-      [S`<b>Plan.</b> \(\frac\pi3+\frac\pi4=\frac{4\pi+3\pi}{12}=\frac{7\pi}{12}\).`,
-        S`<b>Formula.</b> \(\sin(a+b)=\sin a\cos b+\cos a\sin b\).`,
-        S`<b>Substitute.</b> \(\frac{\sqrt3}2\cdot\frac{\sqrt2}2+\frac12\cdot\frac{\sqrt2}2\).`,
-        S`<b>Simplify.</b> \(\frac{\sqrt6}4+\frac{\sqrt2}4=\frac{\sqrt6+\sqrt2}4\).`,
+      [S`<b>Number line.</b> Write the quadrant boundaries over 12 and place \(\frac{7\pi}{12}\). ${L712.table}`,
+        S`<b>Quadrant.</b> ${L712.ineq} Sine is positive in Q2 (CAST), so the answer must be positive.`,
+        S`<b>Plan.</b> Write it as a sum of special angles over the same denominator 12: \(\frac\pi3+\frac\pi4=\frac{4\pi}{12}+\frac{3\pi}{12}=\frac{7\pi}{12}\) (that is, \(60^\circ+45^\circ=105^\circ\)).`,
+        S`<b>Formula.</b> \(\sin(a+b)=\sin a\cos b+\cos a\sin b\), with \(a=\frac\pi3\) and \(b=\frac\pi4\): \(\sin\frac{7\pi}{12}=\sin\frac\pi3\cos\frac\pi4+\cos\frac\pi3\sin\frac\pi4\).`,
+        S`<b>Substitute the special values.</b> \(\frac{\sqrt3}2\cdot\frac{\sqrt2}2+\frac12\cdot\frac{\sqrt2}2\).`,
+        S`<b>Multiply, then add over the same denominator.</b> \(\frac{\sqrt6}4+\frac{\sqrt2}4=\frac{\sqrt6+\sqrt2}4\).`,
         S`<b>Table of the pieces.</b> ${mt(["piece", "exact", "decimal"], [[S`\(\sin\frac\pi3\cos\frac\pi4\)`, S`\(\frac{\sqrt6}4\)`, S`\(0.612\)`], [S`\(\cos\frac\pi3\sin\frac\pi4\)`, S`\(\frac{\sqrt2}4\)`, S`\(0.354\)`], [S`\(\sin\frac{7\pi}{12}\)`, S`\(\frac{\sqrt6+\sqrt2}4\)`, S`\(0.966\)`]])}`,
-        S`<b>Check.</b> The angle is \(105^\circ\) in Q2, so sine is positive, and \(\sin105^\circ\approx0.966\) ✓`],
+        S`<b>Calculator check (radian mode).</b> \(\sin\frac{7\pi}{12}\approx0.9659\), positive as Q2 requires ✓`],
       S`\(\dfrac{\sqrt6+\sqrt2}4\)`,
       plane(UC(105, "7π/12"))],
     ["Tangent", S`Find the exact value of \(\tan\dfrac\pi{12}\).`,
-      [S`<b>Formula.</b> \(\tan(a-b)=\dfrac{\tan a-\tan b}{1+\tan a\tan b}\), with \(a=\frac\pi3\), \(b=\frac\pi4\).`,
+      [S`<b>Plan.</b> \(\frac\pi{12}=15^\circ\) is in Q1 (tangent positive). Over the same denominator: \(\frac\pi3-\frac\pi4=\frac{4\pi}{12}-\frac{3\pi}{12}=\frac\pi{12}\).`,
+        S`<b>Formula.</b> \(\tan(a-b)=\dfrac{\tan a-\tan b}{1+\tan a\tan b}\), with \(a=\frac\pi3\), \(b=\frac\pi4\).`,
         S`<b>Substitute.</b> \(\tan\frac\pi3=\sqrt3\) and \(\tan\frac\pi4=1\), so we get \(\dfrac{\sqrt3-1}{1+\sqrt3}\).`,
         S`<b>Rationalize.</b> Multiply by \(\frac{\sqrt3-1}{\sqrt3-1}\): \(\dfrac{(\sqrt3-1)^2}{3-1}=\dfrac{4-2\sqrt3}2\).`,
         S`<b>Simplify.</b> Divide by 2: \(2-\sqrt3\).`,
         S`<b>Table of the pieces.</b> ${mt(["piece", "exact", "decimal"], [[S`\(\tan\frac\pi3-\tan\frac\pi4\)`, S`\(\sqrt3-1\)`, S`\(0.732\)`], [S`\(1+\tan\frac\pi3\tan\frac\pi4\)`, S`\(1+\sqrt3\)`, S`\(2.732\)`], ["quotient", S`\(2-\sqrt3\)`, S`\(0.268\)`]])}`,
-        S`<b>Check.</b> \(2-\sqrt3\approx0.268\), and \(\tan15^\circ\approx0.268\) ✓`],
+        S`<b>Calculator check (radian mode).</b> \(\tan\frac\pi{12}\approx0.2679\), and \(2-\sqrt3\approx2-1.7321=0.2679\) ✓`],
       S`\(2-\sqrt3\)`,
       plane(TG([[Math.tan, "violet", "y = tan x"]], { xmin: -1.4, xmax: 1.4, ymin: -4, ymax: 4 }, [{ x: Math.PI / 12, y: 2 - Math.sqrt(3), label: "(π/12, 2−√3)", color: "amber" }], { step: { x: 0.5, y: 1 } }))],
     ["Condensing", S`Write \(\cos\dfrac{2\pi}9\cos\dfrac\pi9-\sin\dfrac{2\pi}9\sin\dfrac\pi9\) as one ratio, and evaluate it.`,
@@ -98,14 +107,13 @@ export const blocks = () => [
       S`\(\cos\dfrac\pi3=\dfrac12\)`,
       plane(UC(60, "π/3"))],
     ["Given ratios", S`\(\sin a=\dfrac35\) with \(a\) in Q1, and \(\cos b=-\dfrac5{13}\) with \(b\) in Q2. Find \(\sin(a+b)\).`,
-      [S`<b>Missing ratios.</b> For \(a\) in Q1: the triangle is 3-4-5, so \(\cos a=\frac45\).`,
-        S`<b>For \(b\).</b> The triangle is 5-12-13 in Q2, where sine is positive: \(\sin b=\frac{12}{13}\).`,
+      [S`<b>Sketch and label \(a\).</b> \(\sin a=\frac yr=\frac35\): \(y=3\), \(r=5\), and \(x\gt0\) in Q1. Missing side: \(r^2=x^2+y^2\), so \(25=x^2+9\), \(x^2=16\), \(x=4\). Then \(\cos a=\frac xr=\frac45\).`,
+        S`<b>Sketch and label \(b\).</b> \(\cos b=\frac xr=\frac{-5}{13}\): \(x=-5\), \(r=13\), and \(y\gt0\) in Q2. Missing side: \(169=25+y^2\), so \(y^2=144\), \(y=12\). Then \(\sin b=\frac yr=\frac{12}{13}\). ${plane(ARM(-5, 12, "b: (−5, 12)"))}`,
         S`<b>Table of the four ratios.</b> ${mt(["angle", "quadrant", "triangle", S`\(\sin\)`, S`\(\cos\)`], [[S`\(a\)`, "Q1", "3-4-5", S`\(\frac35\)`, S`\(\frac45\)`], [S`\(b\)`, "Q2", "5-12-13", S`\(\frac{12}{13}\)`, S`\(-\frac5{13}\)`]])}`,
         S`<b>Formula.</b> \(\sin a\cos b+\cos a\sin b=\frac35\left(-\frac5{13}\right)+\frac45\cdot\frac{12}{13}\).`,
         S`<b>Combine.</b> \(\frac{-15+48}{65}=\frac{33}{65}\).`,
         S`<b>Check.</b> \(a\approx0.644\) and \(b\approx1.966\), so \(\sin2.61\approx0.507\), and \(\frac{33}{65}\approx0.508\) ✓`],
-      S`\(\dfrac{33}{65}\)`,
-      plane(ARM(-5, 12, "b: (−5, 12)"))],
+      S`\(\dfrac{33}{65}\)`],
   ]),
 
   practice([
@@ -123,7 +131,7 @@ export const blocks = () => [
 
   ...hard([
     ["Two quadrants", S`\(\cos a=-\dfrac45\) with \(a\) in Q2, and \(\sin b=-\dfrac5{13}\) with \(b\) in Q3. Find \(\cos(a-b)\), and state the quadrant of \(a-b\) given that \(\sin(a-b)\) is negative.`,
-      [S`\(\sin a=\frac35\) (Q2). \(\cos b=-\frac{12}{13}\) (Q3).`, S`\(\cos(a-b)=\cos a\cos b+\sin a\sin b=\left(-\frac45\right)\left(-\frac{12}{13}\right)+\frac35\left(-\frac5{13}\right)=\frac{48-15}{65}=\frac{33}{65}\).`, S`Cosine positive and sine negative means Q4.`],
+      [S`<b>Sketch \(a\).</b> \(\cos a=\frac xr=\frac{-4}5\): \(x=-4\), \(r=5\), \(y\gt0\) in Q2. \(25=16+y^2\), so \(y=3\) and \(\sin a=\frac35\).`, S`<b>Sketch \(b\).</b> \(\sin b=\frac yr=\frac{-5}{13}\): \(y=-5\), \(r=13\), \(x\lt0\) in Q3. \(169=x^2+25\), so \(x=-12\) and \(\cos b=-\frac{12}{13}\).`, S`<b>Formula, then substitute.</b> \(\cos(a-b)=\cos a\cos b+\sin a\sin b=\left(-\frac45\right)\left(-\frac{12}{13}\right)+\frac35\left(-\frac5{13}\right)=\frac{48-15}{65}=\frac{33}{65}\).`, S`Cosine positive and sine negative means Q4.`],
       S`\(\cos(a-b)=\dfrac{33}{65}\); Quadrant 4`],
     ["Deriving a relation", S`Use a compound angle formula to prove \(\sin\left(x+\dfrac\pi2\right)=\cos x\). Then simplify \(\cos\left(x+\dfrac\pi4\right)+\cos\left(x-\dfrac\pi4\right)\).`,
       [S`\(\sin x\cos\frac\pi2+\cos x\sin\frac\pi2=\sin x\cdot0+\cos x\cdot1=\cos x\).`, S`\(\cos\left(x+\frac\pi4\right)+\cos\left(x-\frac\pi4\right)=2\cos x\cos\frac\pi4\): the \(\sin\) terms cancel.`, S`\(2\cos x\cdot\frac{\sqrt2}2=\sqrt2\cos x\).`],

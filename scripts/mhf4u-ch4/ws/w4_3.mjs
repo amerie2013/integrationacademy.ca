@@ -2,7 +2,11 @@
 import { F } from "./figT.mjs";
 import { mtT } from "../../mhf4u-ch6/extab.mjs";
 import { UC, TG } from "../trigfig.mjs";
+import { locate } from "../nl.mjs";
 const S = String.raw;
+
+// number-line locations (owner's handwritten method): quadrant boundaries over a common denominator
+const A79 = locate(7, 9, true), A74 = locate(7, 4, true), A56 = locate(5, 6, true);
 
 const EXAMPLES = [
   { title: "A cofunction value", q: S`Given $\cos\dfrac\pi7\approx0.9010$, find $\sin\dfrac{5\pi}{14}$.`, fig: F(UC((5 * 180) / 14, "5π/14")),
@@ -12,10 +16,12 @@ const EXAMPLES = [
       S`\textbf{Check:} a calculator gives $\sin\frac{5\pi}{14}\approx0.9010$. \checkmark`],
     ans: S`$\approx0.9010$` },
   { title: "Supplementary angles", q: S`Given $\sin\dfrac{2\pi}9\approx0.6428$, find $\sin\dfrac{7\pi}9$.`, fig: F(UC(140, "7π/9", [{ x: Math.cos((2 * Math.PI) / 9), y: Math.sin((2 * Math.PI) / 9), label: "2π/9", color: "blue" }])),
-    steps: [S`\textbf{Look for the relation:} $\pi-\frac{2\pi}9=\frac{7\pi}9$. The angles are supplementary.`,
-      S`\textbf{Apply:} reflecting across the y-axis keeps the y-coordinate, so $\sin(\pi-x)=\sin x$.`,
+    steps: [S`\textbf{Number line:} write the boundaries over 18 and place $\frac{7\pi}9=\frac{14\pi}{18}$. ${A79.table}`,
+      S`\textbf{Quadrant:} ${A79.ineq}`,
+      S`\textbf{Reference angle:} ${A79.ref} So $\frac{7\pi}9=\pi-\frac{2\pi}9$: the angles are supplementary.`,
+      S`\textbf{Apply:} reflecting across the y-axis keeps the y-coordinate, so $\sin(\pi-x)=\sin x$: $\sin\frac{7\pi}9=\sin\frac{2\pi}9\approx0.6428$ (sine is positive in Q2).`,
       S`\textbf{Table:} the angles add to $\pi$, so the sines are equal. ${mtT(["angle", "degrees", S`$\sin$`], [[S`$\frac{2\pi}9$`, S`$40^\circ$`, S`$0.6428$`], [S`$\frac{7\pi}9$`, S`$140^\circ$`, S`$0.6428$`]])}`,
-      S`\textbf{Check:} on the figure, both points have the same height. \checkmark`],
+      S`\textbf{Calculator check (radian mode):} $\sin\frac{7\pi}9\approx0.6428$; on the figure, both points have the same height. \checkmark`],
     ans: S`$\approx0.6428$` },
   { title: "Opposite angles", q: S`Simplify $\sin(-x)+\sin x+\cos(-x)$.`, fig: F(TG([[Math.cos, "green", "y = cos x"], [Math.sin, "violet", "y = sin x"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 })),
     steps: [S`\textbf{Sine is odd:} reflecting across the x-axis changes the height, so $\sin(-x)=-\sin x$.`,
@@ -33,15 +39,19 @@ const EXAMPLES = [
       S`\textbf{Check:} $x=\frac\pi4$: $\frac{-\sqrt2/2}{-\sqrt2/2}=1=\tan\frac\pi4$. \checkmark`],
     ans: S`$\tan x$` },
   { title: "A special value", q: S`Write $\cos\dfrac{7\pi}4$ as $\cos(2\pi-x)$ and evaluate it.`, fig: F(UC(315, "7π/4")),
-    steps: [S`\textbf{Rewrite:} $2\pi=\frac{8\pi}4$, so $\frac{7\pi}4=2\pi-\frac\pi4$.`,
-      S`\textbf{Apply:} $2\pi-x$ reflects across the x-axis and keeps the x-coordinate: $\cos(2\pi-x)=\cos x$.`,
-      S`\textbf{Evaluate:} $\cos\frac\pi4=\frac{\sqrt2}2$.`,
+    steps: [S`\textbf{Number line:} write the boundaries over 4 and place $\frac{7\pi}4$. ${A74.table}`,
+      S`\textbf{Quadrant:} ${A74.ineq}`,
+      S`\textbf{Write it as $2\pi-x$:} ${A74.ref} So $\frac{7\pi}4=2\pi-\frac\pi4$.`,
+      S`\textbf{Apply:} $2\pi-x$ reflects across the x-axis and keeps the x-coordinate: $\cos(2\pi-x)=\cos x$, so $\cos\frac{7\pi}4=\cos\frac\pi4$.`,
+      S`\textbf{Evaluate:} $\cos\frac\pi4=\frac{\sqrt2}2$, so $\cos\frac{7\pi}4=\frac{\sqrt2}2$.`,
       S`\textbf{Table:} ${mtT(["angle", "point", S`$\cos$`], [[S`$\frac\pi4$`, S`$\left(\frac{\sqrt2}2,\frac{\sqrt2}2\right)$`, S`$\frac{\sqrt2}2$`], [S`$\frac{7\pi}4$`, S`$\left(\frac{\sqrt2}2,-\frac{\sqrt2}2\right)$`, S`$\frac{\sqrt2}2$`]])}`,
-      S`\textbf{Check:} the angle is in Q4, where cosine is positive. \checkmark`],
+      S`\textbf{Check:} the angle is in Q4, where cosine is positive (CAST), and in radian mode $\cos\frac{7\pi}4\approx0.7071=\frac{\sqrt2}2$. \checkmark`],
     ans: S`$\frac{\sqrt2}2$` },
   { title: "A quarter-turn", q: S`Show that $\cos\left(\dfrac\pi2+x\right)=-\sin x$ using a graph or a test value.`, fig: F(TG([[(x) => Math.cos(Math.PI / 2 + x), "violet", "y = cos(π/2 + x)"], [(x) => -Math.sin(x) + 0.03, "green", "y = −sin x"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 })),
-    steps: [S`\textbf{Test value:} take $x=\frac\pi3$.`,
-      S`\textbf{Left side:} $\cos\left(\frac\pi2+\frac\pi3\right)=\cos\frac{5\pi}6=-\frac{\sqrt3}2$.`,
+    steps: [S`\textbf{Test value:} take $x=\frac\pi3$. Then $\frac\pi2+\frac\pi3=\frac{3\pi}6+\frac{2\pi}6=\frac{5\pi}6$. Place it on the number line: ${A56.table}`,
+      S`\textbf{Quadrant:} ${A56.ineq}`,
+      S`\textbf{Reference angle:} ${A56.ref}`,
+      S`\textbf{Left side:} cosine is negative in Q2, so $\cos\frac{5\pi}6=-\cos\frac\pi6=-\frac{\sqrt3}2$.`,
       S`\textbf{Right side:} $-\sin\frac\pi3=-\frac{\sqrt3}2$. They agree.`,
       S`\textbf{Table of test values:} ${mtT([S`$x$`, S`$\cos\left(\frac\pi2+x\right)$`, S`$-\sin x$`], [[S`$0$`, S`$0$`, S`$0$`], [S`$\frac\pi6$`, S`$-\frac12$`, S`$-\frac12$`], [S`$\frac\pi2$`, S`$-1$`, S`$-1$`]], 2)}`,
       S`\textbf{Graph:} shifting $\cos x$ left by $\frac\pi2$ gives the same curve as $-\sin x$, so the two graphs coincide. \checkmark`],
@@ -64,7 +74,8 @@ const EXAMPLES = [
   { title: "Using a value", q: S`$\sin x=\dfrac25$ with $x$ in Q1. Find $\cos\left(\dfrac\pi2-x\right)$, $\sin(\pi+x)$ and $\cos(\pi-x)$.`, fig: F(UC(23.58, "x")),
     steps: [S`\textbf{First:} complementary angles: $\cos\left(\frac\pi2-x\right)=\sin x=\frac25$.`,
       S`\textbf{Second:} a half-turn changes the sign: $\sin(\pi+x)=-\sin x=-\frac25$.`,
-      S`\textbf{Cosine of $x$:} $\cos^2x=1-\frac4{25}=\frac{21}{25}$. In Q1, $\cos x=\frac{\sqrt{21}}5$.`,
+      S`\textbf{Sketch and label:} $\sin x=\frac yr=\frac25$, so $y=2$, $r=5$, and $x$ is positive in Q1.`,
+      S`\textbf{Missing side:} $r^2=x^2+y^2$: $5^2=x^2+2^2$, so $x^2=25-4=21$ and $x=\sqrt{21}$. Then $\cos x=\frac xr=\frac{\sqrt{21}}5$.`,
       S`\textbf{Third:} $\cos(\pi-x)=-\cos x=-\frac{\sqrt{21}}5$.`,
       S`\textbf{Table:} ${mtT(["expression", "in terms of $x$", "value"], [[S`$\cos\left(\frac\pi2-x\right)$`, S`$\sin x$`, S`$\frac25$`], [S`$\sin(\pi+x)$`, S`$-\sin x$`, S`$-\frac25$`], [S`$\cos(\pi-x)$`, S`$-\cos x$`, S`$-\frac{\sqrt{21}}5$`]])}`,
       S`\textbf{Check:} $x\approx0.4115$: $\cos(\pi-x)\approx-0.9165$, and $-\frac{\sqrt{21}}5\approx-0.9165$. \checkmark`],

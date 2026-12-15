@@ -3,6 +3,10 @@
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { mt } from "../mhf4u-ch6/extab.mjs";
 import { UC, TG } from "./trigfig.mjs";
+import { locate } from "./nl.mjs";
+
+// number-line locations (owner's handwritten method)
+const L116 = locate(11, 6), L43 = locate(4, 3);
 
 export const TITLE = "4.3 Equivalent Trigonometric Expressions";
 export const ID = "6d4f0004-0001-4001-8001-000000000403";
@@ -67,7 +71,7 @@ export const blocks = () => [
         S`<b>Rewrite.</b> So \(\frac{3\pi}{10}=\frac\pi2-\frac\pi5\).`,
         S`<b>Apply.</b> \(\cos\left(\frac\pi2-x\right)=\sin x\), so \(\cos\frac{3\pi}{10}=\sin\frac\pi5\).`,
         S`<b>Table.</b> The two angles add to \(\frac\pi2\), so the sine of one is the cosine of the other. ${mt(["angle", "degrees", "ratio", "value"], [[S`\(\frac\pi5\)`, S`\(36^\circ\)`, S`\(\sin\)`, S`\(0.5878\)`], [S`\(\frac{3\pi}{10}\)`, S`\(54^\circ\)`, S`\(\cos\)`, S`\(0.5878\)`]])}`,
-        S`<b>Check.</b> In degrees, \(\cos54^\circ\approx0.5878\) ✓`],
+        S`<b>Calculator check (radian mode).</b> \(\cos\frac{3\pi}{10}\approx0.5878\); in degrees, \(\frac{3\pi}{10}\times\frac{180^\circ}\pi=54^\circ\) and \(\cos54^\circ\approx0.5878\) ✓`],
       S`\(\approx0.5878\)`,
       T(54, "3π/10")],
     ["Simplifying a sum", S`Simplify \(\cos(\pi-x)+\sin\left(\dfrac\pi2-x\right)\).`,
@@ -79,11 +83,13 @@ export const blocks = () => [
       S`\(0\)`,
       plane(TG([[(x) => Math.cos(Math.PI - x), "violet", "y = cos(π − x)"], [(x) => Math.sin(Math.PI / 2 - x), "green", "y = sin(π/2 − x)"]], { xmin: -6.5, xmax: 6.5, ymin: -2, ymax: 2 }))],
     ["A special value as 2π − x", S`Write \(\sin\dfrac{11\pi}6\) using \(2\pi-x\) and evaluate it.`,
-      [S`<b>Rewrite.</b> \(2\pi=\frac{12\pi}6\), so \(\frac{11\pi}6=2\pi-\frac\pi6\).`,
-        S`<b>Apply.</b> \(2\pi-x\) reflects \(x\) across the x-axis, so \(\sin(2\pi-x)=-\sin x\).`,
-        S`<b>Evaluate.</b> \(-\sin\frac\pi6=-\frac12\).`,
+      [S`<b>Number line.</b> Write the quadrant boundaries over 6 and place \(\frac{11\pi}6\). ${L116.table}`,
+        S`<b>Quadrant.</b> ${L116.ineq}`,
+        S`<b>Write it as \(2\pi-x\).</b> ${L116.ref} So \(\frac{11\pi}6=2\pi-\frac\pi6\).`,
+        S`<b>Apply the relation.</b> \(2\pi-x\) reflects \(x\) across the x-axis (same x-coordinate, opposite y-coordinate), so \(\sin(2\pi-x)=-\sin x\): \(\sin\frac{11\pi}6=-\sin\frac\pi6\).`,
+        S`<b>Evaluate.</b> \(\sin\frac\pi6=\frac12\), so \(\sin\frac{11\pi}6=-\frac12\).`,
         S`<b>Table.</b> Reflecting in the x-axis keeps \(x\) and changes the sign of \(y\). ${mt(["angle", "quadrant", "point", S`\(\sin\)`], [[S`\(\frac\pi6\)`, "Q1", S`\(\left(\frac{\sqrt3}2,\frac12\right)\)`, S`\(\frac12\)`], [S`\(\frac{11\pi}6\)`, "Q4", S`\(\left(\frac{\sqrt3}2,-\frac12\right)\)`, S`\(-\frac12\)`]])}`,
-        S`<b>Check.</b> The angle is in Q4, where sine is negative ✓`],
+        S`<b>Check.</b> The angle is in Q4, where sine is negative (CAST), and in radian mode \(\sin\frac{11\pi}6=-0.5\) ✓`],
       S`\(-\dfrac12\)`,
       T(330, "11π/6")],
     ["A product", S`Show that \(\tan\left(\dfrac\pi2-x\right)\tan x=1\) where both are defined.`,
@@ -98,7 +104,9 @@ export const blocks = () => [
       [S`<b>Sign.</b> Take \(x\) small in Q1. Then \(\frac{3\pi}2-x\) is in Q3, where cosine is negative.`,
         S`<b>Name.</b> An odd multiple of \(\frac\pi2\) swaps sine and cosine, so the result uses \(\sin x\).`,
         S`<b>Relation.</b> Together, these give \(-\sin x\).`,
-        S`<b>Test.</b> \(x=\frac\pi6\): \(\cos\frac{4\pi}3=-\frac12\) and \(-\sin\frac\pi6=-\frac12\) ✓`,
+        S`<b>Test angle.</b> Take \(x=\frac\pi6\): \(\frac{3\pi}2-\frac\pi6=\frac{9\pi}6-\frac\pi6=\frac{8\pi}6=\frac{4\pi}3\). Place it on the number line: ${L43.table} ${L43.ineq}`,
+        S`<b>Reference angle.</b> ${L43.ref} So \(\cos\frac{4\pi}3=-\cos\frac\pi3=-\frac12\) (cosine is negative in Q3).`,
+        S`<b>Compare.</b> \(-\sin x=-\sin\frac\pi6=-\frac12\). Both sides give \(-\frac12\) ✓`,
         S`<b>Table of tests.</b> ${mt([S`\(x\)`, S`\(\cos\left(\frac{3\pi}2-x\right)\)`, S`\(-\sin x\)`], [[S`\(\frac\pi6\)`, S`\(-\frac12\)`, S`\(-\frac12\)`], [S`\(\frac\pi4\)`, S`\(-\frac{\sqrt2}2\)`, S`\(-\frac{\sqrt2}2\)`], [S`\(\frac\pi3\)`, S`\(-\frac{\sqrt3}2\)`, S`\(-\frac{\sqrt3}2\)`]], 2)}`],
       S`\(-\sin x\)`,
       T(240, "4π/3")],
@@ -122,7 +130,10 @@ export const blocks = () => [
       [S`\(\sin(\pi-x)=\sin x\) and \(\cos\left(\frac\pi2-x\right)=\sin x\): the first product is \(\sin^2x\).`, S`\(\cos(\pi+x)=-\cos x\) and \(\cos(-x)=\cos x\): the second product is \(-\cos^2x\).`, S`\(\sin^2x-(-\cos^2x)=\sin^2x+\cos^2x=1\).`],
       S`\(1\)`],
     ["In terms of a", S`\(\sin x=a\), where \(0\lt x\lt\dfrac\pi2\). Express \(\cos\left(\dfrac\pi2+x\right)\) and \(\cos(\pi-x)\) in terms of \(a\).`,
-      [S`\(\cos\left(\frac\pi2+x\right)=-\sin x=-a\).`, S`\(\cos x=\sqrt{1-a^2}\) since \(x\) is in Q1, so \(\cos(\pi-x)=-\cos x=-\sqrt{1-a^2}\).`],
+      [S`<b>Sketch and label.</b> \(\sin x=\frac yr=\frac a1\), so take \(y=a\) and \(r=1\); \(x\) is in Q1, so the x-coordinate is positive.`,
+        S`<b>Missing side.</b> \(r^2=x^2+y^2\): \(1=x^2+a^2\), so \(x^2=1-a^2\) and \(x=\sqrt{1-a^2}\). Then \(\cos x=\frac{\sqrt{1-a^2}}1=\sqrt{1-a^2}\).`,
+        S`<b>First expression.</b> A quarter-turn: \(\cos\left(\frac\pi2+x\right)=-\sin x=-a\).`,
+        S`<b>Second expression.</b> Reflection in the y-axis: \(\cos(\pi-x)=-\cos x=-\sqrt{1-a^2}\).`],
       S`\(-a\) and \(-\sqrt{1-a^2}\)`,
       T(40, "(cos x, a)")],
   ], [
