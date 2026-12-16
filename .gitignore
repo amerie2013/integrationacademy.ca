@@ -118,3 +118,6 @@ scripts/_ftce/fulltext.txt
 /scripts/mcr3u-fr*/backup/
 /scripts/mcr3u-fr*/asg/out/
 /scripts/mcr3u-fr*/out/
+
+# MFM2P Hard-level loader: pre-load lesson block backups
+/scripts/mfm2p-hard/backup/
