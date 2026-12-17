@@ -15,13 +15,15 @@ export const GRID = 28; // world px per grid cell
 export type Shape =
   | { t: "pen"; pts: Pt[]; c: string; w: number }
   | { t: "hl"; pts: Pt[]; c: string; w: number } // highlighter: thick + translucent
-  | { t: "line" | "arrow" | "ellipse"; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string }
-  | { t: "rect"; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string; r?: number } // r: corner radius (world px)
+  | { t: "line" | "arrow"; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string }
+  // rect / ellipse / shape may carry `rot`: radians, clockwise, about the centre of the a–b box
+  | { t: "ellipse"; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string; rot?: number }
+  | { t: "rect"; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string; r?: number; rot?: number } // r: corner radius (world px)
   // A 2D polygon or 3D solid drawn inside the a–b box. `pts` (2D polygons
   // only) are the vertices as fractions of that box, so moving and resizing
   // keep working off a/b; they're set once a corner has been dragged.
   // `d` is a 3D solid's depth as a fraction of the box (default 0.3).
-  | { t: "shape"; kind: ShapeKind; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string; r?: number; pts?: [number, number][]; d?: number }
+  | { t: "shape"; kind: ShapeKind; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string; r?: number; pts?: [number, number][]; d?: number; rot?: number }
   | { t: "text"; x: number; y: number; s: string; c: string; size: number; font?: string }
   | { t: "math"; x: number; y: number; latex: string; c: string; size: number }
   | { t: "image"; x: number; y: number; w: number; h: number; src: string; rot?: number }
@@ -182,6 +184,21 @@ export function cornerPts(s: Shape): Pt[] | null {
   if (!uv) return null;
   const b = boxOf(s);
   return uv.map(([u, v]) => ({ x: b.x + u * b.w, y: b.y + v * b.h }));
+}
+/** Shapes drawn inside an a–b box that can be rotated about its centre. */
+export type BoxRotShape = Extract<Shape, { t: "rect" | "ellipse" | "shape" }>;
+export const isBoxRot = (s: Shape): s is BoxRotShape => s.t === "rect" || s.t === "ellipse" || s.t === "shape";
+export function boxCenter(s: BoxShape): Pt { return { x: (s.a.x + s.b.x) / 2, y: (s.a.y + s.b.y) / 2 }; }
+/** Rotate p about c by `ang` radians (clockwise on screen, like canvas rotate). */
+export function rotPt(p: Pt, c: Pt, ang: number): Pt {
+  if (!ang) return p;
+  const cs = Math.cos(ang), sn = Math.sin(ang), dx = p.x - c.x, dy = p.y - c.y;
+  return { x: c.x + dx * cs - dy * sn, y: c.y + dx * sn + dy * cs };
+}
+/** Corners as they appear on the board, i.e. with the shape's rotation applied. */
+export function worldCorners(s: Shape): Pt[] | null {
+  const cs = cornerPts(s); if (!cs || !isBoxRot(s) || !s.rot) return cs;
+  const c = boxCenter(s); return cs.map((p) => rotPt(p, c, s.rot!));
 }
 /** Rebuild a/b + normalised pts from world-space vertices. */
 export function fromCorners(pts: Pt[]): { a: Pt; b: Pt; pts: UV[] } {
@@ -485,14 +502,16 @@ export function drawShape(ctx: CanvasRenderingContext2D, s: Shape) {
       ctx.lineTo(s.b.x - L * Math.cos(ang + 0.42), s.b.y - L * Math.sin(ang + 0.42));
       ctx.closePath(); ctx.fill(); ctx.stroke();
     }
-  } else if (s.t === "rect" || s.t === "shape") {
-    drawKind(ctx, s);
-  } else if (s.t === "ellipse") {
-    const x = Math.min(s.a.x, s.b.x), y = Math.min(s.a.y, s.b.y), w = Math.abs(s.b.x - s.a.x), h = Math.abs(s.b.y - s.a.y);
-    ctx.beginPath();
-    ctx.ellipse(x + w / 2, y + h / 2, w / 2, h / 2, 0, 0, Math.PI * 2);
-    if (s.fill) { ctx.fillStyle = s.fill; ctx.fill(); }
-    ctx.stroke();
+  } else if (s.t === "rect" || s.t === "shape" || s.t === "ellipse") {
+    if (s.rot) { const c = boxCenter(s); ctx.translate(c.x, c.y); ctx.rotate(s.rot); ctx.translate(-c.x, -c.y); }
+    if (s.t !== "ellipse") drawKind(ctx, s);
+    else {
+      const x = Math.min(s.a.x, s.b.x), y = Math.min(s.a.y, s.b.y), w = Math.abs(s.b.x - s.a.x), h = Math.abs(s.b.y - s.a.y);
+      ctx.beginPath();
+      ctx.ellipse(x + w / 2, y + h / 2, w / 2, h / 2, 0, 0, Math.PI * 2);
+      if (s.fill) { ctx.fillStyle = s.fill; ctx.fill(); }
+      ctx.stroke();
+    }
   }
   ctx.restore();
 }
