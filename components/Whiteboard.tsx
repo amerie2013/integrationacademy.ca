@@ -52,7 +52,9 @@ const TOOL_INFO: Record<Tool, { icon: IconName; label: string; key: string; hint
   text: { icon: "text", label: "Text", key: "T", hint: "Click to type · Double-click text to edit it" },
   math: { icon: "math", label: "Equation", key: "M", hint: "Click to place an equation · Double-click one to edit it" },
 };
-const RAIL: Tool[][] = [["select", "hand"], ["pen", "highlight", "eraseArea", "eraseObj"], ["line", "arrow", "rect", "ellipse", "shape"], ["text", "math"]];
+const RAIL: Tool[][] = [["select", "hand"], ["pen", "highlight", "eraseArea", "eraseObj"], ["shape"], ["text", "math"]];
+/** Tools that live behind the rail's single Shapes button. */
+const SHAPE_TOOLS: Tool[] = ["line", "arrow", "rect", "ellipse", "shape"];
 const KEYMAP: Record<string, Tool> = { v: "select", p: "pen", h: "highlight", l: "line", a: "arrow", r: "rect", o: "ellipse", t: "text", m: "math", e: "eraseObj", x: "eraseArea", s: "shape" };
 
 const isLineish = (s: Shape): s is LineShape => s.t === "line" || s.t === "arrow" || s.t === "rect" || s.t === "ellipse" || s.t === "shape";
@@ -83,6 +85,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
   const [dash, setDash] = useState(false);
   const [fill, setFill] = useState<FillMode>("none");
   const [shapeKind, setShapeKind] = useState<ShapeKind>("triangle");
+  const [shapeTool, setShapeTool] = useState<Tool>("shape"); // last tool picked from the Shapes menu
   const [radius, setRadius] = useState(0);   // corner rounding for rectangles / polygons
   const [depth, setDepth] = useState(0.3);   // depth of 3D solids, as a fraction of their box
   const vtxRef = useRef<{ idx: number; vi: number; end?: "a" | "b" } | null>(null);
@@ -539,10 +542,20 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
     const moved = translate(s, n.x - o.x, n.y - o.y);
     return moved.t === "image" ? { ...moved, rot: normAng((moved.rot || 0) + ang) } : moved;
   }
+  // what the rotate controls act on: the selection, or the shape just drawn
+  function rotTargets(): number[] {
+    const l = shapes(), ok = (tool === "select" ? sel : editIdx !== null ? [editIdx] : []).filter((i) => l[i]);
+    // a lone text, equation or graph can't turn; in a group it still moves around the centre
+    return ok.length === 1 && ["text", "math", "axes"].includes(l[ok[0]].t) ? [] : ok;
+  }
   function rotateSel(deg: number) {
-    const list = shapes(), box = boundsOf(list, sel); if (!box) return;
-    const c = { x: box.x + box.w / 2, y: box.y + box.h / 2 }, set = new Set(sel);
+    const list = shapes(), idxs = rotTargets(), box = boundsOf(list, idxs); if (!idxs.length || !box) return;
+    const c = { x: box.x + box.w / 2, y: box.y + box.h / 2 }, set = new Set(idxs);
     commit(list.map((sh, i) => (set.has(i) ? rotateAbout(sh, c, (deg * Math.PI) / 180) : sh)));
+  }
+  function setAngle(idx: number, deg: number) {
+    if (!Number.isFinite(deg)) return;
+    commit(shapes().map((sh, i) => (i === idx && (sh.t === "image" || isBoxRot(sh)) ? { ...sh, rot: normAng((deg * Math.PI) / 180) } : sh)));
   }
   function snapPt(p: Pt): Pt { return snapRef.current ? { x: Math.round(p.x / GRID) * GRID, y: Math.round(p.y / GRID) * GRID } : p; }
   // Shift: lines snap to 15° steps, rectangles/ellipses become squares/circles
@@ -734,11 +747,11 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
     }
     const at = shapes().length;
     commit([...shapes(), cur]);
-    if (cur.t === "line" || cur.t === "arrow" || cornerPts(cur) || (cur.t === "shape" && cur.kind === "arc")) {
+    if (isLineish(cur)) {
       setEditIdx(at);
       if (cur.t === "shape" && cur.kind === "arc") {
         if (!hintedArc.current) { hintedArc.current = true; flash("Drag the blue dots around the circle to change the arc"); }
-      } else if (!hintedCorners.current) { hintedCorners.current = true; flash("Drag the blue dots to move the corners"); }
+      } else if (cornerPts(cur) && !hintedCorners.current) { hintedCorners.current = true; flash("Drag the blue dots to move the corners"); }
     }
   }
 
@@ -774,7 +787,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
   }
 
   // ---- selection actions ----
-  function chooseTool(t: Tool) { setTool(t); setEditIdx(null); if (t !== "select") setSel([]); setMenu(null); }
+  function chooseTool(t: Tool) { setTool(t); if (SHAPE_TOOLS.includes(t)) setShapeTool(t); setEditIdx(null); if (t !== "select") setSel([]); setMenu(null); }
   function selectAll() { setTool("select"); setSel(shapes().map((s, i) => (s.t === "erase" ? -1 : i)).filter((i) => i >= 0)); }
   function deleteSel() { if (!sel.length) return; const s = new Set(sel); commit(shapes().filter((_, i) => !s.has(i))); setSel([]); }
   function addCopies(src: Shape[], off: number) {
@@ -817,7 +830,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
   function pickFill(m: FillMode) { setFill(m); restyle((s) => (canFill(s) && isLineish(s) ? { ...s, fill: fillFor(m, s.c) } : s)); }
   function pickRadius(r: number) { setRadius(r); restyle((s) => (isPoly2D(s) && (s.t === "rect" || s.t === "shape") ? { ...s, r: r || undefined } : s)); }
   function pickDepth(d: number) { setDepth(d); restyle((s) => (s.t === "shape" && is3D(s.kind) ? { ...s, d } : s)); }
-  function pickKind(k: ShapeKind) { setShapeKind(k); setEditIdx(null); setTool("shape"); setSel([]); setMenu(null); }
+  function pickKind(k: ShapeKind) { setShapeKind(k); setShapeTool("shape"); setEditIdx(null); setTool("shape"); setSel([]); setMenu(null); }
   function stepWidth(d: number) { const i = WIDTHS.indexOf(width); pickWidth(WIDTHS[Math.max(0, Math.min(WIDTHS.length - 1, (i < 0 ? 2 : i) + d))]); }
 
   // ---- export ----
@@ -1019,11 +1032,11 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
   }
   function endObjResize() { if (imgRzRef.current) { imgRzRef.current = null; commit([...shapes()]); } }
   // Rotate a selected image or shape by dragging the handle above it.
-  function startRotate(e: React.PointerEvent) {
+  function startRotate(e: React.PointerEvent, idx: number) {
     e.stopPropagation(); capture(e.currentTarget, e.pointerId);
-    const s = shapes()[sel[0]];
+    const s = shapes()[idx];
     if (!s || (s.t !== "image" && !isBoxRot(s))) return;
-    rotRef.current = { idx: sel[0], deg: Math.round(((s.rot || 0) * 180) / Math.PI) };
+    rotRef.current = { idx, deg: Math.round(((s.rot || 0) * 180) / Math.PI) };
   }
   function onRotate(e: React.PointerEvent) {
     const r = rotRef.current; if (!r) return;
@@ -1102,6 +1115,20 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
     pagesRef.current[pageRef.current] = arr; redraw(); rerender();
   }
   function endVertex() { if (vtxRef.current) { vtxRef.current = null; commit([...shapes()]); } }
+
+  // The round handle above a shape's frame (placed inside a box already turned by `rot`).
+  function rotHandle(idx: number, rot: number): React.ReactNode {
+    return (
+      <>
+        <div style={{ position: "absolute", left: "50%", top: -28, width: 1.5, height: 24, background: "#2563eb", transform: "translateX(-50%)" }} />
+        <div onPointerDown={(e) => startRotate(e, idx)} onPointerMove={onRotate} onPointerUp={endRotate} onPointerCancel={endRotate} title="Drag to rotate (hold Shift to snap to 15°)"
+          className="wb-rot" style={{ ...handle, left: "50%", top: -38, marginLeft: -7, borderRadius: "50%" }} />
+        {rotRef.current && (
+          <div className="wb-angle" style={{ transform: `translateX(-50%) rotate(${-rot}rad)` }}>{((rotRef.current.deg % 360) + 360) % 360}°</div>
+        )}
+      </>
+    );
+  }
 
   // Corner dots (polygons, rectangles), end dots (lines, arcs) for shape `idx`.
   // An arc also gets a faint guide circle and, while an end is dragged, its measure.
@@ -1210,7 +1237,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
       }
       if (e.key === "PageDown") { gotoPage(pageRef.current + 1); return; }
       if (e.key === "PageUp") { gotoPage(pageRef.current - 1); return; }
-      if ((k === "," || k === ".") && sel.length) { e.preventDefault(); rotateSel(k === "." ? 90 : -90); return; }
+      if ((k === "," || k === ".") && rotTargets().length) { e.preventDefault(); rotateSel(k === "." ? 90 : -90); return; }
       if (k === "[" || k === "]") { stepWidth(k === "]" ? 1 : -1); return; }
       if (k === "g") { setSnap((s) => !s); return; }
       if (!e.shiftKey && KEYMAP[k]) chooseTool(KEYMAP[k]);
@@ -1296,16 +1323,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
           <div onPointerDown={startObjResize} onPointerMove={onObjResize} onPointerUp={endObjResize} onPointerCancel={endObjResize}
             title={isBoxRot(single) ? "Drag to resize (Shift keeps proportions)" : "Drag to resize"}
             style={{ ...handle, right: isBoxRot(single) ? -20 : -9, bottom: isBoxRot(single) ? -20 : -9, cursor: "nwse-resize" }} />
-          {canRot && (
-            <>
-              <div style={{ position: "absolute", left: "50%", top: -28, width: 1.5, height: 24, background: "#2563eb", transform: "translateX(-50%)" }} />
-              <div onPointerDown={startRotate} onPointerMove={onRotate} onPointerUp={endRotate} onPointerCancel={endRotate} title="Drag to rotate (hold Shift to snap to 15°)"
-                className="wb-rot" style={{ ...handle, left: "50%", top: -38, marginLeft: -7, borderRadius: "50%" }} />
-              {rotRef.current && (
-                <div className="wb-angle" style={{ transform: `translateX(-50%) rotate(${-rot}rad)` }}>{((rotRef.current.deg % 360) + 360) % 360}°</div>
-              )}
-            </>
-          )}
+          {canRot && rotHandle(sel[0], rot)}
         </div>
       );
     } else {
@@ -1345,7 +1363,22 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
   }
 
   const editShape = editIdx !== null && tool !== "select" && !editing && !mathEdit ? list[editIdx] : undefined;
-  const editDots = editShape && editIdx !== null ? renderDots(editShape, editIdx) : null;
+  let editDots: React.ReactNode = null;
+  if (editShape && editIdx !== null) {
+    const b = bbox(editShape), tl = toScreen(b), rot = isBoxRot(editShape) ? editShape.rot || 0 : 0;
+    editDots = (
+      <>
+        {isBoxRot(editShape) && (
+          <div style={{ position: "absolute", left: tl.x, top: tl.y, width: b.w * v.z, height: b.h * v.z, transform: `rotate(${rot}rad)`, pointerEvents: "none", zIndex: 24 }}>{rotHandle(editIdx, rot)}</div>
+        )}
+        {renderDots(editShape, editIdx)}
+      </>
+    );
+  }
+  // rotate controls in the options bar
+  const rotIdxs = editing || mathEdit ? [] : rotTargets();
+  const rotOne = rotIdxs.length === 1 ? list[rotIdxs[0]] : undefined;
+  const rotDeg = rotOne && (rotOne.t === "image" || isBoxRot(rotOne)) ? ((Math.round(((rotOne.rot || 0) * 180) / Math.PI) % 360) + 360) % 360 : null;
 
   return (
     <div ref={rootRef} className="wb-root" style={{ display: "flex", flexDirection: "column", height: "100%", background: "#0b1220" }}>
@@ -1460,11 +1493,26 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
                 </label>
               </>
             )}
-            {tool === "shape" && (
+            {rotIdxs.length > 0 && (
+              <>
+                <span className="wb-sep" />
+                <span className="wb-ctx-lbl">Rotate</span>
+                <Btn icon="rotateCcw" tip="Rotate 90° left ( , )" onClick={() => rotateSel(-90)} />
+                {rotDeg !== null && (
+                  <span className="wb-ctx-lbl" style={{ gap: 3 }}>
+                    <input type="number" className="wb-deg" min={0} max={359} step={1} value={rotDeg} aria-label="Rotation angle in degrees"
+                      onFocus={(e) => e.currentTarget.select()} onChange={(e) => setAngle(rotIdxs[0], +e.target.value)}
+                      onKeyDown={(e) => { if (e.key === "Enter") e.currentTarget.blur(); }} />°
+                  </span>
+                )}
+                <Btn icon="rotateCw" tip="Rotate 90° right ( . )" onClick={() => rotateSel(90)} />
+              </>
+            )}
+            {SHAPE_TOOLS.includes(tool) && (
               <>
                 <span className="wb-sep" />
                 <button type="button" className="wb-btn wb-outline" onClick={() => setMenu((m) => (m === "shapes" ? null : "shapes"))}>
-                  <ShapeIcon kind={shapeKind} size={18} />{shapeLabel(shapeKind)}<Icon name="chevronDown" size={14} />
+                  {tool === "shape" ? <ShapeIcon kind={shapeKind} size={18} /> : <Icon name={info.icon} size={18} />}{tool === "shape" ? shapeLabel(shapeKind) : info.label}<Icon name="chevronDown" size={14} />
                 </button>
               </>
             )}
@@ -1569,9 +1617,9 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
           {RAIL.map((grp, gi) => (
             <div key={gi} className="wb-rail-grp" style={{ position: "relative" }}>
               {grp.map((t) => t === "shape" ? (
-                <button key={t} type="button" className="wb-btn wb-tip" data-tip={`Shapes: ${shapeLabel(shapeKind)}  ·  S`} data-tip-pos="right" data-on={tool === "shape" || undefined}
-                  aria-label="Shapes" aria-haspopup="menu" onClick={() => { if (tool !== "shape") chooseTool("shape"); setMenu((m) => (m === "shapes" ? null : "shapes")); }}>
-                  <ShapeIcon kind={shapeKind} size={20} /><span className="wb-more" />
+                <button key={t} type="button" className="wb-btn wb-tip" data-tip={`Shapes: ${shapeTool === "shape" ? shapeLabel(shapeKind) : TOOL_INFO[shapeTool].label}`} data-tip-pos="right" data-on={SHAPE_TOOLS.includes(tool) || undefined}
+                  aria-label="Shapes" aria-haspopup="menu" onClick={() => { if (!SHAPE_TOOLS.includes(tool)) chooseTool(shapeTool); setMenu((m) => (m === "shapes" ? null : "shapes")); }}>
+                  {shapeTool === "shape" ? <ShapeIcon kind={shapeKind} size={20} /> : <Icon name={TOOL_INFO[shapeTool].icon} size={18} />}<span className="wb-more" />
                 </button>
               ) : (
                 <Btn key={t} icon={TOOL_INFO[t].icon} tip={`${TOOL_INFO[t].label}  ·  ${TOOL_INFO[t].key}`} tipPos="right" on={tool === t} onClick={() => chooseTool(t)} />
@@ -1591,7 +1639,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
                   }}>
                     <div className="wb-shapes-head">Basic</div>
                     <div className="wb-shapes-grid">
-                      {(["line", "rect", "ellipse"] as const).map((t) => (
+                      {(["line", "arrow", "rect", "ellipse"] as const).map((t) => (
                         <button key={t} type="button" role="menuitem" data-on={tool === t || undefined} onClick={() => { chooseTool(t); }}>
                           <Icon name={TOOL_INFO[t].icon} size={26} /><span>{t === "ellipse" ? "Circle / ellipse" : TOOL_INFO[t].label}</span>
                         </button>
@@ -1605,7 +1653,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
                         <div className="wb-shapes-head">{head}</div>
                         <div className="wb-shapes-grid">
                           {items.map((it) => (
-                            <button key={it.kind} type="button" role="menuitem" data-on={shapeKind === it.kind || undefined} onClick={() => pickKind(it.kind)}>
+                            <button key={it.kind} type="button" role="menuitem" data-on={(tool === "shape" && shapeKind === it.kind) || undefined} onClick={() => pickKind(it.kind)}>
                               <ShapeIcon kind={it.kind} size={30} /><span>{it.label}</span>
                             </button>
                           ))}
@@ -1941,6 +1989,7 @@ const WB_CSS = `
 .wb-rot:active { cursor: grabbing; }
 .wb-angle { position: absolute; left: 50%; top: -66px; padding: 2px 7px; border-radius: 6px; background: #0f172a; color: #fff; font: 600 12px Inter, system-ui, sans-serif; white-space: nowrap; pointer-events: none; }
 .wb-ctx-lbl { display: inline-flex; align-items: center; gap: 8px; font-size: 12px; color: #94a3b8; white-space: nowrap; position: relative; }
+.wb-deg { width: 52px; height: 28px; padding: 0 4px 0 8px; border-radius: 7px; border: 1px solid #334155; background: #0b1220; color: #e2e8f0; font: 500 13px Inter, system-ui, sans-serif; }
 .wb-range { width: 96px; accent-color: #34d27f; }
 .wb-more { position: absolute; right: 3px; bottom: 3px; border-left: 4px solid transparent; border-bottom: 4px solid currentColor; opacity: .6; }
 .wb-menu.wb-shapes { position: absolute; left: calc(100% + 16px); top: var(--wb-shapes-top, -6px); z-index: 75; width: 330px; max-height: var(--wb-shapes-max, 76vh); overflow: auto; padding: 8px 10px 10px; display: block; }
