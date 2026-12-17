@@ -15,7 +15,13 @@ export const GRID = 28; // world px per grid cell
 export type Shape =
   | { t: "pen"; pts: Pt[]; c: string; w: number }
   | { t: "hl"; pts: Pt[]; c: string; w: number } // highlighter: thick + translucent
-  | { t: "line" | "arrow" | "rect" | "ellipse"; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string }
+  | { t: "line" | "arrow" | "ellipse"; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string }
+  | { t: "rect"; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string; r?: number } // r: corner radius (world px)
+  // A 2D polygon or 3D solid drawn inside the a–b box. `pts` (2D polygons
+  // only) are the vertices as fractions of that box, so moving and resizing
+  // keep working off a/b; they're set once a corner has been dragged.
+  // `d` is a 3D solid's depth as a fraction of the box (default 0.3).
+  | { t: "shape"; kind: ShapeKind; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string; r?: number; pts?: [number, number][]; d?: number }
   | { t: "text"; x: number; y: number; s: string; c: string; size: number; font?: string }
   | { t: "math"; x: number; y: number; latex: string; c: string; size: number }
   | { t: "image"; x: number; y: number; w: number; h: number; src: string; rot?: number }
@@ -25,6 +31,246 @@ export type Shape =
 export type Bg = "blank" | "grid" | "graph" | "dots" | "lined";
 /** "q1": -1..10 on both axes (first quadrant); "full": -10..10 on both axes. */
 export type AxesRange = "q1" | "full";
+
+// ---- 2D polygons and 3D solids ----
+export type ShapeKind =
+  | "triangle" | "rtriangle" | "quad" | "parallelogram" | "trapezoid" | "rhombus" | "kite"
+  | "pentagon" | "hexagon" | "octagon" | "star" | "circleR" | "semicircle"
+  | "cube" | "prism" | "triprism" | "pyramid" | "tetra" | "cylinder" | "cone" | "sphere" | "hemisphere";
+
+export const SHAPES_2D: { kind: ShapeKind; label: string }[] = [
+  { kind: "triangle", label: "Triangle" }, { kind: "rtriangle", label: "Right triangle" }, { kind: "quad", label: "Quadrilateral" },
+  { kind: "parallelogram", label: "Parallelogram" }, { kind: "trapezoid", label: "Trapezoid" }, { kind: "rhombus", label: "Rhombus" },
+  { kind: "kite", label: "Kite" }, { kind: "pentagon", label: "Pentagon" }, { kind: "hexagon", label: "Hexagon" },
+  { kind: "octagon", label: "Octagon" }, { kind: "star", label: "Star" }, { kind: "circleR", label: "Circle with radius" },
+  { kind: "semicircle", label: "Semicircle" },
+];
+export const SHAPES_3D: { kind: ShapeKind; label: string }[] = [
+  { kind: "cube", label: "Cube" }, { kind: "prism", label: "Rectangular prism" }, { kind: "triprism", label: "Triangular prism" },
+  { kind: "pyramid", label: "Square pyramid" }, { kind: "tetra", label: "Triangular pyramid" }, { kind: "cylinder", label: "Cylinder" },
+  { kind: "cone", label: "Cone" }, { kind: "sphere", label: "Sphere" }, { kind: "hemisphere", label: "Hemisphere" },
+];
+export const is3D = (k: ShapeKind) => SHAPES_3D.some((s) => s.kind === k);
+export const shapeLabel = (k: ShapeKind) => [...SHAPES_2D, ...SHAPES_3D].find((s) => s.kind === k)?.label ?? "Shape";
+
+type UV = [number, number];
+/** Regular n-gon (or star when `inner` is set), stretched to fill the unit box exactly. */
+function regular(n: number, inner?: number): UV[] {
+  const raw: UV[] = [];
+  const m = inner ? n * 2 : n;
+  for (let i = 0; i < m; i++) {
+    const a = -Math.PI / 2 + (i * Math.PI * 2) / m, r = inner && i % 2 ? inner : 1;
+    raw.push([Math.cos(a) * r, Math.sin(a) * r]);
+  }
+  const xs = raw.map((p) => p[0]), ys = raw.map((p) => p[1]);
+  const x0 = Math.min(...xs), y0 = Math.min(...ys), w = Math.max(...xs) - x0, h = Math.max(...ys) - y0;
+  return raw.map(([x, y]) => [(x - x0) / w, (y - y0) / h]);
+}
+/** Default vertices (unit box) of the corner-editable 2D polygons; null for curved/3D kinds. */
+export function defaultPts(k: ShapeKind): UV[] | null {
+  switch (k) {
+    case "triangle": return [[0.5, 0], [1, 1], [0, 1]];
+    case "rtriangle": return [[0, 0], [1, 1], [0, 1]];
+    case "quad": return [[0.08, 0.1], [1, 0], [0.86, 1], [0, 0.78]];
+    case "parallelogram": return [[0.28, 0], [1, 0], [0.72, 1], [0, 1]];
+    case "trapezoid": return [[0.25, 0], [0.75, 0], [1, 1], [0, 1]];
+    case "rhombus": return [[0.5, 0], [1, 0.5], [0.5, 1], [0, 0.5]];
+    case "kite": return [[0.5, 0], [1, 0.32], [0.5, 1], [0, 0.32]];
+    case "pentagon": return regular(5);
+    case "hexagon": return regular(6);
+    case "octagon": return regular(8);
+    case "star": return regular(5, 0.42);
+    default: return null;
+  }
+}
+
+/** A drawing primitive in the unit box. `hidden` edges are dashed (behind the
+ * solid); `face` primitives are only filled, never stroked ("top"/"side" get
+ * a little shading so solids read as 3D). */
+export type Prim =
+  | { k: "poly"; p: UV[]; closed?: boolean; hidden?: boolean; face?: "front" | "top" | "side" }
+  | { k: "ell"; cx: number; cy: number; rx: number; ry: number; a0?: number; a1?: number; hidden?: boolean; face?: "front" | "top" | "side" }
+  | { k: "dot"; x: number; y: number };
+
+const PI = Math.PI;
+/** Primitives for the curved 2D kinds and all 3D solids. `d` = depth (0.1–0.6). */
+export function kindPrims(k: ShapeKind, d = 0.3): Prim[] {
+  const e = Math.max(0.05, d / 2); // ellipse half-height for round solids
+  switch (k) {
+    case "circleR": return [
+      { k: "ell", cx: 0.5, cy: 0.5, rx: 0.5, ry: 0.5, face: "front" }, { k: "ell", cx: 0.5, cy: 0.5, rx: 0.5, ry: 0.5 },
+      { k: "poly", p: [[0.5, 0.5], [1, 0.5]] }, { k: "dot", x: 0.5, y: 0.5 },
+    ];
+    case "semicircle": return [
+      { k: "ell", cx: 0.5, cy: 1, rx: 0.5, ry: 1, a0: PI, a1: 2 * PI, face: "front" },
+      { k: "ell", cx: 0.5, cy: 1, rx: 0.5, ry: 1, a0: PI, a1: 2 * PI }, { k: "poly", p: [[0, 1], [1, 1]] },
+    ];
+    case "cube": case "prism": {
+      const F: UV[] = [[0, d], [1 - d, d], [1 - d, 1], [0, 1]];          // front face TL TR BR BL
+      const B: UV[] = F.map(([x, y]) => [x + d, y - d]);                   // back face
+      return [
+        { k: "poly", p: F, closed: true, face: "front" },
+        { k: "poly", p: [F[0], B[0], B[1], F[1]], closed: true, face: "top" },
+        { k: "poly", p: [F[1], B[1], B[2], F[2]], closed: true, face: "side" },
+        { k: "poly", p: [B[3], B[0]], hidden: true }, { k: "poly", p: [B[3], B[2]], hidden: true }, { k: "poly", p: [B[3], F[3]], hidden: true },
+        { k: "poly", p: F, closed: true }, { k: "poly", p: [F[0], B[0], B[1], B[2], F[2]] }, { k: "poly", p: [F[1], B[1]] },
+      ];
+    }
+    case "triprism": {
+      const A: UV = [0, 1], Bv: UV = [1 - d, 1], C: UV = [(1 - d) / 2, d];
+      const A2: UV = [A[0] + d, A[1] - d], B2: UV = [Bv[0] + d, Bv[1] - d], C2: UV = [C[0] + d, C[1] - d];
+      return [
+        { k: "poly", p: [A, C, Bv], closed: true, face: "front" },
+        { k: "poly", p: [A, A2, C2, C], closed: true, face: "top" },
+        { k: "poly", p: [C, C2, B2, Bv], closed: true, face: "side" },
+        { k: "poly", p: [A2, B2], hidden: true },
+        { k: "poly", p: [A, C, Bv], closed: true }, { k: "poly", p: [A, A2, C2, B2, Bv] }, { k: "poly", p: [C, C2] },
+      ];
+    }
+    case "pyramid": {
+      const FL: UV = [0, 1], FR: UV = [1 - d, 1], BR: UV = [1, 1 - d], BL: UV = [d, 1 - d], T: UV = [0.5, 0];
+      return [
+        { k: "poly", p: [T, FR, FL], closed: true, face: "front" }, { k: "poly", p: [T, BR, FR], closed: true, face: "side" },
+        { k: "poly", p: [BL, BR], hidden: true }, { k: "poly", p: [BL, FL], hidden: true }, { k: "poly", p: [BL, T], hidden: true },
+        { k: "poly", p: [FL, FR, BR] }, { k: "poly", p: [FL, T, FR] }, { k: "poly", p: [T, BR] },
+      ];
+    }
+    case "tetra": {
+      const A: UV = [0, 1 - d * 0.55], B: UV = [0.62, 1], C: UV = [1, 1 - d], T: UV = [0.42, 0];
+      return [
+        { k: "poly", p: [T, B, A], closed: true, face: "front" }, { k: "poly", p: [T, C, B], closed: true, face: "side" },
+        { k: "poly", p: [A, C], hidden: true },
+        { k: "poly", p: [A, B, C] }, { k: "poly", p: [A, T, B] }, { k: "poly", p: [T, C] },
+      ];
+    }
+    case "cylinder": return [
+      { k: "poly", p: [[0, e], [1, e], [1, 1 - e], [0, 1 - e]], closed: true, face: "front" },
+      { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: e, a0: 0, a1: PI, face: "front" },
+      { k: "ell", cx: 0.5, cy: e, rx: 0.5, ry: e, face: "top" },
+      { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: e, a0: PI, a1: 2 * PI, hidden: true },
+      { k: "ell", cx: 0.5, cy: e, rx: 0.5, ry: e }, { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: e, a0: 0, a1: PI },
+      { k: "poly", p: [[0, e], [0, 1 - e]] }, { k: "poly", p: [[1, e], [1, 1 - e]] },
+    ];
+    case "cone": return [
+      { k: "poly", p: [[0.5, 0], [1, 1 - e], [0, 1 - e]], closed: true, face: "front" },
+      { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: e, a0: 0, a1: PI, face: "front" },
+      { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: e, a0: PI, a1: 2 * PI, hidden: true },
+      { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: e, a0: 0, a1: PI },
+      { k: "poly", p: [[0, 1 - e], [0.5, 0], [1, 1 - e]] },
+    ];
+    case "sphere": return [
+      { k: "ell", cx: 0.5, cy: 0.5, rx: 0.5, ry: 0.5, face: "front" },
+      { k: "ell", cx: 0.5, cy: 0.5, rx: 0.5, ry: e, a0: PI, a1: 2 * PI, hidden: true },
+      { k: "ell", cx: 0.5, cy: 0.5, rx: 0.5, ry: 0.5 }, { k: "ell", cx: 0.5, cy: 0.5, rx: 0.5, ry: e, a0: 0, a1: PI },
+    ];
+    case "hemisphere": return [
+      { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: 1 - e, a0: PI, a1: 2 * PI, face: "front" },
+      { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: e, a0: 0, a1: PI, face: "front" },
+      { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: e, a0: PI, a1: 2 * PI, hidden: true },
+      { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: 1 - e, a0: PI, a1: 2 * PI }, { k: "ell", cx: 0.5, cy: 1 - e, rx: 0.5, ry: e, a0: 0, a1: PI },
+    ];
+    default: { const p = defaultPts(k); return p ? [{ k: "poly", p, closed: true, face: "front" }, { k: "poly", p, closed: true }] : []; }
+  }
+}
+
+type BoxShape = { a: Pt; b: Pt };
+function boxOf(s: BoxShape) { return { x: Math.min(s.a.x, s.b.x), y: Math.min(s.a.y, s.b.y), w: Math.abs(s.b.x - s.a.x), h: Math.abs(s.b.y - s.a.y) }; }
+/** World-space corners of a corner-editable shape (a rectangle or a 2D polygon kind), else null. */
+export function cornerPts(s: Shape): Pt[] | null {
+  if (s.t !== "rect" && s.t !== "shape") return null;
+  const uv = s.t === "rect" ? ([[0, 0], [1, 0], [1, 1], [0, 1]] as UV[]) : (s.pts ?? defaultPts(s.kind));
+  if (!uv) return null;
+  const b = boxOf(s);
+  return uv.map(([u, v]) => ({ x: b.x + u * b.w, y: b.y + v * b.h }));
+}
+/** Rebuild a/b + normalised pts from world-space vertices. */
+export function fromCorners(pts: Pt[]): { a: Pt; b: Pt; pts: UV[] } {
+  const xs = pts.map((p) => p.x), ys = pts.map((p) => p.y);
+  const x0 = Math.min(...xs), y0 = Math.min(...ys), x1 = Math.max(...xs), y1 = Math.max(...ys);
+  const w = x1 - x0 || 1, h = y1 - y0 || 1;
+  return { a: { x: x0, y: y0 }, b: { x: x1, y: y1 }, pts: pts.map((p) => [(p.x - x0) / w, (p.y - y0) / h]) };
+}
+
+/** Closed polygon path with each corner rounded by up to `r` (clamped so arcs fit the edges). */
+function roundedPoly(ctx: CanvasRenderingContext2D, pts: Pt[], r = 0) {
+  const n = pts.length;
+  if (!r || n < 3) { pts.forEach((p, i) => (i ? ctx.lineTo(p.x, p.y) : ctx.moveTo(p.x, p.y))); ctx.closePath(); return; }
+  const rad = pts.map((p, i) => {
+    const a = pts[(i - 1 + n) % n], b = pts[(i + 1) % n];
+    const l1 = Math.hypot(a.x - p.x, a.y - p.y), l2 = Math.hypot(b.x - p.x, b.y - p.y);
+    if (!l1 || !l2) return 0;
+    const cos = ((a.x - p.x) * (b.x - p.x) + (a.y - p.y) * (b.y - p.y)) / (l1 * l2);
+    const th = Math.acos(Math.max(-1, Math.min(1, cos)));               // interior angle
+    return Math.max(0, Math.min(r, 0.5 * Math.min(l1, l2) * Math.tan(th / 2)));
+  });
+  const m0 = { x: (pts[n - 1].x + pts[0].x) / 2, y: (pts[n - 1].y + pts[0].y) / 2 };
+  ctx.moveTo(m0.x, m0.y);
+  for (let i = 0; i < n; i++) { const p = pts[i], q = pts[(i + 1) % n]; ctx.arcTo(p.x, p.y, q.x, q.y, rad[i]); }
+  ctx.closePath();
+}
+
+function addPrim(path: CanvasRenderingContext2D, pr: Prim, b: { x: number; y: number; w: number; h: number }) {
+  const X = (u: number) => b.x + u * b.w, Y = (v: number) => b.y + v * b.h;
+  if (pr.k === "poly") {
+    pr.p.forEach(([u, v], i) => (i ? path.lineTo(X(u), Y(v)) : path.moveTo(X(u), Y(v))));
+    if (pr.closed) path.closePath();
+  } else if (pr.k === "ell") {
+    const a0 = pr.a0 ?? 0, a1 = pr.a1 ?? 2 * PI, rx = pr.rx * b.w, ry = pr.ry * b.h;
+    path.moveTo(X(pr.cx) + Math.cos(a0) * rx, Y(pr.cy) + Math.sin(a0) * ry);
+    path.ellipse(X(pr.cx), Y(pr.cy), Math.max(0, rx), Math.max(0, ry), 0, a0, a1);
+  }
+}
+
+/** Little square at the (near-)right angle of a right triangle. */
+function rightAngleMark(ctx: CanvasRenderingContext2D, pts: Pt[], w: number) {
+  let best = -1, bestErr = 1e9;
+  pts.forEach((p, i) => {
+    const a = pts[(i + pts.length - 1) % pts.length], b = pts[(i + 1) % pts.length];
+    const ang = Math.abs(Math.atan2((a.x - p.x) * (b.y - p.y) - (a.y - p.y) * (b.x - p.x), (a.x - p.x) * (b.x - p.x) + (a.y - p.y) * (b.y - p.y)));
+    const err = Math.abs(ang - PI / 2); if (err < bestErr) { bestErr = err; best = i; }
+  });
+  if (best < 0 || bestErr > 0.035) return;
+  const p = pts[best], a = pts[(best + pts.length - 1) % pts.length], b = pts[(best + 1) % pts.length];
+  const la = Math.hypot(a.x - p.x, a.y - p.y), lb = Math.hypot(b.x - p.x, b.y - p.y);
+  const s = Math.max(6, Math.min(18, 0.14 * Math.min(la, lb)));
+  const ua = { x: (a.x - p.x) / la * s, y: (a.y - p.y) / la * s }, ub = { x: (b.x - p.x) / lb * s, y: (b.y - p.y) / lb * s };
+  ctx.save(); ctx.setLineDash([]); ctx.lineWidth = Math.max(1, w * 0.6);
+  ctx.beginPath(); ctx.moveTo(p.x + ua.x, p.y + ua.y); ctx.lineTo(p.x + ua.x + ub.x, p.y + ua.y + ub.y); ctx.lineTo(p.x + ub.x, p.y + ub.y); ctx.stroke();
+  ctx.restore();
+}
+
+function drawKind(ctx: CanvasRenderingContext2D, s: Extract<Shape, { t: "shape" | "rect" }>) {
+  const corners = cornerPts(s);
+  if (corners) {
+    ctx.beginPath(); roundedPoly(ctx, corners, s.r);
+    if (s.fill) { ctx.fillStyle = s.fill; ctx.fill(); }
+    ctx.stroke();
+    if (s.t === "shape" && s.kind === "rtriangle") rightAngleMark(ctx, corners, s.w);
+    return;
+  }
+  if (s.t !== "shape") return;
+  const b = boxOf(s), prims = kindPrims(s.kind, s.d ?? 0.3);
+  if (s.fill) {
+    ctx.beginPath();
+    for (const pr of prims) if (pr.k !== "dot" && pr.face) addPrim(ctx, pr, b);
+    ctx.fillStyle = s.fill; ctx.fill();
+    // a touch of light on top faces and shade on side faces
+    for (const [face, col] of [["top", "rgba(255,255,255,.28)"], ["side", "rgba(15,23,42,.10)"]] as const) {
+      const list = prims.filter((pr) => pr.k !== "dot" && pr.face === face); if (!list.length) continue;
+      ctx.beginPath(); for (const pr of list) addPrim(ctx, pr, b); ctx.fillStyle = col; ctx.fill();
+    }
+  }
+  const solid = (pr: Prim) => pr.k !== "dot" && !pr.face && !pr.hidden;
+  ctx.beginPath(); for (const pr of prims) if (solid(pr)) addPrim(ctx, pr, b); ctx.stroke();
+  const hidden = prims.filter((pr) => pr.k !== "dot" && pr.hidden);
+  if (hidden.length) {
+    ctx.save(); ctx.setLineDash([s.w * 2 + 4, s.w * 2 + 4]); ctx.globalAlpha = 0.75; ctx.lineWidth = Math.max(1, s.w * 0.8);
+    ctx.beginPath(); for (const pr of hidden) addPrim(ctx, pr, b); ctx.stroke(); ctx.restore();
+  }
+  for (const pr of prims) if (pr.k === "dot") {
+    ctx.beginPath(); ctx.arc(b.x + pr.x * b.w, b.y + pr.y * b.h, Math.max(2.5, s.w * 1.1), 0, 2 * PI); ctx.fillStyle = s.c; ctx.fill();
+  }
+}
 
 /**
  * A saved board: an array of pages, plus which page is active (for live follow).
@@ -239,11 +485,12 @@ export function drawShape(ctx: CanvasRenderingContext2D, s: Shape) {
       ctx.lineTo(s.b.x - L * Math.cos(ang + 0.42), s.b.y - L * Math.sin(ang + 0.42));
       ctx.closePath(); ctx.fill(); ctx.stroke();
     }
-  } else if (s.t === "rect" || s.t === "ellipse") {
+  } else if (s.t === "rect" || s.t === "shape") {
+    drawKind(ctx, s);
+  } else if (s.t === "ellipse") {
     const x = Math.min(s.a.x, s.b.x), y = Math.min(s.a.y, s.b.y), w = Math.abs(s.b.x - s.a.x), h = Math.abs(s.b.y - s.a.y);
     ctx.beginPath();
-    if (s.t === "rect") ctx.rect(x, y, w, h);
-    else ctx.ellipse(x + w / 2, y + h / 2, w / 2, h / 2, 0, 0, Math.PI * 2);
+    ctx.ellipse(x + w / 2, y + h / 2, w / 2, h / 2, 0, 0, Math.PI * 2);
     if (s.fill) { ctx.fillStyle = s.fill; ctx.fill(); }
     ctx.stroke();
   }
