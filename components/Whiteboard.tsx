@@ -5,7 +5,7 @@ import katex from "katex";
 import { supabase } from "../lib/supabase";
 import { MathField } from "./MathField";
 import { Icon, type IconName } from "./WhiteboardIcons";
-import { renderAll, fitView, textFont as fontFor, GRID, IDENTITY, SHAPES_2D, SHAPES_3D, is3D, shapeLabel, kindPrims, defaultPts, cornerPts, fromCorners, worldCorners, isBoxRot, boxCenter, rotPt, type Pt, type Rect, type View, type Shape, type Bg, type BoardData, type AxesRange, type ShapeKind, type Prim } from "../lib/wbdraw";
+import { renderAll, fitView, textFont as fontFor, GRID, IDENTITY, SHAPES_2D, SHAPES_3D, is3D, shapeLabel, kindPrims, defaultPts, cornerPts, fromCorners, worldCorners, arcEnds, arcOf, isBoxRot, boxCenter, rotPt, type Pt, type Rect, type View, type Shape, type Bg, type BoardData, type AxesRange, type ShapeKind, type Prim } from "../lib/wbdraw";
 import { listMine, getBoard, createBoard, saveBoard, deleteBoard, duplicateBoard, subscribeBoard, type WBSummary } from "../lib/whiteboards";
 import { renderPage, jpegsToPdf, canvasToJpeg, downloadBlob } from "../lib/wbexport";
 import { officeFileKind, renderSpreadsheetToDataUrl, renderWordToDataUrl, renderPdfToDataUrls } from "../lib/officeImport";
@@ -58,7 +58,7 @@ const KEYMAP: Record<string, Tool> = { v: "select", p: "pen", h: "highlight", l:
 const isLineish = (s: Shape): s is LineShape => s.t === "line" || s.t === "arrow" || s.t === "rect" || s.t === "ellipse" || s.t === "shape";
 const isPoly2D = (s: Shape) => s.t === "rect" || (s.t === "shape" && !!defaultPts(s.kind));
 const isSolid = (s: Shape) => s.t === "shape" && is3D(s.kind);
-const canFill = (s: Shape) => s.t === "rect" || s.t === "ellipse" || s.t === "shape";
+const canFill = (s: Shape) => s.t === "rect" || s.t === "ellipse" || (s.t === "shape" && s.kind !== "arc");
 /** Width ÷ height a shape gets when dropped with a click (and in its menu icon). */
 const KIND_ASPECT: Partial<Record<ShapeKind, number>> = { semicircle: 2, parallelogram: 1.5, trapezoid: 1.5, prism: 1.45, triprism: 1.45, cylinder: 0.75, cone: 0.8, hemisphere: 1.6, kite: 0.8, rtriangle: 1.2 };
 const CORNER_STEPS = [0, 6, 14, 28];
@@ -86,6 +86,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
   const [radius, setRadius] = useState(0);   // corner rounding for rectangles / polygons
   const [depth, setDepth] = useState(0.3);   // depth of 3D solids, as a fraction of their box
   const vtxRef = useRef<{ idx: number; vi: number; end?: "a" | "b" } | null>(null);
+  const hintedCorners = useRef(false), hintedArc = useRef(false);
   const [panelPos, setPanelPos] = useState<Partial<Record<PanelId, Pt>>>({});
   const panelDragRef = useRef<{ id: PanelId; dx: number; dy: number; w: number; h: number } | null>(null);
   const [snap, setSnap] = useState(false);
@@ -167,6 +168,8 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
 
   // selection + clipboard
   const [sel, setSel] = useState<number[]>([]);
+  // the shape just drawn with a shape tool: its corner dots stay up so it can be reshaped straight away
+  const [editIdx, setEditIdx] = useState<number | null>(null);
   const selRef = useRef<number[]>([]);
   selRef.current = sel;
   const clipRef = useRef<Shape[] | null>(null);
@@ -279,13 +282,13 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
     hp.h = hp.h.slice(0, hp.i + 1); hp.h.push(next); hp.i = hp.h.length - 1;
     redraw(); scheduleSync(); rerender();
   }
-  function undo() { const hp = histRef.current[pageRef.current]; if (hp.i > 0) { hp.i--; pagesRef.current[pageRef.current] = hp.h[hp.i]; setSel([]); redraw(); scheduleSync(); rerender(); } }
-  function redo() { const hp = histRef.current[pageRef.current]; if (hp.i < hp.h.length - 1) { hp.i++; pagesRef.current[pageRef.current] = hp.h[hp.i]; setSel([]); redraw(); scheduleSync(); rerender(); } }
+  function undo() { const hp = histRef.current[pageRef.current]; if (hp.i > 0) { hp.i--; pagesRef.current[pageRef.current] = hp.h[hp.i]; setSel([]); setEditIdx(null); redraw(); scheduleSync(); rerender(); } }
+  function redo() { const hp = histRef.current[pageRef.current]; if (hp.i < hp.h.length - 1) { hp.i++; pagesRef.current[pageRef.current] = hp.h[hp.i]; setSel([]); setEditIdx(null); redraw(); scheduleSync(); rerender(); } }
   function clearAll() { if (shapes().length) { commit([]); setSel([]); flash("Page cleared — Ctrl+Z to undo", "info"); } }
 
   // ---- pages ----
   function addPage() { pagesRef.current.push([]); histRef.current.push({ h: [[]], i: 0 }); pageRef.current = pagesRef.current.length - 1; setSel([]); redraw(); scheduleSync(); rerender(); }
-  function gotoPage(i: number) { if (i < 0 || i >= pagesRef.current.length) return; pageRef.current = i; setSel([]); redraw(); scheduleSync(); rerender(); }
+  function gotoPage(i: number) { if (i < 0 || i >= pagesRef.current.length) return; pageRef.current = i; setSel([]); setEditIdx(null); redraw(); scheduleSync(); rerender(); }
   function delPage() {
     if (pagesRef.current.length <= 1) { clearAll(); return; }
     pagesRef.current.splice(pageRef.current, 1); histRef.current.splice(pageRef.current, 1);
@@ -645,7 +648,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
       }
       return;
     }
-    drawingRef.current = true;
+    drawingRef.current = true; setEditIdx(null);
     if (tool === "eraseObj") { eraseAt(p); return; }
     if (tool === "eraseArea") { eraseOverlaysAt(p); curRef.current = { t: "erase", pts: [p], w: Math.max(14, width * 5) }; return; }
     if (tool === "pen") curRef.current = { t: "pen", pts: [p], c: color, w: width };
@@ -659,7 +662,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
     } else if (tool === "shape") {
       const a = snapPt(p);
       curRef.current = {
-        t: "shape", kind: shapeKind, a, b: a, c: color, w: width, ...(dash ? { dash: true } : {}), ...(fill !== "none" ? { fill: fillFor(fill, color) } : {}),
+        t: "shape", kind: shapeKind, a, b: a, c: color, w: width, ...(dash ? { dash: true } : {}), ...(fill !== "none" && shapeKind !== "arc" ? { fill: fillFor(fill, color) } : {}),
         ...(is3D(shapeKind) ? { d: depth } : radius && defaultPts(shapeKind) ? { r: radius } : {}),
       };
     }
@@ -729,7 +732,14 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
       const asp = KIND_ASPECT[cur.kind] ?? 1, W = asp >= 1 ? 160 : 160 * asp, H = asp >= 1 ? 160 / asp : 160;
       cur.a = { x: cur.a.x - W / 2, y: cur.a.y - H / 2 }; cur.b = { x: cur.a.x + W, y: cur.a.y + H };
     }
+    const at = shapes().length;
     commit([...shapes(), cur]);
+    if (cur.t === "line" || cur.t === "arrow" || cornerPts(cur) || (cur.t === "shape" && cur.kind === "arc")) {
+      setEditIdx(at);
+      if (cur.t === "shape" && cur.kind === "arc") {
+        if (!hintedArc.current) { hintedArc.current = true; flash("Drag the blue dots around the circle to change the arc"); }
+      } else if (!hintedCorners.current) { hintedCorners.current = true; flash("Drag the blue dots to move the corners"); }
+    }
   }
 
   // ---- text / equations ----
@@ -764,7 +774,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
   }
 
   // ---- selection actions ----
-  function chooseTool(t: Tool) { setTool(t); if (t !== "select") setSel([]); setMenu(null); }
+  function chooseTool(t: Tool) { setTool(t); setEditIdx(null); if (t !== "select") setSel([]); setMenu(null); }
   function selectAll() { setTool("select"); setSel(shapes().map((s, i) => (s.t === "erase" ? -1 : i)).filter((i) => i >= 0)); }
   function deleteSel() { if (!sel.length) return; const s = new Set(sel); commit(shapes().filter((_, i) => !s.has(i))); setSel([]); }
   function addCopies(src: Shape[], off: number) {
@@ -807,7 +817,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
   function pickFill(m: FillMode) { setFill(m); restyle((s) => (canFill(s) && isLineish(s) ? { ...s, fill: fillFor(m, s.c) } : s)); }
   function pickRadius(r: number) { setRadius(r); restyle((s) => (isPoly2D(s) && (s.t === "rect" || s.t === "shape") ? { ...s, r: r || undefined } : s)); }
   function pickDepth(d: number) { setDepth(d); restyle((s) => (s.t === "shape" && is3D(s.kind) ? { ...s, d } : s)); }
-  function pickKind(k: ShapeKind) { setShapeKind(k); setTool("shape"); setSel([]); setMenu(null); }
+  function pickKind(k: ShapeKind) { setShapeKind(k); setEditIdx(null); setTool("shape"); setSel([]); setMenu(null); }
   function stepWidth(d: number) { const i = WIDTHS.indexOf(width); pickWidth(WIDTHS[Math.max(0, Math.min(WIDTHS.length - 1, (i < 0 ? 2 : i) + d))]); }
 
   // ---- export ----
@@ -1049,13 +1059,28 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
 
   // Drag a corner of a rectangle / polygon (or an end of a line) to reshape it.
   // A rectangle whose corner is dragged becomes a free quadrilateral.
-  function startVertex(e: React.PointerEvent, vi: number, end?: "a" | "b") {
+  function startVertex(e: React.PointerEvent, idx: number, vi: number, end?: "a" | "b") {
     e.stopPropagation(); capture(e.currentTarget, e.pointerId);
-    vtxRef.current = { idx: sel[0], vi, end };
+    vtxRef.current = { idx, vi, end };
   }
   function onVertex(e: React.PointerEvent) {
     const v = vtxRef.current; if (!v) return;
     const arr = shapes().slice(), s = arr[v.idx]; if (!s) return;
+    if (s.t === "shape" && s.kind === "arc") {
+      // move one end around the circle; the other end stays where it is
+      const c = boxCenter(s), q = rotPt(toWorld(e.clientX, e.clientY), c, -(s.rot || 0));
+      const rx = Math.abs(s.b.x - s.a.x) / 2 || 1, ry = Math.abs(s.b.y - s.a.y) / 2 || 1, T = Math.PI * 2;
+      let t = Math.atan2((q.y - c.y) / ry, (q.x - c.x) / rx);
+      if (e.shiftKey) t = Math.round(t / (Math.PI / 12)) * (Math.PI / 12);   // Shift: 15° steps
+      const [a0, a1] = arcOf(s);
+      const next: [number, number] = v.vi === 0
+        ? [a1 - ((((a1 - t) % T) + T) % T || T), a1]
+        : [a0, a0 + ((((t - a0) % T) + T) % T || T)];
+      if (next[1] - next[0] > T - 0.02) return;                            // don't collapse into a full circle
+      arr[v.idx] = { ...s, arc: next };
+      pagesRef.current[pageRef.current] = arr; redraw(); rerender();
+      return;
+    }
     const p = snapPt(toWorld(e.clientX, e.clientY));
     if ((s.t === "line" || s.t === "arrow") && v.end) {
       const other = v.end === "a" ? s.b : s.a;
@@ -1077,6 +1102,38 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
     pagesRef.current[pageRef.current] = arr; redraw(); rerender();
   }
   function endVertex() { if (vtxRef.current) { vtxRef.current = null; commit([...shapes()]); } }
+
+  // Corner dots (polygons, rectangles), end dots (lines, arcs) for shape `idx`.
+  // An arc also gets a faint guide circle and, while an end is dragged, its measure.
+  function renderDots(s: Shape, idx: number): React.ReactNode {
+    const z = viewRef.current.z;
+    const isArc = s.t === "shape" && s.kind === "arc";
+    const verts: { p: Pt; end?: "a" | "b" }[] = s.t === "line" || s.t === "arrow" ? [{ p: s.a, end: "a" }, { p: s.b, end: "b" }]
+      : s.t === "shape" && s.kind === "arc" ? arcEnds(s).map((p) => ({ p }))
+      : (worldCorners(s) ?? []).map((p) => ({ p }));
+    let guide: React.ReactNode = null;
+    if (s.t === "shape" && s.kind === "arc") {
+      const c = toScreen(boxCenter(s)), w = Math.abs(s.b.x - s.a.x) * z, h = Math.abs(s.b.y - s.a.y) * z, [a0, a1] = arcOf(s);
+      const dragging = vtxRef.current?.idx === idx;
+      guide = (
+        <>
+          <div style={{ position: "absolute", left: c.x - w / 2, top: c.y - h / 2, width: w, height: h, borderRadius: "50%", border: "1px dashed rgba(37,99,235,.45)", transform: `rotate(${s.rot || 0}rad)`, pointerEvents: "none", zIndex: 23 }} />
+          <div style={{ position: "absolute", left: c.x - 2.5, top: c.y - 2.5, width: 5, height: 5, borderRadius: "50%", background: "rgba(37,99,235,.6)", pointerEvents: "none", zIndex: 23 }} />
+          {dragging && <div className="wb-angle" style={{ left: c.x, top: c.y + 8, transform: "translateX(-50%)" }}>{Math.round(((a1 - a0) * 180) / Math.PI)}°</div>}
+        </>
+      );
+    }
+    return (
+      <>
+        {guide}
+        {verts.map((vt, i) => { const q = toScreen(vt.p); return (
+          <div key={"v" + i} onPointerDown={(e) => startVertex(e, idx, i, vt.end)} onPointerMove={onVertex} onPointerUp={endVertex} onPointerCancel={endVertex}
+            title={vt.end ? "Drag to move this end (Shift snaps to 15°)" : isArc ? "Drag around the circle to change the arc (Shift: 15° steps)" : "Drag to move this corner"}
+            className="wb-vtx" style={{ left: q.x - 7, top: q.y - 7 }} />
+        ); })}
+      </>
+    );
+  }
 
   // ---- movable tool panels (positions remembered in this browser) ----
   function savePanels(next: Partial<Record<PanelId, Pt>>) { try { localStorage.setItem("wb-panel-pos", JSON.stringify(next)); } catch {} }
@@ -1213,7 +1270,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
   const showColors = ["pen", "line", "arrow", "rect", "ellipse", "shape", "text", "math"].includes(tool) || styling.some((s) => s.t === "pen" || s.t === "text" || s.t === "math" || isLineish(s));
   const showWidths = ["pen", "highlight", "eraseArea", "line", "arrow", "rect", "ellipse", "shape"].includes(tool) || styling.some((s) => s.t === "pen" || isLineish(s));
   const showDash = ["line", "arrow", "rect", "ellipse", "shape"].includes(tool) || styling.some(isLineish);
-  const showFill = tool === "rect" || tool === "ellipse" || tool === "shape" || styling.some(canFill);
+  const showFill = tool === "rect" || tool === "ellipse" || (tool === "shape" && shapeKind !== "arc") || styling.some(canFill);
   const showCorners = tool === "rect" || (tool === "shape" && !!defaultPts(shapeKind)) || styling.some(isPoly2D);
   const showDepth = (tool === "shape" && is3D(shapeKind)) || styling.some(isSolid);
   const railFlip = (panelPos.rail?.x ?? 0) > size().w / 2; // rail dragged to the right half: open its menus leftwards
@@ -1264,18 +1321,11 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
       );
     }
     const barTop = top - 48 >= 8 ? top - 48 : bottom + 14;
-    // corner dots: drag to reshape a rectangle/polygon, or move a line's ends
-    const verts: { p: Pt; end?: "a" | "b" }[] = !single ? [] : single.t === "line" || single.t === "arrow"
-      ? [{ p: single.a, end: "a" }, { p: single.b, end: "b" }]
-      : (worldCorners(single) ?? []).map((p) => ({ p }));
+
     selFrame = (
       <>
         {selFrame}
-        {!moveRef.current?.moved && !grpRzRef.current && verts.map((vt, i) => { const q = toScreen(vt.p); return (
-          <div key={"v" + i} onPointerDown={(e) => startVertex(e, i, vt.end)} onPointerMove={onVertex} onPointerUp={endVertex} onPointerCancel={endVertex}
-            title={vt.end ? "Drag to move this end (Shift snaps to 15°)" : "Drag to move this corner"}
-            className="wb-vtx" style={{ left: q.x - 7, top: q.y - 7 }} />
-        ); })}
+        {!moveRef.current?.moved && !grpRzRef.current && single && renderDots(single, sel[0])}
         {!moveRef.current?.moved && !grpRzRef.current && !imgRzRef.current && !rotRef.current && !vtxRef.current && (
           <div data-wb-ui className="wb-panel" style={{ position: "absolute", left: cx, top: barTop, transform: "translateX(-50%)", zIndex: 26, display: "flex", gap: 2, padding: 4 }}
             onPointerDown={(e) => e.stopPropagation()}>
@@ -1293,6 +1343,9 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
       </>
     );
   }
+
+  const editShape = editIdx !== null && tool !== "select" && !editing && !mathEdit ? list[editIdx] : undefined;
+  const editDots = editShape && editIdx !== null ? renderDots(editShape, editIdx) : null;
 
   return (
     <div ref={rootRef} className="wb-root" style={{ display: "flex", flexDirection: "column", height: "100%", background: "#0b1220" }}>
@@ -1486,6 +1539,7 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
 
         {marquee && (() => { const a = toScreen(marquee); return <div style={{ position: "absolute", left: a.x, top: a.y, width: marquee.w * v.z, height: marquee.h * v.z, border: "1px solid #2563eb", background: "rgba(37,99,235,.08)", pointerEvents: "none", zIndex: 23 }} />; })()}
         {selFrame}
+        {editDots}
         <div ref={eraserCurRef} style={{ position: "absolute", left: 0, top: 0, display: "none", borderRadius: "50%", border: "1.5px solid #475569", background: "rgba(255,255,255,.45)", boxShadow: "0 0 0 1px rgba(255,255,255,.8)", pointerEvents: "none", zIndex: 22 }} />
 
         {editing && (() => { const s = toScreen(editing); return (
@@ -1535,7 +1589,18 @@ export function Whiteboard({ initialBoardId }: { initialBoardId?: string }) {
                     if (pr.top + top < wr.top + 8) top = wr.top + 8 - pr.top;
                     el.style.maxHeight = maxH + "px"; el.style.top = top + "px";
                   }}>
-                    {([["2D shapes", SHAPES_2D], ["3D solids", SHAPES_3D]] as const).map(([head, items]) => (
+                    <div className="wb-shapes-head">Basic</div>
+                    <div className="wb-shapes-grid">
+                      {(["line", "rect", "ellipse"] as const).map((t) => (
+                        <button key={t} type="button" role="menuitem" data-on={tool === t || undefined} onClick={() => { chooseTool(t); }}>
+                          <Icon name={TOOL_INFO[t].icon} size={26} /><span>{t === "ellipse" ? "Circle / ellipse" : TOOL_INFO[t].label}</span>
+                        </button>
+                      ))}
+                      <button type="button" role="menuitem" data-on={(tool === "shape" && shapeKind === "arc") || undefined} onClick={() => pickKind("arc")}>
+                        <ShapeIcon kind="arc" size={30} /><span>Arc</span>
+                      </button>
+                    </div>
+                    {([["2D shapes", SHAPES_2D.filter((it) => it.kind !== "arc")], ["3D solids", SHAPES_3D]] as const).map(([head, items]) => (
                       <div key={head}>
                         <div className="wb-shapes-head">{head}</div>
                         <div className="wb-shapes-grid">

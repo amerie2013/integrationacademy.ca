@@ -23,7 +23,9 @@ export type Shape =
   // only) are the vertices as fractions of that box, so moving and resizing
   // keep working off a/b; they're set once a corner has been dragged.
   // `d` is a 3D solid's depth as a fraction of the box (default 0.3).
-  | { t: "shape"; kind: ShapeKind; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string; r?: number; pts?: [number, number][]; d?: number; rot?: number }
+  // `arc` (kind "arc" only) is the [start, end] angle in radians, measured
+  // clockwise from 3 o'clock on the circle that fills the box; end > start.
+  | { t: "shape"; kind: ShapeKind; a: Pt; b: Pt; c: string; w: number; dash?: boolean; fill?: string; r?: number; pts?: [number, number][]; d?: number; rot?: number; arc?: [number, number] }
   | { t: "text"; x: number; y: number; s: string; c: string; size: number; font?: string }
   | { t: "math"; x: number; y: number; latex: string; c: string; size: number }
   | { t: "image"; x: number; y: number; w: number; h: number; src: string; rot?: number }
@@ -36,12 +38,12 @@ export type AxesRange = "q1" | "full";
 
 // ---- 2D polygons and 3D solids ----
 export type ShapeKind =
-  | "triangle" | "rtriangle" | "quad" | "parallelogram" | "trapezoid" | "rhombus" | "kite"
+  | "arc" | "triangle" | "rtriangle" | "quad" | "parallelogram" | "trapezoid" | "rhombus" | "kite"
   | "pentagon" | "hexagon" | "octagon" | "star" | "circleR" | "semicircle"
   | "cube" | "prism" | "triprism" | "pyramid" | "tetra" | "cylinder" | "cone" | "sphere" | "hemisphere";
 
 export const SHAPES_2D: { kind: ShapeKind; label: string }[] = [
-  { kind: "triangle", label: "Triangle" }, { kind: "rtriangle", label: "Right triangle" }, { kind: "quad", label: "Quadrilateral" },
+  { kind: "arc", label: "Arc" }, { kind: "triangle", label: "Triangle" }, { kind: "rtriangle", label: "Right triangle" }, { kind: "quad", label: "Quadrilateral" },
   { kind: "parallelogram", label: "Parallelogram" }, { kind: "trapezoid", label: "Trapezoid" }, { kind: "rhombus", label: "Rhombus" },
   { kind: "kite", label: "Kite" }, { kind: "pentagon", label: "Pentagon" }, { kind: "hexagon", label: "Hexagon" },
   { kind: "octagon", label: "Octagon" }, { kind: "star", label: "Star" }, { kind: "circleR", label: "Circle with radius" },
@@ -95,10 +97,19 @@ export type Prim =
   | { k: "dot"; x: number; y: number };
 
 const PI = Math.PI;
+/** A new arc covers 252° of its circle (open at the bottom). */
+export const ARC_DEFAULT: [number, number] = [0.8 * PI, 2.2 * PI];
+export function arcOf(s: { arc?: [number, number] }): [number, number] { return s.arc ?? ARC_DEFAULT; }
+/** World positions of an arc's two ends (rotation applied). */
+export function arcEnds(s: Extract<Shape, { t: "shape" }>): Pt[] {
+  const b = boxOf(s), c = { x: b.x + b.w / 2, y: b.y + b.h / 2 };
+  return arcOf(s).map((t) => rotPt({ x: c.x + Math.cos(t) * b.w / 2, y: c.y + Math.sin(t) * b.h / 2 }, c, s.rot || 0));
+}
 /** Primitives for the curved 2D kinds and all 3D solids. `d` = depth (0.1–0.6). */
 export function kindPrims(k: ShapeKind, d = 0.3): Prim[] {
   const e = Math.max(0.05, d / 2); // ellipse half-height for round solids
   switch (k) {
+    case "arc": return [{ k: "ell", cx: 0.5, cy: 0.5, rx: 0.5, ry: 0.5, a0: ARC_DEFAULT[0], a1: ARC_DEFAULT[1] }];
     case "circleR": return [
       { k: "ell", cx: 0.5, cy: 0.5, rx: 0.5, ry: 0.5, face: "front" }, { k: "ell", cx: 0.5, cy: 0.5, rx: 0.5, ry: 0.5 },
       { k: "poly", p: [[0.5, 0.5], [1, 0.5]] }, { k: "dot", x: 0.5, y: 0.5 },
@@ -266,6 +277,11 @@ function drawKind(ctx: CanvasRenderingContext2D, s: Extract<Shape, { t: "shape" 
     return;
   }
   if (s.t !== "shape") return;
+  if (s.kind === "arc") {
+    const b = boxOf(s), [a0, a1] = arcOf(s);
+    ctx.beginPath(); ctx.ellipse(b.x + b.w / 2, b.y + b.h / 2, b.w / 2, b.h / 2, 0, a0, a1); ctx.stroke();
+    return;
+  }
   const b = boxOf(s), prims = kindPrims(s.kind, s.d ?? 0.3);
   if (s.fill) {
     ctx.beginPath();
