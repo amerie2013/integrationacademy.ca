@@ -5,11 +5,9 @@ import { useParams, useRouter } from "next/navigation";
 import Link from "next/link";
 import { supabase } from "../../../../lib/supabase";
 import { SiteHeader } from "../../../../components/SiteHeader";
-import { Math as Tex } from "../../../../components/Math";
 import { QKind, QKIND_LABELS } from "../../../../lib/quiz";
-import { exprToTex } from "../../../../lib/mathcheck";
 import { chaptersIn, sampleChapterTest, titleFor, isChapterTest, FORM_LABELS, DifficultyCounts, SampleResult } from "../../../../lib/chapterTest";
-import { mathToDollars } from "../../../../lib/mathText";
+import { PromptText, QuestionDetail } from "../../../../components/QuestionDetail";
 
 type BankRow = { image_url?: string | null; id: string; topic: string | null; difficulty: string; kind: QKind; prompt: string; choices: any; answer: any; tolerance: number | null; points: number; feedback: string | null };
 type ClassQuiz = { id: string; title: string; test_group_id: string | null };
@@ -238,7 +236,10 @@ export default function ClassQuizBuilder() {
                   {g.title}
                   {g.items.length > 1 && <span style={{ color: "#94a3b8", fontWeight: 400, fontSize: 13 }}>({g.items.length} forms)</span>}
                 </span>
+                <span style={{ display: "flex", gap: 8, flexShrink: 0 }}>
+                <Link href={`/classes/${classId}/quizzes/${g.items[0].id}`} style={{ background: "#fff", border: "1px solid #bfe3cd", borderRadius: 8, padding: "6px 12px", fontWeight: 700, fontSize: 13, color: "#1b7a44", textDecoration: "none" }}>View</Link>
                 <button onClick={() => (g.groupId ? delGroup(g.groupId) : del(g.items[0].id))} style={{ background: "#fff", border: "1px solid #e2e8f0", borderRadius: 8, padding: "6px 12px", fontWeight: 700, fontSize: 13, color: "#dc2626", cursor: "pointer" }}>Delete</button>
+                </span>
               </div>
             ))}
           </div>
@@ -542,43 +543,6 @@ function BuildTestModal({ chapter, formCount, onClose, onCreate }: { chapter: nu
   );
 }
 
-function PromptText({ prompt }: { prompt: string }) {
-  if (!prompt) return null;
-  const parts = mathToDollars(prompt).split(/(\$[^$]+\$)/g);
-  return <span>{parts.map((p, i) => (p.startsWith("$") && p.endsWith("$") && p.length > 1 ? <Tex key={i} expr={p.slice(1, -1)} /> : <span key={i}>{p}</span>))}</span>;
-}
-function Ans({ children }: { children: React.ReactNode }) {
-  return <div style={{ fontSize: 13, color: "#0d9488", fontWeight: 700, marginTop: 2 }}>{children}</div>;
-}
-// Shows the complete question — choices (correct ones marked), the answer for
-// other types, and any feedback — so a teacher can read it fully while picking.
-function QuestionDetail({ r }: { r: BankRow }) {
-  const isChoice = r.kind === "multiple_choice" || r.kind === "multiple_select";
-  const ansArr: any[] = Array.isArray(r.answer) ? r.answer : [r.answer];
-  return (
-    <div style={{ marginTop: 8, borderTop: "1px dashed #e2e8f0", paddingTop: 8 }}>
-      {isChoice && Array.isArray(r.choices) && (
-        <div style={{ display: "flex", flexDirection: "column", gap: 3 }}>
-          {r.choices.map((c: any) => {
-            const correct = ansArr.includes(c.id);
-            return (
-              <div key={c.id} style={{ fontSize: 13, display: "flex", gap: 6, color: correct ? "#0d9488" : "#475569", fontWeight: correct ? 700 : 400 }}>
-                <span style={{ flexShrink: 0 }}>{correct ? "✓" : "○"}</span>
-                <span><PromptText prompt={c.text} /></span>
-              </div>
-            );
-          })}
-        </div>
-      )}
-      {r.kind === "true_false" && <Ans>Answer: {String(r.answer) === "true" ? "True" : "False"}</Ans>}
-      {r.kind === "numeric" && <Ans>Answer: {String(r.answer)}{r.tolerance ? ` (± ${r.tolerance})` : ""}</Ans>}
-      {r.kind === "math_expr" && <Ans>Answer: <Tex expr={exprToTex(String(r.answer ?? ""))} /></Ans>}
-      {(r.kind === "fill_blank" || r.kind === "short_answer") && <Ans>Accepted: {ansArr.map(String).join("   |   ")}</Ans>}
-      {(r.kind === "matching" || r.kind === "ordering") && <Ans>Answer: {JSON.stringify(r.answer)}</Ans>}
-      {r.feedback && <div style={{ fontSize: 12, color: "#94a3b8", marginTop: 6 }}>💡 <PromptText prompt={r.feedback} /></div>}
-    </div>
-  );
-}
 function Filter({ label, value, onChange, options, labels }: { label: string; value: string; onChange: (v: string) => void; options: string[]; labels?: Record<string, string> }) {
   return (<div><label style={{ ...lbl, marginBottom: 3 }}>{label}</label><select value={value} onChange={(e) => onChange(e.target.value)} style={field}>{options.map((o) => <option key={o} value={o}>{o === "all" ? "All" : labels?.[o] ?? o}</option>)}</select></div>);
 }
