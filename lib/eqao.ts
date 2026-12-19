@@ -34,14 +34,13 @@ export type EqaoQuestion = {
 };
 
 // Strand metadata: official EQAO Grade 9 strands, in assessment order.
-// `weight` ≈ share of the operational questions, used to size practice sets and
-// (Phase 2) the assessment blueprint.
+// `weight` = share of the 50 operational questions in the EQAO Framework blueprint.
 export const STRANDS: { id: Strand; label: string; short: string; icon: string; weight: number; blurb: string }[] = [
-  { id: "number", label: "Number", short: "Number", icon: "①", weight: 0.15, blurb: "Powers, rates, ratios and proportional reasoning." },
-  { id: "algebra", label: "Algebra", short: "Algebra", icon: "𝑥", weight: 0.30, blurb: "Expressions, linear relations, equations and coding." },
-  { id: "data", label: "Data", short: "Data", icon: "▥", weight: 0.15, blurb: "Collecting, displaying and analysing data; scatter plots." },
-  { id: "geometry_measurement", label: "Geometry & Measurement", short: "Geometry", icon: "△", weight: 0.20, blurb: "Perimeter, area, surface area, volume and the Pythagorean theorem." },
-  { id: "financial_literacy", label: "Financial Literacy", short: "Finance", icon: "$", weight: 0.20, blurb: "Budgeting, interest, and comparing financial options." },
+  { id: "number", label: "Number", short: "Number", icon: "①", weight: 0.20, blurb: "Number sets, powers, scientific notation, fractions, rates and percents." },
+  { id: "algebra", label: "Algebra", short: "Algebra", icon: "𝑥", weight: 0.36, blurb: "Expressions, equations, coding, linear and non-linear relations." },
+  { id: "data", label: "Data", short: "Data", icon: "▥", weight: 0.16, blurb: "Box plots, scatter plots, correlation and mathematical modelling." },
+  { id: "geometry_measurement", label: "Geometry & Measurement", short: "Geometry", icon: "△", weight: 0.16, blurb: "Angles, unit conversion, area, volume and the Pythagorean theorem." },
+  { id: "financial_literacy", label: "Financial Literacy", short: "Finance", icon: "$", weight: 0.12, blurb: "Budgets, interest, depreciation and comparing financial options." },
 ];
 
 export function strandMeta(id: string) {
@@ -56,7 +55,7 @@ export const ITEM_TYPE_LABEL: Partial<Record<QKind, string>> = {
   math_expr: "Key-entry",
   short_answer: "Key-entry",
   fill_blank: "Key-entry",
-  matching: "Matching",
+  matching: "Drag and drop",
   ordering: "Ordering",
   true_false: "True / False",
 };
@@ -77,12 +76,5 @@ export function toQuestion(row: EqaoQuestion, position: number): Question {
   };
 }
 
-// ── Phase 2 stub: map a percent to an EQAO achievement level 1–4. ──
-// Real EQAO levels come from scaled scores; this is a transparent placeholder
-// the simulation can refine later.
-export function percentToLevel(percent: number): 1 | 2 | 3 | 4 {
-  if (percent >= 80) return 4;
-  if (percent >= 60) return 3; // Level 3 = provincial standard
-  if (percent >= 40) return 2;
-  return 1;
-}
+export const itemTypeLabel = (q: { kind: QKind; choices?: any }) =>
+  q.kind === "matching" && q.choices?.mode !== "drag" ? "Drop-down menu" : ITEM_TYPE_LABEL[q.kind] ?? q.kind;

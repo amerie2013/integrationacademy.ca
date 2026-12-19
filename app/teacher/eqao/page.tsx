@@ -10,6 +10,7 @@ import { MathField } from "../../../components/MathField";
 import { EqaoFigure } from "../../../components/EqaoFigure";
 import { QKind, QKIND_LABELS, newQuestion } from "../../../lib/quiz";
 import { STRANDS, strandMeta } from "../../../lib/eqao";
+import { templateCount } from "../../../lib/eqaoGen";
 
 type Row = { id: string; strand: string; difficulty: string; kind: QKind; prompt: string; figure: any; choices: any; answer: any; tolerance: number | null; points: number; feedback: string | null };
 
@@ -91,6 +92,10 @@ export default function EqaoAdminPage() {
         <p style={{ color: "#64748b", fontSize: 14, margin: "0 0 20px", maxWidth: 640 }}>
           Custom questions you add here are mixed into the matching strand's practice sets, alongside the
           auto-generated questions. Add an optional figure by pasting raw SVG.
+        </p>
+        <p style={{ color: "#334155", fontSize: 14, margin: "0 0 20px", maxWidth: 640 }}>
+          The built-in bank has {templateCount()} question types ({templateCount(undefined, "easy")} easy, {templateCount(undefined, "medium")} medium,
+          {" "}{templateCount(undefined, "hard")} hard). Each one changes its numbers every time, so they are not listed here.
         </p>
 
         <div style={{ display: "flex", gap: 10, marginBottom: 18, flexWrap: "wrap" }}>

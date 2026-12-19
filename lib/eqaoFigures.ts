@@ -20,7 +20,7 @@ export function coord(opts: { line?: [[number, number], [number, number]]; pts?:
   }
   if (line) body += `<line x1="${X(line[0][0])}" y1="${Y(line[0][1])}" x2="${X(line[1][0])}" y2="${Y(line[1][1])}" stroke="${C.accent}" stroke-width="2.6"/>`;
   for (const [px, py] of pts) body += `<circle cx="${X(px)}" cy="${Y(py)}" r="3.6" fill="${C.accent}"/>`;
-  body += `<text x="${ox + 8 * u + 4}" y="${oy + 13}" font-size="10" fill="${C.muted}">${xlab}</text>`;
+  body += `<text x="${ox + 8 * u + 12}" y="${oy + 4}" font-size="11" font-style="italic" fill="${C.muted}">${xlab}</text>`;
   body += `<text x="${ox - 6}" y="${oy - 8 * u - 10}" font-size="10" fill="${C.muted}">${ylab}</text>`;
   return svg(`<svg viewBox="0 0 220 220" style="width:230px;max-width:100%" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="g" width="${u}" height="${u}" patternUnits="userSpaceOnUse"><path d="M${u} 0H0V${u}" fill="none" stroke="${C.grid}" stroke-width="1"/></pattern></defs>${body}</svg>`);
 }
@@ -73,8 +73,8 @@ export function box(l: number, w: number, h: number): Figure {
     <polyline points="40,55 70,30 160,30 130,55" fill="none" stroke="${C.ink}" stroke-width="1.6"/>
     <polyline points="130,125 160,100 160,30" fill="none" stroke="${C.ink}" stroke-width="1.6"/>
     <text x="78" y="142" font-size="12" fill="${C.muted}">l = ${l}</text>
-    <text x="138" y="95" font-size="12" fill="${C.muted}">w = ${w}</text>
-    <text x="20" y="95" font-size="12" fill="${C.muted}">h = ${h}</text>
+    <text x="150" y="126" font-size="12" fill="${C.muted}">w = ${w}</text>
+    <text x="34" y="95" text-anchor="end" font-size="12" fill="${C.muted}">h = ${h}</text>
   </svg>`);
 }
 
@@ -85,7 +85,7 @@ export function cylinder(r: number, h: number): Figure {
     <path d="M125 35 V135" stroke="${C.ink}" stroke-width="1.6" fill="none"/>
     <path d="M35 135 A45 14 0 0 0 125 135" stroke="${C.ink}" stroke-width="1.6" fill="none"/>
     <line x1="80" y1="35" x2="125" y2="35" stroke="${C.accent}" stroke-width="1.2" stroke-dasharray="4 4"/>
-    <text x="95" y="30" font-size="12" fill="${C.muted}">r = ${r}</text>
+    <text x="80" y="15" text-anchor="middle" font-size="12" fill="${C.muted}">r = ${r}</text>
     <text x="130" y="90" font-size="12" fill="${C.muted}">h = ${h}</text>
   </svg>`);
 }
@@ -159,10 +159,10 @@ export function twoLines(a: [number, number][], b: [number, number][], cross: [n
   body += `<polyline points="${a.map(([x, y]) => `${ox + x},${oy - y}`).join(" ")}" fill="none" stroke="${C.accent}" stroke-width="2.2"/>`;
   body += `<polyline points="${b.map(([x, y]) => `${ox + x},${oy - y}`).join(" ")}" fill="none" stroke="#2563eb" stroke-width="2.2"/>`;
   body += `<circle cx="${ox + cross[0]}" cy="${oy - cross[1]}" r="4" fill="#dc2626"/>`;
-  body += `<text x="${ox + w - 16}" y="${oy + 14}" font-size="10" fill="${C.muted}">${xlab}</text>`;
+  body += `<text x="${ox + w}" y="${oy + 14}" text-anchor="end" font-size="10" fill="${C.muted}">${xlab}</text>`;
   body += `<text x="${ox + 2}" y="${oy - h - 6}" font-size="10" fill="${C.muted}">${ylab}</text>`;
-  body += `<text x="${ox + w - 34}" y="${oy - h + 2}" font-size="9" fill="${C.accent}">A</text>`;
-  body += `<text x="${ox + w - 34}" y="${oy - h + 16}" font-size="9" fill="#2563eb">B</text>`;
+  body += `<text x="${ox + a[a.length - 1][0] + 6}" y="${oy - a[a.length - 1][1] + 4}" font-size="12" font-weight="700" fill="${C.accent}">A</text>`;
+  body += `<text x="${ox + b[b.length - 1][0] + 6}" y="${oy - b[b.length - 1][1] + 4}" font-size="12" font-weight="700" fill="#2563eb">B</text>`;
   return svg(`<svg viewBox="0 0 ${ox + w + 16} 172" style="width:255px;max-width:100%" xmlns="http://www.w3.org/2000/svg">${body}</svg>`);
 }
 
@@ -220,7 +220,7 @@ export function scatterLabeled(cluster: [number, number][], labeled: { x: number
   for (const [x, y] of cluster) body += `<circle cx="${ox + x}" cy="${oy - y}" r="2.6" fill="${C.ink}"/>`;
   for (const p of labeled) {
     body += `<circle cx="${ox + p.x}" cy="${oy - p.y}" r="3.8" fill="${C.accent}"/>`;
-    body += `<text x="${ox + p.x + 6}" y="${oy - p.y - 5}" font-size="11" fill="${C.accent}">${p.l}</text>`;
+    body += `<text x="${ox + p.x - 4}" y="${oy - p.y - 8}" text-anchor="middle" font-weight="700" font-size="12" fill="${C.accent}">${p.l}</text>`;
   }
   return svg(`<svg viewBox="0 0 ${ox + w + 16} 172" style="width:250px;max-width:100%" xmlns="http://www.w3.org/2000/svg">${body}</svg>`);
 }

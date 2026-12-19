@@ -29,7 +29,10 @@ const GROUPS: { title: string; items: string[] }[] = [
     title: "Surface area & volume",
     items: [
       "V_{\\text{prism}} = (\\text{area of base}) \\times h",
+      "V_{\\text{pyramid}} = \\dfrac{1}{3}(\\text{area of base}) \\times h",
       "V_{\\text{cylinder}} = \\pi r^2 h",
+      "V_{\\text{cone}} = \\dfrac{1}{3}\\pi r^2 h",
+      "SA_{\\text{rectangular prism}} = 2(lw + lh + wh)",
       "SA_{\\text{cylinder}} = 2\\pi r^2 + 2\\pi r h",
     ],
   },
@@ -39,7 +42,7 @@ const GROUPS: { title: string; items: string[] }[] = [
   },
   {
     title: "Financial literacy",
-    items: ["I = Prt", "A = P(1 + rt)"],
+    items: ["I = Prt", "A = P(1 + rt)", "A = P(1 + i)^n"],
   },
 ];
 
