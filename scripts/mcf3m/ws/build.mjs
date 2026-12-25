@@ -13,6 +13,7 @@ const HERE = path.resolve("scripts/mcf3m/ws");
 const OUT = path.join(HERE, "out");
 const BIN = "C:\\Users\\am778\\tools\\tectonic\\tectonic.exe";
 import { CID, CHAPTERS } from "../plan.mjs";
+import { fitAll } from "../fit.mjs";
 const APPLY = process.argv.includes("--apply");
 let codes = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 const CHA = (process.argv.find((a) => a.startsWith("--ch=")) ?? "").slice(5);
@@ -168,7 +169,7 @@ for (const code of codes) {
   // render the figures used by this worksheet (figs6 SVG -> PNG next to the .tex)
   const { PENDING } = await import(pathToFileURL(path.join(HERE, "figT.mjs")).href);
   const sharp = (await import("sharp")).default;
-  for (const [name, svg] of PENDING) if (!fs.existsSync(path.join(OUT, name))) await sharp(Buffer.from(svg), { density: 300 }).png().toFile(path.join(OUT, name));
+  for (const [name, svg] of PENDING) if (!fs.existsSync(path.join(OUT, name))) await sharp(Buffer.from(fitAll(svg)), { density: 300 }).png().toFile(path.join(OUT, name));
   if (t.examples.length !== 9) throw new Error(`${code}: need 9 examples (has ${t.examples.length})`);
   if (t.problems.length !== 13 || [[1, 3], [2, 5], [3, 5]].some(([lv, k]) => t.problems.filter((p) => p.level === lv).length !== k)) throw new Error(`${code}: need 13 problems (3 + 5 + 5 by level)`);
   const name = `ws_${code}`;

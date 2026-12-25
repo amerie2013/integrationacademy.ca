@@ -11,6 +11,7 @@ import fs from "fs";
 import path from "path";
 import crypto from "crypto";
 import { CID, newAsgId, lesson } from "../plan.mjs";
+import { fitAll } from "../fit.mjs";
 
 const katex = createRequire(import.meta.url)("katex");
 const PREVIEW = process.argv.includes("--preview"), APPLY = process.argv.includes("--apply");
@@ -18,6 +19,7 @@ const CH = (process.argv.find((a) => a.startsWith("--ch=")) ?? "").slice(5);
 const ONLY = (process.argv.find((a) => a.startsWith("--code=")) ?? "").slice(7);
 if (!/^[1-8]$/.test(CH)) { console.log("usage: publish.mjs --ch=<1-8> [--code=x.y] [--preview|--apply]"); process.exit(1); }
 let { ASSIGNMENTS } = await import(pathToFileURL(path.resolve(`scripts/mcf3m/ch${CH}/asg.mjs`)).href);
+ASSIGNMENTS = fitAll(ASSIGNMENTS);
 if (ONLY) ASSIGNMENTS = ASSIGNMENTS.filter((a) => a.code === ONLY);
 let bad = 0;
 const fail = (m) => { bad++; console.log("  FAIL:", m); };

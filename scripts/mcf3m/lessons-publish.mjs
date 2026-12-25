@@ -9,6 +9,7 @@ import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "fs";
 import { pathToFileURL } from "url";
 import { resolve, join } from "path";
 import { CID, lesson } from "./plan.mjs";
+import { fitAll } from "./fit.mjs";
 
 const APPLY = process.argv.includes("--apply");
 const PREVIEW = process.argv.includes("--preview");
@@ -29,7 +30,7 @@ for (const n of names) {
   const M = await import(pathToFileURL(join(DIR, n.endsWith(".mjs") ? n : n + ".mjs")).href);
   const L = lesson(M.TITLE.split(" ")[0]);
   if (L.full !== M.TITLE || (M.ID && M.ID !== L.id)) throw new Error(`${n}: title/id differ from plan.mjs (${L.full}, ${L.id})`);
-  const blocks = M.blocks();
+  const blocks = fitAll(M.blocks());
   const { data: row, error } = await db.from("lessons").select("id, title, blocks, position").eq("id", L.id).maybeSingle();
   if (error) throw error;
   console.log(`${APPLY ? "" : "[dry] "}${M.TITLE}: ${row ? `"${row.title}" ${row.blocks?.length ?? 0} blocks` : "NEW"} -> ${blocks.length} blocks (${blocks.filter((b) => b.type === "widget").map((b) => b.widget).join(", ")})`);

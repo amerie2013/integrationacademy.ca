@@ -111,7 +111,7 @@ export function QuadFit() {
       </Curves>
       <Readout tone={rms < 0.4 ? "green" : rms < 1.2 ? "blue" : "amber"}>
         <MathText block html={tr(`Model: \\(h=${vertexForm(Math.round(a * 10) / 10, h, k).replace(/x/g, "t")}\\). Average distance from the data: <strong>${r2(rms)} m</strong>${rms < 0.4 ? " — a very good fit." : " — keep adjusting."}`, `Modèle : \\(h=${vertexForm(Math.round(a * 10) / 10, h, k).replace(/x/g, "t")}\\). Distance moyenne aux données : <strong>${r2(rms)} m</strong>${rms < 0.4 ? " — un très bon ajustement." : " — continue d'ajuster."}`)} />
-        <MathText block html={tr(`With this model the ball is highest (${r2(k)} m) at \\(t=${r2(h)}\\) s and lands at about \\(t=${r2(land)}\\) s. The data has constant second differences of about \\(-4.9\\) per half-second step squared, a sign it is quadratic.`, `Selon ce modèle, la balle est à son plus haut (${r2(k)} m) à \\(t=${r2(h)}\\) s et touche le sol à environ \\(t=${r2(land)}\\) s. Les données ont des deuxièmes différences à peu près constantes (environ \\(-2.45\\)), un signe que la relation est du second degré.`)} />
+        <MathText block html={tr(`With this model the ball is highest (${r2(k)} m) at \\(t=${r2(h)}\\) s and lands at about \\(t=${r2(land)}\\) s. The data has constant second differences of about \\(-2.45\\) (for half-second steps), a sign it is quadratic.`, `Selon ce modèle, la balle est à son plus haut (${r2(k)} m) à \\(t=${r2(h)}\\) s et touche le sol à environ \\(t=${r2(land)}\\) s. Les données ont des deuxièmes différences à peu près constantes (environ \\(-2.45\\)), un signe que la relation est du second degré.`)} />
       </Readout>
     </WidgetCard>
   );

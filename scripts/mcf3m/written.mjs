@@ -10,12 +10,13 @@ import path from "path";
 import crypto from "crypto";
 import { createRequire } from "module";
 import { CID } from "./plan.mjs";
+import { fitAll } from "./fit.mjs";
 
 const katex = createRequire(import.meta.url)("katex");
 const APPLY = process.argv.includes("--apply");
 const CH = (process.argv.find((a) => a.startsWith("--ch=")) ?? "").slice(5);
 if (!/^[1-8]$/.test(CH)) { console.log("usage: written.mjs --ch=<1-8> [--apply]"); process.exit(1); }
-const { WRITTEN } = await import(pathToFileURL(path.resolve(`scripts/mcf3m/ch${CH}/written.mjs`)).href);
+const WRITTEN = fitAll((await import(pathToFileURL(path.resolve(`scripts/mcf3m/ch${CH}/written.mjs`)).href)).WRITTEN);
 
 let bad = 0;
 for (const w of WRITTEN) {

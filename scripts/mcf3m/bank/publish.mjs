@@ -41,6 +41,7 @@ if (APPLY) {
   db = createClient(env.NEXT_PUBLIC_SUPABASE_URL, env.SUPABASE_SERVICE_ROLE_KEY, { auth: { persistSession: false } });
 }
 import { CID } from "../plan.mjs";
+import { fitAll } from "../fit.mjs";
 
 const ONLY = (process.argv.find((a) => a.startsWith("--only=")) ?? "").slice(7); // e.g. --only=easy,medium
 for (const n of names) {
@@ -48,7 +49,7 @@ for (const n of names) {
   const emFile = path.join(SRC(n), `em${n}.mjs`);
   const em = fs.existsSync(emFile) ? await import(pathToFileURL(emFile).href) : {};
   const code = TOPIC.split(" ")[0];
-  const sets = [["easy", em.E], ["medium", em.M], ["hard", Q]].filter(([d, s]) => s && (!ONLY || ONLY.split(",").includes(d)));
+  const sets = [["easy", em.E], ["medium", em.M], ["hard", Q]].filter(([d, s]) => s && (!ONLY || ONLY.split(",").includes(d))).map(([d, s]) => [d, fitAll(s)]);
   const all = sets.flatMap(([, s]) => s);
   if (new Set(all.map((q) => q.prompt)).size !== all.length) fail(`${code}: duplicate prompts across difficulties`);
   for (const [diff, S] of sets) {
