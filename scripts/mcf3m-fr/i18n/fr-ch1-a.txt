@@ -1,0 +1,447 @@
+1|1.1 Relations et fonctions
+2|Relations et fonctions
+3|Une <b>relation</b> est un ensemble de couples ⟦1⟧ qui relie deux quantités. Une <b>fonction</b> est une relation particulière : chaque valeur d'entrée ⟦2⟧ a <b>exactement une</b> valeur de sortie ⟦3⟧. Les fonctions sont le langage de tout le cours, car les modèles du second degré, sinusoïdaux et exponentiels prédisent tous une seule valeur pour chaque entrée. Cette leçon montre comment reconnaître une fonction dans une table, un diagramme sagittal, une liste de points, un graphique et une équation.
+4|expliquer la différence entre une relation et une fonction;
+5|décider si une table, un diagramme sagittal ou un ensemble de couples représente une fonction;
+6|utiliser le test de la droite verticale sur un graphique et expliquer pourquoi il fonctionne;
+7|décider, à partir d'une équation, si ⟦1⟧ est une fonction de ⟦2⟧ en isolant ⟦3⟧;
+8|décider quelle quantité devrait être l'entrée dans une situation réelle.
+9|A2.1 (expliquer le sens du terme fonction et distinguer une fonction d'une relation qui n'est pas une fonction, à l'aide de tables de valeurs, de diagrammes sagittaux, de graphiques, de machines à fonction et d'équations, y compris le test de la droite verticale)
+10|Quelles sont les coordonnées du point situé 3 unités à droite de l'origine et 2 unités vers le bas?
+11|Si ⟦1⟧, que vaut ⟦2⟧ lorsque ⟦3⟧?
+12|Quels nombres ont pour carré ⟦1⟧?
+13|⟦1⟧ et ⟦2⟧, car ⟦3⟧ et ⟦4⟧.
+14|Relation
+15|un ensemble de couples (x, y)
+16|Fonction
+17|une relation où chaque x a exactement un y
+18|Domaine
+19|l'ensemble de toutes les entrées (premières coordonnées)
+20|Image
+21|l'ensemble de toutes les sorties (deuxièmes coordonnées)
+22|Test de la droite verticale
+23|un graphique représente une fonction si aucune droite verticale ne le coupe plus d'une fois
+24|une parabole réussit le test; un cercle échoue
+25|📌 Qu'est-ce qui fait d'une relation une fonction?
+26|⏎  <p>Imagine une fonction comme une machine : tu y mets une valeur de ⟦1⟧ et il en sort exactement une valeur de ⟦2⟧. Si la même entrée pouvait donner deux sorties différentes, la machine serait imprévisible et la relation ne serait <b>pas</b> une fonction.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">⏎  ⟦E3⟧⏎  ⟦E4⟧⏎  </div>
+27|Une relation est une <b>fonction</b> lorsqu'aucune valeur de ⟦1⟧ n'est associée à deux valeurs différentes de ⟦2⟧. Les valeurs de ⟦3⟧ répétées sont permises : deux entrées différentes peuvent avoir la même sortie.
+28|Représentation
+29|Comment la vérifier
+30|Pas une fonction si…
+31|Couples / table
+32|examine les valeurs de x
+33|une valeur de x se répète avec un y différent
+34|Diagramme sagittal
+35|compte les flèches qui partent de chaque x
+36|un x a deux flèches ou plus
+37|Graphique
+38|fais glisser une droite verticale
+39|une droite verticale coupe le graphique deux fois
+40|Équation
+41|isole y
+42|un x donne deux valeurs de y (par exemple ±)
+43|Une fonction : chaque x a une seule flèche (deux x peuvent partager un y).
+44|Pas une fonction : x = 1 et x = 4 ont chacun deux flèches.
+45|📌 Le test de la droite verticale
+46|⏎  <p>Sur un graphique, tous les points situés directement au-dessus ou au-dessous d'une valeur de ⟦1⟧ sont sur une même droite verticale. Si une droite verticale coupe le graphique en deux points, ces deux points ont le même ⟦2⟧ et des ⟦3⟧ différents; la relation n'est donc pas une fonction.</p>⏎  <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  </div>⏎  ⟦E3⟧
+47|un point
+48|y = x² − 1 : chaque droite verticale la coupe une seule fois — c'est une fonction.
+49|x = y² : la droite x = 3 la coupe deux fois — ce n'est pas une fonction.
+50|Une droite horizontale qui coupe un graphique deux fois n'a PAS d'importance : pour y = x², f(−2) = f(2) = 4, et c'est quand même une fonction.
+51|Fais le test avec toutes les droites verticales, pas une seule : un graphique peut réussir en x = 0 et échouer en x = 3.
+52|Un seul point isolé fait quand même partie de la relation; vérifie-le aussi.
+53|x = 5 (une droite verticale) est une relation, mais pas une fonction : l'entrée 5 a une infinité de sorties.
+54|Couples et diagramme sagittal
+55|Décide si chaque relation est une fonction, et donne son domaine et son image.<br>(a) ⟦1⟧ &nbsp; (b) ⟦2⟧
+56|<b>Règle.</b> Une relation est une fonction lorsqu'aucune première coordonnée (⟦1⟧) n'apparaît avec deux deuxièmes coordonnées (⟦2⟧) différentes. Le test consiste donc à dresser la liste des valeurs de ⟦3⟧ et à chercher une répétition.
+57|<b>Relation A.</b> Les valeurs de ⟦1⟧ sont ⟦2⟧. Aucune ne se répète, donc chaque entrée a exactement une sortie. Les deux couples ⟦3⟧ et ⟦4⟧ partagent la sortie ⟦5⟧, mais c'est permis : des entrées différentes peuvent donner la même sortie.
+58|<b>Domaine et image de A.</b> Domaine = ensemble des entrées = ⟦1⟧. Image = ensemble des sorties, chacune écrite une seule fois = ⟦2⟧.
+59|<b>Relation B.</b> La valeur de ⟦1⟧ égale à ⟦2⟧ apparaît deux fois : ⟦3⟧ et ⟦4⟧. Une entrée a deux sorties, donc B n'est <b>pas</b> une fonction. Dans le diagramme sagittal, deux flèches partent de ⟦5⟧.
+60|<b>Domaine et image de B.</b> Une relation a quand même un domaine et une image : domaine ⟦1⟧, image ⟦2⟧.
+61|<b>Vérification.</b> Dans le diagramme de B, compte les flèches qui partent de chaque ⟦1⟧ : ⟦2⟧ deux flèches, ⟦3⟧ une, ⟦4⟧ une. Tout nombre supérieur à un confirme que ce n'est pas une fonction ✓
+62|A est une fonction (D = {−3, −1, 0, 4}, I = {2, 5, 7}); B n'est pas une fonction, car x = 2 a deux sorties (D = {2, 5, 6}, I = {−4, 0, 1, 3}).
+63|Relation B : deux flèches partent de l'entrée 2.
+64|Une table de valeurs
+65|Une tutrice note le nombre de leçons ⟦1⟧ données chaque jour et le nombre d'heures ⟦2⟧ travaillées :
+66|leçons x
+67|heures y
+68|Est-ce que ⟦1⟧ est une fonction de ⟦2⟧? Explique à l'aide de la table et du graphique des points.
+69|<b>But.</b> ⟦1⟧ est une fonction de ⟦2⟧ seulement si chaque valeur de ⟦3⟧ dans la table a une seule valeur de ⟦4⟧.
+70|<b>Examiner les entrées.</b> Les valeurs de ⟦1⟧ sont ⟦2⟧. La valeur ⟦3⟧ apparaît deux fois.
+71|<b>Comparer leurs sorties.</b> Pour ⟦1⟧, la table donne ⟦2⟧ un jour et ⟦3⟧ un autre jour. La même entrée a deux sorties différentes.
+72|<b>Conclusion selon la règle.</b> Comme ⟦1⟧ est associé à deux sorties, ⟦2⟧ n'est <b>pas</b> une fonction de ⟦3⟧. (Un ⟦4⟧ répété avec le <i>même</i> ⟦5⟧ serait simplement le même point deux fois.)
+73|<b>Vérifier avec le graphique.</b> Place les cinq points. La droite verticale ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧, deux points, donc le graphique échoue au test de la droite verticale ✓
+74|<b>Pourquoi c'est logique.</b> Les leçons peuvent avoir des durées différentes; connaître le nombre de leçons ne détermine donc pas exactement le nombre d'heures.
+75|Pas une fonction : l'entrée x = 3 a deux sorties, 4.5 et 5 (la droite x = 3 passe par deux points).
+76|leçons
+77|heures
+78|Le test de la droite verticale sur trois graphiques
+79|Utilise le test de la droite verticale pour décider quels graphiques sont des fonctions : (a) la parabole ⟦1⟧; (b) le cercle ⟦2⟧; (c) la parabole couchée ⟦3⟧.
+80|<b>Règle.</b> Si une droite verticale ⟦1⟧ coupe le graphique deux fois, l'entrée ⟦2⟧ a deux sorties et le graphique n'est pas une fonction. Si chaque droite verticale le coupe au plus une fois, c'est une fonction.
+81|<b>(a) Parabole ouverte vers le bas.</b> Pour chaque ⟦1⟧, la formule calcule exactement une valeur de ⟦2⟧. Chaque droite verticale la coupe donc une seule fois. Par exemple, ⟦3⟧ donne seulement ⟦4⟧. <b>C'est</b> une fonction.
+82|<b>(b) Cercle.</b> La droite ⟦1⟧ coupe le cercle en ⟦2⟧ et ⟦3⟧, car ⟦4⟧ et ⟦5⟧. Deux sorties pour une entrée : ce n'est <b>pas</b> une fonction.
+83|<b>(c) Parabole couchée.</b> La droite ⟦1⟧ exige ⟦2⟧, donc ⟦3⟧ ou ⟦4⟧, ce qui donne ⟦5⟧ ou ⟦6⟧. Deux points, ⟦7⟧ et ⟦8⟧ : ce n'est <b>pas</b> une fonction.
+84|<b>Vérifier les points.</b> ⟦1⟧ : ⟦2⟧ ✓. ⟦3⟧ : ⟦4⟧ ✓. Les deux sont bien sur la courbe, donc le test est valide.
+85|Seul (a) est une fonction; le cercle et la parabole couchée échouent chacun pour une droite verticale (x = 0 et x = 2).
+86|Décider à partir d'une équation
+87|Décide si ⟦1⟧ est une fonction de ⟦2⟧ : (a) ⟦3⟧; (b) ⟦4⟧.
+88|<b>Plan.</b> Isole ⟦1⟧ dans l'équation. Si un certain ⟦2⟧ produit deux valeurs de ⟦3⟧, ce n'est pas une fonction.
+89|<b>(a)</b> ⟦1⟧ est déjà isolé en fonction de ⟦2⟧. Remplacer ⟦3⟧ par un nombre et suivre la priorité des opérations donne un seul nombre. Par exemple, ⟦4⟧ : ⟦5⟧. Il n'y a aucun choix de signe, donc (a) <b>est</b> une fonction.
+90|<b>(b) Isoler ⟦1⟧.</b> ⟦2⟧. Le ⟦3⟧ signifie deux sorties chaque fois que ⟦4⟧.
+91|<b>Tester une entrée.</b> Soit ⟦1⟧ : ⟦2⟧, donc ⟦3⟧ ou ⟦4⟧. Les points ⟦5⟧ et ⟦6⟧ vérifient tous deux ⟦7⟧, car ⟦8⟧ et ⟦9⟧. Donc (b) n'est <b>pas</b> une fonction.
+92|<b>Vérifier sur le graphique.</b> Le graphique de (b) est une parabole ouverte vers la droite; la droite ⟦1⟧ la coupe deux fois ✓. Le graphique de (a) est ouvert vers le haut et réussit le test ✓
+93|(a) est une fonction; (b) n'en est pas une, car x = 5 donne y = 2 et y = −2.
+94|Dans quel sens? Une balle lancée
+95|Une balle est lancée vers le haut. Sa hauteur est ⟦1⟧ mètres après ⟦2⟧ secondes. (a) Est-ce que ⟦3⟧ est une fonction de ⟦4⟧? (b) Est-ce que ⟦5⟧ est une fonction de ⟦6⟧? Sers-toi de ⟦7⟧ pour expliquer.
+96|<b>(a) Entrée ⟦1⟧, sortie ⟦2⟧.</b> À chaque instant, la balle est à une seule hauteur, et la formule donne une valeur pour chaque ⟦3⟧. Donc ⟦4⟧ <b>est</b> une fonction de ⟦5⟧. Par exemple, ⟦6⟧ : ⟦7⟧.
+97|<b>(b) Entrée ⟦1⟧, sortie ⟦2⟧.</b> Demande-toi quand la hauteur est de ⟦3⟧ m : ⟦4⟧.
+98|<b>Résoudre.</b> ⟦1⟧, donc ⟦2⟧ ou ⟦3⟧. Vérification de ⟦4⟧ : ⟦5⟧ ✓
+99|<b>Conclusion.</b> La hauteur de ⟦1⟧ m est atteinte à deux moments, en montant à ⟦2⟧ et en descendant à ⟦3⟧. Une entrée (⟦4⟧) a deux sorties, donc ⟦5⟧ n'est <b>pas</b> une fonction de ⟦6⟧.
+100|<b>Vérification graphique.</b> Sur le graphique ⟦1⟧–⟦2⟧, la droite horizontale ⟦3⟧ coupe la courbe deux fois. Cela ne change rien pour (a) (les droites verticales la coupent une fois), mais c'est exactement l'échec du test de la droite verticale quand on échange les axes ✓
+101|(a) oui : une seule hauteur à chaque instant; (b) non : h = 16 m se produit à t = 1 s et à t = 3 s.
+102|couples
+103|Est-ce que ⟦1⟧ est une fonction?
+104|Oui
+105|Non
+106|Cherche une valeur de x répétée, pas une valeur de y répétée.
+107|Les valeurs de x ⟦1⟧ sont toutes différentes, donc chaque entrée a une seule sortie. Partager la sortie ⟦2⟧ est permis.
+108|Combien d'éléments y a-t-il dans l'image de ⟦1⟧?
+109|Écris chaque sortie une seule fois.
+110|Image ⟦1⟧ : trois valeurs.
+111|équation
+112|Pour ⟦1⟧, quelles valeurs de ⟦2⟧ correspondent à ⟦3⟧?
+113|4 et −4
+114|4 seulement
+115|8 et −8
+116|Résous y² = x + 4.
+117|graphique
+118|Quelle relation n'est <b>pas</b> une fonction?
+119|Quel graphique est coupé deux fois par une droite verticale?
+120|Le cercle ⟦1⟧ coupe ⟦2⟧ en ⟦3⟧.
+121|contexte
+122|L'âge d'une personne est-il une fonction de sa taille? Écris oui ou non.
+123|NON
+124|Deux personnes de la même taille peuvent-elles avoir des âges différents?
+125|Deux personnes qui mesurent 160 cm peuvent avoir 14 ans et 40 ans. Une entrée, deux sorties.
+126|En faire une fonction
+127|La relation ⟦1⟧ doit être une fonction. Quelles valeurs de ⟦2⟧ ne sont <b>pas</b> permises? Trouve ensuite la valeur de ⟦3⟧ pour laquelle l'image a aussi exactement deux éléments, si elle existe.
+128|<b>Condition pour une fonction.</b> ⟦1⟧ ne doit pas être égal à une entrée existante qui a déjà une sortie différente. Les entrées utilisées sont ⟦2⟧, avec les sorties ⟦3⟧.
+129|<b>Tester chacune.</b> Si ⟦1⟧ : ⟦2⟧ et ⟦3⟧ sont en conflit, pas permis. Si ⟦4⟧ : ⟦5⟧ et ⟦6⟧ sont en conflit, pas permis. Si ⟦7⟧ : ⟦8⟧ apparaît deux fois, c'est le même point, donc permis.
+130|<b>Image.</b> Les sorties sont ⟦1⟧, donc l'image est ⟦2⟧ pour chaque ⟦3⟧ permis : toujours trois éléments. Aucune valeur de ⟦4⟧ n'en donne exactement deux.
+131|k ≠ 1 et k ≠ 4 (k = 7 est permis); l'image a toujours 3 éléments, donc aucun k n'en donne exactement deux
+132|Où le test échoue-t-il?
+133|Pour la relation ⟦1⟧, trouve chaque entrée ⟦2⟧ qui a exactement une sortie, ainsi que les sorties pour ⟦3⟧.
+134|<b>Isoler ⟦1⟧.</b> ⟦2⟧.
+135|<b>Compter les sorties.</b> Si ⟦1⟧, il y a deux valeurs (⟦2⟧ une racine positive). Si ⟦3⟧, la racine est ⟦4⟧ et il y a une valeur. Si ⟦5⟧, il n'y en a aucune.
+136|<b>Exactement une sortie :</b> seulement ⟦1⟧, ce qui donne ⟦2⟧ (le sommet ⟦3⟧).
+137|<b>⟦1⟧ :</b> ⟦2⟧, donc ⟦3⟧ ou ⟦4⟧. Vérification : ⟦5⟧ ✓ et ⟦6⟧ ✓
+138|seul x = −1 a une seule sortie (y = 2); x = 8 donne y = 5 et y = −1
+139|Combien de sorties ⟦1⟧ a-t-il dans la relation ⟦2⟧?
+140|Résous y² = 100 − 81.
+141|⟦1⟧ : deux sorties.
+142|⟦1⟧ est une fonction pour toute valeur de ⟦2⟧ sauf deux. Entre la somme de ces deux valeurs.
+143|L'entrée a pourrait être égale à 3 ou à 5.
+144|Si ⟦1⟧ : ⟦2⟧ et ⟦3⟧ sont en conflit. Si ⟦4⟧ : ⟦5⟧ et ⟦6⟧ sont en conflit. Tout autre ⟦7⟧ convient.
+145|Somme ⟦1⟧.
+146|Pour ⟦1⟧, entre la plus petite entrée ⟦2⟧ qui a exactement une sortie.
+147|Complète le carré : x = (y − 3)² − 9.
+148|⟦1⟧, donc seule l'entrée du sommet ⟦2⟧ donne un seul ⟦3⟧ (⟦4⟧).
+149|Pour la relation ⟦1⟧, entre la plus grande sortie lorsque ⟦2⟧.
+150|⟦1⟧ ou ⟦2⟧.
+151|Combien de ces relations sont des fonctions : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧?
+152|Isole y dans chacune.
+153|Fonctions : ⟦1⟧, ⟦2⟧, ⟦3⟧. Pas des fonctions : ⟦4⟧ (donne ⟦5⟧) et ⟦6⟧ (droite verticale).
+154|Une fonction peut-elle avoir deux entrées avec la même sortie?
+155|Oui. y = x² donne 4 pour x = 2 et pour x = −2, et c'est quand même une fonction.
+156|Pourquoi le test de la droite verticale fonctionne-t-il?
+157|Tous les points d'une droite verticale ont le même x; couper le graphique deux fois signifie qu'un x a deux valeurs de y.
+158|Comment tester une équation?
+159|Isole y. Un signe ± (ou deux solutions pour y) pour un certain x signifie que ce n'est pas une fonction.
+160|Une droite verticale est-elle une fonction?
+161|Non. x = 5 associe l'entrée 5 à toutes les valeurs de y.
+162|Le choix de l'entrée est-il important?
+163|Oui. La hauteur est une fonction du temps pour une balle lancée, mais le temps n'est pas une fonction de la hauteur.
+164|Une fonction donne exactement une sortie pour chaque entrée.
+165|x répété avec un y différent ⇒ pas une fonction; un y répété est permis.
+166|Test de la droite verticale pour les graphiques; isoler y pour les équations.
+167|Domaine = toutes les entrées, image = toutes les sorties.
+168|la leçon 1.2 présente la notation fonctionnelle f(x), une façon concise de nommer une fonction et de l'évaluer.
+169|Couples
+170|Est-ce que ⟦1⟧ est une fonction? Donne le domaine et l'image.
+171|\textbf{Règle :} une relation est une fonction lorsqu'aucune valeur de ⟦1⟧ n'est associée à deux valeurs différentes de ⟦2⟧.
+172|\textbf{Entrées :} ⟦1⟧ sont toutes différentes, donc chaque entrée a exactement une sortie.
+173|\textbf{Sortie partagée :} ⟦1⟧ et ⟦2⟧ ont le même ⟦3⟧; c'est permis (deux entrées, une sortie).
+174|\textbf{Domaine :} ⟦1⟧. \textbf{Image :} ⟦2⟧ (chaque valeur une seule fois).
+175|\textbf{Vérification :} les quatre points sont sur quatre droites verticales différentes \checkmark
+176|fonction; ⟦1⟧, ⟦2⟧
+177|Le diagramme sagittal associe ⟦1⟧ à ⟦2⟧ comme on le voit : ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Est-ce une fonction?
+178|\textbf{Règle :} dans un diagramme sagittal, une fonction a exactement une flèche qui part de chaque entrée.
+179|\textbf{Compter les flèches :} ⟦1⟧ : une flèche; ⟦2⟧ : deux flèches (vers ⟦3⟧ et vers ⟦4⟧); ⟦5⟧ : une flèche.
+180|\textbf{Décider :} l'entrée ⟦1⟧ a deux sorties, donc la relation n'est \textbf{pas} une fonction.
+181|\textbf{Remarque :} ⟦1⟧ et ⟦2⟧ pointent tous deux vers ⟦3⟧; à lui seul, ce fait n'enfreint pas la règle des fonctions.
+182|\textbf{Correction :} enlever l'une des flèches de ⟦1⟧ en ferait une fonction \checkmark
+183|pas une fonction (⟦1⟧ et ⟦2⟧)
+184|Table de valeurs
+185|Un centre sportif note l'âge ⟦1⟧ de ses membres et leur nombre de visites ⟦2⟧ le mois dernier : ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Est-ce que ⟦7⟧ est une fonction de ⟦8⟧?
+186|âge
+187|visites
+188|\textbf{Règle :} cherche une entrée répétée avec des sorties différentes.
+189|\textbf{Répétition :} l'âge ⟦1⟧ apparaît deux fois, avec ⟦2⟧ visites et ⟦3⟧ visites.
+190|\textbf{Décider :} une entrée, deux sorties, donc ⟦1⟧ n'est \textbf{pas} une fonction de ⟦2⟧.
+191|\textbf{Vérification graphique :} la droite verticale ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧ \checkmark
+192|\textbf{Sens :} deux membres du même âge peuvent faire un nombre différent de visites.
+193|pas une fonction
+194|Applique le test de la droite verticale à ⟦1⟧ et au cercle ⟦2⟧.
+195|\textbf{Pourquoi le test fonctionne :} les points d'une droite verticale ont le même ⟦1⟧; deux de ces points sur un graphique signifient deux sorties pour une entrée.
+196|\textbf{Parabole :} chaque ⟦1⟧ donne une valeur ⟦2⟧, donc chaque droite verticale la coupe une fois : c'est une fonction.
+197|\textbf{Cercle :} la droite ⟦1⟧ le coupe en ⟦2⟧ et ⟦3⟧, car ⟦4⟧. Ce n'est pas une fonction.
+198|\textbf{Vérifier une autre droite :} ⟦1⟧ sur le cercle donne ⟦2⟧, ⟦3⟧ : encore deux points \checkmark
+199|parabole : fonction; cercle : pas une fonction
+200|Isoler y dans une équation
+201|Est-ce que ⟦1⟧ est une fonction de ⟦2⟧ pour (a) ⟦3⟧; (b) ⟦4⟧?
+202|\textbf{Méthode :} isole ⟦1⟧; un ⟦2⟧ pour un certain ⟦3⟧ signifie deux sorties.
+203|\textbf{(a)} ⟦1⟧ donne un seul ⟦2⟧ pour chaque ⟦3⟧ : c'est une fonction.
+204|\textbf{(b)} ⟦1⟧, donc ⟦2⟧. Pour ⟦3⟧ : ⟦4⟧.
+205|\textbf{Vérification :} ⟦1⟧ et ⟦2⟧, donc ⟦3⟧ et ⟦4⟧ sont tous deux sur (b) : pas une fonction \checkmark
+206|(a) fonction; (b) pas une fonction
+207|Droites verticales et horizontales
+208|Classe ⟦1⟧ et ⟦2⟧ comme fonctions ou non, avec une justification.
+209|\textbf{⟦1⟧ :} chaque entrée donne l'unique sortie ⟦2⟧. Chaque droite verticale coupe la droite horizontale une fois : c'est une fonction (une fonction constante).
+210|\textbf{⟦1⟧ :} la seule entrée est ⟦2⟧, et elle est associée à tous les ⟦3⟧ : ⟦4⟧, ⟦5⟧, ⟦6⟧ Pas une fonction.
+211|\textbf{Domaine et image :} ⟦1⟧ : ⟦2⟧, ⟦3⟧. ⟦4⟧ : ⟦5⟧, ⟦6⟧.
+212|\textbf{Vérification :} le test de la droite verticale appliqué à ⟦1⟧ utilise la droite elle-même : une infinité de points communs \checkmark
+213|⟦1⟧ est une fonction; ⟦2⟧ n'en est pas une
+214|Quelle variable est l'entrée?
+215|On laisse tomber une pierre d'un pont; sa hauteur est ⟦1⟧ m après ⟦2⟧ s. Est-ce que ⟦3⟧ est une fonction de ⟦4⟧? Est-ce que ⟦5⟧ est une fonction de ⟦6⟧ pour ⟦7⟧?
+216|\textbf{⟦1⟧ à partir de ⟦2⟧ :} la formule donne une seule hauteur à chaque instant, donc ⟦3⟧ est une fonction de ⟦4⟧.
+217|\textbf{⟦1⟧ à partir de ⟦2⟧ :} sur ⟦3⟧, la pierre ne fait que tomber, donc chaque hauteur se produit une seule fois. Exemple : ⟦4⟧ (la racine ⟦5⟧ est hors du domaine).
+218|\textbf{Décider :} avec ce domaine, ⟦1⟧ est aussi une fonction de ⟦2⟧.
+219|\textbf{Contraste :} pour une balle lancée vers le haut, une hauteur peut se produire deux fois (montée et descente); dans ce cas, ⟦1⟧ ne serait pas une fonction de ⟦2⟧.
+220|les deux sont des fonctions sur ⟦1⟧
+221|Trouver la valeur interdite
+222|Pour quelles valeurs de ⟦1⟧ est-ce que ⟦2⟧ n'est pas une fonction?
+223|\textbf{Règle :} le nouveau couple ⟦1⟧ enfreint la règle seulement si ⟦2⟧ est égal à une entrée déjà associée à une sortie autre que ⟦3⟧.
+224|\textbf{⟦1⟧ :} ⟦2⟧ et ⟦3⟧ sont en conflit. \textbf{⟦4⟧ :} ⟦5⟧ et ⟦6⟧ sont en conflit.
+225|\textbf{Tout autre ⟦1⟧ :} les entrées sont toutes différentes, donc c'est une fonction.
+226|\textbf{Vérification :} avec ⟦1⟧, les entrées ⟦2⟧ sont distinctes \checkmark
+227|⟦1⟧ ou ⟦2⟧
+228|Lecture du graphique : combien de sorties?
+229|Pour ⟦1⟧, combien de sorties chacune des entrées ⟦2⟧, ⟦3⟧, ⟦4⟧ a-t-elle?
+230|\textbf{Isoler ⟦1⟧ :} ⟦2⟧, donc ⟦3⟧.
+231|\textbf{⟦1⟧ :} ⟦2⟧ : pas de racine carrée réelle, donc aucune sortie.
+232|\textbf{⟦1⟧ :} ⟦2⟧ : une sortie, ⟦3⟧ (le sommet).
+233|\textbf{⟦1⟧ :} ⟦2⟧ : deux sorties, ⟦3⟧ et ⟦4⟧.
+234|\textbf{Vérification :} ⟦1⟧ \checkmark et ⟦2⟧ \checkmark
+235|⟦1⟧, ⟦2⟧, ⟦3⟧ sorties
+236|Est-ce que ⟦1⟧ est une fonction? Donne son domaine et son image.
+237|pas une fonction (⟦1⟧); ⟦2⟧, ⟦3⟧
+238|Utilise le test de la droite verticale pour décider si ⟦1⟧ est une fonction.
+239|fonction : chaque droite verticale la coupe une seule fois
+240|Trace un diagramme sagittal pour ⟦1⟧ et décide si c'est une fonction.
+241|fonction (chaque entrée a une seule flèche)
+242|Isole ⟦1⟧ et décide si ⟦2⟧ est une fonction. Donne deux points qui ont la même valeur de ⟦3⟧.
+243|⟦1⟧; pas une fonction, p. ex. ⟦2⟧ et ⟦3⟧
+244|Est-ce que ⟦1⟧ est une fonction? Trouve tous ses points où ⟦2⟧.
+245|pas une fonction; ⟦1⟧ et ⟦2⟧
+246|Une table donne le numéro d'élève ⟦1⟧ et la note au test ⟦2⟧. Explique pourquoi ⟦3⟧ est une fonction de ⟦4⟧, alors que ⟦5⟧ n'est peut-être pas une fonction de ⟦6⟧.
+247|chaque élève a une seule note; deux élèves peuvent avoir la même note
+248|Quelles valeurs de ⟦1⟧ font que ⟦2⟧ n'est pas une fonction?
+249|Explique si ⟦1⟧ et ⟦2⟧ sont des fonctions, et donne le domaine et l'image de chacune.
+250|⟦1⟧ : fonction, ⟦2⟧, ⟦3⟧; ⟦4⟧ : pas une fonction, ⟦5⟧, ⟦6⟧
+251|La hauteur d'une balle est ⟦1⟧ m. Montre que la hauteur de ⟦2⟧ m se produit à deux moments, et explique ce que cela indique au sujet de ⟦3⟧ comme fonction de ⟦4⟧.
+252|⟦1⟧ : ⟦2⟧ et ⟦3⟧; ⟦4⟧ n'est pas une fonction de ⟦5⟧
+253|Pour ⟦1⟧, trouve la seule entrée qui a exactement une sortie, ainsi que les sorties pour ⟦2⟧.
+254|⟦1⟧ (⟦2⟧); ⟦3⟧ : ⟦4⟧ ou ⟦5⟧
+255|Donne un exemple d'une relation qui réussit le test de la droite verticale, mais dont la réciproque (échanger ⟦1⟧ et ⟦2⟧) échoue. Explique à l'aide d'un graphique.
+256|p. ex. ⟦1⟧ : la réciproque ⟦2⟧ échoue en ⟦3⟧
+257|⟦1⟧. Trouve chaque valeur de ⟦2⟧ pour laquelle ⟦3⟧ n'est pas une fonction.
+258|⟦1⟧ donne ⟦2⟧; ⟦3⟧ donne ⟦4⟧ : ⟦5⟧ ou ⟦6⟧
+259|Explique pourquoi toute droite non verticale est une fonction, alors qu'un cercle n'en est jamais une.
+260|⟦1⟧ donne un seul ⟦2⟧ par ⟦3⟧; un cercle a deux points, au-dessus et au-dessous du centre, pour un ⟦4⟧ intérieur
+261|Une \textbf{relation} associe des entrées à des sorties. Une \textbf{fonction} est une relation où chaque entrée a exactement une sortie. On peut représenter une fonction par des couples, une table, un diagramme sagittal, un graphique ou une équation; chaque représentation a son propre test, et tous posent la même question : une entrée peut-elle donner deux sorties différentes?
+262|Expliquer la différence entre une relation et une fonction.
+263|Tester des couples, des tables et des diagrammes sagittaux.
+264|Utiliser et expliquer le test de la droite verticale.
+265|Décider à partir d'une équation en isolant ⟦1⟧.
+266|Choisir judicieusement la variable d'entrée dans un contexte.
+267|un ensemble de couples ⟦1⟧
+268|chaque ⟦1⟧ a exactement un ⟦2⟧
+269|Domaine / image
+270|ensemble des entrées / ensemble des sorties
+271|aucune droite verticale ne coupe le graphique deux fois
+272|Une distributrice : tu appuies sur B4 et tu reçois une barre tendre. Quel serait le problème d'une machine où B4 donne parfois une barre tendre et parfois des croustilles? Laquelle des deux ressemble à une fonction?
+273|1. Relations et fonctions
+274|Une relation est un ensemble quelconque de couples ⟦1⟧. C'est une \textbf{fonction} lorsqu'aucun ⟦2⟧ n'apparaît avec deux valeurs différentes de ⟦3⟧. Les valeurs de ⟦4⟧ répétées sont permises : ⟦5⟧ est une fonction, mais ⟦6⟧ n'en est pas une.⏎⟦E1⟧
+275|2. Tester chaque représentation
+276|\begin{center}\begin{tabular}{@{}lll@{}}\textbf{Représentation} & \textbf{Test} & \textbf{Échoue lorsque}\\ couples / table & examiner les entrées & une entrée se répète avec une nouvelle sortie\\ diagramme sagittal & compter les flèches de chaque entrée & une entrée a deux flèches\\ graphique & test de la droite verticale & une droite verticale le coupe deux fois\\ équation & isoler ⟦1⟧ & un ⟦2⟧ donne deux sorties\end{tabular}\end{center}
+277|3. Le test de la droite verticale
+278|Tous les points de la droite verticale ⟦1⟧ ont l'entrée ⟦2⟧. Si la droite coupe le graphique deux fois, ⟦3⟧ a deux sorties. Les paraboles ouvertes vers le haut ou vers le bas réussissent; les cercles et les paraboles couchées échouent.⏎⟦E1⟧
+279|x = y² − 1 échoue en x = 3.
+280|4. Contexte
+281|Dans une situation, demande-toi : connaître l'entrée détermine-t-il la sortie? La hauteur est une fonction du temps pour une balle lancée, mais le temps n'est pas une fonction de la hauteur, car la balle passe deux fois par la plupart des hauteurs.
+282|Les élèves pensent souvent qu'un ⟦1⟧ répété enfreint la règle; insistez : seul un ⟦2⟧ répété (avec des ⟦3⟧ différents) l'enfreint.
+283|Exigez une justification pour chaque décision, par exemple nommer les deux points qui ont la même entrée.
+284|Pour les équations, isoler ⟦1⟧ est plus fiable que deviner le graphique.
+285|⟦1⟧ n'est jamais une fonction; ⟦2⟧ en est toujours une.
+286|⟦1⟧ est une fonction.
+287|Toutes les valeurs de x sont différentes.
+288|x = 4 a deux sorties.
+289|Les sorties répétées sont permises.
+290|Un graphique qu'une droite verticale coupe deux fois n'est pas une fonction.
+291|Cette droite verticale est une entrée avec deux sorties.
+292|Un graphique qu'une droite horizontale coupe deux fois ne peut pas être une fonction.
+293|Seules les droites verticales comptent; y = x² est une fonction.
+294|Combien d'éléments y a-t-il dans le domaine de ⟦1⟧?
+295|Écris chaque x une seule fois : {2, 3, 7}.
+296|Image = {4, 9}.
+297|Quelle relation est une fonction?
+298|Seule la première n'a aucun x répété.
+299|Quel test utilise-t-on sur un graphique pour décider si c'est une fonction?
+300|le test de la droite verticale
+301|le test de la droite horizontale
+302|le test de la pente
+303|le test de l'ordonnée à l'origine
+304|Une droite verticale = une entrée.
+305|Quelle équation n'est PAS une fonction?
+306|x = 3 associe une entrée à tous les y.
+307|Le diagramme sagittal associe {1, 2, 5} à {3, 4, 6}. Est-ce une fonction?
+308|Non : une entrée a deux flèches
+309|Oui : chaque sortie a une flèche
+310|Oui : il y a quatre flèches
+311|Non : deux entrées partagent une sortie
+312|Deux flèches partent de l'entrée 2.
+313|Le diagramme sagittal associe {−2, 0, 3} à {0, 7}. Est-ce une fonction?
+314|Non : deux entrées partagent la sortie 0
+315|Non : il y a plus d'entrées que de sorties
+316|On ne peut pas le savoir
+317|Exactement une flèche part de chaque entrée.
+318|Dans la relation ⟦1⟧, le domaine est ⟦2⟧. Le nombre manquant est ____.
+319|Domaine = premières coordonnées.
+320|Une relation où chaque entrée a exactement une sortie s'appelle une ____.
+321|fonction
+322|une fonction
+323|Définition d'une fonction.
+324|Identifie le graphique illustré et décide si c'est une fonction.
+325|une parabole ouverte vers le haut : une fonction
+326|un cercle : pas une fonction
+327|une parabole couchée : pas une fonction
+328|une droite verticale : pas une fonction
+329|Chaque droite verticale la coupe une seule fois.
+330|Pour ⟦1⟧, entre le plus grand nombre du domaine.
+331|Domaine {3, 5, 9}.
+332|Toute droite non verticale est une fonction.
+333|Le cercle ⟦1⟧ est une fonction.
+334|x = 0 donne y = ±1.
+335|Quel couple faut-il enlever pour que ⟦1⟧ soit une fonction?
+336|aucun
+337|tous
+338|x = 1 a deux sorties.
+339|Pour ⟦1⟧, entre le plus petit nombre de l'image.
+340|Image {1, 3, 8}.
+341|Pour ⟦1⟧, quelles sorties correspondent à l'entrée ⟦2⟧?
+342|⟦1⟧ et ⟦2⟧
+343|⟦1⟧ seulement
+344|⟦1⟧ (racine positive seulement) est une fonction.
+345|Une seule sortie pour chaque entrée permise.
+346|Combien de sorties ⟦1⟧ a-t-il dans ⟦2⟧?
+347|y² = 0 : seulement y = 0.
+348|Choisis toutes les relations qui sont des fonctions.
+349|Isole y; un ± signifie que ce n'est pas une fonction.
+350|Le graphique illustré est une parabole couchée. Quelle droite verticale montre que ce n'est pas une fonction?
+351|aucune droite verticale ne convient
+352|x = 4 coupe la courbe en deux points; x = −3 et x = −5 la coupent au plus une fois.
+353|Une table associe le numéro d'élève à la classe-foyer. Quel énoncé est vrai?
+354|La classe-foyer est une fonction du numéro d'élève
+355|Le numéro d'élève est une fonction de la classe-foyer
+356|Aucun des deux n'est une fonction
+357|Les deux sont des fonctions
+358|Chaque élève a une seule classe-foyer, mais une classe-foyer compte plusieurs élèves.
+359|Quel énoncé au sujet d'une balle lancée verticalement vers le haut est vrai?
+360|La hauteur est une fonction du temps
+361|Le temps est une fonction de la hauteur
+362|La hauteur n'est pas définie au point le plus haut
+363|À chaque instant, la balle a une seule hauteur; la plupart des hauteurs se produisent deux fois.
+364|⟦1⟧ n'est PAS une fonction pour exactement une valeur de ⟦2⟧. Entre cette valeur.
+365|k = 6 répète simplement (6, 3); k = 4 est en conflit avec (4, 1).
+366|Si deux entrées différentes ont la même sortie, la relation n'est pas une fonction.
+367|C'est permis : f(−2) = f(2) pour y = x².
+368|Pour ⟦1⟧, entre la plus grande sortie lorsque ⟦2⟧.
+369|On inverse la relation ⟦1⟧ (échanger ⟦2⟧ et ⟦3⟧). La relation inversée est-elle une fonction?
+370|Seulement si x > 0
+371|{(4,1),(5,2),(6,3)} a des entrées distinctes.
+372|On inverse ⟦1⟧. La relation inversée est-elle une fonction?
+373|Seulement pour x = 7
+374|Elle est vide
+375|(7, 1) et (7, 2) : une entrée, deux sorties.
+376|Isoler ⟦2⟧ dans ⟦1⟧ donne ⟦3⟧. Le nombre manquant est ____.
+377|Nomme la courbe de la figure et dis si elle réussit le test de la droite verticale.
+378|une parabole : une fonction
+379|une droite : une fonction
+380|une ellipse : une fonction
+381|x = 0 la coupe deux fois.
+382|Le domaine de ⟦1⟧ n'a que deux éléments et la relation est quand même une fonction. Entre ⟦2⟧.
+383|a = 3 répète le point (3, 1); a = 5 donnerait (5, 1) et (5, 8), un conflit.
+384|La relation « personne → son anniversaire » est-elle une fonction?
+385|Seulement les années bissextiles
+386|Seulement pour les adultes
+387|Chaque personne a exactement un anniversaire.
+388|La relation « anniversaire → personne née ce jour-là » est-elle une fonction?
+389|Seulement dans les petits groupes
+390|Seulement pour les jumeaux
+391|Plusieurs personnes ont le même anniversaire.
+392|Toute relation a un domaine et une image, même si ce n'est pas une fonction.
+393|Le domaine et l'image sont définis pour toute relation.
+394|Pour ⟦1⟧, entre la seule entrée ⟦2⟧ qui a exactement une sortie.
+395|Seule l'entrée du sommet donne (y + 2)² = 0.
+396|Pour ⟦1⟧, entre la somme des deux sorties lorsque ⟦2⟧.
+397|y − 1 = ±4 : y = 5 et y = −3.
+398|⟦1⟧ n'est pas une fonction pour deux valeurs de ⟦2⟧. Entre leur produit.
+399|p = 4 donne (4, 2), (4, 4); p = 7 donne (7, 2), (7, 0). Produit 28.
+400|Combien de points du cercle ⟦1⟧ vérifient ⟦2⟧?
+401|La hauteur d'une balle est ⟦1⟧. Entre le dernier instant où ⟦2⟧.
+402|t² − 4t + 3 = 0 : t = 1 ou 3.
+403|Le graphique montre une parabole couchée. Quelle entrée a exactement une sortie?
+404|Le sommet (−2, 1) est le seul point sur sa droite verticale.
+405|Quelle description donne une relation qui n'est PAS une fonction?
+406|Chaque nombre est associé à tous les nombres dont le carré lui est égal
+407|Chaque nombre est associé à son carré
+408|Chaque nombre est associé à son double
+409|Chaque nombre est associé à 0
+410|4 est associé à 2 et à −2.
+411|Choisis toutes les relations où y est une fonction de x.
+412|x = |y| donne y = ±x; x = y³ donne une seule racine cubique réelle.
+413|On inverse le diagramme sagittal (les flèches pointent dans l'autre sens). La relation inversée est-elle une fonction?
+414|Seulement si les sorties sont positives
+415|On ne peut pas le savoir à partir d'un diagramme
+416|Deux entrées partagent une sortie; une fois la relation inversée, deux flèches partent donc de cette sortie.
+417|L'inverse de toute fonction (échanger x et y) est aussi une fonction.
+418|y = x² est une fonction; x = y² n'en est pas une.
+419|Pour la relation ⟦1⟧, l'entrée ⟦2⟧ a exactement une sortie.
+420|y² = 0 donne y = 0.
+421|Pour ⟦1⟧, combien d'entrées parmi ⟦2⟧ ont au moins une sortie?
+422|x = −10 donne y² = −1 : aucune.
+423|Une fonction contient (2, 5), et tu ne connais pas ses autres couples. Quel couple peut-on ajouter en étant certain qu'elle reste une fonction?
+424|⟦1⟧ de nouveau
+425|Répéter (2, 5) n'ajoute rien de nouveau. Une nouvelle entrée (5 ou 3) pourrait être en conflit avec un couple inconnu, et (2, 6) est certainement en conflit.
+426|Pour ⟦1⟧, entre l'entrée qui a exactement une sortie.
+427|x = (y − 3)² − 4 : l'entrée du sommet est −4.
+428|Le graphique montre un demi-cercle (la moitié supérieure). Est-ce une fonction?
+429|Oui : chaque x a un seul y
+430|Non : c'est une partie d'un cercle
+431|Non : il échoue au test de la droite horizontale
+432|Seulement sur la moitié droite
+433|Enlever la moitié inférieure laisse un seul point par droite verticale.
+434|Quelle restriction fait de ⟦1⟧ une fonction de ⟦2⟧?
+435|Garde une seule branche : y = √x.
+436|Pour la relation ⟦1⟧, entre la plus grande sortie en ⟦2⟧.
+437|(y + 1)² = 16 : y = 3 ou −5.
+438|Une relation qui a exactement un couple est toujours une fonction.
+439|Une entrée, une sortie.
+440|Le graphique montre deux morceaux. Pourquoi échoue-t-il au test de la droite verticale?
+441|les deux morceaux ont des points où ⟦1⟧
+442|les morceaux sont de couleurs différentes
+443|un des morceaux est une droite
+444|les morceaux ne se touchent pas
+445|En x = 1, il y a un point sur chaque morceau.
+446|Un rectangle a un périmètre de ⟦1⟧. Son aire ⟦2⟧ est une fonction de sa largeur ⟦3⟧ : ⟦4⟧. Entre l'autre largeur qui donne la même aire que ⟦5⟧.
+447|3(7) = 21 = 7(3) : deux entrées, une sortie (permis).

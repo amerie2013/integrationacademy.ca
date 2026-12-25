@@ -1,0 +1,958 @@
+448|1.2 La notation fonctionnelle
+449|La notation fonctionnelle
+450|Écrire ⟦1⟧ au lieu de ⟦2⟧ fait deux choses à la fois : cela donne un nom à la fonction, ⟦3⟧, et montre l'entrée entre parenthèses. Ainsi, ⟦4⟧ signifie « la sortie de ⟦5⟧ lorsque l'entrée est ⟦6⟧ », et ⟦7⟧ note les deux nombres en un seul énoncé court. Dans cette leçon, tu évalues des fonctions affines et du second degré, tu lis des valeurs sur des graphiques, tu remontes d'une sortie à l'entrée et tu interprètes les résultats dans des situations réelles.
+451|lire et écrire des énoncés comme ⟦1⟧ et expliquer ce que chaque nombre signifie;
+452|évaluer des fonctions affines et du second degré pour des entiers, des nombres négatifs, des fractions et des expressions;
+453|lire ⟦1⟧ sur un graphique et trouver les entrées pour lesquelles ⟦2⟧ est égal à une valeur donnée;
+454|résoudre ⟦1⟧ pour des fonctions affines et des fonctions du second degré simples;
+455|interpréter des valeurs de fonctions dans un contexte (unités, sens, vraisemblance).
+456|A2.2 (substituer des valeurs dans des fonctions affines et du second degré exprimées en notation fonctionnelle et les évaluer, y compris des fonctions tirées d'applications réelles)
+457|Évalue ⟦1⟧.
+458|⟦1⟧. Élève d'abord au carré, puis multiplie.
+459|Résous ⟦1⟧.
+461|Quels nombres vérifient ⟦1⟧?
+463|la sortie de la fonction f pour l'entrée x (se lit « f de x »)
+464|Évaluer
+465|remplacer x par une valeur et simplifier
+466|Argument
+467|ce qui se trouve entre les parenthèses
+468|dans ⟦1⟧, l'argument est ⟦2⟧
+469|Point du graphique
+470|f(a) = b signifie que (a, b) est sur le graphique
+471|Résoudre f(x) = k
+472|trouver chaque entrée dont la sortie est k
+473|📌 Lire la notation fonctionnelle
+474|⏎  <p>⟦1⟧ ne signifie <b>pas</b> « ⟦2⟧ fois ⟦3⟧ ». La lettre ⟦4⟧ est le nom de la règle et les parenthèses contiennent l'entrée. On utilise souvent d'autres lettres : ⟦5⟧, ⟦6⟧ pour la hauteur au temps ⟦7⟧, ⟦8⟧ pour le coût de ⟦9⟧ articles.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+475|Énoncé
+476|Entrée
+477|Sortie
+478|⟦1⟧ : une abscisse à l'origine
+479|⟦1⟧ : l'ordonnée à l'origine
+480|Pour évaluer, remplace <b>chaque</b> ⟦1⟧ par l'entrée <b>entre parenthèses</b>, puis suis la priorité des opérations. Pour résoudre ⟦2⟧, pose la règle égale à ⟦3⟧ et trouve ⟦4⟧ — il peut y avoir zéro, une ou deux réponses.
+481|f(x) = x² − 2x − 1. En montant à partir de x = 4, on lit f(4) = 7; en suivant y = 2, on trouve les deux solutions de f(x) = 2.
+482|⚠️ Substituer avec soin
+483|Mets les entrées négatives entre parenthèses : pour f(x) = x², f(−3) = (−3)² = 9, et non −3² = −9.
+484|f(2) + 3 (ajouter 3 à la sortie) est différent de f(2 + 3) = f(5) (changer l'entrée).
+485|2f(x) double la sortie; f(2x) double l'entrée — ce sont des fonctions différentes.
+486|f(a) = b et f(b) = a sont des énoncés différents; garde les entrées et les sorties à leur place.
+487|Une équation du second degré f(x) = k peut avoir deux réponses; cherche toujours les deux.
+488|Évaluer une fonction du second degré
+489|Pour ⟦1⟧, trouve ⟦2⟧, ⟦3⟧ et ⟦4⟧.
+490|<b>Méthode.</b> Remplace chaque ⟦1⟧ par l'entrée entre parenthèses. Élève d'abord au carré, multiplie ensuite, puis additionne ou soustrais.
+491|<b>⟦1⟧ :</b> ⟦2⟧. Grâce aux parenthèses, ⟦3⟧, et ⟦4⟧.
+492|<b>⟦1⟧ :</b> ⟦2⟧. Donc ⟦3⟧ est un zéro de ⟦4⟧.
+493|<b>Lire comme des points.</b> Les résultats sont les points ⟦1⟧, ⟦2⟧ et ⟦3⟧ du graphique de ⟦4⟧.
+494|<b>Vérifier sur le graphique.</b> La parabole passe par les trois points marqués et coupe l'axe des ⟦1⟧ en ⟦2⟧, ce qui concorde avec ⟦3⟧ ✓
+495|Une expression comme entrée
+496|Pour ⟦1⟧, trouve et simplifie ⟦2⟧. Sers-t'en ensuite pour trouver ⟦3⟧.
+497|<b>Règle.</b> L'argument est maintenant ⟦1⟧. On remplace chaque ⟦2⟧ par toute la parenthèse ⟦3⟧.
+498|<b>Substituer.</b> ⟦1⟧.
+499|<b>Développer.</b> ⟦1⟧ et ⟦2⟧.
+500|<b>Réduire les termes semblables.</b> ⟦1⟧. Donc ⟦2⟧.
+501|<b>Utiliser le résultat.</b> ⟦1⟧ signifie ⟦2⟧, donc ⟦3⟧ : ⟦4⟧.
+502|<b>Vérifier directement.</b> ⟦1⟧ ✓. Le point ⟦2⟧ est sur le graphique de ⟦3⟧.
+503|Lire des valeurs sur un graphique
+504|Le graphique représente ⟦1⟧. Trouve ⟦2⟧, ⟦3⟧ et chaque ⟦4⟧ tel que ⟦5⟧.
+505|<b>Règle.</b> ⟦1⟧ est la coordonnée ⟦2⟧ du point du graphique au-dessus (ou au-dessous) de ⟦3⟧. Pour résoudre ⟦4⟧, trace la droite horizontale ⟦5⟧ et lis les coordonnées ⟦6⟧ des points où elle coupe le graphique.
+506|<b>⟦1⟧.</b> Monte à partir de ⟦2⟧ : le graphique est en ⟦3⟧, donc ⟦4⟧ (l'ordonnée à l'origine, sur l'axe des ⟦5⟧).
+507|<b>⟦1⟧.</b> Monte à partir de ⟦2⟧ : le graphique est en ⟦3⟧, donc ⟦4⟧.
+508|<b>⟦1⟧.</b> La droite ⟦2⟧ coupe la courbe deux fois, à environ ⟦3⟧ et ⟦4⟧. Une droite horizontale peut couper une parabole deux fois, donc deux entrées partagent la sortie ⟦5⟧.
+509|<b>Vérification exacte avec la règle.</b> Cette courbe est ⟦1⟧ : elle passe par ⟦2⟧, et ⟦3⟧ ✓. Résoudre ⟦4⟧ donne ⟦5⟧, donc ⟦6⟧ et ⟦7⟧ ✓
+510|<b>Conclusion.</b> La lecture d'un graphique est rapide, mais seulement approximative (⟦1⟧). La règle donne des valeurs exactes (⟦2⟧), et les deux méthodes concordent.
+511|⟦1⟧, ⟦2⟧, ⟦3⟧ en ⟦4⟧
+512|Résoudre f(x) = k
+513|Pour ⟦1⟧ et ⟦2⟧ : (a) résous ⟦3⟧; (b) résous ⟦4⟧; (c) résous ⟦5⟧.
+514|<b>Règle.</b> ⟦1⟧ demande la ou les entrées dont la sortie est ⟦2⟧. Remplace ⟦3⟧ par sa règle et résous l'équation.
+515|<b>(a) Fonction affine.</b> ⟦1⟧. Vérification : ⟦2⟧ ✓. Une droite non horizontale coupe chaque droite horizontale une seule fois, donc il y a exactement une réponse.
+516|<b>(b) Second degré.</b> ⟦1⟧ ou ⟦2⟧. Vérification : ⟦3⟧ ✓ et ⟦4⟧ ✓.
+517|<b>(c) Aucune solution.</b> ⟦1⟧. Un carré n'est jamais négatif, donc il n'y a pas de ⟦2⟧ réel.
+518|<b>Vérifier avec le graphique.</b> Le point le plus bas de ⟦1⟧ est ⟦2⟧. La droite ⟦3⟧ est au-dessus et coupe la parabole deux fois; la droite ⟦4⟧ est au-dessous et ne la touche pas ✓
+519|(a) ⟦1⟧; (b) ⟦2⟧; (c) aucune solution réelle
+520|La notation fonctionnelle en contexte
+521|La hauteur d'un drone, en mètres, ⟦1⟧ secondes après le décollage est ⟦2⟧. (a) Trouve et interprète ⟦3⟧. (b) Est-ce que ⟦4⟧ a un sens? (c) Quand le drone est-il à ⟦5⟧ m de hauteur?
+522|<b>(a)</b> ⟦1⟧. Sens : <b>3 secondes</b> après le décollage, le drone est à <b>30 m</b> au-dessus du sol. L'entrée est en secondes, la sortie en mètres.
+523|<b>(b)</b> ⟦1⟧. Une hauteur négative est impossible, donc le modèle ne s'applique pas à ⟦2⟧ : le drone a atterri avant.
+524|<b>(c) Résoudre ⟦1⟧.</b> ⟦2⟧.
+525|<b>Factoriser.</b> ⟦1⟧, donc ⟦2⟧ ou ⟦3⟧.
+526|<b>Interpréter et vérifier.</b> Le drone passe à ⟦1⟧ m en montant à ⟦2⟧ s et en descendant à ⟦3⟧ s. Vérification : ⟦4⟧ ✓. Le graphique montre que la droite ⟦5⟧ coupe la courbe deux fois ✓
+527|(a) H(3) = 30 : 30 m de hauteur après 3 s; (b) non, H(10) = −40 est impossible; (c) à t = 3 s et à t = 5 s
+528|atterrit (8, 0)
+529|évaluer
+530|Si ⟦1⟧, trouve ⟦2⟧.
+531|Mets le −2 entre parenthèses : 3(−2)² − (−2) + 4.
+532|Évalue chacune, puis additionne.
+533|expression
+534|Si ⟦1⟧, simplifie ⟦2⟧.
+535|Remplace chaque x par (2a).
+536|résoudre
+537|Résous ⟦1⟧. Entre les deux valeurs.
+538|Le coût d'impression de ⟦1⟧ affiches est de ⟦2⟧ dollars. Pour combien d'affiches a-t-on ⟦3⟧?
+539|Résous 0.75n + 20 = 65.
+540|Trouver les coefficients
+541|Une fonction du second degré ⟦1⟧ vérifie ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧ et ⟦5⟧, puis ⟦6⟧.
+542|<b>Utiliser ⟦1⟧ :</b> ⟦2⟧.
+543|<b>Additionner les deux équations :</b> ⟦1⟧, puis ⟦2⟧.
+544|<b>Donc</b> ⟦1⟧ et ⟦2⟧.
+545|<b>Vérification :</b> ⟦1⟧ ✓, ⟦2⟧ ✓
+546|Quand deux fonctions sont-elles égales?
+547|Pour ⟦1⟧ et ⟦2⟧, résous ⟦3⟧ et donne les points d'intersection des graphiques.
+548|<b>Poser les sorties égales :</b> ⟦1⟧.
+549|<b>Factoriser :</b> ⟦1⟧ ou ⟦2⟧.
+550|<b>Sorties :</b> ⟦1⟧ et ⟦2⟧. Vérification dans ⟦3⟧ : ⟦4⟧ ✓, ⟦5⟧ ✓
+551|<b>Sens :</b> la parabole et la droite se coupent en ⟦1⟧ et ⟦2⟧.
+552|x = 4 ou x = −1; les graphiques se coupent en (4, 8) et (−1, 3)
+553|⟦1⟧ et ⟦2⟧. Trouve ⟦3⟧.
+554|Trouve d'abord k à partir de f(2) = −3.
+555|Pour ⟦1⟧, résous ⟦2⟧. Entre les deux racines.
+556|f(x²) = 2x² + 1 et f(3x) = 6x + 1.
+557|⟦1⟧ ou ⟦2⟧. Vérification de ⟦3⟧ : ⟦4⟧ et ⟦5⟧ ✓
+558|⟦1⟧ est une hauteur en mètres. Entre le temps (s) auquel la hauteur est de ⟦2⟧ m pendant la <b>descente</b>.
+559|Résous −5t² + 30t + 2 = 42.
+560|La descente correspond au temps le plus grand, ⟦1⟧.
+561|⟦1⟧ avec ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧.
+562|f(0) donne c.
+563|⟦1⟧. Résous ⟦2⟧.
+564|Vérification : ⟦1⟧, ⟦2⟧ ✓
+565|Est-ce que f(x) signifie f fois x?
+566|Non. f est le nom de la fonction et x est l'entrée; f(x) est la sortie.
+567|Que m'apprend f(5) = 2 sur le graphique?
+568|Le point (5, 2) est sur le graphique de f.
+569|Pourquoi mettre les entrées négatives entre parenthèses?
+570|Pour que le signe soit aussi élevé au carré : (−3)² = 9, alors que −3² = −9.
+571|Combien de réponses f(x) = k peut-il avoir?
+572|Une droite en donne habituellement une; une parabole peut en donner deux, une ou aucune.
+573|Comment savoir si une valeur a du sens dans le contexte?
+574|Vérifie les unités et la situation réelle : une hauteur négative ou une fraction de personne signifie que le modèle ne s'applique pas à cet endroit.
+575|f(a) = sortie pour l'entrée a; c'est le point (a, f(a)).
+576|Substitue entre parenthèses, puis suis la priorité des opérations.
+577|f(x) = k : pose la règle égale à k et résous; une fonction du second degré peut donner deux réponses.
+578|Interprète toujours les valeurs avec leurs unités dans un contexte.
+579|la leçon 1.3 étudie le domaine et l'image d'une fonction : quelles entrées sont permises et quelles sorties sont produites.
+580|Évaluer une fonction affine
+581|Pour ⟦1⟧, trouve ⟦2⟧, ⟦3⟧ et ⟦4⟧, et interprète chaque résultat comme un point.
+582|\textbf{Règle :} remplace ⟦1⟧ par l'entrée entre parenthèses, puis simplifie.
+583|\textbf{Points :} ⟦1⟧, ⟦2⟧ et ⟦3⟧; ⟦4⟧ est l'ordonnée à l'origine (axe des ⟦5⟧).
+584|\textbf{Vérification :} les trois points sont sur une même droite de pente ⟦1⟧ \checkmark
+585|Évaluer avec soin une fonction du second degré
+586|Pour ⟦1⟧, trouve ⟦2⟧ et ⟦3⟧.
+587|\textbf{Mets l'entrée entre parenthèses} pour que le carré s'applique au signe : ⟦1⟧.
+588|\textbf{Erreur fréquente :} ⟦1⟧ en ⟦2⟧ vaut ⟦3⟧, et non ⟦4⟧ : le signe négatif est à l'extérieur du carré.
+589|\textbf{Vérification :} le graphique passe par ⟦1⟧ et ⟦2⟧ \checkmark
+590|Des expressions comme entrées
+591|Pour ⟦1⟧, simplifie ⟦2⟧.
+592|\textbf{Substituer toute la parenthèse :} ⟦1⟧.
+593|\textbf{Développer :} ⟦1⟧.
+594|\textbf{Réduire :} ⟦1⟧.
+595|\textbf{Vérifier avec ⟦1⟧ :} ⟦2⟧ et ⟦3⟧ \checkmark (le point marqué ⟦4⟧).
+596|f(2)+3 ou f(2+3)
+597|Pour ⟦1⟧, compare ⟦2⟧, ⟦3⟧, ⟦4⟧ et ⟦5⟧.
+598|⟦1⟧ (changer la sortie).
+599|⟦1⟧ (changer l'entrée).
+600|⟦1⟧ (doubler la sortie); ⟦2⟧ (doubler l'entrée).
+601|\textbf{Conclusion :} l'endroit où se trouve l'opération (à l'intérieur ou à l'extérieur des parenthèses) est important \checkmark
+602|Lire sur un graphique
+603|Le graphique de ⟦1⟧ est une parabole de sommet ⟦2⟧ qui passe par ⟦3⟧. Trouve ⟦4⟧, ⟦5⟧, ⟦6⟧, puis résous ⟦7⟧.
+604|\textbf{Lire les sorties :} ⟦1⟧ (sommet), ⟦2⟧ et, par symétrie par rapport à ⟦3⟧, ⟦4⟧.
+605|\textbf{Résoudre ⟦1⟧ :} la droite ⟦2⟧ coupe le graphique en ⟦3⟧ et ⟦4⟧.
+606|\textbf{Confirmer avec une règle :} ⟦1⟧; ⟦2⟧ ou ⟦3⟧ \checkmark
+607|⟦1⟧; ⟦2⟧ ou ⟦3⟧
+608|Résoudre f(x) = k (fonction affine)
+609|Pour ⟦1⟧, résous ⟦2⟧.
+610|\textbf{Poser la règle égale :} ⟦1⟧.
+611|\textbf{Résoudre :} ⟦1⟧.
+612|\textbf{Vérification :} ⟦1⟧ \checkmark
+613|Résoudre f(x) = k (second degré)
+614|Pour ⟦1⟧, résous ⟦2⟧, ⟦3⟧ et ⟦4⟧.
+615|⟦1⟧ (deux entrées).
+616|⟦1⟧ (une entrée : le sommet).
+617|⟦1⟧ : aucune solution réelle, car la sortie minimale est ⟦2⟧.
+618|⟦1⟧; ⟦2⟧; aucune
+619|Le profit (en milliers de dollars) tiré de la vente de ⟦1⟧ milliers d'unités est ⟦2⟧. Trouve et interprète ⟦3⟧, puis trouve les seuils de rentabilité (⟦4⟧).
+620|⟦1⟧ : vendre 5000 unités donne un profit de 21 000 dollars.
+621|\textbf{Seuils de rentabilité :} ⟦1⟧.
+622|⟦1⟧ ou ⟦2⟧ : 2000 ou 12 000 unités donnent un profit nul.
+623|⟦1⟧; ⟦2⟧ et ⟦3⟧
+624|Deux fonctions égales
+625|Pour ⟦1⟧ et ⟦2⟧, résous ⟦3⟧.
+626|⟦1⟧ ou ⟦2⟧. Sorties : ⟦3⟧, ⟦4⟧.
+627|\textbf{Vérifier dans ⟦1⟧ :} ⟦2⟧ \checkmark, ⟦3⟧ \checkmark. Les graphiques se coupent en ⟦4⟧ et ⟦5⟧.
+628|Si ⟦1⟧, nomme un point du graphique de ⟦2⟧.
+629|Pour ⟦1⟧, trouve ⟦2⟧ et explique ce que cela signifie.
+630|⟦1⟧ : la sortie diminue de 12 lorsque ⟦2⟧ passe de ⟦3⟧ à ⟦4⟧
+631|⟦1⟧ est une hauteur en mètres. Trouve ⟦2⟧ et interprète cette valeur.
+632|⟦1⟧ : 30 m de hauteur après 2 s
+633|⟦1⟧ vérifie ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧ et ⟦5⟧, puis ⟦6⟧.
+634|Le revenu d'une entreprise est de ⟦1⟧ dollars au prix ⟦2⟧. Trouve ⟦3⟧ et les prix pour lesquels ⟦4⟧.
+635|Explique pourquoi ⟦1⟧ pour ⟦2⟧, et ce que cela montre au sujet du graphique.
+636|seulement des puissances paires : symétrique par rapport à l'axe des ⟦1⟧
+637|⟦1⟧. Trouve ⟦2⟧ pour que ⟦3⟧ ait exactement une solution, et donne cette solution.
+638|La notation fonctionnelle ⟦1⟧ nomme en même temps une fonction et son entrée. L'énoncé ⟦2⟧ dit que « l'entrée ⟦3⟧ donne la sortie ⟦4⟧ », donc le point ⟦5⟧ est sur le graphique. Évaluer signifie substituer; résoudre ⟦6⟧ signifie trouver chaque entrée dont la sortie est ⟦7⟧. Pour une fonction du second degré, il peut y en avoir deux, une ou aucune.
+639|Lire et écrire des énoncés comme ⟦1⟧.
+640|Évaluer des fonctions affines et du second degré pour des nombres et des expressions.
+641|Lire des valeurs sur un graphique et résoudre ⟦1⟧.
+642|Interpréter des valeurs de fonctions dans un contexte.
+643|la sortie de ⟦1⟧ pour l'entrée ⟦2⟧
+644|substituer l'entrée et simplifier
+645|ce qui est entre les parenthèses
+646|Résoudre ⟦1⟧
+647|trouver chaque entrée dont la sortie est ⟦1⟧
+648|Un forfait de téléphone coûte ⟦1⟧ dollars pour ⟦2⟧ minutes. Que demandent ⟦3⟧ et ⟦4⟧? Laquelle est une question sur l'entrée, et laquelle sur la sortie?
+649|1. Lire la notation
+650|⟦1⟧ est le nom, ⟦2⟧ l'entrée et ⟦3⟧ la sortie. ⟦4⟧ n'est pas une multiplication. Un énoncé ⟦5⟧ correspond au point ⟦6⟧. Lettres courantes : ⟦7⟧ pour la hauteur au temps ⟦8⟧, ⟦9⟧ pour le coût de ⟦10⟧ articles.
+651|2. Évaluer
+652|Remplace chaque ⟦1⟧ par l'entrée entre parenthèses, puis suis la priorité des opérations. Les parenthèses autour des nombres négatifs sont importantes : pour ⟦2⟧, ⟦3⟧. On substitue en entier une expression donnée comme entrée : ⟦4⟧.
+653|3. Résoudre ⟦1⟧
+654|Pose la règle égale à ⟦1⟧. Une droite non horizontale donne une solution; une parabole en donne deux, une ou aucune, selon que ⟦2⟧ est au-delà du sommet, au sommet ou en deçà.⏎⟦E1⟧
+655|y = 7 coupe y = x² − 2 deux fois; y = −2.5 ne la touche pas.
+656|4. À l'intérieur ou à l'extérieur
+657|⟦1⟧ change les sorties; ⟦2⟧ change les entrées. ⟦3⟧ double les sorties; ⟦4⟧ double les entrées. Surveille l'endroit où l'opération est écrite.
+658|Exigez les parenthèses lors de la substitution de nombres négatifs.
+659|Demandez aux élèves de dire chaque résultat dans une phrase : « lorsque ⟦1⟧ est 3, ⟦2⟧ est 10 ».
+660|En contexte, donnez les unités de l'entrée et de la sortie.
+661|Pour résoudre ⟦1⟧ avec une fonction du second degré, cherchez toujours une deuxième solution.
+662|⟦1⟧. Trouve ⟦2⟧.
+663|L'ordonnée à l'origine.
+664|Que signifie ⟦1⟧?
+665|Lorsque l'entrée est 5, la sortie est 12
+666|f fois 5 est égal à 12
+667|Lorsque l'entrée est 12, la sortie est 5
+668|La pente est 12/5
+669|f(entrée) = sortie.
+670|Si ⟦1⟧, quel point est sur le graphique de ⟦2⟧?
+671|(entrée, sortie).
+672|Pour ⟦1⟧, ⟦2⟧.
+673|⟦1⟧ signifie ⟦2⟧ multiplié par ⟦3⟧.
+674|f(x) est la sortie de f en x.
+675|Le graphique de y = f(x) est illustré. Que vaut f(2)?
+676|Monte à partir de x = 2 jusqu'au graphique.
+677|Le graphique de y = g(x) est une droite qui passe par les points illustrés. Que vaut g(0)?
+678|⟦1⟧ est le coût de ⟦2⟧ billets. ⟦3⟧ signifie que 4 billets coûtent ____ dollars.
+679|Sortie = coût.
+680|⟦1⟧. Simplifie ⟦2⟧ (utilise ⟦3⟧).
+681|⟦1⟧. Simplifie ⟦2⟧.
+682|Remplace x par 3a.
+683|Pour ⟦1⟧, laquelle est égale à ⟦2⟧?
+684|Pour ⟦1⟧, laquelle est ⟦2⟧?
+685|⟦1⟧. Entre la solution positive de ⟦2⟧.
+686|⟦1⟧. Combien de solutions réelles ⟦2⟧ a-t-elle?
+687|x² = −3 n'en a aucune.
+688|⟦1⟧ et ⟦2⟧. Entre ⟦3⟧.
+689|⟦1⟧ m. Trouve ⟦2⟧.
+690|⟦1⟧ m. Entre le temps (autre que ⟦2⟧) auquel ⟦3⟧.
+691|Le graphique de y = f(x) est illustré. Quelles valeurs de x donnent f(x) = 3?
+692|x = 0 et x = 4
+693|x = 3 seulement
+694|x = 1 et x = 3
+695|x = −1 et x = 5
+696|Lis horizontalement à partir de y = 3.
+697|Le graphique de y = g(x) est illustré. Quelle est la valeur de g(−1)?
+698|Monte à partir de x = −1.
+699|⟦1⟧ dollars. Pour combien d'articles a-t-on ⟦2⟧?
+700|f(2x) = 4x², mais 2f(x) = 2x².
+701|⟦1⟧, ⟦2⟧. Entre la solution positive de ⟦3⟧.
+702|⟦1⟧ (milliers de dollars). Trouve ⟦2⟧.
+703|⟦1⟧ et ⟦2⟧. Alors ⟦3⟧ ____.
+704|⟦1⟧ avec ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+705|⟦1⟧. Résous ⟦2⟧. Entre la plus grande racine.
+706|⟦1⟧. Entre le temps, pendant la DESCENTE, auquel la hauteur est de ⟦2⟧ m.
+707|⟦1⟧. Entre le prix le plus élevé pour lequel ⟦2⟧.
+708|Le graphique de ⟦1⟧ est illustré. Combien de solutions ⟦2⟧ a-t-elle?
+709|La droite y = 2 coupe la courbe deux fois.
+710|Le graphique de ⟦1⟧ est illustré. Trouve ⟦2⟧.
+711|f(1) = 0, puis f(0) = 3.
+712|Pour ⟦1⟧, quelle valeur de ⟦2⟧ fait que ⟦3⟧ a exactement une solution?
+713|Seulement à la valeur du sommet.
+714|⟦1⟧. Choisis tous les énoncés vrais.
+715|⟦1⟧ n'a aucune solution
+716|Si ⟦1⟧, alors ⟦2⟧ pour tout ⟦3⟧.
+717|⟦1⟧ est le profit (en milliers de dollars) pour ⟦2⟧ milliers d'articles. Entre la plus petite valeur de ⟦3⟧ au seuil de rentabilité.
+718|Le graphique montre y = f(x) et y = g(x). Où a-t-on f(x) = g(x)?
+719|x = −1 et x = 2
+720|x = 0 seulement
+721|x = 1 et x = 4
+722|jamais
+723|Lis les coordonnées x des points d'intersection.
+724|⟦1⟧ est telle que ⟦2⟧ a exactement une solution. Entre ⟦3⟧.
+725|Une piscine se vide : son volume après t heures est V(t) = 5000 − 400t litres. Que t'indique V(t) = 0?
+726|le temps auquel la piscine est vide
+727|le volume de départ
+728|le taux de vidange
+729|le volume après 0 heure
+730|Résous 5000 − 400t = 0 : t = 12.5 h.
+731|1.3 Domaine et image
+732|Domaine et image
+733|Le <b>domaine</b> d'une fonction est l'ensemble des entrées qu'elle accepte, et l'<b>image</b> est l'ensemble des sorties qu'elle produit réellement. Pour une droite ou une parabole donnée par une équation, chaque ⟦1⟧ réel est permis, mais les sorties d'une parabole s'arrêtent à son sommet. Dans une situation réelle, le contexte ajoute des limites : le modèle de la hauteur d'une balle n'a de sens que du lancer jusqu'à l'atterrissage. Cette leçon montre comment trouver et écrire le domaine et l'image à partir de listes, de graphiques, d'équations et de contextes.
+734|donner le domaine et l'image d'une relation représentée par des points, un graphique ou une équation;
+735|écrire le domaine et l'image en notation ensembliste, comme ⟦1⟧;
+736|expliquer pourquoi toute fonction affine a pour image ⟦1⟧ (sauf si elle est horizontale) et pourquoi l'image de toute fonction du second degré est limitée par son sommet;
+737|trouver l'image de ⟦1⟧ à partir du signe de ⟦2⟧ et de la valeur de ⟦3⟧;
+738|expliquer et énoncer les restrictions sur le domaine et l'image dans des contextes réels.
+739|A2.3 (expliquer le sens des termes domaine et image, et décrire le domaine et l'image de fonctions affines et du second degré), A2.4 (expliquer les restrictions sur le domaine et l'image d'une fonction du second degré dans des contextes tirés d'applications réelles)
+740|Quel est le sommet de ⟦1⟧?
+741|Est-ce que ⟦1⟧ est ouverte vers le haut ou vers le bas?
+742|Vers le bas, car le coefficient de ⟦1⟧ est négatif.
+743|Que signifie le symbole ⟦1⟧?
+744|L'ensemble de tous les nombres réels.
+745|ensemble de toutes les entrées possibles (valeurs de x)
+746|ensemble de toutes les sorties (valeurs de y) produites
+747|Notation ensembliste
+748|\\(\\{x\\in\\mathbb{R}\\mid\\text{condition}\\}\\), se lit « x dans R tel que… »
+749|Point plein / point vide
+750|extrémité incluse (●, ≤) ou non incluse (○, <)
+751|Restriction
+752|une limite sur x ou y imposée par la situation
+753|temps ⟦1⟧, hauteur ⟦2⟧
+754|📌 Lire le domaine et l'image sur un graphique
+755|⏎  <p>Écrase le graphique sur l'axe des ⟦1⟧ : l'ombre obtenue est le <b>domaine</b>. Écrase-le sur l'axe des ⟦2⟧ : cette ombre est l'<b>image</b>. Un point plein inclut l'extrémité (⟦3⟧); un point vide l'exclut (⟦4⟧); une flèche signifie que le graphique continue.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+756|Pourquoi
+757|une droite oblique atteint toutes les hauteurs
+758|une droite horizontale a une seule sortie
+759|ouverte vers le haut : le sommet est le point le plus bas
+760|ouverte vers le bas : le sommet est le point le plus haut
+761|Pour ⟦1⟧ : le domaine est toujours ⟦2⟧. Si ⟦3⟧, l'image est ⟦4⟧; si ⟦5⟧, l'image est ⟦6⟧. La coordonnée ⟦7⟧ du sommet est la limite.
+762|sommet (1, 3)
+763|y = (x − 1)² + 3 : tous les x sont permis, mais aucune sortie n'est inférieure à 3, donc l'image est y ≥ 3.
+764|quad
+765|⚠️ Erreurs fréquentes
+766|Ne détermine pas l'image à partir des extrémités seulement : une parabole sur −1 ≤ x ≤ 4 peut atteindre son sommet entre les deux.
+767|L'image utilise y, le domaine utilise x — ne mélange pas les lettres en notation ensembliste.
+768|Un point vide à une extrémité signifie < (ou >), et non ≤.
+769|Dans un contexte, la formule est souvent définie pour tous les x, mais pas la situation (temps avant le lancer, longueurs négatives).
+770|Écris le plus petit nombre en premier : −2 ≤ x ≤ 5, et non 5 ≥ x ≥ −2 écrit à l'envers.
+771|À partir d'un ensemble de points
+772|Donne le domaine et l'image de ⟦1⟧. Est-ce une fonction?
+773|<b>Définitions.</b> Le domaine est l'ensemble des premières coordonnées et l'image est l'ensemble des deuxièmes coordonnées. On écrit chaque valeur une seule fois, habituellement en ordre croissant.
+774|<b>Domaine.</b> Premières coordonnées : ⟦1⟧. Donc ⟦2⟧.
+775|<b>Image.</b> Deuxièmes coordonnées : ⟦1⟧. En écrivant chacune une seule fois, en ordre : ⟦2⟧.
+776|<b>Fonction?</b> Aucune valeur de ⟦1⟧ ne se répète, donc chaque entrée a une seule sortie : c'est une fonction. Les sorties répétées ⟦2⟧ et ⟦3⟧ sont permises.
+777|<b>Vérifier avec le graphique.</b> Les cinq points sont sur cinq droites verticales différentes ✓, et leurs hauteurs sont seulement ⟦1⟧, ⟦2⟧ et ⟦3⟧ ✓
+778|D = {−4, −1, 0, 2, 6}, I = {−5, 1, 3}; c'est une fonction.
+779|Un graphique avec des extrémités
+780|Le graphique est le segment qui va d'un point plein en ⟦1⟧ à un point vide en ⟦2⟧. Donne le domaine et l'image en notation ensembliste.
+781|<b>Lire les extrémités.</b> Le graphique commence en ⟦1⟧ par un point plein (inclus) et se termine en ⟦2⟧ par un point vide (non inclus).
+782|<b>Domaine.</b> Chaque ⟦1⟧ à partir de ⟦2⟧ jusqu'à ⟦3⟧, sans l'inclure : ⟦4⟧.
+783|<b>Image.</b> Le segment monte régulièrement, donc ses valeurs de ⟦1⟧ vont de ⟦2⟧ (inclus) à ⟦3⟧ (non inclus) : ⟦4⟧.
+784|<b>Pourquoi l'ordre est important.</b> Comme le segment est toujours croissant, la plus petite sortie est à l'extrémité gauche et la plus grande à l'extrémité droite. (Ce n'est pas vrai pour une parabole; voir l'exemple suivant.)
+785|<b>Vérification.</b> La droite passant par les extrémités a pour pente ⟦1⟧, donc ⟦2⟧. En ⟦3⟧ : ⟦4⟧ ✓; quand ⟦5⟧ : ⟦6⟧ ✓
+786|Image d'une fonction du second degré à partir de son équation
+787|Donne le domaine et l'image de (a) ⟦1⟧ et (b) ⟦2⟧. Explique chaque image.
+788|<b>Domaine.</b> On peut substituer tout ⟦1⟧ réel dans un polynôme, donc les deux domaines sont ⟦2⟧.
+789|<b>(a) Image.</b> ⟦1⟧ pour tout ⟦2⟧, car un carré n'est jamais négatif. Multiplie par ⟦3⟧ : ⟦4⟧. Soustrais ⟦5⟧ : ⟦6⟧. La valeur ⟦7⟧ est atteinte en ⟦8⟧. Donc ⟦9⟧.
+790|<b>(b) Image.</b> ⟦1⟧. Multiplier par ⟦2⟧ inverse l'inégalité : ⟦3⟧. Ajoute ⟦4⟧ : ⟦5⟧, et ⟦6⟧ est atteint en ⟦7⟧. Donc ⟦8⟧.
+791|<b>Raccourci.</b> La valeur de ⟦1⟧ au sommet est la limite et le signe de ⟦2⟧ donne la direction : vers le haut (⟦3⟧) pour ⟦4⟧, vers le bas (⟦5⟧) pour ⟦6⟧.
+792|<b>Vérifier sur les graphiques.</b> ⟦1⟧ a son point le plus bas en ⟦2⟧ et ⟦3⟧ son point le plus haut en ⟦4⟧ ✓
+793|les deux domaines ⟦1⟧; ⟦2⟧, ⟦3⟧
+794|Une parabole sur un domaine restreint
+795|⟦1⟧ est représentée seulement pour ⟦2⟧. Trouve l'image.
+796|<b>Attention.</b> L'image ne va pas simplement de ⟦1⟧ à ⟦2⟧ : le sommet est à l'intérieur de l'intervalle et donne la plus petite valeur.
+797|<b>Sommet.</b> ⟦1⟧. Comme ⟦2⟧, le sommet fait partie du graphique, donc la sortie minimale est ⟦3⟧.
+798|<b>Extrémités.</b> ⟦1⟧ et ⟦2⟧.
+799|<b>Plus grande sortie.</b> La plus grande valeur aux extrémités est ⟦1⟧ (en ⟦2⟧), car ⟦3⟧ est plus loin de l'axe ⟦4⟧ que ⟦5⟧.
+800|<b>Image.</b> ⟦1⟧. Vérification : le point le plus bas du graphique est ⟦2⟧ et le plus haut est ⟦3⟧ ✓
+801|Les restrictions en contexte
+802|On botte un ballon de soccer à partir du sol. Sa hauteur est ⟦1⟧ mètres après ⟦2⟧ secondes. Trouve un domaine et une image raisonnables.
+803|<b>La formule et la situation.</b> En tant qu'équation, ⟦1⟧ accepte tout ⟦2⟧ réel. Mais le temps commence au botté (⟦3⟧) et le modèle s'arrête lorsque le ballon touche le sol (⟦4⟧).
+804|<b>Quand touche-t-il le sol?</b> ⟦1⟧ ou ⟦2⟧. Le domaine est donc ⟦3⟧.
+805|<b>Point le plus haut.</b> Les zéros sont ⟦1⟧ et ⟦2⟧; par symétrie, le sommet est donc en ⟦3⟧ : ⟦4⟧ m.
+806|<b>Image.</b> La hauteur va de ⟦1⟧ jusqu'à ⟦2⟧, puis revient à ⟦3⟧ : ⟦4⟧.
+807|<b>Vérification.</b> En dehors de ⟦1⟧, par exemple ⟦2⟧ : ⟦3⟧, une hauteur négative — impossible, ce qui confirme la restriction ✓
+808|points
+809|Écris chaque x une seule fois.
+810|second degré
+811|Quelle est l'image de ⟦1⟧?
+812|tous les nombres réels
+813|a > 0, donc le sommet (2, 5) est le minimum.
+814|Plus petite sortie ⟦1⟧ : ⟦2⟧.
+815|⟦1⟧ a pour image ⟦2⟧. Trouve ⟦3⟧.
+816|La limite de l'image est la valeur de y au sommet.
+817|⟦1⟧, donc le maximum est ⟦2⟧.
+818|restreint
+819|⟦1⟧ sur ⟦2⟧. Entre la plus grande valeur de l'image.
+820|Compare (−3)² et 2².
+821|⟦1⟧, et le minimum est ⟦2⟧ en ⟦3⟧. Image ⟦4⟧.
+822|La hauteur d'une fusée est ⟦1⟧ m. Le domaine est ⟦2⟧. Entre ⟦3⟧.
+823|Quand a-t-on de nouveau h = 0?
+824|Créer une fonction à partir de son image
+825|Écris une fonction du second degré sous la forme ⟦1⟧ qui a pour image ⟦2⟧, pour axe de symétrie ⟦3⟧, et qui passe par ⟦4⟧.
+826|<b>Image ⟦1⟧ :</b> la parabole est ouverte vers le bas, de maximum ⟦2⟧, donc ⟦3⟧ et ⟦4⟧.
+827|<b>Axe ⟦1⟧ :</b> ⟦2⟧, donc ⟦3⟧.
+828|<b>Utiliser ⟦1⟧ :</b> ⟦2⟧. (Négatif, comme il se doit ✓)
+829|<b>Réponse :</b> ⟦1⟧. Vérification : ⟦2⟧ ✓
+830|Clôturer un enclos
+831|Un agriculteur a ⟦1⟧ m de clôture pour trois côtés d'un enclos rectangulaire adossé au mur d'une grange. Si ⟦2⟧ est la largeur de chaque côté perpendiculaire au mur, l'aire est ⟦3⟧. Donne le domaine et l'image dans ce contexte.
+832|<b>Les longueurs doivent être positives :</b> ⟦1⟧ et ⟦2⟧. Domaine ⟦3⟧.
+833|<b>Aire maximale :</b> les zéros de ⟦1⟧ sont ⟦2⟧ et ⟦3⟧, donc le sommet est en ⟦4⟧ : ⟦5⟧ m².
+834|<b>Image :</b> les aires sont positives et d'au plus ⟦1⟧ : ⟦2⟧. (Les extrémités sont exclues, car ⟦3⟧ et ⟦4⟧ ne donnent aucun enclos.)
+835|⟦1⟧ sur ⟦2⟧. Entre la plus grande valeur de ⟦3⟧.
+836|Vérifie les deux extrémités et le sommet.
+837|⟦1⟧, ⟦2⟧, sommet ⟦3⟧.
+838|Plus grande valeur ⟦1⟧.
+839|Pour quelle valeur de ⟦1⟧ est-ce que ⟦2⟧ a la même image que ⟦3⟧?
+840|Les deux sont ouvertes vers le bas : compare les maximums.
+841|Les deux images sont ⟦1⟧ (max); ⟦2⟧.
+842|La hauteur d'une balle est ⟦1⟧ m. Entre la plus grande valeur de l'image (en mètres) pour ⟦2⟧.
+843|Sommet en t = 1.
+844|⟦1⟧ sur ⟦2⟧. Entre la plus petite valeur de ⟦3⟧.
+845|Ouverte vers le bas : le minimum est à l'extrémité la plus éloignée de x = 2.
+846|Minimum ⟦1⟧.
+847|Un rectangle a un périmètre de ⟦1⟧ m. Entre sa plus grande aire possible (m²).
+848|Zéros ⟦1⟧ et ⟦2⟧ : sommet en ⟦3⟧, ⟦4⟧.
+849|Quel est le domaine de toute fonction du second degré écrite sous forme d'équation?
+850|Tous les nombres réels, {x ∈ ℝ}; les restrictions viennent seulement d'un contexte ou d'un intervalle donné.
+851|Comment trouver rapidement l'image d'une fonction du second degré?
+852|Utilise la valeur k de y au sommet : y ≥ k si elle est ouverte vers le haut, y ≤ k si elle est ouverte vers le bas.
+853|Qu'est-ce qui change sur un intervalle restreint?
+854|Vérifie les extrémités ET le sommet (s'il est à l'intérieur); les sorties extrêmes viennent de là.
+855|Pourquoi le temps ne peut-il pas être négatif dans un modèle?
+856|Le modèle commence au début de l'événement (t = 0); les temps antérieurs n'ont aucun sens dans la situation.
+857|Comment montrer qu'une extrémité n'est pas incluse?
+858|Utilise un point vide sur le graphique et < ou > en notation ensembliste.
+859|Domaine = toutes les entrées; image = toutes les sorties.
+860|Fonction affine : D et I sont ℝ (sauf si elle est horizontale); second degré : D = ℝ, I limitée par le sommet.
+861|Notation ensembliste : {x ∈ ℝ | condition}.
+862|Les contextes restreignent D et I aux valeurs qui ont du sens.
+863|la leçon 1.4 compare les relations affines et du second degré à l'aide de tables de valeurs et de différences finies.
+864|Points
+865|Donne le domaine et l'image de ⟦1⟧.
+866|\textbf{Définitions :} domaine = premières coordonnées, image = deuxièmes coordonnées, chacune écrite une seule fois.
+867|\textbf{Vérification :} les sorties ⟦1⟧ apparaissent deux fois, mais on les écrit une seule fois \checkmark
+868|Segment avec extrémités ouverte et fermée
+869|Un segment va d'un point vide en ⟦1⟧ à un point plein en ⟦2⟧. Donne ⟦3⟧ et ⟦4⟧.
+870|(−4, 6) vide
+871|(2, −3) plein
+872|\textbf{Entrées :} de ⟦1⟧ (exclu) à ⟦2⟧ (inclus) : ⟦3⟧.
+873|\textbf{Sorties :} le segment descend de ⟦1⟧ (exclu) à ⟦2⟧ (inclus) : ⟦3⟧.
+874|\textbf{Ordre :} écris le plus petit nombre à gauche; l'image commence donc à ⟦1⟧ même si cette extrémité est à droite du graphique \checkmark
+875|Fonction affine
+876|Donne le domaine et l'image de ⟦1⟧ et de ⟦2⟧.
+877|\textbf{⟦1⟧ :} une droite oblique continue indéfiniment dans les deux sens et atteint toutes les hauteurs : ⟦2⟧, ⟦3⟧.
+878|\textbf{⟦1⟧ :} horizontale : chaque entrée donne ⟦2⟧. ⟦3⟧, ⟦4⟧.
+879|\textbf{Vérification :} pour obtenir la sortie ⟦1⟧ avec ⟦2⟧, résous ⟦3⟧ : ⟦4⟧ existe \checkmark
+880|Parabole ouverte vers le haut
+881|Trouve l'image de ⟦1⟧ et justifie ta réponse.
+882|\textbf{Un carré n'est jamais négatif :} ⟦1⟧, donc ⟦2⟧.
+883|\textbf{Soustraire 2 :} ⟦1⟧, avec égalité en ⟦2⟧.
+884|\textbf{Vérification :} le sommet ⟦1⟧ est le point le plus bas du graphique \checkmark
+885|Parabole ouverte vers le bas
+886|Trouve l'image de ⟦1⟧.
+887|⟦1⟧; multiplier par ⟦2⟧ inverse l'inégalité : ⟦3⟧.
+888|Ajoute ⟦1⟧ : ⟦2⟧. ⟦3⟧.
+889|Domaine restreint, sommet à l'intérieur
+890|Trouve l'image de ⟦1⟧ pour ⟦2⟧.
+891|\textbf{Sommet :} les zéros sont ⟦1⟧ et ⟦2⟧, donc l'axe est ⟦3⟧; ⟦4⟧. ⟦5⟧ est à l'intérieur de l'intervalle.
+892|\textbf{Extrémités :} ⟦1⟧; ⟦2⟧.
+893|\textbf{Image :} plus petite valeur ⟦1⟧ (sommet), plus grande ⟦2⟧ (extrémité gauche) : ⟦3⟧.
+894|\textbf{Attention :} utiliser seulement les extrémités donnerait ⟦1⟧, ce qui oublie le sommet \checkmark
+895|Domaine restreint, sommet à l'extérieur
+896|\textbf{Sommet :} ⟦1⟧, qui est à l'extérieur de ⟦2⟧.
+897|\textbf{Sur l'intervalle}, la fonction est toujours croissante, donc les valeurs extrêmes sont aux extrémités : ⟦1⟧, ⟦2⟧.
+898|Contexte : une balle lancée
+899|On lance une balle d'une plateforme de 10 m : ⟦1⟧ m. Trouve le domaine et l'image dans ce contexte.
+900|\textbf{Temps d'atterrissage :} ⟦1⟧. Rejette ⟦2⟧ (avant le lancer); la balle touche donc le sol à ⟦3⟧ s.
+901|\textbf{Maximum :} les zéros ⟦1⟧ et ⟦2⟧ sont symétriques par rapport à ⟦3⟧ : ⟦4⟧ m.
+902|\textbf{Remarque :} la hauteur de la plateforme, ⟦1⟧ m, n'est pas la plus petite valeur; la balle tombe plus bas, jusqu'au sol. Vérification : ⟦2⟧ \checkmark
+903|Contexte : un terrain clôturé
+904|Un rectangle a un périmètre de ⟦1⟧ m et une largeur ⟦2⟧. Son aire est ⟦3⟧. Donne ⟦4⟧ et ⟦5⟧.
+905|\textbf{Longueurs positives :} ⟦1⟧ et ⟦2⟧ : ⟦3⟧.
+906|\textbf{Maximum :} sommet en ⟦1⟧ (à mi-chemin entre les zéros ⟦2⟧ et ⟦3⟧) : ⟦4⟧.
+907|⟦1⟧; l'aire est la plus grande pour un carré de ⟦2⟧ \checkmark
+908|Donne l'image de ⟦1⟧.
+909|Un segment relie un point plein en ⟦1⟧ à un point vide en ⟦2⟧. Donne ⟦3⟧ et ⟦4⟧.
+910|Trouve l'image de ⟦1⟧ sur ⟦2⟧.
+911|On lance une pierre : ⟦1⟧ m. Trouve le domaine et l'image dans ce contexte.
+912|Écris une fonction du second degré sous forme canonique qui a pour image ⟦1⟧, qui passe par ⟦2⟧ et dont l'axe est ⟦3⟧.
+913|Un jardin adossé à un mur utilise ⟦1⟧ m de clôture sur trois côtés. Avec une largeur ⟦2⟧, ⟦3⟧. Trouve le domaine, l'aire maximale et l'image.
+914|⟦1⟧; max ⟦2⟧ m⟦3⟧ en ⟦4⟧; ⟦5⟧
+915|Pour quelles valeurs de ⟦1⟧ est-ce que ⟦2⟧ a pour image ⟦3⟧? Pour ce ⟦4⟧, combien y a-t-il de points d'intersection avec l'axe des ⟦5⟧?
+916|⟦1⟧; un seul point d'intersection ⟦2⟧
+917|⟦1⟧ sur ⟦2⟧ a pour image ⟦3⟧. Trouve ⟦4⟧.
+918|Explique pourquoi l'image du modèle ⟦1⟧ de la hauteur d'une balle peut commencer à ⟦2⟧ même si ⟦3⟧.
+919|la balle tombe plus bas que la hauteur du lancer, jusqu'au sol, où ⟦1⟧
+920|Le \textbf{domaine} est l'ensemble des entrées qu'une fonction accepte; l'\textbf{image} est l'ensemble des sorties qu'elle produit. Pour toute droite ou parabole donnée par une équation, le domaine est ⟦1⟧, mais l'image d'une parabole s'arrête à son sommet. Les intervalles restreints et les contextes réels réduisent le domaine; il faut alors trouver l'image à partir des extrémités et du sommet.
+921|Trouver le domaine et l'image à partir de points, de graphiques et d'équations.
+922|Utiliser la notation ensembliste et les extrémités ouvertes ou fermées.
+923|Utiliser le sommet pour trouver l'image d'une fonction du second degré.
+924|Énoncer les restrictions dans une situation réelle.
+925|toutes les entrées
+926|toutes les sorties
+927|une limite imposée par la situation
+928|On modélise une glissade d'eau par une parabole. Pourquoi le modèle a-t-il besoin d'un « début » et d'une « fin », même si l'équation fonctionne pour tout ⟦1⟧?
+929|1. Des ombres sur les axes
+930|Projette le graphique sur l'axe des ⟦1⟧ pour obtenir le domaine et sur l'axe des ⟦2⟧ pour obtenir l'image. Point plein : inclus (⟦3⟧). Point vide : exclu (⟦4⟧). Flèche : le graphique continue.
+931|2. Fonctions du second degré
+932|Pour ⟦1⟧ : ⟦2⟧; si ⟦3⟧, ⟦4⟧; si ⟦5⟧, ⟦6⟧. Raison : ⟦7⟧, et multiplier par un nombre négatif inverse l'inégalité.⏎⟦E1⟧
+933|y = −(x − 2)² + 3 : image y ≤ 3.
+934|3. Domaines restreints
+935|Sur ⟦1⟧, calcule la fonction aux deux extrémités, et aussi au sommet si ⟦2⟧ est entre ⟦3⟧ et ⟦4⟧. La plus petite et la plus grande de ces valeurs délimitent l'image.
+936|4. Contextes
+937|Le temps commence à ⟦1⟧; les longueurs, les aires et les hauteurs ne sont pas négatives; un modèle se termine lorsque l'objet touche le sol ou que le processus s'arrête. Résous l'équation pour ces événements afin d'obtenir le domaine, puis trouve l'image.
+938|Les élèves trouvent souvent l'image à partir des extrémités seulement; demandez toujours où se trouve le sommet.
+939|Exigez ⟦1⟧ pour l'image et ⟦2⟧ pour le domaine en notation ensembliste.
+940|En contexte, demandez « que signifierait ⟦1⟧? » pour motiver les restrictions.
+941|Écrivez les intervalles en commençant par le plus petit nombre.
+942|Quel est le domaine de ⟦1⟧?
+943|Premières coordonnées.
+944|Deuxièmes coordonnées, chacune une seule fois.
+945|On peut substituer tout x réel.
+946|Un carré n'est jamais négatif; 0 est atteint.
+947|Ouverte vers le haut à partir du sommet (4, 1).
+948|Ouverte vers le bas à partir du sommet (−2, 6).
+949|Le domaine de toute fonction du second degré écrite sous forme d'équation est ⟦1⟧.
+950|On peut élever tout x au carré.
+951|L'image de ⟦1⟧ est ⟦2⟧.
+952|Image {5}.
+953|Entre la valeur minimale de ⟦1⟧.
+954|La valeur de y au sommet.
+955|Entre la valeur maximale de ⟦1⟧.
+956|Le graphique est un segment avec un point plein en (−2, 1) et un point vide en (3, 4). Quel est son domaine?
+957|Plein : ≤; vide : <.
+958|plein
+959|vide
+960|Pour le même segment, de (−2, 1) plein à (3, 4) vide, quelle est l'image?
+961|Hauteurs de 1 (inclus) à 4 (exclu).
+962|L'ensemble de toutes les entrées d'une fonction s'appelle son ____.
+963|domaine
+964|le domaine
+965|Définition.
+966|L'ensemble de toutes les sorties d'une fonction s'appelle son ____.
+967|image
+968|l'image
+969|En contexte, on restreint habituellement le temps à ⟦1⟧.
+970|Les modèles commencent à t = 0.
+971|Image {2}.
+972|Quelle inégalité décrit « ⟦1⟧ est au moins ⟦2⟧ »?
+973|« Au moins » inclut −3.
+974|Une droite oblique atteint toutes les hauteurs.
+975|Le modèle d'une balle, ⟦1⟧, est valide à partir de ⟦2⟧ jusqu'à ce qu'elle touche le sol. Entre le temps d'atterrissage.
+976|Un point vide à une extrémité signifie que l'extrémité est incluse.
+977|Vide = exclu.
+978|Sommet en x = 3 : 9 − 18 = −9.
+979|Entre la plus grande valeur de ⟦1⟧ sur ⟦2⟧.
+980|Entre la plus petite valeur de ⟦1⟧ sur ⟦2⟧.
+981|Le sommet x = 0 est dans l'intervalle.
+982|Le sommet est à l'extérieur; la fonction est croissante sur [1, 3].
+983|Image de ⟦1⟧ sur ⟦2⟧?
+984|Sommet −1 à l'intérieur; extrémités 3 et 8.
+985|Le sommet x = −1 est à l'extérieur : y(0) = 3, y(2) = −5.
+986|⟦1⟧ m. Entre la hauteur maximale.
+987|Sommet en t = 1 : −5 + 10 + 40.
+988|⟦1⟧ m. Entre le temps d'atterrissage (s).
+989|⟦1⟧ m avec ⟦2⟧. Quelle est l'image dans ce contexte?
+990|Du sol (0) jusqu'au maximum.
+991|Un rectangle a un périmètre de 16 m et une largeur x. Quel est le domaine de son aire A(x) = x(8 − x)?
+992|Les deux côtés doivent être positifs.
+993|Un rectangle a une aire de ⟦1⟧. Entre l'aire maximale.
+994|En x = 4 : 4 · 4.
+995|Le graphique montre une parabole restreinte à −1 ≤ x ≤ 4. Quelle est son image?
+996|Point le plus bas au sommet (1, −4), point le plus haut en x = 4.
+997|Le graphique montre une parabole ouverte vers le bas sur tout son domaine. Quelle est son image?
+998|Maximum au sommet (−1, 3).
+999|L'image de ⟦1⟧ avec ⟦2⟧ est ⟦3⟧.
+1000|Ouverte vers le bas; k est le maximum.
+1001|Choisis toutes les fonctions qui ont pour image ⟦1⟧.
+1002|Ouverte vers le haut avec k = −2.
+1003|⟦1⟧ a pour image ⟦2⟧. Entre ⟦3⟧.
+1004|Minimum = k.
+1005|Le câble d'un pont suspendu forme une parabole entre des tours situées en x = 0 et x = 100 m. Quel est le domaine naturel?
+1006|Seulement entre les tours.
+1007|La hauteur d'une plongeuse est ⟦1⟧ m. Entre le temps (s) auquel la plongeuse entre dans l'eau.
+1008|Quel est le domaine du modèle de la plongeuse ⟦1⟧ dans ce contexte?
+1009|Du départ du tremplin (t = 0) à l'entrée dans l'eau (t = 2).
+1010|En notation ensembliste, tous les nombres réels supérieurs à ⟦1⟧ s'écrivent ⟦2⟧. Le symbole est ____.
+1011|Strictement supérieur.
+1012|f(0) = 18 − 5 = 13; f(4) = −3; sommet −5.
+1013|f(−2) = −16 + 9 = −7; f(3) = 8; sommet 9.
+1014|⟦1⟧ sur ⟦2⟧. Entre la longueur de l'intervalle image (max − min).
+1015|Sommet (−2, −4); y(−5) = 5, y(1) = 5 : 5 − (−4) = 9.
+1016|⟦1⟧ sur ⟦2⟧ a pour image ⟦3⟧, et ⟦4⟧. Entre ⟦5⟧.
+1017|Sommet en a dans [0, 6]; l'extrémité la plus éloignée donne 16 : (6 − a)² = 16 ⇒ a = 2 (alors (0 − 2)² = 4 ≤ 16).
+1018|Une balle : ⟦1⟧ m. Entre la hauteur maximale.
+1019|Sommet t = 3 : −45 + 90 + 35.
+1020|Une balle : ⟦1⟧ m. Entre le temps auquel elle touche le sol.
+1021|Une clôture de ⟦1⟧ m entoure trois côtés d'un enclos adossé à un mur : ⟦2⟧. Entre l'aire maximale (m²).
+1022|Zéros 0, 40; sommet x = 20 : 20 · 40.
+1023|Pour ⟦1⟧ en contexte, quel est le domaine?
+1024|⟦1⟧ a pour image ⟦2⟧ et passe par ⟦3⟧. Entre ⟦4⟧.
+1025|Le graphique montre une parabole restreinte à −3 ≤ x < 2 (point vide en x = 2). Quelle est son image?
+1026|Minimum −1 au sommet; la plus grande valeur, 8, se produirait à l'extrémité ouverte x = 2, donc elle est exclue (x = −3 donne seulement 3).
+1027|(2, 8) vide
+1028|Un modèle ⟦1⟧ pour une fusée est valide pour ⟦2⟧ et son sommet est en ⟦3⟧ avec ⟦4⟧. Si ⟦5⟧, l'image est :
+1029|Du sol au sommet.
+1030|Choisis tous les énoncés VRAIS au sujet de ⟦1⟧.
+1031|son image est ⟦1⟧
+1032|son domaine est ⟦1⟧
+1033|elle coupe l'axe des ⟦1⟧ en deux points
+1034|son maximum se produit en ⟦1⟧
+1035|Le domaine est ℝ; maximum en x = −3; f(0) = −18 + 5 = −13.
+1036|⟦1⟧ a pour image ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+1037|Sommet en x = b/2 : −b²/4 + b²/2 = b²/4 = 9 ⇒ b = 6.
+1038|Sur un domaine restreint, l'image d'une fonction du second degré vient toujours des deux extrémités.
+1039|Si le sommet est à l'intérieur de l'intervalle, il donne une des valeurs extrêmes.
+1040|L'eau d'un boyau suit ⟦1⟧ m. Entre la distance horizontale (m) à laquelle elle touche le sol.
+1041|Multiplie par −4 : x² − 8x − 9 = 0 ⇒ (x − 9)(x + 1) = 0; rejette x = −1.
+1042|Le graphique montre un modèle du saut d'un dauphin. Quel domaine convient au saut?
+1043|Le dauphin est hors de l'eau entre les deux zéros.
+1044|Un terrain rectangulaire utilise ⟦1⟧ m de clôture sur ses quatre côtés. Entre son aire maximale possible (m²).
+1045|A = x(60 − x), max en x = 30.
+1046|⟦1⟧ sur ⟦2⟧ a pour image ⟦3⟧. Entre le plus petit ⟦4⟧ possible.
+1047|Pourquoi ⟦1⟧ est-elle l'image pour une balle lancée de ⟦2⟧ m, même si ⟦3⟧?
+1048|la balle tombe plus bas que la hauteur du lancer, jusqu'au sol
+1049|la balle ne peut pas dépasser 40 m
+1050|le temps peut être négatif
+1051|l'image doit commencer à 0 pour toute fonction
+1052|Les hauteurs entre 0 et 40 se produisent pendant la descente.
+1053|Le sommet de ⟦1⟧ est ⟦2⟧ et l'image est ⟦3⟧. Si ⟦4⟧, entre ⟦5⟧.
+1054|1.4 Comparer les relations affines et du second degré
+1055|1re diff.
+1056|2e diff.
+1057|Comparer les relations affines et du second degré
+1058|Une table de valeurs cache la forme d'une relation dans ses <b>différences</b>. Si ⟦1⟧ change de la même quantité chaque fois que ⟦2⟧ augmente de ⟦3⟧, la relation est affine et son graphique est une droite. Si ces changements varient eux-mêmes d'une quantité constante, la relation est du second degré et son graphique est une parabole. Cette leçon utilise les premières et deuxièmes différences, les graphiques et les équations pour distinguer les deux, et relie la deuxième différence au coefficient ⟦4⟧.
+1059|calculer les premières et deuxièmes différences à partir d'une table où les valeurs de ⟦1⟧ sont également espacées;
+1060|classer une relation comme affine, du second degré ou ni l'une ni l'autre à partir de ses différences;
+1061|expliquer le taux de variation d'une relation affine et la façon dont il change pour une relation du second degré;
+1062|reconnaître les relations affines et du second degré à partir de leurs graphiques et de leurs équations;
+1063|utiliser le fait que la deuxième différence est égale à ⟦1⟧ (pour des pas de 1) pour trouver ⟦2⟧.
+1064|A1.1 (poser et résoudre des problèmes portant sur des relations du second degré représentées par des tables de valeurs et des graphiques), A3.1 (recueillir des données que l'on peut modéliser par une fonction du second degré), B1.6 (distinguer les relations affines et du second degré à l'aide des différences finies — en préparation aux relations exponentielles)
+1065|Quelle est la pente de ⟦1⟧?
+1066|⟦1⟧ : ⟦2⟧ augmente de ⟦3⟧ chaque fois que ⟦4⟧ augmente de ⟦5⟧.
+1067|Complète : ⟦1⟧
+1068|⟦1⟧ (les carrés).
+1069|Évalue ⟦1⟧ en ⟦2⟧.
+1070|Premières différences
+1071|variations de y entre deux lignes consécutives de la table
+1072|Deuxièmes différences
+1073|variations des premières différences
+1074|Taux de variation
+1075|variation de y par unité de variation de x
+1076|pente d'une droite
+1077|Relation affine
+1078|premières différences constantes; le graphique est une droite
+1079|Relation du second degré
+1080|deuxièmes différences constantes (non nulles); le graphique est une parabole
+1081|📌 Les différences révèlent la forme
+1082|⏎  <p>Assure-toi que les valeurs de ⟦1⟧ augmentent toujours du même pas (habituellement ⟦2⟧). Soustrais chaque ⟦3⟧ du suivant pour obtenir les premières différences; recommence avec celles-ci pour obtenir les deuxièmes différences.</p>⏎  <div style="display:flex;flex-wrap:wrap;gap:18px;justify-content:center;">⏎  <div><p style="text-align:center;margin:0;"><b>Affine :</b> ⟦4⟧</p>⟦E1⟧</div>⏎  <div><p style="text-align:center;margin:0;"><b>Second degré :</b> ⟦5⟧</p>⟦E2⟧</div>⏎  </div>⏎  ⟦E3⟧⏎  ⟦E4⟧
+1083|Premières différences constantes ⟦1⟧ relation <b>affine</b> (la première différence est la pente lorsque le pas est 1). Deuxièmes différences constantes et non nulles ⟦2⟧ relation <b>du second degré</b>, et pour des pas de ⟦3⟧ égaux à ⟦4⟧, la deuxième différence est égale à ⟦5⟧, où ⟦6⟧ est le coefficient de ⟦7⟧.
+1084|(4, 9) droite
+1085|(4, 17) parabole
+1086|La droite monte de la même quantité à chaque pas; la parabole monte de plus en plus vite.
+1087|⚠️ Avant de te fier aux différences
+1088|Les valeurs de x doivent être également espacées; trie d'abord la table si elle n'est pas en ordre.
+1089|Si le pas n'est pas 1, la deuxième différence est 2a × (pas)², et non 2a.
+1090|Une relation dont la deuxième différence constante est 0 est affine, et non du second degré.
+1091|Les données réelles ne sont jamais parfaites : des différences presque constantes suggèrent un modèle, pas une règle exacte.
+1092|Aucune des deux rangées n'est constante? La relation n'est ni affine ni du second degré (elle peut être exponentielle — voir le chapitre 7).
+1093|Classer à partir d'une table
+1094|Décide si chaque relation est affine, du second degré ou ni l'une ni l'autre.
+1095|<b>Méthode.</b> Les valeurs de ⟦1⟧ augmentent de ⟦2⟧ dans chaque table, donc on peut utiliser directement les différences.
+1096|<b>A.</b> Premières différences : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Toutes égales à ⟦5⟧, donc A est <b>affine</b>, de pente ⟦6⟧ : ⟦7⟧.
+1097|<b>B.</b> Premières différences : ⟦1⟧ — non constantes. Deuxièmes différences : ⟦2⟧, ⟦3⟧, ⟦4⟧ — constantes, donc B est <b>du second degré</b>.
+1098|<b>C.</b> Premières différences : ⟦1⟧. Deuxièmes différences : ⟦2⟧. Aucune rangée n'est constante, donc C n'est <b>ni l'une ni l'autre</b>. (Chaque ⟦3⟧ est le double du précédent — une régularité exponentielle.)
+1099|<b>Vérifier avec les graphiques.</b> A donne une droite, B se courbe comme une parabole et C croît plus vite que les deux ✓
+1100|A affine, B du second degré, C ni l'une ni l'autre
+1101|Trouver a à partir de la deuxième différence
+1102|Une relation du second degré a la table ci-dessous. Trouve la valeur de ⟦1⟧ dans ⟦2⟧, puis trouve ⟦3⟧.
+1103|<b>Règle.</b> Avec des pas de ⟦1⟧ égaux à ⟦2⟧, la deuxième différence est égale à ⟦3⟧. La valeur en ⟦4⟧ est ⟦5⟧, car ⟦6⟧.
+1104|<b>Premières différences.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+1105|<b>Deuxièmes différences.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧. Constantes, donc la relation est du second degré.
+1106|<b>Trouver ⟦1⟧.</b> ⟦2⟧. La valeur négative correspond à une parabole ouverte vers le bas.
+1107|<b>Trouver ⟦1⟧ et ⟦2⟧.</b> ⟦3⟧. Avec ⟦4⟧ : ⟦5⟧. Donc ⟦6⟧.
+1108|<b>Vérification.</b> ⟦1⟧ : ⟦2⟧ ✓. ⟦3⟧ : ⟦4⟧ ✓
+1109|⟦1⟧, ⟦2⟧ (et ⟦3⟧) : ⟦4⟧
+1110|Taux de variation : droite et parabole
+1111|Compare la vitesse à laquelle ⟦1⟧ et ⟦2⟧ croissent de ⟦3⟧ à ⟦4⟧. Quand ⟦5⟧ croît-elle plus vite que ⟦6⟧?
+1112|<b>Taux de variation.</b> Sur un pas, le taux de variation est la première différence : la variation de ⟦1⟧ lorsque ⟦2⟧ augmente de ⟦3⟧.
+1113|<b>Droite.</b> ⟦1⟧ varie de ⟦2⟧ à chaque pas : le taux est constant, ⟦3⟧ par unité.
+1114|<b>Parabole.</b> ⟦1⟧ : ⟦2⟧, donc les premières différences sont ⟦3⟧. Le taux augmente toujours de ⟦4⟧ (la deuxième différence, ⟦5⟧).
+1115|<b>Comparer.</b> ⟦1⟧ croît plus vite dès que sa première différence dépasse ⟦2⟧ : le pas de ⟦3⟧ à ⟦4⟧ donne ⟦5⟧. À partir de là, les pas de la parabole sont toujours plus grands.
+1116|<b>Vérifier avec le graphique.</b> Les courbes se coupent où ⟦1⟧, c'est-à-dire ⟦2⟧, en ⟦3⟧ et ⟦4⟧. Après ⟦5⟧, la parabole est au-dessus de la droite et s'en éloigne ✓
+1117|f croît au taux constant de 4 par unité; la croissance de g augmente de 2 à chaque pas et dépasse 4 à partir de x = 2 → 3; g dépasse f en x = 4.
+1118|Reconnaître à partir de l'équation
+1119|Classe chaque relation sans table : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1120|<b>Règle.</b> Après avoir développé et réduit les termes semblables, la plus grande puissance de ⟦1⟧ détermine le type : la puissance ⟦2⟧ est affine, la puissance ⟦3⟧ (avec un coefficient non nul) est du second degré.
+1121|<b>(a)</b> ⟦1⟧ : plus grande puissance ⟦2⟧, donc <b>affine</b> (pente ⟦3⟧).
+1122|<b>(b)</b> Développe : ⟦1⟧. Plus grande puissance ⟦2⟧, donc <b>du second degré</b> avec ⟦3⟧.
+1123|<b>(c)</b> Développe : ⟦1⟧. Les termes en ⟦2⟧ s'annulent, donc elle est <b>affine</b>.
+1124|<b>Vérifier (c) avec les différences.</b> ⟦1⟧ donnent ⟦2⟧ : première différence constante ⟦3⟧ ✓
+1125|(a) affine; (b) du second degré; (c) affine (les termes en x² s'annulent)
+1126|Données d'une expérience
+1127|Une balle roule le long d'une rampe. On note la distance ⟦1⟧ (cm) après ⟦2⟧ secondes.
+1128|Montre que la relation est du second degré, trouve une équation et prédis ⟦1⟧ en ⟦2⟧.
+1129|<b>Différences.</b> Premières : ⟦1⟧. Deuxièmes : ⟦2⟧. Constantes, donc la relation est <b>du second degré</b>.
+1130|<b>Trouver ⟦1⟧.</b> ⟦2⟧.
+1131|<b>Autres coefficients.</b> En ⟦1⟧, ⟦2⟧, donc ⟦3⟧. En ⟦4⟧ : ⟦5⟧. Donc ⟦6⟧.
+1132|<b>Prédire.</b> ⟦1⟧ cm. Ou prolonge la table : prochaine première différence ⟦2⟧, et ⟦3⟧ ✓
+1133|<b>Vérification.</b> ⟦1⟧ ✓. Les points sont sur la demi-parabole ⟦2⟧, ⟦3⟧ ✓
+1134|deuxièmes différences constantes (12) : ⟦1⟧; ⟦2⟧ cm
+1135|classer
+1136|Les valeurs de ⟦1⟧ pour ⟦2⟧ sont ⟦3⟧. Classe la relation.
+1137|affine
+1138|ni l'une ni l'autre
+1139|Calcule deux rangées de différences.
+1140|Premières : ⟦1⟧. Deuxièmes : ⟦2⟧.
+1141|Les valeurs de ⟦1⟧ pour ⟦2⟧ sont ⟦3⟧. Entre la première différence.
+1142|Soustrais les valeurs de y consécutives.
+1143|⟦1⟧, constante.
+1144|Une table du second degré (pas de 1) a une deuxième différence constante de ⟦1⟧. Entre ⟦2⟧.
+1145|Deuxième différence = 2a.
+1146|prolonger
+1147|Pour ⟦1⟧, une fonction du second degré vaut ⟦2⟧. Entre ⟦3⟧ en ⟦4⟧.
+1148|Les premières différences 2, 6, 10 augmentent de 4.
+1149|Prochaine première différence ⟦1⟧; ⟦2⟧.
+1150|Quelle relation est du second degré?
+1151|Développe et cherche un x² qui ne s'annule pas.
+1152|Des pas de 2
+1153|Une fonction du second degré prend les valeurs ⟦1⟧ en ⟦2⟧. Trouve ⟦3⟧ dans ⟦4⟧ ainsi que l'équation complète.
+1154|<b>Différences.</b> Premières : ⟦1⟧. Deuxièmes : ⟦2⟧.
+1155|<b>Taille du pas.</b> Avec des pas de ⟦1⟧ égaux à ⟦2⟧, la deuxième différence est ⟦3⟧. Donc ⟦4⟧.
+1156|<b>Autres coefficients.</b> ⟦1⟧ (valeur en ⟦2⟧). En ⟦3⟧ : ⟦4⟧. Donc ⟦5⟧.
+1157|<b>Vérification :</b> ⟦1⟧ : ⟦2⟧ ✓. (Utiliser ⟦3⟧ donnerait à tort ⟦4⟧.)
+1158|Des cubes peints
+1159|On construit un cube d'arête ⟦1⟧ avec ⟦2⟧ cubes unitaires et on le trempe dans la peinture. Le nombre de cubes unitaires ayant exactement une face peinte est ⟦3⟧ pour ⟦4⟧. Montre que ⟦5⟧ est du second degré à l'aide des différences pour ⟦6⟧ à ⟦7⟧, et trouve ⟦8⟧.
+1160|<b>Valeurs.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1161|<b>Premières différences :</b> ⟦1⟧. <b>Deuxièmes :</b> ⟦2⟧ — constantes, donc du second degré.
+1162|<b>⟦1⟧ :</b> ⟦2⟧, ce qui correspond à ⟦3⟧.
+1163|<b>Sens :</b> chaque face a un carré de ⟦1⟧ cubes ayant une seule face peinte, et il y a ⟦2⟧ faces.
+1164|deuxièmes différences constantes (12), a = 6
+1165|En ⟦1⟧, une fonction du second degré prend les valeurs ⟦2⟧. Entre ⟦3⟧.
+1166|Deuxième différence = 2a·(pas)² avec un pas de 3.
+1167|Premières : ⟦1⟧; deuxièmes : ⟦2⟧. ⟦3⟧.
+1168|Une fonction du second degré vérifie ⟦1⟧, sa première différence de ⟦2⟧ à ⟦3⟧ est égale à ⟦4⟧, et sa deuxième différence constante est ⟦5⟧. Entre ⟦6⟧.
+1169|Construis les premières différences −1, 3, 7.
+1170|Pour ⟦1⟧ avec des pas de ⟦2⟧ de 1, la première différence de ⟦3⟧ à ⟦4⟧ est ⟦5⟧. Si elle est égale à ⟦6⟧ et que la deuxième différence est ⟦7⟧, entre ⟦8⟧.
+1171|Une fonction du second degré vaut ⟦1⟧ en ⟦2⟧. Entre ⟦3⟧ en ⟦4⟧.
+1172|Trouve l'équation à partir des différences.
+1173|Deuxième différence ⟦1⟧; ⟦2⟧; ⟦3⟧.
+1174|En ⟦1⟧, une fonction du second degré vaut ⟦2⟧. Entre ⟦3⟧.
+1175|Deuxième différence = 2a·h² avec h = 0.5.
+1176|Premières : ⟦1⟧; deuxième ⟦2⟧. ⟦3⟧.
+1177|Que m'indiquent des premières différences constantes?
+1178|La relation est affine; avec des pas de 1, la différence est la pente.
+1179|Que m'indiquent des deuxièmes différences constantes?
+1180|La relation est du second degré et, avec des pas de 1, la deuxième différence est 2a.
+1181|Et si aucune des deux rangées n'est constante?
+1182|La relation n'est ni affine ni du second degré; elle peut être exponentielle (rapports constants).
+1183|Pourquoi les valeurs de x doivent-elles être également espacées?
+1184|Les différences comparent des pas égaux; des pas inégaux donnent des variations trompeuses.
+1185|En quoi le taux de variation est-il différent?
+1186|Une droite varie à un taux constant; le taux de variation d'une parabole change lui-même régulièrement.
+1187|Affine : premières différences constantes; le graphique est une droite.
+1188|Second degré : deuxièmes différences constantes (= 2a pour un pas de 1); le graphique est une parabole.
+1189|Pas h : deuxième différence = 2a·h².
+1190|Développe les équations pour voir la plus grande puissance de x.
+1191|la leçon 1.5 part de y = x² et étudie comment a, h et k déplacent et étirent la parabole.
+1192|\begin{center}\begin{tabular}{|c|⟦E1⟧}\hline ⟦1⟧ & ⟦E2⟧\\\hline ⟦E3⟧ & ⟦E4⟧\\\hline\end{tabular}\end{center}
+1193|Table d'une relation affine
+1194|Classe la relation et trouve son équation.
+1195|\textbf{Premières différences :} ⟦1⟧ : constantes, donc affine.
+1196|\textbf{Pente :} avec des pas de 1, la première différence est la pente : ⟦1⟧. Ordonnée à l'origine ⟦2⟧.
+1197|⟦1⟧. \textbf{Vérification :} ⟦2⟧ : ⟦3⟧ \checkmark
+1198|affine, ⟦1⟧
+1199|Table d'une relation du second degré
+1200|Classe la relation.
+1201|\textbf{Premières différences :} ⟦1⟧ (non constantes).
+1202|\textbf{Deuxièmes différences :} ⟦1⟧ : constantes, donc du second degré.
+1203|\textbf{Trouver ⟦1⟧ :} ⟦2⟧. Avec ⟦3⟧ et ⟦4⟧ : ⟦5⟧, donc ⟦6⟧.
+1204|du second degré, ⟦1⟧
+1205|Ni l'une ni l'autre
+1206|\textbf{Premières différences :} ⟦1⟧. \textbf{Deuxièmes :} ⟦2⟧. Aucune n'est constante.
+1207|\textbf{Rapports :} ⟦1⟧, ⟦2⟧, \dots : chaque valeur est ⟦3⟧ fois la précédente.
+1208|\textbf{Conclusion :} ni affine ni du second degré; elle est exponentielle (étudiée au chapitre 7).
+1209|ni l'une ni l'autre (rapport constant 3)
+1210|Table non triée
+1211|Trie les données et classe la relation : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1212|\textbf{Trier selon ⟦1⟧ :} ⟦2⟧ pour ⟦3⟧.
+1213|\textbf{Différences :} premières ⟦1⟧; deuxièmes ⟦2⟧. Du second degré avec ⟦3⟧.
+1214|\textbf{Équation :} ⟦1⟧, ⟦2⟧ : ⟦3⟧. \textbf{Vérification :} ⟦4⟧ \checkmark
+1215|Un pas de 2
+1216|Une fonction du second degré prend les valeurs ⟦1⟧ en ⟦2⟧. Trouve ⟦3⟧.
+1217|\textbf{Différences :} premières ⟦1⟧; deuxièmes ⟦2⟧.
+1218|\textbf{Pas ⟦1⟧ :} deuxième différence ⟦2⟧, donc ⟦3⟧.
+1219|\textbf{Équation :} ⟦1⟧; ⟦2⟧ : ⟦3⟧. \textbf{Vérification :} ⟦4⟧ \checkmark
+1220|Pour ⟦1⟧ et ⟦2⟧, compare la variation de ⟦3⟧ de ⟦4⟧ à ⟦5⟧ et de ⟦6⟧ à ⟦7⟧.
+1221|\textbf{Droite :} chaque pas d'une unité ajoute ⟦1⟧ : ⟦2⟧ et ⟦3⟧.
+1222|\textbf{Parabole :} ⟦1⟧; ⟦2⟧.
+1223|\textbf{Sens :} la droite varie à un taux constant; le taux de la parabole augmente de ⟦1⟧ par pas.
+1224|\textbf{Intersection :} ⟦1⟧ : après ⟦2⟧, la parabole est au-dessus de la droite \checkmark
+1225|droite : ⟦1⟧ et ⟦2⟧; parabole : ⟦3⟧ et ⟦4⟧
+1226|Développer pour classer
+1227|Classe ⟦1⟧ et ⟦2⟧.
+1228|⟦1⟧ : \textbf{affine}.
+1229|⟦1⟧ : \textbf{du second degré} avec ⟦2⟧.
+1230|\textbf{Vérification (première) :} ⟦1⟧ donnent ⟦2⟧ : première différence constante ⟦3⟧ \checkmark
+1231|affine; du second degré
+1232|Construire une suite de figures
+1233|On dispose des carrés selon une régularité : la figure ⟦1⟧ a ⟦2⟧ carrés. Montre que la relation est du second degré à l'aide d'une table de différences pour ⟦3⟧ à ⟦4⟧.
+1234|\textbf{Valeurs :} ⟦1⟧.
+1235|\textbf{Premières différences :} ⟦1⟧. \textbf{Deuxièmes :} ⟦2⟧ : du second degré, ⟦3⟧.
+1236|\textbf{Prédire la figure 6 :} prochaine première différence ⟦1⟧ : ⟦2⟧; formule ⟦3⟧ \checkmark
+1237|deuxièmes différences constantes (2); la figure 6 a 48 carrés
+1238|Données réelles
+1239|La distance d'arrêt ⟦1⟧ (m) d'une voiture à la vitesse ⟦2⟧ (dizaines de km/h) est : ⟦3⟧; ⟦4⟧. Un modèle du second degré est-il raisonnable?
+1240|\textbf{Premières différences :} ⟦1⟧. \textbf{Deuxièmes :} ⟦2⟧ : constantes, donc le modèle du second degré convient exactement ici.
+1241|\textbf{Modèle :} ⟦1⟧; essaie ⟦2⟧ : ⟦3⟧ : ⟦4⟧ \checkmark, ⟦5⟧ : ⟦6⟧ \checkmark.
+1242|\textbf{Prédire ⟦1⟧ (70 km/h) :} ⟦2⟧ m. Des données réelles seraient seulement proches d'un modèle, pas exactes.
+1243|oui; ⟦1⟧, environ ⟦2⟧ m à 70 km/h
+1244|Classe : ⟦1⟧; ⟦2⟧.
+1245|affine (première différence ⟦1⟧)
+1246|du second degré (deuxième différence ⟦1⟧)
+1247|Une table du second degré (pas de 1) a une deuxième différence de ⟦1⟧. Trouve ⟦2⟧.
+1248|Trouve l'équation de la fonction du second degré qui vaut ⟦1⟧ en ⟦2⟧.
+1249|Classe ⟦1⟧.
+1250|affine : ⟦1⟧
+1251|Une fonction du second degré vaut ⟦1⟧ en ⟦2⟧, sa première différence est ⟦3⟧ de ⟦4⟧ à ⟦5⟧ et sa deuxième différence est ⟦6⟧. Trouve ⟦7⟧ en ⟦8⟧.
+1252|Compare les taux de variation de ⟦1⟧ et de ⟦2⟧ de ⟦3⟧ à ⟦4⟧.
+1253|⟦1⟧ comparé à ⟦2⟧
+1254|Trie et classe : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1255|du second degré (⟦1⟧)
+1256|En ⟦1⟧, une fonction du second degré vaut ⟦2⟧. Trouve ⟦3⟧ et l'équation.
+1257|deuxième différence ⟦1⟧, ⟦2⟧; ⟦3⟧
+1258|La figure ⟦1⟧ d'une suite a ⟦2⟧ tuiles : ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Trouve une règle, puis la figure qui a ⟦7⟧ tuiles.
+1259|⟦1⟧; figure ⟦2⟧
+1260|Explique pourquoi une relation affine a toujours des deuxièmes différences égales à ⟦1⟧.
+1261|ses premières différences sont toutes égales, donc leurs différences sont ⟦1⟧
+1262|Pour ⟦1⟧ avec un pas de 1, montre que la première différence de ⟦2⟧ à ⟦3⟧ est ⟦4⟧, et sers-t'en pour expliquer pourquoi la deuxième différence est ⟦5⟧.
+1263|⟦1⟧; elle augmente de ⟦2⟧ à chaque pas
+1264|Les hauteurs d'une balle à ⟦1⟧ s sont ⟦2⟧ m. Montre que les données sont du second degré, trouve ⟦3⟧ et prédis quand la balle touche le sol, au dixième de seconde près.
+1265|deuxième différence ⟦1⟧, ⟦2⟧; ⟦3⟧; touche le sol à environ ⟦4⟧ s
+1266|Les différences dans une table de valeurs révèlent le type de relation. Des \textbf{premières différences} constantes signifient que la relation est affine : elle croît à un taux constant. Des \textbf{deuxièmes différences} constantes signifient qu'elle est du second degré : son taux de variation change lui-même régulièrement et, pour des pas de ⟦1⟧ égaux à ⟦2⟧, la deuxième différence est ⟦3⟧. Si aucune des deux rangées n'est constante, la relation n'est ni l'une ni l'autre.
+1267|Calculer les premières et deuxièmes différences.
+1268|Classer des relations comme affines, du second degré ou ni l'une ni l'autre.
+1269|Utiliser la deuxième différence pour trouver ⟦1⟧.
+1270|Comparer des taux de variation en contexte.
+1271|variations de ⟦1⟧ entre des lignes consécutives
+1272|variation de ⟦1⟧ par unité de ⟦2⟧
+1273|Empile des gobelets : 1 gobelet, puis 3, puis 6, puis 10 en pyramide. Combien en faut-il pour 8 rangées? La croissance est-elle régulière?
+1274|1. Construire une table de différences
+1275|Utilise des valeurs de ⟦1⟧ également espacées. Soustrais chaque ⟦2⟧ du suivant pour obtenir les premières différences; recommence pour les deuxièmes différences.⏎\begin{center}\begin{tabular}{|c|c|c|c|c|c|}\hline ⟦3⟧ & 0 & 1 & 2 & 3 & 4\\\hline ⟦4⟧ & 3 & 4 & 7 & 12 & 19\\\hline 1re & & 1 & 3 & 5 & 7\\\hline 2e & & & 2 & 2 & 2\\\hline\end{tabular}\end{center}
+1276|2. Classer
+1277|Premières différences constantes : affine (pente = première différence pour un pas de 1). Deuxièmes différences constantes et non nulles : second degré. Deuxième différence ⟦1⟧ pour un pas de 1, ⟦2⟧ pour un pas ⟦3⟧.⏎⟦E1⟧
+1278|Droite : montée régulière. Parabole : la montée augmente à chaque pas.
+1279|3. Équations
+1280|Développe et réduis les termes semblables. Plus grande puissance ⟦1⟧ : affine; plus grande puissance ⟦2⟧ : second degré. Surveille les termes en ⟦3⟧ qui s'annulent.
+1281|Vérifiez toujours que les valeurs de ⟦1⟧ sont également espacées et triées.
+1282|Faites prédire la valeur suivante en prolongeant la table de différences, puis vérifiez avec l'équation.
+1283|Des données réelles donnent des différences presque constantes; discutez de ce que « assez proche » signifie.
+1284|Classe la relation : ⟦E1⟧.
+1285|on ne peut pas le savoir
+1286|Les premières différences sont toutes ⟦E1⟧.
+1287|Les deuxièmes différences sont toutes ⟦E1⟧.
+1288|Classe la relation : ⟦1⟧ : ⟦2⟧.
+1289|Aucune rangée de différences n'est constante (rapport 3).
+1290|Entre la première différence de ⟦E1⟧.
+1291|Entre la deuxième différence de ⟦E1⟧.
+1292|Des premières différences constantes signifient que la relation est affine.
+1293|Le taux de variation est constant.
+1294|Des deuxièmes différences constantes (non nulles) signifient que la relation est du second degré.
+1295|Une relation dont les premières différences sont 2, 4, 6, 8 est affine.
+1296|Les premières différences changent; les deuxièmes différences sont constantes (2) : second degré.
+1297|Une table du second degré (pas de 1) a une deuxième différence de ⟦1⟧. Entre ⟦2⟧.
+1298|Quelle équation est du second degré?
+1299|Plus grande puissance 2.
+1300|Quelle équation est affine?
+1301|Plus grande puissance 1.
+1302|La variation de y entre deux lignes consécutives d'une table s'appelle la première ____.
+1303|différence
+1304|différences
+1305|Premières différences.
+1306|Table d'une relation affine : ⟦1⟧; ⟦2⟧. Entre ⟦3⟧ en ⟦4⟧.
+1307|Ajoute la première différence 4.
+1308|Table d'une relation du second degré : ⟦1⟧; ⟦2⟧. Entre ⟦3⟧ en ⟦4⟧.
+1309|Premières différences 1, 3, 5, puis 7.
+1310|Le graphique montre un ensemble de points. Quelle relation convient?
+1311|constante
+1312|Les points se courbent comme une parabole.
+1313|Ces cinq points ont été mesurés lors d'une expérience. Quel type de relation leur convient?
+1314|exponentielle
+1315|Les points sont sur une droite.
+1316|⟦1⟧ est du second degré.
+1317|Elle se simplifie en y = x.
+1318|Pour ⟦1⟧, de combien ⟦2⟧ varie-t-il lorsque ⟦3⟧ augmente de ⟦4⟧?
+1319|La pente.
+1320|Entre ⟦1⟧ pour la fonction du second degré ⟦E1⟧ (⟦2⟧).
+1321|Deuxième différence ⟦E1⟧ = 2a.
+1322|Entre ⟦1⟧ pour la fonction du second degré ⟦E1⟧.
+1323|Entre ⟦1⟧ pour ⟦E1⟧.
+1324|Deuxième différence −2.
+1325|Deuxième différence 1 = 2a.
+1326|Premières différences 5, 7, 9, puis 11.
+1327|Deuxième différence 16 = 2a(2)² = 8a.
+1328|Trie et classe : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+1329|En ordre : 1, 5, 9, 13 — première différence 4.
+1330|En ordre : 1, 3, 9, 19 — premières 2, 6, 10; deuxièmes 4, 4.
+1331|Choisis toutes les relations du second degré.
+1332|Développe : (x + 2)² − x² = 4x + 4 et x(2 − x) + x² = 2x sont affines.
+1333|Entre ⟦1⟧ et ⟦2⟧, laquelle croît le plus : ⟦3⟧ ou ⟦4⟧?
+1334|⟦1⟧ (de 11)
+1335|⟦1⟧ (de 10)
+1336|elles croissent autant l'une que l'autre
+1337|aucune ne croît
+1338|La première différence de ⟦1⟧ de ⟦2⟧ à ⟦3⟧ est ⟦4⟧. Entre sa valeur pour ⟦5⟧.
+1339|Pour toute fonction du second degré avec un pas de 1, deuxième différence ⟦1⟧.
+1340|(a(x+2)² − 2a(x+1)² + ax²) se simplifie en 2a.
+1341|On filme une balle : ses hauteurs à ⟦1⟧ sont ⟦2⟧ m. Entre la deuxième différence.
+1342|Premières : 20, 10, 0; deuxièmes : −10.
+1343|Pour la balle précédente (hauteurs ⟦1⟧), entre ⟦2⟧.
+1344|Les points de la figure proviennent d'une régularité. Quel énoncé est vrai?
+1345|les deuxièmes différences sont constantes
+1346|les premières différences sont constantes
+1347|les deux rangées sont constantes
+1348|aucune des deux rangées n'est constante
+1349|Les points 0, 2, 6, 12, 20 ont pour premières différences 2, 4, 6, 8.
+1350|Quelle relation le graphique montre-t-il?
+1351|second degré, ouverte vers le bas
+1352|affine décroissante
+1353|second degré, ouverte vers le haut
+1354|Une parabole avec un maximum.
+1355|Si les valeurs de ⟦1⟧ augmentent de ⟦2⟧ à chaque pas, la deuxième différence de ⟦3⟧ est ⟦4⟧. Le nombre manquant est ____.
+1356|Régularité : la figure ⟦1⟧ a ⟦2⟧ points. Combien de points y a-t-il dans la figure ⟦3⟧?
+1357|Une relation affine passe par ⟦1⟧ avec une première différence de ⟦2⟧ (pas de 1). Entre ⟦3⟧ en ⟦4⟧.
+1358|Deuxième différence 54 = 2a(3)² = 18a.
+1359|Une fonction du second degré vérifie ⟦1⟧, sa première différence est ⟦2⟧ de ⟦3⟧ à ⟦4⟧, et sa deuxième différence est ⟦5⟧. Entre ⟦6⟧.
+1360|Premières différences −5, −1, 3, 7 : 3, −2, −3, 0, 7.
+1361|Trouve la fonction du second degré ⟦1⟧ qui passe par ⟦2⟧ : ⟦3⟧.
+1362|Deuxième différence 4 ⇒ a = 2; c = 5; 2 + b + 5 = 4 ⇒ b = −3.
+1363|Trouve la fonction du second degré qui passe par ⟦1⟧ : ⟦2⟧.
+1364|Deuxième différence −2 ⇒ a = −1; c = −1; −1 + b − 1 = −4 ⇒ b = −2.
+1365|Pour ⟦1⟧ (pas de 1), la première différence de ⟦2⟧ à ⟦3⟧ est ⟦4⟧. Si les différences à partir de ⟦5⟧ sont ⟦6⟧, entre ⟦7⟧.
+1366|2a = 4 ⇒ a = 2; la première différence en x = 0 est a + b = 7.
+1367|Les hauteurs d'une balle à ⟦1⟧ s sont ⟦2⟧ m. Entre la hauteur maximale (m).
+1368|a = −5, h = −5t² + 25t + 3; sommet t = 2.5 : −31.25 + 62.5 + 3.
+1369|Pour la même balle (⟦1⟧), entre le temps auquel la hauteur est maximale (s).
+1370|Symétrie : h(2) = h(3), donc le sommet est en t = 2.5.
+1371|La table montre le nombre de poignées de main H lorsque n personnes se serrent toutes la main une fois : n = 2, 3, 4, 5 donnent H = 1, 3, 6, 10. De quel type de relation s'agit-il?
+1372|Premières 2, 3, 4; deuxièmes 1, 1 : second degré avec a = ½.
+1373|Poignées de main : ⟦1⟧. Entre le nombre de poignées de main entre ⟦2⟧ personnes.
+1374|Choisis tous les énoncés VRAIS.
+1375|une relation affine a des deuxièmes différences de 0
+1376|une relation du second degré peut avoir une première différence constante
+1377|si les deuxièmes différences sont −6 (pas de 1), la parabole est ouverte vers le bas
+1378|la deuxième différence ne dépend ni de b ni de c
+1379|Les fonctions du second degré ont des premières différences variables.
+1380|Quel graphique correspond à une relation dont les premières différences sont 9, 7, 5, 3 (pas de 1)?
+1381|une parabole ouverte vers le bas
+1382|une droite descendante
+1383|une parabole ouverte vers le haut
+1384|une droite ascendante
+1385|Deuxièmes différences −2 : a = −1.
+1386|Un motif de carrelage vérifie ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Entre ⟦5⟧.
+1387|Pour ⟦1⟧, quel numéro de figure a ⟦2⟧ tuiles?
+1388|Pour les données de la figure, un modèle du second degré est-il exact ou approximatif?
+1389|approximatif : les deuxièmes différences sont proches, mais pas égales
+1390|exact : les deuxièmes différences sont égales
+1391|affine : les premières différences sont égales
+1392|ni l'un ni l'autre : aucune régularité
+1393|Les valeurs 2, 6.1, 14, 25.9, 42 donnent les deuxièmes différences 3.8, 4.0, 4.2.
+1394|En ⟦1⟧, une relation vaut ⟦2⟧. Entre sa pente.
+1395|Première différence 4 par pas de 2.
+1396|Si une table de pas ⟦1⟧ a une deuxième différence de ⟦2⟧, alors ⟦3⟧.
+1397|La table de ⟦1⟧ avec un pas de ⟦2⟧ a une deuxième différence de ⟦3⟧. Entre ⟦4⟧.
+1398|Cubes peints : on trempe un cube n × n × n dans la peinture. Quelle quantité est du second degré en n?
+1399|les cubes ayant exactement une face peinte
+1400|les cubes ayant trois faces peintes
+1401|les cubes sans peinture
+1402|le nombre total de cubes
+1403|Une face : 6(n − 2)²; trois faces : toujours 8; aucune : (n − 2)³.
+1404|Données de profit : ⟦1⟧ (milliers d'unités) donnent ⟦2⟧ (milliers de dollars). Entre ⟦3⟧.
+1405|Premières 7, 3, −1; deuxièmes −4 : a = −2.
+1406|Pour les données de profit P = 5, 12, 15, 14 en x = 1, 2, 3, 4, où le profit est-il le plus grand, par symétrie?
+1407|P = −2x² + 13x − 6; sommet x = 13/4.

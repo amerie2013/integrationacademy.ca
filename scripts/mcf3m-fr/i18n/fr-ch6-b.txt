@@ -1,0 +1,491 @@
+470|Explique pourquoi ⟦1⟧ n'a aucune solution, à l'aide de la définition sur le cercle.
+471|⟦1⟧, donc ⟦2⟧
+472|Fais tourner un rayon ⟦1⟧ d'un angle ⟦2⟧; si l'extrémité est ⟦3⟧, alors ⟦4⟧. Le graphique de ⟦5⟧ est une onde de période ⟦6⟧, d'amplitude ⟦7⟧, d'axe ⟦8⟧ et d'image ⟦9⟧. Points clés : ⟦10⟧, ⟦11⟧, ⟦12⟧, ⟦13⟧, ⟦14⟧. Par symétrie, ⟦15⟧, donc ⟦16⟧ a habituellement deux solutions par cycle.
+473|Définir le sinus pour un angle quelconque.
+474|Tracer ⟦1⟧.
+475|Donner ses propriétés.
+476|Utiliser la symétrie; résoudre ⟦1⟧.
+477|dans le sens antihoraire à partir de l'axe des ⟦1⟧ positif
+478|Angle associé
+479|angle aigu avec l'axe des ⟦1⟧
+480|Un siège d'une roue part à la hauteur du moyeu. Sa hauteur au-dessus du moyeu après une rotation de ⟦1⟧ est ⟦2⟧. À quoi ressemble le graphique sur deux tours?
+481|1. Sinus d'un angle quelconque
+482|⟦1⟧. Positif au-dessus de l'axe des ⟦2⟧ (⟦3⟧), négatif au-dessous.⏎⟦E1⟧
+483|2. Le graphique
+484|Période ⟦1⟧; max. ⟦2⟧ à ⟦3⟧; min. ⟦4⟧ à ⟦5⟧; zéros tous les ⟦6⟧.⏎⟦E1⟧
+485|Deuxième solution : ⟦1⟧ (ou place l'angle associé là où le sinus a le bon signe).
+486|Soustrais ⟦1⟧ pour les grands angles.
+487|Entre ⟦1⟧.
+488|Sommet de l'onde.
+489|Un zéro.
+490|Fin d'un cycle.
+491|Entre ⟦1⟧ (deux décimales).
+492|Même valeur que sin 45°.
+493|Sous l'axe.
+494|Entre la période de ⟦1⟧ en degrés.
+495|Un tour.
+496|Entre l'amplitude de ⟦1⟧.
+497|Max. 1, min. −1.
+498|L'image de ⟦1⟧ est …
+499|Pour ⟦1⟧, ⟦2⟧ est négatif quand …
+500|Sous l'axe des x.
+501|⟦1⟧ peut être supérieur à ⟦2⟧.
+502|Des points symétriques ont la même hauteur.
+503|Pour un rayon ⟦1⟧ après rotation, d'extrémité ⟦2⟧, ⟦3⟧. Écris le numérateur (un seul symbole).
+504|Hauteur sur rayon.
+505|Combien de points maximums ⟦1⟧ a-t-elle pour ⟦2⟧?
+506|À 90° et 450°.
+507|Sur le graphique montré, où est le minimum?
+508|Fond du creux.
+509|Pour le graphique montré, entre l'abscisse à l'origine située entre 0° et 360° (pas aux extrémités).
+510|Zéro du milieu.
+511|On fait tourner un rayon de ⟦1⟧ de ⟦2⟧. Entre la coordonnée ⟦3⟧ de son extrémité.
+512|Quart de tour dans le sens horaire.
+513|En haut seulement.
+514|En bas seulement.
+515|À gauche de l'origine.
+516|Résous ⟦1⟧ : entre la plus grande solution dans ⟦2⟧.
+517|Résous ⟦1⟧ : entre la plus petite solution dans ⟦2⟧.
+518|180° + angle associé.
+519|360° − angle associé.
+520|Deux par cycle, trois cycles.
+521|Sachant que ⟦1⟧, entre ⟦2⟧.
+522|180 + 35 : négatif.
+523|Même valeur que sin 330°.
+524|Choisis tous les angles pour lesquels ⟦1⟧.
+525|⟦1⟧ est croissante sur ⟦2⟧.
+526|Elle monte du creux jusqu'au sommet suivant.
+527|Quel angle a le même sinus que ⟦1⟧?
+528|Les deux ont un angle associé de 50° sous l'axe.
+529|L'onde montrée est y = sin x. À quel point marqué a-t-on sin x ≈ −0.71?
+530|Sous l'axe, angle associé de 45°.
+531|À l'aide du graphique montré, entre sin 315° (deux décimales).
+532|Angle associé de 45°, négatif.
+533|Si ⟦1⟧ a pour solution ⟦2⟧ (aigu), l'autre solution dans ⟦3⟧–⟦4⟧ est ⟦5⟧. Le nombre est ____.
+534|Symétrie par rapport à 90°.
+535|Une roue de rayon ⟦1⟧ m tourne à partir de la hauteur du moyeu. À quelle distance au-dessous du moyeu un repère est-il après ⟦2⟧ (nombre positif)?
+536|Pour quel angle dans ⟦1⟧ ⟦2⟧ est-il maximal?
+537|En haut.
+538|L'onde ⟦1⟧ va de son max. au zéro suivant. Sur combien de degrés?
+539|De 90° à 180°.
+540|On fait tourner un rayon de ⟦1⟧ cm de ⟦2⟧. Entre la coordonnée ⟦3⟧ de son extrémité.
+541|Résous ⟦1⟧ : entre la somme des deux solutions dans ⟦2⟧.
+542|Résous ⟦1⟧ pour ⟦2⟧. Entre la plus grande solution.
+543|Un repère sur une roue de rayon ⟦1⟧ m part à la hauteur du moyeu et tourne de ⟦2⟧. À quelle distance au-dessus (+) ou au-dessous (−) du moyeu est-il?
+544|Entre ⟦1⟧ si le rayon ⟦2⟧ se termine en ⟦3⟧.
+545|Si ⟦1⟧ et ⟦2⟧, alors ⟦3⟧ …
+546|elle est périodique, de période 360°
+547|ses zéros sont espacés de 180°
+548|sa valeur maximale est 360
+549|La valeur max. est 1.
+550|⟦1⟧ pour tout ⟦2⟧.
+551|Deux périodes.
+552|Quel point marqué sur le graphique vérifie sin x = sin 20°?
+553|Résous ⟦1⟧; entre la solution située entre ⟦2⟧ et ⟦3⟧.
+554|Ajoute 360 à la solution aiguë.
+555|Une manivelle de ⟦1⟧ m tourne à partir de l'horizontale. Trouve la hauteur de son extrémité au-dessus de l'axe de rotation après ⟦2⟧.
+556|Pendant combien de degrés de chaque tour a-t-on ⟦1⟧?
+557|De 30° à 150°.
+558|Quel est le plus petit ⟦1⟧ positif tel que ⟦2⟧?
+559|Un siège d'une roue de rayon ⟦1⟧ m est à une hauteur de ⟦2⟧ m par rapport au moyeu, plus bas et à droite de celui-ci. Trouve l'angle de rotation à partir de la position à droite, à la hauteur du moyeu.
+560|sin x = −0.5, quatrième quadrant.
+561|Le graphique montre y = sin x avec deux points marqués à la hauteur 0.8. Entre la distance qui les sépare (deux décimales).
+562|Si ⟦1⟧, alors ⟦2⟧ toujours.
+563|⟦1⟧ avec ⟦2⟧. Entre ⟦3⟧ (deux décimales).
+564|Combien de fois ⟦1⟧ coupe-t-elle la droite ⟦2⟧ pour ⟦3⟧?
+565|Cinq cycles, deux fois chacun.
+566|6.3 Les transformations verticales de la fonction sinus
+567|Les transformations verticales de la fonction sinus
+568|L'onde ⟦1⟧ oscille toujours entre ⟦2⟧ et ⟦3⟧ autour de ⟦4⟧. Les vraies ondes sont plus hautes, plus basses ou centrées plus haut. Multiplier par ⟦5⟧ étire l'onde verticalement (et la retourne si ⟦6⟧); ajouter ⟦7⟧ la déplace vers le haut ou vers le bas. Dans ⟦8⟧, l'amplitude est ⟦9⟧ et l'axe est ⟦10⟧ — tu peux donc lire la taille et le centre d'une onde directement dans son équation.
+569|décrire l'effet de a sur y = a sin x (étirement, compression, réflexion);
+570|décrire l'effet de c sur y = sin x + c;
+571|transformer les points clés avec (x, y) → (x, ay + c) et esquisser y = a sin x + c;
+572|donner l'amplitude, l'axe, le maximum, le minimum et l'image à partir de l'équation;
+573|écrire y = a sin x + c à partir d'un graphique ou d'une description.
+574|C2.5 (déterminer, par l'exploration, les effets de a et de c dans y = a sin x + c et les décrire comme des étirements, des réflexions et des translations), C2.6 (esquisser les graphiques de y = a sin x + c en appliquant des transformations à y = sin x)
+575|Énumère les cinq points clés de ⟦1⟧ sur ⟦2⟧–⟦3⟧.
+576|Quel est l'effet de ⟦1⟧ sur le graphique de ⟦2⟧?
+577|Le déplace de ⟦1⟧ vers le haut.
+578|Quel est l'effet de ⟦1⟧?
+579|Réflexion par rapport à l'axe des ⟦1⟧.
+580|multiplier chaque valeur de y par |a| > 1
+581|multiplier par 0 < |a| < 1
+582|a < 0 retourne l'onde par rapport à son axe
+583|ajouter c déplace l'onde vers le haut (c > 0) ou vers le bas
+584|Amplitude / axe
+585|y = −2 sin x + 1 : 2 et y = 1
+586|📌 L'effet de a et de c
+587|gris : y = sin x · violet : y = 3 sin x · vert : y = sin x + 2
+588|Max.
+589|Min.
+590|Les points clés se transforment selon ⟦1⟧ : multiplie d'abord la valeur de ⟦2⟧ par ⟦3⟧, puis ajoute ⟦4⟧. Les valeurs de ⟦5⟧ — et donc la période ⟦6⟧ — ne changent pas.
+591|Étire avant de déplacer : valeur de y × a, PUIS + c.
+592|L'amplitude est |a|, jamais négative.
+593|Si a < 0, l'onde commence par DESCENDRE à partir de l'axe, donc le maximum passe à 270°.
+594|c déplace l'axe, sans changer l'amplitude.
+595|La période reste 360° : a et c changent seulement les valeurs de y.
+596|Un étirement vertical
+597|Esquisse ⟦1⟧ pour ⟦2⟧ à l'aide des points clés, et donne son amplitude et son image.
+598|<b>Transformation.</b> ⟦1⟧.
+599|<b>Points clés.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+600|<b>Propriétés.</b> Amplitude ⟦1⟧; axe ⟦2⟧; image ⟦3⟧.
+601|<b>Vérification.</b> À ⟦1⟧ : ⟦2⟧, trois fois ⟦3⟧ ✓
+602|amplitude 3, image −3 ≤ y ≤ 3
+603|Une translation verticale
+604|Esquisse ⟦1⟧ et donne l'axe, le maximum, le minimum et l'image.
+605|<b>Propriétés.</b> Axe ⟦1⟧; max. ⟦2⟧; min. ⟦3⟧; l'amplitude est toujours ⟦4⟧.
+606|<b>Image.</b> ⟦1⟧ — toute l'onde est sous l'axe des ⟦2⟧.
+607|axe y = −2, max. −1, min. −3, image −3 ≤ y ≤ −1
+608|Réflexion, étirement et translation
+609|Esquisse ⟦1⟧. Donne les points clés, les points max. et min. et l'image.
+610|<b>Points clés.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧; ⟦4⟧; ⟦5⟧ : ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧.
+611|<b>Max. et min.</b> Maximum ⟦1⟧, minimum ⟦2⟧ — la réflexion les a échangés.
+612|<b>Image.</b> Amplitude ⟦1⟧, axe ⟦2⟧ : ⟦3⟧.
+613|max. (270, 3), min. (90, −1), image −1 ≤ y ≤ 3
+614|Une onde sinusoïdale sur ⟦1⟧ a un maximum de ⟦2⟧ à ⟦3⟧, un minimum de ⟦4⟧ à ⟦5⟧ et passe par ⟦6⟧. Écris son équation sous la forme ⟦7⟧.
+615|<b>Amplitude.</b> ⟦1⟧.
+616|<b>Signe de a.</b> Le max. est à ⟦1⟧, comme pour ⟦2⟧, donc il n'y a pas de réflexion : ⟦3⟧.
+617|<b>Équation et vérification.</b> ⟦1⟧ : à ⟦2⟧, ⟦3⟧ ✓; à ⟦4⟧, ⟦5⟧ ✓
+618|Une roue qui tourne
+619|Une roue à eau a un rayon de ⟦1⟧ m et son moyeu est à ⟦2⟧ m au-dessus du fond du canal. La hauteur d'une pale est ⟦3⟧, où ⟦4⟧ est l'angle de rotation à partir de la hauteur du moyeu. Trouve la hauteur après ⟦5⟧, et les angles dans ⟦6⟧ où la pale est à ⟦7⟧ m de hauteur.
+620|<b>Hauteur à ⟦1⟧.</b> ⟦2⟧ m.
+621|<b>Poser l'équation.</b> ⟦1⟧.
+622|h(210°) = 3.5 m; x = 30° ou 150°
+623|Donne l'amplitude de ⟦1⟧.
+624|Trouve la valeur maximale de ⟦1⟧.
+625|Le point ⟦1⟧ de ⟦2⟧ devient ⟦3⟧ sur ⟦4⟧. Trouve ⟦5⟧.
+626|Quelle équation a pour image ⟦1⟧?
+627|Axe 3, amplitude 2.
+628|Une onde réfléchie à partir d'un graphique
+629|Une onde sinusoïdale a un maximum de ⟦1⟧, un minimum de ⟦2⟧, et son minimum est à ⟦3⟧. Écris ⟦4⟧.
+630|<b>Réflexion.</b> ⟦1⟧ a son MAX. à ⟦2⟧; cette onde y a son MIN., donc ⟦3⟧.
+631|Combien de temps au-dessus d'un niveau?
+632|La hauteur d'une personne sur une roue est ⟦1⟧ (en mètres), où ⟦2⟧ est l'angle de rotation. Pour quels angles dans ⟦3⟧ la personne est-elle à plus de ⟦4⟧ m, et à quelle fraction de tour cela correspond-il?
+633|<b>Au-dessus.</b> Entre ces angles, l'onde est plus haute : ⟦1⟧.
+634|<b>Fraction.</b> ⟦1⟧ de tour.
+635|30° < x < 150°; un tiers de chaque tour
+636|Trouve ⟦1⟧ quand ⟦2⟧ pour ⟦3⟧.
+637|⟦1⟧ a un max. de ⟦2⟧, un min. de ⟦3⟧ et ⟦4⟧. Trouve ⟦5⟧.
+638|Pour cette même onde, trouve ⟦1⟧.
+639|Trouve max − min pour ⟦1⟧.
+640|Le double de l'amplitude.
+641|⟦1⟧ ou ⟦2⟧; seul ⟦3⟧ est dans l'intervalle.
+642|Quel est l'effet de a dans y = a sin x + c?
+643|Il étire l'onde verticalement d'un facteur |a| et la réfléchit si a < 0. Amplitude = |a|.
+644|Quel est l'effet de c?
+645|Il déplace l'onde vers le haut ou vers le bas; l'axe devient y = c.
+646|Comment transformer les points clés?
+647|(x, y) → (x, ay + c) : multiplie, puis ajoute.
+648|Comment trouver a et c à partir d'un graphique?
+649|c = (max + min)/2, |a| = (max − min)/2; a < 0 si l'onde commence par descendre à partir de x = 0.
+650|La période change-t-elle?
+651|Non — a et c changent seulement les valeurs de y; la période reste 360°.
+652|Amplitude |a|, axe y = c.
+653|Max. c + |a|, min. c − |a|.
+654|a < 0 donne une réflexion : max. à 270°, min. à 90°.
+655|Points clés : (x, y) → (x, ay + c).
+656|la leçon 6.4 déplace l'onde sinusoïdale vers la gauche et vers la droite : y = sin(x − d).
+657|Esquisse ⟦1⟧ et donne l'amplitude et l'image.
+658|Amplitude ⟦1⟧; image ⟦2⟧.
+659|amplitude ⟦1⟧; ⟦2⟧
+660|Esquisse ⟦1⟧. Où sont le max. et le min.?
+661|max. ⟦1⟧, min. ⟦2⟧
+662|Translation vers le haut
+663|Esquisse ⟦1⟧. Donne l'axe, le max., le min. et l'image.
+664|Axe ⟦1⟧; max. ⟦2⟧; min. ⟦3⟧; image ⟦4⟧.
+665|axe ⟦1⟧, image ⟦2⟧
+666|Étirement et translation
+667|Esquisse ⟦1⟧ à l'aide des points clés.
+668|Amplitude ⟦1⟧, axe ⟦2⟧, image ⟦3⟧.
+669|image ⟦1⟧
+670|Les trois à la fois
+671|Esquisse ⟦1⟧ et donne les points max. et min.
+672|Max. ⟦1⟧, min. ⟦2⟧, image ⟦3⟧.
+673|Une onde a un max. de ⟦1⟧ à ⟦2⟧ et un min. de ⟦3⟧ à ⟦4⟧. Trouve ⟦5⟧.
+674|Max. à ⟦1⟧ comme ⟦2⟧ : ⟦3⟧.
+675|⟦1⟧. Vérification : ⟦2⟧ \checkmark
+676|Équation avec réflexion
+677|Min. à ⟦1⟧ : réflexion, ⟦2⟧.
+678|Résoudre une équation
+679|Une roue
+680|La hauteur d'un siège est ⟦1⟧ (m), où ⟦2⟧ est l'angle à partir de la hauteur du moyeu. Trouve ⟦3⟧ à ⟦4⟧ et les angles où ⟦5⟧.
+681|Donne l'amplitude et l'axe de ⟦1⟧.
+682|Trouve le max. et le min. de ⟦1⟧.
+683|Esquisse ⟦1⟧; donne les points clés.
+684|Esquisse ⟦1⟧; donne les points max. et min.
+685|Écris ⟦1⟧ : max. ⟦2⟧ à ⟦3⟧, min. ⟦4⟧.
+686|Écris ⟦1⟧ : max. ⟦2⟧ à ⟦3⟧, min. ⟦4⟧ à ⟦5⟧.
+687|Un flotteur sur une vague est à une hauteur de ⟦1⟧ m au-dessus du fond marin. Trouve son image et les angles où il est à exactement ⟦2⟧ m de hauteur.
+688|Trouve ⟦1⟧ et ⟦2⟧ si ⟦3⟧ passe par ⟦4⟧ et ⟦5⟧.
+689|Pour quelles valeurs de ⟦1⟧ le graphique de ⟦2⟧ est-il entièrement au-dessus de l'axe des ⟦3⟧?
+690|Pour ⟦1⟧, pendant quelle fraction d'un tour complet a-t-on ⟦2⟧?
+691|Dans ⟦1⟧, ⟦2⟧ étire l'onde verticalement (amplitude ⟦3⟧) et la réfléchit par rapport à son axe si ⟦4⟧; ⟦5⟧ la déplace vers le haut ou vers le bas (axe ⟦6⟧). Les points clés se transforment selon ⟦7⟧. Le maximum est ⟦8⟧ et le minimum, ⟦9⟧; la période reste ⟦10⟧.
+692|Décrire l'effet de ⟦1⟧ et de ⟦2⟧.
+693|Transformer les points clés.
+694|Trouver le max., le min. et l'image.
+695|Écrire l'équation à partir d'un graphique.
+696|Transformation des points
+697|Deux roues tournent à la même vitesse. L'une a un rayon de ⟦1⟧ m et son moyeu est à ⟦2⟧ m; l'autre a un rayon de ⟦3⟧ m et son moyeu est à ⟦4⟧ m. En quoi leurs graphiques de la hauteur diffèrent-ils?
+698|1. L'effet de a
+699|⟦1⟧ étire, ⟦2⟧ comprime, ⟦3⟧ réfléchit.⏎⟦E1⟧
+700|2. L'effet de c
+701|⟦1⟧ déplace l'axe à ⟦2⟧; la forme ne change pas.⏎⟦E1⟧
+702|Multiplie d'abord, puis ajoute.
+703|L'amplitude n'est jamais négative.
+704|⟦1⟧ : max. à ⟦2⟧.
+705|L'axe de ⟦1⟧ est ⟦2⟧. Entre ⟦3⟧.
+706|Entre ⟦1⟧ à ⟦2⟧ pour ⟦3⟧.
+707|Quel est l'effet du signe négatif dans ⟦1⟧?
+708|réfléchit l'onde par rapport à l'axe des x
+709|la déplace de 1 vers le bas
+710|la déplace vers la gauche
+711|réduit la période de moitié
+712|⟦1⟧ est ⟦2⟧ …
+713|déplacée de 5 vers le haut
+714|déplacée de 5 vers la droite
+715|étirée d'un facteur 5
+716|déplacée de 5 vers le bas
+717|⟦1⟧ a une période de ⟦2⟧ pour tout ⟦3⟧ et tout ⟦4⟧.
+718|a et c changent seulement les valeurs de y.
+719|L'amplitude de ⟦1⟧ est ⟦2⟧.
+720|C'est 8.
+721|Les points clés se transforment selon ⟦1⟧. La lettre manquante est ____.
+722|Multiplie par a.
+723|Le graphique montré est y = a sin x. Quelle est la valeur de a?
+724|Sommet de 2 à 90°.
+725|Le graphique montré est y = sin x + c. Entre c.
+726|Axe y = −1.
+727|Laquelle a pour image ⟦1⟧?
+728|Axe 2, amplitude 4.
+729|Le point ⟦1⟧ devient ⟦2⟧ sur ⟦3⟧. Entre ⟦4⟧.
+730|Entre max − min pour ⟦1⟧.
+731|Une onde sinusoïdale a un max. de ⟦1⟧ à ⟦2⟧ et un min. de ⟦3⟧. Son équation est …
+732|Axe 4, amplitude 5, sans réflexion.
+733|Une onde sinusoïdale a un min. de ⟦1⟧ à ⟦2⟧ et un max. de ⟦3⟧. Son équation est …
+734|Axe −3, avec réflexion.
+735|⟦1⟧ a un max. de ⟦2⟧, un min. de ⟦3⟧, ⟦4⟧. Entre ⟦5⟧.
+736|⟦1⟧ a un max. de ⟦2⟧, un min. de ⟦3⟧. Entre ⟦4⟧.
+737|Entre ⟦1⟧ à ⟦2⟧ pour ⟦3⟧ (deux décimales).
+738|Choisis toutes les équations dont le graphique est entièrement au-dessus de l'axe des ⟦1⟧.
+739|Il faut c > |a|.
+740|⟦1⟧ et ⟦2⟧ ont la même image.
+741|Les deux : 3 ≤ y ≤ 7.
+742|Le graphique montré a pour équation …
+743|Min. à 90°, axe 1, amplitude 2.
+744|Pour le graphique montré (y = 1.5 sin x + 2.5), entre le minimum.
+745|La hauteur d'une pale est ⟦1⟧ m. Entre la hauteur à ⟦2⟧.
+746|Pour ⟦1⟧, quelle est la hauteur minimale?
+747|Quelle transformation change ⟦1⟧ en ⟦2⟧?
+748|compression verticale d'un facteur 0.25, puis translation de 4 vers le bas
+749|translation de 4 vers le bas, puis compression d'un facteur 4
+750|étirement d'un facteur 4, puis translation de 4 vers le haut
+751|translation de 4 vers la droite
+752|Pour ⟦1⟧, la valeur maximale est ⟦2⟧. La lettre manquante est ____.
+753|Amplitude.
+754|Pour cette même onde, entre ⟦1⟧.
+755|Additionne les équations.
+756|sin x = 1 à 90°, 450°.
+757|Résous ⟦1⟧ : entre la plus petite solution (deux décimales).
+758|Résous ⟦1⟧ : entre la plus grande solution dans ⟦2⟧ (deux décimales).
+759|Le graphique montré est y = a sin x + c. Quelle est l'équation?
+760|Max. 5 à 270°, min. −1 à 90°.
+761|Pour le graphique montré (max. 5, min. −1), entre la valeur de y à x = 30°.
+762|Pour ⟦1⟧ (⟦2⟧), l'image est ⟦3⟧. Entre ⟦4⟧.
+763|a = 5, c = −2; a + c est le max.
+764|La hauteur d'une bouée est ⟦1⟧ m. Pendant quelle fraction de chaque cycle est-elle au-dessus de ⟦2⟧ m? Entre la réponse sous forme décimale.
+765|sin x > 0.5 : 120° sur 360°.
+766|Pour quelle valeur de ⟦1⟧ le graphique de ⟦2⟧ touche-t-il tout juste l'axe des ⟦3⟧ par le haut?
+767|Min. c − 3 = 0.
+768|Pour quelle valeur de ⟦1⟧ le minimum de ⟦2⟧ est-il ⟦3⟧?
+769|Choisis tous les énoncés VRAIS pour ⟦1⟧.
+770|amplitude 4
+771|max. à 270°
+772|image −3 ≤ y ≤ 5
+773|ordonnée à l'origine −3
+774|Les graphiques de ⟦1⟧ et de ⟦2⟧ se coupent à chaque multiple de ⟦3⟧.
+775|Là où sin x = 0, les deux valent 1.
+776|Combien de points d'intersection ⟦1⟧ et ⟦2⟧ ont-elles pour ⟦3⟧?
+777|Un siège de roue est à ⟦1⟧ m. Trouve l'angle dans ⟦2⟧ où ⟦3⟧ (deux décimales).
+778|⟦1⟧ a son maximum à ⟦2⟧. Qu'est-ce qui doit être vrai?
+779|Réflexion.
+780|L'onde ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+781|Pour l'onde qui passe par ⟦1⟧ et ⟦2⟧, entre ⟦3⟧.
+782|Quel graphique est montré?
+783|Max. −0.5 à 90°.
+784|Trouve la longueur totale des valeurs de ⟦1⟧ dans ⟦2⟧ où ⟦3⟧.
+785|sin x > 0.5 sur (30°, 150°).
+786|L'équation ⟦1⟧ a exactement une solution dans ⟦2⟧. Entre le ⟦3⟧ positif qui donne ce résultat.
+787|sin x = −1 seulement à 270°.
+788|L'onde montrée est une transformation verticale de y = sin x. Quel énoncé est correct?
+789|elle est étirée d'un facteur 3 et déplacée de 1 vers le haut
+790|elle est déplacée de 1 vers la droite
+791|elle est réfléchie
+792|sa période est 120°
+793|Max. 4, min. −2.
+794|6.4 Les translations horizontales de la fonction sinus
+795|Les translations horizontales de la fonction sinus
+796|Deux personnes sur la même grande roue suivent la même onde — l'une est simplement un peu en retard sur l'autre. Faire glisser une onde vers la gauche ou la droite est une <b>translation horizontale</b>, aussi appelée <b>déphasage</b>. Dans ⟦1⟧, l'onde se déplace de ⟦2⟧ unités vers la droite (vers la gauche si ⟦3⟧). Avec les changements verticaux de la leçon 6.3, ⟦4⟧ peut représenter n'importe quelle onde sinusoïdale de période ⟦5⟧.
+797|décrire l'effet de d dans y = sin(x − d) comme une translation horizontale (déphasage);
+798|transformer les points clés avec (x, y) → (x + d, ay + c);
+799|esquisser y = a sin(x − d) + c et donner ses propriétés;
+800|écrire une équation à partir d'un graphique en utilisant la position d'un maximum;
+801|utiliser un déphasage pour modéliser une roue qui part du bas.
+802|C2.5 (déterminer l'effet de d dans y = sin(x − d) et le décrire comme une translation horizontale), C2.6 (esquisser les graphiques de y = a sin(x − d) + c en appliquant des transformations), C3.2 (reconnaître des fonctions sinusoïdales tirées d'applications réelles)
+803|Le déplace de ⟦1⟧ vers la droite.
+804|Donne l'amplitude et l'axe de ⟦1⟧.
+805|Où est le maximum de ⟦1⟧ sur ⟦2⟧–⟦3⟧?
+806|faire glisser le graphique vers la gauche ou la droite
+807|Déphasage
+808|la translation horizontale d d'une sinusoïde
+809|60° vers la droite
+810|d > 0 : droite; d < 0 : gauche
+811|sin(x + 45°) : 45° vers la gauche
+812|Forme générale
+813|amplitude |a|, déphasage d, axe y = c
+814|📌 Faire glisser l'onde
+815|⏎  ⟦E1⟧⏎  <p>Dans ⟦1⟧, la valeur de ⟦2⟧ que ⟦3⟧ avait à ⟦4⟧ apparaît maintenant à ⟦5⟧ : il faut ⟦6⟧. Tout se produit ⟦7⟧ plus tard, donc le graphique se déplace vers la droite.</p>⏎  ⟦E2⟧⏎  ⟦E3⟧
+816|gris : y = sin x · violet : y = sin(x − 60°), 60° vers la droite · vert : y = sin(x + 45°), 45° vers la gauche
+817|Translation
+818|Points clés
+819|45° vers la gauche
+820|d vers la droite
+821|Le signe à l'intérieur est l'opposé de la direction : ⟦1⟧ se déplace vers la DROITE de ⟦2⟧, ⟦3⟧ se déplace vers la GAUCHE. L'amplitude, l'axe et la période ne changent pas avec ⟦4⟧.
+822|y = sin(x − 30°) se déplace de 30° vers la DROITE, et non vers la gauche.
+823|y = sin(x + 30°) a d = −30°.
+824|Ajoute d aux valeurs de x; multiplie et ajoute pour les valeurs de y.
+825|Le déphasage déplace le maximum de 90° à 90° + d.
+826|Une translation de 360° donne le même graphique, donc plusieurs valeurs de d sont possibles; utilise celle qui est demandée.
+827|Translation vers la droite
+828|Esquisse ⟦1⟧ pour ⟦2⟧. Donne les points maximum et minimum et les zéros.
+829|<b>Max. et min.</b> Max. ⟦1⟧, min. ⟦2⟧.
+830|<b>Zéros.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧. Vérification : ⟦4⟧ ✓
+831|max. (150, 1), min. (330, −1), zéros 60°, 240°, 420°
+832|Translation vers la gauche
+833|Esquisse ⟦1⟧ et trouve ⟦2⟧ à ⟦3⟧.
+834|<b>Réécrire.</b> ⟦1⟧, donc ⟦2⟧ : ⟦3⟧ vers la gauche.
+835|<b>À ⟦1⟧.</b> ⟦2⟧.
+836|<b>Vérification.</b> Le max. est passé de ⟦1⟧ à ⟦2⟧, ⟦3⟧ plus tôt ✓
+837|max. (45, 1), min. (225, −1); y(0) ≈ 0.71
+838|Les trois transformations
+839|Esquisse ⟦1⟧ et donne l'amplitude, le déphasage, l'axe, les points maximum et minimum et l'image.
+840|<b>Lire l'équation.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧ : amplitude ⟦4⟧, ⟦5⟧ vers la droite, axe ⟦6⟧.
+841|<b>Transformation.</b> ⟦1⟧ : ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧.
+842|<b>Max. et min.</b> ⟦1⟧ et ⟦2⟧.
+843|<b>Image.</b> ⟦1⟧. Vérification : ⟦2⟧ ✓
+844|amplitude 2, 30° vers la droite, axe y = 1, max. (120, 3), min. (300, −1), image −1 ≤ y ≤ 3
+845|Une onde sinusoïdale a un maximum à ⟦1⟧ et le minimum suivant à ⟦2⟧. Écris-la sous la forme ⟦3⟧ avec ⟦4⟧.
+846|<b>Axe et amplitude.</b> ⟦1⟧, ⟦2⟧.
+847|<b>Déphasage.</b> ⟦1⟧ a son sommet à ⟦2⟧; cette onde a son sommet à ⟦3⟧ : ⟦4⟧.
+848|<b>Vérifier le minimum.</b> ⟦1⟧ ✓
+849|Une roue qui part du bas
+850|Une grande roue a un rayon de ⟦1⟧ m et son moyeu est à une hauteur de ⟦2⟧ m. Une personne monte à bord en bas. Explique pourquoi ⟦3⟧ modélise la hauteur après une rotation de ⟦4⟧ degrés, et trouve la hauteur après ⟦5⟧.
+851|<b>Taille et centre.</b> Amplitude ⟦1⟧ (rayon), axe ⟦2⟧ (moyeu).
+852|<b>Départ.</b> À ⟦1⟧ : ⟦2⟧ m — en bas ✓
+853|<b>En haut.</b> Le max. est à ⟦1⟧ : un demi-tour plus tard, ⟦2⟧ m ✓
+854|<b>Après ⟦1⟧.</b> ⟦2⟧ m.
+855|h(0) = 2 m (en bas), h(180) = 18 m (en haut), h(150) ≈ 16.93 m
+856|moyeu 10 m
+857|Trouve la coordonnée ⟦1⟧ du maximum de ⟦2⟧ dans ⟦3⟧.
+858|Trouve le premier zéro positif de ⟦1⟧.
+859|Zéros à −30°, 150°, 330°.
+860|Écris ⟦1⟧ sous la forme ⟦2⟧. Trouve ⟦3⟧.
+861|⟦1⟧ : ⟦2⟧ vers la gauche.
+862|val. max.
+863|Quelle équation est ⟦1⟧ déplacée de ⟦2⟧ vers la droite?
+864|Signe opposé à l'intérieur.
+865|⟦1⟧ se déplace vers la droite.
+866|Un demi-tour équivaut à une réflexion
+867|À l'aide des points clés, montre que ⟦1⟧ a le même graphique que ⟦2⟧.
+868|<b>Translation de 180° vers la droite.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧; une période vers la gauche donne ⟦5⟧.
+869|<b>Réflexion.</b> ⟦1⟧ : ⟦2⟧.
+870|<b>Comparer.</b> Les deux ont un max. de ⟦1⟧ à ⟦2⟧, un min. de ⟦3⟧ à ⟦4⟧ et des zéros à ⟦5⟧ : c'est le même graphique.
+871|En haut de la roue
+872|Pour la personne ⟦1⟧, trouve les angles ⟦2⟧ où elle est à au moins ⟦3⟧ m de hauteur.
+873|<b>Trouver l'angle à l'intérieur.</b> ⟦1⟧ ou ⟦2⟧.
+874|<b>Revenir à x.</b> ⟦1⟧ ou ⟦2⟧; le haut (⟦3⟧) est entre les deux, donc ⟦4⟧.
+875|Trouve la coordonnée ⟦1⟧ du minimum de ⟦2⟧ dans ⟦3⟧.
+876|Trouve ⟦1⟧ à ⟦2⟧ pour ⟦3⟧ (deux décimales).
+877|Où est le maximum de ⟦2⟧ dans ⟦1⟧?
+878|Réflexion : max. là où le sinus vaut −1.
+879|Trouve le plus petit ⟦1⟧ positif tel que ⟦2⟧ a un maximum à ⟦3⟧.
+880|Trouve ⟦1⟧ à ⟦2⟧ pour ⟦3⟧.
+881|Quel est l'effet de d dans y = sin(x − d)?
+882|Il déplace l'onde de d unités vers la droite (vers la gauche si d < 0).
+883|Pourquoi x − 60° déplace-t-il le graphique vers la droite?
+884|Il faut x − 60 = 90 pour atteindre le sommet, donc le sommet est à x = 150° : 60° plus tard.
+885|Comment trouver d à partir d'un graphique?
+886|d = (x d'un maximum) − 90° quand a > 0.
+887|Comment modéliser une roue avec un départ en bas?
+888|h = r sin(x − 90°) + moyeu : le minimum est à x = 0.
+889|y = a sin(x − d) + c : amplitude |a|, déphasage d, axe y = c.
+890|x − d : droite; x + d : gauche.
+891|d ne change ni l'amplitude, ni l'axe, ni la période.
+892|la leçon 6.5 utilise des fonctions sinusoïdales pour modéliser des données réelles.
+893|Translation de 90° vers la droite
+894|Esquisse ⟦1⟧ pour ⟦2⟧ à l'aide des points clés.
+895|Valeur à ⟦1⟧ : ⟦2⟧, donc le graphique commence à un minimum.
+896|max. ⟦1⟧, min. ⟦2⟧ et ⟦3⟧
+897|Translation de 30° vers la gauche
+898|Esquisse ⟦1⟧ et donne les zéros dans ⟦2⟧.
+899|Zéros dans l'intervalle : ⟦1⟧, ⟦2⟧.
+900|zéros ⟦1⟧, ⟦2⟧
+901|Max. ⟦1⟧, min. ⟦2⟧; zéros ⟦3⟧.
+902|Translation vers la gauche et vers le bas
+903|Esquisse ⟦1⟧; donne l'image.
+904|Image ⟦1⟧.
+905|Réflexion et translation
+906|Équation à partir du max. et du min.
+907|Une onde a un max. ⟦1⟧ et le min. suivant ⟦2⟧. Écris ⟦3⟧, ⟦4⟧.
+908|⟦1⟧. Vérifier le min. : ⟦2⟧ \checkmark
+909|Une translation vers la gauche à partir d'un graphique
+910|Une onde a un max. ⟦1⟧ et un min. ⟦2⟧. Écris ⟦3⟧, ⟦4⟧.
+911|Trouve ⟦1⟧ à ⟦2⟧ et à ⟦3⟧ pour ⟦4⟧.
+912|Départ en haut
+913|Un siège d'une roue (rayon ⟦1⟧ m, moyeu à ⟦2⟧ m) part du haut. Montre que ⟦3⟧ convient, et trouve ⟦4⟧ après ⟦5⟧.
+914|⟦1⟧ : ⟦2⟧, en haut \checkmark
+915|⟦1⟧ : ⟦2⟧, en bas \checkmark
+916|Décris la translation dans ⟦1⟧.
+917|⟦1⟧ vers la droite
+918|⟦1⟧ vers la gauche
+919|Où est le max. de ⟦1⟧ dans ⟦2⟧?
+920|Donne les points clés de ⟦1⟧.
+921|Écris ⟦1⟧ (⟦2⟧) : max. ⟦3⟧, min. ⟦4⟧.
+922|Où est le minimum de ⟦1⟧ dans ⟦2⟧?
+923|Quelle valeur de ⟦1⟧ entre ⟦2⟧ et ⟦3⟧ rend ⟦4⟧ identique à ⟦5⟧?
+924|⟦1⟧ ou ⟦2⟧ : ⟦3⟧, ⟦4⟧
+925|Une roue a un rayon de ⟦1⟧ m, son moyeu est à ⟦2⟧ m et la personne monte à bord en bas. Écris ⟦3⟧ en fonction de l'angle de rotation ⟦4⟧, et trouve ⟦5⟧ à ⟦6⟧.
+926|Écris deux équations différentes ⟦1⟧ pour une onde de max. ⟦2⟧ et de min. ⟦3⟧.
+927|Pour ⟦1⟧, trouve tous les ⟦2⟧ dans ⟦3⟧ tels que ⟦4⟧.
+928|Explique pourquoi ⟦1⟧ et ⟦2⟧ ont le même graphique.
+929|une translation d'une période complète donne la même onde
+930|Dans ⟦1⟧, l'onde se déplace de ⟦2⟧ unités vers la droite (vers la gauche si ⟦3⟧); c'est le déphasage. En combinant avec la leçon 6.3 : ⟦4⟧ a pour amplitude ⟦5⟧, pour déphasage ⟦6⟧, pour axe ⟦7⟧ et pour période ⟦8⟧. Les points clés se transforment selon ⟦9⟧, et un maximum de ⟦10⟧ à ⟦11⟧ passe à ⟦12⟧.
+931|Décrire l'effet de ⟦1⟧.
+932|Écrire des équations à partir de graphiques.
+933|translation horizontale ⟦1⟧
+934|droite ⟦1⟧
+935|gauche ⟦1⟧
+936|Deux personnes sont assises à un quart de tour l'une de l'autre sur la même roue. Quel est le lien entre leurs graphiques de la hauteur?
+937|1. L'effet de d
+938|Le signe à l'intérieur est l'opposé de la direction : ⟦1⟧ est à ⟦2⟧ vers la droite.⏎⟦E1⟧
+939|2. Toutes les transformations
+940|⟦1⟧ : étire/réfléchis selon ⟦2⟧, déplace selon ⟦3⟧ et ⟦4⟧.
+941|Max. à ⟦1⟧ quand ⟦2⟧.
+942|Vérifie un point par substitution.
+943|⟦1⟧ est ⟦2⟧ déplacée de …
+944|35° vers la droite
+945|35° vers la gauche
+946|35 vers le haut
+947|35 vers le bas
+948|x − d : droite.
+949|80° vers la gauche
+950|80° vers la droite
+951|80 vers le haut
+952|80 vers le bas
+953|x + d : gauche.
+954|Écris ⟦1⟧ sous la forme ⟦2⟧. Entre ⟦3⟧.
+955|Entre la coordonnée ⟦1⟧ du maximum de ⟦2⟧ dans ⟦3⟧.
+956|Entre la coordonnée ⟦1⟧ du minimum de ⟦2⟧ dans ⟦3⟧.
+957|Entre le premier zéro positif de ⟦1⟧.
+958|d ne la change pas.
+959|Le déphasage change l'amplitude.
+960|Seule la position change.

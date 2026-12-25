@@ -4,6 +4,7 @@
 // choosing the law from the given parts, and a surveying (triangulation) lab.
 
 import { useState, type ReactNode } from "react";
+import { useLang, useT } from "@/lib/lang";
 import { C, MathText, Readout, Row, Segmented, Slider, WidgetCard } from "./kit";
 import { r2 } from "./Systems";
 
@@ -42,17 +43,18 @@ const tri = (A: number, B: number, c: number) => { const b = (c * sin(B)) / sin(
 /* ---------------------------------------------------------------- 7.1 sine law from the altitude */
 
 export function SineDerive({ init = [55, 65, 8] }: { init?: [number, number, number] }) {
+  const tr = useT();
   const [A, setA] = useState(init[0]), [B, setB] = useState(init[1]), [c, setc] = useState(init[2]);
   const Bv = Math.min(B, 178 - A - 1), t = tri(A, Bv, c), Cg = t.Cang, acute = Cg < 90;
   const h = t.b * sin(A), foot: P = [t.C[0], 0];
   return (
-    <WidgetCard title="Developing the sine law" subtitle="the altitude h can be written two ways: h = b sin A and h = a sin B">
+    <WidgetCard title={tr("Developing the sine law", "Établir la loi des sinus")} subtitle={tr("the altitude h can be written two ways: h = b sin A and h = a sin B", "on peut écrire la hauteur h de deux façons : h = b sin A et h = a sin B")}>
       <Row gap={10}>
         <Slider label="∠A" value={A} min={30} max={85} onChange={(v) => setA(Math.min(v, 175 - Bv))} color={C.amber} format={(v) => `${v}°`} />
         <Slider label="∠B" value={Bv} min={30} max={85} onChange={(v) => setB(Math.min(v, 175 - A))} color={C.amber} format={(v) => `${v}°`} />
-        <Slider label="side c" value={c} min={4} max={12} onChange={setc} color={C.blue} />
+        <Slider label={tr("side c", "côté c")} value={c} min={4} max={12} onChange={setc} color={C.blue} />
       </Row>
-      <Scene pts={[t.A, t.B, t.C, foot]} label="Acute triangle with altitude">
+      <Scene pts={[t.A, t.B, t.C, foot]} label={tr("Acute triangle with altitude", "Triangle acutangle avec sa hauteur")}>
         {(X) => (
           <>
             <polygon points={[t.A, t.B, t.C].map((p) => X(p).join(",")).join(" ")} fill={C.blueSoft} stroke={C.blue} strokeWidth={2.5} />
@@ -67,8 +69,8 @@ export function SineDerive({ init = [55, 65, 8] }: { init?: [number, number, num
         )}
       </Scene>
       <Readout tone={acute ? "green" : "amber"}>
-        <MathText block html={`In the left right triangle \\(\\sin A=\\frac hb\\), so \\(h=b\\sin A=${r2(h, 2)}\\). In the right one \\(\\sin B=\\frac ha\\), so \\(h=a\\sin B=${r2(t.a * sin(Bv), 2)}\\).`} />
-        <MathText block html={`Set them equal: \\(a\\sin B=b\\sin A\\Rightarrow\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\). Check: \\(\\frac{a}{\\sin A}=${r2(t.a / sin(A), 3)}\\), \\(\\frac{b}{\\sin B}=${r2(t.b / sin(Bv), 3)}\\), \\(\\frac{c}{\\sin C}=${r2(c / sin(Cg), 3)}\\). ${acute ? "" : "(∠C is not acute — in this course we work with acute triangles.)"}`} />
+        <MathText block html={tr(`In the left right triangle \\(\\sin A=\\frac hb\\), so \\(h=b\\sin A=${r2(h, 2)}\\). In the right one \\(\\sin B=\\frac ha\\), so \\(h=a\\sin B=${r2(t.a * sin(Bv), 2)}\\).`, `Dans le triangle rectangle de gauche, \\(\\sin A=\\frac hb\\), donc \\(h=b\\sin A=${r2(h, 2)}\\). Dans celui de droite, \\(\\sin B=\\frac ha\\), donc \\(h=a\\sin B=${r2(t.a * sin(Bv), 2)}\\).`)} />
+        <MathText block html={tr(`Set them equal: \\(a\\sin B=b\\sin A\\Rightarrow\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\). Check: \\(\\frac{a}{\\sin A}=${r2(t.a / sin(A), 3)}\\), \\(\\frac{b}{\\sin B}=${r2(t.b / sin(Bv), 3)}\\), \\(\\frac{c}{\\sin C}=${r2(c / sin(Cg), 3)}\\). ${acute ? "" : "(∠C is not acute — in this course we work with acute triangles.)"}`, `Égalise les deux : \\(a\\sin B=b\\sin A\\Rightarrow\\dfrac{a}{\\sin A}=\\dfrac{b}{\\sin B}\\). Vérification : \\(\\frac{a}{\\sin A}=${r2(t.a / sin(A), 3)}\\), \\(\\frac{b}{\\sin B}=${r2(t.b / sin(Bv), 3)}\\), \\(\\frac{c}{\\sin C}=${r2(c / sin(Cg), 3)}\\). ${acute ? "" : "(∠C n'est pas aigu — dans ce cours, on travaille avec des triangles acutangles.)"}`)} />
       </Readout>
     </WidgetCard>
   );
@@ -77,18 +79,19 @@ export function SineDerive({ init = [55, 65, 8] }: { init?: [number, number, num
 /* ---------------------------------------------------------------- 7.2 cosine law from the altitude */
 
 export function CosineDerive({ init = [8, 10, 60] }: { init?: [number, number, number] }) {
+  const tr = useT();
   const [b, setb] = useState(init[0]), [c, setc] = useState(init[1]), [A, setA] = useState(init[2]);
   const Cpt: P = [b * cos(A), b * sin(A)], x = b * cos(A), h = b * sin(A);
   const a2 = b * b + c * c - 2 * b * c * cos(A), a = Math.sqrt(a2);
   const Bang = deg(Math.acos((a * a + c * c - b * b) / (2 * a * c))), Cang = 180 - A - Bang, acute = Bang < 90 && Cang < 90;
   return (
-    <WidgetCard title="Developing the cosine law" subtitle="the altitude splits c into x and c − x; use the Pythagorean theorem twice">
+    <WidgetCard title={tr("Developing the cosine law", "Établir la loi des cosinus")} subtitle={tr("the altitude splits c into x and c − x; use the Pythagorean theorem twice", "la hauteur partage c en x et c − x; applique le théorème de Pythagore deux fois")}>
       <Row gap={10}>
-        <Slider label="side b" value={b} min={4} max={12} onChange={setb} color={C.blue} />
-        <Slider label="side c" value={c} min={4} max={12} onChange={setc} color={C.blue} />
+        <Slider label={tr("side b", "côté b")} value={b} min={4} max={12} onChange={setb} color={C.blue} />
+        <Slider label={tr("side c", "côté c")} value={c} min={4} max={12} onChange={setc} color={C.blue} />
         <Slider label="∠A" value={A} min={30} max={90} onChange={setA} color={C.amber} format={(v) => `${v}°`} />
       </Row>
-      <Scene pts={[[0, 0], [c, 0], Cpt]} label="Triangle with altitude for the cosine law">
+      <Scene pts={[[0, 0], [c, 0], Cpt]} label={tr("Triangle with altitude for the cosine law", "Triangle et sa hauteur pour la loi des cosinus")}>
         {(X) => (
           <>
             <polygon points={[[0, 0] as P, [c, 0] as P, Cpt].map((p) => X(p).join(",")).join(" ")} fill={C.blueSoft} stroke={C.blue} strokeWidth={2.5} />
@@ -105,12 +108,12 @@ export function CosineDerive({ init = [8, 10, 60] }: { init?: [number, number, n
         )}
       </Scene>
       <ol style={{ margin: "6px 0 6px 20px", lineHeight: 1.9 }}>
-        <li><MathText html={`Left triangle: \\(h^2=b^2-x^2\\) and \\(x=b\\cos A=${r2(x, 2)}\\).`} /></li>
-        <li><MathText html={`Right triangle: \\(a^2=h^2+(c-x)^2=b^2-x^2+c^2-2cx+x^2=b^2+c^2-2cx\\).`} /></li>
-        <li><MathText html={`Replace \\(x\\) by \\(b\\cos A\\): \\(a^2=b^2+c^2-2bc\\cos A=${b * b}+${c * c}-2(${b})(${c})\\cos${A}^\\circ\\approx${r2(a2, 2)}\\), so \\(a\\approx${r2(a, 2)}\\).`} /></li>
+        <li><MathText html={tr(`Left triangle: \\(h^2=b^2-x^2\\) and \\(x=b\\cos A=${r2(x, 2)}\\).`, `Triangle de gauche : \\(h^2=b^2-x^2\\) et \\(x=b\\cos A=${r2(x, 2)}\\).`)} /></li>
+        <li><MathText html={tr(`Right triangle: \\(a^2=h^2+(c-x)^2=b^2-x^2+c^2-2cx+x^2=b^2+c^2-2cx\\).`, `Triangle de droite : \\(a^2=h^2+(c-x)^2=b^2-x^2+c^2-2cx+x^2=b^2+c^2-2cx\\).`)} /></li>
+        <li><MathText html={tr(`Replace \\(x\\) by \\(b\\cos A\\): \\(a^2=b^2+c^2-2bc\\cos A=${b * b}+${c * c}-2(${b})(${c})\\cos${A}^\\circ\\approx${r2(a2, 2)}\\), so \\(a\\approx${r2(a, 2)}\\).`, `Remplace \\(x\\) par \\(b\\cos A\\) : \\(a^2=b^2+c^2-2bc\\cos A=${b * b}+${c * c}-2(${b})(${c})\\cos${A}^\\circ\\approx${r2(a2, 2)}\\), donc \\(a\\approx${r2(a, 2)}\\).`)} /></li>
       </ol>
       <Readout tone={A === 90 ? "amber" : acute ? "green" : "amber"}>
-        <MathText html={A === 90 ? `At \\(A=90^\\circ\\), \\(\\cos A=0\\) and the cosine law becomes the Pythagorean theorem: \\(a^2=b^2+c^2\\).` : `The term \\(-2bc\\cos A\\) corrects the Pythagorean theorem for a non-right angle. ${acute ? "" : "This triangle has an angle of 90° or more — choose b and c so all angles stay acute."}`} />
+        <MathText html={A === 90 ? tr(`At \\(A=90^\\circ\\), \\(\\cos A=0\\) and the cosine law becomes the Pythagorean theorem: \\(a^2=b^2+c^2\\).`, `Quand \\(A=90^\\circ\\), \\(\\cos A=0\\) et la loi des cosinus devient le théorème de Pythagore : \\(a^2=b^2+c^2\\).`) : tr(`The term \\(-2bc\\cos A\\) corrects the Pythagorean theorem for a non-right angle. ${acute ? "" : "This triangle has an angle of 90° or more — choose b and c so all angles stay acute."}`, `Le terme \\(-2bc\\cos A\\) corrige le théorème de Pythagore quand l'angle n'est pas droit. ${acute ? "" : "Ce triangle a un angle de 90° ou plus — choisis b et c pour que tous les angles restent aigus."}`)} />
       </Readout>
     </WidgetCard>
   );
@@ -119,14 +122,22 @@ export function CosineDerive({ init = [8, 10, 60] }: { init?: [number, number, n
 /* ---------------------------------------------------------------- 7.3 which law? */
 
 type Case = "right" | "aas" | "sas" | "sss" | "ssa";
-const CASES: Record<Case, { title: string; law: string; first: string; given: string[] }> = {
+const CASES_EN: Record<Case, { title: string; law: string; first: string; given: string[] }> = {
   right: { title: "right triangle", law: "SOH CAH TOA or the Pythagorean theorem", first: "Use a primary ratio; no special law needed.", given: ["right angle", "one side", "one more side or angle"] },
   aas: { title: "two angles and a side (AAS or ASA)", law: "the sine law", first: "Find the third angle (180° − the other two), then use a/sin A = b/sin B for each unknown side.", given: ["∠A", "∠B", "side a (or c)"] },
   sas: { title: "two sides and the angle between them (SAS)", law: "the cosine law", first: "Find the third side with a² = b² + c² − 2bc cos A, then finish with the sine law or the cosine law.", given: ["side b", "∠A (between)", "side c"] },
   sss: { title: "three sides (SSS)", law: "the cosine law", first: "Find an angle with cos A = (b² + c² − a²)/(2bc), starting with the largest angle (opposite the longest side).", given: ["side a", "side b", "side c"] },
   ssa: { title: "two sides and an angle opposite one of them (acute triangle)", law: "the sine law", first: "Use sin B = b sin A / a to find the angle opposite the other known side, then the third angle.", given: ["side a", "∠A (opposite a)", "side b"] },
 };
+const CASES_FR: typeof CASES_EN = {
+  right: { title: "triangle rectangle", law: "SOH CAH TOA ou le théorème de Pythagore", first: "Utilise un rapport trigonométrique de base; aucune loi spéciale n'est nécessaire.", given: ["angle droit", "un côté", "un autre côté ou angle"] },
+  aas: { title: "deux angles et un côté (AAC ou ACA)", law: "la loi des sinus", first: "Trouve le troisième angle (180° − les deux autres), puis utilise a/sin A = b/sin B pour chaque côté inconnu.", given: ["∠A", "∠B", "côté a (ou c)"] },
+  sas: { title: "deux côtés et l'angle compris (CAC)", law: "la loi des cosinus", first: "Trouve le troisième côté avec a² = b² + c² − 2bc cos A, puis termine avec la loi des sinus ou la loi des cosinus.", given: ["côté b", "∠A (compris)", "côté c"] },
+  sss: { title: "trois côtés (CCC)", law: "la loi des cosinus", first: "Trouve un angle avec cos A = (b² + c² − a²)/(2bc), en commençant par le plus grand angle (opposé au plus long côté).", given: ["côté a", "côté b", "côté c"] },
+  ssa: { title: "deux côtés et un angle opposé à l'un d'eux (triangle acutangle)", law: "la loi des sinus", first: "Utilise sin B = b sin A / a pour trouver l'angle opposé à l'autre côté connu, puis le troisième angle.", given: ["côté a", "∠A (opposé à a)", "côté b"] },
+};
 export function LawChooser({ init = "aas" as Case }: { init?: Case }) {
+  const tr = useT(), CASES = useLang() === "fr" ? CASES_FR : CASES_EN;
   const [k, setK] = useState<Case>(init);
   const cs = CASES[k];
   const t = tri(58, 64, 9);
@@ -136,10 +147,10 @@ export function LawChooser({ init = "aas" as Case }: { init?: Case }) {
   };
   const R: P = [0, 0], RB: P = [9, 0], RC: P = [9, 5.5];
   return (
-    <WidgetCard title="Which tool?" subtitle="look at what you are given, then pick the law">
-      <Segmented options={[{ value: "right", label: "right △" }, { value: "aas", label: "AAS / ASA" }, { value: "sas", label: "SAS" }, { value: "sss", label: "SSS" }, { value: "ssa", label: "SSA" }]} value={k} onChange={setK} />
+    <WidgetCard title={tr("Which tool?", "Quel outil?")} subtitle={tr("look at what you are given, then pick the law", "regarde ce qui est donné, puis choisis la loi")}>
+      <Segmented options={[{ value: "right", label: tr("right △", "△ rectangle") }, { value: "aas", label: tr("AAS / ASA", "AAC / ACA") }, { value: "sas", label: tr("SAS", "CAC") }, { value: "sss", label: tr("SSS", "CCC") }, { value: "ssa", label: tr("SSA", "CCA") }]} value={k} onChange={setK} />
       {k === "right" ? (
-        <Scene pts={[R, RB, RC]} label="Right triangle" h={220}>
+        <Scene pts={[R, RB, RC]} label={tr("Right triangle", "Triangle rectangle")} h={220}>
           {(X) => (
             <>
               <polygon points={[R, RB, RC].map((p) => X(p).join(",")).join(" ")} fill={C.blueSoft} stroke={C.blue} strokeWidth={2.5} />
@@ -148,7 +159,7 @@ export function LawChooser({ init = "aas" as Case }: { init?: Case }) {
           )}
         </Scene>
       ) : (
-        <Scene pts={[t.A, t.B, t.C]} label="Triangle with given parts highlighted" h={240}>
+        <Scene pts={[t.A, t.B, t.C]} label={tr("Triangle with given parts highlighted", "Triangle avec les parties données en évidence")} h={240}>
           {(X) => (
             <>
               <polygon points={[t.A, t.B, t.C].map((p) => X(p).join(",")).join(" ")} fill={C.blueSoft} stroke={C.blue} strokeWidth={2} />
@@ -160,8 +171,8 @@ export function LawChooser({ init = "aas" as Case }: { init?: Case }) {
         </Scene>
       )}
       <Readout tone="green">
-        <MathText block html={`<strong>Given:</strong> ${cs.title} (${cs.given.join(", ")}) — highlighted in red.`} />
-        <MathText block html={`<strong>Use:</strong> ${cs.law}. ${cs.first}`} />
+        <MathText block html={tr(`<strong>Given:</strong> ${cs.title} (${cs.given.join(", ")}) — highlighted in red.`, `<strong>Donné :</strong> ${cs.title} (${cs.given.join(", ")}) — en rouge.`)} />
+        <MathText block html={tr(`<strong>Use:</strong> ${cs.law}. ${cs.first}`, `<strong>Utilise :</strong> ${cs.law}. ${cs.first}`)} />
       </Readout>
     </WidgetCard>
   );

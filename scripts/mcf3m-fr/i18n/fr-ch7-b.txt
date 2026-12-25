@@ -1,0 +1,795 @@
+519|<b>Ce qui ne change pas.</b> Asymptote ⟦1⟧, image ⟦2⟧.
+520|ordonnée à l'origine 5; étirement vertical d'un facteur 5
+521|L'exponentielle l'emporte sur le second degré
+522|Compare ⟦1⟧ et ⟦2⟧ pour ⟦3⟧. Où sont-elles égales, et laquelle est la plus grande pour un grand ⟦4⟧?
+523|<b>Table.</b> ⟦1⟧ : ⟦2⟧; ⟦3⟧.
+524|<b>Égalité.</b> À ⟦1⟧ (⟦2⟧) et à ⟦3⟧ (⟦4⟧).
+525|<b>Entre les deux.</b> Pour ⟦1⟧, ⟦2⟧ est plus grande (p. ex. ⟦3⟧).
+526|<b>Au-delà de 4.</b> ⟦1⟧ l'emporte et l'écart explose : à ⟦2⟧, ⟦3⟧ contre ⟦4⟧.
+527|égales à x = 2 et 4; 2ˣ plus grande pour x > 4
+528|ord. orig.
+529|La table ⟦1⟧ (pas égaux en ⟦2⟧) est exponentielle. Trouve le rapport commun.
+530|décroissance
+531|Quelle fonction est décroissante?
+532|Base ⟦1⟧.
+533|Trouver a et b
+534|Une fonction exponentielle ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧ et ⟦5⟧, puis ⟦6⟧ à ⟦7⟧.
+535|<b>a.</b> À ⟦1⟧, ⟦2⟧.
+536|<b>Valeur.</b> ⟦1⟧.
+537|Un modèle à partir d'une table
+538|Une table a ⟦1⟧ et ⟦2⟧. Montre qu'elle est exponentielle, écris l'équation et prédis ⟦3⟧ à ⟦4⟧.
+539|<b>Rapports.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+540|<b>Prédire.</b> ⟦1⟧.
+541|Pour ⟦1⟧, combien de fois ⟦2⟧ et ⟦3⟧ se coupent-elles?
+542|x = 2 et x = 4.
+543|Qu'est-ce qui rend une fonction exponentielle?
+544|Des pas égaux en x multiplient y par le même rapport b : y = a·bˣ.
+545|Quelles sont les propriétés clés de y = bˣ?
+546|Domaine : tous les réels; image y > 0; ordonnée à l'origine 1; asymptote y = 0.
+547|Croissance ou décroissance?
+548|b > 1 : croissante (croissance); 0 < b < 1 : décroissante (décroissance).
+549|Comment distinguer des tables affines, du second degré et exponentielles?
+550|Premières différences constantes, deuxièmes différences constantes, rapports constants.
+551|Quel est l'effet de a dans y = a·bˣ?
+552|C'est l'ordonnée à l'origine (valeur initiale), et il étire le graphique verticalement.
+553|y = bˣ : image y > 0, ordonnée à l'origine 1, asymptote y = 0.
+554|b > 1 croît; 0 < b < 1 décroît.
+555|Rapport constant ⇒ exponentielle.
+556|y = a·bˣ commence à a.
+557|la leçon 7.5 utilise y = a(1 + r)ᵗ pour modéliser la croissance.
+558|Graphique de croissance
+559|Fais une table de valeurs pour ⟦1⟧, ⟦2⟧, trace le graphique et donne ses propriétés.
+560|Domaine : tous les ⟦1⟧ réels; image ⟦2⟧; coordonnée ⟦3⟧ à l'origine ⟦4⟧; asymptote ⟦5⟧; croissante.
+561|image ⟦1⟧, asymptote ⟦2⟧, croissante
+562|Graphique de décroissance
+563|Trace ⟦1⟧, ⟦2⟧.
+564|Décroissante; image ⟦1⟧; asymptote ⟦2⟧ à droite.
+565|décroissante, coordonnée ⟦1⟧ à l'origine ⟦2⟧
+566|Réflexions
+567|Compare ⟦1⟧ et ⟦2⟧.
+568|Les graphiques sont des réflexions par rapport à l'axe des ⟦1⟧; les deux passent par ⟦2⟧.
+569|images miroirs par rapport à l'axe des ⟦1⟧
+570|Classer des tables
+571|Classe (⟦1⟧) : D : ⟦2⟧; E : ⟦3⟧; F : ⟦4⟧.
+572|D : rapports ⟦1⟧ : exponentielle.
+573|E : différences ⟦1⟧, deuxièmes différences ⟦2⟧ : du second degré.
+574|F : différences ⟦1⟧ : affine.
+575|D exponentielle, E du second degré, F affine
+576|Trace ⟦1⟧ et trouve sa coordonnée ⟦2⟧ à l'origine et la valeur à ⟦3⟧.
+577|Coordonnée ⟦1⟧ à l'origine ⟦2⟧.
+578|Décroissance avec a
+579|Trace ⟦1⟧; trouve la valeur à ⟦2⟧ et à ⟦3⟧.
+580|Trouver l'équation
+581|Une fonction exponentielle ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Trouve-la, ainsi que ⟦4⟧.
+582|Exponentielle ou cubique
+583|Compare ⟦1⟧ et ⟦2⟧ pour ⟦3⟧.
+584|Égales à ⟦1⟧; ⟦2⟧ prend ensuite de l'avance.
+585|égales à ⟦1⟧; ⟦2⟧ plus grande pour ⟦3⟧
+586|Résoudre à partir d'un graphique
+587|Utilise le graphique de ⟦1⟧ pour résoudre ⟦2⟧ et ⟦3⟧.
+588|Donne la coordonnée ⟦1⟧ à l'origine et l'asymptote de ⟦2⟧.
+589|⟦1⟧ est-elle croissante ou décroissante?
+590|Classe la table ⟦1⟧ : ⟦2⟧.
+591|exponentielle, rapport ⟦1⟧
+592|Fais une table de valeurs pour ⟦1⟧, ⟦2⟧.
+593|Donne l'image de ⟦1⟧ et sa coordonnée ⟦2⟧ à l'origine.
+594|⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧, ⟦5⟧ et ⟦6⟧.
+595|⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧ et ⟦5⟧.
+596|Pour quel ⟦1⟧ entier ⟦2⟧ dépasse-t-elle ⟦3⟧ pour la première fois, avec ⟦4⟧? Utilise une table.
+597|égales à ⟦1⟧; ⟦2⟧ : ⟦3⟧
+598|Explique pourquoi ⟦1⟧ n'est pas appelée une fonction exponentielle.
+599|⟦1⟧ : une droite horizontale, rapport constant de ⟦2⟧
+600|Esquisse ⟦1⟧ et ⟦2⟧. Décris le lien entre elles et donne l'image de chacune.
+601|réflexion par rapport à l'axe des ⟦1⟧; ⟦2⟧ et ⟦3⟧
+602|Une fonction exponentielle ⟦1⟧ (⟦2⟧, ⟦3⟧) multiplie ⟦4⟧ par ⟦5⟧ à chaque pas de ⟦6⟧ en ⟦7⟧. Si ⟦8⟧, elle est croissante (croissance); si ⟦9⟧, elle est décroissante (décroissance). Toute fonction ⟦10⟧ a pour domaine tous les réels, pour image ⟦11⟧, pour coordonnée ⟦12⟧ à l'origine ⟦13⟧ et pour asymptote ⟦14⟧; ⟦15⟧ est la coordonnée ⟦16⟧ à l'origine. Tables : différences constantes — affine; deuxièmes différences constantes — du second degré; rapports constants — exponentielle.
+603|Donner les propriétés clés.
+604|Interpréter ⟦1⟧.
+605|Classer des relations à partir de tables.
+606|⟦1⟧ constant
+607|Un grain de riz sur la première case d'un échiquier, deux sur la deuxième, quatre sur la troisième\dots{} Combien y en a-t-il sur la case ⟦1⟧?
+608|1. Croissance et décroissance
+609|⟦1⟧ monte, ⟦2⟧ descend; les deux passent par ⟦3⟧ et ne touchent jamais ⟦4⟧.⏎⟦E1⟧
+610|2. Reconnaître à partir d'une table
+611|Pas égaux en ⟦1⟧ : vérifie les différences, puis les deuxièmes différences, puis les rapports.
+612|L'image est ⟦1⟧.
+613|Utilise les rapports seulement avec des pas égaux en ⟦1⟧.
+614|Évalue ⟦1⟧ à ⟦2⟧ (forme décimale).
+615|L'asymptote de ⟦1⟧ est …
+616|S'approche de 0.
+617|Toujours positive.
+618|Laquelle est croissante?
+619|⟦1⟧ est une fonction de décroissance.
+620|Le graphique de ⟦1⟧ coupe l'axe des ⟦2⟧.
+621|Pour une relation exponentielle avec des pas égaux en ⟦1⟧, les valeurs de ⟦2⟧ ont un ____ constant.
+622|Rapport constant.
+623|Le graphique montré est y = 5ˣ. Quelle est sa valeur à x = 2?
+624|Pour le graphique montré (y = 5ˣ), entre l'ordonnée à l'origine.
+625|La table ⟦1⟧ (pas égaux en ⟦2⟧) est …
+626|Rapport 2.
+627|Différence 3.
+628|Entre le rapport commun de ⟦1⟧.
+629|Le domaine de ⟦1⟧ est l'ensemble des nombres réels. Combien de points d'intersection avec l'axe des ⟦2⟧ a-t-elle?
+630|Jamais 0.
+631|La table ⟦1⟧ est …
+632|périodique
+633|Deuxièmes différences 2.
+634|exponentielle de rapport 1.5
+635|exponentielle de rapport 2
+636|Pour la table ⟦1⟧ (⟦2⟧), prédis ⟦3⟧ à ⟦4⟧.
+637|Choisis toutes les propriétés de ⟦1⟧.
+638|ordonnée à l'origine 1
+639|image y > 0
+640|abscisse à l'origine 1
+641|Aucune abscisse à l'origine.
+642|⟦1⟧ est la réflexion de ⟦2⟧ par rapport à l'axe des ⟦3⟧.
+643|Pour ⟦1⟧, augmenter ⟦2⟧ de ⟦3⟧ multiplie ⟦4⟧ par ⟦5⟧.
+644|Par 2³ = 8.
+645|Le graphique montré est y = a·bˣ. Quelle est l'équation?
+646|Ordonnée à l'origine 2, réduite de moitié à chaque pas.
+647|Pour le graphique montré, entre y à x = 1.
+648|Pour quel ⟦1⟧ entier positif a-t-on ⟦2⟧, à part ⟦3⟧?
+649|Combien de fois ⟦1⟧ est-elle plus grande à ⟦2⟧ qu'à ⟦3⟧?
+650|Laquelle croît le plus vite pour un grand x?
+651|L'exponentielle finit par l'emporter.
+652|Dans ⟦1⟧, ⟦2⟧ est la ____ (deux mots).
+653|valeur initiale
+654|ordonnée à l'origine
+655|Valeur à x = 0.
+656|Les premières différences d'une table exponentielle de rapport ⟦1⟧ sont ⟦2⟧. Entre la première différence suivante.
+657|Les différences augmentent aussi d'un facteur 3.
+658|⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧ (quatre décimales).
+659|Pour la fonction qui passe par ⟦1⟧ et ⟦2⟧, entre ⟦3⟧.
+660|Ordonnée à l'origine 3, double.
+661|Le graphique montre y = a·bˣ passant par (0, 81) et (2, 9). Entre y à x = 3.
+662|Quel est le plus petit entier ⟦1⟧ pour lequel ⟦2⟧, au-delà de l'intersection près de ⟦3⟧? (Utilise une table.)
+663|Choisis toutes les relations exponentielles (pas égaux en ⟦1⟧).
+664|⟦1⟧ a pour image ⟦2⟧.
+665|Évalue ⟦1⟧ à ⟦2⟧ (deux décimales).
+666|Calculatrice.
+667|Le graphique montre y = 2ˣ et y = x² pour x ≥ 0. Sur quel intervalle x² est-elle plus grande?
+668|Entre les intersections.
+669|Une table a ⟦1⟧ et ⟦2⟧. Entre le facteur de croissance par unité de ⟦3⟧.
+670|Le rapport pour 2 pas est 4.
+671|Pour cette table, entre ⟦1⟧ à ⟦2⟧.
+672|Quel énoncé sur y = bˣ (b > 1) et y = (1/b)ˣ est correct?
+673|ce sont des réflexions par rapport à l'axe des y
+674|ce sont des réflexions par rapport à l'axe des x
+675|elles ne se rencontrent jamais
+676|les deux sont décroissantes
+677|Une fonction ⟦1⟧ a ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+678|Les deuxièmes différences d'une table exponentielle de rapport ⟦1⟧ commençant à ⟦2⟧ sont ⟦3⟧. Entre la suivante.
+679|Elles doublent aussi.
+680|Combien de valeurs entières de ⟦1⟧ vérifient ⟦2⟧ et ⟦3⟧?
+681|Pour ⟦1⟧, par quel facteur ⟦2⟧ change-t-il quand ⟦3⟧ diminue de ⟦4⟧? Entre la réponse sous forme décimale.
+682|7.5 La croissance exponentielle
+683|La croissance exponentielle
+684|Quand une quantité augmente du même <b>pourcentage</b> à chaque période — une ville qui croît de ⟦1⟧ par an, des bactéries qui doublent toutes les ⟦2⟧ minutes — elle est multipliée par le même facteur chaque fois. À partir de ⟦3⟧ et avec un taux de croissance ⟦4⟧ par période, on a après ⟦5⟧ périodes ⟦6⟧. Le facteur de croissance ⟦7⟧ est la base ⟦8⟧ de la leçon 7.4. Cette leçon construit ces modèles, les lit et les utilise pour prédire.
+685|écrire un modèle de croissance A = A₀(1 + r)ᵗ à partir d'un taux en pourcentage;
+686|écrire un modèle de doublement A = A₀·2^(t/d) à partir d'un temps de doublement;
+687|trouver la valeur initiale et le taux de croissance à partir d'une équation ou d'une table;
+688|prédire des valeurs et trouver quand une cible est atteinte à l'aide de tables ou de graphiques;
+689|comparer la croissance linéaire et la croissance exponentielle.
+690|B2.2 (reconnaître des fonctions exponentielles tirées de situations réelles de croissance), B2.3 (résoudre des problèmes à l'aide d'équations données de fonctions exponentielles en remplaçant l'exposant et en interprétant des graphiques)
+691|Augmente ⟦1⟧ de ⟦2⟧ en une seule étape.
+692|Quel est le rapport dans ⟦1⟧?
+693|Valeur initiale A₀
+694|la quantité à t = 0
+695|25 000 habitants
+696|Taux de croissance r
+697|le pourcentage d'augmentation par période, sous forme décimale
+698|Facteur de croissance
+699|1 + r : ce par quoi on multiplie à chaque période
+700|Temps de doublement
+701|le temps nécessaire pour que la quantité double
+702|20 min
+703|Croissance exponentielle
+704|multiplication répétée par un facteur > 1
+705|📌 Une croissance en pourcentage est une multiplication répétée
+706|Année t
+707|Population
+708|t (années)
+709|Situation
+710|Modèle
+711|augmente de r% par période
+712|double toutes les d unités de temps
+713|triple toutes les d unités de temps
+714|Transforme le pourcentage en facteur : augmente de ⟦1⟧ → multiplie par ⟦2⟧; augmente de ⟦3⟧ → multiplie par ⟦4⟧. L'exposant compte le nombre de périodes écoulées.
+715|croissance
+716|Une croissance de 3% est un facteur de 1.03, et non 0.03 ni 3.
+717|Utilise le nombre de PÉRIODES comme exposant : 2 heures de doublements de 20 minutes donnent 6 doublements.
+718|N'ajoute pas la même quantité chaque année — ce serait une croissance linéaire.
+719|Arrondis seulement à la fin; garde toutes les décimales de la calculatrice.
+720|Les populations sont des nombres entiers : arrondis de façon sensée dans la réponse finale.
+721|Une ville en croissance
+722|Une ville de ⟦1⟧ habitants croît de ⟦2⟧ par an. Écris un modèle et trouve la population après ⟦3⟧ ans.
+723|<b>Valeurs.</b> ⟦1⟧, ⟦2⟧, facteur ⟦3⟧.
+724|<b>Réponse.</b> Environ ⟦1⟧ habitants. Vérification : plus que ⟦2⟧, car la croissance se cumule ✓
+725|P = 25 000(1.03)ᵗ; environ 33 598 habitants
+726|Des bactéries qui doublent
+727|Une culture de ⟦1⟧ bactéries double toutes les ⟦2⟧ minutes. Combien y en a-t-il après ⟦3⟧ heures?
+728|<b>Modèle.</b> ⟦1⟧, ⟦2⟧ en minutes.
+729|<b>Nombre de doublements.</b> ⟦1⟧.
+730|<b>Vérification étape par étape.</b> ⟦1⟧ ✓
+731|25 600 bactéries
+732|Lire un modèle
+733|(a) Donne la valeur initiale et le taux de croissance de ⟦1⟧. (b) Une table a les valeurs ⟦2⟧ pour ⟦3⟧. Trouve son taux de croissance et son modèle.
+734|<b>(a)</b> Valeur initiale ⟦1⟧; facteur ⟦2⟧.
+735|<b>(b) Rapports.</b> ⟦1⟧, ⟦2⟧.
+736|<b>Taux.</b> ⟦1⟧.
+737|Quand la cible est-elle atteinte?
+738|Pour ⟦1⟧, en quelle année la population dépasse-t-elle ⟦2⟧ pour la première fois?
+739|<b>Essayer des valeurs.</b> ⟦1⟧ : ⟦2⟧.
+740|<b>Année suivante.</b> ⟦1⟧ : ⟦2⟧.
+741|<b>Conclusion.</b> La population dépasse ⟦1⟧ pour la première fois pendant l'année ⟦2⟧.
+742|<b>Vérification graphique.</b> La courbe coupe ⟦1⟧ entre ⟦2⟧ et ⟦3⟧ ✓
+743|pendant l'année 16
+744|Linéaire ou exponentielle
+745|La ville A a ⟦1⟧ habitants et en gagne ⟦2⟧ par an. La ville B en a ⟦3⟧ et croît de ⟦4⟧ par an. Compare-les après ⟦5⟧ ans.
+746|<b>Ville A (linéaire).</b> ⟦1⟧.
+747|<b>Ville B (exponentielle).</b> ⟦1⟧.
+748|<b>Premières années.</b> L'année 1, B gagne seulement ⟦1⟧ — moins que A — mais le gain annuel de B augmente sans cesse.
+749|<b>Conclusion.</b> B dépasse A l'année ⟦1⟧ et reste en avance.
+750|A : 54 000; B : environ 59 694
+751|vert : linéaire · violet : exponentielle
+752|taux
+753|Quel taux de croissance en pourcentage ⟦1⟧ représente-t-elle?
+754|init.
+755|Donne la valeur initiale de ⟦1⟧.
+756|double
+757|⟦1⟧ bactéries doublent toutes les heures. Combien y en a-t-il après ⟦2⟧ heures?
+758|⟦1⟧ augmente de ⟦2⟧ par an. Trouve la quantité après ⟦3⟧ ans.
+759|Laquelle modélise une croissance de ⟦1⟧ à partir de ⟦2⟧?
+760|Facteur 1.04.
+761|Une population double tous les ⟦1⟧ ans. Elle est de ⟦2⟧ maintenant. Trouve la population dans ⟦3⟧ ans.
+762|<b>Doublements.</b> ⟦1⟧.
+763|<b>Vraisemblance.</b> Entre ⟦1⟧ et ⟦2⟧ fois : entre ⟦3⟧ et ⟦4⟧ ✓
+764|environ 101 823
+765|Trouver le taux
+766|Une colonie passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans à un taux constant en pourcentage. Trouve le taux.
+767|<b>Racine carrée.</b> ⟦1⟧.
+768|<b>Taux.</b> ⟦1⟧ par an.
+769|<b>Vérification.</b> ⟦1⟧, ⟦2⟧ ✓
+770|12.5% par an
+771|Trouve ⟦1⟧ (deux décimales).
+772|⟦1⟧ cellules triplent toutes les ⟦2⟧ h. Combien y en a-t-il après ⟦3⟧ h?
+773|Pour quel ⟦1⟧ entier ⟦2⟧ dépasse-t-elle ⟦3⟧ pour la première fois?
+774|Quel est le taux de croissance en pourcentage de ⟦1⟧?
+775|Une quantité passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans à un taux constant. Trouve le taux en pourcentage.
+776|Quel est le modèle de croissance?
+777|A = A₀(1 + r)ᵗ : départ A₀, facteur 1 + r par période, t périodes.
+778|Comment écrire un modèle de doublement?
+779|A = A₀·2^(t/d), où d est le temps de doublement.
+780|Comment lire le taux dans y = 1200(1.065)ᵗ?
+781|Soustrais 1 du facteur : 0.065 = 6.5%.
+782|Comment trouver quand une cible est atteinte?
+783|Essaie des valeurs entières de t (ou lis le graphique) jusqu'à ce que le modèle dépasse la cible.
+784|Pourquoi la croissance exponentielle l'emporte-t-elle sur la croissance linéaire?
+785|Le gain annuel augmente lui-même, parce que c'est un pourcentage d'une quantité qui augmente.
+786|Doublement : A₀·2^(t/d).
+787|Facteur − 1 = taux.
+788|L'exponentielle finit par l'emporter sur la linéaire.
+789|la leçon 7.6 modélise la décroissance : demi-vies et dépréciation.
+790|Une grande ville en croissance
+791|Une ville de ⟦1⟧ habitants croît de ⟦2⟧ par an. Écris un modèle et trouve la population après ⟦3⟧ ans.
+792|Doublement
+793|Un échantillon de ⟦1⟧ cellules double toutes les ⟦2⟧ h. Combien y en a-t-il après ⟦3⟧ jour?
+794|⟦1⟧ doublements : ⟦2⟧.
+795|Triplement
+796|Une rumeur atteint ⟦1⟧ personnes et ce nombre triple chaque jour. Combien de personnes la connaissent après ⟦2⟧ jours?
+797|t (jours)
+798|Donne la valeur initiale et le taux de croissance de ⟦1⟧.
+799|Valeur initiale ⟦1⟧.
+800|Facteur ⟦1⟧ : taux ⟦2⟧.
+801|À partir d'une table
+802|Années ⟦1⟧ : ⟦2⟧. Trouve le taux de croissance et le modèle.
+803|Taux ⟦1⟧ : ⟦2⟧.
+804|Atteindre une cible
+805|Pour ⟦1⟧, en quelle année ⟦2⟧ dépasse-t-il ⟦3⟧ pour la première fois?
+806|⟦1⟧ : ⟦2⟧ : année ⟦3⟧.
+807|année ⟦1⟧
+808|Temps de doublement à partir d'un taux
+809|Environ combien de temps faut-il à ⟦1⟧ pour doubler avec une croissance de ⟦2⟧ par an? Utilise une table.
+810|La quantité double pendant l'année ⟦1⟧.
+811|environ ⟦1⟧ ans
+812|Le plan A ajoute ⟦1⟧ abonnés par mois à partir de ⟦2⟧. Le plan B croît de ⟦3⟧ par mois à partir de ⟦4⟧. Compare-les après ⟦5⟧ mois.
+813|Une quantité passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans à un taux constant. Trouve le taux.
+814|Écris un modèle : ⟦1⟧ augmentant de ⟦2⟧ par an.
+815|Donne le taux de croissance de ⟦1⟧.
+816|⟦1⟧ bactéries doublent toutes les heures. Combien y en a-t-il après ⟦2⟧ h?
+817|Une population de ⟦1⟧ double tous les ⟦2⟧ ans. Trouve-la après ⟦3⟧ ans.
+818|Table ⟦1⟧ : ⟦2⟧. Trouve le taux et le modèle.
+819|Une vidéo a ⟦1⟧ vues et leur nombre augmente de ⟦2⟧ par jour. Après combien de jours entiers dépasse-t-elle ⟦3⟧?
+820|Une colonie triple toutes les ⟦1⟧ h à partir de ⟦2⟧. Trouve sa taille après ⟦3⟧ h.
+821|Ville C : ⟦1⟧, ⟦2⟧ par an. Ville D : ⟦3⟧, ⟦4⟧ par an. En quelle année entière D a-t-elle plus d'habitants pour la première fois?
+822|Une population double tous les ⟦1⟧ ans. De quel pourcentage augmente-t-elle en ⟦2⟧ ans?
+823|⟦1⟧ : environ ⟦2⟧
+824|Une culture de ⟦1⟧ passe à ⟦2⟧ en ⟦3⟧ h par doublements. Trouve le temps de doublement.
+825|Explique pourquoi une augmentation de ⟦1⟧ suivie d'une augmentation de ⟦2⟧ donne une augmentation totale de ⟦3⟧.
+826|Augmenter de ⟦1⟧ par période signifie multiplier par ⟦2⟧ à chaque période : ⟦3⟧. Un doublement toutes les ⟦4⟧ unités donne ⟦5⟧. Lis la valeur initiale dans le coefficient et le taux dans le facteur moins ⟦6⟧. Trouve quand une cible est atteinte en essayant des périodes entières ou en lisant le graphique.
+827|Écrire des modèles de croissance.
+828|Utiliser des modèles de doublement et de triplement.
+829|Lire des taux.
+830|Trouver des temps; comparer avec la croissance linéaire.
+831|temps nécessaire pour doubler
+832|Préférerais-tu ⟦1⟧ cent doublé chaque jour pendant ⟦2⟧ jours, ou ⟦3⟧ cents aujourd'hui?
+833|1. Croissance en pourcentage
+834|⟦1⟧ à chaque période : multiplie par ⟦2⟧.⏎⟦E1⟧
+835|2. Doublement
+836|⟦1⟧ : l'exposant compte les doublements.
+837|L'exposant compte les périodes.
+838|Arrondis à la fin.
+839|Quelle croissance en pourcentage ⟦1⟧ montre-t-elle?
+840|Entre la valeur initiale de ⟦1⟧.
+841|Entre le facteur de croissance pour une croissance de ⟦1⟧.
+842|⟦1⟧ augmente de ⟦2⟧ par an. Entre la quantité après ⟦3⟧ an.
+843|⟦1⟧ augmente de ⟦2⟧ par an. Entre la quantité après ⟦3⟧ ans.
+844|⟦1⟧ bactéries doublent toutes les heures. Entre leur nombre après ⟦2⟧ heures.
+845|⟦1⟧ cellules triplent chaque jour. Entre leur nombre après ⟦2⟧ jours.
+846|Une population double tous les ⟦1⟧ ans. Combien de doublements y a-t-il en ⟦2⟧ ans?
+847|Facteur 1.07.
+848|Dans A = A₀(1 + r)ᵗ, que compte t?
+849|le nombre de périodes de croissance
+850|le taux
+851|la quantité de départ
+852|le pourcentage
+853|Exposant.
+854|Augmenter de ⟦1⟧ par an pendant ⟦2⟧ ans revient à augmenter de ⟦3⟧ une seule fois.
+855|La croissance exponentielle ajoute la même quantité à chaque période.
+856|Elle multiplie par le même facteur.
+857|Le temps qu'il faut à une quantité pour doubler s'appelle le ____ de doublement.
+858|temps
+859|Temps de doublement.
+860|Le graphique montre A = 600(1.2)ᵗ. Quel est le taux de croissance?
+861|D'après le graphique de A = 600(1.2)ᵗ, entre A à t = 2.
+862|Entre la valeur du modèle de doublement ⟦1⟧ à ⟦2⟧.
+863|Deux doublements.
+864|Une ville de ⟦1⟧ habitants croît de ⟦2⟧ par an. Quelle expression donne la population après ⟦3⟧ ans?
+865|Facteur 1.02.
+866|Quel taux de croissance en pourcentage donne un facteur de ⟦1⟧?
+867|Une ville de ⟦1⟧ habitants croît de ⟦2⟧ par an. Entre sa population après ⟦3⟧ ans (deux décimales).
+868|⟦1⟧ bactéries doublent toutes les ⟦2⟧ min. Entre leur nombre après ⟦3⟧ heure.
+869|4 doublements.
+870|Table : ⟦1⟧ : ⟦2⟧. Entre le taux de croissance en pourcentage.
+871|Le plan A ajoute 100 chaque année à partir de 1000; le plan B croît de 8% à partir de 1000. Après 20 ans …
+872|B est plus grand
+873|A est plus grand
+874|Choisis tous les modèles de croissance.
+875|Facteur > 1, exponentiel.
+876|Un temps de doublement de ⟦1⟧ ans signifie que la quantité est ⟦2⟧ fois plus grande après ⟦3⟧ ans.
+877|⟦1⟧ avec ⟦2⟧ donne une croissance de ⟦3⟧ par période.
+878|Si une quantité triple toutes les ⟦1⟧ heures, ⟦2⟧. Le nombre manquant est ____.
+879|Base 3.
+880|Le graphique montre une croissance linéaire (vert) et une croissance exponentielle (violet) ayant le même départ. Lequel est vrai?
+881|l'exponentielle dépasse la linéaire
+882|la linéaire reste toujours en avance
+883|les deux sont linéaires
+884|L'exponentielle finit par l'emporter.
+885|Pour le graphique (violet : 1000(1.08)ᵗ, vert : 1000 + 100t), entre la première année entière où la courbe violette est en avance.
+886|Année 6 : 1586.87 < 1600; année 7 : 1713.82 > 1700.
+887|Une population double tous les ⟦1⟧ ans à partir de ⟦2⟧. Entre sa valeur après ⟦3⟧ ans.
+888|Une quantité passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans à un taux constant. Entre le taux en pourcentage.
+889|Une rumeur commence avec ⟦1⟧ personnes et ce nombre triple toutes les heures. Entre le nombre après ⟦2⟧ heures.
+890|Une colonie de ⟦1⟧ double toutes les ⟦2⟧ h. Après combien d'heures atteint-elle ⟦3⟧?
+891|32 = 2⁵ : 5 doublements.
+892|Quel facteur de croissance unique équivaut à une croissance de ⟦1⟧ pendant ⟦2⟧ ans? (forme décimale)
+893|Une quantité passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans à un taux constant. Entre le taux en pourcentage (deux décimales).
+894|Une population triple tous les ⟦1⟧ ans. Par quel facteur augmente-t-elle en ⟦2⟧ ans? (deux décimales)
+895|Ville A : ⟦1⟧, ⟦2⟧ par an. Ville B : ⟦3⟧, ⟦4⟧ par an. Entre la première année entière où B est plus grande.
+896|Compare année par année.
+897|⟦1⟧ bactéries doublent toutes les ⟦2⟧ min. Combien de minutes faut-il pour en avoir ⟦3⟧?
+898|64 = 2⁶ : 6 doublements.
+899|⟦1⟧ : entre la quantité à ⟦2⟧.
+900|Doublement à 3.5%.
+901|Le graphique montre A = A₀·2^(t/d). D'après les points marqués, quelle est la valeur de d?
+902|A double de 500 à 1000 en 6.
+903|Pour ce graphique, entre A à t = 15.
+904|elle augmente de 6% par période
+905|après 2 périodes, elle a augmenté de 12.36%
+906|elle double en moins de 12 périodes
+907|elle augmente de 6 à chaque période
+908|Si une quantité augmente de ⟦1⟧ chaque année, elle fait plus que doubler en ⟦2⟧ ans.
+909|Le nombre de vues d'une vidéo augmente de ⟦1⟧ par jour à partir de ⟦2⟧. Quel jour entier dépasse-t-il ⟦3⟧ pour la première fois?
+910|Trouve le taux annuel (en pourcentage, deux décimales) auquel une quantité double en exactement ⟦1⟧ ans.
+911|La table montre t = 0, 1, 2, 3 et A = 50, 65, 84.5, 109.85. Quel est le modèle?
+912|Rapport 1.3.
+913|À l'aide de ⟦1⟧, entre ⟦2⟧ à ⟦3⟧ (deux décimales).
+914|Une colonie passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ h par doublements. Entre le temps de doublement (h).
+915|Une croissance de ⟦1⟧ par an transforme ⟦2⟧ en ⟦3⟧ en ⟦4⟧ ans. Entre ⟦5⟧.
+916|La hauteur d'un arbre augmente de ⟦1⟧ par an à partir de ⟦2⟧ m. En quelle année entière dépasse-t-elle ⟦3⟧ m pour la première fois?
+917|⟦1⟧ augmente de ⟦2⟧ par trimestre. Entre la quantité après ⟦3⟧ ans.
+918|12 trimestres.
+919|Quelle croissance annuelle en pourcentage donne une croissance de ⟦1⟧ sur ⟦2⟧ ans?
+920|Une population est de ⟦1⟧ maintenant et croît de ⟦2⟧ par an. Quelle était-elle (à l'unité près) il y a ⟦3⟧ ans?
+921|7.6 La décroissance exponentielle
+922|La décroissance exponentielle
+923|Certaines quantités diminuent du même <b>pourcentage</b> à chaque période : une voiture perd de la valeur, un médicament quitte le corps, l'air s'échappe d'un pneu. Perdre ⟦1⟧ par période signifie garder ⟦2⟧, donc après ⟦3⟧ périodes ⟦4⟧. Quand une quantité est réduite de moitié toutes les ⟦5⟧ unités de temps, ⟦6⟧ — c'est le modèle de la <b>demi-vie</b>. Les graphiques descendent vite au début, puis s'aplatissent vers une asymptote.
+924|écrire un modèle de décroissance A = A₀(1 − r)ᵗ à partir d'une perte en pourcentage;
+925|écrire et utiliser un modèle de demi-vie A = A₀(½)^(t/h);
+926|trouver le taux de décroissance et la valeur initiale à partir d'une équation ou d'une table;
+927|trouver quand une quantité passe sous un niveau à l'aide de tables ou de graphiques;
+928|modéliser le refroidissement comme une différence avec la température ambiante qui décroît.
+929|B2.2 (reconnaître des fonctions exponentielles tirées de situations de décroissance : désintégration radioactive, refroidissement, pression dans un pneu qui fuit), B2.3 (résoudre des problèmes à l'aide d'équations et de graphiques exponentiels donnés)
+930|Diminue ⟦1⟧ de ⟦2⟧ en une seule étape.
+931|Décroissante : ⟦1⟧.
+932|Taux de décroissance r
+933|le pourcentage perdu par période, sous forme décimale
+934|Facteur de décroissance
+935|1 − r : la fraction gardée à chaque période
+936|Demi-vie h
+937|le temps nécessaire pour que la quantité diminue de moitié
+938|Dépréciation
+939|perte de valeur au fil du temps
+940|une voiture
+941|le niveau dont le graphique s'approche
+942|0, ou la température ambiante
+943|📌 Perdre un pourcentage à chaque période
+944|Valeur ($)
+945|perd r% par période
+946|demi-vie h
+947|refroidissement jusqu'à la température ambiante R
+948|Perdre ⟦1⟧ signifie garder ⟦2⟧ : le facteur de décroissance est ⟦3⟧. L'exposant compte les périodes (années, demi-vies, heures). Le graphique s'approche de son asymptote sans jamais l'atteindre.
+949|Une perte de 15% est un facteur de 0.85, et non 0.15 ni 1.15.
+950|Pour une demi-vie h, l'exposant est t/h, et non t.
+951|Dans le modèle, la décroissance n'atteint jamais 0; elle s'en approche seulement.
+952|Pour le refroidissement, c'est la DIFFÉRENCE avec la température ambiante qui décroît, et non la température elle-même.
+953|Lis « au-dessous » avec attention : trouve la première période entière après le passage du niveau.
+954|Une voiture de ⟦1⟧ dollars perd ⟦2⟧ de sa valeur chaque année. Écris un modèle et trouve sa valeur après ⟦3⟧ ans.
+955|<b>Facteur.</b> Garde ⟦1⟧ : ⟦2⟧.
+956|<b>Vérification.</b> La perte annuelle diminue : ⟦1⟧ l'année 1, seulement environ ⟦2⟧ l'année 5 ✓
+957|V = 32 000(0.85)ᵗ; environ 14 198.57 dollars
+958|Demi-vie
+959|Une patiente prend ⟦1⟧ mg d'un médicament dont la demi-vie est de ⟦2⟧ h. Combien en reste-t-il après ⟦3⟧ h? après ⟦4⟧ h?
+960|<b>24 h.</b> ⟦1⟧ demi-vies : ⟦2⟧ mg.
+961|<b>Vérification.</b> ⟦1⟧ est entre ⟦2⟧ et ⟦3⟧ ✓
+962|5 mg; environ 14.14 mg
+963|Lire des taux de décroissance
+964|(a) Trouve la valeur initiale et le taux de décroissance de ⟦1⟧. (b) Une table a ⟦2⟧ pour ⟦3⟧. Trouve le taux de décroissance et le modèle.
+965|<b>(a)</b> Valeur initiale ⟦1⟧; le facteur ⟦2⟧ correspond à une perte de ⟦3⟧ par période.
+966|<b>Taux.</b> ⟦1⟧ par période.
+967|Un pneu qui fuit
+968|Un pneu à ⟦1⟧ kPa perd ⟦2⟧ de sa pression chaque heure. Après combien d'heures entières est-il au-dessous de ⟦3⟧ kPa pour la première fois?
+969|<b>Essayer des valeurs.</b> ⟦1⟧ : ⟦2⟧ — encore au-dessus.
+970|<b>Heure suivante.</b> ⟦1⟧ : ⟦2⟧ — au-dessous.
+971|<b>Réponse.</b> Après ⟦1⟧ heures.
+972|8 heures
+973|180 kPa
+974|p (kPa)
+975|Refroidissement
+976|Un thé à ⟦1⟧ °C refroidit dans une pièce à ⟦2⟧ °C. La différence avec la température ambiante diminue de moitié toutes les ⟦3⟧ min. Écris un modèle et trouve la température après ⟦4⟧ min.
+977|<b>Différence.</b> Elle commence à ⟦1⟧ °C et diminue de moitié toutes les ⟦2⟧ min : ⟦3⟧.
+978|<b>16 min.</b> ⟦1⟧ : ⟦2⟧ °C.
+979|<b>Asymptote.</b> ⟦1⟧ : le thé s'approche de la température ambiante ✓
+980|pièce 20 °C
+981|Quel taux de décroissance en pourcentage ⟦1⟧ représente-t-elle?
+982|⟦1⟧ g d'une substance ont une demi-vie de ⟦2⟧ jours. Combien en reste-t-il après ⟦3⟧ jours?
+983|Trois réductions de moitié.
+984|Deux demi-vies.
+985|Quelle équation montre une décroissance?
+986|Facteur entre 0 et 1.
+987|Trouver une demi-vie
+988|Un échantillon passe de ⟦1⟧ mg à ⟦2⟧ mg en ⟦3⟧ h. Trouve sa demi-vie.
+989|<b>Fraction restante.</b> ⟦1⟧ : trois demi-vies.
+990|<b>Demi-vie.</b> ⟦1⟧ h.
+991|<b>Vérification.</b> ⟦1⟧ à ⟦2⟧ h ✓
+992|7 heures
+993|Trouver un taux de dépréciation
+994|Une machine qui vaut ⟦1⟧ dollars vaut ⟦2⟧ dollars deux ans plus tard. Trouve le taux de dépréciation annuel.
+995|15% par an
+996|⟦1⟧ atomes ont une demi-vie de ⟦2⟧ ans. Combien en reste-t-il après ⟦3⟧ ans?
+997|Quatre réductions de moitié.
+998|Pour quel ⟦1⟧ entier ⟦2⟧ est-elle au-dessous de ⟦3⟧ pour la première fois?
+999|⟦1⟧. Trouve ⟦2⟧ à ⟦3⟧.
+1000|Une quantité passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans à un taux de décroissance constant. Trouve le taux en pourcentage.
+1001|Quel est le modèle de décroissance?
+1002|A = A₀(1 − r)ᵗ : on garde 1 − r de la quantité à chaque période.
+1003|Comment fonctionne un modèle de demi-vie?
+1004|A = A₀(½)^(t/h) : t/h compte le nombre de demi-vies.
+1005|Comment trouver le taux dans y = 650(0.92)ᵗ?
+1006|1 − 0.92 = 0.08 : perte de 8% par période.
+1007|Comment modéliser le refroidissement?
+1008|T = pièce + (départ − pièce)(½)^(t/h) : la différence décroît.
+1009|La quantité atteint-elle un jour zéro?
+1010|Pas dans le modèle : le graphique s'approche de son asymptote.
+1011|Demi-vie : A₀(½)^(t/h).
+1012|1 − facteur = taux de décroissance.
+1013|Refroidissement : la différence avec la température ambiante décroît.
+1014|la leçon 7.7 révise tout le chapitre.
+1015|Un téléphone acheté ⟦1⟧ dollars perd ⟦2⟧ de sa valeur par an. Trouve sa valeur après ⟦3⟧ ans.
+1016|Un échantillon de ⟦1⟧ mg a une demi-vie de ⟦2⟧ jours. Combien en reste-t-il après ⟦3⟧ jours? après ⟦4⟧ jours?
+1017|⟦1⟧ demi-vies : ⟦2⟧ mg.
+1018|Donne la valeur initiale et le taux de décroissance de ⟦1⟧.
+1019|⟦1⟧ : ⟦2⟧ par période.
+1020|Heures ⟦1⟧ : ⟦2⟧. Trouve le taux de décroissance et le modèle.
+1021|Rapports ⟦1⟧.
+1022|⟦1⟧ par heure : ⟦2⟧.
+1023|Au-dessous d'un niveau
+1024|Le taux de chlore d'une piscine est de ⟦1⟧ ppm et diminue de ⟦2⟧ par jour. Quel jour est-il au-dessous de ⟦3⟧ ppm pour la première fois?
+1025|ppm
+1026|jour ⟦1⟧
+1027|Une soupe à ⟦1⟧ °C refroidit dans une pièce à ⟦2⟧ °C; la différence diminue de moitié toutes les ⟦3⟧ min. Trouve la température après ⟦4⟧ min.
+1028|Un échantillon passe de ⟦1⟧ g à ⟦2⟧ g en ⟦3⟧ min. Trouve la demi-vie.
+1029|⟦1⟧ min.
+1030|⟦1⟧ min
+1031|Trouver un taux
+1032|Une voiture qui vaut ⟦1⟧ dollars vaut ⟦2⟧ dollars deux ans plus tard. Trouve le taux de dépréciation annuel.
+1033|Décroissance exponentielle ou linéaire
+1034|La machine A perd ⟦1⟧ dollars par an à partir de ⟦2⟧; la machine B perd ⟦3⟧ par an à partir de ⟦4⟧. Laquelle vaut le plus après ⟦5⟧ ans?
+1035|Écris un modèle : ⟦1⟧ perdant ⟦2⟧ par an.
+1036|Donne le taux de décroissance de ⟦1⟧.
+1037|⟦1⟧ g avec une demi-vie de ⟦2⟧ h : combien en reste-t-il après ⟦3⟧ h?
+1038|Un médicament a une demi-vie de ⟦1⟧ h. Quel pourcentage en reste-t-il après ⟦2⟧ h?
+1039|Un pneu à ⟦1⟧ kPa perd ⟦2⟧ par heure. Trouve la pression après ⟦3⟧ h.
+1040|⟦1⟧ kPa
+1041|Table : ⟦1⟧. Trouve le taux et le modèle.
+1042|Une dose de ⟦1⟧ mg a une demi-vie de ⟦2⟧ h. Après combien d'heures entières en reste-t-il moins de ⟦3⟧ mg?
+1043|Une valeur passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans. Trouve le taux annuel.
+1044|Un échantillon perd ⟦1⟧ de sa masse en ⟦2⟧ jours. Trouve sa demi-vie.
+1045|reste ⟦1⟧ : ⟦2⟧ demi-vies, ⟦3⟧ jours
+1046|Explique pourquoi une perte de ⟦1⟧ suivie d'un gain de ⟦2⟧ ne ramène pas à la valeur de départ.
+1047|⟦1⟧ : une perte de ⟦2⟧
+1048|Un café à ⟦1⟧ °C dans une pièce à ⟦2⟧ °C est à ⟦3⟧ °C après ⟦4⟧ min. Trouve le temps qu'il faut à la différence pour diminuer de moitié, et la température à ⟦5⟧ min.
+1049|⟦1⟧ : ⟦2⟧ min; ⟦3⟧ °C
+1050|Perdre ⟦1⟧ par période signifie garder ⟦2⟧ : ⟦3⟧. Une demi-vie ⟦4⟧ donne ⟦5⟧. Dans un refroidissement, la différence avec la température ambiante décroît : ⟦6⟧. Les graphiques de décroissance descendent vite, puis s'aplatissent vers une asymptote.
+1051|Écrire des modèles de décroissance.
+1052|Utiliser des modèles de demi-vie.
+1053|Lire des taux de décroissance.
+1054|Trouver quand un niveau est franchi; modéliser le refroidissement.
+1055|temps nécessaire pour diminuer de moitié
+1056|perte de valeur
+1057|niveau dont on s'approche
+1058|Si un médicament diminue de moitié toutes les ⟦1⟧ heures, disparaît-il un jour complètement?
+1059|1. Décroissance en pourcentage
+1060|Garde ⟦1⟧ à chaque période.⏎⟦E1⟧
+1061|2. Demi-vie et refroidissement
+1062|L'exposant ⟦1⟧ compte les demi-vies; pour le refroidissement, la différence décroît.
+1063|Refroidissement : rajoute la température ambiante.
+1064|Quelle décroissance en pourcentage ⟦1⟧ montre-t-elle?
+1065|Entre le facteur de décroissance pour une perte de ⟦1⟧ par an.
+1066|⟦1⟧ diminue de ⟦2⟧ par an. Entre la quantité après ⟦3⟧ an.
+1067|⟦1⟧ diminue de ⟦2⟧ par an. Entre la quantité après ⟦3⟧ ans.
+1068|⟦1⟧ g avec une demi-vie de ⟦2⟧ jour : entre la masse après ⟦3⟧ jours.
+1069|Un médicament a une demi-vie de ⟦1⟧ h. Combien de demi-vies y a-t-il en ⟦2⟧ h?
+1070|⟦1⟧. Entre ⟦2⟧ à ⟦3⟧.
+1071|Deux réductions de moitié.
+1072|Laquelle modélise une perte de ⟦1⟧ par an à partir de ⟦2⟧?
+1073|On garde 91%.
+1074|Une demi-vie est …
+1075|le temps après lequel il reste la moitié de la quantité
+1076|la moitié du temps total
+1077|le temps pour atteindre zéro
+1078|le taux de décroissance
+1079|Un modèle de décroissance exponentielle finit par atteindre exactement ⟦1⟧.
+1080|Il s'approche de 0.
+1081|⟦1⟧ est décroissante.
+1082|La perte de valeur d'un article au fil du temps s'appelle la ____.
+1083|dépréciation
+1084|Dépréciation.
+1085|Le graphique montre un modèle de demi-vie. Quelle est la demi-vie?
+1086|400 → 200 en 3 h.
+1087|D'après le même graphique, entre A à t = 9.
+1088|Une voiture qui vaut ⟦1⟧ dollars perd ⟦2⟧ par an. Entre sa valeur après ⟦3⟧ ans.
+1089|Quelle perte en pourcentage par période donne un facteur de ⟦1⟧?
+1090|Un thé refroidit vers une température ambiante de ⟦1⟧ °C. Son graphique s'aplatit à …
+1091|il ne s'aplatit jamais
+1092|Asymptote à la température ambiante.
+1093|Un téléphone perd ⟦1⟧ par an à partir de ⟦2⟧ dollars. Entre sa valeur après ⟦3⟧ ans.
+1094|⟦1⟧ mg avec une demi-vie de ⟦2⟧ h : entre la quantité après ⟦3⟧ h.
+1095|2.5 demi-vies.
+1096|Table : ⟦1⟧ : ⟦2⟧. Entre le taux de décroissance en pourcentage.
+1097|Choisis tous les modèles de décroissance.
+1098|Perdre ⟦1⟧ deux années de suite revient à perdre ⟦2⟧ une seule fois.
+1099|0.81 : une perte de 19%.
+1100|Après ⟦1⟧ demi-vies, il reste ⟦2⟧ d'une substance.
+1101|Pour une demi-vie ⟦1⟧, ⟦2⟧. La lettre manquante est ____.
+1102|Le graphique montre une quantité qui décroît. Quel est le taux de décroissance par an?
+1103|À l'aide de ce graphique (A = 500(0.8)ᵗ), entre A à t = 3.
+1104|Un échantillon passe de ⟦1⟧ g à ⟦2⟧ g en ⟦3⟧ jours. Entre la demi-vie (jours).
+1105|1/8 : trois réductions de moitié.
+1106|Une valeur passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans. Entre le taux en pourcentage.
+1107|Pression ⟦1⟧ kPa. Entre ⟦2⟧ après ⟦3⟧ h.
+1108|Quel pourcentage d'un médicament reste-t-il après ⟦1⟧ h si sa demi-vie est de ⟦2⟧ h?
+1109|Café : ⟦1⟧. Entre ⟦2⟧ à ⟦3⟧.
+1110|Une machine qui vaut ⟦1⟧ dollars perd ⟦2⟧ par an. Entre sa valeur après ⟦3⟧ ans.
+1111|Une voiture perd ⟦1⟧ par an. Quel pourcentage de sa valeur reste-t-il après ⟦2⟧ ans?
+1112|Une valeur baisse de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans. Entre le taux en pourcentage.
+1113|Un échantillon perd ⟦1⟧ de sa masse en ⟦2⟧ h. Entre la demi-vie (h).
+1114|1/16 : 4 réductions de moitié.
+1115|Une soupe à ⟦1⟧ °C dans une pièce à ⟦2⟧ °C est à ⟦3⟧ °C après ⟦4⟧ min. À l'aide du modèle où la différence diminue de moitié, entre ⟦5⟧ à ⟦6⟧ min.
+1116|Différence 70 → 35 en 8 min.
+1117|Pour la soupe ci-dessus, après combien de minutes entières est-elle au-dessous de ⟦1⟧ °C pour la première fois?
+1118|Le graphique montre A = A₀(1 − r)ᵗ avec des points marqués. Quel est r?
+1119|Pour ce graphique, entre A à t = 5.
+1120|une perte de 30% est un facteur de 0.7
+1121|la demi-vie ne dépend pas de la quantité de départ
+1122|après 2 demi-vies, il reste 25%
+1123|un graphique de décroissance a une abscisse à l'origine
+1124|Une perte de ⟦1⟧ suivie d'un gain de ⟦2⟧ ramène à la valeur de départ.
+1125|La machine A perd ⟦1⟧ par an à partir de ⟦2⟧; la machine B perd ⟦3⟧ par an à partir de ⟦4⟧. Entre la première année entière où B vaut PLUS que A.
+1126|Trouve le taux de décroissance annuel (en pourcentage, deux décimales) qui réduit une valeur de moitié en exactement ⟦1⟧ ans.
+1127|⟦1⟧ atomes, demi-vie de ⟦2⟧ min. Après combien de minutes reste-t-il ⟦3⟧ atomes?
+1128|64 = 4096/64 : 6 réductions de moitié.
+1129|Un pneu perd ⟦1⟧ par heure à partir de ⟦2⟧ kPa. Après combien d'heures entières est-il au-dessous de ⟦3⟧ kPa pour la première fois?
+1130|La quantité d'un médicament diminue de moitié toutes les 6 h, et il faut une nouvelle dose sous 25% de la quantité de départ. Quand?
+1131|après 12 h
+1132|après 6 h
+1133|après 24 h
+1134|après 3 h
+1135|Eau dans un réservoir qui fuit : ⟦1⟧ L après ⟦2⟧ min. Entre le nombre de litres perdus pendant les ⟦3⟧ premières minutes.
+1136|Une valeur est de ⟦1⟧ maintenant, après une perte de ⟦2⟧ par an pendant ⟦3⟧ ans. Quelle était-elle au départ?
+1137|Un modèle de décroissance a ⟦1⟧ et ⟦2⟧. Entre ⟦3⟧.
+1138|Facteur 0.9 : 360 ÷ 0.81.
+1139|La lumière perd ⟦1⟧ de son intensité par mètre d'eau trouble. Quel pourcentage reste-t-il à ⟦2⟧ m?
+1140|Une substance a une demi-vie de ⟦1⟧ ans. Quel pourcentage reste-t-il après ⟦2⟧ ans?
+1141|7.7 Révision du chapitre 7
+1142|Révision du chapitre 7
+1143|Le chapitre 7 a étendu les exposants, du comptage de facteurs aux fractions et aux nombres négatifs, puis les a utilisés dans des fonctions exponentielles. Les idées clés : les lois des exposants (même base : additionne, soustrais, multiplie les exposants); ⟦1⟧, ⟦2⟧, ⟦3⟧; les graphiques de ⟦4⟧ à rapport constant; et les modèles de croissance et de décroissance ⟦5⟧, de demi-vie et de doublement.
+1144|simplifier et évaluer à l'aide de toutes les lois des exposants;
+1145|évaluer des puissances à exposants nuls, négatifs et rationnels;
+1146|tracer des fonctions exponentielles et donner leurs propriétés;
+1147|reconnaître des relations exponentielles à partir de tables;
+1148|résoudre des problèmes de croissance et de décroissance.
+1149|B1.1–B1.4, B2.1–B2.3 (révision du chapitre 7)
+1150|Le facteur de croissance pour une croissance de ⟦1⟧? Pour une décroissance de ⟦2⟧?
+1151|Lois des exposants
+1152|additionner, soustraire, multiplier les exposants (même base)
+1153|dénominateur = racine, numérateur = puissance
+1154|y = a·bˣ, rapport constant b
+1155|Croissance / décroissance
+1156|facteur 1 + r / 1 − r
+1157|Demi-vie / temps de doublement
+1158|temps pour diminuer de moitié / doubler
+1159|même base : × additionne, ÷ soustrais, puissance d'une puissance multiplie
+1160|y = a·bˣ : image y > 0, asymptote y = 0, rapport constant
+1161|croissance A₀(1 + r)ᵗ, doublement A₀·2^(t/d)
+1162|décroissance A₀(1 − r)ᵗ, demi-vie A₀(½)^(t/h)
+1163|Écris tout avec la même base quand c'est possible (⟦1⟧, ⟦2⟧); ensuite, les lois font le travail. Dans un problème écrit, trouve ⟦3⟧, le facteur et la durée d'une période — l'exposant compte alors les périodes.
+1164|La même base d'abord
+1165|<b>Base 2.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+1166|Simplification algébrique
+1167|<b>Forme positive.</b> ⟦1⟧.
+1168|Graphique et propriétés
+1169|Trace ⟦1⟧ et donne la coordonnée ⟦2⟧ à l'origine, l'asymptote et l'image, et dis si elle est croissante.
+1170|<b>Ordonnée à l'origine.</b> ⟦1⟧.
+1171|<b>Asymptote et image.</b> ⟦1⟧; ⟦2⟧.
+1172|<b>Comportement.</b> Décroissante (base ⟦1⟧).
+1173|ordonnée à l'origine 4, asymptote y = 0, image y > 0, décroissante
+1174|Problème de croissance
+1175|Une colonie de ⟦1⟧ croît de ⟦2⟧ par jour. Trouve sa taille après ⟦3⟧ semaine et le premier jour entier où elle dépasse ⟦4⟧.
+1176|<b>1 semaine.</b> ⟦1⟧.
+1177|<b>Cible.</b> ⟦1⟧ : ⟦2⟧; ⟦3⟧ : ⟦4⟧.
+1178|<b>Réponse.</b> Environ ⟦1⟧ après une semaine; dépasse ⟦2⟧ pour la première fois le jour ⟦3⟧.
+1179|≈ 2571; jour 13
+1180|Problème de décroissance
+1181|Un échantillon radioactif de ⟦1⟧ g a une demi-vie de ⟦2⟧ ans. Combien en reste-t-il après ⟦3⟧ ans, et après combien de demi-vies en reste-t-il moins de ⟦4⟧ g?
+1182|<b>75 ans.</b> ⟦1⟧ demi-vies : ⟦2⟧ g.
+1183|<b>Au-dessous de 20 g.</b> ⟦1⟧ : après ⟦2⟧ demi-vies (⟦3⟧ ans).
+1184|≈ 88.39 g; après 5 demi-vies (150 ans)
+1185|rat.
+1186|Une table à pas égaux en ⟦1⟧ a les valeurs ⟦2⟧. De quel type de relation s'agit-il?
+1187|Rapport constant 3.
+1188|Rapport ⟦1⟧ : exponentielle.
+1189|Résoudre avec une base commune
+1190|<b>Base 3.</b> ⟦1⟧.
+1191|<b>Égaler les exposants.</b> ⟦1⟧.
+1192|Croissance contre décroissance
+1193|Ville A : ⟦1⟧ habitants, croissance de ⟦2⟧ par an. Ville B : ⟦3⟧ habitants, diminution de ⟦4⟧ par an. En quelle année entière A a-t-elle plus d'habitants pour la première fois?
+1194|<b>Modèles.</b> ⟦1⟧, ⟦2⟧.
+1195|<b>Essayer.</b> ⟦1⟧ : A ⟦2⟧, B ⟦3⟧ (B encore en avance).
+1196|<b>Suivant.</b> ⟦1⟧ : A ⟦2⟧, B ⟦3⟧ : A en avance.
+1197|année 9
+1198|Un médicament a une demi-vie de ⟦1⟧ h. Quel pourcentage d'une dose reste-t-il après ⟦2⟧ h?
+1199|Un placement double tous les ⟦1⟧ ans. Par quel facteur augmente-t-il en ⟦2⟧ ans?
+1200|Quelle est la première étape dans une expression compliquée avec des exposants?
+1201|Écrire chaque base comme une puissance du même nombre premier, puis appliquer les lois.
+1202|Que faire avec b^(−m/n)?
+1203|Inverse, racine, puissance.
+1204|Comment savoir si une table est exponentielle?
+1205|Des pas égaux en x donnent un rapport constant.
+1206|Comment aborder un problème écrit?
+1207|Trouve A₀, le facteur (1 ± r, 2, ½) et ce que compte l'exposant.
+1208|Essaie des périodes entières (ou lis le graphique) jusqu'à ce que le modèle dépasse la cible.
+1209|Lois : additionne, soustrais, multiplie les exposants.
+1210|y = a·bˣ : rapport constant, asymptote y = 0.
+1211|Croissance (1 + r), décroissance (1 − r), demi-vie (½)^(t/h).
+1212|le chapitre 8 applique la croissance exponentielle à l'argent : intérêts composés et annuités.
+1213|Devoir 7.1 — Les lois des exposants
+1214|1. Le schéma montre les facteurs de ⟦1⟧ et de ⟦2⟧. Écris ⟦3⟧ sous forme d'une seule puissance et explique la loi du produit. [[s1|Facteurs de 6³ et de 6⁴]]
+1215|2. Écris sous forme d'une seule puissance : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1216|3. Sers-toi du schéma pour expliquer pourquoi ⟦1⟧. [[s2|Groupes de facteurs]]
+1217|4. Évalue sans calculatrice : ⟦1⟧.
+1218|5. Trouve ⟦1⟧ : (a) ⟦2⟧; (b) ⟦3⟧.
+1219|6. Explique pourquoi ⟦1⟧ peut s'écrire ⟦2⟧, alors que ⟦3⟧ ne peut pas s'écrire ⟦4⟧.
+1220|7. Explique la différence entre ⟦1⟧ et ⟦2⟧.
+1221|8. Simplifie ⟦1⟧.
+1222|9. Simplifie ⟦1⟧.
+1223|10. Une bactérie se divise en ⟦1⟧ toutes les heures. Écris le nombre de bactéries issues d'une cellule après ⟦2⟧ h, puis après ⟦3⟧ heures de plus, sous forme de puissances de ⟦4⟧. Par quel facteur le nombre a-t-il augmenté pendant la deuxième tranche de ⟦5⟧ h?
+1224|11. Évalue ⟦1⟧.
+1225|12. Simplifie ⟦1⟧.
+1226|Devoir 7.2 — Les exposants nuls et négatifs
+1227|haut 4²
+1228|bas 4⁵
+1229|1. Évalue : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1230|2. On montre le graphique de ⟦1⟧. Sers-toi de la régularité pour donner ⟦2⟧ et ⟦3⟧. [[g|y = 3ˣ]]
+1231|3. Évalue : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1232|4. Sers-toi du schéma pour expliquer pourquoi ⟦1⟧. [[s|Simplifier des facteurs]]
+1233|5. Évalue ⟦1⟧.
+1234|6. Un élève dit que ⟦1⟧. Explique l'erreur.
+1235|7. Explique pourquoi ⟦1⟧ n'est pas défini, alors que ⟦2⟧.
+1236|8. Évalue ⟦1⟧.
+1237|9. Simplifie avec des exposants positifs : ⟦1⟧.
+1238|10. Un grain de sable a une masse d'environ ⟦1⟧ kg. Combien de grains font ⟦2⟧ tonne (⟦3⟧ kg)?
+1239|11. Simplifie ⟦1⟧.
+1240|12. Trouve ⟦1⟧ si ⟦2⟧.
+1241|Devoir 7.3 — Les exposants rationnels
+1242|1. Utilise le graphique pour évaluer ⟦1⟧ et ⟦2⟧. [[g|y = x^(1/2) et y = x^(1/3)]]
+1243|2. Évalue : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1244|4. Explique, à l'aide de la loi du produit, pourquoi ⟦1⟧ doit être ⟦2⟧.
+1245|6. Explique pourquoi il est plus facile d'évaluer ⟦1⟧ en prenant la racine d'abord.
+1246|7. Explique pourquoi ⟦1⟧ n'est pas un nombre réel alors que ⟦2⟧ en est un.
+1247|8. Le graphique montre l'arête ⟦1⟧ d'un cube de volume ⟦2⟧. Trouve l'arête d'un cube de ⟦3⟧ cm³ et son aire totale. [[cube|Arête en fonction du volume]]
+1248|9. Un champ carré a une aire de ⟦1⟧ m². Trouve son périmètre à l'aide d'un exposant rationnel.
+1249|10. Simplifie ⟦1⟧.
+1250|11. Résous ⟦1⟧.
+1251|12. Évalue ⟦1⟧.
+1252|Devoir 7.4 — Les fonctions exponentielles et leurs graphiques
+1253|1. On montre le graphique de ⟦1⟧. Donne son domaine, son image, sa coordonnée ⟦2⟧ à l'origine et son asymptote, et dis si elle est croissante. [[g1|y = 2.5ˣ]]
+1254|2. Fais une table de valeurs pour ⟦1⟧, ⟦2⟧, et esquisse le graphique.
+1255|3. Classe chaque table (⟦1⟧) : (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+1256|4. Trouve l'équation ⟦1⟧ du graphique montré. [[g2|Un graphique exponentiel]]
+1257|5. ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧ et ⟦5⟧.
+1258|6. Explique pourquoi le graphique de ⟦1⟧ ne touche jamais l'axe des ⟦2⟧.
+1259|7. Explique comment savoir, à partir d'une table, si une relation est affine, du second degré ou exponentielle.
+1260|8. Compare ⟦1⟧ et ⟦2⟧ pour ⟦3⟧. Où sont-elles égales, et laquelle croît le plus vite?
+1261|9. Résous ⟦1⟧ et ⟦2⟧ à l'aide d'un graphique ou d'une table.
+1262|11. ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧ et ⟦5⟧.
+1263|12. Pour quels entiers positifs ⟦1⟧ a-t-on ⟦2⟧? Utilise une table et explique.
+1264|Devoir 7.5 — La croissance exponentielle
+1265|1. Donne la valeur initiale et le taux de croissance : (a) ⟦1⟧; (b) ⟦2⟧.
+1266|2. Écris un modèle de croissance : ⟦1⟧ augmentant de ⟦2⟧ par an.
+1267|3. Une culture de ⟦1⟧ cellules double toutes les ⟦2⟧ min. Trouve leur nombre après ⟦3⟧ h.
+1268|4. Le graphique montre ⟦1⟧. Trouve la population après ⟦2⟧ ans et estime quand elle atteint ⟦3⟧. [[pop|Croissance de la population]]
+1269|5. Une table a ⟦1⟧ et ⟦2⟧. Montre qu'elle est exponentielle et écris le modèle.
+1270|6. Explique pourquoi une croissance de ⟦1⟧ pendant deux ans donne plus qu'une seule croissance de ⟦2⟧.
+1271|7. Le graphique montre une croissance linéaire (vert) et une croissance exponentielle (violet). Décris ce qui se passe au fil du temps et explique pourquoi. [[two|Linéaire et exponentielle]]
+1272|8. Une ville de ⟦1⟧ habitants croît de ⟦2⟧ par an. En quelle année dépasse-t-elle ⟦3⟧ pour la première fois?
+1273|9. Une vidéo a ⟦1⟧ vues et leur nombre augmente de ⟦2⟧ par jour. Combien de vues y a-t-il après une semaine?
+1274|10. Le placement A augmente de ⟦1⟧ par an; le placement B double tous les ⟦2⟧ ans. Lequel croît le plus vite? Explique à l'aide de nombres.
+1275|11. Une quantité passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans à un taux constant. Trouve le taux.
+1276|12. Une population double tous les ⟦1⟧ ans. Trouve sa croissance annuelle en pourcentage (deux décimales).
+1277|Devoir 7.6 — La décroissance exponentielle
+1278|1. Donne la valeur initiale et le taux de décroissance : (a) ⟦1⟧; (b) ⟦2⟧.
+1279|2. Écris un modèle de décroissance : un camion de ⟦1⟧ dollars qui perd ⟦2⟧ par an.
+1280|3. Le graphique montre un médicament dans le corps. Trouve la demi-vie et la quantité après ⟦1⟧ h. [[hl|Quantité de médicament]]
+1281|4. Une table a ⟦1⟧ et ⟦2⟧. Trouve le taux de décroissance et le modèle.
+1282|5. Un échantillon passe de ⟦1⟧ g à ⟦2⟧ g en ⟦3⟧ jours. Trouve sa demi-vie.
+1283|6. Explique pourquoi un modèle de décroissance n'atteint jamais zéro.
+1284|7. Explique pourquoi, dans un refroidissement, c'est la différence avec la température ambiante qui décroît.
+1285|8. Le graphique montre un thé qui refroidit dans une pièce à ⟦1⟧ °C. Écris son modèle et trouve la température après ⟦2⟧ min. [[cool|Refroidissement du thé]]
+1286|9. Un pneu à ⟦1⟧ kPa perd ⟦2⟧ par heure. Après combien d'heures entières est-il au-dessous de ⟦3⟧ kPa pour la première fois?
+1287|10. Compare une voiture de ⟦1⟧ dollars qui perd ⟦2⟧ dollars par an à une autre qui perd ⟦3⟧ par an. Laquelle vaut le plus après ⟦4⟧ ans?
+1288|11. Une valeur passe de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ ans. Trouve le taux annuel et la valeur après ⟦4⟧ ans.
+1289|12. La demi-vie d'un médicament est de ⟦1⟧ h et il doit rester au moins ⟦2⟧ d'une dose. Trouve, à l'heure près, quand prendre la prochaine dose.
+1290|width="$1" style="max-width:100%;height:auto;" height
+1291|(a) Sers-toi du schéma pour expliquer la loi du quotient pour ⟦1⟧. (b) Évalue ⟦2⟧. (c) Simplifie ⟦3⟧.
+1292|(a) deux facteurs s'annulent, il reste ⟦1⟧. (b) ⟦2⟧. (c) ⟦3⟧. [1, 2, 1.]
+1293|(a) Évalue ⟦1⟧. (b) Simplifie ⟦2⟧. (c) Trouve ⟦3⟧ si ⟦4⟧.
+1294|(a) Sers-toi de la régularité du graphique de ⟦1⟧ pour expliquer pourquoi ⟦2⟧ et ⟦3⟧. (b) Évalue ⟦4⟧ et ⟦5⟧.
+1295|(a) chaque pas vers la gauche divise par deux : ⟦1⟧. (b) ⟦2⟧; ⟦3⟧. [2, 2.]
+1296|(a) Évalue ⟦1⟧. (b) Simplifie ⟦2⟧ avec des exposants positifs. (c) Évalue ⟦3⟧.
+1297|(a) ⟦1⟧. (b) à l'intérieur ⟦2⟧; réponse ⟦3⟧. (c) ⟦4⟧. [2, 2, 1.]
+1298|exposants de 3
+1299|(a) Explique pourquoi ⟦1⟧. (b) Évalue ⟦2⟧ et ⟦3⟧. (c) Écris ⟦4⟧ sous forme de puissance.
+1300|(a) ⟦1⟧, donc son carré est ⟦2⟧. (b) ⟦3⟧; ⟦4⟧. (c) ⟦5⟧. [1, 2, 1.]
+1301|(a) Évalue ⟦1⟧. (b) Résous ⟦2⟧. (c) Un cube a un volume de ⟦3⟧ cm³; utilise des exposants pour trouver son aire totale.
+1302|(a) ⟦1⟧. (b) ⟦2⟧, ⟦3⟧. (c) arête ⟦4⟧, aire ⟦5⟧ cm². [2, 2, 1.]
+1303|(a) Trace ⟦1⟧ pour ⟦2⟧. (b) Donne le domaine, l'image, la coordonnée ⟦3⟧ à l'origine et l'asymptote. (c) Est-ce une croissance ou une décroissance?
+1304|(a) points ⟦1⟧. (b) tous les réels; ⟦2⟧; ⟦3⟧; ⟦4⟧. (c) décroissance. [2, 1, 1.]
+1305|Le graphique passe par ⟦1⟧ et ⟦2⟧. (a) Trouve ⟦3⟧. (b) Trouve ⟦4⟧ à ⟦5⟧ et ⟦6⟧. (c) Montre à l'aide d'une table pourquoi ce n'est pas une fonction du second degré.
+1306|(a) ⟦1⟧, ⟦2⟧ : ⟦3⟧. (b) ⟦4⟧; ⟦5⟧. (c) valeurs ⟦6⟧ : rapports constants ⟦7⟧, deuxièmes différences ⟦8⟧ non constantes. [2, 2, 1.]
+1307|Une ville de ⟦1⟧ habitants croît de ⟦2⟧ par an. (a) Écris un modèle. (b) Trouve la population après ⟦3⟧ ans. (c) En quelle année dépasse-t-elle ⟦4⟧ pour la première fois?
+1308|(a) ⟦1⟧. (b) ⟦2⟧. (c) année ⟦3⟧. [1, 1, 2.]
+1309|La culture A commence avec ⟦1⟧ cellules et double toutes les ⟦2⟧ h. La culture B commence avec ⟦3⟧ et croît de ⟦4⟧ par heure. (a) Écris les deux modèles. (b) Laquelle est la plus grande après ⟦5⟧ h? (c) Après combien d'heures entières A dépasse-t-elle B pour la première fois?
+1310|Une voiture de ⟦1⟧ dollars perd ⟦2⟧ de sa valeur chaque année. (a) Écris un modèle. (b) Trouve sa valeur après ⟦3⟧ ans. (c) Après combien d'années entières vaut-elle moins de la moitié pour la première fois?
+1311|(a) ⟦1⟧. (b) ⟦2⟧ dollars. (c) ⟦3⟧ ans. [1, 1, 2.]
+1312|Un chocolat chaud à ⟦1⟧ °C refroidit dans une pièce à ⟦2⟧ °C; la différence diminue de moitié toutes les ⟦3⟧ min. (a) Écris un modèle. (b) Trouve la température à ⟦4⟧ min. (c) Quand est-il au-dessous de ⟦5⟧ °C pour la première fois (minutes entières)? (d) Pourquoi n'atteint-il jamais ⟦6⟧ °C?
+1313|(a) ⟦1⟧. (b) ⟦2⟧ °C. (c) ⟦3⟧ min. (d) la différence ne fait que diminuer de moitié. [1, 1, 2, 1.]

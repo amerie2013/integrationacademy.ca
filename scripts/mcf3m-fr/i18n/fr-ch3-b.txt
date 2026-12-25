@@ -1,0 +1,738 @@
+726|3.4 Résoudre des problèmes à l'aide d'équations du second degré
+727|Résoudre des problèmes à l'aide d'équations du second degré
+728|Bien des questions réelles mènent à une équation du second degré : la largeur d'une bordure qui donne une certaine aire, le moment où une balle atteint une hauteur, le prix qui rapporte un revenu visé. La méthode est toujours la même — définir une variable, écrire une équation, la réécrire sous la forme ⟦1⟧, factoriser, résoudre, puis <b>interpréter</b>. L'interprétation est importante : une équation du second degré donne habituellement deux racines, et c'est la situation qui décide si les deux ont du sens (on rejette une largeur ou un temps négatif).
+729|définir une variable et traduire une situation par une équation du second degré;
+730|résoudre l'équation en factorisant et interpréter les deux racines;
+731|rejeter les racines qui n'ont aucun sens dans le contexte;
+732|trouver un intervalle de temps pendant lequel une quantité dépasse une valeur donnée;
+733|répondre à la question avec les unités et une vérification.
+734|A3.3 (résoudre des problèmes tirés d'applications réelles à partir de la représentation algébrique d'une fonction du second degré, y compris l'intervalle de temps pendant lequel une balle dépasse une hauteur donnée), A1.4, A2.4
+735|⟦1⟧ : ⟦2⟧ ou ⟦3⟧.
+736|Un rectangle mesure ⟦1⟧ sur ⟦2⟧. Écris son aire.
+737|Quel est le théorème de Pythagore pour les cathètes ⟦1⟧ et l'hypoténuse ⟦2⟧?
+738|Énoncé « Soit… »
+739|définit la variable et ses unités
+740|soit w la largeur en mètres
+741|Racine admissible
+742|une racine qui a du sens dans la situation
+743|Racine inadmissible
+744|une racine rejetée à cause du contexte
+745|Intervalle
+746|un ensemble continu de valeurs d'entrée
+747|Interpréter
+748|dire ce que la réponse signifie, avec les unités
+749|la balle touche le sol après 5 s
+750|📌 Une démarche de résolution de problèmes
+751|Quoi faire
+752|1. Définir
+753|écris « Soit x … » avec les unités
+754|2. Modéliser
+755|écris une équation à partir des faits (fais un schéma!)
+756|3. Réécrire
+757|mets un membre à zéro
+758|4. Résoudre
+759|factorise et utilise la propriété du produit nul
+760|5. Interpréter
+761|rejette les racines impossibles; réponds à la question en mots avec les unités
+762|6. Vérifier
+763|substitue dans les faits de départ, pas seulement dans l'équation
+764|Pour un modèle de hauteur ⟦1⟧, la réponse à « quand l'objet est-il à plus de ⟦2⟧ mètres? » est un intervalle : résous ⟦3⟧ pour obtenir deux temps ⟦4⟧; entre les deux, la parabole (ouverte vers le bas) est au-dessus de la droite ⟦5⟧.
+765|h(t) = −5t² + 30t + 5 dépasse 30 m entre t = 1 et t = 5.
+766|Réponds à la question posée : « quelle est la largeur de la bordure » demande x, mais « quelles sont les dimensions extérieures » en demande plus.
+767|Rejette les longueurs négatives, les temps avant le début et les prix qui donnent des ventes négatives.
+768|Dans un problème d'intervalle, les deux racines comptent — ce sont le début et la fin de l'intervalle.
+769|Vérifie dans les mots du problème : une bordure de 2 m autour d'une piscine de 10 m × 6 m donne 14 m × 10 m.
+770|Garde des unités cohérentes (cm avec cm, s avec s).
+771|Une bordure de largeur uniforme
+772|Une piscine de ⟦1⟧ m sur ⟦2⟧ m est entourée d'une terrasse de largeur uniforme. La piscine et la terrasse couvrent ensemble ⟦3⟧ m². Quelle est la largeur de la terrasse?
+773|<b>Définir.</b> Soit ⟦1⟧ la largeur de la terrasse en mètres. Dimensions extérieures : ⟦2⟧ sur ⟦3⟧.
+774|<b>Modéliser.</b> ⟦1⟧.
+775|<b>Interpréter.</b> Une largeur ne peut pas être négative, donc la terrasse mesure ⟦1⟧ m de largeur. Vérification : extérieur ⟦2⟧ m² ✓
+776|2 m (on rejette la racine −10)
+777|Piscine (60 m²) et morceaux de terrasse.
+778|Entiers consécutifs
+779|Le produit de deux entiers impairs consécutifs est ⟦1⟧. Trouve les entiers.
+780|<b>Définir.</b> Soit ⟦1⟧ et ⟦2⟧ les entiers.
+781|<b>Résoudre.</b> Produit ⟦1⟧, somme ⟦2⟧ : ⟦3⟧ et ⟦4⟧. ⟦5⟧ ou ⟦6⟧.
+782|<b>Interpréter.</b> Les deux sont impairs, donc les deux conviennent : ⟦1⟧ et ⟦2⟧, ou ⟦3⟧ et ⟦4⟧.
+783|<b>Vérification.</b> ⟦1⟧ ✓; ⟦2⟧ ✓
+784|11 et 13, ou −13 et −11
+785|Au-dessus d'une hauteur donnée
+786|On botte un ballon : ⟦1⟧ m. Pendant quel intervalle est-il à plus de ⟦2⟧ m?
+787|<b>Temps limites.</b> ⟦1⟧.
+788|<b>Interpréter.</b> La parabole est ouverte vers le bas, donc elle est au-dessus de ⟦1⟧ entre les racines : ⟦2⟧.
+789|<b>Vérifier un temps à l'intérieur.</b> ⟦1⟧ ✓. À l'extérieur, ⟦2⟧ ✓
+790|entre t = 1 s et t = 3 s (2 secondes)
+791|Revenu
+792|Un club vend ⟦1⟧ abonnements à ⟦2⟧ dollars chacun lorsque le prix augmente de ⟦3⟧ dollars. Pour quelles augmentations de prix le revenu est-il de ⟦4⟧ dollars?
+793|<b>Résoudre?</b> Aucune paire d'entiers n'a pour produit ⟦1⟧ et pour somme ⟦2⟧; le maximum du graphique de ⟦3⟧ est inférieur à ⟦4⟧. Ce revenu est donc impossible.
+794|<b>Vérifier le maximum.</b> Zéros de ⟦1⟧ en ⟦2⟧ et ⟦3⟧; sommet en ⟦4⟧ : ⟦5⟧ ✓
+795|<b>Interpréter.</b> Le club peut gagner au plus ⟦1⟧ dollars (avec une baisse de prix de ⟦2⟧), donc ⟦3⟧ est hors d'atteinte.
+796|aucun prix ne convient; le revenu maximal est de 10 125 dollars
+797|Un triangle rectangle
+798|Les cathètes d'un triangle rectangle mesurent ⟦1⟧ cm et ⟦2⟧ cm, et l'hypoténuse mesure ⟦3⟧ cm. Trouve les cathètes.
+799|<b>Modéliser (Pythagore).</b> ⟦1⟧.
+800|<b>Développer.</b> ⟦1⟧.
+801|<b>Résoudre.</b> ⟦1⟧ (on rejette ⟦2⟧).
+802|<b>Réponse.</b> Cathètes de ⟦1⟧ cm et ⟦2⟧ cm.
+803|5 cm et 12 cm
+804|aire
+805|La longueur d'un rectangle dépasse sa largeur de ⟦1⟧ m et son aire est de ⟦2⟧ m². Entre la largeur.
+806|nombres
+807|Le produit de deux entiers consécutifs est ⟦1⟧. Entre le plus petit, s'il est positif.
+808|hauteur
+809|⟦1⟧. Entre les deux temps où ⟦2⟧.
+810|bordure
+811|On ajoute une bordure de largeur ⟦3⟧ à une photo de ⟦1⟧ cm sur ⟦2⟧ cm; l'aire totale est de ⟦4⟧ cm². Entre ⟦5⟧.
+812|rejeter
+813|Quelle racine rejette-t-on lorsqu'une longueur vérifie ⟦1⟧?
+814|Les longueurs sont positives.
+815|⟦1⟧ : on rejette ⟦2⟧.
+816|Un enclos clôturé
+817|Une fermière utilise ⟦1⟧ m de clôture pour trois côtés d'un enclos rectangulaire adossé à une grange. L'aire est de ⟦2⟧ m². Trouve toutes les dimensions possibles.
+818|<b>Définir.</b> Soit ⟦1⟧ chaque côté perpendiculaire à la grange; le côté parallèle mesure ⟦2⟧.
+819|<b>Interpréter.</b> Deux enclos : ⟦1⟧ sur ⟦2⟧ m, ou ⟦3⟧ sur ⟦4⟧ m. Les deux aires sont de ⟦5⟧ ✓
+820|10 m × 30 m ou 15 m × 20 m
+821|Deux trains
+822|Deux trains quittent une gare à angle droit. L'un roule ⟦1⟧ km/h plus vite que l'autre. Après ⟦2⟧ heure, ils sont à ⟦3⟧ km l'un de l'autre. Trouve leurs vitesses.
+823|<b>Modéliser.</b> Vitesses ⟦1⟧ et ⟦2⟧; après 1 h, les distances sont ⟦3⟧ et ⟦4⟧ : ⟦5⟧.
+824|<b>Simplifier.</b> ⟦1⟧.
+825|<b>Résoudre.</b> ⟦1⟧.
+826|<b>Réponse.</b> ⟦1⟧ km/h et ⟦2⟧ km/h; vérification ⟦3⟧ ✓
+827|30 km/h et 40 km/h
+828|Un jardin de ⟦1⟧ m sur ⟦2⟧ m a un sentier de largeur uniforme à l'intérieur de sa bordure; l'aire plantée restante est de ⟦3⟧ m². Entre la largeur du sentier (m).
+829|⟦1⟧ est trop large, donc ⟦2⟧.
+830|⟦1⟧. Pendant combien de secondes l'objet est-il à au moins ⟦2⟧ m de hauteur?
+831|Résous −5t² + 40t = 60.
+832|La somme des carrés de deux entiers pairs positifs consécutifs est ⟦1⟧. Entre le plus petit.
+833|Un rectangle a un périmètre de ⟦1⟧ cm et une diagonale de ⟦2⟧ cm. Entre son plus grand côté.
+834|Un théâtre vend ⟦1⟧ billets à ⟦2⟧ dollars. Entre la plus grande augmentation de prix ⟦3⟧ qui donne un revenu de ⟦4⟧ dollars.
+835|Pourquoi rejette-t-on souvent une racine?
+836|Les longueurs, les temps et les prix doivent avoir du sens; on rejette les valeurs négatives ou trop grandes.
+837|Comment trouver quand une balle dépasse une hauteur?
+838|Résous h(t) = hauteur; la balle est plus haut entre les deux racines.
+839|Et si l'équation n'a aucune racine réelle?
+840|La situation est impossible (p. ex. le revenu visé dépasse le maximum).
+841|Pourquoi écrire un énoncé « Soit… »?
+842|Pour que la variable et ses unités soient claires et qu'on puisse interpréter la réponse.
+843|Comment vérifier ma réponse?
+844|Utilise les nombres du problème de départ, pas seulement l'équation.
+845|Définir → modéliser → réécrire → factoriser → résoudre → interpréter → vérifier.
+846|Rejette les racines qui ne conviennent pas au contexte.
+847|Intervalles : entre les deux racines pour une parabole ouverte vers le bas.
+848|Aucune racine réelle = situation impossible.
+849|la leçon 3.5 construit des modèles du second degré à partir de données.
+850|Dimensions d'un rectangle
+851|La longueur d'un rectangle dépasse sa largeur de ⟦1⟧ cm; son aire est de ⟦2⟧ cm⟦3⟧. Trouve les dimensions.
+852|\textbf{Soit} ⟦1⟧ la largeur (cm); longueur ⟦2⟧.
+853|On rejette ⟦1⟧ : ⟦2⟧, longueur ⟦3⟧. \textbf{Vérification :} ⟦4⟧ \checkmark
+854|⟦1⟧ cm sur ⟦2⟧ cm
+855|Bordure
+856|Un terrain de ⟦1⟧ m sur ⟦2⟧ m est entouré d'une piste de course de largeur uniforme; ensemble, ils couvrent ⟦3⟧ m⟦4⟧. Trouve la largeur de la piste.
+857|⟦1⟧ m. \textbf{Vérification :} ⟦2⟧ \checkmark
+858|Le produit de deux entiers pairs consécutifs est ⟦1⟧. Trouve-les.
+859|⟦1⟧ ou ⟦2⟧. \textbf{Vérification :} ⟦3⟧ \checkmark
+860|⟦1⟧ et ⟦2⟧, ou ⟦3⟧ et ⟦4⟧
+861|Temps d'arrivée au sol
+862|On lance une pierre du haut d'une falaise de ⟦1⟧ m : ⟦2⟧. Quand touche-t-elle le sol?
+863|On rejette ⟦1⟧ : elle touche le sol à ⟦2⟧ s.
+864|Intervalle de temps
+865|⟦1⟧. Quand l'objet est-il à plus de ⟦2⟧ m?
+866|À plus de ⟦1⟧ m pour ⟦2⟧ : ⟦3⟧ secondes.
+867|Revenu visé
+868|Un café vend ⟦1⟧ dîners à ⟦2⟧ dollars après ⟦3⟧ augmentations d'un dollar. Trouve ⟦4⟧ pour un revenu de ⟦5⟧ dollars.
+869|⟦1⟧ (prix de ⟦2⟧ dollars) ou ⟦3⟧ (prix de ⟦4⟧ dollars). Les deux conviennent.
+870|Triangle rectangle
+871|Un triangle rectangle a pour cathètes ⟦1⟧ et ⟦2⟧ et pour hypoténuse ⟦3⟧. Trouve les cathètes.
+872|Cathètes ⟦1⟧ et ⟦2⟧. \textbf{Vérification :} ⟦3⟧ \checkmark
+873|Enclos contre un mur
+874|Un enclos utilise ⟦1⟧ m de clôture sur trois côtés contre un mur et a une aire de ⟦2⟧ m⟦3⟧. Trouve ses dimensions.
+875|Les deux donnent ⟦1⟧ m⟦2⟧ \checkmark
+876|⟦1⟧ m ou ⟦2⟧ m
+877|Cible impossible
+878|Un rectangle de périmètre ⟦1⟧ m peut-il avoir une aire de ⟦2⟧ m⟦3⟧?
+879|Aucune paire d'entiers ne convient; le maximum du graphique est ⟦1⟧ en ⟦2⟧.
+880|Donc l'aire ⟦1⟧ est impossible.
+881|non : l'aire maximale est de ⟦1⟧ m⟦2⟧
+882|La longueur d'un rectangle dépasse sa largeur de ⟦1⟧ m; son aire est de ⟦2⟧ m⟦3⟧. Trouve la largeur.
+883|Le produit de deux entiers consécutifs est ⟦1⟧. Trouve les deux paires.
+884|⟦1⟧. Quand l'objet arrive-t-il au sol?
+885|Une carte de ⟦1⟧ cm sur ⟦2⟧ cm a une bordure de largeur ⟦3⟧; aire totale de ⟦4⟧ cm⟦5⟧. Trouve ⟦6⟧.
+886|⟦1⟧. Quand arrive-t-il au sol?
+887|⟦1⟧. Quand est-il à plus de ⟦2⟧ m?
+888|Le carré d'un nombre dépasse de ⟦1⟧ le double de ce nombre. Trouve le ou les nombres.
+889|Une pelouse de ⟦1⟧ m sur ⟦2⟧ m a un sentier de largeur uniforme à l'intérieur de sa bordure; la pelouse restante mesure ⟦3⟧ m⟦4⟧. Trouve la largeur du sentier.
+890|Un théâtre vend ⟦1⟧ billets à ⟦2⟧ dollars. Trouve ⟦3⟧ pour un revenu de ⟦4⟧ dollars.
+891|Un enclos utilise ⟦1⟧ m de clôture sur trois côtés contre un mur; aire de ⟦2⟧ m⟦3⟧. Trouve toutes les dimensions possibles.
+892|Un rectangle a un périmètre de ⟦1⟧ cm et une diagonale de ⟦2⟧ cm. Trouve ses côtés.
+893|⟦1⟧. Montre que l'objet n'atteint jamais ⟦2⟧ m.
+894|⟦1⟧ n'a aucune racine réelle; maximum ⟦2⟧ m
+895|Les problèmes d'aire, de nombres, de projectiles, de revenu et de Pythagore mènent à des équations du second degré. Définis une variable, écris l'équation, réécris-la sous la forme ⟦1⟧, factorise, résous, puis interprète : rejette les racines qui ne conviennent pas à la situation et réponds à la question en mots avec les unités. Les deux racines d'une équation de hauteur donnent le début et la fin d'un intervalle de temps.
+896|Modéliser des situations par des équations du second degré.
+897|Résoudre en factorisant.
+898|Rejeter les racines inadmissibles.
+899|Trouver des intervalles de temps et interpréter les réponses.
+900|définit la variable
+901|Admissible
+902|qui a du sens dans le contexte
+903|ensemble de temps
+904|expliquer le sens
+905|La longueur d'un jardin dépasse sa largeur de ⟦1⟧ m et son aire est de ⟦2⟧ m⟦3⟧. Devine et vérifie les dimensions, puis trouve-les à l'aide d'une équation.
+906|1. Une démarche
+907|Définir ⟦1⟧ modéliser ⟦2⟧ réécrire ⟦3⟧ factoriser ⟦4⟧ résoudre ⟦5⟧ interpréter ⟦6⟧ vérifier dans le contexte.
+908|2. Intervalles
+909|Pour une hauteur ⟦1⟧ ouverte vers le bas, ⟦2⟧ entre les deux racines de ⟦3⟧.⏎⟦E1⟧
+910|Au-dessus de 15 m entre t = 1 et t = 3.
+911|3. Aucune racine réelle
+912|Si l'équation n'a aucune racine réelle, la situation est impossible (la cible dépasse le maximum).
+913|Exigez un énoncé « Soit… » et une phrase de conclusion.
+914|Demandez aux élèves d'expliquer chaque racine rejetée.
+915|Faites un schéma pour chaque problème d'aire.
+916|Un rectangle de ⟦1⟧ sur ⟦2⟧ a une aire de ⟦3⟧. Entre ⟦4⟧.
+917|L'aire d'un carré est de ⟦1⟧ m². Entre son côté (m).
+918|Le carré d'un nombre est égal à ⟦1⟧ fois ce nombre. Entre le nombre non nul.
+919|⟦1⟧. Entre le temps (s) auquel l'objet touche le sol.
+920|⟦1⟧. Entre le premier temps où ⟦2⟧.
+921|Une largeur ⟦1⟧ vérifie ⟦2⟧. Quelle valeur est la largeur?
+922|Une largeur est positive.
+923|Un temps ⟦1⟧ vérifie ⟦2⟧. Quel temps est valable?
+924|Le temps après le début.
+925|Lorsqu'un modèle du second degré donne une longueur négative, on rejette cette racine.
+926|Tout problème écrit qui mène à une équation du second degré a deux réponses valables.
+927|Souvent, on rejette une racine.
+928|Une racine qui n'a aucun sens dans la situation est dite ____ (un mot, commence par « in »).
+929|inadmissible
+930|Racine inadmissible.
+931|Un triangle rectangle a pour cathètes x et x + 1 et pour hypoténuse 5. Quelle équation le modélise?
+932|Pythagore.
+933|Un triangle rectangle a pour cathètes ⟦1⟧ et ⟦2⟧ et pour hypoténuse ⟦3⟧. Entre ⟦4⟧.
+934|Le modèle d'aire montre (x + 3)(x + 4) = 42. Combien vaut x?
+935|Le graphique montre h(t) = −5t² + 20t. Quand la balle est-elle au sol?
+936|Les zéros de h.
+937|Une photo de ⟦1⟧ sur ⟦2⟧ a une bordure de largeur ⟦3⟧; aire totale ⟦4⟧. Entre ⟦5⟧.
+938|La somme d'un nombre et de son carré est ⟦1⟧. Entre le nombre positif.
+939|⟦1⟧. Pendant combien de secondes est-il à plus de ⟦2⟧ m?
+940|Une piscine de ⟦1⟧ sur ⟦2⟧ a une terrasse de largeur ⟦3⟧; aire totale ⟦4⟧. Entre ⟦5⟧.
+941|La longueur d'un rectangle dépasse de ⟦1⟧ le double de sa largeur; aire ⟦2⟧. Entre la largeur.
+942|Le produit de deux entiers impairs consécutifs est ⟦1⟧. Entre le plus petit, s'il est positif.
+943|Un enclos utilise ⟦1⟧ m de clôture sur trois côtés contre un mur; aire de ⟦2⟧ m². Entre la plus petite largeur possible.
+944|Le revenu après ⟦1⟧ augmentations d'un dollar est de ⟦2⟧ dollars. Entre le plus grand ⟦3⟧ qui donne ⟦4⟧ dollars.
+945|Une balle atteint une hauteur de ⟦1⟧ m en ⟦2⟧ et en ⟦3⟧. Quand est-elle à plus de ⟦4⟧ m?
+946|Entre les racines.
+947|Une équation pour un revenu visé n'a aucune racine réelle. Qu'est-ce que cela signifie?
+948|le revenu visé est impossible
+949|le revenu est nul
+950|tous les prix conviennent
+951|le modèle est linéaire
+952|La parabole n'atteint jamais cette hauteur.
+953|Choisis toutes les racines qu'il faut rejeter si x est une longueur.
+954|Pour ⟦1⟧, l'objet est à plus de ⟦2⟧ m pendant ⟦3⟧ secondes.
+955|Racines 1 et 3.
+956|Le graphique montre h(t) et la droite h = 30. Pendant quel intervalle a-t-on h > 30?
+957|Entre les points d'intersection.
+958|Le modèle d'aire montre une terrasse autour d'une piscine de 10 × 4, d'aire totale 112. Quelle équation la modélise?
+959|La terrasse ajoute x de chaque côté.
+960|Résous ⟦1⟧ pour trouver la largeur ⟦2⟧ de la terrasse.
+961|Un rectangle a un périmètre de ⟦1⟧ et une aire de ⟦2⟧. Entre son plus grand côté.
+962|Le carré d'un nombre positif dépasse ce nombre de ⟦1⟧. Entre-le.
+963|⟦1⟧. Entre le temps d'arrivée au sol.
+964|Un modèle donne ⟦1⟧ et ⟦2⟧. La balle touche le sol à ⟦3⟧ ____.
+965|On rejette le temps négatif.
+966|Trouve le nombre positif dont le carré augmenté de son double est ⟦1⟧.
+967|Une pelouse de ⟦1⟧ m sur ⟦2⟧ m a un sentier de largeur uniforme à l'intérieur de sa bordure; la pelouse restante mesure ⟦3⟧ m². Entre la largeur du sentier.
+968|(24 − 2x)(16 − 2x) = 240 ⇒ x² − 20x + 36 = 0 ⇒ x = 2 (18 est trop large).
+969|pelouse restante
+970|Un rectangle a un périmètre de ⟦1⟧ m et une diagonale de ⟦2⟧ m. Entre son aire (m²).
+971|w² − 17w + 60 = 0 : 5 et 12.
+972|La somme des carrés de deux entiers positifs consécutifs est ⟦1⟧. Entre le plus grand.
+973|⟦1⟧. Entre le temps d'arrivée au sol (s).
+974|t² − 7t + 6 = 0 : 1 et 6.
+975|Un magasin vend ⟦1⟧ articles à ⟦2⟧ dollars. Entre le plus grand ⟦3⟧ qui donne un revenu de ⟦4⟧ dollars.
+976|Un enclos contre un mur utilise ⟦1⟧ m de clôture; aire de ⟦2⟧ m². Entre la plus grande largeur possible (perpendiculaire au mur).
+977|Deux trains partent à angle droit; l'un roule ⟦1⟧ km/h plus vite. Après ⟦2⟧ h, ils sont à ⟦3⟧ km l'un de l'autre. Entre la plus petite vitesse.
+978|Une boîte à base carrée de côté ⟦1⟧ cm et de hauteur ⟦2⟧ cm a un volume de ⟦3⟧ cm³. Entre ⟦4⟧.
+979|On fabrique une boîte ouverte avec une feuille carrée de ⟦1⟧ cm en découpant un carré de ⟦2⟧ cm à chaque coin. L'aire de la base est de ⟦3⟧ cm². Entre ⟦4⟧.
+980|(20 − 2x)² = 144 ⇒ 20 − 2x = 12 (côté positif) ⇒ x = 4.
+981|⟦1⟧. L'objet peut-il atteindre ⟦2⟧ m?
+982|Non : son maximum est 22 m
+983|Oui, à t = 2
+984|Oui, deux fois
+985|Seulement à t = 0
+986|Sommet en t = 2 : −20 + 40 + 2 = 22.
+987|Le graphique montre un modèle de revenu R(x) et une droite cible. Combien de prix atteignent la cible?
+988|La hauteur d'un projectile est ⟦1⟧. Choisis tous les énoncés vrais.
+989|il est lancé à t = 1
+990|il touche le sol à t = 7
+991|sa hauteur maximale est de 45 m
+992|il est à plus de 25 m pendant 4 s
+993|Sommet t = 4 : −5(3)(−3) = 45; h = 25 ⇒ t² − 8t + 12 = 0 ⇒ t = 2, 6, donc 4 s à plus de 25 m.
+994|Si une équation de hauteur ⟦1⟧ a une racine double, l'objet atteint tout juste la hauteur ⟦2⟧ à son point le plus haut.
+995|La droite est tangente au sommet.
+996|La longueur d'un rectangle est le double de sa largeur; en réduisant chaque côté de ⟦1⟧, on obtient une aire de ⟦2⟧. Entre la largeur de départ.
+997|La hauteur d'un triangle dépasse sa base de ⟦1⟧ cm; aire de ⟦2⟧ cm². Entre la base.
+998|Le schéma montre une bordure de largeur x autour d'une photo de 9 × 5, d'aire totale 117. Combien vaut x?
+999|Le produit de deux entiers pairs consécutifs dépasse de ⟦1⟧ le produit de ⟦2⟧ et du plus grand. Entre le plus petit, s'il est positif.
+1000|On lance une balle d'un toit de ⟦1⟧ m : ⟦2⟧. Entre le temps auquel elle repasse à la hauteur du toit en descendant.
+1001|3.5 Modèles du second degré à partir de données
+1002|Modèles du second degré à partir de données
+1003|Les mesures réelles — la trajectoire d'une balle lancée, la distance d'arrêt d'une voiture, le profit d'une entreprise — suivent souvent une parabole, mais jamais exactement. Pour construire un <b>modèle du second degré</b>, place les données dans un plan, décide si une parabole convient, puis utilise les caractéristiques visibles pour écrire une équation : deux zéros donnent la forme factorisée ⟦1⟧, et un sommet donne la forme canonique ⟦2⟧. Un autre point des données permet de trouver ⟦3⟧. La technologie peut trouver une <b>courbe la mieux ajustée</b>; comparer les deux montre la qualité d'un modèle construit à la main.
+1004|tracer un nuage de points et décider si un modèle du second degré est raisonnable;
+1005|écrire un modèle sous forme factorisée à partir de zéros estimés et d'un point;
+1006|écrire un modèle sous forme canonique à partir d'un sommet estimé et d'un point;
+1007|comparer un modèle construit à la main à une courbe la mieux ajustée à l'aide des résidus;
+1008|utiliser un modèle pour prédire, et juger si une prédiction est raisonnable.
+1009|A3.1 (recueillir des données qui peuvent être modélisées par une fonction du second degré et les représenter graphiquement), A3.2 (déterminer l'équation de la fonction du second degré qui modélise le mieux un ensemble de données à l'aide de propriétés comme les abscisses à l'origine et le sommet, et la comparer à une courbe la mieux ajustée obtenue par la technologie)
+1010|Trouve ⟦1⟧ si ⟦2⟧ passe par ⟦3⟧.
+1011|Que t'apprennent des deuxièmes différences constantes?
+1012|Les données suivent une relation du second degré.
+1013|Nuage de points
+1014|un graphique de points de données
+1015|hauteur en fonction du temps
+1016|Modèle du second degré
+1017|une équation y = ax² + bx + c qui s'ajuste aux données
+1018|Courbe la mieux ajustée
+1019|la courbe la plus proche de tous les points, trouvée par la technologie
+1020|régression du second degré
+1021|Résidu
+1022|valeur réelle − valeur du modèle
+1023|Extrapolation
+1024|prédire à l'extérieur de l'étendue des données — moins fiable
+1025|t = 10 s pour des données allant jusqu'à 4 s
+1026|📌 Des données au modèle
+1027|Caractéristique visible
+1028|Utilise
+1029|Ensuite
+1030|deux abscisses à l'origine r, s
+1031|substitue un autre point des données pour trouver a
+1032|un sommet (h, k)
+1033|ni l'un ni l'autre clairement visible
+1034|les différences finies ou la technologie
+1035|compare avec une esquisse
+1036|Un bon modèle a de petits <b>résidus</b> (réel − prédit) qui ne sont pas tous du même côté. Un modèle construit à la main dépend du point utilisé pour ⟦1⟧; une courbe la mieux ajustée utilise tous les points. Les prédictions à l'intérieur de l'étendue des données (interpolation) sont plus fiables que celles à l'extérieur (extrapolation).
+1037|Des données proches du modèle y = −(x − 4)² + 16; les points sont juste au-dessus et au-dessous de la courbe.
+1038|Pour trouver a, utilise un point des données qui n'est NI sur l'axe NI le sommet; sinon, l'équation donne 0 = 0.
+1039|Les zéros ou les sommets estimés sont des approximations — dis « modèle », pas « équation exacte ».
+1040|Vérifie le modèle avec un point que tu n'as pas utilisé.
+1041|Ne te fie pas aux prédictions loin à l'extérieur des données (une balle modélisée pourrait « voler » pour toujours).
+1042|Regarde d'abord le nuage de points : des données qui montent de plus en plus vite peuvent être exponentielles, et non du second degré.
+1043|Modèle à partir des zéros
+1044|On a noté la hauteur (m) d'une petite fusée :
+1045|Construis un modèle à l'aide des zéros, et teste-le en ⟦1⟧.
+1046|<b>Zéros.</b> La fusée part en ⟦1⟧ et retombe près de ⟦2⟧. Utilise ⟦3⟧.
+1047|<b>Trouver ⟦1⟧.</b> Utilise un point du milieu, ⟦2⟧ : ⟦3⟧.
+1048|<b>Tester en ⟦1⟧.</b> ⟦2⟧; valeur réelle ⟦3⟧. Résidu ⟦4⟧ ✓ petit.
+1049|<b>Interpréter.</b> Maximum en ⟦1⟧, environ ⟦2⟧ m; le modèle s'ajuste bien à l'intérieur des données.
+1050|Modèle à partir d'un sommet
+1051|Le jet d'une fontaine (distance horizontale ⟦1⟧ m, hauteur ⟦2⟧ m) passe par ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧. Construis un modèle sous forme canonique.
+1052|<b>Estimer le sommet.</b> Les plus grandes valeurs sont près de ⟦1⟧ : prends environ ⟦2⟧ comme sommet.
+1053|<b>Forme.</b> ⟦1⟧.
+1054|<b>Tester en ⟦1⟧.</b> ⟦2⟧; valeur réelle ⟦3⟧ : résidu ⟦4⟧ ✓
+1055|Une parabole est-elle raisonnable?
+1056|Une tasse de thé refroidit : les températures (°C) à ⟦1⟧ min sont ⟦2⟧. Un modèle du second degré est-il raisonnable?
+1057|<b>Différences.</b> Premières : ⟦1⟧. Deuxièmes : ⟦2⟧ — à peu près constantes, mais pas exactement.
+1058|<b>Forme au fil du temps.</b> Une parabole ouverte vers le haut finirait par remonter; le thé se réchaufferait donc tout seul. C'est impossible.
+1059|<b>Conclusion.</b> Une fonction du second degré s'ajuste assez bien à ces cinq points, mais elle prédirait plus tard des valeurs absurdes. Une courbe de refroidissement se stabilise à la température de la pièce; c'est une régularité exponentielle (chapitre 7).
+1060|<b>Leçon à retenir.</b> Vérifie à la fois les nombres et le sens physique d'un modèle.
+1061|seulement pour une courte durée; une courbe de refroidissement est mieux modélisée par une fonction exponentielle
+1062|t (min)
+1063|Comparer avec une courbe la mieux ajustée
+1064|Pour les données de la fusée de l'exemple 1, la technologie donne la courbe la mieux ajustée ⟦1⟧. Compare sa prédiction en ⟦2⟧ avec le modèle construit à la main ⟦3⟧ et la valeur réelle ⟦4⟧.
+1065|<b>À la main.</b> ⟦1⟧; résidu ⟦2⟧.
+1066|<b>Mieux ajustée.</b> ⟦1⟧; résidu ⟦2⟧.
+1067|<b>Comparer.</b> Les deux surestiment ici, mais la courbe la mieux ajustée équilibre les erreurs sur les neuf points, alors que le modèle construit à la main a été forcé de passer par un point.
+1068|<b>Conclusion.</b> Les deux modèles sont proches (à environ ⟦1⟧ m près), donc le modèle construit à la main est une approximation raisonnable.
+1069|à la main 61.2 m, mieux ajustée 62.0 m, réel 59 m; les deux sont raisonnables
+1070|Prédire et juger
+1071|La distance d'arrêt ⟦1⟧ (m) d'une voiture à la vitesse ⟦2⟧ (km/h) est modélisée par ⟦3⟧ pour ⟦4⟧. Prédis ⟦5⟧ à ⟦6⟧ km/h et à ⟦7⟧ km/h, et commente.
+1072|<b>À 80 km/h.</b> ⟦1⟧ m.
+1073|<b>À 160 km/h.</b> ⟦1⟧ m.
+1074|<b>Juger.</b> ⟦1⟧ est à l'intérieur de l'étendue des données (interpolation) : fiable. ⟦2⟧ est loin à l'extérieur (extrapolation) : le modèle pourrait ne plus être valable (les pneus et les freins se comportent autrement), donc sois prudent.
+1075|<b>Sens.</b> Doubler la vitesse de ⟦1⟧ à ⟦2⟧ fait plus que tripler la distance d'arrêt — le terme en ⟦3⟧ domine.
+1076|environ 54 m (fiable) et 186 m (extrapolation, moins fiable)
+1077|Des données ont des zéros près de ⟦1⟧ et ⟦2⟧ et passent par ⟦3⟧. Entre ⟦4⟧ dans ⟦5⟧.
+1078|Des données ont un sommet près de ⟦1⟧ et passent par ⟦2⟧. Entre ⟦3⟧ dans ⟦4⟧.
+1079|résidu
+1080|Un modèle prédit ⟦1⟧; la valeur réelle est ⟦2⟧. Entre le résidu.
+1081|réel − prédit.
+1082|raisonnable
+1083|Quelle prédiction est la moins fiable pour un modèle construit à partir de données avec ⟦1⟧?
+1084|Extrapolation.
+1085|⟦1⟧ est loin à l'extérieur des données.
+1086|prédire
+1087|À l'aide de ⟦1⟧, prédis la hauteur (m) en ⟦2⟧.
+1088|Substitue.
+1089|Construire et utiliser un modèle
+1090|Le câble d'un pont est suspendu entre deux tours distantes de ⟦1⟧ m; son point le plus bas, à mi-chemin, est à ⟦2⟧ m au-dessus de la route et le haut des tours est à ⟦3⟧ m. Modélise le câble et trouve sa hauteur à ⟦4⟧ m d'une tour.
+1091|<b>Axes.</b> Place la tour de gauche en ⟦1⟧ : sommet ⟦2⟧, point ⟦3⟧.
+1092|y = 0.025(x − 40)² + 5; 27.5 m de hauteur à 10 m d'une tour
+1093|Deux choix pour a
+1094|Les données d'un projectile ont des zéros en ⟦1⟧ et ⟦2⟧. Le point ⟦3⟧ donne une valeur de ⟦4⟧; le point ⟦5⟧ en donne une autre. Trouve les deux et décide quel modèle est le meilleur si l'on a aussi mesuré ⟦6⟧.
+1095|<b>À partir de ⟦1⟧.</b> ⟦2⟧.
+1096|<b>Tester ⟦1⟧.</b> Modèle 1 : ⟦2⟧ (résidu ⟦3⟧); modèle 2 : ⟦4⟧ (résidu ⟦5⟧).
+1097|<b>Décider.</b> Le modèle 2 a le plus petit résidu au point de test, donc il s'ajuste mieux.
+1098|a = −4.8 ou a ≈ −5.11; le second s'ajuste mieux à (5, 25)
+1099|Un modèle parabolique a pour zéros ⟦1⟧ et ⟦2⟧ et passe par ⟦3⟧. Entre ⟦4⟧.
+1100|Pour le modèle ⟦1⟧, prédis ⟦2⟧ en ⟦3⟧.
+1101|Un modèle sous forme canonique ⟦1⟧ passe par ⟦2⟧. Prédis ⟦3⟧ en ⟦4⟧.
+1102|Deux modèles prédisent ⟦1⟧ et ⟦2⟧ en un point où la valeur réelle est ⟦3⟧. Entre la valeur absolue du plus petit résidu.
+1103|Compare |30.5 − 31.4| et |30.5 − 29.8|.
+1104|⟦1⟧ et ⟦2⟧ : le plus petit est ⟦3⟧.
+1105|Un câble est modélisé par ⟦1⟧ entre des tours situées en ⟦2⟧ et ⟦3⟧. Entre la hauteur des tours.
+1106|Comment savoir qu'une parabole convient?
+1107|Le nuage de points a la forme d'une parabole et les deuxièmes différences sont à peu près constantes — et la forme a un sens physique.
+1108|Quelle forme utiliser?
+1109|La forme factorisée si les zéros sont visibles, la forme canonique si le sommet est visible.
+1110|Comment trouver a?
+1111|Substitue un point des données qui n'est ni un zéro ni le sommet.
+1112|Qu'est-ce qu'un résidu?
+1113|La valeur réelle moins la valeur prédite; de petits résidus répartis des deux côtés indiquent un bon ajustement.
+1114|Pourquoi être prudent avec l'extrapolation?
+1115|La régularité peut changer à l'extérieur de l'étendue des données.
+1116|Place les points, décide, puis modélise avec les zéros ou le sommet et un autre point.
+1117|Vérifie le modèle avec d'autres points des données (résidus).
+1118|La courbe la mieux ajustée utilise tous les points.
+1119|L'interpolation est fiable; l'extrapolation est risquée.
+1120|la leçon 3.6 révise le chapitre 3.
+1121|Les hauteurs d'une balle : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧. Écris un modèle.
+1122|\textbf{Zéros} ⟦1⟧ et ⟦2⟧ : ⟦3⟧.
+1123|\textbf{Utiliser ⟦1⟧ :} ⟦2⟧.
+1124|⟦1⟧. \textbf{Tester ⟦2⟧ :} ⟦3⟧ \checkmark
+1125|Des données ont leur maximum près de ⟦1⟧ et passent par ⟦2⟧. Écris un modèle sous forme canonique.
+1126|Résidus
+1127|Pour le modèle ⟦1⟧, trouve les résidus en ⟦2⟧ et ⟦3⟧.
+1128|\textbf{Prédictions :} ⟦1⟧; ⟦2⟧.
+1129|\textbf{Résidus} (réel ⟦1⟧ prédit) : ⟦2⟧; ⟦3⟧.
+1130|Petits et tous deux positifs : le modèle sous-estime légèrement à ces endroits.
+1131|Choisir le point pour trouver ⟦1⟧
+1132|Pourquoi ne peut-on pas utiliser le sommet ⟦1⟧ lui-même pour trouver ⟦2⟧ dans ⟦3⟧?
+1133|En substituant ⟦1⟧ : ⟦2⟧, c'est-à-dire ⟦3⟧ pour chaque ⟦4⟧.
+1134|Il faut donc un autre point pour fixer la largeur.
+1135|il donne ⟦1⟧ (aucun renseignement sur ⟦2⟧)
+1136|Une parabole est-elle sensée?
+1137|La population (en milliers) d'une ville à ⟦1⟧ ans : ⟦2⟧. Un élève ajuste une parabole ouverte vers le haut. Commente la prédiction de ⟦3⟧.
+1138|Une parabole ouverte vers le haut a un minimum; en remontant dans le temps, elle remonterait donc.
+1139|En ⟦1⟧ : ⟦2⟧, et plus tôt encore le modèle prédirait une croissance vers le passé.
+1140|L'extrapolation loin à l'extérieur de ⟦1⟧ n'est pas fiable.
+1141|extrapolation non fiable
+1142|Interpoler ou extrapoler
+1143|On a construit un modèle ⟦1⟧ pour ⟦2⟧. Prédis ⟦3⟧ en ⟦4⟧ et ⟦5⟧ et juge chaque prédiction.
+1144|⟦1⟧ : interpolation, fiable.
+1145|⟦1⟧ : extrapolation, non fiable.
+1146|⟦1⟧ (fiable), ⟦2⟧ (non fiable)
+1147|Comparer deux modèles
+1148|Point des données ⟦1⟧. Que donne le modèle A : ⟦2⟧? Que donne le modèle B : ⟦3⟧? Lequel est le plus proche?
+1149|A : ⟦1⟧ : résidu ⟦2⟧.
+1150|B : ⟦1⟧ : résidu ⟦2⟧.
+1151|Le modèle A s'ajuste mieux à ce point.
+1152|A (⟦1⟧) est plus proche que B (⟦2⟧)
+1153|Un pont
+1154|Une arche parabolique a une portée de ⟦1⟧ m et une hauteur de ⟦2⟧ m. Modélise-la avec le pied gauche à l'origine et trouve la hauteur à ⟦3⟧ m d'un pied.
+1155|Recueillir ses propres données
+1156|Décris comment recueillir des données pour un modèle du second degré avec une balle qui monte une rampe et une vidéo prise au téléphone.
+1157|Note la distance de la balle sur la rampe à chaque seconde à partir des images de la vidéo.
+1158|Trace la distance en fonction du temps; attends-toi à une parabole (elle ralentit, s'arrête, revient).
+1159|Trouve le sommet (point le plus haut) et utilise un point du début pour trouver ⟦1⟧.
+1160|placer les points, trouver le sommet, ajuster ⟦1⟧
+1161|Des données ont pour zéros ⟦1⟧ et ⟦2⟧ et passent par ⟦3⟧. Trouve ⟦4⟧ dans ⟦5⟧.
+1162|Des données ont leur maximum en ⟦1⟧ et passent par ⟦2⟧. Trouve ⟦3⟧ dans ⟦4⟧.
+1163|Un modèle prédit ⟦1⟧ là où la valeur réelle est ⟦2⟧. Trouve le résidu.
+1164|Données : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧. Écris un modèle sous forme canonique et vérifie un point.
+1165|Des données ont pour zéros ⟦1⟧ et ⟦2⟧ et passent par ⟦3⟧. Écris le modèle.
+1166|Place les données ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ et écris un modèle.
+1167|Explique pourquoi il n'est pas raisonnable d'extrapoler le modèle de hauteur d'une balle jusqu'à ⟦1⟧ s.
+1168|la balle a touché le sol; hauteurs négatives
+1169|Une arche de ⟦1⟧ m de largeur mesure ⟦2⟧ m de hauteur. Trouve un modèle dont les pieds sont en ⟦3⟧ et ⟦4⟧.
+1170|Données : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Trouve un modèle sous forme factorisée et sers-t'en pour prédire où les données coupent zéro.
+1171|⟦1⟧; zéros ⟦2⟧ et ⟦3⟧
+1172|Deux modèles des mêmes données prédisent ⟦1⟧ et ⟦2⟧ en ⟦3⟧; la valeur réelle est ⟦4⟧. Quel modèle s'ajuste mieux à cet endroit, et pourquoi pourrait-il quand même ne pas être le meilleur modèle dans l'ensemble?
+1173|le second (résidu ⟦1⟧ contre ⟦2⟧); un seul point ne suffit pas
+1174|Un câble suspendu entre deux tours distantes de ⟦1⟧ m est à ⟦2⟧ m au-dessus de la route au milieu et à ⟦3⟧ m aux tours. Modélise-le et trouve la hauteur à ⟦4⟧ m d'une tour.
+1175|Explique comment les deuxièmes différences d'une table de données peuvent indiquer si un modèle du second degré est raisonnable.
+1176|des deuxièmes différences à peu près constantes suggèrent le second degré
+1177|Les températures d'une tasse qui refroidit sont ⟦1⟧ en ⟦2⟧. Explique pourquoi un modèle du second degré échouera pour de grandes valeurs de ⟦3⟧.
+1178|une parabole remonterait; les températures réelles se stabilisent
+1179|Bien des ensembles de données suivent approximativement une parabole. Place les points, décide si le second degré convient, puis utilise les caractéristiques visibles : les zéros donnent ⟦1⟧ et un sommet donne ⟦2⟧; un autre point permet de trouver ⟦3⟧. Les résidus mesurent l'ajustement, la technologie donne une courbe la mieux ajustée, et les prédictions loin à l'extérieur des données ne sont pas fiables.
+1180|Décider si un modèle du second degré convient.
+1181|Construire des modèles à partir des zéros ou d'un sommet.
+1182|Utiliser les résidus pour juger l'ajustement.
+1183|Prédire et juger si c'est raisonnable.
+1184|graphique de points de données
+1185|réel ⟦1⟧ prédit
+1186|modèle obtenu par la technologie
+1187|prédire à l'extérieur des données
+1188|Lance une balle et filme-la. Quelle forme aura le graphique de la hauteur en fonction du temps? Quelles caractéristiques pourrais-tu mesurer?
+1189|1. Construire un modèle
+1190|Zéros ⟦1⟧ forme factorisée; sommet ⟦2⟧ forme canonique; puis un autre point pour trouver ⟦3⟧.⏎⟦E1⟧
+1191|2. Juger un modèle
+1192|Les résidus doivent être petits et des deux côtés. Compare avec la courbe la mieux ajustée. Vérifie que la forme a un sens physique.
+1193|Demandez aux élèves de construire deux modèles à partir de points différents et de comparer les résidus.
+1194|Discutez des cas où le second degré est le mauvais modèle (refroidissement, population).
+1195|Encouragez la collecte de données réelles.
+1196|Des données ont pour zéros ⟦1⟧ et ⟦2⟧ et passent par ⟦3⟧. Entre ⟦4⟧ dans ⟦5⟧.
+1197|Des données ont leur maximum en ⟦1⟧ et passent par ⟦2⟧. Entre ⟦3⟧ dans ⟦4⟧.
+1198|Quelle régularité dans les données suggère un modèle du second degré?
+1199|les valeurs montent, plafonnent, puis redescendent symétriquement
+1200|les valeurs augmentent de la même quantité à chaque pas
+1201|les valeurs doublent à chaque pas
+1202|les valeurs restent constantes
+1203|Une parabole monte et descend.
+1204|La figure montre un nuage de points. Quel type de modèle convient le mieux?
+1205|Les points forment une courbe qui change de direction.
+1206|La figure montre ces six mesures. Quel type de modèle leur convient le mieux?
+1207|Les points sont près d'une droite.
+1208|Une courbe la mieux ajustée obtenue par la technologie utilise tous les points des données.
+1209|C'est son but.
+1210|Une prédiction loin à l'extérieur de l'étendue des données est aussi fiable qu'une prédiction à l'intérieur.
+1211|L'extrapolation est risquée.
+1212|Prédire à l'intérieur de l'étendue des données s'appelle l'____.
+1213|interpolation
+1214|interpoler
+1215|Interpolation.
+1216|Prédire à l'extérieur de l'étendue des données s'appelle l'____.
+1217|extrapolation
+1218|extrapoler
+1219|Quel point ne faut-il PAS utiliser pour trouver ⟦1⟧ dans ⟦2⟧?
+1220|Le sommet donne 5 = 5.
+1221|Quelle forme utiliser si un ensemble de données montre clairement ses deux points d'intersection avec l'axe des ⟦1⟧?
+1222|la forme linéaire
+1223|Quelle forme utiliser si un ensemble de données montre clairement son point le plus haut?
+1224|On utilise un modèle ⟦1⟧. Prédis ⟦2⟧ en ⟦3⟧.
+1225|Des données ont pour zéros ⟦1⟧ et ⟦2⟧ et passent par ⟦3⟧. Entre ⟦4⟧.
+1226|Des résidus petits et situés des deux côtés de la courbe indiquent un bon ajustement.
+1227|Aucune régularité dans les erreurs.
+1228|Le modèle d'une balle est ⟦1⟧. Prédis ⟦2⟧ en ⟦3⟧.
+1229|Le modèle ⟦1⟧ d'une balle prédit ⟦2⟧. Qu'est-ce que cela montre?
+1230|le modèle ne s'applique plus après que la balle a touché le sol
+1231|la balle est sous terre
+1232|les données étaient fausses
+1233|la balle remonte
+1234|À l'extérieur du domaine.
+1235|Données : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Entre ⟦7⟧ dans ⟦8⟧.
+1236|Pour les données ci-dessus, entre la valeur maximale prédite.
+1237|Sommet en x = 5 : −(5)(−5).
+1238|Un modèle sous forme canonique ⟦1⟧ passe par ⟦2⟧. Entre ⟦3⟧.
+1239|Avec ⟦1⟧, prédis ⟦2⟧ en ⟦3⟧.
+1240|Un modèle prédit ⟦1⟧ en un point où les données montrent ⟦2⟧. Entre le résidu.
+1241|Deux modèles donnent des résidus en cinq points. Modèle A : 0.2, −0.1, 0.3, −0.2, 0.1. Modèle B : 1.5, 1.2, 1.8, 1.4, 1.6. Lequel s'ajuste le mieux?
+1242|Modèle A
+1243|Modèle B
+1244|ils s'ajustent aussi bien l'un que l'autre
+1245|Les résidus de B sont grands et tous positifs.
+1246|La figure montre un nuage de points et un modèle. Le modèle s'ajuste-t-il bien?
+1247|bien : les points sont proches et des deux côtés
+1248|mal : il manque chaque point
+1249|c'est un modèle linéaire
+1250|il n'a aucun résidu
+1251|Résidus petits et équilibrés.
+1252|Le nuage de points montre la température d'une boisson qui refroidit. Une parabole ouverte vers le haut est-elle un bon modèle à long terme?
+1253|non : elle prédirait que la boisson se réchauffe
+1254|oui : elle s'ajuste aux premiers points
+1255|oui : toutes les données sont du second degré
+1256|non : le refroidissement est linéaire
+1257|Le refroidissement se stabilise à la température de la pièce.
+1258|Une arche mesure ⟦1⟧ m de largeur et ⟦2⟧ m de hauteur. Avec les pieds en ⟦3⟧ et ⟦4⟧, entre ⟦5⟧ dans ⟦6⟧ (forme décimale, 4 décimales).
+1259|Pour l'arche ⟦1⟧, entre la hauteur (m) en ⟦2⟧ (une décimale).
+1260|Choisis toutes les façons raisonnables de juger un modèle du second degré.
+1261|vérifier les résidus en des points non utilisés
+1262|comparer avec une courbe la mieux ajustée
+1263|vérifier que la forme a un sens physique
+1264|toujours l'accepter s'il passe par un point
+1265|Un seul point ne prouve rien.
+1266|Si les deuxièmes différences des données sont à peu près constantes, un modèle du second degré est raisonnable.
+1267|C'est la signature du second degré.
+1268|Données : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Entre ⟦5⟧ dans ⟦6⟧ à l'aide de ⟦7⟧.
+1269|Un modèle ⟦1⟧ s'ajuste à une fusée. Prédis sa hauteur maximale (m).
+1270|Sommet t = 2.5 : −4.8(2.5)(−2.5).
+1271|On a construit un modèle pour ⟦1⟧. Quelle prédiction est une extrapolation?
+1272|À l'extérieur de l'étendue.
+1273|La courbe la mieux ajustée est ⟦1⟧. Prédis ⟦2⟧ en ⟦3⟧ (deux décimales).
+1274|Un modèle construit à la main prédit ⟦1⟧ en ⟦2⟧ et la valeur réelle est ⟦3⟧. Entre le résidu.
+1275|Pour trouver ⟦1⟧ dans ⟦2⟧, substitue un point des données qui n'est pas un ____ (un mot).
+1276|zéro
+1277|En un zéro, les deux membres valent 0.
+1278|Deux choix de point donnent ⟦1⟧ et ⟦2⟧ pour un modèle. Qu'est-ce que cela suggère?
+1279|les données sont proches d'une parabole, mais ne la suivent pas exactement
+1280|l'un des points est faux
+1281|le modèle doit être linéaire
+1282|a = −3 exactement
+1283|Les données réelles sont dispersées.
+1284|Des données passent par ⟦1⟧ et ont pour zéros ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧ dans ⟦5⟧.
+1285|Le câble d'un pont est suspendu entre deux tours distantes de ⟦1⟧ m, à ⟦2⟧ m au-dessus de la route au milieu et à ⟦3⟧ m aux tours. Entre ⟦4⟧ dans ⟦5⟧.
+1286|Pour le câble ⟦1⟧, entre sa hauteur à ⟦2⟧ m d'une tour.
+1287|Données : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Un modèle sous forme canonique utilise le sommet ⟦7⟧ et le point ⟦8⟧. Entre ⟦9⟧ (deux décimales).
+1288|À l'aide de ⟦1⟧, entre le résidu en ⟦2⟧ (deux décimales).
+1289|Valeur prédite : −2.08(2.25) + 14 = 9.32; 9 − 9.32.
+1290|Le modèle d'une fusée est ⟦1⟧. Entre le temps d'arrivée au sol (s).
+1291|Pour ⟦1⟧, entre la hauteur maximale (m, une décimale).
+1292|Sommet t = 4.5 : −99.225 + 198.45.
+1293|La figure montre un nuage de points et deux modèles (violet et vert). Lequel s'ajuste le mieux aux données?
+1294|les deux également
+1295|La courbe violette passe près de chaque point.
+1296|Le nuage de points montre la consommation d'essence d'une voiture en fonction de la vitesse. Les données descendent puis remontent. Quelle forme de modèle convient?
+1297|une droite horizontale
+1298|une droite décroissante
+1299|Il y a un minimum (la meilleure vitesse).
+1300|Pour le modèle de consommation ⟦1⟧, prédis la consommation à ⟦2⟧ km/h (deux décimales).
+1301|Choisis tous les énoncés vrais au sujet de l'extrapolation.
+1302|elle prédit à l'extérieur de l'étendue des données
+1303|elle est toujours exacte pour les modèles du second degré
+1304|le modèle d'une balle peut donner des hauteurs négatives lorsqu'on extrapole
+1305|il faut l'utiliser avec prudence
+1306|Les modèles peuvent cesser d'être valables à l'extérieur des données.
+1307|Des données ont pour zéros ⟦1⟧ et ⟦2⟧. Le point ⟦3⟧ donne ⟦4⟧; entre la valeur prédite en ⟦5⟧.
+1308|Deux points donnent ⟦1⟧ et ⟦2⟧ pour ⟦3⟧. Entre la moyenne des valeurs de ⟦4⟧.
+1309|Pour des données de zéros ⟦1⟧ et ⟦2⟧, le sommet du modèle est en ⟦3⟧, peu importe le point utilisé pour trouver ⟦4⟧.
+1310|a change la hauteur, pas l'axe.
+1311|Une arche est modélisée par ⟦1⟧. Entre la hauteur maximale (m, deux décimales).
+1312|Les distances d'arrêt (m) à ⟦1⟧ km/h sont ⟦2⟧. En supposant ⟦3⟧, entre ⟦4⟧.
+1313|Premières différences 14, 22; deuxième différence 8 = 2a(20)² = 800a.
+1314|Pour les données de distance d'arrêt (⟦1⟧), prédis ⟦2⟧ à ⟦3⟧ km/h.
+1315|Un modèle construit de ⟦1⟧ à ⟦2⟧ s prédit que la hauteur d'une balle à ⟦3⟧ s est de ⟦4⟧ m. Que devrais-tu conclure?
+1316|le modèle n'est pas valable à t = 10
+1317|la balle est allée sous terre
+1318|les données sont fausses
+1319|Extrapolation au-delà de l'arrivée au sol.
+1320|Un projectile passe par ⟦1⟧ et ⟦2⟧ et son maximum est ⟦3⟧. Entre ⟦4⟧ dans ⟦5⟧.
+1321|Les données illustrées sont modélisées par y = a(x − 2)(x − 8). Quelle valeur de a est la plus raisonnable?
+1322|Le sommet en 5 devrait être près de 9 : a(3)(−3) = 9 ⇒ a = −1.
+1323|3.6 Révision du chapitre 3
+1324|Révision du chapitre 3
+1325|Le chapitre 3 a relié trois idées : la <b>forme factorisée</b> ⟦1⟧ montre les zéros d'une parabole; les <b>racines</b> de ⟦2⟧ sont ces zéros, qu'on trouve graphiquement ou en factorisant; et des situations réelles et des ensembles de données mènent à des équations et à des modèles du second degré dont il faut interpréter les racines et les sommets. Cette révision mélange le tout, comme le fera un test de chapitre.
+1326|trouver les zéros, l'axe, le sommet et l'ordonnée à l'origine à partir de la forme factorisée;
+1327|résoudre des équations du second degré graphiquement et en factorisant;
+1328|poser et résoudre des problèmes du second degré et interpréter les racines;
+1329|construire et juger un modèle du second degré à partir de données;
+1330|choisir entre le graphique et la factorisation.
+1331|A1.4, A1.5, A1.8, A2.9, A2.10, A3.1–A3.3 (révision du chapitre 3)
+1332|Zéros de ⟦1⟧?
+1333|La valeur réelle moins la valeur prédite.
+1334|zéros r, s
+1335|à mi-chemin entre les zéros
+1336|ab = 0 ⇒ a = 0 ou b = 0
+1337|une racine qui convient à la situation
+1338|longueur positive
+1339|modèle de la technologie qui utilise tous les points
+1340|Idée clé
+1341|3.1 Forme générale et forme factorisée
+1342|zéros r, s; axe (r + s)/2; sommet par substitution; ordonnée à l'origine a·r·s
+1343|3.2 Résoudre graphiquement
+1344|racines = abscisses à l'origine; 2, 1 ou 0 racines réelles; f(x) = k par intersection
+1345|3.3 Résoudre en factorisant
+1346|réécrire à 0, factoriser, propriété du produit nul, vérifier
+1347|3.4 Problèmes
+1348|définir, modéliser, résoudre, rejeter les racines impossibles, interpréter
+1349|3.5 Modèles à partir de données
+1350|zéros ou sommet + un point; résidus; prudence avec l'extrapolation
+1351|La factorisation donne des racines exactes lorsque l'expression se factorise sur les entiers; un graphique montre toujours combien il y a de racines et en donne des estimations. Lorsque ni l'une ni l'autre ne convient, la formule quadratique du chapitre 4 fonctionne toujours.
+1352|De la forme factorisée à l'esquisse
+1353|Esquisse ⟦1⟧ : zéros, axe, sommet, intersection avec l'axe des ⟦2⟧.
+1354|<b>Sommet.</b> ⟦1⟧ : ⟦2⟧.
+1355|<b>Vérification.</b> Le symétrique de ⟦1⟧ est ⟦2⟧ : ⟦3⟧ ✓
+1356|zéros −1, 5; axe x = 2; sommet (2, −18); ordonnée à l'origine −10
+1357|Résoudre de deux façons
+1358|Résous ⟦1⟧ en factorisant et confirme à l'aide d'un graphique.
+1359|<b>Graphique.</b> ⟦1⟧ coupe l'axe en ⟦2⟧ et ⟦3⟧ ✓
+1360|Une équation avec un trinôme complexe
+1361|<b>Décomposer.</b> ⟦1⟧, ⟦2⟧ : ⟦3⟧. ⟦4⟧.
+1362|<b>Vérifier ⟦1⟧.</b> ⟦2⟧ ✓
+1363|Un problème avec une racine rejetée
+1364|La longueur d'une affiche rectangulaire dépasse de ⟦1⟧ m le double de sa largeur, et son aire est de ⟦2⟧ m². Trouve ses dimensions.
+1365|<b>Définir.</b> Largeur ⟦1⟧, longueur ⟦2⟧.
+1366|<b>Factoriser.</b> ⟦1⟧, ⟦2⟧ : ⟦3⟧. ⟦4⟧ (on rejette ⟦5⟧).
+1367|<b>Réponse.</b> ⟦1⟧ m sur ⟦2⟧ m. Vérification : ⟦3⟧ ✓
+1368|3 m sur 9 m
+1369|(−4.5, 0) rejeté
+1370|Des données à un modèle
+1371|Les hauteurs d'une balle sont ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧. Construis un modèle sous forme canonique et prédis quand elle touche le sol.
+1372|<b>Estimer le sommet.</b> Environ ⟦1⟧.
+1373|<b>Trouver ⟦1⟧.</b> À l'aide de ⟦2⟧ : ⟦3⟧.
+1374|<b>Arrivée au sol.</b> ⟦1⟧ s.
+1375|<b>Vérifier un point.</b> ⟦1⟧ : ⟦2⟧; valeur réelle ⟦3⟧ (résidu ⟦4⟧) ✓
+1376|⟦1⟧; touche le sol vers 3.6 s
+1377|formes
+1378|Produit −21, somme −4.
+1379|Carré parfait.
+1380|problème
+1381|⟦1⟧. Entre le temps (s) auquel l'objet arrive au sol.
+1382|Concevoir une équation
+1383|Écris une équation du second degré à coefficients entiers dont les racines sont ⟦1⟧ et ⟦2⟧, et vérifie-la.
+1384|<b>Facteurs.</b> ⟦1⟧; ⟦2⟧.
+1385|Une fenêtre de temps
+1386|⟦1⟧. Pendant combien de temps l'objet est-il à plus de ⟦2⟧ m?
+1387|<b>Limites.</b> ⟦1⟧.
+1388|<b>Intervalle.</b> ⟦1⟧ : ⟦2⟧ s.
+1389|4 secondes
+1390|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧ et passe par ⟦3⟧. Entre la coordonnée ⟦4⟧ du point où elle coupe cet axe.
+1391|Trouve a.
+1392|Le produit de deux entiers positifs consécutifs dépasse leur somme de ⟦1⟧. Entre le plus petit.
+1393|⟦1⟧; vérification ⟦2⟧ ✓
+1394|Un modèle ⟦1⟧ passe par ⟦2⟧. Entre la plus grande coordonnée ⟦3⟧ des points où il coupe cet axe.
+1395|Pour quel ⟦1⟧ l'équation ⟦2⟧ a-t-elle exactement une racine, avec ⟦3⟧?
+1396|Quelles caractéristiques la forme factorisée donne-t-elle?
+1397|Les zéros directement; l'axe et le sommet en découlent.
+1398|Quand utiliser un graphique plutôt que factoriser?
+1399|Lorsque l'expression ne se factorise pas bien, ou pour compter et estimer les racines.
+1400|Pourquoi vérifier les racines?
+1401|Pour repérer les erreurs et les réponses étrangères.
+1402|Que faire d'une racine qui n'a pas de sens?
+1403|Rejette-la et dis pourquoi.
+1404|Comment juger un modèle de données?
+1405|Vérifie les résidus avec des points que tu n'as pas utilisés, et évite d'extrapoler trop loin.
+1406|Forme factorisée ↔ zéros; axe à mi-chemin; sommet par substitution.
+1407|Racines = abscisses à l'origine; résoudre graphiquement ou en factorisant.
+1408|Interpréter les racines en contexte.
+1409|Construire des modèles à partir des zéros ou du sommet et d'un point.
+1410|le chapitre 4 présente le passage à la forme canonique, la complétion du carré et la formule quadratique.
+1411|Devoir 3.1 — Forme générale et forme factorisée
+1412|1. Pour ⟦1⟧, donne les zéros, l'axe de symétrie, le sommet et l'intersection avec l'axe des ⟦2⟧.
+1413|2. Écris sous forme factorisée : (a) ⟦1⟧; (b) ⟦2⟧.
+1414|3. Écris sous forme générale : (a) ⟦1⟧; (b) ⟦2⟧.
+1415|4. Trouve l'équation de la parabole du graphique sous forme factorisée et sous forme générale. [[graph|Parabole de la question 4]]
+1416|5. Une parabole a pour sommet ⟦1⟧ et l'un de ses zéros est ⟦2⟧. Trouve l'autre zéro et l'équation.
+1417|6. Explique comment trouver le sommet d'une parabole à partir de sa forme factorisée, et pourquoi cela fonctionne.
+1418|7. Décris les renseignements que la forme générale et la forme factorisée donnent directement.
+1419|8. Esquisse ⟦1⟧ dans le plan; indique les zéros, le sommet et l'intersection avec l'axe des ⟦2⟧. [[grid|Plan pour la question 8]]
+1420|9. Les pieds d'une arche parabolique sont à ⟦1⟧ m l'un de l'autre et elle mesure ⟦2⟧ m de hauteur. Écris son équation sous forme factorisée et trouve la hauteur à ⟦3⟧ m d'un pied.
+1421|10. La hauteur d'une balle est ⟦1⟧. Trouve sa hauteur maximale et quand elle touche le sol.
+1422|11. Trouve les paraboles de zéros ⟦1⟧ et ⟦2⟧ dont le sommet est (a) à ⟦3⟧ au-dessus de l'axe des ⟦4⟧; (b) à ⟦5⟧ au-dessous.
+1423|12. Les zéros de ⟦1⟧ sont ⟦2⟧ et ⟦3⟧. Montre que ⟦4⟧ et ⟦5⟧, et sers-t'en pour écrire l'équation dont les zéros sont ⟦6⟧ et ⟦7⟧.
+1424|Devoir 3.2 — Résoudre des équations du second degré graphiquement
+1425|1. La figure montre ⟦1⟧ (violet), ⟦2⟧ (bleu) et ⟦3⟧ (rouge). Donne le nombre de racines réelles de chaque équation ⟦4⟧, ainsi que les racines lorsque c'est possible. [[three|Trois paraboles]]
+1426|2. Explique pourquoi les racines de ⟦1⟧ sont les points d'intersection de ⟦3⟧ avec l'axe des ⟦2⟧.
+1427|3. Réécris ⟦1⟧ et résous-la graphiquement.
+1428|4. Trace ⟦1⟧ dans le plan et estime ses racines à une décimale près. [[grid|Plan pour la question 4]]
+1429|5. Pour quelles valeurs de ⟦1⟧ l'équation ⟦2⟧ a-t-elle deux racines réelles, une seule ou aucune? Explique à l'aide du sommet de ⟦3⟧.
+1430|6. Explique la différence entre une racine, un zéro et un point d'intersection avec l'axe des ⟦1⟧.
+1431|7. Explique pourquoi les solutions graphiques sont souvent approximatives et comment les vérifier.
+1432|8. La hauteur d'une balle est ⟦1⟧ (graphique illustré). Utilise le graphique pour trouver quand elle est à ⟦2⟧ m de hauteur et quand elle touche le sol. [[ball|h(t) = −5t² + 30t et h = 25]]
+1433|9. Utilise les graphiques de ⟦1⟧ et ⟦2⟧ pour résoudre ⟦3⟧.
+1434|10. Le profit d'une entreprise est ⟦1⟧. Trouve graphiquement les quantités au seuil de rentabilité.
+1435|11. ⟦1⟧ a pour racines ⟦2⟧ et ⟦3⟧. Trouve les racines de ⟦4⟧ et de ⟦5⟧ et explique à l'aide des transformations.
+1436|12. La hauteur d'une plongeuse est ⟦1⟧. Trouve, à une décimale près, quand elle est plus bas que le tremplin de ⟦2⟧ m, mais à plus de ⟦3⟧ m.
+1437|Devoir 3.3 — Résoudre des équations du second degré en factorisant
+1438|1. Résous : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1439|2. Résous : (a) ⟦1⟧; (b) ⟦2⟧.
+1440|3. Résous ⟦1⟧ en factorisant et confirme à l'aide du graphique. [[graph|y = 2x² + 3x − 5]]
+1441|4. Résous ⟦1⟧ et vérifie une racine.
+1442|5. Résous ⟦1⟧ à l'aide d'une substitution.
+1443|6. Un élève résout ⟦1⟧ en divisant par ⟦2⟧. Explique l'erreur et corrige la solution.
+1444|7. Explique pourquoi on ne peut pas résoudre ⟦1⟧ en posant chaque facteur égal à ⟦2⟧.
+1445|8. Résous ⟦1⟧ en factorisant, et montre les solutions sur le graphique de ⟦2⟧ et ⟦3⟧. [[two|y = x² − 2x et y = x + 4]]
+1446|9. Résous ⟦1⟧.
+1447|10. Résous ⟦1⟧.
+1448|11. Une racine de ⟦1⟧ est ⟦2⟧. Trouve ⟦3⟧ et l'autre racine.
+1449|12. Résous ⟦1⟧ et ⟦2⟧.
+1450|Devoir 3.4 — Résoudre des problèmes à l'aide d'équations du second degré
+1451|1. La longueur d'un rectangle dépasse sa largeur de ⟦1⟧ cm et son aire est de ⟦2⟧ cm². Trouve les dimensions.
+1452|2. Le produit de deux entiers pairs consécutifs est ⟦1⟧. Trouve les deux paires.
+1453|3. ⟦1⟧. Quand l'objet touche-t-il le sol?
+1454|4. Une piscine de ⟦1⟧ m sur ⟦2⟧ m a une terrasse de largeur uniforme; l'aire totale est de ⟦3⟧ m². Trouve la largeur de la terrasse. [[deck|Piscine et terrasse]]
+1455|5. Un rectangle a un périmètre de ⟦1⟧ cm et une diagonale de ⟦2⟧ cm. Trouve ses dimensions.
+1456|6. Explique pourquoi on rejette souvent une racine dans un problème écrit. Donne un exemple.
+1457|7. Explique comment trouver l'intervalle de temps pendant lequel une balle dépasse une hauteur donnée.
+1458|8. La hauteur d'une balle est ⟦1⟧ (graphique illustré). Trouve quand elle est à plus de ⟦2⟧ m et quand elle touche le sol, à une décimale près. [[height|h(t) = −5t² + 30t + 20]]
+1459|9. Un enclos utilise ⟦1⟧ m de clôture sur trois côtés contre un mur et a une aire de ⟦2⟧ m². Trouve toutes les dimensions possibles.
+1460|10. Un théâtre vend ⟦1⟧ billets à ⟦2⟧ dollars. Trouve ⟦3⟧ pour un revenu de ⟦4⟧ dollars.
+1461|11. Les cathètes d'un triangle rectangle diffèrent de ⟦1⟧ cm et son hypoténuse mesure ⟦2⟧ cm. Trouve son aire.
+1462|12. Montre que ⟦1⟧ n'atteint jamais ⟦2⟧ m, et trouve son maximum.
+1463|Devoir 3.5 — Modèles du second degré à partir de données

@@ -1,0 +1,1476 @@
+#### ch5/l5_1.mjs
+1|5.1 The Primary Trigonometric Ratios
+2|The Primary Trigonometric Ratios
+3|In a right triangle, the ratio of two sides depends only on the size of an acute angle, not on how big the triangle is. These ratios have names: <b>sine</b>, <b>cosine</b> and <b>tangent</b>. Knowing one acute angle and one side lets you find every other side, and knowing two sides lets you find the angles. Surveyors, builders and navigators use exactly this to measure heights and distances they cannot reach.
+4|label the opposite, adjacent and hypotenuse relative to an acute angle;
+5|write ⟦1⟧, ⟦2⟧ and ⟦3⟧ as ratios of sides;
+6|find an unknown side using a primary ratio;
+7|find an unknown angle using an inverse ratio;
+8|solve real problems with angles of elevation and depression.
+9|C1.1 (solve problems, including real-world applications such as surveying and navigation, by determining the measures of sides and angles of right triangles using the primary trigonometric ratios)
+10|Find the hypotenuse of a right triangle with legs ⟦1⟧ and ⟦2⟧.
+11|The angles of a triangle add to …?
+12|Hypotenuse
+13|the side opposite the right angle (longest)
+14|side c
+15|Opposite
+16|the side across from the angle θ
+17|faces θ
+18|Adjacent
+19|the side next to θ that is not the hypotenuse
+20|touches θ
+21|Angle of elevation
+22|angle up from the horizontal
+23|looking up at a tower
+24|Angle of depression
+25|angle down from the horizontal
+26|looking down from a cliff
+27|Ratio
+28|Definition
+29|Memory aid
+30|\\(\\dfrac{\\text{opposite}}{\\text{hypotenuse}}\\)
+31|\\(\\dfrac{\\text{adjacent}}{\\text{hypotenuse}}\\)
+32|\\(\\dfrac{\\text{opposite}}{\\text{adjacent}}\\)
+33|adjacent 12
+34|opposite 9
+35|hypotenuse 15
+36|Relative to angle A: opposite 9, adjacent 12, hypotenuse 15.
+37|Choose the ratio that uses the side you know and the side you want. To find an angle, use the inverse: if ⟦1⟧, then ⟦2⟧. Make sure your calculator is in <b>degree</b> mode.
+38|Opposite and adjacent depend on which angle you use; relabel when the angle changes.
+39|The hypotenuse is never the adjacent side.
+40|Calculator in degree mode: sin 30° = 0.5. If you get −0.988, it is in radians.
+41|Use sin⁻¹, cos⁻¹, tan⁻¹ to find angles — not 1/sin.
+42|If the unknown is in the denominator (x = 8/sin 25°), divide; do not multiply.
+43|Write the three ratios
+44|In right ⟦1⟧ with ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧. Write ⟦6⟧, ⟦7⟧, ⟦8⟧ and find ⟦9⟧.
+45|<b>Label relative to A.</b> Opposite ⟦1⟧; adjacent ⟦2⟧; hypotenuse ⟦3⟧.
+46|<b>Ratios.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧.
+47|<b>Angle.</b> ⟦1⟧.
+48|<b>Check.</b> ⟦1⟧ too ✓; and ⟦2⟧ ✓
+49|Find a side (multiply)
+50|In a right triangle, an acute angle is ⟦1⟧ and the hypotenuse is ⟦2⟧ cm. Find the side opposite the ⟦3⟧ angle.
+51|<b>Choose the ratio.</b> Known: hypotenuse. Wanted: opposite. Use ⟦1⟧.
+52|<b>Solve.</b> ⟦1⟧ cm.
+53|<b>Check.</b> The opposite side must be shorter than the hypotenuse: ⟦1⟧ ✓
+54|about 12.31 cm
+55|Find an angle
+56|A right triangle has legs ⟦1⟧ m and ⟦2⟧ m. Find the angle opposite the ⟦3⟧ m side.
+57|<b>Ratio.</b> Opposite ⟦1⟧, adjacent ⟦2⟧: tangent.
+58|<b>Inverse.</b> ⟦1⟧.
+59|<b>Check.</b> The other acute angle is ⟦1⟧, opposite the longer leg — larger, as expected ✓
+60|about 32.47°
+61|From a point ⟦1⟧ m from the base of a tower, the angle of elevation to the top is ⟦2⟧. How tall is the tower?
+62|<b>Diagram.</b> The ground is the adjacent side (⟦1⟧ m), the tower is the opposite side.
+63|<b>Ratio.</b> ⟦1⟧.
+64|<b>Solve.</b> ⟦1⟧ m.
+65|<b>Check.</b> ⟦1⟧, so the height should be less than ⟦2⟧ m ✓
+66|about 23.93 m
+67|Solve a right triangle
+68|Solve the right triangle with hypotenuse ⟦1⟧ and an acute angle of ⟦2⟧ (find all sides and angles).
+69|<b>Other angle.</b> ⟦1⟧.
+70|<b>Opposite ⟦1⟧.</b> ⟦2⟧.
+71|<b>Adjacent to ⟦1⟧.</b> ⟦2⟧.
+72|<b>Check with Pythagoras.</b> ⟦1⟧ ✓
+73|angles 52°, 38°, 90°; sides 12.61, 9.85, 16
+74|side
+75|A right triangle has hypotenuse ⟦1⟧ and an angle of ⟦2⟧. Find the side adjacent to the ⟦3⟧ angle (two decimals).
+76|angle
+77|In a right triangle, opposite ⟦1⟧ and hypotenuse ⟦2⟧. Find the angle (two decimals).
+78|elev
+79|From ⟦1⟧ m away, the angle of elevation to a roof is ⟦2⟧. Find the roof height (two decimals).
+80|divide
+81|The side opposite a ⟦1⟧ angle is ⟦2⟧ cm. Find the hypotenuse (two decimals).
+82|ratio
+83|Which ratio uses the opposite and adjacent sides?
+84|tangent
+85|sine
+86|cosine
+87|\(\tan\theta=\frac{\text{opp}}{\text{adj}}\).
+88|A ladder
+89|A ⟦1⟧ m ladder leans against a wall at ⟦2⟧ to the ground. How far is its foot from the wall, and how high does it reach?
+90|<b>Foot.</b> Adjacent to ⟦1⟧: ⟦2⟧ m.
+91|<b>Height.</b> Opposite: ⟦1⟧ m.
+92|foot 1.85 m from the wall; reaches 5.71 m
+93|A wheelchair ramp
+94|Building rules limit a ramp to ⟦1⟧. How long must the horizontal run be for a rise of ⟦2⟧ m, and how long is the ramp surface?
+95|<b>Run.</b> ⟦1⟧ m.
+96|<b>Ramp.</b> ⟦1⟧ m.
+97|<b>Sense.</b> The ramp is only slightly longer than the run because the angle is small ✓
+98|run ≈ 8.93 m; ramp ≈ 8.96 m
+99|A road rises ⟦1⟧ m over a horizontal ⟦2⟧ m. Find its angle of inclination (two decimals).
+100|From ⟦1⟧ m away, the angles of elevation to the bottom and top of a flagpole on a building are ⟦2⟧ and ⟦3⟧. Find the pole's height (two decimals).
+101|Difference of two heights.
+102|A kite string makes ⟦1⟧ with the ground and the kite is ⟦2⟧ m high. Find the horizontal distance to the kite (two decimals).
+103|In a right triangle the adjacent side is ⟦1⟧ and the hypotenuse ⟦2⟧. Find the angle (two decimals).
+104|If ⟦1⟧, find ⟦2⟧ (two decimals).
+105|Inverse tangent.
+106|What does SOH CAH TOA mean?
+107|sin = opp/hyp, cos = adj/hyp, tan = opp/adj.
+108|How do I choose a ratio?
+109|Use the one that contains the side you know and the side you want.
+110|How do I find an angle?
+111|Form the ratio from two sides, then use the inverse (sin⁻¹, cos⁻¹, tan⁻¹).
+112|Why must my calculator be in degrees?
+113|This course measures angles in degrees.
+114|How can I check a solved right triangle?
+115|Angles sum to 180° and the sides satisfy Pythagoras.
+116|Unknown on top: multiply; unknown on the bottom: divide.
+117|Angles from inverse ratios.
+118|Elevation and depression are measured from the horizontal.
+119|5.2 solves problems that need two right triangles.
+#### ch5/ws/w5_1.mjs
+120|Label and write ratios
+121|In right ⟦1⟧ with ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧. Write ⟦6⟧, ⟦7⟧, ⟦8⟧.
+122|\textbf{Label from P:} opposite ⟦1⟧, adjacent ⟦2⟧, hypotenuse ⟦3⟧.
+123|Side with sine
+124|An acute angle is ⟦1⟧ and the hypotenuse is ⟦2⟧ m. Find the opposite side.
+125|Shorter than the hypotenuse \checkmark
+126|Side with cosine
+127|An acute angle is ⟦1⟧ and the hypotenuse is ⟦2⟧ cm. Find the adjacent side.
+128|Unknown in the denominator
+129|The side adjacent to a ⟦1⟧ angle is ⟦2⟧ m. Find the hypotenuse.
+130|Longer than ⟦1⟧ \checkmark
+131|A right triangle has legs ⟦1⟧ and ⟦2⟧. Find both acute angles.
+132|Other angle ⟦1⟧.
+133|\textbf{Check:} sum ⟦1⟧ \checkmark
+134|From ⟦1⟧ m away, the top of a building is at ⟦2⟧ elevation. Find the height.
+135|From a ⟦1⟧ m tower, a car is seen at ⟦2⟧ depression. How far is the car from the base?
+136|tower
+137|By alternate angles the angle at the car is ⟦1⟧.
+138|Solve a triangle
+139|Solve the right triangle with legs ⟦1⟧ and ⟦2⟧.
+140|Hypotenuse ⟦1⟧.
+141|Angle opposite ⟦1⟧: ⟦2⟧; other ⟦3⟧.
+142|Ladder safety
+143|A ladder should make ⟦1⟧ with the ground. An ⟦2⟧ m ladder: how high does it reach?
+144|Base distance ⟦1⟧ m.
+145|In a right triangle, opposite ⟦1⟧, hypotenuse ⟦2⟧. Find ⟦3⟧, ⟦4⟧, ⟦5⟧.
+146|Find ⟦1⟧: hypotenuse ⟦2⟧, angle ⟦3⟧, ⟦4⟧ opposite.
+147|Find the angle with ⟦1⟧.
+148|The adjacent side to a ⟦1⟧ angle is ⟦2⟧. Find the hypotenuse.
+149|A right triangle has hypotenuse ⟦1⟧ and a leg ⟦2⟧. Find the angle opposite the leg.
+150|From ⟦1⟧ m away, a tower top is at ⟦2⟧ elevation. Find its height.
+151|A kite string is ⟦1⟧ m long at ⟦2⟧ to the ground. How high is the kite?
+152|Solve the right triangle with hypotenuse ⟦1⟧ and an angle ⟦2⟧.
+153|From the top of a ⟦1⟧ m cliff, a boat is at ⟦2⟧ depression. How far is the boat from the base?
+154|A ramp must rise ⟦1⟧ m at no more than ⟦2⟧. Find the minimum ramp length.
+155|An isosceles triangle has equal sides ⟦1⟧ and base ⟦2⟧. Find its base angles using a right triangle.
+156|A road climbs ⟦1⟧ m over a horizontal distance of ⟦2⟧ km. Find the angle of the road and its length.
+157|Explain why ⟦1⟧ is the same for all right triangles with the same angle ⟦2⟧.
+158|they are similar, so side ratios are equal
+159|In a right triangle the ratios of sides depend only on the acute angle: $\sin\theta=\frac{\text{opp}}{\text{hyp}}$, $\cos\theta=\frac{\text{adj}}{\text{hyp}}$, $\tan\theta=\frac{\text{opp}}{\text{adj}}$. One side and one acute angle determine the triangle, and two sides determine the angles through the inverse ratios. Angles of elevation and depression turn real heights and distances into right triangles.
+160|Label sides relative to an angle.
+161|Find sides and angles with SOH CAH TOA.
+162|Use angles of elevation and depression.
+163|Solve right triangles.
+164|side opposite the right angle
+165|Opposite / adjacent
+166|relative to the angle
+167|Inverse ratio
+168|Elevation / depression
+169|angles from the horizontal
+170|Draw three different right triangles with a ⟦1⟧ angle. Measure opposite/hypotenuse in each. What do you notice?
+171|\begin{center}\begin{tabular}{@{}lll@{}}$\sin\theta=\frac{\text{opp}}{\text{hyp}}$ & $\cos\theta=\frac{\text{adj}}{\text{hyp}}$ & $\tan\theta=\frac{\text{opp}}{\text{adj}}$\end{tabular}\end{center}⏎⟦E1⟧
+172|adjacent
+173|hypotenuse
+174|2. Finding sides and angles
+175|Unknown in the numerator: multiply. Unknown in the denominator: divide. For angles, use the inverse ratio. Calculator in degree mode.
+176|3. Elevation and depression
+177|Both are measured from the horizontal. The angle of depression from a high point equals the angle of elevation from the ground (alternate angles).
+178|Relabel opposite/adjacent whenever the angle changes.
+179|Check degree mode with sin 30° = 0.5.
+180|Ask for a diagram in every problem.
+#### ch5/bank/em5_1.mjs
+181|In a right triangle, which ratio is $\frac{\text{opposite}}{\text{hypotenuse}}$?
+182|Which ratio is $\frac{\text{adjacent}}{\text{hypotenuse}}$?
+183|Which ratio is $\frac{\text{opposite}}{\text{adjacent}}$?
+184|In a ⟦1⟧-⟦2⟧-⟦3⟧ right triangle, enter ⟦4⟧ where ⟦5⟧ is opposite the side ⟦6⟧.
+185|In a ⟦1⟧-⟦2⟧-⟦3⟧ triangle, enter ⟦4⟧ where ⟦5⟧ is opposite ⟦6⟧ (decimal, two places).
+186|Calculator in degrees.
+187|Degree mode.
+188|Hypotenuse ⟦1⟧, angle ⟦2⟧: find the opposite side.
+189|Hypotenuse ⟦1⟧, angle ⟦2⟧: find the adjacent side.
+190|Adjacent ⟦1⟧, angle ⟦2⟧: find the opposite side.
+191|Opposite ⟦1⟧, adjacent ⟦2⟧: find the angle.
+192|The hypotenuse is always the longest side of a right triangle.
+193|It faces the 90° angle.
+194|⟦1⟧ can be greater than ⟦2⟧ in a right triangle.
+195|opp < hyp.
+196|An angle measured up from the horizontal is an angle of ____.
+197|elevation
+198|Elevation.
+199|An angle measured down from the horizontal is an angle of ____.
+200|depression
+201|Depression.
+202|In the triangle shown, which side is opposite angle θ?
+203|the vertical side
+204|the horizontal side
+205|the slanted side
+206|It faces θ.
+207|In the triangle shown, find θ.
+208|Opposite side ⟦1⟧ and angle ⟦2⟧: find the hypotenuse.
+209|Adjacent ⟦1⟧ and angle ⟦2⟧: find the hypotenuse.
+210|Opposite ⟦1⟧ and angle ⟦2⟧: find the adjacent side.
+211|Adjacent ⟦1⟧, hypotenuse ⟦2⟧: find the angle.
+212|Opposite ⟦1⟧, hypotenuse ⟦2⟧: find the angle.
+213|From ⟦1⟧ m away, the angle of elevation to a cliff top is ⟦2⟧. Find the cliff height.
+214|From a ⟦1⟧ m tower, a dog is at ⟦2⟧ depression. How far is the dog from the base?
+215|A ⟦1⟧ m ladder makes ⟦2⟧ with the ground. How high does it reach?
+216|A road rises ⟦1⟧ m over a horizontal ⟦2⟧ m. Find its angle of inclination.
+217|A kite string is ⟦1⟧ m long and the kite is ⟦2⟧ m high. Find the string's angle with the ground.
+218|A ⟦1⟧ m student's shadow is ⟦2⟧ m long. Find the angle of elevation of the sun.
+219|Select every TRUE statement for a right triangle with acute angle ⟦1⟧.
+220|sin A + cos A > 1 in general.
+221|If ⟦1⟧, the right triangle is isosceles.
+222|opp = adj.
+223|The diagram shows a ramp. Which equation finds its length L?
+224|Rise is opposite; L is the hypotenuse.
+225|Using the ramp diagram (rise 0.6 m at 10°), find L.
+226|Solve: hypotenuse ⟦1⟧, angle ⟦2⟧. Enter the side adjacent to ⟦3⟧.
+227|A plane at ⟦1⟧ m altitude sees an airport at ⟦2⟧ depression. Ground distance?
+228|The other acute angle of a right triangle with a ⟦1⟧ angle is ____°.
+229|A slide is ⟦1⟧ m long at ⟦2⟧ to the ground. How high is its top?
+#### ch5/bank/h5_1.mjs
+230|An isosceles triangle has equal sides ⟦1⟧ and base ⟦2⟧. Find a base angle.
+231|Half the base: cos = 5/14.
+232|An isosceles triangle has base angles ⟦1⟧ and base ⟦2⟧. Find its height.
+233|A ramp must rise ⟦1⟧ m at most ⟦2⟧. Find the minimum horizontal run.
+234|A ⟦1⟧ m flagpole casts a ⟦2⟧ m shadow. Find the sun's angle of elevation.
+235|A rectangle is ⟦1⟧ cm by ⟦2⟧ cm. Find the angle the diagonal makes with the longer side.
+236|A rectangle's diagonal is ⟦1⟧ cm at ⟦2⟧ to the base. Find its area.
+237|Base 25 cos 32°, height 25 sin 32°.
+238|A regular hexagon has side ⟦1⟧. Find the distance from the centre to a side (apothem).
+239|Join the centre to a side's midpoint: a right triangle with angle 60° at the vertex and half-side 3, so the apothem is 3 tan 60°.
+240|From a ⟦1⟧ m cliff, a boat's angle of depression changes from ⟦2⟧ to ⟦3⟧ as it sails toward the cliff. How far did it sail?
+241|Difference of distances.
+242|A plane climbs at ⟦1⟧. How far must it fly (along its path) to gain ⟦2⟧ m?
+243|A ⟦1⟧ m ladder must reach at least ⟦2⟧ m up a wall. Find the smallest angle with the ground.
+244|$\frac{\text{adj}}{\text{hyp}}$ for ⟦1⟧
+245|Co-function and tan = sin/cos.
+246|For any acute angle, ⟦1⟧.
+247|(opp² + adj²)/hyp² = 1.
+248|The diagram shows a tower and two angles of elevation from the same point to the top and bottom of a flag on top. Which expression gives the flag's height if the distance is 40 m?
+249|For that tower (distance ⟦1⟧ m, angles ⟦2⟧ and ⟦3⟧), find the flag's height.
+250|Difference.
+251|A cone has slant height ⟦1⟧ cm and radius ⟦2⟧ cm. Find the angle between the slant and the base.
+252|A treehouse is reached by a ⟦1⟧ m rope ladder at ⟦2⟧ to the ground. A child climbs ⟦3⟧ m along it. How high is the child?
+253|If ⟦1⟧, enter ⟦2⟧ (decimal).
+254|Adjacent = 15.
+255|If ⟦1⟧ for an acute angle, enter ⟦2⟧ (decimal).
+256|Sides 3-4-5.
+257|A ⟦1⟧ m ramp rises ⟦2⟧ m. Find its angle.
+258|Two observers ⟦1⟧ m apart on the same side of a balloon see it at ⟦2⟧ (near) and ⟦3⟧ (far). Find the balloon's height.
+259|Two equations; subtract.
+#### ch5/l5_2.mjs
+260|5.2 Problems with Two Right Triangles
+261|Problems with Two Right Triangles
+262|Many measurement problems cannot be solved with one right triangle, but can be split into <b>two</b> right triangles that share a side — usually a height or a distance. Solve the triangle that has enough information first, then use the shared side in the second triangle. The final answer is often a sum or difference of two lengths, so a clear diagram is the most important step.
+263|draw and label a diagram with two right triangles and identify the shared side;
+264|decide which triangle to solve first;
+265|combine results by adding or subtracting lengths;
+266|solve problems with angles of elevation and depression from two positions;
+267|check that the answer is reasonable.
+268|C1.2 (solve problems involving two right triangles in two dimensions)
+269|What is an angle of depression?
+270|The angle below the horizontal from an observer's eye.
+271|Why does the angle of depression equal an angle of elevation in many diagrams?
+272|Alternate angles between parallel horizontal lines.
+273|Shared side
+274|a side common to both triangles
+275|the height of a helicopter
+276|Same side
+277|both points on the same side of the foot of the height
+278|two boats in a line
+279|Opposite sides
+280|points on either side of the height
+281|two observers facing each other
+282|Alternate angles
+283|equal angles formed with parallel lines
+284|depression = elevation
+285|Line of sight
+286|the line from the eye to the object
+287|hypotenuse of each triangle
+288|📌 Strategy
+289|1. Diagram
+290|draw both right triangles; mark the shared side and the right angles
+291|2. Plan
+292|find a triangle with one side and one acute angle (or two sides) known
+293|3. Solve it
+294|find the shared side
+295|4. Second triangle
+296|use the shared side to find the target
+297|5. Combine
+298|add (opposite sides) or subtract (same side) the distances
+299|The angle of depression from a high point equals the angle of elevation from the ground to that point (alternate angles), so you can always put the angle inside the right triangle at ground level.
+300|Put the angle of depression at the ground end of the triangle (alternate angles), not at the vertical side.
+301|Same side: subtract the two distances. Opposite sides: add them.
+302|Keep full calculator precision until the final answer to avoid rounding errors.
+303|Label which triangle each equation comes from.
+304|Check that the answer makes sense (e.g. a distance between objects shorter than the farther distance).
+305|Two boats from a helicopter
+306|A helicopter hovers ⟦1⟧ m above the sea. The angles of depression to two boats, in a line on the same side, are ⟦2⟧ and ⟦3⟧. How far apart are the boats?
+307|<b>Diagram.</b> The height ⟦1⟧ m is the shared side. By alternate angles, the angles at the boats are ⟦2⟧ and ⟦3⟧.
+308|<b>Near boat.</b> ⟦1⟧ m.
+309|<b>Far boat.</b> ⟦1⟧ m.
+310|<b>Same side: subtract.</b> ⟦1⟧ m.
+311|<b>Check.</b> The smaller angle belongs to the farther boat ✓
+312|about 577.72 m apart
+313|boat 1
+314|boat 2
+315|Observers on opposite sides
+316|Two observers on opposite sides of a hot-air balloon see it at angles of elevation ⟦1⟧ and ⟦2⟧. The balloon is ⟦3⟧ m high. How far apart are the observers?
+317|<b>Shared side.</b> The height ⟦1⟧ m.
+318|<b>Left observer.</b> ⟦1⟧ m.
+319|<b>Right observer.</b> ⟦1⟧ m.
+320|<b>Opposite sides: add.</b> ⟦1⟧ m.
+321|about 350.86 m
+322|Height of a second building
+323|From the top of a ⟦1⟧ m building, the angle of depression to the base of a second building is ⟦2⟧ and the angle of elevation to its top is ⟦3⟧. Find the height of the second building.
+324|<b>Distance between buildings.</b> Lower triangle: ⟦1⟧ m.
+325|<b>Upper triangle.</b> ⟦1⟧ m above the observer.
+326|<b>Total.</b> ⟦1⟧ m.
+327|<b>Check.</b> The second building is taller since the top is seen above the horizontal ✓
+328|about 41.74 m
+329|Walking toward a tower
+330|From a point, the angle of elevation to a tower's top is ⟦1⟧. After walking ⟦2⟧ m closer it is ⟦3⟧. Find the tower's height.
+331|<b>Unknowns.</b> Height ⟦1⟧, distance ⟦2⟧ from the closer point.
+332|<b>Two equations.</b> ⟦1⟧ and ⟦2⟧.
+333|<b>Subtract.</b> ⟦1⟧ m.
+334|about 57.15 m
+335|A shared slanted side
+336|In quadrilateral ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, and ⟦5⟧ is right-angled at ⟦6⟧ with ⟦7⟧. Find ⟦8⟧ and ⟦9⟧.
+337|<b>Triangle ABD.</b> ⟦1⟧.
+338|<b>Triangle BDC.</b> ⟦1⟧.
+339|<b>Bonus.</b> ⟦1⟧, so ⟦2⟧.
+340|same
+341|From an ⟦1⟧ m cliff, the angles of depression to two buoys in line are ⟦2⟧ and ⟦3⟧. How far apart are they (two decimals)?
+342|opp
+343|A ⟦1⟧ m tower is seen from opposite sides at ⟦2⟧ and ⟦3⟧. Distance between observers (two decimals)?
+344|Add the two distances.
+345|From ⟦1⟧ m away, the angles to the top and bottom of a sign above and below eye level are ⟦2⟧ up and ⟦3⟧ down. Find the sign's height (two decimals).
+346|Add the parts.
+347|shared
+348|⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ (two decimals).
+349|Two points are on the same side of a tower. To find the distance between them you should …
+350|subtract the distances
+351|add the distances
+352|multiply them
+353|average them
+354|Both distances are measured from the tower.
+355|Farther minus nearer.
+356|subtract
+357|Two boats from a lighthouse
+358|From the top of a ⟦1⟧ m lighthouse, two boats due west are seen at angles of depression ⟦2⟧ and ⟦3⟧. How far apart are they?
+359|<b>Distances.</b> ⟦1⟧ and ⟦2⟧.
+360|<b>Same side.</b> ⟦1⟧ m.
+361|about 97.62 m
+362|Width of a river
+363|From point A on one bank, the top of a tree on the far bank has elevation ⟦1⟧. Walking ⟦2⟧ m straight back, it is ⟦3⟧. Find the tree's height and the river's width.
+364|<b>Equations.</b> ⟦1⟧, ⟦2⟧.
+365|<b>Width.</b> ⟦1⟧ m.
+366|tree ≈ 19.10 m; river ≈ 27.28 m
+367|Walking ⟦1⟧ m toward a building changes the angle of elevation from ⟦2⟧ to ⟦3⟧. Find the height (two decimals).
+368|From ⟦1⟧ m away, a flagpole on a tower has its bottom at ⟦2⟧ and top at ⟦3⟧ elevation. Find the pole height (two decimals).
+369|A ⟦1⟧ m pole and a ⟦2⟧ m pole stand side by side, ⟦3⟧ m from an observer. Find the difference between the angles of elevation to their tops (two decimals).
+370|Two right triangles with the same base 60.
+371|A plane at ⟦1⟧ m altitude sees a runway's two ends at depressions ⟦2⟧ and ⟦3⟧ (same side). Find the runway length (two decimals).
+372|Subtract.
+373|⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. Find ⟦5⟧ (two decimals).
+374|How do I start a two-triangle problem?
+375|Draw a diagram and mark the shared side.
+376|When do I add or subtract?
+377|Opposite sides of the shared side: add; same side: subtract.
+378|Where does the angle of depression go?
+379|At the ground point, by alternate angles.
+380|How do I solve the 'walk toward' problem?
+381|Write two equations with h and subtract to eliminate the unknown distance.
+382|How do I avoid rounding errors?
+383|Keep full precision until the final step.
+384|Find the shared side first.
+385|Same side: subtract; opposite: add.
+386|Depression = elevation (alternate angles).
+387|Keep precision; check reasonableness.
+388|5.3 extends to non-right triangles with the sine law.
+#### ch5/ws/w5_2.mjs
+389|Same side (depression)
+390|From a ⟦1⟧ m cliff, two buoys in line have angles of depression ⟦2⟧ and ⟦3⟧. How far apart are they?
+391|Near: ⟦1⟧; far: ⟦2⟧.
+392|Same side: subtract: ⟦1⟧ m.
+393|A ⟦1⟧ m tower is seen from two points on opposite sides at ⟦2⟧ and ⟦3⟧. Distance between the points?
+394|Add: ⟦1⟧ m.
+395|Two buildings
+396|From the top of a ⟦1⟧ m building, the base of a taller building is at ⟦2⟧ depression and its top at ⟦3⟧ elevation. Find the taller building's height.
+397|Gap ⟦1⟧ m.
+398|Rise above eye level ⟦1⟧ m.
+399|Total ⟦1⟧ m.
+400|Walking toward
+401|The elevation of a hilltop changes from ⟦1⟧ to ⟦2⟧ after walking ⟦3⟧ m closer. Find the hill's height.
+402|A shared leg
+403|⟦1⟧ and ⟦2⟧ are right-angled at ⟦3⟧, with ⟦4⟧ common. ⟦5⟧, ⟦6⟧, ⟦7⟧. Find ⟦8⟧.
+404|Above and below eye level
+405|From ⟦1⟧ m away, a billboard's top is at ⟦2⟧ elevation and bottom at ⟦3⟧ elevation. Find its height.
+406|Top ⟦1⟧; bottom ⟦2⟧.
+407|Height ⟦1⟧ m.
+408|Helicopter between two points
+409|A helicopter is directly above a road between towns ⟦1⟧ and ⟦2⟧, ⟦3⟧ km apart. Angles of depression to ⟦4⟧ and ⟦5⟧ are ⟦6⟧ and ⟦7⟧. Find its height.
+410|Two ladders
+411|Two ladders lean on the same wall from the same point on the ground: one at ⟦1⟧ reaching ⟦2⟧ m, the other at ⟦3⟧. How much lower does the second reach?
+412|Distance from wall ⟦1⟧ m.
+413|Second height ⟦1⟧ m.
+414|Difference ⟦1⟧ m.
+415|Kite and observer
+416|A kite is ⟦1⟧ m high. Two observers in line on the same side see it at ⟦2⟧ and ⟦3⟧. Distance between them?
+417|From a ⟦1⟧ m tower, a car is at ⟦2⟧ depression. How far is it from the base?
+418|A ⟦1⟧ m cliff: boats at ⟦2⟧ and ⟦3⟧ depression, same side. Distance apart?
+419|A ⟦1⟧ m pole is seen from opposite sides at ⟦2⟧ and ⟦3⟧. Distance between observers?
+420|Walking ⟦1⟧ m closer changes the elevation of a tower top from ⟦2⟧ to ⟦3⟧. Find the height.
+421|From the top of a ⟦1⟧ m building, a taller building's base is at ⟦2⟧ depression and top at ⟦3⟧ elevation. Height?
+422|A ⟦1⟧ m flagpole stands on a building. From ⟦2⟧ m away the top of the pole is at ⟦3⟧. Find the building's height.
+423|⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Find ⟦5⟧.
+424|A plane at ⟦1⟧ m sees two ships on the same side at ⟦2⟧ and ⟦3⟧ depression. Distance apart?
+425|A helicopter is above a straight road between points ⟦1⟧ km apart, with angles of depression ⟦2⟧ and ⟦3⟧. Find its height.
+426|From a window ⟦1⟧ m high, the top of a building across the street is at ⟦2⟧ elevation and its base at ⟦3⟧ depression. Find the building's height and the street's width.
+427|width ⟦1⟧; height ⟦2⟧
+428|Walking ⟦1⟧ m toward a cliff, the elevation changes from ⟦2⟧ to ⟦3⟧. How much farther to the cliff's base?
+429|Explain why you subtract distances when two objects are on the same side of a tower and add when they are on opposite sides. Draw both cases.
+430|distances measured from the same foot
+431|A ⟦1⟧ m lighthouse stands on a cliff. From a boat, the top of the lighthouse is at ⟦2⟧ and the top of the cliff at ⟦3⟧. Find the cliff's height.
+432|⟦1⟧: cliff ⟦2⟧ m
+433|Many height and distance problems split into two right triangles sharing a side. Solve the triangle with enough information first, then use the shared side in the other. Distances on the same side of a height are subtracted; on opposite sides they are added. “Walking toward” problems give two equations in the height and an unknown distance.
+434|Draw two-triangle diagrams.
+435|Identify the shared side.
+436|Combine by adding or subtracting.
+437|Solve walking-toward problems.
+438|common to both triangles
+439|add
+440|How could you find the distance between two boats from a cliff, using only a clinometer?
+441|1. Strategy
+442|Diagram ⟦1⟧ shared side ⟦2⟧ first triangle ⟦3⟧ second triangle ⟦4⟧ combine ⟦5⟧ check.⏎⟦E1⟧
+443|2. Walking toward
+444|⟦1⟧, ⟦2⟧; subtract: ⟦3⟧.
+445|Keep full precision.
+446|Mark right angles clearly.
+447|Check which point is farther (smaller angle).
+#### ch5/bank/em5_2.mjs
+448|From a ⟦1⟧ m cliff, two boats in line are at ⟦2⟧ and ⟦3⟧ depression. Distance apart?
+449|Add.
+450|From ⟦1⟧ m away, a sign's top is at ⟦2⟧ and bottom at ⟦3⟧ elevation. Height of the sign?
+451|From ⟦1⟧ m away, a building's top is at ⟦2⟧ elevation and its base at ⟦3⟧ depression (eye level above ground). Building height?
+452|Add the two parts.
+453|Two objects on the same side of a tower: to find the distance between them you …
+454|subtract the distances from the tower
+455|Both measured from the base.
+456|Two observers on opposite sides of a tower: the distance between them is the …
+457|sum of their distances
+458|difference of their distances
+459|The angle of depression from A to B equals the angle of elevation from B to A.
+460|Alternate angles.
+461|In a two-triangle problem, the shared side is always the hypotenuse.
+462|Often a leg such as a height.
+463|Two triangles that share a side: solve first the triangle with enough ____ (one word).
+464|information
+465|data
+466|One side + one angle.
+467|From a ⟦1⟧ m building, a car is at ⟦2⟧ depression. How far away is it horizontally?
+468|A ⟦1⟧ m cliff: two buoys at ⟦2⟧ and ⟦3⟧ depression, same side. Distance apart?
+469|A ⟦1⟧ m tower: observers on opposite sides at ⟦2⟧ and ⟦3⟧. Distance apart?
+470|The diagram shows two lines of sight from a cliff. Which boat is farther?
+471|the one at the smaller angle of depression
+472|the one at the larger angle
+473|they are equal
+474|Smaller angle, longer distance.
+475|For the cliff shown (height 50 m, depressions 50° and 25°), find the distance between the boats.
+476|Walking ⟦1⟧ m toward a tree changes the elevation from ⟦2⟧ to ⟦3⟧. Find the tree's height.
+477|Two equations.
+478|⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧.
+479|How many right triangles appear in a "walking toward a tower" diagram?
+480|Near and far.
+481|From ⟦1⟧ m away, the elevation to a roof is ⟦2⟧. Find the roof height.
+482|From a ⟦1⟧ m cliff, boats in line at ⟦2⟧ and ⟦3⟧ depression. Distance apart?
+483|A ⟦1⟧ m tower: opposite sides at ⟦2⟧ and ⟦3⟧. Distance apart?
+484|Walking ⟦1⟧ m toward a cliff changes the elevation from ⟦2⟧ to ⟦3⟧. Find the height.
+485|Subtract equations.
+486|From the top of a ⟦1⟧ m building, the base of a taller building is at ⟦2⟧ depression and its top at ⟦3⟧ elevation. Height of the taller building?
+487|Gap then rise.
+488|From a ⟦1⟧ m window, the base of a building across the street is at ⟦2⟧ depression. How wide is the street?
+489|A plane at ⟦1⟧ m sees two ships on the same side at ⟦2⟧ and ⟦3⟧. Distance apart?
+490|A ⟦1⟧ m flagpole stands on a building. From ⟦2⟧ m away, the pole's top is at ⟦3⟧ elevation. Building height?
+491|Total minus pole.
+492|A helicopter hovers above a road between towns ⟦1⟧ km apart; depressions ⟦2⟧ and ⟦3⟧. Height?
+493|Select the correct equations for walking ⟦1⟧ toward a height ⟦2⟧ with angles ⟦3⟧.
+494|The farther point has the smaller angle.
+495|If the angles of depression to two boats are equal, the boats are the same distance from the cliff.
+496|Same triangle.
+497|The diagram shows a building across a street. Which is the street width w?
+498|Opposite 20 over tan.
+499|For the diagram (window height 20 m, depression 30° to the opposite base), find w.
+500|Two ladders from the same foot reach ⟦1⟧ m and ⟦2⟧ m up a wall; the first at ⟦3⟧. Find the second ladder's angle.
+501|Same distance from the wall.
+502|A ⟦1⟧ m tree; from points on opposite sides the angles are ⟦2⟧ and ⟦3⟧. Distance between points?
+503|A lighthouse ⟦1⟧ m high: a boat's depression changes from ⟦2⟧ to ⟦3⟧. How far did it move?
+504|For a "walking toward" problem, the height is ⟦1⟧. The missing letter is ____.
+505|beta
+506|The larger angle.
+507|From a ⟦1⟧ m tower, a car's depression is ⟦2⟧ and a bike's is ⟦3⟧ (same side). Distance between them?
+508|A balloon at ⟦1⟧ m is seen from opposite sides at ⟦2⟧ and ⟦3⟧. Distance between observers?
+#### ch5/bank/h5_2.mjs
+509|Walking ⟦1⟧ m toward a hill changes the elevation from ⟦2⟧ to ⟦3⟧. Find the height.
+510|For that hill, how far is the second point from the base?
+511|A ⟦1⟧ m lighthouse stands on a cliff. From a boat, its top is at ⟦2⟧ and its base at ⟦3⟧. Find the cliff height.
+512|A helicopter is above a road between points ⟦1⟧ km apart, with depressions ⟦2⟧ and ⟦3⟧. Find its height (km).
+513|From a window ⟦1⟧ m up, the top of a building across the street is at ⟦2⟧ and its base at ⟦3⟧ depression. Building height?
+514|Width 18/tan 30°.
+515|Two buildings are ⟦1⟧ m apart. From the top of the shorter (⟦2⟧ m), the top of the taller is at ⟦3⟧ elevation. Find the taller height.
+516|From a ⟦1⟧ m cliff, a boat sails directly toward it for ⟦2⟧ minutes and its depression changes from ⟦3⟧ to ⟦4⟧. Find its speed in m/min.
+517|Distance ÷ 2.
+518|The angles of elevation of a tower's top from two points ⟦1⟧ m apart on the same side are ⟦2⟧ and ⟦3⟧. Find the height.
+519|Walking toward.
+520|The diagram shows two right triangles sharing BD. Which side do you find first?
+521|BD from the triangle with a known side and angle
+522|the hypotenuse of the second triangle
+523|Shared side first.
+524|In that diagram, ⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧.
+525|a smaller angle of depression means a farther object
+526|the shared side must be horizontal
+527|keeping full precision avoids rounding errors
+528|observers on opposite sides: add distances
+529|The shared side can be vertical or slanted.
+530|In a walking-toward problem, if ⟦1⟧ the walk distance is ⟦2⟧.
+531|Same position.
+532|A ⟦1⟧ m person stands ⟦2⟧ m from a tree and sees its top at ⟦3⟧. Tree height?
+533|Add eye height.
+534|From a balloon ⟦1⟧ m up, two cars on opposite sides are at ⟦2⟧ and ⟦3⟧ depression. Distance apart?
+535|A pole is supported by two wires anchored ⟦1⟧ m and ⟦2⟧ m from its base on the same side. The near wire makes ⟦3⟧ with the ground. Find the far wire's angle.
+536|Same height h = 8 tan 60°.
+537|A plane flying at ⟦1⟧ m sees a lake's near and far shores at ⟦2⟧ and ⟦3⟧ depression. Lake length?
+538|Two right triangles share a leg of length ⟦1⟧. If the other legs are ⟦2⟧ and ⟦3⟧, enter the difference of their acute angles at the base (degrees).
+539|45° and 30°.
+540|From the top of a ⟦1⟧ m building, the angles of depression to the top and base of a shorter building are ⟦2⟧ and ⟦3⟧. Find the shorter building's height.
+541|45 − gap·tan 22°.
+542|A tower and a building are ⟦1⟧ m apart. From the building's roof (⟦2⟧ m), the tower top is at ⟦3⟧ elevation and its base at ⟦4⟧ depression. Tower height?
+#### ch5/l5_3.mjs
+543|5.3 The Sine Law
+544|The Sine Law
+545|Primary ratios only work in right triangles. For any acute triangle, the <b>sine law</b> links each side to the sine of the angle opposite it: ⟦1⟧ It comes from drawing a height that splits the triangle into two right triangles. Use it when you know a side and its opposite angle, plus one more side or angle — situations that surveyors meet when they can measure angles from a baseline but cannot reach the far point.
+546|verify the sine law by measuring or computing the ratios a/sin A, b/sin B, c/sin C;
+547|explain where the sine law comes from using a height;
+548|use the sine law to find a side (two angles and a side known);
+549|use the sine law to find an angle in an acute triangle (two sides and an opposite angle known);
+550|solve surveying and navigation problems.
+551|C1.3 (verify the sine law), C1.4 (describe when to use the sine law and use it to calculate sides and angles in acute triangles), C1.5 (solve problems using the sine law)
+552|In right ⟦1⟧, \(\sin A=\frac{\text{opp}}{\text{hyp}}\). If hyp ⟦2⟧ and ⟦3⟧, find opp.
+553|Find the third angle of a triangle with angles ⟦1⟧ and ⟦2⟧.
+554|Acute triangle
+555|all three angles less than 90°
+556|Opposite side
+557|side a is opposite angle A
+558|naming convention
+559|Sine law
+560|any triangle
+561|two angles and a side known
+562|use sine law for a side
+563|Baseline
+564|a measured line from which angles are sighted
+565|surveying
+566|📌 Why the sine law works
+567|⏎  <p>Draw the height ⟦1⟧ from ⟦2⟧ to side ⟦3⟧. In the two right triangles, ⟦4⟧ and ⟦5⟧. So ⟦6⟧, which rearranges to ⟦7⟧. The same argument with another height brings in ⟦8⟧.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+568|The height h = b sin A = a sin B.
+569|You know
+570|You want
+571|two angles and any side (AAS, ASA)
+572|another side
+573|two sides and the angle opposite one of them
+574|an angle
+575|two sides and the angle between them (SAS) or three sides (SSS)
+576|cosine law (5.4)
+577|You need one <b>complete pair</b>: a side and the angle opposite it. Put the unknown in the numerator: ⟦1⟧ for sides, ⟦2⟧ for angles.
+578|Pair each side with the angle OPPOSITE it, not next to it.
+579|Find the third angle first when two angles are given (they add to 180°).
+580|To find an angle, take sin⁻¹ at the end: sin B = 0.743 ⇒ B ≈ 47.98°.
+581|The sine law needs a complete side–angle pair; with SAS or SSS use the cosine law.
+582|Check: the largest side is opposite the largest angle.
+583|Verify the law
+584|A triangle has ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. Find ⟦5⟧ and ⟦6⟧, and check that all three ratios are equal.
+585|<b>Common ratio.</b> ⟦1⟧.
+586|<b>Sides.</b> ⟦1⟧; ⟦2⟧.
+587|<b>Check the ratios.</b> ⟦1⟧ and ⟦2⟧ ✓
+588|<b>Order check.</b> Largest angle ⟦1⟧ is opposite the largest side ⟦2⟧ ✓
+589|b ≈ 9.04, c ≈ 9.81; all ratios ≈ 10.44
+590|Find a side (AAS)
+591|In acute ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Find ⟦5⟧ and ⟦6⟧.
+592|<b>Third angle.</b> ⟦1⟧.
+593|<b>Side b.</b> ⟦1⟧.
+594|<b>Side c.</b> ⟦1⟧.
+595|<b>Check.</b> Largest angle ⟦1⟧ is opposite the largest side ⟦2⟧ ✓
+596|In acute ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Find ⟦5⟧, ⟦6⟧ and ⟦7⟧.
+597|<b>Angle B.</b> ⟦1⟧.
+598|<b>Angle C.</b> ⟦1⟧.
+599|<b>Check.</b> Order of angles ⟦1⟧ matches ⟦2⟧ ✓
+600|Surveying across a lake
+601|Surveyors mark a ⟦1⟧ m baseline ⟦2⟧. The angles from ⟦3⟧ and ⟦4⟧ to a buoy ⟦5⟧ are ⟦6⟧ and ⟦7⟧. Find ⟦8⟧ and ⟦9⟧.
+602|<b>Third angle.</b> ⟦1⟧, opposite the baseline.
+603|<b>AP</b> (opposite ⟦1⟧): ⟦2⟧ m.
+604|<b>BP</b> (opposite ⟦1⟧): ⟦2⟧ m.
+605|<b>Check.</b> ⟦1⟧ because ⟦2⟧ ✓
+606|A ship from two stations
+607|Two coast stations ⟦1⟧ km apart sight a ship at ⟦2⟧ and ⟦3⟧ from the coastline. How far is the ship from the first station, and how far is it from the coast?
+608|<b>Angle at the ship.</b> ⟦1⟧.
+609|<b>Distance from station 1</b> (opposite the ⟦1⟧ angle): ⟦2⟧ km.
+610|<b>Distance from the coast.</b> A right triangle: ⟦1⟧ km.
+611|<b>Check.</b> The perpendicular distance is less than both slant distances ✓
+612|≈ 7.64 km from station 1; ≈ 6.26 km from the coast
+613|ship
+614|⟦1⟧, ⟦2⟧, ⟦3⟧ (acute triangle). Find ⟦4⟧ (two decimals).
+615|third
+616|Which information lets you use the sine law?
+617|two angles and a side
+618|three sides
+619|two sides and the included angle
+620|three angles
+621|Need a side–angle pair.
+622|With two angles, the third is known, giving a complete pair.
+623|In a triangle, ⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ (two decimals).
+624|Solve completely
+625|Solve acute ⟦1⟧ with ⟦2⟧, ⟦3⟧, ⟦4⟧ (take ⟦5⟧ acute).
+626|A boat from two points
+627|Points ⟦1⟧ and ⟦2⟧ are ⟦3⟧ m apart on a straight shore. A boat ⟦4⟧ is sighted with ⟦5⟧ and ⟦6⟧. Find ⟦7⟧ and ⟦8⟧.
+628|<b>Angle T.</b> ⟦1⟧.
+629|<b>AT.</b> ⟦1⟧ m.
+630|AT ≈ 557.79 m, BT ≈ 433.49 m
+631|Two stations ⟦1⟧ km apart see a fire at ⟦2⟧ and ⟦3⟧ from the line joining them. How far is the fire from the line (two decimals)?
+632|Find a slant distance, then a right triangle.
+633|Angle at fire ⟦1⟧; distance from the ⟦2⟧ station ⟦3⟧; ⟦4⟧.
+634|In ⟦1⟧, ⟦2⟧. If ⟦3⟧, find ⟦4⟧ (two decimals).
+635|Isosceles: B = A.
+636|What does the sine law say?
+637|a/sin A = b/sin B = c/sin C: each side over the sine of its opposite angle.
+638|When can I use it?
+639|When you know a complete side–opposite-angle pair plus one more side or angle.
+640|How do I find an angle with it?
+641|Use sin X / x = sin A / a, then sin⁻¹.
+642|Where does it come from?
+643|A height h = b sin A = a sin B.
+644|How do I check an answer?
+645|The largest side must be opposite the largest angle.
+646|AAS/ASA: find sides; SSA (acute): find angles.
+647|Find the third angle first.
+648|SAS or SSS needs the cosine law.
+649|5.4 develops the cosine law for SAS and SSS triangles.
+#### ch5/ws/w5_3.mjs
+650|A triangle has ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Find ⟦5⟧ and ⟦6⟧ and show the three ratios are equal.
+651|⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ and ⟦5⟧.
+652|⟦1⟧; ⟦2⟧ (isosceles).
+653|⟦1⟧, ⟦2⟧, ⟦3⟧ (acute triangle). Find ⟦4⟧ and ⟦5⟧.
+654|Surveying
+655|Baseline ⟦1⟧ m; a tower ⟦2⟧ is sighted at ⟦3⟧, ⟦4⟧. Find ⟦5⟧.
+656|Distance across a canyon
+657|Points ⟦1⟧, ⟦2⟧ are ⟦3⟧ m apart on one rim; ⟦4⟧ is on the far rim with ⟦5⟧, ⟦6⟧. Find ⟦7⟧ and the canyon width (distance from ⟦8⟧ to line ⟦9⟧).
+658|⟦1⟧; width ⟦2⟧ m
+659|Navigation
+660|Two radar stations ⟦1⟧ km apart detect a plane at ⟦2⟧ and ⟦3⟧ from the line joining them. Find the plane's distance from each station.
+661|plane
+662|Angle at the plane ⟦1⟧.
+663|From R1: ⟦1⟧; from R2: ⟦2⟧ km.
+664|⟦1⟧ and ⟦2⟧ km
+665|Isosceles check
+666|Perimeter
+667|⟦1⟧, ⟦2⟧, ⟦3⟧. Find the perimeter.
+668|Perimeter ⟦1⟧.
+669|Baseline ⟦1⟧ m, angles ⟦2⟧ and ⟦3⟧. Find the distance from the ⟦4⟧ end to the object.
+670|Verify the sine law for a triangle with ⟦1⟧, ⟦2⟧, ⟦3⟧ by finding all ratios.
+671|all ⟦1⟧
+672|Two stations ⟦1⟧ km apart see a ship at ⟦2⟧ and ⟦3⟧ from the coast. Find the ship's distance from the coast.
+673|Solve the acute triangle with ⟦1⟧, ⟦2⟧, ⟦3⟧.
+674|Derive the sine law by drawing the height from ⟦1⟧ in ⟦2⟧.
+675|From points ⟦1⟧ and ⟦2⟧ ⟦3⟧ m apart, a balloon is seen at ⟦4⟧, ⟦5⟧ (opposite sides). Find its height.
+676|Explain why the sine law cannot be used directly when you know three sides.
+677|no complete side--angle pair
+678|In any triangle, ⟦1⟧: each side over the sine of its opposite angle gives the same number. The law follows from a height ⟦2⟧. It finds a side when two angles and a side are known, and an angle in an acute triangle when two sides and an opposite angle are known.
+679|Verify and explain the sine law.
+680|Find sides (AAS/ASA).
+681|Find angles (acute SSA).
+682|Solve surveying and navigation problems.
+683|Opposite pair
+684|side ⟦1⟧ with angle ⟦2⟧
+685|all angles ⟦1⟧
+686|measured line for sighting
+687|Draw any triangle, measure its sides and angles, and compute ⟦1⟧, ⟦2⟧, ⟦3⟧. Compare with a classmate.
+688|1. Derivation
+689|Height from ⟦1⟧: ⟦2⟧ and ⟦3⟧, so ⟦4⟧.⏎⟦E1⟧
+690|2. Use
+691|Need a complete pair. Sides: ⟦1⟧. Angles: ⟦2⟧. Find the third angle first when two are known.
+692|Pair sides with opposite angles.
+693|Check: largest side faces largest angle.
+694|SAS/SSS need the cosine law.
+#### ch5/bank/em5_3.mjs
+695|Which is the sine law?
+696|Each side over the sine of its opposite angle.
+697|Which information allows the sine law to find a side?
+698|two sides and the contained angle
+699|one side only
+700|Need a complete pair.
+701|⟦1⟧, ⟦2⟧. Enter ⟦3⟧.
+702|Sine law.
+703|Find ⟦1⟧ if ⟦2⟧ and ⟦3⟧.
+704|In any triangle, the largest side is opposite the largest angle.
+705|Sine is increasing on 0°–90° (acute case).
+706|The sine law can find the third side when you know three sides.
+707|Use the cosine law.
+708|In the sine law, side a is paired with angle ____.
+709|Opposite.
+710|In the triangle shown, which pair is complete?
+711|side a and angle A
+712|side a and angle B
+713|side b and angle A
+714|a is opposite A.
+715|The triangle shown has A = 50°, B = 60°, c = 8. Find a.
+716|In an equilateral triangle with side ⟦1⟧, enter ⟦2⟧ (two decimals).
+717|Same for all three pairs.
+718|If ⟦1⟧, then ⟦2⟧ …
+719|Multiply both sides by sin 40°.
+720|Angles of a triangle are ⟦1⟧, ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+721|Sine law for an angle.
+722|Baseline ⟦1⟧ m; ⟦2⟧, ⟦3⟧ to a point ⟦4⟧. Find ⟦5⟧.
+723|Angle P = 45°.
+724|Baseline ⟦1⟧ m; ⟦2⟧, ⟦3⟧. Find the distance from ⟦4⟧ to line ⟦5⟧.
+725|Two stations ⟦1⟧ km apart see a fire at ⟦2⟧ and ⟦3⟧. Distance from the ⟦4⟧ station?
+726|Opposite 64°; angle at fire 58°.
+727|In isosceles ⟦1⟧ with ⟦2⟧ and ⟦3⟧, find ⟦4⟧.
+728|Select every case where the sine law can be used directly.
+729|SSA (acute)
+730|SSS/SAS need the cosine law.
+731|⟦1⟧ is the same for all three sides of a triangle.
+732|That is the sine law.
+733|Which equation finds angle B in the triangle shown (a = 9, b = 7, A = 75°)?
+734|For the triangle shown (a = 9, b = 7, A = 75°), find B.
+735|A tree ⟦1⟧ across a river is sighted from ⟦2⟧ and ⟦3⟧, ⟦4⟧ m apart, at ⟦5⟧ and ⟦6⟧. Find ⟦7⟧.
+736|Angle T = 45°.
+737|For that tree, find the river width (distance from ⟦1⟧ to ⟦2⟧).
+738|AT sin 60°.
+739|If ⟦1⟧, the sine law gives ⟦2⟧, so ⟦3⟧. The missing letter is ____.
+740|sin B = opp/hyp.
+741|⟦1⟧. Find ⟦2⟧ if ⟦3⟧.
+742|Two angles are ⟦1⟧ and ⟦2⟧, and the side opposite the third angle is ⟦3⟧. Find the side opposite ⟦4⟧.
+743|Third angle 58°.
+744|In a triangle, ⟦1⟧ and ⟦2⟧. Enter ⟦3⟧ (degrees).
+#### ch5/bank/h5_3.mjs
+745|Two lighthouses ⟦1⟧ km apart see a ship at ⟦2⟧ and ⟦3⟧ from the line between them. Find the ship's distance from the line.
+746|Angle at ship 61°; slant distance then right triangle.
+747|Solve: ⟦1⟧, ⟦2⟧, ⟦3⟧. Enter ⟦4⟧.
+748|Find B, then C, then c.
+749|A ⟦1⟧ m baseline: angles ⟦2⟧ and ⟦3⟧ to a buoy. Find the buoy's distance from the ⟦4⟧ end.
+750|Angle at buoy 45°; opposite 55°.
+751|In ⟦1⟧, ⟦2⟧, ⟦3⟧, and the perimeter is ⟦4⟧. Find ⟦5⟧.
+752|A balloon is seen from points ⟦1⟧ and ⟦2⟧, ⟦3⟧ m apart on opposite sides, at ⟦4⟧ and ⟦5⟧. Find its height.
+753|AT = 400 sin 52°/sin 64°; height = AT sin 64°.
+754|⟦1⟧, ⟦2⟧, ⟦3⟧. Find the area using ⟦4⟧.
+755|Find C, then A.
+756|A triangle's angles are in the ratio ⟦1⟧ and its shortest side is ⟦2⟧. Find its longest side.
+757|Angles 45°, 60°, 75°.
+758|A radio mast is seen from two points on the same side, ⟦1⟧ m apart, at ⟦2⟧ and ⟦3⟧. Using the sine law in the triangle formed, find the slant distance from the nearer point to the top.
+759|Angle at top = 58 − 40 = 18°; opposite the far angle 40°.
+760|For that mast, find its height.
+761|Slant × sin 58°.
+762|The triangle shown has A = 58°, B = 74°. Which is true?
+763|b is the longest side
+764|a is the longest side
+765|c is the longest side
+766|all sides are equal
+767|Largest angle 74° faces b.
+768|Select every TRUE statement about the sine law.
+769|it works in any triangle
+770|it needs a side and its opposite angle
+771|it is used for SAS
+772|a/sin A = 2 × (circumradius)
+773|SAS uses the cosine law.
+774|If ⟦1⟧ from the sine law, no such triangle exists.
+775|Sine cannot exceed 1.
+776|⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ (acute).
+777|A triangle has angles ⟦1⟧ and ⟦2⟧ at the ends of a ⟦3⟧ cm side. Find the side opposite the ⟦4⟧ angle.
+778|Third angle 90°: 30 sin 58°/sin 90°.
+779|A plane is spotted from two towers ⟦1⟧ km apart at ⟦2⟧ and ⟦3⟧ from the line joining them. Find its distance from the ⟦4⟧ tower.
+780|Angle at plane 42°.
+781|Using the plane above, find its altitude above the line.
+782|In ⟦1⟧, ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+783|Sides are proportional to the sines.
+784|⟦1⟧, ⟦2⟧, ⟦3⟧. Find the area.
+785|b by sine law; area ½bc sin A.
+786|The diagram shows a baseline AB = 100 m and a point P. Which angle is needed before using the sine law for AP?
+787|angle P = 180° − A − B
+788|angle A only
+789|angle B only
+790|Complete the opposite pair for AB.
+791|For that diagram (⟦1⟧, ⟦2⟧, ⟦3⟧), find ⟦4⟧.
+792|Angle P = 55°; isosceles: AP opposite B.
+#### ch5/l5_4.mjs
+793|5.4 The Cosine Law
+794|The Cosine Law
+795|The sine law needs a side and its opposite angle. When you know two sides and the angle <b>between</b> them (SAS), or all three sides (SSS), use the <b>cosine law</b>: ⟦1⟧ It is Pythagoras' theorem with a correction term: when ⟦2⟧, ⟦3⟧ and it becomes ⟦4⟧. The cosine law finds the third side of a SAS triangle, or any angle of a SSS triangle.
+796|state the cosine law in its three forms;
+797|explain how it reduces to Pythagoras when the angle is 90°;
+798|find the third side when two sides and the contained angle are known;
+799|find an angle when three sides are known;
+800|choose between the sine law and cosine law and solve real problems.
+801|C1.3 (verify the cosine law), C1.4 (describe when to use the sine law or the cosine law, and use them to calculate sides and angles in acute triangles), C1.5 (solve problems using the cosine law)
+802|Contained angle
+803|the angle between two known sides
+804|angle A between b and c
+805|cosine law for the third side
+806|cosine law for an angle
+807|Cosine law
+808|Angle form
+809|find an angle
+810|📌 The law and when to use it
+811|side a opposite angle A
+812|side b opposite angle B
+813|angle C from three sides
+814|<b>Choosing a law.</b> Have a complete side–opposite-angle pair? Use the sine law. Have SAS or SSS? Use the cosine law. After one cosine-law step you usually have a complete pair, and the sine law can finish the triangle.
+815|The angle in the formula is the one BETWEEN the two known sides and OPPOSITE the unknown side.
+816|Compute 2bc cos A first, then subtract: 81 + 144 − 216 cos 40°, not (81 + 144 − 216) cos 40°.
+817|Take the square root at the end to get the side.
+818|To find an angle, rearrange to cos A = (b² + c² − a²)/(2bc) before taking cos⁻¹.
+819|Find the largest angle with the cosine law first; then the sine law is safe for the rest.
+820|Third side (SAS)
+821|In ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Find ⟦5⟧.
+822|<b>Which law?</b> Two sides and the contained angle: cosine law.
+823|<b>Evaluate.</b> ⟦1⟧, so ⟦2⟧.
+824|<b>Root.</b> ⟦1⟧.
+825|<b>Sense.</b> A ⟦1⟧ angle is small, so ⟦2⟧ is shorter than both ⟦3⟧ and ⟦4⟧ ✓
+826|An angle (SSS)
+827|A triangle has sides ⟦1⟧, ⟦2⟧, ⟦3⟧. Find all three angles.
+828|<b>Angle A.</b> ⟦1⟧.
+829|<b>Check.</b> The largest angle is opposite the largest side ⟦1⟧ ✓
+830|Two ships
+831|Two ships leave port at the same time. One sails ⟦1⟧ km and the other ⟦2⟧ km, on courses ⟦3⟧ apart. How far apart are they?
+832|<b>Triangle.</b> Port and the two ships; sides ⟦1⟧ and ⟦2⟧ with the contained angle ⟦3⟧.
+833|<b>Cosine law.</b> ⟦1⟧.
+834|<b>Distance.</b> ⟦1⟧ km.
+835|about 44.18 km
+836|port
+837|ship 2
+838|ship 1
+839|A park path
+840|A triangular park has sides ⟦1⟧ m and ⟦2⟧ m meeting at a ⟦3⟧ corner. How long is the third side?
+841|<b>Evaluate:</b> ⟦1⟧.
+842|<b>Root:</b> ⟦1⟧ m.
+843|<b>Check:</b> the side opposite the largest angle should be the longest; the ⟦1⟧ angle is the largest here ✓
+844|about 90.47 m
+845|Cosine law, then sine law
+846|Solve ⟦1⟧ with ⟦2⟧, ⟦3⟧, ⟦4⟧.
+847|<b>Side a (cosine law).</b> ⟦1⟧.
+848|<b>Angle B (sine law, smaller side so acute).</b> ⟦1⟧.
+849|<b>Check.</b> ⟦1⟧ is the largest side, opposite the largest angle ✓
+850|sas
+851|sss
+852|ships
+853|Two paths of ⟦1⟧ m and ⟦2⟧ m meet at ⟦3⟧. Find the distance between their ends (two decimals).
+854|smallest
+855|Find the smallest angle of a ⟦1⟧-⟦2⟧-⟦3⟧ triangle (two decimals).
+856|Opposite the shortest side.
+857|choose
+858|Which law finds the third side when two sides and the contained angle are known?
+859|cosine law
+860|sine law
+861|Pythagoras only
+862|tangent ratio
+863|Cosine law.
+864|Two angles from three sides
+865|Find the two smallest angles of a triangle with sides ⟦1⟧, ⟦2⟧, ⟦3⟧.
+866|<b>Opposite 13.</b> ⟦1⟧.
+867|<b>Opposite 10.</b> ⟦1⟧.
+868|<b>Third.</b> ⟦1⟧.
+869|≈ 41.08° and ≈ 58.67°
+870|A plane's detour
+871|A plane flies ⟦1⟧ km, turns through an angle so that the angle between its two legs is ⟦2⟧, and flies ⟦3⟧ km. How far is it from the start?
+872|<b>Distance:</b> ⟦1⟧ km.
+873|Find the smallest angle of a triangle with sides ⟦1⟧, ⟦2⟧, ⟦3⟧ (two decimals).
+874|Opposite 12.
+875|A tunnel is planned between points ⟦1⟧ and ⟦2⟧. From a point ⟦3⟧, ⟦4⟧ m, ⟦5⟧ m, ⟦6⟧. Find ⟦7⟧ (two decimals).
+876|What is each angle of an equilateral triangle, found by the cosine law?
+877|For which angle ⟦1⟧ does the cosine law reduce to ⟦2⟧?
+878|⟦1⟧: Pythagoras.
+879|What does the cosine law say?
+880|SAS (find the third side) or SSS (find an angle).
+881|How is it related to Pythagoras?
+882|If A = 90°, cos A = 0 and the law becomes a² = b² + c².
+883|cos A = (b² + c² − a²)/(2bc), then cos⁻¹.
+884|Can I mix the two laws?
+885|Yes: cosine law first, then the sine law to finish.
+886|SAS → side; SSS → angle.
+887|Pair the angle with the side opposite it.
+888|Then use the sine law to finish.
+889|5.5 chooses between all the tools to solve acute-triangle problems.
+#### ch5/ws/w5_4.mjs
+890|SSS angle
+891|Sides ⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧.
+892|Largest angle
+893|Find the largest angle of a triangle with sides ⟦1⟧, ⟦2⟧, ⟦3⟧.
+894|Largest angle is opposite ⟦1⟧.
+895|⟦1⟧ (acute).
+896|Pythagoras connection
+897|Use the cosine law with ⟦1⟧, ⟦2⟧, ⟦3⟧.
+898|⟦1⟧: Pythagoras is a special case \checkmark
+899|Ships
+900|Two ships leave port on courses ⟦1⟧ apart, travelling ⟦2⟧ km and ⟦3⟧ km. How far apart are they?
+901|Tunnel length
+902|From point ⟦1⟧, ⟦2⟧ m and ⟦3⟧ m with ⟦4⟧. Find tunnel ⟦5⟧.
+903|Cosine then sine law
+904|Solve ⟦1⟧, ⟦2⟧, ⟦3⟧.
+905|Park diagonal
+906|A triangular park has sides ⟦1⟧ m and ⟦2⟧ m with a ⟦3⟧ angle between them. Find the third side.
+907|Cosine law: ⟦1⟧ m.
+908|All angles
+909|Find all angles of a ⟦1⟧-⟦2⟧-⟦3⟧ triangle.
+910|Opposite 14: ⟦1⟧; opposite 12: ⟦2⟧.
+911|Opposite 10: ⟦1⟧.
+912|Sides ⟦1⟧, ⟦2⟧, ⟦3⟧: find the angle opposite ⟦4⟧.
+913|Two paths ⟦1⟧ m and ⟦2⟧ m meet at ⟦3⟧. Distance between their ends?
+914|Find the smallest angle of a ⟦1⟧-⟦2⟧-⟦3⟧ triangle.
+915|Ships travel ⟦1⟧ km and ⟦2⟧ km on courses ⟦3⟧ apart. Distance apart?
+916|Show that the cosine law gives ⟦1⟧ when ⟦2⟧.
+917|A plane flies ⟦1⟧ km, then turns so the angle between the legs is ⟦2⟧, and flies ⟦3⟧ km. How far is it from the start?
+918|A triangular lot has sides ⟦1⟧, ⟦2⟧, ⟦3⟧ m. Find its largest angle and its area.
+919|⟦1⟧; area ⟦2⟧ m⟦3⟧
+920|In a parallelogram with sides ⟦1⟧ and ⟦2⟧ and an angle of ⟦3⟧, find the shorter diagonal.
+921|Derive ⟦1⟧ using a height from ⟦2⟧ and Pythagoras.
+922|Two wires ⟦1⟧ m and ⟦2⟧ m from the same point on the pole reach the ground ⟦3⟧ m apart. Find the angle between the wires.
+923|For any triangle, ⟦1⟧. It finds the third side when two sides and the contained angle are known (SAS), and any angle when all three sides are known (SSS): ⟦2⟧. When ⟦3⟧ it becomes Pythagoras. After one cosine-law step, the sine law can usually finish the triangle.
+924|State the cosine law.
+925|Find a side (SAS).
+926|Find an angle (SSS).
+927|Combine with the sine law; solve problems.
+928|between two known sides
+929|two sides + contained angle
+930|Two hikers leave a camp on paths ⟦1⟧ apart and walk ⟦2⟧ km and ⟦3⟧ km. Can you find the distance between them with SOH CAH TOA alone?
+931|1. The law
+932|⟦1⟧, and similarly for ⟦2⟧ and ⟦3⟧.⏎⟦E1⟧
+933|2. When to use it
+934|SAS: third side. SSS: angles (find the largest first). Otherwise use the sine law.
+935|Multiply ⟦1⟧ before subtracting.
+936|Largest angle first in SSS.
+937|Square root at the end.
+#### ch5/bank/em5_4.mjs
+938|Which is the cosine law for side ⟦1⟧?
+939|Minus twice the product times the cosine of the contained angle.
+940|Which information calls for the cosine law?
+941|one side and one angle
+942|a right angle only
+943|SAS (or SSS).
+944|Largest side, largest angle.
+945|Enter ⟦1⟧ when ⟦2⟧, ⟦3⟧, ⟦4⟧.
+946|Equilateral: A = 60°.
+947|If ⟦1⟧, the cosine law becomes the Pythagorean theorem.
+948|The cosine law can only be used in right triangles.
+949|Any triangle.
+950|In ⟦1⟧, angle ⟦2⟧ is the angle ____ sides b and c (one word).
+951|between
+952|contained
+953|The contained angle.
+954|For the triangle shown (two sides and the angle between them), which law finds the third side?
+955|primary ratios
+956|For the triangle shown, b = 6, c = 9, A = 55°. Find a.
+957|Compute ⟦1⟧ for ⟦2⟧, ⟦3⟧, ⟦4⟧.
+958|⟦1⟧, ⟦2⟧, ⟦3⟧. Find the largest angle.
+959|Opposite 8.
+960|If ⟦1⟧, angle ⟦2⟧ is …
+961|obtuse
+962|acute
+963|Cosine is negative past 90°.
+964|Two roads leave a town at ⟦1⟧. Two cars are ⟦2⟧ km and ⟦3⟧ km along them. How far apart?
+965|A triangular park has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. Find the angle opposite ⟦4⟧ m.
+966|A golfer is ⟦1⟧ m from the hole but hooks the ball ⟦2⟧ off line, landing ⟦3⟧ m away. How far is the ball from the hole?
+967|SAS with 12°.
+968|A parallelogram has sides ⟦1⟧ and ⟦2⟧ and an angle of ⟦3⟧. Find the shorter diagonal.
+969|Diagonal opposite the 70° angle.
+970|For that parallelogram, find the longer diagonal.
+971|Opposite the 110° angle.
+972|Two ships leave port at the same time, at ⟦1⟧ km/h and ⟦2⟧ km/h, on courses ⟦3⟧ apart. Distance after ⟦4⟧ h?
+973|Sides 28 and 36.
+974|A triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. Find its smallest angle.
+975|Opposite 6.
+976|A ladder frame has legs ⟦1⟧ m and ⟦2⟧ m with feet ⟦3⟧ m apart. Find the angle at the top.
+977|Select every case that needs the cosine law first.
+978|Sine law needs an opposite pair.
+979|A triangle with sides ⟦1⟧, ⟦2⟧, ⟦3⟧ exists.
+980|Using SSS with ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ …
+981|For the triangle shown (sides 7, 3, 5), enter angle A in degrees.
+982|A surveyor measures ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ across a lake. Find ⟦4⟧.
+983|A pendulum ⟦1⟧ cm long swings through ⟦2⟧. Find the straight distance between the end positions.
+984|Isosceles SAS.
+985|A triangular sail has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. Find the angle between the ⟦4⟧ m and ⟦5⟧ m sides.
+986|Opposite 5.
+987|To find an angle from three sides, solve for ⟦1⟧. The denominator is ____.
+988|Rearrange.
+989|A clock's hands are ⟦1⟧ cm and ⟦2⟧ cm. Find the distance between their tips at 2:00.
+990|Angle 60°.
+991|A plane flies ⟦1⟧ km, turns ⟦2⟧ and flies ⟦3⟧ km. How far is it from the start?
+992|Interior angle 180 − 30 = 150°.
+#### ch5/bank/h5_4.mjs
+993|Two hikers leave camp on paths ⟦1⟧ apart, walking ⟦2⟧ km/h and ⟦3⟧ km/h. How far apart are they after ⟦4⟧ h?
+994|Sides 6.3 and 8.25 km.
+995|camp
+996|A triangular lot has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. Find its area (find an angle first, then ⟦4⟧).
+997|C opposite 65.
+998|A boat sails ⟦1⟧ km east, then turns ⟦2⟧ toward the north and sails ⟦3⟧ km. How far is it from the start?
+999|Interior angle 140°.
+1000|For that boat, find the angle between its first leg and the line back to the start.
+1001|SSS with the computed side.
+1002|A baseball diamond is a square with ⟦1⟧ m sides. The pitcher's mound is ⟦2⟧ m from home plate on the diagonal. How far is the mound from first base?
+1003|Angle 45° at home plate.
+1004|home
+1005|mound
+1006|A rhombus has side ⟦1⟧ cm and one diagonal ⟦2⟧ cm. Find the obtuse angle of the rhombus.
+1007|The 16 cm diagonal is opposite the obtuse angle.
+1008|Towers ⟦1⟧ and ⟦2⟧ are ⟦3⟧ km and ⟦4⟧ km from a fire, and ⟦5⟧ km from each other. Find the angle at tower ⟦6⟧ between ⟦7⟧ and the fire.
+1009|Side opposite A is 11.
+1010|fire
+1011|Two forces of ⟦1⟧ N and ⟦2⟧ N act at ⟦3⟧ to each other. The resultant is the diagonal of the parallelogram. Find its size.
+1012|Diagonal opposite 180° − 65° = 115°.
+1013|A triangle has ⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧.
+1014|Cosine law for c, then sine law for the smaller angle A.
+1015|A triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧ with ⟦4⟧. Find its largest angle.
+1016|Sides 6, 8, 10.
+1017|the cosine law works for obtuse angles
+1018|SSS always gives the largest angle opposite the longest side
+1019|the cosine law needs a right angle
+1020|if c² > a² + b², angle C is obtuse
+1021|Compare c² with a² + b².
+1022|If ⟦1⟧, then ⟦2⟧.
+1023|Sides ⟦1⟧, ⟦2⟧, ⟦3⟧: enter the middle angle (degrees).
+1024|A radar station sees a plane ⟦1⟧ km away at a bearing of ⟦2⟧ and a second plane ⟦3⟧ km away at ⟦4⟧. How far apart are the planes?
+1025|Angle 112 − 38 = 74°.
+1026|In the diagram, which equation finds angle P?
+1027|P is opposite 14.
+1028|For that diagram (sides 9, 12, 14 with 14 opposite P), find P.
+1029|A tunnel will go straight through a hill from ⟦1⟧ to ⟦2⟧. From a point ⟦3⟧, ⟦4⟧ m, ⟦5⟧ m and ⟦6⟧. Find the tunnel's length.
+1030|A ⟦1⟧ m and a ⟦2⟧ m pole are joined at the top; their feet are ⟦3⟧ m apart. Find the angle between the poles.
+1031|A pizza slice with ⟦1⟧ cm sides has a ⟦2⟧ cm straight crust edge. Find the slice's angle.
+1032|SSS isosceles.
+1033|A satellite dish triangle: sides ⟦1⟧ m and ⟦2⟧ m meet at ⟦3⟧. Find the third side.
+1034|Obtuse SAS: cos is negative.
+#### ch5/l5_5.mjs
+1035|5.5 Solving Acute-Triangle Problems
+1036|Solving Acute-Triangle Problems
+1037|Real problems do not say which law to use. This lesson practises the decision: right triangle → primary ratios; a complete side–angle pair → sine law; SAS or SSS → cosine law. Many problems need two or three steps — for example, a cosine-law step to find a side, then the sine law for an angle, then a right triangle for a height. The area of any triangle also follows: \(\text{Area}=\tfrac12ab\sin C\).
+1038|choose the primary ratios, the sine law or the cosine law from the given information;
+1039|solve multi-step triangle problems and keep full precision;
+1040|find the area of a triangle with ⟦1⟧;
+1041|model construction, navigation and surveying situations with acute triangles;
+1042|check results for reasonableness.
+1043|C1.4 (describe conditions that guide when it is appropriate to use the sine law or the cosine law), C1.5 (solve problems that require the sine law or the cosine law in acute triangles, including surveying, navigation and building construction)
+1044|Which law for two sides and the contained angle?
+1045|The cosine law.
+1046|Which law for two angles and a side?
+1047|The sine law.
+1048|Area of a triangle with base ⟦1⟧ and height ⟦2⟧?
+1049|Decision
+1050|match the given information to a method
+1051|SAS → cosine law
+1052|Multi-step
+1053|use one result as data for the next step
+1054|side, then angle
+1055|Area formula
+1056|Truss
+1057|a triangle frame in a roof or bridge
+1058|rafters and a span
+1059|a measured line used in surveying
+1060|📌 A decision chart
+1061|Given
+1062|right triangle
+1063|SOH CAH TOA (and Pythagoras)
+1064|AAS or ASA
+1065|sine law (find the third angle first)
+1066|SSA with acute triangle
+1067|sine law for an angle
+1068|area with SAS
+1069|Why ⟦1⟧? The height onto side ⟦2⟧ is ⟦3⟧ (a right triangle), so area \(=\tfrac12\times\text{base}\times\text{height}=\tfrac12a\,b\sin C\).
+1070|Draw and label a diagram first; most errors come from mismatched sides and angles.
+1071|Do not round intermediate results; store them in the calculator.
+1072|In the area formula, C must be the angle BETWEEN sides a and b.
+1073|After finding an angle with the sine law, check that it is acute and that the angles add to 180°.
+1074|Interpret the answer with units.
+1075|A roof truss
+1076|A roof truss has rafters ⟦1⟧ m and ⟦2⟧ m long resting on a span of ⟦3⟧ m. Find the angles the rafters make with the span, and the angle at the peak.
+1077|<b>Given.</b> Three sides: SSS, so use the cosine law.
+1078|<b>Angle at the end of the 6.5 m rafter</b> (opposite the 5.2 m rafter): ⟦1⟧.
+1079|<b>Other base angle</b> (opposite 6.5): ⟦1⟧.
+1080|<b>Peak.</b> ⟦1⟧: acute, as expected for this truss.
+1081|≈ 40.39°, ≈ 54.10°; peak ≈ 85.51°
+1082|peak
+1083|Height of a balloon (two steps)
+1084|Two observers ⟦1⟧ m apart on level ground, on opposite sides of a balloon, see it at angles of elevation ⟦2⟧ and ⟦3⟧. Find the balloon's height.
+1085|<b>Triangle.</b> Observers ⟦1⟧, ⟦2⟧ and balloon ⟦3⟧: ⟦4⟧, ⟦5⟧, ⟦6⟧, so ⟦7⟧.
+1086|<b>Sine law.</b> ⟦1⟧ m.
+1087|<b>Right triangle.</b> Height ⟦1⟧ m.
+1088|<b>Check.</b> ⟦1⟧ gives the same height: ⟦2⟧; ⟦3⟧ ✓
+1089|about 66.50 m
+1090|Navigation by distances
+1091|A boat is ⟦1⟧ km from lighthouse ⟦2⟧ and ⟦3⟧ km from lighthouse ⟦4⟧; the lighthouses are ⟦5⟧ km apart. Find the angle at the boat between the two lines of sight.
+1092|<b>Given.</b> SSS: cosine law for the angle opposite ⟦1⟧.
+1093|<b>Compute.</b> ⟦1⟧.
+1094|<b>Check.</b> The other angles are about ⟦1⟧ and ⟦2⟧; total ⟦3⟧ ✓
+1095|boat
+1096|Area from SAS
+1097|A triangular garden has sides ⟦1⟧ m and ⟦2⟧ m with a ⟦3⟧ angle between them. Find its area.
+1098|<b>Formula.</b> \(\text{Area}=\tfrac12ab\sin C\) with the contained angle.
+1099|<b>Evaluate.</b> ⟦1⟧ m².
+1100|<b>Check.</b> The height onto the 12 m side is ⟦1⟧; ⟦2⟧ ✓
+1101|Area from three sides
+1102|A triangular lot has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. Find its area.
+1103|<b>Step 1: an angle (cosine law).</b> Opposite ⟦1⟧: ⟦2⟧.
+1104|<b>Step 2: area.</b> ⟦1⟧ m².
+1105|<b>Sense.</b> A ⟦1⟧ rectangle is ⟦2⟧ m²; the triangle is about half, as expected ✓
+1106|A triangle has sides ⟦1⟧, ⟦2⟧, ⟦3⟧. Find the angle opposite the side of length ⟦4⟧ (two decimals).
+1107|aas
+1108|Sine law; C = 43°.
+1109|Find the area of a triangle with sides ⟦1⟧ and ⟦2⟧ and contained angle ⟦3⟧ (two decimals).
+1110|Two sides ⟦1⟧ and ⟦2⟧ meet at ⟦3⟧. Find the third side (two decimals).
+1111|Which method for three sides, find an angle?
+1112|area formula
+1113|From two points ⟦1⟧ and ⟦2⟧ ⟦3⟧ m apart on one bank, a tree ⟦4⟧ on the far bank is sighted with ⟦5⟧ and ⟦6⟧. How wide is the river (perpendicular distance from ⟦7⟧ to the bank)?
+1114|<b>AT</b> (opposite ⟦1⟧): ⟦2⟧ m.
+1115|Two-step quadrilateral
+1116|In quadrilateral ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ and ⟦6⟧. Find ⟦7⟧ and ⟦8⟧.
+1117|<b>AC (cosine law in ABC).</b> ⟦1⟧.
+1118|<b>AD (cosine law in ACD).</b> ⟦1⟧.
+1119|An isosceles triangle has equal sides ⟦1⟧ and apex angle ⟦2⟧. Find its base (two decimals).
+1120|Opposite 7.
+1121|Two stations ⟦1⟧ km apart see a plane at ⟦2⟧ and ⟦3⟧ from the baseline. Find the plane's distance from the baseline (two decimals).
+1122|Sine law, then a right triangle.
+1123|Angle at the plane ⟦1⟧; distance from the ⟦2⟧ station ⟦3⟧; ⟦4⟧.
+1124|An equilateral triangle has side ⟦1⟧. Use ⟦2⟧ to find its area (two decimals).
+1125|How do I choose a method?
+1126|Right triangle: SOH CAH TOA. Side–angle pair: sine law. SAS or SSS: cosine law.
+1127|What if one law is not enough?
+1128|Use its result as data for the next step.
+1129|How do I find an area without the height?
+1130|Area = ½ab sin C with the angle between a and b.
+1131|Why keep full precision?
+1132|Rounding early can change later answers.
+1133|Angles add to 180°, and larger sides face larger angles.
+1134|Match the information to the method.
+1135|Multi-step: side → angle → height/area.
+1136|Area = ½ab sin C.
+1137|Diagram, precision, check.
+1138|5.6 reviews chapter 5.
+#### ch5/ws/w5_5.mjs
+1139|Choose: right triangle
+1140|A guy wire makes ⟦1⟧ with the ground and is fixed ⟦2⟧ m from the pole's base. How high up the pole is it attached?
+1141|Right angle at the pole: ⟦1⟧.
+1142|Choose: sine law
+1143|Two angles and a side: sine law. ⟦1⟧.
+1144|Choose: cosine law
+1145|Sides ⟦1⟧ and ⟦2⟧ with contained angle ⟦3⟧. Find the third side.
+1146|SAS: cosine law.
+1147|Area (SAS)
+1148|Find the area of a triangle with sides ⟦1⟧ and ⟦2⟧ and contained angle ⟦3⟧.
+1149|Area (SSS)
+1150|Find the area of a triangle with sides ⟦1⟧, ⟦2⟧, ⟦3⟧.
+1151|Angle opposite ⟦1⟧: ⟦2⟧.
+1152|Area ⟦1⟧.
+1153|Roof truss
+1154|Rafters ⟦1⟧ m and ⟦2⟧ m meet at the peak over a ⟦3⟧ m span. Find the peak angle.
+1155|SSS; peak opposite the span: ⟦1⟧.
+1156|Height via sine law
+1157|Observers ⟦1⟧ m apart on opposite sides of a tower see its top at ⟦2⟧ and ⟦3⟧. Find the height.
+1158|Angle at top ⟦1⟧; ⟦2⟧.
+1159|A boat is ⟦1⟧ km from buoy ⟦2⟧ and ⟦3⟧ km from buoy ⟦4⟧, which are ⟦5⟧ km apart. Find the angle at the boat.
+1160|Two steps
+1161|In ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Find ⟦5⟧, then ⟦6⟧.
+1162|⟦1⟧ (acute, check: ⟦2⟧).
+1163|Which law: two angles and one side?
+1164|Which law: three sides, find an angle?
+1165|Area of a triangle with sides ⟦1⟧, ⟦2⟧ and contained angle ⟦3⟧.
+1166|Sides ⟦1⟧, ⟦2⟧, ⟦3⟧: find the largest angle.
+1167|Two sides ⟦1⟧ and ⟦2⟧ with contained angle ⟦3⟧: find the third side and the area.
+1168|A ladder ⟦1⟧ m long reaches ⟦2⟧ m up a wall. Find its angle with the ground.
+1169|Observers ⟦1⟧ m apart see a balloon at ⟦2⟧ and ⟦3⟧ (opposite sides). Find its height.
+1170|A triangular field has sides ⟦1⟧, ⟦2⟧, ⟦3⟧ m. Find its area.
+1171|From ⟦1⟧, ⟦2⟧ m and ⟦3⟧ m, ⟦4⟧. Find ⟦5⟧ and ⟦6⟧.
+1172|A triangular sail has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. Find all its angles.
+1173|Explain how to decide between the sine law and the cosine law, with one example of each.
+1174|pair known ⟦1⟧ sine; SAS/SSS ⟦2⟧ cosine
+1175|Two radio towers ⟦1⟧ km apart; a car is ⟦2⟧ km from one and ⟦3⟧ km from the other. Find the angle at the car.
+1176|⟦1⟧ (a 9-12-15 right triangle)
+1177|Choosing the tool is the key step: right triangles use SOH CAH TOA; a complete side--opposite-angle pair uses the sine law; SAS and SSS use the cosine law. Multi-step problems chain these, and the area of any triangle is ⟦1⟧, because the height onto ⟦2⟧ is ⟦3⟧.
+1178|Choose a method from the data.
+1179|Solve multi-step problems.
+1180|Find areas with ⟦1⟧.
+1181|Model construction, navigation and surveying.
+1182|Decision chart
+1183|data ⟦1⟧ method
+1184|result feeds next step
+1185|triangular frame
+1186|Give three triangle problems on cards. For each, decide the method before calculating anything.
+1187|1. Decision chart
+1188|\begin{center}\begin{tabular}{@{}ll@{}}right triangle & SOH CAH TOA\\ AAS/ASA/SSA & sine law\\ SAS/SSS & cosine law\\ area (SAS) & ⟦1⟧\end{tabular}\end{center}
+1189|2. Area
+1190|Height onto side ⟦1⟧ is ⟦2⟧, so area ⟦3⟧.⏎⟦E1⟧
+1191|Always draw and label.
+1192|Check angle sum and side order.
+#### ch5/bank/em5_5.mjs
+1193|Given two angles and any side, which tool do you use?
+1194|Pythagorean theorem
+1195|Given three sides, which tool finds an angle?
+1196|Given a right triangle with two sides, which tool is quickest?
+1197|primary trig ratios
+1198|Given two sides and the contained angle, which tool finds the third side?
+1199|A right triangle has legs ⟦1⟧ and ⟦2⟧. Find the angle opposite ⟦3⟧.
+1200|An acute triangle has all three angles less than 90°.
+1201|If you know only three angles, you can find the side lengths.
+1202|Similar triangles of any size.
+1203|After finding two angles, the third is 180° minus their ____.
+1204|sum
+1205|Angle sum.
+1206|For the triangle shown (two sides and the angle between them), the first step is …
+1207|add the sides
+1208|For the triangle shown, b = 8, c = 11, A = 52°. Find a.
+1209|In an acute triangle, ⟦1⟧ and ⟦2⟧. Enter ⟦3⟧.
+1210|A ⟦1⟧ m ladder reaches ⟦2⟧ m up a wall. Find its angle with the ground.
+1211|Select the cases that the sine law can start.
+1212|Need an opposite pair.
+1213|From a dock, a buoy is ⟦1⟧ m away and a pier end is ⟦2⟧ m away; the angle between them is ⟦3⟧. How far is the buoy from the pier end?
+1214|dock
+1215|buoy
+1216|pier
+1217|For that dock problem, find the angle at the buoy.
+1218|Sine law for the angle opposite 350 (acute).
+1219|A triangular garden has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧ m. Find its area.
+1220|Angle opposite 12, then ½ab sin C.
+1221|⟦1⟧, ⟦2⟧, ⟦3⟧. Find the smallest angle.
+1222|Find a; smallest side is opposite the smallest angle.
+1223|Two observers ⟦1⟧ m apart see a kite at elevations ⟦2⟧ and ⟦3⟧ from opposite sides. How high is it?
+1224|Sine law then right triangle.
+1225|A roof truss has rafters of ⟦1⟧ m and ⟦2⟧ m meeting at ⟦3⟧. Find the span.
+1226|Find B, C, then c.
+1227|A cell tower is ⟦1⟧ km from town A and ⟦2⟧ km from town B; the towns are ⟦3⟧ km apart. Find the angle at the tower.
+1228|From a point ⟦1⟧ m from a building's base, the top is at ⟦2⟧. Find the height.
+1229|Right triangle.
+1230|A triangular sign has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. Find the largest angle.
+1231|Opposite 1.7.
+1232|A triangle has ⟦1⟧, ⟦2⟧, ⟦3⟧. Which law first?
+1233|sine law (find A = 60° first)
+1234|Pythagoras
+1235|To find all three angles from SSS, the cosine law is needed only once; the sine law or angle sum can finish.
+1236|Then use the sine law for an acute angle, and the angle sum for the last.
+1237|For the diagram (three sides 7, 8, 9), which angle should be found first with the cosine law to stay safe?
+1238|the largest angle, opposite 9
+1239|the smallest angle
+1240|any angle by the sine law
+1241|Finding the largest first avoids sine-law ambiguity.
+1242|For that diagram (sides 7, 8, 9), find the angle opposite 9.
+1243|A plane leaves an airport, flies ⟦1⟧ km, turns and flies ⟦2⟧ km, ending ⟦3⟧ km from the airport. Find the interior angle at the turn.
+1244|SSS: opposite 350.
+1245|In a solved triangle, check that the largest side is opposite the largest ____.
+1246|Consistency check.
+1247|A ⟦1⟧ m wire runs from the top of a mast to the ground at ⟦2⟧. A second wire from the top meets the ground on the other side at ⟦3⟧. Find the second wire's length.
+1248|Common height 25 sin 64°.
+1249|Two sides of an acute triangle are ⟦1⟧ and ⟦2⟧ with a ⟦3⟧ contained angle. Find its area.
+1250|An acute triangle has angles ⟦1⟧, ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+#### ch5/bank/h5_5.mjs
+1251|Two Coast Guard stations ⟦1⟧ km apart see a ship at ⟦2⟧ and ⟦3⟧ from the line joining them. How far is the ship from the line?
+1252|Angle at ship 47°; sine law then right triangle.
+1253|A triangular field has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. A straight path runs from the corner between the ⟦4⟧ m and ⟦5⟧ m sides to the ⟦6⟧ m side, meeting it at a right angle. How long is the path?
+1254|Angle between 210 and 250 by SSS, area = ½(210)(250) sin of it, path = 2·area/230.
+1255|A hot-air balloon is tethered by two ropes, ⟦1⟧ m and ⟦2⟧ m, anchored ⟦3⟧ m apart on level ground (balloon between them). Find its height.
+1256|Angle at the 64 m anchor by SSS, then height = 64 sin(angle).
+1257|anchor 1
+1258|anchor 2
+1259|balloon
+1260|A park is a triangle ⟦1⟧ with ⟦2⟧ m, ⟦3⟧ and ⟦4⟧. Find its area.
+1261|AC by sine law; area ½·AB·AC·sin A.
+1262|A ⟦1⟧ m surveyor sights the top of a statue at ⟦2⟧, walks ⟦3⟧ m closer and sights it at ⟦4⟧. How tall is the statue?
+1263|Sine law in the oblique triangle (angle 13° at the top), then add eye height.
+1264|Cosine law for r, then sine law.
+1265|A regular pentagon has side ⟦1⟧ cm. Find the length of a diagonal.
+1266|Interior angle 108°.
+1267|A kite has sides ⟦1⟧ cm, ⟦2⟧ cm, ⟦3⟧ cm, ⟦4⟧ cm. The angle between the short sides is ⟦5⟧. Find the length of the cross-diagonal joining the side corners.
+1268|For that kite, find the angle between the two ⟦1⟧ cm sides.
+1269|SSS on the lower triangle.
+1270|A triangle has a = 12, b = 14, c = 15. Which order solves it most safely?
+1271|cosine law for C, sine law for A, angle sum for B
+1272|sine law for A first
+1273|angle sum first
+1274|Largest angle by the cosine law first.
+1275|For that triangle (a = 12, b = 14, c = 15), find B.
+1276|SSS or angle sum.
+1277|Select every TRUE statement for acute triangles.
+1278|the sine law gives a unique angle
+1279|the cosine law can find any angle
+1280|the largest angle is less than 90°
+1281|the angles can be 50°, 60° and 80°
+1282|A triangle with sides ⟦1⟧, ⟦2⟧, ⟦3⟧ is acute.
+1283|Two lighthouses are ⟦1⟧ km apart. A ship is ⟦2⟧ km from one and ⟦3⟧ km from the other. Find the ship's distance to the line joining the lighthouses.
+1284|Angle at the 9 km lighthouse by SSS.
+1285|A triangle has ⟦1⟧, ⟦2⟧ and area ⟦3⟧ cm². Find ⟦4⟧.
+1286|Area = a² sin B sin C/(2 sin A).
+1287|A drone flies ⟦1⟧ km at bearing ⟦2⟧, then ⟦3⟧ km at bearing ⟦4⟧. How far is it from the start?
+1288|Interior angle 180 − 70 = 110°.
+1289|A triangle has sides ⟦1⟧, ⟦2⟧, ⟦3⟧. Enter its largest angle.
+1290|5² + 12² = 13²: right, not acute.
+1291|A wire runs from the top of a ⟦1⟧ m tower to a stake. Another ⟦2⟧ m wire from the top lands ⟦3⟧ m past the first stake. Find the first wire's length.
+1292|Far stake √(38² − 30²) from the base; near stake 15 m closer.
+1293|Two cyclists leave at 1 pm on roads ⟦1⟧ apart, at ⟦2⟧ km/h and ⟦3⟧ km/h. When are they ⟦4⟧ km apart? Enter hours after 1 pm.
+1294|Distance is proportional to time.
+1295|The diagram shows a baseline of 200 m and two angles to a tree. Which strategy finds the river width?
+1296|sine law for a slant side, then a sine ratio for the width
+1297|cosine law only
+1298|it cannot be done
+1299|Two triangles: oblique then right.
+#### ch5/l5_6.mjs
+1300|5.6 Chapter 5 Review
+1301|Chapter 5 Review
+1302|Chapter 5 built a complete toolkit for triangles: the primary ratios for right triangles, combinations of two right triangles, the sine law for a side–angle pair, the cosine law for SAS and SSS, and the area formula ⟦1⟧. The review mixes them, so the first step of every question is to decide which tool fits.
+1303|solve right triangles with SOH CAH TOA;
+1304|solve two-right-triangle problems;
+1305|apply the sine law and the cosine law;
+1306|find areas with ½ab sin C;
+1307|choose and justify a method.
+1308|C1.1–C1.5 (chapter 5 review)
+1309|opposite over adjacent.
+1310|Sine law?
+1311|Cosine law?
+1312|Primary ratios
+1313|sin, cos, tan in a right triangle
+1314|side–opposite-angle pairs
+1315|AAS, ASA, SSA
+1316|SAS or SSS
+1317|third side or an angle
+1318|Area
+1319|Elevation/depression
+1320|alternate angles
+1321|📌 Summary
+1322|Tool
+1323|SOH CAH TOA; inverse ratios for angles
+1324|two right triangles sharing a side; add or subtract
+1325|sine law (side–angle pair)
+1326|cosine law (SAS, SSS)
+1327|choosing a method; area ½ab sin C
+1328|Ask three questions: Is there a right angle? Do I have a side and its opposite angle? Do I have SAS or SSS? The answer chooses the tool.
+1329|A ramp rises at ⟦1⟧ over a horizontal run of ⟦2⟧ m. Find its height and length.
+1330|<b>Height.</b> ⟦1⟧ m.
+1331|<b>Length.</b> ⟦1⟧ m.
+1332|height ≈ 11.69 m; length ≈ 21.46 m
+1333|Two right triangles
+1334|From a ⟦1⟧ m cliff, two boats in line are seen at angles of depression ⟦2⟧ and ⟦3⟧. How far apart are they?
+1335|<b>C.</b> ⟦1⟧, so the triangle is isosceles with ⟦2⟧.
+1336|<b>Check.</b> Largest angle ⟦1⟧ faces the largest side ✓
+1337|Two sides of a triangle are ⟦1⟧ and ⟦2⟧ with a ⟦3⟧ angle between them. Find the third side.
+1338|<b>Side.</b> ⟦1⟧.
+1339|Angle and area from three sides
+1340|A triangle has sides ⟦1⟧, ⟦2⟧, ⟦3⟧. Find the angle opposite the ⟦4⟧ side and the area.
+1341|A ≈ 39.98°; area ≈ 49.48
+1342|A right triangle has legs ⟦1⟧ and ⟦2⟧. Find the angle opposite the ⟦3⟧ side (two decimals).
+1343|Sides ⟦1⟧, ⟦2⟧, ⟦3⟧: find the angle opposite ⟦4⟧ (two decimals).
+1344|Solve with the sine law
+1345|Solve acute ⟦1⟧ with ⟦2⟧, ⟦3⟧, ⟦4⟧.
+1346|Walking toward a cliff
+1347|From a boat, the angle of elevation of a cliff top is ⟦1⟧. After moving ⟦2⟧ m closer it is ⟦3⟧. Find the cliff's height.
+1348|Two ships leave port: one sails ⟦1⟧ m, the other ⟦2⟧ m, on courses ⟦3⟧ apart. Find their distance (two decimals).
+1349|Each angle of a triangle with sides ⟦1⟧, ⟦2⟧, ⟦3⟧?
+1350|Equilateral.
+1351|Walking ⟦1⟧ m toward a cliff changes the elevation from ⟦2⟧ to ⟦3⟧. Enter the remaining distance to the cliff (two decimals).
+1352|Which method finds the third side from SAS?
+1353|How do I choose a tool?
+1354|Right angle → ratios; side–angle pair → sine law; SAS/SSS → cosine law.
+1355|How do two-triangle problems work?
+1356|Find the shared side in one triangle, then use it in the other.
+1357|How do I find an area?
+1358|½ab sin C with the contained angle.
+1359|What checks catch mistakes?
+1360|Angles sum to 180°; larger sides face larger angles; Pythagoras for right triangles.
+1361|What next?
+1362|Chapter 6 uses the sine ratio as a function.
+1363|Sine law / cosine law.
+1364|Area ½ab sin C.
+1365|Diagram, choose, solve, check.
+1366|Chapter 6 studies periodic and sinusoidal functions.
+#### ch5/asg.mjs
+1367|base
+1368|Assignment 5.1 — The Primary Trigonometric Ratios
+1369|run
+1370|1. In the right triangle shown, ⟦1⟧ and ⟦2⟧ with the right angle at ⟦3⟧. Write ⟦4⟧, ⟦5⟧ and ⟦6⟧ as fractions. [[rt|Right triangle ABC]]
+1371|2. Find, to two decimals: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1372|3. Find the acute angle ⟦1⟧ to the nearest tenth: (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+1373|4. In right ⟦1⟧ with ⟦2⟧, ⟦3⟧ and ⟦4⟧. Solve the triangle (all sides and angles).
+1374|5. If ⟦1⟧ for an acute angle, find ⟦2⟧ and ⟦3⟧ exactly and check that ⟦4⟧.
+1375|6. Explain how to decide which primary ratio to use when you know one side and one acute angle of a right triangle and want another side.
+1376|7. Explain why ⟦1⟧ and ⟦2⟧ are never greater than ⟦3⟧ for an acute angle, but ⟦4⟧ can be.
+1377|8. A wheelchair ramp rises ⟦1⟧ m. Building code allows at most ⟦2⟧. Find the shortest horizontal run allowed. [[ramp|Ramp side view]]
+1378|9. A kite string is ⟦1⟧ m long and makes ⟦2⟧ with the ground. How high is the kite, if the string is held ⟦3⟧ m above the ground?
+1379|10. A ⟦1⟧ m ladder leans against a wall with its foot ⟦2⟧ m from the wall. Find the angle with the ground and the height reached.
+1380|11. An isosceles triangle has equal sides of ⟦1⟧ cm and a vertex angle of ⟦2⟧. Find its base and its area.
+1381|12. A road climbs ⟦1⟧ m over a ⟦2⟧ km distance measured along the road. Find its angle of inclination and its percent grade (rise ÷ run × 100).
+1382|Assignment 5.2 — Problems with Two Right Triangles
+1383|1. From the top of an ⟦1⟧ m cliff, two boats in line are seen at depressions of ⟦2⟧ and ⟦3⟧. Find the distance from the base to each boat. [[cliff|Two lines of sight from the cliff]]
+1384|2. Use question 1 to find the distance between the boats.
+1385|3. In the diagram, ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. Find ⟦5⟧, ⟦6⟧ and ⟦7⟧. [[bd|Triangle ABC with altitude BD]]
+1386|4. Walking ⟦1⟧ m straight toward a tower changes the angle of elevation from ⟦2⟧ to ⟦3⟧. Find the tower's height.
+1387|5. Two buildings are ⟦1⟧ m apart. From the roof of the shorter one (⟦2⟧ m tall), the top of the taller one is at ⟦3⟧ elevation. Find the taller height and the angle of depression from its top to the base of the shorter.
+1388|6. Explain why the angle of depression from ⟦1⟧ to ⟦2⟧ equals the angle of elevation from ⟦3⟧ to ⟦4⟧. Include a sketch.
+1389|7. Explain the difference between "same side" and "opposite sides" problems, and how it changes the final step.
+1390|8. A balloon is ⟦1⟧ m above level ground. Observers on opposite sides see it at ⟦2⟧ and ⟦3⟧. How far apart are they?
+1391|9. From a ⟦1⟧ m window, the top of a building across the street is at ⟦2⟧ elevation and its base at ⟦3⟧ depression. Find the street width and the building's height.
+1392|10. A flagpole stands on a building. From ⟦1⟧ m away, the base of the pole is at ⟦2⟧ and the top at ⟦3⟧. Find the pole's length.
+1393|11. A plane flies at a constant ⟦1⟧ m altitude toward an observer. The elevation changes from ⟦2⟧ to ⟦3⟧ in ⟦4⟧ s. Find its speed in km/h.
+1394|12. Two poles of heights ⟦1⟧ m and ⟦2⟧ m are ⟦3⟧ m apart. Wires run from the top of each pole to the base of the other. Find the angle each wire makes with the ground and the height where the wires cross.
+1395|Assignment 5.3 — The Sine Law
+1396|1. State the sine law, and say which side is paired with which angle.
+1397|2. In the triangle shown, ⟦1⟧, ⟦2⟧ and ⟦3⟧. Find ⟦4⟧, ⟦5⟧ and ⟦6⟧. [[t1|Triangle ABC]]
+1398|3. In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. Find ⟦5⟧.
+1399|4. The angles of a triangle are in the ratio ⟦1⟧ and the longest side is ⟦2⟧ cm. Find the other two sides.
+1400|5. Show that in any triangle ⟦1⟧, and use it to find ⟦2⟧ when ⟦3⟧ and ⟦4⟧.
+1401|6. Explain why the sine law cannot start a triangle given three sides, and which law you would use instead.
+1402|7. Describe how to check a solved triangle for consistency (angle sum, side order).
+1403|8. To find the width of a river, points ⟦1⟧ and ⟦2⟧ are ⟦3⟧ m apart on one bank and a tree ⟦4⟧ on the far bank gives ⟦5⟧, ⟦6⟧. Find ⟦7⟧ and the river's width. [[river|Sightings across the river]]
+1404|9. Two fire towers ⟦1⟧ km apart see smoke at ⟦2⟧ and ⟦3⟧ from the line joining them. How far is the smoke from each tower?
+1405|10. A triangular plot has one side ⟦1⟧ m and the angles at its ends are ⟦2⟧ and ⟦3⟧. Find its perimeter.
+1406|11. From two points ⟦1⟧ m apart on level ground (same side of a tower), the elevations of the top are ⟦2⟧ and ⟦3⟧. Use the sine law in the oblique triangle to find the tower's height.
+1407|12. A ship sails ⟦1⟧ km on bearing ⟦2⟧ to a buoy. A lighthouse is due east of the start, and from the buoy the lighthouse is on bearing ⟦3⟧. Find the distance from the buoy to the lighthouse.
+1408|Assignment 5.4 — The Cosine Law
+1409|1. In the triangle shown, ⟦1⟧, ⟦2⟧ and ⟦3⟧. Find ⟦4⟧. [[sas|Two sides and the contained angle]]
+1410|2. A triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. Find the largest angle.
+1411|3. Show that the cosine law gives the Pythagorean theorem when the contained angle is ⟦1⟧.
+1412|4. A parallelogram has sides ⟦1⟧ cm and ⟦2⟧ cm and an angle of ⟦3⟧. Find both diagonals.
+1413|5. A triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧, and the angle opposite ⟦4⟧ is ⟦5⟧. Find ⟦6⟧ exactly and to two decimals.
+1414|6. Explain how to tell from the three sides alone whether a triangle is acute, right, or obtuse.
+1415|7. Explain why it is wise to find the largest angle first when solving an SSS triangle.
+1416|8. To find the length of a lake, a surveyor stands at ⟦1⟧ with ⟦2⟧ m, ⟦3⟧ m and ⟦4⟧. Find ⟦5⟧. [[lake|Surveying across a lake]]
+1417|9. Two planes leave an airport at the same time on courses ⟦1⟧ apart at ⟦2⟧ km/h and ⟦3⟧ km/h. How far apart are they after ⟦4⟧ minutes?
+1418|10. A triangular garden bed has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. Find all three angles.
+1419|11. A soccer player is ⟦1⟧ m from one goalpost and ⟦2⟧ m from the other. The posts are ⟦3⟧ m apart. Find the shooting angle.
+1420|12. A boat travels ⟦1⟧ km east, then turns ⟦2⟧ to the north and travels ⟦3⟧ km. How far is it from the start, and what is the angle between its first leg and the direct line home?
+1421|Assignment 5.5 — Solving Acute-Triangle Problems
+1422|1. For each case, name the law (or ratio) you would use first: (a) SSS; (b) AAS; (c) right triangle with two legs; (d) SAS.
+1423|2. Solve ⟦1⟧ with ⟦2⟧, ⟦3⟧, ⟦4⟧.
+1424|3. A cell tower is ⟦1⟧ km from town ⟦2⟧ and ⟦3⟧ km from town ⟦4⟧; the angle at the tower is ⟦5⟧. Find the distance between the towns. [[tower|Tower and two towns]]
+1425|4. Solve ⟦1⟧ with ⟦2⟧, ⟦3⟧, ⟦4⟧. Show the order you chose and why.
+1426|5. A triangle has two sides ⟦1⟧ m and ⟦2⟧ m with a contained angle of ⟦3⟧ (a sail). Find the third side, the other angles, and the area. [[sail|Triangular sail]]
+1427|6. Write a flowchart (in words) that chooses between the primary ratios, the sine law and the cosine law.
+1428|7. A student solved a triangle and found sides ⟦1⟧, ⟦2⟧, ⟦3⟧ opposite angles ⟦4⟧, ⟦5⟧, ⟦6⟧. Without recomputing, explain how you can tell something is wrong.
+1429|8. Two hikers leave a trailhead on paths ⟦1⟧ apart. One walks ⟦2⟧ km, the other ⟦3⟧ km. How far apart are they?
+1430|9. From two points ⟦1⟧ m apart on opposite sides of a hill, the elevations of the summit are ⟦2⟧ and ⟦3⟧. Find the hill's height.
+1431|10. A triangular lot has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. Find its area.
+1432|11. A ship sees a lighthouse on bearing ⟦1⟧. After sailing ⟦2⟧ km due north, the bearing is ⟦3⟧. How far is the ship from the lighthouse at the second sighting, and what is the closest the ship will come if it keeps sailing north?
+1433|12. A regular hexagon is inscribed in a circle of radius ⟦1⟧ cm. Using the cosine law, find the side length and the length of the shorter diagonals, then check with geometry.
+#### ch5/written.mjs
+1434|From a point ⟦1⟧ m from the base of a tree, the angle of elevation to the top is ⟦2⟧. (a) Find the tree's height. (b) Find the line-of-sight distance to the top. (c) Check with the Pythagorean theorem.
+1435|A ramp must rise ⟦1⟧ m over a run of ⟦2⟧ m. (a) Find its angle with the ground. (b) Find the ramp length. (c) Code allows at most ⟦3⟧; does this ramp comply? If not, find the run needed.
+1436|(a) ⟦1⟧. (b) ⟦2⟧ m. (c) no; run ⟦3⟧ m. [2, 1, 2.]
+1437|From the top of a ⟦1⟧ m lighthouse, two boats due west are at depressions of ⟦2⟧ and ⟦3⟧. (a) Find each boat's distance from the base. (b) Find the distance between the boats.
+1438|(a) ⟦1⟧ m and ⟦2⟧ m (⟦3⟧). (b) ⟦4⟧ m. [2, 2.]
+1439|Walking ⟦1⟧ m directly toward a building changes the elevation of its top from ⟦2⟧ to ⟦3⟧. (a) Write two equations for the height ⟦4⟧ and the closer distance ⟦5⟧. (b) Solve for ⟦6⟧. (c) Find ⟦7⟧.
+1440|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. (a) Find ⟦5⟧. (b) Find ⟦6⟧ and ⟦7⟧. (c) Check the side order.
+1441|(a) ⟦1⟧. (b) ⟦2⟧, ⟦3⟧. (c) ⟦4⟧ matches ⟦5⟧. [1, 2, 1.]
+1442|To measure a canyon's width, points ⟦1⟧ and ⟦2⟧ are ⟦3⟧ m apart on one rim. A rock ⟦4⟧ on the far rim gives ⟦5⟧ and ⟦6⟧. (a) Find ⟦7⟧. (b) Find ⟦8⟧. (c) Find the canyon's width (distance from ⟦9⟧ to line ⟦10⟧).
+1443|Two roads leave a town at an angle of ⟦1⟧. A car is ⟦2⟧ km along one road and a truck is ⟦3⟧ km along the other. (a) Find the distance between them. (b) Explain why the sine law cannot start this problem.
+1444|(a) ⟦1⟧ km. (b) No side–opposite-angle pair is known (SAS). [3, 1.]
+1445|town
+1446|car
+1447|truck
+1448|A triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. (a) Find the largest angle. (b) Find the other two angles. (c) Classify the triangle as acute or obtuse and justify using the sides alone.
+1449|(a) opposite ⟦1⟧: ⟦2⟧, ⟦3⟧. (b) ⟦4⟧, ⟦5⟧. (c) obtuse: ⟦6⟧. [2, 2, 1.]
+1450|A surveyor at ⟦1⟧ measures ⟦2⟧ m, ⟦3⟧ m and ⟦4⟧. (a) Find ⟦5⟧. (b) Find ⟦6⟧. (c) Find ⟦7⟧.
+1451|(a) cosine law: ⟦1⟧ m. (b) sine law (opposite the smaller side, so acute): ⟦2⟧. (c) ⟦3⟧. [2, 2, 1.]
+1452|A triangular lot has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. (a) Find the angle between the ⟦4⟧ m and ⟦5⟧ m sides. (b) Find the area. (c) A fence runs from that corner to the ⟦6⟧ m side at right angles; find its length.
+1453|(a) ⟦1⟧, ⟦2⟧. (b) ⟦3⟧ m². (c) $\frac{2(\text{area})}{15}\approx⟦E3⟧$ m. [2, 2, 1.]

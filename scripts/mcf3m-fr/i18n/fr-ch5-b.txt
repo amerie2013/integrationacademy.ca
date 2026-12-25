@@ -1,0 +1,661 @@
+793|5.4 La loi des cosinus
+794|La loi des cosinus
+795|La loi des sinus exige un côté et son angle opposé. Lorsque tu connais deux côtés et l'angle <b>compris</b> (CAC), ou les trois côtés (CCC), utilise la <b>loi des cosinus</b> : ⟦1⟧ C'est le théorème de Pythagore avec un terme de correction : lorsque ⟦2⟧, ⟦3⟧ et elle devient ⟦4⟧. La loi des cosinus donne le troisième côté d'un triangle CAC, ou n'importe quel angle d'un triangle CCC.
+796|énoncer la loi des cosinus sous ses trois formes;
+797|expliquer comment elle se ramène à Pythagore lorsque l'angle est de 90°;
+798|trouver le troisième côté lorsque deux côtés et l'angle compris sont connus;
+799|trouver un angle lorsque les trois côtés sont connus;
+800|choisir entre la loi des sinus et la loi des cosinus et résoudre des problèmes réels.
+801|C1.3 (vérifier la loi des cosinus), C1.4 (décrire quand utiliser la loi des sinus ou la loi des cosinus, et les utiliser pour calculer des côtés et des angles dans des triangles acutangles), C1.5 (résoudre des problèmes à l'aide de la loi des cosinus)
+802|Angle compris
+803|l'angle entre deux côtés connus
+804|l'angle A entre b et c
+805|loi des cosinus pour le troisième côté
+806|loi des cosinus pour un angle
+807|Loi des cosinus
+808|Forme pour un angle
+809|trouver un angle
+810|📌 La loi et quand l'utiliser
+811|côté a opposé à l'angle A
+812|côté b opposé à l'angle B
+813|angle C à partir des trois côtés
+814|<b>Choisir une loi.</b> Tu as une paire complète côté–angle opposé? Utilise la loi des sinus. Tu as CAC ou CCC? Utilise la loi des cosinus. Après une étape avec la loi des cosinus, tu as habituellement une paire complète, et la loi des sinus peut terminer le triangle.
+815|L'angle de la formule est celui COMPRIS entre les deux côtés connus et OPPOSÉ au côté inconnu.
+816|Calcule d'abord 2bc cos A, puis soustrais : 81 + 144 − 216 cos 40°, et non (81 + 144 − 216) cos 40°.
+817|Prends la racine carrée à la fin pour obtenir le côté.
+818|Pour trouver un angle, isole cos A = (b² + c² − a²)/(2bc) avant de prendre cos⁻¹.
+819|Trouve d'abord le plus grand angle avec la loi des cosinus; la loi des sinus est ensuite sûre pour les autres.
+820|Le troisième côté (CAC)
+821|Dans le ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Trouve ⟦5⟧.
+822|<b>Quelle loi?</b> Deux côtés et l'angle compris : loi des cosinus.
+823|<b>Évaluer.</b> ⟦1⟧, donc ⟦2⟧.
+824|<b>Racine.</b> ⟦1⟧.
+825|<b>Sens.</b> Un angle de ⟦1⟧ est petit, donc ⟦2⟧ est plus court que ⟦3⟧ et que ⟦4⟧ ✓
+826|Un angle (CCC)
+827|Les côtés d'un triangle mesurent ⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve les trois angles.
+828|<b>Angle A.</b> ⟦1⟧.
+829|<b>Vérification.</b> Le plus grand angle est opposé au plus grand côté ⟦1⟧ ✓
+830|Deux navires
+831|Deux navires quittent le port en même temps. L'un parcourt ⟦1⟧ km et l'autre ⟦2⟧ km, selon des directions qui forment un angle de ⟦3⟧. À quelle distance sont-ils l'un de l'autre?
+832|<b>Triangle.</b> Le port et les deux navires; côtés ⟦1⟧ et ⟦2⟧ avec l'angle compris ⟦3⟧.
+833|<b>Loi des cosinus.</b> ⟦1⟧.
+834|<b>Distance.</b> ⟦1⟧ km.
+835|environ 44.18 km
+836|port
+837|navire 2
+838|navire 1
+839|Un sentier dans un parc
+840|Deux côtés d'un parc triangulaire mesurent ⟦1⟧ m et ⟦2⟧ m et se rencontrent à un angle de ⟦3⟧. Quelle est la longueur du troisième côté?
+841|<b>Évaluer :</b> ⟦1⟧.
+842|<b>Racine :</b> ⟦1⟧ m.
+843|<b>Vérification :</b> le côté opposé au plus grand angle devrait être le plus long; l'angle de ⟦1⟧ est ici le plus grand ✓
+844|environ 90.47 m
+845|Loi des cosinus, puis loi des sinus
+846|Résous le ⟦1⟧ avec ⟦2⟧, ⟦3⟧, ⟦4⟧.
+847|<b>Côté a (loi des cosinus).</b> ⟦1⟧.
+848|<b>Angle B (loi des sinus, plus petit côté donc aigu).</b> ⟦1⟧.
+849|<b>Vérification.</b> ⟦1⟧ est le plus grand côté, opposé au plus grand angle ✓
+850|CAC
+851|CCC
+852|navires
+853|Deux sentiers de ⟦1⟧ m et ⟦2⟧ m se rencontrent à un angle de ⟦3⟧. Trouve la distance entre leurs extrémités (deux décimales).
+854|plus petit
+855|Trouve le plus petit angle d'un triangle ⟦1⟧-⟦2⟧-⟦3⟧ (deux décimales).
+856|Opposé au plus petit côté.
+857|choisir
+858|Quelle loi donne le troisième côté lorsque deux côtés et l'angle compris sont connus?
+859|la loi des cosinus
+860|la loi des sinus
+861|Pythagore seulement
+862|le rapport tangente
+863|Loi des cosinus.
+864|Deux angles à partir de trois côtés
+865|Trouve les deux plus petits angles d'un triangle de côtés ⟦1⟧, ⟦2⟧, ⟦3⟧.
+866|<b>Opposé à 13.</b> ⟦1⟧.
+867|<b>Opposé à 10.</b> ⟦1⟧.
+868|<b>Troisième.</b> ⟦1⟧.
+869|≈ 41.08° et ≈ 58.67°
+870|Le détour d'un avion
+871|Un avion parcourt ⟦1⟧ km, tourne de sorte que l'angle entre ses deux trajets est de ⟦2⟧, puis parcourt ⟦3⟧ km. À quelle distance est-il du départ?
+872|<b>Distance :</b> ⟦1⟧ km.
+873|Trouve le plus petit angle d'un triangle de côtés ⟦1⟧, ⟦2⟧, ⟦3⟧ (deux décimales).
+874|Opposé à 12.
+875|On prévoit creuser un tunnel entre les points ⟦1⟧ et ⟦2⟧. À partir d'un point ⟦3⟧, ⟦4⟧ m, ⟦5⟧ m, ⟦6⟧. Trouve ⟦7⟧ (deux décimales).
+876|Quelle est la mesure de chaque angle d'un triangle équilatéral, d'après la loi des cosinus?
+877|Pour quel angle ⟦1⟧ la loi des cosinus se ramène-t-elle à ⟦2⟧?
+878|⟦1⟧ : Pythagore.
+879|Que dit la loi des cosinus?
+880|Pour CAC (trouver le troisième côté) ou CCC (trouver un angle).
+881|Quel est son lien avec Pythagore?
+882|Si A = 90°, cos A = 0 et la loi devient a² = b² + c².
+883|cos A = (b² + c² − a²)/(2bc), puis cos⁻¹.
+884|Puis-je combiner les deux lois?
+885|Oui : la loi des cosinus d'abord, puis la loi des sinus pour terminer.
+886|CAC → côté; CCC → angle.
+887|Associe l'angle au côté qui lui est opposé.
+888|Utilise ensuite la loi des sinus pour terminer.
+889|la leçon 5.5 choisit parmi tous les outils pour résoudre des problèmes de triangles acutangles.
+890|Un angle (CCC)
+891|Côtés ⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve ⟦4⟧.
+892|Le plus grand angle
+893|Trouve le plus grand angle d'un triangle de côtés ⟦1⟧, ⟦2⟧, ⟦3⟧.
+894|Le plus grand angle est opposé à ⟦1⟧.
+895|⟦1⟧ (aigu).
+896|Le lien avec Pythagore
+897|Utilise la loi des cosinus avec ⟦1⟧, ⟦2⟧, ⟦3⟧.
+898|⟦1⟧ : Pythagore est un cas particulier \checkmark
+899|Navires
+900|Deux navires quittent le port selon des directions qui forment un angle de ⟦1⟧ et parcourent ⟦2⟧ km et ⟦3⟧ km. À quelle distance sont-ils l'un de l'autre?
+901|Longueur d'un tunnel
+902|À partir du point ⟦1⟧, ⟦2⟧ m et ⟦3⟧ m avec ⟦4⟧. Trouve la longueur du tunnel ⟦5⟧.
+903|Loi des cosinus puis loi des sinus
+904|Résous le triangle : ⟦1⟧, ⟦2⟧, ⟦3⟧.
+905|Troisième côté d'un parc
+906|Deux côtés d'un parc triangulaire mesurent ⟦1⟧ m et ⟦2⟧ m et forment un angle de ⟦3⟧. Trouve le troisième côté.
+907|Loi des cosinus : ⟦1⟧ m.
+908|Tous les angles
+909|Trouve tous les angles d'un triangle ⟦1⟧-⟦2⟧-⟦3⟧.
+910|Opposé à 14 : ⟦1⟧; opposé à 12 : ⟦2⟧.
+911|Opposé à 10 : ⟦1⟧.
+912|Côtés ⟦1⟧, ⟦2⟧, ⟦3⟧ : trouve l'angle opposé à ⟦4⟧.
+913|Deux sentiers de ⟦1⟧ m et ⟦2⟧ m se rencontrent à un angle de ⟦3⟧. Distance entre leurs extrémités?
+914|Trouve le plus petit angle d'un triangle ⟦1⟧-⟦2⟧-⟦3⟧.
+915|Des navires parcourent ⟦1⟧ km et ⟦2⟧ km selon des directions qui forment un angle de ⟦3⟧. Distance entre eux?
+916|Montre que la loi des cosinus donne ⟦1⟧ lorsque ⟦2⟧.
+917|Un avion parcourt ⟦1⟧ km, tourne de sorte que l'angle entre les deux trajets est de ⟦2⟧, puis parcourt ⟦3⟧ km. À quelle distance est-il du départ?
+918|Les côtés d'un terrain triangulaire mesurent ⟦1⟧, ⟦2⟧, ⟦3⟧ m. Trouve son plus grand angle et son aire.
+919|⟦1⟧; aire de ⟦2⟧ m⟦3⟧
+920|Dans un parallélogramme de côtés ⟦1⟧ et ⟦2⟧ dont un angle mesure ⟦3⟧, trouve la plus petite diagonale.
+921|Établis ⟦1⟧ à l'aide d'une hauteur issue de ⟦2⟧ et de Pythagore.
+922|Deux câbles de ⟦1⟧ m et ⟦2⟧ m partent du même point d'un poteau et touchent le sol à ⟦3⟧ m l'un de l'autre. Trouve l'angle entre les câbles.
+923|Pour tout triangle, ⟦1⟧. La loi donne le troisième côté lorsque deux côtés et l'angle compris sont connus (CAC), et n'importe quel angle lorsque les trois côtés sont connus (CCC) : ⟦2⟧. Lorsque ⟦3⟧, elle devient Pythagore. Après une étape avec la loi des cosinus, la loi des sinus peut habituellement terminer le triangle.
+924|Énoncer la loi des cosinus.
+925|Trouver un côté (CAC).
+926|Trouver un angle (CCC).
+927|La combiner avec la loi des sinus; résoudre des problèmes.
+928|entre deux côtés connus
+929|deux côtés + angle compris
+930|Deux randonneurs quittent un camp par des sentiers qui forment un angle de ⟦1⟧ et marchent ⟦2⟧ km et ⟦3⟧ km. Peux-tu trouver la distance entre eux avec SOH CAH TOA seulement?
+931|1. La loi
+932|⟦1⟧, et de même pour ⟦2⟧ et ⟦3⟧.⏎⟦E1⟧
+933|2. Quand l'utiliser
+934|CAC : troisième côté. CCC : angles (trouve d'abord le plus grand). Sinon, utilise la loi des sinus.
+935|Faites multiplier ⟦1⟧ avant de soustraire.
+936|Le plus grand angle d'abord dans le cas CCC.
+937|La racine carrée à la fin.
+938|Laquelle est la loi des cosinus pour le côté ⟦1⟧?
+939|Moins le double du produit multiplié par le cosinus de l'angle compris.
+940|Quels renseignements demandent la loi des cosinus?
+941|un côté et un angle
+942|un angle droit seulement
+943|CAC (ou CCC).
+944|Plus grand côté, plus grand angle.
+945|Entre ⟦1⟧ lorsque ⟦2⟧, ⟦3⟧, ⟦4⟧.
+946|Équilatéral : A = 60°.
+947|Si ⟦1⟧, la loi des cosinus devient le théorème de Pythagore.
+948|On peut utiliser la loi des cosinus seulement dans les triangles rectangles.
+949|Dans tout triangle.
+950|Dans ⟦1⟧, l'angle ⟦2⟧ est l'angle situé ____ les côtés b et c (un mot).
+951|entre
+952|compris
+953|L'angle compris.
+954|Pour le triangle illustré (deux côtés et l'angle compris), quelle loi donne le troisième côté?
+955|les rapports de base
+956|Pour le triangle illustré, b = 6, c = 9, A = 55°. Trouve a.
+957|Calcule ⟦1⟧ pour ⟦2⟧, ⟦3⟧, ⟦4⟧.
+958|⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve le plus grand angle.
+959|Opposé à 8.
+960|Si ⟦1⟧, l'angle ⟦2⟧ est …
+961|obtus
+962|aigu
+963|Le cosinus est négatif au-delà de 90°.
+964|Deux routes quittent une ville en formant un angle de ⟦1⟧. Deux voitures y ont parcouru ⟦2⟧ km et ⟦3⟧ km. À quelle distance sont-elles l'une de l'autre?
+965|Les côtés d'un parc triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. Trouve l'angle opposé au côté de ⟦4⟧ m.
+966|Une golfeuse est à ⟦1⟧ m du trou, mais sa balle dévie de ⟦2⟧ et tombe à ⟦3⟧ m d'elle. À quelle distance du trou est la balle?
+967|CAC avec 12°.
+968|Un parallélogramme a des côtés de ⟦1⟧ et ⟦2⟧ et un angle de ⟦3⟧. Trouve la plus petite diagonale.
+969|Diagonale opposée à l'angle de 70°.
+970|Pour ce parallélogramme, trouve la plus grande diagonale.
+971|Opposée à l'angle de 110°.
+972|Deux navires quittent le port en même temps, à ⟦1⟧ km/h et ⟦2⟧ km/h, selon des directions qui forment un angle de ⟦3⟧. Distance après ⟦4⟧ h?
+973|Côtés 28 et 36.
+974|Les côtés d'un triangle mesurent ⟦1⟧, ⟦2⟧ et ⟦3⟧. Trouve son plus petit angle.
+975|Opposé à 6.
+976|Les montants d'un escabeau mesurent ⟦1⟧ m et ⟦2⟧ m et leurs pieds sont à ⟦3⟧ m l'un de l'autre. Trouve l'angle au sommet.
+977|Choisis tous les cas qui demandent d'abord la loi des cosinus.
+978|La loi des sinus exige une paire opposée.
+979|Un triangle de côtés ⟦1⟧, ⟦2⟧, ⟦3⟧ existe.
+980|Avec le cas CCC et ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ …
+981|Pour le triangle illustré (côtés 7, 3, 5), entre l'angle A en degrés.
+982|Une arpenteuse mesure ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ autour d'un lac. Trouve ⟦4⟧.
+983|Un pendule de ⟦1⟧ cm de longueur balaie un angle de ⟦2⟧. Trouve la distance en ligne droite entre ses positions extrêmes.
+984|CAC isocèle.
+985|Les côtés d'une voile triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. Trouve l'angle entre les côtés de ⟦4⟧ m et de ⟦5⟧ m.
+986|Opposé à 5.
+987|Pour trouver un angle à partir des trois côtés, isole ⟦1⟧. Le dénominateur est ____.
+988|Isole le cosinus.
+989|Les aiguilles d'une horloge mesurent ⟦1⟧ cm et ⟦2⟧ cm. Trouve la distance entre leurs pointes à 2:00.
+990|Angle de 60°.
+991|Un avion parcourt ⟦1⟧ km, tourne de ⟦2⟧ et parcourt ⟦3⟧ km. À quelle distance est-il du départ?
+992|Angle intérieur 180 − 30 = 150°.
+993|Deux randonneurs quittent le camp par des sentiers qui forment un angle de ⟦1⟧, à ⟦2⟧ km/h et ⟦3⟧ km/h. À quelle distance sont-ils l'un de l'autre après ⟦4⟧ h?
+994|Côtés de 6.3 et 8.25 km.
+995|camp
+996|Les côtés d'un terrain triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. Trouve son aire (trouve d'abord un angle, puis utilise ⟦4⟧).
+997|C opposé à 65.
+998|Un bateau parcourt ⟦1⟧ km vers l'est, puis tourne de ⟦2⟧ vers le nord et parcourt ⟦3⟧ km. À quelle distance est-il du départ?
+999|Angle intérieur 140°.
+1000|Pour ce bateau, trouve l'angle entre son premier trajet et la ligne de retour au départ.
+1001|CCC avec le côté calculé.
+1002|Un losange de baseball est un carré de ⟦1⟧ m de côté. Le monticule est à ⟦2⟧ m du marbre, sur la diagonale. À quelle distance du premier but est le monticule?
+1003|Angle de 45° au marbre.
+1004|marbre
+1005|monticule
+1006|Un losange a un côté de ⟦1⟧ cm et une diagonale de ⟦2⟧ cm. Trouve l'angle obtus du losange.
+1007|La diagonale de 16 cm est opposée à l'angle obtus.
+1008|Les tours ⟦1⟧ et ⟦2⟧ sont à ⟦3⟧ km et ⟦4⟧ km d'un feu, et à ⟦5⟧ km l'une de l'autre. Trouve l'angle à la tour ⟦6⟧ entre ⟦7⟧ et le feu.
+1009|Le côté opposé à A est 11.
+1010|feu
+1011|Deux forces de ⟦1⟧ N et ⟦2⟧ N forment un angle de ⟦3⟧ entre elles. La résultante est la diagonale du parallélogramme. Trouve sa grandeur.
+1012|Diagonale opposée à 180° − 65° = 115°.
+1013|Dans un triangle, ⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve ⟦4⟧.
+1014|Loi des cosinus pour c, puis loi des sinus pour le plus petit angle A.
+1015|Les côtés d'un triangle mesurent ⟦1⟧, ⟦2⟧ et ⟦3⟧, avec ⟦4⟧. Trouve son plus grand angle.
+1016|Côtés 6, 8, 10.
+1017|la loi des cosinus fonctionne pour les angles obtus
+1018|dans le cas CCC, le plus grand angle est toujours opposé au plus grand côté
+1019|la loi des cosinus exige un angle droit
+1020|si c² > a² + b², l'angle C est obtus
+1021|Compare c² avec a² + b².
+1022|Si ⟦1⟧, alors ⟦2⟧.
+1023|Côtés ⟦1⟧, ⟦2⟧, ⟦3⟧ : entre l'angle moyen (en degrés).
+1024|Une station radar voit un avion à ⟦1⟧ km selon un azimut de ⟦2⟧ et un deuxième avion à ⟦3⟧ km selon un azimut de ⟦4⟧. À quelle distance les avions sont-ils l'un de l'autre?
+1025|Angle 112 − 38 = 74°.
+1026|Dans le schéma, quelle équation donne l'angle P?
+1027|P est opposé à 14.
+1028|Pour ce schéma (côtés 9, 12, 14, avec 14 opposé à P), trouve P.
+1029|Un tunnel traversera une colline en ligne droite de ⟦1⟧ à ⟦2⟧. À partir d'un point ⟦3⟧, ⟦4⟧ m, ⟦5⟧ m et ⟦6⟧. Trouve la longueur du tunnel.
+1030|Un poteau de ⟦1⟧ m et un poteau de ⟦2⟧ m sont joints au sommet; leurs pieds sont à ⟦3⟧ m l'un de l'autre. Trouve l'angle entre les poteaux.
+1031|Une pointe de pizza dont les côtés mesurent ⟦1⟧ cm a un bord de croûte droit de ⟦2⟧ cm. Trouve l'angle de la pointe.
+1032|CCC isocèle.
+1033|Le triangle de support d'une antenne parabolique : des côtés de ⟦1⟧ m et ⟦2⟧ m forment un angle de ⟦3⟧. Trouve le troisième côté.
+1034|CAC avec un angle obtus : cos est négatif.
+1035|5.5 Résoudre des problèmes de triangles acutangles
+1036|Résoudre des problèmes de triangles acutangles
+1037|Les problèmes réels ne disent pas quelle loi utiliser. Cette leçon exerce cette décision : triangle rectangle → rapports de base; paire côté–angle complète → loi des sinus; CAC ou CCC → loi des cosinus. Bien des problèmes demandent deux ou trois étapes — par exemple, la loi des cosinus pour trouver un côté, puis la loi des sinus pour un angle, puis un triangle rectangle pour une hauteur. On en tire aussi l'aire de tout triangle : \(\text{Aire}=\tfrac12ab\sin C\).
+1038|choisir les rapports de base, la loi des sinus ou la loi des cosinus selon les renseignements donnés;
+1039|résoudre des problèmes de triangles à plusieurs étapes en gardant toute la précision;
+1040|trouver l'aire d'un triangle avec ⟦1⟧;
+1041|modéliser des situations de construction, de navigation et d'arpentage par des triangles acutangles;
+1042|vérifier si les résultats sont raisonnables.
+1043|C1.4 (décrire les conditions qui indiquent quand utiliser la loi des sinus ou la loi des cosinus), C1.5 (résoudre des problèmes qui demandent la loi des sinus ou la loi des cosinus dans des triangles acutangles, y compris en arpentage, en navigation et en construction)
+1044|Quelle loi pour deux côtés et l'angle compris?
+1045|La loi des cosinus.
+1046|Quelle loi pour deux angles et un côté?
+1047|La loi des sinus.
+1048|Aire d'un triangle de base ⟦1⟧ et de hauteur ⟦2⟧?
+1049|Décision
+1050|associer les renseignements donnés à une méthode
+1051|CAC → loi des cosinus
+1052|Plusieurs étapes
+1053|utiliser un résultat comme donnée à l'étape suivante
+1054|un côté, puis un angle
+1055|Formule de l'aire
+1056|Ferme de toit
+1057|une charpente triangulaire dans un toit ou un pont
+1058|chevrons et portée
+1059|une ligne mesurée, utilisée en arpentage
+1060|📌 Un tableau de décision
+1061|Donné
+1062|triangle rectangle
+1063|SOH CAH TOA (et Pythagore)
+1064|AAC ou ACA
+1065|loi des sinus (trouve d'abord le troisième angle)
+1066|CCA dans un triangle acutangle
+1067|loi des sinus pour un angle
+1068|aire avec CAC
+1069|Pourquoi ⟦1⟧? La hauteur relative au côté ⟦2⟧ est ⟦3⟧ (un triangle rectangle), donc l'aire \(=\tfrac12\times\text{base}\times\text{hauteur}=\tfrac12a\,b\sin C\).
+1070|Fais d'abord un schéma annoté; la plupart des erreurs viennent de côtés et d'angles mal associés.
+1071|N'arrondis pas les résultats intermédiaires; garde-les dans la calculatrice.
+1072|Dans la formule de l'aire, C doit être l'angle COMPRIS entre les côtés a et b.
+1073|Après avoir trouvé un angle avec la loi des sinus, vérifie qu'il est aigu et que la somme des angles est 180°.
+1074|Interprète la réponse avec les unités.
+1075|Une ferme de toit
+1076|Une ferme de toit a des chevrons de ⟦1⟧ m et ⟦2⟧ m qui reposent sur une portée de ⟦3⟧ m. Trouve les angles que forment les chevrons avec la portée, et l'angle au faîte.
+1077|<b>Donné.</b> Trois côtés : CCC, donc utilise la loi des cosinus.
+1078|<b>Angle à l'extrémité du chevron de 6.5 m</b> (opposé au chevron de 5.2 m) : ⟦1⟧.
+1079|<b>Autre angle à la base</b> (opposé à 6.5) : ⟦1⟧.
+1080|<b>Faîte.</b> ⟦1⟧ : aigu, comme prévu pour cette ferme.
+1081|≈ 40.39°, ≈ 54.10°; faîte ≈ 85.51°
+1082|faîte
+1083|Hauteur d'un ballon (deux étapes)
+1084|Deux observateurs distants de ⟦1⟧ m sur un sol plat, de part et d'autre d'un ballon, le voient sous des angles d'élévation de ⟦2⟧ et ⟦3⟧. Trouve la hauteur du ballon.
+1085|<b>Triangle.</b> Observateurs ⟦1⟧, ⟦2⟧ et ballon ⟦3⟧ : ⟦4⟧, ⟦5⟧, ⟦6⟧, donc ⟦7⟧.
+1086|<b>Loi des sinus.</b> ⟦1⟧ m.
+1087|<b>Triangle rectangle.</b> Hauteur ⟦1⟧ m.
+1088|<b>Vérification.</b> ⟦1⟧ donne la même hauteur : ⟦2⟧; ⟦3⟧ ✓
+1089|environ 66.50 m
+1090|Naviguer à l'aide de distances
+1091|Un bateau est à ⟦1⟧ km du phare ⟦2⟧ et à ⟦3⟧ km du phare ⟦4⟧; les phares sont à ⟦5⟧ km l'un de l'autre. Trouve l'angle au bateau entre les deux lignes de visée.
+1092|<b>Donné.</b> CCC : loi des cosinus pour l'angle opposé à ⟦1⟧.
+1093|<b>Calculer.</b> ⟦1⟧.
+1094|<b>Vérification.</b> Les autres angles mesurent environ ⟦1⟧ et ⟦2⟧; total ⟦3⟧ ✓
+1095|bateau
+1096|Aire à partir de CAC
+1097|Deux côtés d'un jardin triangulaire mesurent ⟦1⟧ m et ⟦2⟧ m et forment un angle de ⟦3⟧. Trouve son aire.
+1098|<b>Formule.</b> \(\text{Aire}=\tfrac12ab\sin C\) avec l'angle compris.
+1099|<b>Évaluer.</b> ⟦1⟧ m².
+1100|<b>Vérification.</b> La hauteur relative au côté de 12 m est ⟦1⟧; ⟦2⟧ ✓
+1101|Aire à partir de trois côtés
+1102|Les côtés d'un terrain triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. Trouve son aire.
+1103|<b>Étape 1 : un angle (loi des cosinus).</b> Opposé à ⟦1⟧ : ⟦2⟧.
+1104|<b>Étape 2 : l'aire.</b> ⟦1⟧ m².
+1105|<b>Sens.</b> Un rectangle de ⟦1⟧ a une aire de ⟦2⟧ m²; le triangle en fait environ la moitié, comme prévu ✓
+1106|Les côtés d'un triangle mesurent ⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve l'angle opposé au côté de longueur ⟦4⟧ (deux décimales).
+1107|AAC
+1108|Loi des sinus; C = 43°.
+1109|Trouve l'aire d'un triangle de côtés ⟦1⟧ et ⟦2⟧ et d'angle compris ⟦3⟧ (deux décimales).
+1110|Deux côtés de ⟦1⟧ et ⟦2⟧ forment un angle de ⟦3⟧. Trouve le troisième côté (deux décimales).
+1111|Trois côtés sont donnés : quelle méthode donne un angle?
+1112|la formule de l'aire
+1113|De deux points ⟦1⟧ et ⟦2⟧ distants de ⟦3⟧ m sur une rive, on vise un arbre ⟦4⟧ sur l'autre rive avec ⟦5⟧ et ⟦6⟧. Quelle est la largeur de la rivière (distance perpendiculaire de ⟦7⟧ à la rive)?
+1114|<b>AT</b> (opposé à ⟦1⟧) : ⟦2⟧ m.
+1115|Un quadrilatère en deux étapes
+1116|Dans le quadrilatère ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ et ⟦6⟧. Trouve ⟦7⟧ et ⟦8⟧.
+1117|<b>AC (loi des cosinus dans ABC).</b> ⟦1⟧.
+1118|<b>AD (loi des cosinus dans ACD).</b> ⟦1⟧.
+1119|Un triangle isocèle a des côtés égaux de ⟦1⟧ et un angle au sommet de ⟦2⟧. Trouve sa base (deux décimales).
+1120|Opposé à 7.
+1121|Deux stations distantes de ⟦1⟧ km voient un avion sous des angles de ⟦2⟧ et ⟦3⟧ par rapport à la ligne de base. Trouve la distance de l'avion à cette ligne (deux décimales).
+1122|Loi des sinus, puis un triangle rectangle.
+1123|Angle à l'avion ⟦1⟧; distance de la station de ⟦2⟧ : ⟦3⟧; ⟦4⟧.
+1124|Un triangle équilatéral a un côté de ⟦1⟧. Utilise ⟦2⟧ pour trouver son aire (deux décimales).
+1125|Comment choisir une méthode?
+1126|Triangle rectangle : SOH CAH TOA. Paire côté–angle : loi des sinus. CAC ou CCC : loi des cosinus.
+1127|Et si une loi ne suffit pas?
+1128|Utilise son résultat comme donnée à l'étape suivante.
+1129|Comment trouver une aire sans la hauteur?
+1130|Aire = ½ab sin C avec l'angle compris entre a et b.
+1131|Pourquoi garder toute la précision?
+1132|Arrondir trop tôt peut changer les réponses suivantes.
+1133|La somme des angles est 180°, et les plus grands côtés font face aux plus grands angles.
+1134|Associe les renseignements à la méthode.
+1135|Plusieurs étapes : côté → angle → hauteur ou aire.
+1136|Aire = ½ab sin C.
+1137|Schéma, précision, vérification.
+1138|la leçon 5.6 révise le chapitre 5.
+1139|Choisir : triangle rectangle
+1140|Un hauban forme un angle de ⟦1⟧ avec le sol et est ancré à ⟦2⟧ m de la base du poteau. À quelle hauteur est-il fixé au poteau?
+1141|Angle droit au poteau : ⟦1⟧.
+1142|Choisir : loi des sinus
+1143|Deux angles et un côté : loi des sinus. ⟦1⟧.
+1144|Choisir : loi des cosinus
+1145|Côtés ⟦1⟧ et ⟦2⟧ avec l'angle compris ⟦3⟧. Trouve le troisième côté.
+1146|CAC : loi des cosinus.
+1147|Aire (CAC)
+1148|Trouve l'aire d'un triangle de côtés ⟦1⟧ et ⟦2⟧ et d'angle compris ⟦3⟧.
+1149|Aire (CCC)
+1150|Trouve l'aire d'un triangle de côtés ⟦1⟧, ⟦2⟧, ⟦3⟧.
+1151|Angle opposé à ⟦1⟧ : ⟦2⟧.
+1152|Aire ⟦1⟧.
+1153|La charpente d'un toit
+1154|Des chevrons de ⟦1⟧ m et ⟦2⟧ m se rencontrent au faîte au-dessus d'une portée de ⟦3⟧ m. Trouve l'angle au faîte.
+1155|CCC; faîte opposé à la portée : ⟦1⟧.
+1156|Une hauteur par la loi des sinus
+1157|Des observateurs distants de ⟦1⟧ m, de part et d'autre d'une tour, voient son sommet sous des angles de ⟦2⟧ et ⟦3⟧. Trouve la hauteur.
+1158|Angle au sommet ⟦1⟧; ⟦2⟧.
+1159|Un bateau est à ⟦1⟧ km de la bouée ⟦2⟧ et à ⟦3⟧ km de la bouée ⟦4⟧; les bouées sont à ⟦5⟧ km l'une de l'autre. Trouve l'angle au bateau.
+1160|Deux étapes
+1161|Dans le ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Trouve ⟦5⟧, puis ⟦6⟧.
+1162|⟦1⟧ (aigu, vérification : ⟦2⟧).
+1163|Quelle loi : deux angles et un côté?
+1164|Quelle loi : trois côtés, trouver un angle?
+1165|Aire d'un triangle de côtés ⟦1⟧, ⟦2⟧ et d'angle compris ⟦3⟧.
+1166|Côtés ⟦1⟧, ⟦2⟧, ⟦3⟧ : trouve le plus grand angle.
+1167|Deux côtés ⟦1⟧ et ⟦2⟧ avec l'angle compris ⟦3⟧ : trouve le troisième côté et l'aire.
+1168|Une échelle de ⟦1⟧ m atteint ⟦2⟧ m sur un mur. Trouve son angle avec le sol.
+1169|Des observateurs distants de ⟦1⟧ m voient un ballon sous des angles de ⟦2⟧ et ⟦3⟧ (de part et d'autre). Trouve sa hauteur.
+1170|Les côtés d'un champ triangulaire mesurent ⟦1⟧, ⟦2⟧, ⟦3⟧ m. Trouve son aire.
+1171|À partir de ⟦1⟧, ⟦2⟧ m et ⟦3⟧ m, ⟦4⟧. Trouve ⟦5⟧ et ⟦6⟧.
+1172|Les côtés d'une voile triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. Trouve tous ses angles.
+1173|Explique comment choisir entre la loi des sinus et la loi des cosinus, avec un exemple de chacune.
+1174|paire connue ⟦1⟧ sinus; CAC/CCC ⟦2⟧ cosinus
+1175|Deux tours de radio sont à ⟦1⟧ km l'une de l'autre; une voiture est à ⟦2⟧ km de l'une et à ⟦3⟧ km de l'autre. Trouve l'angle à la voiture.
+1176|⟦1⟧ (un triangle rectangle 9-12-15)
+1177|Choisir l'outil est l'étape clé : les triangles rectangles utilisent SOH CAH TOA; une paire complète côté--angle opposé utilise la loi des sinus; CAC et CCC utilisent la loi des cosinus. Les problèmes à plusieurs étapes les enchaînent, et l'aire de tout triangle est ⟦1⟧, parce que la hauteur relative à ⟦2⟧ est ⟦3⟧.
+1178|Choisir une méthode d'après les données.
+1179|Résoudre des problèmes à plusieurs étapes.
+1180|Trouver des aires avec ⟦1⟧.
+1181|Modéliser des situations de construction, de navigation et d'arpentage.
+1182|Tableau de décision
+1183|données ⟦1⟧ méthode
+1184|un résultat sert à l'étape suivante
+1185|charpente triangulaire
+1186|Donnez trois problèmes de triangles sur des cartes. Pour chacun, il faut choisir la méthode avant de calculer quoi que ce soit.
+1187|1. Tableau de décision
+1188|\begin{center}\begin{tabular}{@{}ll@{}}triangle rectangle & SOH CAH TOA\\ AAC/ACA/CCA & loi des sinus\\ CAC/CCC & loi des cosinus\\ aire (CAC) & ⟦1⟧\end{tabular}\end{center}
+1189|2. Aire
+1190|La hauteur relative au côté ⟦1⟧ est ⟦2⟧, donc l'aire ⟦3⟧.⏎⟦E1⟧
+1191|Exigez toujours un schéma annoté.
+1192|Vérifiez la somme des angles et l'ordre des côtés.
+1193|Deux angles et un côté quelconque sont donnés : quel outil utilises-tu?
+1194|le théorème de Pythagore
+1195|Trois côtés sont donnés : quel outil donne un angle?
+1196|Un triangle rectangle et deux de ses côtés sont donnés : quel outil est le plus rapide?
+1197|les rapports trigonométriques de base
+1198|Deux côtés et l'angle compris sont donnés : quel outil donne le troisième côté?
+1199|Les cathètes d'un triangle rectangle mesurent ⟦1⟧ et ⟦2⟧. Trouve l'angle opposé à ⟦3⟧.
+1200|Les trois angles d'un triangle acutangle mesurent moins de 90°.
+1201|Si l'on connaît seulement les trois angles, on peut trouver les longueurs des côtés.
+1202|Des triangles semblables de toute grandeur conviennent.
+1203|Après avoir trouvé deux angles, le troisième est 180° moins leur ____.
+1204|somme
+1205|Somme des angles.
+1206|Pour le triangle illustré (deux côtés et l'angle compris), la première étape est …
+1207|additionner les côtés
+1208|Pour le triangle illustré, b = 8, c = 11, A = 52°. Trouve a.
+1209|Dans un triangle acutangle, ⟦1⟧ et ⟦2⟧. Entre ⟦3⟧.
+1210|Une échelle de ⟦1⟧ m atteint une hauteur de ⟦2⟧ m sur un mur. Trouve son angle avec le sol.
+1211|Choisis les cas que la loi des sinus permet de commencer.
+1212|Il faut une paire opposée.
+1213|D'un quai, une bouée est à ⟦1⟧ m et le bout d'une jetée est à ⟦2⟧ m; l'angle entre les deux est de ⟦3⟧. À quelle distance la bouée est-elle du bout de la jetée?
+1214|quai
+1215|bouée
+1216|jetée
+1217|Pour ce problème de quai, trouve l'angle à la bouée.
+1218|Loi des sinus pour l'angle opposé à 350 (aigu).
+1219|Les côtés d'un jardin triangulaire mesurent ⟦1⟧, ⟦2⟧ et ⟦3⟧ m. Trouve son aire.
+1220|L'angle opposé à 12, puis ½ab sin C.
+1221|⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve le plus petit angle.
+1222|Trouve a; le plus petit côté est opposé au plus petit angle.
+1223|Deux observateurs distants de ⟦1⟧ m voient un cerf-volant de part et d'autre sous des angles d'élévation de ⟦2⟧ et ⟦3⟧. À quelle hauteur est-il?
+1224|Loi des sinus puis triangle rectangle.
+1225|Une ferme de toit a des chevrons de ⟦1⟧ m et ⟦2⟧ m qui forment un angle de ⟦3⟧. Trouve la portée.
+1226|Trouve B, C, puis c.
+1227|Une tour cellulaire est à ⟦1⟧ km de la ville A et à ⟦2⟧ km de la ville B; les villes sont à ⟦3⟧ km l'une de l'autre. Trouve l'angle à la tour.
+1228|D'un point situé à ⟦1⟧ m de la base d'un édifice, l'angle d'élévation du sommet est de ⟦2⟧. Trouve la hauteur.
+1229|Triangle rectangle.
+1230|Les côtés d'un panneau triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. Trouve le plus grand angle.
+1231|Opposé à 1.7.
+1232|Dans un triangle, ⟦1⟧, ⟦2⟧, ⟦3⟧. Quelle loi d'abord?
+1233|la loi des sinus (trouve d'abord A = 60°)
+1234|Pythagore
+1235|Pour trouver les trois angles à partir de CCC, la loi des cosinus suffit une seule fois; la loi des sinus ou la somme des angles peut terminer.
+1236|Utilise ensuite la loi des sinus pour un angle aigu, et la somme des angles pour le dernier.
+1237|Pour le schéma (trois côtés 7, 8, 9), quel angle vaut-il mieux trouver d'abord avec la loi des cosinus?
+1238|le plus grand angle, opposé à 9
+1239|le plus petit angle
+1240|n'importe quel angle par la loi des sinus
+1241|Trouver d'abord le plus grand évite l'ambiguïté de la loi des sinus.
+1242|Pour ce schéma (côtés 7, 8, 9), trouve l'angle opposé à 9.
+1243|Un avion quitte un aéroport, parcourt ⟦1⟧ km, tourne et parcourt ⟦2⟧ km; il se trouve alors à ⟦3⟧ km de l'aéroport. Trouve l'angle intérieur au virage.
+1244|CCC : opposé à 350.
+1245|Dans un triangle résolu, vérifie que le plus grand côté est opposé au plus grand ____.
+1246|Vérification de cohérence.
+1247|Un câble de ⟦1⟧ m va du haut d'un mât au sol sous un angle de ⟦2⟧. Un deuxième câble part du haut et touche le sol de l'autre côté sous un angle de ⟦3⟧. Trouve la longueur du deuxième câble.
+1248|Hauteur commune 25 sin 64°.
+1249|Deux côtés d'un triangle acutangle mesurent ⟦1⟧ et ⟦2⟧, avec un angle compris de ⟦3⟧. Trouve son aire.
+1250|Un triangle acutangle a des angles de ⟦1⟧, ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+1251|Deux stations de la Garde côtière distantes de ⟦1⟧ km voient un navire sous des angles de ⟦2⟧ et ⟦3⟧ par rapport à la droite qui les relie. À quelle distance de cette droite est le navire?
+1252|Angle au navire 47°; loi des sinus puis triangle rectangle.
+1253|Les côtés d'un champ triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. Un sentier droit va du coin entre les côtés de ⟦4⟧ m et de ⟦5⟧ m jusqu'au côté de ⟦6⟧ m, qu'il rencontre à angle droit. Quelle est la longueur du sentier?
+1254|Angle entre 210 et 250 par CCC, aire = ½(210)(250) multiplié par son sinus, sentier = 2·aire/230.
+1255|Une montgolfière est retenue par deux cordes de ⟦1⟧ m et ⟦2⟧ m, ancrées à ⟦3⟧ m l'une de l'autre sur un sol plat (la montgolfière est entre les deux). Trouve sa hauteur.
+1256|Angle à l'ancrage de 64 m par CCC, puis hauteur = 64 sin(angle).
+1257|ancrage 1
+1258|ancrage 2
+1259|montgolfière
+1260|Un parc est un triangle ⟦1⟧ avec ⟦2⟧ m, ⟦3⟧ et ⟦4⟧. Trouve son aire.
+1261|AC par la loi des sinus; aire ½·AB·AC·sin A.
+1262|Une arpenteuse, les yeux à ⟦1⟧ m du sol, vise le haut d'une statue sous un angle de ⟦2⟧, s'en rapproche de ⟦3⟧ m et la vise sous un angle de ⟦4⟧. Quelle est la hauteur de la statue?
+1263|Loi des sinus dans le triangle oblique (angle de 13° au sommet), puis ajoute la hauteur des yeux.
+1264|Loi des cosinus pour r, puis loi des sinus.
+1265|Un pentagone régulier a un côté de ⟦1⟧ cm. Trouve la longueur d'une diagonale.
+1266|Angle intérieur 108°.
+1267|Un cerf-volant (quadrilatère) a des côtés de ⟦1⟧ cm, ⟦2⟧ cm, ⟦3⟧ cm, ⟦4⟧ cm. L'angle entre les petits côtés est de ⟦5⟧. Trouve la longueur de la diagonale transversale qui relie les coins latéraux.
+1268|Pour ce cerf-volant, trouve l'angle entre les deux côtés de ⟦1⟧ cm.
+1269|CCC dans le triangle du bas.
+1270|Dans un triangle, a = 12, b = 14, c = 15. Quel ordre est le plus sûr pour le résoudre?
+1271|loi des cosinus pour C, loi des sinus pour A, somme des angles pour B
+1272|loi des sinus pour A d'abord
+1273|somme des angles d'abord
+1274|Le plus grand angle d'abord, par la loi des cosinus.
+1275|Pour ce triangle (a = 12, b = 14, c = 15), trouve B.
+1276|CCC ou somme des angles.
+1277|Choisis tous les énoncés VRAIS pour les triangles acutangles.
+1278|la loi des sinus donne un angle unique
+1279|la loi des cosinus peut donner n'importe quel angle
+1280|le plus grand angle mesure moins de 90°
+1281|les angles peuvent être 50°, 60° et 80°
+1282|Un triangle de côtés ⟦1⟧, ⟦2⟧, ⟦3⟧ est acutangle.
+1283|Deux phares sont à ⟦1⟧ km l'un de l'autre. Un navire est à ⟦2⟧ km de l'un et à ⟦3⟧ km de l'autre. Trouve la distance du navire à la droite qui relie les phares.
+1284|Angle au phare de 9 km par CCC.
+1285|Dans un triangle, ⟦1⟧, ⟦2⟧ et l'aire est de ⟦3⟧ cm². Trouve ⟦4⟧.
+1286|Aire = a² sin B sin C/(2 sin A).
+1287|Un drone parcourt ⟦1⟧ km selon un azimut de ⟦2⟧, puis ⟦3⟧ km selon un azimut de ⟦4⟧. À quelle distance est-il du départ?
+1288|Angle intérieur 180 − 70 = 110°.
+1289|Les côtés d'un triangle mesurent ⟦1⟧, ⟦2⟧, ⟦3⟧. Entre son plus grand angle.
+1290|5² + 12² = 13² : rectangle, pas acutangle.
+1291|Un câble va du haut d'une tour de ⟦1⟧ m à un piquet. Un autre câble de ⟦2⟧ m part du haut et arrive ⟦3⟧ m plus loin que le premier piquet. Trouve la longueur du premier câble.
+1292|Piquet éloigné à √(38² − 30²) de la base; piquet proche 15 m plus près.
+1293|Deux cyclistes partent à 1 h de l'après-midi sur des routes qui forment un angle de ⟦1⟧, à ⟦2⟧ km/h et ⟦3⟧ km/h. Quand sont-ils à ⟦4⟧ km l'un de l'autre? Entre le nombre d'heures écoulées après 1 h de l'après-midi.
+1294|La distance est proportionnelle au temps.
+1295|Le schéma montre une ligne de base de 200 m et deux angles vers un arbre. Quelle stratégie donne la largeur de la rivière?
+1296|la loi des sinus pour un côté oblique, puis un rapport sinus pour la largeur
+1297|la loi des cosinus seulement
+1298|c'est impossible
+1299|Deux triangles : oblique, puis rectangle.
+1300|5.6 Révision du chapitre 5
+1301|Révision du chapitre 5
+1302|Le chapitre 5 a construit une boîte à outils complète pour les triangles : les rapports de base pour les triangles rectangles, les combinaisons de deux triangles rectangles, la loi des sinus pour une paire côté–angle, la loi des cosinus pour CAC et CCC, et la formule de l'aire ⟦1⟧. La révision les mélange; la première étape de chaque question est donc de décider quel outil convient.
+1303|résoudre des triangles rectangles avec SOH CAH TOA;
+1304|résoudre des problèmes à deux triangles rectangles;
+1305|appliquer la loi des sinus et la loi des cosinus;
+1306|trouver des aires avec ½ab sin C;
+1307|choisir et justifier une méthode.
+1308|C1.1–C1.5 (révision du chapitre 5)
+1309|opposé divisé par adjacent.
+1310|Loi des sinus?
+1311|Loi des cosinus?
+1312|Rapports de base
+1313|sin, cos, tan dans un triangle rectangle
+1314|paires côté–angle opposé
+1315|AAC, ACA, CCA
+1316|CAC ou CCC
+1317|troisième côté ou un angle
+1318|Aire
+1319|Élévation/dépression
+1320|angles alternes
+1321|📌 Résumé
+1322|Outil
+1323|SOH CAH TOA; rapports inverses pour les angles
+1324|deux triangles rectangles qui partagent un côté; additionner ou soustraire
+1325|loi des sinus (paire côté–angle)
+1326|loi des cosinus (CAC, CCC)
+1327|choisir une méthode; aire ½ab sin C
+1328|Pose trois questions : Y a-t-il un angle droit? Ai-je un côté et son angle opposé? Ai-je CAC ou CCC? La réponse choisit l'outil.
+1329|Une rampe s'élève sous un angle de ⟦1⟧ sur une distance horizontale de ⟦2⟧ m. Trouve sa hauteur et sa longueur.
+1330|<b>Hauteur.</b> ⟦1⟧ m.
+1331|<b>Longueur.</b> ⟦1⟧ m.
+1332|hauteur ≈ 11.69 m; longueur ≈ 21.46 m
+1333|Deux triangles rectangles
+1334|D'une falaise de ⟦1⟧ m, on voit deux bateaux alignés sous des angles de dépression de ⟦2⟧ et ⟦3⟧. À quelle distance sont-ils l'un de l'autre?
+1335|<b>C.</b> ⟦1⟧, donc le triangle est isocèle avec ⟦2⟧.
+1336|<b>Vérification.</b> Le plus grand angle ⟦1⟧ fait face au plus grand côté ✓
+1337|Deux côtés d'un triangle mesurent ⟦1⟧ et ⟦2⟧ et forment un angle de ⟦3⟧. Trouve le troisième côté.
+1338|<b>Côté.</b> ⟦1⟧.
+1339|Angle et aire à partir de trois côtés
+1340|Les côtés d'un triangle mesurent ⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve l'angle opposé au côté ⟦4⟧ et l'aire.
+1341|A ≈ 39.98°; aire ≈ 49.48
+1342|Les cathètes d'un triangle rectangle mesurent ⟦1⟧ et ⟦2⟧. Trouve l'angle opposé au côté ⟦3⟧ (deux décimales).
+1343|Côtés ⟦1⟧, ⟦2⟧, ⟦3⟧ : trouve l'angle opposé à ⟦4⟧ (deux décimales).
+1344|Résoudre avec la loi des sinus
+1345|Résous le ⟦1⟧ acutangle avec ⟦2⟧, ⟦3⟧, ⟦4⟧.
+1346|S'approcher d'une falaise
+1347|D'un bateau, l'angle d'élévation du haut d'une falaise est de ⟦1⟧. Après s'être rapproché de ⟦2⟧ m, il est de ⟦3⟧. Trouve la hauteur de la falaise.
+1348|Deux navires quittent le port : l'un parcourt ⟦1⟧ m, l'autre ⟦2⟧ m, selon des directions qui forment un angle de ⟦3⟧. Trouve la distance entre eux (deux décimales).
+1349|Quelle est la mesure de chaque angle d'un triangle de côtés ⟦1⟧, ⟦2⟧, ⟦3⟧?
+1350|Équilatéral.
+1351|En se rapprochant de ⟦1⟧ m d'une falaise, l'angle d'élévation passe de ⟦2⟧ à ⟦3⟧. Entre la distance qui reste jusqu'à la falaise (deux décimales).
+1352|Quelle méthode donne le troisième côté à partir de CAC?
+1353|Comment choisir un outil?
+1354|Angle droit → rapports; paire côté–angle → loi des sinus; CAC/CCC → loi des cosinus.
+1355|Comment fonctionnent les problèmes à deux triangles?
+1356|Trouve le côté commun dans un triangle, puis utilise-le dans l'autre.
+1357|Comment trouver une aire?
+1358|½ab sin C avec l'angle compris.
+1359|Quelles vérifications permettent de repérer les erreurs?
+1360|La somme des angles est 180°; les plus grands côtés font face aux plus grands angles; Pythagore pour les triangles rectangles.
+1361|Et ensuite?
+1362|Le chapitre 6 utilise le rapport sinus comme une fonction.
+1363|Loi des sinus / loi des cosinus.
+1364|Aire ½ab sin C.
+1365|Schéma, choix, résolution, vérification.
+1366|le chapitre 6 étudie les fonctions périodiques et sinusoïdales.
+1367|base
+1368|Devoir 5.1 — Les rapports trigonométriques de base
+1369|distance horizontale
+1370|1. Dans le triangle rectangle illustré, ⟦1⟧ et ⟦2⟧, avec l'angle droit en ⟦3⟧. Écris ⟦4⟧, ⟦5⟧ et ⟦6⟧ sous forme de fractions. [[rt|Triangle rectangle ABC]]
+1371|2. Trouve, avec deux décimales : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1372|3. Trouve l'angle aigu ⟦1⟧ au dixième près : (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+1373|4. Dans le ⟦1⟧ rectangle, ⟦2⟧, ⟦3⟧ et ⟦4⟧. Résous le triangle (tous les côtés et tous les angles).
+1374|5. Si ⟦1⟧ pour un angle aigu, trouve les valeurs exactes de ⟦2⟧ et ⟦3⟧ et vérifie que ⟦4⟧.
+1375|6. Explique comment décider quel rapport de base utiliser lorsque tu connais un côté et un angle aigu d'un triangle rectangle et que tu cherches un autre côté.
+1376|7. Explique pourquoi ⟦1⟧ et ⟦2⟧ ne sont jamais supérieurs à ⟦3⟧ pour un angle aigu, alors que ⟦4⟧ peut l'être.
+1377|8. Une rampe d'accès s'élève de ⟦1⟧ m. Le code du bâtiment permet au plus ⟦2⟧. Trouve la plus courte distance horizontale permise. [[ramp|Vue de côté de la rampe]]
+1378|9. La corde d'un cerf-volant mesure ⟦1⟧ m et forme un angle de ⟦2⟧ avec l'horizontale. À quelle hauteur est le cerf-volant si on tient la corde à ⟦3⟧ m au-dessus du sol?
+1379|10. Une échelle de ⟦1⟧ m est appuyée contre un mur, le pied à ⟦2⟧ m du mur. Trouve l'angle avec le sol et la hauteur atteinte.
+1380|11. Un triangle isocèle a des côtés égaux de ⟦1⟧ cm et un angle au sommet de ⟦2⟧. Trouve sa base et son aire.
+1381|12. Une route monte de ⟦1⟧ m sur une distance de ⟦2⟧ km mesurée le long de la route. Trouve son angle d'inclinaison et sa pente en pourcentage (élévation ÷ distance horizontale × 100).
+1382|Devoir 5.2 — Problèmes avec deux triangles rectangles
+1383|1. Du haut d'une falaise de ⟦1⟧ m, on voit deux bateaux alignés sous des angles de dépression de ⟦2⟧ et ⟦3⟧. Trouve la distance de la base à chaque bateau. [[cliff|Deux lignes de visée à partir de la falaise]]
+1384|2. Utilise la question 1 pour trouver la distance entre les bateaux.
+1385|3. Dans le schéma, ⟦1⟧, ⟦2⟧, ⟦3⟧ et ⟦4⟧. Trouve ⟦5⟧, ⟦6⟧ et ⟦7⟧. [[bd|Triangle ABC avec la hauteur BD]]
+1386|4. En marchant ⟦1⟧ m droit vers une tour, l'angle d'élévation passe de ⟦2⟧ à ⟦3⟧. Trouve la hauteur de la tour.
+1387|5. Deux édifices sont à ⟦1⟧ m l'un de l'autre. Du toit du plus petit (⟦2⟧ m de hauteur), l'angle d'élévation du haut du plus grand est de ⟦3⟧. Trouve la hauteur du plus grand et l'angle de dépression de son sommet vers la base du plus petit.
+1388|6. Explique pourquoi l'angle de dépression de ⟦1⟧ vers ⟦2⟧ est égal à l'angle d'élévation de ⟦3⟧ vers ⟦4⟧. Ajoute une esquisse.
+1389|7. Explique la différence entre les problèmes « même côté » et « de part et d'autre », et comment elle change la dernière étape.
+1390|8. Un ballon est à ⟦1⟧ m au-dessus d'un sol plat. Des observateurs situés de part et d'autre le voient sous des angles de ⟦2⟧ et ⟦3⟧. À quelle distance sont-ils l'un de l'autre?
+1391|9. D'une fenêtre à ⟦1⟧ m de hauteur, l'angle d'élévation du haut de l'édifice d'en face est de ⟦2⟧ et l'angle de dépression de sa base est de ⟦3⟧. Trouve la largeur de la rue et la hauteur de l'édifice.
+1392|10. Un mât est placé sur un édifice. À ⟦1⟧ m de distance, l'angle d'élévation de la base du mât est de ⟦2⟧ et celui du haut est de ⟦3⟧. Trouve la longueur du mât.
+1393|11. Un avion vole à une altitude constante de ⟦1⟧ m vers un observateur. L'angle d'élévation passe de ⟦2⟧ à ⟦3⟧ en ⟦4⟧ s. Trouve sa vitesse en km/h.
+1394|12. Deux poteaux de ⟦1⟧ m et ⟦2⟧ m de hauteur sont à ⟦3⟧ m l'un de l'autre. Des câbles relient le haut de chaque poteau à la base de l'autre. Trouve l'angle que forme chaque câble avec le sol et la hauteur à laquelle les câbles se croisent.
+1395|Devoir 5.3 — La loi des sinus
+1396|1. Énonce la loi des sinus et indique quel côté est associé à quel angle.
+1397|2. Dans le triangle illustré, ⟦1⟧, ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧, ⟦5⟧ et ⟦6⟧. [[t1|Triangle ABC]]
+1398|3. Dans le ⟦1⟧, ⟦2⟧, ⟦3⟧ et ⟦4⟧. Trouve ⟦5⟧.
+1399|4. Les angles d'un triangle sont dans le rapport ⟦1⟧ et le plus grand côté mesure ⟦2⟧ cm. Trouve les deux autres côtés.
+1400|5. Montre que dans tout triangle ⟦1⟧, et sers-t'en pour trouver ⟦2⟧ lorsque ⟦3⟧ et ⟦4⟧.
+1401|6. Explique pourquoi la loi des sinus ne permet pas de commencer un triangle dont on donne les trois côtés, et quelle loi tu utiliserais à la place.
+1402|7. Décris comment vérifier la cohérence d'un triangle résolu (somme des angles, ordre des côtés).
+1403|8. Pour trouver la largeur d'une rivière, on place les points ⟦1⟧ et ⟦2⟧ à ⟦3⟧ m l'un de l'autre sur une rive; un arbre ⟦4⟧ sur l'autre rive donne ⟦5⟧, ⟦6⟧. Trouve ⟦7⟧ et la largeur de la rivière. [[river|Visées à travers la rivière]]
+1404|9. Deux tours de guet distantes de ⟦1⟧ km voient de la fumée sous des angles de ⟦2⟧ et ⟦3⟧ par rapport à la droite qui les relie. À quelle distance de chaque tour est la fumée?
+1405|10. Un côté d'un terrain triangulaire mesure ⟦1⟧ m et les angles à ses extrémités sont de ⟦2⟧ et ⟦3⟧. Trouve son périmètre.
+1406|11. À partir de deux points distants de ⟦1⟧ m sur un sol plat (du même côté d'une tour), les angles d'élévation du sommet sont de ⟦2⟧ et ⟦3⟧. Utilise la loi des sinus dans le triangle oblique pour trouver la hauteur de la tour.
+1407|12. Un navire parcourt ⟦1⟧ km selon un azimut de ⟦2⟧ jusqu'à une bouée. Un phare est situé plein est par rapport au départ, et, de la bouée, l'azimut du phare est de ⟦3⟧. Trouve la distance de la bouée au phare.
+1408|Devoir 5.4 — La loi des cosinus
+1409|1. Dans le triangle illustré, ⟦1⟧, ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧. [[sas|Deux côtés et l'angle compris]]
+1410|2. Les côtés d'un triangle mesurent ⟦1⟧, ⟦2⟧ et ⟦3⟧. Trouve le plus grand angle.
+1411|3. Montre que la loi des cosinus donne le théorème de Pythagore lorsque l'angle compris est de ⟦1⟧.
+1412|4. Un parallélogramme a des côtés de ⟦1⟧ cm et ⟦2⟧ cm et un angle de ⟦3⟧. Trouve les deux diagonales.
+1413|5. Les côtés d'un triangle mesurent ⟦1⟧, ⟦2⟧ et ⟦3⟧, et l'angle opposé à ⟦4⟧ est de ⟦5⟧. Trouve la valeur exacte de ⟦6⟧, puis sa valeur avec deux décimales.
+1414|6. Explique comment savoir, à partir des trois côtés seulement, si un triangle est acutangle, rectangle ou obtusangle.
+1415|7. Explique pourquoi il est prudent de trouver d'abord le plus grand angle lorsqu'on résout un triangle CCC.
+1416|8. Pour trouver la longueur d'un lac, une arpenteuse se place en ⟦1⟧ avec ⟦2⟧ m, ⟦3⟧ m et ⟦4⟧. Trouve ⟦5⟧. [[lake|Arpentage autour d'un lac]]
+1417|9. Deux avions quittent un aéroport en même temps selon des directions qui forment un angle de ⟦1⟧, à ⟦2⟧ km/h et ⟦3⟧ km/h. À quelle distance sont-ils l'un de l'autre après ⟦4⟧ minutes?
+1418|10. Les côtés d'une plate-bande triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. Trouve les trois angles.
+1419|11. Une joueuse de soccer est à ⟦1⟧ m d'un poteau du but et à ⟦2⟧ m de l'autre. Les poteaux sont à ⟦3⟧ m l'un de l'autre. Trouve l'angle de tir.
+1420|12. Un bateau parcourt ⟦1⟧ km vers l'est, puis tourne de ⟦2⟧ vers le nord et parcourt ⟦3⟧ km. À quelle distance est-il du départ, et quel est l'angle entre son premier trajet et la ligne directe de retour?
+1421|Devoir 5.5 — Résoudre des problèmes de triangles acutangles
+1422|1. Pour chaque cas, nomme la loi (ou le rapport) que tu utiliserais d'abord : (a) CCC; (b) AAC; (c) triangle rectangle avec deux cathètes; (d) CAC.
+1423|2. Résous le ⟦1⟧ avec ⟦2⟧, ⟦3⟧, ⟦4⟧.
+1424|3. Une tour cellulaire est à ⟦1⟧ km de la ville ⟦2⟧ et à ⟦3⟧ km de la ville ⟦4⟧; l'angle à la tour est de ⟦5⟧. Trouve la distance entre les villes. [[tower|La tour et les deux villes]]
+1425|4. Résous le ⟦1⟧ avec ⟦2⟧, ⟦3⟧, ⟦4⟧. Montre l'ordre choisi et explique pourquoi.
+1426|5. Deux côtés d'un triangle (une voile) mesurent ⟦1⟧ m et ⟦2⟧ m, avec un angle compris de ⟦3⟧. Trouve le troisième côté, les autres angles et l'aire. [[sail|Voile triangulaire]]
+1427|6. Écris un organigramme (en mots) qui choisit entre les rapports de base, la loi des sinus et la loi des cosinus.
+1428|7. Un élève a résolu un triangle et a trouvé des côtés de ⟦1⟧, ⟦2⟧, ⟦3⟧ opposés à des angles de ⟦4⟧, ⟦5⟧, ⟦6⟧. Sans refaire les calculs, explique comment on peut savoir qu'il y a une erreur.
+1429|8. Deux randonneurs quittent un point de départ par des sentiers qui forment un angle de ⟦1⟧. L'un marche ⟦2⟧ km, l'autre ⟦3⟧ km. À quelle distance sont-ils l'un de l'autre?
+1430|9. À partir de deux points distants de ⟦1⟧ m, de part et d'autre d'une colline, les angles d'élévation du sommet sont de ⟦2⟧ et ⟦3⟧. Trouve la hauteur de la colline.
+1431|10. Les côtés d'un terrain triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. Trouve son aire.
+1432|11. D'un navire, l'azimut d'un phare est de ⟦1⟧. Après avoir parcouru ⟦2⟧ km plein nord, l'azimut est de ⟦3⟧. À quelle distance du phare est le navire à la deuxième observation, et à quelle distance minimale passera-t-il s'il continue vers le nord?
+1433|12. Un hexagone régulier est inscrit dans un cercle de ⟦1⟧ cm de rayon. À l'aide de la loi des cosinus, trouve la longueur du côté et celle des plus petites diagonales, puis vérifie par la géométrie.
+1434|D'un point situé à ⟦1⟧ m de la base d'un arbre, l'angle d'élévation du sommet est de ⟦2⟧. (a) Trouve la hauteur de l'arbre. (b) Trouve la distance en ligne de visée jusqu'au sommet. (c) Vérifie avec le théorème de Pythagore.
+1435|Une rampe doit s'élever de ⟦1⟧ m sur une distance horizontale de ⟦2⟧ m. (a) Trouve son angle avec le sol. (b) Trouve la longueur de la rampe. (c) Le code permet au plus ⟦3⟧; cette rampe est-elle conforme? Sinon, trouve la distance horizontale nécessaire.
+1436|(a) ⟦1⟧. (b) ⟦2⟧ m. (c) non; distance horizontale ⟦3⟧ m. [2, 1, 2.]
+1437|Du haut d'un phare de ⟦1⟧ m, les angles de dépression de deux bateaux plein ouest sont de ⟦2⟧ et ⟦3⟧. (a) Trouve la distance de chaque bateau à la base. (b) Trouve la distance entre les bateaux.
+1438|(a) ⟦1⟧ m et ⟦2⟧ m (⟦3⟧). (b) ⟦4⟧ m. [2, 2.]
+1439|En marchant ⟦1⟧ m droit vers un édifice, l'angle d'élévation de son sommet passe de ⟦2⟧ à ⟦3⟧. (a) Écris deux équations pour la hauteur ⟦4⟧ et la distance la plus courte ⟦5⟧. (b) Isole ⟦6⟧. (c) Trouve ⟦7⟧.
+1440|Dans le ⟦1⟧, ⟦2⟧, ⟦3⟧ et ⟦4⟧. (a) Trouve ⟦5⟧. (b) Trouve ⟦6⟧ et ⟦7⟧. (c) Vérifie l'ordre des côtés.
+1441|(a) ⟦1⟧. (b) ⟦2⟧, ⟦3⟧. (c) ⟦4⟧ correspond à ⟦5⟧. [1, 2, 1.]
+1442|Pour mesurer la largeur d'un canyon, on place les points ⟦1⟧ et ⟦2⟧ à ⟦3⟧ m l'un de l'autre sur un bord. Un rocher ⟦4⟧ sur l'autre bord donne ⟦5⟧ et ⟦6⟧. (a) Trouve ⟦7⟧. (b) Trouve ⟦8⟧. (c) Trouve la largeur du canyon (distance de ⟦9⟧ à la droite ⟦10⟧).
+1443|Deux routes quittent une ville en formant un angle de ⟦1⟧. Une voiture est à ⟦2⟧ km sur une route et un camion est à ⟦3⟧ km sur l'autre. (a) Trouve la distance entre eux. (b) Explique pourquoi la loi des sinus ne permet pas de commencer ce problème.
+1444|(a) ⟦1⟧ km. (b) On ne connaît aucune paire côté–angle opposé (CAC). [3, 1.]
+1445|ville
+1446|voiture
+1447|camion
+1448|Les côtés d'un triangle mesurent ⟦1⟧, ⟦2⟧ et ⟦3⟧. (a) Trouve le plus grand angle. (b) Trouve les deux autres angles. (c) Dis si le triangle est acutangle ou obtusangle et justifie à l'aide des côtés seulement.
+1449|(a) opposé à ⟦1⟧ : ⟦2⟧, ⟦3⟧. (b) ⟦4⟧, ⟦5⟧. (c) obtusangle : ⟦6⟧. [2, 2, 1.]
+1450|Une arpenteuse placée en ⟦1⟧ mesure ⟦2⟧ m, ⟦3⟧ m et ⟦4⟧. (a) Trouve ⟦5⟧. (b) Trouve ⟦6⟧. (c) Trouve ⟦7⟧.
+1451|(a) loi des cosinus : ⟦1⟧ m. (b) loi des sinus (opposé au plus petit côté, donc aigu) : ⟦2⟧. (c) ⟦3⟧. [2, 2, 1.]
+1452|Les côtés d'un terrain triangulaire mesurent ⟦1⟧ m, ⟦2⟧ m et ⟦3⟧ m. (a) Trouve l'angle entre les côtés de ⟦4⟧ m et de ⟦5⟧ m. (b) Trouve l'aire. (c) Une clôture va de ce coin au côté de ⟦6⟧ m à angle droit; trouve sa longueur.
+1453|(a) ⟦1⟧, ⟦2⟧. (b) ⟦3⟧ m². (c) $\frac{2(\text{aire})}{15}\approx⟦E3⟧$ m. [2, 2, 1.]

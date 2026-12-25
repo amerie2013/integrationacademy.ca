@@ -1,0 +1,755 @@
+1|8.1 Intérêt simple et intérêt composé
+2|Intérêt simple et intérêt composé
+3|L'intérêt est le prix à payer pour utiliser de l'argent. Avec l'<b>intérêt simple</b>, tu gagnes de l'intérêt seulement sur le <b>capital</b> de départ, donc le montant augmente du même nombre de dollars chaque année — une droite. Avec l'<b>intérêt composé</b>, l'intérêt de chaque année s'ajoute au solde et rapporte ensuite lui-même de l'intérêt, donc le montant est multiplié par le même facteur chaque année — une courbe exponentielle. Sur une longue période, la différence est grande.
+4|calculer l'intérêt simple avec I = Prt et le montant A = P + I;
+5|trouver un taux ou un temps inconnu dans un problème d'intérêt simple;
+6|calculer l'intérêt composé année par année;
+7|utiliser A = P(1 + i)ⁿ pour une capitalisation annuelle;
+8|comparer l'intérêt simple et l'intérêt composé à l'aide de tables et de graphiques.
+9|D1.1 (l'intérêt simple comme croissance linéaire), D1.2 (l'intérêt composé comme croissance exponentielle), D1.3 (résoudre des problèmes à l'aide des formules d'intérêt simple et d'intérêt composé)
+10|Écris ⟦1⟧ sous forme décimale.
+11|Quel type de croissance ajoute la même quantité à chaque pas?
+12|Linéaire.
+13|Capital P
+14|l'argent placé ou emprunté au départ
+15|2000 dollars
+16|Intérêt I
+17|l'argent gagné ou payé pour l'utilisation d'une somme
+18|100 dollars par an
+19|Intérêt simple
+20|I = Prt : intérêt sur le capital seulement
+21|croissance linéaire
+22|Intérêt composé
+23|intérêt ajouté au solde et qui rapporte de l'intérêt
+24|croissance exponentielle
+25|Montant A
+26|capital plus intérêt
+27|valeur future
+28|📌 Deux façons de gagner de l'intérêt
+29|Année
+30|Simple (5% de 2000 chaque année)
+31|Composé (×1.05 chaque année)
+32|vert : intérêt simple · violet : intérêt composé (2000 dollars à 5%)
+33|Simple
+34|Composé (annuel)
+35|intérêt
+36|montant
+37|linéaire : + Pr chaque année
+38|exponentiel : × (1 + i) chaque année
+39|Écris le taux sous forme décimale et le temps en années. Simple : ajoute ⟦1⟧ chaque année. Composé : multiplie par ⟦2⟧ à chaque période.
+40|Utilise r sous forme décimale : 5% → 0.05.
+41|Le temps doit correspondre au taux : mois ÷ 12 pour un taux annuel.
+42|Le montant A comprend le capital; l'intérêt I ne le comprend pas.
+43|L'intérêt composé n'est pas P × r × t : multiplie par (1 + i) à chaque période.
+44|Arrondis l'argent au cent près seulement à la fin.
+45|Trouve l'intérêt simple et le montant quand on place ⟦1⟧ dollars à ⟦2⟧ par an pendant ⟦3⟧ ans.
+46|<b>Valeurs.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+47|<b>Intérêt.</b> ⟦1⟧ dollars.
+48|<b>Montant.</b> ⟦1⟧ dollars.
+49|<b>Graphique.</b> ⟦1⟧ : une droite de pente ⟦2⟧ dollars par an ✓
+50|I = 300 dollars, A = 2800 dollars
+51|Un prêt de ⟦1⟧ dollars coûte ⟦2⟧ dollars d'intérêt simple sur ⟦3⟧ ans. Quel est le taux annuel?
+52|<b>Pourcentage.</b> ⟦1⟧ par an.
+53|7.5% par an
+54|L'intérêt composé année par année
+55|⟦1⟧ dollars rapportent ⟦2⟧ composé annuellement. Trouve le solde après chacune des ⟦3⟧ premières années.
+56|<b>Année 1.</b> Intérêt ⟦1⟧; solde ⟦2⟧.
+57|<b>Année 2.</b> Intérêt ⟦1⟧; solde ⟦2⟧.
+58|<b>Année 3.</b> Intérêt ⟦1⟧; solde ⟦2⟧.
+59|<b>Régularité.</b> Chaque solde est ⟦1⟧ fois le précédent : ⟦2⟧ ✓
+60|2100, 2205, 2315.25 dollars
+61|La formule de l'intérêt composé
+62|Utilise ⟦1⟧ pour trouver le montant après ⟦2⟧ ans pour ⟦3⟧ dollars à ⟦4⟧ composé annuellement. Compare avec l'intérêt simple.
+63|<b>Composé.</b> ⟦1⟧ dollars.
+64|<b>Simple.</b> ⟦1⟧ dollars.
+65|<b>Différence.</b> ⟦1⟧ dollars de plus avec la capitalisation — de l'intérêt gagné sur l'intérêt.
+66|<b>Graphique.</b> La courbe monte au-dessus de la droite, et l'écart ne cesse de s'agrandir ✓
+67|3257.79 contre 3000 dollars
+68|simple 3000
+69|composé 3257.79
+70|L'intérêt d'une seule année
+71|Pour ⟦1⟧ dollars à ⟦2⟧ composé annuellement, combien d'intérêt gagne-t-on pendant l'année ⟦3⟧ seulement? Compare avec l'intérêt simple.
+72|<b>Soldes.</b> ⟦1⟧; ⟦2⟧.
+73|<b>Intérêt de l'année 10.</b> ⟦1⟧ dollars.
+74|<b>Simple.</b> Toujours ⟦1⟧ dollars par an.
+75|<b>Pourquoi.</b> L'intérêt composé de l'année 10 est ⟦1⟧ du solde plus élevé ⟦2⟧ ✓
+76|155.13 dollars (contre 100 dollars)
+77|Trouve l'intérêt simple sur ⟦1⟧ dollars à ⟦2⟧ par an pendant ⟦3⟧ ans.
+78|I = Prt.
+79|Trouve le montant : ⟦1⟧ dollars à ⟦2⟧ d'intérêt simple pendant ⟦3⟧ ans.
+80|Trouve le montant : ⟦1⟧ dollars à ⟦2⟧ composé annuellement pendant ⟦3⟧ ans.
+81|⟦1⟧ dollars rapportent ⟦2⟧ dollars d'intérêt simple en ⟦3⟧ ans. Trouve le taux en pourcentage.
+82|Quel type d'intérêt donne une droite comme graphique du montant?
+83|l'intérêt simple
+84|l'intérêt composé
+85|Même somme chaque année.
+86|L'intérêt simple ajoute ⟦1⟧ chaque année.
+87|Quelle offre est la meilleure?
+88|Tu peux placer ⟦1⟧ dollars à ⟦2⟧ d'intérêt simple ou à ⟦3⟧ composé annuellement. Quelle est la meilleure offre pour ⟦4⟧ ans? pour ⟦5⟧ ans?
+89|<b>8 ans.</b> Simple : ⟦1⟧. Composé : ⟦2⟧. L'intérêt simple est meilleur de ⟦3⟧ dollars.
+90|<b>10 ans.</b> Simple : ⟦1⟧. Composé : ⟦2⟧. L'intérêt composé est meilleur.
+91|<b>Conclusion.</b> Un taux composé plus bas finit par l'emporter sur un taux simple plus élevé; le croisement se produit entre ⟦1⟧ et ⟦2⟧ ans.
+92|8 ans : simple; 10 ans : composé
+93|Combien d'années entières faut-il pour que l'argent double à ⟦1⟧ composé annuellement? à ⟦2⟧ d'intérêt simple?
+94|<b>Composé.</b> ⟦1⟧ (tout juste insuffisant), ⟦2⟧ : l'argent double pendant l'année ⟦3⟧.
+95|<b>Simple.</b> ⟦1⟧ ans.
+96|<b>Comparer.</b> La capitalisation double l'argent environ ⟦1⟧ ans plus tôt.
+97|10 ans (composé) contre 12.5 ans (simple)
+98|Combien d'années faut-il à ⟦1⟧ dollars à ⟦2⟧ d'intérêt simple pour rapporter ⟦3⟧ dollars?
+99|Trouve l'intérêt composé gagné sur ⟦1⟧ dollars à ⟦2⟧ composé annuellement pendant ⟦3⟧ ans.
+100|Trouve ⟦1⟧ au cent près.
+101|Pour ⟦1⟧ dollars à ⟦2⟧ pendant ⟦3⟧ ans, combien l'intérêt composé (annuel) rapporte-t-il de plus que l'intérêt simple?
+102|Quel taux d'intérêt simple (en pourcentage) donne le même montant après ⟦1⟧ ans que ⟦2⟧ composé annuellement?
+103|Qu'est-ce que l'intérêt simple?
+104|De l'intérêt sur le capital seulement : I = Prt, donc le montant croît de façon linéaire.
+105|Qu'est-ce que l'intérêt composé?
+106|De l'intérêt ajouté au solde à chaque période, donc le montant croît de façon exponentielle : A = P(1 + i)ⁿ.
+107|Comment trouver un taux inconnu en intérêt simple?
+108|r = I ÷ (Pt), puis on convertit en pourcentage.
+109|Pourquoi l'intérêt composé croît-il plus vite?
+110|L'intérêt de chaque période rapporte aussi de l'intérêt.
+111|En quoi les graphiques diffèrent-ils?
+112|Simple : une droite. Composé : une courbe qui se redresse vers le haut.
+113|Simple : I = Prt, A = P(1 + rt).
+114|Composé (annuel) : A = P(1 + i)ⁿ.
+115|Le simple est linéaire, le composé est exponentiel.
+116|Le composé finit par rapporter plus.
+117|la leçon 8.2 capitalise plus d'une fois par an : tous les six mois, tous les mois et plus.
+118|Trouve l'intérêt simple et le montant pour ⟦1⟧ dollars à ⟦2⟧ par an pendant ⟦3⟧ ans.
+119|⟦1⟧, ⟦2⟧ dollars
+120|Mois
+121|Trouve l'intérêt simple sur ⟦1⟧ dollars à ⟦2⟧ par an pendant ⟦3⟧ mois.
+122|⟦1⟧ an.
+123|Trouver le taux
+124|⟦1⟧ dollars rapportent ⟦2⟧ dollars d'intérêt simple en ⟦3⟧ ans. Trouve le taux.
+125|⟦1⟧ par an.
+126|Trouver le temps
+127|Combien de temps faut-il à ⟦1⟧ dollars pour rapporter ⟦2⟧ dollars à ⟦3⟧ d'intérêt simple?
+128|⟦1⟧ ans.
+129|⟦1⟧ ans
+130|Composé, année par année
+131|⟦1⟧ dollars rapportent ⟦2⟧ composé annuellement. Trouve le solde après chacune des ⟦3⟧ années.
+132|⟦1⟧, ⟦2⟧, ⟦3⟧ dollars
+133|Formule
+134|Trouve ⟦1⟧ pour ⟦2⟧ dollars à ⟦3⟧ composé annuellement pendant ⟦4⟧ ans.
+135|Comparer
+136|Compare pour ⟦1⟧ dollars à ⟦2⟧ pendant ⟦3⟧ ans : intérêt simple et intérêt composé annuellement.
+137|simple 7400
+138|Simple : ⟦1⟧.
+139|Composé : ⟦1⟧; différence ⟦2⟧.
+140|le composé rapporte ⟦1⟧ dollars de plus
+141|L'intérêt d'une année
+142|Pour ⟦1⟧ dollars à ⟦2⟧ composé annuellement, trouve l'intérêt gagné pendant l'année ⟦3⟧ seulement.
+143|⟦1⟧ dollars (contre ⟦2⟧ en simple).
+144|Combien d'années entières faut-il pour que l'argent double à ⟦1⟧ composé annuellement? à ⟦2⟧ d'intérêt simple?
+145|⟦1⟧, ⟦2⟧ : le composé atteint le double pendant l'année ⟦3⟧.
+146|Simple : ⟦1⟧ ans.
+147|⟦1⟧ ans contre ⟦2⟧ ans
+148|Trouve l'intérêt simple sur ⟦1⟧ dollars à ⟦2⟧ pendant ⟦3⟧ ans.
+149|Trouve ⟦1⟧ : ⟦2⟧ dollars à ⟦3⟧ composé annuellement pendant ⟦4⟧ ans.
+150|⟦1⟧ dollars rapportent ⟦2⟧ dollars en ⟦3⟧ ans d'intérêt simple. Trouve le taux.
+151|Trouve l'intérêt composé sur ⟦1⟧ dollars à ⟦2⟧ composé annuellement pendant ⟦3⟧ ans.
+152|Fais une table année par année pour ⟦1⟧ dollars à ⟦2⟧ composé annuellement pendant ⟦3⟧ ans.
+153|Combien de temps faut-il pour que ⟦1⟧ dollars rapportent ⟦2⟧ dollars à ⟦3⟧ d'intérêt simple?
+154|Offre A : ⟦1⟧ d'intérêt simple. Offre B : ⟦2⟧ composé annuellement. Pour ⟦3⟧ dollars, laquelle est la meilleure après ⟦4⟧ ans? après ⟦5⟧ ans?
+155|Quel taux simple donne le même montant que ⟦1⟧ composé annuellement sur ⟦2⟧ ans?
+156|Combien d'années entières faut-il pour que l'argent triple à ⟦1⟧ composé annuellement?
+157|Explique, à l'aide des graphiques, pourquoi l'intérêt composé est exponentiel et l'intérêt simple, linéaire.
+158|le composé multiplie par ⟦1⟧; le simple ajoute ⟦2⟧
+159|Une banque prête ⟦1⟧ dollars à ⟦2⟧ composé annuellement; un ami les prête pour ⟦3⟧ dollars d'intérêt simple par an. Lequel coûte le moins sur ⟦4⟧ ans?
+160|banque : ⟦1⟧; ami : ⟦2⟧ — la banque
+161|L'intérêt simple est gagné sur le capital seulement : ⟦1⟧, ⟦2⟧ — croissance linéaire. L'intérêt composé s'ajoute au solde, qui rapporte ensuite de l'intérêt : avec une capitalisation annuelle, ⟦3⟧ — croissance exponentielle. Sur une longue période, l'intérêt composé rapporte beaucoup plus.
+162|Utiliser ⟦1⟧.
+163|Trouver un taux ou un temps inconnu.
+164|Calculer l'intérêt composé année par année et avec la formule.
+165|Comparer les deux.
+166|Capital
+167|montant de départ ⟦1⟧
+168|de l'intérêt sur l'intérêt
+169|Montant
+170|Préférerais-tu gagner ⟦1⟧ d'intérêt simple ou ⟦2⟧ composé annuellement pendant ⟦3⟧ ans?
+171|1. Simple ou composé
+172|Simple : même intérêt chaque année. Composé : l'intérêt augmente avec le solde.⏎⟦E1⟧
+173|2. Formules
+174|⟦1⟧; ⟦2⟧ où ⟦3⟧ est le taux par an et ⟦4⟧, le nombre d'années.
+175|Taux sous forme décimale.
+176|Mois ÷ 12.
+177|Trouve l'intérêt simple sur ⟦E1⟧ dollars à ⟦1⟧ par an pendant ⟦E3⟧ ans.
+178|Trouve le montant : ⟦E1⟧ dollars à ⟦1⟧ composé annuellement pendant ⟦E3⟧ ans.
+179|Divise par 100.
+180|Écris ⟦1⟧ mois sous forme de fraction d'année (forme décimale).
+181|L'intérêt simple se calcule sur …
+182|le capital seulement
+183|le solde, intérêt compris
+184|l'intérêt seulement
+185|le montant final
+186|Le capital seulement.
+187|L'intérêt composé croît de façon …
+188|exponentielle
+189|linéaire
+190|nulle : il ne croît pas
+191|quadratique
+192|Multiplie par 1 + i.
+193|Avec l'intérêt simple, le montant augmente du même nombre de dollars chaque année.
+194|Pr chaque année.
+195|L'intérêt composé à 5% rapporte 5% du capital de départ chaque année.
+196|5% du solde actuel.
+197|L'argent placé ou emprunté au départ s'appelle le ____.
+198|capital
+199|Capital.
+200|Le graphique montre un placement à intérêt simple. Quel est l'intérêt annuel?
+201|60 dollars
+202|300 dollars
+203|1200 dollars
+204|5 dollars
+205|Pente 60.
+206|Pour le graphique montré, entre le taux annuel en pourcentage.
+207|Trouve le montant : 1200 dollars à ⟦1⟧ d'intérêt simple pendant ⟦2⟧ ans.
+208|Un prêt de 2500 dollars coûte 300 dollars d'intérêt simple sur ⟦1⟧ ans. Entre le taux en pourcentage.
+209|Combien d'années faut-il pour que 4000 dollars rapportent 600 dollars à ⟦1⟧ d'intérêt simple?
+210|Quel capital rapporte 180 dollars d'intérêt simple à ⟦1⟧ en ⟦2⟧ ans?
+211|Trouve l'intérêt simple sur 2600 dollars à ⟦1⟧ pendant ⟦2⟧ mois.
+212|Trouve l'intérêt composé sur 3500 dollars à ⟦1⟧ composé annuellement pendant ⟦2⟧ ans.
+213|Trouve le montant : 12000 dollars à ⟦1⟧ composé annuellement pendant ⟦2⟧ ans.
+214|Combien 6000 dollars rapportent-ils de plus à ⟦1⟧ composé annuellement qu'à ⟦2⟧ d'intérêt simple sur ⟦3⟧ ans?
+215|Composé − simple.
+216|Pour 1000 dollars à ⟦1⟧ composé annuellement, trouve l'intérêt gagné pendant l'année ⟦2⟧ seulement.
+217|Année par année : 2000 dollars à ⟦1⟧ composé annuellement. Entre le solde après l'année ⟦2⟧.
+218|Le graphique montre l'intérêt simple (vert) et l'intérêt composé (violet) à 8% sur 1000 dollars. Lequel est vrai?
+219|la courbe de l'intérêt composé prend de plus en plus d'avance
+220|la droite est toujours plus haute
+221|elles ne diffèrent jamais
+222|les deux sont des droites
+223|Exponentielle contre linéaire.
+224|À l'aide des modèles du graphique, entre le montant composé moins le montant simple à t = 10.
+225|I = Prt donne l'intérêt simple
+226|A = P(1 + i)ⁿ donne des montants composés
+227|les graphiques de l'intérêt simple sont courbes
+228|l'intérêt composé rapporte de l'intérêt sur l'intérêt
+229|Le simple est une droite.
+230|Au même taux, l'intérêt composé l'emporte toujours sur l'intérêt simple après une année complète.
+231|Après exactement une année de capitalisation annuelle, ils sont égaux.
+232|Dans ⟦1⟧, ⟦2⟧ doit être mesuré en ____ quand ⟦3⟧ est un taux annuel.
+233|années
+234|Années.
+235|Combien d'années entières faut-il pour que 1000 dollars aient au moins doublé à ⟦1⟧ composé annuellement?
+236|Combien d'années faut-il pour que l'argent double à ⟦1⟧ d'intérêt simple? (forme décimale)
+237|Quel taux simple (en pourcentage) donne le même montant que ⟦1⟧ composé annuellement après ⟦2⟧ ans?
+238|Lequel rapporte le plus en ⟦1⟧ an sur 1000 dollars : ⟦2⟧ d'intérêt simple ou ⟦3⟧ composé annuellement? Entre la différence.
+239|Égaux après un an.
+240|Trouve le montant : 750 dollars à ⟦1⟧ composé annuellement pendant ⟦2⟧ ans.
+241|Un prêt de 3000 dollars est à ⟦1⟧ composé annuellement. Combien doit-on après ⟦2⟧ ans?
+242|L'offre A paie ⟦1⟧ d'intérêt simple; l'offre B paie ⟦2⟧ composé annuellement. Quelle est la première année entière où le montant de B est plus grand?
+243|2000 dollars à ⟦1⟧ composé annuellement pendant ⟦2⟧ ans, puis le total à ⟦3⟧ d'intérêt simple pendant ⟦4⟧ ans. Trouve le montant final.
+244|Composé, puis simple.
+245|Combien d'années entières faut-il pour tripler à ⟦1⟧ composé annuellement?
+246|Combien d'années faut-il pour tripler à ⟦1⟧ d'intérêt simple?
+247|Un solde passe de 5000 dollars à 5832 dollars en ⟦1⟧ ans, composé annuellement. Trouve le taux (en pourcentage).
+248|L'intérêt de l'année ⟦1⟧ d'un placement composé est de 120 dollars, et celui de l'année ⟦2⟧ est de 126 dollars. Trouve le taux (en pourcentage).
+249|Pour ce placement, trouve le capital.
+250|année 1 : 120
+251|année 2 : 126
+252|Le graphique montre deux placements de 1000 dollars. Lequel décrit la courbe violette?
+253|intérêt composé à 7%
+254|intérêt simple à 7%
+255|intérêt simple à 10%
+256|aucun intérêt
+257|Se redresse vers le haut en passant par (10, 1967).
+258|Quel taux simple (en pourcentage) équivaut à ⟦1⟧ composé annuellement sur ⟦2⟧ ans?
+259|Choisis tous les énoncés VRAIS au sujet de 1000 dollars à 5%.
+260|simple : 1500 après 10 ans
+261|composé annuellement : environ 1628.89 après 10 ans
+262|les deux donnent 1050 après 1 an
+263|le simple rapporte plus après 20 ans
+264|Composé ≈ 2653.30 à 20 ans.
+265|Doubler le temps double l'intérêt simple, mais fait plus que doubler l'intérêt composé.
+266|Linéaire contre exponentiel.
+267|Trouve l'intérêt gagné de l'année ⟦1⟧ à l'année ⟦2⟧ (incluses) sur 4000 dollars à ⟦3⟧ composé annuellement.
+268|Un ami prête 1000 dollars et veut qu'on lui rende 1150 dollars dans ⟦1⟧ ans. À quel taux simple (en pourcentage) cela correspond-il?
+269|Pour le même prêt, quel taux composé annuellement donne 1150 en ⟦1⟧ ans (en pourcentage)?
+270|Un dépôt à ⟦1⟧ composé annuellement vaut 5000 dollars après ⟦2⟧ ans. Combien a-t-on déposé?
+271|Une croissance composée annuelle transforme 800 dollars en 968 dollars en ⟦1⟧ ans. Combien y aura-t-il à l'année ⟦2⟧?
+272|Rapport de 1.21 par 2 ans.
+273|Trouve le montant après ⟦1⟧ ans pour 1000 dollars à ⟦2⟧ composé annuellement.
+274|À ⟦1⟧ d'intérêt simple, combien d'années faut-il pour que l'intérêt soit égal au capital?
+275|L'intérêt composé sur 10000 dollars à ⟦1⟧ composé annuellement pendant ⟦2⟧ ans, moins l'intérêt simple pour la même durée.
+276|Quel est le plus petit taux entier (en pourcentage, composé annuellement) qui fait au moins doubler l'argent en ⟦1⟧ ans?
+277|Essaie des taux.
+278|8.2 Intérêt composé : valeur future
+279|Intérêt composé : valeur future
+280|Les banques capitalisent rarement une seule fois par an. Un taux comme « ⟦1⟧ par an, composé mensuellement » signifie qu'on ajoute ⟦2⟧ chaque mois. La <b>valeur future</b> après ⟦3⟧ ans est ⟦4⟧, où ⟦5⟧ est le taux par période de capitalisation et ⟦6⟧ est le nombre de périodes. Une capitalisation plus fréquente rapporte un peu plus, parce que l'intérêt commence plus tôt à rapporter de l'intérêt.
+281|trouver le taux d'intérêt par période i = r/m et le nombre de périodes n = mt;
+282|calculer la valeur future A = P(1 + i)ⁿ pour toute fréquence de capitalisation;
+283|calculer l'intérêt gagné I = A − P;
+284|comparer l'effet d'une capitalisation annuelle, semestrielle, trimestrielle, mensuelle et quotidienne;
+285|trouver et utiliser le taux effectif annuel.
+286|D1.2 (l'intérêt composé comme croissance exponentielle), D1.3 (résoudre des problèmes à l'aide de la formule d'intérêt composé), D1.5 (effet de la fréquence de capitalisation)
+287|Écris ⟦1⟧ sous forme décimale et divise par ⟦2⟧.
+288|Combien de mois y a-t-il en ⟦1⟧ ans?
+289|Période de capitalisation
+290|la fréquence à laquelle l'intérêt est ajouté
+291|mensuellement
+292|nombre de périodes de capitalisation par an
+293|12 pour mensuellement
+294|taux d'intérêt par période de capitalisation
+295|nombre total de périodes de capitalisation
+296|Valeur future A
+297|le montant après n périodes
+298|📌 Taux par période, nombre de périodes
+299|Composé
+300|i pour r = 6%
+301|n pour t = 5 ans
+302|annuellement
+303|semestriellement
+304|trimestriellement
+305|quotidiennement
+306|semestres
+307|4000 dollars à 6% composé semestriellement pendant 5 ans
+308|⟦1⟧ avec ⟦2⟧, ⟦3⟧. Tout se compte en <b>périodes de capitalisation</b>, et non en années.
+309|Divise le taux annuel par m; multiplie le nombre d'années par m.
+310|Utilise 1 + i, et non 1 + r, comme base.
+311|L'intérêt gagné est A − P, et non A.
+312|Arrondis i seulement si sa forme décimale est finie; sinon, entre r/m dans la calculatrice.
+313|Une capitalisation plus fréquente aide, mais de moins en moins (la différence entre mensuel et quotidien est minuscule).
+314|Capitalisation semestrielle
+315|Trouve la valeur future de ⟦1⟧ dollars placés à ⟦2⟧ par an composé semestriellement pendant ⟦3⟧ ans.
+316|<b>Par période.</b> ⟦1⟧; ⟦2⟧.
+317|<b>Évaluer.</b> ⟦1⟧ : ⟦2⟧ dollars.
+318|A ≈ 5375.67 dollars
+319|Capitalisation mensuelle
+320|Recommence avec ⟦1⟧ composé mensuellement. Combien gagne-t-on de plus qu'avec une capitalisation semestrielle?
+321|<b>Formule.</b> ⟦1⟧ dollars.
+322|<b>Comparer.</b> ⟦1⟧ dollars de plus.
+323|<b>Raison.</b> L'intérêt est ajouté plus tôt, donc il commence plus tôt à rapporter de l'intérêt ✓
+324|A ≈ 5395.40 dollars (19.73 de plus)
+325|mois
+326|Comparer les fréquences
+327|On place ⟦1⟧ dollars à ⟦2⟧ pendant ⟦3⟧ ans. Compare les capitalisations annuelle, semestrielle, trimestrielle, mensuelle et quotidienne.
+328|<b>Annuelle.</b> ⟦1⟧.
+329|<b>Semestrielle / trimestrielle.</b> ⟦1⟧; ⟦2⟧.
+330|<b>Mensuelle / quotidienne.</b> ⟦1⟧; ⟦2⟧.
+331|<b>Régularité.</b> Une capitalisation plus fréquente rapporte plus, mais les gains diminuent : la quotidienne dépasse la mensuelle d'environ ⟦1⟧ dollars seulement.
+332|fréquence
+333|annuel
+334|semestriel
+335|L'intérêt gagné
+336|On place ⟦1⟧ dollars à ⟦2⟧ composé trimestriellement pendant ⟦3⟧ ans. Trouve l'intérêt gagné.
+337|<b>Valeur future.</b> ⟦1⟧ dollars.
+338|<b>Vérification avec l'intérêt simple.</b> ⟦1⟧; le composé rapporte un peu plus ✓
+339|I ≈ 1156.05 dollars
+340|simple 8580
+341|Un CPG
+342|Un CPG (certificat de placement garanti) de ⟦1⟧ ans paie ⟦2⟧ composé mensuellement sur ⟦3⟧ dollars. Trouve sa valeur à l'échéance et l'intérêt gagné.
+343|<b>Valeur.</b> ⟦1⟧ dollars.
+344|<b>Vraisemblance.</b> Environ ⟦1⟧ de ⟦2⟧ donne ⟦3⟧ par an, soit environ ⟦4⟧ sur ⟦5⟧ ans, plus un peu de capitalisation ✓
+345|2686.45 dollars; 186.45 dollars d'intérêt
+346|Un placement rapporte ⟦1⟧ composé trimestriellement pendant ⟦2⟧ ans. Trouve ⟦3⟧.
+347|Trouve ⟦1⟧ (forme décimale) pour ⟦2⟧ composé mensuellement.
+348|Trouve la valeur future de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement pendant ⟦3⟧ an.
+349|Trouve la valeur future de ⟦1⟧ dollars à ⟦2⟧ composé semestriellement pendant ⟦3⟧ ans.
+350|Au même taux annuel, une capitalisation plus fréquente donne …
+351|plus d'intérêt
+352|moins d'intérêt
+353|le même intérêt
+354|un taux plus bas
+355|De l'intérêt sur l'intérêt plus tôt.
+356|Plus d'intérêt.
+357|Taux effectif annuel
+358|Quel taux annuel, composé une fois par an, donne la même croissance que ⟦1⟧ composé mensuellement?
+359|<b>Croissance mensuelle pendant un an.</b> ⟦1⟧.
+360|<b>Taux effectif.</b> ⟦1⟧.
+361|<b>Signification.</b> ⟦1⟧ composé mensuellement équivaut à ⟦2⟧ composé annuellement.
+362|les courbes coïncident : 6% mensuel ≈ 6.17% annuel
+363|Taux ou fréquence
+364|Pour ⟦1⟧ dollars sur ⟦2⟧ ans, qu'est-ce qui est meilleur : ⟦3⟧ composé annuellement ou ⟦4⟧ composé mensuellement?
+365|<b>Mensuel.</b> ⟦1⟧.
+366|<b>Décision.</b> ⟦1⟧ composé mensuellement est meilleur d'environ ⟦2⟧ dollars — son taux effectif (⟦3⟧) est plus élevé.
+367|5% composé mensuellement
+368|Trouve la valeur future de ⟦1⟧ dollars à ⟦2⟧ composé quotidiennement pendant ⟦3⟧ ans (365 jours par an).
+369|Trouve l'intérêt gagné sur ⟦1⟧ dollars à ⟦2⟧ composé trimestriellement pendant ⟦3⟧ ans.
+370|Trouve le taux effectif annuel (en pourcentage, deux décimales) de ⟦1⟧ composé trimestriellement.
+371|Combien de périodes de capitalisation y a-t-il en ⟦1⟧ ans de capitalisation mensuelle?
+372|Trouve la valeur future de ⟦1⟧ dollars à ⟦2⟧ composé semestriellement pendant ⟦3⟧ mois.
+373|Que sont i et n?
+374|i = r/m est le taux par période de capitalisation; n = mt est le nombre de périodes.
+375|Quelle est la formule de la valeur future?
+376|Comment trouver l'intérêt gagné?
+377|Une capitalisation plus fréquente est-elle toujours avantageuse?
+378|Oui, mais le gain supplémentaire devient de plus en plus petit.
+379|Qu'est-ce que le taux effectif annuel?
+380|(1 + i)ᵐ − 1 : le taux équivalent composé une fois par an.
+381|Une capitalisation plus fréquente rapporte plus.
+382|Taux effectif = (1 + i)ᵐ − 1.
+383|la leçon 8.3 travaille à rebours : combien faut-il placer maintenant pour atteindre un objectif?
+384|i et n
+385|Trouve ⟦1⟧ et ⟦2⟧ pour ⟦3⟧ composé mensuellement pendant ⟦4⟧ ans.
+386|Trimestriel
+387|Trouve la valeur future de ⟦1⟧ dollars à ⟦2⟧ composé trimestriellement pendant ⟦3⟧ ans.
+388|trimestres
+389|Semestriel
+390|Mensuel
+391|Trouve la valeur future de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement pendant ⟦3⟧ ans.
+392|Combien d'intérêt ⟦1⟧ dollars rapportent-ils à ⟦2⟧ composé trimestriellement pendant ⟦3⟧ ans?
+393|Fréquence
+394|Compare ⟦1⟧ dollars à ⟦2⟧ pendant ⟦3⟧ ans, composé annuellement, trimestriellement et mensuellement.
+395|Annuel ⟦1⟧; trimestriel ⟦2⟧.
+396|Mensuel ⟦1⟧ : plus c'est fréquent, mieux c'est.
+397|le mensuel est le plus grand
+398|Taux effectif
+399|Trouve le taux effectif annuel de ⟦1⟧ composé trimestriellement.
+400|Taux effectif ⟦1⟧.
+401|Un CPG de ⟦1⟧ ans paie ⟦2⟧ composé semestriellement sur ⟦3⟧ dollars. Trouve sa valeur à l'échéance.
+402|Quotidien
+403|Trouve la valeur future de ⟦1⟧ dollars à ⟦2⟧ composé quotidiennement pendant ⟦3⟧ ans.
+404|Trouve ⟦1⟧ et ⟦2⟧ : ⟦3⟧ composé trimestriellement pendant ⟦4⟧ ans.
+405|Trouve ⟦1⟧ : ⟦2⟧ dollars à ⟦3⟧ composé semestriellement pendant ⟦4⟧ ans.
+406|Trouve ⟦1⟧ : ⟦2⟧ dollars à ⟦3⟧ composé mensuellement pendant ⟦4⟧ an.
+407|Trouve ⟦1⟧ : ⟦2⟧ dollars à ⟦3⟧ composé mensuellement pendant ⟦4⟧ ans.
+408|Trouve l'intérêt : ⟦1⟧ dollars à ⟦2⟧ composé trimestriellement pendant ⟦3⟧ ans.
+409|Trouve le taux effectif annuel de ⟦1⟧ composé mensuellement.
+410|Trouve ⟦1⟧ : ⟦2⟧ dollars à ⟦3⟧ composé semestriellement pendant ⟦4⟧ mois.
+411|Qu'est-ce qui est meilleur pour ⟦1⟧ dollars sur ⟦2⟧ ans : ⟦3⟧ composé annuellement ou ⟦4⟧ composé mensuellement?
+412|On place ⟦1⟧ dollars à ⟦2⟧ composé trimestriellement pendant ⟦3⟧ ans, puis le total à ⟦4⟧ composé mensuellement pendant ⟦5⟧ ans de plus. Trouve le montant final.
+413|Combien ⟦1⟧ dollars rapportent-ils de plus à ⟦2⟧ pendant ⟦3⟧ ans si le taux est composé mensuellement plutôt qu'annuellement?
+414|Explique pourquoi le gain d'une capitalisation quotidienne au lieu de mensuelle est très petit.
+415|le supplément d'intérêt sur l'intérêt par an est minuscule
+416|Trouve le taux effectif annuel de ⟦1⟧ composé semestriellement, et sers-t'en pour trouver la valeur de ⟦2⟧ dollars après ⟦3⟧ ans.
+417|⟦1⟧; ⟦2⟧ dollars
+418|Pour une capitalisation ⟦1⟧ fois par an à un taux annuel ⟦2⟧ pendant ⟦3⟧ ans : ⟦4⟧, ⟦5⟧ et ⟦6⟧. L'intérêt gagné est ⟦7⟧. Une capitalisation plus fréquente rapporte plus, mais de moins en moins. Le taux effectif annuel ⟦8⟧ permet de comparer les offres équitablement.
+419|Calculer la valeur future.
+420|Trouver l'intérêt gagné.
+421|Comparer les fréquences; taux effectif.
+422|périodes par an
+423|Est-ce que ⟦1⟧ composé mensuellement donne vraiment plus que ⟦2⟧ par an?
+424|1. Compter les périodes
+425|Tout se compte en périodes.⏎⟦E1⟧
+426|2. Fréquence
+427|Annuel < semestriel < trimestriel < mensuel < quotidien, avec des gains de plus en plus petits.
+428|Une seule ligne sur la calculatrice.
+429|Trouve la valeur future de ⟦E1⟧ dollars à ⟦1⟧ composé ⟦E3⟧ pendant ⟦E4⟧ ans.
+430|Trouve ⟦1⟧ pour ⟦2⟧ composé trimestriellement.
+431|Trouve ⟦1⟧ pour ⟦2⟧ composé semestriellement.
+432|Trouve ⟦1⟧ pour une capitalisation mensuelle sur ⟦2⟧ ans.
+433|Trouve ⟦1⟧ pour une capitalisation trimestrielle sur ⟦2⟧ ans.
+434|Combien de périodes de capitalisation par an « semestriellement » signifie-t-il?
+435|Deux fois par an.
+436|Au même taux annuel, quelle capitalisation donne le plus d'intérêt?
+437|La plus fréquente.
+438|Le taux par période de capitalisation est …
+439|r divisé par m
+440|r fois m
+441|r plus m
+442|L'intérêt gagné est égal à A − P.
+443|6% composé mensuellement signifie qu'on ajoute 6% chaque mois.
+444|0.5% chaque mois.
+445|Le montant qu'atteint un placement s'appelle sa ____ future.
+446|valeur
+447|Valeur future.
+448|La droite du temps montre 2500 dollars à 4% composé trimestriellement. Que vaut n?
+449|Pour la droite du temps montrée (2500 dollars, 4% composé trimestriellement, 3 ans), trouve A.
+450|Trouve ⟦1⟧ pour une capitalisation quotidienne sur ⟦2⟧ ans (365 jours par an).
+451|Trouve ⟦1⟧ pour ⟦2⟧ composé mensuellement.
+452|Trouve l'intérêt gagné sur 4800 dollars à ⟦1⟧ composé mensuellement pendant ⟦2⟧ ans.
+453|Trouve l'intérêt gagné sur 15000 dollars à ⟦1⟧ composé semestriellement pendant ⟦2⟧ ans.
+454|Trouve le taux effectif annuel (en pourcentage) de ⟦1⟧ composé trimestriellement.
+455|Trouve le taux effectif annuel (en pourcentage) de ⟦1⟧ composé mensuellement.
+456|Combien 10000 dollars rapportent-ils de plus en ⟦1⟧ ans à ⟦2⟧ composé mensuellement qu'avec une capitalisation annuelle?
+457|Trouve la valeur future de 2000 dollars à ⟦1⟧ composé semestriellement pendant ⟦2⟧ mois.
+458|Le graphique compare 5000 dollars à 6% composé annuellement (vert) et mensuellement (violet). Lequel est vrai?
+459|le mensuel finit un peu plus haut
+460|l'annuel finit plus haut
+461|ils sont identiques
+462|le mensuel est beaucoup plus bas
+463|Capitalisation plus fréquente.
+464|À l'aide de ces modèles, entre le montant mensuel moins le montant annuel à t = 20.
+465|Choisis toutes les paires (i, n) correctes pour 9 ans.
+466|7.2% mensuel : i = 0.006, n = 108
+467|5% trimestriel : i = 0.0125, n = 36
+468|4% semestriel : i = 0.04, n = 18
+469|3% annuel : i = 0.03, n = 9
+470|Semestriel : i = 0.02.
+471|Doubler le nombre de périodes de capitalisation par an double l'intérêt gagné.
+472|Seulement une petite augmentation.
+473|Le taux effectif annuel est ⟦1⟧. La lettre manquante est ____.
+474|Périodes par an.
+475|Un CPG : 8000 dollars à ⟦1⟧ composé semestriellement pendant ⟦2⟧ ans. Trouve sa valeur.
+476|Trouve la valeur future de 650 dollars à ⟦1⟧ composé mensuellement pendant ⟦2⟧ ans.
+477|Trouve la valeur future de 3300 dollars à ⟦1⟧ composé trimestriellement pendant ⟦2⟧ ans.
+478|Trouve l'intérêt gagné sur 900 dollars à ⟦1⟧ composé mensuellement pendant ⟦2⟧ ans.
+479|On place 5000 dollars à ⟦1⟧ composé trimestriellement pendant ⟦2⟧ ans, puis le total à ⟦3⟧ composé mensuellement pendant ⟦4⟧ ans de plus. Trouve la valeur finale.
+480|Deux étapes.
+481|fin du 4% trimestriel
+482|Quel taux effectif est le plus élevé, ⟦1⟧ composé mensuellement ou ⟦2⟧ composé annuellement? Entre celui du mensuel (en pourcentage).
+483|On dépose 2000 dollars maintenant et 3000 dollars dans ⟦1⟧ ans, les deux à ⟦2⟧ composé semestriellement. Trouve la valeur totale à ⟦3⟧ ans.
+484|Fais croître chacun séparément.
+485|Trouve l'intérêt gagné pendant la troisième année seulement sur 10000 dollars à ⟦1⟧ composé mensuellement.
+486|Quel capital atteint exactement 8000 dollars en ⟦1⟧ ans à ⟦2⟧ composé mensuellement?
+487|Travaille à rebours.
+488|Quelle offre est la meilleure pour 10 000 dollars sur 10 ans?
+489|5.9% composé mensuellement
+490|6% composé annuellement
+491|5.95% composé semestriellement
+492|6.05% d'intérêt simple
+493|Compare les montants.
+494|offre
+495|5.9% mensuel
+496|6% annuel
+497|5.95% semestriel
+498|simple
+499|Pour 10000 dollars à ⟦1⟧ composé mensuellement pendant ⟦2⟧ ans, trouve la valeur future.
+500|une capitalisation plus fréquente augmente le taux effectif
+501|le taux effectif de 4% composé annuellement est 4%
+502|la capitalisation quotidienne double l'intérêt de la capitalisation annuelle
+503|La quotidienne donne seulement un peu plus.
+504|Si deux comptes ont le même taux effectif annuel, ils croissent également sur des années entières.
+505|Même facteur annuel.
+506|Combien de trimestres entiers faut-il pour que 3000 dollars dépassent 3600 dollars à ⟦1⟧ composé trimestriellement?
+507|Trouve la valeur future de 1500 dollars à ⟦1⟧ composé quotidiennement pendant ⟦2⟧ an (365 jours).
+508|Quel taux annuel composé annuellement équivaut à ⟦1⟧ composé semestriellement (en pourcentage)?
+509|Un compte fait doubler 5000 dollars avec une capitalisation mensuelle à ⟦1⟧. Entre la valeur après ⟦2⟧ ans et 7 mois (⟦3⟧ mois).
+510|Compare 12000 dollars à ⟦1⟧ pendant ⟦2⟧ ans : montant mensuel moins montant annuel.
+511|La droite du temps montre des dépôts de 1000 aux temps 0 et 2 (années), à 6% composé annuellement. Quelle est la valeur à l'année 4?
+512|Chacun croît pendant sa propre durée.
+513|Évalue cette valeur.
+514|Un prêt de 4000 dollars accumule de l'intérêt à ⟦1⟧ composé mensuellement, sans paiement, pendant ⟦2⟧ ans. Combien doit-on?
+515|À ⟦1⟧ composé mensuellement, après quel nombre entier de mois le solde atteint-il au moins ⟦2⟧ fois le dépôt pour la première fois?
+516|Trouve la valeur future de 25000 dollars à ⟦1⟧ composé mensuellement pendant ⟦2⟧ mois.
+517|Quel dépôt fait maintenant à ⟦1⟧ composé trimestriellement rapporte exactement 1000 dollars d'intérêt en ⟦2⟧ ans?
+518|8.3 La valeur actuelle
+519|La valeur actuelle
+520|La valeur future répond à la question « combien mon argent vaudra-t-il plus tard? ». La <b>valeur actuelle</b> répond à la question inverse : « combien dois-je placer <i>maintenant</i> pour avoir un certain montant plus tard? ». Puisque ⟦1⟧, isoler ⟦2⟧ donne ⟦3⟧. La valeur actuelle est aussi la façon équitable de comparer des sommes payées à des moments différents : ramène chaque montant à aujourd'hui, puis compare.
+521|expliquer la valeur actuelle comme l'inverse de la valeur future;
+522|calculer PV = A(1 + i)⁻ⁿ pour toute fréquence de capitalisation;
+523|trouver l'intérêt que le placement rapportera;
+524|comparer des paiements à des moments différents à l'aide de la valeur actuelle;
+525|décrire comment la valeur actuelle change selon le temps et le taux.
+526|D1.3 (résoudre des problèmes d'intérêt composé, y compris de valeur actuelle), D1.4 (déterminer le capital nécessaire pour atteindre un objectif)
+527|Trouve ⟦1⟧ et ⟦2⟧ : ⟦3⟧ composé mensuellement, ⟦4⟧ ans.
+528|Valeur actuelle PV
+529|le montant nécessaire maintenant pour atteindre A
+530|le montant à la fin
+531|l'objectif
+532|Actualisation
+533|ramener de l'argent en arrière dans le temps en divisant par (1 + i)ⁿ
+534|PV de 12 000
+535|Échéance
+536|la date de fin du placement
+537|dans 6 ans
+538|Valeurs équivalentes
+539|des montants à des moments différents qui ont la même valeur à un taux donné
+540|10 000 maintenant ≈ 12 000 plus tard
+541|📌 Remonter dans le temps
+542|Combien faut-il maintenant pour obtenir 8000 dollars dans 6 ans à 4.5%?
+543|Valeur future
+544|Valeur actuelle
+545|multiplier n fois par le facteur de croissance
+546|diviser n fois par le facteur de croissance
+547|Pour comparer des montants à des moments différents, ramène-les tous à la même date. Reculer de ⟦1⟧ périodes signifie multiplier par ⟦2⟧.
+548|L'exposant est NÉGATIF pour la valeur actuelle : (1 + i)⁻ⁿ.
+549|PV est toujours plus petite que A quand le taux est positif.
+550|Utilise les mêmes i et n que pour la valeur future : i = r/m, n = mt.
+551|Compare des paiements seulement après les avoir ramenés à la même date.
+552|Intérêt gagné = A − PV.
+553|Épargner pour un objectif
+554|Combien faut-il placer maintenant à ⟦1⟧ composé annuellement pour avoir ⟦2⟧ dollars dans ⟦3⟧ ans?
+555|<b>Vérification vers l'avant.</b> ⟦1⟧ ✓
+556|PV ≈ 6143.17 dollars
+557|Trouve la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+558|<b>Évaluer.</b> ⟦1⟧ dollars.
+559|<b>Vraisemblable?</b> Environ ⟦1⟧ de moins que ⟦2⟧ ✓
+560|PV ≈ 12 991.12 dollars
+561|Pour le placement de l'exemple précédent, combien d'intérêt gagne-t-on?
+562|<b>Intérêt.</b> ⟦1⟧.
+563|<b>Calculer.</b> ⟦1⟧ dollars.
+564|<b>Fraction de l'objectif.</b> Environ ⟦1⟧ des ⟦2⟧ est de l'intérêt.
+565|<b>Graphique.</b> La courbe du solde monte de ⟦1⟧ à ⟦2⟧ ✓
+566|I ≈ 2008.88 dollars
+567|Maintenant ou plus tard?
+568|On t'offre ⟦1⟧ dollars maintenant ou ⟦2⟧ dollars dans ⟦3⟧ ans. L'argent peut rapporter ⟦4⟧ composé trimestriellement. Quelle offre vaut le plus?
+569|<b>Ramener le paiement futur à aujourd'hui.</b> ⟦1⟧.
+570|<b>Comparer.</b> ⟦1⟧.
+571|<b>Décision.</b> Les ⟦1⟧ dans ⟦2⟧ ans valent plus aujourd'hui (d'environ ⟦3⟧ dollars).
+572|prendre 12 000 dollars plus tard
+573|10 000 maintenant
+574|12 000 plus tard
+575|La valeur actuelle et le temps
+576|Trouve la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧, ⟦3⟧, ⟦4⟧ et ⟦5⟧ ans à ⟦6⟧ composé annuellement. Décris la régularité.
+577|<b>Valeurs.</b> ⟦1⟧ : ⟦2⟧; ⟦3⟧ : ⟦4⟧; ⟦5⟧ : ⟦6⟧; ⟦7⟧ : ⟦8⟧.
+578|<b>Régularité.</b> Chaque tranche de ⟦1⟧ ans de plus multiplie PV par ⟦2⟧.
+579|<b>Graphique.</b> PV est une fonction de décroissance exponentielle du temps.
+580|<b>Signification.</b> Plus un objectif est éloigné, moins il faut d'argent maintenant.
+581|7472.58, 5583.95, 4172.65, 3118.05 dollars
+582|Trouve la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧ an à ⟦3⟧ composé annuellement.
+583|Trouve la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé annuellement.
+584|Trouve la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé semestriellement.
+585|Pour une valeur actuelle d'un montant payable dans ⟦1⟧ ans avec capitalisation trimestrielle, combien de périodes ⟦2⟧ y a-t-il?
+586|Pour un taux positif, la valeur actuelle d'un montant est …
+587|inférieure au montant futur
+588|supérieure au montant futur
+589|égale au montant futur
+590|On divise par un facteur > 1.
+591|Inférieure.
+592|Deux objectifs
+593|Il te faut ⟦1⟧ dollars dans ⟦2⟧ ans et ⟦3⟧ dollars de plus dans ⟦4⟧ ans. L'argent rapporte ⟦5⟧ composé annuellement. Quel montant unique placé maintenant couvre les deux?
+594|<b>Premier objectif.</b> ⟦1⟧.
+595|<b>Deuxième objectif.</b> ⟦1⟧.
+596|<b>Total.</b> ⟦1⟧ dollars.
+597|<b>Pourquoi additionner les PV?</b> Les deux sont maintenant à la même date (aujourd'hui), donc on peut les additionner.
+598|≈ 8452.78 dollars
+599|Payer maintenant ou plus tard?
+600|Une voiture coûte ⟦1⟧ dollars maintenant, ou ⟦2⟧ dollars payés dans ⟦3⟧ ans. Ton épargne rapporte ⟦4⟧ composé mensuellement. Quelle option est la moins chère?
+601|<b>Valeur actuelle du prix futur.</b> ⟦1⟧.
+602|<b>Décision.</b> Payer ⟦1⟧ maintenant coûte environ ⟦2⟧ dollars de moins en argent d'aujourd'hui.
+603|payer maintenant
+604|Trouve la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧ mois à ⟦3⟧ composé mensuellement.
+605|Combien faut-il placer maintenant à ⟦1⟧ composé annuellement pour avoir un million de dollars dans ⟦2⟧ ans?
+606|Un placement vaudra ⟦1⟧ dollars dans ⟦2⟧ ans à ⟦3⟧ composé trimestriellement. Combien d'intérêt rapportera-t-il?
+607|À ⟦1⟧ composé annuellement, est-ce que ⟦2⟧ dollars maintenant valent plus que ⟦3⟧ dollars dans ⟦4⟧ ans? Entre la valeur actuelle des ⟦5⟧.
+608|⟦1⟧ : les ⟦2⟧ maintenant valent plus.
+609|Qu'est-ce que la valeur actuelle?
+610|Le montant nécessaire maintenant pour atteindre un montant futur donné : PV = A(1 + i)⁻ⁿ.
+611|Quel est son lien avec la valeur future?
+612|Elle la défait : on divise par (1 + i)ⁿ au lieu de multiplier.
+613|Comment comparer des paiements à des moments différents?
+614|Trouve toutes leurs valeurs actuelles (même date), puis compare.
+615|Qu'arrive-t-il à PV quand le temps augmente?
+616|Elle diminue de façon exponentielle.
+617|Mêmes i et n que pour la valeur future.
+618|Compare l'argent à la même date.
+619|Plus éloigné ⇒ PV plus petite.
+620|la leçon 8.4 trouve le taux ou le temps quand on connaît le reste.
+621|Annuel
+622|Trouve la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé trimestriellement.
+623|Pour l'exemple trimestriel, combien d'intérêt gagne-t-on?
+624|Maintenant ou plus tard
+625|Qu'est-ce qui vaut le plus à ⟦1⟧ composé mensuellement : ⟦2⟧ dollars maintenant ou ⟦3⟧ dollars dans ⟦4⟧ ans?
+626|7000 maintenant
+627|⟦1⟧ de ⟦2⟧ : ⟦3⟧.
+628|⟦1⟧ : les ⟦2⟧ plus tard.
+629|⟦1⟧ dans ⟦2⟧ ans
+630|Deux paiements
+631|Quel montant unique maintenant couvre ⟦1⟧ dollars dans ⟦2⟧ an et ⟦3⟧ dollars dans ⟦4⟧ ans à ⟦5⟧ composé annuellement?
+632|Total ⟦1⟧.
+633|Le temps et PV
+634|Trouve la PV de ⟦1⟧ dollars payables dans ⟦2⟧, ⟦3⟧ et ⟦4⟧ ans à ⟦5⟧ composé annuellement.
+635|PV diminue de façon exponentielle avec le temps.
+636|Le taux et PV
+637|Trouve la PV de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ et à ⟦4⟧ composé annuellement.
+638|⟦1⟧ : ⟦2⟧ : taux plus élevé, PV plus petite.
+639|Trouve la PV de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé annuellement.
+640|Trouve la PV de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé semestriellement.
+641|Écris la formule de PV et explique l'exposant négatif.
+642|⟦1⟧ : on divise par la croissance
+643|Trouve la PV de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+644|Trouve la PV de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé trimestriellement, et l'intérêt gagné.
+645|Qu'est-ce qui vaut le plus à ⟦1⟧ composé annuellement : ⟦2⟧ maintenant ou ⟦3⟧ dans ⟦4⟧ ans?
+646|PV ⟦1⟧ : les ⟦2⟧ maintenant
+647|Trouve la PV de ⟦1⟧ dollars payables dans ⟦2⟧ mois à ⟦3⟧ composé mensuellement.
+648|Une étudiante a besoin de ⟦1⟧ dollars dans ⟦2⟧ an et de ⟦3⟧ dollars dans ⟦4⟧ ans. À ⟦5⟧ composé mensuellement, combien faut-il placer maintenant?
+649|On rembourse maintenant une dette de ⟦1⟧ dollars payable dans ⟦2⟧ ans, à ⟦3⟧ composé trimestriellement. Combien paie-t-on maintenant, et combien économise-t-on?
+650|Option A : ⟦1⟧ dollars maintenant. Option B : ⟦2⟧ dollars dans ⟦3⟧ an et ⟦4⟧ dollars dans ⟦5⟧ ans. À ⟦6⟧ composé annuellement, laquelle est la meilleure?
+651|Comment la PV d'un montant fixe change-t-elle quand on double le temps? Montre-le avec ⟦1⟧ dollars à ⟦2⟧ par an pour ⟦3⟧ et ⟦4⟧ ans.
+652|⟦1⟧ et ⟦2⟧ : le facteur est élevé au carré
+653|Explique pourquoi la valeur actuelle est importante à la fois pour les prêteurs et pour les épargnants.
+654|elle compare équitablement de l'argent à des moments différents
+655|La valeur actuelle est le montant nécessaire maintenant pour atteindre un montant futur : ⟦1⟧, avec ⟦2⟧ et ⟦3⟧. Elle est plus petite quand la durée est plus longue ou le taux plus élevé. Pour comparer des paiements faits à des moments différents, ramène-les tous à aujourd'hui et compare les valeurs actuelles.
+656|Calculer la valeur actuelle.
+657|Comparer des paiements à des moments différents.
+658|Décrire l'effet du temps et du taux.
+659|ramener l'argent en arrière
+660|date de fin
+661|même valeur à un taux donné
+662|Combien paierais-tu aujourd'hui pour une promesse de ⟦1⟧ dollars dans ⟦2⟧ ans?
+663|1. Remonter dans le temps
+664|Divise par ⟦1⟧ une fois par période.⏎⟦E1⟧
+665|2. Comparer
+666|Ramène tous les paiements à la même date, puis additionne ou compare.
+667|Exposant négatif.
+668|Mêmes ⟦1⟧, ⟦2⟧ que pour FV.
+669|Compare à une seule date.
+670|Trouve la valeur actuelle de ⟦E1⟧ dollars payables dans ⟦E2⟧ an⟦E3⟧ à ⟦1⟧ composé ⟦E5⟧.
+671|La formule de la valeur actuelle est …
+672|PV = A − Prt
+673|Pour un taux positif, la valeur actuelle est …
+674|supérieure à celui-ci
+675|Actualisation.
+676|Une plus longue attente avant le paiement donne une valeur actuelle plus petite.
+677|Plus d'actualisation.
+678|Un taux d'intérêt plus élevé donne une valeur actuelle plus grande.
+679|Plus petite.
+680|Ramener de l'argent en arrière dans le temps en divisant par (1 + i)ⁿ s'appelle l'____.
+681|actualisation
+682|La droite du temps montre un objectif de 4000 dollars dans 5 ans à 4% composé annuellement. Quelle expression donne PV?
+683|Actualise sur 5 ans.
+684|Évalue la PV pour la droite du temps montrée.
+685|Trouve ⟦1⟧ pour une valeur actuelle d'un montant payable dans ⟦2⟧ ans avec capitalisation mensuelle.
+686|Qu'est-ce qui vaut le plus aujourd'hui à ⟦1⟧ composé annuellement : 900 dollars maintenant ou 1000 dollars dans ⟦2⟧ an? Entre la PV des 1000.
+687|Trouve l'intérêt gagné si 4500 dollars deviennent 5000 dollars.
+688|Combien de semestres y a-t-il en ⟦1⟧ ans?
+689|Évalue ⟦1⟧ au cent près.
+690|Trouve la valeur actuelle de ⟦E1⟧ dollars payables dans ⟦E2⟧ ans à ⟦1⟧ composé ⟦E4⟧.
+691|Combien d'intérêt gagne-t-on si on place la valeur actuelle de 25000 dollars payables dans ⟦1⟧ ans à ⟦2⟧ composé mensuellement?
+692|Trouve le montant unique qui, maintenant, couvre 2000 dollars dans ⟦1⟧ an et 2000 dollars dans ⟦2⟧ ans à ⟦3⟧ composé annuellement.
+693|Additionne les PV.
+694|Option A : 5000 dollars maintenant. Option B : 5800 dollars dans ⟦1⟧ ans. À ⟦2⟧ composé trimestriellement, entre la PV de B.
+695|Pour la question précédente, quelle option est la meilleure?
+696|Compare les PV.
+697|Le graphique montre la PV de 10 000 dollars en fonction du temps à deux taux. Quelle courbe correspond au taux le plus élevé?
+698|la courbe du bas (violette)
+699|la courbe du haut (verte)
+700|les deux sont identiques
+701|Taux plus élevé, PV plus petite.
+702|Pour ces courbes (3% et 7% composé annuellement), entre la différence de PV à t = 10.
+703|Choisis toutes les expressions égales à la PV de 1000 dollars payables dans 2 ans à 5% composé annuellement.
+704|0.95² n'est pas la même chose.
+705|La valeur actuelle d'une dette payable plus tard est ce qu'on paierait pour la régler maintenant.
+706|Valeur équivalente aujourd'hui.
+707|Périodes.
+708|Une dette de 7500 dollars est payable dans ⟦1⟧ mois à ⟦2⟧ composé mensuellement. Quel montant la règle aujourd'hui?
+709|Trouve la PV de 100000 dollars payables dans ⟦1⟧ ans à ⟦2⟧ composé annuellement.
+710|Trouve la PV de 3000 dollars payables dans ⟦1⟧ mois à ⟦2⟧ composé mensuellement.
+711|Un parent veut 20000 dollars pour son enfant dans ⟦1⟧ ans à ⟦2⟧ composé semestriellement. Quel est le dépôt à faire maintenant?
+712|Si la PV d'un montant est de 5000 dollars et l'intérêt gagné, de 1200 dollars, quel est le montant?
+713|Trouve la valeur actuelle de 4400 dollars payables dans ⟦1⟧ ans à ⟦2⟧ composé trimestriellement.
+714|Trouve le dépôt unique qui, maintenant, couvre 3000 dollars dans ⟦1⟧, ⟦2⟧ et ⟦3⟧ ans à ⟦4⟧ composé annuellement.
+715|Additionne trois PV.
+716|Option A : 10000 dollars maintenant. Option B : 6000 dollars dans ⟦1⟧ ans et 6000 dollars dans ⟦2⟧ ans. À ⟦3⟧ composé trimestriellement, entre la PV de l'option B.
+717|D'après le résultat précédent, quelle option est la meilleure?
+718|égales
+719|Compare à 10 000.
+720|On rembourse maintenant une dette de 5000 dollars payable dans ⟦1⟧ ans, à ⟦2⟧ composé mensuellement. Combien économise-t-on?
+721|5000 à payer
+722|Quel dépôt fait maintenant à ⟦1⟧ composé annuellement atteint le même montant que 5000 dollars déposés dans ⟦2⟧ ans et laissés jusqu'à l'année ⟦3⟧?
+723|Ramène 5000 de l'année 2 à l'année 0.
+724|On doit remplacer un paiement de 2500 dollars payable dans ⟦1⟧ ans par un paiement équivalent dans ⟦2⟧ ans, à ⟦3⟧ composé semestriellement. Trouve-le.
+725|Recule de 3 ans.
+726|On remplace un paiement de 2500 dollars payable dans ⟦1⟧ ans par un autre dans ⟦2⟧ ans, au même taux (⟦3⟧ composé semestriellement). Trouve-le.
+727|Avance de 3 ans.
+728|Le graphique montre la PV de 5000 dollars payables dans t ans à 5% composé annuellement. Vers quel moment PV est-elle la moitié de 5000?
+729|environ 14 ans
+730|environ 5 ans
+731|environ 28 ans
+732|Pour ce graphique, la première année entière où PV est inférieure à 2500 dollars.
+733|la PV de 1000 payables dans 0 an est 1000
+734|PV diminue de moitié quand le temps double
+735|PV est la croissance inverse de FV
+736|à 0% d'intérêt, PV est égale à A
+737|La réduction de moitié n'est pas liée au doublement du temps.
+738|À ⟦1⟧ composé mensuellement, 1000 dollars dans ⟦2⟧ an valent plus aujourd'hui que 1000 dollars dans ⟦3⟧ an à ⟦4⟧ composé annuellement.
+739|Le mensuel actualise davantage.
+740|Trouve la PV de 1000 dollars payables dans ⟦1⟧ an à ⟦2⟧ composé mensuellement.
+741|Une loterie paie 50000 dollars maintenant, plus 50000 dollars dans ⟦1⟧ ans. À ⟦2⟧ composé annuellement, trouve sa valeur actuelle totale.
+742|Une obligation paie 10000 dollars dans ⟦1⟧ ans. Si elle se vend 7500 dollars aujourd'hui, quel taux annuel (composé annuellement, en pourcentage) la personne qui l'achète obtient-elle?
+743|Trouve la PV de 12000 dollars payables dans ⟦1⟧ ans à ⟦2⟧ composé trimestriellement.
+744|Quel paiement a la plus grande valeur actuelle à 5% composé annuellement?
+745|1100 dollars dans 1 an
+746|1200 dollars dans 3 ans
+747|1300 dollars dans 5 ans
+748|1400 dollars dans 7 ans
+749|Calcule chaque PV.
+750|année
+751|Trouve la PV de 1300 dollars payables dans ⟦1⟧ ans à ⟦2⟧ composé annuellement.
+752|Quel montant payable dans ⟦1⟧ ans à ⟦2⟧ composé mensuellement a une valeur actuelle de 9000 dollars?
+753|Avance dans le temps.
+754|Combien d'années entières faut-il pour que la PV d'un paiement à ⟦1⟧ composé annuellement passe sous ⟦2⟧ du paiement?
+755|Un magasin offre 0 dollar d'acompte et 2400 dollars payables dans ⟦1⟧ an, ou un prix comptant de 2200 dollars. À ⟦2⟧ composé mensuellement, entre la PV des 2400.

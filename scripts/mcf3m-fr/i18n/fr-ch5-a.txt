@@ -1,0 +1,792 @@
+1|5.1 Les rapports trigonométriques de base
+2|Les rapports trigonométriques de base
+3|Dans un triangle rectangle, le rapport de deux côtés dépend seulement de la mesure d'un angle aigu, et non de la grandeur du triangle. Ces rapports ont des noms : <b>sinus</b>, <b>cosinus</b> et <b>tangente</b>. Si tu connais un angle aigu et un côté, tu peux trouver tous les autres côtés; si tu connais deux côtés, tu peux trouver les angles. C'est exactement ce qu'utilisent les arpenteurs, les constructeurs et les navigateurs pour mesurer des hauteurs et des distances inaccessibles.
+4|nommer le côté opposé, le côté adjacent et l'hypoténuse par rapport à un angle aigu;
+5|écrire ⟦1⟧, ⟦2⟧ et ⟦3⟧ comme des rapports de côtés;
+6|trouver un côté inconnu à l'aide d'un rapport de base;
+7|trouver un angle inconnu à l'aide d'un rapport inverse;
+8|résoudre des problèmes réels avec des angles d'élévation et de dépression.
+9|C1.1 (résoudre des problèmes, y compris des applications réelles comme l'arpentage et la navigation, en déterminant les mesures des côtés et des angles de triangles rectangles à l'aide des rapports trigonométriques de base)
+10|Trouve l'hypoténuse d'un triangle rectangle de cathètes ⟦1⟧ et ⟦2⟧.
+11|Quelle est la somme des angles d'un triangle?
+12|Hypoténuse
+13|le côté opposé à l'angle droit (le plus long)
+14|côté c
+15|Opposé
+16|le côté en face de l'angle θ
+17|fait face à θ
+18|Adjacent
+19|le côté qui touche θ et qui n'est pas l'hypoténuse
+20|touche θ
+21|Angle d'élévation
+22|angle mesuré vers le haut à partir de l'horizontale
+23|regarder le haut d'une tour
+24|Angle de dépression
+25|angle mesuré vers le bas à partir de l'horizontale
+26|regarder en bas d'une falaise
+27|Rapport
+28|Définition
+29|Aide-mémoire
+30|\\(\\dfrac{\\text{opposé}}{\\text{hypoténuse}}\\)
+31|\\(\\dfrac{\\text{adjacent}}{\\text{hypoténuse}}\\)
+32|\\(\\dfrac{\\text{opposé}}{\\text{adjacent}}\\)
+33|adjacent 12
+34|opposé 9
+35|hypoténuse 15
+36|Par rapport à l'angle A : opposé 9, adjacent 12, hypoténuse 15.
+37|Choisis le rapport qui utilise le côté que tu connais et celui que tu cherches. Pour trouver un angle, utilise le rapport inverse : si ⟦1⟧, alors ⟦2⟧. Assure-toi que ta calculatrice est en mode <b>degrés</b>.
+38|Les côtés opposé et adjacent dépendent de l'angle utilisé; renomme-les lorsque l'angle change.
+39|L'hypoténuse n'est jamais le côté adjacent.
+40|Calculatrice en mode degrés : sin 30° = 0.5. Si tu obtiens −0.988, elle est en radians.
+41|Utilise sin⁻¹, cos⁻¹, tan⁻¹ pour trouver des angles — pas 1/sin.
+42|Si l'inconnue est au dénominateur (x = 8/sin 25°), divise; ne multiplie pas.
+43|Écrire les trois rapports
+44|Dans le ⟦1⟧ rectangle avec ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, écris ⟦6⟧, ⟦7⟧, ⟦8⟧ et trouve ⟦9⟧.
+45|<b>Nommer les côtés par rapport à A.</b> Opposé ⟦1⟧; adjacent ⟦2⟧; hypoténuse ⟦3⟧.
+46|<b>Rapports.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧.
+47|<b>Angle.</b> ⟦1⟧.
+48|<b>Vérification.</b> ⟦1⟧ aussi ✓; et ⟦2⟧ ✓
+49|Trouver un côté (multiplier)
+50|Dans un triangle rectangle, un angle aigu mesure ⟦1⟧ et l'hypoténuse mesure ⟦2⟧ cm. Trouve le côté opposé à l'angle de ⟦3⟧.
+51|<b>Choisir le rapport.</b> Connu : l'hypoténuse. Cherché : le côté opposé. Utilise ⟦1⟧.
+52|<b>Résoudre.</b> ⟦1⟧ cm.
+53|<b>Vérification.</b> Le côté opposé doit être plus court que l'hypoténuse : ⟦1⟧ ✓
+54|environ 12.31 cm
+55|Trouver un angle
+56|Les cathètes d'un triangle rectangle mesurent ⟦1⟧ m et ⟦2⟧ m. Trouve l'angle opposé au côté de ⟦3⟧ m.
+57|<b>Rapport.</b> Opposé ⟦1⟧, adjacent ⟦2⟧ : tangente.
+58|<b>Inverse.</b> ⟦1⟧.
+59|<b>Vérification.</b> L'autre angle aigu est ⟦1⟧, opposé à la plus longue cathète — plus grand, comme prévu ✓
+60|environ 32.47°
+61|D'un point situé à ⟦1⟧ m de la base d'une tour, l'angle d'élévation du sommet est de ⟦2⟧. Quelle est la hauteur de la tour?
+62|<b>Schéma.</b> Le sol est le côté adjacent (⟦1⟧ m), la tour est le côté opposé.
+63|<b>Rapport.</b> ⟦1⟧.
+64|<b>Résoudre.</b> ⟦1⟧ m.
+65|<b>Vérification.</b> ⟦1⟧, donc la hauteur doit être inférieure à ⟦2⟧ m ✓
+66|environ 23.93 m
+67|Résoudre un triangle rectangle
+68|Résous le triangle rectangle d'hypoténuse ⟦1⟧ dont un angle aigu mesure ⟦2⟧ (trouve tous les côtés et tous les angles).
+69|<b>Autre angle.</b> ⟦1⟧.
+70|<b>Opposé à ⟦1⟧.</b> ⟦2⟧.
+71|<b>Adjacent à ⟦1⟧.</b> ⟦2⟧.
+72|<b>Vérifier avec Pythagore.</b> ⟦1⟧ ✓
+73|angles 52°, 38°, 90°; côtés 12.61, 9.85, 16
+74|côté
+75|Un triangle rectangle a une hypoténuse de ⟦1⟧ et un angle de ⟦2⟧. Trouve le côté adjacent à l'angle de ⟦3⟧ (deux décimales).
+76|angle
+77|Dans un triangle rectangle, le côté opposé mesure ⟦1⟧ et l'hypoténuse ⟦2⟧. Trouve l'angle (deux décimales).
+78|élévation
+79|À ⟦1⟧ m de distance, l'angle d'élévation d'un toit est de ⟦2⟧. Trouve la hauteur du toit (deux décimales).
+80|diviser
+81|Le côté opposé à un angle de ⟦1⟧ mesure ⟦2⟧ cm. Trouve l'hypoténuse (deux décimales).
+82|rapport
+83|Quel rapport utilise les côtés opposé et adjacent?
+84|la tangente
+85|le sinus
+86|le cosinus
+87|\(\tan\theta=\frac{\text{opp}}{\text{adj}}\).
+88|Une échelle
+89|Une échelle de ⟦1⟧ m est appuyée contre un mur et forme un angle de ⟦2⟧ avec le sol. À quelle distance du mur est son pied, et à quelle hauteur arrive-t-elle?
+90|<b>Pied.</b> Adjacent à ⟦1⟧ : ⟦2⟧ m.
+91|<b>Hauteur.</b> Opposé : ⟦1⟧ m.
+92|pied à 1.85 m du mur; atteint 5.71 m
+93|Une rampe d'accès
+94|Le code du bâtiment limite une rampe à ⟦1⟧. Quelle distance horizontale faut-il pour une élévation de ⟦2⟧ m, et quelle est la longueur de la rampe?
+95|<b>Distance horizontale.</b> ⟦1⟧ m.
+96|<b>Rampe.</b> ⟦1⟧ m.
+97|<b>Sens.</b> La rampe est à peine plus longue que la distance horizontale parce que l'angle est petit ✓
+98|distance horizontale ≈ 8.93 m; rampe ≈ 8.96 m
+99|Une route s'élève de ⟦1⟧ m sur une distance horizontale de ⟦2⟧ m. Trouve son angle d'inclinaison (deux décimales).
+100|À ⟦1⟧ m de distance, les angles d'élévation du bas et du haut d'un mât sur un édifice sont de ⟦2⟧ et ⟦3⟧. Trouve la hauteur du mât (deux décimales).
+101|Différence de deux hauteurs.
+102|La corde d'un cerf-volant forme un angle de ⟦1⟧ avec le sol et le cerf-volant est à ⟦2⟧ m de hauteur. Trouve la distance horizontale jusqu'au cerf-volant (deux décimales).
+103|Dans un triangle rectangle, le côté adjacent mesure ⟦1⟧ et l'hypoténuse ⟦2⟧. Trouve l'angle (deux décimales).
+104|Si ⟦1⟧, trouve ⟦2⟧ (deux décimales).
+105|Tangente inverse.
+106|Que signifie SOH CAH TOA?
+107|sin = opp/hyp, cos = adj/hyp, tan = opp/adj.
+108|Comment choisir un rapport?
+109|Utilise celui qui contient le côté que tu connais et celui que tu cherches.
+110|Comment trouver un angle?
+111|Forme le rapport de deux côtés, puis utilise l'inverse (sin⁻¹, cos⁻¹, tan⁻¹).
+112|Pourquoi ma calculatrice doit-elle être en degrés?
+113|Ce cours mesure les angles en degrés.
+114|Comment vérifier un triangle rectangle résolu?
+115|La somme des angles est 180° et les côtés vérifient le théorème de Pythagore.
+116|Inconnue au numérateur : multiplier; inconnue au dénominateur : diviser.
+117|Les angles viennent des rapports inverses.
+118|L'élévation et la dépression se mesurent à partir de l'horizontale.
+119|la leçon 5.2 résout des problèmes qui demandent deux triangles rectangles.
+120|Nommer les côtés et écrire les rapports
+121|Dans le ⟦1⟧ rectangle avec ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, écris ⟦6⟧, ⟦7⟧, ⟦8⟧.
+122|\textbf{Par rapport à P :} opposé ⟦1⟧, adjacent ⟦2⟧, hypoténuse ⟦3⟧.
+123|Un côté avec le sinus
+124|Un angle aigu mesure ⟦1⟧ et l'hypoténuse ⟦2⟧ m. Trouve le côté opposé.
+125|Plus court que l'hypoténuse \checkmark
+126|Un côté avec le cosinus
+127|Un angle aigu mesure ⟦1⟧ et l'hypoténuse ⟦2⟧ cm. Trouve le côté adjacent.
+128|L'inconnue au dénominateur
+129|Le côté adjacent à un angle de ⟦1⟧ mesure ⟦2⟧ m. Trouve l'hypoténuse.
+130|Plus longue que ⟦1⟧ \checkmark
+131|Les cathètes d'un triangle rectangle mesurent ⟦1⟧ et ⟦2⟧. Trouve les deux angles aigus.
+132|Autre angle ⟦1⟧.
+133|\textbf{Vérification :} somme ⟦1⟧ \checkmark
+134|À ⟦1⟧ m de distance, l'angle d'élévation du haut d'un édifice est de ⟦2⟧. Trouve la hauteur.
+135|Du haut d'une tour de ⟦1⟧ m, on voit une voiture sous un angle de dépression de ⟦2⟧. À quelle distance de la base est la voiture?
+136|tour
+137|Par les angles alternes, l'angle à la voiture est ⟦1⟧.
+138|Résoudre un triangle
+139|Résous le triangle rectangle de cathètes ⟦1⟧ et ⟦2⟧.
+140|Hypoténuse ⟦1⟧.
+141|Angle opposé à ⟦1⟧ : ⟦2⟧; l'autre ⟦3⟧.
+142|Une échelle sécuritaire
+143|Une échelle devrait former un angle de ⟦1⟧ avec le sol. À quelle hauteur arrive une échelle de ⟦2⟧ m?
+144|Distance à la base ⟦1⟧ m.
+145|Dans un triangle rectangle, le côté opposé mesure ⟦1⟧ et l'hypoténuse ⟦2⟧. Trouve ⟦3⟧, ⟦4⟧, ⟦5⟧.
+146|Trouve ⟦1⟧ : hypoténuse ⟦2⟧, angle ⟦3⟧, ⟦4⟧ opposé.
+147|Trouve l'angle tel que ⟦1⟧.
+148|Le côté adjacent à un angle de ⟦1⟧ mesure ⟦2⟧. Trouve l'hypoténuse.
+149|Un triangle rectangle a une hypoténuse de ⟦1⟧ et une cathète de ⟦2⟧. Trouve l'angle opposé à cette cathète.
+150|À ⟦1⟧ m de distance, l'angle d'élévation du haut d'une tour est de ⟦2⟧. Trouve sa hauteur.
+151|La corde d'un cerf-volant mesure ⟦1⟧ m et forme un angle de ⟦2⟧ avec le sol. À quelle hauteur est le cerf-volant?
+152|Résous le triangle rectangle d'hypoténuse ⟦1⟧ dont un angle mesure ⟦2⟧.
+153|Du haut d'une falaise de ⟦1⟧ m, l'angle de dépression d'un bateau est de ⟦2⟧. À quelle distance de la base est le bateau?
+154|Une rampe doit s'élever de ⟦1⟧ m avec un angle d'au plus ⟦2⟧. Trouve la longueur minimale de la rampe.
+155|Un triangle isocèle a des côtés égaux de ⟦1⟧ et une base de ⟦2⟧. Trouve ses angles à la base à l'aide d'un triangle rectangle.
+156|Une route monte de ⟦1⟧ m sur une distance horizontale de ⟦2⟧ km. Trouve l'angle de la route et sa longueur.
+157|Explique pourquoi ⟦1⟧ est le même pour tous les triangles rectangles qui ont le même angle ⟦2⟧.
+158|ils sont semblables, donc les rapports des côtés sont égaux
+159|Dans un triangle rectangle, les rapports des côtés dépendent seulement de l'angle aigu : $\sin\theta=\frac{\text{opp}}{\text{hyp}}$, $\cos\theta=\frac{\text{adj}}{\text{hyp}}$, $\tan\theta=\frac{\text{opp}}{\text{adj}}$. Un côté et un angle aigu déterminent le triangle, et deux côtés déterminent les angles grâce aux rapports inverses. Les angles d'élévation et de dépression transforment des hauteurs et des distances réelles en triangles rectangles.
+160|Nommer les côtés par rapport à un angle.
+161|Trouver des côtés et des angles avec SOH CAH TOA.
+162|Utiliser des angles d'élévation et de dépression.
+163|Résoudre des triangles rectangles.
+164|côté opposé à l'angle droit
+165|Opposé / adjacent
+166|par rapport à l'angle
+167|Rapport inverse
+168|Élévation / dépression
+169|angles mesurés à partir de l'horizontale
+170|Dessine trois triangles rectangles différents ayant un angle de ⟦1⟧. Mesure opposé/hypoténuse dans chacun. Que remarques-tu?
+171|\begin{center}\begin{tabular}{@{}lll@{}}$\sin\theta=\frac{\text{opp}}{\text{hyp}}$ & $\cos\theta=\frac{\text{adj}}{\text{hyp}}$ & $\tan\theta=\frac{\text{opp}}{\text{adj}}$\end{tabular}\end{center}⏎⟦E1⟧
+172|adjacent
+173|hypoténuse
+174|2. Trouver des côtés et des angles
+175|Inconnue au numérateur : multiplie. Inconnue au dénominateur : divise. Pour les angles, utilise le rapport inverse. Calculatrice en mode degrés.
+176|3. Élévation et dépression
+177|Les deux se mesurent à partir de l'horizontale. L'angle de dépression à partir d'un point élevé est égal à l'angle d'élévation à partir du sol (angles alternes).
+178|Faites renommer les côtés opposé et adjacent chaque fois que l'angle change.
+179|Vérifiez le mode degrés avec sin 30° = 0.5.
+180|Demandez un schéma dans chaque problème.
+181|Dans un triangle rectangle, quel rapport est $\frac{\text{opposé}}{\text{hypoténuse}}$?
+182|Quel rapport est $\frac{\text{adjacent}}{\text{hypoténuse}}$?
+183|Quel rapport est $\frac{\text{opposé}}{\text{adjacent}}$?
+184|Dans un triangle rectangle ⟦1⟧-⟦2⟧-⟦3⟧, entre ⟦4⟧, où ⟦5⟧ est opposé au côté ⟦6⟧.
+185|Dans un triangle ⟦1⟧-⟦2⟧-⟦3⟧, entre ⟦4⟧, où ⟦5⟧ est opposé à ⟦6⟧ (forme décimale, deux décimales).
+186|Calculatrice en degrés.
+187|Mode degrés.
+188|Hypoténuse ⟦1⟧, angle ⟦2⟧ : trouve le côté opposé.
+189|Hypoténuse ⟦1⟧, angle ⟦2⟧ : trouve le côté adjacent.
+190|Adjacent ⟦1⟧, angle ⟦2⟧ : trouve le côté opposé.
+191|Opposé ⟦1⟧, adjacent ⟦2⟧ : trouve l'angle.
+192|L'hypoténuse est toujours le côté le plus long d'un triangle rectangle.
+193|Elle fait face à l'angle de 90°.
+194|⟦1⟧ peut être supérieur à ⟦2⟧ dans un triangle rectangle.
+195|opp < hyp.
+196|Un angle mesuré vers le haut à partir de l'horizontale est un angle d'____.
+197|élévation
+198|Élévation.
+199|Un angle mesuré vers le bas à partir de l'horizontale est un angle de ____.
+200|dépression
+201|Dépression.
+202|Dans le triangle illustré, quel côté est opposé à l'angle θ?
+203|le côté vertical
+204|le côté horizontal
+205|le côté oblique
+206|Il fait face à θ.
+207|Dans le triangle illustré, trouve θ.
+208|Côté opposé ⟦1⟧ et angle ⟦2⟧ : trouve l'hypoténuse.
+209|Adjacent ⟦1⟧ et angle ⟦2⟧ : trouve l'hypoténuse.
+210|Opposé ⟦1⟧ et angle ⟦2⟧ : trouve le côté adjacent.
+211|Adjacent ⟦1⟧, hypoténuse ⟦2⟧ : trouve l'angle.
+212|Opposé ⟦1⟧, hypoténuse ⟦2⟧ : trouve l'angle.
+213|À ⟦1⟧ m de distance, l'angle d'élévation du haut d'une falaise est de ⟦2⟧. Trouve la hauteur de la falaise.
+214|Du haut d'une tour de ⟦1⟧ m, l'angle de dépression d'un chien est de ⟦2⟧. À quelle distance de la base est le chien?
+215|Une échelle de ⟦1⟧ m forme un angle de ⟦2⟧ avec le sol. À quelle hauteur arrive-t-elle?
+216|Une route s'élève de ⟦1⟧ m sur une distance horizontale de ⟦2⟧ m. Trouve son angle d'inclinaison.
+217|La corde d'un cerf-volant mesure ⟦1⟧ m et le cerf-volant est à ⟦2⟧ m de hauteur. Trouve l'angle de la corde avec le sol.
+218|L'ombre d'un élève de ⟦1⟧ m mesure ⟦2⟧ m. Trouve l'angle d'élévation du soleil.
+219|Choisis tous les énoncés VRAIS pour un triangle rectangle d'angle aigu ⟦1⟧.
+220|sin A + cos A > 1 en général.
+221|Si ⟦1⟧, le triangle rectangle est isocèle.
+222|opp = adj.
+223|Le schéma montre une rampe. Quelle équation donne sa longueur L?
+224|L'élévation est le côté opposé; L est l'hypoténuse.
+225|À l'aide du schéma de la rampe (élévation 0.6 m à 10°), trouve L.
+226|Résous : hypoténuse ⟦1⟧, angle ⟦2⟧. Entre le côté adjacent à ⟦3⟧.
+227|D'un avion à ⟦1⟧ m d'altitude, l'angle de dépression d'un aéroport est de ⟦2⟧. Quelle est la distance au sol?
+228|L'autre angle aigu d'un triangle rectangle qui a un angle de ⟦1⟧ mesure ____°.
+229|Une glissoire mesure ⟦1⟧ m et forme un angle de ⟦2⟧ avec le sol. À quelle hauteur est son sommet?
+230|Un triangle isocèle a des côtés égaux de ⟦1⟧ et une base de ⟦2⟧. Trouve un angle à la base.
+231|La moitié de la base : cos = 5/14.
+232|Un triangle isocèle a des angles à la base de ⟦1⟧ et une base de ⟦2⟧. Trouve sa hauteur.
+233|Une rampe doit s'élever de ⟦1⟧ m avec un angle d'au plus ⟦2⟧. Trouve la distance horizontale minimale.
+234|Un mât de ⟦1⟧ m projette une ombre de ⟦2⟧ m. Trouve l'angle d'élévation du soleil.
+235|Un rectangle mesure ⟦1⟧ cm sur ⟦2⟧ cm. Trouve l'angle que forme la diagonale avec le plus grand côté.
+236|La diagonale d'un rectangle mesure ⟦1⟧ cm et forme un angle de ⟦2⟧ avec la base. Trouve son aire.
+237|Base 25 cos 32°, hauteur 25 sin 32°.
+238|Un hexagone régulier a un côté de ⟦1⟧. Trouve la distance du centre à un côté (apothème).
+239|Relie le centre au milieu d'un côté : un triangle rectangle avec un angle de 60° au sommet de l'hexagone et un demi-côté de 3, donc l'apothème est 3 tan 60°.
+240|Du haut d'une falaise de ⟦1⟧ m, l'angle de dépression d'un bateau passe de ⟦2⟧ à ⟦3⟧ pendant qu'il navigue vers la falaise. Quelle distance a-t-il parcourue?
+241|Différence des distances.
+242|Un avion monte selon un angle de ⟦1⟧. Quelle distance doit-il parcourir (le long de sa trajectoire) pour gagner ⟦2⟧ m d'altitude?
+243|Une échelle de ⟦1⟧ m doit atteindre au moins ⟦2⟧ m sur un mur. Trouve le plus petit angle avec le sol.
+244|$\frac{\text{adj}}{\text{hyp}}$ pour ⟦1⟧
+245|Cofonctions et tan = sin/cos.
+246|Pour tout angle aigu, ⟦1⟧.
+247|(opp² + adj²)/hyp² = 1.
+248|Le schéma montre une tour et deux angles d'élévation, à partir du même point, du haut et du bas d'un drapeau placé au sommet. Quelle expression donne la hauteur du drapeau si la distance est de 40 m?
+249|Pour cette tour (distance ⟦1⟧ m, angles ⟦2⟧ et ⟦3⟧), trouve la hauteur du drapeau.
+250|Différence.
+251|Un cône a une apothème de ⟦1⟧ cm et un rayon de ⟦2⟧ cm. Trouve l'angle entre l'apothème et la base.
+252|On monte à une cabane dans un arbre par une échelle de corde de ⟦1⟧ m qui forme un angle de ⟦2⟧ avec le sol. Un enfant y grimpe sur ⟦3⟧ m. À quelle hauteur est l'enfant?
+253|Si ⟦1⟧, entre ⟦2⟧ (forme décimale).
+254|Adjacent = 15.
+255|Si ⟦1⟧ pour un angle aigu, entre ⟦2⟧ (forme décimale).
+256|Côtés 3-4-5.
+257|Une rampe de ⟦1⟧ m s'élève de ⟦2⟧ m. Trouve son angle.
+258|Deux observateurs à ⟦1⟧ m l'un de l'autre, du même côté d'un ballon, le voient sous des angles de ⟦2⟧ (proche) et ⟦3⟧ (éloigné). Trouve la hauteur du ballon.
+259|Deux équations; soustrais.
+260|5.2 Problèmes avec deux triangles rectangles
+261|Problèmes avec deux triangles rectangles
+262|Bien des problèmes de mesure ne se résolvent pas avec un seul triangle rectangle, mais on peut les séparer en <b>deux</b> triangles rectangles qui partagent un côté — habituellement une hauteur ou une distance. Résous d'abord le triangle pour lequel tu as assez de renseignements, puis utilise le côté commun dans le deuxième triangle. La réponse finale est souvent une somme ou une différence de deux longueurs; un schéma clair est donc l'étape la plus importante.
+263|dessiner et annoter un schéma avec deux triangles rectangles et repérer le côté commun;
+264|décider quel triangle résoudre en premier;
+265|combiner les résultats en additionnant ou en soustrayant des longueurs;
+266|résoudre des problèmes avec des angles d'élévation et de dépression à partir de deux positions;
+267|vérifier que la réponse est raisonnable.
+268|C1.2 (résoudre des problèmes comportant deux triangles rectangles en deux dimensions)
+269|Qu'est-ce qu'un angle de dépression?
+270|L'angle sous l'horizontale à partir de l'œil d'un observateur.
+271|Pourquoi l'angle de dépression est-il égal à un angle d'élévation dans bien des schémas?
+272|Angles alternes entre des horizontales parallèles.
+273|Côté commun
+274|un côté qui appartient aux deux triangles
+275|la hauteur d'un hélicoptère
+276|Même côté
+277|les deux points sont du même côté du pied de la hauteur
+278|deux bateaux alignés
+279|Côtés opposés
+280|un point de chaque côté de la hauteur
+281|deux observateurs qui se font face
+282|Angles alternes
+283|angles égaux formés avec des droites parallèles
+284|dépression = élévation
+285|Ligne de visée
+286|la ligne de l'œil à l'objet
+287|hypoténuse de chaque triangle
+288|📌 Stratégie
+289|1. Schéma
+290|dessine les deux triangles rectangles; marque le côté commun et les angles droits
+291|2. Plan
+292|trouve un triangle dont tu connais un côté et un angle aigu (ou deux côtés)
+293|3. Le résoudre
+294|trouve le côté commun
+295|4. Deuxième triangle
+296|utilise le côté commun pour trouver ce que tu cherches
+297|5. Combiner
+298|additionne (côtés opposés) ou soustrais (même côté) les distances
+299|L'angle de dépression à partir d'un point élevé est égal à l'angle d'élévation de ce point à partir du sol (angles alternes); tu peux donc toujours placer l'angle à l'intérieur du triangle rectangle, au niveau du sol.
+300|Place l'angle de dépression à l'extrémité au sol du triangle (angles alternes), pas près du côté vertical.
+301|Même côté : soustrais les deux distances. Côtés opposés : additionne-les.
+302|Garde toute la précision de la calculatrice jusqu'à la réponse finale pour éviter les erreurs d'arrondi.
+303|Indique de quel triangle vient chaque équation.
+304|Vérifie que la réponse a du sens (p. ex. la distance entre les objets est plus courte que la plus grande distance).
+305|Deux bateaux vus d'un hélicoptère
+306|Un hélicoptère est immobile à ⟦1⟧ m au-dessus de la mer. Les angles de dépression de deux bateaux, alignés du même côté, sont de ⟦2⟧ et ⟦3⟧. À quelle distance les bateaux sont-ils l'un de l'autre?
+307|<b>Schéma.</b> La hauteur de ⟦1⟧ m est le côté commun. Par les angles alternes, les angles aux bateaux sont ⟦2⟧ et ⟦3⟧.
+308|<b>Bateau proche.</b> ⟦1⟧ m.
+309|<b>Bateau éloigné.</b> ⟦1⟧ m.
+310|<b>Même côté : soustraire.</b> ⟦1⟧ m.
+311|<b>Vérification.</b> Le plus petit angle correspond au bateau le plus éloigné ✓
+312|à environ 577.72 m l'un de l'autre
+313|bateau 1
+314|bateau 2
+315|Observateurs de part et d'autre
+316|Deux observateurs, de part et d'autre d'une montgolfière, la voient sous des angles d'élévation de ⟦1⟧ et ⟦2⟧. La montgolfière est à ⟦3⟧ m de hauteur. À quelle distance les observateurs sont-ils l'un de l'autre?
+317|<b>Côté commun.</b> La hauteur de ⟦1⟧ m.
+318|<b>Observateur de gauche.</b> ⟦1⟧ m.
+319|<b>Observateur de droite.</b> ⟦1⟧ m.
+320|<b>Côtés opposés : additionner.</b> ⟦1⟧ m.
+321|environ 350.86 m
+322|Hauteur d'un deuxième édifice
+323|Du haut d'un édifice de ⟦1⟧ m, l'angle de dépression de la base d'un deuxième édifice est de ⟦2⟧ et l'angle d'élévation de son sommet est de ⟦3⟧. Trouve la hauteur du deuxième édifice.
+324|<b>Distance entre les édifices.</b> Triangle du bas : ⟦1⟧ m.
+325|<b>Triangle du haut.</b> ⟦1⟧ m au-dessus de l'observateur.
+326|<b>Total.</b> ⟦1⟧ m.
+327|<b>Vérification.</b> Le deuxième édifice est plus haut puisqu'on voit son sommet au-dessus de l'horizontale ✓
+328|environ 41.74 m
+329|Marcher vers une tour
+330|D'un point, l'angle d'élévation du sommet d'une tour est de ⟦1⟧. Après s'être rapproché de ⟦2⟧ m, il est de ⟦3⟧. Trouve la hauteur de la tour.
+331|<b>Inconnues.</b> Hauteur ⟦1⟧, distance ⟦2⟧ à partir du point le plus proche.
+332|<b>Deux équations.</b> ⟦1⟧ et ⟦2⟧.
+333|<b>Soustraire.</b> ⟦1⟧ m.
+334|environ 57.15 m
+335|Un côté commun oblique
+336|Dans le quadrilatère ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, et ⟦5⟧ est rectangle en ⟦6⟧ avec ⟦7⟧. Trouve ⟦8⟧ et ⟦9⟧.
+337|<b>Triangle ABD.</b> ⟦1⟧.
+338|<b>Triangle BDC.</b> ⟦1⟧.
+339|<b>En prime.</b> ⟦1⟧, donc ⟦2⟧.
+340|même côté
+341|D'une falaise de ⟦1⟧ m, les angles de dépression de deux bouées alignées sont de ⟦2⟧ et ⟦3⟧. À quelle distance sont-elles l'une de l'autre (deux décimales)?
+342|opposés
+343|On voit une tour de ⟦1⟧ m de part et d'autre sous des angles de ⟦2⟧ et ⟦3⟧. Quelle est la distance entre les observateurs (deux décimales)?
+344|Additionne les deux distances.
+345|À ⟦1⟧ m de distance, les angles du haut et du bas d'une enseigne, au-dessus et au-dessous du niveau des yeux, sont de ⟦2⟧ vers le haut et de ⟦3⟧ vers le bas. Trouve la hauteur de l'enseigne (deux décimales).
+346|Additionne les parties.
+347|commun
+348|⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve ⟦4⟧ (deux décimales).
+349|Deux points sont du même côté d'une tour. Pour trouver la distance entre eux, il faut …
+350|soustraire les distances
+351|additionner les distances
+352|les multiplier
+353|en faire la moyenne
+354|Les deux distances se mesurent à partir de la tour.
+355|La plus grande moins la plus petite.
+356|soustraire
+357|Deux bateaux vus d'un phare
+358|Du haut d'un phare de ⟦1⟧ m, on voit deux bateaux plein ouest sous des angles de dépression de ⟦2⟧ et ⟦3⟧. À quelle distance sont-ils l'un de l'autre?
+359|<b>Distances.</b> ⟦1⟧ et ⟦2⟧.
+360|<b>Même côté.</b> ⟦1⟧ m.
+361|environ 97.62 m
+362|Largeur d'une rivière
+363|D'un point A sur une rive, l'angle d'élévation du haut d'un arbre sur l'autre rive est de ⟦1⟧. En reculant de ⟦2⟧ m en ligne droite, il est de ⟦3⟧. Trouve la hauteur de l'arbre et la largeur de la rivière.
+364|<b>Équations.</b> ⟦1⟧, ⟦2⟧.
+365|<b>Largeur.</b> ⟦1⟧ m.
+366|arbre ≈ 19.10 m; rivière ≈ 27.28 m
+367|En marchant ⟦1⟧ m vers un édifice, l'angle d'élévation passe de ⟦2⟧ à ⟦3⟧. Trouve la hauteur (deux décimales).
+368|À ⟦1⟧ m de distance, les angles d'élévation du bas et du haut d'un mât sur une tour sont de ⟦2⟧ et ⟦3⟧. Trouve la hauteur du mât (deux décimales).
+369|Un poteau de ⟦1⟧ m et un poteau de ⟦2⟧ m sont côte à côte, à ⟦3⟧ m d'un observateur. Trouve la différence entre les angles d'élévation de leurs sommets (deux décimales).
+370|Deux triangles rectangles de même base 60.
+371|D'un avion à ⟦1⟧ m d'altitude, les angles de dépression des deux extrémités d'une piste sont de ⟦2⟧ et ⟦3⟧ (même côté). Trouve la longueur de la piste (deux décimales).
+372|Soustrais.
+373|⟦1⟧, ⟦2⟧, ⟦3⟧ et ⟦4⟧. Trouve ⟦5⟧ (deux décimales).
+374|Comment commencer un problème à deux triangles?
+375|Fais un schéma et marque le côté commun.
+376|Quand faut-il additionner ou soustraire?
+377|De part et d'autre du côté commun : additionne; du même côté : soustrais.
+378|Où place-t-on l'angle de dépression?
+379|Au point au sol, par les angles alternes.
+380|Comment résoudre le problème « marcher vers »?
+381|Écris deux équations avec h et soustrais pour éliminer la distance inconnue.
+382|Comment éviter les erreurs d'arrondi?
+383|Garde toute la précision jusqu'à la dernière étape.
+384|Trouve d'abord le côté commun.
+385|Même côté : soustraire; côtés opposés : additionner.
+386|Dépression = élévation (angles alternes).
+387|Garde la précision; vérifie si c'est raisonnable.
+388|la leçon 5.3 passe aux triangles non rectangles avec la loi des sinus.
+389|Même côté (dépression)
+390|D'une falaise de ⟦1⟧ m, les angles de dépression de deux bouées alignées sont de ⟦2⟧ et ⟦3⟧. À quelle distance sont-elles l'une de l'autre?
+391|Proche : ⟦1⟧; éloignée : ⟦2⟧.
+392|Même côté, donc soustrais : ⟦1⟧ m.
+393|On voit une tour de ⟦1⟧ m à partir de deux points situés de part et d'autre, sous des angles de ⟦2⟧ et ⟦3⟧. Quelle est la distance entre les points?
+394|Additionne : ⟦1⟧ m.
+395|Deux édifices
+396|Du haut d'un édifice de ⟦1⟧ m, l'angle de dépression de la base d'un édifice plus haut est de ⟦2⟧ et l'angle d'élévation de son sommet est de ⟦3⟧. Trouve la hauteur de l'édifice le plus haut.
+397|Écart ⟦1⟧ m.
+398|Partie au-dessus du niveau des yeux ⟦1⟧ m.
+399|Total ⟦1⟧ m.
+400|Marcher vers un objet
+401|L'angle d'élévation du sommet d'une colline passe de ⟦1⟧ à ⟦2⟧ après s'en être rapproché de ⟦3⟧ m. Trouve la hauteur de la colline.
+402|Une cathète commune
+403|⟦1⟧ et ⟦2⟧ sont rectangles en ⟦3⟧, avec ⟦4⟧ en commun. ⟦5⟧, ⟦6⟧, ⟦7⟧. Trouve ⟦8⟧.
+404|Haut et bas d'un panneau
+405|À ⟦1⟧ m de distance, l'angle d'élévation du haut d'un panneau publicitaire est de ⟦2⟧ et celui du bas est de ⟦3⟧. Trouve sa hauteur.
+406|Haut ⟦1⟧; bas ⟦2⟧.
+407|Hauteur ⟦1⟧ m.
+408|Un hélicoptère entre deux points
+409|Un hélicoptère est directement au-dessus d'une route entre les villes ⟦1⟧ et ⟦2⟧, distantes de ⟦3⟧ km. Les angles de dépression de ⟦4⟧ et ⟦5⟧ sont de ⟦6⟧ et ⟦7⟧. Trouve sa hauteur.
+410|Deux échelles
+411|Deux échelles sont appuyées contre le même mur à partir du même point au sol : l'une à ⟦1⟧ atteint ⟦2⟧ m, l'autre est à ⟦3⟧. De combien la deuxième arrive-t-elle plus bas?
+412|Distance du mur ⟦1⟧ m.
+413|Deuxième hauteur ⟦1⟧ m.
+414|Différence ⟦1⟧ m.
+415|Cerf-volant et observateurs
+416|Un cerf-volant est à ⟦1⟧ m de hauteur. Deux observateurs alignés du même côté le voient sous des angles de ⟦2⟧ et ⟦3⟧. Quelle est la distance entre eux?
+417|Du haut d'une tour de ⟦1⟧ m, l'angle de dépression d'une voiture est de ⟦2⟧. À quelle distance de la base est-elle?
+418|Falaise de ⟦1⟧ m : bateaux sous des angles de dépression de ⟦2⟧ et ⟦3⟧, même côté. Distance entre eux?
+419|On voit un poteau de ⟦1⟧ m de part et d'autre sous des angles de ⟦2⟧ et ⟦3⟧. Distance entre les observateurs?
+420|En se rapprochant de ⟦1⟧ m, l'angle d'élévation du haut d'une tour passe de ⟦2⟧ à ⟦3⟧. Trouve la hauteur.
+421|Du haut d'un édifice de ⟦1⟧ m, l'angle de dépression de la base d'un édifice plus haut est de ⟦2⟧ et l'angle d'élévation de son sommet est de ⟦3⟧. Quelle est sa hauteur?
+422|Un mât de ⟦1⟧ m est placé sur un édifice. À ⟦2⟧ m de distance, l'angle d'élévation du haut du mât est de ⟦3⟧. Trouve la hauteur de l'édifice.
+423|⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Trouve ⟦5⟧.
+424|D'un avion à ⟦1⟧ m d'altitude, les angles de dépression de deux navires du même côté sont de ⟦2⟧ et ⟦3⟧. Distance entre eux?
+425|Un hélicoptère est au-dessus d'une route droite entre deux points distants de ⟦1⟧ km, avec des angles de dépression de ⟦2⟧ et ⟦3⟧. Trouve sa hauteur.
+426|D'une fenêtre à ⟦1⟧ m de hauteur, l'angle d'élévation du haut de l'édifice d'en face est de ⟦2⟧ et l'angle de dépression de sa base est de ⟦3⟧. Trouve la hauteur de l'édifice et la largeur de la rue.
+427|largeur ⟦1⟧; hauteur ⟦2⟧
+428|En marchant ⟦1⟧ m vers une falaise, l'angle d'élévation passe de ⟦2⟧ à ⟦3⟧. Quelle distance reste-t-il jusqu'à la base de la falaise?
+429|Explique pourquoi on soustrait les distances lorsque deux objets sont du même côté d'une tour et on les additionne lorsqu'ils sont de part et d'autre. Dessine les deux cas.
+430|distances mesurées à partir du même pied
+431|Un phare de ⟦1⟧ m est construit sur une falaise. D'un bateau, l'angle d'élévation du haut du phare est de ⟦2⟧ et celui du haut de la falaise est de ⟦3⟧. Trouve la hauteur de la falaise.
+432|⟦1⟧ : falaise de ⟦2⟧ m
+433|Bien des problèmes de hauteur et de distance se séparent en deux triangles rectangles qui partagent un côté. Résous d'abord le triangle pour lequel tu as assez de renseignements, puis utilise le côté commun dans l'autre. On soustrait les distances situées du même côté d'une hauteur; on additionne celles situées de part et d'autre. Les problèmes « marcher vers » donnent deux équations avec la hauteur et une distance inconnue.
+434|Dessiner des schémas à deux triangles.
+435|Repérer le côté commun.
+436|Combiner en additionnant ou en soustrayant.
+437|Résoudre des problèmes « marcher vers ».
+438|commun aux deux triangles
+439|additionner
+440|Comment pourrais-tu trouver la distance entre deux bateaux à partir d'une falaise, avec seulement un clinomètre?
+441|1. Stratégie
+442|Schéma ⟦1⟧ côté commun ⟦2⟧ premier triangle ⟦3⟧ deuxième triangle ⟦4⟧ combiner ⟦5⟧ vérifier.⏎⟦E1⟧
+443|2. Marcher vers un objet
+444|⟦1⟧, ⟦2⟧; soustrais : ⟦3⟧.
+445|Gardez toute la précision.
+446|Marquez clairement les angles droits.
+447|Vérifiez quel point est le plus éloigné (le plus petit angle).
+448|D'une falaise de ⟦1⟧ m, les angles de dépression de deux bateaux alignés sont de ⟦2⟧ et ⟦3⟧. Distance entre eux?
+449|Additionne.
+450|À ⟦1⟧ m de distance, l'angle d'élévation du haut d'une enseigne est de ⟦2⟧ et celui du bas est de ⟦3⟧. Quelle est la hauteur de l'enseigne?
+451|À ⟦1⟧ m de distance, l'angle d'élévation du haut d'un édifice est de ⟦2⟧ et l'angle de dépression de sa base est de ⟦3⟧ (les yeux sont au-dessus du sol). Quelle est la hauteur de l'édifice?
+452|Additionne les deux parties.
+453|Deux objets sont du même côté d'une tour : pour trouver la distance entre eux, on …
+454|soustrait leurs distances à la tour
+455|Les deux se mesurent à partir de la base.
+456|Deux observateurs sont de part et d'autre d'une tour : la distance entre eux est la …
+457|somme de leurs distances
+458|différence de leurs distances
+459|L'angle de dépression de A vers B est égal à l'angle d'élévation de B vers A.
+460|Angles alternes.
+461|Dans un problème à deux triangles, le côté commun est toujours l'hypoténuse.
+462|C'est souvent une cathète, comme une hauteur.
+463|Deux triangles partagent un côté : résous d'abord celui pour lequel tu as assez d'____ (un mot).
+464|informations
+465|information
+466|Un côté + un angle.
+467|D'un édifice de ⟦1⟧ m, l'angle de dépression d'une voiture est de ⟦2⟧. À quelle distance horizontale est-elle?
+468|Falaise de ⟦1⟧ m : deux bouées sous des angles de dépression de ⟦2⟧ et ⟦3⟧, même côté. Distance entre elles?
+469|Tour de ⟦1⟧ m : observateurs de part et d'autre, sous des angles de ⟦2⟧ et ⟦3⟧. Distance entre eux?
+470|Le schéma montre deux lignes de visée à partir d'une falaise. Quel bateau est le plus éloigné?
+471|celui qui a le plus petit angle de dépression
+472|celui qui a le plus grand angle
+473|ils sont à la même distance
+474|Plus petit angle, plus grande distance.
+475|Pour la falaise illustrée (hauteur 50 m, dépressions 50° et 25°), trouve la distance entre les bateaux.
+476|En marchant ⟦1⟧ m vers un arbre, l'angle d'élévation passe de ⟦2⟧ à ⟦3⟧. Trouve la hauteur de l'arbre.
+477|Deux équations.
+478|⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve ⟦4⟧.
+479|Combien de triangles rectangles y a-t-il dans un schéma « marcher vers une tour »?
+480|Le proche et l'éloigné.
+481|À ⟦1⟧ m de distance, l'angle d'élévation d'un toit est de ⟦2⟧. Trouve la hauteur du toit.
+482|D'une falaise de ⟦1⟧ m, des bateaux alignés sont sous des angles de dépression de ⟦2⟧ et ⟦3⟧. Distance entre eux?
+483|Tour de ⟦1⟧ m : de part et d'autre, sous des angles de ⟦2⟧ et ⟦3⟧. Distance entre les observateurs?
+484|En marchant ⟦1⟧ m vers une falaise, l'angle d'élévation passe de ⟦2⟧ à ⟦3⟧. Trouve la hauteur.
+485|Soustrais les équations.
+486|Du haut d'un édifice de ⟦1⟧ m, l'angle de dépression de la base d'un édifice plus haut est de ⟦2⟧ et l'angle d'élévation de son sommet est de ⟦3⟧. Hauteur de l'édifice le plus haut?
+487|L'écart, puis la partie du haut.
+488|D'une fenêtre à ⟦1⟧ m de hauteur, l'angle de dépression de la base de l'édifice d'en face est de ⟦2⟧. Quelle est la largeur de la rue?
+489|D'un avion à ⟦1⟧ m d'altitude, on voit deux navires du même côté sous des angles de ⟦2⟧ et ⟦3⟧. Distance entre eux?
+490|Un mât de ⟦1⟧ m est placé sur un édifice. À ⟦2⟧ m de distance, l'angle d'élévation du haut du mât est de ⟦3⟧. Hauteur de l'édifice?
+491|Le total moins le mât.
+492|Un hélicoptère est au-dessus d'une route entre deux villes distantes de ⟦1⟧ km; angles de dépression de ⟦2⟧ et ⟦3⟧. Quelle est sa hauteur?
+493|Choisis les équations correctes si l'on marche ⟦1⟧ vers une hauteur ⟦2⟧, avec les angles ⟦3⟧.
+494|Le point le plus éloigné a le plus petit angle.
+495|Si les angles de dépression de deux bateaux sont égaux, les bateaux sont à la même distance de la falaise.
+496|Même triangle.
+497|Le schéma montre un édifice de l'autre côté d'une rue. Quelle expression donne la largeur w de la rue?
+498|Le côté opposé 20 divisé par tan.
+499|Pour le schéma (fenêtre à 20 m de hauteur, dépression de 30° de la base d'en face), trouve w.
+500|Deux échelles de même pied atteignent ⟦1⟧ m et ⟦2⟧ m sur un mur; la première est à ⟦3⟧. Trouve l'angle de la deuxième échelle.
+501|Même distance du mur.
+502|Un arbre de ⟦1⟧ m; à partir de points situés de part et d'autre, les angles sont de ⟦2⟧ et ⟦3⟧. Distance entre les points?
+503|Un phare de ⟦1⟧ m de hauteur : l'angle de dépression d'un bateau passe de ⟦2⟧ à ⟦3⟧. De combien s'est-il déplacé?
+504|Pour un problème « marcher vers », la hauteur est ⟦1⟧. La lettre manquante est ____.
+505|bêta
+506|Le plus grand angle.
+507|Du haut d'une tour de ⟦1⟧ m, l'angle de dépression d'une voiture est de ⟦2⟧ et celui d'un vélo est de ⟦3⟧ (même côté). Distance entre eux?
+508|On voit un ballon à ⟦1⟧ m de hauteur de part et d'autre sous des angles de ⟦2⟧ et ⟦3⟧. Distance entre les observateurs?
+509|En marchant ⟦1⟧ m vers une colline, l'angle d'élévation passe de ⟦2⟧ à ⟦3⟧. Trouve la hauteur.
+510|Pour cette colline, à quelle distance de la base est le deuxième point?
+511|Un phare de ⟦1⟧ m est construit sur une falaise. D'un bateau, l'angle d'élévation de son sommet est de ⟦2⟧ et celui de sa base est de ⟦3⟧. Trouve la hauteur de la falaise.
+512|Un hélicoptère est au-dessus d'une route entre deux points distants de ⟦1⟧ km, avec des angles de dépression de ⟦2⟧ et ⟦3⟧. Trouve sa hauteur (km).
+513|D'une fenêtre à ⟦1⟧ m de hauteur, l'angle d'élévation du haut de l'édifice d'en face est de ⟦2⟧ et l'angle de dépression de sa base est de ⟦3⟧. Hauteur de l'édifice?
+514|Largeur 18/tan 30°.
+515|Deux édifices sont à ⟦1⟧ m l'un de l'autre. Du haut du plus petit (⟦2⟧ m), l'angle d'élévation du sommet du plus haut est de ⟦3⟧. Trouve la hauteur du plus haut.
+516|D'une falaise de ⟦1⟧ m, un bateau navigue droit vers elle pendant ⟦2⟧ minutes et son angle de dépression passe de ⟦3⟧ à ⟦4⟧. Trouve sa vitesse en m/min.
+517|Distance ÷ 2.
+518|Les angles d'élévation du sommet d'une tour à partir de deux points distants de ⟦1⟧ m, du même côté, sont de ⟦2⟧ et ⟦3⟧. Trouve la hauteur.
+519|Marcher vers la tour.
+520|Le schéma montre deux triangles rectangles qui partagent BD. Quel côté trouves-tu en premier?
+521|BD, à partir du triangle dont on connaît un côté et un angle
+522|l'hypoténuse du deuxième triangle
+523|Le côté commun d'abord.
+524|Dans ce schéma, ⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve ⟦4⟧.
+525|un plus petit angle de dépression signifie un objet plus éloigné
+526|le côté commun doit être horizontal
+527|garder toute la précision évite les erreurs d'arrondi
+528|observateurs de part et d'autre : on additionne les distances
+529|Le côté commun peut être vertical ou oblique.
+530|Dans un problème « marcher vers », si ⟦1⟧, la distance parcourue est ⟦2⟧.
+531|Même position.
+532|Une personne de ⟦1⟧ m se tient à ⟦2⟧ m d'un arbre et voit son sommet sous un angle de ⟦3⟧. Hauteur de l'arbre?
+533|Ajoute la hauteur des yeux.
+534|D'un ballon à ⟦1⟧ m de hauteur, deux voitures situées de part et d'autre sont sous des angles de dépression de ⟦2⟧ et ⟦3⟧. Distance entre elles?
+535|Un poteau est soutenu par deux câbles ancrés à ⟦1⟧ m et à ⟦2⟧ m de sa base, du même côté. Le câble le plus proche forme un angle de ⟦3⟧ avec le sol. Trouve l'angle du câble le plus éloigné.
+536|Même hauteur h = 8 tan 60°.
+537|D'un avion volant à ⟦1⟧ m, les angles de dépression de la rive proche et de la rive éloignée d'un lac sont de ⟦2⟧ et ⟦3⟧. Longueur du lac?
+538|Deux triangles rectangles partagent une cathète de longueur ⟦1⟧. Si les autres cathètes mesurent ⟦2⟧ et ⟦3⟧, entre la différence de leurs angles aigus à la base (en degrés).
+539|45° et 30°.
+540|Du haut d'un édifice de ⟦1⟧ m, les angles de dépression du haut et de la base d'un édifice plus petit sont de ⟦2⟧ et ⟦3⟧. Trouve la hauteur du plus petit édifice.
+541|45 − écart·tan 22°.
+542|Une tour et un édifice sont à ⟦1⟧ m l'un de l'autre. Du toit de l'édifice (⟦2⟧ m), l'angle d'élévation du haut de la tour est de ⟦3⟧ et l'angle de dépression de sa base est de ⟦4⟧. Hauteur de la tour?
+543|5.3 La loi des sinus
+544|La loi des sinus
+545|Les rapports de base fonctionnent seulement dans les triangles rectangles. Pour tout triangle acutangle, la <b>loi des sinus</b> relie chaque côté au sinus de l'angle qui lui est opposé : ⟦1⟧ On l'obtient en traçant une hauteur qui sépare le triangle en deux triangles rectangles. Utilise-la lorsque tu connais un côté et son angle opposé, ainsi qu'un autre côté ou un autre angle — une situation que rencontrent les arpenteurs lorsqu'ils peuvent mesurer des angles à partir d'une ligne de base sans pouvoir atteindre le point éloigné.
+546|vérifier la loi des sinus en mesurant ou en calculant les rapports a/sin A, b/sin B, c/sin C;
+547|expliquer d'où vient la loi des sinus à l'aide d'une hauteur;
+548|utiliser la loi des sinus pour trouver un côté (deux angles et un côté connus);
+549|utiliser la loi des sinus pour trouver un angle dans un triangle acutangle (deux côtés et un angle opposé connus);
+550|résoudre des problèmes d'arpentage et de navigation.
+551|C1.3 (vérifier la loi des sinus), C1.4 (décrire quand utiliser la loi des sinus et l'utiliser pour calculer des côtés et des angles dans des triangles acutangles), C1.5 (résoudre des problèmes à l'aide de la loi des sinus)
+552|Dans le ⟦1⟧ rectangle, \(\sin A=\frac{\text{opp}}{\text{hyp}}\). Si hyp ⟦2⟧ et ⟦3⟧, trouve opp.
+553|Trouve le troisième angle d'un triangle dont deux angles mesurent ⟦1⟧ et ⟦2⟧.
+554|Triangle acutangle
+555|les trois angles mesurent moins de 90°
+556|Côté opposé
+557|le côté a est opposé à l'angle A
+558|convention de notation
+559|Loi des sinus
+560|tout triangle
+561|deux angles et un côté connus
+562|utiliser la loi des sinus pour un côté
+563|Ligne de base
+564|une ligne mesurée à partir de laquelle on vise des angles
+565|arpentage
+566|📌 Pourquoi la loi des sinus fonctionne
+567|⏎  <p>Trace la hauteur ⟦1⟧ de ⟦2⟧ au côté ⟦3⟧. Dans les deux triangles rectangles, ⟦4⟧ et ⟦5⟧. Donc ⟦6⟧, ce qui devient ⟦7⟧. Le même raisonnement avec une autre hauteur donne aussi ⟦8⟧.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+568|La hauteur h = b sin A = a sin B.
+569|Tu connais
+570|Tu cherches
+571|deux angles et un côté quelconque (AAC, ACA)
+572|un autre côté
+573|deux côtés et l'angle opposé à l'un d'eux
+574|un angle
+575|deux côtés et l'angle compris (CAC) ou trois côtés (CCC)
+576|loi des cosinus (5.4)
+577|Il te faut une <b>paire complète</b> : un côté et l'angle qui lui est opposé. Mets l'inconnue au numérateur : ⟦1⟧ pour les côtés, ⟦2⟧ pour les angles.
+578|Associe chaque côté à l'angle qui lui est OPPOSÉ, pas à un angle adjacent.
+579|Trouve d'abord le troisième angle lorsque deux angles sont donnés (leur somme est 180°).
+580|Pour trouver un angle, prends sin⁻¹ à la fin : sin B = 0.743 ⇒ B ≈ 47.98°.
+581|La loi des sinus exige une paire côté–angle complète; pour CAC ou CCC, utilise la loi des cosinus.
+582|Vérifie : le plus grand côté est opposé au plus grand angle.
+583|Vérifier la loi
+584|Dans un triangle, ⟦1⟧, ⟦2⟧, ⟦3⟧ et ⟦4⟧. Trouve ⟦5⟧ et ⟦6⟧, et vérifie que les trois rapports sont égaux.
+585|<b>Rapport commun.</b> ⟦1⟧.
+586|<b>Côtés.</b> ⟦1⟧; ⟦2⟧.
+587|<b>Vérifier les rapports.</b> ⟦1⟧ et ⟦2⟧ ✓
+588|<b>Vérifier l'ordre.</b> Le plus grand angle ⟦1⟧ est opposé au plus grand côté ⟦2⟧ ✓
+589|b ≈ 9.04, c ≈ 9.81; tous les rapports ≈ 10.44
+590|Trouver un côté (AAC)
+591|Dans le ⟦1⟧ acutangle, ⟦2⟧, ⟦3⟧, ⟦4⟧. Trouve ⟦5⟧ et ⟦6⟧.
+592|<b>Troisième angle.</b> ⟦1⟧.
+593|<b>Côté b.</b> ⟦1⟧.
+594|<b>Côté c.</b> ⟦1⟧.
+595|<b>Vérification.</b> Le plus grand angle ⟦1⟧ est opposé au plus grand côté ⟦2⟧ ✓
+596|Dans le ⟦1⟧ acutangle, ⟦2⟧, ⟦3⟧, ⟦4⟧. Trouve ⟦5⟧, ⟦6⟧ et ⟦7⟧.
+597|<b>Angle B.</b> ⟦1⟧.
+598|<b>Angle C.</b> ⟦1⟧.
+599|<b>Vérification.</b> L'ordre des angles ⟦1⟧ correspond à ⟦2⟧ ✓
+600|Arpenter de part et d'autre d'un lac
+601|Des arpenteurs tracent une ligne de base ⟦2⟧ de ⟦1⟧ m. Les angles de ⟦3⟧ et ⟦4⟧ vers une bouée ⟦5⟧ sont de ⟦6⟧ et ⟦7⟧. Trouve ⟦8⟧ et ⟦9⟧.
+602|<b>Troisième angle.</b> ⟦1⟧, opposé à la ligne de base.
+603|<b>AP</b> (opposé à ⟦1⟧) : ⟦2⟧ m.
+604|<b>BP</b> (opposé à ⟦1⟧) : ⟦2⟧ m.
+605|<b>Vérification.</b> ⟦1⟧ parce que ⟦2⟧ ✓
+606|Un navire vu de deux stations
+607|Deux stations côtières distantes de ⟦1⟧ km voient un navire sous des angles de ⟦2⟧ et ⟦3⟧ par rapport à la côte. À quelle distance le navire est-il de la première station, et à quelle distance de la côte?
+608|<b>Angle au navire.</b> ⟦1⟧.
+609|<b>Distance de la station 1</b> (opposée à l'angle de ⟦1⟧) : ⟦2⟧ km.
+610|<b>Distance de la côte.</b> Un triangle rectangle : ⟦1⟧ km.
+611|<b>Vérification.</b> La distance perpendiculaire est plus courte que les deux distances obliques ✓
+612|≈ 7.64 km de la station 1; ≈ 6.26 km de la côte
+613|navire
+614|⟦1⟧, ⟦2⟧, ⟦3⟧ (triangle acutangle). Trouve ⟦4⟧ (deux décimales).
+615|troisième
+616|Quels renseignements te permettent d'utiliser la loi des sinus?
+617|deux angles et un côté
+618|trois côtés
+619|deux côtés et l'angle compris
+620|trois angles
+621|Il faut une paire côté–angle.
+622|Avec deux angles, on connaît le troisième, ce qui donne une paire complète.
+623|Dans un triangle, ⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve ⟦4⟧ (deux décimales).
+624|Résoudre complètement
+625|Résous le ⟦1⟧ acutangle avec ⟦2⟧, ⟦3⟧, ⟦4⟧ (prends ⟦5⟧ aigu).
+626|Un bateau vu de deux points
+627|Les points ⟦1⟧ et ⟦2⟧ sont à ⟦3⟧ m l'un de l'autre sur une rive droite. On voit un bateau ⟦4⟧ avec ⟦5⟧ et ⟦6⟧. Trouve ⟦7⟧ et ⟦8⟧.
+628|<b>Angle T.</b> ⟦1⟧.
+629|<b>AT.</b> ⟦1⟧ m.
+630|AT ≈ 557.79 m, BT ≈ 433.49 m
+631|Deux stations distantes de ⟦1⟧ km voient un feu sous des angles de ⟦2⟧ et ⟦3⟧ par rapport à la droite qui les relie. À quelle distance de cette droite est le feu (deux décimales)?
+632|Trouve une distance oblique, puis utilise un triangle rectangle.
+633|Angle au feu ⟦1⟧; distance de la station de ⟦2⟧ : ⟦3⟧; ⟦4⟧.
+634|Dans le ⟦1⟧, ⟦2⟧. Si ⟦3⟧, trouve ⟦4⟧ (deux décimales).
+635|Isocèle : B = A.
+636|Que dit la loi des sinus?
+637|a/sin A = b/sin B = c/sin C : chaque côté divisé par le sinus de son angle opposé.
+638|Quand puis-je l'utiliser?
+639|Lorsque tu connais une paire complète côté–angle opposé et un autre côté ou un autre angle.
+640|Comment trouver un angle avec cette loi?
+641|Utilise sin X / x = sin A / a, puis sin⁻¹.
+642|D'où vient-elle?
+643|D'une hauteur h = b sin A = a sin B.
+644|Comment vérifier une réponse?
+645|Le plus grand côté doit être opposé au plus grand angle.
+646|AAC/ACA : trouver des côtés; CCA (acutangle) : trouver des angles.
+647|Trouve d'abord le troisième angle.
+648|CAC ou CCC demandent la loi des cosinus.
+649|la leçon 5.4 présente la loi des cosinus pour les triangles CAC et CCC.
+650|Dans un triangle, ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Trouve ⟦5⟧ et ⟦6⟧ et montre que les trois rapports sont égaux.
+651|⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve ⟦4⟧ et ⟦5⟧.
+652|⟦1⟧; ⟦2⟧ (isocèle).
+653|⟦1⟧, ⟦2⟧, ⟦3⟧ (triangle acutangle). Trouve ⟦4⟧ et ⟦5⟧.
+654|Arpentage
+655|Ligne de base de ⟦1⟧ m; on vise une tour ⟦2⟧ sous des angles ⟦3⟧, ⟦4⟧. Trouve ⟦5⟧.
+656|Distance à travers un canyon
+657|Les points ⟦1⟧, ⟦2⟧ sont à ⟦3⟧ m l'un de l'autre sur un bord; ⟦4⟧ est sur l'autre bord, avec ⟦5⟧, ⟦6⟧. Trouve ⟦7⟧ et la largeur du canyon (distance de ⟦8⟧ à la droite ⟦9⟧).
+658|⟦1⟧; largeur ⟦2⟧ m
+659|Navigation
+660|Deux stations radar distantes de ⟦1⟧ km détectent un avion sous des angles de ⟦2⟧ et ⟦3⟧ par rapport à la droite qui les relie. Trouve la distance de l'avion à chaque station.
+661|avion
+662|Angle à l'avion ⟦1⟧.
+663|De R1 : ⟦1⟧; de R2 : ⟦2⟧ km.
+664|⟦1⟧ et ⟦2⟧ km
+665|Vérifier un triangle isocèle
+666|Périmètre
+667|⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve le périmètre.
+668|Périmètre ⟦1⟧.
+669|Ligne de base de ⟦1⟧ m, angles de ⟦2⟧ et ⟦3⟧. Trouve la distance de l'extrémité de ⟦4⟧ à l'objet.
+670|Vérifie la loi des sinus pour un triangle avec ⟦1⟧, ⟦2⟧, ⟦3⟧ en trouvant tous les rapports.
+671|tous ⟦1⟧
+672|Deux stations distantes de ⟦1⟧ km voient un navire sous des angles de ⟦2⟧ et ⟦3⟧ par rapport à la côte. Trouve la distance du navire à la côte.
+673|Résous le triangle acutangle avec ⟦1⟧, ⟦2⟧, ⟦3⟧.
+674|Établis la loi des sinus en traçant la hauteur issue de ⟦1⟧ dans le ⟦2⟧.
+675|Des points ⟦1⟧ et ⟦2⟧, distants de ⟦3⟧ m, on voit un ballon sous des angles de ⟦4⟧, ⟦5⟧ (de part et d'autre). Trouve sa hauteur.
+676|Explique pourquoi on ne peut pas utiliser directement la loi des sinus lorsqu'on connaît trois côtés.
+677|aucune paire côté--angle complète
+678|Dans tout triangle, ⟦1⟧ : chaque côté divisé par le sinus de son angle opposé donne le même nombre. La loi découle d'une hauteur ⟦2⟧. Elle donne un côté lorsqu'on connaît deux angles et un côté, et un angle dans un triangle acutangle lorsqu'on connaît deux côtés et un angle opposé.
+679|Vérifier et expliquer la loi des sinus.
+680|Trouver des côtés (AAC/ACA).
+681|Trouver des angles (CCA, acutangle).
+682|Résoudre des problèmes d'arpentage et de navigation.
+683|Paire opposée
+684|côté ⟦1⟧ avec l'angle ⟦2⟧
+685|tous les angles ⟦1⟧
+686|ligne mesurée pour la visée
+687|Dessine un triangle quelconque, mesure ses côtés et ses angles, et calcule ⟦1⟧, ⟦2⟧, ⟦3⟧. Compare avec un ou une camarade.
+688|1. Démonstration
+689|Hauteur issue de ⟦1⟧ : ⟦2⟧ et ⟦3⟧, donc ⟦4⟧.⏎⟦E1⟧
+690|2. Utilisation
+691|Il faut une paire complète. Côtés : ⟦1⟧. Angles : ⟦2⟧. Trouve d'abord le troisième angle lorsque deux angles sont connus.
+692|Faites associer les côtés aux angles opposés.
+693|Vérifiez : le plus grand côté fait face au plus grand angle.
+694|CAC/CCC demandent la loi des cosinus.
+695|Laquelle est la loi des sinus?
+696|Chaque côté divisé par le sinus de son angle opposé.
+697|Quels renseignements permettent de trouver un côté avec la loi des sinus?
+698|deux côtés et l'angle compris entre eux
+699|un seul côté
+700|Il faut une paire complète.
+701|⟦1⟧, ⟦2⟧. Entre ⟦3⟧.
+702|Loi des sinus.
+703|Trouve ⟦1⟧ si ⟦2⟧ et ⟦3⟧.
+704|Dans tout triangle, le plus grand côté est opposé au plus grand angle.
+705|Le sinus est croissant de 0° à 90° (cas acutangle).
+706|La loi des sinus peut donner un angle lorsqu'on connaît seulement les trois côtés.
+707|Utilise la loi des cosinus.
+708|Dans la loi des sinus, le côté a est associé à l'angle ____.
+709|Opposé.
+710|Dans le triangle illustré, quelle paire est complète?
+711|le côté a et l'angle A
+712|le côté a et l'angle B
+713|le côté b et l'angle A
+714|a est opposé à A.
+715|Dans le triangle illustré, A = 50°, B = 60°, c = 8. Trouve a.
+716|Dans un triangle équilatéral de côté ⟦1⟧, entre ⟦2⟧ (deux décimales).
+717|La même valeur pour les trois paires.
+718|Si ⟦1⟧, alors ⟦2⟧ …
+719|Multiplie les deux membres par sin 40°.
+720|Les angles d'un triangle sont ⟦1⟧, ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+721|Loi des sinus pour un angle.
+722|Ligne de base de ⟦1⟧ m; ⟦2⟧, ⟦3⟧ vers un point ⟦4⟧. Trouve ⟦5⟧.
+723|Angle P = 45°.
+724|Ligne de base de ⟦1⟧ m; ⟦2⟧, ⟦3⟧. Trouve la distance de ⟦4⟧ à la droite ⟦5⟧.
+725|Deux stations distantes de ⟦1⟧ km voient un feu sous des angles de ⟦2⟧ et ⟦3⟧. Quelle est la distance à partir de la station de ⟦4⟧?
+726|Opposé à 64°; angle au feu 58°.
+727|Dans le ⟦1⟧ isocèle avec ⟦2⟧ et ⟦3⟧, trouve ⟦4⟧.
+728|Choisis tous les cas où l'on peut utiliser directement la loi des sinus.
+729|CCA (acutangle)
+730|CCC/CAC demandent la loi des cosinus.
+731|⟦1⟧ est le même pour les trois côtés d'un triangle.
+732|C'est la loi des sinus.
+733|Quelle équation donne l'angle B du triangle illustré (a = 9, b = 7, A = 75°)?
+734|Pour le triangle illustré (a = 9, b = 7, A = 75°), trouve B.
+735|On vise un arbre ⟦1⟧ de l'autre côté d'une rivière à partir de ⟦2⟧ et ⟦3⟧, distants de ⟦4⟧ m, sous des angles de ⟦5⟧ et ⟦6⟧. Trouve ⟦7⟧.
+736|Angle T = 45°.
+737|Pour cet arbre, trouve la largeur de la rivière (distance de ⟦1⟧ à ⟦2⟧).
+738|AT sin 60°.
+739|Si ⟦1⟧, la loi des sinus donne ⟦2⟧, donc ⟦3⟧. La lettre manquante est ____.
+740|sin B = opp/hyp.
+741|⟦1⟧. Trouve ⟦2⟧ si ⟦3⟧.
+742|Deux angles mesurent ⟦1⟧ et ⟦2⟧, et le côté opposé au troisième angle mesure ⟦3⟧. Trouve le côté opposé à ⟦4⟧.
+743|Troisième angle 58°.
+744|Dans un triangle, ⟦1⟧ et ⟦2⟧. Entre ⟦3⟧ (en degrés).
+745|Deux phares distants de ⟦1⟧ km voient un navire sous des angles de ⟦2⟧ et ⟦3⟧ par rapport à la droite qui les relie. Trouve la distance du navire à cette droite.
+746|Angle au navire 61°; distance oblique, puis triangle rectangle.
+747|Résous : ⟦1⟧, ⟦2⟧, ⟦3⟧. Entre ⟦4⟧.
+748|Trouve B, puis C, puis c.
+749|Ligne de base de ⟦1⟧ m : angles de ⟦2⟧ et ⟦3⟧ vers une bouée. Trouve la distance de la bouée à l'extrémité de ⟦4⟧.
+750|Angle à la bouée 45°; opposé à 55°.
+751|Dans le ⟦1⟧, ⟦2⟧, ⟦3⟧, et le périmètre est ⟦4⟧. Trouve ⟦5⟧.
+752|On voit un ballon à partir de points ⟦1⟧ et ⟦2⟧, distants de ⟦3⟧ m et situés de part et d'autre, sous des angles de ⟦4⟧ et ⟦5⟧. Trouve sa hauteur.
+753|AT = 400 sin 52°/sin 64°; hauteur = AT sin 64°.
+754|⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve l'aire à l'aide de ⟦4⟧.
+755|Trouve C, puis A.
+756|Les angles d'un triangle sont dans le rapport ⟦1⟧ et son plus petit côté mesure ⟦2⟧. Trouve son plus grand côté.
+757|Angles 45°, 60°, 75°.
+758|On voit un mât de radio à partir de deux points du même côté, distants de ⟦1⟧ m, sous des angles de ⟦2⟧ et ⟦3⟧. À l'aide de la loi des sinus dans le triangle formé, trouve la distance oblique du point le plus proche au sommet.
+759|Angle au sommet = 58 − 40 = 18°; opposé à l'angle éloigné de 40°.
+760|Pour ce mât, trouve sa hauteur.
+761|Distance oblique × sin 58°.
+762|Dans le triangle illustré, A = 58°, B = 74°. Lequel de ces énoncés est vrai?
+763|b est le plus grand côté
+764|a est le plus grand côté
+765|c est le plus grand côté
+766|tous les côtés sont égaux
+767|Le plus grand angle, 74°, fait face à b.
+768|Choisis tous les énoncés VRAIS au sujet de la loi des sinus.
+769|elle fonctionne dans tout triangle
+770|elle exige un côté et son angle opposé
+771|on l'utilise pour CAC
+772|a/sin A = 2 × (rayon du cercle circonscrit)
+773|CAC demande la loi des cosinus.
+774|Si la loi des sinus donne ⟦1⟧, un tel triangle n'existe pas.
+775|Un sinus ne peut pas dépasser 1.
+776|⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve ⟦4⟧ (aigu).
+777|Un triangle a des angles de ⟦1⟧ et ⟦2⟧ aux extrémités d'un côté de ⟦3⟧ cm. Trouve le côté opposé à l'angle de ⟦4⟧.
+778|Troisième angle 90° : 30 sin 58°/sin 90°.
+779|On repère un avion à partir de deux tours distantes de ⟦1⟧ km, sous des angles de ⟦2⟧ et ⟦3⟧ par rapport à la droite qui les relie. Trouve sa distance à la tour de ⟦4⟧.
+780|Angle à l'avion 42°.
+781|Pour l'avion ci-dessus, trouve son altitude au-dessus de la droite.
+782|Dans le ⟦1⟧, ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+783|Les côtés sont proportionnels aux sinus.
+784|⟦1⟧, ⟦2⟧, ⟦3⟧. Trouve l'aire.
+785|b par la loi des sinus; aire ½bc sin A.
+786|Le schéma montre une ligne de base AB = 100 m et un point P. Quel angle faut-il avant d'utiliser la loi des sinus pour AP?
+787|l'angle P = 180° − A − B
+788|l'angle A seulement
+789|l'angle B seulement
+790|Complète la paire opposée pour AB.
+791|Pour ce schéma (⟦1⟧, ⟦2⟧, ⟦3⟧), trouve ⟦4⟧.
+792|Angle P = 55°; isocèle : AP opposé à B.

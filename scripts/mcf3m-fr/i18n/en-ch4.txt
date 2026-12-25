@@ -1,0 +1,1278 @@
+#### ch4/l4_1.mjs
+1|4.1 Vertex Form and Standard Form
+2|Vertex Form and Standard Form
+3|The same parabola can be written in <b>vertex form</b> ⟦1⟧ and in <b>standard form</b> ⟦2⟧. Going from vertex form to standard form is just expanding. Going the other way needs the vertex: one quick method is <b>partial factoring</b> — write ⟦3⟧; the two points where ⟦4⟧ have the same ⟦5⟧-value ⟦6⟧, so the axis of symmetry is halfway between them. This lesson moves between the forms and checks that they really describe the same graph.
+4|expand vertex form ⟦1⟧ into standard form;
+5|verify that two forms are equivalent by substitution and by the graph;
+6|find the vertex of ⟦1⟧ by partial factoring;
+7|use the vertex to write standard form in vertex form;
+8|choose the form that answers a question most directly.
+9|A2.7 (express the equation of a quadratic function in standard form given vertex form, and verify that the forms are equivalent), A2.10 (information obtained from standard, vertex and factored forms)
+10|Vertex of ⟦1⟧?
+11|y-intercept c
+12|Partial factoring
+13|Equivalent
+14|equal for every x; same graph
+15|halfway between equal-height points
+16|📌 Expanding vertex form
+17|⏎  <p>To write ⟦1⟧ in standard form: expand the square, multiply by ⟦2⟧, then add ⟦3⟧.</p>⏎  <p style="text-align:center;">⟦4⟧</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+18|<b>Partial factoring.</b> In ⟦1⟧, factor ⟦2⟧ out of the first two terms: ⟦3⟧. When ⟦4⟧ or ⟦5⟧, the bracket part is ⟦6⟧ and ⟦7⟧. These two points are mirror images, so the axis is ⟦8⟧ and the vertex is ⟦9⟧.
+19|vertex (2, −7)
+20|y = 3x² − 12x + 5 = x(3x − 12) + 5: equal heights at x = 0 and x = 4, so the axis is x = 2.
+21|vertex, axis, max/min value, direction
+22|y-intercept, direction
+23|zeros, direction
+24|Square the bracket BEFORE multiplying by a: 2(x − 3)² ≠ (2x − 6)².
+25|(x − 5)² = x² − 10x + 25, not x² + 25.
+26|Add k last, after multiplying the expanded square by a.
+27|In partial factoring, the second point is x = −b/a, not b/a.
+28|Check equivalence with a value of x that is not 0 (both forms might share only the y-intercept).
+29|Vertex form to standard form
+30|Write ⟦1⟧ in standard form and verify with ⟦2⟧.
+31|<b>Expand the square.</b> ⟦1⟧.
+32|<b>Multiply by ⟦1⟧.</b> ⟦2⟧.
+33|<b>Add ⟦1⟧.</b> ⟦2⟧.
+34|<b>Verify with ⟦1⟧.</b> Vertex form: ⟦2⟧. Standard form: ⟦3⟧ ✓
+35|<b>Graph check.</b> Both have vertex ⟦1⟧ and ⟦2⟧-intercept ⟦3⟧ ✓
+36|A fractional a
+37|Write ⟦1⟧ in standard form.
+38|<b>Verify at ⟦1⟧.</b> ⟦2⟧ and ⟦3⟧ ✓
+39|Vertex by partial factoring
+40|Find the vertex of ⟦1⟧ by partial factoring, then write the vertex form.
+41|<b>Partial factor.</b> ⟦1⟧.
+42|<b>Equal heights.</b> When ⟦1⟧ or ⟦2⟧, ⟦3⟧ and ⟦4⟧. So ⟦5⟧ and ⟦6⟧ are mirror points.
+43|<b>Axis and vertex.</b> ⟦1⟧; ⟦2⟧. Vertex ⟦3⟧.
+44|<b>Vertex form.</b> ⟦1⟧: ⟦2⟧.
+45|vertex (3, −7); ⟦1⟧
+46|When the parabola has no zeros
+47|Find the vertex of ⟦1⟧ and explain why factoring cannot find it.
+48|<b>Factoring fails.</b> ⟦1⟧: no integers have product ⟦2⟧ and sum ⟦3⟧. In fact the graph never meets the ⟦4⟧-axis.
+49|<b>Partial factor.</b> ⟦1⟧: equal heights ⟦2⟧ at ⟦3⟧ and ⟦4⟧.
+50|<b>Vertex.</b> Axis ⟦1⟧: ⟦2⟧. Vertex ⟦3⟧, a maximum.
+51|<b>Vertex form.</b> ⟦1⟧. Since the maximum is ⟦2⟧, there are no zeros ✓
+52|vertex (2, −3); ⟦1⟧
+53|Which form for which question?
+54|A ball's height is ⟦1⟧. (a) What is its maximum height? (b) What is its height at launch? (c) Write standard form.
+55|<b>(a) Vertex form shows the maximum.</b> ⟦1⟧ m at ⟦2⟧ s.
+56|<b>(b) Launch is ⟦1⟧.</b> ⟦2⟧ m.
+57|<b>(c) Expand.</b> ⟦1⟧.
+58|<b>Check.</b> Standard form shows the launch height directly: ⟦1⟧ ✓
+59|partial
+60|Equal heights at ⟦1⟧ and ⟦2⟧: axis ⟦3⟧.
+61|−2x(x − 4) + 3; axis 2.
+62|form
+63|Which form shows the ⟦1⟧-intercept directly?
+64|standard
+65|factored
+66|Two parabolas, one equation
+67|Show that ⟦1⟧ and ⟦2⟧ are the same function, then find the points where the graph meets ⟦3⟧.
+68|<b>Expand.</b> ⟦1⟧ ✓ identical.
+69|<b>Meet ⟦1⟧.</b> ⟦2⟧.
+70|<b>Points.</b> ⟦1⟧ and ⟦2⟧, symmetric about ⟦3⟧ ✓
+71|identical; (0, 13) and (6, 13)
+72|Find b from the vertex
+73|⟦1⟧ has its vertex on the line ⟦2⟧. Find ⟦3⟧ and the vertex.
+74|<b>Partial factoring.</b> ⟦1⟧: equal heights at ⟦2⟧ and ⟦3⟧, so the axis is ⟦4⟧.
+75|b = 6; vertex (−3, 2)
+76|3x(x + 6) + 20; axis −3.
+77|⟦1⟧ has axis ⟦2⟧. Enter ⟦3⟧.
+78|Axis = 12/(2a).
+79|⟦1⟧ expands to ⟦2⟧. Enter ⟦3⟧.
+80|Vertex at x = −2.
+81|A ball: ⟦1⟧. Enter its maximum height (m).
+82|Axis t = 3.
+83|How do I change vertex form to standard form?
+84|Expand the square, multiply by a, then add k.
+85|How do I find the vertex from standard form without factoring?
+86|Partial factoring: y = x(ax + b) + c gives two points at height c; the axis is midway.
+87|What is the axis of y = ax² + bx + c?
+88|How do I check two forms are equivalent?
+89|Expand one into the other, or substitute a few x-values.
+90|Which form shows the maximum height of a ball?
+91|Vertex → standard: expand.
+92|Standard → vertex: find the vertex (partial factoring), keep a.
+93|Axis x = −b/(2a).
+94|Each form shows different features.
+95|4.2 converts standard form to vertex form by completing the square.
+#### ch4/ws/w4_1.mjs
+96|Expand vertex form
+97|\textbf{Add ⟦1⟧:} ⟦2⟧.
+98|With a stretch
+99|\textbf{Check ⟦1⟧:} ⟦2⟧; ⟦3⟧ \checkmark
+100|Negative and fractional a
+101|Find the vertex of ⟦1⟧ by partial factoring.
+102|⟦1⟧: ⟦2⟧ at ⟦3⟧ and ⟦4⟧.
+103|Axis ⟦1⟧; ⟦2⟧.
+104|Vertex ⟦1⟧; vertex form ⟦2⟧.
+105|Partial factoring with a ≠ 1
+106|⟦1⟧: equal heights ⟦2⟧ at ⟦3⟧ and ⟦4⟧.
+107|Axis ⟦1⟧: ⟦2⟧.
+108|Vertex ⟦1⟧; ⟦2⟧.
+109|Axis formula
+110|Use ⟦1⟧ to find the vertex of ⟦2⟧.
+111|Vertex ⟦1⟧ \checkmark (matches the graph)
+112|Verify equivalence
+113|Show that ⟦1⟧ and ⟦2⟧ are equivalent.
+114|Expand: ⟦1⟧ \checkmark
+115|Substitute ⟦1⟧: ⟦2⟧; ⟦3⟧ \checkmark
+116|identical expressions
+117|No x-intercepts
+118|Find the vertex of ⟦1⟧ and explain why factoring cannot help.
+119|No integer pair has product ⟦1⟧ and sum ⟦2⟧; the graph has no zeros.
+120|Partial factoring: ⟦1⟧, axis ⟦2⟧, ⟦3⟧.
+121|Vertex ⟦1⟧: minimum above the axis.
+122|Context
+123|⟦1⟧. Find the maximum height in two ways.
+124|\textbf{Partial factoring:} ⟦1⟧: axis ⟦2⟧; ⟦3⟧.
+125|\textbf{Vertex form:} ⟦1⟧; expanding gives back ⟦2⟧ \checkmark
+126|⟦1⟧ m at ⟦2⟧ s
+127|Find the axis of symmetry of ⟦1⟧.
+128|Write ⟦1⟧ in standard form and state the ⟦2⟧-intercept.
+129|Verify that ⟦1⟧ and ⟦2⟧ are equivalent.
+130|expand: ⟦1⟧ \checkmark
+131|Sketch ⟦1⟧ using its vertex and ⟦2⟧-intercept.
+132|vertex ⟦1⟧, ⟦2⟧-int ⟦3⟧
+133|⟦1⟧ has axis ⟦2⟧. Find ⟦3⟧ and the vertex.
+134|Find ⟦1⟧ and ⟦2⟧ if ⟦3⟧ has vertex ⟦4⟧.
+135|A ball's height is ⟦1⟧. Find its maximum height by partial factoring.
+136|Explain why the points ⟦1⟧ and ⟦2⟧ are both on ⟦3⟧, and use this to derive ⟦4⟧.
+137|⟦1⟧ there; axis midway
+138|Write ⟦1⟧ in standard and factored forms.
+139|Vertex form ⟦1⟧ and standard form ⟦2⟧ describe the same parabola. Expanding converts vertex form to standard form. To go back, find the vertex: partial factoring ⟦3⟧ shows two points at height ⟦4⟧, so the axis ⟦5⟧ is halfway between them.
+140|Expand vertex form.
+141|Find the vertex of standard form.
+142|Verify equivalence.
+143|Choose a form to answer a question.
+144|Two students describe the same parabola: one writes ⟦1⟧, the other ⟦2⟧. Are they both right? How can you tell?
+145|1. Expanding
+146|Square the bracket, multiply by ⟦1⟧, add ⟦2⟧: ⟦3⟧.
+147|2. Partial factoring
+148|⟦1⟧. At ⟦2⟧ and ⟦3⟧ the product is ⟦4⟧, so ⟦5⟧. The axis is halfway: ⟦6⟧.⏎⟦E1⟧
+149|3. Which form?
+150|Vertex form: max/min and vertex. Standard form: ⟦1⟧-intercept. Factored form: zeros.
+151|Insist on squaring before multiplying by ⟦1⟧.
+152|Use substitution of a non-zero ⟦1⟧ to verify equivalence.
+153|Partial factoring works even when the quadratic has no zeros.
+#### ch4/bank/em4_1.mjs
+154|Expand the square, multiply by a, add k.
+155|Partial factoring: axis x = −b/(2a).
+156|Axis x = ⟦E1⟧; substitute.
+157|Which form shows the vertex directly?
+158|⟦1⟧ has ⟦2⟧ at ⟦3⟧ and ⟦4⟧ ____.
+159|The parabola shown has vertex (2, −1). Which equation in standard form matches?
+160|The dashed line y = 3 meets y = x² − 6x + 3 at two points. Where is the axis of symmetry?
+161|Equal heights at 0 and 6.
+162|For ⟦1⟧, the axis is ⟦2⟧. Enter ⟦3⟧.
+163|Select every equation equivalent to ⟦1⟧.
+164|A ball: ⟦1⟧. What is its launch height (at ⟦2⟧)?
+165|The parabola shown passes through (0, 7) and (4, 7) and has minimum value 3. Which equation fits?
+166|Axis x = 2, vertex (2, 3): (x − 2)² + 3.
+167|The arch shown is y = −0.5(x − 4)² + 8. Which is its standard form?
+168|Partial factoring of ⟦1⟧ gives ⟦2⟧. The missing number is ____.
+169|For ⟦1⟧, the maximum is ⟦2⟧. Enter ⟦3⟧.
+170|Vertex x = 2: −8 + 16 + c = 15.
+#### ch4/bank/h4_1.mjs
+171|⟦1⟧ has vertex ⟦2⟧ and ⟦3⟧-intercept ⟦4⟧. Enter ⟦5⟧.
+172|For ⟦1⟧ with vertex ⟦2⟧ and ⟦3⟧-intercept ⟦4⟧, enter ⟦5⟧.
+173|⟦1⟧ passes through ⟦2⟧. Enter the ⟦3⟧-coordinate of its vertex.
+174|Equal heights at 0 and 5.
+175|For ⟦1⟧ with vertex at ⟦2⟧, enter ⟦3⟧.
+176|A ball: ⟦1⟧. Enter its maximum height (m, two decimals).
+177|Axis t = 3: −44.1 + 88.2 + 1.5.
+178|its vertex is (3, −7)
+179|its axis is x = 3
+180|it has two x-intercepts
+181|its y-intercept is −7
+182|y(3) = 27 − 54 + 20 = −7; y-intercept 20.
+183|Vertex (2, 5), y-int −3: −2(x − 2)² + 5.
+184|The dashed line y = 4 meets the parabola at x = −1 and x = 5. Which statement must be true?
+185|the vertex is on x = 2
+186|the vertex is (2, 4)
+187|the zeros are −1 and 5
+188|Equal heights are symmetric about the axis.
+189|Every quadratic ⟦1⟧ can be written in vertex form.
+190|Completing the square always works.
+191|Every quadratic ⟦1⟧ can be written in factored form over the integers.
+192|Vertex x = 3: −9 + 18 − 4.
+193|⟦1⟧ has its vertex at ⟦2⟧. Enter the minimum value.
+194|The parabolas ⟦1⟧ and ⟦2⟧ are identical. Enter ⟦3⟧.
+195|Find the standard form of the parabola with vertex ⟦1⟧ through ⟦2⟧.
+196|For ⟦1⟧, find ⟦2⟧ so that the vertex lies on the ⟦3⟧-axis.
+197|Vertex x = −2: 12 − 24 + k = 0.
+198|Which method finds the vertex of ⟦1⟧ without factoring?
+199|partial factoring: 5x(x − 4) + 3
+200|setting y = 0
+201|reading the y-intercept
+202|dividing by x
+203|Equal heights at 0 and 4.
+204|An arch ⟦1⟧ (metres). Enter its maximum height.
+205|Axis x = 20: −20 + 40.
+#### ch4/l4_2.mjs
+206|4.2 Completing the Square
+207|Completing the Square
+208|<b>Completing the square</b> rewrites ⟦1⟧ in vertex form ⟦2⟧ by building a perfect square inside the expression. The key fact is that ⟦3⟧ becomes a perfect square when you add ⟦4⟧: ⟦5⟧. To keep the expression equal, whatever is added must also be subtracted. Once in vertex form, the vertex, axis, maximum or minimum, and the range are visible at once, so you can sketch any parabola from its standard form.
+209|explain why adding ⟦1⟧ makes ⟦2⟧ a perfect square;
+210|complete the square when ⟦1⟧;
+211|complete the square when ⟦1⟧, including simple rational values such as ⟦2⟧ and ⟦3⟧;
+212|sketch a parabola from standard form and state its key features;
+213|find a maximum or minimum value in context.
+214|A2.8 (express a quadratic in vertex form given standard form, by completing the square, including cases where b/a is a simple rational number), A2.11 (sketch a quadratic given in standard form by completing the square and identify key features)
+215|⟦1⟧, a maximum.
+216|Complete the square
+217|add and subtract ⟦1⟧
+218|Zero principle
+219|adding ⟦1⟧ does not change the value
+220|Maximum / minimum value
+221|the k of the vertex
+222|Optimal value
+223|the best (largest or smallest) value in a context
+224|largest area
+225|📌 Why it is called completing the square
+226|⏎  <p>Picture ⟦1⟧ as an ⟦2⟧-by-⟦3⟧ square plus a ⟦4⟧ strip split into two ⟦5⟧ strips placed on two sides. One small ⟦6⟧ corner is missing; adding it (⟦7⟧) completes a square of side ⟦8⟧.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+227|9 (added)
+228|The missing corner is (b/2)² = 9.
+229|Step (a = 1)
+230|1. Take half of b and square it
+231|2. Add and subtract it
+232|3. Write the perfect square
+233|If ⟦1⟧, first factor ⟦2⟧ out of the ⟦3⟧ and ⟦4⟧ terms only: ⟦5⟧. Complete the square inside the bracket, then multiply the subtracted number by ⟦6⟧ when you move it out.
+234|Halve b first, THEN square: for x² − 10x, add 25, not 100.
+235|Keep the sign: x² − 10x + 25 = (x − 5)², not (x + 5)².
+236|With a ≠ 1, the subtracted number must be multiplied by a when it leaves the bracket.
+237|Do not factor a out of the constant c.
+238|Check by expanding your vertex form back to standard form.
+239|Write ⟦1⟧ in vertex form and state the vertex and range.
+240|<b>Half of ⟦1⟧, squared.</b> ⟦2⟧.
+241|<b>Add and subtract 16.</b> ⟦1⟧.
+242|<b>Perfect square.</b> ⟦1⟧.
+243|<b>Features.</b> Vertex ⟦1⟧; opens up; range ⟦2⟧.
+244|⟦1⟧; vertex (−4, −11); range y ≥ −11
+245|Write ⟦1⟧ in vertex form.
+246|<b>Factor 3 from the ⟦1⟧-terms.</b> ⟦2⟧.
+247|<b>Complete inside.</b> ⟦1⟧: ⟦2⟧.
+248|<b>Move ⟦1⟧ out (times 3).</b> ⟦2⟧.
+249|<b>Graph.</b> Vertex ⟦1⟧, narrower than ⟦2⟧, ⟦3⟧-intercept ⟦4⟧.
+250|A negative a
+251|Write ⟦1⟧ in vertex form and find its maximum.
+252|<b>Factor ⟦1⟧.</b> ⟦2⟧.
+253|<b>Complete.</b> ⟦1⟧: ⟦2⟧.
+254|<b>Move ⟦1⟧ out.</b> ⟦2⟧: ⟦3⟧.
+255|<b>Maximum.</b> ⟦1⟧ at ⟦2⟧.
+256|<b>Check at ⟦1⟧.</b> ⟦2⟧ ✓
+257|⟦1⟧; maximum 7
+258|A rational a
+259|<b>Factor ⟦1⟧.</b> ⟦2⟧, since ⟦3⟧.
+260|<b>Complete.</b> ⟦1⟧.
+261|<b>Move out.</b> ⟦1⟧: ⟦2⟧.
+262|<b>Graph.</b> Vertex ⟦1⟧, wider than ⟦2⟧.
+263|Sketch from standard form
+264|Sketch ⟦1⟧: complete the square, then give vertex, axis, intercepts and the intervals where ⟦2⟧ is negative.
+265|<b>Vertex form.</b> ⟦1⟧: vertex ⟦2⟧, axis ⟦3⟧.
+266|<b>⟦1⟧-intercepts.</b> ⟦2⟧ or ⟦3⟧.
+267|<b>Sign.</b> The parabola opens up, so it is below the axis between the zeros: ⟦1⟧ for ⟦2⟧.
+268|<b>Increasing/decreasing.</b> Decreasing for ⟦1⟧, increasing for ⟦2⟧.
+269|vertex (3, −4); zeros 1, 5; y-int 5; negative on 1 < x < 5
+270|Add and subtract 4.
+271|neg
+272|What number completes the square for ⟦1⟧?
+273|A rational coefficient
+274|Write ⟦1⟧ in vertex form and state the vertex.
+275|<b>Factor 0.75.</b> ⟦1⟧: ⟦2⟧.
+276|<b>Vertex form.</b> ⟦1⟧; vertex ⟦2⟧.
+277|y = 0.75(x − 2)² + 2; vertex (2, 2)
+278|An odd b
+279|<b>Half of 5, squared.</b> ⟦1⟧.
+280|<b>Vertex.</b> ⟦1⟧. Check at ⟦2⟧: ⟦3⟧ ✓
+281|Enter the ⟦1⟧-coordinate of the vertex of ⟦2⟧ (decimal).
+282|Half of −7.
+283|For which ⟦1⟧ does ⟦2⟧ have its vertex on the ⟦3⟧-axis?
+284|A garden's area is ⟦1⟧. Enter the largest possible area.
+285|What number completes the square for x² + bx?
+286|(b/2)²: half of b, squared.
+287|Why add AND subtract it?
+288|So the expression's value does not change (zero principle).
+289|What changes when a ≠ 1?
+290|Factor a from the x-terms first, and multiply the subtracted number by a when moving it out.
+291|How do I check my vertex form?
+292|Expand it back into standard form.
+293|Why is vertex form useful?
+294|It shows the vertex, max/min value and range immediately.
+295|a ≠ 1: y = a(x² + (b/a)x) + c, then complete inside.
+296|Vertex form gives vertex, axis, max/min and range.
+297|Always check by expanding.
+298|4.3 completes the square on ax² + bx + c = 0 in general to obtain the quadratic formula.
+#### ch4/ws/w4_2.mjs
+299|The missing corner
+300|What must be added to ⟦1⟧ to make a perfect square? Show with an area model.
+301|Split ⟦1⟧ into two strips of ⟦2⟧ on two sides of the ⟦3⟧ square.
+302|The missing corner is ⟦1⟧.
+303|\textbf{Check:} ⟦1⟧ \checkmark; vertex ⟦2⟧.
+304|Odd b
+305|Vertex ⟦1⟧ \checkmark
+306|Factor ⟦1⟧ from the ⟦2⟧-terms: ⟦3⟧.
+307|a negative
+308|Write ⟦1⟧ in vertex form and give the maximum.
+309|Maximum ⟦1⟧ at ⟦2⟧.
+310|⟦1⟧; max ⟦2⟧
+311|⟦1⟧ since ⟦2⟧.
+312|Sketch ⟦1⟧: vertex, intercepts, where ⟦2⟧.
+313|⟦1⟧: vertex ⟦2⟧.
+314|Zeros: ⟦1⟧; ⟦2⟧-int ⟦3⟧.
+315|⟦1⟧ for ⟦2⟧ or ⟦3⟧.
+316|vertex ⟦1⟧; zeros ⟦2⟧, ⟦3⟧
+317|Optimal area
+318|A pen against a wall has area ⟦1⟧. Find the maximum area.
+319|Maximum ⟦1⟧ m⟦2⟧ at ⟦3⟧ m.
+320|⟦1⟧ m⟦2⟧ at ⟦3⟧
+321|Sketch ⟦1⟧ after completing the square, labelling vertex and zeros.
+322|Write ⟦1⟧ in vertex form and state the range.
+323|A ball's height is ⟦1⟧. Complete the square to find its maximum height and when it occurs.
+324|⟦1⟧: ⟦2⟧ m at ⟦3⟧ s
+325|Find ⟦1⟧ so that ⟦2⟧ has minimum value ⟦3⟧.
+326|Complete the square on ⟦1⟧ in general and show that the vertex is at ⟦2⟧.
+327|Completing the square turns standard form into vertex form by building a perfect square. For ⟦1⟧, add and subtract ⟦2⟧. If ⟦3⟧, factor ⟦4⟧ from the ⟦5⟧-terms first and multiply the subtracted number by ⟦6⟧ as it leaves the bracket. Vertex form then shows the vertex, the maximum or minimum, and the range.
+328|Explain ⟦1⟧.
+329|Complete the square for ⟦1⟧ and ⟦2⟧ (including fractions).
+330|Sketch from standard form.
+331|Find optimal values.
+332|max or min
+333|Use algebra tiles: one ⟦1⟧ tile and six ⟦2⟧ tiles. How many unit tiles complete a square? What is its side?
+334|1. The idea
+335|⟦1⟧. Adding and subtracting keeps the value the same.⏎⟦E1⟧
+336|2. Steps for ⟦1⟧
+337|(1) ⟦1⟧. (2) Inside, add and subtract ⟦2⟧. (3) Move the subtracted term out, multiplied by ⟦3⟧. (4) Simplify. (5) Expand to check.
+338|Halve then square.
+339|Watch the sign inside the bracket.
+#### ch4/bank/em4_2.mjs
+340|Complete the square for ⟦1⟧ and enter the ⟦2⟧-coordinate of the vertex.
+341|Vertex x = ⟦E1⟧.
+342|What number completes the square for ⟦1⟧? (decimal)
+343|Add and subtract 9.
+344|Add and subtract 25.
+345|⟦1⟧ equals …
+346|To complete the square for ⟦1⟧, add ⟦2⟧.
+347|Add (8/2)² = 16.
+348|The area model shows x² + 4x. What completes the square?
+349|The missing corner is 2 × 2.
+350|The graph shows y = x² − 4x + 1. What is its vertex form?
+351|Vertex (2, −3).
+352|When completing the square for ⟦1⟧, the first step is …
+353|Factor a from the x-terms.
+354|its vertex is (3, 8)
+355|its maximum is 8
+356|its range is y ≤ 8
+357|The graph shows y = 2x² + 8x + 5. What is its minimum value?
+358|The parabola shown is y = −x² + 4x + 1. Which vertex form matches?
+359|⟦1⟧ is an area. Enter the maximum area.
+360|For which ⟦1⟧ does ⟦2⟧ have minimum ⟦3⟧?
+361|⟦1⟧ is a perfect square with ⟦2⟧, so ⟦3⟧ ____.
+#### ch4/bank/h4_2.mjs
+362|Enter the minimum value of ⟦1⟧ (decimal).
+363|Enter the maximum value of ⟦1⟧ (decimal).
+364|For ⟦1⟧, the minimum is ⟦2⟧. Enter ⟦3⟧.
+365|For ⟦1⟧, the vertex is at ⟦2⟧. Enter the minimum value.
+366|A ball: ⟦1⟧. Enter the maximum height (decimal).
+367|A fence of ⟦1⟧ m encloses three sides of a pen against a wall: ⟦2⟧. Enter the maximum area.
+368|Select every correct step for completing the square on ⟦1⟧.
+369|Vertex form 2(x + 1.5)² − 3.5.
+370|Vertex (−2, −4), through (2, 4).
+371|The graph shows y = −3x² − 6x + 1. What is its vertex?
+372|After completing the square, ⟦1⟧.
+373|Add and subtract (b/2)².
+374|For ⟦1⟧ with ⟦2⟧, the minimum is ⟦3⟧. Enter ⟦4⟧.
+375|Two numbers sum to ⟦1⟧. Complete the square to find their maximum product.
+376|⟦1⟧. Enter the minimum cost.
+377|For ⟦1⟧ with maximum value ⟦2⟧ and ⟦3⟧, enter ⟦4⟧.
+378|Completing the square on ⟦1⟧ shows the graph has no ⟦2⟧-intercepts.
+379|The parabola ⟦1⟧ touches the ⟦2⟧-axis. Enter ⟦3⟧.
+380|(x + 3)² + k − 9 with minimum 0.
+#### ch4/l4_3.mjs
+381|4.3 The Quadratic Formula
+382|The Quadratic Formula
+383|Factoring only works when a quadratic splits into nice factors, and graphing gives estimates. The <b>quadratic formula</b> always works: the roots of ⟦1⟧ are ⟦2⟧ It comes from completing the square on the general equation, exactly the steps you used in 4.2. This lesson follows that development beside a numeric example, then uses the formula to find exact and decimal roots and compares it with factoring and graphing.
+384|follow the development of the quadratic formula by completing the square, step by step beside a numeric example;
+385|identify ⟦1⟧, ⟦2⟧ and ⟦3⟧ after writing an equation in the form ⟦4⟧;
+386|use the formula to find exact roots (with radicals) and decimal approximations;
+387|check roots by substitution or with a graph;
+388|choose between factoring, graphing and the formula, and describe the advantages of each.
+389|A1.6 (explore the algebraic development of the quadratic formula and apply it to solve quadratic equations, using technology), A1.8 (determine real roots of quadratic equations and describe the advantages and disadvantages of graphing, factoring and the quadratic formula)
+390|Complete the square: ⟦1⟧.
+391|Quadratic formula
+392|roots of ⟦1⟧
+393|Coefficients
+394|a, b, c in standard form
+395|Discriminant
+396|⟦1⟧, the part under the root
+397|next lesson
+398|Exact root
+399|a root written with a radical
+400|Approximate root
+401|a rounded decimal
+402|📌 Where the formula comes from
+403|Numeric: ⟦1⟧
+404|General: ⟦1⟧
+405|Divide by a
+406|Move the constant
+407|Add (half of x-coefficient)²
+408|Write the square
+409|Square-root both sides
+410|Solve for x
+411|To use the formula: (1) write the equation as ⟦1⟧; (2) list ⟦2⟧ with their signs; (3) substitute, using brackets; (4) simplify the discriminant ⟦3⟧ first; (5) give exact roots and/or decimals as asked.
+412|The roots −2 ± √2.5 ≈ −0.42 and −3.58 are the x-intercepts of y = 2x² + 8x + 3.
+413|The whole numerator −b ± √(…) is divided by 2a, not just the square root.
+414|If b is negative, −b is positive: for b = −5, −b = 5.
+415|Square b with its sign: (−5)² = 25, not −25.
+416|Rearrange to = 0 first; the formula does not apply to 2x² = 3x + 1 as written.
+417|A negative discriminant means no real roots — you cannot take its square root.
+418|Roots that are integers
+419|Solve ⟦1⟧ with the formula and check by factoring.
+420|<b>Coefficients.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+421|<b>Discriminant.</b> ⟦1⟧.
+422|<b>Formula.</b> ⟦1⟧, so ⟦2⟧ or ⟦3⟧.
+423|<b>Check by factoring.</b> ⟦1⟧ ✓
+424|<b>Conclusion.</b> When the discriminant is a perfect square, the equation also factors over the integers.
+425|Irrational roots
+426|Solve ⟦1⟧. Give exact roots and decimals to two places.
+427|<b>Formula.</b> ⟦1⟧.
+428|<b>Decimals.</b> ⟦1⟧: ⟦2⟧ or ⟦3⟧.
+429|<b>Check.</b> ⟦1⟧ ✓ (rounding)
+430|Solve ⟦1⟧ to two decimal places.
+431|<b>Standard form.</b> ⟦1⟧: ⟦2⟧, ⟦3⟧, ⟦4⟧.
+432|<b>Formula.</b> ⟦1⟧; ⟦2⟧.
+433|<b>Roots.</b> ⟦1⟧ or ⟦2⟧.
+434|<b>Check.</b> ⟦1⟧ and ⟦2⟧ ✓
+435|When there are no real roots
+436|Use the formula on ⟦1⟧.
+437|<b>Interpret.</b> No real number squares to ⟦1⟧, so there are no real roots.
+438|<b>Graph check.</b> ⟦1⟧ has minimum ⟦2⟧: it never meets the ⟦3⟧-axis ✓
+439|A ball's flight
+440|A ball is kicked: ⟦1⟧ m. When does it land (two decimals)?
+441|<b>Equation.</b> ⟦1⟧: ⟦2⟧, ⟦3⟧, ⟦4⟧. It does not factor nicely, so use the formula.
+442|<b>Discriminant.</b> ⟦1⟧; ⟦2⟧.
+443|<b>Formula.</b> ⟦1⟧: ⟦2⟧ or ⟦3⟧.
+444|<b>Interpret.</b> Reject the negative time: the ball lands after about ⟦1⟧ s.
+445|about 3.09 s
+446|int
+447|Solve ⟦1⟧ with the formula. Enter both roots.
+448|disc
+449|For ⟦1⟧, enter the value of ⟦2⟧.
+450|dec
+451|Solve ⟦1⟧. Enter both roots to two decimals.
+452|rearr
+453|Solve ⟦1⟧. Enter both roots.
+454|Exact form with a radical
+455|Solve ⟦1⟧ exactly and simplify.
+456|<b>Check with completing the square.</b> ⟦1⟧ ✓
+457|Power in a circuit
+458|A device's power is ⟦1⟧ watts at current ⟦2⟧ amperes. For which currents is the power ⟦3⟧ W?
+459|I = 6 A or I = 10 A
+460|Solve ⟦1⟧. Enter the larger root to two decimals.
+461|⟦1⟧. Enter the landing time (s) to two decimals.
+462|The roots of ⟦1⟧ are ⟦2⟧. Enter ⟦3⟧.
+463|Product of roots.
+464|Solve ⟦1⟧. Enter the positive root to two decimals.
+465|Multiply by 2: x² + 4x − 6 = 0.
+466|Where does the quadratic formula come from?
+467|Completing the square on ax² + bx + c = 0.
+468|When should I use it?
+469|When the quadratic does not factor easily, or you need decimal roots.
+470|Why use brackets when substituting?
+471|So negative b and c keep their signs: (−5)² = 25.
+472|What if b² − 4ac < 0?
+473|There are no real roots.
+474|How do the three methods compare?
+475|Factoring is fast when it works; graphing shows the picture but estimates; the formula always works and is exact.
+476|Rearrange to = 0 and read a, b, c with signs.
+477|Simplify radicals for exact roots; round for decimals.
+478|Reject roots that make no sense in context.
+479|4.4 uses the discriminant to count the roots without solving.
+#### ch4/ws/w4_3.mjs
+480|Integer roots
+481|Solve ⟦1⟧ with the formula.
+482|\textbf{Check by factoring:} ⟦1⟧ \checkmark
+483|Rational roots
+484|⟦1⟧ a perfect square ⟦2⟧ it factors: ⟦3⟧ \checkmark
+485|Solve ⟦1⟧ exactly and to two decimals.
+486|Negative b
+487|Solve ⟦1⟧ to two decimals.
+488|Rearrange
+489|No real square root: no real roots.
+490|The graph's minimum ⟦1⟧ is above the axis \checkmark
+491|Development, numerically
+492|Solve ⟦1⟧ by completing the square, and compare with the formula.
+493|\textbf{Formula:} ⟦1⟧ \checkmark
+494|Decimals in the equation
+495|A stone: ⟦1⟧. When does it land?
+496|Reject the negative: lands after about ⟦1⟧ s.
+497|State ⟦1⟧, ⟦2⟧, ⟦3⟧ for ⟦4⟧ after rearranging.
+498|Solve ⟦1⟧ exactly.
+499|no real roots (⟦1⟧)
+500|⟦1⟧. Find when the object lands, to two decimals.
+501|Solve ⟦1⟧ using the formula and check by factoring.
+502|⟦1⟧: ⟦2⟧ (does not factor)
+503|Complete the square on ⟦1⟧ to derive the quadratic formula. Show each step.
+504|see notes table
+505|Solve ⟦1⟧ by graphing (estimate), by completing the square, and by the formula. Compare the methods.
+506|A device's power is ⟦1⟧. For which currents is ⟦2⟧ W?
+507|Completing the square on ⟦1⟧ gives the quadratic formula ⟦2⟧, which solves every quadratic equation. Rearrange to ⟦3⟧, read ⟦4⟧ with signs, simplify the discriminant first, and give exact or decimal roots as needed. Compared with factoring and graphing, it is slower but always works.
+508|Follow the development of the formula.
+509|Use the formula with exact and decimal answers.
+510|Rearrange and identify coefficients.
+511|Compare solution strategies.
+512|with a radical
+513|rounded decimal
+514|Try to factor ⟦1⟧. Why does it fail? Is there still a solution? Look at its graph.
+515|1. Development
+516|\begin{center}\begin{tabular}{@{}ll@{}}⟦1⟧ & divide by ⟦2⟧, move ⟦3⟧\\ ⟦4⟧ & add ⟦5⟧\\ ⟦6⟧ & square-root\\ ⟦7⟧ & \end{tabular}\end{center}
+517|2. Using it
+518|Rearrange; list ⟦1⟧; compute ⟦2⟧; substitute; simplify radicals; round if needed; reject impossible roots in context.⏎⟦E1⟧
+519|3. Choosing a method
+520|Factoring: fast if it works. Graphing: shows the picture, estimates. Formula: always works, exact.
+521|Brackets for negative values.
+522|Divide the WHOLE numerator by ⟦1⟧.
+523|Compute ⟦1⟧ first.
+#### ch4/bank/em4_3.mjs
+524|Use the quadratic formula on ⟦1⟧ and enter the larger root (two decimals).
+525|Use the quadratic formula on ⟦1⟧ and enter the smaller root (two decimals).
+526|Enter the value of ⟦1⟧ for ⟦2⟧.
+527|Square b with its sign.
+528|In ⟦1⟧, what are ⟦2⟧, ⟦3⟧, ⟦4⟧?
+529|Read the coefficients with signs.
+530|Rewrite ⟦1⟧ before using the formula.
+531|Move everything to one side.
+532|The quadratic formula works for every quadratic equation.
+533|It comes from completing the square.
+534|In the formula, only the square root is divided by ⟦1⟧.
+535|The whole numerator is divided by 2a.
+536|For ⟦1⟧, the roots are ⟦2⟧. The missing number is ____.
+537|The graph shows y = x² − 2x − 2. Which pair are its roots?
+538|The graph shows y = 2x² + 4x − 1. Estimate its positive root.
+539|The graph shows y = 3x² − 6x + 1. Which are its zeros (two decimals)?
+540|Solve ⟦1⟧ with the formula; enter the positive root (two decimals).
+541|Solve ⟦1⟧; enter the larger root (two decimals).
+542|⟦1⟧. Enter the landing time (two decimals).
+543|Select every equation whose roots are irrational.
+544|D not a perfect square.
+545|The roots of ⟦1⟧ are ⟦2⟧.
+546|Which is the simplified exact form of the roots of ⟦1⟧?
+547|The graph shows a rocket h(t) = −4.9t² + 30t. When does it land?
+548|Which method is best for ⟦1⟧?
+549|factoring
+550|the quadratic formula only
+551|graphing only
+552|none works
+553|(x − 4)(x − 5): factoring is fastest.
+554|⟦1⟧. The denominator is ____.
+555|Twice a.
+#### ch4/bank/h4_3.mjs
+556|Solve ⟦1⟧; enter the positive root (two decimals).
+557|Sum of roots 4 = −b.
+558|For ⟦1⟧, enter the earlier time (two decimals) at which ⟦2⟧.
+559|⟦1⟧. Enter the smaller current (A) for which ⟦2⟧ W (two decimals).
+560|A rectangle's length is ⟦1⟧ m more than its width and its area is ⟦2⟧ m². Enter the width (two decimals).
+561|A right triangle's legs are ⟦1⟧ and ⟦2⟧; its hypotenuse is ⟦3⟧. Enter ⟦4⟧ (two decimals).
+562|Select every statement that is true for ⟦1⟧.
+563|the roots are ⟦1⟧
+564|the roots are rational
+565|one root is negative
+566|√37 is irrational; (5 − 6.08)/6 < 0.
+567|What is the simplified form of ⟦1⟧?
+568|√48 = 4√3; divide each term by 6.
+569|The graph shows y = x² + x − 3 and y = 2x. Where do they meet (two decimals)?
+570|they do not meet
+571|The graph shows y = −2x² + 3x + 4. What are its zeros (two decimals)?
+572|If ⟦1⟧ and ⟦2⟧ have opposite signs, ⟦3⟧ always has two real roots.
+573|−4ac > 0, so D > 0.
+574|The product of two consecutive positive numbers (differing by 1) is ⟦1⟧. Enter the smaller (two decimals).
+575|For ⟦1⟧, one root is ⟦2⟧. Enter the other root.
+576|k: 4.5 + 1.5k − 3 = 0 ⇒ k = −1; product of roots −1.5.
+577|⟦1⟧ is the average of the two roots from the formula.
+578|The ± parts cancel.
+579|A ball thrown from ⟦1⟧ m: ⟦2⟧. Enter its landing time (two decimals).
+#### ch4/l4_4.mjs
+580|4.4 The Discriminant and the Number of Roots
+581|The Discriminant and the Number of Roots
+582|In the quadratic formula, the expression under the square root, ⟦1⟧, is called the <b>discriminant</b>. It decides how many real roots the equation has, without solving it: a positive number has two square roots, zero has one, and a negative number has none. On the graph this is the number of ⟦2⟧-intercepts. The discriminant also answers questions such as "can this ball ever reach 30 m?" in one line of arithmetic.
+583|compute the discriminant ⟦1⟧;
+584|relate ⟦1⟧, ⟦2⟧, ⟦3⟧ to two, one or no real roots and x-intercepts;
+585|use the discriminant to decide whether a quadratic factors over the integers;
+586|find values of a parameter k that give a required number of roots;
+587|use the discriminant to decide whether a value can be reached in context.
+588|A1.7 (relate the real roots of a quadratic equation to the x-intercepts of the graph, and connect the number of real roots to the value of the discriminant)
+589|How many x-intercepts does ⟦1⟧ have?
+590|One.
+591|Yes, ⟦1⟧.
+592|Two distinct roots
+593|graph crosses twice
+594|One (double) root
+595|graph misses the axis
+596|D is a perfect square (a, b, c integers)
+597|factors over the integers
+598|📌 What the discriminant tells you
+599|Real roots
+600|Graph of y = ax² + bx + c
+601|two different
+602|one (repeated)
+603|touches the x-axis at the vertex
+604|does not meet the x-axis
+605|Violet D = 16 (two), blue D = 0 (one), red D = −11 (none).
+606|Why it works: the formula gives ⟦1⟧. If ⟦2⟧ the ⟦3⟧ gives two different values; if ⟦4⟧ both are ⟦5⟧; if ⟦6⟧ the square root is not a real number. Extra: when ⟦7⟧ are integers and ⟦8⟧ is a perfect square, the roots are rational and the quadratic factors over the integers.
+607|Rearrange to ax² + bx + c = 0 before reading a, b, c.
+608|Square b with its sign: b = −7 gives b² = 49.
+609|−4ac with a and c both negative is negative: a = −2, c = −3 gives −4ac = −24.
+610|D = 0 still means one REAL root, not none.
+611|A positive D that is not a perfect square still gives two real (irrational) roots.
+612|Count the roots
+613|Find the number of real roots of (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+614|<b>(a)</b> ⟦1⟧: two real roots.
+615|<b>(b)</b> ⟦1⟧: one real root (the graph touches the axis at ⟦2⟧).
+616|<b>(c)</b> ⟦1⟧: no real roots.
+617|(a) two; (b) one; (c) none
+618|Does it factor?
+619|Use the discriminant to decide whether each factors over the integers: (a) ⟦1⟧; (b) ⟦2⟧.
+620|<b>(a)</b> ⟦1⟧: a perfect square, so it factors. Roots ⟦2⟧ or ⟦3⟧: ⟦4⟧.
+621|<b>(b)</b> ⟦1⟧, not a perfect square: no integer factors (the roots are irrational).
+622|(a) factors: (3x − 4)(2x + 3); (b) does not factor over the integers
+623|Find k for one root
+624|For which values of ⟦1⟧ does ⟦2⟧ have exactly one real root?
+625|<b>Condition.</b> One root means ⟦1⟧.
+626|<b>Check.</b> ⟦1⟧: ⟦2⟧; ⟦3⟧: ⟦4⟧ ✓
+627|k = 8 or k = −8
+628|Find k for two roots
+629|<b>Condition.</b> ⟦1⟧.
+630|<b>Inequality.</b> ⟦1⟧.
+631|<b>Graph check.</b> ⟦1⟧ has minimum ⟦2⟧ at ⟦3⟧; adding ⟦4⟧ lifts it to ⟦5⟧. Two crossings need ⟦6⟧ ✓
+632|Can it reach that height?
+633|A ball's height is ⟦1⟧ m. Can it reach ⟦2⟧ m? ⟦3⟧ m?
+634|<b>18 m.</b> ⟦1⟧: ⟦2⟧. No.
+635|<b>17 m.</b> ⟦1⟧: ⟦2⟧. Yes, at two times.
+636|<b>Interpret.</b> The maximum height lies between ⟦1⟧ and ⟦2⟧ m: vertex at ⟦3⟧, ⟦4⟧ m ✓
+637|<b>Times for 17 m.</b> ⟦1⟧ or ⟦2⟧.
+638|18 m: no (D < 0); 17 m: yes, at t = 1.6 s and 2 s
+639|Enter the discriminant of ⟦1⟧.
+640|Enter the positive ⟦1⟧ for which ⟦2⟧ has one root.
+641|Does ⟦1⟧ factor over the integers?
+642|⟦1⟧ is not a perfect square.
+643|A range of k
+644|For which values of ⟦1⟧ does ⟦2⟧ have no real roots?
+645|<b>Condition.</b> ⟦1⟧: ⟦2⟧.
+646|<b>Check ⟦1⟧.</b> ⟦2⟧ ✓; ⟦3⟧: ⟦4⟧ (one root).
+647|<b>Answer.</b> ⟦1⟧.
+648|A line and a parabola
+649|Find the values of ⟦1⟧ for which the line ⟦2⟧ touches the parabola ⟦3⟧ at exactly one point.
+650|<b>Set equal.</b> ⟦1⟧.
+651|<b>One intersection.</b> ⟦1⟧.
+652|<b>Check ⟦1⟧.</b> ⟦2⟧: touch at ⟦3⟧ ✓
+653|m = 4 or m = −4
+654|Enter the largest integer ⟦1⟧ for which ⟦2⟧ has two real roots.
+655|For which ⟦1⟧ does ⟦2⟧ have one root with ⟦3⟧?
+656|⟦1⟧. Enter the largest whole number of metres the object reaches.
+657|Max at t = 2.
+658|⟦1⟧; for ⟦2⟧, ⟦3⟧.
+659|How many times does the line ⟦1⟧ meet ⟦2⟧?
+660|For which ⟦1⟧ is the discriminant of ⟦2⟧ equal to ⟦3⟧? (Then it factors.)
+661|What is the discriminant?
+662|D = b² − 4ac, the expression under the square root in the quadratic formula.
+663|How does D count the roots?
+664|D > 0: two; D = 0: one; D < 0: none.
+665|What does D mean on the graph?
+666|The number of x-intercepts of y = ax² + bx + c.
+667|How can D show a quadratic factors?
+668|With integer coefficients, D must be a perfect square.
+669|How do I find k for one root?
+670|Set D = 0 and solve for k.
+671|D > 0 two roots; D = 0 one; D < 0 none.
+672|Perfect-square D ⇒ rational roots ⇒ factors.
+673|Use D to answer reach/touch questions.
+674|4.5 solves maximum and minimum problems using the vertex.
+#### ch4/ws/w4_4.mjs
+675|Find ⟦1⟧ and the number of roots of ⟦2⟧.
+676|⟦1⟧: two roots.
+677|⟦1⟧ is a perfect square, so they are rational: ⟦2⟧.
+678|The graph crosses twice \checkmark
+679|⟦1⟧; two
+680|One root
+681|Find ⟦1⟧ for ⟦2⟧.
+682|⟦1⟧: one root.
+683|The vertex is on the axis \checkmark
+684|⟦1⟧; one
+685|No roots
+686|No real roots.
+687|Maximum ⟦1⟧ is below the axis \checkmark
+688|⟦1⟧; none
+689|Factorable?
+690|⟦1⟧: yes.
+691|Roots ⟦1⟧.
+692|yes: ⟦1⟧
+693|k for one root
+694|Find ⟦1⟧ so that ⟦2⟧ has one root.
+695|k for two roots
+696|Find ⟦1⟧ so that ⟦2⟧ has two roots.
+697|The violet (⟦1⟧) crosses, blue (⟦2⟧) touches, red (⟦3⟧) misses \checkmark
+698|k for no roots
+699|For which ⟦1⟧ does ⟦2⟧ have no real roots?
+700|\textbf{Check ⟦1⟧:} ⟦2⟧ \checkmark (graph shown)
+701|Line and parabola
+702|How many times does ⟦1⟧ meet ⟦2⟧?
+703|⟦1⟧: one point.
+704|The line is tangent at ⟦1⟧ \checkmark
+705|once, at ⟦1⟧
+706|Reach a height?
+707|⟦1⟧. Can it reach ⟦2⟧ m?
+708|No: the maximum is ⟦1⟧ m.
+709|no (max ⟦1⟧ m)
+710|Find the discriminant of ⟦1⟧.
+711|How many roots has ⟦1⟧?
+712|none (⟦1⟧)
+713|Does ⟦1⟧ factor? Use ⟦2⟧.
+714|⟦1⟧: yes, ⟦2⟧
+715|Find ⟦1⟧ so that ⟦2⟧ has no roots.
+716|⟦1⟧: once
+717|⟦1⟧. Find the largest height ⟦2⟧ (to one decimal) for which ⟦3⟧ has a solution.
+718|Find the values of ⟦1⟧ for which ⟦2⟧ is tangent to ⟦3⟧.
+719|Explain, using the formula, why ⟦1⟧ means no real roots. Illustrate with a graph.
+720|⟦1⟧ is not real
+721|For which ⟦1⟧ does ⟦2⟧ have roots that are integers? Give three values.
+722|⟦1⟧ a perfect square: e.g. ⟦2⟧
+723|Show that ⟦1⟧ has two real roots for every ⟦2⟧.
+724|The discriminant ⟦1⟧ decides the number of real roots: two if ⟦2⟧, one if ⟦3⟧, none if ⟦4⟧. These are the ⟦5⟧-intercepts of ⟦6⟧. With integer coefficients, a perfect-square ⟦7⟧ means the quadratic factors. Setting conditions on ⟦8⟧ finds parameters and answers whether a value can be reached.
+725|Compute ⟦1⟧.
+726|Count roots and intercepts.
+727|Decide factorability.
+728|Find parameters from conditions.
+729|Tangent
+730|touches at one point
+731|Without solving, which of ⟦1⟧, ⟦2⟧ and ⟦3⟧ equal zero for some ⟦4⟧? Sketch to check.
+732|1. The test
+733|\begin{center}\begin{tabular}{@{}lll@{}}⟦1⟧ & two roots & crosses twice\\ ⟦2⟧ & one root & touches\\ ⟦3⟧ & none & misses\end{tabular}\end{center}⏎⟦E1⟧
+734|2. Parameters
+735|Replace the condition by an equation or inequality in ⟦1⟧ and solve for the parameter.
+736|Brackets for negative coefficients.
+737|⟦1⟧ is one real root.
+738|Link every answer to the graph.
+#### ch4/bank/em4_4.mjs
+739|If ⟦1⟧, the graph of ⟦2⟧ …
+740|touches the x-axis once
+741|misses the x-axis
+742|is a line
+743|Two roots.
+744|If ⟦1⟧, the equation has …
+745|one real root
+746|two real roots
+747|infinitely many roots
+748|If ⟦1⟧, the parabola does not meet the ⟦2⟧-axis.
+749|For ⟦1⟧, ⟦2⟧ ____.
+750|The graph of y = ax² + bx + c is shown. What can you say about D?
+751|It misses the x-axis.
+752|This parabola touches the x-axis at (2, 0). What is the value of its discriminant?
+753|It touches the x-axis once.
+754|Enter the smallest integer ⟦1⟧ for which ⟦2⟧ has no real roots.
+755|For which ⟦1⟧ does ⟦2⟧ have one root?
+756|only with decimals
+757|only if x > 0
+758|D = 9 + 32 = 41, not a perfect square.
+759|If ⟦1⟧ and ⟦2⟧, then ⟦3⟧ has two real roots.
+760|−4ac > 0 so D > b² ≥ 0.
+761|The line y = 2x meets the parabola y = x² + 1 in how many points?
+762|The parabola y = x² − 4x + k is shown for k = 3, 4 and 5. Which value gives no real roots?
+763|⟦1⟧. Enter the discriminant of ⟦2⟧.
+764|⟦1⟧ has no real solution when ⟦2⟧ is ____ than ⟦3⟧.
+765|less
+766|smaller
+#### ch4/bank/h4_4.mjs
+767|For which ⟦1⟧ is the line ⟦2⟧ tangent to ⟦3⟧?
+768|How many integers ⟦1⟧ make ⟦2⟧ have no real roots?
+769|For ⟦1⟧ with no real roots, enter the smallest integer ⟦2⟧.
+770|⟦1⟧. Enter the largest whole number of metres ⟦2⟧ reaches.
+771|Max at t = 2: 20.6 m; D for 21 m is negative.
+772|The equation ⟦1⟧ has one root. Enter the positive ⟦2⟧.
+773|Select every value of ⟦1⟧ for which ⟦2⟧ has exactly one root.
+774|The graph shows y = ax² + bx + c with a > 0 and vertex below the x-axis. What must be true?
+775|It crosses twice.
+776|A ball's height h(t) = −5t² + 20t and the line h = 25 are shown. Use D to explain.
+777|D = 400 − 500 < 0: it never reaches 25 m
+778|D = 0: it touches 25 m
+779|D > 0: it passes 25 m twice
+780|D cannot be used
+781|Maximum height is 20 m.
+782|⟦1⟧ has two real roots for every real ⟦2⟧.
+783|If ⟦1⟧ is a perfect square, the roots must be integers.
+784|They are rational, e.g. 2x² − x − 1 = 0: 1 and −½.
+785|For which ⟦1⟧ does ⟦2⟧ meet ⟦3⟧ exactly once, with ⟦4⟧?
+786|For ⟦1⟧, the vertex is on the ⟦2⟧-axis. Enter ⟦3⟧.
+787|For what ⟦1⟧ does ⟦2⟧ have one root, with ⟦3⟧?
+788|A rectangle has perimeter ⟦1⟧ m. What is the largest area ⟦2⟧ for which ⟦3⟧ has a real solution?
+789|Three parabolas y = x² + 4x + c are shown for c = 2, 4, 6. Which has D = 0?
+790|For ⟦1⟧, enter the largest power ⟦2⟧ for which ⟦3⟧ has a solution.
+#### ch4/l4_5.mjs
+791|4.5 Maximum and Minimum Problems
+792|Maximum and Minimum Problems
+793|Many real questions ask for the <b>best</b> value: the greatest height, the largest area, the highest revenue, the smallest cost. When the quantity is modelled by a quadratic, the best value is at the <b>vertex</b>: a maximum if the parabola opens down, a minimum if it opens up. You can find the vertex by completing the square, by averaging the zeros, or by partial factoring — and then you must interpret it: both the optimal value and the input that produces it.
+794|write a quadratic model for a maximum or minimum situation;
+795|find the vertex by completing the square, by the zeros, or by partial factoring;
+796|state both the optimal value and the input that produces it, with units;
+797|solve revenue problems with price increases or decreases;
+798|check that the optimum is within the allowed domain.
+799|A3.3 (solve problems arising from real-world applications, given the algebraic representation of a quadratic function, involving maximum height and other optimal values), A2.4, A2.11
+800|⟦1⟧ and ⟦2⟧; axis ⟦3⟧.
+801|the maximum or minimum of the quantity
+802|largest area 200 m²
+803|Optimal input
+804|the value of the variable giving the optimum
+805|width 10 m
+806|price × number sold
+807|Maximum
+808|vertex of a parabola opening down
+809|Minimum
+810|vertex of a parabola opening up
+811|📌 Three ways to find the vertex
+812|Method
+813|Best when
+814|Average the zeros
+815|the model is in factored form
+816|zeros 0 and 20 → x = 10
+817|standard form, vertex needed exactly
+818|Partial factoring / x = −b/(2a)
+819|quick check from standard form
+820|A complete answer gives <b>both</b> numbers: "The maximum area is ⟦1⟧ m², when the width is ⟦2⟧ m." Always check the input is allowed (a negative price or a width larger than the fence makes no sense).
+821|max (10, 200)
+822|A = x(40 − 2x): the maximum is midway between the zeros.
+823|The maximum is the y-value of the vertex; the x-value tells you WHEN or WHERE it happens.
+824|In revenue problems, the new price is (old price + x) and the new quantity is (old quantity − rate·x).
+825|Answer the question asked: 'what price?' needs the price, not just x.
+826|Check the optimum lies in the domain (e.g. widths between 0 and half the fence).
+827|A parabola opening up has a minimum, not a maximum.
+828|Maximum height
+829|A ball's height is ⟦1⟧ m. Find its maximum height and when it occurs.
+830|<b>Plan.</b> ⟦1⟧: the vertex is a maximum.
+831|<b>Complete the square.</b> ⟦1⟧.
+832|<b>Vertex form.</b> ⟦1⟧.
+833|<b>Answer.</b> Maximum ⟦1⟧ m at ⟦2⟧ s.
+834|<b>Check.</b> ⟦1⟧ ✓; symmetric: ⟦2⟧ ✓
+835|47 m at 3 s
+836|Fencing a rectangle
+837|A farmer has ⟦1⟧ m of fencing for a rectangular field divided into two equal parts by one fence parallel to the width. Find the maximum total area.
+838|<b>Model.</b> Let the width be ⟦1⟧ (three fences of length ⟦2⟧); the length is ⟦3⟧.
+839|<b>Area.</b> ⟦1⟧.
+840|<b>Zeros.</b> ⟦1⟧ and ⟦2⟧; vertex at ⟦3⟧.
+841|<b>Maximum.</b> ⟦1⟧ m²; dimensions ⟦2⟧ m by ⟦3⟧ m.
+842|<b>Check.</b> ⟦1⟧: ⟦2⟧ ✓
+843|600 m² with width 20 m and length 30 m
+844|Revenue with price increases
+845|A gym charges ⟦1⟧ dollars a month and has ⟦2⟧ members. For every ⟦3⟧-dollar increase, ⟦4⟧ members leave. What price maximizes revenue?
+846|<b>Model.</b> After ⟦1⟧ increases: price ⟦2⟧, members ⟦3⟧. ⟦4⟧.
+847|<b>Optimum.</b> Price ⟦1⟧ dollars, members ⟦2⟧.
+848|<b>Maximum revenue.</b> ⟦1⟧ dollars per month.
+849|<b>Check.</b> At ⟦1⟧: ⟦2⟧; at ⟦3⟧: ⟦4⟧ ✓ both smaller.
+850|45 dollars per month (revenue 20 250 dollars)
+851|Two numbers
+852|Two numbers differ by ⟦1⟧. Find the numbers whose product is as small as possible.
+853|<b>Model.</b> Numbers ⟦1⟧ and ⟦2⟧; product ⟦3⟧.
+854|<b>Opens up.</b> ⟦1⟧: the vertex is a minimum.
+855|<b>Complete the square.</b> ⟦1⟧: minimum ⟦2⟧ at ⟦3⟧.
+856|<b>Numbers.</b> ⟦1⟧ and ⟦2⟧.
+857|<b>Check.</b> ⟦1⟧; try ⟦2⟧ and ⟦3⟧: ⟦4⟧ ✓
+858|−6 and 6 (product −36)
+859|A device in a ⟦1⟧ V circuit with resistance ⟦2⟧ Ω uses power ⟦3⟧ watts at current ⟦4⟧ amperes. Find the current that gives maximum power.
+860|<b>Opens down.</b> ⟦1⟧.
+861|<b>Zeros.</b> ⟦1⟧ or ⟦2⟧.
+862|<b>Vertex.</b> ⟦1⟧ A: ⟦2⟧ W.
+863|<b>Check by completing the square.</b> ⟦1⟧ ✓
+864|8 A gives the maximum power, 96 W
+865|⟦1⟧. Enter the maximum height (m).
+866|Vertex t = 4.
+867|A rectangle has perimeter ⟦1⟧ m. Enter its maximum area (m²).
+868|Vertex ⟦1⟧: ⟦2⟧.
+869|revenue
+870|⟦1⟧. Enter the ⟦2⟧ giving maximum revenue.
+871|Zeros −20 and 40.
+872|Two numbers sum to ⟦1⟧. Enter their maximum product.
+873|minmax
+874|Does ⟦1⟧ have a maximum or a minimum?
+875|minimum
+876|maximum
+877|Opens up: minimum ⟦1⟧ at ⟦2⟧.
+878|A price decrease
+879|A theatre sells ⟦1⟧ tickets at ⟦2⟧ dollars. Each ⟦3⟧-dollar decrease sells ⟦4⟧ more tickets. Find the price for maximum revenue.
+880|<b>Model.</b> After ⟦1⟧ decreases: price ⟦2⟧, tickets ⟦3⟧: ⟦4⟧.
+881|<b>Zeros.</b> ⟦1⟧ and ⟦2⟧; vertex ⟦3⟧.
+882|<b>Optimum.</b> Price ⟦1⟧ dollars, ⟦2⟧ tickets, revenue ⟦3⟧ dollars.
+883|30 dollars (revenue 13 500 dollars)
+884|Fence along a river
+885|⟦1⟧ m of fencing encloses a rectangle along a straight river (no fence on the river side). Find the maximum area and dimensions.
+886|<b>Model.</b> Two widths ⟦1⟧, length ⟦2⟧: ⟦3⟧.
+887|<b>Vertex.</b> Zeros ⟦1⟧ and ⟦2⟧: ⟦3⟧.
+888|<b>Answer.</b> ⟦1⟧ m by ⟦2⟧ m, area ⟦3⟧ m².
+889|A store sells ⟦1⟧ items at ⟦2⟧ dollars; each ⟦3⟧-dollar increase loses ⟦4⟧ sales. Enter the optimal price (dollars).
+890|Zeros ⟦1⟧ and ⟦2⟧: ⟦3⟧.
+891|Price ⟦1⟧.
+892|Two numbers differ by ⟦1⟧. Enter the minimum of their product.
+893|⟦1⟧. Enter the maximum power.
+894|Vertex I = 4.5.
+895|A rectangle has two sides on the positive axes and its opposite corner on the line ⟦1⟧. Enter its maximum area.
+896|Zeros ⟦1⟧ and ⟦2⟧: ⟦3⟧, ⟦4⟧.
+897|A cost model is ⟦1⟧ dollars. Enter the minimum cost.
+898|Vertex x = 30.
+899|Where is the maximum or minimum of a quadratic?
+900|At the vertex: maximum if a < 0, minimum if a > 0.
+901|What are the fastest ways to find the vertex?
+902|Average the zeros, complete the square, or use x = −b/(2a).
+903|How do I set up a revenue model?
+904|R = (new price)(new quantity), each written in terms of the number of changes x.
+905|What makes an answer complete?
+906|Both the optimal value and the input that gives it, with units.
+907|Why check the domain?
+908|The vertex might fall where the model does not make sense.
+909|Optimum = vertex.
+910|Factored form → average the zeros; standard form → complete the square.
+911|Revenue: (price)(quantity).
+912|State the value and where it occurs.
+913|4.6 reviews chapter 4.
+#### ch4/ws/w4_5.mjs
+914|⟦1⟧. Find the maximum height.
+915|Maximum ⟦1⟧ m at ⟦2⟧ s.
+916|Rectangle with fixed perimeter
+917|Find the largest area of a rectangle with perimeter ⟦1⟧ m.
+918|⟦1⟧; zeros ⟦2⟧, ⟦3⟧.
+919|A ⟦1⟧ square.
+920|Fence against a wall
+921|⟦1⟧ m of fence encloses three sides of a pen against a wall. Find the maximum area.
+922|Dimensions ⟦1⟧ m by ⟦2⟧ m.
+923|Revenue (increase)
+924|⟦1⟧ tickets sell at ⟦2⟧ dollars; each ⟦3⟧-dollar increase loses ⟦4⟧ sales. Find the best price.
+925|⟦1⟧: price ⟦2⟧, sales ⟦3⟧.
+926|⟦1⟧ dollars.
+927|⟦1⟧ dollars
+928|Revenue (decrease)
+929|A café sells ⟦1⟧ drinks at ⟦2⟧ dollars; each ⟦3⟧ decrease sells ⟦4⟧ more. Find the best price.
+930|⟦1⟧; zeros ⟦2⟧, ⟦3⟧; vertex midway at ⟦4⟧.
+931|Price ⟦1⟧ dollars; drinks ⟦2⟧.
+932|⟦1⟧ dollars, up from ⟦2⟧ \checkmark
+933|about ⟦1⟧ dollars (revenue ⟦2⟧)
+934|Two numbers sum to ⟦1⟧. Find their maximum product.
+935|Minimum cost
+936|⟦1⟧ dollars to produce ⟦2⟧ items. Find the minimum cost.
+937|Minimum ⟦1⟧ dollars at ⟦2⟧.
+938|⟦1⟧ dollars at ⟦2⟧ items
+939|Power
+940|⟦1⟧ watts. Find the maximum power.
+941|Zeros ⟦1⟧ and ⟦2⟧; ⟦3⟧.
+942|⟦1⟧ W at ⟦2⟧ A
+943|Is the vertex allowed?
+944|⟦1⟧ for a pen, but local rules require ⟦2⟧. Find the maximum allowed area.
+945|The vertex ⟦1⟧ is not allowed.
+946|On ⟦1⟧ the area increases, so the maximum is at ⟦2⟧.
+947|⟦1⟧ at ⟦2⟧
+948|Find two numbers with sum ⟦1⟧ and maximum product.
+949|Find the minimum value of ⟦1⟧.
+950|A rectangle has perimeter ⟦1⟧ cm. Find its maximum area.
+951|⟦1⟧. Find the best price.
+952|⟦1⟧: ⟦2⟧ dollars
+953|⟦1⟧. Find the minimum cost and the quantity.
+954|⟦1⟧ m of fence against a wall. Maximum area?
+955|Two numbers differ by ⟦1⟧. Minimum product?
+956|A bus company carries ⟦1⟧ riders at ⟦2⟧ dollars. Each ⟦3⟧ increase loses ⟦4⟧ riders. Find the fare for maximum revenue.
+957|A rectangular field uses ⟦1⟧ m of fencing and is split into three equal parts by two fences parallel to the width. Find the maximum area.
+958|⟦1⟧. Find the maximum power and the currents that give ⟦2⟧ W.
+959|⟦1⟧ W at ⟦2⟧ A; ⟦3⟧ A and ⟦4⟧ A
+960|A ball's maximum height is ⟦1⟧ m at ⟦2⟧ s, launched from the ground. Find its model and when it lands.
+961|Show that of all rectangles with perimeter ⟦1⟧, the square has the largest area.
+962|⟦1⟧, vertex ⟦2⟧
+963|When a quantity is modelled by a quadratic, its greatest or least value is at the vertex: a maximum when ⟦1⟧, a minimum when ⟦2⟧. Find the vertex by averaging the zeros, completing the square or using ⟦3⟧, and report both the optimal value and the input that produces it, checking it lies in the allowed domain.
+964|Model optimization situations.
+965|Find the vertex efficiently.
+966|Interpret optimal value and input.
+967|Check the domain.
+968|price ⟦1⟧ quantity
+969|turning point
+970|allowed inputs
+971|With ⟦1⟧ m of rope, what rectangle encloses the most area? Try ⟦2⟧, ⟦3⟧, ⟦4⟧. What do you notice?
+972|1. Finding the optimum
+973|Factored form: average the zeros. Standard form: complete the square or ⟦1⟧.⏎⟦E1⟧
+974|2. Revenue models
+975|$R=(\text{price})(\text{quantity})$ with each written in terms of the number of price changes ⟦1⟧.
+976|3. Answer in context
+977|Give the optimal value with units and the input that produces it; check the domain.
+978|Write the price and quantity expressions separately first.
+979|Ask for both the optimum and where it occurs.
+980|Discuss when the vertex is outside the domain.
+#### ch4/bank/em4_5.mjs
+981|⟦1⟧. Enter the maximum height.
+982|⟦1⟧. Enter the time of the maximum.
+983|⟦1⟧. Enter the ⟦2⟧ that gives maximum area.
+984|Zeros 0, 20.
+985|⟦1⟧. Enter the ⟦2⟧ for maximum revenue.
+986|Zeros −10, 20.
+987|⟦1⟧ has …
+988|a maximum of 7
+989|a minimum of 7
+990|a maximum of 2
+991|a minimum of −3
+992|a minimum of −5
+993|a maximum of −5
+994|a minimum of 1
+995|The maximum of a parabola opening down is at its vertex.
+996|Turning point.
+997|A parabola opening up has a maximum value.
+998|It has a minimum.
+999|Revenue = price × ____.
+1000|quantity
+1001|number sold
+1002|number of items
+1003|The graph shows h(t). What is the maximum height?
+1004|Read the vertex (3, 45).
+1005|The graph shows the area of a pen. Which width gives the most area?
+1006|Vertex at x = 15.
+1007|⟦1⟧. Enter the maximum area.
+1008|⟦1⟧ m of fence encloses three sides of a pen against a wall. Enter the maximum area.
+1009|x(100 − 2x) at x = 25.
+1010|A store sells ⟦1⟧ hats at ⟦2⟧ dollars; each ⟦3⟧-dollar increase loses ⟦4⟧ sales. Enter the best price.
+1011|(20 + x)(300 − 10x): zeros −20, 30 ⇒ x = 5.
+1012|For the hats above, enter the maximum revenue (dollars).
+1013|A bakery sells ⟦1⟧ pies at ⟦2⟧ dollars; each ⟦3⟧-dollar decrease sells ⟦4⟧ more. Enter the best price.
+1014|(12 − x)(200 + 20x): zeros 12, −10 ⇒ x = 1.
+1015|⟦1⟧. Enter the maximum height (two decimals).
+1016|⟦1⟧. Enter the number of items that minimizes cost.
+1017|For ⟦1⟧, enter the minimum cost.
+1018|A rectangle has one side on a wall and ⟦1⟧ m of fence for the other three sides. Enter the maximum area.
+1019|x(36 − 2x) at x = 9.
+1020|Two numbers sum to ⟦1⟧. Enter the maximum of their product (decimal).
+1021|the zeros are x = −10 and x = 20
+1022|the maximum is at x = 5
+1023|the best price is 15
+1024|the maximum revenue is 4500
+1025|For ⟦1⟧ with ⟦2⟧, the maximum allowed area is at ⟦3⟧.
+1026|The vertex x = 10 is outside; A increases up to x = 5.
+1027|The graph shows a cost function. When is the cost lowest?
+1028|at x = 15 items
+1029|at x = 0 items
+1030|at x = 30 items
+1031|it has no minimum
+1032|Vertex of a parabola opening up.
+1033|The graph shows revenue vs price increase x. What is the best price if the current price is 8 dollars?
+1034|11 dollars
+1035|3 dollars
+1036|8 dollars
+1037|1210 dollars
+1038|Vertex at x = 3.
+1039|⟦1⟧. Enter the current (A) giving maximum power.
+1040|A ball is thrown from the ground and lands after ⟦1⟧ s, with ⟦2⟧. Enter its maximum height.
+1041|To find the vertex of ⟦1⟧, average ____ and ⟦2⟧.
+1042|A farmer has ⟦1⟧ m of fence for a rectangle split in two by a fence parallel to the width. Enter the maximum total area.
+1043|The sum of a number and twice another is ⟦1⟧. Enter the maximum product of the two numbers.
+1044|Why might the vertex not be the answer in a context?
+1045|it may lie outside the allowed domain
+1046|the vertex is never the answer
+1047|parabolas have no vertex
+1048|revenue cannot be maximized
+1049|⟦1⟧. Enter the best price (dollars).
+1050|Zeros −10, 20 ⇒ x = 5: 5 + 2.5.
+#### ch4/bank/h4_5.mjs
+1051|A gym has ⟦1⟧ members at ⟦2⟧ dollars a month. Each ⟦3⟧-dollar increase loses ⟦4⟧ members. Enter the best monthly price.
+1052|(40 + 2x)(500 − 10x): zeros −20, 50 ⇒ x = 15: 40 + 30.
+1053|For the gym above, enter the maximum monthly revenue.
+1054|A theatre sells ⟦1⟧ seats at ⟦2⟧ dollars; each ⟦3⟧ decrease sells ⟦4⟧ more. Enter the best price (dollars).
+1055|(30 − 1.5x)(400 + 40x): zeros 20, −10 ⇒ x = 5.
+1056|⟦1⟧ m of fence encloses a rectangle divided into three equal pens by two fences parallel to the width. Enter the maximum total area.
+1057|A window is a rectangle of width ⟦1⟧ and height ⟦2⟧ with perimeter ⟦3⟧ m (no top arch). The area is ⟦4⟧. Enter the maximum area.
+1058|Zeros 0, 3: x = 1.5: 3 × 3.
+1059|Two positive numbers have sum ⟦1⟧. Enter the maximum value of the product of one and twice the other.
+1060|The sum of two numbers is ⟦1⟧. Enter the minimum of the sum of their squares.
+1061|⟦1⟧ (dollars, ⟦2⟧ items). Enter the minimum cost.
+1062|A rectangle is inscribed under the line ⟦1⟧ with corners at the origin. Enter its maximum area.
+1063|maximum at I = 4.5
+1064|maximum power 81
+1065|P = 0 at I = 9
+1066|P is largest at I = 9
+1067|Zeros 0 and 9.
+1068|The graph shows profit P(x) (thousands of dollars). What is the maximum profit?
+1069|18 thousand dollars
+1070|7 thousand dollars
+1071|4 thousand dollars
+1072|10 thousand dollars
+1073|Vertex (7, 18).
+1074|The area of a pen against a wall is shown, but the rules limit x to at most 10 m. What is the largest allowed area?
+1075|400 m² at x = 10
+1076|450 m² at x = 15
+1077|300 m² at x = 5
+1078|A = x(60 − 2x) increases until x = 15.
+1079|If the zeros of a revenue model are ⟦1⟧ and ⟦2⟧, the best change in price is a decrease.
+1080|Vertex at x = −5.
+1081|Zeros −25, 15 ⇒ x = −5.
+1082|A ball's maximum is ⟦1⟧ m at ⟦2⟧ s and it was thrown from ⟦3⟧ m. Enter ⟦4⟧ in ⟦5⟧.
+1083|For ⟦1⟧, enter the landing time (two decimals).
+1084|A rectangle has area ⟦1⟧. Enter the perimeter of the maximum-area rectangle.
+1085|x = 9: a 9 × 9 square.
+1086|A rectangular lot beside a road is fenced on three sides (not along the road) with ⟦1⟧ m of fence. Enter the maximum area (m²).
+1087|A = x(120 − 2x): zeros 0, 60 ⇒ x = 30: 30 × 60.
+#### ch4/l4_6.mjs
+1088|4.6 Chapter 4 Review
+1089|Chapter 4 Review
+1090|Chapter 4 completed the toolkit for quadratics. Vertex form and standard form are linked by expanding and by completing the square; completing the square on the general equation gives the quadratic formula; the discriminant ⟦1⟧ counts the roots; and the vertex gives the best value in maximum and minimum problems. This review mixes these skills and asks you to choose the best method.
+1091|convert between vertex and standard form;
+1092|complete the square, including a ≠ 1;
+1093|solve any quadratic equation with the formula;
+1094|use the discriminant to count roots and find parameters;
+1095|solve maximum and minimum problems.
+1096|A1.6–A1.8, A2.7, A2.8, A2.10, A2.11, A3.3 (chapter 4 review)
+1097|Discriminant of ⟦1⟧?
+1098|⟦1⟧: no real roots.
+1099|Axis of ⟦1⟧?
+1100|vertex (h, k)
+1101|Completing the square
+1102|add and subtract (b/2)²
+1103|always works
+1104|number of roots
+1105|max or min at the vertex
+1106|largest revenue
+1107|📌 Choosing a method
+1108|Task
+1109|Best method
+1110|Find the vertex from standard form
+1111|complete the square (or partial factoring)
+1112|Solve when it factors
+1113|Solve when it does not factor / need decimals
+1114|quadratic formula
+1115|How many roots?
+1116|discriminant
+1117|Best value in a context
+1118|vertex (complete the square or average the zeros)
+1119|All the methods agree: for ⟦1⟧, completing the square gives ⟦2⟧, the formula gives ⟦3⟧, the discriminant ⟦4⟧ says two roots, and the vertex ⟦5⟧ is the minimum.
+1120|Standard to vertex form and sketch
+1121|Write ⟦1⟧ in vertex form; state the vertex, range and number of ⟦2⟧-intercepts.
+1122|<b>Intercepts.</b> Minimum below the axis and opens up: two. Check with ⟦1⟧ ✓
+1123|⟦1⟧; vertex (−3, −5); y ≥ −5; two x-intercepts
+1124|Formula with exact roots
+1125|<b>Decimals.</b> ⟦1⟧ and ⟦2⟧.
+1126|Discriminant with a parameter
+1127|<b>No roots.</b> ⟦1⟧.
+1128|<b>Check ⟦1⟧.</b> ⟦2⟧: no real roots ✓. ⟦3⟧: ⟦4⟧, one root.
+1129|Maximum revenue
+1130|A bakery sells ⟦1⟧ loaves a day at ⟦2⟧ dollars. Each ⟦3⟧-dollar increase loses ⟦4⟧ sales. Find the price that maximizes revenue.
+1131|<b>Optimum.</b> Price ⟦1⟧ dollars; ⟦2⟧ loaves; revenue ⟦3⟧ dollars.
+1132|<b>Check.</b> Current revenue ⟦1⟧ ✓
+1133|6.25 dollars (revenue 1250 dollars)
+1134|Can it reach the target?
+1135|A rocket's height is ⟦1⟧. Can it reach ⟦2⟧ m? Find its maximum.
+1136|<b>Discriminant.</b> ⟦1⟧: ⟦2⟧. No.
+1137|<b>Maximum.</b> Zeros ⟦1⟧ and ⟦2⟧: vertex ⟦3⟧, ⟦4⟧ m.
+1138|<b>Consistent.</b> ⟦1⟧ ✓
+1139|no; maximum 78.4 m at 4 s
+1140|cts
+1141|Add and subtract 36.
+1142|formula
+1143|max
+1144|Vertex x = 4.
+1145|Design a parabola
+1146|Find ⟦1⟧ so that ⟦2⟧ has its minimum value equal to ⟦3⟧, with ⟦4⟧.
+1147|<b>Minimum.</b> ⟦1⟧.
+1148|Combine the tools
+1149|For ⟦1⟧: find ⟦2⟧ so that the maximum is ⟦3⟧, then find the zeros exactly.
+1150|<b>Vertex.</b> Axis ⟦1⟧: ⟦2⟧.
+1151|<b>Zeros.</b> ⟦1⟧: ⟦2⟧; ⟦3⟧.
+1152|k = 8; zeros 2 ± (2√15)/3 ≈ 4.58, −0.58
+1153|Write ⟦1⟧ in vertex form and enter the minimum value.
+1154|⟦1⟧. Enter the landing time to two decimals.
+1155|A rectangle has perimeter ⟦1⟧ cm. Enter the maximum area (cm²).
+1156|The roots of ⟦1⟧ are equal in size and opposite in sign. Enter ⟦2⟧.
+1157|Axis at x = 0.
+1158|Symmetric roots ⟦1⟧ axis ⟦2⟧.
+1159|How are vertex and standard form connected?
+1160|Expand vertex form; complete the square on standard form.
+1161|What does the discriminant tell me?
+1162|The number of real roots (and whether it factors).
+1163|How do I find a maximum revenue?
+1164|Model R = (price)(quantity) and find the vertex.
+1165|Which method is best?
+1166|Factor if easy; otherwise use the formula; use D to count; vertex for optimum.
+1167|Vertex ↔ standard: expand / complete the square.
+1168|Formula: x = (−b ± √(b² − 4ac)) / 2a.
+1169|D > 0, = 0, < 0: two, one, no roots.
+1170|Optimum at the vertex.
+1171|Chapter 5 turns to trigonometry of acute triangles.
+#### ch4/asg.mjs
+1172|Assignment 4.1 — Vertex Form and Standard Form
+1173|1. Write in standard form: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1174|2. Find the vertex of ⟦1⟧ by partial factoring.
+1175|3. The graph of ⟦1⟧ and the line ⟦2⟧ are shown. Use the marked points to find the axis and the vertex. [[par|y = x² − 6x + 4]]
+1176|4. Find ⟦1⟧ and ⟦2⟧ so that ⟦3⟧ has vertex ⟦4⟧.
+1177|5. ⟦1⟧ has its vertex on ⟦2⟧. Find ⟦3⟧ and the vertex.
+1178|6. Explain why the points ⟦1⟧ and ⟦2⟧ lie on ⟦3⟧, and how this gives the axis of symmetry.
+1179|7. Which form (standard, vertex or factored) would you use to find (a) the maximum height of a ball; (b) the launch height; (c) when it lands? Explain.
+1180|8. A ball's height is ⟦1⟧ (graph shown). Find its maximum, its launch height, and write ⟦2⟧ in standard form. [[ball|h(t) = −5(t − 2.2)² + 26]]
+1181|9. Verify that ⟦1⟧, ⟦2⟧ and ⟦3⟧ are the same function.
+1182|10. An arch is modelled by ⟦1⟧. Find its maximum height and its width at the base.
+1183|11. A parabola has ⟦1⟧-intercept ⟦2⟧ and vertex ⟦3⟧. Find its standard form and its zeros (two decimals).
+1184|12. Show that for ⟦1⟧, the vertex's ⟦2⟧-coordinate is ⟦3⟧. Test it on ⟦4⟧.
+1185|Assignment 4.2 — Completing the Square
+1186|Complete: x² + 10x + ?
+1187|1. Complete the area model to make ⟦1⟧ a perfect square, and write the square. [[box|Area model]]
+1188|2. Write in vertex form: (a) ⟦1⟧; (b) ⟦2⟧.
+1189|3. Write in vertex form: (a) ⟦1⟧; (b) ⟦2⟧.
+1190|4. Write ⟦1⟧ and ⟦2⟧ in vertex form.
+1191|5. Find ⟦1⟧ so that ⟦2⟧ has a minimum value of ⟦3⟧.
+1192|6. Explain each step of completing the square for ⟦1⟧, including why the subtracted number is multiplied by ⟦2⟧.
+1193|7. Explain why ⟦1⟧ completes the square for ⟦2⟧, using an area model.
+1194|8. Sketch ⟦1⟧ on the grid after completing the square; label the vertex, zeros and ⟦2⟧-intercept, and give the intervals where ⟦3⟧. [[grid|Grid for question 8]]
+1195|9. A ball's height is ⟦1⟧. Complete the square to find its maximum height and when it occurs.
+1196|10. A garden's area is ⟦1⟧. Find the maximum area.
+1197|11. Write ⟦1⟧ in vertex form and state the range.
+1198|12. Complete the square on ⟦1⟧ to show that the vertex is ⟦2⟧.
+1199|Assignment 4.3 — The Quadratic Formula
+1200|1. Solve with the formula: (a) ⟦1⟧; (b) ⟦2⟧.
+1201|2. Solve exactly: (a) ⟦1⟧; (b) ⟦2⟧.
+1202|3. Solve ⟦1⟧ to two decimals and mark the roots on the graph. [[graph|y = 2x² − 3x − 4]]
+1203|4. Follow the development of the formula by completing the square on ⟦1⟧ step by step, then check with the formula.
+1204|5. Solve ⟦1⟧ and decide whether the equation could have been solved by factoring.
+1205|6. Compare factoring, graphing and the quadratic formula: give an advantage and a disadvantage of each.
+1206|7. Explain what happens in the formula when ⟦1⟧.
+1207|8. A ball's height is ⟦1⟧ (graph shown). Find when it lands and when it is ⟦2⟧ m high (two decimals). [[ball|h(t) = −4.9t² + 16t + 2]]
+1208|9. A rectangle's length is ⟦1⟧ m more than its width and its area is ⟦2⟧ m². Find the dimensions (two decimals).
+1209|10. A device's power is ⟦1⟧. Find the currents that give ⟦2⟧ W.
+1210|11. The roots of ⟦1⟧ are ⟦2⟧. Find ⟦3⟧ and ⟦4⟧.
+1211|12. Solve ⟦1⟧ and ⟦2⟧, giving exact and decimal answers.
+1212|Assignment 4.4 — The Discriminant and the Number of Roots
+1213|1. Find the discriminant and the number of real roots: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1214|2. Which of these factor over the integers? Use the discriminant: (a) ⟦1⟧; (b) ⟦2⟧.
+1215|3. The figure shows ⟦1⟧ for ⟦2⟧, ⟦3⟧ and ⟦4⟧. Match each to ⟦5⟧, ⟦6⟧, ⟦7⟧. [[three|Three parabolas]]
+1216|4. Find ⟦1⟧ so that ⟦2⟧ has exactly one root, and solve it.
+1217|5. Find the values of ⟦1⟧ for which ⟦2⟧ has two real roots.
+1218|6. Explain how the discriminant connects to the number of ⟦1⟧-intercepts.
+1219|7. The line ⟦1⟧ and the parabola ⟦2⟧ are shown. Use the discriminant to explain why they touch once. [[tan|y = x² + 4 and y = 4x]]
+1220|8. A ball's height is ⟦1⟧. Use the discriminant to decide whether it reaches ⟦2⟧ m and ⟦3⟧ m.
+1221|9. A revenue model is ⟦1⟧. Can the revenue be ⟦2⟧? ⟦3⟧?
+1222|10. Find the values of ⟦1⟧ for which ⟦2⟧ meets ⟦3⟧ twice.
+1223|11. Find all ⟦1⟧ for which ⟦2⟧ has exactly one root.
+1224|12. Show that ⟦1⟧ always has two real roots when ⟦2⟧.
+1225|Assignment 4.5 — Maximum and Minimum Problems
+1226|1. Find the maximum height of ⟦1⟧ and when it occurs.
+1227|2. Find the minimum value of ⟦1⟧.
+1228|3. Two numbers sum to ⟦1⟧. Find their maximum product.
+1229|4. The graph shows revenue ⟦1⟧. Find the best price and the maximum revenue, and explain how the zeros help. [[rev|R = (20 + x)(400 − 10x)]]
+1230|5. Two numbers differ by ⟦1⟧. Find the minimum of their product.
+1231|6. Explain why the vertex gives the maximum of a parabola that opens down.
+1232|7. A student says the maximum area of ⟦1⟧ is at ⟦2⟧. Explain the error.
+1233|8. A pen against a wall uses ⟦1⟧ m of fence. Find the maximum area and sketch ⟦2⟧ on the grid. [[pen|Grid for question 8]]
+1234|9. A cinema sells ⟦1⟧ tickets at ⟦2⟧ dollars. Each ⟦3⟧ increase loses ⟦4⟧ sales. Find the best price.
+1235|10. A power model is ⟦1⟧. Find the maximum power.
+1236|11. A field is enclosed by ⟦1⟧ m of fence and divided into three equal parts by fences parallel to the width. Find the maximum total area.
+1237|12. The area of a pen is ⟦1⟧, but ⟦2⟧ must be at most ⟦3⟧ m. Find the largest allowed area and explain why the vertex is not the answer.
+#### ch4/written.mjs
+1238|(a) Write ⟦1⟧ in standard form. (b) Find the vertex of ⟦2⟧ by partial factoring. (c) Verify (b) on the graph.
+1239|(a) ⟦1⟧. (b) ⟦2⟧: axis ⟦3⟧, vertex ⟦4⟧. (c) the graph's lowest point is ⟦5⟧. [2, 1, 1.]
+1240|A parabola has vertex ⟦1⟧ and passes through ⟦2⟧. (a) Write it in vertex and standard form. (b) Find its zeros (two decimals). (c) State its range.
+1241|Complete the square: (a) ⟦1⟧; (b) ⟦2⟧. (c) Sketch (b) on the grid, labelling the vertex and ⟦3⟧-intercept.
+1242|(a) ⟦1⟧. (b) ⟦2⟧. (c) vertex ⟦3⟧, ⟦4⟧-int ⟦5⟧. [1, 2, 1.]
+1243|(a) Write ⟦1⟧ in vertex form. (b) A ball's height is ⟦2⟧; complete the square to find its maximum height and when it occurs. (c) Interpret.
+1244|(a) ⟦1⟧. (b) ⟦2⟧: ⟦3⟧ m at ⟦4⟧ s. (c) highest point of the flight. [2, 2, 1.]
+1245|Solve with the formula, giving exact and decimal roots: (a) ⟦1⟧; (b) ⟦2⟧. Check one root on the graph of (a).
+1246|A rocket's height is ⟦1⟧. (a) When does it land? (b) When is it ⟦2⟧ m high? (c) Compare the formula with factoring for this problem.
+1247|(a) ⟦1⟧ s. (b) ⟦2⟧: ⟦3⟧, ⟦4⟧. (c) it does not factor; the formula is needed. [2, 2, 1.]
+1248|(a) Find ⟦1⟧ and the number of roots for ⟦2⟧ and ⟦3⟧. (b) Find ⟦4⟧ so that ⟦5⟧ has one root.
+1249|(a) ⟦1⟧: none; ⟦2⟧: one. (b) ⟦3⟧. [2, 2.]
+1250|(a) For which ⟦1⟧ does ⟦2⟧ have two real roots? (b) Find ⟦3⟧ so that ⟦4⟧ is tangent to ⟦5⟧. (c) Can ⟦6⟧ reach ⟦7⟧ m? Use ⟦8⟧.
+1251|(a) ⟦1⟧: ⟦2⟧, ⟦3⟧. (b) ⟦4⟧: ⟦5⟧. (c) ⟦6⟧: no (max ⟦7⟧). [2, 2, 1.]
+1252|A pen against a barn uses ⟦1⟧ m of fence. (a) Write the area ⟦2⟧. (b) Find the maximum area and the dimensions. (c) Sketch ⟦3⟧.
+1253|(a) ⟦1⟧. (b) ⟦2⟧: ⟦3⟧ m⟦4⟧, ⟦5⟧. (c) parabola down, zeros ⟦6⟧, ⟦7⟧. [1, 2, 1.]
+1254|A store sells ⟦1⟧ items at ⟦2⟧ dollars. Each ⟦3⟧-dollar increase loses ⟦4⟧ sales. (a) Write the revenue model. (b) Find the best price and maximum revenue. (c) Which prices give revenue at least ⟦5⟧ dollars?
+1255|(a) ⟦1⟧. (b) zeros ⟦2⟧, ⟦3⟧: ⟦4⟧: ⟦5⟧, ⟦6⟧. (c) ⟦7⟧: ⟦8⟧: prices ⟦9⟧ to ⟦10⟧. [2, 2, 2.]

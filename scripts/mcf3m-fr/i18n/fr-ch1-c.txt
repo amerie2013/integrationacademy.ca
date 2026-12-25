@@ -1,0 +1,831 @@
+1408|1.5 Transformations des fonctions du second degré
+1409|Transformations des fonctions du second degré
+1410|Chaque parabole de ce cours est la parabole de base ⟦1⟧ déplacée, étirée ou retournée. Dans ⟦2⟧, chaque lettre a un seul rôle : ⟦3⟧ fait glisser le graphique vers le haut ou le bas, ⟦4⟧ le fait glisser vers la gauche ou la droite, et ⟦5⟧ l'étire, le comprime ou le réfléchit verticalement. Cette leçon étudie les trois paramètres un à la fois, à l'aide des points clés de ⟦6⟧ et de la raison derrière chaque règle.
+1411|décrire l'effet de ⟦1⟧ dans ⟦2⟧ comme une translation verticale;
+1412|décrire l'effet de ⟦1⟧ dans ⟦2⟧ comme une translation horizontale, et expliquer le signe;
+1413|décrire l'effet de ⟦1⟧ dans ⟦2⟧ comme un étirement vertical ou une compression verticale, avec une réflexion lorsque ⟦3⟧;
+1414|associer les points clés de ⟦1⟧ à ceux du graphique transformé;
+1415|écrire l'équation d'une parabole transformée à partir d'une description ou d'un graphique.
+1416|A2.5 (déterminer, par l'exploration, le rôle de a, h et k dans f(x) = a(x − h)² + k et décrire ces rôles comme des transformations de f(x) = x² : translations, réflexions par rapport à l'axe des x, étirements verticaux et compressions verticales)
+1417|Donne les points de ⟦1⟧ pour ⟦2⟧.
+1418|Quels sont le sommet et l'axe de symétrie de ⟦1⟧?
+1419|Sommet ⟦1⟧; axe ⟦2⟧.
+1420|Transformation
+1421|un changement de position, de taille ou d'orientation d'un graphique
+1422|déplacement, étirement, réflexion
+1423|Translation verticale
+1424|chaque point monte ou descend de k
+1425|⟦1⟧ : 3 vers le haut
+1426|Translation horizontale
+1427|chaque point se déplace de h vers la gauche ou la droite
+1428|⟦1⟧ : 2 vers la droite
+1429|Étirement vertical / compression verticale
+1430|chaque coordonnée y est multipliée par |a|
+1431|⟦1⟧ : étirement de facteur 3
+1432|Réflexion par rapport à l'axe des x
+1433|chaque coordonnée y change de signe (a < 0)
+1434|📌 Les points clés de y = x²
+1435|⏎  <p>Utilise cinq points de la fonction de base : ⟦1⟧, ⟦2⟧, ⟦3⟧. À partir du sommet, la régularité est <b>1 de côté, 1 vers le haut; 2 de côté, 4 vers le haut</b>. Chaque transformation déplace ces points selon une règle.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+1436|Transformation de y = x²
+1437|Règle pour les points
+1438|Sommet
+1439|translation verticale de k (vers le haut si k > 0, vers le bas si k < 0)
+1440|translation horizontale de h (vers la droite si h > 0, vers la gauche si h < 0)
+1441|étirement vertical de facteur |a| si |a| > 1, compression si 0 < |a| < 1; réflexion par rapport à l'axe des x si a < 0
+1442|Pourquoi ⟦1⟧ se déplace-t-elle vers la <b>droite</b>? Son sommet est là où la parenthèse vaut zéro, ⟦2⟧, donc ⟦3⟧. Le nouveau graphique atteint chaque sortie ⟦4⟧ unités plus loin que ⟦5⟧, donc chaque point se déplace de ⟦6⟧ vers la droite. Le signe dans la parenthèse semble contraire à la direction.
+1443|Gris y = x²; bleu y = x² + 2 (2 vers le haut); violet y = (x − 3)² (3 vers la droite).
+1444|⚠️ Surveille les signes
+1445|y = (x + 4)² se déplace de 4 vers la GAUCHE, car x + 4 = x − (−4), donc h = −4.
+1446|y = x² − 5 se déplace de 5 vers le BAS (k = −5); le signe à l'extérieur de la parenthèse agit directement.
+1447|a multiplie les coordonnées y, pas les coordonnées x : (2, 4) → (2, 4a).
+1448|y = −x² est une réflexion, PAS un déplacement vers le bas : le sommet reste en (0, 0).
+1449|0 < a < 1 élargit la parabole (compression), a > 1 la rétrécit (étirement).
+1450|Décris le graphique de ⟦1⟧ comme une transformation de ⟦2⟧, donne l'image des cinq points clés, puis indique le sommet et l'image de la fonction.
+1451|<b>Règle.</b> ⟦1⟧ : chaque sortie de ⟦2⟧ diminue de ⟦3⟧, donc chaque point se déplace de ⟦4⟧ unités vers le <b>bas</b> : ⟦5⟧.
+1452|<b>Points images.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1453|<b>Sommet et axe.</b> Le sommet passe de ⟦1⟧ à ⟦2⟧; l'axe de symétrie reste ⟦3⟧.
+1454|<b>Image.</b> La plus petite sortie est maintenant ⟦1⟧ : ⟦2⟧.
+1455|<b>Vérifier par substitution.</b> ⟦1⟧ ✓, donc ⟦2⟧ est bien sur ⟦3⟧. Le graphique montre aussi les nouveaux points d'intersection avec l'axe des ⟦4⟧, en ⟦5⟧ ✓
+1456|translation de 4 unités vers le bas; sommet (0, −4); image y ≥ −4
+1457|Décris ⟦1⟧ comme une transformation de ⟦2⟧. Trouve son sommet, son axe de symétrie et les images de ⟦3⟧ et ⟦4⟧.
+1458|<b>Écrire sous la forme ⟦1⟧.</b> ⟦2⟧, donc ⟦3⟧.
+1459|<b>Raison.</b> Le sommet est là où la parenthèse est égale à zéro : ⟦1⟧. Chaque sortie de ⟦2⟧ se produit maintenant ⟦3⟧ unités plus tôt, donc chaque point se déplace de ⟦4⟧ unités vers la <b>gauche</b> : ⟦5⟧.
+1460|<b>Points images.</b> ⟦1⟧ et ⟦2⟧. Sommet ⟦3⟧; axe ⟦4⟧.
+1461|<b>Vérifier par substitution.</b> ⟦1⟧ ✓, donc ⟦2⟧ est sur le graphique. ⟦3⟧ ✓
+1462|<b>Remarque.</b> La forme et l'image ⟦1⟧ ne changent pas; seule la position change.
+1463|translation de 2 unités vers la gauche; sommet (−2, 0); axe x = −2; (1, 1) → (−1, 1), (2, 4) → (0, 4)
+1464|Étirement vertical
+1465|Trace ⟦1⟧ et ⟦2⟧ à l'aide des points clés, et compare-les à ⟦3⟧.
+1466|<b>Règle.</b> ⟦1⟧ multiplie chaque coordonnée ⟦2⟧ par ⟦3⟧ : ⟦4⟧. Le sommet ⟦5⟧ ne bouge pas, car ⟦6⟧.
+1467|<b>⟦1⟧ (étirement de facteur 3).</b> ⟦2⟧, ⟦3⟧. À partir du sommet : 1 de côté, 3 vers le haut. Le graphique est <b>plus étroit</b>.
+1468|<b>⟦1⟧ (compression de facteur ⟦2⟧).</b> ⟦3⟧, ⟦4⟧. À partir du sommet : 1 de côté, ⟦5⟧ vers le haut. Le graphique est <b>plus large</b>.
+1469|<b>Vérifier par substitution.</b> ⟦1⟧ ✓ et ⟦2⟧ ✓
+1470|<b>Comparer.</b> Même sommet et même axe pour les trois; plus ⟦1⟧ est grand, plus les branches montent vite ✓
+1471|3x² : étirement de facteur 3 (plus étroit); ½x² : compression de facteur ½ (plus large); sommet (0, 0) pour les deux
+1472|Réflexion et étirement
+1473|Décris ⟦1⟧ comme des transformations de ⟦2⟧, trouve l'image des points clés et donne l'image de la fonction.
+1474|<b>Décomposer ⟦1⟧.</b> La grandeur ⟦2⟧ donne un étirement vertical de facteur ⟦3⟧; le signe négatif donne une réflexion par rapport à l'axe des ⟦4⟧.
+1475|<b>Règle pour les points.</b> ⟦1⟧ : ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1476|<b>Forme.</b> La parabole est ouverte vers le <b>bas</b>; à partir du sommet, la régularité est 1 de côté, 2 vers le bas; 2 de côté, 8 vers le bas.
+1477|<b>Image.</b> Le sommet ⟦1⟧ est maintenant le point le plus haut : ⟦2⟧.
+1478|<b>Vérification.</b> ⟦1⟧ ✓. L'ordre de l'étirement et de la réflexion n'a pas d'importance ici : les deux multiplient la coordonnée ⟦2⟧ ✓
+1479|étirement vertical de facteur 2 et réflexion par rapport à l'axe des x; image y ≤ 0
+1480|Équation à partir d'un graphique
+1481|Chaque parabole rouge est ⟦1⟧ après une transformation. Écris son équation : (a) sommet ⟦2⟧, même forme; (b) sommet ⟦3⟧, passe par ⟦4⟧.
+1482|<b>(a) Plan.</b> La forme est inchangée et le sommet est passé de ⟦1⟧ à ⟦2⟧ : une translation horizontale de ⟦3⟧ vers la droite, donc ⟦4⟧.
+1483|<b>(a) Équation.</b> ⟦1⟧. Vérification : ⟦2⟧ donne ⟦3⟧, donc ⟦4⟧ est sur la courbe — c'est l'image de ⟦5⟧ ✓
+1484|<b>(b) Plan.</b> Le sommet n'a pas bougé, donc seul ⟦1⟧ a changé : ⟦2⟧.
+1485|<b>(b) Trouver ⟦1⟧.</b> Substitue ⟦2⟧ : ⟦3⟧. Donc ⟦4⟧ : une compression de facteur ⟦5⟧ et une réflexion.
+1486|<b>(b) Vérification.</b> ⟦1⟧ : ⟦2⟧ ✓ — le point symétrique ⟦3⟧ est aussi sur la courbe.
+1487|Le graphique de ⟦1⟧ subit une translation de 6 unités vers le bas. Entre la coordonnée ⟦2⟧ du nouveau sommet.
+1488|Sommet ⟦1⟧.
+1489|Dans quelle direction ⟦1⟧ se déplace-t-elle par rapport à ⟦2⟧?
+1490|7 vers la gauche
+1491|7 vers la droite
+1492|7 vers le haut
+1493|7 vers le bas
+1494|Où la parenthèse vaut-elle zéro?
+1495|⟦1⟧ : 7 vers la gauche.
+1496|Le point ⟦1⟧ de ⟦2⟧ est transformé par ⟦3⟧. Entre la nouvelle coordonnée ⟦4⟧.
+1497|Multiplie y par a.
+1498|Est-ce que ⟦1⟧ est un étirement vertical ou une compression verticale de ⟦2⟧? Écris étirement ou compression.
+1499|compression
+1500|Compression
+1501|une compression
+1502|Compare |a| à 1.
+1503|⟦1⟧ : compression (plus large).
+1504|⟦1⟧ passe par ⟦2⟧. Entre ⟦3⟧.
+1505|Substitue le point.
+1506|Même point, règle différente?
+1507|Montre que déplacer ⟦1⟧ de ⟦2⟧ vers le haut ne donne <b>pas</b> le même graphique que ⟦3⟧, même si les deux passent par ⟦4⟧. Trouve ensuite tous les points communs aux deux graphiques.
+1508|<b>Les sommets sont différents :</b> ⟦1⟧ a pour sommet ⟦2⟧; ⟦3⟧ a pour sommet ⟦4⟧. Des sommets différents, donc des graphiques différents.
+1509|<b>Points communs :</b> résous ⟦1⟧.
+1510|<b>Conclusion :</b> elles se coupent seulement en ⟦1⟧. Deux transformations différentes peuvent produire des graphiques qui se croisent en un point sans être identiques.
+1511|sommets différents (0, 9) et (−3, 0); seul point commun (0, 9)
+1512|Trouver a à partir de deux points
+1513|Une parabole ⟦1⟧ a son sommet sur l'axe des ⟦2⟧ et passe par ⟦3⟧ et ⟦4⟧. Trouve ⟦5⟧ et ⟦6⟧.
+1514|<b>Symétrie :</b> les points ont le même ⟦1⟧, donc l'axe est à mi-chemin : ⟦2⟧.
+1515|<b>Trouver ⟦1⟧ :</b> ⟦2⟧.
+1516|<b>Vérification :</b> ⟦1⟧ ✓. Équation ⟦2⟧.
+1517|Le point ⟦1⟧ de ⟦2⟧ a pour image ⟦3⟧ et se retrouve sur l'axe des ⟦4⟧. Entre ⟦5⟧.
+1518|Une parabole ⟦1⟧ passe par ⟦2⟧ et la coordonnée ⟦3⟧ de son sommet est positive et inférieure à ⟦4⟧. Entre ⟦5⟧.
+1519|(7 − h)² = 9 donne deux choix.
+1520|⟦1⟧ ou ⟦2⟧. Seul ⟦3⟧ est inférieur à ⟦4⟧.
+1521|⟦1⟧ et ⟦2⟧ se coupent où ⟦3⟧. Entre ⟦4⟧.
+1522|Sorties égales en x = 2.
+1523|⟦1⟧ coupe l'axe des ⟦2⟧ en ⟦3⟧ et son sommet est à droite de l'axe des ⟦4⟧. Entre ⟦5⟧.
+1524|Pourquoi (x − h)² se déplace-t-elle vers la droite lorsque h > 0?
+1525|Le sommet est là où x − h = 0, c'est-à-dire x = h; chaque sortie se produit h unités plus loin.
+1526|Que fait k?
+1527|Il ajoute k à chaque sortie : le graphique monte (k > 0) ou descend (k < 0).
+1528|Que fait a?
+1529|Il multiplie chaque coordonnée y : |a| > 1 étire, |a| < 1 comprime, a < 0 réfléchit par rapport à l'axe des x.
+1530|Est-ce que a change le sommet de y = ax²?
+1531|Non : (0, 0) reste (0, 0).
+1532|Comment trouver a à partir d'un graphique?
+1533|Substitue dans l'équation un point autre que le sommet et isole a.
+1534|k : translation verticale (x, y) → (x, y + k).
+1535|h : translation horizontale (x, y) → (x + h, y); le signe dans la parenthèse est contraire.
+1536|a : étirement ou compression verticale de facteur |a|, réflexion par rapport à l'axe des x si a < 0.
+1537|Points clés de y = x² : (0, 0), (±1, 1), (±2, 4).
+1538|la leçon 1.6 combine les trois paramètres pour tracer y = a(x − h)² + k d'un seul coup.
+1539|Translation vers le haut
+1540|Décris ⟦1⟧ comme une transformation de ⟦2⟧ et trouve l'image de ⟦3⟧.
+1541|\textbf{Règle :} ajouter ⟦1⟧ à chaque sortie déplace chaque point de ⟦2⟧ unités vers le haut : ⟦3⟧.
+1542|⟦1⟧ et ⟦2⟧; sommet ⟦3⟧.
+1543|\textbf{Vérification :} ⟦1⟧ \checkmark. L'image de la fonction devient ⟦2⟧.
+1544|5 vers le haut; ⟦1⟧
+1545|Translation vers le bas
+1546|Décris ⟦1⟧ et trouve ses points d'intersection avec l'axe des ⟦2⟧.
+1547|⟦1⟧ : translation de ⟦2⟧ unités vers le bas; sommet ⟦3⟧.
+1548|\textbf{Intersections avec l'axe :} ⟦1⟧.
+1549|\textbf{Vérifier avec des points :} ⟦1⟧ sur ⟦2⟧ descendent de ⟦3⟧ jusqu'à ⟦4⟧ \checkmark
+1550|9 vers le bas; abscisses à l'origine ⟦1⟧
+1551|Translation vers la droite
+1552|Décris ⟦1⟧ et trouve l'image de ⟦2⟧ et de ⟦3⟧.
+1553|\textbf{Raison :} le sommet est là où ⟦1⟧, en ⟦2⟧. Chaque sortie se produit ⟦3⟧ unités plus loin : ⟦4⟧ vers la droite.
+1554|4 vers la droite; ⟦1⟧, ⟦2⟧
+1555|Translation vers la gauche
+1556|Décris ⟦1⟧ et donne son axe de symétrie.
+1557|⟦1⟧, donc ⟦2⟧ : ⟦3⟧ unité vers la gauche.
+1558|Axe ⟦1⟧; sommet ⟦2⟧.
+1559|\textbf{Vérification :} ⟦1⟧ et ⟦2⟧ \checkmark
+1560|1 vers la gauche; axe ⟦1⟧
+1561|Trace ⟦1⟧ à l'aide des points clés et compare avec ⟦2⟧.
+1562|\textbf{Règle :} ⟦1⟧ : chaque hauteur est multipliée par ⟦2⟧.
+1563|⟦1⟧, ⟦2⟧; sommet inchangé.
+1564|\textbf{Forme :} plus étroite; 1 de côté, 4 vers le haut. \textbf{Vérification :} ⟦1⟧ \checkmark
+1565|étirement de facteur 4
+1566|Compression verticale
+1567|Trace ⟦1⟧ et donne l'image de ⟦2⟧.
+1568|⟦1⟧ : les hauteurs sont divisées par quatre, donc le graphique est plus large.
+1569|compression de facteur ⟦1⟧; ⟦2⟧
+1570|Réflexion
+1571|Décris ⟦1⟧ et ⟦2⟧.
+1572|⟦1⟧ : chaque ⟦2⟧ change de signe : réflexion par rapport à l'axe des ⟦3⟧; ⟦4⟧.
+1573|⟦1⟧ : étirement de facteur ⟦2⟧ et réflexion : ⟦3⟧.
+1574|\textbf{Image} des deux : ⟦1⟧; le sommet reste ⟦2⟧ \checkmark
+1575|réflexion; étirement de facteur 3 + réflexion
+1576|Trouver a à partir d'un point
+1577|⟦1⟧ passe par ⟦2⟧. Trouve ⟦3⟧ et décris la transformation.
+1578|\textbf{Substituer :} ⟦1⟧.
+1579|\textbf{Décrire :} compression de facteur ⟦1⟧ et réflexion par rapport à l'axe des ⟦2⟧.
+1580|\textbf{Vérification :} ⟦1⟧ \checkmark; par symétrie, ⟦2⟧ est aussi sur la courbe.
+1581|Équation à partir d'une description
+1582|Écris l'équation après que ⟦1⟧ a été (a) déplacée de ⟦2⟧ vers la gauche; (b) étirée d'un facteur ⟦3⟧ et réfléchie; (c) déplacée de ⟦4⟧ vers le bas.
+1583|(a) ⟦1⟧ vers la gauche signifie ⟦2⟧ : ⟦3⟧.
+1584|\textbf{Vérification (a) :} sommet là où ⟦1⟧, en ⟦2⟧ \checkmark
+1585|Décris ⟦1⟧ comme une transformation de ⟦2⟧.
+1586|7 unités vers le bas
+1587|Décris ⟦1⟧ et donne son sommet.
+1588|3 vers la gauche; ⟦1⟧
+1589|Trouve l'image de ⟦1⟧ par ⟦2⟧.
+1590|Écris l'équation de ⟦1⟧ déplacée de ⟦2⟧ vers la droite.
+1591|⟦1⟧ passe par ⟦2⟧. Trouve ⟦3⟧.
+1592|Esquisse ⟦1⟧ et ⟦2⟧ sur le même plan, et compare leurs largeurs.
+1593|⟦1⟧ plus large, ⟦2⟧ plus étroite
+1594|Quelle transformation envoie ⟦1⟧ sur ⟦2⟧ de ⟦3⟧? Trouve ⟦4⟧.
+1595|⟦1⟧ : étirement de facteur 7 et réflexion
+1596|Trouve les points d'intersection avec l'axe des ⟦1⟧ de ⟦2⟧ et explique-les à l'aide d'une translation.
+1597|⟦1⟧ : ⟦2⟧ déplacée de 16 vers le bas
+1598|⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧.
+1599|axe à mi-chemin : ⟦1⟧
+1600|Explique, à l'aide de l'entrée qui donne la sortie ⟦1⟧, pourquoi ⟦2⟧ est une translation vers la droite et non vers la gauche.
+1601|la sortie ⟦1⟧ exige ⟦2⟧, ⟦3⟧ : le sommet est en ⟦4⟧
+1602|⟦1⟧ et ⟦2⟧ se coupent en ⟦3⟧. Trouve ⟦4⟧.
+1603|Une transformation de ⟦1⟧ envoie ⟦2⟧ sur ⟦3⟧ et garde le sommet en ⟦4⟧. Trouve l'équation et l'image de ⟦5⟧.
+1604|Un étirement vertical de facteur ⟦1⟧ est-il identique à une compression horizontale de facteur ⟦2⟧ pour ⟦3⟧? Vérifie avec le point ⟦4⟧ et à l'aide de l'algèbre.
+1605|oui pour ⟦1⟧ : ⟦2⟧
+1606|Chaque parabole ⟦1⟧ est le graphique de ⟦2⟧ transformé. Le paramètre ⟦3⟧ la déplace vers le haut ou le bas, ⟦4⟧ la déplace vers la droite ou la gauche (le signe dans la parenthèse est contraire à la direction), et ⟦5⟧ l'étire ou la comprime verticalement, avec une réflexion par rapport à l'axe des ⟦6⟧ lorsque ⟦7⟧.
+1607|Décrire séparément l'effet de ⟦1⟧, ⟦2⟧ et ⟦3⟧.
+1608|Trouver l'image des points clés de ⟦1⟧.
+1609|Expliquer pourquoi ⟦1⟧ se déplace vers la droite lorsque ⟦2⟧.
+1610|Écrire des équations à partir de descriptions et de graphiques.
+1611|⟦1⟧ : ⟦2⟧ change de signe
+1612|Trace ⟦1⟧, ⟦2⟧ et ⟦3⟧ sur un même écran. Laquelle s'est déplacée comme tu t'y attendais, et laquelle t'a surpris?
+1613|1. Points clés
+1614|Utilise ⟦1⟧, ⟦2⟧, ⟦3⟧. À partir du sommet : 1 de côté, 1 vers le haut; 2 de côté, 4 vers le haut.⏎⟦E1⟧
+1615|Points clés de y = x².
+1616|2. Translations
+1617|⟦1⟧ : ⟦2⟧ vers le haut (⟦3⟧) ou vers le bas. ⟦4⟧ : ⟦5⟧ vers la droite (⟦6⟧) ou vers la gauche. Le sommet est là où la parenthèse vaut zéro, donc ⟦7⟧ a son sommet en ⟦8⟧.
+1618|3. Étirements et réflexions
+1619|⟦1⟧ multiplie les hauteurs par ⟦2⟧. ⟦3⟧ : plus étroite (étirement). ⟦4⟧ : plus large (compression). ⟦5⟧ : réflexion par rapport à l'axe des ⟦6⟧. Le sommet ⟦7⟧ ne bouge jamais sous l'effet de ⟦8⟧.
+1620|Demandez aux élèves de vérifier la direction de ⟦1⟧ en trouvant où la parenthèse vaut zéro.
+1621|« ⟦1⟧ » est une réflexion, pas une translation; demandez le sommet pour vérifier.
+1622|Utilisez un point autre que le sommet pour trouver ⟦1⟧; le sommet seul ne peut pas le donner.
+1623|Comment ⟦1⟧ se compare-t-elle à ⟦2⟧?
+1624|6 unités vers le haut
+1625|6 unités vers le bas
+1626|6 unités vers la droite
+1627|6 unités vers la gauche
+1628|2 unités vers le bas
+1629|2 unités vers le haut
+1630|2 unités vers la gauche
+1631|2 unités vers la droite
+1632|5 unités vers la droite
+1633|5 unités vers la gauche
+1634|5 unités vers le haut
+1635|5 unités vers le bas
+1636|Sommet là où x − 5 = 0.
+1637|1 unité vers la gauche
+1638|1 unité vers la droite
+1639|1 unité vers le haut
+1640|1 unité vers le bas
+1641|Sommet là où x + 1 = 0.
+1642|étirement vertical de facteur 4
+1643|compression verticale de facteur 4
+1644|4 unités vers le haut
+1645|4 unités vers la droite
+1646|compression verticale de facteur ⟦1⟧
+1647|étirement vertical de facteur 3
+1648|3 unités vers le bas
+1649|réflexion
+1650|réflexion par rapport à l'axe des x
+1651|réflexion par rapport à l'axe des y
+1652|Entre la coordonnée ⟦1⟧ du sommet de ⟦2⟧.
+1653|Sommet (0, −9).
+1654|Ajoute 3.
+1655|Ajoute 3 à x.
+1656|Multiplie par −5.
+1657|⟦1⟧ est plus large que ⟦2⟧.
+1658|Compression de facteur 0.25.
+1659|⟦1⟧ a le même sommet que ⟦2⟧.
+1660|(0, 0) est inchangé.
+1661|⟦1⟧ déplace ⟦2⟧ de deux unités vers la droite.
+1662|Elle se déplace de 2 vers la gauche.
+1663|L'axe de symétrie de ⟦1⟧ est ⟦2⟧ ____.
+1664|Écris l'équation de ⟦1⟧ après une translation de 8 unités vers le haut.
+1665|Écris l'équation de ⟦1⟧ après une translation de 3 unités vers la gauche.
+1666|La parabole rouge est une translation de y = x² (gris). Quelle équation convient?
+1667|Sommet (0, −3).
+1668|La courbe rouge est y = x² (gris) déplacée horizontalement. Quelle équation convient?
+1669|Sommet (2, 0).
+1670|⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+1671|1 − h = ±4 ⇒ h = 5 ou −3.
+1672|Laquelle décrit ⟦1⟧?
+1673|compression de facteur ½ et réflexion par rapport à l'axe des x
+1674|étirement de facteur 2 et réflexion
+1675|½ unité vers le bas
+1676|Avec ⟦1⟧, quel point est l'image de ⟦2⟧?
+1677|Seul y est multiplié.
+1678|Soustrais 4 de x.
+1679|En combien de points l'axe des ⟦1⟧ est-il coupé par ⟦2⟧?
+1680|Minimum 5 > 0.
+1681|Sommet sur l'axe des x.
+1682|Entre la coordonnée ⟦1⟧ positive du point où ⟦2⟧ coupe cet axe.
+1683|Choisis toutes les équations dont le graphique est plus étroit que ⟦1⟧.
+1684|La parabole rouge a pour sommet (0, 0) et passe par (1, 3). Quelle équation convient?
+1685|La parabole rouge est ouverte vers le bas, de sommet (0, 0), et passe par (2, −2). Quelle équation convient?
+1686|⟦1⟧ et ⟦2⟧ sont le même graphique.
+1687|Sommets (0, −4) et (4, 0).
+1688|Ouverte vers le bas à partir de (0, 0).
+1689|Le sommet de ⟦1⟧ est déplacé en ⟦2⟧. Entre ⟦3⟧.
+1690|Écris l'équation de ⟦1⟧ étirée d'un facteur ⟦2⟧ et réfléchie par rapport à l'axe des ⟦3⟧.
+1691|Écris l'équation de ⟦1⟧ après une translation de 6 unités vers la droite.
+1692|Dans ⟦1⟧, le sommet est en ⟦2⟧. Écris la lettre manquante.
+1693|Avec ⟦1⟧, les points ⟦2⟧ sont sur l'axe des ⟦3⟧, avec ⟦4⟧. Entre ⟦5⟧.
+1694|Axe à mi-chemin : (2 + 12)/2.
+1695|⟦1⟧ passe par ⟦2⟧. Entre ⟦3⟧ sous forme décimale.
+1696|⟦1⟧ et ⟦2⟧ se coupent lorsque ⟦3⟧. Entre ⟦4⟧.
+1697|⟦1⟧ touche ⟦2⟧ en exactement un point. Entre ⟦3⟧.
+1698|x² − 2x + k = 0 a une seule racine lorsque k = 1 : (x − 1)² = 0.
+1699|L'image de ⟦1⟧ par une transformation de ⟦2⟧ est ⟦3⟧, et le sommet ne bouge pas. Quelle est l'équation?
+1700|a · 9 = −27; un sommet fixe signifie que seul a change.
+1701|L'image de ⟦1⟧ par une translation de ⟦2⟧ est ⟦3⟧. Quelle est l'équation?
+1702|Translation de 36 vers le bas.
+1703|Choisis toutes les transformations qui NE déplacent PAS le sommet de ⟦1⟧.
+1704|un étirement vertical
+1705|une réflexion par rapport à l'axe des x
+1706|une translation de 2 vers le haut
+1707|une compression verticale
+1708|une translation de 1 vers la droite
+1709|a multiplie seulement y; (0, 0) reste en place.
+1710|Pour ⟦1⟧, un étirement vertical de facteur ⟦2⟧ donne le même graphique qu'une compression horizontale de facteur ⟦3⟧.
+1711|La parabole ⟦1⟧ coupe l'axe des ⟦2⟧ en ⟦3⟧, et ⟦4⟧. Entre ⟦5⟧.
+1712|h² = 36 avec h < 0.
+1713|Le sommet de ⟦1⟧ est à ⟦2⟧ unités au-dessous de l'axe des ⟦3⟧. Entre la distance entre ses points d'intersection avec l'axe des ⟦4⟧, sous forme décimale (deux décimales).
+1714|x = ±√5; distance 2√5 ≈ 4.47.
+1715|La parabole rouge est obtenue par une seule transformation de y = x² (gris). Laquelle?
+1716|une translation de 3 unités vers la gauche
+1717|une translation de 3 unités vers la droite
+1718|un étirement de facteur 3
+1719|une translation de 3 unités vers le haut
+1720|Le sommet est passé de (0, 0) à (−3, 0); la forme est inchangée.
+1721|La parabole rouge est y = ax². Utilise le point marqué pour trouver a.
+1722|Quelle parabole de la figure est y = 2x²?
+1723|la plus étroite (bleue)
+1724|la plus large (verte)
+1725|la grise
+1726|aucune d'elles
+1727|Un étirement de facteur 2 est plus étroit que y = x².
+1728|Une parabole ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+1729|⟦1⟧ subit une réflexion par rapport à l'axe des ⟦2⟧, puis une translation de 4 unités vers le haut. Écris l'équation.
+1730|Réflexion : −x²; 4 vers le haut.
+1731|⟦1⟧ subit une translation de 4 unités vers le haut, PUIS une réflexion par rapport à l'axe des ⟦2⟧. Écris l'équation.
+1732|x² + 4, puis change le signe de chaque sortie : −x² − 4.
+1733|Pour ⟦1⟧, l'image de ⟦2⟧ est ⟦3⟧. Entre ⟦4⟧.
+1734|⟦1⟧ et ⟦2⟧ sont la même fonction.
+1735|Une antenne parabolique a pour coupe transversale ⟦1⟧; elle mesure ⟦2⟧ m de largeur et ⟦3⟧ m de profondeur. Entre ⟦4⟧ avec deux décimales.
+1736|Bord (0.9, 0.27) : 0.81a = 0.27 ⇒ a = 1/3.
+1737|1.6 Tracer une parabole à partir de la forme canonique
+1738|Tracer une parabole à partir de la forme canonique
+1739|L'équation ⟦1⟧ s'appelle la <b>forme canonique</b>; on y lit directement le sommet ⟦2⟧. Combiner les trois transformations de la leçon 1.5 donne une façon rapide et fiable d'esquisser toute parabole : place le sommet, puis éloigne-toi de lui en suivant la régularité ⟦3⟧ multipliée par ⟦4⟧. Dans l'autre sens, un sommet et un autre point suffisent pour trouver l'équation d'une parabole, y compris celles qui modélisent des arches et des sauts réels.
+1740|donner le sommet, l'axe de symétrie, le sens de l'ouverture et le facteur d'étirement à partir de ⟦1⟧;
+1741|appliquer la règle de transformation ⟦1⟧ aux points clés de ⟦2⟧;
+1742|esquisser ⟦1⟧ à l'aide de la régularité des pas ⟦2⟧;
+1743|donner le domaine et l'image, ainsi que le nombre de points d'intersection avec l'axe des ⟦1⟧, à partir de la forme canonique;
+1744|déterminer l'équation d'une parabole à partir de son sommet et d'un autre point, y compris en contexte.
+1745|A2.6 (esquisser le graphique de g(x) = a(x − h)² + k en appliquant une ou plusieurs transformations au graphique de f(x) = x²), A2.4 (restrictions sur le domaine et l'image en contexte), A3.2 (déterminer l'équation d'un modèle du second degré à l'aide du sommet et des transformations)
+1746|Que fait ⟦1⟧ à ⟦2⟧?
+1747|Elle est déplacée de ⟦1⟧ unités vers la gauche; la parenthèse est ⟦2⟧.
+1748|Forme canonique
+1749|⟦1⟧, le point où la courbe change de direction
+1750|Axe de symétrie
+1751|la droite verticale ⟦1⟧
+1752|Règle de transformation
+1753|Régularité des pas
+1754|à partir du sommet : 1, 2, 3 de côté → a, 4a, 9a vers le haut
+1755|a = 2 : 2, 8, 18 vers le haut
+1756|📌 Une seule règle pour les trois transformations
+1757|⏎  <p>Applique d'abord l'étirement ou la réflexion (multiplie ⟦1⟧ par ⟦2⟧), puis les translations (ajoute ⟦3⟧ à ⟦4⟧ et ⟦5⟧ à ⟦6⟧). En une ligne, la <b>règle de transformation</b> est</p>⏎  <p style="text-align:center;font-size:1.15em;">⟦7⟧</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+1758|Point de y = x²
+1759|Multiplier y par a = 2
+1760|Puis déplacer h = 1, k = −8
+1761|⟦1⟧ sommet
+1762|<b>Régularité des pas.</b> Pour ⟦1⟧, s'éloigner de ⟦2⟧ unités du sommet fait monter le graphique de ⟦3⟧. Pour ⟦4⟧, ces montées deviennent ⟦5⟧ : de façon équivalente, des pas consécutifs de ⟦6⟧.
+1763|y = 2(x − 1)² − 8 à partir de y = x² : étirement de facteur 2, 1 vers la droite, 8 vers le bas.
+1764|⚠️ Erreurs fréquentes
+1765|Lis h avec le signe contraire : y = −(x + 5)² + 2 a pour sommet (−5, 2).
+1766|Multiplie par a AVANT d'ajouter k : (2, 4) → (2 + h, 4a + k), et non (2 + h, 4 + k)·a.
+1767|a étire les distances verticales à partir du sommet, pas à partir de l'axe des x.
+1768|Ouverte vers le haut avec k > 0 : AUCUNE abscisse à l'origine; ouverte vers le bas avec k > 0 : deux.
+1769|Pour trouver a, utilise un point qui n'est pas le sommet.
+1770|Lire les caractéristiques
+1771|Pour ⟦1⟧, donne le sommet, l'axe de symétrie, le sens de l'ouverture, le facteur d'étirement, le domaine, l'image et le nombre de points d'intersection avec l'axe des ⟦2⟧.
+1772|<b>Reconnaître la forme.</b> Compare avec ⟦1⟧ : ⟦2⟧, donc ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1773|<b>Sommet et axe.</b> Sommet ⟦1⟧; axe de symétrie ⟦2⟧.
+1774|<b>Forme.</b> ⟦1⟧ : ouverte vers le bas; ⟦2⟧ : étirement vertical de facteur ⟦3⟧ (plus étroite que ⟦4⟧).
+1775|<b>Domaine et image.</b> ⟦1⟧; le sommet est un maximum, donc ⟦2⟧.
+1776|<b>Intersections avec l'axe des ⟦1⟧.</b> Le point le plus haut est au-dessus de l'axe des ⟦2⟧ et la parabole est ouverte vers le bas, donc elle coupe l'axe <b>deux fois</b>.
+1777|<b>Vérification.</b> ⟦1⟧ et ⟦2⟧ : symétrie par rapport à ⟦3⟧ ✓. ⟦4⟧, donc le graphique a bien traversé l'axe ✓
+1778|sommet (−2, 5), axe x = −2, ouverte vers le bas, étirement 3, D = ℝ, I : y ≤ 5, deux abscisses à l'origine
+1779|Esquisser avec la règle de transformation
+1780|Esquisse ⟦1⟧ en trouvant l'image des cinq points clés de ⟦2⟧.
+1781|<b>Paramètres.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧. Règle : ⟦4⟧.
+1782|<b>Transformer.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧; ⟦4⟧; ⟦5⟧.
+1783|<b>Interpréter.</b> Sommet ⟦1⟧, ouverte vers le haut, comprimée d'un facteur ⟦2⟧ (plus large). Les points ⟦3⟧ et ⟦4⟧ sont sur l'axe des ⟦5⟧.
+1784|<b>Vérifier par substitution.</b> ⟦1⟧ ✓, ⟦2⟧ ✓
+1785|<b>Point supplémentaire.</b> Pour voir plus large : ⟦1⟧ et ⟦2⟧, donc la courbe coupe l'axe des ⟦3⟧ en ⟦4⟧ ✓
+1786|sommet (3, −2); points (2, −1.5), (4, −1.5), (1, 0), (5, 0); ordonnée à l'origine 2.5
+1787|L'ordre des transformations en mots
+1788|Décris, dans l'ordre, les transformations qui font passer de ⟦1⟧ à ⟦2⟧, et donne l'image de ⟦3⟧.
+1789|<b>D'abord l'étirement et la réflexion.</b> ⟦1⟧ : un étirement vertical de facteur ⟦2⟧ et une réflexion par rapport à l'axe des ⟦3⟧. Le point devient ⟦4⟧.
+1790|<b>Translation horizontale.</b> ⟦1⟧ : ⟦2⟧ unités vers la droite. Le point devient ⟦3⟧.
+1791|<b>Translation verticale.</b> ⟦1⟧ : ⟦2⟧ unités vers le haut. Le point devient ⟦3⟧.
+1792|<b>Même réponse en une ligne.</b> ⟦1⟧ : ⟦2⟧ ✓
+1793|<b>Vérifier par substitution.</b> ⟦1⟧ ✓
+1794|<b>Pourquoi cet ordre.</b> Déplacer d'abord vers le haut, puis étirer, étirerait aussi le ⟦1⟧ en ⟦2⟧ — un graphique différent. Étire avant de déplacer.
+1795|étirement de facteur 2, réflexion par rapport à l'axe des x, 4 vers la droite, 7 vers le haut; (−1, 1) → (3, 5)
+1796|Équation à partir du sommet et d'un point
+1797|Une parabole a pour sommet ⟦1⟧ et passe par ⟦2⟧. Trouve son équation sous forme canonique et son point d'intersection avec l'axe des ⟦3⟧.
+1798|<b>Partir du sommet.</b> ⟦1⟧, ⟦2⟧ : ⟦3⟧. Seul ⟦4⟧ est inconnu.
+1799|<b>Substituer l'autre point.</b> ⟦1⟧ : ⟦2⟧.
+1800|<b>Résoudre.</b> ⟦1⟧. Donc ⟦2⟧.
+1801|<b>Intersection avec l'axe des ⟦1⟧.</b> ⟦2⟧ : ⟦3⟧.
+1802|<b>Vérification.</b> Le symétrique de ⟦1⟧ par rapport à ⟦2⟧ est ⟦3⟧ : ⟦4⟧ ✓
+1803|⟦1⟧; ordonnée à l'origine ⟦2⟧
+1804|L'arche d'un pont
+1805|Une arche parabolique a une portée de ⟦1⟧ m au niveau du sol et une hauteur de ⟦2⟧ m au centre. Place l'origine au pied gauche et trouve son équation, puis trouve la hauteur à ⟦3⟧ m de l'un ou l'autre des pieds.
+1806|<b>Modéliser.</b> Pieds en ⟦1⟧ et ⟦2⟧; le centre est à mi-chemin, ⟦3⟧, donc le sommet est ⟦4⟧ : ⟦5⟧.
+1807|<b>Trouver ⟦1⟧.</b> Utilise ⟦2⟧ : ⟦3⟧.
+1808|<b>Équation.</b> ⟦1⟧, domaine ⟦2⟧, image ⟦3⟧.
+1809|<b>Hauteur à 5 m.</b> ⟦1⟧ m. Par symétrie, ⟦2⟧ m aussi.
+1810|<b>Vérification.</b> ⟦1⟧ ✓ (pied droit).
+1811|⟦1⟧; 7 m de hauteur, à 5 m de chaque pied
+1812|caractéristiques
+1813|Sommet (h, k).
+1814|Ouverte vers le bas à partir d'un sommet situé sous l'axe.
+1815|Maximum ⟦1⟧ : le graphique n'atteint jamais l'axe des ⟦2⟧.
+1816|transformer
+1817|Avec ⟦1⟧, le point ⟦2⟧ de ⟦3⟧ a pour image ⟦4⟧. Entre ⟦5⟧.
+1818|Une parabole a pour sommet ⟦1⟧ et passe par ⟦2⟧. Entre son équation.
+1819|y = a(x − 2)² + 1; substitue (4, 13).
+1820|Quelle est l'image de ⟦1⟧?
+1821|Ouverte vers le bas; le maximum est k.
+1822|Un tir au basketball
+1823|Un ballon quitte les mains d'une joueuse en ⟦1⟧ (mètres) et atteint sa hauteur maximale de ⟦2⟧ m à une distance horizontale de ⟦3⟧ m. Le panier est à ⟦4⟧ m de hauteur et à ⟦5⟧ m de distance. Le ballon est-il à la hauteur du panier lorsqu'il arrive à cette distance?
+1824|<b>Forme canonique :</b> ⟦1⟧.
+1825|<b>En ⟦1⟧ :</b> ⟦2⟧ m.
+1826|<b>Comparer :</b> ⟦1⟧ : à la distance du panier, le ballon est à environ ⟦2⟧ m au-dessus du panier, donc ce tir est un peu trop long.
+1827|h(x) = −0.1(x − 5)² + 4.5 donne 3.275 m à 8.5 m : environ 0.23 m au-dessus du panier
+1828|Quel k donne une abscisse à l'origine donnée?
+1829|Pour ⟦1⟧, trouve ⟦2⟧ pour que ⟦3⟧ soit sur l'axe des ⟦4⟧, puis trouve l'autre point d'intersection.
+1830|<b>Substituer ⟦1⟧ :</b> ⟦2⟧.
+1831|<b>Symétrie :</b> l'axe est ⟦1⟧; ⟦2⟧ est à ⟦3⟧ unités à gauche, donc l'autre point d'intersection est à ⟦4⟧ unités à droite, ⟦5⟧.
+1832|<b>Vérification :</b> ⟦1⟧ ✓
+1833|k = −8; l'autre abscisse à l'origine est x = 5
+1834|Une parabole a pour sommet ⟦1⟧ et coupe l'axe des ⟦2⟧ en ⟦3⟧. Entre ⟦4⟧.
+1835|Substitue (0, −10).
+1836|⟦1⟧ passe par ⟦2⟧, ⟦3⟧ et ⟦4⟧, où ⟦5⟧ est le sommet. Entre ⟦6⟧.
+1837|Axe x = 3; utilise (1, 5).
+1838|Une arche ⟦1⟧ (en mètres) repose sur le sol. Entre la largeur de sa base.
+1839|Résous h(x) = 0.
+1840|Largeur ⟦1⟧ m.
+1841|Deux équations en a et k.
+1842|Une arche ⟦1⟧ (en mètres) mesure ⟦2⟧ m de largeur à la base. Entre sa hauteur ⟦3⟧.
+1843|Les pieds sont en x = 0 et x = 12.
+1844|Que puis-je lire directement dans la forme canonique?
+1845|Le sommet (h, k), l'axe x = h, le sens de l'ouverture (signe de a) et le facteur d'étirement |a|.
+1846|Quelle est la règle de transformation?
+1847|(x, y) → (x + h, ay + k) : multiplie y par a, puis déplace.
+1848|Comment esquisser rapidement?
+1849|Place le sommet, puis éloigne-toi de 1, 2, 3 unités et monte de a, 4a, 9a (descends si a < 0).
+1850|Comment trouver l'équation à partir d'un graphique?
+1851|Lis le sommet, écris y = a(x − h)² + k, puis substitue un autre point pour trouver a.
+1852|Comment connaître le nombre d'abscisses à l'origine sans résoudre?
+1853|Compare le sens de l'ouverture au signe de k : vers le haut avec k < 0 ou vers le bas avec k > 0 en donne deux; k = 0 en donne une; sinon, aucune.
+1854|Forme canonique y = a(x − h)² + k : sommet (h, k), axe x = h.
+1855|Transforme dans l'ordre : étirement et réflexion, puis translations.
+1856|Régularité des pas à partir du sommet : a, 3a, 5a.
+1857|Le sommet + un point déterminent la parabole.
+1858|la leçon 1.7 révise tout le chapitre à l'aide de problèmes variés.
+1859|Pour ⟦1⟧, donne le sommet, l'axe, le sens de l'ouverture, l'étirement, le domaine, l'image et le nombre de points d'intersection avec l'axe des ⟦2⟧.
+1860|\textbf{Reconnaître :} ⟦1⟧, ⟦2⟧, ⟦3⟧.
+1861|Sommet ⟦1⟧; axe ⟦2⟧; ouverte vers le haut; étirement de facteur ⟦3⟧.
+1862|\textbf{Intersections avec l'axe :} ouverte vers le haut à partir d'un point sous l'axe : deux.
+1863|\textbf{Vérification :} ⟦1⟧ : symétrique \checkmark
+1864|⟦1⟧, ⟦2⟧, vers le haut, 2, ⟦3⟧, ⟦4⟧, deux
+1865|Trouve l'image des points clés de ⟦1⟧ avec ⟦2⟧.
+1866|\textbf{Règle :} ⟦1⟧.
+1867|Esquisse ⟦1⟧ à l'aide de la régularité des pas.
+1868|\textbf{Sommet} ⟦1⟧. Pas à partir du sommet pour ⟦2⟧ : 1 de côté, ⟦3⟧ vers le haut; 2 de côté, ⟦4⟧ vers le haut; 3 de côté, ⟦5⟧ vers le haut.
+1869|Points ⟦1⟧, ⟦2⟧, ⟦3⟧ et leurs symétriques ⟦4⟧, ⟦5⟧, ⟦6⟧.
+1870|\textbf{Vérification :} ⟦1⟧ \checkmark (intersection avec l'axe des ⟦2⟧)
+1871|sommet ⟦1⟧, coupe l'axe des ⟦2⟧ en ⟦3⟧
+1872|Les transformations dans l'ordre
+1873|Énumère les transformations de ⟦1⟧ à ⟦2⟧ et trouve l'image de ⟦3⟧.
+1874|Étirement de facteur ⟦1⟧ : ⟦2⟧.
+1875|⟦1⟧ vers la droite : ⟦2⟧. ⟦3⟧ vers le bas : ⟦4⟧.
+1876|étirement 3, 1 vers la droite, 6 vers le bas; ⟦1⟧
+1877|Équation à partir du sommet et d'un point
+1878|Trouve la parabole de sommet ⟦1⟧ qui passe par ⟦2⟧.
+1879|⟦1⟧. Substitue ⟦2⟧ : ⟦3⟧.
+1880|\textbf{Vérification :} point symétrique ⟦1⟧ : ⟦2⟧ \checkmark
+1881|Équation à partir des intersections avec les axes
+1882|Une parabole coupe l'axe des ⟦1⟧ en ⟦2⟧ et ⟦3⟧ et l'axe des ⟦4⟧ en ⟦5⟧. Trouve sa forme canonique.
+1883|\textbf{Axe :} le sommet est à mi-chemin entre les zéros : ⟦1⟧, donc ⟦2⟧.
+1884|\textbf{Deux conditions :} ⟦1⟧ donne ⟦2⟧; ⟦3⟧ donne ⟦4⟧.
+1885|\textbf{Soustraire :} ⟦1⟧; puis ⟦2⟧.
+1886|⟦1⟧. \textbf{Vérification :} ⟦2⟧ \checkmark; zéros ⟦3⟧ \checkmark
+1887|Nombre de zéros
+1888|Sans résoudre, donne le nombre de points d'intersection avec l'axe des ⟦1⟧ de (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+1889|(a) ouverte vers le bas à partir de ⟦1⟧ : aucun.
+1890|(b) sommet sur l'axe (⟦1⟧) : un.
+1891|(c) ouverte vers le haut à partir de ⟦1⟧ : deux.
+1892|\textbf{Vérification (c) :} ⟦1⟧ \checkmark
+1893|Un projectile
+1894|Une balle de golf frappée du sol atteint une hauteur maximale de ⟦1⟧ m à une distance horizontale de ⟦2⟧ m. Trouve un modèle et la distance d'atterrissage.
+1895|⟦1⟧; passe par ⟦2⟧ : ⟦3⟧.
+1896|\textbf{Atterrissage :} par symétrie, à ⟦1⟧ m du tertre de départ.
+1897|⟦1⟧; touche le sol à ⟦2⟧ m
+1898|Domaine et image en contexte
+1899|Un jet d'eau suit ⟦1⟧ m à partir d'une buse située en ⟦2⟧. Donne ⟦3⟧ et ⟦4⟧.
+1900|\textbf{Début :} ⟦1⟧ \checkmark. \textbf{Fin :} par symétrie par rapport à ⟦2⟧, ⟦3⟧.
+1901|Donne le sommet, l'axe et le sens de l'ouverture de ⟦1⟧.
+1902|⟦1⟧, ⟦2⟧, vers le bas
+1903|Trouve l'image de ⟦1⟧ et de ⟦2⟧ avec ⟦3⟧.
+1904|Esquisse ⟦1⟧ dans le plan et indique les points d'intersection avec les axes.
+1905|sommet ⟦1⟧; coupe l'axe des ⟦2⟧ en ⟦3⟧ et ⟦4⟧
+1906|Décris dans l'ordre les transformations de ⟦1⟧ à ⟦2⟧.
+1907|compression ⟦1⟧, réflexion, 6 vers la gauche, 1 vers le haut
+1908|Combien de points d'intersection avec l'axe des ⟦1⟧ la parabole ⟦2⟧ a-t-elle? Explique.
+1909|aucun : ouverte vers le haut, minimum 2
+1910|Trouve ⟦1⟧ pour que ⟦2⟧ passe par ⟦3⟧.
+1911|Une parabole coupe l'axe des ⟦1⟧ en ⟦2⟧ et ⟦3⟧ et a une valeur maximale de ⟦4⟧. Trouve son équation sous forme canonique.
+1912|Un tunnel est une arche parabolique de ⟦1⟧ m de largeur à la base et de ⟦2⟧ m de hauteur. Un camion de ⟦3⟧ m de largeur et de ⟦4⟧ m de hauteur peut-il passer au centre?
+1913|⟦1⟧; en ⟦2⟧ : ⟦3⟧ : oui
+1914|Pour ⟦1⟧, les points ⟦2⟧ et ⟦3⟧ sont sur le graphique. Trouve ⟦4⟧ et ⟦5⟧.
+1915|Explique pourquoi l'ordre « étirer, puis déplacer » est important pour ⟦1⟧ en transformant ⟦2⟧ des deux façons.
+1916|étirer d'abord : ⟦1⟧ (correct); déplacer d'abord, puis étirer : ⟦2⟧
+1917|Une balle lancée de ⟦1⟧ m atteint ⟦2⟧ m après un déplacement horizontal de ⟦3⟧ m. Trouve un modèle et la distance horizontale à laquelle elle touche le sol.
+1918|Dans la forme canonique ⟦1⟧, on lit directement le sommet ⟦2⟧, l'axe ⟦3⟧, le sens de l'ouverture et le facteur d'étirement ⟦4⟧. La règle de transformation ⟦5⟧ déplace tous les points de ⟦6⟧ en même temps, et la régularité des pas ⟦7⟧ permet d'esquisser rapidement la courbe. Un sommet et un autre point déterminent toute la parabole.
+1919|Lire les caractéristiques dans la forme canonique.
+1920|Appliquer la règle de transformation et la régularité des pas.
+1921|Décrire les transformations dans le bon ordre.
+1922|Trouver des équations à partir de caractéristiques et de contextes.
+1923|montées ⟦1⟧ à partir du sommet
+1924|Le jet d'une fontaine monte à 3 m et retombe à 4 m de la buse. De quels deux renseignements aurais-tu besoin pour écrire son équation?
+1925|1. Lire la forme canonique
+1926|Sommet ⟦1⟧, axe ⟦2⟧; ⟦3⟧ ouverte vers le haut, ⟦4⟧ vers le bas; ⟦5⟧ plus étroite, ⟦6⟧ plus large. Image ⟦7⟧ ou ⟦8⟧.
+1927|2. Règle de transformation et ordre
+1928|Étire et réfléchis d'abord, puis déplace : ⟦1⟧.⏎⟦E1⟧
+1929|y = 2(x − 2)² − 1 : sommet (2, −1), puis 2 et 8 vers le haut.
+1930|3. Trouver l'équation
+1931|Écris ⟦1⟧ avec le sommet, substitue un autre point et trouve ⟦2⟧. Si l'on connaît seulement les abscisses à l'origine, l'axe est à mi-chemin entre elles.
+1932|4. Nombre de zéros
+1933|Deux si ⟦1⟧ et ⟦2⟧ sont de signes contraires, un si ⟦3⟧, aucun si ⟦4⟧ et ⟦5⟧ sont de même signe.
+1934|Exigez d'écrire ⟦1⟧ en inversant le signe de ⟦2⟧.
+1935|Faites vérifier chaque équation avec un point qui n'a pas servi à la trouver.
+1936|En contexte, demandez où se trouve l'origine avant d'écrire le modèle.
+1937|Entre l'axe de symétrie ⟦1⟧ de ⟦2⟧.
+1938|vers le bas
+1939|vers le haut
+1940|les deux
+1941|Quel est le facteur d'étirement de ⟦1⟧?
+1942|Ouverte vers le haut, k = −8.
+1943|Ouverte vers le bas, k = 10.
+1944|Ouverte vers le haut à partir d'un point au-dessus de l'axe.
+1945|Ouverte vers le bas à partir d'un point au-dessus de l'axe.
+1946|Sommet sur l'axe.
+1947|Entre la coordonnée ⟦1⟧ du point où ⟦2⟧ coupe cet axe.
+1948|Le sommet de ⟦1⟧ est ⟦2⟧.
+1949|Forme canonique.
+1950|⟦1⟧ a son sommet en ⟦2⟧.
+1951|Sommet (−5, −1).
+1952|Pour ⟦1⟧, la règle de transformation est ⟦2⟧. Le nombre manquant est ____.
+1953|Le graphique montre une parabole. Quelle est sa forme canonique?
+1954|Sommet (1, −4), ouverte vers le haut avec a = 1.
+1955|Le graphique montre une parabole ouverte vers le bas. Quel est son sommet?
+1956|Lis le point le plus haut.
+1957|Quelle équation a pour sommet ⟦1⟧ et représente une parabole ouverte vers le bas?
+1958|Quelle transformation applique-t-on en PREMIER, dans l'ordre habituel, pour ⟦1⟧?
+1959|l'étirement vertical de facteur 2
+1960|la translation de 1 vers la droite
+1961|la translation de 5 vers le haut
+1962|une réflexion
+1963|Étirement et réflexion, puis translations.
+1964|Une parabole a pour sommet ⟦1⟧ et passe par ⟦2⟧. Entre ⟦3⟧.
+1965|Écris la forme canonique de la parabole de sommet ⟦1⟧ qui passe par ⟦2⟧.
+1966|Avec ⟦1⟧, le point ⟦2⟧ a pour image ⟦3⟧. Entre ⟦4⟧.
+1967|Entre la plus grande coordonnée ⟦1⟧ des points où ⟦2⟧ coupe cet axe.
+1968|Entre la plus petite coordonnée ⟦1⟧ des points où ⟦2⟧ coupe cet axe.
+1969|(x + 1)² = 16 ⇒ x = 3 ou −5.
+1970|⟦1⟧ coupe l'axe des ⟦2⟧ en ⟦3⟧ et ⟦4⟧. Entre l'axe de symétrie.
+1971|À mi-chemin.
+1972|Choisis toutes les équations dont la courbe coupe l'axe des ⟦1⟧ en exactement deux points.
+1973|a et k de signes contraires.
+1974|À l'aide de la régularité des pas, éloigne-toi de 2 vers la droite à partir du sommet de ⟦1⟧. De combien montes-tu?
+1975|La parabole illustrée passe par les points marqués. Quelle équation convient?
+1976|Sommet (2, −2); (4, 0) : 4a − 2 = 0 ⇒ a = ½.
+1977|L'arche illustrée est une parabole. Quelle équation convient?
+1978|Sommet (4, 4); (0, 0) : 16a + 4 = 0.
+1979|⟦1⟧ revient à déplacer d'abord ⟦2⟧, puis à étirer d'un facteur 2.
+1980|Étirer après avoir déplacé doublerait aussi le 3.
+1981|Une arche ⟦1⟧ m. Entre sa hauteur à ⟦2⟧ m du centre.
+1982|Une arche ⟦1⟧ m. Entre sa largeur au niveau du sol.
+1983|L'image de ⟦1⟧ est ⟦2⟧ ____.
+1984|Ouverte vers le bas, k = 2.
+1985|On lance une balle à partir de ⟦1⟧ et elle atteint une hauteur maximale de ⟦2⟧ m à ⟦3⟧ m. Entre ⟦4⟧ dans ⟦5⟧.
+1986|Quelle équation a pour image ⟦1⟧ et pour axe ⟦2⟧?
+1987|Ouverte vers le haut, de sommet (−3, −1).
+1988|Une parabole coupe l'axe des ⟦1⟧ en ⟦2⟧ et ⟦3⟧ et a une valeur maximale de ⟦4⟧. Écris-la sous forme canonique.
+1989|Axe x = 3; 16a + 8 = 0 ⇒ a = −½.
+1990|Une parabole a pour sommet ⟦1⟧ et coupe l'axe des ⟦2⟧ en ⟦3⟧. Écris-la sous forme canonique.
+1991|4a + k = 1 et 9a + k = 6 ⇒ 5a = 5.
+1992|Pour ⟦1⟧, trouve ⟦2⟧ pour que ⟦3⟧ soit sur l'axe des ⟦4⟧.
+1993|Un tunnel est une arche parabolique de ⟦1⟧ m de largeur et de ⟦2⟧ m de hauteur. Entre la hauteur (m) à ⟦3⟧ m d'un bord.
+1994|h = −⅛(x − 8)² + 8; en x = 2 : −36/8 + 8 = 3.5.
+1995|Un camion de ⟦1⟧ m de largeur et de ⟦2⟧ m de hauteur passe au centre du tunnel ⟦3⟧. Peut-il passer?
+1996|oui : la hauteur à 1.5 m du centre est d'environ 7.72 m
+1997|non : le tunnel n'a que 7 m de hauteur aux bords du camion
+1998|non : le camion est trop large
+1999|oui : le tunnel a 8 m de hauteur partout
+2000|En x = 9.5 : −(2.25)/8 + 8 ≈ 7.72 > 7.
+2001|On lance une balle de ⟦1⟧ m et elle atteint ⟦2⟧ m après un déplacement horizontal de ⟦3⟧ m. Avec ⟦4⟧, entre ⟦5⟧.
+2002|Pour la balle ⟦1⟧, entre la distance horizontale à laquelle elle touche le sol, avec deux décimales.
+2003|ses abscisses à l'origine sont −6 et −2
+2004|son ordonnée à l'origine est −6
+2005|c'est l'image de y = x² après une compression, une réflexion, un déplacement de 4 vers la gauche et de 2 vers le haut
+2006|son image est y ≥ 2
+2007|(x + 4)² = 4 ⇒ x = −2, −6; y(0) = −8 + 2 = −6; image y ≤ 2.
+2008|La parabole de la figure a le sommet et le point marqués. Quelle équation convient?
+2009|Sommet (−1, 5); (0, 2) : a + 5 = 2 ⇒ a = −3.
+2010|Quelle équation a produit le graphique rouge à partir de y = x² (gris)?
+2011|Sommet (3, −4); (4, −2) : a + (−4) = −2 ⇒ a = 2.
+2012|L'image de ⟦1⟧ avec ⟦2⟧ est ⟦3⟧, et le sommet est ⟦4⟧. Entre ⟦5⟧.
+2013|Deux paraboles ⟦1⟧ et ⟦2⟧ se touchent en exactement un point. Entre ⟦3⟧.
+2014|(x − 2)² + 1 + (x − 4)² − k = 0 ⇒ 2x² − 12x + 21 − k = 0; une seule racine lorsque 144 = 8(21 − k) ⇒ k = 3.
+2015|Le câble d'un pont suspendu ⟦1⟧ (m) est accroché entre des tours situées en ⟦2⟧ et ⟦3⟧. Entre la hauteur des tours.
+2016|Si ⟦1⟧ et ⟦2⟧ sont de même signe, ⟦3⟧ ne coupe pas l'axe des ⟦4⟧.
+2017|Le sommet est du côté de l'axe dont la parabole s'éloigne.
+2018|Pour ⟦1⟧, trouve ⟦2⟧ pour que la courbe coupe l'axe des ⟦3⟧ en ⟦4⟧ et ⟦5⟧.
+2019|Le jet d'une fontaine quitte la buse au niveau du sol, monte à ⟦1⟧ m et retombe à ⟦2⟧ m de là. Entre la hauteur (m) à ⟦3⟧ m de la buse.
+2020|h = −0.2(x − 4)² + 3.2; en x = 2 : −0.8 + 3.2.
+2021|Quel changement à ⟦1⟧ élimine les deux points d'intersection avec l'axe des ⟦2⟧?
+2022|remplacer −8 par +8
+2023|remplacer 2 par 3
+2024|remplacer (x − 1) par (x + 1)
+2025|remplacer 2 par 0.5
+2026|Alors a et k sont tous deux positifs.
+2027|⟦1⟧ coupe l'axe des ⟦2⟧ aux mêmes points que ⟦3⟧ et la valeur de ⟦4⟧ à son sommet est ⟦5⟧. Entre ⟦6⟧.
+2028|Axe x = 3; 4a + 8 = 0.
+2029|1.7 Révision du chapitre 1
+2030|Révision du chapitre 1
+2031|Cette révision réunit les idées du chapitre. Une fonction donne une sortie par entrée; la notation fonctionnelle la nomme et l'évalue; le domaine et l'image décrivent ses entrées et ses sorties; les différences finies permettent de reconnaître une relation du second degré dans une table; et la forme canonique ⟦1⟧ montre comment la parabole est une transformation de ⟦2⟧. Les exemples combinent plusieurs de ces idées dans une même question, comme le fera un test de chapitre.
+2032|décider si une relation est une fonction dans toute représentation;
+2033|évaluer et résoudre avec la notation fonctionnelle, y compris en contexte;
+2034|donner le domaine et l'image, avec les restrictions d'un contexte;
+2035|classer des relations à l'aide des différences finies et trouver ⟦1⟧;
+2036|tracer ⟦1⟧ et trouver son équation à partir de ses caractéristiques.
+2037|A2.1–A2.6, A1.1, A3.2 (révision du chapitre 1)
+2038|Non : ⟦1⟧ donne ⟦2⟧.
+2039|Image de ⟦1⟧?
+2040|Deuxième différence de ⟦1⟧ (pas de 1)?
+2041|exactement une sortie par entrée
+2042|test de la droite verticale
+2043|le point (a, b) est sur le graphique
+2044|entrées / sorties
+2045|Deuxième différence
+2046|2a pour des pas de x de 1
+2047|constante ⇒ second degré
+2048|⟦1⟧, règle ⟦2⟧
+2049|sommet ⟦1⟧
+2050|📌 Résumé du chapitre
+2051|Leçon
+2052|Grande idée
+2053|Test rapide
+2054|1.1 Relations et fonctions
+2055|une sortie pour chaque entrée
+2056|x répété avec un y différent? une droite verticale coupe deux fois?
+2057|1.2 Notation fonctionnelle
+2058|f(a) est la sortie en a; résous f(x) = k pour trouver les entrées
+2059|parenthèses pour les négatifs; une fonction du second degré peut donner deux entrées
+2060|1.3 Domaine et image
+2061|D = entrées, I = sorties; le contexte restreint les deux
+2062|le sommet donne la limite de I
+2063|1.4 Affine ou second degré
+2064|1res différences constantes ⇒ affine; 2es constantes ⇒ second degré
+2065|2e différence = 2a (pas de 1)
+2066|1.5 Transformations
+2067|a étire ou réfléchit, h déplace de côté, k déplace vers le haut ou le bas
+2068|(x − h) : signe contraire
+2069|1.6 Forme canonique
+2070|(x, y) → (x + h, ay + k); sommet + point ⇒ équation
+2071|régularité des pas a, 3a, 5a
+2072|Une parabole a trois descriptions qui doivent concorder : sa <b>table</b> (deuxièmes différences ⟦1⟧), son <b>graphique</b> (sommet, ouverture, largeur) et son <b>équation</b> ⟦2⟧. Les comparer entre elles permet de repérer la plupart des erreurs.
+2073|Test de fonction et image ensemble
+2074|Pour la relation ⟦1⟧ : (a) explique pourquoi c'est une fonction; (b) donne son domaine et son image; (c) trouve les entrées dont la sortie est ⟦2⟧.
+2075|<b>(a)</b> Pour chaque ⟦1⟧, l'expression donne une seule valeur, donc chaque droite verticale coupe la parabole une fois : c'est une fonction.
+2076|<b>(b)</b> Domaine ⟦1⟧. Comme ⟦2⟧, le sommet ⟦3⟧ est un maximum : image ⟦4⟧.
+2077|<b>(c)</b> ⟦1⟧ ou ⟦2⟧.
+2078|<b>Vérification.</b> ⟦1⟧ ✓ et ⟦2⟧ ✓. Les points d'intersection sont symétriques par rapport à ⟦3⟧ ✓
+2079|(a) une sortie par x; (b) D = ℝ, I : y ≤ 8; (c) x = 3, x = −1
+2080|Notation et transformation
+2081|⟦1⟧ et ⟦2⟧. Écris ⟦3⟧ sous forme canonique, trouve ⟦4⟧ et résous ⟦5⟧.
+2082|<b>Traduire la notation.</b> ⟦1⟧, donc ⟦2⟧ : ⟦3⟧ déplacée de ⟦4⟧ vers la gauche et de ⟦5⟧ vers le bas, sommet ⟦6⟧.
+2083|<b>Évaluer.</b> ⟦1⟧.
+2084|<b>Résoudre.</b> ⟦1⟧ ou ⟦2⟧.
+2085|<b>Vérification.</b> ⟦1⟧ ✓, ⟦2⟧ ✓
+2086|⟦1⟧; ⟦2⟧; ⟦3⟧ ou ⟦4⟧
+2087|D'une table à la forme canonique
+2088|Une fonction du second degré prend les valeurs ci-dessous. Utilise les différences pour trouver ⟦1⟧, la symétrie pour trouver le sommet, puis écris l'équation.<br>⟦2⟧ &nbsp; ⟦3⟧
+2089|<b>Différences.</b> Premières : ⟦1⟧. Deuxièmes : ⟦2⟧. Donc ⟦3⟧.
+2090|<b>Sommet par symétrie.</b> ⟦1⟧ en ⟦2⟧ et ⟦3⟧, donc l'axe est ⟦4⟧ et le sommet est ⟦5⟧.
+2091|<b>Équation.</b> ⟦1⟧.
+2092|<b>Vérification.</b> ⟦1⟧ : ⟦2⟧ ✓; ⟦3⟧ : ⟦4⟧ ✓
+2093|Une parabole coupe l'axe des ⟦1⟧ en ⟦2⟧ et ⟦3⟧ et passe par ⟦4⟧. Trouve son équation sous forme canonique et son image.
+2094|<b>Axe.</b> À mi-chemin entre les abscisses à l'origine : ⟦1⟧. Donc ⟦2⟧.
+2095|<b>Modéliser.</b> ⟦1⟧. Utilise ⟦2⟧ : ⟦3⟧. Utilise ⟦4⟧ : ⟦5⟧.
+2096|<b>Résoudre.</b> Soustrais : ⟦1⟧, puis ⟦2⟧.
+2097|<b>Équation et image.</b> ⟦1⟧; ouverte vers le haut, de minimum ⟦2⟧ : ⟦3⟧.
+2098|<b>Vérification.</b> ⟦1⟧ ✓ et ⟦2⟧ ✓
+2099|⟦1⟧; image ⟦2⟧
+2100|Un modèle avec des restrictions
+2101|La hauteur d'une plongeuse au-dessus de l'eau est ⟦1⟧ mètres, ⟦2⟧ secondes après avoir quitté le tremplin. (a) Quelle est la hauteur du tremplin? (b) Quand la plongeuse entre-t-elle dans l'eau? (c) Donne le domaine et l'image.
+2102|<b>(a)</b> En ⟦1⟧ : ⟦2⟧ m.
+2103|<b>(b)</b> ⟦1⟧ (la racine ⟦2⟧ est avant le plongeon, donc rejetée).
+2104|<b>(c)</b> Domaine ⟦1⟧. Le maximum de ⟦2⟧ m se produit en ⟦3⟧ (à l'intérieur du domaine), et la hauteur la plus basse est ⟦4⟧ à l'entrée dans l'eau : image ⟦5⟧.
+2105|<b>Vérification.</b> ⟦1⟧ ✓
+2106|Test de la droite verticale.
+2107|Une parabole ouverte vers le haut ou vers le bas réussit le test.
+2108|notation
+2109|Mets le −3 entre parenthèses.
+2110|a < 0 : le sommet est un maximum.
+2111|Une table du second degré avec un pas de 1 a une deuxième différence de ⟦1⟧. Entre ⟦2⟧.
+2112|Deux paraboles, un point
+2113|⟦1⟧ et ⟦2⟧. Trouve ⟦3⟧ pour que les graphiques se touchent exactement au point où ⟦4⟧, et confirme qu'il n'y a aucun autre point commun.
+2114|<b>Se toucher en ⟦1⟧ :</b> ⟦2⟧, donc ⟦3⟧.
+2115|<b>Autres points communs :</b> ⟦1⟧.
+2116|<b>Seulement ⟦1⟧ :</b> une racine double, donc les graphiques se touchent en ⟦2⟧ et nulle part ailleurs.
+2117|k = 4; le seul point commun est (2, 3)
+2118|Une image restreinte
+2119|On utilise ⟦1⟧ seulement pour ⟦2⟧. Trouve l'image et explique quelle extrémité donne la plus grande valeur.
+2120|<b>Sommet à l'intérieur :</b> ⟦1⟧ est dans ⟦2⟧, donc le minimum est ⟦3⟧.
+2121|<b>Extrémités :</b> ⟦1⟧; ⟦2⟧.
+2122|<b>Image :</b> ⟦1⟧. L'extrémité la plus éloignée de l'axe ⟦2⟧ (⟦3⟧, distance 3) donne la plus grande valeur.
+2123|−5 ≤ y ≤ 13; x = 6 est plus éloigné de l'axe
+2124|Une parabole a pour sommet ⟦1⟧ et passe par ⟦2⟧. Entre la coordonnée ⟦3⟧ du point où elle coupe cet axe.
+2125|Trouve d'abord a.
+2126|Développe les deux membres.
+2127|En ⟦1⟧, une fonction du second degré prend les valeurs ⟦2⟧. Entre la valeur de ⟦3⟧ à son sommet.
+2128|Utilise la symétrie de la table.
+2129|Valeurs ⟦1⟧ en ⟦2⟧ et ⟦3⟧ : axe ⟦4⟧, sommet ⟦5⟧.
+2130|⟦1⟧. Entre la coordonnée ⟦2⟧ positive du point où la courbe coupe cet axe.
+2131|Résous f(x) = 0.
+2132|Quel est le test de fonction le plus rapide?
+2133|Cherche une entrée avec deux sorties (x répété, droite verticale, ± en isolant y).
+2134|Comment trouver l'image d'une parabole?
+2135|Trouve la valeur de y au sommet et le sens de l'ouverture (et vérifie les extrémités sur un domaine restreint).
+2136|Quel est le lien entre les différences et l'équation?
+2137|Deuxième différence = 2a (pas de 1), donc la table donne le facteur d'étirement.
+2138|Que fait la règle de transformation?
+2139|(x, y) → (x + h, ay + k) envoie chaque point de y = x² sur le graphique transformé.
+2140|Combien de points déterminent une parabole sous forme canonique?
+2141|Le sommet et un autre point.
+2142|Fonction : une sortie par entrée.
+2143|f(a), f(x) = k et leur sens en contexte.
+2144|Domaine et image à partir de graphiques, d'équations et de contextes.
+2145|Forme canonique, règle de transformation et équation à partir des caractéristiques.
+2146|le chapitre 2 développe l'algèbre des expressions du second degré : développer et factoriser.
+2147|Devoir 1.1 — Relations et fonctions
+2148|Connaissance et compréhension
+2149|1. Donne le domaine et l'image de ⟦1⟧ et décide si c'est une fonction.
+2150|2. Décide si la relation du diagramme sagittal est une fonction. Explique. [[map|Diagramme sagittal de la question 2]]
+2151|3. Isole ⟦1⟧ et décide si chacune est une fonction : (a) ⟦2⟧; (b) ⟦3⟧.
+2152|Habiletés de la pensée
+2153|4. La figure montre trois graphiques : une parabole, une parabole couchée et une droite horizontale. Applique le test de la droite verticale à chacun et nomme une droite verticale qui montre tout échec. [[three|Trois relations pour la question 4]]
+2154|5. Trouve chaque valeur de ⟦1⟧ pour laquelle ⟦2⟧ n'est pas une fonction.
+2155|Communication
+2156|6. Explique pourquoi une sortie répétée n'empêche pas une relation d'être une fonction, alors qu'une entrée répétée peut l'empêcher. Donne un exemple de chacune.
+2157|7. Un camarade dit : « ⟦1⟧ est une fonction parce que c'est une droite. » Explique l'erreur.
+2158|Mise en application
+2159|8. La hauteur d'une balle est illustrée. La hauteur est-elle une fonction du temps? Le temps est-il une fonction de la hauteur? Utilise la hauteur de ⟦1⟧ m dans ta réponse. [[ball|h(t) = −5t² + 20t + 10]]
+2160|9. Un magasin note le numéro de reçu de chaque client et le montant total dépensé. Explique quelle quantité est une fonction de l'autre.
+2161|10. Est-ce que la relation ⟦1⟧ est une fonction? Trouve tous les points où ⟦2⟧ et ceux où ⟦3⟧.
+2162|Niveau difficile
+2163|11. Pour ⟦1⟧ : (a) trouve la seule entrée qui a exactement une sortie; (b) trouve les sorties pour ⟦2⟧; (c) explique quelles entrées n'ont aucune sortie.
+2164|12. Donne une règle qui associe à chaque nombre réel ⟦1⟧ une sortie de sorte que la relation soit une fonction, mais qu'en échangeant ⟦2⟧ et ⟦3⟧ on obtienne une relation qui n'est pas une fonction. Prouve les deux affirmations à l'aide de points précis.
+2165|Devoir 1.2 — La notation fonctionnelle
+2166|1. Pour ⟦1⟧, trouve ⟦2⟧, ⟦3⟧ et ⟦4⟧.
+2167|2. Pour ⟦1⟧, trouve ⟦2⟧ et résous ⟦3⟧.
+2168|3. Utilise le graphique de ⟦1⟧ pour trouver ⟦2⟧, ⟦3⟧ et chaque ⟦4⟧ tel que ⟦5⟧. [[read|y = p(x)]]
+2169|4. Pour ⟦1⟧, simplifie ⟦2⟧ et sers-t'en pour trouver ⟦3⟧. Vérifie ta réponse par substitution directe.
+2170|5. ⟦1⟧ vérifie ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧ et ⟦5⟧.
+2171|6. Explique la différence entre ⟦1⟧, ⟦2⟧, ⟦3⟧ et ⟦4⟧ pour ⟦5⟧, en donnant la valeur de chacun.
+2172|7. Explique ce que ⟦1⟧ t'apprend sur le graphique de ⟦2⟧.
+2173|8. La hauteur d'un drone est ⟦1⟧ m (graphique illustré). Trouve et interprète ⟦2⟧; trouve quand le drone est à ⟦3⟧ m de hauteur; indique quand il atterrit. [[drone|H(t) = −2t² + 18t]]
+2174|9. Un traiteur demande ⟦1⟧ dollars pour ⟦2⟧ invités. Trouve ⟦3⟧, puis le nombre d'invités pour une facture de ⟦4⟧ dollars.
+2175|10. Pour ⟦1⟧ et ⟦2⟧, résous ⟦3⟧ et donne les points d'intersection des graphiques.
+2176|11. ⟦1⟧. Résous ⟦2⟧ et vérifie les deux réponses.
+2177|12. ⟦1⟧ est le revenu (en dollars) lorsque le prix d'un billet est ⟦2⟧. Trouve ⟦3⟧, les prix pour lesquels ⟦4⟧, et explique pourquoi le prix ⟦5⟧ n'a aucun sens dans ce modèle.
+2178|Devoir 1.3 — Domaine et image
+2179|(−3, 5) plein
+2180|(5, 6) vide
+2181|1. Donne le domaine et l'image de ⟦1⟧.
+2182|2. Donne le domaine et l'image de (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+2183|3. Le graphique a une extrémité pleine en ⟦1⟧, un coin en ⟦2⟧ et une extrémité vide en ⟦3⟧. Donne son domaine et son image. [[seg|Graphique de la question 3]]
+2184|4. Trouve l'image de ⟦1⟧ sur ⟦2⟧. Explique pourquoi les extrémités seules ne donnent pas la réponse.
+2185|5. Écris une fonction du second degré sous forme canonique de domaine ⟦1⟧, d'image ⟦2⟧ et d'axe de symétrie ⟦3⟧ qui passe par ⟦4⟧.
+2186|6. Explique pourquoi toute fonction du second degré a pour domaine ⟦1⟧, mais jamais pour image ⟦2⟧.
+2187|7. Explique le sens des points pleins et des points vides, et comment on écrit chacun en notation ensembliste.
+2204|11. Pour ⟦1⟧ avec un pas de 1, montre que la première différence de ⟦2⟧ à ⟦3⟧ est ⟦4⟧. Sers-t'en pour trouver ⟦5⟧ et ⟦6⟧ si les premières différences à partir de ⟦7⟧ sont ⟦8⟧.
+2205|12. Les hauteurs d'une balle à ⟦1⟧ s sont ⟦2⟧ m. Trouve le modèle, sa hauteur maximale et le temps auquel elle touche le sol (à une décimale).
+2206|Devoir 1.5 — Transformations des fonctions du second degré
+2207|1. Décris chacune comme une transformation de ⟦1⟧ : (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+2208|2. Trouve l'image des points clés ⟦1⟧, ⟦2⟧, ⟦3⟧ avec ⟦4⟧.
+2209|3. Écris l'équation de ⟦1⟧ après (a) une translation de ⟦2⟧ unités vers la gauche; (b) une réflexion par rapport à l'axe des ⟦3⟧; (c) une translation de ⟦4⟧ unités vers le haut.
+2210|4. Les paraboles rouge et bleue sont chacune obtenues par une transformation de ⟦1⟧ (gris). Écris leurs équations et justifie à l'aide d'un point. [[two|La rouge et la bleue sont des transformations de y = x²]]
+2211|5. ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧ et explique ta méthode.
+2212|6. Explique, à l'aide de l'entrée pour laquelle la parenthèse vaut zéro, pourquoi ⟦1⟧ se déplace vers la gauche même s'il y a un signe plus.
+2213|7. Explique la différence entre un étirement vertical de facteur ⟦1⟧ et une compression verticale de facteur ⟦2⟧, à l'aide du point ⟦3⟧.
+2214|8. Esquisse ⟦1⟧, ⟦2⟧, ⟦3⟧ et ⟦4⟧ dans le plan et indique chaque sommet. [[grid|Plan pour la question 8]]
+2215|9. Une antenne parabolique a pour coupe transversale ⟦1⟧. Elle mesure ⟦2⟧ m de largeur et ⟦3⟧ m de profondeur. Trouve ⟦4⟧.
+2216|10. ⟦1⟧ passe par ⟦2⟧. Trouve ⟦3⟧, décris la transformation et donne l'image de ⟦4⟧.
+2217|11. ⟦1⟧ et ⟦2⟧ se coupent où ⟦3⟧. Trouve ⟦4⟧, puis la distance entre les deux sommets.
+2218|12. Montre que, pour ⟦1⟧, un étirement vertical de facteur ⟦2⟧ donne le même graphique qu'une compression horizontale de facteur ⟦3⟧. Explique ensuite pourquoi ce n'est pas vrai pour ⟦4⟧.
+2219|Devoir 1.6 — Tracer une parabole à partir de la forme canonique
+2220|1. Pour ⟦1⟧, donne le sommet, l'axe de symétrie, le sens de l'ouverture, le facteur d'étirement, le domaine et l'image.
+2221|2. Trouve l'image de ⟦1⟧ et de ⟦2⟧ avec ⟦3⟧.
+2222|3. Sans résoudre, donne le nombre de points d'intersection avec l'axe des ⟦1⟧ de (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+2223|4. Trouve l'équation de la parabole illustrée (sommet et un point marqués). [[find|Parabole de la question 4]]
+2224|5. Une parabole coupe l'axe des ⟦1⟧ en ⟦2⟧ et ⟦3⟧ et passe par ⟦4⟧. Trouve sa forme canonique.
+2225|6. Décris, dans l'ordre, les transformations de ⟦1⟧ à ⟦2⟧, et explique pourquoi l'étirement doit précéder la translation verticale.
+2226|7. Explique comment les signes de ⟦1⟧ et de ⟦2⟧ indiquent le nombre de points d'intersection avec l'axe des ⟦3⟧.
+2227|8. Trace ⟦1⟧ dans le plan à l'aide de la régularité des pas; indique le sommet et les points d'intersection avec les axes. [[grid|Plan pour la question 8]]
+2228|9. Une arche parabolique mesure ⟦1⟧ m de largeur et ⟦2⟧ m de hauteur. Place-la dans le plan, trouve son équation, puis trouve la hauteur à ⟦3⟧ m d'un pied. [[arch|Plan pour la question 9]]
+2229|10. Une balle lancée de ⟦1⟧ m atteint sa hauteur maximale de ⟦2⟧ m après un déplacement horizontal de ⟦3⟧ m. Trouve un modèle et la hauteur après un déplacement de ⟦4⟧ m.
+2230|11. Un camion de ⟦1⟧ m de largeur et de ⟦2⟧ m de hauteur s'approche d'un tunnel parabolique de ⟦3⟧ m de largeur à la base et de ⟦4⟧ m de hauteur. Peut-il passer au centre? Montre ta démarche.
+2231|12. ⟦1⟧ passe par ⟦2⟧, ⟦3⟧ et ⟦4⟧. Trouve ⟦5⟧, ⟦6⟧ et ⟦7⟧, et explique comment la symétrie t'aide.
+2232|(a) Décide si le diagramme sagittal représente une fonction, et explique. (b) Donne son domaine et son image. (c) Change une flèche pour qu'il devienne une fonction.
+2233|(a) Pas une fonction : l'entrée ⟦1⟧ a deux sorties. (b) ⟦2⟧, ⟦3⟧. (c) p. ex. enlever ⟦4⟧. [2, 1, 1.]
+2234|Pour ⟦1⟧ : (a) isole ⟦2⟧; (b) explique, à l'aide du test de la droite verticale, pourquoi ce n'est pas une fonction, en nommant deux points qui ont la même entrée; (c) donne la seule entrée qui a une seule sortie.
+2235|(a) ⟦1⟧. (b) ⟦2⟧ donne ⟦3⟧ et ⟦4⟧. (c) ⟦5⟧. [2, 2, 1.]
+2236|⟦1⟧ (graphique illustré). (a) Trouve ⟦2⟧ et ⟦3⟧. (b) Résous ⟦4⟧. (c) Explique comment la partie (b) se voit sur le graphique.
+2237|(a) ⟦1⟧, ⟦2⟧. (b) ⟦3⟧ : ⟦4⟧ ou ⟦5⟧. (c) la droite ⟦6⟧ coupe la courbe en ⟦7⟧ et ⟦8⟧. [1, 2, 1.]
+2238|La hauteur d'une fusée est ⟦1⟧ m. (a) Trouve et interprète ⟦2⟧. (b) Trouve quand la fusée est à ⟦3⟧ m de hauteur. (c) Trouve ⟦4⟧ et explique pourquoi cette valeur montre une limite du modèle.
+2239|(a) ⟦1⟧ : ⟦2⟧ m après ⟦3⟧ s. (b) ⟦4⟧ : ⟦5⟧, ⟦6⟧. (c) ⟦7⟧ : hauteur négative, la fusée a touché le sol à ⟦8⟧. [1, 2, 2.]
+2240|Donne le domaine et l'image de chacune : (a) ⟦1⟧; (b) le graphique illustré (point plein en ⟦2⟧, point vide en ⟦3⟧); (c) ⟦4⟧.
+2241|On botte un ballon à partir du sol : ⟦1⟧. (a) Quand touche-t-il le sol? (b) Trouve sa hauteur maximale. (c) Donne le domaine et l'image dans ce contexte et explique chaque restriction.
+2242|(a) ⟦1⟧ s. (b) en ⟦2⟧ : ⟦3⟧ m. (c) ⟦4⟧ (du botté à l'atterrissage); ⟦5⟧ (du sol au sommet). [1, 2, 2.]
+2243|Pour ⟦1⟧, les valeurs sont ⟦2⟧. (a) Montre à l'aide d'une table de différences que la relation est du second degré. (b) Trouve ⟦3⟧, ⟦4⟧, ⟦5⟧. (c) Prédis ⟦6⟧ en ⟦7⟧.
+2244|(a) Premières ⟦1⟧; deuxièmes ⟦2⟧. (b) ⟦3⟧, ⟦4⟧, ⟦5⟧ : ⟦6⟧. (c) ⟦7⟧. [2, 1, 1.]
+2245|Une suite de figures formées de points vérifie ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. (a) Montre que la régularité est du second degré. (b) Trouve une formule. (c) Quelle figure a ⟦5⟧ points?
+2246|(a) Premières ⟦1⟧; deuxièmes ⟦2⟧. (b) ⟦3⟧. (c) ⟦4⟧ : ⟦5⟧. [1, 2, 2.]
+2247|Les paraboles rouge et bleue sont chacune obtenues par une seule transformation de ⟦1⟧ (gris). (a) Écris les deux équations. (b) Décris chaque transformation. (c) Donne l'image de ⟦2⟧ dans chaque cas.
+2248|(a) rouge ⟦1⟧; bleue ⟦2⟧. (b) 3 vers la droite; compression de facteur ⟦3⟧. (c) ⟦4⟧; ⟦5⟧. [2, 1, 1.]
+2249|(a) ⟦1⟧ passe par ⟦2⟧ et ⟦3⟧; trouve ⟦4⟧. (b) ⟦5⟧ passe par ⟦6⟧; trouve ⟦7⟧ et décris la transformation. (c) ⟦8⟧ touche la droite ⟦9⟧; trouve ⟦10⟧.
+2250|(a) ⟦1⟧. (b) ⟦2⟧ : compression de facteur ⟦3⟧, réflexion. (c) ⟦4⟧ a une seule racine : ⟦5⟧. [1, 2, 2.]
+2251|Trace ⟦1⟧ dans le plan à l'aide de la régularité des pas. Donne le sommet, l'axe, les points d'intersection avec les axes, le domaine et l'image.
+2252|Sommet ⟦1⟧; axe ⟦2⟧; coupe l'axe des ⟦3⟧ en ⟦4⟧, ⟦5⟧; coupe l'axe des ⟦6⟧ en ⟦7⟧; ⟦8⟧; ⟦9⟧. [2, 2.]
+2253|L'arche parabolique d'un pont a une portée de ⟦1⟧ m et une hauteur de ⟦2⟧ m. (a) Choisis des axes et écris son équation sous forme canonique. (b) Trouve la hauteur à ⟦3⟧ m d'un pied. (c) Un bateau de ⟦4⟧ m de largeur et de ⟦5⟧ m de hauteur passe au centre, sous l'arche. Peut-il passer?
+2254|(a) pieds ⟦1⟧, sommet ⟦2⟧ : ⟦3⟧. (b) ⟦4⟧ m. (c) en ⟦5⟧ : ⟦6⟧ : il passe. [2, 2, 2.]

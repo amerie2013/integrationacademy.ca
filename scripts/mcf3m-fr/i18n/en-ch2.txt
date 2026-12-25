@@ -1,0 +1,1248 @@
+#### ch2/l2_1.mjs
+1|2.1 Expanding and Simplifying Quadratic Expressions
+2|Expanding and Simplifying Quadratic Expressions
+3|To <b>expand</b> means to remove brackets by multiplying, and to <b>simplify</b> means to collect like terms so that the result is in standard form ⟦1⟧. Every expansion is the distributive law used carefully: each term in one bracket multiplies each term in the other. An area model (a rectangle cut into pieces) keeps track of every product, and the special products ⟦2⟧ and ⟦3⟧ give short-cuts. In this chapter, expanding is the reverse of factoring, so it is the base for everything that follows.
+4|expand a monomial times a binomial and a binomial times a binomial;
+5|use an area model to organise the four products of two binomials;
+6|expand perfect squares ⟦1⟧ and differences of squares ⟦2⟧;
+7|simplify expressions that combine several products, paying attention to signs;
+8|write a quadratic expression for a real situation (such as a picture frame) and simplify it.
+9|A1.2 (represent situations using quadratic expressions in one variable, and expand and simplify quadratic expressions in one variable)
+10|Simplify ⟦1⟧.
+11|⟦1⟧: collect the ⟦2⟧-terms and the constants.
+12|Simplify ⟦1⟧ and ⟦2⟧.
+13|Expand ⟦1⟧.
+14|⟦1⟧: the ⟦2⟧ multiplies both terms.
+15|Expand
+16|multiply out the brackets
+17|Like terms
+18|terms with the same variable part
+19|Standard form
+20|⟦1⟧, descending powers
+21|Binomial
+22|an expression with two terms
+23|Area model
+24|a rectangle whose side lengths are the factors and whose area is the product
+25|📌 The distributive law and the area model
+26|⏎  <p>For two binomials, every term of the first multiplies every term of the second, so there are <b>four</b> products. Drawing the factors as the sides of a rectangle shows all four pieces at once; the expansion is the total area.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+27|Product
+28|Pattern
+29|Example
+30|monomial × binomial
+31|binomial × binomial
+32|perfect square
+33|difference of squares
+34|Two expressions are <b>equivalent</b> if they give the same value for every ⟦1⟧. A quick check of any expansion: substitute a number (such as ⟦2⟧) into both forms; the two results must match. Their graphs are the same curve.
+35|(x + 4)² is NOT x² + 16: the middle term 2(4)x = 8x is missing.
+36|A minus sign in front of a bracket changes EVERY sign inside: −(x − 3)(x + 2) = −(x² − x − 6) = −x² + x + 6.
+37|Expand first, then multiply by any number in front: 3(x + 1)² = 3(x² + 2x + 1), not (3x + 3)².
+38|x · x = x², but x + x = 2x; keep powers and coefficients apart.
+39|Collect like terms only: 2x² and 2x cannot be added.
+40|Monomials times binomials
+41|Expand and simplify ⟦1⟧.
+42|<b>Rule.</b> The distributive law ⟦1⟧: the term outside multiplies each term inside. Treat ⟦2⟧ as one number, sign included.
+43|<b>First product.</b> ⟦1⟧ and ⟦2⟧, so ⟦3⟧.
+44|<b>Second product.</b> ⟦1⟧ and ⟦2⟧, so ⟦3⟧.
+45|<b>Collect like terms.</b> ⟦1⟧.
+46|<b>Check with ⟦1⟧.</b> Original: ⟦2⟧. Simplified: ⟦3⟧ ✓
+47|The area model for the first product.
+48|Two binomials with an area model
+49|<b>Plan.</b> Each of the two terms of ⟦1⟧ multiplies each of the two terms of ⟦2⟧: four products. Place them in a ⟦3⟧ area model.
+50|<b>The four products.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧; ⟦4⟧.
+51|<b>Collect.</b> The two middle products are like terms: ⟦1⟧. So ⟦2⟧.
+52|<b>Check with ⟦1⟧.</b> Original: ⟦2⟧. Expanded: ⟦3⟧ ✓
+53|<b>Check with the graph.</b> Both forms are zero at ⟦1⟧ and at ⟦2⟧, where a bracket is zero; the graph of ⟦3⟧ crosses the axis there ✓
+54|Four products; the middle two combine to −5x.
+55|A perfect square
+56|Expand ⟦1⟧ and explain why the answer has three terms.
+57|<b>Meaning.</b> ⟦1⟧: a binomial times itself.
+58|<b>Area model.</b> Products: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. The two middle products are equal, because the factors are the same.
+59|<b>Collect.</b> ⟦1⟧.
+60|<b>Pattern.</b> ⟦1⟧ with ⟦2⟧, ⟦3⟧: ⟦4⟧ gives the same result.
+61|<b>Why three terms?</b> The two middle products are like terms and combine into one. A common error, ⟦1⟧, forgets them. Check at ⟦2⟧: ⟦3⟧ and ⟦4⟧ ✓, while ⟦5⟧ ✗
+62|The two −6x pieces are the middle term −12x.
+63|Simplify a combination
+64|<b>Order of operations.</b> Expand each product first; multiply by the ⟦1⟧ and apply the minus sign afterwards.
+65|<b>First part.</b> ⟦1⟧, so ⟦2⟧.
+66|<b>Second part.</b> ⟦1⟧ (difference of squares). The minus sign in front changes both signs: ⟦2⟧.
+67|<b>Check with ⟦1⟧.</b> Original: ⟦2⟧. Simplified: ⟦3⟧ ✓. With ⟦4⟧: original ⟦5⟧; simplified ⟦6⟧ ✓
+68|A picture frame
+69|A ⟦1⟧ cm by ⟦2⟧ cm photo has a frame of width ⟦3⟧ cm all around it. Write and simplify an expression for (a) the total area and (b) the area of the frame alone. Find the frame area when ⟦4⟧.
+70|<b>Model.</b> The frame adds ⟦1⟧ on each side, so the outer dimensions are ⟦2⟧ by ⟦3⟧.
+71|<b>(a) Total area.</b> ⟦1⟧.
+72|<b>(b) Frame area.</b> Total minus photo: ⟦1⟧.
+73|<b>At ⟦1⟧.</b> ⟦2⟧ cm².
+74|<b>Check directly.</b> Outer ⟦1⟧; photo ⟦2⟧; frame ⟦3⟧ cm² ✓
+75|(a) ⟦1⟧; (b) ⟦2⟧; 336 cm² when x = 3
+76|The photo is the 600 piece; the frame is everything else.
+77|expand
+78|Distribute −2x, then collect.
+79|binomials
+80|Four products.
+81|square
+82|A square garden of side ⟦1⟧ m gets a path ⟦2⟧ m wide on every side. Write the total area of garden and path in standard form.
+83|Outer side x + 2.
+84|A short-cut for arithmetic
+85|Show that ⟦1⟧, and use it to evaluate ⟦2⟧ without a calculator.
+86|<b>Expand both.</b> ⟦1⟧ and ⟦2⟧.
+87|<b>Subtract.</b> ⟦1⟧.
+88|<b>Choose ⟦1⟧.</b> ⟦2⟧.
+89|Choose the constant
+90|Find ⟦1⟧ so that ⟦2⟧ has no ⟦3⟧-term, and give the resulting expression.
+91|<b>Expand with ⟦1⟧.</b> ⟦2⟧.
+92|<b>No ⟦1⟧-term:</b> ⟦2⟧.
+93|<b>Result:</b> ⟦1⟧. Check: ⟦2⟧ ✓
+94|k = 6, giving 2x² − 18
+95|The x-terms −6x and kx must cancel.
+96|Expand each product before multiplying by the constant.
+97|⟦1⟧. If ⟦2⟧, enter ⟦3⟧.
+98|A rectangle is ⟦1⟧ by ⟦2⟧; a square of side ⟦3⟧ is cut out of it. Enter the remaining area in standard form.
+99|Subtract the two areas.
+100|Find ⟦1⟧ if ⟦2⟧.
+101|Compare the x-terms or constants.
+102|⟦1⟧; check: ⟦2⟧ ✓
+103|A photo ⟦1⟧ by ⟦2⟧ cm has a frame of width ⟦3⟧. The frame area is ⟦4⟧. Enter ⟦5⟧ if the frame area is ⟦6⟧ cm².
+104|How many products are there in (a + b)(c + d)?
+105|Four: every term of the first times every term of the second.
+106|Why is (x + 4)² not x² + 16?
+107|Squaring a binomial gives the middle term 2ab = 8x; check x = 1: 25 ≠ 17.
+108|What happens to a minus sign in front of a product?
+109|Expand the product in brackets first, then change every sign.
+110|How can I check an expansion?
+111|Substitute a value such as x = 2 into both forms; the results must match.
+112|Why learn expanding before factoring?
+113|Factoring undoes expanding, so knowing the patterns forwards makes them easy to reverse.
+114|Distribute every term: (a + b)(c + d) = ac + ad + bc + bd.
+115|Expand products first, then multiply by constants and collect like terms.
+116|Check by substituting a value.
+117|2.2 reverses the distributive law: taking out a common factor.
+#### ch2/ws/w2_1.mjs
+118|Monomial times binomial
+119|\textbf{Rule:} ⟦1⟧; keep the sign with each number.
+120|⟦1⟧ \quad and \quad ⟦2⟧.
+121|\textbf{Check ⟦1⟧:} ⟦2⟧ and ⟦3⟧ \checkmark
+122|Binomial times binomial
+123|\textbf{Four products:} ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+124|\textbf{Collect the middle:} ⟦1⟧.
+125|⟦1⟧. \textbf{Check ⟦2⟧:} ⟦3⟧ \checkmark
+126|Leading coefficients
+127|\textbf{Products:} ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+128|Perfect square
+129|\textbf{Pattern:} ⟦1⟧ with ⟦2⟧, ⟦3⟧.
+130|\textbf{Why not ⟦1⟧?} The area model has two ⟦2⟧ cells \checkmark
+131|Perfect square with a minus
+132|⟦1⟧ with ⟦2⟧.
+133|Difference of squares
+134|\textbf{Pattern:} ⟦1⟧.
+135|The middle cells ⟦1⟧ and ⟦2⟧ cancel: ⟦3⟧.
+136|\textbf{Check ⟦1⟧:} ⟦2⟧ \checkmark
+137|Combination
+138|\textbf{Expand first:} ⟦1⟧, so ⟦2⟧.
+139|⟦1⟧; subtracting changes every sign: ⟦2⟧.
+140|\textbf{Check ⟦1⟧:} ⟦2⟧ and ⟦3⟧ \checkmark (the point ⟦4⟧ on the graph).
+141|Garden with a path
+142|A ⟦1⟧ m by ⟦2⟧ m garden has a path of width ⟦3⟧ m all around it. Find the path's area in standard form.
+143|\textbf{Outer rectangle:} ⟦1⟧.
+144|\textbf{Path} = outer ⟦1⟧ garden ⟦2⟧.
+145|\textbf{Check ⟦1⟧:} outer ⟦2⟧, path ⟦3⟧; formula ⟦4⟧ \checkmark
+146|Revenue model
+147|A theatre sells ⟦1⟧ tickets at ⟦2⟧ dollars each, where ⟦3⟧ is the number of one-dollar price increases. Write the revenue in standard form.
+148|\textbf{Revenue} = price ⟦1⟧ tickets ⟦2⟧.
+149|\textbf{Standard form:} ⟦1⟧.
+150|A rectangle is ⟦1⟧ by ⟦2⟧. Write its area in standard form.
+151|Find ⟦1⟧ so that ⟦2⟧ has no ⟦3⟧-term. What is the expression then?
+152|A ⟦1⟧ cm by ⟦2⟧ cm poster has a border of width ⟦3⟧. Find the border area in standard form and evaluate it for ⟦4⟧.
+153|Show that ⟦1⟧ and use it to compute ⟦2⟧.
+154|⟦1⟧ with ⟦2⟧: ⟦3⟧
+155|⟦1⟧ with ⟦2⟧. Find ⟦3⟧ and ⟦4⟧.
+156|Expanding uses the distributive law: every term in one bracket multiplies every term in the other. An area model organises the products, and the special products ⟦1⟧ and ⟦2⟧ are short-cuts. The result is simplified into standard form ⟦3⟧, and it can always be checked by substituting a number.
+157|Expand monomial–binomial and binomial–binomial products.
+158|Use the area model.
+159|Expand special products.
+160|Simplify combinations and model real situations.
+161|remove brackets by multiplying
+162|same variable and power
+163|rectangle whose sides are the factors
+164|Is ⟦1⟧ equal to ⟦2⟧? Test with ⟦3⟧ and ⟦4⟧, then draw a square of side ⟦5⟧ to explain.
+165|1. The distributive law
+166|⟦1⟧. For two binomials, ⟦2⟧: four products.⏎⟦E1⟧
+167|2. Special products
+168|⟦1⟧, \quad ⟦2⟧, \quad ⟦3⟧. The middle term of a square is \textbf{twice} the product of the two terms; in a difference of squares the middle terms cancel.
+169|3. Simplifying combinations
+170|Expand each product first, then multiply by any constant in front, then apply a minus sign to every term, and finally collect like terms. Check by substituting a value such as ⟦1⟧.
+171|Insist on all four products before collecting.
+172|Students who write ⟦1⟧ should test ⟦2⟧.
+173|Treat a minus sign in front of a product as ⟦1⟧ the whole expansion.
+174|Context problems: name what each factor means before expanding.
+#### ch2/bank/em2_1.mjs
+175|Expand⟦E1⟧ ⟦1⟧.
+176|Both terms change sign.
+177|Difference of squares.
+178|Missing 6x.
+179|Middle terms cancel.
+180|How many products do you write before collecting when expanding ⟦1⟧?
+181|Every term times every term.
+182|In ⟦1⟧, enter ⟦2⟧.
+183|Which is the expansion of ⟦1⟧?
+184|The area model shows which product?
+185|Side lengths x + 3 and x + 4.
+186|⟦1⟧. The missing number is ____.
+187|⟦1⟧. Enter ⟦2⟧.
+188|Which equals ⟦1⟧?
+189|The area model shows a product. What is its expanded form?
+190|Select every expression equal to ⟦1⟧.
+191|Difference of squares (order does not matter).
+192|A rectangle is ⟦1⟧ m by ⟦2⟧ m. Write its area in standard form.
+193|A square of side ⟦1⟧ cm has a ⟦2⟧ cm by ⟦3⟧ cm square cut out. Write the remaining area in standard form.
+194|Evaluate ⟦1⟧ at ⟦2⟧ by first expanding: enter the value.
+195|x² − 2x − 15 at 7: 49 − 14 − 15.
+196|⟦1⟧. Then ⟦2⟧ ____.
+#### ch2/bank/h2_1.mjs
+197|⟦1⟧ with ⟦2⟧. Enter ⟦3⟧.
+198|For which ⟦1⟧ does ⟦2⟧ have no ⟦3⟧-term?
+199|For which ⟦1⟧ does ⟦2⟧ have constant term ⟦3⟧?
+200|Use ⟦1⟧ to compute ⟦2⟧.
+201|Use a difference of squares to compute ⟦1⟧.
+202|A ⟦1⟧ m by ⟦2⟧ m pool has a deck of width ⟦3⟧ m around it. Write the deck area in standard form.
+203|The deck around a ⟦1⟧ m by ⟦2⟧ m pool has area ⟦3⟧. Enter the deck area when ⟦4⟧ (m²).
+204|A ticket price of ⟦1⟧ dollars sells ⟦2⟧ tickets. Write the revenue in standard form.
+205|The area model is partly filled. Which binomial product does it show?
+206|Columns 2x and −3, rows x and +5.
+207|Select every TRUE identity.
+208|(a − b)² has a middle term; (b − a)² is the same square.
+209|⟦1⟧ and ⟦2⟧ have the same graph.
+210|They are equivalent expressions.
+211|The graph shows y = (x − 2)(x + 4). Which standard form matches it?
+212|−2 · 4 = −8; −2 + 4 = 2. The graph's y-intercept is −8.
+213|A rectangle ⟦1⟧ by ⟦2⟧ has a square of side ⟦3⟧ removed. Enter the remaining area when ⟦4⟧.
+214|x² (removed)
+#### ch2/l2_2.mjs
+215|2.2 Common Factoring
+216|Common Factoring
+217|<b>Factoring</b> is expanding in reverse: it rewrites a sum as a product. The first thing to look for is always the <b>greatest common factor</b> (GCF) — the largest number and highest power of the variable that divide every term. Taking it out leaves a simpler bracket, and a factored form tells you at once where an expression is zero. Common factoring is also the first step of every harder factoring method in this chapter.
+218|find the GCF of two or more monomials;
+219|factor out a monomial GCF, including a negative one, and check by expanding;
+220|factor out a common binomial factor;
+221|factor a four-term polynomial by grouping;
+222|use a factored form to find where a quantity (such as a height) is zero.
+223|A1.3 (factor quadratic expressions in one variable by selecting and applying an appropriate strategy), A1.2 (expanding as the reverse process)
+224|What is the GCF of ⟦1⟧ and ⟦2⟧?
+225|What is ⟦1⟧?
+226|Factor
+227|write as a product
+228|GCF
+229|greatest common factor of all the terms
+230|GCF of ⟦1⟧ and ⟦2⟧ is ⟦3⟧
+231|Common binomial factor
+232|the same bracket appears in every term
+233|Grouping
+234|pair up terms, common factor each pair, then the bracket
+235|Fully factored
+236|no factor can be factored further
+237|⟦1⟧, not ⟦2⟧
+238|📌 Taking out the greatest common factor
+239|⏎  <p>To factor ⟦1⟧: the GCF of ⟦2⟧ and ⟦3⟧ is ⟦4⟧; both terms contain ⟦5⟧, so the GCF is ⟦6⟧. Divide each term by ⟦7⟧ to fill the bracket: ⟦8⟧ and ⟦9⟧. So ⟦10⟧.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+240|Factoring finds the side lengths of a rectangle with the given area.
+241|Expression
+242|Factored
+243|Always check a factoring by expanding it back. If the leading coefficient is negative, it is usual to take out a negative GCF so that the bracket starts with a positive term; every sign inside then changes.
+244|When a whole term is the GCF, a 1 is left behind: 3x + 3 = 3(x + 1), not 3(x).
+245|Take out the GREATEST factor: 12x² + 18x = 6x(2x + 3); 2x(6x + 9) is not fully factored.
+246|Taking out a negative changes every sign in the bracket: −2x² + 8x = −2x(x − 4).
+247|In grouping, the two brackets must match exactly before they can be factored out.
+248|x(x + 4) + (x + 4) has a hidden 1: it is (x + 4)(x + 1).
+249|Find the GCF and factor
+250|Factor fully: ⟦1⟧.
+251|<b>Numbers.</b> The factors of ⟦1⟧ are ⟦2⟧; of ⟦3⟧: ⟦4⟧. The greatest common one is ⟦5⟧.
+252|<b>Variable.</b> ⟦1⟧ and ⟦2⟧ share one factor of ⟦3⟧ (the lower power). So the GCF is ⟦4⟧.
+253|<b>Divide each term.</b> ⟦1⟧ and ⟦2⟧. So ⟦3⟧.
+254|<b>Fully factored?</b> ⟦1⟧ and ⟦2⟧ have no common factor, and ⟦3⟧ has no ⟦4⟧: yes.
+255|<b>Check by expanding.</b> ⟦1⟧ ✓
+256|The GCF 6x is the shared side.
+257|A three-term expression
+258|Factor ⟦1⟧.
+259|<b>GCF.</b> ⟦1⟧ share ⟦2⟧; the last term has no ⟦3⟧, so the GCF is just ⟦4⟧.
+260|<b>Divide.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+261|<b>Factored form.</b> ⟦1⟧.
+262|<b>Note.</b> The bracket is a trinomial; later lessons show how to factor some trinomials further (this one: ⟦1⟧ does not factor over the integers).
+263|The common factor 5 is the shared side of all three pieces.
+264|A negative common factor in a height model
+265|A ball is thrown upward: ⟦1⟧. Factor ⟦2⟧ with a negative GCF and use it to find when the ball is at ground level.
+266|<b>GCF.</b> ⟦1⟧ and ⟦2⟧ divide both terms; the leading coefficient is negative, so take out ⟦3⟧.
+267|<b>Divide.</b> ⟦1⟧ and ⟦2⟧. So ⟦3⟧.
+268|<b>Use the factors.</b> A product is zero when a factor is zero: ⟦1⟧, or ⟦2⟧.
+269|<b>Meaning.</b> The ball leaves the ground at ⟦1⟧ s and lands at ⟦2⟧ s. The graph crosses the ⟦3⟧-axis at both ✓
+270|⟦1⟧; ground level at ⟦2⟧ and ⟦3⟧ s
+271|A common binomial factor
+272|<b>Look at the terms.</b> The two terms are ⟦1⟧ and ⟦2⟧. Both contain the factor ⟦3⟧.
+273|<b>Take it out.</b> Think of ⟦1⟧ as one block ⟦2⟧: ⟦3⟧.
+274|<b>Result.</b> ⟦1⟧.
+275|<b>Check by expanding.</b> ⟦1⟧, and the original is ⟦2⟧ ✓
+276|<b>Graph check.</b> Both forms are zero at ⟦1⟧ and ⟦2⟧ ✓
+277|Factor by grouping
+278|Factor ⟦1⟧ by grouping.
+279|<b>Group in pairs.</b> ⟦1⟧.
+280|<b>Common factor each pair.</b> ⟦1⟧ and ⟦2⟧.
+281|<b>Matching brackets.</b> Both pairs contain ⟦1⟧, so ⟦2⟧.
+282|<b>Check by expanding.</b> ⟦1⟧, and the original simplifies to ⟦2⟧ ✓
+283|<b>Why it matters.</b> Grouping is exactly how trinomials ⟦1⟧ are factored in lesson 2.4: split the middle term, then group.
+284|Grouping rebuilds the four pieces of the area model.
+285|gcf
+286|GCF 7x.
+287|Factor fully: ⟦1⟧ (take out a negative GCF).
+288|GCF −3x.
+289|What is the GCF of ⟦1⟧, ⟦2⟧ and ⟦3⟧?
+290|The last term has no x.
+291|GCF of ⟦1⟧ is ⟦2⟧; not every term has ⟦3⟧.
+292|binomial
+293|Common bracket (x − 2).
+294|grouping
+295|Factor by grouping: ⟦1⟧.
+296|Factor, then evaluate cleverly
+297|Factor ⟦1⟧ and use the result to evaluate it at ⟦2⟧ without a calculator.
+298|<b>Factor.</b> ⟦1⟧.
+299|<b>Check.</b> ⟦1⟧; ⟦2⟧ ✓
+300|x(x − 17) = 11 700 at x = 117
+301|Grouping with negatives
+302|<b>Group.</b> ⟦1⟧.
+303|<b>Factor each.</b> ⟦1⟧ and ⟦2⟧: take out ⟦3⟧ so the brackets match.
+304|<b>Common bracket.</b> ⟦1⟧.
+305|GCF 6x².
+306|The second term is −1·(2x − 1).
+307|A rectangle has area ⟦1⟧ and width ⟦2⟧. Enter its length.
+308|Area ÷ width.
+309|A rocket's height is ⟦1⟧. Factor and enter the time (s) it lands.
+310|Take out −4.9t.
+311|What should I always look for first when factoring?
+312|A greatest common factor of all the terms.
+313|How do I check my factoring?
+314|Expand it; you must get the original expression.
+315|When do I take out a negative?
+316|Usually when the first term is negative, so the bracket starts with a positive term.
+317|What is grouping?
+318|Pair the terms, common factor each pair, then take out the matching bracket.
+319|Why is factored form useful?
+320|A product is zero when a factor is zero, so it shows the zeros at once.
+321|GCF = largest number × lowest power of each shared variable.
+322|Divide every term by the GCF to fill the bracket.
+323|A common bracket can be factored out like a single term.
+324|Grouping: two pairs → two matching brackets → product.
+325|2.3 factors trinomials of the form x² + bx + c.
+#### ch2/ws/w2_2.mjs
+326|Numerical GCF
+327|\textbf{GCF of ⟦1⟧ and ⟦2⟧:} ⟦3⟧. Only one term has ⟦4⟧, so the GCF is ⟦5⟧.
+328|\textbf{Divide:} ⟦1⟧, ⟦2⟧.
+329|⟦1⟧. \textbf{Check:} ⟦2⟧ \checkmark
+330|Monomial GCF
+331|\textbf{GCF:} numbers ⟦1⟧; variable: lowest power ⟦2⟧. GCF ⟦3⟧.
+332|Three terms
+333|\textbf{GCF:} ⟦1⟧ (the constant has no ⟦2⟧).
+334|\textbf{Check:} ⟦1⟧ \checkmark. The bracket does not factor further (no pair has product ⟦2⟧ and sum ⟦3⟧).
+335|Negative GCF
+336|Factor ⟦1⟧ with a negative GCF.
+337|\textbf{GCF:} ⟦1⟧ (leading coefficient negative).
+338|⟦1⟧. The zeros ⟦2⟧ and ⟦3⟧ match the graph \checkmark
+339|Higher power
+340|\textbf{GCF:} ⟦1⟧ and ⟦2⟧ (lowest power): ⟦3⟧.
+341|Binomial common factor
+342|\textbf{Common bracket:} ⟦1⟧ appears in both terms.
+343|\textbf{Check:} ⟦1⟧; original ⟦2⟧ \checkmark
+344|Hidden 1
+345|The second term is ⟦1⟧.
+346|\textbf{Check:} zeros ⟦1⟧ and ⟦2⟧ on the graph \checkmark
+347|\textbf{Pairs:} ⟦1⟧.
+348|⟦1⟧: take out ⟦2⟧ so the brackets match.
+349|Height model
+350|An arrow is shot upward: ⟦1⟧. Factor and find when it lands.
+351|\textbf{GCF:} ⟦1⟧: ⟦2⟧.
+352|\textbf{Zeros:} ⟦1⟧ (launch) and ⟦2⟧ (landing).
+353|⟦1⟧; lands at ⟦2⟧ s
+354|Factor ⟦1⟧ and state its zeros.
+355|A rectangle has area ⟦1⟧ and width ⟦2⟧. Find its length.
+356|Factor ⟦1⟧ by taking out the GCF.
+357|A ball's height is ⟦1⟧. Factor and find when it lands. Sketch the graph.
+358|Use factoring to evaluate ⟦1⟧ at ⟦2⟧ without a calculator.
+359|Explain why ⟦1⟧ is not fully factored, and factor ⟦2⟧ fully.
+360|⟦1⟧ still has a factor ⟦2⟧; ⟦3⟧
+361|Factoring reverses expanding. The first step is always to take out the \textbf{greatest common factor}: the largest number and lowest power of each variable that divide every term. A common bracket can be taken out like a single term, and four-term expressions are factored by grouping them in pairs.
+362|Find the GCF of several terms.
+363|Factor out a monomial or negative GCF.
+364|Factor out a common binomial.
+365|Factor by grouping.
+366|greatest common factor
+367|pairs → matching brackets
+368|nothing more can be taken out
+369|A rectangle has area ⟦1⟧. List three different pairs of side lengths it could have. Which pair uses the GCF?
+370|1. The GCF
+371|Numbers: greatest common divisor. Variables: the lowest power that appears in every term. Divide every term by the GCF to fill the bracket.⏎⟦E1⟧
+372|2. Negative GCF
+373|If the first term is negative, take out a negative GCF; every sign inside the bracket changes: ⟦1⟧.
+374|3. Binomial factors and grouping
+375|⟦1⟧. For four terms, group in pairs, common factor each pair, and take out the matching bracket.
+376|Always ask: is this the GREATEST common factor?
+377|Check by expanding every time.
+378|When grouping fails, check the sign of the second GCF.
+#### ch2/bank/em2_2.mjs
+379|Enter the GCF of ⟦1⟧ and ⟦2⟧.
+380|7 divides both.
+381|GCF of 6, 9 is 3; lowest power x.
+382|GCF x.
+383|GCF 3x.
+384|GCF 5x.
+385|A whole term divided by itself leaves 1.
+386|⟦1⟧ is fully factored.
+387|4x + 6 still has a factor 2: 4x(2x + 3).
+388|Common bracket.
+389|⟦1⟧. The missing sign is ____.
+390|⟦1⟧. Enter the non-zero value of ⟦2⟧ that makes it zero.
+391|Factor ⟦1⟧ and type the result.
+392|The area model shows 8x² + 12x. What is the missing side length?
+393|8x² ÷ 4x = 2x and 12x ÷ 4x = 3.
+394|Take out (x + 5).
+395|8 divides all three.
+396|GCF 5.
+397|The graph shows y = x² − 6x. Which factored form gives its x-intercepts?
+398|Zeros 0 and 6.
+399|Factor fully ⟦1⟧.
+400|GCF 9x.
+401|Divide both terms by −6x.
+402|GCF 4.
+403|GCF 4x².
+404|Factor by grouping ⟦1⟧.
+405|⟦1⟧. Factor and enter the non-zero time when ⟦2⟧.
+406|⟦1⟧ is the area of a rectangle of width ⟦2⟧. Enter its length when ⟦3⟧.
+407|A = 2x(x + 5): length x + 5.
+408|Select every correct factorisation of ⟦1⟧.
+409|All three are equal, but only 4x(3x + 4) is fully factored.
+410|Factor ⟦1⟧ with a negative GCF and type it.
+411|Factor ⟦1⟧ and use it to evaluate at ⟦2⟧.
+412|The rectangle's area is 15x² − 10x and one side is 5x. What is the other side?
+413|Divide by 5x.
+414|The parabola y = −2x² + 8x is shown. Which factored form explains its x-intercepts?
+415|Zeros 0 and 4.
+416|The constant term has no x.
+417|Grouping only works when the two brackets match exactly.
+418|Then the bracket can be taken out.
+#### ch2/bank/h2_2.mjs
+419|GCF 15x; the last term leaves 1.
+420|Hidden −1.
+421|⟦1⟧ at ⟦2⟧: factor first and enter the value.
+422|⟦1⟧ at ⟦2⟧: enter the value.
+423|5x(x + 7) has a zero at −7.
+424|A ball's height is ⟦1⟧. Enter its landing time (s).
+425|For the ball ⟦1⟧, enter the maximum height (m) using symmetry of the zeros.
+426|Vertex at t = 2: −19.6 + 39.2.
+427|A rectangle has area ⟦1⟧ and width ⟦2⟧. Type its length.
+428|GCF −4x².
+429|Which expressions have ⟦1⟧ as a factor?
+430|Factor each; x² + 5x = x(x + 5).
+431|The area of a rectangle is ⟦1⟧; its length is ⟦2⟧. Enter its width when ⟦3⟧.
+432|Width 3x.
+433|The area model shows a four-term expression. Which grouping gives its factors?
+434|Cells x², 6x, −2x, −12.
+435|The graph shows y = 3x² + 12x. Which factored form and zeros are correct?
+436|⟦1⟧; zeros ⟦2⟧, ⟦3⟧
+437|⟦1⟧; zero ⟦2⟧
+438|For which value of ⟦1⟧ does ⟦2⟧?
+439|Factor ⟦1⟧ and evaluate it at ⟦2⟧.
+440|Take out 2(x + 1): x(x + 1) − 3.
+441|GCF −x.
+442|A garden of area ⟦1⟧ m² is ⟦2⟧ m wide. If it is ⟦3⟧ m long, enter ⟦4⟧.
+443|Length x + 12 = 20.
+#### ch2/l2_3.mjs
+444|2.3 Factoring Simple Trinomials
+445|Factoring Simple Trinomials
+446|Expanding ⟦1⟧ gives ⟦2⟧: the middle coefficient is the <b>sum</b> of the two numbers and the constant is their <b>product</b>. So to factor a trinomial ⟦3⟧, search for two integers that multiply to ⟦4⟧ and add to ⟦5⟧. The signs of ⟦6⟧ and ⟦7⟧ tell you the signs of the two numbers before you start. When the leading coefficient is not 1 but is a common factor, take it out first.
+447|explain why ⟦1⟧ needs ⟦2⟧ and ⟦3⟧;
+448|use the signs of ⟦1⟧ and ⟦2⟧ to predict the signs of ⟦3⟧ and ⟦4⟧;
+449|factor trinomials ⟦1⟧, and recognise ones that do not factor over the integers;
+450|take out a common factor first, then factor the remaining trinomial;
+451|connect the factors to the ⟦1⟧-intercepts of ⟦2⟧.
+452|A1.3 (factor quadratic expressions in one variable by selecting and applying an appropriate strategy), A1.5 (connection between factors and x-intercepts)
+453|Which two integers multiply to ⟦1⟧ and add to ⟦2⟧?
+454|Factor out the GCF of ⟦1⟧.
+455|Trinomial
+456|a polynomial with three terms
+457|Simple trinomial
+458|leading coefficient 1
+459|Product–sum pair
+460|r and s with rs = c and r + s = b
+461|Not factorable
+462|no integer pair works
+463|Zero of a factor
+464|x-value making a factor zero
+465|📌 Product and sum
+466|⏎  <p>In ⟦1⟧, the middle terms ⟦2⟧ combine to ⟦3⟧. Read backwards: for ⟦4⟧, find ⟦5⟧ with ⟦6⟧ and ⟦7⟧.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+467|The constant is rs; the two middle pieces add to (r + s)x.
+468|Sign of c
+469|Sign of b
+470|Signs of r and s
+471|both +
+472|both −
+473|opposite; larger is +
+474|opposite; larger is −
+475|List the factor pairs of ⟦1⟧ systematically, from ⟦2⟧ upward, and stop when a pair has the right sum. If no pair works, the trinomial does not factor over the integers.
+476|Check the SUM as well as the product: x² + 10x + 24 is (x + 4)(x + 6), not (x + 3)(x + 8).
+477|With c negative, the two numbers have opposite signs.
+478|Take out a common factor first: 3x² − 3x − 36 = 3(x² − x − 12) = 3(x − 4)(x + 3).
+479|A leading −1 should be factored out: −x² + 5x + 6 = −(x² − 5x − 6).
+480|(x − 2)(x + 7) and (x + 7)(x − 2) are the same; order does not matter.
+481|Both numbers positive
+482|<b>Targets.</b> Product ⟦1⟧, sum ⟦2⟧. Both are positive, so both numbers are positive.
+483|<b>Factor pairs of 28.</b> ⟦1⟧ (sum ⟦2⟧), ⟦3⟧ (sum ⟦4⟧), ⟦5⟧ (sum ⟦6⟧) ✓
+484|<b>Write the factors.</b> ⟦1⟧.
+485|<b>Graph check.</b> The factors are zero at ⟦1⟧ and ⟦2⟧; the parabola ⟦3⟧ crosses the ⟦4⟧-axis exactly there ✓
+486|Both numbers negative
+487|<b>Signs.</b> ⟦1⟧ so the numbers have the same sign; ⟦2⟧ so both are negative.
+488|<b>Pairs of 36 (negative).</b> ⟦1⟧ (sum ⟦2⟧); ⟦3⟧ (⟦4⟧); ⟦5⟧ (⟦6⟧); ⟦7⟧ (⟦8⟧) ✓
+489|<b>Factors.</b> ⟦1⟧.
+490|<b>Graph check.</b> Zeros at ⟦1⟧ and ⟦2⟧; the vertex is midway at ⟦3⟧ ✓
+491|Opposite signs
+492|<b>Signs.</b> ⟦1⟧: one positive and one negative number. ⟦2⟧: the negative number has the larger size.
+493|<b>Pairs of 40 with difference 3.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧; ⟦4⟧ — the last differ by ⟦5⟧.
+494|<b>Assign signs.</b> Larger size negative: ⟦1⟧ and ⟦2⟧. Check: ⟦3⟧, ⟦4⟧ ✓
+495|<b>Graph check.</b> Zeros at ⟦1⟧ and ⟦2⟧ ✓; ⟦3⟧-intercept ⟦4⟧ ✓
+496|Common factor first
+497|<b>GCF.</b> ⟦1⟧ divides every term: ⟦2⟧.
+498|<b>Trinomial.</b> Product ⟦1⟧, sum ⟦2⟧: opposite signs, larger positive. Pairs: ⟦3⟧ differ by ⟦4⟧, so ⟦5⟧ and ⟦6⟧.
+499|<b>Fully factored.</b> ⟦1⟧.
+500|<b>Why first?</b> Without the GCF the search would need pairs for ⟦1⟧; taking out ⟦2⟧ keeps the numbers small.
+501|Dimensions from an area
+502|A rectangle has area ⟦1⟧ square units, and both side lengths are binomials ⟦2⟧. Find the dimensions, then evaluate them when ⟦3⟧.
+503|<b>Factor.</b> Product ⟦1⟧, sum ⟦2⟧: pairs ⟦3⟧; ⟦4⟧; ⟦5⟧ — sum ⟦6⟧ ✓
+504|<b>Dimensions.</b> ⟦1⟧: the sides are ⟦2⟧ and ⟦3⟧.
+505|<b>At ⟦1⟧.</b> Sides ⟦2⟧ and ⟦3⟧; area ⟦4⟧.
+506|⟦1⟧ by ⟦2⟧; 7 by 10 when x = 4
+507|6x + 3x = 9x and 3 × 6 = 18.
+508|positive
+509|Product 35, sum 12.
+510|negative
+511|Both negative.
+512|⟦1⟧, sum ⟦2⟧.
+513|mixed
+514|Opposite signs, larger positive.
+515|Take out 3 first.
+516|which
+517|Which trinomial does NOT factor over the integers?
+518|Look for a pair with product 7 and sum 5.
+519|Pairs of ⟦1⟧: ⟦2⟧ only (sum ⟦3⟧). No pair sums to ⟦4⟧.
+520|A leading −1
+521|<b>Take out ⟦1⟧.</b> ⟦2⟧.
+522|<b>Factor the trinomial.</b> Product ⟦1⟧, sum ⟦2⟧: ⟦3⟧ and ⟦4⟧.
+523|<b>Check.</b> ⟦1⟧ ✓. The parabola opens down with zeros ⟦2⟧ and ⟦3⟧.
+524|Which values of b?
+525|Find every integer ⟦1⟧ for which ⟦2⟧ can be factored over the integers.
+526|<b>Pairs of 12.</b> ⟦1⟧ and their negatives.
+527|<b>Sums.</b> ⟦1⟧ and ⟦2⟧.
+528|<b>Answer.</b> ⟦1⟧. Example: ⟦2⟧ gives ⟦3⟧.
+529|Take out −1.
+530|How many integers ⟦1⟧ make ⟦2⟧ factorable over the integers?
+531|Pairs of −18.
+532|⟦1⟧: sums ⟦2⟧.
+533|Factor ⟦1⟧ as a product of two trinomial-type factors in ⟦2⟧.
+534|Let u = x².
+535|A rectangle's area is ⟦1⟧ and one side is ⟦2⟧. Enter the other side when ⟦3⟧.
+536|Factor the area.
+537|⟦1⟧; at ⟦2⟧: ⟦3⟧.
+538|What two numbers am I looking for in x² + bx + c?
+539|Two integers with product c and sum b.
+540|How do the signs help?
+541|c > 0: same signs (the sign of b). c < 0: opposite signs, the larger one has the sign of b.
+542|What if the leading coefficient is 3?
+543|If 3 divides every term, take it out first; otherwise use the method of lesson 2.4.
+544|How can I tell it does not factor?
+545|No factor pair of c has sum b.
+546|What do the factors tell me about the graph?
+547|Each factor x − r gives an x-intercept at x = r.
+548|x² + bx + c = (x + r)(x + s) with rs = c, r + s = b.
+549|Use the sign pattern before searching.
+550|Common factor first, including −1.
+551|Factors ↔ x-intercepts of the parabola.
+552|2.4 factors trinomials ax² + bx + c with a ≠ 1.
+#### ch2/ws/w2_3.mjs
+553|Both positive
+554|\textbf{Targets:} product ⟦1⟧, sum ⟦2⟧; both numbers positive.
+555|\textbf{Pairs:} ⟦1⟧ (sum 22), ⟦2⟧ (sum 10) \checkmark
+556|Both negative
+557|\textbf{Signs:} ⟦1⟧, ⟦2⟧: both negative.
+558|\textbf{Pairs of 24:} ⟦1⟧ give sum ⟦2⟧ \checkmark
+559|⟦1⟧; zeros ⟦2⟧ and ⟦3⟧ on the graph \checkmark
+560|Opposite signs, b > 0
+561|\textbf{Signs:} ⟦1⟧: opposite signs; ⟦2⟧: the larger is positive.
+562|\textbf{Pair:} ⟦1⟧ and ⟦2⟧: ⟦3⟧, ⟦4⟧ \checkmark
+563|Opposite signs, b < 0
+564|\textbf{Pair:} product ⟦1⟧, sum ⟦2⟧: ⟦3⟧ and ⟦4⟧.
+565|\textbf{GCF:} ⟦1⟧.
+566|\textbf{Pair:} ⟦1⟧ and ⟦2⟧.
+567|⟦1⟧. \textbf{Check at ⟦2⟧:} ⟦3⟧ \checkmark
+568|Leading −1
+569|\textbf{Take out ⟦1⟧:} ⟦2⟧.
+570|⟦1⟧; the parabola opens down with zeros ⟦2⟧ and ⟦3⟧ \checkmark
+571|Show that ⟦1⟧ cannot be factored over the integers.
+572|\textbf{Pairs of 6:} ⟦1⟧ (sum 7); ⟦2⟧ (sum 5); negatives give negative sums.
+573|No pair sums to ⟦1⟧.
+574|\textbf{Graph:} the vertex ⟦1⟧ is above the axis and the parabola opens up: no zeros, so no factors ⟦2⟧ \checkmark
+575|Trinomial in a context
+576|A rectangular patio has area ⟦1⟧ m⟦2⟧. Find expressions for its dimensions and the area when ⟦3⟧.
+577|Dimensions ⟦1⟧ by ⟦2⟧.
+578|At ⟦1⟧: ⟦2⟧; and ⟦3⟧ \checkmark
+579|⟦1⟧ by ⟦2⟧; ⟦3⟧ m⟦4⟧
+580|Substitution
+581|\textbf{Let ⟦1⟧:} ⟦2⟧.
+582|\textbf{Back to ⟦1⟧:} ⟦2⟧.
+583|Each is a difference of squares: ⟦1⟧. Four zeros, as the graph shows \checkmark
+584|State the ⟦1⟧-intercepts of ⟦2⟧ by factoring.
+585|Find all integers ⟦1⟧ for which ⟦2⟧ factors over the integers.
+586|Factor ⟦1⟧ completely.
+587|A profit model is ⟦1⟧ (thousands of dollars). Factor it and find the break-even points. Sketch the graph.
+588|Explain why ⟦1⟧ with ⟦2⟧ prime has at most two possible values of ⟦3⟧ (for factoring over the integers), and give them for ⟦4⟧.
+589|only pairs ⟦1⟧: ⟦2⟧
+590|Since ⟦1⟧, a trinomial ⟦2⟧ factors when two integers have product ⟦3⟧ and sum ⟦4⟧. The signs of ⟦5⟧ and ⟦6⟧ show the signs of the two numbers, a common factor (including ⟦7⟧) comes out first, and each factor ⟦8⟧ gives an ⟦9⟧-intercept ⟦10⟧.
+591|Find product–sum pairs.
+592|Use sign patterns.
+593|Factor fully with a GCF first.
+594|Connect factors to ⟦1⟧-intercepts.
+595|Product–sum
+596|Zero
+597|value making a factor 0
+598|Find two numbers with product ⟦1⟧ and sum ⟦2⟧. Now expand ⟦3⟧. What do you notice?
+599|1. Product and sum
+600|2. Sign patterns
+601|\begin{center}\begin{tabular}{@{}lll@{}}⟦1⟧ & both ⟦2⟧ & ⟦3⟧\\ ⟦4⟧ & both ⟦5⟧ & ⟦6⟧\\ ⟦7⟧ & opposite; larger has sign of ⟦8⟧ & ⟦9⟧ or ⟦10⟧\end{tabular}\end{center}
+602|3. Factors and graphs
+603|⟦1⟧ crosses the ⟦2⟧-axis at ⟦3⟧ and ⟦4⟧. If no pair works, the parabola may still have irrational zeros (later chapters) or none at all.
+604|List factor pairs systematically.
+605|Check the sum, not only the product.
+606|Take out ⟦1⟧ when the leading term is negative.
+#### ch2/bank/em2_3.mjs
+607|Product ⟦E1⟧, sum ⟦E2⟧: ⟦E3⟧ and ⟦E4⟧.
+608|Two numbers multiply to ⟦1⟧ and add to ⟦2⟧. Enter the larger.
+609|2 and 9.
+610|Two numbers multiply to ⟦1⟧ and add to ⟦2⟧. Enter the positive one.
+611|5 and −4.
+612|Two numbers multiply to ⟦1⟧ and add to ⟦2⟧. Enter the smaller.
+613|−4 and −6.
+614|The sum is 7, not 8: (x + 2)(x + 6).
+615|If ⟦1⟧ and ⟦2⟧ in ⟦3⟧, what are the signs of the two numbers?
+616|both negative
+617|both positive
+618|opposite
+619|Product +, sum −.
+620|If ⟦1⟧ in ⟦2⟧, the two numbers…
+621|have opposite signs
+622|are both negative
+623|are both positive
+624|are equal
+625|A negative product.
+626|The area model shows x² + 9x + 20. What are its factors?
+627|Cells 5x and 4x add to 9x.
+628|The graph of y = x² − 2x − 8 is shown. Which factored form matches its x-intercepts?
+629|Zeros 4 and −2.
+630|Which trinomial cannot be factored over the integers?
+631|Pairs of 5 sum to ±6 or ±4.
+632|Enter the negative ⟦1⟧-intercept of ⟦2⟧.
+633|How many integer values of ⟦1⟧ make ⟦2⟧ factorable?
+634|Pairs (1,10), (2,5) and negatives: b = ±11, ±7.
+635|Select every value of ⟦1⟧ that makes ⟦2⟧ factorable over the integers.
+636|Sums of pairs of −12: ±1, ±4, ±11.
+637|−7 · −7 = 49, sum −14.
+638|⟦1⟧, so ⟦2⟧ ____.
+639|−4 and −8.
+640|A rectangle has area ⟦1⟧ and one side ⟦2⟧. Enter the other side when ⟦3⟧.
+641|The area model shows a trinomial. Which is it, factored?
+642|Cells 7x and −3x: x² + 4x − 21.
+643|The parabola shown has zeros −6 and 1. Which equation is it?
+644|Factor ⟦1⟧ and enter its value at ⟦2⟧.
+#### ch2/bank/h2_3.mjs
+645|Let u = x²: u² − 11u + 18.
+646|(x² − 1)(x² − 9), then two differences of squares.
+647|How many integers ⟦1⟧ make ⟦2⟧ factorable?
+648|Pairs (1,−30),(−1,30),(2,−15),(−2,15),(3,−10),(−3,10),(5,−6),(−5,6).
+649|Enter the largest integer ⟦1⟧ for which ⟦2⟧ factors over the integers.
+650|⟦1⟧ has zeros ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+651|⟦1⟧ (thousands of dollars). Enter the larger break-even value.
+652|For ⟦1⟧, enter the maximum profit (thousands of dollars).
+653|Vertex at x = 9: −81 + 162 − 72.
+654|Factor ⟦1⟧ (treat ⟦2⟧ as a number) and type the result.
+655|Product −15y², sum 2y: 5y and −3y.
+656|it factors as (x − 8)(x + 2)
+657|its zeros are 8 and −2
+658|its y-intercept is 16
+659|its axis of symmetry is x = 3
+660|y-intercept −16; axis midway between 8 and −2.
+661|If ⟦1⟧ and ⟦2⟧ is prime, then ⟦3⟧.
+662|The only pairs are ±1 and ±c.
+663|The parabola's x-intercepts are shown. Which trinomial is it (leading coefficient 1)?
+664|The area model is complete. Which factored form does it show?
+665|Cells −2x, −6x and +12: x² − 8x + 12.
+666|A rectangle has area ⟦1⟧ m² and one side ⟦2⟧ m. Enter the other side (m) when ⟦3⟧.
+667|For which ⟦1⟧ is ⟦2⟧ a factor of ⟦3⟧?
+668|x = 4 must be a zero: 16 + 4k − 28 = 0 ⇒ k = 3.
+669|Let u = x + 1: (u − 5)(u + 2).
+670|The product of two consecutive integers is ⟦1⟧. Enter the positive smaller integer.
+#### ch2/l2_4.mjs
+671|2.4 Factoring Complex Trinomials
+672|Factoring Complex Trinomials
+673|When the leading coefficient ⟦1⟧ is not ⟦2⟧ (and not a common factor), as in ⟦3⟧, the product-and-sum search changes slightly: look for two numbers whose product is ⟦4⟧ and whose sum is ⟦5⟧. Use them to split the middle term into two pieces, then factor by grouping. This <b>decomposition</b> method always works when the trinomial factors, and it explains why: the four pieces are exactly the four cells of the area model.
+674|explain why decomposition uses the product ⟦1⟧ and the sum ⟦2⟧;
+675|factor ⟦1⟧ by splitting the middle term and grouping;
+676|take out a common factor (including a negative) before decomposing;
+677|check a factorisation by expanding and by the zeros of the graph;
+678|apply factoring to an area or projectile context.
+679|A1.3 (factor quadratic expressions including those for which a ≠ 1, e.g. 3x² + 13x − 10, by selecting and applying an appropriate strategy)
+680|Two numbers multiply to ⟦1⟧ and add to ⟦2⟧?
+681|Complex trinomial
+682|a trinomial with leading coefficient a ≠ 1
+683|Product ac
+684|leading coefficient × constant
+685|Decomposition
+686|split bx into two terms using the pair
+687|factor each pair, then the common bracket
+688|no common factor left in any bracket
+689|📌 Why the product is ac
+690|⏎  <p>Expand ⟦1⟧. The two middle pieces ⟦2⟧ and ⟦3⟧ add to ⟦4⟧, and their product is ⟦5⟧. So the middle term always splits into two numbers with <b>product ⟦6⟧</b> and <b>sum ⟦7⟧</b>.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+691|Step
+692|For ⟦1⟧
+693|1. Common factor?
+694|none (6, 1, −2 share nothing)
+695|2. Product ac and sum b
+696|3. Find the pair
+697|⟦1⟧ and ⟦2⟧: ⟦3⟧, ⟦4⟧
+698|4. Split the middle term
+699|5. Group
+700|The split pieces 4x and −3x are the two middle cells of the area model.
+701|Check every factorisation by expanding. It is also good to check the zeros: ⟦1⟧ at ⟦2⟧ and ⟦3⟧; substituting either into ⟦4⟧ must give ⟦5⟧.
+702|Use the product a·c, not just c: for 3x² + 10x + 8 look for product 24, not 8.
+703|After grouping, the two brackets must match; if they differ only in sign, take out a negative from the second pair.
+704|Take out any common factor first, or the brackets will still contain one: 4x² + 10x + 4 = 2(2x + 1)(x + 2).
+705|Divide carefully when grouping: 6x² − 9x = 3x(2x − 3), not 3x(2x − 9).
+706|(2x − 1)(3x + 2) ≠ (2x + 2)(3x − 1); write the factors from the brackets, not from the pair.
+707|Decomposition step by step
+708|<b>Common factor?</b> ⟦1⟧ have none.
+709|<b>Targets.</b> Product ⟦1⟧; sum ⟦2⟧. Opposite signs, larger positive: ⟦3⟧ and ⟦4⟧ (⟦5⟧).
+710|<b>Split the middle term.</b> ⟦1⟧.
+711|<b>Check.</b> ⟦1⟧ ✓. Zeros ⟦2⟧ and ⟦3⟧ match the graph ✓
+712|Both pieces negative
+713|<b>Targets.</b> ⟦1⟧, ⟦2⟧: both numbers negative. Pairs of ⟦3⟧: ⟦4⟧ (sum ⟦5⟧), ⟦6⟧ (⟦7⟧), ⟦8⟧ (⟦9⟧) ✓
+714|<b>Split.</b> ⟦1⟧.
+715|<b>Group.</b> ⟦1⟧. Taking out ⟦2⟧ (not ⟦3⟧) makes the brackets match.
+716|<b>Check.</b> ⟦1⟧ ✓. Zeros ⟦2⟧ and ⟦3⟧ ✓
+717|The two middle cells −12x and −5x add to −17x.
+718|<b>GCF.</b> ⟦1⟧: ⟦2⟧.
+719|<b>Trinomial.</b> ⟦1⟧, ⟦2⟧: ⟦3⟧ and ⟦4⟧.
+720|<b>Split and group.</b> ⟦1⟧.
+721|<b>Check at ⟦1⟧.</b> ⟦2⟧ and ⟦3⟧ ✓
+722|Negative leading coefficient
+723|<b>Targets.</b> ⟦1⟧, ⟦2⟧: ⟦3⟧ and ⟦4⟧.
+724|A diving model
+725|A diver's height above the water is ⟦1⟧ m. Factor fully and find when the diver enters the water.
+726|<b>Trinomial.</b> Product ⟦1⟧, sum ⟦2⟧: ⟦3⟧ and ⟦4⟧. So ⟦5⟧.
+727|<b>Factored.</b> ⟦1⟧.
+728|<b>Zeros.</b> ⟦1⟧ or ⟦2⟧. Time cannot be negative, so the diver enters the water at ⟦3⟧ s.
+729|<b>Check.</b> ⟦1⟧ ✓; ⟦2⟧: the board is ⟦3⟧ m high.
+730|⟦1⟧; enters the water at 2 s
+731|decomp
+732|ac = 24, b = 11: 3 and 8.
+733|GCF 3 first.
+734|pair
+735|To factor ⟦1⟧ by decomposition, which pair splits the middle term?
+736|10 and −6
+737|15 and −1
+738|5 and −3
+739|12 and −8
+740|Product −60, sum 4.
+741|Large coefficients
+742|Find the missing coefficient
+743|For which positive integers ⟦1⟧ does ⟦2⟧ factor over the integers?
+744|<b>Product.</b> ⟦1⟧. Positive pairs: ⟦2⟧.
+745|<b>Sums.</b> ⟦1⟧.
+746|<b>Answer.</b> ⟦1⟧; e.g. ⟦2⟧: ⟦3⟧.
+747|b = 7, 8 or 13
+748|ac = −90, b = −1: −10 and 9.
+749|Enter the positive zero of ⟦1⟧.
+750|Factor first.
+751|⟦1⟧: ⟦2⟧ and ⟦3⟧: ⟦4⟧.
+752|Positive zero ⟦1⟧.
+753|How many positive integers ⟦1⟧ make ⟦2⟧ factorable over the integers?
+754|Sums of positive pairs of ⟦1⟧: ⟦2⟧.
+755|Why use the product ac instead of c?
+756|Because the middle pieces ps and qr multiply to (pq)(rs) = ac.
+757|What do I do after splitting the middle term?
+758|Group the four terms in pairs and take out the common bracket.
+759|What if the brackets don't match?
+760|Check the signs: take out a negative from the second pair.
+761|Should I look for a GCF first?
+762|Always: it keeps the numbers small and makes the answer fully factored.
+763|How do I check?
+764|Expand, or substitute a zero of a factor into the trinomial.
+765|ax² + bx + c: find m, n with mn = ac and m + n = b.
+766|Split bx = mx + nx, then group.
+767|Take out a GCF (or −1) first.
+768|Check by expanding and by the zeros.
+769|2.5 uses special patterns: differences of squares and perfect square trinomials.
+#### ch2/ws/w2_4.mjs
+770|\textbf{Targets:} ⟦1⟧, ⟦2⟧: ⟦3⟧ and ⟦4⟧.
+771|\textbf{Split:} ⟦1⟧.
+772|\textbf{Group:} ⟦1⟧.
+773|Negative constant
+774|\textbf{Split and group:} ⟦1⟧.
+775|Negative middle
+776|Both coefficients composite
+777|⟦1⟧. \textbf{Check:} zeros ⟦2⟧ and ⟦3⟧ \checkmark
+778|GCF first
+779|\textbf{Inside:} ⟦1⟧, ⟦2⟧: ⟦3⟧: ⟦4⟧.
+780|⟦1⟧, ⟦2⟧: ⟦3⟧ and ⟦4⟧: ⟦5⟧.
+781|⟦1⟧. Zeros ⟦2⟧, ⟦3⟧ \checkmark
+782|Large ac
+783|Two variables of size
+784|A launched ball
+785|A ball's height is ⟦1⟧ m. Factor and find when it lands.
+786|⟦1⟧: zeros ⟦2⟧ and ⟦3⟧ (reject). Lands at ⟦4⟧ s \checkmark
+787|Find the zeros of ⟦1⟧ by factoring.
+788|Find all positive integers ⟦1⟧ for which ⟦2⟧ factors over the integers.
+789|A stone is thrown: ⟦1⟧ m. Factor and find when it lands. Sketch the graph.
+790|A student factors ⟦1⟧ as ⟦2⟧. Check by expanding; if it is wrong, find the correct factors.
+791|expands to ⟦1⟧: correct
+792|For ⟦1⟧ with ⟦2⟧, find two numbers with product ⟦3⟧ and sum ⟦4⟧, split the middle term with them, and factor by grouping. The product is ⟦5⟧ because the two middle pieces of ⟦6⟧ multiply to ⟦7⟧. Take out a common factor or ⟦8⟧ first, and check by expanding.
+793|Explain the product ⟦1⟧.
+794|Factor by decomposition and grouping.
+795|Take out a GCF or ⟦1⟧ first.
+796|Use factors to find zeros in context.
+797|split ⟦1⟧ into two terms
+798|pairs with a matching bracket
+799|Product ⟦1⟧
+800|Expand ⟦1⟧. Multiply the two middle products you got. Compare with ⟦2⟧. Coincidence?
+801|1. Why ⟦1⟧
+802|⟦1⟧. The middle numbers ⟦2⟧ and ⟦3⟧ add to ⟦4⟧ and multiply to ⟦5⟧.⏎⟦E1⟧
+803|pqx²
+804|psx
+805|qrx
+806|2. The routine
+807|(1) GCF or ⟦1⟧. (2) Find ⟦2⟧: ⟦3⟧, ⟦4⟧. (3) ⟦5⟧. (4) Group and take out the bracket. (5) Expand to check.
+808|3. Zeros
+809|⟦1⟧ gives ⟦2⟧, so complex trinomials often have fractional zeros, e.g. ⟦3⟧ has zeros ⟦4⟧ and ⟦5⟧.
+810|Write the targets “product ⟦1⟧, sum ⟦2⟧” before searching.
+811|If the brackets after grouping differ by a sign, take out a negative.
+812|Encourage checking by expanding every time.
+#### ch2/bank/em2_4.mjs
+813|Product ac = ⟦E1⟧, sum ⟦E2⟧; check by expanding.
+814|For ⟦1⟧, enter the product ⟦2⟧.
+815|For ⟦1⟧, two numbers have product ⟦2⟧ and sum ⟦3⟧. Enter the larger.
+816|4 and 5.
+817|For ⟦1⟧, two numbers have product ⟦2⟧ and sum ⟦3⟧. Enter the smaller.
+818|−2 and −5.
+819|To factor ⟦1⟧, how is the middle term split?
+820|Product 24, sum 11: 3 and 8.
+821|The area model shows a complex trinomial. What are its factors?
+822|Sides 2x + 3 and x + 4.
+823|The graph of y = 2x² − x − 3 is shown. Which factorisation matches its zeros −1 and 1.5?
+824|2x − 3 = 0 at 1.5; x + 1 = 0 at −1.
+825|What is the first step in factoring ⟦1⟧?
+826|take out the common factor 2
+827|find the product 24
+828|use a difference of squares
+829|complete the square
+830|1 and 14: (7x + 1)(x + 2).
+831|Enter the negative zero of ⟦1⟧.
+832|How many positive integers ⟦1⟧ make ⟦2⟧ factorable?
+833|ac = 6: sums 7 and 5.
+834|⟦1⟧ can be factored by decomposition.
+835|6 and 6: (2x + 3)².
+836|Select every factorisation that is correct.
+837|ac = −12, sum 1: 4 and −3.
+838|The area model has two blank cells. Which split of the middle term does it show for 3x² + 11x + 6?
+839|(3x + 2)(x + 3): cells 9x and 2x.
+840|The parabola y = −2x² + 5x + 3 is shown. Which factored form gives its zeros?
+841|Zeros −0.5 and 3.
+842|A rectangle has area ⟦1⟧ and width ⟦2⟧. Enter its length when ⟦3⟧.
+#### ch2/bank/h2_4.mjs
+843|ac = −72, sum −1: −9 and 8.
+844|ac = −120, sum 14: 20 and −6.
+845|3(6x² − 7x − 3): −9 and 2.
+846|−(10x² − 11x − 6): −15 and 4.
+847|ac = 12: sums 13, 8, 7.
+848|ac = −6: sums ±5, ±1.
+849|Enter the positive zero of ⟦1⟧ as a decimal (two places).
+850|Enter the sum of the zeros of ⟦1⟧.
+851|Factor ⟦1⟧ (treat ⟦2⟧ as a number) and type it.
+852|ac = 36y², sum −13y: −9y, −4y.
+853|A stone is thrown: ⟦1⟧. Enter the landing time (s).
+854|2p = 6 ⇒ p = 3; q · 1 = 3 ⇒ q = 3; middle 3(3)x + 2x = 11x ✓.
+855|The area model shows 6x² + 7x − 20. Which factors complete it?
+856|Cells 15x and −8x add to 7x.
+857|The parabola shown is y = 3x² − 10x − 8. Which factorisation gives its marked zeros?
+858|Zeros −2/3 and 4.
+859|Select every trinomial that factors over the integers.
+860|6x² + 5x + 2: ac = 12, no pair sums to 5.
+861|If ⟦1⟧ factors over the integers, then so does ⟦2⟧.
+862|Change the signs of both numbers in the pair.
+863|x = ½ is a zero: ½ + k/2 − 4 = 0 ⇒ k = 7.
+864|x(4x² − 4x − 15): −10 and 6.
+865|A rectangular garden has area ⟦1⟧ m² and width ⟦2⟧ m. Enter its length when ⟦3⟧.
+866|The zeros of ⟦1⟧ are ⟦2⟧ and ⟦3⟧ and ⟦4⟧. Enter ⟦5⟧.
+#### ch2/l2_5.mjs
+867|2.5 Factoring Special Quadratics
+868|Factoring Special Quadratics
+869|Two patterns from expanding appear so often that it pays to recognise them on sight. A <b>difference of squares</b> ⟦1⟧ factors as ⟦2⟧, and a <b>perfect square trinomial</b> ⟦3⟧ factors as ⟦4⟧. Spotting them saves time, and they have special graphs: a difference of squares ⟦5⟧ has zeros ⟦6⟧ placed symmetrically about the ⟦7⟧-axis, and a perfect square touches the ⟦8⟧-axis at a single point.
+870|recognise and factor a difference of squares, including ⟦1⟧;
+871|recognise and factor a perfect square trinomial, including ⟦1⟧;
+872|take out a common factor first, then apply a pattern;
+873|explain why ⟦1⟧ does not factor over the real numbers;
+874|connect each pattern to the shape of its graph and use it in a context.
+875|A1.3 (factor differences of squares, e.g. 4x² − 25, and perfect square trinomials, e.g. 9x² + 24x + 16, by selecting and applying an appropriate strategy)
+876|⟦1⟧: the middle terms cancel.
+877|Is ⟦1⟧ a perfect square?
+878|Yes: ⟦1⟧.
+879|a term equal to something squared
+880|Perfect square trinomial
+881|Sum of squares
+882|⟦1⟧ — does not factor over ℝ
+883|Double root
+884|a zero from a repeated factor
+885|📌 The two patterns
+886|Test
+887|Factored form
+888|two terms, both perfect squares, minus between them
+889|Perfect square (+)
+890|first and last are squares; middle = +2ab
+891|Perfect square (−)
+892|first and last are squares; middle = −2ab
+893|The middle cells cancel: only 4x² − 25 is left.
+894|Two equal middle cells: 2(12x) = 24x.
+895|To test a perfect square trinomial, take the square roots of the first and last terms, ⟦1⟧ and ⟦2⟧, and check that the middle term is exactly ⟦3⟧. If it is not, use the general method of 2.3 or 2.4.
+896|x² + 25 is a SUM of squares; it does not factor as (x + 5)(x − 5) (that gives x² − 25).
+897|x² + 6x + 16 is not a perfect square: √16 = 4 but 2(4)x = 8x ≠ 6x.
+898|Take out a common factor first: 3x² − 27 = 3(x² − 9) = 3(x − 3)(x + 3).
+899|(x − 4)² is NOT x² − 16; a perfect square has a middle term.
+900|Both terms must be squares: x² − 8 does not factor over the integers.
+901|<b>Recognise.</b> Two terms with a minus sign; ⟦1⟧ and ⟦2⟧. It is ⟦3⟧ with ⟦4⟧, ⟦5⟧.
+902|<b>Apply.</b> ⟦1⟧, so ⟦2⟧.
+903|<b>Why it works.</b> Expanding, the middle products ⟦1⟧ and ⟦2⟧ cancel: ⟦3⟧ ✓
+904|<b>Graph check.</b> Zeros at ⟦1⟧ and ⟦2⟧, symmetric about the ⟦3⟧-axis because there is no ⟦4⟧-term ✓
+905|<b>Test the ends.</b> ⟦1⟧ and ⟦2⟧, so ⟦3⟧, ⟦4⟧.
+906|<b>Test the middle.</b> ⟦1⟧; the middle term is ⟦2⟧, so the pattern is ⟦3⟧.
+907|<b>Graph.</b> One zero, ⟦1⟧: the parabola touches the axis at its vertex ⟦2⟧ ✓
+908|Common factor, then a pattern
+909|Factor fully: ⟦1⟧ and ⟦2⟧.
+910|<b>First.</b> GCF ⟦1⟧: ⟦2⟧. The bracket is a difference of squares: ⟦3⟧.
+911|<b>Second.</b> GCF ⟦1⟧: ⟦2⟧. Ends ⟦3⟧, ⟦4⟧; middle ⟦5⟧ ✓: ⟦6⟧.
+912|<b>Check the first at ⟦1⟧.</b> ⟦2⟧ and ⟦3⟧ ✓
+913|<b>Check the second at ⟦1⟧.</b> ⟦2⟧ and ⟦3⟧ ✓
+914|Which pattern, if any?
+915|Decide which expressions are special and factor them: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧; (d) ⟦4⟧.
+916|<b>(a)</b> A sum of squares: ⟦1⟧ for every ⟦2⟧, so it has no zeros and cannot have real linear factors. Not factorable.
+917|<b>(c)</b> ⟦1⟧: not a perfect square, but product ⟦2⟧, sum ⟦3⟧ gives ⟦4⟧ and ⟦5⟧: ⟦6⟧.
+918|<b>Graph check for (a).</b> The parabola ⟦1⟧ lies entirely above the axis, so there is no zero and no factor ⟦2⟧ ✓
+919|(a) not factorable; (b) ⟦1⟧; (c) ⟦2⟧; (d) ⟦3⟧
+920|A square border
+921|A square tile of side ⟦1⟧ cm has a square hole of side ⟦2⟧ cm cut from its centre. Write the remaining area, factor it, and find the area when ⟦3⟧ in two ways.
+922|<b>Model.</b> Remaining area ⟦1⟧.
+923|<b>Factor.</b> Difference of squares: ⟦1⟧.
+924|<b>Evaluate both ways at ⟦1⟧.</b> ⟦2⟧ and ⟦3⟧ cm² ✓
+925|<b>Meaning.</b> The leftover border can be cut and rearranged into a rectangle ⟦1⟧ by ⟦2⟧.
+926|<b>Arithmetic short-cut.</b> The same pattern gives ⟦1⟧.
+927|⟦1⟧; 84 cm² at x = 10
+928|The cells ±4x cancel.
+929|dos
+930|pst
+931|Which expression can NOT be factored over the integers?
+932|A sum of squares.
+933|⟦1⟧ is a sum of squares.
+934|Twice the pattern
+935|<b>First difference.</b> ⟦1⟧.
+936|<b>Again.</b> ⟦1⟧; ⟦2⟧ is a sum of squares and stops.
+937|<b>Result.</b> ⟦1⟧. Check at ⟦2⟧: ⟦3⟧ and ⟦4⟧ ✓
+938|Make it a perfect square
+939|Find all values of ⟦1⟧ that make ⟦2⟧ a perfect square trinomial, and factor each.
+940|<b>Ends.</b> ⟦1⟧, ⟦2⟧.
+941|<b>Middle.</b> ⟦1⟧.
+942|<b>Factors.</b> ⟦1⟧: ⟦2⟧; ⟦3⟧: ⟦4⟧.
+943|GCF −2.
+944|Evaluate ⟦1⟧ by factoring.
+945|⟦1⟧ is a perfect square. Enter ⟦2⟧.
+946|How do I recognise a difference of squares?
+947|Two terms, both perfect squares, with a minus sign between them.
+948|How do I test for a perfect square trinomial?
+949|Take roots a and b of the end terms; the middle must be ±2ab.
+950|Does x² + 49 factor?
+951|Not over the real numbers: it is a sum of squares and is never zero.
+952|What does a perfect square look like on a graph?
+953|The parabola touches the x-axis at one point (a double root).
+954|What comes first, the GCF or the pattern?
+955|The GCF; then look for a pattern inside the bracket.
+956|Sums of squares do not factor over ℝ.
+957|GCF first, then the pattern; check by expanding.
+958|2.6 reviews every factoring strategy in the chapter.
+#### ch2/ws/w2_5.mjs
+959|\textbf{Recognise:} ⟦1⟧.
+960|\textbf{Check:} zeros ⟦1⟧, symmetric about the ⟦2⟧-axis \checkmark
+961|Coefficient squares
+962|The middle cells cancel \checkmark
+963|Reversed order
+964|Zeros ⟦1⟧; the parabola opens down \checkmark
+965|\textbf{Ends:} ⟦1⟧, ⟦2⟧. \textbf{Middle:} ⟦3⟧ \checkmark
+966|The graph touches the axis only at ⟦1⟧ \checkmark
+967|\textbf{Ends:} ⟦1⟧, ⟦2⟧. \textbf{Middle:} ⟦3⟧, sign ⟦4⟧.
+968|Not a perfect square
+969|Is ⟦1⟧ a perfect square? Factor it.
+970|⟦1⟧ is not a perfect square, so no.
+971|\textbf{Product–sum:} ⟦1⟧ and ⟦2⟧.
+972|⟦1⟧; two zeros \checkmark
+973|GCF then pattern
+974|Factor fully ⟦1⟧ and ⟦2⟧.
+975|\textbf{Check at ⟦1⟧:} ⟦2⟧ and ⟦3⟧ \checkmark
+976|Explain why ⟦1⟧ cannot be factored over the real numbers.
+977|⟦1⟧, so ⟦2⟧ for every ⟦3⟧: there is no zero.
+978|A real factor ⟦1⟧ would give a zero ⟦2⟧.
+979|So no real linear factors; the graph never reaches the axis \checkmark
+980|it is never zero
+981|Squares of binomials
+982|⟦1⟧; the result is linear, zero at ⟦2⟧ \checkmark
+983|Which of ⟦1⟧, ⟦2⟧, ⟦3⟧ cannot be factored? Explain.
+984|⟦1⟧: a sum of squares
+985|Find ⟦1⟧ so that ⟦2⟧ is a perfect square (both values).
+986|Factor ⟦1⟧ and state the zeros. Sketch the graph.
+987|Use a difference of squares to compute ⟦1⟧ without a calculator.
+988|A square of side ⟦1⟧ has a square of side ⟦2⟧ removed from one corner. Show the remaining area is ⟦3⟧ and explain how to rearrange it into a rectangle.
+989|⟦1⟧; cut the L-shape and move a strip to form ⟦2⟧ by ⟦3⟧
+990|A \textbf{difference of squares} ⟦1⟧ factors as ⟦2⟧, and a \textbf{perfect square trinomial} ⟦3⟧ factors as ⟦4⟧. A sum of squares ⟦5⟧ has no real factors. On a graph, a difference of squares ⟦6⟧ has zeros ⟦7⟧, and a perfect square touches the axis at one point.
+991|Recognise and factor differences of squares.
+992|Recognise and factor perfect square trinomials.
+993|Take out a GCF first.
+994|Explain why sums of squares do not factor.
+995|repeated zero
+996|Compute ⟦1⟧ and ⟦2⟧. Then ⟦3⟧ and ⟦4⟧. Explain the pattern with algebra.
+997|1. Difference of squares
+998|⟦1⟧: the middle terms cancel.⏎⟦E1⟧
+999|2. Perfect square trinomials
+1000|Roots of the end terms are ⟦1⟧ and ⟦2⟧; the middle must be exactly ⟦3⟧. Then the trinomial is ⟦4⟧.
+1001|3. Graphs
+1002|⟦1⟧: zeros ⟦2⟧. ⟦3⟧: one zero, the vertex on the axis. ⟦4⟧: no zeros.⏎⟦E1⟧
+1003|x² − 9 (two zeros), (x − 2)² (one), x² + 4 (none).
+1004|Ask students to name ⟦1⟧ and ⟦2⟧ before writing factors.
+1005|Common error: ⟦1⟧; test with ⟦2⟧.
+1006|Look for a GCF before any pattern.
+#### ch2/bank/em2_5.mjs
+1007|cannot be factored
+1008|Which is a sum of squares?
+1009|A + between two squares.
+1010|⟦1⟧ cannot be factored over the real numbers.
+1011|It is never zero.
+1012|A double root.
+1013|Is ⟦1⟧ a perfect square trinomial?
+1014|No: 8 is not a perfect square
+1015|Yes: (x + 3)²
+1016|Yes: (x + 4)²
+1017|No: it cannot be factored
+1018|It factors as (x + 2)(x + 4).
+1019|The area model shows a special product. Which pattern is it?
+1020|sum of squares
+1021|common factor
+1022|The middle cells cancel.
+1023|The graph of y = x² − 4 is shown. Which factored form explains its zeros?
+1024|Zeros ±2.
+1025|Factor ⟦1⟧ and type it.
+1026|⟦1⟧ is a perfect square with ⟦2⟧. Enter ⟦3⟧.
+1027|Compute ⟦1⟧ by factoring.
+1028|Select every expression that is a perfect square trinomial.
+1029|Middle must be ±2ab.
+1030|The graph y = (x + 3)² touches the x-axis once. Which expanded form matches?
+1031|Double root at −3.
+1032|The area model shows a perfect square. What is the trinomial?
+1033|Two cells of −15x.
+1034|A square tile of side ⟦1⟧ cm has a ⟦2⟧ cm square cut out. The remaining area is ⟦3⟧ cm² when ⟦4⟧ ? Enter ⟦5⟧.
+1035|Never zero.
+1036|⟦1⟧ factors over the integers as a difference of squares.
+1037|7 is not a perfect square.
+#### ch2/bank/h2_5.mjs
+1038|Compute ⟦1⟧ using a difference of squares.
+1039|A square of side ⟦1⟧ has a square of side ⟦2⟧ removed. The rest is rearranged into a rectangle ⟦3⟧ cm wider than it is long. Enter the length when ⟦4⟧.
+1040|(x − 4)(x + 4): sides 5 and 13.
+1041|Factor ⟦1⟧ (group the first three terms) and type it.
+1042|⟦1⟧ never factors over the real numbers (for ⟦2⟧)
+1043|⟦1⟧ factors as ⟦2⟧ over the real numbers
+1044|a perfect square trinomial has exactly one zero
+1045|(a − b)² has a middle term.
+1046|If ⟦1⟧ touches the ⟦2⟧-axis at exactly one point, then ⟦3⟧ is a perfect square.
+1047|One (double) zero r: y = (x − r)².
+1048|⟦1⟧ touches the ⟦2⟧-axis at exactly one point. Enter ⟦3⟧.
+1049|The graph shows y = 4x² − 25. Which factored form gives its zeros?
+1050|Zeros ±2.5.
+1051|Which graph shown is the perfect square y = x² − 6x + 9?
+1052|the blue one touching (3, 0)
+1053|the violet one crossing at ±3
+1054|the red one above the axis
+1055|A perfect square touches the axis once.
+1056|For which positive ⟦1⟧ does ⟦2⟧ have zeros ⟦3⟧?
+1057|The area of a square is ⟦1⟧ cm². Enter its side length when ⟦2⟧.
+1058|(x + 8)²: side x + 8.
+1059|Two numbers differ by ⟦1⟧ and their squares differ by ⟦2⟧. Enter the larger number.
+1060|Factor fully ⟦1⟧ and type it.
+#### ch2/l2_6.mjs
+1061|2.6 Chapter 2 Review
+1062|Chapter 2 Review
+1063|Chapter 2 built the algebra of quadratic expressions: expanding products into standard form, and reversing the process by factoring. The hardest part of factoring is choosing the method, so this review practises a decision path — common factor first, then count the terms, then look for a pattern before searching for a product–sum pair. Every answer can be checked by expanding, and every factor shows a zero of the graph.
+1064|expand and simplify products, including special products;
+1065|choose an efficient factoring strategy for any quadratic expression;
+1066|factor fully, with a common factor first;
+1067|check factorisations by expanding and by the zeros of the graph;
+1068|use expanding and factoring in context.
+1069|A1.2, A1.3 (chapter 2 review)
+1070|greatest common factor — always first
+1071|product c, sum b
+1072|product ac, sum b, then group
+1073|📌 A factoring decision path
+1074|Ask
+1075|If yes
+1076|Is there a common factor (including −1)?
+1077|take it out
+1078|Two terms, both squares, minus between?
+1079|Three terms, ends are squares, middle = ±2ab?
+1080|perfect square trinomial
+1081|Three terms with a = 1?
+1082|Three terms with a ≠ 1?
+1083|product ac, sum b, split and group
+1084|Four terms?
+1085|group in pairs
+1086|Check
+1087|expand back; look again for a factor in each bracket
+1088|A fully factored quadratic shows its zeros. ⟦1⟧ is zero at ⟦2⟧ and ⟦3⟧; those are the ⟦4⟧-intercepts of ⟦5⟧.
+1089|Expand and simplify
+1090|<b>First product.</b> ⟦1⟧.
+1091|<b>Second product.</b> ⟦1⟧; the minus sign in front changes every sign: ⟦2⟧.
+1092|<b>Check with ⟦1⟧.</b> ⟦2⟧ ✓. With ⟦3⟧: ⟦4⟧ and ⟦5⟧ ✓
+1093|The first product in an area model.
+1094|Choose the method (1)
+1095|<b>Step 1, common factor.</b> ⟦1⟧.
+1096|<b>Step 2, pattern.</b> ⟦1⟧ is a difference of squares: ⟦2⟧.
+1097|<b>Check.</b> ⟦1⟧ ✓. Zeros ⟦2⟧ ✓
+1098|Choose the method (2)
+1099|<b>Common factor?</b> None. Not a pattern (⟦1⟧ is not a square and there is a minus).
+1100|<b>Decomposition.</b> ⟦1⟧, ⟦2⟧: ⟦3⟧ and ⟦4⟧.
+1101|Choose the method (3)
+1102|<b>Common factor.</b> ⟦1⟧: ⟦2⟧.
+1103|<b>Pattern?</b> ⟦1⟧; ⟦2⟧ ✓, so a perfect square: ⟦3⟧.
+1104|<b>Graph.</b> Opens down and touches the axis only at ⟦1⟧ ✓
+1105|Factoring in context
+1106|A company's profit (thousands of dollars) is ⟦1⟧ for ⟦2⟧ thousand items. Factor fully and find the break-even quantities.
+1107|<b>Common factor.</b> ⟦1⟧.
+1108|<b>Break-even.</b> ⟦1⟧ at ⟦2⟧ and ⟦3⟧: ⟦4⟧ and ⟦5⟧ items.
+1109|<b>Check.</b> ⟦1⟧ ✓. Between the zeros the profit is positive, with the most at ⟦2⟧: ⟦3⟧ ✓
+1110|⟦1⟧; break-even at 4000 and 10 000 items
+1111|factor
+1112|Product −63, sum 2.
+1113|⟦1⟧ and ⟦2⟧: ⟦3⟧.
+1114|GCF then difference of squares.
+1115|method
+1116|Which method should be used first on ⟦1⟧?
+1117|decomposition
+1118|Look for a GCF.
+1119|Factor in stages
+1120|<b>Substitute ⟦1⟧.</b> ⟦2⟧.
+1121|<b>Back to ⟦1⟧.</b> ⟦2⟧.
+1122|<b>Differences of squares.</b> ⟦1⟧. Check at ⟦2⟧: ⟦3⟧; ⟦4⟧ ✓
+1123|An unknown coefficient
+1124|⟦1⟧ is a perfect square trinomial. Find ⟦2⟧ and factor it.
+1125|<b>Ends.</b> ⟦1⟧; the middle ⟦2⟧.
+1126|<b>Factor.</b> ⟦1⟧. Check: ⟦2⟧ ✓
+1127|GCF 3.
+1128|Difference of squares with a = 2x − 1, b = x + 3.
+1129|Take out −1; ac = −24, b = −2.
+1130|The area of a rectangle is ⟦1⟧ and its width is ⟦2⟧. Enter its length when ⟦3⟧.
+1131|What is the first step in every factoring problem?
+1132|Look for a common factor (including −1).
+1133|How do I tell decomposition from the simple method?
+1134|If a = 1 use product c; if a ≠ 1 use product ac and group.
+1135|When is a trinomial a perfect square?
+1136|When the ends are squares a², b² and the middle is ±2ab.
+1137|How do I know I've factored fully?
+1138|No bracket has a common factor or a pattern left.
+1139|How can a graph check my factoring?
+1140|Each factor's zero must be an x-intercept of the graph.
+1141|Expand: every term times every term; collect like terms.
+1142|Factor: GCF → pattern → product–sum → decomposition/grouping.
+1143|Check by expanding and by zeros.
+1144|Factored form gives the x-intercepts.
+1145|Chapter 3 uses factored form to solve quadratic equations and to graph parabolas.
+#### ch2/asg.mjs
+1146|Assignment 2.1 — Expanding and Simplifying Quadratic Expressions
+1147|Fill in: (x + 6)(3x − 2)
+1148|1. Expand: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1149|2. Complete the area model and use it to expand ⟦1⟧. [[box|Area model for question 2]]
+1150|3. Expand and simplify ⟦1⟧.
+1151|4. Find ⟦1⟧ so that ⟦2⟧ has no ⟦3⟧-term. Write the resulting expression.
+1152|5. Show that ⟦1⟧, and use the identity to calculate ⟦2⟧ without a calculator.
+1153|6. A student writes ⟦1⟧. Explain the error in two ways: with an area model and by substituting a value.
+1154|7. Explain why ⟦1⟧ has only two terms after expanding.
+1155|8. A ⟦1⟧ cm by ⟦2⟧ cm photo has a frame of width ⟦3⟧ cm. Write the frame area in standard form and evaluate it for ⟦4⟧. [[frame|Outer area of the frame]]
+1156|9. A store sells ⟦1⟧ shirts at ⟦2⟧ dollars each, where ⟦3⟧ is the number of one-dollar increases. Write the revenue in standard form.
+1157|10. A square garden of side ⟦1⟧ m gets a ⟦2⟧ m path on two adjacent sides. Write the total area in standard form.
+1158|11. ⟦1⟧ with ⟦2⟧. Find ⟦3⟧ and ⟦4⟧, and check your answer with ⟦5⟧.
+1159|12. Expand and simplify ⟦1⟧. Then find the value of ⟦2⟧ for which the result equals ⟦3⟧ — or explain why every ⟦4⟧ works.
+1160|Assignment 2.2 — Common Factoring
+1161|Area 18x² − 24x
+1162|1. Find the GCF and factor: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1163|2. Factor: (a) ⟦1⟧; (b) ⟦2⟧.
+1164|3. The rectangle has area ⟦1⟧ and width ⟦2⟧. Find its length. [[rect|Rectangle for question 3]]
+1165|4. Factor by grouping: (a) ⟦1⟧; (b) ⟦2⟧.
+1166|5. Use factoring to evaluate ⟦1⟧ at ⟦2⟧ without a calculator. Explain your method.
+1167|6. Explain why ⟦1⟧ is not fully factored, and give the fully factored form of ⟦2⟧.
+1168|7. Explain how to check any factoring answer.
+1169|8. A ball's height is ⟦1⟧ (graph shown). Factor ⟦2⟧ and find when the ball is on the ground. [[ball|h(t) = −5t² + 30t]]
+1170|9. A rectangular pen has area ⟦1⟧ m² and width ⟦2⟧ m. Find its length, and its dimensions when ⟦3⟧.
+1171|10. Factor ⟦1⟧ and state the zeros.
+1172|11. Factor fully: (a) ⟦1⟧; (b) ⟦2⟧.
+1173|12. Factor by grouping ⟦1⟧. Then explain why grouping ⟦2⟧ with ⟦3⟧ gives the same answer.
+1174|Assignment 2.3 — Factoring Simple Trinomials
+1175|1. Factor: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1176|2. Factor fully: (a) ⟦1⟧; (b) ⟦2⟧.
+1177|3. Use the graph of ⟦1⟧ to read its zeros, then confirm by factoring. [[graph|y = x² + 3x − 28]]
+1178|4. Find every integer ⟦1⟧ for which ⟦2⟧ factors over the integers.
+1179|5. Factor ⟦1⟧ completely.
+1180|6. Explain how the signs of ⟦1⟧ and ⟦2⟧ in ⟦3⟧ tell you the signs of the numbers in the factors.
+1181|7. Explain why ⟦1⟧ cannot be factored over the integers.
+1182|8. A rectangle has area ⟦1⟧ cm². Find expressions for its dimensions and its perimeter.
+1183|9. A profit model is ⟦1⟧ (thousands of dollars). Factor it, find the break-even points and sketch the graph. [[profit|Grid for question 9]]
+1184|10. The product of two consecutive even integers is ⟦1⟧. Write and factor an equation to find them.
+1185|11. Factor ⟦1⟧ by substituting ⟦2⟧.
+1186|12. For ⟦1⟧ with zeros ⟦2⟧ and ⟦3⟧, find ⟦4⟧ and ⟦5⟧, then the equation of the parabola with these zeros that passes through ⟦6⟧.
+1187|Assignment 2.4 — Factoring Complex Trinomials
+1188|Area model for 6x² + 11x − 10
+1189|3. Fill in the area model and factor ⟦1⟧. [[box|Area model for question 3]]
+1190|4. Find every positive integer ⟦1⟧ for which ⟦2⟧ factors over the integers.
+1191|5. Factor ⟦1⟧.
+1192|6. Explain why the decomposition method uses the product ⟦1⟧.
+1193|7. A student factors ⟦1⟧ and gets ⟦2⟧. Check it and explain the error, then correct it.
+1194|8. A stone's height is ⟦1⟧ m (graph shown). Factor and find when it lands. [[stone|h(t) = −5t² + 13t + 6]]
+1195|9. A rectangle has area ⟦1⟧ and width ⟦2⟧. Find its length and its dimensions when ⟦3⟧.
+1196|10. Find the zeros of ⟦1⟧ by factoring.
+1197|11. Factor ⟦1⟧.
+1198|12. A parabola ⟦1⟧ with ⟦2⟧ has zeros ⟦3⟧ and ⟦4⟧. Find ⟦5⟧ and ⟦6⟧ and write the factored form.
+1199|Assignment 2.5 — Factoring Special Quadratics
+1200|x² − 25 rearranged
+1201|3. Factor fully: (a) ⟦1⟧; (b) ⟦2⟧.
+1202|4. The figure shows ⟦1⟧, ⟦2⟧ and ⟦3⟧. Match each to its type (difference of squares, perfect square, sum of squares) and explain how the graph shows it. [[three|Three parabolas]]
+1203|5. Find all values of ⟦1⟧ for which ⟦2⟧ is a perfect square trinomial.
+1204|6. Explain why ⟦1⟧ cannot be factored over the real numbers.
+1205|7. Describe how to test whether a trinomial is a perfect square.
+1206|8. A square tile of side ⟦1⟧ cm has a ⟦2⟧ cm square removed. Show how the rest becomes a rectangle and find its dimensions. [[tile|Rectangle from the leftover tile]]
+1207|9. Use difference of squares to compute ⟦1⟧ and ⟦2⟧.
+1208|10. A square has area ⟦1⟧. Find its side and perimeter when ⟦2⟧.
+1209|12. Two numbers differ by ⟦1⟧ and their squares differ by ⟦2⟧. Use a difference of squares to find them.
+#### ch2/written.mjs
+1210|(a) Use the area model to expand ⟦1⟧. (b) Expand and simplify ⟦2⟧.
+1211|A ⟦1⟧ m by ⟦2⟧ m field has a walkway of width ⟦3⟧ m around it. (a) Write the walkway area in standard form. (b) Find the walkway area when ⟦4⟧. (c) Explain why the answer to (a) has no constant term.
+1212|(a) ⟦1⟧. (b) ⟦2⟧ m⟦3⟧. (c) the field's ⟦4⟧ is subtracted. [2, 1, 2.]
+1213|(a) Factor fully ⟦1⟧. (b) Factor by grouping ⟦2⟧. (c) Check (b) by expanding.
+1214|A rocket's height is ⟦1⟧ m (graph shown). (a) Factor ⟦2⟧. (b) Find when it lands. (c) Use symmetry to find its maximum height.
+1215|(a) ⟦1⟧. (b) ⟦2⟧ s. (c) vertex at ⟦3⟧: ⟦4⟧ m. [1, 2, 2.]
+1216|Factor fully and state the zeros: (a) ⟦1⟧; (b) ⟦2⟧. (c) Sketch (a) using its zeros on the grid.
+1217|(a) ⟦1⟧: ⟦2⟧, ⟦3⟧. (b) ⟦4⟧: ⟦5⟧, ⟦6⟧. (c) parabola up through ⟦7⟧, ⟦8⟧, ⟦9⟧. [1, 2, 1.]
+1218|(a) Find all integers ⟦1⟧ for which ⟦2⟧ factors. (b) Factor ⟦3⟧ completely. (c) A profit ⟦4⟧; find the break-even points.
+1219|(a) ⟦1⟧. (b) ⟦2⟧. (c) ⟦3⟧: ⟦4⟧ and ⟦5⟧. [2, 2, 1.]
+1220|Factor by decomposition, showing the split: (a) ⟦1⟧; (b) ⟦2⟧. (c) State the zeros of (b) and mark them on the graph.
+1221|A ball is thrown: ⟦1⟧ m. (a) Factor fully. (b) When does it land? (c) Is it higher than ⟦2⟧ m at ⟦3⟧? (d) Explain why one zero is rejected.
+1222|(a) ⟦1⟧. (b) ⟦2⟧ s. (c) ⟦3⟧: yes. (d) ⟦4⟧ is before the throw. [2, 1, 1, 1.]
+1223|Factor: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧; (d) explain from the graph why ⟦4⟧ does not factor.
+1224|(a) ⟦1⟧. (b) ⟦2⟧. (c) ⟦3⟧. (d) the graph never meets the ⟦4⟧-axis. [1, 1, 1, 1.]
+1225|(a) Factor fully ⟦1⟧. (b) Find ⟦2⟧ so that ⟦3⟧ is a perfect square. (c) Compute ⟦4⟧ by factoring.

@@ -1,0 +1,1516 @@
+#### ch3/l3_1.mjs
+1|3.1 Standard and Factored Forms
+2|Standard and Factored Forms
+3|A quadratic function can be written in <b>standard form</b> ⟦1⟧ or in <b>factored form</b> ⟦2⟧. They describe the same parabola, but each shows different features at a glance: standard form shows the ⟦3⟧-intercept ⟦4⟧, and factored form shows the zeros ⟦5⟧ and ⟦6⟧. Because a parabola is symmetric, the axis of symmetry lies exactly halfway between the zeros, and substituting that ⟦7⟧-value gives the vertex. With these facts you can sketch a parabola accurately from its factored form.
+4|identify the zeros, direction of opening and ⟦1⟧-intercept of ⟦2⟧;
+5|find the axis of symmetry ⟦1⟧ and the vertex from the zeros;
+6|sketch a parabola from its factored form;
+7|convert between standard and factored form by expanding or factoring;
+8|write the equation of a parabola from its zeros and one other point.
+9|A2.9 (sketch graphs of quadratic functions in factored form by using the x-intercepts to determine the vertex), A2.10 (describe the information that can be obtained from the standard, vertex and factored forms)
+10|What is halfway between ⟦1⟧ and ⟦2⟧?
+11|Zeros / x-intercepts
+12|x-values where y = 0
+13|point on the axis: ⟦1⟧
+14|📌 What each form tells you
+15|Form
+16|Shows directly
+17|Standard ⟦1⟧
+18|direction (sign of a), y-intercept c
+19|⟦1⟧: opens down, y-int 6
+20|Factored ⟦1⟧
+21|direction, zeros r and s
+22|⟦1⟧: zeros 3 and −1
+23|Vertex ⟦1⟧
+24|direction, vertex (h, k)
+25|⟦1⟧: vertex (1, 8)
+26|For ⟦1⟧: the zeros are ⟦2⟧ and ⟦3⟧; the axis is ⟦4⟧; the vertex is ⟦5⟧; the ⟦6⟧-intercept is ⟦7⟧.
+27|vertex (1, 8)
+28|y = −2(x − 3)(x + 1) = −2x² + 4x + 6: zeros 3 and −1, axis x = 1, vertex (1, 8), y-intercept 6.
+29|The zeros of (x − 4)(x + 2) are 4 and −2 — the opposite signs of the numbers in the brackets.
+30|A factor like (2x − 3) gives the zero x = 3/2, not 3.
+31|Do not forget a in front: y = 3(x − 1)(x − 5) is narrower than y = (x − 1)(x − 5) but has the same zeros.
+32|The vertex is found by substituting the axis value into the equation, not by averaging y-values.
+33|If both zeros are equal, the vertex is on the x-axis.
+34|Features from factored form
+35|For ⟦1⟧, find the zeros, axis of symmetry, vertex and ⟦2⟧-intercept.
+36|<b>Zeros.</b> A product is zero when a factor is zero: ⟦1⟧; ⟦2⟧.
+37|<b>Axis.</b> A parabola is symmetric, so the axis is halfway between the zeros: ⟦1⟧.
+38|<b>Vertex.</b> Substitute ⟦1⟧: ⟦2⟧. Vertex ⟦3⟧.
+39|<b>Check.</b> ⟦1⟧, so the parabola opens up and the vertex is a minimum below the axis — consistent with two zeros ✓
+40|zeros 6 and −2; axis x = 2; vertex (2, −16); y-intercept −12
+41|Sketch with a stretch
+42|Sketch ⟦1⟧ by finding its key points.
+43|<b>Zeros.</b> ⟦1⟧ and ⟦2⟧.
+44|<b>Axis.</b> ⟦1⟧.
+45|<b>Vertex.</b> ⟦1⟧: vertex ⟦2⟧, a maximum because ⟦3⟧.
+46|<b>⟦1⟧-intercept.</b> ⟦2⟧.
+47|<b>Sketch and check.</b> Plot the four points and the mirror image of ⟦1⟧, which is ⟦2⟧. Check: ⟦3⟧ ✓
+48|zeros 1 and 7, vertex (4, 4.5), y-intercept −3.5, opens down
+49|Standard to factored form
+50|Write ⟦1⟧ in factored form and use it to find the vertex.
+51|<b>Factor.</b> Product ⟦1⟧, sum ⟦2⟧: ⟦3⟧ and ⟦4⟧. So ⟦5⟧.
+52|<b>Vertex.</b> ⟦1⟧. Vertex ⟦2⟧.
+53|<b>Check with standard form.</b> ⟦1⟧ ✓; ⟦2⟧-intercept ⟦3⟧ in both forms ✓
+54|⟦1⟧; vertex ⟦2⟧
+55|A fractional zero
+56|For ⟦1⟧, find the zeros, the vertex and the standard form.
+57|<b>Zeros.</b> ⟦1⟧; ⟦2⟧.
+58|<b>Vertex.</b> ⟦1⟧.
+59|<b>Standard form.</b> ⟦1⟧.
+60|zeros −1.5 and 4; vertex (1.25, −15.125); ⟦1⟧
+61|Equation from zeros and a point
+62|A parabola has zeros ⟦1⟧ and ⟦2⟧ and passes through ⟦3⟧. Find its equation in factored and standard form, and its vertex.
+63|<b>Factored form with unknown ⟦1⟧.</b> ⟦2⟧.
+64|<b>Use ⟦1⟧.</b> ⟦2⟧.
+65|<b>Vertex.</b> Axis ⟦1⟧; ⟦2⟧. Vertex ⟦3⟧.
+66|<b>Check.</b> Standard form at ⟦1⟧: ⟦2⟧ ✓
+67|zeros
+68|Halfway between 3 and −9.
+69|vertex
+70|Axis x = 5.
+71|intercept
+72|convert
+73|Write ⟦1⟧ in factored form.
+74|Product −28, sum 3.
+75|A parabola has zeros ⟦1⟧ and ⟦2⟧ and passes through ⟦3⟧. Enter ⟦4⟧.
+76|Same zeros, different parabolas
+77|Find the equations of the parabolas with zeros ⟦1⟧ and ⟦2⟧ whose vertex is (a) ⟦3⟧ units above the axis; (b) ⟦4⟧ units below the axis.
+78|<b>Family.</b> ⟦1⟧; axis ⟦2⟧, where ⟦3⟧. So the vertex ⟦4⟧ is ⟦5⟧.
+79|<b>Check (b).</b> ⟦1⟧ ✓
+80|An arch from its feet
+81|A parabolic arch has feet ⟦1⟧ m apart and is ⟦2⟧ m high. Use factored form with the feet at ⟦3⟧ and ⟦4⟧ to find its equation and the height ⟦5⟧ m from a foot.
+82|<b>Top.</b> At ⟦1⟧: ⟦2⟧.
+83|<b>At ⟦1⟧.</b> ⟦2⟧ m.
+84|<b>Check.</b> ⟦1⟧ ✓ (symmetry).
+85|h = −¼x(x − 12); 5 m high 2 m from a foot
+86|⟦1⟧ has vertex ⟦2⟧ and one zero ⟦3⟧. Enter the other zero.
+87|Zeros are symmetric about x = 3.
+88|For the parabola in the previous question, enter ⟦1⟧.
+89|y = a(x − 1)(x − 5) at x = 3.
+90|Take out −3.
+91|Zeros 2/3 and −4.
+92|A parabola has zeros ⟦1⟧ and ⟦2⟧ and ⟦3⟧-intercept ⟦4⟧. Enter the ⟦5⟧-coordinate of its vertex.
+93|Find a from (0, 18).
+94|Vertex at ⟦1⟧: ⟦2⟧.
+95|What does factored form show at once?
+96|The zeros r and s (and the direction from the sign of a).
+97|How do I find the axis of symmetry from the zeros?
+98|Average them: x = (r + s)/2.
+99|How do I get the vertex?
+100|Substitute the axis value into the equation.
+101|What does a change if the zeros stay the same?
+102|The width and direction, and so the height of the vertex.
+103|How do I convert factored form to standard form?
+104|Expand; to go back, factor.
+105|Factored form y = a(x − r)(x − s): zeros r and s.
+106|Axis x = (r + s)/2; vertex by substitution.
+107|Standard form gives the y-intercept c; factored form gives a·r·s.
+108|Zeros + one point determine a.
+109|3.2 solves quadratic equations by reading the x-intercepts from graphs.
+#### ch3/ws/w3_1.mjs
+110|Read the zeros
+111|State the zeros, axis and vertex of ⟦1⟧.
+112|\textbf{Zeros:} ⟦1⟧; ⟦2⟧.
+113|\textbf{Axis:} ⟦1⟧.
+114|\textbf{Vertex:} ⟦1⟧: ⟦2⟧.
+115|\textbf{Check:} ⟦1⟧-intercept ⟦2⟧, and the graph passes through ⟦3⟧ \checkmark
+116|zeros ⟦1⟧; axis ⟦2⟧; vertex ⟦3⟧
+117|With a leading coefficient
+118|Find the vertex and ⟦1⟧-intercept of ⟦2⟧.
+119|\textbf{Zeros} ⟦1⟧ and ⟦2⟧; \textbf{axis} ⟦3⟧.
+120|\textbf{Vertex:} ⟦1⟧: ⟦2⟧, a maximum since ⟦3⟧.
+121|\textbf{⟦1⟧-intercept:} ⟦2⟧.
+122|vertex ⟦1⟧; ⟦2⟧-intercept ⟦3⟧
+123|Find the zeros and vertex of ⟦1⟧.
+124|\textbf{Vertex:} ⟦1⟧.
+125|\textbf{Check:} standard form ⟦1⟧ at ⟦2⟧: ⟦3⟧ \checkmark
+126|zeros ⟦1⟧; vertex ⟦2⟧
+127|Standard to factored
+128|Write ⟦1⟧ in factored form and find the vertex.
+129|\textbf{Factor:} product ⟦1⟧, sum ⟦2⟧: ⟦3⟧.
+130|Write ⟦1⟧ in factored form; find zeros and vertex.
+131|\textbf{Zeros:} ⟦1⟧, ⟦2⟧; \textbf{axis} ⟦3⟧.
+132|Factored to standard
+133|Expand ⟦1⟧ and state the ⟦2⟧-intercept both ways.
+134|⟦1⟧; times ⟦2⟧: ⟦3⟧.
+135|\textbf{⟦1⟧-intercept:} ⟦2⟧; from factored form ⟦3⟧ \checkmark
+136|⟦1⟧; ⟦2⟧-intercept ⟦3⟧
+137|A parabola has zeros ⟦1⟧ and ⟦2⟧ and passes through ⟦3⟧. Find its equation.
+138|\textbf{Check:} vertex ⟦1⟧ lies on the graph \checkmark
+139|One zero and the vertex
+140|A parabola has vertex ⟦1⟧ and one zero ⟦2⟧. Find the other zero and the equation.
+141|\textbf{Symmetry:} ⟦1⟧ is ⟦2⟧ left of ⟦3⟧, so the other zero is ⟦4⟧.
+142|zero ⟦1⟧; ⟦2⟧
+143|Arch in factored form
+144|An arch has feet at ⟦1⟧ and ⟦2⟧ m and is ⟦3⟧ m high. Find its equation and the height at ⟦4⟧.
+145|\textbf{Check:} ⟦1⟧ by symmetry \checkmark
+146|State the zeros and axis of ⟦1⟧.
+147|Find the vertex of ⟦1⟧.
+148|Find the ⟦1⟧-intercept of ⟦2⟧.
+149|Write ⟦1⟧ in factored form and find its vertex.
+150|Sketch ⟦1⟧ on the grid, labelling key points.
+151|zeros ⟦1⟧; vertex ⟦2⟧; ⟦3⟧-int ⟦4⟧
+152|A parabola has zeros ⟦1⟧ and ⟦2⟧ and passes through ⟦3⟧. Find ⟦4⟧.
+153|Find the equation of the parabola with zeros ⟦1⟧ and ⟦2⟧ and maximum value ⟦3⟧.
+154|A parabola has vertex ⟦1⟧ and ⟦2⟧-intercept ⟦3⟧. Find its zeros.
+155|An archway is ⟦1⟧ m wide at the base and ⟦2⟧ m high. Can a box ⟦3⟧ m wide and ⟦4⟧ m high pass through the centre?
+156|⟦1⟧; at ⟦2⟧: ⟦3⟧: yes, just
+157|Explain why every parabola with zeros ⟦1⟧ and ⟦2⟧ has its vertex on ⟦3⟧.
+158|symmetry: the zeros are mirror images about the axis
+159|For ⟦1⟧, find ⟦2⟧ so that the vertex is ⟦3⟧, then write the standard form.
+160|A quadratic can be written in standard form ⟦1⟧ or in factored form ⟦2⟧. Standard form shows the ⟦3⟧-intercept; factored form shows the zeros ⟦4⟧ and ⟦5⟧. The axis of symmetry is halfway between the zeros, ⟦6⟧, and substituting it gives the vertex. Expanding and factoring convert between the two forms.
+161|Read zeros, axis, vertex and ⟦1⟧-intercept from factored form.
+162|Sketch from factored form.
+163|Convert between forms.
+164|Find an equation from zeros and a point.
+165|⟦1⟧ where ⟦2⟧
+166|Axis
+167|point on the axis
+168|Graph ⟦1⟧, ⟦2⟧ and ⟦3⟧. What do they share? What changes?
+169|1. Reading factored form
+170|⟦1⟧: zeros ⟦2⟧; axis ⟦3⟧; vertex ⟦4⟧; ⟦5⟧-intercept ⟦6⟧.⏎⟦E1⟧
+171|2. Converting
+172|Factored ⟦1⟧ standard: expand. Standard ⟦2⟧ factored: take out a GCF, then factor the trinomial (product–sum or decomposition).
+173|3. Finding an equation
+174|From zeros ⟦1⟧: ⟦2⟧, then substitute one other point to find ⟦3⟧.
+175|Emphasise that ⟦1⟧ gives the zero ⟦2⟧.
+176|A factor ⟦1⟧ gives the zero ⟦2⟧.
+177|Verify the vertex in both forms.
+#### ch3/bank/em3_1.mjs
+178|Enter the larger zero of ⟦1⟧.
+179|Enter the smaller zero of ⟦1⟧.
+180|Enter the axis of symmetry ⟦1⟧ ? of ⟦2⟧.
+181|Midway between 2 and 8.
+182|Enter the axis of symmetry of ⟦1⟧.
+183|Axis x = 3: (2)(−2).
+184|Axis x = 1: −(3)(−3).
+185|sideways
+186|it depends on the zeros
+187|What are the zeros of ⟦1⟧?
+188|Set each factor to 0.
+189|What is the factored form of ⟦1⟧?
+190|Product 14, sum −9.
+191|What is the standard form of ⟦1⟧?
+192|The axis of symmetry is always halfway between the two zeros.
+193|Parabolas are symmetric.
+194|⟦1⟧ and ⟦2⟧ have the same zeros.
+195|a does not change the zeros.
+196|The zeros of ⟦1⟧ are ⟦2⟧ and ⟦3⟧.
+197|They are 6 and −2.
+198|The zeros of ⟦1⟧ are ⟦2⟧ and ____ (decimal).
+199|The parabola shown has which zeros?
+200|Read the x-intercepts.
+201|Which equation matches the graph?
+202|Zeros 2 and 6; opens down.
+203|How many zeros does ⟦1⟧ have?
+204|Both factors are the same.
+205|Axis x = 1: 2(4)(−4).
+206|Axis x = 4: −0.5(4)(−4).
+207|Zeros 2 and −4.
+208|Enter the ⟦1⟧-coordinate of the vertex of ⟦2⟧ (factor first).
+209|(x − 2)(x − 6); axis 4: (2)(−2).
+210|A parabola has zeros ⟦1⟧ and ⟦2⟧ and ⟦3⟧. Type its standard form.
+211|Type the standard form of ⟦1⟧.
+212|A parabola has zeros ⟦1⟧ and ⟦2⟧ and ⟦3⟧-intercept ⟦4⟧. Enter ⟦5⟧.
+213|Which form shows the ⟦1⟧-intercept most directly?
+214|standard form
+215|factored form
+216|vertex form
+217|c is the y-intercept.
+218|Which form shows the zeros most directly?
+219|Select every equation with zeros ⟦1⟧ and ⟦2⟧.
+220|If a parabola's zeros are ⟦1⟧ and ⟦2⟧, its axis is ⟦3⟧.
+221|⟦1⟧ has axis ⟦2⟧. Then ⟦3⟧ ____.
+222|The parabola shown passes through (0, 8). Which equation is it?
+223|The arch shown has its feet at 0 and 10 and top at (5, 10). Which equation fits?
+224|For ⟦1⟧, enter the ⟦2⟧-coordinate of the vertex.
+225|A parabola has vertex ⟦1⟧ and one zero ⟦2⟧. Enter the other zero.
+226|Symmetry about x = 3.
+#### ch3/bank/h3_1.mjs
+227|A parabola has zeros ⟦1⟧ and ⟦2⟧ and maximum value ⟦3⟧. Type its equation in standard form.
+228|a(2)(−6) = −24 ⇒ a = 2; vertex at x = 2: 2(4)(−4).
+229|A parabola has vertex ⟦1⟧ and one zero ⟦2⟧. Enter its ⟦3⟧-intercept.
+230|Zeros 1 and −3 (symmetry). a(−1 − 1)(−1 + 3) = 12 ⇒ a = −3; y(0) = −3(−1)(3) = 9.
+231|⟦1⟧ has vertex ⟦2⟧ and zero ⟦3⟧. Enter ⟦4⟧.
+232|Zeros 1 and 7: a(3)(−3) = −18.
+233|For ⟦1⟧, enter the larger zero.
+234|For ⟦1⟧, enter the maximum value.
+235|Axis x = 3: −2(−4)(4).
+236|For ⟦1⟧, enter the ⟦2⟧-coordinate of the vertex to two decimals.
+237|Axis x = −5/3: (−7)(7/3) = −49/3.
+238|Which parabola has zeros ⟦1⟧ and ⟦2⟧?
+239|2x − 1 = 0 at ½.
+240|its zeros are ⟦1⟧ and ⟦2⟧
+241|its vertex is ⟦1⟧
+242|its ⟦1⟧-intercept is ⟦2⟧
+243|it opens up
+244|Vertex: −⅓(6)(−6) = 12; y-int −⅓(3)(−9) = 9.
+245|Two parabolas with the same zeros and the same ⟦1⟧-intercept are identical.
+246|The y-intercept a·r·s fixes a.
+247|The graph shows a parabola through the marked points. Which equation is it?
+248|Zeros −2, 4; y(0) = 4 ⇒ a(2)(−4) = 4.
+249|An arch ⟦1⟧ m wide at its base is ⟦2⟧ m high. Enter its height ⟦3⟧ m from a foot.
+250|A ball's height is ⟦1⟧. Enter its maximum height.
+251|Axis t = 2: −5(3)(−3).
+252|Which graph matches y = 2(x + 1)(x − 3)? The violet one, blue one or red one?
+253|Zeros −1 and 3, opens up, y-intercept −6.
+254|For which ⟦1⟧ does ⟦2⟧ have axis ⟦3⟧?
+255|⟦1⟧ has vertex ⟦2⟧. Enter ⟦3⟧.
+256|Type the factored form of ⟦1⟧.
+257|The zeros of ⟦1⟧ are ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+258|A parabola has zeros ⟦1⟧ and ⟦2⟧ and passes through ⟦3⟧. Enter its maximum value.
+259|54 = a(3)(−9) ⇒ a = −2; vertex at 6: −2(6)(−6).
+260|A parabola has zeros ⟦1⟧ and ⟦2⟧ with ⟦3⟧ and ⟦4⟧. Which is its equation if ⟦5⟧?
+#### ch3/l3_2.mjs
+261|3.2 Solving Quadratic Equations by Graphing
+262|Solving Quadratic Equations by Graphing
+263|A <b>quadratic equation</b> such as ⟦1⟧ asks: for which ⟦2⟧ is the quadratic equal to zero? On the graph of ⟦3⟧ those are exactly the points where ⟦4⟧ — the ⟦5⟧-intercepts. So the <b>roots</b> of the equation are the <b>zeros</b> of the function. Graphing shows at a glance whether there are two, one or no real roots, and it gives good estimates even when the roots are not whole numbers.
+264|explain why the roots of ⟦1⟧ are the ⟦2⟧-intercepts of ⟦3⟧;
+265|rearrange an equation to the form ⟦1⟧ before graphing;
+266|solve ⟦1⟧ by finding where ⟦2⟧ meets the line ⟦3⟧;
+267|decide from a graph whether an equation has two, one or no real roots;
+268|estimate non-integer roots from a graph and check them by substitution.
+269|A1.5 (connect the factors used in solving a quadratic equation to the x-intercepts of the graph of the corresponding quadratic relation), A1.7 (relate the real roots of a quadratic equation to the x-intercepts), A1.8 (graphing as one strategy for determining real roots)
+270|Where does ⟦1⟧ cross the ⟦2⟧-axis?
+271|At ⟦1⟧ and ⟦2⟧.
+272|Rearrange ⟦1⟧ so one side is zero.
+273|Quadratic equation
+274|an equation that can be written ax² + bx + c = 0, a ≠ 0
+275|Root
+276|a solution of the equation
+277|an x-value where a function equals 0
+278|zero of ⟦1⟧
+279|x-intercept
+280|where the graph meets the x-axis
+281|one root counted twice; the graph touches the axis
+282|📌 Roots are x-intercepts
+283|⏎  <p>To solve ⟦1⟧ by graphing: (1) graph ⟦2⟧; (2) read the ⟦3⟧-coordinates where the graph meets the ⟦4⟧-axis; (3) check each value in the equation.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+284|Number of real roots
+285|crosses the x-axis twice
+286|two
+287|touches the x-axis at its vertex
+288|one (a double root)
+289|does not reach the x-axis
+290|Violet: two roots. Blue: one double root. Red: no real roots.
+291|Always make one side zero first. To solve ⟦1⟧ by graphing, either graph ⟦2⟧ and find its zeros, or graph both ⟦3⟧ and ⟦4⟧ and read the ⟦5⟧-coordinates where they meet. Both give ⟦6⟧ and ⟦7⟧.
+292|Read the x-coordinates of the intercepts, not the y-intercept.
+293|Graphs give estimates: always substitute to check, and say 'approximately' for decimals.
+294|Rearrange before graphing: the zeros of y = x² − 4 do not solve x² − 4 = 5.
+295|When two graphs are used, the roots are the x-coordinates of the intersection points.
+296|A parabola that touches the axis still gives a real root (a double root).
+297|Read the roots
+298|Solve ⟦1⟧ using the graph of ⟦2⟧, and check by factoring.
+299|<b>Connection.</b> The roots are the ⟦1⟧-values with ⟦2⟧: the ⟦3⟧-intercepts.
+300|<b>Read the graph.</b> The parabola crosses the ⟦1⟧-axis at ⟦2⟧ and ⟦3⟧.
+301|<b>Check by factoring.</b> ⟦1⟧: zeros ⟦2⟧ and ⟦3⟧ ✓
+302|<b>Conclusion.</b> The factors and the intercepts give the same information.
+303|Rearrange first
+304|Solve ⟦1⟧ by graphing.
+305|<b>Make one side zero.</b> Subtract ⟦1⟧: ⟦2⟧.
+306|<b>Graph.</b> ⟦1⟧ crosses the axis at ⟦2⟧ and ⟦3⟧.
+307|<b>Second method.</b> Graph ⟦1⟧ and ⟦2⟧; they meet at ⟦3⟧ and ⟦4⟧. The ⟦5⟧-coordinates are the same roots.
+308|One root or none
+309|Use graphs to find the number of real roots of (a) ⟦1⟧ and (b) ⟦2⟧.
+310|<b>(a)</b> ⟦1⟧ has vertex ⟦2⟧ on the axis: it touches once. One (double) root, ⟦3⟧.
+311|<b>(b)</b> ⟦1⟧ has vertex ⟦2⟧ and opens down, so it stays below the axis. No real roots.
+312|<b>Check (a).</b> ⟦1⟧ ✓
+313|<b>Check (b).</b> The largest value of ⟦1⟧ is ⟦2⟧, so it is never ⟦3⟧ ✓
+314|(a) one root, x = −4; (b) no real roots
+315|Estimate irrational roots
+316|Estimate the roots of ⟦1⟧ to one decimal place from the graph, then check.
+317|<b>Graph.</b> ⟦1⟧ has vertex ⟦2⟧ and crosses the axis between ⟦3⟧ and ⟦4⟧, and between ⟦5⟧ and ⟦6⟧.
+318|<b>Zoom with a table.</b> ⟦1⟧, ⟦2⟧: the root is about ⟦3⟧, so ⟦4⟧.
+319|<b>Symmetry.</b> The axis is ⟦1⟧, so the other root is ⟦2⟧, i.e. ⟦3⟧.
+320|<b>Check.</b> ⟦1⟧ and ⟦2⟧: the root lies between, near ⟦3⟧ ✓
+321|When is the ball above 15 m?
+322|A ball's height is ⟦1⟧ m. Use a graph to find when the ball is exactly ⟦2⟧ m high, and when it is above ⟦3⟧ m.
+323|<b>Equation.</b> ⟦1⟧. Graph ⟦2⟧ and the line ⟦3⟧.
+324|<b>Intersections.</b> They meet at ⟦1⟧ and ⟦2⟧.
+325|<b>Check algebraically.</b> ⟦1⟧ ✓
+326|<b>Above 15 m.</b> The parabola is above the line between the intersections: ⟦1⟧, a span of ⟦2⟧ s.
+327|<b>Check a time.</b> ⟦1⟧ ✓
+328|exactly 15 m at t = 1 s and t = 3 s; above 15 m for 1 < t < 3
+329|read
+330|The graph of ⟦1⟧ crosses the ⟦2⟧-axis at two points. Enter both roots of ⟦3⟧.
+331|Check by factoring.
+332|count
+333|How many real roots does ⟦1⟧ have?
+334|Vertex form (x + 3)² + 1.
+335|Minimum ⟦1⟧: no ⟦2⟧-intercepts.
+336|The vertex ⟦1⟧ is on the axis.
+337|rearrange
+338|Solve ⟦1⟧ by graphing ⟦2⟧ and ⟦3⟧. Enter both roots.
+339|estimate
+340|Estimate the positive root of ⟦1⟧ to one decimal place.
+341|⟦1⟧, ⟦2⟧: about ⟦3⟧.
+342|How many intersections?
+343|For which values of ⟦1⟧ does ⟦2⟧ have two, one or no real roots? Use the graph of ⟦3⟧.
+344|<b>Rewrite.</b> ⟦1⟧: the roots are where ⟦2⟧ meets the line ⟦3⟧.
+345|<b>Vertex.</b> ⟦1⟧: lowest point ⟦2⟧.
+346|<b>Count.</b> Two roots if ⟦1⟧, i.e. ⟦2⟧; one root if ⟦3⟧; none if ⟦4⟧.
+347|<b>Check.</b> ⟦1⟧: ⟦2⟧, a double root ✓
+348|two roots for k < 4, one for k = 4, none for k > 4
+349|A time interval
+350|A diver's height is ⟦1⟧ m. When is the diver below the ⟦2⟧ m board height but still above the water?
+351|<b>Board height.</b> ⟦1⟧; from the graph, ⟦2⟧ (the root ⟦3⟧ is before the jump).
+352|<b>Water.</b> ⟦1⟧.
+353|<b>Interval.</b> Between about ⟦1⟧ s and ⟦2⟧ s.
+354|about 2.41 s < t < 3 s
+355|For how many integer values of ⟦1⟧ between ⟦2⟧ and ⟦3⟧ (inclusive) does ⟦4⟧ have two real roots?
+356|y = x² − 6x has minimum −9; need −k > −9.
+357|Two roots when ⟦1⟧: ⟦2⟧.
+358|The graphs of ⟦1⟧ and ⟦2⟧ meet at two points. Enter both ⟦3⟧-coordinates.
+359|Estimate the larger root of ⟦1⟧ to one decimal place.
+360|Vertex (1, −5); try 3.2 and 3.3.
+361|⟦1⟧. For how many seconds is the object above ⟦2⟧ m?
+362|Solve −5t² + 30t = 25.
+363|The parabola ⟦1⟧ crosses the ⟦2⟧-axis at ⟦3⟧. Enter its other ⟦4⟧-intercept.
+364|Symmetric about x = 2.
+365|Roots are symmetric about the axis ⟦1⟧: ⟦2⟧ and ⟦3⟧.
+366|Why are roots the same as x-intercepts?
+367|Both are the x-values where ax² + bx + c equals 0.
+368|What must I do before graphing an equation?
+369|Rearrange so one side is 0, or graph both sides and find intersections.
+370|How can a graph show there are no real roots?
+371|The parabola does not reach the x-axis.
+372|What does a double root look like?
+373|The vertex touches the x-axis.
+374|Are graphical roots exact?
+375|Only if they land on grid values; otherwise estimate and check by substitution.
+376|Roots of ax² + bx + c = 0 = zeros of y = ax² + bx + c.
+377|Two, one or no real roots: cross, touch or miss the axis.
+378|f(x) = k: intersect y = f(x) with y = k.
+379|Check every graphical root by substitution.
+380|3.3 solves quadratic equations exactly by factoring.
+#### ch3/ws/w3_2.mjs
+381|Two roots
+382|Solve ⟦1⟧ from the graph of ⟦2⟧.
+383|\textbf{Rule:} roots of ⟦1⟧ are the ⟦2⟧-intercepts of ⟦3⟧.
+384|\textbf{Read:} the graph crosses at ⟦1⟧ and ⟦2⟧.
+385|\textbf{Verify:} ⟦1⟧ \checkmark; ⟦2⟧ \checkmark
+386|Solve ⟦1⟧ graphically.
+387|\textbf{Graph:} ⟦1⟧ touches the axis at its vertex ⟦2⟧.
+388|One (double) root ⟦1⟧.
+389|\textbf{Verify:} ⟦1⟧ \checkmark
+390|No real roots
+391|Show graphically that ⟦1⟧ has no real roots.
+392|⟦1⟧ has vertex ⟦2⟧ and opens up.
+393|The lowest value is ⟦1⟧: the graph never reaches the axis.
+394|So no real roots.
+395|no real roots
+396|\textbf{Method 1:} ⟦1⟧; ⟦2⟧ crosses at ⟦3⟧ and ⟦4⟧.
+397|\textbf{Method 2:} ⟦1⟧ and ⟦2⟧ meet at ⟦3⟧ and ⟦4⟧.
+398|Estimate
+399|Estimate the roots of ⟦1⟧ to one decimal place.
+400|Vertex ⟦1⟧; crossings between ⟦2⟧ and ⟦3⟧ and between ⟦4⟧ and ⟦5⟧.
+401|\textbf{Table:} ⟦1⟧, ⟦2⟧: root ⟦3⟧.
+402|\textbf{Symmetry:} other root ⟦1⟧.
+403|For ⟦1⟧, solve ⟦2⟧ graphically.
+404|Graph ⟦1⟧ and ⟦2⟧; they meet at ⟦3⟧ and ⟦4⟧.
+405|\textbf{Algebra:} ⟦1⟧ \checkmark
+406|Number of roots by vertex
+407|Without solving, give the number of roots of (a) ⟦1⟧; (b) ⟦2⟧.
+408|(a) opens down from ⟦1⟧ above the axis: two roots.
+409|(b) opens up from ⟦1⟧ above the axis: none.
+410|(a) two; (b) none
+411|Projectile
+412|A ball: ⟦1⟧. Use the graph to find when it hits the ground.
+413|The graph meets the ⟦1⟧-axis at ⟦2⟧ (and at ⟦3⟧, before the throw: rejected).
+414|Interval from a graph
+415|For ⟦1⟧, when is the object above ⟦2⟧ m?
+416|Between the intersections the curve is above the line: ⟦1⟧.
+417|The graph of ⟦1⟧ crosses the ⟦2⟧-axis at ⟦3⟧ and ⟦4⟧. State the roots of ⟦5⟧ and verify one.
+418|How many real roots does ⟦1⟧ have? Explain with a graph.
+419|none: minimum 9
+420|one: ⟦1⟧
+421|Solve ⟦1⟧ by graphing ⟦2⟧.
+422|Use ⟦1⟧ and ⟦2⟧ to solve ⟦3⟧.
+423|⟦1⟧. When does the object hit the ground?
+424|For which values of ⟦1⟧ does ⟦2⟧ have two real roots?
+425|⟦1⟧. Find the time interval when the object is above ⟦2⟧ m.
+426|Find ⟦1⟧ so that ⟦2⟧ has exactly one root, and state it.
+427|Graph ⟦1⟧ on the grid and estimate both roots to one decimal place.
+428|Explain why the equation ⟦1⟧ has no real roots without graphing.
+429|⟦1⟧, so the left side is at most ⟦2⟧
+430|The graphs of ⟦1⟧ and ⟦2⟧ meet at two points. Find them.
+431|The roots of a quadratic equation ⟦1⟧ are the ⟦2⟧-intercepts (zeros) of ⟦3⟧. A parabola can cross the axis twice, touch it once or miss it, so a quadratic equation has two, one or no real roots. Equations like ⟦4⟧ are solved where the graph meets the line ⟦5⟧.
+432|Connect roots and ⟦1⟧-intercepts.
+433|Solve by graphing, including rearranged equations.
+434|Count real roots.
+435|Estimate and verify roots.
+436|solution of an equation
+437|⟦1⟧-value where ⟦2⟧
+438|graph touches the axis
+439|Intersection
+440|common point of two graphs
+441|Sketch three parabolas: one crossing the ⟦1⟧-axis, one touching it, one missing it. Which equations could each represent?
+442|1. Roots = ⟦1⟧-intercepts
+443|Graph ⟦1⟧ and read where ⟦2⟧.⏎⟦E1⟧
+444|2. Two graphs
+445|To solve ⟦1⟧, graph both and read the ⟦2⟧-coordinates of the intersections.
+446|3. Estimates
+447|When a root is between grid lines, use a table of values to narrow it down, and use symmetry about the axis to find the other root.
+448|Insist on rearranging before graphing a single function.
+449|Students often report the ⟦1⟧-intercept; ask “where is ⟦2⟧?”
+450|Use graphing technology to confirm hand sketches.
+#### ch3/bank/em3_2.mjs
+451|The graph of y = x² − 4x − 5 is shown. What are the roots of x² − 4x − 5 = 0?
+452|The graph of y = x² + 6x + 9 is shown. How many real roots does x² + 6x + 9 = 0 have?
+453|one
+454|three
+455|It touches the axis once.
+456|The graph of y = x² + 2 is shown. How many real roots does x² + 2 = 0 have?
+457|infinitely many
+458|The graph is above the axis.
+459|The roots of ax² + bx + c = 0 are the x-intercepts of y = ax² + bx + c.
+460|Both are where y = 0.
+461|A quadratic equation can have three real roots.
+462|At most two.
+463|If a parabola touches the x-axis at its vertex, the equation has one real root.
+464|The graph of ⟦1⟧ crosses the ⟦2⟧-axis at ⟦3⟧. Enter ⟦4⟧.
+465|Enter the positive root of ⟦1⟧ (check: the graph crosses at it).
+466|−x² − 1 < 0 always.
+467|To solve ⟦1⟧ by graphing one function, which function should you graph?
+468|Make one side zero.
+469|To solve ⟦1⟧ with two graphs, the roots are the …
+470|x-coordinates of the intersection points
+471|y-coordinates of the intersection points
+472|y-intercepts
+473|vertices
+474|Where the two sides are equal.
+475|A solution of an equation is called a ____.
+476|root
+477|a root
+478|Root.
+479|The parabola y = −x² + 2x + 8 is shown. What are the roots of −x² + 2x + 8 = 0?
+480|Enter the negative root of ⟦1⟧.
+481|Which equation has no real roots?
+482|x² ≥ 0, so x² + 4 > 0.
+483|Which equation has exactly one real root?
+484|⟦1⟧ is a root of ⟦2⟧.
+485|The graphs of y = x² and y = x + 6 are shown. What are the solutions of x² = x + 6?
+486|x-coordinates of the intersections.
+487|The graph of y = f(x) and the line y = 5 are shown. How many solutions does f(x) = 5 have?
+488|The line crosses the parabola twice.
+489|For ⟦1⟧, which value of ⟦2⟧ gives exactly one root?
+490|⟦1⟧. Enter the time (s) the object hits the ground.
+491|⟦1⟧. Enter the later time when ⟦2⟧.
+492|For how many seconds is ⟦1⟧ above ⟦2⟧ m?
+493|Between 2 and 4.
+494|Select every equation with two real roots.
+495|Two crossings.
+496|⟦1⟧ has two real roots.
+497|Opens down from (−3, 8).
+498|Minimum 2 > 0.
+499|The vertex of ⟦1⟧ is ⟦2⟧ and ⟦3⟧. How many real roots does ⟦4⟧ have?
+500|Opens up from below the axis.
+501|The vertex of ⟦1⟧ is ⟦2⟧ and ⟦3⟧. How many real roots?
+502|Opens down from below the axis.
+503|If ⟦1⟧ meets ⟦2⟧ at ⟦3⟧ and ⟦4⟧, the solutions of ⟦5⟧ are ⟦6⟧ and ____.
+504|Read the x-coordinates.
+505|The graph of y = −x² + 6x − 5 and the line y = 3 are shown. Solve −x² + 6x − 5 = 3.
+506|no solution
+507|The graph of ⟦1⟧ has vertex ⟦2⟧. One root is about ⟦3⟧. Use symmetry to estimate the other (two decimals).
+508|For which integer ⟦1⟧ is ⟦2⟧ an ⟦3⟧-intercept of ⟦4⟧?
+509|Why is a graphical solution often only approximate?
+510|the intercepts may fall between grid lines
+511|graphs are always wrong
+512|parabolas have no exact zeros
+513|the y-axis is not scaled
+514|Exact values need algebra.
+515|The graphs of ⟦1⟧ and ⟦2⟧ meet at two points. Enter the positive ⟦3⟧-coordinate.
+516|⟦1⟧. Enter the positive root of ⟦2⟧.
+#### ch3/bank/h3_2.mjs
+517|How many integers ⟦1⟧ with ⟦2⟧ make ⟦3⟧ have two real roots?
+518|y = x² − 8x has minimum −16; need k < 16: k = 0…15.
+519|For which ⟦1⟧ does ⟦2⟧ have exactly one root?
+520|The graphs of ⟦1⟧ and ⟦2⟧ meet at ⟦3⟧. Enter ⟦4⟧.
+521|The graphs of ⟦1⟧ and ⟦2⟧ meet at two points. Enter the common ⟦3⟧-coordinate.
+522|The graph shows y = f(x). For which value of k does f(x) = k have exactly one solution?
+523|Only at the vertex height.
+524|The graph shows y = f(x) (opening down, vertex (1, 5)). How many solutions does f(x) = 6 have?
+525|6 is above the maximum.
+526|Select every value of ⟦1⟧ for which ⟦2⟧ has two real roots.
+527|Need k > 0.
+528|If ⟦1⟧ has roots ⟦2⟧ and ⟦3⟧, then ⟦4⟧ has roots ⟦5⟧ and ⟦6⟧.
+529|The graph shifts 1 left.
+530|⟦1⟧ has roots ⟦2⟧ and ⟦3⟧. Enter the larger root of ⟦4⟧.
+531|Shift right 2.
+532|A diver: ⟦1⟧. Enter the time (s) the diver passes the ⟦2⟧ m board height on the way down.
+533|For ⟦1⟧, enter the time (s) at the maximum height.
+534|Midway between 0 and 1.
+535|⟦1⟧ with ⟦2⟧ and ⟦3⟧. How many real roots?
+536|depends on h
+537|The vertex is on the axis.
+538|The equation ⟦1⟧ has roots ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+539|Symmetry about x = −1.
+540|The graphs of y = x² − 3 and y = 2x are shown. Solve x² − 3 = 2x.
+541|A rocket: ⟦1⟧. Enter the time (s) of its maximum height.
+542|Zeros 0 and 10.
+543|For ⟦1⟧, enter the length (s) of the interval when ⟦2⟧.
+544|If ⟦1⟧ has no solutions for ⟦2⟧, it cannot have solutions for any ⟦3⟧ when the parabola opens down.
+545|Larger k is even further above the maximum.
+#### ch3/l3_3.mjs
+546|3.3 Solving Quadratic Equations by Factoring
+547|Solving Quadratic Equations by Factoring
+548|If the product of two numbers is zero, at least one of them must be zero. This <b>zero-product property</b> turns a factored quadratic equation into two simple linear equations: ⟦1⟧ means ⟦2⟧ or ⟦3⟧. To use it, first rearrange the equation so that one side is zero, then factor the other side completely. The roots you find are exactly the ⟦4⟧-intercepts of the graph, and they give exact answers where a graph only gives estimates.
+549|state and explain the zero-product property;
+550|rearrange a quadratic equation into the form ⟦1⟧;
+551|solve by factoring with common factors, trinomials (a = 1 and a ≠ 1) and special patterns;
+552|verify roots by substitution and by the graph;
+553|avoid the common error of dividing both sides by ⟦1⟧.
+554|A1.4 (solve quadratic equations by selecting and applying a factoring strategy), A1.5 (connect the factors to the x-intercepts), A1.8 (determine the real roots of quadratic equations such as 100x² = 115x + 35)
+555|If ⟦1⟧ and ⟦2⟧, what is ⟦3⟧?
+556|Zero-product property
+557|if ab = 0 then a = 0 or b = 0
+558|Standard form of an equation
+559|a value that makes the equation true
+560|Extraneous
+561|a 'solution' that does not satisfy the original equation
+562|lost or extra roots from dividing
+563|Verify
+564|substitute into the original equation
+565|📌 The zero-product method
+566|Example: ⟦1⟧
+567|1. Rearrange so one side is 0
+568|2. Factor completely
+569|3. Set each factor to 0
+570|4. Solve each linear equation
+571|5. Verify
+572|The zero-product property only works for a product equal to <b>zero</b>. From ⟦1⟧ you cannot conclude ⟦2⟧; expand, move the ⟦3⟧ across, and factor again: ⟦4⟧.
+573|The roots of 2x² − x − 15 = 0 are the x-intercepts of y = 2x² − x − 15.
+574|Never divide both sides by x: x² = 5x becomes x(x − 5) = 0, giving x = 0 AND x = 5.
+575|Set each factor to zero, not each term: (x − 3)(x + 4) = 0 gives x = 3 or x = −4.
+576|A constant factor such as 3 in 3(x − 2)(x + 1) = 0 can never be zero; it gives no root.
+577|A factor 2x + 7 = 0 gives x = −7/2, not −7.
+578|Move every term to one side first; check the answers in the ORIGINAL equation.
+579|A common factor
+580|<b>Rearrange.</b> ⟦1⟧. (Do not divide by ⟦2⟧: that would lose a root.)
+581|<b>Factor.</b> GCF ⟦1⟧: ⟦2⟧.
+582|<b>Zero-product.</b> ⟦1⟧, or ⟦2⟧.
+583|<b>Verify.</b> ⟦1⟧: ⟦2⟧ ✓. ⟦3⟧: ⟦4⟧ ✓
+584|<b>Graph check.</b> ⟦1⟧ crosses the axis at ⟦2⟧ and ⟦3⟧ ✓
+585|Rearrange a trinomial
+586|<b>Rearrange.</b> ⟦1⟧.
+587|<b>Factor.</b> Product ⟦1⟧, sum ⟦2⟧: ⟦3⟧ and ⟦4⟧. ⟦5⟧.
+588|<b>Verify.</b> ⟦1⟧ ✓; ⟦2⟧ ✓
+589|Leading coefficient not 1
+590|<b>Common factor.</b> ⟦1⟧. The factor ⟦2⟧ is never zero, so solve ⟦3⟧.
+591|<b>Decomposition.</b> ⟦1⟧, ⟦2⟧: ⟦3⟧ and ⟦4⟧. ⟦5⟧.
+592|<b>Solve.</b> ⟦1⟧; ⟦2⟧.
+593|<b>Verify ⟦1⟧.</b> ⟦2⟧ and ⟦3⟧ ✓
+594|A product equal to a number
+595|<b>Warning.</b> The right side is ⟦1⟧, not ⟦2⟧, so the zero-product property does not apply yet.
+596|<b>Expand and rearrange.</b> ⟦1⟧.
+597|<b>Factor and solve.</b> ⟦1⟧ or ⟦2⟧.
+598|<b>Graph view.</b> ⟦1⟧ meets the line ⟦2⟧ at ⟦3⟧ and ⟦4⟧.
+599|Special patterns
+600|Solve (a) ⟦1⟧ and (b) ⟦2⟧.
+601|<b>(a) Difference of squares.</b> ⟦1⟧.
+602|<b>(b) Perfect square.</b> ⟦1⟧ (a double root).
+603|<b>Verify (a).</b> ⟦1⟧ ✓. <b>(b)</b> ⟦2⟧ ✓
+604|<b>Graph meaning.</b> (a) crosses the axis at ⟦1⟧; (b) touches it once at ⟦2⟧.
+605|trinomial
+606|Rearrange first.
+607|complex
+608|ac = −6: 6 and −1.
+609|special
+610|A perfect square.
+611|product
+612|Expand and move 10.
+613|Clear fractions first
+614|<b>Multiply by 2.</b> ⟦1⟧.
+615|<b>Factor.</b> ⟦1⟧ or ⟦2⟧.
+616|x = 5 or x = −2
+617|A disguised quadratic
+618|<b>Substitute</b> ⟦1⟧: ⟦2⟧.
+619|<b>Back-substitute.</b> ⟦1⟧; ⟦2⟧.
+620|<b>Verify.</b> ⟦1⟧: ⟦2⟧ ✓; ⟦3⟧: ⟦4⟧ ✓
+621|x = 3 or x = 4
+622|ac = −120: −15 and 8.
+623|Expand: 2x² + 5x − 3 = x + 13.
+624|Check ⟦1⟧: ⟦2⟧ ✓
+625|Solve ⟦1⟧. How many real roots are there?
+626|One root of ⟦1⟧ is ⟦2⟧. Enter the other root.
+627|Substitute x = 4 to find k.
+628|Multiply by 3.
+629|What is the zero-product property?
+630|If a product is zero, at least one factor is zero.
+631|Why must one side be zero?
+632|The property only applies to a product equal to zero.
+633|Why not divide by x?
+634|Dividing loses the root x = 0; factor out x instead.
+635|What do the roots mean on the graph?
+636|They are the x-intercepts of y = ax² + bx + c.
+637|When is factoring not the best method?
+638|When the quadratic doesn't factor nicely over the integers — use the quadratic formula (chapter 4).
+639|Rearrange to ax² + bx + c = 0.
+640|Factor completely; set each variable factor to zero.
+641|Solve the linear equations; verify in the original equation.
+642|Roots = x-intercepts.
+643|3.4 uses factoring to solve real problems modelled by quadratic equations.
+#### ch3/ws/w3_3.mjs
+644|\textbf{Rule:} if ⟦1⟧ then ⟦2⟧ or ⟦3⟧.
+645|\textbf{Verify:} each makes one factor zero \checkmark
+646|Common factor
+647|\textbf{Do not divide by ⟦1⟧.} Rearrange: ⟦2⟧.
+648|⟦1⟧ or ⟦2⟧. \textbf{Verify:} ⟦3⟧ \checkmark
+649|⟦1⟧; ⟦2⟧, ⟦3⟧: ⟦4⟧ and ⟦5⟧.
+650|⟦1⟧ (double root).
+651|The graph touches the axis at ⟦1⟧ \checkmark
+652|Product equals a number
+653|\textbf{Not zero on the right:} expand: ⟦1⟧.
+654|Clear fractions
+655|Multiply by ⟦1⟧: ⟦2⟧.
+656|One root of ⟦1⟧ is ⟦2⟧. Find ⟦3⟧ and the other root.
+657|Solve ⟦1⟧ and sketch ⟦2⟧ to show the roots.
+658|A student solves ⟦1⟧ by dividing by ⟦2⟧ and gets ⟦3⟧. Explain the mistake and solve correctly.
+659|division loses ⟦1⟧; ⟦2⟧: ⟦3⟧, ⟦4⟧
+660|If a product equals zero, one of its factors must be zero. So to solve a quadratic equation, rearrange it to ⟦1⟧, factor the left side completely, and set each factor equal to zero. The roots are the ⟦2⟧-intercepts of the graph, and every root should be verified in the original equation.
+661|Use the zero-product property.
+662|Rearrange and factor before solving.
+663|Solve with every factoring type.
+664|Verify roots.
+665|solution
+666|a repeated root
+667|substitute into the original
+668|If ⟦1⟧, what can you say about ⟦2⟧ and ⟦3⟧? If ⟦4⟧, can you say the same?
+669|1. The method
+670|(1) Rearrange so one side is ⟦1⟧. (2) Factor completely. (3) Set each factor with a variable to ⟦2⟧. (4) Solve. (5) Verify.⏎⟦E1⟧
+671|2. Pitfalls
+672|Never divide by ⟦1⟧ (a root is lost). A product equal to a non-zero number must be expanded and rearranged first. Constant factors are never zero.
+673|Ask for the verification step every time.
+674|Show the graph alongside to connect roots and intercepts.
+675|Use the curriculum example ⟦1⟧ as a class challenge.
+#### ch3/bank/em3_3.mjs
+676|Solve ⟦1⟧ and enter the larger root.
+677|Solve ⟦1⟧ and enter the smaller root.
+678|Solve ⟦1⟧; enter the positive root.
+679|Solve ⟦1⟧; enter the larger root.
+680|Solve ⟦1⟧; enter the non-zero root.
+681|What is the first step to solve ⟦1⟧?
+682|rewrite as ⟦1⟧
+683|divide both sides by x
+684|take the square root
+685|add 6x
+686|Never divide by x.
+687|If ⟦1⟧, then ⟦2⟧ or ⟦3⟧.
+688|Zero-product property.
+689|Only works for a product equal to 0.
+690|If ⟦1⟧, then ⟦2⟧ or ⟦3⟧ ____.
+691|Solve ⟦1⟧; enter the negative root.
+692|The graph of y = x² − 2x − 15 is shown. Which factorisation gives its roots?
+693|Roots 5 and −3.
+694|The graph of y = x² + 4x is shown. What are the roots of x² + 4x = 0?
+695|Solve ⟦1⟧; enter the positive root (decimal).
+696|Solve ⟦1⟧; enter the positive root (decimal, two places).
+697|Solve ⟦1⟧ (decimal, two places).
+698|Select every root of ⟦1⟧.
+699|Which equation has roots ⟦1⟧ and ⟦2⟧?
+700|2x + 1 = 0 at −½.
+701|One root of ⟦1⟧ is ⟦2⟧, so ⟦3⟧ ____.
+702|One root of ⟦1⟧ is ⟦2⟧. Enter the other.
+703|A student solves ⟦1⟧ by dividing by ⟦2⟧ and gets ⟦3⟧. What is wrong?
+704|the root ⟦1⟧ is lost
+705|nothing
+706|x = 4 is not a root
+707|x² = 4x has no roots
+708|x(x − 4) = 0 gives 0 and 4.
+709|The graph y = 2x² − 3x − 2 is shown. Which are its roots?
+710|The graph y = (x − 1)(x − 5) and the line y = 5 are shown. Solve (x − 1)(x − 5) = 5.
+711|Solve ⟦1⟧; enter the sum of the roots.
+712|Solve ⟦1⟧; enter the product of the roots.
+#### ch3/bank/h3_3.mjs
+713|Solve ⟦1⟧; enter the largest root.
+714|For which ⟦1⟧ is ⟦2⟧ a root of ⟦3⟧?
+715|⟦1⟧ can be solved by factoring over the real numbers.
+716|A sum of squares has no real factors or roots.
+717|The product of two consecutive integers is ⟦1⟧ more than the smaller. Enter the positive smaller integer.
+718|n(n + 1) = n + 64 ⇒ n² = 64 ⇒ n = 8 (positive).
+719|Solve ⟦1⟧ (decimal).
+720|The graph of y = 3x² + 5x − 2 is shown. Which statement is correct?
+721|its roots are ⟦1⟧ and ⟦2⟧
+722|it has no real roots
+723|The graph y = x² − x and the line y = 2x + 4 are shown. Solve x² − x = 2x + 4.
+724|A quadratic equation ⟦1⟧ (⟦2⟧) is solved by factoring. What is the greatest possible number of distinct real roots?
+725|A quadratic has at most two roots.
+#### ch3/l3_4.mjs
+726|3.4 Solving Problems with Quadratic Equations
+727|Solving Problems with Quadratic Equations
+728|Many real questions lead to a quadratic equation: the width of a border that gives a certain area, the time at which a ball reaches a height, the price that brings in a target revenue. The method is always the same — define a variable, write an equation, rearrange to ⟦1⟧, factor, solve, and then <b>interpret</b>. Interpreting matters: a quadratic usually gives two roots, and the situation decides whether both make sense (a negative width or time is rejected).
+729|define a variable and translate a situation into a quadratic equation;
+730|solve the equation by factoring and interpret both roots;
+731|reject roots that make no sense in the context;
+732|find a time interval during which a quantity is above a given value;
+733|answer the question with units and a check.
+734|A3.3 (solve problems arising from real-world applications, given the algebraic representation of a quadratic function, including the time interval when a ball is higher than a given measurement), A1.4, A2.4
+735|⟦1⟧: ⟦2⟧ or ⟦3⟧.
+736|A rectangle is ⟦1⟧ by ⟦2⟧. Write its area.
+737|Pythagoras for legs ⟦1⟧ and hypotenuse ⟦2⟧?
+738|Let statement
+739|defines the variable and its units
+740|let w be the width in metres
+741|Admissible root
+742|a root that makes sense in the situation
+743|Inadmissible root
+744|a root rejected by the context
+745|Interval
+746|a range of input values
+747|Interpret
+748|say what the answer means, with units
+749|the ball lands after 5 s
+750|📌 A problem-solving routine
+751|What to do
+752|1. Define
+753|write 'Let x be …' with units
+754|2. Model
+755|write an equation from the facts (diagram!)
+756|3. Rearrange
+757|make one side zero
+758|4. Solve
+759|factor and use the zero-product property
+760|5. Interpret
+761|reject impossible roots; answer the question in words with units
+762|6. Check
+763|substitute into the original facts, not just the equation
+764|For a height model ⟦1⟧, "when is the object above ⟦2⟧ metres?" has an interval answer: solve ⟦3⟧ to get two times ⟦4⟧; between them the parabola (opening down) is above the line ⟦5⟧.
+765|h(t) = −5t² + 30t + 5 is above 30 m between t = 1 and t = 5.
+766|Answer the question asked: 'how wide is the border' needs x, but 'what are the outer dimensions' needs more.
+767|Reject negative lengths, times before the start, or prices that give negative sales.
+768|In an interval problem, both roots matter — they are the start and end of the interval.
+769|Check in the words of the problem: a border of 2 m on a 10 m × 6 m pool gives 14 m × 10 m.
+770|Keep units consistent (cm with cm, s with s).
+771|A border of uniform width
+772|A ⟦1⟧ m by ⟦2⟧ m pool is surrounded by a deck of uniform width. The pool and deck together cover ⟦3⟧ m². How wide is the deck?
+773|<b>Define.</b> Let ⟦1⟧ be the width of the deck in metres. Outer dimensions: ⟦2⟧ by ⟦3⟧.
+774|<b>Model.</b> ⟦1⟧.
+775|<b>Interpret.</b> A width cannot be negative, so the deck is ⟦1⟧ m wide. Check: outer ⟦2⟧ m² ✓
+776|2 m (the root −10 is rejected)
+777|Pool (60 m²) plus deck pieces.
+778|Consecutive integers
+779|The product of two consecutive odd integers is ⟦1⟧. Find the integers.
+780|<b>Define.</b> Let the integers be ⟦1⟧ and ⟦2⟧.
+781|<b>Solve.</b> Product ⟦1⟧, sum ⟦2⟧: ⟦3⟧ and ⟦4⟧. ⟦5⟧ or ⟦6⟧.
+782|<b>Interpret.</b> Both are odd, so both work: ⟦1⟧ and ⟦2⟧, or ⟦3⟧ and ⟦4⟧.
+783|<b>Check.</b> ⟦1⟧ ✓; ⟦2⟧ ✓
+784|11 and 13, or −13 and −11
+785|Above a given height
+786|A ball is kicked: ⟦1⟧ m. During what interval is it above ⟦2⟧ m?
+787|<b>Boundary times.</b> ⟦1⟧.
+788|<b>Interpret.</b> The parabola opens down, so it is above ⟦1⟧ between the roots: ⟦2⟧.
+789|<b>Check a time inside.</b> ⟦1⟧ ✓. Outside, ⟦2⟧ ✓
+790|between t = 1 s and t = 3 s (2 seconds)
+791|Revenue
+792|A club sells ⟦1⟧ memberships at ⟦2⟧ dollars each when the price rises by ⟦3⟧ dollars. For which price increases is the revenue ⟦4⟧ dollars?
+793|<b>Solve?</b> No integer pair has product ⟦1⟧ and sum ⟦2⟧; the graph of ⟦3⟧ peaks below ⟦4⟧. So this revenue is impossible.
+794|<b>Check the maximum.</b> Zeros of ⟦1⟧ at ⟦2⟧ and ⟦3⟧; vertex at ⟦4⟧: ⟦5⟧ ✓
+795|<b>Interpret.</b> The most the club can earn is ⟦1⟧ dollars (at a price decrease of ⟦2⟧), so ⟦3⟧ cannot be reached.
+796|no price works; the maximum revenue is 10 125 dollars
+797|A right triangle
+798|The legs of a right triangle are ⟦1⟧ cm and ⟦2⟧ cm, and the hypotenuse is ⟦3⟧ cm. Find the legs.
+799|<b>Model (Pythagoras).</b> ⟦1⟧.
+800|<b>Expand.</b> ⟦1⟧.
+801|<b>Solve.</b> ⟦1⟧ (reject ⟦2⟧).
+802|<b>Answer.</b> Legs ⟦1⟧ cm and ⟦2⟧ cm.
+803|5 cm and 12 cm
+804|area
+805|A rectangle's length is ⟦1⟧ m more than its width and its area is ⟦2⟧ m². Enter the width.
+806|numbers
+807|Two consecutive integers have product ⟦1⟧. Enter the positive smaller one.
+808|height
+809|⟦1⟧. Enter both times when ⟦2⟧.
+810|border
+811|A ⟦1⟧ cm by ⟦2⟧ cm photo gets a border of width ⟦3⟧; the total area is ⟦4⟧ cm². Enter ⟦5⟧.
+812|reject
+813|Which root is rejected when a length satisfies ⟦1⟧?
+814|Lengths are positive.
+815|⟦1⟧: reject ⟦2⟧.
+816|A fenced pen
+817|A farmer uses ⟦1⟧ m of fencing for three sides of a rectangular pen against a barn. The area is ⟦2⟧ m². Find all possible dimensions.
+818|<b>Define.</b> Let ⟦1⟧ be each side perpendicular to the barn; the side parallel is ⟦2⟧.
+819|<b>Interpret.</b> Two pens: ⟦1⟧ by ⟦2⟧ m, or ⟦3⟧ by ⟦4⟧ m. Both areas are ⟦5⟧ ✓
+820|10 m × 30 m or 15 m × 20 m
+821|Two trains
+822|Two trains leave a station at right angles. One is ⟦1⟧ km/h faster than the other. After ⟦2⟧ hour they are ⟦3⟧ km apart. Find their speeds.
+823|<b>Model.</b> Speeds ⟦1⟧ and ⟦2⟧; after 1 h the distances are ⟦3⟧ and ⟦4⟧: ⟦5⟧.
+824|<b>Simplify.</b> ⟦1⟧.
+825|<b>Solve.</b> ⟦1⟧.
+826|<b>Answer.</b> ⟦1⟧ km/h and ⟦2⟧ km/h; check ⟦3⟧ ✓
+827|30 km/h and 40 km/h
+828|A ⟦1⟧ m by ⟦2⟧ m garden has a path of uniform width inside its edge; the remaining planted area is ⟦3⟧ m². Enter the path width (m).
+829|⟦1⟧ is too wide, so ⟦2⟧.
+830|⟦1⟧. For how many seconds is the object at least ⟦2⟧ m high?
+831|Solve −5t² + 40t = 60.
+832|The sum of the squares of two consecutive positive even integers is ⟦1⟧. Enter the smaller.
+833|A rectangle has perimeter ⟦1⟧ cm and diagonal ⟦2⟧ cm. Enter its longer side.
+834|A theatre sells ⟦1⟧ tickets at ⟦2⟧ dollars. Enter the larger price increase ⟦3⟧ giving revenue ⟦4⟧ dollars.
+835|Why do I often reject one root?
+836|Lengths, times and prices must make sense; negative or too-large values are rejected.
+837|How do I find when a ball is above a height?
+838|Solve h(t) = height; the ball is above it between the two roots.
+839|What if the equation has no real roots?
+840|The situation cannot happen (e.g. the target revenue is above the maximum).
+841|Why write a 'let' statement?
+842|So the variable and its units are clear and the answer can be interpreted.
+843|How should I check?
+844|Use the numbers in the original story, not only the equation.
+845|Define → model → rearrange → factor → solve → interpret → check.
+846|Reject roots that do not fit the context.
+847|Intervals: between the two roots for a downward parabola.
+848|No real root = impossible situation.
+849|3.5 builds quadratic models from data.
+#### ch3/ws/w3_4.mjs
+850|Rectangle dimensions
+851|A rectangle's length is ⟦1⟧ cm more than its width; its area is ⟦2⟧ cm⟦3⟧. Find the dimensions.
+852|\textbf{Let} ⟦1⟧ be the width (cm); length ⟦2⟧.
+853|Reject ⟦1⟧: ⟦2⟧, length ⟦3⟧. \textbf{Check:} ⟦4⟧ \checkmark
+854|⟦1⟧ cm by ⟦2⟧ cm
+855|Border
+856|A ⟦1⟧ m by ⟦2⟧ m field has a running track of uniform width around it; together they cover ⟦3⟧ m⟦4⟧. Find the track width.
+857|⟦1⟧ m. \textbf{Check:} ⟦2⟧ \checkmark
+858|The product of two consecutive even integers is ⟦1⟧. Find them.
+859|⟦1⟧ or ⟦2⟧. \textbf{Check:} ⟦3⟧ \checkmark
+860|⟦1⟧ and ⟦2⟧, or ⟦3⟧ and ⟦4⟧
+861|Time to land
+862|A stone is thrown from a ⟦1⟧ m cliff: ⟦2⟧. When does it land?
+863|Reject ⟦1⟧: lands at ⟦2⟧ s.
+864|Time interval
+865|⟦1⟧. When is the object above ⟦2⟧ m?
+866|Above ⟦1⟧ m for ⟦2⟧: ⟦3⟧ seconds.
+867|Revenue target
+868|A café sells ⟦1⟧ lunches at ⟦2⟧ dollars after ⟦3⟧ one-dollar increases. Find ⟦4⟧ for a revenue of ⟦5⟧ dollars.
+869|⟦1⟧ (price ⟦2⟧ dollars) or ⟦3⟧ (price ⟦4⟧ dollars). Both work.
+870|Right triangle
+871|A right triangle has legs ⟦1⟧ and ⟦2⟧ and hypotenuse ⟦3⟧. Find the legs.
+872|Legs ⟦1⟧ and ⟦2⟧. \textbf{Check:} ⟦3⟧ \checkmark
+873|Pen against a wall
+874|A pen uses ⟦1⟧ m of fencing on three sides against a wall and has area ⟦2⟧ m⟦3⟧. Find its dimensions.
+875|Both give ⟦1⟧ m⟦2⟧ \checkmark
+876|⟦1⟧ m or ⟦2⟧ m
+877|Impossible target
+878|Can a rectangle with perimeter ⟦1⟧ m have area ⟦2⟧ m⟦3⟧?
+879|No integer pair works; the graph's maximum is ⟦1⟧ at ⟦2⟧.
+880|So the area ⟦1⟧ is impossible.
+881|no: the maximum area is ⟦1⟧ m⟦2⟧
+882|A rectangle's length is ⟦1⟧ m more than its width; its area is ⟦2⟧ m⟦3⟧. Find the width.
+883|Two consecutive integers have product ⟦1⟧. Find both pairs.
+884|⟦1⟧. When does the object land?
+885|A ⟦1⟧ cm by ⟦2⟧ cm card has a border of width ⟦3⟧; total area ⟦4⟧ cm⟦5⟧. Find ⟦6⟧.
+886|⟦1⟧. When does it land?
+887|⟦1⟧. When is it above ⟦2⟧ m?
+888|The square of a number is ⟦1⟧ more than twice the number. Find the number(s).
+889|A ⟦1⟧ m by ⟦2⟧ m lawn has a path of uniform width cut inside its edge; the remaining lawn is ⟦3⟧ m⟦4⟧. Find the path width.
+890|A theatre sells ⟦1⟧ tickets at ⟦2⟧ dollars. Find ⟦3⟧ for revenue ⟦4⟧ dollars.
+891|A pen uses ⟦1⟧ m of fencing on three sides against a wall; area ⟦2⟧ m⟦3⟧. Find all possible dimensions.
+892|A rectangle has perimeter ⟦1⟧ cm and diagonal ⟦2⟧ cm. Find its sides.
+893|⟦1⟧. Show that the object never reaches ⟦2⟧ m.
+894|⟦1⟧ has no real roots; max ⟦2⟧ m
+895|Area, number, projectile, revenue and Pythagoras problems lead to quadratic equations. Define a variable, write the equation, rearrange to ⟦1⟧, factor, solve, and then interpret: reject roots that do not fit the situation, and answer the question in words with units. Two roots of a height equation give the start and end of a time interval.
+896|Model situations with quadratic equations.
+897|Solve by factoring.
+898|Reject inadmissible roots.
+899|Find time intervals and interpret answers.
+900|defines the variable
+901|Admissible
+902|makes sense in context
+903|range of times
+904|explain the meaning
+905|A garden is ⟦1⟧ m longer than wide and has area ⟦2⟧ m⟦3⟧. Guess and check the dimensions, then find them with an equation.
+906|1. A routine
+907|Define ⟦1⟧ model ⟦2⟧ rearrange ⟦3⟧ factor ⟦4⟧ solve ⟦5⟧ interpret ⟦6⟧ check in the story.
+908|2. Intervals
+909|For a height ⟦1⟧ opening down, ⟦2⟧ between the two roots of ⟦3⟧.⏎⟦E1⟧
+910|Above 15 m between t = 1 and t = 3.
+911|3. No real roots
+912|If the equation has no real roots, the situation is impossible (the target is beyond the maximum).
+913|Require a let statement and a final sentence.
+914|Ask students to explain every rejected root.
+915|Draw a diagram for every area problem.
+#### ch3/bank/em3_4.mjs
+916|A rectangle is ⟦1⟧ by ⟦2⟧ with area ⟦3⟧. Enter ⟦4⟧.
+917|A square's area is ⟦1⟧ m². Enter its side (m).
+918|The square of a number equals ⟦1⟧ times the number. Enter the non-zero number.
+919|⟦1⟧. Enter the time (s) it lands.
+920|⟦1⟧. Enter the earlier time when ⟦2⟧.
+921|A width ⟦1⟧ satisfies ⟦2⟧. Which value is the width?
+922|A width is positive.
+923|A time ⟦1⟧ satisfies ⟦2⟧. Which time is valid?
+924|Time after the start.
+925|When a quadratic model gives a negative length, that root is rejected.
+926|Every word problem leading to a quadratic has two valid answers.
+927|Often one root is rejected.
+928|A root that makes no sense in the situation is called ____ (one word, starts with 'in').
+929|inadmissible
+930|Inadmissible root.
+931|A right triangle has legs x and x + 1 and hypotenuse 5. Which equation models it?
+932|Pythagoras.
+933|A right triangle has legs ⟦1⟧ and ⟦2⟧ and hypotenuse ⟦3⟧. Enter ⟦4⟧.
+934|The area model shows (x + 3)(x + 4) = 42. What is x?
+935|The graph shows h(t) = −5t² + 20t. When is the ball on the ground?
+936|Zeros of h.
+937|A photo ⟦1⟧ by ⟦2⟧ has a border of width ⟦3⟧; total area ⟦4⟧. Enter ⟦5⟧.
+938|The sum of a number and its square is ⟦1⟧. Enter the positive number.
+939|⟦1⟧. For how many seconds is it above ⟦2⟧ m?
+940|A ⟦1⟧ by ⟦2⟧ pool has a deck of width ⟦3⟧; total area ⟦4⟧. Enter ⟦5⟧.
+941|A rectangle's length is ⟦1⟧ more than twice its width; area ⟦2⟧. Enter the width.
+942|Two consecutive odd integers have product ⟦1⟧. Enter the positive smaller.
+943|A pen uses ⟦1⟧ m of fencing on three sides against a wall; area ⟦2⟧ m². Enter the smaller possible width.
+944|Revenue after ⟦1⟧ one-dollar price increases is ⟦2⟧ dollars. Enter the larger ⟦3⟧ that gives ⟦4⟧ dollars.
+945|A ball reaches height ⟦1⟧ m at ⟦2⟧ and ⟦3⟧. When is it above ⟦4⟧ m?
+946|Between the roots.
+947|An equation for a target revenue has no real roots. What does it mean?
+948|the target revenue is impossible
+949|the revenue is zero
+950|every price works
+951|the model is linear
+952|The parabola never reaches that height.
+953|Select every root that must be rejected if x is a length.
+954|For ⟦1⟧, the object is above ⟦2⟧ m for ⟦3⟧ seconds.
+955|Roots 1 and 3.
+956|The graph shows h(t) and the line h = 30. During which interval is h > 30?
+957|Between the intersections.
+958|The area model shows a deck around a 10 × 4 pool with total area 112. Which equation models it?
+959|The deck adds x on each side.
+960|Solve ⟦1⟧ for the deck width ⟦2⟧.
+961|A rectangle has perimeter ⟦1⟧ and area ⟦2⟧. Enter its longer side.
+962|The square of a positive number is ⟦1⟧ more than the number. Enter it.
+963|⟦1⟧. Enter the landing time.
+964|A model gives ⟦1⟧ and ⟦2⟧. The ball lands at ⟦3⟧ ____.
+965|Reject the negative time.
+966|Find the positive number whose square plus twice itself is ⟦1⟧.
+#### ch3/bank/h3_4.mjs
+967|A ⟦1⟧ m by ⟦2⟧ m lawn has a path of uniform width inside its edge; the remaining lawn is ⟦3⟧ m². Enter the path width.
+968|(24 − 2x)(16 − 2x) = 240 ⇒ x² − 20x + 36 = 0 ⇒ x = 2 (18 too wide).
+969|remaining lawn
+970|A rectangle has perimeter ⟦1⟧ m and diagonal ⟦2⟧ m. Enter its area (m²).
+971|w² − 17w + 60 = 0: 5 and 12.
+972|The sum of the squares of two consecutive positive integers is ⟦1⟧. Enter the larger.
+973|⟦1⟧. Enter the landing time (s).
+974|t² − 7t + 6 = 0: 1 and 6.
+975|A store sells ⟦1⟧ items at ⟦2⟧ dollars. Enter the larger ⟦3⟧ for revenue ⟦4⟧ dollars.
+976|A pen against a wall uses ⟦1⟧ m of fencing; area ⟦2⟧ m². Enter the larger possible width (perpendicular to the wall).
+977|Two trains leave at right angles; one is ⟦1⟧ km/h faster. After ⟦2⟧ h they are ⟦3⟧ km apart. Enter the slower speed.
+978|A box with a square base of side ⟦1⟧ cm and height ⟦2⟧ cm has volume ⟦3⟧ cm³. Enter ⟦4⟧.
+979|An open box is made from a ⟦1⟧ cm square sheet by cutting an ⟦2⟧ cm square from each corner. The base area is ⟦3⟧ cm². Enter ⟦4⟧.
+980|(20 − 2x)² = 144 ⇒ 20 − 2x = 12 (positive side) ⇒ x = 4.
+981|⟦1⟧. Can the object reach ⟦2⟧ m?
+982|No: its maximum is 22 m
+983|Yes, at t = 2
+984|Yes, twice
+985|Only at t = 0
+986|Vertex at t = 2: −20 + 40 + 2 = 22.
+987|The graph shows a revenue model R(x) and a target line. How many prices give the target?
+988|A projectile's height is ⟦1⟧. Select every true statement.
+989|it is launched at t = 1
+990|it lands at t = 7
+991|its maximum height is 45 m
+992|it is above 25 m for 4 s
+993|Vertex t = 4: −5(3)(−3) = 45; h = 25 ⇒ t² − 8t + 12 = 0 ⇒ t = 2, 6, so 4 s above 25 m.
+994|If a height equation ⟦1⟧ has a double root, the object just touches height ⟦2⟧ at its peak.
+995|The line is tangent at the vertex.
+996|A rectangle's length is twice its width; reducing each side by ⟦1⟧ gives area ⟦2⟧. Enter the original width.
+997|The height of a triangle is ⟦1⟧ cm more than its base; area ⟦2⟧ cm². Enter the base.
+998|The diagram shows a border of width x around a 9 × 5 photo with total area 117. What is x?
+999|The product of two consecutive even integers is ⟦1⟧ more than ⟦2⟧ times the larger. Enter the positive smaller.
+1000|A ball thrown from a ⟦1⟧ m roof: ⟦2⟧. Enter the time it passes the roof height on the way down.
+#### ch3/l3_5.mjs
+1001|3.5 Quadratic Models from Data
+1002|Quadratic Models from Data
+1003|Real measurements — the path of a thrown ball, the stopping distance of a car, the profit of a business — often follow a parabola, but never exactly. To build a <b>quadratic model</b>, plot the data, decide whether a parabola fits, then use visible features to write an equation: two zeros give the factored form ⟦1⟧, and a vertex gives the vertex form ⟦2⟧. One more data point finds ⟦3⟧. Technology can find a <b>curve of best fit</b>; comparing the two shows how good a hand-built model is.
+1004|draw a scatter plot and decide whether a quadratic model is reasonable;
+1005|write a model in factored form from estimated zeros and a point;
+1006|write a model in vertex form from an estimated vertex and a point;
+1007|compare a hand-built model with a curve of best fit using residuals;
+1008|use a model to predict, and judge when a prediction is reasonable.
+1009|A3.1 (collect data that can be modelled as a quadratic function and graph the data), A3.2 (determine the equation of the quadratic function that best models a data set, using properties such as the x-intercepts and the vertex, and compare with a curve of best fit from technology)
+1010|Find ⟦1⟧ if ⟦2⟧ passes through ⟦3⟧.
+1011|What do constant second differences tell you?
+1012|The data are quadratic.
+1013|Scatter plot
+1014|a graph of data points
+1015|height vs time
+1016|Quadratic model
+1017|an equation y = ax² + bx + c that fits data
+1018|Curve of best fit
+1019|the curve that technology finds closest to all points
+1020|quadratic regression
+1021|Residual
+1022|actual value − model value
+1023|Extrapolation
+1024|predicting outside the data's range — less reliable
+1025|t = 10 s for data up to 4 s
+1026|📌 From data to a model
+1027|Visible feature
+1028|Use
+1029|Then
+1030|two x-intercepts r, s
+1031|substitute another data point for a
+1032|a vertex (h, k)
+1033|neither clearly visible
+1034|finite differences or technology
+1035|compare with a sketch
+1036|A good model has small <b>residuals</b> (actual − predicted) that are not all on one side. Hand-built models depend on which point you use for ⟦1⟧; a curve of best fit from technology uses every point. Predictions inside the data range (interpolation) are more reliable than outside it (extrapolation).
+1037|Data close to the model y = −(x − 4)² + 16; the points lie just above and below the curve.
+1038|Use a data point that is NOT on the axis or the vertex to find a; otherwise the equation gives 0 = 0.
+1039|Estimated zeros or vertices are approximations — say 'model', not 'exact equation'.
+1040|Check the model with a point you did not use.
+1041|Do not trust predictions far outside the data (a model ball may 'fly' forever).
+1042|Look at the scatter plot first: data that keep rising faster and faster may be exponential, not quadratic.
+1043|Model from zeros
+1044|A small rocket's height (m) was recorded:
+1045|Build a model using the zeros, and test it at ⟦1⟧.
+1046|<b>Zeros.</b> The rocket starts at ⟦1⟧ and lands near ⟦2⟧. Use ⟦3⟧.
+1047|<b>Find ⟦1⟧.</b> Use a middle point, ⟦2⟧: ⟦3⟧.
+1048|<b>Test at ⟦1⟧.</b> ⟦2⟧; actual ⟦3⟧. Residual ⟦4⟧ ✓ small.
+1049|<b>Interpret.</b> Peak at ⟦1⟧, about ⟦2⟧ m; the model fits well inside the data.
+1050|Model from a vertex
+1051|A water fountain's jet (horizontal distance ⟦1⟧ m, height ⟦2⟧ m) passes through ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧. Build a vertex-form model.
+1052|<b>Vertex estimate.</b> The highest values are near ⟦1⟧: take the vertex as about ⟦2⟧.
+1053|<b>Form.</b> ⟦1⟧.
+1054|<b>Test at ⟦1⟧.</b> ⟦2⟧; actual ⟦3⟧: residual ⟦4⟧ ✓
+1055|Is a parabola reasonable?
+1056|A cup of tea cools: temperatures (°C) at ⟦1⟧ min are ⟦2⟧. Is a quadratic model reasonable?
+1057|<b>Differences.</b> First: ⟦1⟧. Second: ⟦2⟧ — roughly but not exactly constant.
+1058|<b>Shape over time.</b> A parabola opening up would eventually rise again, so the tea would heat up by itself. That is impossible.
+1059|<b>Conclusion.</b> A quadratic fits these five points fairly well but would predict nonsense later. A cooling curve levels off at room temperature, which is an exponential pattern (chapter 7).
+1060|<b>Lesson.</b> Check both the numbers and the physical meaning of a model.
+1061|only for a short time; a cooling curve is better modelled by an exponential
+1062|t (min)
+1063|Compare with a curve of best fit
+1064|For the rocket data in Example 1, technology gives the curve of best fit ⟦1⟧. Compare its prediction at ⟦2⟧ with the hand-built model ⟦3⟧ and the actual ⟦4⟧.
+1065|<b>Hand-built.</b> ⟦1⟧; residual ⟦2⟧.
+1066|<b>Best fit.</b> ⟦1⟧; residual ⟦2⟧.
+1067|<b>Compare.</b> Both over-predict here, but the curve of best fit balances errors over all nine points, while the hand-built model was forced through one point.
+1068|<b>Conclusion.</b> The two models are close (within about ⟦1⟧ m), so the hand-built model is a reasonable approximation.
+1069|hand-built 61.2 m, best fit 62.0 m, actual 59 m; both are reasonable
+1070|Predict and judge
+1071|Stopping distance ⟦1⟧ (m) of a car at speed ⟦2⟧ (km/h) is modelled by ⟦3⟧ for ⟦4⟧. Predict ⟦5⟧ at ⟦6⟧ km/h and at ⟦7⟧ km/h, and comment.
+1072|<b>At 80 km/h.</b> ⟦1⟧ m.
+1073|<b>At 160 km/h.</b> ⟦1⟧ m.
+1074|<b>Judge.</b> ⟦1⟧ is inside the data range (interpolation): reliable. ⟦2⟧ is far outside (extrapolation): the model may not hold (tires, brakes behave differently), so treat it with caution.
+1075|<b>Meaning.</b> Doubling the speed from ⟦1⟧ to ⟦2⟧ more than triples the stopping distance — the ⟦3⟧ term dominates.
+1076|about 54 m (reliable) and 186 m (extrapolation, less reliable)
+1077|Data have zeros near ⟦1⟧ and ⟦2⟧ and pass through ⟦3⟧. Enter ⟦4⟧ in ⟦5⟧.
+1078|Data have a vertex near ⟦1⟧ and pass through ⟦2⟧. Enter ⟦3⟧ in ⟦4⟧.
+1079|residual
+1080|A model predicts ⟦1⟧; the actual value is ⟦2⟧. Enter the residual.
+1081|actual − predicted.
+1082|reasonable
+1083|Which prediction is least reliable for a model built from data with ⟦1⟧?
+1084|Extrapolation.
+1085|⟦1⟧ is far outside the data.
+1086|predict
+1087|Using ⟦1⟧, predict the height (m) at ⟦2⟧.
+1088|Substitute.
+1089|Build and use a model
+1090|A bridge cable hangs between towers ⟦1⟧ m apart; its lowest point, midway, is ⟦2⟧ m above the road and the towers' tops are ⟦3⟧ m high. Model the cable and find its height ⟦4⟧ m from a tower.
+1091|<b>Axes.</b> Put the left tower at ⟦1⟧: vertex ⟦2⟧, point ⟦3⟧.
+1092|y = 0.025(x − 40)² + 5; 27.5 m high 10 m from a tower
+1093|Two choices of a
+1094|Projectile data have zeros at ⟦1⟧ and ⟦2⟧. Using the point ⟦3⟧ gives one value of ⟦4⟧; using ⟦5⟧ gives another. Find both and decide which model is better if ⟦6⟧ is also measured.
+1095|<b>From ⟦1⟧.</b> ⟦2⟧.
+1096|<b>Test ⟦1⟧.</b> Model 1: ⟦2⟧ (residual ⟦3⟧); model 2: ⟦4⟧ (residual ⟦5⟧).
+1097|<b>Decide.</b> Model 2 has the smaller residual at the test point, so it fits better.
+1098|a = −4.8 or a ≈ −5.11; the second fits (5, 25) better
+1099|A parabola model has zeros ⟦1⟧ and ⟦2⟧ and passes through ⟦3⟧. Enter ⟦4⟧.
+1100|For the model ⟦1⟧, predict ⟦2⟧ at ⟦3⟧.
+1101|A vertex-form model ⟦1⟧ passes through ⟦2⟧. Predict ⟦3⟧ at ⟦4⟧.
+1102|Two models predict ⟦1⟧ and ⟦2⟧ at a point where the actual value is ⟦3⟧. Enter the absolute value of the smaller residual.
+1103|Compare |30.5 − 31.4| and |30.5 − 29.8|.
+1104|⟦1⟧ and ⟦2⟧: smaller is ⟦3⟧.
+1105|A cable is modelled by ⟦1⟧ between towers at ⟦2⟧ and ⟦3⟧. Enter the tower height.
+1106|How do I know a parabola fits?
+1107|The scatter plot curves like a parabola and the second differences are roughly constant — and the shape makes physical sense.
+1108|Which form should I use?
+1109|Factored form if the zeros are visible, vertex form if the turning point is visible.
+1110|How do I find a?
+1111|Substitute a data point that is not a zero or the vertex.
+1112|What is a residual?
+1113|Actual minus predicted; small residuals scattered on both sides mean a good fit.
+1114|Why be careful with extrapolation?
+1115|The pattern may change outside the data range.
+1116|Plot, decide, then model with zeros or vertex plus one point.
+1117|Check the model with other data points (residuals).
+1118|Technology's curve of best fit uses all points.
+1119|Interpolation is reliable; extrapolation is risky.
+1120|3.6 reviews chapter 3.
+#### ch3/ws/w3_5.mjs
+1121|A ball's heights: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧. Write a model.
+1122|\textbf{Zeros} ⟦1⟧ and ⟦2⟧: ⟦3⟧.
+1123|\textbf{Use ⟦1⟧:} ⟦2⟧.
+1124|⟦1⟧. \textbf{Test ⟦2⟧:} ⟦3⟧ \checkmark
+1125|Data peak near ⟦1⟧ and pass through ⟦2⟧. Write a vertex-form model.
+1126|Residuals
+1127|For the model ⟦1⟧, find the residuals at ⟦2⟧ and ⟦3⟧.
+1128|\textbf{Predictions:} ⟦1⟧; ⟦2⟧.
+1129|\textbf{Residuals} (actual ⟦1⟧ predicted): ⟦2⟧; ⟦3⟧.
+1130|Small and both positive: the model slightly under-predicts there.
+1131|Choosing the point for ⟦1⟧
+1132|Why can't the vertex ⟦1⟧ itself be used to find ⟦2⟧ in ⟦3⟧?
+1133|Substituting ⟦1⟧: ⟦2⟧, i.e. ⟦3⟧ for every ⟦4⟧.
+1134|So another point is needed to fix the width.
+1135|it gives ⟦1⟧ (no information about ⟦2⟧)
+1136|Is a parabola sensible?
+1137|Population (thousands) of a town at ⟦1⟧ years: ⟦2⟧. A student fits a parabola opening up. Comment on predicting ⟦3⟧.
+1138|A parabola opening up has a minimum, so going back in time it would rise again.
+1139|At ⟦1⟧: ⟦2⟧, and earlier the model would predict growth into the past.
+1140|Extrapolation far outside ⟦1⟧ is unreliable.
+1141|unreliable extrapolation
+1142|Interpolate vs extrapolate
+1143|A model ⟦1⟧ was built for ⟦2⟧. Predict ⟦3⟧ at ⟦4⟧ and ⟦5⟧ and judge each.
+1144|⟦1⟧: interpolation, reliable.
+1145|⟦1⟧: extrapolation, unreliable.
+1146|⟦1⟧ (reliable), ⟦2⟧ (unreliable)
+1147|Compare two models
+1148|Data point ⟦1⟧. Model A: ⟦2⟧ gives? Model B: ⟦3⟧ gives? Which is closer?
+1149|A: ⟦1⟧: residual ⟦2⟧.
+1150|B: ⟦1⟧: residual ⟦2⟧.
+1151|Model A fits this point better.
+1152|A (⟦1⟧) is closer than B (⟦2⟧)
+1153|A bridge
+1154|A parabolic arch spans ⟦1⟧ m and rises ⟦2⟧ m. Model it with the left foot at the origin and find the height ⟦3⟧ m from a foot.
+1155|Collect your own
+1156|Describe how to collect data for a quadratic model with a ball rolled up a ramp and a phone video.
+1157|Record the ball's distance up the ramp every second from the video frames.
+1158|Plot distance vs time; expect a parabola (it slows, stops, returns).
+1159|Find the vertex (highest point) and use a starting point to find ⟦1⟧.
+1160|plot, find the vertex, fit ⟦1⟧
+1161|Data have zeros ⟦1⟧ and ⟦2⟧ and pass through ⟦3⟧. Find ⟦4⟧ in ⟦5⟧.
+1162|Data peak at ⟦1⟧ and pass through ⟦2⟧. Find ⟦3⟧ in ⟦4⟧.
+1163|A model predicts ⟦1⟧ where the actual value is ⟦2⟧. Find the residual.
+1164|Data: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧. Write a vertex-form model and check one point.
+1165|Data have zeros ⟦1⟧ and ⟦2⟧ and pass through ⟦3⟧. Write the model.
+1166|Plot the data ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧ and write a model.
+1167|Explain why extrapolating a ball's height model to ⟦1⟧ s is unreasonable.
+1168|the ball has landed; negative heights
+1169|An arch ⟦1⟧ m wide rises ⟦2⟧ m. Find a model with feet at ⟦3⟧ and ⟦4⟧.
+1170|Data: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Find a factored-form model and use it to predict where the data cross zero.
+1171|⟦1⟧; zeros ⟦2⟧ and ⟦3⟧
+1172|Two models for the same data predict ⟦1⟧ and ⟦2⟧ at ⟦3⟧; the actual value is ⟦4⟧. Which model fits better there, and why might it still not be the better model overall?
+1173|the second (residual ⟦1⟧ vs ⟦2⟧); one point is not enough
+1174|A cable between towers ⟦1⟧ m apart is ⟦2⟧ m above the road in the middle and ⟦3⟧ m high at the towers. Model it and find the height ⟦4⟧ m from a tower.
+1175|Explain how the second differences of a data table can suggest whether a quadratic model is reasonable.
+1176|roughly constant second differences suggest quadratic
+1177|A cooling cup's temperatures are ⟦1⟧ at ⟦2⟧. Explain why a quadratic model will fail for large ⟦3⟧.
+1178|a parabola would turn upward; real temperatures level off
+1179|Many data sets follow a parabola approximately. Plot them, decide whether a quadratic fits, then use visible features: zeros give ⟦1⟧ and a vertex gives ⟦2⟧; another point finds ⟦3⟧. Residuals measure the fit, technology gives a curve of best fit, and predictions far outside the data are unreliable.
+1180|Decide whether a quadratic model fits.
+1181|Build models from zeros or a vertex.
+1182|Use residuals to judge fit.
+1183|Predict and judge reasonableness.
+1184|graph of data points
+1185|actual ⟦1⟧ predicted
+1186|technology's model
+1187|predicting outside the data
+1188|Throw a ball and film it. What shape will the height-time graph be? What features could you measure?
+1189|1. Building a model
+1190|Zeros ⟦1⟧ factored form; vertex ⟦2⟧ vertex form; then one more point for ⟦3⟧.⏎⟦E1⟧
+1191|2. Judging a model
+1192|Residuals should be small and on both sides. Compare with technology's curve of best fit. Check that the shape makes sense physically.
+1193|Have students build two models from different points and compare residuals.
+1194|Discuss when a quadratic is the wrong model (cooling, population).
+1195|Encourage collecting real data.
+#### ch3/bank/em3_5.mjs
+1196|Data have zeros ⟦1⟧ and ⟦2⟧ and pass through ⟦3⟧. Enter ⟦4⟧ in ⟦5⟧.
+1197|Data peak at ⟦1⟧ and pass through ⟦2⟧. Enter ⟦3⟧ in ⟦4⟧.
+1198|Which data pattern suggests a quadratic model?
+1199|values rise, level off, then fall symmetrically
+1200|values rise by the same amount each step
+1201|values double each step
+1202|values stay constant
+1203|A parabola rises and falls.
+1204|The scatter plot is shown. Which model type fits best?
+1205|The points curve and turn.
+1206|These six measurements are plotted. Which model type fits them best?
+1207|The points lie close to a line.
+1208|A curve of best fit from technology uses all the data points.
+1209|That is its purpose.
+1210|A prediction far outside the data range is as reliable as one inside it.
+1211|Extrapolation is risky.
+1212|Predicting inside the range of the data is called ____.
+1213|interpolation
+1214|interpolating
+1215|Interpolation.
+1216|Predicting outside the range of the data is called ____.
+1217|extrapolation
+1218|extrapolating
+1219|Which point should NOT be used to find ⟦1⟧ in ⟦2⟧?
+1220|The vertex gives 5 = 5.
+1221|Which form should you use if a data set clearly shows its two ⟦1⟧-intercepts?
+1222|linear form
+1223|Which form should you use if a data set clearly shows its highest point?
+1224|A model ⟦1⟧ is used. Predict ⟦2⟧ at ⟦3⟧.
+1225|Data have zeros ⟦1⟧ and ⟦2⟧ and pass through ⟦3⟧. Enter ⟦4⟧.
+1226|Residuals that are small and on both sides of the curve indicate a good fit.
+1227|No pattern in the errors.
+1228|A model for a ball is ⟦1⟧. Predict ⟦2⟧ at ⟦3⟧.
+1229|A ball model ⟦1⟧ predicts ⟦2⟧. What does this show?
+1230|the model does not apply after the ball lands
+1231|the ball is underground
+1232|the data were wrong
+1233|the ball goes up again
+1234|Outside the domain.
+1235|Data: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Enter ⟦7⟧ in ⟦8⟧.
+1236|For the data above, enter the predicted maximum value.
+1237|Vertex at x = 5: −(5)(−5).
+1238|A vertex model ⟦1⟧ passes through ⟦2⟧. Enter ⟦3⟧.
+1239|With ⟦1⟧, predict ⟦2⟧ at ⟦3⟧.
+1240|A model predicts ⟦1⟧ at a point where the data show ⟦2⟧. Enter the residual.
+1241|Two models give residuals at five points. Model A: 0.2, −0.1, 0.3, −0.2, 0.1. Model B: 1.5, 1.2, 1.8, 1.4, 1.6. Which fits better?
+1242|Model A
+1243|Model B
+1244|they fit equally
+1245|B's residuals are large and all positive.
+1246|The scatter plot and a model are shown. How well does the model fit?
+1247|well: points are close and on both sides
+1248|badly: it misses every point
+1249|it is a linear model
+1250|it has no residuals
+1251|Small, balanced residuals.
+1252|The scatter plot shows temperature of a cooling drink. Is a quadratic opening up a good long-term model?
+1253|no: it would predict the drink heating up again
+1254|yes: it fits the first points
+1255|yes: all data are quadratic
+1256|no: cooling is linear
+1257|Cooling levels off at room temperature.
+1258|An arch is ⟦1⟧ m wide and ⟦2⟧ m high. With feet at ⟦3⟧ and ⟦4⟧, enter ⟦5⟧ in ⟦6⟧ (decimal, 4 places).
+1259|For the arch ⟦1⟧, enter the height (m) at ⟦2⟧ (one decimal).
+1260|Select every reasonable way to judge a quadratic model.
+1261|check residuals at points not used
+1262|compare with a curve of best fit
+1263|check the shape makes sense physically
+1264|always accept it if it passes through one point
+1265|One point proves nothing.
+1266|If data have roughly constant second differences, a quadratic model is reasonable.
+1267|That is the signature of a quadratic.
+1268|Data: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Enter ⟦5⟧ in ⟦6⟧ using ⟦7⟧.
+1269|A model ⟦1⟧ fits a rocket. Predict its maximum height (m).
+1270|Vertex t = 2.5: −4.8(2.5)(−2.5).
+1271|A model was built for ⟦1⟧. Which prediction is extrapolation?
+1272|Outside the range.
+1273|Technology's curve of best fit is ⟦1⟧. Predict ⟦2⟧ at ⟦3⟧ (two decimals).
+1274|A hand-built model predicts ⟦1⟧ at ⟦2⟧ and the actual value is ⟦3⟧. Enter the residual.
+1275|To find ⟦1⟧ in ⟦2⟧, substitute a data point that is not a ____ (one word).
+1276|zero
+1277|At a zero both sides are 0.
+1278|Two choices of point give ⟦1⟧ and ⟦2⟧ for a model. What does this suggest?
+1279|the data are close to, but not exactly, a parabola
+1280|one of the points is wrong
+1281|the model must be linear
+1282|a = −3 exactly
+1283|Real data have scatter.
+1284|Data pass through ⟦1⟧ with zeros ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧ in ⟦5⟧.
+#### ch3/bank/h3_5.mjs
+1285|A bridge cable hangs between towers ⟦1⟧ m apart, ⟦2⟧ m above the road at the middle and ⟦3⟧ m high at the towers. Enter ⟦4⟧ in ⟦5⟧.
+1286|For the cable ⟦1⟧, enter its height ⟦2⟧ m from a tower.
+1287|Data: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. A vertex model uses vertex ⟦7⟧ and point ⟦8⟧. Enter ⟦9⟧ (two decimals).
+1288|Using ⟦1⟧, enter the residual at ⟦2⟧ (two decimals).
+1289|Predicted −2.08(2.25) + 14 = 9.32; 9 − 9.32.
+1290|A rocket model ⟦1⟧. Enter the landing time (s).
+1291|For ⟦1⟧, enter the maximum height (m, one decimal).
+1292|Vertex t = 4.5: −99.225 + 198.45.
+1293|The scatter plot and two models are shown (violet and green). Which fits the data better?
+1294|both equally
+1295|The violet curve passes close to every point.
+1296|The scatter plot shows a car's fuel use vs speed. The data dip and rise. Which model shape fits?
+1297|a horizontal line
+1298|a decreasing line
+1299|There is a minimum (best speed).
+1300|For the fuel model ⟦1⟧, predict the use at ⟦2⟧ km/h (two decimals).
+1301|Select every statement that is true about extrapolation.
+1302|it predicts outside the data range
+1303|it is always accurate for quadratic models
+1304|a ball model can give negative heights when extrapolated
+1305|it should be done with caution
+1306|Models may break down outside the data.
+1307|Data have zeros ⟦1⟧ and ⟦2⟧. Point ⟦3⟧ gives ⟦4⟧; enter the predicted value at ⟦5⟧.
+1308|Two points give ⟦1⟧ and ⟦2⟧ for ⟦3⟧. Enter the average ⟦4⟧.
+1309|For data with zeros ⟦1⟧ and ⟦2⟧, the model's vertex is at ⟦3⟧ no matter which point is used for ⟦4⟧.
+1310|a changes the height, not the axis.
+1311|An arch is modelled by ⟦1⟧. Enter the maximum height (m, two decimals).
+1312|Stopping distances (m) at ⟦1⟧ km/h are ⟦2⟧. Assuming ⟦3⟧, enter ⟦4⟧.
+1313|First differences 14, 22; second difference 8 = 2a(20)² = 800a.
+1314|For the stopping data (⟦1⟧), predict ⟦2⟧ at ⟦3⟧ km/h.
+1315|A model built from ⟦1⟧ to ⟦2⟧ s predicts a ball's height at ⟦3⟧ s as ⟦4⟧ m. What should you conclude?
+1316|the model is not valid at t = 10
+1317|the ball went underground
+1318|the data are wrong
+1319|Extrapolation beyond landing.
+1320|A projectile passes ⟦1⟧ and ⟦2⟧ and its maximum is ⟦3⟧. Enter ⟦4⟧ in ⟦5⟧.
+1321|The data shown are modelled by y = a(x − 2)(x − 8). Which value of a is most reasonable?
+1322|Vertex at 5 should be near 9: a(3)(−3) = 9 ⇒ a = −1.
+#### ch3/l3_6.mjs
+1323|3.6 Chapter 3 Review
+1324|Chapter 3 Review
+1325|Chapter 3 connected three ideas: the <b>factored form</b> ⟦1⟧ shows the zeros of a parabola; the <b>roots</b> of ⟦2⟧ are those zeros, found by graphing or by factoring; and real situations and data sets lead to quadratic equations and models whose roots and vertices must be interpreted. This review mixes all of them, as a chapter test will.
+1326|find zeros, axis, vertex and y-intercept from factored form;
+1327|solve quadratic equations by graphing and by factoring;
+1328|set up and solve quadratic problems and interpret the roots;
+1329|build and judge a quadratic model from data;
+1330|choose between graphing and factoring.
+1331|A1.4, A1.5, A1.8, A2.9, A2.10, A3.1–A3.3 (chapter 3 review)
+1332|Zeros of ⟦1⟧?
+1333|Actual minus predicted.
+1334|zeros r, s
+1335|midway between zeros
+1336|ab = 0 ⇒ a = 0 or b = 0
+1337|a root that fits the situation
+1338|positive length
+1339|technology's model using every point
+1340|Key idea
+1341|3.1 Standard and factored forms
+1342|zeros r, s; axis (r + s)/2; vertex by substitution; y-intercept a·r·s
+1343|3.2 Solving by graphing
+1344|roots = x-intercepts; 2, 1 or 0 real roots; f(x) = k by intersection
+1345|3.3 Solving by factoring
+1346|rearrange to 0, factor, zero-product property, verify
+1347|3.4 Problems
+1348|define, model, solve, reject impossible roots, interpret
+1349|3.5 Models from data
+1350|zeros or vertex + a point; residuals; extrapolation caution
+1351|Factoring gives exact roots when the quadratic factors over the integers; graphing always shows how many roots there are and gives estimates. When neither is convenient, chapter 4's quadratic formula always works.
+1352|Factored form to sketch
+1353|Sketch ⟦1⟧: zeros, axis, vertex, ⟦2⟧-intercept.
+1354|<b>Vertex.</b> ⟦1⟧: ⟦2⟧.
+1355|<b>Check.</b> Mirror of ⟦1⟧ is ⟦2⟧: ⟦3⟧ ✓
+1356|zeros −1, 5; axis x = 2; vertex (2, −18); y-intercept −10
+1357|Solve two ways
+1358|Solve ⟦1⟧ by factoring and confirm with a graph.
+1359|<b>Graph.</b> ⟦1⟧ crosses the axis at ⟦2⟧ and ⟦3⟧ ✓
+1360|A complex trinomial equation
+1361|<b>Decompose.</b> ⟦1⟧, ⟦2⟧: ⟦3⟧. ⟦4⟧.
+1362|<b>Verify ⟦1⟧.</b> ⟦2⟧ ✓
+1363|A problem with a rejected root
+1364|A rectangular sign has length ⟦1⟧ m more than twice its width, and area ⟦2⟧ m². Find its dimensions.
+1365|<b>Define.</b> Width ⟦1⟧, length ⟦2⟧.
+1366|<b>Factor.</b> ⟦1⟧, ⟦2⟧: ⟦3⟧. ⟦4⟧ (reject ⟦5⟧).
+1367|<b>Answer.</b> ⟦1⟧ m by ⟦2⟧ m. Check: ⟦3⟧ ✓
+1368|3 m by 9 m
+1369|(−4.5, 0) rejected
+1370|Data to model
+1371|A ball's heights are ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧. Build a vertex-form model and predict when it lands.
+1372|<b>Vertex estimate.</b> About ⟦1⟧.
+1373|<b>Find ⟦1⟧.</b> Using ⟦2⟧: ⟦3⟧.
+1374|<b>Landing.</b> ⟦1⟧ s.
+1375|<b>Check a point.</b> ⟦1⟧: ⟦2⟧; actual ⟦3⟧ (residual ⟦4⟧) ✓
+1376|⟦1⟧; lands near 3.6 s
+1377|forms
+1378|Product −21, sum −4.
+1379|Perfect square.
+1380|problem
+1381|⟦1⟧. Enter the time (s) when the object lands.
+1382|Design an equation
+1383|Write a quadratic equation with integer coefficients whose roots are ⟦1⟧ and ⟦2⟧, and check it.
+1384|<b>Factors.</b> ⟦1⟧; ⟦2⟧.
+1385|A time window
+1386|⟦1⟧. For how long is the object higher than ⟦2⟧ m?
+1387|<b>Boundary.</b> ⟦1⟧.
+1388|<b>Interval.</b> ⟦1⟧: ⟦2⟧ s.
+1389|4 seconds
+1390|A parabola has zeros ⟦1⟧ and ⟦2⟧ and passes through ⟦3⟧. Enter its ⟦4⟧-intercept.
+1391|Find a.
+1392|The product of two consecutive positive integers is ⟦1⟧ more than their sum. Enter the smaller.
+1393|⟦1⟧; check ⟦2⟧ ✓
+1394|A model ⟦1⟧ passes through ⟦2⟧. Enter the larger ⟦3⟧-intercept.
+1395|For which ⟦1⟧ does ⟦2⟧ have exactly one root, with ⟦3⟧?
+1396|What features does factored form give?
+1397|The zeros directly; the axis and vertex follow.
+1398|When should I graph instead of factor?
+1399|When the quadratic does not factor nicely, or to count and estimate roots.
+1400|Why verify roots?
+1401|To catch errors and extraneous answers.
+1402|How do I handle a root that doesn't make sense?
+1403|Reject it and say why.
+1404|How do I judge a data model?
+1405|Check residuals with points you didn't use, and avoid far extrapolation.
+1406|Factored form ↔ zeros; axis midway; vertex by substitution.
+1407|Roots = x-intercepts; solve by graphing or factoring.
+1408|Interpret roots in context.
+1409|Build models from zeros or vertex plus a point.
+1410|Chapter 4 introduces vertex form conversions, completing the square and the quadratic formula.
+#### ch3/asg.mjs
+1411|Assignment 3.1 — Standard and Factored Forms
+1412|1. For ⟦1⟧, state the zeros, axis of symmetry, vertex and ⟦2⟧-intercept.
+1413|2. Write in factored form: (a) ⟦1⟧; (b) ⟦2⟧.
+1414|3. Write in standard form: (a) ⟦1⟧; (b) ⟦2⟧.
+1415|4. Find the equation of the parabola in the graph in factored and standard form. [[graph|Parabola for question 4]]
+1416|5. A parabola has vertex ⟦1⟧ and one zero ⟦2⟧. Find the other zero and the equation.
+1417|6. Explain how to find the vertex of a parabola from its factored form, and why this works.
+1418|7. Describe what information each of standard form and factored form gives directly.
+1419|8. Sketch ⟦1⟧ on the grid, labelling the zeros, vertex and ⟦2⟧-intercept. [[grid|Grid for question 8]]
+1420|9. A parabolic arch has feet ⟦1⟧ m apart and is ⟦2⟧ m high. Write its equation in factored form and find the height ⟦3⟧ m from a foot.
+1421|10. A ball's height is ⟦1⟧. Find its maximum height and when it lands.
+1422|11. Find the parabolas with zeros ⟦1⟧ and ⟦2⟧ whose vertex is (a) ⟦3⟧ above the ⟦4⟧-axis; (b) ⟦5⟧ below it.
+1423|12. The zeros of ⟦1⟧ are ⟦2⟧ and ⟦3⟧. Show that ⟦4⟧ and ⟦5⟧, and use this to write the equation with zeros ⟦6⟧ and ⟦7⟧.
+1424|Assignment 3.2 — Solving Quadratic Equations by Graphing
+1425|1. The figure shows ⟦1⟧ (violet), ⟦2⟧ (blue) and ⟦3⟧ (red). State the number of real roots of each equation ⟦4⟧, and the roots where possible. [[three|Three parabolas]]
+1426|2. Explain why the roots of ⟦1⟧ are the ⟦2⟧-intercepts of ⟦3⟧.
+1427|3. Rearrange ⟦1⟧ and solve by graphing.
+1428|4. Graph ⟦1⟧ on the grid and estimate its roots to one decimal place. [[grid|Grid for question 4]]
+1429|5. For which values of ⟦1⟧ does ⟦2⟧ have two, one or no real roots? Explain using the vertex of ⟦3⟧.
+1430|6. Explain the difference between a root, a zero and an ⟦1⟧-intercept.
+1431|7. Explain why graphical solutions are often approximate and how to check them.
+1432|8. A ball's height is ⟦1⟧ (graph shown). Use the graph to find when it is ⟦2⟧ m high and when it lands. [[ball|h(t) = −5t² + 30t and h = 25]]
+1433|9. Use the graphs of ⟦1⟧ and ⟦2⟧ to solve ⟦3⟧.
+1434|10. A company's profit is ⟦1⟧. Find the break-even quantities by graphing.
+1435|11. ⟦1⟧ has roots ⟦2⟧ and ⟦3⟧. Find the roots of ⟦4⟧ and ⟦5⟧ and explain with transformations.
+1436|12. A diver's height is ⟦1⟧. Find, to one decimal, when the diver is below the board's ⟦2⟧ m height but above ⟦3⟧ m.
+1437|Assignment 3.3 — Solving Quadratic Equations by Factoring
+1438|1. Solve: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1439|2. Solve: (a) ⟦1⟧; (b) ⟦2⟧.
+1440|3. Solve ⟦1⟧ by factoring and confirm with the graph. [[graph|y = 2x² + 3x − 5]]
+1441|4. Solve ⟦1⟧ and verify one root.
+1442|5. Solve ⟦1⟧ using a substitution.
+1443|6. A student solves ⟦1⟧ by dividing by ⟦2⟧. Explain the error and correct the solution.
+1444|7. Explain why ⟦1⟧ cannot be solved by setting each factor equal to ⟦2⟧.
+1445|8. Solve ⟦1⟧ by factoring, and show the solutions on the graph of ⟦2⟧ and ⟦3⟧. [[two|y = x² − 2x and y = x + 4]]
+1446|9. Solve ⟦1⟧.
+1447|10. Solve ⟦1⟧.
+1448|11. One root of ⟦1⟧ is ⟦2⟧. Find ⟦3⟧ and the other root.
+1449|12. Solve ⟦1⟧ and ⟦2⟧.
+1450|Assignment 3.4 — Solving Problems with Quadratic Equations
+1451|1. A rectangle's length is ⟦1⟧ cm more than its width and its area is ⟦2⟧ cm². Find the dimensions.
+1452|2. Two consecutive even integers have product ⟦1⟧. Find both pairs.
+1453|3. ⟦1⟧. When does the object land?
+1454|4. A ⟦1⟧ m by ⟦2⟧ m pool has a deck of uniform width; the total area is ⟦3⟧ m². Find the deck width. [[deck|Pool and deck]]
+1455|5. A rectangle has perimeter ⟦1⟧ cm and diagonal ⟦2⟧ cm. Find its dimensions.
+1456|6. Explain why one root is often rejected in a word problem. Give an example.
+1457|7. Explain how to find the time interval when a ball is above a given height.
+1458|8. A ball's height is ⟦1⟧ (graph shown). Find when it is above ⟦2⟧ m and when it lands, to one decimal. [[height|h(t) = −5t² + 30t + 20]]
+1459|9. A pen uses ⟦1⟧ m of fencing on three sides against a wall and has area ⟦2⟧ m². Find all possible dimensions.
+1460|10. A theatre sells ⟦1⟧ tickets at ⟦2⟧ dollars. Find ⟦3⟧ for revenue ⟦4⟧ dollars.
+1461|11. A right triangle's legs differ by ⟦1⟧ cm and its hypotenuse is ⟦2⟧ cm. Find its area.
+1462|12. Show that ⟦1⟧ never reaches ⟦2⟧ m, and find its maximum.
+1463|Assignment 3.5 — Quadratic Models from Data
+1464|1. Data have zeros ⟦1⟧ and ⟦2⟧ and pass through ⟦3⟧. Write a factored-form model.
+1465|2. Data have a vertex near ⟦1⟧ and pass through ⟦2⟧. Write a vertex-form model.
+1466|3. A model predicts ⟦1⟧ where the data show ⟦2⟧. Find the residual and interpret it.
+1467|4. Build a model for the data in the scatter plot using its zeros, then using its vertex. Compare the two models' residuals at ⟦1⟧ and ⟦2⟧. [[data|Data for question 4]]
+1468|5. Explain why the vertex cannot be used to find ⟦1⟧ in vertex form.
+1469|6. Explain the difference between interpolation and extrapolation, with an example.
+1470|7. The scatter plot shows a cooling drink. Explain why a quadratic model is a poor choice for long times. [[cool|Temperature (°C) vs time (min)]]
+1471|8. A suspension cable hangs between towers ⟦1⟧ m apart, ⟦2⟧ m above the road in the middle and ⟦3⟧ m high at the towers. Model it and find its height ⟦4⟧ m from a tower.
+1472|9. Stopping distances at ⟦1⟧ km/h are ⟦2⟧ m. Show the data are quadratic, find ⟦3⟧, and predict ⟦4⟧ at ⟦5⟧ km/h.
+1473|10. Technology gives ⟦1⟧ for a rocket. Compare its prediction at ⟦2⟧ with your model from question 4 (if the data in question 4 were the rocket's).
+1474|11. A projectile passes ⟦1⟧ and ⟦2⟧ and its maximum height is ⟦3⟧. Find its model and where it lands.
+1475|12. Collect (or invent) eight data points for a ball rolled up a ramp, plot them, build a model, and give two residuals.
+#### ch3/written.mjs
+1476|For ⟦1⟧: (a) zeros; (b) axis and vertex; (c) ⟦2⟧-intercept; (d) sketch on the grid.
+1477|(a) ⟦1⟧, ⟦2⟧. (b) ⟦3⟧; ⟦4⟧. (c) ⟦5⟧. (d) parabola opening down through those points. [1, 1, 1, 1.]
+1478|The parabola shown has zeros ⟦1⟧ and ⟦2⟧ and passes through ⟦3⟧. (a) Find its equation in factored and standard form. (b) Find its vertex. (c) Find a second parabola with the same zeros and vertex ⟦4⟧.
+1479|Use the graph of ⟦1⟧ to solve ⟦2⟧ and ⟦3⟧. Verify one root of each.
+1480|⟦1⟧, ⟦2⟧; the line ⟦3⟧ meets at ⟦4⟧, ⟦5⟧. Checks: ⟦6⟧, ⟦7⟧. [2, 2.]
+1481|(a) For which ⟦1⟧ does ⟦2⟧ have two, one or no roots? (b) Estimate the roots of ⟦3⟧ to one decimal. (c) Explain both using the graph of ⟦4⟧.
+1482|(a) two if ⟦1⟧, one if ⟦2⟧, none if ⟦3⟧. (b) ⟦4⟧, ⟦5⟧. (c) the line ⟦6⟧ meets ⟦7⟧ (minimum ⟦8⟧) twice/once/never. [2, 2, 1.]
+1483|Solve by factoring and verify: (a) ⟦1⟧; (b) ⟦2⟧. (c) Mark the roots of (b) on its graph.
+1484|(a) ⟦1⟧: ⟦2⟧, ⟦3⟧. (b) ⟦4⟧: ⟦5⟧, ⟦6⟧. (c) intercepts at those values. [2, 1, 1.]
+1485|(a) Solve ⟦1⟧. (b) Solve ⟦2⟧. (c) Explain why dividing ⟦3⟧ by ⟦4⟧ is a mistake, and solve it correctly.
+1486|(a) ⟦1⟧: ⟦2⟧, ⟦3⟧. (b) ⟦4⟧: ⟦5⟧, ⟦6⟧. (c) loses ⟦7⟧; ⟦8⟧: ⟦9⟧, ⟦10⟧. [2, 2, 1.]
+1487|A ⟦1⟧ m by ⟦2⟧ m garden has a path of uniform width around it; the total area is ⟦3⟧ m². (a) Write an equation. (b) Find the path width, rejecting any impossible root.
+1488|A ball's height is ⟦1⟧ (graph shown). (a) When is it above ⟦2⟧ m? (b) What is its maximum height? (c) When does it land (one decimal)? (d) Explain why one root is rejected.
+1489|(a) ⟦1⟧: ⟦2⟧. (b) ⟦3⟧: ⟦4⟧ m. (c) ⟦5⟧ s. (d) the negative root is before the throw. [2, 1, 2, 1.]
+1490|The data shown are modelled with their zeros. (a) Estimate the zeros and write ⟦1⟧ using the point ⟦2⟧. (b) Find the residual at ⟦3⟧.
+1491|(a) zeros ⟦1⟧, ⟦2⟧: ⟦3⟧, ⟦4⟧: ⟦5⟧. (b) predicted ⟦6⟧; residual ⟦7⟧. [3, 1.]
+1492|A cable hangs between towers ⟦1⟧ m apart, ⟦2⟧ m above the road in the middle and ⟦3⟧ m high at the towers. (a) Model it. (b) Find its height ⟦4⟧ m from a tower. (c) Explain why the model should not be used beyond the towers.
+1493|(a) ⟦1⟧. (b) ⟦2⟧ m. (c) the cable ends at the towers: extrapolation. [2, 2, 1.]

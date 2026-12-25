@@ -1,0 +1,725 @@
+1|3.1 Forme générale et forme factorisée
+2|Forme générale et forme factorisée
+3|Une fonction du second degré peut s'écrire sous <b>forme générale</b> ⟦1⟧ ou sous <b>forme factorisée</b> ⟦2⟧. Elles décrivent la même parabole, mais chacune montre d'un coup d'œil des caractéristiques différentes : la forme générale montre le point d'intersection avec l'axe des ⟦3⟧, ⟦4⟧, et la forme factorisée montre les zéros ⟦5⟧ et ⟦6⟧. Comme une parabole est symétrique, l'axe de symétrie se trouve exactement à mi-chemin entre les zéros, et la substitution de cette valeur de ⟦7⟧ donne le sommet. Avec ces faits, tu peux esquisser une parabole avec précision à partir de sa forme factorisée.
+4|déterminer les zéros, le sens de l'ouverture et le point d'intersection de ⟦2⟧ avec l'axe des ⟦1⟧;
+5|trouver l'axe de symétrie ⟦1⟧ et le sommet à partir des zéros;
+6|esquisser une parabole à partir de sa forme factorisée;
+7|passer de la forme générale à la forme factorisée et inversement, en factorisant ou en développant;
+8|écrire l'équation d'une parabole à partir de ses zéros et d'un autre point.
+9|A2.9 (esquisser des graphiques de fonctions du second degré sous forme factorisée en utilisant les abscisses à l'origine pour déterminer le sommet), A2.10 (décrire les renseignements qu'on peut tirer des formes générale, canonique et factorisée)
+10|Qu'est-ce qui est à mi-chemin entre ⟦1⟧ et ⟦2⟧?
+11|Zéros / abscisses à l'origine
+12|valeurs de x où y = 0
+13|point situé sur l'axe : ⟦1⟧
+14|📌 Ce que chaque forme t'apprend
+15|Forme
+16|Montre directement
+17|Générale ⟦1⟧
+18|sens de l'ouverture (signe de a), ordonnée à l'origine c
+19|⟦1⟧ : ouverte vers le bas, ordonnée à l'origine 6
+20|Factorisée ⟦1⟧
+21|sens de l'ouverture, zéros r et s
+22|⟦1⟧ : zéros 3 et −1
+23|Canonique ⟦1⟧
+24|sens de l'ouverture, sommet (h, k)
+25|⟦1⟧ : sommet (1, 8)
+26|Pour ⟦1⟧ : les zéros sont ⟦2⟧ et ⟦3⟧; l'axe est ⟦4⟧; le sommet est ⟦5⟧; l'intersection avec l'axe des ⟦6⟧ est ⟦7⟧.
+27|sommet (1, 8)
+28|y = −2(x − 3)(x + 1) = −2x² + 4x + 6 : zéros 3 et −1, axe x = 1, sommet (1, 8), ordonnée à l'origine 6.
+29|Les zéros de (x − 4)(x + 2) sont 4 et −2 — de signes contraires aux nombres dans les parenthèses.
+30|Un facteur comme (2x − 3) donne le zéro x = 3/2, pas 3.
+31|N'oublie pas le a devant : y = 3(x − 1)(x − 5) est plus étroite que y = (x − 1)(x − 5), mais elle a les mêmes zéros.
+32|On trouve le sommet en substituant la valeur de l'axe dans l'équation, pas en faisant la moyenne de valeurs de y.
+33|Si les deux zéros sont égaux, le sommet est sur l'axe des x.
+34|Caractéristiques à partir de la forme factorisée
+35|Pour ⟦1⟧, trouve les zéros, l'axe de symétrie, le sommet et l'intersection avec l'axe des ⟦2⟧.
+36|<b>Zéros.</b> Un produit est nul lorsqu'un facteur est nul : ⟦1⟧; ⟦2⟧.
+37|<b>Axe.</b> Une parabole est symétrique, donc l'axe est à mi-chemin entre les zéros : ⟦1⟧.
+38|<b>Sommet.</b> Substitue ⟦1⟧ : ⟦2⟧. Sommet ⟦3⟧.
+39|<b>Vérification.</b> ⟦1⟧, donc la parabole est ouverte vers le haut et le sommet est un minimum sous l'axe — ce qui concorde avec deux zéros ✓
+40|zéros 6 et −2; axe x = 2; sommet (2, −16); ordonnée à l'origine −12
+41|Esquisse avec un étirement
+42|Esquisse ⟦1⟧ en trouvant ses points clés.
+43|<b>Zéros.</b> ⟦1⟧ et ⟦2⟧.
+44|<b>Axe.</b> ⟦1⟧.
+45|<b>Sommet.</b> ⟦1⟧ : sommet ⟦2⟧, un maximum car ⟦3⟧.
+46|<b>Intersection avec l'axe des ⟦1⟧.</b> ⟦2⟧.
+47|<b>Esquisser et vérifier.</b> Place les quatre points et le symétrique de ⟦1⟧, qui est ⟦2⟧. Vérification : ⟦3⟧ ✓
+48|zéros 1 et 7, sommet (4, 4.5), ordonnée à l'origine −3.5, ouverte vers le bas
+49|De la forme générale à la forme factorisée
+50|Écris ⟦1⟧ sous forme factorisée et sers-t'en pour trouver le sommet.
+51|<b>Factoriser.</b> Produit ⟦1⟧, somme ⟦2⟧ : ⟦3⟧ et ⟦4⟧. Donc ⟦5⟧.
+52|<b>Sommet.</b> ⟦1⟧. Sommet ⟦2⟧.
+53|<b>Vérifier avec la forme générale.</b> ⟦1⟧ ✓; intersection avec l'axe des ⟦2⟧ : ⟦3⟧ dans les deux formes ✓
+54|⟦1⟧; sommet ⟦2⟧
+55|Un zéro fractionnaire
+56|Pour ⟦1⟧, trouve les zéros, le sommet et la forme générale.
+57|<b>Zéros.</b> ⟦1⟧; ⟦2⟧.
+58|<b>Sommet.</b> ⟦1⟧.
+59|<b>Forme générale.</b> ⟦1⟧.
+60|zéros −1.5 et 4; sommet (1.25, −15.125); ⟦1⟧
+61|Équation à partir des zéros et d'un point
+62|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧ et passe par ⟦3⟧. Trouve son équation sous forme factorisée et sous forme générale, ainsi que son sommet.
+63|<b>Forme factorisée avec ⟦1⟧ inconnu.</b> ⟦2⟧.
+64|<b>Utiliser ⟦1⟧.</b> ⟦2⟧.
+65|<b>Sommet.</b> Axe ⟦1⟧; ⟦2⟧. Sommet ⟦3⟧.
+66|<b>Vérification.</b> Forme générale en ⟦1⟧ : ⟦2⟧ ✓
+67|zéros
+68|À mi-chemin entre 3 et −9.
+69|sommet
+70|Axe x = 5.
+71|intersection
+72|convertir
+73|Écris ⟦1⟧ sous forme factorisée.
+74|Produit −28, somme 3.
+75|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧ et passe par ⟦3⟧. Entre ⟦4⟧.
+76|Mêmes zéros, paraboles différentes
+77|Trouve les équations des paraboles de zéros ⟦1⟧ et ⟦2⟧ dont le sommet est (a) à ⟦3⟧ unités au-dessus de l'axe; (b) à ⟦4⟧ unités au-dessous de l'axe.
+78|<b>Famille.</b> ⟦1⟧; axe ⟦2⟧, où ⟦3⟧. Donc le sommet ⟦4⟧ est ⟦5⟧.
+79|<b>Vérification (b).</b> ⟦1⟧ ✓
+80|Une arche à partir de ses pieds
+81|Les pieds d'une arche parabolique sont à ⟦1⟧ m l'un de l'autre et elle mesure ⟦2⟧ m de hauteur. Utilise la forme factorisée avec les pieds en ⟦3⟧ et ⟦4⟧ pour trouver son équation et la hauteur à ⟦5⟧ m d'un pied.
+82|<b>Point le plus haut.</b> En ⟦1⟧ : ⟦2⟧.
+83|<b>En ⟦1⟧.</b> ⟦2⟧ m.
+84|<b>Vérification.</b> ⟦1⟧ ✓ (symétrie).
+85|h = −¼x(x − 12); 5 m de hauteur à 2 m d'un pied
+86|⟦1⟧ a pour sommet ⟦2⟧ et l'un de ses zéros est ⟦3⟧. Entre l'autre zéro.
+87|Les zéros sont symétriques par rapport à x = 3.
+88|Pour la parabole de la question précédente, entre ⟦1⟧.
+89|y = a(x − 1)(x − 5) en x = 3.
+90|Mets −3 en évidence.
+91|Zéros 2/3 et −4.
+92|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧ et coupe l'axe des ⟦3⟧ en ⟦4⟧. Entre la coordonnée ⟦5⟧ de son sommet.
+93|Trouve a à partir de (0, 18).
+94|Sommet en ⟦1⟧ : ⟦2⟧.
+95|Que montre la forme factorisée d'un coup d'œil?
+96|Les zéros r et s (et le sens de l'ouverture d'après le signe de a).
+97|Comment trouver l'axe de symétrie à partir des zéros?
+98|Fais leur moyenne : x = (r + s)/2.
+99|Comment obtenir le sommet?
+100|Substitue la valeur de l'axe dans l'équation.
+101|Que change a si les zéros restent les mêmes?
+102|La largeur et le sens de l'ouverture, donc la hauteur du sommet.
+103|Comment passer de la forme factorisée à la forme générale?
+104|Développe; pour revenir en arrière, factorise.
+105|Forme factorisée y = a(x − r)(x − s) : zéros r et s.
+106|Axe x = (r + s)/2; sommet par substitution.
+107|La forme générale donne l'ordonnée à l'origine c; la forme factorisée donne a·r·s.
+108|Les zéros + un point déterminent a.
+109|la leçon 3.2 résout des équations du second degré en lisant les abscisses à l'origine sur un graphique.
+110|Lire les zéros
+111|Donne les zéros, l'axe et le sommet de ⟦1⟧.
+112|\textbf{Zéros :} ⟦1⟧; ⟦2⟧.
+113|\textbf{Axe :} ⟦1⟧.
+114|\textbf{Sommet :} ⟦1⟧ : ⟦2⟧.
+115|\textbf{Vérification :} intersection avec l'axe des ⟦1⟧ : ⟦2⟧, et le graphique passe par ⟦3⟧ \checkmark
+116|zéros ⟦1⟧; axe ⟦2⟧; sommet ⟦3⟧
+117|Avec un coefficient dominant
+118|Trouve le sommet de ⟦2⟧ et son intersection avec l'axe des ⟦1⟧.
+119|\textbf{Zéros} ⟦1⟧ et ⟦2⟧; \textbf{axe} ⟦3⟧.
+120|\textbf{Sommet :} ⟦1⟧ : ⟦2⟧, un maximum puisque ⟦3⟧.
+121|\textbf{Intersection avec l'axe des ⟦1⟧ :} ⟦2⟧.
+122|sommet ⟦1⟧; coupe l'axe des ⟦2⟧ en ⟦3⟧
+123|Trouve les zéros et le sommet de ⟦1⟧.
+124|\textbf{Sommet :} ⟦1⟧.
+125|\textbf{Vérification :} forme générale ⟦1⟧ en ⟦2⟧ : ⟦3⟧ \checkmark
+126|zéros ⟦1⟧; sommet ⟦2⟧
+127|De la forme générale à la forme factorisée
+128|Écris ⟦1⟧ sous forme factorisée et trouve le sommet.
+129|\textbf{Factoriser :} produit ⟦1⟧, somme ⟦2⟧ : ⟦3⟧.
+130|Écris ⟦1⟧ sous forme factorisée; trouve les zéros et le sommet.
+131|\textbf{Zéros :} ⟦1⟧, ⟦2⟧; \textbf{axe} ⟦3⟧.
+132|De la forme factorisée à la forme générale
+133|Développe ⟦1⟧ et donne l'intersection avec l'axe des ⟦2⟧ de deux façons.
+134|⟦1⟧; fois ⟦2⟧ : ⟦3⟧.
+135|\textbf{Intersection avec l'axe des ⟦1⟧ :} ⟦2⟧; à partir de la forme factorisée ⟦3⟧ \checkmark
+136|⟦1⟧; coupe l'axe des ⟦2⟧ en ⟦3⟧
+137|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧ et passe par ⟦3⟧. Trouve son équation.
+138|\textbf{Vérification :} le sommet ⟦1⟧ est sur le graphique \checkmark
+139|Un zéro et le sommet
+140|Une parabole a pour sommet ⟦1⟧ et l'un de ses zéros est ⟦2⟧. Trouve l'autre zéro et l'équation.
+141|\textbf{Symétrie :} ⟦1⟧ est à ⟦2⟧ unités à gauche de ⟦3⟧, donc l'autre zéro est ⟦4⟧.
+142|zéro ⟦1⟧; ⟦2⟧
+143|Une arche sous forme factorisée
+144|Les pieds d'une arche sont en ⟦1⟧ et ⟦2⟧ m et elle mesure ⟦3⟧ m de hauteur. Trouve son équation et la hauteur en ⟦4⟧.
+145|\textbf{Vérification :} ⟦1⟧ par symétrie \checkmark
+146|Donne les zéros et l'axe de ⟦1⟧.
+147|Trouve le sommet de ⟦1⟧.
+148|Trouve le point d'intersection de ⟦2⟧ avec l'axe des ⟦1⟧.
+149|Écris ⟦1⟧ sous forme factorisée et trouve son sommet.
+150|Esquisse ⟦1⟧ dans le plan et indique les points clés.
+151|zéros ⟦1⟧; sommet ⟦2⟧; coupe l'axe des ⟦3⟧ en ⟦4⟧
+152|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧ et passe par ⟦3⟧. Trouve ⟦4⟧.
+153|Trouve l'équation de la parabole de zéros ⟦1⟧ et ⟦2⟧ et de valeur maximale ⟦3⟧.
+154|Une parabole a pour sommet ⟦1⟧ et coupe l'axe des ⟦2⟧ en ⟦3⟧. Trouve ses zéros.
+155|Une arche mesure ⟦1⟧ m de largeur à la base et ⟦2⟧ m de hauteur. Une boîte de ⟦3⟧ m de largeur et de ⟦4⟧ m de hauteur peut-elle passer au centre?
+156|⟦1⟧; en ⟦2⟧ : ⟦3⟧ : oui, tout juste
+157|Explique pourquoi toute parabole de zéros ⟦1⟧ et ⟦2⟧ a son sommet sur ⟦3⟧.
+158|symétrie : les zéros sont symétriques par rapport à l'axe
+159|Pour ⟦1⟧, trouve ⟦2⟧ pour que le sommet soit ⟦3⟧, puis écris la forme générale.
+160|On peut écrire une fonction du second degré sous forme générale ⟦1⟧ ou sous forme factorisée ⟦2⟧. La forme générale montre l'intersection avec l'axe des ⟦3⟧; la forme factorisée montre les zéros ⟦4⟧ et ⟦5⟧. L'axe de symétrie est à mi-chemin entre les zéros, ⟦6⟧, et en substituant cette valeur on obtient le sommet. On passe d'une forme à l'autre en développant et en factorisant.
+161|Lire les zéros, l'axe, le sommet et l'intersection avec l'axe des ⟦1⟧ à partir de la forme factorisée.
+162|Esquisser à partir de la forme factorisée.
+163|Passer d'une forme à l'autre.
+164|Trouver une équation à partir des zéros et d'un point.
+165|⟦1⟧ où ⟦2⟧
+166|Axe
+167|point situé sur l'axe
+168|Trace ⟦1⟧, ⟦2⟧ et ⟦3⟧. Qu'ont-elles en commun? Qu'est-ce qui change?
+169|1. Lire la forme factorisée
+170|⟦1⟧ : zéros ⟦2⟧; axe ⟦3⟧; sommet ⟦4⟧; intersection avec l'axe des ⟦5⟧ : ⟦6⟧.⏎⟦E1⟧
+171|2. Convertir
+172|Factorisée ⟦1⟧ générale : développe. Générale ⟦2⟧ factorisée : mets un PGFC en évidence, puis factorise le trinôme (produit–somme ou décomposition).
+173|3. Trouver une équation
+174|À partir des zéros ⟦1⟧ : ⟦2⟧, puis substitue un autre point pour trouver ⟦3⟧.
+175|Insistez : ⟦1⟧ donne le zéro ⟦2⟧.
+176|Un facteur ⟦1⟧ donne le zéro ⟦2⟧.
+177|Vérifiez le sommet dans les deux formes.
+178|Entre le plus grand zéro de ⟦1⟧.
+179|Entre le plus petit zéro de ⟦1⟧.
+180|Entre l'axe de symétrie ⟦1⟧ ? de ⟦2⟧.
+181|À mi-chemin entre 2 et 8.
+182|Entre l'axe de symétrie de ⟦1⟧.
+183|Axe x = 3 : (2)(−2).
+184|Axe x = 1 : −(3)(−3).
+185|sur le côté
+186|cela dépend des zéros
+187|Quels sont les zéros de ⟦1⟧?
+188|Pose chaque facteur égal à 0.
+189|Quelle est la forme factorisée de ⟦1⟧?
+190|Produit 14, somme −9.
+191|Quelle est la forme générale de ⟦1⟧?
+192|L'axe de symétrie est toujours à mi-chemin entre les deux zéros.
+193|Les paraboles sont symétriques.
+194|⟦1⟧ et ⟦2⟧ ont les mêmes zéros.
+195|a ne change pas les zéros.
+196|Les zéros de ⟦1⟧ sont ⟦2⟧ et ⟦3⟧.
+197|Ce sont 6 et −2.
+198|Les zéros de ⟦1⟧ sont ⟦2⟧ et ____ (forme décimale).
+199|Quels sont les zéros de la parabole illustrée?
+200|Lis les abscisses à l'origine.
+201|Quelle équation correspond au graphique?
+202|Zéros 2 et 6; ouverte vers le bas.
+203|Combien de zéros ⟦1⟧ a-t-elle?
+204|Les deux facteurs sont identiques.
+205|Axe x = 1 : 2(4)(−4).
+206|Axe x = 4 : −0.5(4)(−4).
+207|Zéros 2 et −4.
+208|Entre la coordonnée ⟦1⟧ du sommet de ⟦2⟧ (factorise d'abord).
+209|(x − 2)(x − 6); axe 4 : (2)(−2).
+210|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧, et ⟦3⟧. Écris sa forme générale.
+211|Écris la forme générale de ⟦1⟧.
+212|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧ et coupe l'axe des ⟦3⟧ en ⟦4⟧. Entre ⟦5⟧.
+213|Quelle forme montre le plus directement l'intersection avec l'axe des ⟦1⟧?
+214|la forme générale
+215|la forme factorisée
+216|la forme canonique
+217|c est l'ordonnée à l'origine.
+218|Quelle forme montre le plus directement les zéros?
+219|Choisis toutes les équations dont les zéros sont ⟦1⟧ et ⟦2⟧.
+220|Si les zéros d'une parabole sont ⟦1⟧ et ⟦2⟧, son axe est ⟦3⟧.
+221|⟦1⟧ a pour axe ⟦2⟧. Alors ⟦3⟧ ____.
+222|La parabole illustrée passe par (0, 8). Quelle est son équation?
+223|Les pieds de l'arche illustrée sont en 0 et 10 et son sommet est (5, 10). Quelle équation convient?
+224|Pour ⟦1⟧, entre la coordonnée ⟦2⟧ du sommet.
+225|Une parabole a pour sommet ⟦1⟧ et l'un de ses zéros est ⟦2⟧. Entre l'autre zéro.
+226|Symétrie par rapport à x = 3.
+227|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧ et une valeur maximale de ⟦3⟧. Écris son équation sous forme générale.
+228|a(2)(−6) = −24 ⇒ a = 2; sommet en x = 2 : 2(4)(−4).
+229|Une parabole a pour sommet ⟦1⟧ et l'un de ses zéros est ⟦2⟧. Entre la coordonnée ⟦3⟧ du point où elle coupe cet axe.
+230|Zéros 1 et −3 (symétrie). a(−1 − 1)(−1 + 3) = 12 ⇒ a = −3; y(0) = −3(−1)(3) = 9.
+231|⟦1⟧ a pour sommet ⟦2⟧ et pour zéro ⟦3⟧. Entre ⟦4⟧.
+232|Zéros 1 et 7 : a(3)(−3) = −18.
+233|Pour ⟦1⟧, entre le plus grand zéro.
+234|Pour ⟦1⟧, entre la valeur maximale.
+235|Axe x = 3 : −2(−4)(4).
+236|Pour ⟦1⟧, entre la coordonnée ⟦2⟧ du sommet avec deux décimales.
+237|Axe x = −5/3 : (−7)(7/3) = −49/3.
+238|Quelle parabole a pour zéros ⟦1⟧ et ⟦2⟧?
+239|2x − 1 = 0 en ½.
+240|ses zéros sont ⟦1⟧ et ⟦2⟧
+241|son sommet est ⟦1⟧
+242|elle coupe l'axe des ⟦1⟧ en ⟦2⟧
+243|elle est ouverte vers le haut
+244|Sommet : −⅓(6)(−6) = 12; ordonnée à l'origine −⅓(3)(−9) = 9.
+245|Deux paraboles qui ont les mêmes zéros et la même intersection avec l'axe des ⟦1⟧ sont identiques.
+246|L'ordonnée à l'origine a·r·s fixe a.
+247|Le graphique montre une parabole qui passe par les points marqués. Quelle est son équation?
+248|Zéros −2, 4; y(0) = 4 ⇒ a(2)(−4) = 4.
+249|Une arche de ⟦1⟧ m de largeur à la base mesure ⟦2⟧ m de hauteur. Entre sa hauteur à ⟦3⟧ m d'un pied.
+250|La hauteur d'une balle est ⟦1⟧. Entre sa hauteur maximale.
+251|Axe t = 2 : −5(3)(−3).
+252|Quel graphique correspond à y = 2(x + 1)(x − 3) : le violet, le bleu ou le rouge?
+253|Zéros −1 et 3, ouverte vers le haut, ordonnée à l'origine −6.
+254|Pour quel ⟦1⟧ l'axe de ⟦2⟧ est-il ⟦3⟧?
+255|⟦1⟧ a pour sommet ⟦2⟧. Entre ⟦3⟧.
+256|Écris la forme factorisée de ⟦1⟧.
+257|Les zéros de ⟦1⟧ sont ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+258|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧ et passe par ⟦3⟧. Entre sa valeur maximale.
+259|54 = a(3)(−9) ⇒ a = −2; sommet en 6 : −2(6)(−6).
+260|Une parabole a pour zéros ⟦1⟧ et ⟦2⟧, avec ⟦3⟧ et ⟦4⟧. Quelle est son équation si ⟦5⟧?
+261|3.2 Résoudre des équations du second degré graphiquement
+262|Résoudre des équations du second degré graphiquement
+263|Une <b>équation du second degré</b> comme ⟦1⟧ pose la question : pour quel ⟦2⟧ l'expression est-elle égale à zéro? Sur le graphique de ⟦3⟧, ce sont exactement les points où ⟦4⟧ — les points d'intersection avec l'axe des ⟦5⟧. Les <b>racines</b> de l'équation sont donc les <b>zéros</b> de la fonction. Un graphique montre d'un coup d'œil s'il y a deux racines réelles, une seule ou aucune, et il donne de bonnes estimations même lorsque les racines ne sont pas des nombres entiers.
+264|expliquer pourquoi les racines de ⟦1⟧ sont les points d'intersection de ⟦3⟧ avec l'axe des ⟦2⟧;
+265|réécrire une équation sous la forme ⟦1⟧ avant de la représenter graphiquement;
+266|résoudre ⟦1⟧ en trouvant où ⟦2⟧ coupe la droite ⟦3⟧;
+267|décider à partir d'un graphique si une équation a deux racines réelles, une seule ou aucune;
+268|estimer des racines non entières à partir d'un graphique et les vérifier par substitution.
+269|A1.5 (relier les facteurs utilisés pour résoudre une équation du second degré aux abscisses à l'origine du graphique de la relation correspondante), A1.7 (relier les racines réelles d'une équation du second degré aux abscisses à l'origine), A1.8 (le graphique comme stratégie pour déterminer des racines réelles)
+270|Où ⟦1⟧ coupe-t-elle l'axe des ⟦2⟧?
+271|En ⟦1⟧ et ⟦2⟧.
+272|Réécris ⟦1⟧ pour qu'un membre soit zéro.
+273|Équation du second degré
+274|une équation qui peut s'écrire ax² + bx + c = 0, a ≠ 0
+275|Racine
+276|une solution de l'équation
+277|une valeur de x pour laquelle une fonction est égale à 0
+278|zéro de ⟦1⟧
+279|Abscisse à l'origine
+280|là où le graphique coupe l'axe des x
+281|une racine comptée deux fois; le graphique touche l'axe
+282|📌 Les racines sont les abscisses à l'origine
+283|⏎  <p>Pour résoudre ⟦1⟧ graphiquement : (1) trace ⟦2⟧; (2) lis les coordonnées ⟦3⟧ des points où le graphique coupe l'axe des ⟦4⟧; (3) vérifie chaque valeur dans l'équation.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+284|Nombre de racines réelles
+285|coupe l'axe des x deux fois
+286|deux
+287|touche l'axe des x à son sommet
+288|une (racine double)
+289|n'atteint pas l'axe des x
+290|Violet : deux racines. Bleu : une racine double. Rouge : aucune racine réelle.
+291|Mets toujours un membre à zéro d'abord. Pour résoudre ⟦1⟧ graphiquement, trace ⟦2⟧ et trouve ses zéros, ou trace ⟦3⟧ et ⟦4⟧ et lis les coordonnées ⟦5⟧ de leurs points d'intersection. Les deux façons donnent ⟦6⟧ et ⟦7⟧.
+292|Lis les abscisses à l'origine, pas l'ordonnée à l'origine.
+293|Les graphiques donnent des estimations : substitue toujours pour vérifier, et dis « environ » pour les décimales.
+294|Réécris l'équation avant de tracer : les zéros de y = x² − 4 ne résolvent pas x² − 4 = 5.
+295|Lorsqu'on utilise deux graphiques, les racines sont les coordonnées x des points d'intersection.
+296|Une parabole qui touche l'axe donne quand même une racine réelle (une racine double).
+297|Lire les racines
+298|Résous ⟦1⟧ à l'aide du graphique de ⟦2⟧, et vérifie en factorisant.
+299|<b>Lien.</b> Les racines sont les valeurs de ⟦1⟧ telles que ⟦2⟧ : les points d'intersection avec l'axe des ⟦3⟧.
+300|<b>Lire le graphique.</b> La parabole coupe l'axe des ⟦1⟧ en ⟦2⟧ et ⟦3⟧.
+301|<b>Vérifier en factorisant.</b> ⟦1⟧ : zéros ⟦2⟧ et ⟦3⟧ ✓
+302|<b>Conclusion.</b> Les facteurs et les points d'intersection donnent les mêmes renseignements.
+303|Réécrire d'abord
+304|Résous ⟦1⟧ graphiquement.
+305|<b>Mettre un membre à zéro.</b> Soustrais ⟦1⟧ : ⟦2⟧.
+306|<b>Graphique.</b> ⟦1⟧ coupe l'axe en ⟦2⟧ et ⟦3⟧.
+307|<b>Deuxième méthode.</b> Trace ⟦1⟧ et ⟦2⟧; elles se coupent en ⟦3⟧ et ⟦4⟧. Les coordonnées ⟦5⟧ sont les mêmes racines.
+308|Une racine ou aucune
+309|À l'aide de graphiques, trouve le nombre de racines réelles de (a) ⟦1⟧ et de (b) ⟦2⟧.
+310|<b>(a)</b> Le sommet ⟦2⟧ de ⟦1⟧ est sur l'axe : elle le touche une fois. Une racine (double), ⟦3⟧.
+311|<b>(b)</b> ⟦1⟧ a pour sommet ⟦2⟧ et est ouverte vers le bas, donc elle reste sous l'axe. Aucune racine réelle.
+312|<b>Vérification (a).</b> ⟦1⟧ ✓
+313|<b>Vérification (b).</b> La plus grande valeur de ⟦1⟧ est ⟦2⟧, donc elle n'est jamais égale à ⟦3⟧ ✓
+314|(a) une racine, x = −4; (b) aucune racine réelle
+315|Estimer des racines irrationnelles
+316|Estime les racines de ⟦1⟧ à une décimale près à partir du graphique, puis vérifie.
+317|<b>Graphique.</b> ⟦1⟧ a pour sommet ⟦2⟧ et coupe l'axe entre ⟦3⟧ et ⟦4⟧, ainsi qu'entre ⟦5⟧ et ⟦6⟧.
+318|<b>Préciser à l'aide d'une table.</b> ⟦1⟧, ⟦2⟧ : la racine est environ ⟦3⟧, donc ⟦4⟧.
+319|<b>Symétrie.</b> L'axe est ⟦1⟧, donc l'autre racine est ⟦2⟧, soit ⟦3⟧.
+320|<b>Vérification.</b> ⟦1⟧ et ⟦2⟧ : la racine se trouve entre les deux, près de ⟦3⟧ ✓
+321|Quand la balle est-elle à plus de 15 m?
+322|La hauteur d'une balle est ⟦1⟧ m. À l'aide d'un graphique, trouve quand la balle est exactement à ⟦2⟧ m de hauteur, et quand elle est à plus de ⟦3⟧ m.
+323|<b>Équation.</b> ⟦1⟧. Trace ⟦2⟧ et la droite ⟦3⟧.
+324|<b>Points d'intersection.</b> Elles se coupent en ⟦1⟧ et ⟦2⟧.
+325|<b>Vérifier algébriquement.</b> ⟦1⟧ ✓
+326|<b>Au-dessus de 15 m.</b> La parabole est au-dessus de la droite entre les points d'intersection : ⟦1⟧, soit une durée de ⟦2⟧ s.
+327|<b>Vérifier un temps.</b> ⟦1⟧ ✓
+328|exactement 15 m à t = 1 s et t = 3 s; plus de 15 m pour 1 < t < 3
+329|lire
+330|Le graphique de ⟦1⟧ coupe l'axe des ⟦2⟧ en deux points. Entre les deux racines de ⟦3⟧.
+331|Vérifie en factorisant.
+332|compter
+333|Combien de racines réelles ⟦1⟧ a-t-elle?
+334|Forme canonique (x + 3)² + 1.
+335|Minimum ⟦1⟧ : ne coupe pas l'axe des ⟦2⟧.
+336|Le sommet ⟦1⟧ est sur l'axe.
+337|réécrire
+338|Résous ⟦1⟧ en traçant ⟦2⟧ et ⟦3⟧. Entre les deux racines.
+339|estimer
+340|Estime la racine positive de ⟦1⟧ à une décimale près.
+341|⟦1⟧, ⟦2⟧ : environ ⟦3⟧.
+342|Combien de points d'intersection?
+343|Pour quelles valeurs de ⟦1⟧ l'équation ⟦2⟧ a-t-elle deux racines réelles, une seule ou aucune? Utilise le graphique de ⟦3⟧.
+344|<b>Réécrire.</b> ⟦1⟧ : les racines sont là où ⟦2⟧ coupe la droite ⟦3⟧.
+345|<b>Sommet.</b> ⟦1⟧ : point le plus bas ⟦2⟧.
+346|<b>Compter.</b> Deux racines si ⟦1⟧, c'est-à-dire ⟦2⟧; une racine si ⟦3⟧; aucune si ⟦4⟧.
+347|<b>Vérification.</b> ⟦1⟧ : ⟦2⟧, une racine double ✓
+348|deux racines pour k < 4, une pour k = 4, aucune pour k > 4
+349|Un intervalle de temps
+350|La hauteur d'une plongeuse est ⟦1⟧ m. Quand la plongeuse est-elle plus bas que le tremplin de ⟦2⟧ m, mais encore au-dessus de l'eau?
+351|<b>Hauteur du tremplin.</b> ⟦1⟧; d'après le graphique, ⟦2⟧ (la racine ⟦3⟧ est avant le saut).
+352|<b>Eau.</b> ⟦1⟧.
+353|<b>Intervalle.</b> Entre environ ⟦1⟧ s et ⟦2⟧ s.
+354|environ 2.41 s < t < 3 s
+355|Pour combien de valeurs entières de ⟦1⟧ entre ⟦2⟧ et ⟦3⟧ (inclusivement) l'équation ⟦4⟧ a-t-elle deux racines réelles?
+356|y = x² − 6x a pour minimum −9; il faut −k > −9.
+357|Deux racines lorsque ⟦1⟧ : ⟦2⟧.
+358|Les graphiques de ⟦1⟧ et ⟦2⟧ se coupent en deux points. Entre les deux coordonnées ⟦3⟧.
+359|Estime la plus grande racine de ⟦1⟧ à une décimale près.
+360|Sommet (1, −5); essaie 3.2 et 3.3.
+361|⟦1⟧. Pendant combien de secondes l'objet est-il à plus de ⟦2⟧ m?
+362|Résous −5t² + 30t = 25.
+363|La parabole ⟦1⟧ coupe l'axe des ⟦2⟧ en ⟦3⟧. Entre la coordonnée ⟦4⟧ de son autre point d'intersection.
+364|Symétrique par rapport à x = 2.
+365|Les racines sont symétriques par rapport à l'axe ⟦1⟧ : ⟦2⟧ et ⟦3⟧.
+366|Pourquoi les racines sont-elles les abscisses à l'origine?
+367|Dans les deux cas, ce sont les valeurs de x pour lesquelles ax² + bx + c est égal à 0.
+368|Que dois-je faire avant de représenter une équation graphiquement?
+369|La réécrire pour qu'un membre soit 0, ou tracer les deux membres et trouver les points d'intersection.
+370|Comment un graphique montre-t-il qu'il n'y a aucune racine réelle?
+371|La parabole n'atteint pas l'axe des x.
+372|À quoi ressemble une racine double?
+373|Le sommet touche l'axe des x.
+374|Les racines graphiques sont-elles exactes?
+375|Seulement si elles tombent sur le quadrillage; sinon, estime et vérifie par substitution.
+376|Racines de ax² + bx + c = 0 = zéros de y = ax² + bx + c.
+377|Deux racines réelles, une seule ou aucune : couper, toucher ou manquer l'axe.
+378|f(x) = k : intersection de y = f(x) et de y = k.
+379|Vérifie chaque racine graphique par substitution.
+380|la leçon 3.3 résout des équations du second degré de façon exacte en factorisant.
+381|Deux racines
+382|Résous ⟦1⟧ à partir du graphique de ⟦2⟧.
+383|\textbf{Règle :} les racines de ⟦1⟧ sont les points d'intersection de ⟦3⟧ avec l'axe des ⟦2⟧.
+384|\textbf{Lire :} le graphique coupe l'axe en ⟦1⟧ et ⟦2⟧.
+385|\textbf{Vérifier :} ⟦1⟧ \checkmark; ⟦2⟧ \checkmark
+386|Résous graphiquement ⟦1⟧.
+387|\textbf{Graphique :} ⟦1⟧ touche l'axe à son sommet ⟦2⟧.
+388|Une racine (double) ⟦1⟧.
+389|\textbf{Vérifier :} ⟦1⟧ \checkmark
+390|Aucune racine réelle
+391|Montre graphiquement que ⟦1⟧ n'a aucune racine réelle.
+392|⟦1⟧ a pour sommet ⟦2⟧ et est ouverte vers le haut.
+393|La plus petite valeur est ⟦1⟧ : le graphique n'atteint jamais l'axe.
+394|Donc aucune racine réelle.
+395|aucune racine réelle
+396|\textbf{Méthode 1 :} ⟦1⟧; ⟦2⟧ coupe l'axe en ⟦3⟧ et ⟦4⟧.
+397|\textbf{Méthode 2 :} ⟦1⟧ et ⟦2⟧ se coupent en ⟦3⟧ et ⟦4⟧.
+398|Estimer
+399|Estime les racines de ⟦1⟧ à une décimale près.
+400|Sommet ⟦1⟧; coupe l'axe entre ⟦2⟧ et ⟦3⟧, ainsi qu'entre ⟦4⟧ et ⟦5⟧.
+401|\textbf{Table :} ⟦1⟧, ⟦2⟧ : racine ⟦3⟧.
+402|\textbf{Symétrie :} autre racine ⟦1⟧.
+403|Pour ⟦1⟧, résous graphiquement ⟦2⟧.
+404|Trace ⟦1⟧ et ⟦2⟧; elles se coupent en ⟦3⟧ et ⟦4⟧.
+405|\textbf{Algèbre :} ⟦1⟧ \checkmark
+406|Nombre de racines d'après le sommet
+407|Sans résoudre, donne le nombre de racines de (a) ⟦1⟧; (b) ⟦2⟧.
+408|(a) ouverte vers le bas à partir de ⟦1⟧, au-dessus de l'axe : deux racines.
+409|(b) ouverte vers le haut à partir de ⟦1⟧, au-dessus de l'axe : aucune.
+410|(a) deux; (b) aucune
+411|Projectile
+412|Une balle : ⟦1⟧. Utilise le graphique pour trouver quand elle touche le sol.
+413|Le graphique coupe l'axe des ⟦1⟧ en ⟦2⟧ (et en ⟦3⟧, avant le lancer : à rejeter).
+414|Un intervalle à partir d'un graphique
+415|Pour ⟦1⟧, quand l'objet est-il à plus de ⟦2⟧ m?
+416|Entre les points d'intersection, la courbe est au-dessus de la droite : ⟦1⟧.
+417|Le graphique de ⟦1⟧ coupe l'axe des ⟦2⟧ en ⟦3⟧ et ⟦4⟧. Donne les racines de ⟦5⟧ et vérifies-en une.
+418|Combien de racines réelles ⟦1⟧ a-t-elle? Explique à l'aide d'un graphique.
+419|aucune : minimum 9
+420|une : ⟦1⟧
+421|Résous ⟦1⟧ en traçant ⟦2⟧.
+422|Utilise ⟦1⟧ et ⟦2⟧ pour résoudre ⟦3⟧.
+423|⟦1⟧. Quand l'objet touche-t-il le sol?
+424|Pour quelles valeurs de ⟦1⟧ l'équation ⟦2⟧ a-t-elle deux racines réelles?
+425|⟦1⟧. Trouve l'intervalle de temps pendant lequel l'objet est à plus de ⟦2⟧ m.
+426|Trouve ⟦1⟧ pour que ⟦2⟧ ait exactement une racine, et donne-la.
+427|Trace ⟦1⟧ dans le plan et estime les deux racines à une décimale près.
+428|Explique, sans graphique, pourquoi l'équation ⟦1⟧ n'a aucune racine réelle.
+429|⟦1⟧, donc le membre de gauche vaut au plus ⟦2⟧
+430|Les graphiques de ⟦1⟧ et ⟦2⟧ se coupent en deux points. Trouve-les.
+431|Les racines d'une équation du second degré ⟦1⟧ sont les points d'intersection de ⟦3⟧ avec l'axe des ⟦2⟧ (les zéros). Une parabole peut couper l'axe deux fois, le toucher une fois ou le manquer; une équation du second degré a donc deux racines réelles, une seule ou aucune. On résout les équations comme ⟦4⟧ là où le graphique coupe la droite ⟦5⟧.
+432|Relier les racines et les points d'intersection avec l'axe des ⟦1⟧.
+433|Résoudre graphiquement, y compris des équations à réécrire.
+434|Compter les racines réelles.
+435|Estimer et vérifier des racines.
+436|solution d'une équation
+437|valeur de ⟦1⟧ telle que ⟦2⟧
+438|le graphique touche l'axe
+439|Intersection
+440|point commun à deux graphiques
+441|Esquisse trois paraboles : une qui coupe l'axe des ⟦1⟧, une qui le touche et une qui le manque. Quelles équations chacune pourrait-elle représenter?
+442|1. Racines = points d'intersection avec l'axe des ⟦1⟧
+443|Trace ⟦1⟧ et lis où ⟦2⟧.⏎⟦E1⟧
+444|2. Deux graphiques
+445|Pour résoudre ⟦1⟧, trace les deux et lis les coordonnées ⟦2⟧ des points d'intersection.
+446|3. Estimations
+447|Lorsqu'une racine se trouve entre les lignes du quadrillage, utilise une table de valeurs pour la préciser, et la symétrie par rapport à l'axe pour trouver l'autre racine.
+448|Exigez de réécrire l'équation avant de tracer une seule fonction.
+449|Les élèves donnent souvent l'intersection avec l'axe des ⟦1⟧; demandez « où a-t-on ⟦2⟧? »
+450|Utilisez un outil graphique pour confirmer les esquisses.
+451|La figure montre le graphique de y = x² − 4x − 5. Quelles sont les racines de x² − 4x − 5 = 0?
+452|La figure montre le graphique de y = x² + 6x + 9. Combien de racines réelles x² + 6x + 9 = 0 a-t-elle?
+453|une
+454|trois
+455|Il touche l'axe une seule fois.
+456|La figure montre le graphique de y = x² + 2. Combien de racines réelles x² + 2 = 0 a-t-elle?
+457|une infinité
+458|Le graphique est au-dessus de l'axe.
+459|Les racines de ax² + bx + c = 0 sont les abscisses à l'origine de y = ax² + bx + c.
+460|Dans les deux cas, y = 0.
+461|Une équation du second degré peut avoir trois racines réelles.
+462|Au plus deux.
+463|Si une parabole touche l'axe des x à son sommet, l'équation a une seule racine réelle.
+464|Le graphique de ⟦1⟧ coupe l'axe des ⟦2⟧ en ⟦3⟧. Entre ⟦4⟧.
+465|Entre la racine positive de ⟦1⟧ (vérifie : le graphique coupe l'axe à cet endroit).
+466|−x² − 1 < 0, toujours.
+467|Pour résoudre ⟦1⟧ en traçant une seule fonction, laquelle faut-il tracer?
+468|Mets un membre à zéro.
+469|Pour résoudre ⟦1⟧ avec deux graphiques, les racines sont les …
+470|coordonnées x des points d'intersection
+471|coordonnées y des points d'intersection
+472|ordonnées à l'origine
+473|sommets
+474|Là où les deux membres sont égaux.
+475|Une solution d'une équation s'appelle une ____.
+476|racine
+477|une racine
+478|Racine.
+479|La figure montre la parabole y = −x² + 2x + 8. Quelles sont les racines de −x² + 2x + 8 = 0?
+480|Entre la racine négative de ⟦1⟧.
+481|Quelle équation n'a aucune racine réelle?
+482|x² ≥ 0, donc x² + 4 > 0.
+483|Quelle équation a exactement une racine réelle?
+484|⟦1⟧ est une racine de ⟦2⟧.
+485|La figure montre les graphiques de y = x² et y = x + 6. Quelles sont les solutions de x² = x + 6?
+486|Les coordonnées x des points d'intersection.
+487|La figure montre le graphique de y = f(x) et la droite y = 5. Combien de solutions f(x) = 5 a-t-elle?
+488|La droite coupe la parabole deux fois.
+489|Pour ⟦1⟧, quelle valeur de ⟦2⟧ donne exactement une racine?
+490|⟦1⟧. Entre le temps (s) auquel l'objet touche le sol.
+491|⟦1⟧. Entre le temps le plus tardif où ⟦2⟧.
+492|Pendant combien de secondes ⟦1⟧ dépasse-t-elle ⟦2⟧ m?
+493|Entre 2 et 4.
+494|Choisis toutes les équations qui ont deux racines réelles.
+495|Deux points d'intersection.
+496|⟦1⟧ a deux racines réelles.
+497|Ouverte vers le bas à partir de (−3, 8).
+498|Minimum 2 > 0.
+499|Le sommet de ⟦1⟧ est ⟦2⟧ et ⟦3⟧. Combien de racines réelles ⟦4⟧ a-t-elle?
+500|Ouverte vers le haut à partir d'un point sous l'axe.
+501|Le sommet de ⟦1⟧ est ⟦2⟧ et ⟦3⟧. Combien y a-t-il de racines réelles?
+502|Ouverte vers le bas à partir d'un point sous l'axe.
+503|Si ⟦1⟧ coupe ⟦2⟧ en ⟦3⟧ et ⟦4⟧, les solutions de ⟦5⟧ sont ⟦6⟧ et ____.
+504|Lis les coordonnées x.
+505|La figure montre le graphique de y = −x² + 6x − 5 et la droite y = 3. Résous −x² + 6x − 5 = 3.
+506|aucune solution
+507|Le graphique de ⟦1⟧ a pour sommet ⟦2⟧. Une racine est environ ⟦3⟧. Utilise la symétrie pour estimer l'autre (deux décimales).
+508|Pour quel entier ⟦1⟧ la courbe ⟦4⟧ coupe-t-elle l'axe des ⟦3⟧ en ⟦2⟧?
+509|Pourquoi une solution graphique est-elle souvent seulement approximative?
+510|les points d'intersection peuvent se trouver entre les lignes du quadrillage
+511|les graphiques sont toujours faux
+512|les paraboles n'ont pas de zéros exacts
+513|l'axe des y n'est pas gradué
+514|Les valeurs exactes exigent l'algèbre.
+515|Les graphiques de ⟦1⟧ et ⟦2⟧ se coupent en deux points. Entre la coordonnée ⟦3⟧ positive.
+516|⟦1⟧. Entre la racine positive de ⟦2⟧.
+517|Combien d'entiers ⟦1⟧ tels que ⟦2⟧ donnent deux racines réelles à ⟦3⟧?
+518|y = x² − 8x a pour minimum −16; il faut k < 16 : k = 0…15.
+519|Pour quel ⟦1⟧ l'équation ⟦2⟧ a-t-elle exactement une racine?
+520|Les graphiques de ⟦1⟧ et ⟦2⟧ se coupent en ⟦3⟧. Entre ⟦4⟧.
+521|Les graphiques de ⟦1⟧ et ⟦2⟧ se coupent en deux points. Entre leur coordonnée ⟦3⟧ commune.
+522|Le graphique montre y = f(x). Pour quelle valeur de k l'équation f(x) = k a-t-elle exactement une solution?
+523|Seulement à la hauteur du sommet.
+524|Le graphique montre y = f(x) (ouverte vers le bas, sommet (1, 5)). Combien de solutions f(x) = 6 a-t-elle?
+525|6 est au-dessus du maximum.
+526|Choisis toutes les valeurs de ⟦1⟧ pour lesquelles ⟦2⟧ a deux racines réelles.
+527|Il faut k > 0.
+528|Si ⟦1⟧ a pour racines ⟦2⟧ et ⟦3⟧, alors ⟦4⟧ a pour racines ⟦5⟧ et ⟦6⟧.
+529|Le graphique se déplace de 1 vers la gauche.
+530|⟦1⟧ a pour racines ⟦2⟧ et ⟦3⟧. Entre la plus grande racine de ⟦4⟧.
+531|Déplacement de 2 vers la droite.
+532|Une plongeuse : ⟦1⟧. Entre le temps (s) auquel elle repasse, en descendant, à la hauteur du tremplin de ⟦2⟧ m.
+533|Pour ⟦1⟧, entre le temps (s) à la hauteur maximale.
+534|À mi-chemin entre 0 et 1.
+535|⟦1⟧ avec ⟦2⟧ et ⟦3⟧. Combien y a-t-il de racines réelles?
+536|cela dépend de h
+537|Le sommet est sur l'axe.
+538|L'équation ⟦1⟧ a pour racines ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+539|Symétrie par rapport à x = −1.
+540|La figure montre les graphiques de y = x² − 3 et y = 2x. Résous x² − 3 = 2x.
+541|Une fusée : ⟦1⟧. Entre le temps (s) auquel sa hauteur est maximale.
+542|Zéros 0 et 10.
+543|Pour ⟦1⟧, entre la durée (s) de l'intervalle où ⟦2⟧.
+544|Si ⟦1⟧ n'a aucune solution pour ⟦2⟧, elle ne peut avoir de solution pour aucun ⟦3⟧ lorsque la parabole est ouverte vers le bas.
+545|Un k plus grand est encore plus loin au-dessus du maximum.
+546|3.3 Résoudre des équations du second degré en factorisant
+547|Résoudre des équations du second degré en factorisant
+548|Si le produit de deux nombres est nul, au moins l'un d'eux doit être nul. Cette <b>propriété du produit nul</b> transforme une équation du second degré factorisée en deux équations linéaires simples : ⟦1⟧ signifie ⟦2⟧ ou ⟦3⟧. Pour l'utiliser, réécris d'abord l'équation pour qu'un membre soit zéro, puis factorise complètement l'autre membre. Les racines obtenues sont exactement les points d'intersection du graphique avec l'axe des ⟦4⟧, et elles donnent des réponses exactes là où un graphique ne donne que des estimations.
+549|énoncer et expliquer la propriété du produit nul;
+550|réécrire une équation du second degré sous la forme ⟦1⟧;
+551|résoudre en factorisant : facteurs communs, trinômes (a = 1 et a ≠ 1) et modèles particuliers;
+552|vérifier les racines par substitution et à l'aide du graphique;
+553|éviter l'erreur fréquente de diviser les deux membres par ⟦1⟧.
+554|A1.4 (résoudre des équations du second degré en choisissant et en appliquant une stratégie de factorisation), A1.5 (relier les facteurs aux abscisses à l'origine), A1.8 (déterminer les racines réelles d'équations du second degré comme 100x² = 115x + 35)
+555|Si ⟦1⟧ et ⟦2⟧, combien vaut ⟦3⟧?
+556|Propriété du produit nul
+557|si ab = 0, alors a = 0 ou b = 0
+558|Forme générale d'une équation
+559|une valeur qui rend l'équation vraie
+560|Étrangère
+561|une « solution » qui ne vérifie pas l'équation de départ
+562|racines perdues ou ajoutées en divisant
+563|Vérifier
+564|substituer dans l'équation de départ
+565|📌 La méthode du produit nul
+566|Exemple : ⟦1⟧
+567|1. Réécrire pour qu'un membre soit 0
+568|2. Factoriser complètement
+569|3. Poser chaque facteur égal à 0
+570|4. Résoudre chaque équation linéaire
+571|5. Vérifier
+572|La propriété du produit nul fonctionne seulement pour un produit égal à <b>zéro</b>. De ⟦1⟧, tu ne peux pas conclure ⟦2⟧; développe, fais passer le ⟦3⟧ de l'autre côté et factorise de nouveau : ⟦4⟧.
+573|Les racines de 2x² − x − 15 = 0 sont les abscisses à l'origine de y = 2x² − x − 15.
+574|Ne divise jamais les deux membres par x : x² = 5x devient x(x − 5) = 0, ce qui donne x = 0 ET x = 5.
+575|Pose chaque facteur égal à zéro, pas chaque terme : (x − 3)(x + 4) = 0 donne x = 3 ou x = −4.
+576|Un facteur constant comme 3 dans 3(x − 2)(x + 1) = 0 n'est jamais nul; il ne donne aucune racine.
+577|Un facteur 2x + 7 = 0 donne x = −7/2, pas −7.
+578|Fais d'abord passer tous les termes d'un côté; vérifie les réponses dans l'équation DE DÉPART.
+579|Un facteur commun
+580|<b>Réécrire.</b> ⟦1⟧. (Ne divise pas par ⟦2⟧ : tu perdrais une racine.)
+581|<b>Factoriser.</b> PGFC ⟦1⟧ : ⟦2⟧.
+582|<b>Produit nul.</b> ⟦1⟧, ou ⟦2⟧.
+583|<b>Vérifier.</b> ⟦1⟧ : ⟦2⟧ ✓. ⟦3⟧ : ⟦4⟧ ✓
+584|<b>Vérifier avec le graphique.</b> ⟦1⟧ coupe l'axe en ⟦2⟧ et ⟦3⟧ ✓
+585|Un trinôme à réécrire
+586|<b>Réécrire.</b> ⟦1⟧.
+587|<b>Factoriser.</b> Produit ⟦1⟧, somme ⟦2⟧ : ⟦3⟧ et ⟦4⟧. ⟦5⟧.
+588|<b>Vérifier.</b> ⟦1⟧ ✓; ⟦2⟧ ✓
+589|Coefficient dominant différent de 1
+590|<b>Facteur commun.</b> ⟦1⟧. Le facteur ⟦2⟧ n'est jamais nul, donc résous ⟦3⟧.
+591|<b>Décomposition.</b> ⟦1⟧, ⟦2⟧ : ⟦3⟧ et ⟦4⟧. ⟦5⟧.
+592|<b>Résoudre.</b> ⟦1⟧; ⟦2⟧.
+593|<b>Vérifier ⟦1⟧.</b> ⟦2⟧ et ⟦3⟧ ✓
+594|Un produit égal à un nombre
+595|<b>Attention.</b> Le membre de droite est ⟦1⟧, pas ⟦2⟧; la propriété du produit nul ne s'applique donc pas encore.
+596|<b>Développer et réécrire.</b> ⟦1⟧.
+597|<b>Factoriser et résoudre.</b> ⟦1⟧ ou ⟦2⟧.
+598|<b>Sur le graphique.</b> ⟦1⟧ coupe la droite ⟦2⟧ en ⟦3⟧ et ⟦4⟧.
+599|Modèles particuliers
+600|Résous (a) ⟦1⟧ et (b) ⟦2⟧.
+601|<b>(a) Différence de carrés.</b> ⟦1⟧.
+602|<b>(b) Carré parfait.</b> ⟦1⟧ (une racine double).
+603|<b>Vérifier (a).</b> ⟦1⟧ ✓. <b>(b)</b> ⟦2⟧ ✓
+604|<b>Sens du graphique.</b> (a) coupe l'axe en ⟦1⟧; (b) le touche une seule fois, en ⟦2⟧.
+605|trinôme
+606|Réécris d'abord l'équation.
+607|complexe
+608|ac = −6 : 6 et −1.
+609|particulier
+610|Un carré parfait.
+611|produit
+612|Développe et fais passer le 10 de l'autre côté.
+613|Éliminer d'abord les fractions
+614|<b>Multiplier par 2.</b> ⟦1⟧.
+615|<b>Factoriser.</b> ⟦1⟧ ou ⟦2⟧.
+616|x = 5 ou x = −2
+617|Une équation du second degré déguisée
+618|<b>Poser</b> ⟦1⟧ : ⟦2⟧.
+619|<b>Revenir à la variable de départ.</b> ⟦1⟧; ⟦2⟧.
+620|<b>Vérifier.</b> ⟦1⟧ : ⟦2⟧ ✓; ⟦3⟧ : ⟦4⟧ ✓
+621|x = 3 ou x = 4
+622|ac = −120 : −15 et 8.
+623|Développe : 2x² + 5x − 3 = x + 13.
+624|Vérification de ⟦1⟧ : ⟦2⟧ ✓
+625|Résous ⟦1⟧. Combien y a-t-il de racines réelles?
+626|Une racine de ⟦1⟧ est ⟦2⟧. Entre l'autre racine.
+627|Substitue x = 4 pour trouver k.
+628|Multiplie par 3.
+629|Qu'est-ce que la propriété du produit nul?
+630|Si un produit est nul, au moins un facteur est nul.
+631|Pourquoi un membre doit-il être zéro?
+632|La propriété s'applique seulement à un produit égal à zéro.
+633|Pourquoi ne pas diviser par x?
+634|Diviser fait perdre la racine x = 0; mets plutôt x en évidence.
+635|Que représentent les racines sur le graphique?
+636|Ce sont les abscisses à l'origine de y = ax² + bx + c.
+637|Quand la factorisation n'est-elle pas la meilleure méthode?
+638|Lorsque l'expression ne se factorise pas bien sur les entiers — utilise la formule quadratique (chapitre 4).
+639|Réécris sous la forme ax² + bx + c = 0.
+640|Factorise complètement; pose chaque facteur contenant la variable égal à zéro.
+641|Résous les équations linéaires; vérifie dans l'équation de départ.
+642|Racines = abscisses à l'origine.
+643|la leçon 3.4 utilise la factorisation pour résoudre des problèmes réels modélisés par des équations du second degré.
+644|\textbf{Règle :} si ⟦1⟧, alors ⟦2⟧ ou ⟦3⟧.
+645|\textbf{Vérifier :} chacune annule un facteur \checkmark
+646|Facteur commun
+647|\textbf{Ne divise pas par ⟦1⟧.} Réécris : ⟦2⟧.
+648|⟦1⟧ ou ⟦2⟧. \textbf{Vérifier :} ⟦3⟧ \checkmark
+649|⟦1⟧; ⟦2⟧, ⟦3⟧ : ⟦4⟧ et ⟦5⟧.
+650|⟦1⟧ (racine double).
+651|Le graphique touche l'axe en ⟦1⟧ \checkmark
+652|Un produit égal à un nombre
+653|\textbf{Pas zéro à droite :} développe : ⟦1⟧.
+654|Éliminer les fractions
+655|Multiplie par ⟦1⟧ : ⟦2⟧.
+656|Une racine de ⟦1⟧ est ⟦2⟧. Trouve ⟦3⟧ et l'autre racine.
+657|Résous ⟦1⟧ et esquisse ⟦2⟧ pour montrer les racines.
+658|Un élève résout ⟦1⟧ en divisant par ⟦2⟧ et obtient ⟦3⟧. Explique l'erreur et résous correctement.
+659|la division fait perdre ⟦1⟧; ⟦2⟧ : ⟦3⟧, ⟦4⟧
+660|Si un produit est égal à zéro, l'un de ses facteurs doit être nul. Pour résoudre une équation du second degré, réécris-la donc sous la forme ⟦1⟧, factorise complètement le membre de gauche et pose chaque facteur égal à zéro. Les racines sont les points d'intersection du graphique avec l'axe des ⟦2⟧, et il faut vérifier chaque racine dans l'équation de départ.
+661|Utiliser la propriété du produit nul.
+662|Réécrire et factoriser avant de résoudre.
+663|Résoudre avec chaque type de factorisation.
+664|Vérifier les racines.
+665|solution
+666|une racine répétée
+667|substituer dans l'équation de départ
+668|Si ⟦1⟧, que peux-tu dire de ⟦2⟧ et de ⟦3⟧? Si ⟦4⟧, peux-tu dire la même chose?
+669|1. La méthode
+670|(1) Réécris pour qu'un membre soit ⟦1⟧. (2) Factorise complètement. (3) Pose chaque facteur contenant une variable égal à ⟦2⟧. (4) Résous. (5) Vérifie.⏎⟦E1⟧
+671|2. Pièges
+672|Ne divise jamais par ⟦1⟧ (on perd une racine). Il faut d'abord développer et réécrire un produit égal à un nombre non nul. Les facteurs constants ne sont jamais nuls.
+673|Exigez l'étape de vérification chaque fois.
+674|Montrez le graphique en parallèle pour relier les racines et les points d'intersection.
+675|Utilisez l'exemple ⟦1⟧ du programme comme défi de classe.
+676|Résous ⟦1⟧ et entre la plus grande racine.
+677|Résous ⟦1⟧ et entre la plus petite racine.
+678|Résous ⟦1⟧; entre la racine positive.
+679|Résous ⟦1⟧; entre la plus grande racine.
+680|Résous ⟦1⟧; entre la racine non nulle.
+681|Quelle est la première étape pour résoudre ⟦1⟧?
+682|réécrire sous la forme ⟦1⟧
+683|diviser les deux membres par x
+684|prendre la racine carrée
+685|additionner 6x
+686|Ne divise jamais par x.
+687|Si ⟦1⟧, alors ⟦2⟧ ou ⟦3⟧.
+688|Propriété du produit nul.
+689|Fonctionne seulement pour un produit égal à 0.
+690|Si ⟦1⟧, alors ⟦2⟧ ou ⟦3⟧ ____.
+691|Résous ⟦1⟧; entre la racine négative.
+692|La figure montre le graphique de y = x² − 2x − 15. Quelle factorisation donne ses racines?
+693|Racines 5 et −3.
+694|La figure montre le graphique de y = x² + 4x. Quelles sont les racines de x² + 4x = 0?
+695|Résous ⟦1⟧; entre la racine positive (forme décimale).
+696|Résous ⟦1⟧; entre la racine positive (forme décimale, deux décimales).
+697|Résous ⟦1⟧ (forme décimale, deux décimales).
+698|Choisis toutes les racines de ⟦1⟧.
+699|Quelle équation a pour racines ⟦1⟧ et ⟦2⟧?
+700|2x + 1 = 0 en −½.
+701|Une racine de ⟦1⟧ est ⟦2⟧, donc ⟦3⟧ ____.
+702|Une racine de ⟦1⟧ est ⟦2⟧. Entre l'autre.
+703|Un élève résout ⟦1⟧ en divisant par ⟦2⟧ et obtient ⟦3⟧. Qu'est-ce qui ne va pas?
+704|la racine ⟦1⟧ est perdue
+705|rien
+706|x = 4 n'est pas une racine
+707|x² = 4x n'a aucune racine
+708|x(x − 4) = 0 donne 0 et 4.
+709|La figure montre le graphique de y = 2x² − 3x − 2. Quelles sont ses racines?
+710|La figure montre le graphique de y = (x − 1)(x − 5) et la droite y = 5. Résous (x − 1)(x − 5) = 5.
+711|Résous ⟦1⟧; entre la somme des racines.
+712|Résous ⟦1⟧; entre le produit des racines.
+713|Résous ⟦1⟧; entre la plus grande des racines.
+714|Pour quel ⟦1⟧ est-ce que ⟦2⟧ est une racine de ⟦3⟧?
+715|On peut résoudre ⟦1⟧ en factorisant sur les nombres réels.
+716|Une somme de carrés n'a ni facteurs réels ni racines réelles.
+717|Le produit de deux entiers consécutifs dépasse le plus petit de ⟦1⟧. Entre le plus petit entier, s'il est positif.
+718|n(n + 1) = n + 64 ⇒ n² = 64 ⇒ n = 8 (positif).
+719|Résous ⟦1⟧ (forme décimale).
+720|La figure montre le graphique de y = 3x² + 5x − 2. Quel énoncé est vrai?
+721|ses racines sont ⟦1⟧ et ⟦2⟧
+722|elle n'a aucune racine réelle
+723|La figure montre le graphique de y = x² − x et la droite y = 2x + 4. Résous x² − x = 2x + 4.
+724|On résout une équation du second degré ⟦1⟧ (⟦2⟧) en factorisant. Quel est le plus grand nombre possible de racines réelles distinctes?
+725|Une équation du second degré a au plus deux racines.

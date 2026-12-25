@@ -1,0 +1,555 @@
+671|2.4 Factoriser des trinômes complexes
+672|Factoriser des trinômes complexes
+673|Lorsque le coefficient dominant ⟦1⟧ n'est pas ⟦2⟧ (et n'est pas un facteur commun), comme dans ⟦3⟧, la recherche produit–somme change un peu : cherche deux nombres dont le produit est ⟦4⟧ et la somme est ⟦5⟧. Utilise-les pour séparer le terme du milieu en deux morceaux, puis factorise par groupement. Cette méthode de <b>décomposition</b> fonctionne toujours lorsque le trinôme se factorise, et elle explique pourquoi : les quatre morceaux sont exactement les quatre cases du modèle d'aire.
+674|expliquer pourquoi la décomposition utilise le produit ⟦1⟧ et la somme ⟦2⟧;
+675|factoriser ⟦1⟧ en décomposant le terme du milieu et en groupant;
+676|mettre un facteur commun (même négatif) en évidence avant de décomposer;
+677|vérifier une factorisation en développant et à l'aide des zéros du graphique;
+678|appliquer la factorisation à un contexte d'aire ou de projectile.
+679|A1.3 (factoriser des expressions du second degré, y compris celles où a ≠ 1, p. ex. 3x² + 13x − 10, en choisissant et en appliquant une stratégie appropriée)
+680|Quels deux nombres ont pour produit ⟦1⟧ et pour somme ⟦2⟧?
+681|Trinôme complexe
+682|un trinôme de coefficient dominant a ≠ 1
+683|Produit ac
+684|coefficient dominant × constante
+685|Décomposition
+686|séparer bx en deux termes à l'aide de la paire
+687|factoriser chaque paire, puis la parenthèse commune
+688|aucun facteur commun ne reste dans une parenthèse
+689|📌 Pourquoi le produit est ac
+690|⏎  <p>Développe ⟦1⟧. Les deux morceaux du milieu ⟦2⟧ et ⟦3⟧ ont pour somme ⟦4⟧, et leur produit est ⟦5⟧. Le terme du milieu se sépare donc toujours en deux nombres de <b>produit ⟦6⟧</b> et de <b>somme ⟦7⟧</b>.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+691|Étape
+692|Pour ⟦1⟧
+693|1. Facteur commun?
+694|aucun (6, 1 et −2 n'ont rien en commun)
+695|2. Produit ac et somme b
+696|3. Trouver la paire
+697|⟦1⟧ et ⟦2⟧ : ⟦3⟧, ⟦4⟧
+698|4. Séparer le terme du milieu
+699|5. Grouper
+700|Les morceaux 4x et −3x sont les deux cases du milieu du modèle d'aire.
+701|Vérifie chaque factorisation en développant. Il est aussi utile de vérifier les zéros : ⟦1⟧ en ⟦2⟧ et ⟦3⟧; substituer l'un ou l'autre dans ⟦4⟧ doit donner ⟦5⟧.
+702|Utilise le produit a·c, pas seulement c : pour 3x² + 10x + 8, cherche le produit 24, pas 8.
+703|Après le groupement, les deux parenthèses doivent être identiques; si elles diffèrent seulement par le signe, mets un facteur négatif en évidence dans la deuxième paire.
+704|Mets d'abord tout facteur commun en évidence, sinon les parenthèses en contiendront encore un : 4x² + 10x + 4 = 2(2x + 1)(x + 2).
+705|Divise avec soin lorsque tu groupes : 6x² − 9x = 3x(2x − 3), et non 3x(2x − 9).
+706|(2x − 1)(3x + 2) ≠ (2x + 2)(3x − 1); écris les facteurs à partir des parenthèses, pas à partir de la paire.
+707|La décomposition, étape par étape
+708|<b>Facteur commun?</b> ⟦1⟧ n'en ont aucun.
+709|<b>Cibles.</b> Produit ⟦1⟧; somme ⟦2⟧. Signes opposés, le plus grand positif : ⟦3⟧ et ⟦4⟧ (⟦5⟧).
+710|<b>Séparer le terme du milieu.</b> ⟦1⟧.
+711|<b>Vérification.</b> ⟦1⟧ ✓. Les zéros ⟦2⟧ et ⟦3⟧ correspondent au graphique ✓
+712|Deux morceaux négatifs
+713|<b>Cibles.</b> ⟦1⟧, ⟦2⟧ : deux nombres négatifs. Paires de ⟦3⟧ : ⟦4⟧ (somme ⟦5⟧), ⟦6⟧ (⟦7⟧), ⟦8⟧ (⟦9⟧) ✓
+714|<b>Séparer.</b> ⟦1⟧.
+715|<b>Grouper.</b> ⟦1⟧. Mettre ⟦2⟧ (et non ⟦3⟧) en évidence rend les parenthèses identiques.
+716|<b>Vérification.</b> ⟦1⟧ ✓. Zéros ⟦2⟧ et ⟦3⟧ ✓
+717|Les deux cases du milieu, −12x et −5x, donnent −17x.
+718|<b>PGFC.</b> ⟦1⟧ : ⟦2⟧.
+719|<b>Trinôme.</b> ⟦1⟧, ⟦2⟧ : ⟦3⟧ et ⟦4⟧.
+720|<b>Séparer et grouper.</b> ⟦1⟧.
+721|<b>Vérifier en ⟦1⟧.</b> ⟦2⟧ et ⟦3⟧ ✓
+722|Coefficient dominant négatif
+723|<b>Cibles.</b> ⟦1⟧, ⟦2⟧ : ⟦3⟧ et ⟦4⟧.
+724|Un modèle de plongeon
+725|La hauteur d'une plongeuse au-dessus de l'eau est ⟦1⟧ m. Factorise complètement et trouve quand la plongeuse entre dans l'eau.
+726|<b>Trinôme.</b> Produit ⟦1⟧, somme ⟦2⟧ : ⟦3⟧ et ⟦4⟧. Donc ⟦5⟧.
+727|<b>Forme factorisée.</b> ⟦1⟧.
+728|<b>Zéros.</b> ⟦1⟧ ou ⟦2⟧. Le temps ne peut pas être négatif, donc la plongeuse entre dans l'eau à ⟦3⟧ s.
+729|<b>Vérification.</b> ⟦1⟧ ✓; ⟦2⟧ : le tremplin est à ⟦3⟧ m de hauteur.
+730|⟦1⟧; entre dans l'eau à 2 s
+731|décomposition
+732|ac = 24, b = 11 : 3 et 8.
+733|PGFC 3 d'abord.
+734|paire
+735|Pour factoriser ⟦1⟧ par décomposition, quelle paire sépare le terme du milieu?
+736|10 et −6
+737|15 et −1
+738|5 et −3
+739|12 et −8
+740|Produit −60, somme 4.
+741|Grands coefficients
+742|Trouver le coefficient manquant
+743|Pour quels entiers positifs ⟦1⟧ est-ce que ⟦2⟧ se factorise sur les entiers?
+744|<b>Produit.</b> ⟦1⟧. Paires positives : ⟦2⟧.
+745|<b>Sommes.</b> ⟦1⟧.
+746|<b>Réponse.</b> ⟦1⟧; p. ex. ⟦2⟧ : ⟦3⟧.
+747|b = 7, 8 ou 13
+748|ac = −90, b = −1 : −10 et 9.
+749|Entre le zéro positif de ⟦1⟧.
+750|Factorise d'abord.
+751|⟦1⟧ : ⟦2⟧ et ⟦3⟧ : ⟦4⟧.
+752|Zéro positif ⟦1⟧.
+753|Combien d'entiers positifs ⟦1⟧ rendent ⟦2⟧ factorisable sur les entiers?
+754|Sommes des paires positives de ⟦1⟧ : ⟦2⟧.
+755|Pourquoi utiliser le produit ac plutôt que c?
+756|Parce que les morceaux du milieu ps et qr ont pour produit (pq)(rs) = ac.
+757|Que faire après avoir séparé le terme du milieu?
+758|Groupe les quatre termes deux par deux et mets la parenthèse commune en évidence.
+759|Et si les parenthèses ne sont pas identiques?
+760|Vérifie les signes : mets un facteur négatif en évidence dans la deuxième paire.
+761|Dois-je d'abord chercher un PGFC?
+762|Toujours : les nombres restent petits et la réponse est complètement factorisée.
+763|Comment vérifier?
+764|Développe, ou substitue le zéro d'un facteur dans le trinôme.
+765|ax² + bx + c : trouve m, n tels que mn = ac et m + n = b.
+766|Sépare bx = mx + nx, puis groupe.
+767|Mets d'abord un PGFC (ou −1) en évidence.
+768|Vérifie en développant et à l'aide des zéros.
+769|la leçon 2.5 utilise des modèles particuliers : différences de carrés et trinômes carrés parfaits.
+770|\textbf{Cibles :} ⟦1⟧, ⟦2⟧ : ⟦3⟧ et ⟦4⟧.
+771|\textbf{Séparer :} ⟦1⟧.
+772|\textbf{Grouper :} ⟦1⟧.
+773|Constante négative
+774|\textbf{Séparer et grouper :} ⟦1⟧.
+775|Terme du milieu négatif
+776|Deux coefficients composés
+777|⟦1⟧. \textbf{Vérification :} zéros ⟦2⟧ et ⟦3⟧ \checkmark
+778|PGFC d'abord
+779|\textbf{À l'intérieur :} ⟦1⟧, ⟦2⟧ : ⟦3⟧ : ⟦4⟧.
+780|⟦1⟧, ⟦2⟧ : ⟦3⟧ et ⟦4⟧ : ⟦5⟧.
+781|⟦1⟧. Zéros ⟦2⟧, ⟦3⟧ \checkmark
+782|Grand produit ac
+783|Deux grands coefficients
+784|Une balle lancée
+785|La hauteur d'une balle est ⟦1⟧ m. Factorise et trouve quand elle touche le sol.
+786|⟦1⟧ : zéros ⟦2⟧ et ⟦3⟧ (à rejeter). Touche le sol à ⟦4⟧ s \checkmark
+787|Trouve les zéros de ⟦1⟧ en factorisant.
+788|Trouve tous les entiers positifs ⟦1⟧ pour lesquels ⟦2⟧ se factorise sur les entiers.
+789|On lance une pierre : ⟦1⟧ m. Factorise et trouve quand elle touche le sol. Esquisse le graphique.
+790|Un élève factorise ⟦1⟧ en ⟦2⟧. Vérifie en développant; si c'est faux, trouve les bons facteurs.
+791|se développe en ⟦1⟧ : correct
+792|Pour ⟦1⟧ avec ⟦2⟧, trouve deux nombres de produit ⟦3⟧ et de somme ⟦4⟧, sépare le terme du milieu à l'aide de ces nombres et factorise par groupement. Le produit est ⟦5⟧ parce que les deux morceaux du milieu de ⟦6⟧ ont pour produit ⟦7⟧. Mets d'abord un facteur commun ou ⟦8⟧ en évidence, et vérifie en développant.
+793|Expliquer le produit ⟦1⟧.
+794|Factoriser par décomposition et groupement.
+795|Mettre d'abord un PGFC ou ⟦1⟧ en évidence.
+796|Utiliser les facteurs pour trouver des zéros en contexte.
+797|séparer ⟦1⟧ en deux termes
+798|paires ayant une parenthèse identique
+799|Produit ⟦1⟧
+800|Développe ⟦1⟧. Multiplie les deux produits du milieu obtenus. Compare avec ⟦2⟧. Est-ce un hasard?
+801|1. Pourquoi ⟦1⟧
+802|⟦1⟧. Les nombres du milieu ⟦2⟧ et ⟦3⟧ ont pour somme ⟦4⟧ et pour produit ⟦5⟧.⏎⟦E1⟧
+803|pqx²
+804|psx
+805|qrx
+806|2. La démarche
+807|(1) PGFC ou ⟦1⟧. (2) Trouve ⟦2⟧ : ⟦3⟧, ⟦4⟧. (3) ⟦5⟧. (4) Groupe et mets la parenthèse en évidence. (5) Développe pour vérifier.
+808|3. Zéros
+809|⟦1⟧ donne ⟦2⟧; les trinômes complexes ont donc souvent des zéros fractionnaires, p. ex. ⟦3⟧ a pour zéros ⟦4⟧ et ⟦5⟧.
+810|Écrivez les cibles « produit ⟦1⟧, somme ⟦2⟧ » avant de chercher.
+811|Si les parenthèses diffèrent par un signe après le groupement, mettez un facteur négatif en évidence.
+812|Encouragez la vérification par développement à chaque fois.
+813|Produit ac = ⟦E1⟧, somme ⟦E2⟧; vérifie en développant.
+814|Pour ⟦1⟧, entre le produit ⟦2⟧.
+815|Pour ⟦1⟧, deux nombres ont pour produit ⟦2⟧ et pour somme ⟦3⟧. Entre le plus grand.
+816|4 et 5.
+817|Pour ⟦1⟧, deux nombres ont pour produit ⟦2⟧ et pour somme ⟦3⟧. Entre le plus petit.
+818|−2 et −5.
+819|Pour factoriser ⟦1⟧, comment sépare-t-on le terme du milieu?
+820|Produit 24, somme 11 : 3 et 8.
+821|Le modèle d'aire montre un trinôme complexe. Quels sont ses facteurs?
+822|Côtés 2x + 3 et x + 4.
+823|La figure montre le graphique de y = 2x² − x − 3. Quelle factorisation correspond à ses zéros −1 et 1.5?
+824|2x − 3 = 0 en 1.5; x + 1 = 0 en −1.
+825|Quelle est la première étape pour factoriser ⟦1⟧?
+826|mettre le facteur commun 2 en évidence
+827|trouver le produit 24
+828|utiliser une différence de carrés
+829|compléter le carré
+830|1 et 14 : (7x + 1)(x + 2).
+831|Entre le zéro négatif de ⟦1⟧.
+832|Combien d'entiers positifs ⟦1⟧ rendent ⟦2⟧ factorisable?
+833|ac = 6 : sommes 7 et 5.
+834|On peut factoriser ⟦1⟧ par décomposition.
+835|6 et 6 : (2x + 3)².
+836|Choisis toutes les factorisations correctes.
+837|ac = −12, somme 1 : 4 et −3.
+838|Le modèle d'aire a deux cases vides. Quelle séparation du terme du milieu montre-t-il pour 3x² + 11x + 6?
+839|(3x + 2)(x + 3) : cases 9x et 2x.
+840|La figure montre la parabole y = −2x² + 5x + 3. Quelle forme factorisée donne ses zéros?
+841|Zéros −0.5 et 3.
+842|Un rectangle a une aire de ⟦1⟧ et une largeur de ⟦2⟧. Entre sa longueur lorsque ⟦3⟧.
+843|ac = −72, somme −1 : −9 et 8.
+844|ac = −120, somme 14 : 20 et −6.
+845|3(6x² − 7x − 3) : −9 et 2.
+846|−(10x² − 11x − 6) : −15 et 4.
+847|ac = 12 : sommes 13, 8, 7.
+848|ac = −6 : sommes ±5, ±1.
+849|Entre le zéro positif de ⟦1⟧ sous forme décimale (deux décimales).
+850|Entre la somme des zéros de ⟦1⟧.
+851|Factorise ⟦1⟧ (traite ⟦2⟧ comme un nombre) et écris-la.
+852|ac = 36y², somme −13y : −9y, −4y.
+853|On lance une pierre : ⟦1⟧. Entre le temps (s) auquel elle touche le sol.
+854|2p = 6 ⇒ p = 3; q · 1 = 3 ⇒ q = 3; milieu 3(3)x + 2x = 11x ✓.
+855|Le modèle d'aire montre 6x² + 7x − 20. Quels facteurs le complètent?
+856|Les cases 15x et −8x donnent 7x.
+857|La parabole illustrée est y = 3x² − 10x − 8. Quelle factorisation donne ses zéros marqués?
+858|Zéros −2/3 et 4.
+859|Choisis tous les trinômes qui se factorisent sur les entiers.
+860|6x² + 5x + 2 : ac = 12, aucune paire n'a pour somme 5.
+861|Si ⟦1⟧ se factorise sur les entiers, alors ⟦2⟧ aussi.
+862|Change le signe des deux nombres de la paire.
+863|x = ½ est un zéro : ½ + k/2 − 4 = 0 ⇒ k = 7.
+864|x(4x² − 4x − 15) : −10 et 6.
+865|Un jardin rectangulaire a une aire de ⟦1⟧ m² et une largeur de ⟦2⟧ m. Entre sa longueur lorsque ⟦3⟧.
+866|Les zéros de ⟦1⟧ sont ⟦2⟧ et ⟦3⟧, et ⟦4⟧. Entre ⟦5⟧.
+867|2.5 Factoriser des expressions particulières du second degré
+868|Factoriser des expressions particulières du second degré
+869|Deux modèles tirés du développement reviennent si souvent qu'il vaut la peine de les reconnaître au premier coup d'œil. Une <b>différence de carrés</b> ⟦1⟧ se factorise en ⟦2⟧, et un <b>trinôme carré parfait</b> ⟦3⟧ se factorise en ⟦4⟧. Les repérer fait gagner du temps, et leurs graphiques sont particuliers : une différence de carrés ⟦5⟧ a pour zéros ⟦6⟧, placés symétriquement par rapport à l'axe des ⟦7⟧, et un carré parfait touche l'axe des ⟦8⟧ en un seul point.
+870|reconnaître et factoriser une différence de carrés, y compris ⟦1⟧;
+871|reconnaître et factoriser un trinôme carré parfait, y compris ⟦1⟧;
+872|mettre d'abord un facteur commun en évidence, puis appliquer un modèle;
+873|expliquer pourquoi ⟦1⟧ ne se factorise pas sur les nombres réels;
+874|relier chaque modèle à la forme de son graphique et l'utiliser en contexte.
+875|A1.3 (factoriser des différences de carrés, p. ex. 4x² − 25, et des trinômes carrés parfaits, p. ex. 9x² + 24x + 16, en choisissant et en appliquant une stratégie appropriée)
+876|⟦1⟧ : les termes du milieu s'annulent.
+877|Est-ce que ⟦1⟧ est un carré parfait?
+878|Oui : ⟦1⟧.
+879|un terme égal au carré de quelque chose
+880|Trinôme carré parfait
+881|Somme de carrés
+882|⟦1⟧ — ne se factorise pas sur ℝ
+883|Racine double
+884|un zéro qui vient d'un facteur répété
+885|📌 Les deux modèles
+886|Test
+887|Forme factorisée
+888|deux termes, tous deux des carrés parfaits, séparés par un moins
+889|Carré parfait (+)
+890|le premier et le dernier sont des carrés; milieu = +2ab
+891|Carré parfait (−)
+892|le premier et le dernier sont des carrés; milieu = −2ab
+893|Les cases du milieu s'annulent : il reste seulement 4x² − 25.
+894|Deux cases du milieu égales : 2(12x) = 24x.
+895|Pour tester un trinôme carré parfait, prends les racines carrées du premier et du dernier terme, ⟦1⟧ et ⟦2⟧, et vérifie que le terme du milieu est exactement ⟦3⟧. Sinon, utilise la méthode générale de la leçon 2.3 ou 2.4.
+896|x² + 25 est une SOMME de carrés; elle ne se factorise pas en (x + 5)(x − 5) (qui donne x² − 25).
+897|x² + 6x + 16 n'est pas un carré parfait : √16 = 4, mais 2(4)x = 8x ≠ 6x.
+898|Mets d'abord un facteur commun en évidence : 3x² − 27 = 3(x² − 9) = 3(x − 3)(x + 3).
+899|(x − 4)² n'est PAS x² − 16; un carré parfait a un terme du milieu.
+900|Les deux termes doivent être des carrés : x² − 8 ne se factorise pas sur les entiers.
+901|<b>Reconnaître.</b> Deux termes séparés par un signe moins; ⟦1⟧ et ⟦2⟧. C'est ⟦3⟧ avec ⟦4⟧, ⟦5⟧.
+902|<b>Appliquer.</b> ⟦1⟧, donc ⟦2⟧.
+903|<b>Pourquoi ça fonctionne.</b> En développant, les produits du milieu ⟦1⟧ et ⟦2⟧ s'annulent : ⟦3⟧ ✓
+904|<b>Vérifier avec le graphique.</b> Zéros en ⟦1⟧ et ⟦2⟧, symétriques par rapport à l'axe des ⟦3⟧, car il n'y a pas de terme en ⟦4⟧ ✓
+905|<b>Tester les extrémités.</b> ⟦1⟧ et ⟦2⟧, donc ⟦3⟧, ⟦4⟧.
+906|<b>Tester le milieu.</b> ⟦1⟧; le terme du milieu est ⟦2⟧, donc le modèle est ⟦3⟧.
+907|<b>Graphique.</b> Un seul zéro, ⟦1⟧ : la parabole touche l'axe à son sommet ⟦2⟧ ✓
+908|Facteur commun, puis modèle
+909|Factorise complètement : ⟦1⟧ et ⟦2⟧.
+910|<b>Première.</b> PGFC ⟦1⟧ : ⟦2⟧. La parenthèse est une différence de carrés : ⟦3⟧.
+911|<b>Deuxième.</b> PGFC ⟦1⟧ : ⟦2⟧. Extrémités ⟦3⟧, ⟦4⟧; milieu ⟦5⟧ ✓ : ⟦6⟧.
+912|<b>Vérifier la première en ⟦1⟧.</b> ⟦2⟧ et ⟦3⟧ ✓
+913|<b>Vérifier la deuxième en ⟦1⟧.</b> ⟦2⟧ et ⟦3⟧ ✓
+914|Quel modèle, s'il y en a un?
+915|Décide quelles expressions sont particulières et factorise-les : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧; (d) ⟦4⟧.
+916|<b>(a)</b> Une somme de carrés : ⟦1⟧ pour chaque ⟦2⟧; elle n'a donc aucun zéro et ne peut pas avoir de facteurs linéaires réels. Non factorisable.
+917|<b>(c)</b> ⟦1⟧ : pas un carré parfait, mais le produit ⟦2⟧ et la somme ⟦3⟧ donnent ⟦4⟧ et ⟦5⟧ : ⟦6⟧.
+918|<b>Vérifier (a) avec le graphique.</b> La parabole ⟦1⟧ est entièrement au-dessus de l'axe; il n'y a donc aucun zéro et aucun facteur ⟦2⟧ ✓
+919|(a) non factorisable; (b) ⟦1⟧; (c) ⟦2⟧; (d) ⟦3⟧
+920|Une bordure carrée
+921|On découpe un trou carré de côté ⟦2⟧ cm au centre d'un carreau carré de côté ⟦1⟧ cm. Écris l'aire restante, factorise-la et trouve l'aire lorsque ⟦3⟧ de deux façons.
+922|<b>Modéliser.</b> Aire restante ⟦1⟧.
+923|<b>Factoriser.</b> Différence de carrés : ⟦1⟧.
+924|<b>Évaluer des deux façons en ⟦1⟧.</b> ⟦2⟧ et ⟦3⟧ cm² ✓
+925|<b>Sens.</b> On peut découper la bordure restante et la réarranger en un rectangle de ⟦1⟧ sur ⟦2⟧.
+926|<b>Raccourci de calcul.</b> Le même modèle donne ⟦1⟧.
+927|⟦1⟧; 84 cm² en x = 10
+928|Les cases ±4x s'annulent.
+929|différence
+930|carré parfait
+931|Quelle expression ne peut PAS être factorisée sur les entiers?
+932|Une somme de carrés.
+933|⟦1⟧ est une somme de carrés.
+934|Deux fois le modèle
+935|<b>Première différence.</b> ⟦1⟧.
+936|<b>Encore une fois.</b> ⟦1⟧; ⟦2⟧ est une somme de carrés, donc on s'arrête.
+937|<b>Résultat.</b> ⟦1⟧. Vérification en ⟦2⟧ : ⟦3⟧ et ⟦4⟧ ✓
+938|En faire un carré parfait
+939|Trouve toutes les valeurs de ⟦1⟧ qui font de ⟦2⟧ un trinôme carré parfait, et factorise chacun.
+940|<b>Extrémités.</b> ⟦1⟧, ⟦2⟧.
+941|<b>Milieu.</b> ⟦1⟧.
+942|<b>Facteurs.</b> ⟦1⟧ : ⟦2⟧; ⟦3⟧ : ⟦4⟧.
+943|PGFC −2.
+944|Évalue ⟦1⟧ en factorisant.
+945|⟦1⟧ est un carré parfait. Entre ⟦2⟧.
+946|Comment reconnaître une différence de carrés?
+947|Deux termes, tous deux des carrés parfaits, séparés par un signe moins.
+948|Comment tester un trinôme carré parfait?
+949|Prends les racines a et b des termes extrêmes; le milieu doit être ±2ab.
+950|Est-ce que x² + 49 se factorise?
+951|Pas sur les nombres réels : c'est une somme de carrés et elle n'est jamais nulle.
+952|À quoi ressemble un carré parfait sur un graphique?
+953|La parabole touche l'axe des x en un seul point (une racine double).
+954|Qu'est-ce qui vient en premier, le PGFC ou le modèle?
+955|Le PGFC; cherche ensuite un modèle dans la parenthèse.
+956|Les sommes de carrés ne se factorisent pas sur ℝ.
+957|PGFC d'abord, puis le modèle; vérifie en développant.
+958|la leçon 2.6 révise toutes les stratégies de factorisation du chapitre.
+959|\textbf{Reconnaître :} ⟦1⟧.
+960|\textbf{Vérification :} zéros ⟦1⟧, symétriques par rapport à l'axe des ⟦2⟧ \checkmark
+961|Carrés avec coefficient
+962|Les cases du milieu s'annulent \checkmark
+963|Ordre inversé
+964|Zéros ⟦1⟧; la parabole est ouverte vers le bas \checkmark
+965|\textbf{Extrémités :} ⟦1⟧, ⟦2⟧. \textbf{Milieu :} ⟦3⟧ \checkmark
+966|Le graphique touche l'axe seulement en ⟦1⟧ \checkmark
+967|\textbf{Extrémités :} ⟦1⟧, ⟦2⟧. \textbf{Milieu :} ⟦3⟧, signe ⟦4⟧.
+968|Pas un carré parfait
+969|Est-ce que ⟦1⟧ est un carré parfait? Factorise-le.
+970|⟦1⟧ n'est pas un carré parfait, donc non.
+971|\textbf{Produit–somme :} ⟦1⟧ et ⟦2⟧.
+972|⟦1⟧; deux zéros \checkmark
+973|PGFC, puis modèle
+974|Factorise complètement ⟦1⟧ et ⟦2⟧.
+975|\textbf{Vérification en ⟦1⟧ :} ⟦2⟧ et ⟦3⟧ \checkmark
+976|Explique pourquoi ⟦1⟧ ne se factorise pas sur les nombres réels.
+977|⟦1⟧, donc ⟦2⟧ pour chaque ⟦3⟧ : il n'y a aucun zéro.
+978|Un facteur réel ⟦1⟧ donnerait un zéro ⟦2⟧.
+979|Donc aucun facteur linéaire réel; le graphique n'atteint jamais l'axe \checkmark
+980|elle n'est jamais nulle
+981|Carrés de binômes
+982|⟦1⟧; le résultat est linéaire, nul en ⟦2⟧ \checkmark
+983|Laquelle des expressions ⟦1⟧, ⟦2⟧, ⟦3⟧ ne se factorise pas? Explique.
+984|⟦1⟧ : une somme de carrés
+985|Trouve ⟦1⟧ pour que ⟦2⟧ soit un carré parfait (les deux valeurs).
+986|Factorise ⟦1⟧ et donne les zéros. Esquisse le graphique.
+987|Utilise une différence de carrés pour calculer ⟦1⟧ sans calculatrice.
+988|On enlève un carré de côté ⟦2⟧ dans un coin d'un carré de côté ⟦1⟧. Montre que l'aire restante est ⟦3⟧ et explique comment la réarranger en un rectangle.
+989|⟦1⟧; découpe le L et déplace une bande pour former ⟦2⟧ sur ⟦3⟧
+990|Une \textbf{différence de carrés} ⟦1⟧ se factorise en ⟦2⟧, et un \textbf{trinôme carré parfait} ⟦3⟧ se factorise en ⟦4⟧. Une somme de carrés ⟦5⟧ n'a aucun facteur réel. Sur un graphique, une différence de carrés ⟦6⟧ a pour zéros ⟦7⟧, et un carré parfait touche l'axe en un seul point.
+991|Reconnaître et factoriser des différences de carrés.
+992|Reconnaître et factoriser des trinômes carrés parfaits.
+993|Mettre d'abord un PGFC en évidence.
+994|Expliquer pourquoi les sommes de carrés ne se factorisent pas.
+995|zéro répété
+996|Calcule ⟦1⟧ et ⟦2⟧. Puis ⟦3⟧ et ⟦4⟧. Explique la régularité à l'aide de l'algèbre.
+997|1. Différence de carrés
+998|⟦1⟧ : les termes du milieu s'annulent.⏎⟦E1⟧
+999|2. Trinômes carrés parfaits
+1000|Les racines des termes extrêmes sont ⟦1⟧ et ⟦2⟧; le milieu doit être exactement ⟦3⟧. Le trinôme est alors ⟦4⟧.
+1001|3. Graphiques
+1002|⟦1⟧ : zéros ⟦2⟧. ⟦3⟧ : un seul zéro, le sommet sur l'axe. ⟦4⟧ : aucun zéro.⏎⟦E1⟧
+1003|x² − 9 (deux zéros), (x − 2)² (un), x² + 4 (aucun).
+1004|Demandez aux élèves de nommer ⟦1⟧ et ⟦2⟧ avant d'écrire les facteurs.
+1005|Erreur fréquente : ⟦1⟧; testez avec ⟦2⟧.
+1006|Cherchez un PGFC avant tout modèle.
+1007|ne se factorise pas
+1008|Laquelle est une somme de carrés?
+1009|Un + entre deux carrés.
+1010|⟦1⟧ ne se factorise pas sur les nombres réels.
+1011|Elle n'est jamais nulle.
+1012|Une racine double.
+1013|Est-ce que ⟦1⟧ est un trinôme carré parfait?
+1014|Non : 8 n'est pas un carré parfait
+1015|Oui : (x + 3)²
+1016|Oui : (x + 4)²
+1017|Non : il ne se factorise pas
+1018|Il se factorise en (x + 2)(x + 4).
+1019|Le modèle d'aire montre un produit remarquable. De quel modèle s'agit-il?
+1020|somme de carrés
+1021|facteur commun
+1022|Les cases du milieu s'annulent.
+1023|La figure montre le graphique de y = x² − 4. Quelle forme factorisée explique ses zéros?
+1024|Zéros ±2.
+1025|Factorise ⟦1⟧ et écris-la.
+1026|⟦1⟧ est un carré parfait avec ⟦2⟧. Entre ⟦3⟧.
+1027|Calcule ⟦1⟧ en factorisant.
+1028|Choisis toutes les expressions qui sont des trinômes carrés parfaits.
+1029|Le milieu doit être ±2ab.
+1030|Le graphique de y = (x + 3)² touche l'axe des x une seule fois. Quelle forme développée lui correspond?
+1031|Racine double en −3.
+1032|Le modèle d'aire montre un carré parfait. Quel est le trinôme?
+1033|Deux cases de −15x.
+1034|Dans un carreau carré de côté ⟦1⟧ cm, on découpe un carré de ⟦2⟧ cm. L'aire restante est ⟦3⟧ cm² lorsque ⟦4⟧ ? Entre ⟦5⟧.
+1035|Jamais nulle.
+1036|⟦1⟧ se factorise sur les entiers comme une différence de carrés.
+1037|7 n'est pas un carré parfait.
+1038|Calcule ⟦1⟧ à l'aide d'une différence de carrés.
+1039|On enlève un carré de côté ⟦2⟧ d'un carré de côté ⟦1⟧. On réarrange le reste en un rectangle dont la largeur dépasse la longueur de ⟦3⟧ cm. Entre la longueur lorsque ⟦4⟧.
+1040|(x − 4)(x + 4) : côtés 5 et 13.
+1041|Factorise ⟦1⟧ (groupe les trois premiers termes) et écris-la.
+1042|⟦1⟧ ne se factorise jamais sur les nombres réels (pour ⟦2⟧)
+1043|⟦1⟧ se factorise en ⟦2⟧ sur les nombres réels
+1044|un trinôme carré parfait a exactement un zéro
+1045|(a − b)² a un terme du milieu.
+1046|Si ⟦1⟧ touche l'axe des ⟦2⟧ en exactement un point, alors ⟦3⟧ est un carré parfait.
+1047|Un seul zéro (double) r : y = (x − r)².
+1048|⟦1⟧ touche l'axe des ⟦2⟧ en exactement un point. Entre ⟦3⟧.
+1049|Le graphique montre y = 4x² − 25. Quelle forme factorisée donne ses zéros?
+1050|Zéros ±2.5.
+1051|Quel graphique illustré est le carré parfait y = x² − 6x + 9?
+1052|le bleu, qui touche (3, 0)
+1053|le violet, qui coupe l'axe en ±3
+1054|le rouge, au-dessus de l'axe
+1055|Un carré parfait touche l'axe une seule fois.
+1056|Pour quel ⟦1⟧ positif les zéros de ⟦2⟧ sont-ils ⟦3⟧?
+1057|L'aire d'un carré est ⟦1⟧ cm². Entre la longueur de son côté lorsque ⟦2⟧.
+1058|(x + 8)² : côté x + 8.
+1059|Deux nombres diffèrent de ⟦1⟧ et leurs carrés diffèrent de ⟦2⟧. Entre le plus grand nombre.
+1060|Factorise complètement ⟦1⟧ et écris-la.
+1061|2.6 Révision du chapitre 2
+1062|Révision du chapitre 2
+1063|Le chapitre 2 a construit l'algèbre des expressions du second degré : développer des produits jusqu'à la forme générale, puis inverser le processus en factorisant. Le plus difficile en factorisation est de choisir la méthode; cette révision te fait donc pratiquer un arbre de décision : facteur commun d'abord, puis nombre de termes, puis recherche d'un modèle avant de chercher une paire produit–somme. On peut vérifier chaque réponse en développant, et chaque facteur montre un zéro du graphique.
+1064|développer et simplifier des produits, y compris des produits remarquables;
+1065|choisir une stratégie de factorisation efficace pour toute expression du second degré;
+1066|factoriser complètement, avec un facteur commun d'abord;
+1067|vérifier des factorisations en développant et à l'aide des zéros du graphique;
+1068|utiliser le développement et la factorisation en contexte.
+1069|A1.2, A1.3 (révision du chapitre 2)
+1070|plus grand facteur commun — toujours en premier
+1071|produit c, somme b
+1072|produit ac, somme b, puis groupement
+1073|📌 Un arbre de décision pour factoriser
+1074|Question
+1075|Si oui
+1076|Y a-t-il un facteur commun (y compris −1)?
+1077|mets-le en évidence
+1078|Deux termes, deux carrés, un moins entre les deux?
+1079|Trois termes, extrémités carrées, milieu = ±2ab?
+1080|trinôme carré parfait
+1081|Trois termes avec a = 1?
+1082|Trois termes avec a ≠ 1?
+1083|produit ac, somme b, séparer et grouper
+1084|Quatre termes?
+1085|grouper deux par deux
+1086|Vérifier
+1087|développe; cherche encore un facteur dans chaque parenthèse
+1088|Une expression du second degré complètement factorisée montre ses zéros. ⟦1⟧ vaut zéro en ⟦2⟧ et ⟦3⟧; ce sont les points d'intersection de ⟦5⟧ avec l'axe des ⟦4⟧.
+1089|Développer et simplifier
+1090|<b>Premier produit.</b> ⟦1⟧.
+1091|<b>Deuxième produit.</b> ⟦1⟧; le signe moins devant change chaque signe : ⟦2⟧.
+1092|<b>Vérifier avec ⟦1⟧.</b> ⟦2⟧ ✓. Avec ⟦3⟧ : ⟦4⟧ et ⟦5⟧ ✓
+1093|Le premier produit dans un modèle d'aire.
+1094|Choisir la méthode (1)
+1095|<b>Étape 1, facteur commun.</b> ⟦1⟧.
+1096|<b>Étape 2, modèle.</b> ⟦1⟧ est une différence de carrés : ⟦2⟧.
+1097|<b>Vérification.</b> ⟦1⟧ ✓. Zéros ⟦2⟧ ✓
+1098|Choisir la méthode (2)
+1099|<b>Facteur commun?</b> Aucun. Ce n'est pas un modèle (⟦1⟧ n'est pas un carré et il y a un moins).
+1100|<b>Décomposition.</b> ⟦1⟧, ⟦2⟧ : ⟦3⟧ et ⟦4⟧.
+1101|Choisir la méthode (3)
+1102|<b>Facteur commun.</b> ⟦1⟧ : ⟦2⟧.
+1103|<b>Modèle?</b> ⟦1⟧; ⟦2⟧ ✓, donc un carré parfait : ⟦3⟧.
+1104|<b>Graphique.</b> Ouverte vers le bas; touche l'axe seulement en ⟦1⟧ ✓
+1105|La factorisation en contexte
+1106|Le profit d'une entreprise (en milliers de dollars) est ⟦1⟧ pour ⟦2⟧ milliers d'articles. Factorise complètement et trouve les quantités au seuil de rentabilité.
+1107|<b>Facteur commun.</b> ⟦1⟧.
+1108|<b>Seuil de rentabilité.</b> ⟦1⟧ en ⟦2⟧ et ⟦3⟧ : ⟦4⟧ et ⟦5⟧ articles.
+1109|<b>Vérification.</b> ⟦1⟧ ✓. Entre les zéros, le profit est positif, et il est maximal en ⟦2⟧ : ⟦3⟧ ✓
+1110|⟦1⟧; seuils de rentabilité à 4000 et 10 000 articles
+1111|factoriser
+1112|Produit −63, somme 2.
+1113|⟦1⟧ et ⟦2⟧ : ⟦3⟧.
+1114|PGFC, puis différence de carrés.
+1115|méthode
+1116|Quelle méthode faut-il utiliser en premier avec ⟦1⟧?
+1117|décomposition
+1118|Cherche un PGFC.
+1119|Factoriser par étapes
+1120|<b>Poser ⟦1⟧.</b> ⟦2⟧.
+1121|<b>Revenir à ⟦1⟧.</b> ⟦2⟧.
+1122|<b>Différences de carrés.</b> ⟦1⟧. Vérification en ⟦2⟧ : ⟦3⟧; ⟦4⟧ ✓
+1123|Un coefficient inconnu
+1124|⟦1⟧ est un trinôme carré parfait. Trouve ⟦2⟧ et factorise-le.
+1125|<b>Extrémités.</b> ⟦1⟧; le milieu ⟦2⟧.
+1126|<b>Factoriser.</b> ⟦1⟧. Vérification : ⟦2⟧ ✓
+1127|PGFC 3.
+1128|Différence de carrés avec a = 2x − 1, b = x + 3.
+1129|Mets −1 en évidence; ac = −24, b = −2.
+1130|L'aire d'un rectangle est ⟦1⟧ et sa largeur est ⟦2⟧. Entre sa longueur lorsque ⟦3⟧.
+1131|Quelle est la première étape de tout problème de factorisation?
+1132|Chercher un facteur commun (y compris −1).
+1133|Comment distinguer la décomposition de la méthode simple?
+1134|Si a = 1, utilise le produit c; si a ≠ 1, utilise le produit ac et groupe.
+1135|Quand un trinôme est-il un carré parfait?
+1136|Lorsque les extrémités sont des carrés a², b² et que le milieu est ±2ab.
+1137|Comment savoir que j'ai factorisé complètement?
+1138|Aucune parenthèse n'a encore un facteur commun ou un modèle.
+1139|Comment un graphique permet-il de vérifier ma factorisation?
+1140|Le zéro de chaque facteur doit être une abscisse à l'origine du graphique.
+1141|Développer : chaque terme fois chaque terme; regrouper les termes semblables.
+1142|Factoriser : PGFC → modèle → produit–somme → décomposition et groupement.
+1143|Vérifier en développant et à l'aide des zéros.
+1144|La forme factorisée donne les abscisses à l'origine.
+1145|le chapitre 3 utilise la forme factorisée pour résoudre des équations du second degré et tracer des paraboles.
+1146|Devoir 2.1 — Développer et simplifier des expressions du second degré
+1147|À remplir : (x + 6)(3x − 2)
+1148|1. Développe : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1149|2. Complète le modèle d'aire et sers-t'en pour développer ⟦1⟧. [[box|Modèle d'aire de la question 2]]
+1150|3. Développe et simplifie ⟦1⟧.
+1151|4. Trouve ⟦1⟧ pour que ⟦2⟧ n'ait aucun terme en ⟦3⟧. Écris l'expression obtenue.
+1152|5. Montre que ⟦1⟧, et utilise l'identité pour calculer ⟦2⟧ sans calculatrice.
+1153|6. Un élève écrit ⟦1⟧. Explique l'erreur de deux façons : avec un modèle d'aire et en substituant une valeur.
+1154|7. Explique pourquoi ⟦1⟧ n'a que deux termes après le développement.
+1155|8. Une photo de ⟦1⟧ cm sur ⟦2⟧ cm a un cadre de largeur ⟦3⟧ cm. Écris l'aire du cadre sous forme générale et évalue-la pour ⟦4⟧. [[frame|Aire extérieure du cadre]]
+1156|9. Un magasin vend ⟦1⟧ chandails à ⟦2⟧ dollars chacun, où ⟦3⟧ est le nombre d'augmentations d'un dollar. Écris le revenu sous forme générale.
+1157|10. On ajoute un sentier de ⟦2⟧ m de largeur le long de deux côtés adjacents d'un jardin carré de côté ⟦1⟧ m. Écris l'aire totale sous forme générale.
+1158|11. ⟦1⟧ avec ⟦2⟧. Trouve ⟦3⟧ et ⟦4⟧, et vérifie ta réponse avec ⟦5⟧.
+1159|12. Développe et simplifie ⟦1⟧. Trouve ensuite la valeur de ⟦2⟧ pour laquelle le résultat est égal à ⟦3⟧ — ou explique pourquoi chaque ⟦4⟧ convient.
+1160|Devoir 2.2 — Mise en évidence d'un facteur commun
+1161|Aire 18x² − 24x
+1162|1. Trouve le PGFC et factorise : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1163|2. Factorise : (a) ⟦1⟧; (b) ⟦2⟧.
+1164|3. Le rectangle a une aire de ⟦1⟧ et une largeur de ⟦2⟧. Trouve sa longueur. [[rect|Rectangle de la question 3]]
+1165|4. Factorise par groupement : (a) ⟦1⟧; (b) ⟦2⟧.
+1166|5. Utilise la factorisation pour évaluer ⟦1⟧ en ⟦2⟧ sans calculatrice. Explique ta méthode.
+1167|6. Explique pourquoi ⟦1⟧ n'est pas complètement factorisée, et donne la forme complètement factorisée de ⟦2⟧.
+1168|7. Explique comment vérifier n'importe quelle factorisation.
+1169|8. La hauteur d'une balle est ⟦1⟧ (graphique illustré). Factorise ⟦2⟧ et trouve quand la balle est au sol. [[ball|h(t) = −5t² + 30t]]
+1170|9. Un enclos rectangulaire a une aire de ⟦1⟧ m² et une largeur de ⟦2⟧ m. Trouve sa longueur, puis ses dimensions lorsque ⟦3⟧.
+1171|10. Factorise ⟦1⟧ et donne les zéros.
+1172|11. Factorise complètement : (a) ⟦1⟧; (b) ⟦2⟧.
+1173|12. Factorise ⟦1⟧ par groupement. Explique ensuite pourquoi grouper ⟦2⟧ avec ⟦3⟧ donne la même réponse.
+1174|Devoir 2.3 — Factoriser des trinômes simples
+1175|1. Factorise : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1176|2. Factorise complètement : (a) ⟦1⟧; (b) ⟦2⟧.
+1177|3. Utilise le graphique de ⟦1⟧ pour lire ses zéros, puis confirme en factorisant. [[graph|y = x² + 3x − 28]]
+1178|4. Trouve chaque entier ⟦1⟧ pour lequel ⟦2⟧ se factorise sur les entiers.
+1179|5. Factorise ⟦1⟧ complètement.
+1180|6. Explique comment les signes de ⟦1⟧ et de ⟦2⟧ dans ⟦3⟧ t'indiquent les signes des nombres dans les facteurs.
+1181|7. Explique pourquoi ⟦1⟧ ne se factorise pas sur les entiers.
+1182|8. Un rectangle a une aire de ⟦1⟧ cm². Trouve des expressions pour ses dimensions et son périmètre.
+1183|9. Un modèle de profit est ⟦1⟧ (en milliers de dollars). Factorise-le, trouve les seuils de rentabilité et esquisse le graphique. [[profit|Plan pour la question 9]]
+1184|10. Le produit de deux entiers pairs consécutifs est ⟦1⟧. Écris et factorise une équation pour les trouver.
+1185|11. Factorise ⟦1⟧ en posant ⟦2⟧.
+1186|12. Pour ⟦1⟧ de zéros ⟦2⟧ et ⟦3⟧, trouve ⟦4⟧ et ⟦5⟧, puis l'équation de la parabole qui a ces zéros et qui passe par ⟦6⟧.
+1187|Devoir 2.4 — Factoriser des trinômes complexes
+1188|Modèle d'aire pour 6x² + 11x − 10
+1189|3. Remplis le modèle d'aire et factorise ⟦1⟧. [[box|Modèle d'aire de la question 3]]
+1190|4. Trouve chaque entier positif ⟦1⟧ pour lequel ⟦2⟧ se factorise sur les entiers.
+1191|5. Factorise ⟦1⟧.
+1192|6. Explique pourquoi la méthode de décomposition utilise le produit ⟦1⟧.
+1193|7. Un élève factorise ⟦1⟧ et obtient ⟦2⟧. Vérifie sa réponse, explique l'erreur, puis corrige-la.
+1194|8. La hauteur d'une pierre est ⟦1⟧ m (graphique illustré). Factorise et trouve quand elle touche le sol. [[stone|h(t) = −5t² + 13t + 6]]
+1195|9. Un rectangle a une aire de ⟦1⟧ et une largeur de ⟦2⟧. Trouve sa longueur, puis ses dimensions lorsque ⟦3⟧.
+1196|10. Trouve les zéros de ⟦1⟧ en factorisant.
+1197|11. Factorise ⟦1⟧.
+1198|12. Une parabole ⟦1⟧ avec ⟦2⟧ a pour zéros ⟦3⟧ et ⟦4⟧. Trouve ⟦5⟧ et ⟦6⟧ et écris la forme factorisée.
+1199|Devoir 2.5 — Factoriser des expressions particulières du second degré
+1200|x² − 25 réarrangé
+1201|3. Factorise complètement : (a) ⟦1⟧; (b) ⟦2⟧.
+1202|4. La figure montre ⟦1⟧, ⟦2⟧ et ⟦3⟧. Associe chacune à son type (différence de carrés, carré parfait, somme de carrés) et explique comment le graphique le montre. [[three|Trois paraboles]]
+1203|5. Trouve toutes les valeurs de ⟦1⟧ pour lesquelles ⟦2⟧ est un trinôme carré parfait.
+1204|6. Explique pourquoi ⟦1⟧ ne se factorise pas sur les nombres réels.
+1205|7. Décris comment tester si un trinôme est un carré parfait.
+1206|8. On enlève un carré de ⟦2⟧ cm d'un carreau carré de côté ⟦1⟧ cm. Montre comment le reste devient un rectangle et trouve ses dimensions. [[tile|Rectangle formé avec le reste du carreau]]
+1207|9. Utilise la différence de carrés pour calculer ⟦1⟧ et ⟦2⟧.
+1208|10. Un carré a une aire de ⟦1⟧. Trouve son côté et son périmètre lorsque ⟦2⟧.
+1209|12. Deux nombres diffèrent de ⟦1⟧ et leurs carrés diffèrent de ⟦2⟧. Utilise une différence de carrés pour les trouver.
+1210|(a) Utilise le modèle d'aire pour développer ⟦1⟧. (b) Développe et simplifie ⟦2⟧.
+1211|Un terrain de ⟦1⟧ m sur ⟦2⟧ m est entouré d'une allée de largeur ⟦3⟧ m. (a) Écris l'aire de l'allée sous forme générale. (b) Trouve l'aire de l'allée lorsque ⟦4⟧. (c) Explique pourquoi la réponse de (a) n'a pas de terme constant.
+1212|(a) ⟦1⟧. (b) ⟦2⟧ m⟦3⟧. (c) on soustrait le ⟦4⟧ du terrain. [2, 1, 2.]
+1213|(a) Factorise complètement ⟦1⟧. (b) Factorise ⟦2⟧ par groupement. (c) Vérifie (b) en développant.
+1214|La hauteur d'une fusée est ⟦1⟧ m (graphique illustré). (a) Factorise ⟦2⟧. (b) Trouve quand elle retombe au sol. (c) Utilise la symétrie pour trouver sa hauteur maximale.
+1215|(a) ⟦1⟧. (b) ⟦2⟧ s. (c) sommet en ⟦3⟧ : ⟦4⟧ m. [1, 2, 2.]
+1216|Factorise complètement et donne les zéros : (a) ⟦1⟧; (b) ⟦2⟧. (c) Esquisse (a) dans le plan à l'aide de ses zéros.
+1217|(a) ⟦1⟧ : ⟦2⟧, ⟦3⟧. (b) ⟦4⟧ : ⟦5⟧, ⟦6⟧. (c) parabole ouverte vers le haut qui passe par ⟦7⟧, ⟦8⟧, ⟦9⟧. [1, 2, 1.]
+1218|(a) Trouve tous les entiers ⟦1⟧ pour lesquels ⟦2⟧ se factorise. (b) Factorise ⟦3⟧ complètement. (c) Un profit ⟦4⟧; trouve les seuils de rentabilité.
+1219|(a) ⟦1⟧. (b) ⟦2⟧. (c) ⟦3⟧ : ⟦4⟧ et ⟦5⟧. [2, 2, 1.]
+1220|Factorise par décomposition, en montrant la séparation : (a) ⟦1⟧; (b) ⟦2⟧. (c) Donne les zéros de (b) et marque-les sur le graphique.
+1221|On lance une balle : ⟦1⟧ m. (a) Factorise complètement. (b) Quand touche-t-elle le sol? (c) Est-elle à plus de ⟦2⟧ m en ⟦3⟧? (d) Explique pourquoi on rejette un zéro.
+1222|(a) ⟦1⟧. (b) ⟦2⟧ s. (c) ⟦3⟧ : oui. (d) ⟦4⟧ est avant le lancer. [2, 1, 1, 1.]
+1223|Factorise : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧; (d) explique à l'aide du graphique pourquoi ⟦4⟧ ne se factorise pas.
+1224|(a) ⟦1⟧. (b) ⟦2⟧. (c) ⟦3⟧. (d) le graphique ne coupe jamais l'axe des ⟦4⟧. [1, 1, 1, 1.]
+1225|(a) Factorise complètement ⟦1⟧. (b) Trouve ⟦2⟧ pour que ⟦3⟧ soit un carré parfait. (c) Calcule ⟦4⟧ en factorisant.

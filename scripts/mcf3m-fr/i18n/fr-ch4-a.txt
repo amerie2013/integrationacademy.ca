@@ -1,0 +1,579 @@
+1|4.1 Forme canonique et forme générale
+2|Forme canonique et forme générale
+3|La même parabole peut s'écrire sous <b>forme canonique</b> ⟦1⟧ et sous <b>forme générale</b> ⟦2⟧. Passer de la forme canonique à la forme générale, c'est simplement développer. Dans l'autre sens, il faut le sommet; une méthode rapide est la <b>factorisation partielle</b> — écris ⟦3⟧; les deux points où ⟦4⟧ ont la même valeur de ⟦5⟧, soit ⟦6⟧, donc l'axe de symétrie est à mi-chemin entre eux. Cette leçon passe d'une forme à l'autre et vérifie qu'elles décrivent vraiment le même graphique.
+4|développer la forme canonique ⟦1⟧ en forme générale;
+5|vérifier que deux formes sont équivalentes par substitution et à l'aide du graphique;
+6|trouver le sommet de ⟦1⟧ par factorisation partielle;
+7|utiliser le sommet pour passer de la forme générale à la forme canonique;
+8|choisir la forme qui répond le plus directement à une question.
+9|A2.7 (exprimer l'équation d'une fonction du second degré sous forme générale à partir de la forme canonique, et vérifier que les formes sont équivalentes), A2.10 (renseignements tirés des formes générale, canonique et factorisée)
+10|Sommet de ⟦1⟧?
+11|ordonnée à l'origine c
+12|Factorisation partielle
+13|Équivalentes
+14|égales pour chaque x; même graphique
+15|à mi-chemin entre deux points de même hauteur
+16|📌 Développer la forme canonique
+17|⏎  <p>Pour écrire ⟦1⟧ sous forme générale : développe le carré, multiplie par ⟦2⟧, puis additionne ⟦3⟧.</p>⏎  <p style="text-align:center;">⟦4⟧</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+18|<b>Factorisation partielle.</b> Dans ⟦1⟧, mets ⟦2⟧ en évidence dans les deux premiers termes : ⟦3⟧. Lorsque ⟦4⟧ ou ⟦5⟧, la partie factorisée vaut ⟦6⟧ et ⟦7⟧. Ces deux points sont symétriques, donc l'axe est ⟦8⟧ et le sommet est ⟦9⟧.
+19|sommet (2, −7)
+20|y = 3x² − 12x + 5 = x(3x − 12) + 5 : hauteurs égales en x = 0 et x = 4, donc l'axe est x = 2.
+21|sommet, axe, valeur max. ou min., sens de l'ouverture
+22|ordonnée à l'origine, sens de l'ouverture
+23|zéros, sens de l'ouverture
+24|Élève la parenthèse au carré AVANT de multiplier par a : 2(x − 3)² ≠ (2x − 6)².
+25|(x − 5)² = x² − 10x + 25, et non x² + 25.
+26|Additionne k à la fin, après avoir multiplié le carré développé par a.
+27|Dans la factorisation partielle, le deuxième point est x = −b/a, pas b/a.
+28|Vérifie l'équivalence avec une valeur de x différente de 0 (les deux formes pourraient n'avoir en commun que l'ordonnée à l'origine).
+29|De la forme canonique à la forme générale
+30|Écris ⟦1⟧ sous forme générale et vérifie avec ⟦2⟧.
+31|<b>Développer le carré.</b> ⟦1⟧.
+32|<b>Multiplier par ⟦1⟧.</b> ⟦2⟧.
+33|<b>Additionner ⟦1⟧.</b> ⟦2⟧.
+34|<b>Vérifier avec ⟦1⟧.</b> Forme canonique : ⟦2⟧. Forme générale : ⟦3⟧ ✓
+35|<b>Vérifier avec le graphique.</b> Les deux ont pour sommet ⟦1⟧ et coupent l'axe des ⟦2⟧ en ⟦3⟧ ✓
+36|Un a fractionnaire
+37|Écris ⟦1⟧ sous forme générale.
+38|<b>Vérifier en ⟦1⟧.</b> ⟦2⟧ et ⟦3⟧ ✓
+39|Sommet par factorisation partielle
+40|Trouve le sommet de ⟦1⟧ par factorisation partielle, puis écris la forme canonique.
+41|<b>Factoriser partiellement.</b> ⟦1⟧.
+42|<b>Hauteurs égales.</b> Lorsque ⟦1⟧ ou ⟦2⟧, ⟦3⟧ et ⟦4⟧. Donc ⟦5⟧ et ⟦6⟧ sont des points symétriques.
+43|<b>Axe et sommet.</b> ⟦1⟧; ⟦2⟧. Sommet ⟦3⟧.
+44|<b>Forme canonique.</b> ⟦1⟧ : ⟦2⟧.
+45|sommet (3, −7); ⟦1⟧
+46|Lorsque la parabole n'a pas de zéros
+47|Trouve le sommet de ⟦1⟧ et explique pourquoi la factorisation ne permet pas de le trouver.
+48|<b>La factorisation échoue.</b> ⟦1⟧ : aucun couple d'entiers n'a pour produit ⟦2⟧ et pour somme ⟦3⟧. En fait, le graphique ne coupe jamais l'axe des ⟦4⟧.
+49|<b>Factoriser partiellement.</b> ⟦1⟧ : hauteurs égales ⟦2⟧ en ⟦3⟧ et ⟦4⟧.
+50|<b>Sommet.</b> Axe ⟦1⟧ : ⟦2⟧. Sommet ⟦3⟧, un maximum.
+51|<b>Forme canonique.</b> ⟦1⟧. Puisque le maximum est ⟦2⟧, il n'y a aucun zéro ✓
+52|sommet (2, −3); ⟦1⟧
+53|Quelle forme pour quelle question?
+54|La hauteur d'une balle est ⟦1⟧. (a) Quelle est sa hauteur maximale? (b) Quelle est sa hauteur au départ? (c) Écris la forme générale.
+55|<b>(a) La forme canonique montre le maximum.</b> ⟦1⟧ m à ⟦2⟧ s.
+56|<b>(b) Le départ est à ⟦1⟧.</b> ⟦2⟧ m.
+57|<b>(c) Développer.</b> ⟦1⟧.
+58|<b>Vérification.</b> La forme générale montre directement la hauteur de départ : ⟦1⟧ ✓
+59|partielle
+60|Hauteurs égales en ⟦1⟧ et ⟦2⟧ : axe ⟦3⟧.
+61|−2x(x − 4) + 3; axe 2.
+62|forme
+63|Quelle forme montre directement l'intersection avec l'axe des ⟦1⟧?
+64|générale
+65|factorisée
+66|Deux paraboles, une équation
+67|Montre que ⟦1⟧ et ⟦2⟧ sont la même fonction, puis trouve les points où le graphique coupe ⟦3⟧.
+68|<b>Développer.</b> ⟦1⟧ ✓ identiques.
+69|<b>Intersection avec ⟦1⟧.</b> ⟦2⟧.
+70|<b>Points.</b> ⟦1⟧ et ⟦2⟧, symétriques par rapport à ⟦3⟧ ✓
+71|identiques; (0, 13) et (6, 13)
+72|Trouver b à partir du sommet
+73|Le sommet de ⟦1⟧ est sur la droite ⟦2⟧. Trouve ⟦3⟧ et le sommet.
+74|<b>Factorisation partielle.</b> ⟦1⟧ : hauteurs égales en ⟦2⟧ et ⟦3⟧, donc l'axe est ⟦4⟧.
+75|b = 6; sommet (−3, 2)
+76|3x(x + 6) + 20; axe −3.
+77|⟦1⟧ a pour axe ⟦2⟧. Entre ⟦3⟧.
+78|Axe = 12/(2a).
+79|⟦1⟧ se développe en ⟦2⟧. Entre ⟦3⟧.
+80|Sommet en x = −2.
+81|Une balle : ⟦1⟧. Entre sa hauteur maximale (m).
+82|Axe t = 3.
+83|Comment passer de la forme canonique à la forme générale?
+84|Développe le carré, multiplie par a, puis additionne k.
+85|Comment trouver le sommet à partir de la forme générale sans factoriser?
+86|Factorisation partielle : y = x(ax + b) + c donne deux points de hauteur c; l'axe est à mi-chemin.
+87|Quel est l'axe de y = ax² + bx + c?
+88|Comment vérifier que deux formes sont équivalentes?
+89|Développe l'une pour obtenir l'autre, ou substitue quelques valeurs de x.
+90|Quelle forme montre la hauteur maximale d'une balle?
+91|Canonique → générale : développer.
+92|Générale → canonique : trouver le sommet (factorisation partielle), garder a.
+93|Axe x = −b/(2a).
+94|Chaque forme montre des caractéristiques différentes.
+95|la leçon 4.2 passe de la forme générale à la forme canonique en complétant le carré.
+96|Développer la forme canonique
+97|\textbf{Additionner ⟦1⟧ :} ⟦2⟧.
+98|Avec un étirement
+99|\textbf{Vérification avec ⟦1⟧ :} ⟦2⟧; ⟦3⟧ \checkmark
+100|Un a négatif et fractionnaire
+101|Trouve le sommet de ⟦1⟧ par factorisation partielle.
+102|⟦1⟧ : ⟦2⟧ en ⟦3⟧ et ⟦4⟧.
+103|Axe ⟦1⟧; ⟦2⟧.
+104|Sommet ⟦1⟧; forme canonique ⟦2⟧.
+105|Factorisation partielle avec a ≠ 1
+106|⟦1⟧ : hauteurs égales ⟦2⟧ en ⟦3⟧ et ⟦4⟧.
+107|Axe ⟦1⟧ : ⟦2⟧.
+108|Sommet ⟦1⟧; ⟦2⟧.
+109|Formule de l'axe
+110|Utilise ⟦1⟧ pour trouver le sommet de ⟦2⟧.
+111|Sommet ⟦1⟧ \checkmark (correspond au graphique)
+112|Vérifier l'équivalence
+113|Montre que ⟦1⟧ et ⟦2⟧ sont équivalentes.
+114|Développe : ⟦1⟧ \checkmark
+115|Substitue ⟦1⟧ : ⟦2⟧; ⟦3⟧ \checkmark
+116|expressions identiques
+117|Aucune abscisse à l'origine
+118|Trouve le sommet de ⟦1⟧ et explique pourquoi la factorisation n'aide pas.
+119|Aucune paire d'entiers n'a pour produit ⟦1⟧ et pour somme ⟦2⟧; le graphique n'a aucun zéro.
+120|Factorisation partielle : ⟦1⟧, axe ⟦2⟧, ⟦3⟧.
+121|Sommet ⟦1⟧ : minimum au-dessus de l'axe.
+122|Contexte
+123|⟦1⟧. Trouve la hauteur maximale de deux façons.
+124|\textbf{Factorisation partielle :} ⟦1⟧ : axe ⟦2⟧; ⟦3⟧.
+125|\textbf{Forme canonique :} ⟦1⟧; en développant, on retrouve ⟦2⟧ \checkmark
+126|⟦1⟧ m à ⟦2⟧ s
+127|Trouve l'axe de symétrie de ⟦1⟧.
+128|Écris ⟦1⟧ sous forme générale et donne l'intersection avec l'axe des ⟦2⟧.
+129|Vérifie que ⟦1⟧ et ⟦2⟧ sont équivalentes.
+130|développe : ⟦1⟧ \checkmark
+131|Esquisse ⟦1⟧ à l'aide de son sommet et de son intersection avec l'axe des ⟦2⟧.
+132|sommet ⟦1⟧, coupe l'axe des ⟦2⟧ en ⟦3⟧
+133|⟦1⟧ a pour axe ⟦2⟧. Trouve ⟦3⟧ et le sommet.
+134|Trouve ⟦1⟧ et ⟦2⟧ si ⟦3⟧ a pour sommet ⟦4⟧.
+135|La hauteur d'une balle est ⟦1⟧. Trouve sa hauteur maximale par factorisation partielle.
+136|Explique pourquoi les points ⟦1⟧ et ⟦2⟧ sont tous deux sur ⟦3⟧, et sers-t'en pour établir ⟦4⟧.
+137|⟦1⟧ à ces points; axe à mi-chemin
+138|Écris ⟦1⟧ sous forme générale et sous forme factorisée.
+139|La forme canonique ⟦1⟧ et la forme générale ⟦2⟧ décrivent la même parabole. En développant, on passe de la forme canonique à la forme générale. Pour revenir, trouve le sommet : la factorisation partielle ⟦3⟧ montre deux points de hauteur ⟦4⟧, donc l'axe ⟦5⟧ est à mi-chemin entre eux.
+140|Développer la forme canonique.
+141|Trouver le sommet à partir de la forme générale.
+142|Vérifier l'équivalence.
+143|Choisir une forme pour répondre à une question.
+144|Deux élèves décrivent la même parabole : l'un écrit ⟦1⟧, l'autre ⟦2⟧. Ont-ils tous les deux raison? Comment peux-tu le savoir?
+145|1. Développer
+146|Élève la parenthèse au carré, multiplie par ⟦1⟧, additionne ⟦2⟧ : ⟦3⟧.
+147|2. Factorisation partielle
+148|⟦1⟧. En ⟦2⟧ et ⟦3⟧, le produit vaut ⟦4⟧, donc ⟦5⟧. L'axe est à mi-chemin : ⟦6⟧.⏎⟦E1⟧
+149|3. Quelle forme?
+150|Forme canonique : maximum ou minimum et sommet. Forme générale : intersection avec l'axe des ⟦1⟧. Forme factorisée : zéros.
+151|Insistez : élever au carré avant de multiplier par ⟦1⟧.
+152|Utilisez la substitution d'une valeur non nulle de ⟦1⟧ pour vérifier l'équivalence.
+153|La factorisation partielle fonctionne même lorsque la fonction n'a aucun zéro.
+154|Développe le carré, multiplie par a, additionne k.
+155|Factorisation partielle : axe x = −b/(2a).
+156|Axe x = ⟦E1⟧; substitue.
+157|Quelle forme montre directement le sommet?
+158|⟦1⟧ donne ⟦2⟧ en ⟦3⟧ et ⟦4⟧ ____.
+159|La parabole illustrée a pour sommet (2, −1). Quelle équation sous forme générale lui correspond?
+160|La droite pointillée y = 3 coupe y = x² − 6x + 3 en deux points. Où est l'axe de symétrie?
+161|Hauteurs égales en 0 et 6.
+162|Pour ⟦1⟧, l'axe est ⟦2⟧. Entre ⟦3⟧.
+163|Choisis toutes les équations équivalentes à ⟦1⟧.
+164|Une balle : ⟦1⟧. Quelle est sa hauteur de départ (à ⟦2⟧)?
+165|La parabole illustrée passe par (0, 7) et (4, 7) et a une valeur minimale de 3. Quelle équation convient?
+166|Axe x = 2, sommet (2, 3) : (x − 2)² + 3.
+167|L'arche illustrée est y = −0.5(x − 4)² + 8. Quelle est sa forme générale?
+168|La factorisation partielle de ⟦1⟧ donne ⟦2⟧. Le nombre manquant est ____.
+169|Pour ⟦1⟧, le maximum est ⟦2⟧. Entre ⟦3⟧.
+170|Sommet x = 2 : −8 + 16 + c = 15.
+171|⟦1⟧ a pour sommet ⟦2⟧ et coupe l'axe des ⟦3⟧ en ⟦4⟧. Entre ⟦5⟧.
+172|Pour ⟦1⟧ de sommet ⟦2⟧, qui coupe l'axe des ⟦3⟧ en ⟦4⟧, entre ⟦5⟧.
+173|⟦1⟧ passe par ⟦2⟧. Entre la coordonnée ⟦3⟧ de son sommet.
+174|Hauteurs égales en 0 et 5.
+175|Pour ⟦1⟧ dont le sommet est en ⟦2⟧, entre ⟦3⟧.
+176|Une balle : ⟦1⟧. Entre sa hauteur maximale (m, deux décimales).
+177|Axe t = 3 : −44.1 + 88.2 + 1.5.
+178|son sommet est (3, −7)
+179|son axe est x = 3
+180|elle a deux abscisses à l'origine
+181|son ordonnée à l'origine est −7
+182|y(3) = 27 − 54 + 20 = −7; ordonnée à l'origine 20.
+183|Sommet (2, 5), ordonnée à l'origine −3 : −2(x − 2)² + 5.
+184|La droite pointillée y = 4 coupe la parabole en x = −1 et x = 5. Quel énoncé est nécessairement vrai?
+185|le sommet est sur x = 2
+186|le sommet est (2, 4)
+187|les zéros sont −1 et 5
+188|Des hauteurs égales sont symétriques par rapport à l'axe.
+189|Toute fonction du second degré ⟦1⟧ peut s'écrire sous forme canonique.
+190|Compléter le carré fonctionne toujours.
+191|Toute fonction du second degré ⟦1⟧ peut s'écrire sous forme factorisée sur les entiers.
+192|Sommet x = 3 : −9 + 18 − 4.
+193|Le sommet de ⟦1⟧ est en ⟦2⟧. Entre la valeur minimale.
+194|Les paraboles ⟦1⟧ et ⟦2⟧ sont identiques. Entre ⟦3⟧.
+195|Trouve la forme générale de la parabole de sommet ⟦1⟧ qui passe par ⟦2⟧.
+196|Pour ⟦1⟧, trouve ⟦2⟧ pour que le sommet soit sur l'axe des ⟦3⟧.
+197|Sommet x = −2 : 12 − 24 + k = 0.
+198|Quelle méthode donne le sommet de ⟦1⟧ sans factoriser complètement?
+199|la factorisation partielle : 5x(x − 4) + 3
+200|poser y = 0
+201|lire l'ordonnée à l'origine
+202|diviser par x
+203|Hauteurs égales en 0 et 4.
+204|Une arche ⟦1⟧ (en mètres). Entre sa hauteur maximale.
+205|Axe x = 20 : −20 + 40.
+206|4.2 Compléter le carré
+207|Compléter le carré
+208|<b>Compléter le carré</b> réécrit ⟦1⟧ sous la forme canonique ⟦2⟧ en construisant un carré parfait à l'intérieur de l'expression. Le fait clé : ⟦3⟧ devient un carré parfait lorsqu'on additionne ⟦4⟧ : ⟦5⟧. Pour garder l'expression égale, il faut aussi soustraire ce qu'on additionne. Sous forme canonique, on voit d'un coup d'œil le sommet, l'axe, le maximum ou le minimum et l'image; on peut donc esquisser toute parabole à partir de sa forme générale.
+209|expliquer pourquoi additionner ⟦1⟧ fait de ⟦2⟧ un carré parfait;
+210|compléter le carré lorsque ⟦1⟧;
+211|compléter le carré lorsque ⟦1⟧, y compris avec des valeurs rationnelles simples comme ⟦2⟧ et ⟦3⟧;
+212|esquisser une parabole à partir de la forme générale et donner ses caractéristiques clés;
+213|trouver une valeur maximale ou minimale en contexte.
+214|A2.8 (exprimer une fonction du second degré sous forme canonique à partir de la forme générale en complétant le carré, y compris les cas où b/a est un nombre rationnel simple), A2.11 (esquisser une fonction du second degré donnée sous forme générale en complétant le carré et déterminer ses caractéristiques clés)
+215|⟦1⟧, un maximum.
+216|Compléter le carré
+217|additionner et soustraire ⟦1⟧
+218|Principe du zéro
+219|additionner ⟦1⟧ ne change pas la valeur
+220|Valeur maximale / minimale
+221|le k du sommet
+222|Valeur optimale
+223|la meilleure valeur (la plus grande ou la plus petite) dans un contexte
+224|la plus grande aire
+225|📌 Pourquoi on dit « compléter le carré »
+226|⏎  <p>Imagine ⟦1⟧ comme un carré de ⟦2⟧ sur ⟦3⟧ et une bande de ⟦4⟧ séparée en deux bandes de ⟦5⟧ placées sur deux côtés. Il manque un petit coin de ⟦6⟧; en l'ajoutant (⟦7⟧), on complète un carré de côté ⟦8⟧.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+227|9 (ajouté)
+228|Le coin manquant est (b/2)² = 9.
+229|Étape (a = 1)
+230|1. Prendre la moitié de b et l'élever au carré
+231|2. L'additionner et la soustraire
+232|3. Écrire le carré parfait
+233|Si ⟦1⟧, mets d'abord ⟦2⟧ en évidence seulement dans les termes en ⟦3⟧ et en ⟦4⟧ : ⟦5⟧. Complète le carré à l'intérieur de la parenthèse, puis multiplie le nombre soustrait par ⟦6⟧ lorsque tu le sors.
+234|Prends d'abord la moitié de b, PUIS élève au carré : pour x² − 10x, additionne 25, pas 100.
+235|Garde le signe : x² − 10x + 25 = (x − 5)², et non (x + 5)².
+236|Avec a ≠ 1, il faut multiplier le nombre soustrait par a lorsqu'il sort de la parenthèse.
+237|Ne mets pas a en évidence dans la constante c.
+238|Vérifie en développant ta forme canonique pour retrouver la forme générale.
+239|Écris ⟦1⟧ sous forme canonique et donne le sommet et l'image.
+240|<b>La moitié de ⟦1⟧, au carré.</b> ⟦2⟧.
+241|<b>Additionner et soustraire 16.</b> ⟦1⟧.
+242|<b>Carré parfait.</b> ⟦1⟧.
+243|<b>Caractéristiques.</b> Sommet ⟦1⟧; ouverte vers le haut; image ⟦2⟧.
+244|⟦1⟧; sommet (−4, −11); image y ≥ −11
+245|Écris ⟦1⟧ sous forme canonique.
+246|<b>Mettre 3 en évidence dans les termes en ⟦1⟧.</b> ⟦2⟧.
+247|<b>Compléter à l'intérieur.</b> ⟦1⟧ : ⟦2⟧.
+248|<b>Sortir ⟦1⟧ (fois 3).</b> ⟦2⟧.
+249|<b>Graphique.</b> Sommet ⟦1⟧, plus étroite que ⟦2⟧, coupe l'axe des ⟦3⟧ en ⟦4⟧.
+250|Un a négatif
+251|Écris ⟦1⟧ sous forme canonique et trouve son maximum.
+252|<b>Mettre ⟦1⟧ en évidence.</b> ⟦2⟧.
+253|<b>Compléter.</b> ⟦1⟧ : ⟦2⟧.
+254|<b>Sortir ⟦1⟧.</b> ⟦2⟧ : ⟦3⟧.
+255|<b>Maximum.</b> ⟦1⟧ en ⟦2⟧.
+256|<b>Vérifier en ⟦1⟧.</b> ⟦2⟧ ✓
+257|⟦1⟧; maximum 7
+258|Un a rationnel
+259|<b>Mettre ⟦1⟧ en évidence.</b> ⟦2⟧, puisque ⟦3⟧.
+260|<b>Compléter.</b> ⟦1⟧.
+261|<b>Sortir le terme.</b> ⟦1⟧ : ⟦2⟧.
+262|<b>Graphique.</b> Sommet ⟦1⟧, plus large que ⟦2⟧.
+263|Esquisser à partir de la forme générale
+264|Esquisse ⟦1⟧ : complète le carré, puis donne le sommet, l'axe, les points d'intersection avec les axes et les intervalles où ⟦2⟧ est négatif.
+265|<b>Forme canonique.</b> ⟦1⟧ : sommet ⟦2⟧, axe ⟦3⟧.
+266|<b>Intersections avec l'axe des ⟦1⟧.</b> ⟦2⟧ ou ⟦3⟧.
+267|<b>Signe.</b> La parabole est ouverte vers le haut, donc elle est sous l'axe entre les zéros : ⟦1⟧ pour ⟦2⟧.
+268|<b>Croissance et décroissance.</b> Décroissante pour ⟦1⟧, croissante pour ⟦2⟧.
+269|sommet (3, −4); zéros 1, 5; ordonnée à l'origine 5; négative pour 1 < x < 5
+270|Additionne et soustrais 4.
+271|négatif
+272|Quel nombre complète le carré pour ⟦1⟧?
+273|Un coefficient rationnel
+274|Écris ⟦1⟧ sous forme canonique et donne le sommet.
+275|<b>Mettre 0.75 en évidence.</b> ⟦1⟧ : ⟦2⟧.
+276|<b>Forme canonique.</b> ⟦1⟧; sommet ⟦2⟧.
+277|y = 0.75(x − 2)² + 2; sommet (2, 2)
+278|Un b impair
+279|<b>La moitié de 5, au carré.</b> ⟦1⟧.
+280|<b>Sommet.</b> ⟦1⟧. Vérification en ⟦2⟧ : ⟦3⟧ ✓
+281|Entre la coordonnée ⟦1⟧ du sommet de ⟦2⟧ (forme décimale).
+282|La moitié de −7.
+283|Pour quel ⟦1⟧ le sommet de ⟦2⟧ est-il sur l'axe des ⟦3⟧?
+284|L'aire d'un jardin est ⟦1⟧. Entre la plus grande aire possible.
+285|Quel nombre complète le carré pour x² + bx?
+286|(b/2)² : la moitié de b, au carré.
+287|Pourquoi l'additionner ET le soustraire?
+288|Pour que la valeur de l'expression ne change pas (principe du zéro).
+289|Que se passe-t-il de différent lorsque a ≠ 1?
+290|Mets d'abord a en évidence dans les termes en x, et multiplie le nombre soustrait par a en le sortant.
+291|Comment vérifier ma forme canonique?
+292|Développe-la pour retrouver la forme générale.
+293|Pourquoi la forme canonique est-elle utile?
+294|Elle montre tout de suite le sommet, la valeur maximale ou minimale et l'image.
+295|a ≠ 1 : y = a(x² + (b/a)x) + c, puis compléter à l'intérieur.
+296|La forme canonique donne le sommet, l'axe, le maximum ou le minimum et l'image.
+297|Vérifie toujours en développant.
+298|la leçon 4.3 complète le carré dans ax² + bx + c = 0, en général, pour obtenir la formule quadratique.
+299|Le coin manquant
+300|Que faut-il additionner à ⟦1⟧ pour former un carré parfait? Montre-le à l'aide d'un modèle d'aire.
+301|Sépare ⟦1⟧ en deux bandes de ⟦2⟧ sur deux côtés du carré ⟦3⟧.
+302|Le coin manquant est ⟦1⟧.
+303|\textbf{Vérification :} ⟦1⟧ \checkmark; sommet ⟦2⟧.
+304|b impair
+305|Sommet ⟦1⟧ \checkmark
+306|Mets ⟦1⟧ en évidence dans les termes en ⟦2⟧ : ⟦3⟧.
+307|a négatif
+308|Écris ⟦1⟧ sous forme canonique et donne le maximum.
+309|Maximum ⟦1⟧ en ⟦2⟧.
+310|⟦1⟧; maximum ⟦2⟧
+311|⟦1⟧ puisque ⟦2⟧.
+312|Esquisse ⟦1⟧ : sommet, points d'intersection avec les axes, là où ⟦2⟧.
+313|⟦1⟧ : sommet ⟦2⟧.
+314|Zéros : ⟦1⟧; intersection avec l'axe des ⟦2⟧ : ⟦3⟧.
+315|⟦1⟧ pour ⟦2⟧ ou ⟦3⟧.
+316|sommet ⟦1⟧; zéros ⟦2⟧, ⟦3⟧
+317|Aire optimale
+318|L'aire d'un enclos contre un mur est ⟦1⟧. Trouve l'aire maximale.
+319|Maximum ⟦1⟧ m⟦2⟧ à ⟦3⟧ m.
+320|⟦1⟧ m⟦2⟧ à ⟦3⟧
+321|Esquisse ⟦1⟧ après avoir complété le carré; indique le sommet et les zéros.
+322|Écris ⟦1⟧ sous forme canonique et donne l'image.
+323|La hauteur d'une balle est ⟦1⟧. Complète le carré pour trouver sa hauteur maximale et le moment où elle l'atteint.
+324|⟦1⟧ : ⟦2⟧ m à ⟦3⟧ s
+325|Trouve ⟦1⟧ pour que la valeur minimale de ⟦2⟧ soit ⟦3⟧.
+326|Complète le carré dans ⟦1⟧, en général, et montre que le sommet est en ⟦2⟧.
+327|Compléter le carré transforme la forme générale en forme canonique en construisant un carré parfait. Pour ⟦1⟧, additionne et soustrais ⟦2⟧. Si ⟦3⟧, mets d'abord ⟦4⟧ en évidence dans les termes en ⟦5⟧ et multiplie le nombre soustrait par ⟦6⟧ lorsqu'il sort de la parenthèse. La forme canonique montre alors le sommet, le maximum ou le minimum et l'image.
+328|Expliquer ⟦1⟧.
+329|Compléter le carré pour ⟦1⟧ et ⟦2⟧ (y compris avec des fractions).
+330|Esquisser à partir de la forme générale.
+331|Trouver des valeurs optimales.
+332|max. ou min.
+333|Utilise des tuiles algébriques : une tuile ⟦1⟧ et six tuiles ⟦2⟧. Combien de tuiles unitaires complètent un carré? Quel est son côté?
+334|1. L'idée
+335|⟦1⟧. Additionner et soustraire garde la même valeur.⏎⟦E1⟧
+336|2. Étapes pour ⟦1⟧
+337|(1) ⟦1⟧. (2) À l'intérieur, additionne et soustrais ⟦2⟧. (3) Sors le terme soustrait, multiplié par ⟦3⟧. (4) Simplifie. (5) Développe pour vérifier.
+338|Prenez la moitié, puis élevez au carré.
+339|Surveillez le signe dans la parenthèse.
+340|Complète le carré pour ⟦1⟧ et entre la coordonnée ⟦2⟧ du sommet.
+341|Sommet x = ⟦E1⟧.
+342|Quel nombre complète le carré pour ⟦1⟧? (forme décimale)
+343|Additionne et soustrais 9.
+344|Additionne et soustrais 25.
+345|⟦1⟧ est égal à …
+346|Pour compléter le carré de ⟦1⟧, on additionne ⟦2⟧.
+347|Additionne (8/2)² = 16.
+348|Le modèle d'aire montre x² + 4x. Qu'est-ce qui complète le carré?
+349|Le coin manquant est 2 × 2.
+350|Le graphique montre y = x² − 4x + 1. Quelle est sa forme canonique?
+351|Sommet (2, −3).
+352|Pour compléter le carré de ⟦1⟧, la première étape est …
+353|Mets a en évidence dans les termes en x.
+354|son sommet est (3, 8)
+355|son maximum est 8
+356|son image est y ≤ 8
+357|Le graphique montre y = 2x² + 8x + 5. Quelle est sa valeur minimale?
+358|La parabole illustrée est y = −x² + 4x + 1. Quelle forme canonique lui correspond?
+359|⟦1⟧ est une aire. Entre l'aire maximale.
+360|Pour quel ⟦1⟧ le minimum de ⟦2⟧ est-il ⟦3⟧?
+361|⟦1⟧ est un carré parfait avec ⟦2⟧, donc ⟦3⟧ ____.
+362|Entre la valeur minimale de ⟦1⟧ (forme décimale).
+363|Entre la valeur maximale de ⟦1⟧ (forme décimale).
+364|Pour ⟦1⟧, le minimum est ⟦2⟧. Entre ⟦3⟧.
+365|Pour ⟦1⟧, le sommet est en ⟦2⟧. Entre la valeur minimale.
+366|Une balle : ⟦1⟧. Entre la hauteur maximale (forme décimale).
+367|Une clôture de ⟦1⟧ m ferme trois côtés d'un enclos contre un mur : ⟦2⟧. Entre l'aire maximale.
+368|Choisis toutes les étapes correctes pour compléter le carré de ⟦1⟧.
+369|Forme canonique 2(x + 1.5)² − 3.5.
+370|Sommet (−2, −4), passe par (2, 4).
+371|Le graphique montre y = −3x² − 6x + 1. Quel est son sommet?
+372|Après avoir complété le carré, ⟦1⟧.
+373|Additionne et soustrais (b/2)².
+374|Pour ⟦1⟧ avec ⟦2⟧, le minimum est ⟦3⟧. Entre ⟦4⟧.
+375|La somme de deux nombres est ⟦1⟧. Complète le carré pour trouver leur produit maximal.
+376|⟦1⟧. Entre le coût minimal.
+377|Pour ⟦1⟧ de valeur maximale ⟦2⟧, avec ⟦3⟧, entre ⟦4⟧.
+378|Compléter le carré de ⟦1⟧ montre que le graphique ne coupe pas l'axe des ⟦2⟧.
+379|La parabole ⟦1⟧ touche l'axe des ⟦2⟧. Entre ⟦3⟧.
+380|(x + 3)² + k − 9 avec un minimum de 0.
+381|4.3 La formule quadratique
+382|La formule quadratique
+383|La factorisation fonctionne seulement lorsqu'une expression se sépare en facteurs simples, et un graphique donne des estimations. La <b>formule quadratique</b> fonctionne toujours : les racines de ⟦1⟧ sont ⟦2⟧ Elle vient de la complétion du carré dans l'équation générale, exactement avec les étapes de la leçon 4.2. Cette leçon suit ce développement en parallèle avec un exemple numérique, puis utilise la formule pour trouver des racines exactes et décimales, et la compare à la factorisation et au graphique.
+384|suivre le développement de la formule quadratique en complétant le carré, étape par étape, en parallèle avec un exemple numérique;
+385|déterminer ⟦1⟧, ⟦2⟧ et ⟦3⟧ après avoir écrit une équation sous la forme ⟦4⟧;
+386|utiliser la formule pour trouver des racines exactes (avec radicaux) et des approximations décimales;
+387|vérifier des racines par substitution ou à l'aide d'un graphique;
+388|choisir entre la factorisation, le graphique et la formule, et décrire les avantages de chaque méthode.
+389|A1.6 (explorer le développement algébrique de la formule quadratique et l'appliquer pour résoudre des équations du second degré, à l'aide de la technologie), A1.8 (déterminer les racines réelles d'équations du second degré et décrire les avantages et les inconvénients du graphique, de la factorisation et de la formule quadratique)
+390|Complète le carré : ⟦1⟧.
+391|Formule quadratique
+392|racines de ⟦1⟧
+393|Coefficients
+394|a, b, c dans la forme générale
+395|Discriminant
+396|⟦1⟧, l'expression sous le radical
+397|prochaine leçon
+398|Racine exacte
+399|une racine écrite avec un radical
+400|Racine approchée
+401|une valeur décimale arrondie
+402|📌 D'où vient la formule
+403|Numérique : ⟦1⟧
+404|Général : ⟦1⟧
+405|Diviser par a
+406|Déplacer la constante
+407|Additionner (la moitié du coefficient de x)²
+408|Écrire le carré
+409|Prendre la racine carrée des deux membres
+410|Isoler x
+411|Pour utiliser la formule : (1) écris l'équation sous la forme ⟦1⟧; (2) note ⟦2⟧ avec leurs signes; (3) substitue, avec des parenthèses; (4) simplifie d'abord le discriminant ⟦3⟧; (5) donne les racines exactes ou décimales, selon la question.
+412|Les racines −2 ± √2.5 ≈ −0.42 et −3.58 sont les abscisses à l'origine de y = 2x² + 8x + 3.
+413|On divise tout le numérateur −b ± √(…) par 2a, pas seulement la racine carrée.
+414|Si b est négatif, −b est positif : pour b = −5, −b = 5.
+415|Élève b au carré avec son signe : (−5)² = 25, et non −25.
+416|Réécris d'abord l'équation avec = 0; la formule ne s'applique pas à 2x² = 3x + 1 telle quelle.
+417|Un discriminant négatif signifie aucune racine réelle — on ne peut pas prendre sa racine carrée.
+418|Des racines entières
+419|Résous ⟦1⟧ avec la formule et vérifie en factorisant.
+420|<b>Coefficients.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+421|<b>Discriminant.</b> ⟦1⟧.
+422|<b>Formule.</b> ⟦1⟧, donc ⟦2⟧ ou ⟦3⟧.
+423|<b>Vérifier en factorisant.</b> ⟦1⟧ ✓
+424|<b>Conclusion.</b> Lorsque le discriminant est un carré parfait, l'équation se factorise aussi sur les entiers.
+425|Des racines irrationnelles
+426|Résous ⟦1⟧. Donne les racines exactes et les valeurs décimales avec deux décimales.
+427|<b>Formule.</b> ⟦1⟧.
+428|<b>Valeurs décimales.</b> ⟦1⟧ : ⟦2⟧ ou ⟦3⟧.
+429|<b>Vérification.</b> ⟦1⟧ ✓ (arrondi)
+430|Résous ⟦1⟧ avec deux décimales.
+431|<b>Forme générale.</b> ⟦1⟧ : ⟦2⟧, ⟦3⟧, ⟦4⟧.
+432|<b>Formule.</b> ⟦1⟧; ⟦2⟧.
+433|<b>Racines.</b> ⟦1⟧ ou ⟦2⟧.
+434|<b>Vérification.</b> ⟦1⟧ et ⟦2⟧ ✓
+435|Lorsqu'il n'y a aucune racine réelle
+436|Applique la formule à ⟦1⟧.
+437|<b>Interpréter.</b> Aucun nombre réel n'a pour carré ⟦1⟧, donc il n'y a aucune racine réelle.
+438|<b>Vérifier avec le graphique.</b> ⟦1⟧ a pour minimum ⟦2⟧ : elle ne coupe jamais l'axe des ⟦3⟧ ✓
+439|Le vol d'une balle
+440|On botte un ballon : ⟦1⟧ m. Quand touche-t-il le sol (deux décimales)?
+441|<b>Équation.</b> ⟦1⟧ : ⟦2⟧, ⟦3⟧, ⟦4⟧. Elle ne se factorise pas bien, donc utilise la formule.
+442|<b>Discriminant.</b> ⟦1⟧; ⟦2⟧.
+443|<b>Formule.</b> ⟦1⟧ : ⟦2⟧ ou ⟦3⟧.
+444|<b>Interpréter.</b> On rejette le temps négatif : le ballon touche le sol après environ ⟦1⟧ s.
+445|environ 3.09 s
+446|entières
+447|Résous ⟦1⟧ avec la formule. Entre les deux racines.
+448|discriminant
+449|Pour ⟦1⟧, entre la valeur de ⟦2⟧.
+450|décimales
+451|Résous ⟦1⟧. Entre les deux racines avec deux décimales.
+452|réécrire
+453|Résous ⟦1⟧. Entre les deux racines.
+454|Forme exacte avec un radical
+455|Résous ⟦1⟧ de façon exacte et simplifie.
+456|<b>Vérifier en complétant le carré.</b> ⟦1⟧ ✓
+457|Puissance dans un circuit
+458|La puissance d'un appareil est ⟦1⟧ watts pour un courant de ⟦2⟧ ampères. Pour quels courants la puissance est-elle de ⟦3⟧ W?
+459|I = 6 A ou I = 10 A
+460|Résous ⟦1⟧. Entre la plus grande racine avec deux décimales.
+461|⟦1⟧. Entre le temps d'arrivée au sol (s) avec deux décimales.
+462|Les racines de ⟦1⟧ sont ⟦2⟧. Entre ⟦3⟧.
+463|Produit des racines.
+464|Résous ⟦1⟧. Entre la racine positive avec deux décimales.
+465|Multiplie par 2 : x² + 4x − 6 = 0.
+466|D'où vient la formule quadratique?
+467|De la complétion du carré dans ax² + bx + c = 0.
+468|Quand l'utiliser?
+469|Lorsque l'expression ne se factorise pas facilement, ou qu'il faut des racines décimales.
+470|Pourquoi mettre des parenthèses en substituant?
+471|Pour que b et c négatifs gardent leur signe : (−5)² = 25.
+472|Et si b² − 4ac < 0?
+473|Il n'y a aucune racine réelle.
+474|Comment se comparent les trois méthodes?
+475|La factorisation est rapide lorsqu'elle fonctionne; le graphique montre l'allure mais donne des estimations; la formule fonctionne toujours et est exacte.
+476|Réécris avec = 0 et lis a, b, c avec leurs signes.
+477|Simplifie les radicaux pour des racines exactes; arrondis pour des décimales.
+478|Rejette les racines qui n'ont aucun sens dans le contexte.
+479|la leçon 4.4 utilise le discriminant pour compter les racines sans résoudre.
+480|Racines entières
+481|Résous ⟦1⟧ avec la formule.
+482|\textbf{Vérifier en factorisant :} ⟦1⟧ \checkmark
+483|Racines rationnelles
+484|⟦1⟧, un carré parfait ⟦2⟧ elle se factorise : ⟦3⟧ \checkmark
+485|Résous ⟦1⟧ de façon exacte, puis avec deux décimales.
+486|b négatif
+487|Résous ⟦1⟧ à deux décimales près.
+488|Réécrire
+489|Pas de racine carrée réelle : aucune racine réelle.
+490|Le minimum du graphique, ⟦1⟧, est au-dessus de l'axe \checkmark
+491|Le développement, avec des nombres
+492|Résous ⟦1⟧ en complétant le carré, et compare avec la formule.
+493|\textbf{Formule :} ⟦1⟧ \checkmark
+494|Des décimales dans l'équation
+495|Une pierre : ⟦1⟧. Quand touche-t-elle le sol?
+496|On rejette la valeur négative : elle touche le sol après environ ⟦1⟧ s.
+497|Donne ⟦1⟧, ⟦2⟧, ⟦3⟧ pour ⟦4⟧ après avoir réécrit l'équation.
+498|Résous ⟦1⟧ de façon exacte.
+499|aucune racine réelle (⟦1⟧)
+500|⟦1⟧. Trouve quand l'objet touche le sol, avec deux décimales.
+501|Résous ⟦1⟧ à l'aide de la formule et vérifie en factorisant.
+502|⟦1⟧ : ⟦2⟧ (ne se factorise pas)
+503|Complète le carré dans ⟦1⟧ pour établir la formule quadratique. Montre chaque étape.
+504|voir le tableau des notes
+505|Résous ⟦1⟧ graphiquement (estimation), en complétant le carré et avec la formule. Compare les méthodes.
+506|La puissance d'un appareil est ⟦1⟧. Pour quels courants ⟦2⟧ W?
+507|Compléter le carré dans ⟦1⟧ donne la formule quadratique ⟦2⟧, qui résout toute équation du second degré. Réécris sous la forme ⟦3⟧, lis ⟦4⟧ avec leurs signes, simplifie d'abord le discriminant, et donne des racines exactes ou décimales selon le besoin. Comparée à la factorisation et au graphique, elle est plus lente, mais elle fonctionne toujours.
+508|Suivre le développement de la formule.
+509|Utiliser la formule avec des réponses exactes et décimales.
+510|Réécrire et déterminer les coefficients.
+511|Comparer des stratégies de résolution.
+512|avec un radical
+513|valeur décimale arrondie
+514|Essaie de factoriser ⟦1⟧. Pourquoi est-ce impossible? Y a-t-il quand même une solution? Regarde son graphique.
+515|1. Développement
+516|\begin{center}\begin{tabular}{@{}ll@{}}⟦1⟧ & diviser par ⟦2⟧, déplacer ⟦3⟧\\ ⟦4⟧ & additionner ⟦5⟧\\ ⟦6⟧ & prendre la racine carrée\\ ⟦7⟧ & \end{tabular}\end{center}
+517|2. L'utiliser
+518|Réécris; note ⟦1⟧; calcule ⟦2⟧; substitue; simplifie les radicaux; arrondis au besoin; rejette les racines impossibles en contexte.⏎⟦E1⟧
+519|3. Choisir une méthode
+520|Factorisation : rapide si elle fonctionne. Graphique : montre l'allure, donne des estimations. Formule : fonctionne toujours, exacte.
+521|Mettez des parenthèses pour les valeurs négatives.
+522|Divisez TOUT le numérateur par ⟦1⟧.
+523|Calculez d'abord ⟦1⟧.
+524|Applique la formule quadratique à ⟦1⟧ et entre la plus grande racine (deux décimales).
+525|Applique la formule quadratique à ⟦1⟧ et entre la plus petite racine (deux décimales).
+526|Entre la valeur de ⟦1⟧ pour ⟦2⟧.
+527|Élève b au carré avec son signe.
+528|Dans ⟦1⟧, combien valent ⟦2⟧, ⟦3⟧, ⟦4⟧?
+529|Lis les coefficients avec leurs signes.
+530|Réécris ⟦1⟧ avant d'utiliser la formule.
+531|Fais tout passer du même côté.
+532|La formule quadratique fonctionne pour toute équation du second degré.
+533|Elle vient de la complétion du carré.
+534|Dans la formule, on divise seulement la racine carrée par ⟦1⟧.
+535|On divise tout le numérateur par 2a.
+536|Pour ⟦1⟧, les racines sont ⟦2⟧. Le nombre manquant est ____.
+537|Le graphique montre y = x² − 2x − 2. Quelle paire correspond à ses racines?
+538|Le graphique montre y = 2x² + 4x − 1. Estime sa racine positive.
+539|Le graphique montre y = 3x² − 6x + 1. Quels sont ses zéros (deux décimales)?
+540|Résous ⟦1⟧ avec la formule; entre la racine positive (deux décimales).
+541|Résous ⟦1⟧; entre la plus grande racine (deux décimales).
+542|⟦1⟧. Entre le temps d'arrivée au sol (deux décimales).
+543|Choisis toutes les équations dont les racines sont irrationnelles.
+544|D n'est pas un carré parfait.
+545|Les racines de ⟦1⟧ sont ⟦2⟧.
+546|Quelle est la forme exacte simplifiée des racines de ⟦1⟧?
+547|Le graphique montre une fusée h(t) = −4.9t² + 30t. Quand retombe-t-elle au sol?
+548|Quelle méthode est la meilleure pour ⟦1⟧?
+549|la factorisation
+550|la formule quadratique seulement
+551|le graphique seulement
+552|aucune ne fonctionne
+553|(x − 4)(x − 5) : la factorisation est la plus rapide.
+554|⟦1⟧. Le dénominateur est ____.
+555|Le double de a.
+556|Résous ⟦1⟧; entre la racine positive (deux décimales).
+557|Somme des racines 4 = −b.
+558|Pour ⟦1⟧, entre le premier temps (deux décimales) où ⟦2⟧.
+559|⟦1⟧. Entre le plus petit courant (A) pour lequel ⟦2⟧ W (deux décimales).
+560|La longueur d'un rectangle dépasse sa largeur de ⟦1⟧ m et son aire est de ⟦2⟧ m². Entre la largeur (deux décimales).
+561|Les cathètes d'un triangle rectangle sont ⟦1⟧ et ⟦2⟧; son hypoténuse est ⟦3⟧. Entre ⟦4⟧ (deux décimales).
+562|Choisis tous les énoncés vrais pour ⟦1⟧.
+563|les racines sont ⟦1⟧
+564|les racines sont rationnelles
+565|une racine est négative
+566|√37 est irrationnel; (5 − 6.08)/6 < 0.
+567|Quelle est la forme simplifiée de ⟦1⟧?
+568|√48 = 4√3; divise chaque terme par 6.
+569|Le graphique montre y = x² + x − 3 et y = 2x. Où se coupent-elles (deux décimales)?
+570|elles ne se coupent pas
+571|Le graphique montre y = −2x² + 3x + 4. Quels sont ses zéros (deux décimales)?
+572|Si ⟦1⟧ et ⟦2⟧ sont de signes opposés, ⟦3⟧ a toujours deux racines réelles.
+573|−4ac > 0, donc D > 0.
+574|Le produit de deux nombres positifs qui diffèrent de 1 est ⟦1⟧. Entre le plus petit (deux décimales).
+575|Pour ⟦1⟧, une racine est ⟦2⟧. Entre l'autre racine.
+576|k : 4.5 + 1.5k − 3 = 0 ⇒ k = −1; produit des racines −1.5.
+577|⟦1⟧ est la moyenne des deux racines données par la formule.
+578|Les parties ± s'annulent.
+579|On lance une balle d'une hauteur de ⟦1⟧ m : ⟦2⟧. Entre son temps d'arrivée au sol (deux décimales).

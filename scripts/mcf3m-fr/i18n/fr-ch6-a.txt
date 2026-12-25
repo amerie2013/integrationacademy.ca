@@ -1,0 +1,469 @@
+1|6.1 Les fonctions périodiques
+2|Les fonctions périodiques
+3|Beaucoup de phénomènes se répètent : les marées, les battements du cœur, la hauteur d'un siège de grande roue, la durée du jour au cours de l'année. Une fonction dont le graphique répète sans cesse le même motif est dite <b>périodique</b>. Dès que tu connais un <b>cycle</b> complet, tu connais tout le graphique — et tu peux prédire des valeurs loin dans l'avenir. Cette leçon présente le vocabulaire utilisé dans le reste du chapitre : période, maximum, minimum, axe et amplitude.
+4|décider si un graphique ou une situation est périodique;
+5|repérer un cycle et donner la période;
+6|trouver le maximum, le minimum, l'équation de l'axe et l'amplitude;
+7|prédire des valeurs à l'aide de f(x + période) = f(x);
+8|esquisser un graphique périodique à partir d'une description.
+9|C2.1 (décrire les propriétés clés de fonctions périodiques tirées d'applications réelles), C2.2 (prédire, par extrapolation, le comportement futur d'une relation périodique)
+10|Trouve la moyenne de ⟦1⟧ et ⟦2⟧.
+11|Trouve la moitié de la différence entre ⟦1⟧ et ⟦2⟧.
+12|Quel est le reste de la division de ⟦1⟧ par ⟦2⟧?
+13|⟦1⟧, reste ⟦2⟧.
+14|Fonction périodique
+15|une fonction dont le graphique répète un motif à intervalles réguliers
+16|marées, battements du cœur
+17|Cycle
+18|une répétition complète du motif
+19|d'un sommet au sommet suivant
+20|Période
+21|la longueur horizontale d'un cycle
+22|12 h pour une marée
+23|la droite horizontale à mi-chemin entre le max. et le min. : y = (max + min)/2
+24|Amplitude
+25|la moitié de la distance du max. au min. : (max − min)/2
+26|📌 Lire un graphique périodique
+27|⏎  <p>Le graphique montre la profondeur de l'eau dans une écluse qui se remplit pendant ⟦1⟧ minutes, reste pleine pendant ⟦2⟧ minutes, puis se vide pendant ⟦3⟧ minutes, encore et encore.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+28|axe y = 6
+29|profondeur (m)
+30|Un graphique périodique : toutes les 12 minutes, le motif se répète.
+31|Propriété
+32|Comment la trouver
+33|Écluse
+34|période
+35|distance horizontale entre deux points correspondants
+36|12 min
+37|maximum / minimum
+38|plus grande / plus petite valeur de y
+39|équation de l'axe
+40|amplitude
+41|Si la période est ⟦1⟧, alors ⟦2⟧ pour tout ⟦3⟧. Pour prédire une valeur éloignée, soustrais des périodes entières jusqu'à ce que tu arrives dans le premier cycle.
+42|pouls
+43|La période est une longueur horizontale (un temps), et non une hauteur.
+44|Mesure la période entre des points CORRESPONDANTS (de sommet à sommet, et non de sommet à creux — cela donne une demi-période).
+45|L'amplitude est la moitié de max − min, et non le maximum lui-même.
+46|L'axe est une droite : écris-le sous forme d'équation y = …
+47|Un motif dont la taille change à chaque fois (un rebond amorti) n'est pas périodique.
+48|Périodique ou non?
+49|Décide si chaque élément est périodique : (a) la profondeur de l'écluse montrée ci-dessus; (b) la hauteur d'une balle qui perd de la hauteur à chaque rebond; (c) le chiffre des minutes affiché par une horloge numérique pendant une heure.
+50|<b>(a)</b> La même forme se répète toutes les ⟦1⟧ min, donc c'est périodique.
+51|<b>(b)</b> Chaque rebond est plus bas que le précédent, donc aucun cycle ne se répète exactement : non périodique.
+52|<b>(c)</b> Le chiffre des unités des minutes passe par ⟦1⟧ et recommence toutes les ⟦2⟧ minutes : périodique, de période ⟦3⟧ min.
+53|<b>Test utilisé.</b> Un graphique est périodique seulement si un morceau, déplacé d'une distance fixe, se superpose exactement au morceau suivant.
+54|(a) périodique; (b) non périodique; (c) périodique, période de 10 min
+55|Toutes les propriétés
+56|Pour l'écluse, donne la période, le maximum, le minimum, l'équation de l'axe et l'amplitude, ainsi que le domaine et l'image pour la première heure.
+57|<b>Période.</b> Les montées commencent à ⟦1⟧ : période de ⟦2⟧ min.
+58|<b>Max. et min.</b> Profondeur la plus grande ⟦1⟧ m, la plus petite ⟦2⟧ m.
+59|<b>Amplitude.</b> ⟦1⟧ m — l'axe est à ⟦2⟧ m du max. et du min.
+60|<b>Domaine et image.</b> ⟦1⟧; ⟦2⟧.
+61|période 12 min, max. 10 m, min. 2 m, axe y = 6, amplitude 4 m
+62|max. 10
+63|min. 2
+64|axe 6
+65|Prédire loin dans l'avenir
+66|Pour l'écluse, trouve la profondeur à ⟦1⟧ min et à ⟦2⟧ min.
+67|<b>Enlever les périodes entières.</b> ⟦1⟧, donc ⟦2⟧.
+68|<b>Lire le premier cycle.</b> Sur ⟦1⟧, la profondeur monte de ⟦2⟧ m en ⟦3⟧ min, soit ⟦4⟧ m/min : ⟦5⟧ m.
+69|<b>Deuxième valeur.</b> ⟦1⟧, donc ⟦2⟧ m.
+70|<b>Vérification.</b> À ⟦1⟧, l'écluse est à moitié remplie, donc la profondeur devrait être sur l'axe ⟦2⟧ ✓
+71|Une pédale de vélo
+72|On représente la hauteur d'une pédale au-dessus du sol pendant les ⟦1⟧ premières secondes d'une promenade. Sers-toi du graphique (sommets à ⟦2⟧ s et ⟦3⟧ s, hauteur maximale ⟦4⟧ cm, minimale ⟦5⟧ cm) pour trouver la période, l'axe et l'amplitude, ainsi que la hauteur à ⟦6⟧ s.
+73|<b>Période.</b> De sommet à sommet : ⟦1⟧ s.
+74|<b>Axe.</b> ⟦1⟧ cm — la hauteur du centre du pédalier.
+75|<b>Amplitude.</b> ⟦1⟧ cm — la longueur de la manivelle.
+76|<b>Prédiction.</b> ⟦1⟧, donc ⟦2⟧. À ⟦3⟧ s (à mi-chemin entre le sommet à ⟦4⟧ et le creux à ⟦5⟧), la pédale est sur l'axe : ⟦6⟧ cm.
+77|période 3 s, axe y = 28, amplitude 17 cm, h(7.5) = 28 cm
+78|Esquisser à partir d'une description
+79|Une grande roue a un rayon de ⟦1⟧ m et son moyeu est à ⟦2⟧ m au-dessus du sol. Elle fait un tour toutes les ⟦3⟧ s, et une personne monte à bord en bas à ⟦4⟧. Esquisse deux cycles de la hauteur en fonction du temps et donne la hauteur à ⟦5⟧, ⟦6⟧ et ⟦7⟧ s.
+80|<b>Valeurs clés.</b> Minimum ⟦1⟧ m (en bas), maximum ⟦2⟧ m (en haut), axe ⟦3⟧, amplitude ⟦4⟧ m, période ⟦5⟧ s.
+81|<b>Points des quarts de tour.</b> Un quart de tour prend ⟦1⟧ s : ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, puis on répète.
+82|<b>Lire les valeurs.</b> ⟦1⟧ m (en haut), ⟦2⟧ m (à la hauteur du moyeu).
+83|<b>Valeur éloignée.</b> ⟦1⟧ m.
+84|min. 2 m, max. 18 m, période 40 s; h(20) = 18, h(30) = 10, h(130) = 10 m
+85|axe y = 10
+86|amp.
+87|Un graphique périodique a un maximum de ⟦1⟧ et un minimum de ⟦2⟧. Trouve l'amplitude.
+88|(max − min)/2.
+89|axe
+90|Une marée varie entre ⟦1⟧ m et ⟦2⟧ m. Trouve ⟦3⟧ si l'axe est ⟦4⟧.
+91|(max + min)/2.
+92|Deux sommets consécutifs d'un graphique périodique sont à ⟦1⟧ et ⟦2⟧. Trouve la période.
+93|De sommet à sommet.
+94|⟦1⟧ est périodique de période ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧.
+95|Laquelle de ces situations est périodique?
+96|la hauteur d'un point sur une roue qui tourne
+97|la hauteur d'une balle qui rebondit en perdant de l'énergie
+98|la population d'une ville en croissance
+99|la température d'un café qui refroidit
+100|Un cycle se répète-t-il exactement?
+101|Seule la roue répète le même cycle.
+102|Horaire des marées
+103|La marée haute de ⟦1⟧ m a lieu à 2:00 du matin, et la marée basse suivante de ⟦2⟧ m, à 8:15 du matin. Trouve l'amplitude, l'axe, la période et l'heure de la prochaine marée haute.
+104|<b>Amplitude.</b> ⟦1⟧ m.
+105|<b>Période.</b> De la marée haute à la marée basse, il y a un demi-cycle : ⟦1⟧ h ⟦2⟧ min, donc la période est ⟦3⟧ h ⟦4⟧ min ⟦5⟧ h.
+106|<b>Prochaine marée haute.</b> 2:00 du matin ⟦1⟧ h ⟦2⟧ min ⟦3⟧ 2:30 de l'après-midi.
+107|amplitude 1.8 m, axe y = 2.4, période 12.5 h, prochaine marée haute à 2:30 de l'après-midi
+108|Compter les cycles
+109|Le faisceau d'un phare balaie un bateau toutes les ⟦1⟧ s. (a) Combien de fois passe-t-il sur le bateau en ⟦2⟧ minutes, si le premier passage est à ⟦3⟧? (b) Si l'intensité du faisceau au bateau est périodique avec ⟦4⟧, trouve ⟦5⟧.
+110|<b>(a)</b> ⟦1⟧ périodes complètes; passages à ⟦2⟧ : ⟦3⟧ passages.
+111|<b>(b)</b> ⟦1⟧, un nombre entier de périodes.
+112|Donc ⟦1⟧.
+113|81 passages; B(902) = 40
+114|Deux maximums consécutifs d'une fonction périodique sont à ⟦1⟧ et ⟦2⟧. Trouve la période.
+115|Une fonction a un maximum de ⟦1⟧ et un minimum de ⟦2⟧. Trouve l'amplitude.
+116|Pour la même fonction, l'axe est ⟦1⟧. Trouve ⟦2⟧.
+117|⟦1⟧ a une période de ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧.
+118|Ajoute deux périodes.
+119|Une grande roue prend ⟦1⟧ s par tour. Combien de tours fait-elle en ⟦2⟧ minutes?
+120|Qu'est-ce qui rend une fonction périodique?
+121|Un cycle se répète exactement à intervalles réguliers : f(x + p) = f(x).
+122|Comment trouver la période?
+123|Mesure la distance horizontale entre deux points correspondants, comme deux sommets consécutifs.
+124|Comment trouver l'axe?
+125|y = (max + min)/2.
+126|Comment trouver l'amplitude?
+127|(max − min)/2 : la distance de l'axe à un sommet.
+128|Comment prédire une valeur éloignée?
+129|Soustrais des périodes entières jusqu'à ce que x soit dans le premier cycle, puis lis le graphique.
+130|Périodique : répète le même cycle.
+131|Période = longueur d'un cycle.
+132|Axe y = (max + min)/2; amplitude = (max − min)/2.
+133|f(x + p) = f(x) permet de prédire des valeurs éloignées.
+134|la leçon 6.2 construit la fonction périodique la plus importante : y = sin x.
+135|Est-ce périodique?
+136|Le graphique montre un signal qui est constant à ⟦1⟧, monte en pic à ⟦2⟧, redescend, puis reste constant. Est-il périodique? Si oui, quel est un cycle?
+137|La forme de ⟦1⟧ à ⟦2⟧ (constant, pic, constant) réapparaît de ⟦3⟧ à ⟦4⟧, de ⟦5⟧ à ⟦6⟧, \dots
+138|Si on déplace le graphique de ⟦1⟧ s vers la droite, il se superpose exactement à lui-même.
+139|périodique; un cycle est ⟦1⟧
+140|Propriétés
+141|Pour le même signal, trouve la période, le max., le min., l'axe et l'amplitude.
+142|Période : pics à ⟦1⟧ : ⟦2⟧ s.
+143|Max. ⟦1⟧, min. ⟦2⟧.
+144|Axe ⟦1⟧; amplitude ⟦2⟧.
+145|période ⟦1⟧ s, max. ⟦2⟧, min. ⟦3⟧, axe ⟦4⟧, amplitude ⟦5⟧
+146|Prédire
+147|Pour le même signal, trouve ⟦1⟧ et ⟦2⟧.
+148|⟦1⟧ (un pic).
+149|Un pendule
+150|On représente la position horizontale d'un pendule (en cm à partir du point de repos) pendant ⟦1⟧ s. Lis la période, l'amplitude et l'axe.
+151|Sommets à ⟦1⟧ et ⟦2⟧ : période de ⟦3⟧ s.
+152|Max. ⟦1⟧, min. ⟦2⟧ : amplitude de ⟦3⟧ cm.
+153|Axe ⟦1⟧ (la position de repos).
+154|période ⟦1⟧ s, amplitude ⟦2⟧ cm, axe ⟦3⟧
+155|La période à partir de deux sommets
+156|Un graphique a des maximums consécutifs à ⟦1⟧ s et ⟦2⟧ s. Combien y a-t-il de cycles complets en ⟦3⟧ minute?
+157|Période de ⟦1⟧ s.
+158|⟦1⟧ cycles.
+159|⟦1⟧ cycles
+160|Esquisser une roue
+161|Une roue de rayon ⟦1⟧ m a son moyeu à ⟦2⟧ m de hauteur et fait un tour toutes les ⟦3⟧ s; une personne monte à bord en bas. Esquisse deux tours et donne les points des quarts de tour.
+162|moyeu
+163|Min. ⟦1⟧ m, max. ⟦2⟧ m, période ⟦3⟧ s.
+164|Quart de tour ⟦1⟧ s : ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, puis on répète.
+165|Heures des marées
+166|Marée haute de ⟦1⟧ m à 3:00 du matin; marée basse suivante de ⟦2⟧ m à 9:10 du matin. Trouve l'amplitude, l'axe, la période et la prochaine marée haute.
+167|Amplitude ⟦1⟧ m; axe ⟦2⟧.
+168|De la marée haute à la marée basse, il y a une demi-période : ⟦1⟧ h ⟦2⟧ min, donc la période est ⟦3⟧ h ⟦4⟧ min.
+169|Prochaine marée haute : 3:00 du matin ⟦1⟧ h ⟦2⟧ min ⟦3⟧ 3:20 de l'après-midi.
+170|⟦1⟧ m, ⟦2⟧, ⟦3⟧ h ⟦4⟧ min, 3:20 de l'après-midi
+171|Non périodique
+172|On montre le mouvement d'un ressort. Explique pourquoi il n'est pas périodique même s'il monte et descend.
+173|Chaque sommet est plus bas : environ ⟦1⟧, puis ⟦2⟧, puis ⟦3⟧, \dots
+174|Aucun morceau du graphique ne se répète exactement, donc ⟦1⟧ pour tout ⟦2⟧.
+175|non périodique (les oscillations diminuent)
+176|Travailler à rebours
+177|⟦1⟧ a une période de ⟦2⟧ et ⟦3⟧. Trouve ⟦4⟧ et ⟦5⟧.
+178|Un graphique a un max. de ⟦1⟧ et un min. de ⟦2⟧. Trouve l'axe et l'amplitude.
+179|Deux minimums consécutifs sont à ⟦1⟧ et ⟦2⟧. Trouve la période.
+180|Un graphique de la pression artérielle atteint un sommet de ⟦1⟧ et descend à ⟦2⟧ toutes les ⟦3⟧ s. Trouve l'amplitude, l'axe et le nombre de battements par minute.
+181|⟦1⟧, ⟦2⟧, ⟦3⟧ battements
+182|Une roue de rayon ⟦1⟧ m, avec le moyeu à ⟦2⟧ m, fait un tour toutes les ⟦3⟧ s à partir du bas. Donne les points des quarts de tour pour un tour.
+183|Une écluse se remplit de ⟦1⟧ m à ⟦2⟧ m en ⟦3⟧ min, reste pleine ⟦4⟧ min, se vide en ⟦5⟧ min, puis recommence. Trouve la période et la profondeur à ⟦6⟧ min.
+184|⟦1⟧ min; ⟦2⟧ m
+185|La hauteur du Soleil au-dessus de l'horizon à midi chaque jour, sur plusieurs années, est-elle périodique? Explique.
+186|oui, période d'environ ⟦1⟧ jours
+187|Un pendule oscille de ⟦1⟧ cm de chaque côté du repos avec une période de ⟦2⟧ s. Trouve sa position à ⟦3⟧ s s'il part de la position de repos en allant vers la droite.
+188|⟦1⟧ : de retour au repos, ⟦2⟧ cm
+189|La marée haute de ⟦1⟧ m est à 1:40 du matin; la marée basse suivante de ⟦2⟧ m est à 7:55 du matin. Trouve l'amplitude, l'axe, la période et les heures des deux prochaines marées hautes.
+190|⟦1⟧ m, ⟦2⟧, ⟦3⟧ h; 2:10 de l'après-midi et 2:40 du matin
+191|Une roue tourne à ⟦1⟧ tr/min, a un rayon de ⟦2⟧ m et son moyeu est à ⟦3⟧ m. Trouve la période, les hauteurs maximale et minimale, et la hauteur après ⟦4⟧ s si la personne monte à bord en bas.
+192|⟦1⟧ s; ⟦2⟧ m, ⟦3⟧ m; ⟦4⟧ : quart de tour, ⟦5⟧ m
+193|⟦1⟧ a une période de ⟦2⟧, ⟦3⟧, ⟦4⟧. Trouve ⟦5⟧, ⟦6⟧ et ⟦7⟧, sachant que ⟦8⟧.
+194|Esquisse un graphique périodique de période ⟦1⟧, de max. ⟦2⟧ et de min. ⟦3⟧ qui N'EST PAS sinusoïdal, et donne son axe et son amplitude.
+195|p. ex. une onde carrée; axe ⟦1⟧, amplitude ⟦2⟧
+196|Le point le plus haut d'une grande roue est à ⟦1⟧ m et le plus bas, à ⟦2⟧ m; elle fait ⟦3⟧ tours en ⟦4⟧ min. Trouve son rayon, la hauteur du moyeu et la période.
+197|Une fonction périodique répète un cycle à intervalles réguliers : ⟦1⟧, où ⟦2⟧ est la période. À partir de la plus grande et de la plus petite valeur, on obtient l'axe ⟦3⟧ et l'amplitude ⟦4⟧. Connaître un cycle permet de prédire n'importe quelle valeur : soustrais des périodes entières jusqu'à revenir dans le premier cycle.
+198|Reconnaître des graphiques périodiques.
+199|Trouver la période, le max., le min., l'axe et l'amplitude.
+200|Prédire des valeurs à l'aide de la période.
+201|Esquisser un graphique périodique à partir d'une description.
+202|une répétition complète
+203|longueur d'un cycle
+204|Le faisceau d'un phare passe sur ton bateau toutes les ⟦1⟧ s. S'il est passé à exactement 9:00:00, passera-t-il à 9:03:00?
+205|1. Lire un graphique périodique
+206|Trouve deux points correspondants (deux sommets) pour la période. L'axe est à mi-chemin entre le max. et le min.; l'amplitude est la distance de l'axe à un sommet.⏎⟦E1⟧
+207|axe y = 4
+208|2. Prédire
+209|Puisque ⟦1⟧, ⟦2⟧ pour tout nombre entier ⟦3⟧. Divise par la période et garde le reste.
+210|La période est horizontale.
+211|De sommet à sommet, et non de sommet à creux.
+212|L'amplitude est la moitié de max ⟦1⟧ min.
+213|Un graphique périodique a un max. de ⟦1⟧ et un min. de ⟦2⟧. Entre l'amplitude.
+214|Un graphique périodique a un max. de ⟦1⟧ et un min. de ⟦2⟧. L'axe est ⟦3⟧. Entre ⟦4⟧.
+215|Deux sommets consécutifs sont à ⟦1⟧ et ⟦2⟧. Entre la période.
+216|⟦1⟧ a une période de ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+217|la position de l'aiguille des secondes d'une horloge
+218|la hauteur d'un arbre qui pousse
+219|la distance parcourue par une voiture
+220|le prix d'une action en bourse
+221|Elle se répète chaque minute.
+222|La période d'une fonction périodique est …
+223|la plus grande valeur
+224|la moitié de max − min
+225|l'ordonnée à l'origine
+226|Elle se mesure le long de l'axe des x.
+227|L'amplitude est la moitié de la distance entre le maximum et le minimum.
+228|On peut mesurer la période d'un sommet au creux suivant.
+229|Cela donne une demi-période.
+230|Une répétition complète d'un motif périodique s'appelle un ____.
+231|cycle
+232|Cycle.
+233|Pour le graphique montré, quelle est la période?
+234|Le motif se répète toutes les 3 unités.
+235|Pour le graphique montré, entre l'amplitude.
+236|Une marée varie de ⟦1⟧ m à ⟦2⟧ m. Entre l'amplitude.
+237|Une grande roue prend ⟦1⟧ s par tour. Combien de tours fait-elle en ⟦2⟧ min?
+238|Un cœur bat ⟦1⟧ fois par minute. Entre la période en secondes (deux décimales).
+239|Quelle caractéristique du graphique indique le niveau moyen?
+240|l'axe
+241|la période
+242|l'amplitude
+243|Axe = (max + min)/2.
+244|L'axe est ⟦1⟧ et l'amplitude est ⟦2⟧. Entre le maximum.
+245|L'axe est ⟦1⟧ et l'amplitude est ⟦2⟧. Entre le minimum.
+246|La hauteur d'une balle qui perd de la hauteur à chaque rebond est périodique.
+247|Les cycles diminuent.
+248|Pour l'onde triangulaire montrée, entre la période.
+249|Sommets à 4 et 12.
+250|Pour l'onde triangulaire montrée, entre la valeur à x = 22.
+251|22 − 16 = 6; en descendant de 6 à x = 4 jusqu'à −2 à x = 8 : 6 − 2(2) = 2.
+252|Marée haute à 4:00 du matin et marée basse suivante à 10:15 du matin. Entre la période en heures.
+253|Demi-période de 6.25 h.
+254|Une roue : rayon ⟦1⟧ m, moyeu à ⟦2⟧ m. Entre la hauteur maximale.
+255|Une roue : rayon ⟦1⟧ m, moyeu à ⟦2⟧ m. Entre la hauteur minimale.
+256|Un motif a une période de ⟦1⟧ s. Combien de cycles y a-t-il en ⟦2⟧ min?
+257|Une fonction a un max. de ⟦1⟧ et un min. de ⟦2⟧. Entre la valeur de l'axe ⟦3⟧ (⟦4⟧).
+258|Une fonction a un max. de ⟦1⟧ et un min. de ⟦2⟧. Entre l'amplitude.
+259|Une roue accélère. Qu'arrive-t-il à la période du graphique de la hauteur?
+260|elle diminue
+261|elle augmente
+262|elle reste la même
+263|elle devient nulle
+264|Moins de temps par tour.
+265|Choisis toutes les situations périodiques.
+266|les marées dans un port
+267|la taille d'une personne au cours de sa vie
+268|les phases de la Lune
+269|la température d'une tarte qui refroidit
+270|le clignotement du clignotant d'une voiture
+271|Des cycles qui se répètent.
+272|Si ⟦1⟧ pour tout ⟦2⟧, alors ⟦3⟧ est une période de ⟦4⟧.
+273|Un pendule oscille de ⟦1⟧ cm de chaque côté du repos. Son amplitude est …
+274|Distance de l'axe à un sommet.
+275|La lumière d'un phare clignote toutes les ⟦1⟧ s à partir de ⟦2⟧. Combien d'éclairs y a-t-il pendant les ⟦3⟧ premières minutes, en comptant ⟦4⟧ et ⟦5⟧?
+276|120/6 = 20 intervalles, 21 éclairs.
+277|L'onde montrée a un max. de 5 et un min. de −1. Son axe est …
+278|Pour l'onde montrée (max. 5, min. −1), entre la période en degrés.
+279|Un cycle par 360°.
+280|L'axe d'une fonction périodique est ⟦1⟧. Le mot manquant est ____.
+281|min
+282|Moyenne du max. et du min.
+283|La marée haute est de ⟦1⟧ m et l'amplitude est de ⟦2⟧ m. Entre la profondeur à marée basse.
+284|Une roue tourne à ⟦1⟧ tr/min. Entre sa période en secondes.
+285|⟦1⟧ a une période de ⟦2⟧. Si ⟦3⟧, pour combien de valeurs de ⟦4⟧ dans ⟦5⟧ a-t-on assurément ⟦6⟧?
+286|La pression de la pompe montrée monte de 40 à 100 en 2 s, reste constante pendant 1 s, puis redescend en 3 s. Trouve la pression à t = 47 s.
+287|47 = 7·6 + 5; elle baisse de 20 par seconde à partir de t = 3 : 100 − 20(2) = 60.
+288|Pour le graphique de la pompe montré, entre le nombre de cycles complets en 1 minute.
+289|Marée haute de ⟦1⟧ m à 5:20 du matin; marée basse suivante de ⟦2⟧ m à 11:35 du matin. Entre l'heure de la prochaine marée haute en heures après minuit.
+290|Période de 12.5 h : 17.83 h (5:50 de l'après-midi).
+291|Pour cette marée, entre la valeur de l'axe.
+292|Une roue : rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s par tour, départ en bas. Trouve la hauteur à ⟦4⟧ s.
+293|Quart de tour : à la hauteur du moyeu.
+294|Même roue : hauteur à ⟦1⟧ s.
+295|130 = 2(52) + 26 : en haut, 28 m.
+296|Même roue : hauteur à ⟦1⟧ s (deux décimales).
+297|135° après le bas : 15 + 13 cos 45°.
+298|⟦1⟧ a une période de ⟦2⟧; ⟦3⟧ et ⟦4⟧. Entre ⟦5⟧.
+299|Le graphique montré est …
+300|périodique, de période 4 et d'amplitude 3
+301|périodique, de période 2 et d'amplitude 6
+302|non périodique
+303|périodique, de période 8 et d'amplitude 3
+304|Sommets toutes les 4 unités, de −1 à 5.
+305|Une fonction a une amplitude de ⟦1⟧ et un minimum de ⟦2⟧. Entre son maximum.
+306|Une fonction a pour axe ⟦1⟧ et pour maximum ⟦2⟧. Entre son minimum.
+307|Amplitude de 5.5.
+308|l'amplitude est toujours positive
+309|l'axe est à mi-chemin entre le max. et le min.
+310|un graphique périodique doit être lisse
+311|f(x + 2p) = f(x) si p est une période
+312|Les ondes carrées sont périodiques, mais pas lisses.
+313|Si une fonction a une période de ⟦1⟧, alors elle se répète aussi toutes les ⟦2⟧ unités.
+314|N'importe quel multiple entier.
+315|Deux engrenages : l'un fait un cycle toutes les ⟦1⟧ s, l'autre toutes les ⟦2⟧ s. Ils partent ensemble. Après combien de secondes se retrouvent-ils ensemble pour la première fois?
+316|PPCM de 8 et 12.
+317|Un pendule s'écarte de ⟦1⟧ cm puis revient avec une période de ⟦2⟧ s, en partant de l'extrême droite. À quelle distance à droite du centre est-il à ⟦3⟧ s?
+318|6 = 2.5 périodes : extrême gauche, −14 cm.
+319|Le point le plus haut d'une grande roue est à ⟦1⟧ m et son diamètre est de ⟦2⟧ m. Entre la hauteur du moyeu (deux décimales).
+320|Un moniteur cardiaque montre un pic toutes les 0.75 s. Quelle est la fréquence cardiaque en battements par minute?
+321|La profondeur d'une rivière soumise aux marées a une période de ⟦1⟧ h. Elle est de ⟦2⟧ m à midi. Trouve le prochain moment (en heures après midi) où elle sera nécessairement encore de ⟦3⟧ m en montant de la même façon.
+322|Une période plus tard.
+323|Pour l'onde carrée montrée, entre f(99.5).
+324|Période 3; 99.5 − 33(3) = 0.5, qui est dans la partie haute du cycle : 5.
+325|Une roue fait un tour toutes les ⟦1⟧ s. De combien de degrés tourne-t-elle en ⟦2⟧ s?
+326|6.2 La fonction sinus
+327|La fonction sinus
+328|Au chapitre 5, le sinus d'un angle était opposé ÷ hypoténuse dans un triangle rectangle, donc l'angle devait être aigu. Pour décrire tout ce qui tourne, on élargit l'idée : on fait tourner un rayon de longueur ⟦1⟧ d'un angle ⟦2⟧ à partir de l'axe des ⟦3⟧ positif; l'extrémité est ⟦4⟧, et ⟦5⟧. Maintenant, chaque angle a un sinus, et le graphique de ⟦6⟧ est l'onde lisse qui modélise les roues, les marées et le son.
+329|définir sin x pour tout angle de rotation par y/r;
+330|faire une table de valeurs et tracer y = sin x pour 0° ≤ x ≤ 360°;
+331|donner la période, l'amplitude, l'axe, le max., le min., les zéros, le domaine et l'image de y = sin x;
+332|utiliser la symétrie pour relier les sinus d'angles situés dans différents quadrants;
+333|lire les solutions de sin x = k sur le graphique.
+334|C2.3 (établir des liens entre le rapport sinus et la fonction sinus en représentant la relation entre les angles de 0° à 360° et les rapports sinus correspondants), C2.4 (définir la fonction sinus et décrire ses propriétés clés)
+335|Dans un triangle rectangle d'hypoténuse ⟦1⟧ et d'angle ⟦2⟧, trouve le côté opposé.
+336|Trouve ⟦1⟧ à deux décimales près.
+337|Si ⟦1⟧, trouve l'angle aigu ⟦2⟧.
+338|Angle de rotation
+339|angle balayé dans le sens antihoraire à partir de l'axe des x positif
+340|sin x (angle quelconque)
+341|ordonnée ÷ rayon du point obtenu par rotation
+342|Fonction sinus
+343|une onde de période 360°
+344|Zéros
+345|valeurs de x où sin x = 0
+346|Angle aigu associé
+347|l'angle aigu entre le rayon et l'axe des x
+348|30° pour 150°
+349|📌 D'un rayon qui tourne à une onde
+350|⏎  ⟦E1⟧⏎  <p>Pour une rotation de ⟦1⟧ sur un cercle de rayon ⟦2⟧, l'extrémité est ⟦3⟧, donc ⟦4⟧. Quand le rayon tourne, la hauteur ⟦5⟧ monte, descend, devient négative et revient — exactement une onde par tour.</p>⏎  ⟦E2⟧⏎  ⟦E3⟧⏎  ⟦E4⟧⏎  ⟦E5⟧
+351|y = sin x pour 0° ≤ x ≤ 360°
+352|1 à x = 90° (+ 360°n)
+353|−1 à x = 270° (+ 360°n)
+354|0°, 180°, 360° (tous les 180°)
+355|domaine / image
+356|tous les x réels / −1 ≤ y ≤ 1
+357|Cinq points clés permettent de tracer un cycle : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧. Par symétrie, ⟦6⟧ et ⟦7⟧.
+358|Mets la calculatrice en mode DEGRÉS.
+359|sin x est négatif entre 180° et 360° (le point est sous l'axe des x).
+360|sin⁻¹ donne seulement UN angle (entre −90° et 90°); le graphique montre le deuxième, 180° − x.
+361|La période de y = sin x est 360°, et non 180° (180° est l'écart entre les zéros).
+362|sin x ne dépasse jamais 1 et ne descend jamais sous −1.
+363|Sinus d'un angle de rotation
+364|On fait tourner un rayon de longueur ⟦1⟧ de ⟦2⟧ à partir de l'axe des ⟦3⟧ positif. Trouve l'extrémité et ⟦4⟧. Compare avec ⟦5⟧.
+365|<b>Angle aigu associé.</b> Le rayon fait un angle de ⟦1⟧ avec l'axe des ⟦2⟧ négatif.
+366|<b>Coordonnées.</b> Hauteur ⟦1⟧ (au-dessus de l'axe); distance horizontale ⟦2⟧ vers la gauche : ⟦3⟧.
+367|<b>Sinus.</b> ⟦1⟧.
+368|<b>Comparer.</b> ⟦1⟧ aussi — des points symétriques ont la même hauteur.
+369|Table et graphique
+370|Complète une table de valeurs de ⟦1⟧ pour ⟦2⟧ et trace le graphique.
+371|<b>Valeurs.</b> ⟦1⟧.
+372|<b>Régularité.</b> Monte à ⟦1⟧ à ⟦2⟧, revient à ⟦3⟧ à ⟦4⟧, descend à ⟦5⟧ à ⟦6⟧, revient à ⟦7⟧ à ⟦8⟧.
+373|<b>Graphique.</b> Place les neuf points et relie-les par une courbe lisse (arrondie en haut et en bas, sans pointe).
+374|<b>Vérification.</b> Les valeurs de ⟦1⟧ à ⟦2⟧ sont les opposées de celles de ⟦3⟧ à ⟦4⟧ ✓
+375|une onde lisse qui part de (0, 0), monte à (90, 1), descend à (270, −1) et revient à (360, 0)
+376|Propriétés sur deux cycles
+377|Pour ⟦1⟧, ⟦2⟧, énumère les points maximums, les points minimums et les zéros, et donne l'image.
+378|<b>Maximums.</b> ⟦1⟧ et ⟦2⟧ : ⟦3⟧, ⟦4⟧.
+379|<b>Minimums.</b> ⟦1⟧ et ⟦2⟧.
+380|<b>Zéros.</b> Tous les ⟦1⟧ : ⟦2⟧.
+381|<b>Image.</b> ⟦1⟧; l'axe est ⟦2⟧ et l'amplitude, ⟦3⟧.
+382|max. (90, 1), (450, 1); min. (270, −1), (630, −1); zéros 0, 180, 360, 540, 720; image −1 ≤ y ≤ 1
+383|Utiliser la symétrie
+384|Sans calculatrice (utilise ⟦1⟧, ⟦2⟧), trouve ⟦3⟧, ⟦4⟧ et ⟦5⟧.
+385|<b>⟦1⟧.</b> ⟦2⟧ : point symétrique au-dessus de l'axe, donc ⟦3⟧.
+386|<b>⟦1⟧.</b> ⟦2⟧ : point sous l'axe, donc ⟦3⟧.
+387|<b>⟦1⟧.</b> ⟦2⟧, sous l'axe : ⟦3⟧.
+388|<b>Vérification sur le graphique.</b> Les points ⟦1⟧, ⟦2⟧, ⟦3⟧ sont sur l'onde ✓
+389|Résoudre sin x = k
+390|Résous ⟦1⟧ pour ⟦2⟧.
+391|<b>Calculatrice.</b> ⟦1⟧.
+392|<b>Deuxième solution.</b> La droite ⟦1⟧ coupe la première bosse deux fois, symétriquement par rapport à ⟦2⟧ : ⟦3⟧.
+393|<b>Aucune autre.</b> Entre ⟦1⟧ et ⟦2⟧, ⟦3⟧.
+394|x ≈ 36.87° ou 143.13°
+395|val.
+396|Trouve ⟦1⟧.
+397|Point le plus bas.
+398|rel.
+399|Même valeur que sin 30°.
+400|Combien de zéros ⟦1⟧ a-t-elle pour ⟦2⟧?
+401|Tous les 180°.
+402|À quelle valeur de ⟦1⟧ dans ⟦2⟧ la fonction ⟦3⟧ atteint-elle son maximum?
+403|Sommet de la bosse.
+404|Amplitude 1 autour de y = 0.
+405|Un point sur une roue
+406|Une roue de rayon ⟦1⟧ m tourne autour de son moyeu. Un repère part à la hauteur du moyeu, à droite, et tourne dans le sens antihoraire. À quelle distance au-dessus ou au-dessous du moyeu est-il après une rotation de ⟦2⟧? de ⟦3⟧?
+407|<b>Hauteur par rapport au moyeu.</b> ⟦1⟧.
+408|<b>⟦1⟧.</b> ⟦2⟧ : ⟦3⟧ m au-dessous du moyeu.
+409|<b>⟦1⟧.</b> ⟦2⟧ : ⟦3⟧ m au-dessus.
+410|8.49 m au-dessous; 10.39 m au-dessus
+411|Valeur négative
+412|<b>Angle associé.</b> ⟦1⟧.
+413|<b>Où le sinus est négatif.</b> Sous l'axe : ⟦1⟧ et ⟦2⟧.
+414|x ≈ 203.58° ou 336.42°
+415|360 − 30, sous l'axe.
+416|⟦1⟧ a pour solutions ⟦2⟧ et ⟦3⟧ dans ⟦4⟧. Trouve ⟦5⟧ (deux décimales).
+417|Combien de solutions ⟦1⟧ a-t-elle pour ⟦2⟧?
+418|Deux par cycle.
+419|Deux cycles, deux solutions chacun : ⟦1⟧.
+420|Soustrais 3 × 360°.
+421|On fait tourner un rayon de ⟦1⟧ de ⟦2⟧. Trouve la coordonnée ⟦3⟧ de son extrémité (deux décimales).
+422|Comment définit-on sin x pour un angle quelconque?
+423|On fait tourner un rayon r de x; sin x = ordonnée ÷ r.
+424|Quels sont les cinq points clés?
+425|Quelle est la période de y = sin x?
+426|360° : l'onde se répète à chaque tour complet.
+427|Pourquoi sin x = k a-t-elle habituellement deux solutions dans un cycle?
+428|La droite horizontale coupe la bosse (ou le creux) deux fois, symétriquement par rapport à 90° (ou 270°).
+429|Quand sin x est-il négatif?
+430|Pour 180° < x < 360°, quand le point est sous l'axe des x.
+431|sin x = y/r pour tout angle de rotation.
+432|y = sin x : période 360°, amplitude 1, axe y = 0, image −1 ≤ y ≤ 1.
+433|sin x = k : x₁ = sin⁻¹k, x₂ = 180° − x₁ (pour k > 0).
+434|la leçon 6.3 étire l'onde sinusoïdale et la déplace vers le haut et vers le bas : y = a sin x + c.
+435|Angle dans le quadrant 2
+436|On fait tourner un rayon de ⟦1⟧ de ⟦2⟧. Trouve l'extrémité et ⟦3⟧.
+437|Angle associé ⟦1⟧.
+438|Hauteur ⟦1⟧, distance horizontale ⟦2⟧.
+439|Angle dans le quadrant 4
+440|Angle associé ⟦1⟧, sous l'axe des ⟦2⟧.
+441|Point ⟦1⟧.
+442|Table tous les 60°
+443|Fais une table de valeurs de ⟦1⟧ pour ⟦2⟧ et esquisse le graphique.
+444|Ajoute les points clés ⟦1⟧ et ⟦2⟧ et relie-les par une courbe lisse.
+445|Angles négatifs
+446|Esquisse ⟦1⟧ pour ⟦2⟧. Énumère les points max. et min. et les zéros.
+447|Une période vers la gauche, l'onde se répète.
+448|Max. ⟦1⟧, ⟦2⟧; min. ⟦3⟧, ⟦4⟧.
+449|Zéros : ⟦1⟧.
+450|max. à ⟦1⟧; min. à ⟦2⟧; zéros tous les ⟦3⟧
+451|Symétrie
+452|Sachant que ⟦1⟧, trouve ⟦2⟧, ⟦3⟧, ⟦4⟧.
+453|⟦1⟧ : même hauteur, ⟦2⟧.
+454|Résoudre sin x = 0.25
+455|Résous ⟦1⟧, ⟦2⟧.
+456|Résoudre sin x = −0.75
+457|Négatif sous l'axe : ⟦1⟧, ⟦2⟧.
+458|Grands angles
+459|Trouve ⟦1⟧ et ⟦2⟧.
+460|Une roue de rayon ⟦1⟧ m tourne dans le sens antihoraire à partir de la hauteur du moyeu. À quelle distance au-dessus ou au-dessous du moyeu un repère est-il après ⟦2⟧?
+461|⟦1⟧ m au-dessous du moyeu
+462|Trouve ⟦1⟧, ⟦2⟧, ⟦3⟧.
+463|Donne la période, l'amplitude et l'image de ⟦1⟧.
+464|On fait tourner un rayon de ⟦1⟧ de ⟦2⟧. Trouve l'extrémité.
+465|Énumère tous les zéros de ⟦1⟧ pour ⟦2⟧.
+466|Sans calculatrice, sachant que ⟦1⟧, trouve ⟦2⟧ et ⟦3⟧.
+467|Combien de solutions ⟦1⟧ a-t-elle pour ⟦2⟧? Énumère-les.
+468|Une roue de rayon ⟦1⟧ m tourne à partir de la hauteur du moyeu. Pour quels angles ⟦2⟧ le repère est-il à au moins ⟦3⟧ m au-dessus du moyeu?
+469|Trouve ⟦1⟧ et ⟦2⟧ à deux décimales près.

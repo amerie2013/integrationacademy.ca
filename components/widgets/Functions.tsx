@@ -357,10 +357,10 @@ export function transTex(p: ParentKey, a: number, k: number, d: number, c: numbe
   return `y=${body}${c === 0 ? "" : sgn(c)}`;
 }
 
-export function FuncTransform({ parent = "x2" as ParentKey, parents = ["x", "x2", "sqrt", "recip", "abs"] as ParentKey[], show = ["a", "k", "d", "c"], init = { a: 1, k: 1, d: 0, c: 0 } }:
-  { parent?: ParentKey; parents?: ParentKey[]; show?: ("a" | "k" | "d" | "c")[]; init?: { a: number; k: number; d: number; c: number } }) {
+export function FuncTransform({ parent = "x2" as ParentKey, parents = ["x", "x2", "sqrt", "recip", "abs"] as ParentKey[], show = ["a", "k", "d", "c"], init = { a: 1, k: 1, d: 0, c: 0 } , letters }:
+  { letters?: "dc"; parent?: ParentKey; parents?: ParentKey[]; show?: ("a" | "k" | "d" | "c")[]; init?: { a: number; k: number; d: number; c: number } }) {
   const t = useT(), fr = useLang() === "fr";
-  const hL = fr ? "c" : "d", vL = fr ? "d" : "c"; // displayed letters: French writes y = af(k(x − c)) + d (state d = horizontal, c = vertical)
+  const sw = fr && letters !== "dc", hL = sw ? "c" : "d", vL = sw ? "d" : "c"; // displayed letters: French writes y = af(k(x − c)) + d (state d = horizontal, c = vertical)
   const [p, setP] = useState<ParentKey>(parent);
   const [ai, setAi] = useState(Math.max(0, AS.indexOf(init.a))), [ki, setKi] = useState(Math.max(0, KS.findIndex((v) => Math.abs(v - init.k) < 1e-9)));
   const [d, setD] = useState(init.d), [c, setC] = useState(init.c);
@@ -381,7 +381,7 @@ export function FuncTransform({ parent = "x2" as ParentKey, parents = ["x", "x2"
   const dom = p === "sqrt" ? `\\{x\\in\\mathbb{R}\\mid x${right ? "\\ge" : "\\le"}${n(d)}\\}` : p === "recip" ? `\\{x\\in\\mathbb{R}\\mid x\\ne ${n(d)}\\}` : "\\{x\\in\\mathbb{R}\\}";
   const rng = p === "x" ? "\\{y\\in\\mathbb{R}\\}" : p === "recip" ? `\\{y\\in\\mathbb{R}\\mid y\\ne ${n(c)}\\}` : `\\{y\\in\\mathbb{R}\\mid y${up ? "\\ge" : "\\le"}${n(c)}\\}`;
   return (
-    <WidgetCard title={t("Transforming a parent function", "Transformer une fonction parent")} subtitle={t("y = a·f(k(x − d)) + c — each key point (x, y) moves to (x/k + d, ay + c)", "y = a·f(k(x − c)) + d — chaque point clé (x, y) devient (x/k + c, ay + d)")}>
+    <WidgetCard title={t("Transforming a parent function", "Transformer une fonction parent")} subtitle={t("y = a·f(k(x − d)) + c — each key point (x, y) moves to (x/k + d, ay + c)", `y = a·f(k(x − ${hL})) + ${vL} — chaque point clé (x, y) devient (x/k + ${hL}, ay + ${vL})`)}>
       {parents.length > 1 && <Row><Segmented value={p} onChange={setP} options={parents.map((q) => ({ value: q, label: `f(x) = ${PARENTS[q].label}` }))} /></Row>}
       <Row>
         {show.includes("a") && <Slider label="a" value={ai} min={0} max={AS.length - 1} onChange={setAi} format={(i) => fracWord(Math.abs(AS[i])).replace(/^/, AS[i] < 0 ? "−" : "")} color={C.blue} />}
@@ -405,7 +405,7 @@ export function FuncTransform({ parent = "x2" as ParentKey, parents = ["x", "x2"
       <table style={{ borderCollapse: "collapse", margin: "4px auto", fontSize: 14 }}>
         <tbody>
           <tr><th style={cell}>{t("parent (x, y)", "parent (x, y)")}</th>{P.pts.map(([x, y], i) => <td key={i} style={cell}>({neg(x)}, {neg(y)})</td>)}</tr>
-          <tr><th style={{ ...cell, color: C.blue }}>{t("image (x/k + d, ay + c)", "image (x/k + c, ay + d)")}</th>{img.map(([x, y], i) => <td key={i} style={{ ...cell, color: C.blue, fontWeight: 700 }}>({neg(x)}, {neg(y)})</td>)}</tr>
+          <tr><th style={{ ...cell, color: C.blue }}>{t("image (x/k + d, ay + c)", `image (x/k + ${hL}, ay + ${vL})`)}</th>{img.map(([x, y], i) => <td key={i} style={{ ...cell, color: C.blue, fontWeight: 700 }}>({neg(x)}, {neg(y)})</td>)}</tr>
         </tbody>
       </table>
       <Readout tone="blue">

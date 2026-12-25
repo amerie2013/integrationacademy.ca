@@ -1,0 +1,540 @@
+961|⟦1⟧ a le même graphique que ⟦2⟧.
+962|Une période complète.
+963|Selon ⟦1⟧, le point ⟦2⟧ devient ⟦3⟧. La lettre manquante est ____.
+964|Ajoute d à x.
+965|Le graphique montré est y = sin(x − d). Quelle est la valeur de d?
+966|Le max. est passé de 90° à 135°.
+967|Le graphique montré est y = sin(x − d) avec son max. à x = 30°. Entre d.
+968|Le point ⟦1⟧ de ⟦2⟧ devient quel ⟦3⟧ sur ⟦4⟧?
+969|Quelle équation déplace ⟦1⟧ de ⟦2⟧ vers la gauche?
+970|Plus à l'intérieur : gauche.
+971|Entre la coordonnée ⟦1⟧ du max. de ⟦2⟧ dans ⟦3⟧.
+972|270 + 20 (réflexion).
+973|Entre la valeur min. de ⟦1⟧.
+974|Une onde a un max. ⟦1⟧ et un min. ⟦2⟧. Quelle équation convient (⟦3⟧)?
+975|Une onde ⟦1⟧ (⟦2⟧) a un max. ⟦3⟧ et un min. ⟦4⟧. Entre ⟦5⟧.
+976|Pour cette onde, entre ⟦1⟧.
+977|Résous ⟦1⟧ : entre la plus petite solution positive.
+978|x + 30 = 30 ou 150 → x = 0 ou 120; la plus petite positive est 120.
+979|Choisis toutes les équations qui ont un maximum à ⟦1⟧.
+980|Vérifie que x − d = 90 (ou 270 s'il y a une réflexion).
+981|⟦1⟧ a un maximum à ⟦2⟧.
+982|Max. (150, 3), axe 1.
+983|Pour le graphique montré, entre l'abscisse du minimum dans 0° ≤ x ≤ 360°.
+984|Pour ⟦1⟧, le déphasage est ⟦2⟧. Le nombre est ____.
+985|Le max. de sin x est à 90°.
+986|Une personne monte à bord en bas d'une roue : $h=r\sin(x-d)+\text{moyeu}$. Entre le plus petit ⟦1⟧ positif.
+987|Un min. à x = 0 exige x − d = −90.
+988|Lequel est le même graphique que ⟦1⟧?
+989|−270 + 360 = 90 vers la gauche.
+990|Pour ⟦1⟧, le zéro à ⟦2⟧ passe à ⟦3⟧. Entre ⟦4⟧.
+991|55 vers la droite.
+992|x + 40 = 210 ou 330 → 170 ou 290.
+993|Une onde a un min. ⟦1⟧ et le max. suivant ⟦2⟧. Pour ⟦3⟧ avec ⟦4⟧, entre ⟦5⟧.
+994|Max. de sin à 90 → 255 : d = 165.
+995|Quelle équation correspond au graphique montré?
+996|Min. (120, −2), max. (300, 4).
+997|Pour le graphique montré, entre y à x = 210°.
+998|Une personne monte à bord en bas : ⟦1⟧. Entre ⟦2⟧ après ⟦3⟧.
+999|Pour cette personne, entre l'angle dans ⟦1⟧ où la hauteur est de ⟦2⟧ m pour la première fois.
+1000|Choisis toutes les équations qui ont le même graphique que ⟦1⟧.
+1001|Les translations diffèrent de 360°, ou c'est une translation de 180° avec une réflexion.
+1002|Pour tout ⟦1⟧, ⟦2⟧ et ⟦3⟧ sont des réflexions l'une de l'autre par rapport à l'axe des ⟦4⟧.
+1003|⟦1⟧ passe par ⟦2⟧ avec ⟦3⟧. Entre ⟦4⟧.
+1004|⟦1⟧ a un max. ⟦2⟧ et un min. ⟦3⟧, ⟦4⟧. Entre ⟦5⟧.
+1005|Deux personnes sur la même roue sont à un quart de tour l'une de l'autre. Si l'une a ⟦1⟧, l'autre pourrait avoir …
+1006|Décalage de 90°.
+1007|Trouve la longueur totale des intervalles de ⟦1⟧ dans ⟦2⟧ où ⟦3⟧.
+1008|La moitié de chaque cycle.
+1009|sin(x − 70°) = −0.5 : x − 70 = −30 ou 210, donc x = 40° ou 280°.
+1010|Le graphique montre y = sin(x − d) + c. Quelles sont les valeurs?
+1011|Max. (60, 3).
+1012|Trouve le plus petit ⟦1⟧ positif où ⟦2⟧ atteint son minimum.
+1013|Deux ondes : ⟦1⟧ et ⟦2⟧. Trouve le premier ⟦3⟧ positif où elles sont égales.
+1014|À mi-chemin : sin 135° = sin 45°.
+1015|⟦1⟧ ne descend jamais sous ⟦2⟧.
+1016|Min. 3 − 3 = 0.
+1017|6.5 Les modèles sinusoïdaux
+1018|Les modèles sinusoïdaux
+1019|Une fonction <b>sinusoïdale</b> est toute onde qui a la forme lisse d'une courbe sinus. La hauteur sur une grande roue, les marées, les heures de clarté et un ressort qui oscille suivent toutes ces ondes au fil du temps. Pour utiliser un modèle, tu lis quatre éléments — le maximum, le minimum, la période et la position de départ — puis tu prédis : la hauteur à un moment donné, ou les moments où un niveau est atteint. Tu dois aussi dire comment l'onde change quand la situation change : une roue plus grande, une rotation plus rapide, une marée plus haute.
+1020|reconnaître des situations périodiques sinusoïdales et non sinusoïdales;
+1021|esquisser le graphique de la hauteur en fonction du temps d'une roue à partir de son rayon, de la hauteur du moyeu et de la période;
+1022|lire le max., le min., l'axe, l'amplitude et la période d'un modèle, d'une table ou d'un graphique;
+1023|prédire des valeurs et trouver des temps à l'aide d'un modèle donné;
+1024|décrire comment le graphique change quand les conditions changent.
+1025|C3.1 (recueillir des données qui peuvent être modélisées par une fonction sinusoïdale), C3.2 (reconnaître des fonctions périodiques et sinusoïdales dans des applications réelles), C3.5 (prédire les effets sur un modèle quand les conditions varient), C3.6 (poser et résoudre des problèmes à l'aide d'un graphique donné ou d'un modèle sinusoïdal)
+1026|Une onde a un max. de ⟦1⟧ et un min. de ⟦2⟧. Trouve son axe et son amplitude.
+1027|Fonction sinusoïdale
+1028|une fonction périodique qui a la forme d'une onde sinus
+1029|profondeur de la marée
+1030|Période (en temps)
+1031|durée d'un cycle
+1032|80 s par tour
+1033|Maximum / minimum
+1034|la plus grande / la plus petite valeur de la quantité
+1035|le niveau du milieu, (max + min)/2
+1036|la hauteur du moyeu
+1037|(max − min)/2
+1038|le rayon de la roue
+1039|📌 Construire un modèle à partir d'une situation
+1040|⏎  <p>Une grande roue de rayon ⟦1⟧ m a son moyeu à ⟦2⟧ m au-dessus du sol et fait un tour toutes les ⟦3⟧ s. Une personne monte à bord en bas. À chaque quart de tour (⟦4⟧ s), on connaît la hauteur exacte :</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧⏎  ⟦E4⟧
+1041|axe : moyeu 14 m
+1042|Deux tours de roue
+1043|Caractéristique de la situation
+1044|Caractéristique du graphique
+1045|rayon
+1046|hauteur du moyeu
+1047|moyeu + rayon / moyeu − rayon
+1048|durée d'un tour
+1049|endroit où la personne monte à bord
+1050|point de départ du graphique
+1051|Change la situation, et une caractéristique change : un plus grand rayon étire l'onde verticalement, un moyeu plus haut la déplace vers le haut, une roue plus rapide la comprime horizontalement (période plus courte), et un autre point de départ la déplace sur le côté.
+1052|La période est un TEMPS (secondes, heures, jours), lu le long de l'axe horizontal.
+1053|Amplitude = rayon, axe = hauteur du moyeu — et non l'inverse.
+1054|Une personne qui monte à bord en bas part du minimum, et non de l'axe.
+1055|Une rotation plus rapide signifie une période plus COURTE.
+1056|Un motif qui se répète n'est pas toujours sinusoïdal : il doit avoir la forme lisse du sinus.
+1057|Esquisser un modèle de grande roue
+1058|Pour la roue ci-dessus (rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s par tour, départ en bas), donne le max., le min., l'axe, l'amplitude et la période, et trouve la hauteur à ⟦4⟧ s.
+1059|<b>Max. et min.</b> ⟦1⟧ m et ⟦2⟧ m.
+1060|<b>Axe, amplitude, période.</b> ⟦1⟧, ⟦2⟧ m, ⟦3⟧ s.
+1061|<b>Angle de rotation à ⟦1⟧.</b> ⟦2⟧ après le bas.
+1062|<b>Hauteur.</b> La personne est à ⟦1⟧ m au-dessus du moyeu : ⟦2⟧ m. Sur le graphique, ⟦3⟧ s est entre ⟦4⟧ et ⟦5⟧ ✓
+1063|max. 26 m, min. 2 m, axe h = 14, amplitude 12 m, période 80 s; h(30) ≈ 22.49 m
+1064|Changer les conditions
+1065|On remplace la roue par une autre de rayon ⟦1⟧ m, avec un moyeu à ⟦2⟧ m (départ encore à ⟦3⟧ m de hauteur), qui fait un tour toutes les ⟦4⟧ s. Décris comment le graphique change et esquisse les deux.
+1066|<b>Amplitude.</b> ⟦1⟧ : l'onde est plus haute.
+1067|<b>Axe et max.</b> Axe ⟦1⟧; max. ⟦2⟧ m; le min. reste ⟦3⟧ m.
+1068|<b>Période.</b> ⟦1⟧ s : les cycles sont plus étroits — ⟦2⟧ tours en ⟦3⟧ s au lieu de ⟦4⟧.
+1069|<b>Vérification.</b> Le nouveau sommet est atteint à ⟦1⟧ s (un demi-tour) ✓
+1070|plus haute (amplitude 15), axe 17, max. 32 m, période 60 s
+1071|gris : ancienne roue · violet : nouvelle roue
+1072|Un modèle de marée
+1073|La profondeur de l'eau dans un port est de ⟦1⟧ mètres, ⟦2⟧ heures après minuit. Trouve les profondeurs max. et min., la période, la profondeur à 6:00 du matin et le premier moment où la profondeur est de ⟦3⟧ m.
+1074|<b>Max./min.</b> ⟦1⟧ : ⟦2⟧ m et ⟦3⟧ m.
+1075|<b>Période.</b> Un cycle quand ⟦1⟧ augmente de ⟦2⟧ : ⟦3⟧ h.
+1076|<b>Profondeur de ⟦1⟧.</b> ⟦2⟧ : 8:00 du matin (l'angle précédent ⟦3⟧ donne ⟦4⟧, c'est-à-dire minuit — vérification : ⟦5⟧ ✓, donc minuit est le tout premier moment et 8:00 du matin, le suivant).
+1077|max. 8.5 m, min. 2.5 m, période 12 h; d(6) = 7 m; profondeur de 4 m à minuit et de nouveau à 8:00 du matin
+1078|Les heures de clarté
+1079|Dans une ville canadienne, le nombre d'heures de clarté au jour ⟦1⟧ de l'année est modélisé par le graphique montré (jour le plus long ⟦2⟧, ⟦3⟧ h; jour le plus court ⟦4⟧, ⟦5⟧ h). Trouve l'amplitude, l'axe et la période, et explique ce que chacun signifie.
+1080|<b>Amplitude.</b> ⟦1⟧ h : la clarté varie de ⟦2⟧ h au-dessus et au-dessous de la moyenne.
+1081|<b>Axe.</b> ⟦1⟧ h : la durée moyenne du jour.
+1082|<b>Période.</b> ⟦1⟧ jours : le motif se répète chaque année.
+1083|<b>Vérification.</b> ⟦1⟧ jours ≈ une demi-période ✓
+1084|amplitude 3.4 h, axe 12.1 h, période 365 jours
+1085|jour
+1086|Un ressort
+1087|Un poids accroché à un ressort oscille de sorte que sa hauteur au-dessus du plancher est de ⟦1⟧ cm après ⟦2⟧ secondes. Trouve les points le plus haut et le plus bas, la période et la hauteur à ⟦3⟧ s.
+1088|<b>Le plus haut/le plus bas.</b> ⟦1⟧ cm et ⟦2⟧ cm.
+1089|<b>Période.</b> ⟦1⟧ s.
+1090|<b>À ⟦1⟧.</b> ⟦2⟧, et ⟦3⟧ : ⟦4⟧ cm.
+1091|<b>Vérification avec la période.</b> ⟦1⟧ puisque ⟦2⟧ : ⟦3⟧ ✓
+1092|max. 46 cm, min. 34 cm, période 3 s, h(4) ≈ 45.20 cm
+1093|Une grande roue a un rayon de ⟦1⟧ m et son moyeu est à ⟦2⟧ m. Trouve la hauteur maximale.
+1094|moyeu + rayon.
+1095|Pour la même roue, trouve la hauteur minimale.
+1096|moyeu − rayon.
+1097|moitié
+1098|Une roue fait un tour toutes les ⟦1⟧ s. Combien de secondes prend-elle pour aller du bas au haut?
+1099|Une demi-période.
+1100|éval.
+1101|changement
+1102|Une grande roue accélère. Quelle caractéristique du graphique de la hauteur change?
+1103|la période devient plus courte
+1104|l'amplitude devient plus grande
+1105|l'axe se déplace vers le haut
+1106|le minimum se déplace vers le bas
+1107|La vitesse influe sur la durée d'un tour.
+1108|Moins de temps par tour : période plus courte.
+1109|Deux roues
+1110|Roue A : rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s par tour. Roue B : rayon ⟦4⟧ m, moyeu à ⟦5⟧ m, ⟦6⟧ s par tour. Une personne monte à bord de chacune en bas à ⟦7⟧. Laquelle est la plus haute à ⟦8⟧ s?
+1111|<b>Roue A.</b> ⟦1⟧ tour ⟦2⟧ : à la hauteur du moyeu, ⟦3⟧ m.
+1112|<b>Roue B.</b> ⟦1⟧ tour ⟦2⟧ après le bas : ⟦3⟧ m.
+1113|<b>Comparer.</b> ⟦1⟧ : la personne sur la roue B est plus haute d'environ ⟦2⟧ m.
+1114|violet : roue A · vert : roue B
+1115|Heures sûres au port
+1116|Un bateau a besoin d'au moins ⟦1⟧ m d'eau. Avec ⟦2⟧, quand peut-il utiliser le port pendant les ⟦3⟧ premières heures, et pendant combien de temps?
+1117|<b>Angles.</b> ⟦1⟧ ou ⟦2⟧ ou ⟦3⟧.
+1118|<b>Intervalle.</b> L'eau est plus profonde entre ces moments (marée haute à ⟦1⟧) : de 2:00 à 6:00 du matin, ⟦2⟧ heures.
+1119|Pour ⟦1⟧, trouve ⟦2⟧ (deux décimales).
+1120|La durée du jour varie de ⟦1⟧ h à ⟦2⟧ h. Trouve l'amplitude.
+1121|Rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s par tour, départ en bas. Trouve la hauteur à ⟦4⟧ s (deux décimales).
+1122|315° après le bas.
+1123|La marée haute est à 3:00 et la période est de ⟦1⟧ h. Entre l'heure de la prochaine marée haute en heures après minuit.
+1124|Une roue fait ⟦1⟧ tours par minute. Trouve sa période en secondes.
+1125|Comment construire le graphique d'une grande roue?
+1126|Max. = moyeu + rayon, min. = moyeu − rayon, période = durée d'un tour; place les points des quarts de tour.
+1127|Que signifie chaque paramètre en contexte?
+1128|Amplitude = rayon (ou la moitié de l'étendue), axe = niveau moyen, période = durée d'un cycle.
+1129|Comment prédire à l'aide d'un modèle?
+1130|Remplace t; si t est grand, soustrais d'abord des périodes entières.
+1131|Comment trouver quand un niveau est atteint?
+1132|Pose le modèle égal au niveau, trouve l'angle, puis t; vérifie avec le graphique.
+1133|Que se passe-t-il quand la roue est plus rapide ou plus grande?
+1134|Plus rapide : période plus courte. Plus grand rayon : amplitude plus grande. Moyeu plus haut : axe plus haut.
+1135|Sinusoïdal = graphique périodique lisse en forme de sinus.
+1136|Lis le max., le min., l'axe, l'amplitude et la période.
+1137|Prédis par substitution ou à l'aide de la période.
+1138|Changer une condition change une caractéristique du graphique.
+1139|la leçon 6.6 révise tout le chapitre.
+1140|\\begin{center}\\begin{tabular}{|c|⟦E1⟧}\\hline ⟦1⟧ & ⟦E2⟧\\\\\\hline ⟦2⟧ & ⟦E3⟧\\\\\\hline\\end{tabular}\\end{center}
+1141|Construire un modèle de roue
+1142|Une roue a un rayon de ⟦1⟧ m, son moyeu est à ⟦2⟧ m et elle fait un tour toutes les ⟦3⟧ s; on monte à bord en bas. Donne le max., le min. et la période, et trouve la hauteur à ⟦4⟧ s.
+1143|Max. ⟦1⟧ m, min. ⟦2⟧ m, période ⟦3⟧ s.
+1144|À ⟦1⟧ s, la roue a tourné de ⟦2⟧ à partir du bas.
+1145|max. ⟦1⟧ m, min. ⟦2⟧ m, période ⟦3⟧ s; ⟦4⟧ m
+1146|Changer la roue
+1147|La même roue ralentit à ⟦1⟧ s par tour. Séparément, une nouvelle roue a un rayon de ⟦2⟧ m et un moyeu à ⟦3⟧ m, avec ⟦4⟧ s par tour. Décris l'effet de chaque changement sur le graphique.
+1148|Plus lente : période ⟦1⟧ s, ondes plus larges; hauteurs inchangées (violet).
+1149|Plus grande : amplitude ⟦1⟧, axe ⟦2⟧, max. ⟦3⟧ m; le min. est toujours ⟦4⟧ m; période inchangée (vert).
+1150|plus lente ⟦1⟧ période plus longue; plus grande ⟦2⟧ amplitude plus grande et axe plus haut
+1151|Modèle de marée
+1152|⟦1⟧ m, ⟦2⟧ en heures après minuit. Trouve le max., le min., la période, ⟦3⟧ et les moments des ⟦4⟧ premières heures où ⟦5⟧.
+1153|Max. ⟦1⟧ m, min. ⟦2⟧ m, période ⟦3⟧ h.
+1154|⟦1⟧ ou ⟦2⟧ ou ⟦3⟧.
+1155|⟦1⟧, ⟦2⟧, ⟦3⟧ h; ⟦4⟧ m; 7:00 et 11:00
+1156|Température mensuelle
+1157|La température moyenne du mois ⟦1⟧ (⟦2⟧ est janvier) est de ⟦3⟧ °C. Trouve le mois le plus chaud, le mois le plus froid et ⟦4⟧.
+1158|mois
+1159|Max. quand ⟦1⟧ (juillet) : ⟦2⟧ °C.
+1160|Min. quand ⟦1⟧ (janvier) : ⟦2⟧ °C.
+1161|juillet ⟦1⟧ °C, janvier ⟦2⟧ °C, ⟦3⟧ °C
+1162|Hauteur d'une pédale
+1163|La hauteur d'une pédale est de ⟦1⟧ cm. Trouve la période, les hauteurs max. et min. et ⟦2⟧.
+1164|Max. ⟦1⟧ cm, min. ⟦2⟧ cm.
+1165|⟦1⟧ s; ⟦2⟧ et ⟦3⟧ cm; ⟦4⟧ cm
+1166|Sinusoïdal ou non?
+1167|Quelle table pourrait être sinusoïdale? Table A : ⟦1⟧ : ⟦2⟧. Table B : ⟦3⟧.
+1168|A monte et descend symétriquement par rapport à ⟦1⟧ avec une période de ⟦2⟧ : forme sinusoïdale (violet).
+1169|B monte régulièrement, puis chute brusquement (dents de scie) : périodique, mais pas sinusoïdale (vert).
+1170|A sinusoïdale; B périodique, non sinusoïdale
+1171|Lire le graphique d'une bouée
+1172|Le graphique de la hauteur d'une bouée a des sommets à ⟦1⟧ s et à ⟦2⟧ s, à ⟦3⟧ m, et des creux à ⟦4⟧ m. Trouve la période, l'amplitude et l'axe, ainsi que la hauteur à ⟦5⟧ s.
+1173|Période ⟦1⟧ s; amplitude ⟦2⟧ m; axe ⟦3⟧.
+1174|⟦1⟧ : un sommet, donc ⟦2⟧ m.
+1175|Tension électrique à la maison
+1176|Une tension est de ⟦1⟧ volts, ⟦2⟧ en secondes. Trouve la tension maximale et la période, ainsi que le nombre de cycles par seconde.
+1177|Amplitude ⟦1⟧ V.
+1178|⟦1⟧ cycles par seconde.
+1179|Temps au-dessus d'un niveau
+1180|Pour la roue de l'exemple 1 (rayon ⟦1⟧, moyeu ⟦2⟧, ⟦3⟧ s), pendant combien de temps par tour une personne est-elle au-dessus de ⟦4⟧ m?
+1181|⟦1⟧ m est à ⟦2⟧ m au-dessus du moyeu, soit la moitié du rayon : ⟦3⟧ de chaque côté du haut.
+1182|De ⟦1⟧ à ⟦2⟧ après le bas : de ⟦3⟧ s à ⟦4⟧ s.
+1183|⟦1⟧ s par tour.
+1184|Une roue a un rayon de ⟦1⟧ m et son moyeu est à ⟦2⟧ m. Trouve les hauteurs max. et min.
+1185|Sur le graphique d'une marée, les marées hautes sont espacées de ⟦1⟧ h. Quelle est la période?
+1186|⟦1⟧. Trouve ⟦2⟧ et ⟦3⟧.
+1187|Une roue fait un tour toutes les ⟦1⟧ s à partir du bas, rayon ⟦2⟧ m, moyeu à ⟦3⟧ m. Donne les points des quarts de tour.
+1188|Pour la roue de la question précédente, trouve ⟦1⟧.
+1189|⟦1⟧. Trouve le mois le plus chaud et sa température.
+1190|juillet (⟦1⟧), ⟦2⟧ °C
+1191|Un ressort a ⟦1⟧ cm. Trouve la période et ⟦2⟧.
+1192|Comment le graphique d'une roue change-t-il si on élève la plateforme d'embarquement de ⟦1⟧ m et le moyeu de ⟦2⟧ m?
+1193|tout le graphique monte de ⟦1⟧ m (axe ⟦2⟧)
+1194|Avec ⟦1⟧, un navire a besoin d'au moins ⟦2⟧ m. Trouve l'intervalle sûr dans ⟦3⟧.
+1195|Roue A : rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s. Roue B : rayon ⟦4⟧ m, moyeu à ⟦5⟧ m, ⟦6⟧ s. Une personne monte à bord de chacune en bas à ⟦7⟧. Laquelle est la plus haute à ⟦8⟧ s?
+1196|A : en haut, ⟦1⟧ m; B : ⟦2⟧, ⟦3⟧ m; B
+1197|La distance d'un pendule à un mur est de ⟦1⟧ cm. Trouve la plus petite et la plus grande distance, et le premier moment où il est à ⟦2⟧ cm.
+1198|⟦1⟧ et ⟦2⟧ cm; ⟦3⟧ : ⟦4⟧ s
+1199|La durée du jour dans une ville varie de ⟦1⟧ h à ⟦2⟧ h. Trouve l'amplitude et l'axe, et explique ce qui arrive aux deux pour une ville plus proche de l'équateur.
+1200|⟦1⟧ h, ⟦2⟧ h; amplitude plus petite, axe d'environ ⟦3⟧ h
+1201|Une roue de rayon ⟦1⟧ m, avec un moyeu à ⟦2⟧ m, fait un tour toutes les ⟦3⟧ s, départ en bas. Pendant combien de secondes par tour la personne est-elle au-dessous de ⟦4⟧ m?
+1202|⟦1⟧ est à ⟦2⟧ au-dessous du moyeu : à moins de ⟦3⟧ du bas : ⟦4⟧ s
+1203|Les fonctions sinusoïdales modélisent des changements lisses qui se répètent au fil du temps. Pour une roue qui tourne : amplitude ⟦1⟧ rayon, axe ⟦2⟧ hauteur du moyeu, période ⟦3⟧ durée d'un tour, et le point d'embarquement détermine où le graphique commence. Pour un modèle donné comme ⟦4⟧ : max. ⟦5⟧, min. ⟦6⟧, période ⟦7⟧. Prédis en remplaçant ⟦8⟧, et trouve des temps en cherchant d'abord l'angle.
+1204|Construire un modèle de roue.
+1205|Lire les caractéristiques d'un modèle ou d'un graphique.
+1206|Prédire et trouver des temps.
+1207|Décrire l'effet d'un changement de conditions.
+1208|Sinusoïdal
+1209|fonction périodique lisse en forme de sinus
+1210|rayon / moitié de l'étendue
+1211|niveau moyen
+1212|Sur une roue, es-tu au-dessus du moyeu pendant exactement la moitié de chaque tour? Au-dessus du point à mi-chemin entre le moyeu et le haut pendant un tiers? Pourquoi?
+1213|1. De la situation au graphique
+1214|Max. = moyeu ⟦1⟧ rayon; min. = moyeu ⟦2⟧ rayon; période = durée d'un tour; points des quarts de tour.⏎⟦E1⟧
+1215|2. Utiliser un modèle
+1216|Remplace pour trouver des hauteurs; résous $\sin(\text{angle})=k$ pour trouver des temps. Pour ⟦1⟧, période ⟦2⟧.
+1217|La période est un temps.
+1218|Départ en bas ⟦1⟧ on commence au minimum.
+1219|Utilise la période pour réduire un grand ⟦1⟧.
+1220|Une roue a un rayon de ⟦1⟧ m et son moyeu est à ⟦2⟧ m. Entre la hauteur maximale.
+1221|Une roue a un rayon de ⟦1⟧ m et son moyeu est à ⟦2⟧ m. Entre la hauteur minimale.
+1222|Une roue fait un tour toutes les ⟦1⟧ s. Combien de temps prend-elle pour aller du bas au haut (s)?
+1223|Une roue fait un tour toutes les ⟦1⟧ s. Combien de temps prend-elle pour aller du bas à la hauteur du moyeu (s)?
+1224|Un quart de période.
+1225|Pour une grande roue, l'amplitude du graphique de la hauteur est égale …
+1226|au rayon
+1227|au diamètre
+1228|à la durée d'un tour
+1229|Distance du moyeu à un siège.
+1230|Pour une grande roue, l'axe du graphique de la hauteur est …
+1231|au sol
+1232|en haut
+1233|Hauteur moyenne.
+1234|⟦1⟧. Entre la profondeur maximale.
+1235|⟦1⟧. Entre la période en heures.
+1236|Une roue plus rapide a une période plus longue.
+1237|Plus courte.
+1238|Élever le moyeu d'une roue déplace tout le graphique de la hauteur vers le haut.
+1239|L'axe monte.
+1240|La durée d'un cycle complet d'un modèle sinusoïdal s'appelle la ____.
+1241|Période.
+1242|Le graphique montre la hauteur d'une personne sur une roue. Quelle est la période?
+1243|De bas en bas.
+1244|Le graphique montre la hauteur d'une personne sur une roue. Entre le rayon de la roue.
+1245|La hauteur d'un ressort est ⟦1⟧ cm. Entre la plus petite hauteur.
+1246|La hauteur d'un ressort est ⟦1⟧ cm. Entre la période en secondes.
+1247|Quelle situation est le mieux modélisée par une fonction sinusoïdale?
+1248|la hauteur d'un siège sur une roue qui tourne
+1249|le solde d'un prêt
+1250|la distance entre une voiture et la maison lors d'un trajet en ligne droite
+1251|le nombre d'habitants d'une ville en croissance
+1252|Mouvement lisse qui se répète.
+1253|La durée du jour varie de ⟦1⟧ h à ⟦2⟧ h. Entre l'amplitude.
+1254|La durée du jour varie de ⟦1⟧ h à ⟦2⟧ h. Entre la valeur de l'axe.
+1255|Roue : rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s par tour, départ en bas. Entre la hauteur à ⟦4⟧ s.
+1256|60° après le bas : 12 − 10 cos 60°.
+1257|Même roue : entre la hauteur à ⟦1⟧ s.
+1258|270° : à la hauteur du moyeu.
+1259|⟦1⟧. Entre le premier moment (h) où la profondeur est de ⟦2⟧ m.
+1260|⟦1⟧. Entre le premier moment après ⟦2⟧ où ⟦3⟧ m.
+1261|⟦1⟧. Entre la période en secondes.
+1262|On remplace une roue par une autre de plus grand rayon, mais avec le même moyeu. Qu'est-ce qui change?
+1263|le max. monte et le min. descend
+1264|seulement la période
+1265|seulement le max.
+1266|L'amplitude augmente.
+1267|Choisis tous les changements qui raccourcissent la période du graphique de la hauteur d'une roue.
+1268|tourner plus vite
+1269|un plus grand rayon
+1270|moins de secondes par tour
+1271|un moyeu plus haut
+1272|Période = durée d'un tour.
+1273|Pour ⟦1⟧, la période est ⟦2⟧.
+1274|Un cycle quand kt augmente de 360.
+1275|Le graphique montre une marée. Lequel est correct?
+1276|max. 7 m, min. 1 m, période 12 h
+1277|max. 7 m, min. 1 m, période 6 h
+1278|max. 8 m, min. 0 m, période 12 h
+1279|max. 4 m, min. 1 m, période 24 h
+1280|Lis les sommets et les creux.
+1281|À l'aide du graphique de la marée, entre la profondeur à t = 20 h (deux décimales).
+1282|Une pédale : ⟦1⟧ cm. Entre la période en secondes.
+1283|Une roue fait ⟦1⟧ tours en ⟦2⟧ minutes. Entre la période en secondes.
+1284|Une personne qui monte à bord en bas commence le graphique à son ____ (un mot).
+1285|point le plus bas
+1286|⟦1⟧ °C. Entre le numéro du mois le plus chaud.
+1287|⟦1⟧ °C. Entre la température la plus froide.
+1288|Roue : rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s par tour. Entre la hauteur à ⟦4⟧ s.
+1289|La marée est haute toutes les ⟦1⟧ h. Combien de marées hautes y a-t-il en ⟦2⟧ h, à partir de celle de ⟦3⟧?
+1290|Roue : rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s par tour, départ en bas. Pendant combien de secondes par tour une personne est-elle au-dessus de ⟦4⟧ m?
+1291|26 est à 8 au-dessus du moyeu (la moitié du rayon) : 120° du tour.
+1292|Même roue : entre la hauteur à ⟦1⟧ s (deux décimales).
+1293|75° après le bas.
+1294|⟦1⟧. Entre le moment de la première marée haute après ⟦2⟧ (h).
+1295|Pour cette marée, entre le moment de la première marée basse après ⟦1⟧ (h).
+1296|Pour cette marée, un bateau a besoin de ⟦1⟧ m. Entre la durée du premier intervalle sûr (h).
+1297|sin ≥ 0.5 : t de 3 à 7.
+1298|Les roues A (rayon ⟦1⟧, moyeu ⟦2⟧, ⟦3⟧ s) et B (rayon ⟦4⟧, moyeu ⟦5⟧, ⟦6⟧ s) ont toutes deux un départ en bas à ⟦7⟧. Entre la hauteur sur B moins celle sur A à ⟦8⟧ s.
+1299|Le graphique montre un modèle. Quel énoncé convient?
+1300|période 8 s, amplitude 5, axe 12
+1301|période 4 s, amplitude 10, axe 12
+1302|période 8 s, amplitude 17, axe 7
+1303|période 16 s, amplitude 5, axe 12
+1304|Sommets à 2 et 10.
+1305|Pour le modèle montré (y = 5 sin(45t) + 12), entre le premier t > 0 où y = 9.5.
+1306|Un pendule : ⟦1⟧ cm. Entre la période (s).
+1307|Pour ce pendule, entre ⟦1⟧ (cm).
+1308|On remplace une roue de rayon 10 m, de moyeu 12 m, à 50 s par tour, par une roue de rayon 10 m, de moyeu 15 m, à 40 s par tour. Choisis tous les énoncés VRAIS.
+1309|le max. passe de 22 à 25 m
+1310|l'amplitude ne change pas
+1311|la période diminue de 10 s
+1312|le min. reste 2 m
+1313|Le min. devient 5 m.
+1314|Si un modèle de marée est ⟦1⟧ et que la Lune cause une marée haute toutes les ⟦2⟧ h, alors ⟦3⟧.
+1315|Période 360/k.
+1316|Entre ⟦1⟧ pour une marée de période ⟦2⟧ h (deux décimales).
+1317|Une roue tourne à ⟦1⟧ tr/min. De combien de degrés tourne-t-elle en ⟦2⟧ s?
+1318|Période de 40 s : un quart de tour.
+1319|Un siège part à la hauteur du moyeu en montant, sur une roue de rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s par tour. Entre sa hauteur à ⟦4⟧ s (deux décimales).
+1320|45° au-dessus de la hauteur du moyeu.
+1321|⟦1⟧ avec un maximum de ⟦2⟧ °C en juillet et un minimum de ⟦3⟧ °C en janvier. Quelles sont les valeurs?
+1322|La moitié de l'étendue; la moyenne.
+1323|Pour ce modèle de température, entre ⟦1⟧ (°C, deux décimales).
+1324|Clarté : ⟦1⟧ h. Entre la durée du jour le plus long.
+1325|Le graphique montre une personne qui N'EST PAS montée à bord en bas. À quel moment est-elle en haut pour la première fois?
+1326|Sommet à t = 5.
+1327|Une roue de rayon ⟦1⟧ m, avec un moyeu à ⟦2⟧ m, fait un tour toutes les ⟦3⟧ s. Pendant combien de secondes par tour la personne est-elle au-dessous de ⟦4⟧ m?
+1328|6 est à 4 au-dessous du moyeu : à moins de 60° du bas.
+1329|6.6 Révision du chapitre 6
+1330|Révision du chapitre 6
+1331|Le chapitre 6 a commencé par des motifs quelconques qui se répètent, puis s'est concentré sur l'onde sinus. Tu sais maintenant lire un graphique périodique (période, axe, amplitude), tracer ⟦1⟧, la transformer en ⟦2⟧ et utiliser des modèles sinusoïdaux pour les roues, les marées, la durée du jour et les ressorts. Cette révision mélange tout cela; chaque exemple te demande de relier un graphique, une équation et une situation.
+1332|trouver la période, le max., le min., l'axe et l'amplitude de graphiques périodiques;
+1333|utiliser les propriétés clés et la symétrie de y = sin x;
+1334|tracer et décrire y = a sin(x − d) + c;
+1335|écrire des équations à partir de graphiques;
+1336|résoudre des problèmes avec des modèles sinusoïdaux.
+1337|C2.1–C2.6, C3.1–C3.6 (révision du chapitre 6)
+1338|L'axe et l'amplitude à partir d'un max. de ⟦1⟧ et d'un min. de ⟦2⟧?
+1339|Les points clés de ⟦1⟧?
+1340|La règle de transformation pour ⟦1⟧?
+1341|360° pour sin x
+1342||a| = (max − min)/2
+1343|rayon d'une roue
+1344|y = c = (max + min)/2
+1345|d : vers la droite si positif
+1346|Modèle sinusoïdal
+1347|une fonction périodique du temps en forme de sinus
+1348|marées
+1349|périodique : f(x + p) = f(x); axe (max + min)/2; amplitude (max − min)/2
+1350|sin x = y/r; y = sin x a une période de 360°, image −1 ≤ y ≤ 1
+1351|y = a sin x + c : amplitude |a|, axe y = c, a < 0 donne une réflexion
+1352|y = sin(x − d) : d vers la droite; (x, y) → (x + d, ay + c)
+1353|modèles : rayon ↔ amplitude, moyeu ↔ axe, durée d'un tour ↔ période
+1354|Pour toute onde sinusoïdale, trouve d'abord l'axe et l'amplitude à partir du max. et du min.; trouve ensuite le déphasage à partir de la position d'un maximum (⟦1⟧ quand ⟦2⟧).
+1355|Lire un graphique périodique
+1356|Un motif monte de ⟦1⟧ à ⟦2⟧ en ⟦3⟧ s, redescend à ⟦4⟧ en ⟦5⟧ s, puis se répète. Trouve la période, l'axe et l'amplitude, ainsi que ⟦6⟧.
+1357|<b>Axe et amplitude.</b> ⟦1⟧; ⟦2⟧.
+1358|<b>Enlever les périodes.</b> ⟦1⟧.
+1359|<b>Lire.</b> ⟦1⟧ est le haut de la montée : ⟦2⟧.
+1360|période 5 s, axe y = 4, amplitude 3, f(23) = 7
+1361|Sinus d'un angle quelconque
+1362|Trouve ⟦1⟧ et résous ⟦2⟧ pour ⟦3⟧.
+1363|<b>Angle associé.</b> ⟦1⟧, sous l'axe : ⟦2⟧.
+1364|<b>Équation.</b> ⟦1⟧ exige un angle associé de ⟦2⟧ là où le sinus est négatif.
+1365|<b>Solutions.</b> ⟦1⟧ et ⟦2⟧.
+1366|<b>Vérification.</b> Les deux points sont dans le creux de l'onde, symétriques par rapport à ⟦1⟧ ✓
+1367|sin 240° ≈ −0.87; x = 240° ou 300°
+1368|Tracer une onde transformée
+1369|Trace ⟦1⟧ pour ⟦2⟧. Donne les points max. et min. et l'image.
+1370|<b>Max. et min.</b> Max. ⟦1⟧; min. ⟦2⟧ (la réflexion les échange).
+1371|<b>Image.</b> ⟦1⟧.
+1372|max. (315, 5), min. (135, −1), image −1 ≤ y ≤ 5
+1373|Une onde a un minimum à ⟦1⟧ et le maximum suivant à ⟦2⟧. Écris-la sous la forme ⟦3⟧ avec ⟦4⟧.
+1374|<b>Déphasage.</b> Avec ⟦1⟧, le max. de ⟦2⟧ à ⟦3⟧ passe à ⟦4⟧ : ⟦5⟧.
+1375|<b>Vérifier le minimum.</b> À ⟦1⟧ : ⟦2⟧ ✓
+1376|Un problème de modélisation
+1377|Une roue de rayon ⟦1⟧ m, avec un moyeu à ⟦2⟧ m, fait un tour toutes les ⟦3⟧ s; la personne monte à bord en bas. Esquisse un tour et trouve la durée totale par tour pendant laquelle la personne est au-dessus de ⟦4⟧ m.
+1378|<b>Graphique.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1379|<b>Au-dessus de ⟦1⟧ m.</b> ⟦2⟧ est à ⟦3⟧ m au-dessus du moyeu, soit ⟦4⟧ du rayon : cela se produit ⟦5⟧ de chaque côté du haut (⟦6⟧).
+1380|<b>Intervalle d'angles.</b> De ⟦1⟧ à ⟦2⟧ après le bas : ⟦3⟧ du tour.
+1381|<b>Temps.</b> ⟦1⟧ s, de ⟦2⟧ à ⟦3⟧ s.
+1382|16 s par tour (de 16 s à 32 s)
+1383|Trouve l'amplitude d'une onde de max. ⟦1⟧ et de min. ⟦2⟧.
+1384|Trouve ⟦1⟧ si l'axe de ⟦2⟧ est ⟦3⟧.
+1385|déphasage
+1386|Sous l'axe, angle associé de 30°.
+1387|modèle
+1388|Le graphique de la hauteur d'une roue a une période de ⟦1⟧ s. Combien de tours complets la roue fait-elle en ⟦2⟧ minutes?
+1389|Deux descriptions, une seule onde
+1390|Montre que ⟦1⟧ a son minimum à ⟦2⟧, et trouve tous les ⟦3⟧ dans ⟦4⟧ tels que ⟦5⟧.
+1391|<b>Minimum.</b> ⟦1⟧ ✓
+1392|<b>Équation.</b> ⟦1⟧ ou ⟦2⟧.
+1393|<b>Solutions.</b> ⟦1⟧ ou ⟦2⟧.
+1394|min. (0, 1); x = 120° ou 240°
+1395|Modifier une marée
+1396|Une marée est modélisée par ⟦1⟧. Une onde de tempête élève l'eau de ⟦2⟧ m et augmente l'oscillation de ⟦3⟧. Écris le nouveau modèle et donne son max. et son min.
+1397|<b>Modèle.</b> ⟦1⟧; max. ⟦2⟧ m, min. ⟦3⟧ m. La période (⟦4⟧ h) ne change pas.
+1398|d(t) = 3 sin(30t) + 7.2; max. 10.2 m, min. 4.2 m
+1399|Une onde a un max. à ⟦1⟧ et un min. ⟦2⟧. Trouve ⟦3⟧ pour ⟦4⟧, ⟦5⟧.
+1400|Ajoute 4 périodes.
+1401|Une roue de rayon ⟦1⟧ m, moyeu à ⟦2⟧ m, ⟦3⟧ s par tour, départ en bas. Quelle est la hauteur à ⟦4⟧ s?
+1402|Un quart de tour.
+1403|À la hauteur du moyeu : ⟦1⟧ m.
+1404|sin x = 1/3, deux par cycle.
+1405|Quelle est la première étape pour tout graphique périodique?
+1406|Trouver le max. et le min.; l'axe et l'amplitude en découlent.
+1407|Comment trouver d?
+1408|d = abscisse d'un maximum − 90° (quand a > 0).
+1409|Quel est l'effet d'un a négatif?
+1410|Il réfléchit l'onde par rapport à son axe : le max. passe à 270° + d.
+1411|Comment résoudre sin x = k sur 0°–360°?
+1412|Trouve l'angle associé; place-le dans les deux quadrants où le sinus a le bon signe.
+1413|Que signifient les éléments d'un modèle de roue?
+1414|Rayon = amplitude, moyeu = axe, durée d'un tour = période, point d'embarquement = départ.
+1415|Axe (max + min)/2; amplitude (max − min)/2.
+1416|y = sin x : période 360°, image −1 ≤ y ≤ 1.
+1417|Modèles : prédis par substitution et à l'aide de la période.
+1418|le chapitre 7 passe aux fonctions exponentielles.
+1419|Devoir 6.1 — Les fonctions périodiques
+1420|1. On montre le volume d'eau dans un réservoir. Donne la période, le maximum, le minimum, l'équation de l'axe et l'amplitude. [[saw|Volume du réservoir en fonction du temps]]
+1421|2. Une fonction a une période de ⟦1⟧ et ⟦2⟧. Trouve ⟦3⟧ et ⟦4⟧.
+1422|3. Décide si chaque élément est périodique et explique : (a) le nombre d'heures de clarté à Thunder Bay sur 5 ans; (b) la hauteur d'une balle qu'on laisse tomber et rebondir; (c) la position du pendule d'une horloge.
+1423|4. Esquisse deux cycles d'une fonction périodique de période ⟦1⟧, de maximum ⟦2⟧ et de minimum ⟦3⟧, qui N'EST PAS une onde lisse. Donne son axe et son amplitude.
+1424|5. La marée haute de ⟦1⟧ m a lieu à 3:45 du matin et la marée basse suivante de ⟦2⟧ m, à 9:57 du matin. Trouve l'amplitude, l'axe et la période, et prédis les deux prochaines marées hautes.
+1425|6. Explique pourquoi on doit mesurer la période entre deux sommets, et non entre un sommet et un creux.
+1426|7. Explique comment ⟦1⟧ te permet de trouver ⟦2⟧ pour une fonction de période ⟦3⟧ sans tracer ⟦4⟧ cycles.
+1427|8. Le graphique montre la hauteur d'une personne sur une grande roue. Trouve le rayon, la hauteur du moyeu et la durée d'un tour, et prédis la hauteur à ⟦1⟧ s. [[ride|Hauteur de la personne]]
+1428|9. Un cœur bat avec une période de ⟦1⟧ s. Combien de battements y a-t-il en une heure?
+1429|10. Le clignotant d'une voiture s'allume pendant ⟦1⟧ s et s'éteint pendant ⟦2⟧ s. Esquisse trois cycles de la luminosité en fonction du temps et donne la période.
+1430|11. Deux phares clignotent toutes les ⟦1⟧ s et toutes les ⟦2⟧ s. Ils clignotent ensemble à ⟦3⟧. Quand clignoteront-ils de nouveau ensemble, et combien de fois clignotent-ils ensemble en une heure (en comptant ⟦4⟧)?
+1431|12. Une fonction périodique a une période de ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Trouve ⟦7⟧.
+1432|Devoir 6.2 — La fonction sinus
+1433|1. Trouve la valeur exacte ou à deux décimales près de ⟦1⟧ pour ⟦2⟧.
+1434|2. On montre le graphique de ⟦1⟧. Donne sa période, son amplitude, son axe, ses points maximum et minimum, ses zéros et son image pour ⟦2⟧. [[grid|y = sin x]]
+1435|3. On fait tourner un rayon de longueur ⟦1⟧ de ⟦2⟧ à partir de l'axe des ⟦3⟧ positif. Trouve les coordonnées de son extrémité et ⟦4⟧.
+1436|4. Utilise la droite ⟦1⟧ sur le graphique pour résoudre ⟦2⟧ pour ⟦3⟧. Vérifie avec une calculatrice. [[line|y = sin x et y = −0.3]]
+1437|5. Explique pourquoi ⟦1⟧ à l'aide de la définition sur le cercle, et sers-t'en pour trouver un deuxième angle qui a le même sinus que ⟦2⟧.
+1438|6. Explique pourquoi ⟦1⟧ est négatif pour ⟦2⟧.
+1439|7. Une calculatrice donne ⟦1⟧. Explique pourquoi ce n'est pas la seule réponse à ⟦2⟧ et trouve les autres dans ⟦3⟧.
+1440|8. Un repère sur une roue de rayon ⟦1⟧ m part à droite, à la hauteur du moyeu. Trouve sa hauteur par rapport au moyeu après une rotation de ⟦2⟧, de ⟦3⟧ et de ⟦4⟧.
+1441|9. Pour la même roue, à quels angles d'un tour le repère est-il à exactement ⟦1⟧ m au-dessous du moyeu?
+1442|10. Fais une table de valeurs de ⟦1⟧ pour ⟦2⟧ et trace le graphique avec soin.
+1443|11. Résous ⟦1⟧ pour ⟦2⟧.
+1444|12. Pendant combien de degrés de chaque tour a-t-on ⟦1⟧? Explique à l'aide d'une esquisse.
+1445|Devoir 6.3 — Les transformations verticales de la fonction sinus
+1446|1. Donne l'amplitude, l'axe, le maximum, le minimum et l'image de (a) ⟦1⟧; (b) ⟦2⟧.
+1447|2. Transforme les cinq points clés de ⟦1⟧ en ceux de ⟦2⟧ et esquisse le graphique.
+1448|3. Décris les transformations qui changent ⟦1⟧ en ⟦2⟧.
+1449|4. Écris l'équation de chaque graphique sous la forme ⟦1⟧. [[g1|Graphique A]] [[g2|Graphique B]]
+1450|5. Trouve ⟦1⟧ et ⟦2⟧ si ⟦3⟧ passe par ⟦4⟧ et ⟦5⟧.
+1451|6. Explique pourquoi changer ⟦1⟧ et ⟦2⟧ ne change pas la période de la fonction sinus.
+1452|7. Un élève dit que ⟦1⟧ a une amplitude de ⟦2⟧. Corrige l'erreur et explique l'effet du signe négatif.
+1453|8. La hauteur d'un flotteur au-dessus du fond marin est de ⟦1⟧ m au passage d'une vague (⟦2⟧ en degrés). Trouve la plus grande et la plus petite hauteur, et les angles où ⟦3⟧ m.
+1454|9. Résous ⟦1⟧ pour ⟦2⟧.
+1455|10. Esquisse ⟦1⟧ et ⟦2⟧ dans le même plan. Où se coupent-elles?
+1456|11. Pour quelles valeurs de ⟦1⟧ le graphique de ⟦2⟧ coupe-t-il l'axe des ⟦3⟧? Explique.
+1457|12. Pour ⟦1⟧, trouve la fraction d'un tour pendant laquelle ⟦2⟧.
+1458|Devoir 6.4 — Les translations horizontales de la fonction sinus
+1459|1. Décris la translation dans (a) ⟦1⟧; (b) ⟦2⟧.
+1460|2. Transforme les points clés de ⟦1⟧ en ceux de ⟦2⟧.
+1461|3. Écris l'équation du graphique montré sous la forme ⟦1⟧. [[g1|Graphique A]]
+1462|4. Écris l'équation du graphique montré sous la forme ⟦1⟧ avec ⟦2⟧. Écris ensuite une deuxième équation avec ⟦3⟧. [[g2|Graphique B]]
+1463|5. Résous ⟦1⟧ pour ⟦2⟧.
+1464|6. Explique pourquoi ⟦1⟧ déplace le graphique vers la droite, et non vers la gauche.
+1465|7. Explique pourquoi ⟦1⟧ et ⟦2⟧ ont le même graphique.
+1466|8. Une grande roue a un rayon de ⟦1⟧ m et son moyeu est à ⟦2⟧ m. Une personne monte à bord en bas. Écris ⟦3⟧ en fonction de l'angle de rotation ⟦4⟧, et trouve ⟦5⟧ à ⟦6⟧, ⟦7⟧, ⟦8⟧.
+1467|9. Une deuxième personne a un quart de tour d'avance sur la première. Écris son équation et trouve laquelle est la plus haute à ⟦1⟧.
+1468|10. Esquisse ⟦1⟧ pour ⟦2⟧; donne les points max. et min.
+1469|11. Trouve tous les ⟦1⟧ dans ⟦2⟧ tels que ⟦3⟧.
+1470|12. Trouve le plus petit ⟦1⟧ positif tel que ⟦2⟧ a un maximum à ⟦3⟧, et écris deux autres valeurs de ⟦4⟧ qui conviennent.
+1471|Devoir 6.5 — Les modèles sinusoïdaux
+1472|1. Une roue a un rayon de ⟦1⟧ m, son moyeu est à ⟦2⟧ m et elle fait un tour toutes les ⟦3⟧ s; on monte à bord en bas. Donne le max., le min., l'axe, l'amplitude et la période du graphique de la hauteur.
+1473|2. Esquisse deux cycles du graphique de la hauteur de la question 1 à l'aide des points des quarts de tour.
+1474|3. ⟦1⟧. Trouve le max., le min., la période et ⟦2⟧.
+1475|4. Le graphique montre deux roues (violet et vert). Pour chacune, trouve le rayon, la hauteur du moyeu et la période, et indique quelle roue est la plus rapide. [[two|Deux roues]]
+1476|5. Pour la roue verte, trouve le premier moment où la personne atteint ⟦1⟧ m.
+1477|6. Explique comment chaque caractéristique d'une grande roue (rayon, hauteur du moyeu, vitesse, point d'embarquement) apparaît sur son graphique de la hauteur.
+1478|7. Explique pourquoi le graphique d'un battement de cœur est périodique, mais pas sinusoïdal.
+1479|8. On montre le graphique de la marée. Trouve les marées haute et basse, la période et les heures des marées hautes de la première journée. [[tide|Profondeur du port]]
+1480|9. Un bateau a besoin de ⟦1⟧ m d'eau. À l'aide du graphique, estime quand il peut entrer dans le port pendant les ⟦2⟧ premières heures, puis vérifie avec ⟦3⟧.
+1481|10. La température mensuelle moyenne est de ⟦1⟧ °C. Trouve les mois le plus chaud et le plus froid et leurs températures, ainsi que ⟦2⟧.
+1482|11. Une roue de rayon ⟦1⟧ m, avec un moyeu à ⟦2⟧ m, fait un tour toutes les ⟦3⟧ s. Pendant combien de temps par tour une personne est-elle au-dessus de ⟦4⟧ m, et pendant combien de temps au-dessous de ⟦5⟧ m?
+1483|12. On accélère la roue de la question 11 à ⟦1⟧ s par tour et on élève son moyeu de ⟦2⟧ m. Décris comment chaque caractéristique du graphique change et trouve les nouvelles réponses à la question 11 (en utilisant ⟦3⟧ m et ⟦4⟧ m).
+1484|Le graphique montre un motif qui se répète. (a) Donne la période, l'axe et l'amplitude. (b) Trouve ⟦1⟧. (c) Explique comment tu as utilisé la période.
+1485|(a) période ⟦1⟧, axe ⟦2⟧, amplitude ⟦3⟧. (b) ⟦4⟧, donc ⟦5⟧; le graphique descend de ⟦6⟧ par unité à partir de ⟦7⟧ : ⟦8⟧. (c) ⟦9⟧, on enlève des périodes entières. [2, 1, 1.]
+1486|La marée haute de ⟦1⟧ m est à 2:10 du matin; la marée basse suivante de ⟦2⟧ m est à 8:25 du matin. (a) Trouve l'amplitude et l'axe. (b) Trouve la période. (c) Prédis les heures des deux prochaines marées hautes. (d) Esquisse un cycle.
+1487|(a) ⟦1⟧ m, ⟦2⟧. (b) ⟦3⟧ h ⟦4⟧ min ⟦5⟧ h. (c) 2:40 de l'après-midi, 3:10 du matin. (d) onde lisse qui descend de ⟦6⟧ à ⟦7⟧ et remonte. [1, 1, 2, 1.]
+1488|(a) On fait tourner un rayon de ⟦1⟧ de ⟦2⟧. Trouve l'extrémité et ⟦3⟧. (b) Résous ⟦4⟧ pour ⟦5⟧.
+1489|(a) Résous ⟦1⟧ pour ⟦2⟧. (b) Explique, à l'aide du graphique, pourquoi il y a quatre solutions. (c) Trouve ⟦3⟧.
+1490|(a) ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. (b) deux intersections par cycle, deux cycles. (c) ⟦5⟧ : ⟦6⟧. [3, 1, 1.]
+1491|Pour ⟦1⟧ : (a) donne l'amplitude, l'axe et l'image; (b) donne les points clés et esquisse le graphique; (c) trouve le point maximum.
+1492|Le graphique montré a la forme ⟦1⟧. (a) Trouve ⟦2⟧ et ⟦3⟧. (b) Résous ⟦4⟧ pour ⟦5⟧. (c) Pendant quelle fraction du cycle a-t-on ⟦6⟧?
+1493|Pour ⟦1⟧ : (a) décris les transformations; (b) donne les points clés; (c) donne les points max. et min.
+1494|(a) étirement d'un facteur ⟦1⟧, droite ⟦2⟧, haut ⟦3⟧. (b) ⟦4⟧. (c) max. ⟦5⟧, min. ⟦6⟧. [1, 2, 1.]
+1495|Le graphique montre une onde sinusoïdale. (a) Écris son équation sous la forme ⟦1⟧ avec ⟦2⟧. (b) Écris une deuxième équation avec ⟦3⟧. (c) Trouve ⟦4⟧ à ⟦5⟧.
+1496|(a) ⟦1⟧ (max. ⟦2⟧). (b) ⟦3⟧. (c) ⟦4⟧. [2, 2, 1.]
+1497|Une roue a un rayon de ⟦1⟧ m, son moyeu est à ⟦2⟧ m, elle fait un tour toutes les ⟦3⟧ s et on monte à bord en bas. (a) Esquisse deux tours. (b) Trouve la hauteur à ⟦4⟧ s et à ⟦5⟧ s.
+1498|(a) ⟦1⟧, puis on répète. (b) ⟦2⟧ s ⟦3⟧ : ⟦4⟧ m; ⟦5⟧ s ⟦6⟧ : ⟦7⟧ m. [2, 2.]
+1499|La profondeur du port est de ⟦1⟧ m, ⟦2⟧ en heures après minuit. (a) Trouve les profondeurs maximale et minimale et la période. (b) Un navire a besoin d'au moins ⟦3⟧ m : trouve l'intervalle sûr pendant les ⟦4⟧ premières heures. (c) Comment le graphique changerait-il si une tempête élevait toutes les profondeurs de ⟦5⟧ m?
+1500|(a) ⟦1⟧ m, ⟦2⟧ m, ⟦3⟧ h. (b) ⟦4⟧ : ⟦5⟧ (de 2:00 à 6:00 du matin). (c) déplacé de ⟦6⟧ vers le haut (axe ⟦7⟧), même amplitude et même période. [1, 3, 1.]

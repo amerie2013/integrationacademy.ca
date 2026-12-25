@@ -1,0 +1,683 @@
+756|8.4 Trouver le taux d'intérêt et le temps
+757|Trouver le taux d'intérêt et le temps
+758|La formule ⟦1⟧ contient quatre quantités. Aux leçons 8.2 et 8.3, on a trouvé ⟦2⟧ ou ⟦3⟧. Maintenant, on trouve les deux autres. Le <b>taux</b> se trouve exactement à l'aide d'un exposant rationnel : ⟦4⟧. Le <b>nombre de périodes</b> est dans l'exposant, donc on le trouve comme le fait une calculatrice financière — en essayant systématiquement des valeurs de ⟦5⟧ (ou en lisant un graphique) jusqu'à ce que le montant atteigne l'objectif.
+759|trouver le taux d'intérêt par période avec i = (A/P)^(1/n) − 1 et le convertir en taux annuel;
+760|trouver le nombre de périodes de capitalisation à l'aide d'une table de valeurs;
+761|utiliser un graphique pour estimer le temps nécessaire pour atteindre un objectif;
+762|estimer le temps de doublement avec la règle de 72;
+763|interpréter les résultats en périodes de capitalisation entières.
+764|D1.4 (déterminer, à l'aide de la technologie comme un solveur TVM ou par essais systématiques, le taux d'intérêt ou le nombre de périodes de capitalisation), D1.3 (résoudre des problèmes d'intérêt composé)
+765|Pour quel ⟦1⟧ entier ⟦2⟧ est-il supérieur à ⟦3⟧ pour la première fois?
+766|Convertis ⟦1⟧ par mois en taux annuel.
+767|Rapport de croissance A/P
+768|par combien l'argent est multiplié
+769|Taux par période i
+770|Taux annuel r
+771|Essais systématiques
+772|essayer des n entiers dans l'ordre jusqu'à ce que l'objectif soit dépassé
+773|Règle de 72
+774|temps de doublement ≈ 72 ÷ (taux annuel en %)
+775|72 ÷ 8 = 9 ans
+776|📌 Deux inconnues, deux méthodes
+777|Inconnue
+778|taux i
+779|⟦1⟧ en ⟦2⟧ ans : ⟦3⟧
+780|temps n
+781|essaie n = 1, 2, 3, … jusqu'à ce que ⟦1⟧
+782|objectif 5000
+783|3000 dollars à 6% : l'objectif est dépassé pendant l'année 9
+784|Taux : divise, prends la racine ⟦1⟧-ième, soustrais ⟦2⟧, puis multiplie par ⟦3⟧. Temps : l'intérêt est ajouté seulement à la fin de chaque période, donc la réponse est la première période <b>entière</b> où l'objectif est atteint.
+785|L'indice de la racine est le nombre de PÉRIODES n, et non le nombre d'années (sauf si la capitalisation est annuelle).
+786|Après avoir trouvé i, multiplie par m pour obtenir le taux annuel.
+787|Arrondis le temps À LA HAUSSE, à la période entière suivante : l'intérêt arrive à la fin d'une période.
+788|Reconvertis les périodes en années : 70 trimestres = 17.5 ans.
+789|La règle de 72 est une estimation, et non une réponse exacte.
+790|Taux, capitalisation annuelle
+791|⟦1⟧ dollars sont devenus ⟦2⟧ dollars en ⟦3⟧ ans, composé annuellement. Trouve le taux d'intérêt annuel.
+792|≈ 5.39% par an
+793|Taux, capitalisation mensuelle
+794|⟦1⟧ dollars sont devenus ⟦2⟧ dollars en ⟦3⟧ ans, composé mensuellement. Trouve le taux annuel.
+795|<b>Périodes.</b> ⟦1⟧; ⟦2⟧.
+796|<b>Taux annuel.</b> ⟦1⟧ composé mensuellement.
+797|≈ 6.09% composé mensuellement
+798|Le temps par essais systématiques
+799|Combien d'années faut-il à ⟦1⟧ dollars à ⟦2⟧ composé annuellement pour atteindre ⟦3⟧ dollars?
+800|<b>Rapport visé.</b> ⟦1⟧.
+801|<b>Table.</b> ⟦1⟧ (insuffisant); ⟦2⟧ (suffisant).
+802|<b>Réponse.</b> ⟦1⟧ ans : ⟦2⟧.
+803|<b>Graphique.</b> La courbe coupe ⟦1⟧ entre ⟦2⟧ et ⟦3⟧ ✓
+804|9 ans
+805|Le temps avec une capitalisation trimestrielle
+806|Combien de temps faut-il à ⟦1⟧ dollars pour doubler à ⟦2⟧ composé trimestriellement?
+807|<b>Par période.</b> ⟦1⟧; il faut ⟦2⟧.
+808|<b>Essais.</b> ⟦1⟧; ⟦2⟧.
+809|<b>Réponse.</b> ⟦1⟧ trimestres ⟦2⟧ ans.
+810|<b>Valeur.</b> ⟦1⟧ dollars ✓
+811|70 trimestres = 17.5 ans
+812|La règle de 72
+813|Estime le temps de doublement à ⟦1⟧ et à ⟦2⟧ à l'aide de la règle de 72, et compare avec des essais exacts.
+814|<b>8%.</b> ⟦1⟧ ans. Exact : ⟦2⟧, donc presque exactement ⟦3⟧ ans (dépassé l'année ⟦4⟧).
+815|<b>4%.</b> ⟦1⟧ ans. Exact (trimestriel, exemple 4) : ⟦2⟧ ans.
+816|<b>Utilité.</b> Une vérification rapide, de tête, d'une réponse de la calculatrice.
+817|<b>Limite.</b> C'est seulement une approximation; elle fonctionne le mieux pour des taux entre environ ⟦1⟧ et ⟦2⟧.
+818|≈ 9 ans et ≈ 18 ans
+819|⟦1⟧ dollars sont devenus ⟦2⟧ dollars en ⟦3⟧ ans, composé annuellement. Trouve le taux (en pourcentage).
+820|⟦1⟧ dollars sont devenus ⟦2⟧ dollars en ⟦3⟧ ans, composé annuellement. Trouve le taux (en pourcentage, deux décimales).
+821|⟦1⟧ dollars à ⟦2⟧ composé annuellement : après combien d'années entières valent-ils au moins ⟦3⟧ dollars pour la première fois?
+822|Utilise la règle de 72 pour estimer le temps de doublement à ⟦1⟧.
+823|Quelle méthode permet de trouver le nombre de périodes ⟦1⟧ dans ce cours?
+824|des essais systématiques ou un graphique
+825|prendre la racine n-ième
+826|diviser A par P
+827|multiplier par m
+828|n est dans l'exposant.
+829|Essaie des valeurs entières de ⟦1⟧.
+830|Un taux pour un objectif
+831|Quel taux annuel, composé mensuellement, transforme ⟦1⟧ dollars en ⟦2⟧ dollars en ⟦3⟧ ans?
+832|<b>Annuel.</b> ⟦1⟧ composé mensuellement.
+833|≈ 6.78% composé mensuellement
+834|Le temps en mois
+835|Combien de temps faut-il à ⟦1⟧ dollars à ⟦2⟧ composé mensuellement pour atteindre ⟦3⟧ dollars?
+836|<b>Réponse.</b> ⟦1⟧ mois, soit ⟦2⟧ ans et ⟦3⟧ mois.
+837|61 mois
+838|⟦1⟧ dollars sont devenus ⟦2⟧ dollars en ⟦3⟧ ans, composé semestriellement. Trouve le taux annuel (en pourcentage, deux décimales).
+839|Combien d'années entières faut-il pour que l'argent triple à ⟦1⟧ composé annuellement?
+840|⟦1⟧ dollars à ⟦2⟧ composé trimestriellement : après combien de trimestres valent-ils au moins ⟦3⟧ dollars pour la première fois?
+841|L'argent double en exactement ⟦1⟧ ans avec une capitalisation annuelle. Trouve le taux (en pourcentage, deux décimales).
+842|Comment trouver le taux?
+843|(1 + i)ⁿ = A/P, donc 1 + i = (A/P)^(1/n); ensuite r = m·i.
+844|Comment trouver le temps?
+845|Essaie des n entiers jusqu'à ce que P(1 + i)ⁿ atteigne A, ou lis le graphique.
+846|Pourquoi arrondir le temps à la hausse?
+847|L'intérêt est ajouté seulement à la fin de chaque période.
+848|Comment convertir des périodes en années?
+849|Divise n par m.
+850|Qu'est-ce que la règle de 72?
+851|Temps de doublement ≈ 72 ÷ taux (%), une estimation rapide.
+852|n par essais systématiques ou à l'aide d'un graphique.
+853|Arrondis le temps à la hausse, à une période entière.
+854|La règle de 72 pour une vérification rapide.
+855|la leçon 8.5 ajoute des dépôts réguliers : les annuités.
+856|Taux, annuel
+857|⟦1⟧ dollars sont devenus ⟦2⟧ dollars en ⟦3⟧ ans, composé annuellement. Trouve le taux.
+858|Taux, trimestriel
+859|⟦1⟧ dollars sont devenus ⟦2⟧ dollars en ⟦3⟧ ans, composé trimestriellement. Trouve le taux annuel.
+860|⟦1⟧ composé trimestriellement
+861|Taux, mensuel
+862|⟦1⟧ composé mensuellement
+863|Temps, annuel
+864|Combien d'années entières faut-il pour que ⟦1⟧ dollars à ⟦2⟧ composé annuellement atteignent ⟦3⟧ dollars?
+865|Il faut ⟦1⟧ : ⟦2⟧, ⟦3⟧.
+866|Temps, mensuel
+867|Combien de mois faut-il pour que ⟦1⟧ dollars à ⟦2⟧ composé mensuellement atteignent ⟦3⟧ dollars?
+868|Il faut ⟦1⟧.
+869|⟦1⟧ mois (⟦2⟧).
+870|⟦1⟧ mois
+871|Doublement, trimestriel
+872|Combien de temps faut-il pour doubler à ⟦1⟧ composé trimestriellement?
+873|Il faut ⟦1⟧ : ⟦2⟧ trimestres.
+874|⟦1⟧ trimestres
+875|Estime les temps de doublement à ⟦1⟧ et à ⟦2⟧ avec la règle de 72; vérifie ⟦3⟧ avec une capitalisation annuelle.
+876|⟦1⟧ ans; ⟦2⟧ ans.
+877|⟦1⟧ : très près de ⟦2⟧.
+878|⟦1⟧ et ⟦2⟧ ans
+879|Taux pour tripler
+880|Quel taux annuel (composé annuellement) triple l'argent en ⟦1⟧ ans?
+881|Un objectif avec une date limite
+882|Est-ce que ⟦1⟧ dollars peuvent atteindre ⟦2⟧ dollars en ⟦3⟧ ans à ⟦4⟧ composé mensuellement?
+883|Atteint après ⟦1⟧ mois.
+884|⟦E1⟧; ⟦1⟧ mois
+885|Trouve le taux : ⟦1⟧ devient ⟦2⟧ en ⟦3⟧ ans, composé annuellement.
+886|Estime le temps de doublement à ⟦1⟧ avec la règle de 72.
+887|Combien d'années entières faut-il pour que ⟦1⟧ atteigne ⟦2⟧ à ⟦3⟧ composé annuellement?
+888|Trouve le taux annuel : ⟦1⟧ devient ⟦2⟧ en ⟦3⟧ ans, composé mensuellement.
+889|Trouve le taux annuel : ⟦1⟧ devient ⟦2⟧ en ⟦3⟧ ans, composé semestriellement.
+890|Combien de trimestres faut-il pour que ⟦1⟧ atteigne ⟦2⟧ à ⟦3⟧ composé trimestriellement?
+891|Combien de mois faut-il pour que ⟦1⟧ atteigne ⟦2⟧ à ⟦3⟧ composé mensuellement?
+892|Quel taux annuel double l'argent en ⟦1⟧ ans (capitalisation annuelle)?
+893|Un placement de ⟦1⟧ est devenu ⟦2⟧ en ⟦3⟧ ans, composé trimestriellement. Trouve le taux annuel et le taux effectif annuel.
+894|⟦1⟧; effectif ⟦2⟧
+895|Combien d'années entières faut-il pour quadrupler l'argent à ⟦1⟧ composé annuellement? Compare avec deux doublements selon la règle de 72.
+896|⟦1⟧ ans; estimation ⟦2⟧
+897|Deux comptes : ⟦1⟧ composé annuellement et ⟦2⟧ composé mensuellement. Lequel atteint ⟦3⟧ fois le dépôt en premier? Donne les deux temps.
+898|annuel : ⟦1⟧ ans; mensuel : ⟦2⟧ mois
+899|Explique pourquoi on arrondit le temps à la hausse, à la période entière suivante.
+900|l'intérêt est ajouté seulement à la fin de chaque période
+901|Trouve le taux annuel composé mensuellement qui transforme ⟦1⟧ en ⟦2⟧ en ⟦3⟧ ans, et vérifie-le.
+902|À partir de ⟦1⟧ : le taux par période est ⟦2⟧, et le taux annuel est ⟦3⟧. Le nombre de périodes est dans l'exposant, donc on le trouve par essais systématiques (ou à l'aide d'un graphique ou d'une calculatrice financière), en prenant la première période entière qui atteint l'objectif. La règle de 72 estime le temps de doublement : ⟦4⟧ taux.
+903|Trouver le taux à l'aide d'une racine.
+904|Trouver le temps par essais.
+905|Convertir des périodes en années.
+906|Utiliser la règle de 72.
+907|essayer des ⟦1⟧ entiers
+908|doublement ⟦1⟧
+909|À quel taux l'argent double-t-il en ⟦1⟧ ans?
+910|1. Taux
+911|Divise, prends la racine, soustrais ⟦1⟧, multiplie par ⟦2⟧.
+912|2. Temps
+913|Essaie ⟦1⟧ jusqu'à ce que ⟦2⟧.⏎⟦E1⟧
+914|L'indice de la racine est le nombre de périodes.
+915|Arrondis le temps à la hausse.
+916|La règle de 72 donne seulement une estimation.
+917|⟦E1⟧ dollars sont devenus ⟦E2⟧ dollars en ⟦E3⟧ ans, composé annuellement. Trouve le taux (en pourcentage).
+918|À ⟦1⟧ composé annuellement, combien d'années entières faut-il pour que l'argent atteigne au moins ⟦E2⟧ fois sa valeur pour la première fois?
+919|Essaie des années entières.
+920|Un taux par mois est de ⟦1⟧. Quel est le taux annuel (en pourcentage)?
+921|Un taux par trimestre est de ⟦1⟧. Quel est le taux annuel (en pourcentage)?
+922|Pour trouver le taux, après avoir calculé (A/P)^(1/n), il faut …
+923|soustraire 1
+924|ajouter 1
+925|multiplier par n
+926|diviser par A
+927|On trouve le nombre de périodes n en …
+928|prenant une racine
+929|divisant r par m
+930|soustrayant P
+931|On doit arrondir le temps à la hausse, à la période de capitalisation entière suivante.
+932|L'intérêt arrive à la fin de la période.
+933|La règle de 72 donne des temps de doublement exacts.
+934|Une estimation.
+935|Pour convertir des trimestres en années, divise par ____.
+936|4 trimestres par an.
+937|La droite du temps montre 5000 qui devient 6077.53 en 4 ans, composé annuellement. Quel est le taux?
+938|Pour la droite du temps, entre le rapport de croissance A/P.
+939|⟦E1⟧ dollars sont devenus ⟦E2⟧ dollars en ⟦E3⟧ ans, composé ⟦E4⟧. Trouve le taux annuel (en pourcentage).
+940|À un taux de ⟦1⟧ par ⟦E2⟧, quel nombre entier de périodes (⟦E3⟧) faut-il pour que l'argent soit multiplié au moins par ⟦E4⟧ pour la première fois?
+941|Essais.
+942|Quel taux annuel composé annuellement double l'argent en exactement ⟦1⟧ ans (en pourcentage)?
+943|Quel taux annuel composé mensuellement double l'argent en exactement ⟦1⟧ ans (en pourcentage)?
+944|Combien de trimestres entiers faut-il pour que 2000 dollars atteignent 3000 dollars à ⟦1⟧ composé trimestriellement?
+945|Convertis ⟦1⟧ trimestres en années (forme décimale).
+946|Le graphique montre 1000 dollars à 7% composé annuellement et la droite A = 2000. En quelle année la droite est-elle dépassée pour la première fois?
+947|année 11
+948|année 7
+949|année 10
+950|année 14
+951|Pour ce graphique, entre l'estimation du temps de doublement selon la règle de 72 (deux décimales).
+952|Choisis toutes les étapes correctes pour trouver un taux annuel composé mensuellement.
+953|diviser A par P
+954|prendre la racine d'indice n = 12t
+955|multiplier par 12
+956|diviser par t
+957|Pas de division par t.
+958|Si ⟦1⟧ par mois, le taux annuel est de ____ pour cent.
+959|Un placement triple en ⟦1⟧ ans, composé annuellement. Trouve le taux (en pourcentage).
+960|900 dollars sont devenus 1000 dollars en ⟦1⟧ ans, composé trimestriellement. Trouve le taux annuel (en pourcentage).
+961|Combien d'années entières faut-il pour que 2500 dollars atteignent 4000 dollars à ⟦1⟧ composé annuellement?
+962|8000 dollars sont devenus 11500 dollars en ⟦1⟧ ans, composé semestriellement. Trouve le taux annuel (en pourcentage).
+963|Pour ce placement, trouve le taux effectif annuel (en pourcentage).
+964|Combien de mois entiers faut-il pour que 4500 dollars atteignent 6000 dollars à ⟦1⟧ composé mensuellement?
+965|Combien d'années entières faut-il pour quadrupler l'argent à ⟦1⟧ composé annuellement?
+966|Quel taux annuel composé mensuellement transforme 2500 dollars en 4000 dollars en ⟦1⟧ ans (en pourcentage)?
+967|Quel taux double l'argent le plus vite?
+968|7.9% composé semestriellement
+969|7.5% composé mensuellement
+970|7.8% composé trimestriellement
+971|8% composé annuellement
+972|Taux effectifs : 7.76%, 8.03%, 8.06%, 8.00%.
+973|% effectif
+974|8% annuel
+975|7.5% mensuel
+976|7.8% trimestriel
+977|7.9% semestriel
+978|Règle de 72 : combien de doublements y a-t-il en ⟦1⟧ ans à ⟦2⟧, et donc quel est le facteur de croissance? Entre le facteur.
+979|72/6 = 12 ans par doublement : 3 doublements.
+980|Pour 1000 dollars à ⟦1⟧ composé annuellement, entre la valeur exacte après ⟦2⟧ ans, au dollar près.
+981|Compare avec 8000.
+982|un taux plus élevé raccourcit le temps de doublement
+983|la règle de 72 est exacte pour n'importe quel taux
+984|n doit être un nombre entier de périodes
+985|Seulement une estimation.
+986|Si l'argent double en ⟦1⟧ ans, il quadruple en ⟦2⟧ ans au même taux composé.
+987|Le graphique montre 3000 dollars à 4.8% composé mensuellement et la cible de 4500 dollars. Entre le premier mois entier où la cible est atteinte.
+988|Convertis ce nombre de mois en années (deux décimales).
+989|Une dette est passée de 1200 dollars à 1500 dollars en ⟦1⟧ mois avec une capitalisation mensuelle. Trouve le taux annuel (en pourcentage).
+990|À quel taux entier en pourcentage, composé annuellement, l'argent double-t-il pour la première fois en ⟦1⟧ ans ou moins?
+991|Deux dépôts : 2000 dollars à ⟦1⟧ composé annuellement et 1800 dollars à ⟦2⟧ composé annuellement. Entre la première année entière où le deuxième est plus grand.
+992|Compare.
+993|Quel taux par trimestre (en pourcentage) fait croître l'argent de ⟦1⟧ en un an?
+994|Combien d'années entières faut-il pour que 500 dollars à ⟦1⟧ composé annuellement rapportent au moins 200 dollars d'intérêt?
+995|Un compte rapporte ⟦1⟧ composé mensuellement. Quel est le rapport de croissance après ⟦2⟧ ans?
+996|Combien de semestres entiers faut-il pour que 10000 dollars atteignent 12000 dollars à ⟦1⟧ composé semestriellement?
+997|8.5 Annuités : valeur future
+998|Annuités : valeur future
+999|Une <b>annuité</b> est une série de versements égaux faits à intervalles de temps égaux : épargner ⟦1⟧ dollars chaque mois, ou déposer ⟦2⟧ dollars chaque année. Dans une <b>annuité simple de fin de période</b>, les versements sont faits à la <b>fin</b> de chaque période, et la période de capitalisation correspond à la période de versement. Chaque versement rapporte de l'intérêt composé pendant une durée différente; en additionnant le tout, on obtient la <b>valeur future</b> ⟦3⟧.
+1000|décrire une annuité simple de fin de période à l'aide d'une droite du temps;
+1001|trouver la valeur future en additionnant des montants composés, puis à l'aide de la formule;
+1002|calculer le total des dépôts et l'intérêt gagné;
+1003|trouver le versement régulier nécessaire pour atteindre un objectif d'épargne;
+1004|expliquer pourquoi il est important de commencer tôt.
+1005|D2.1 (recueillir et interpréter de l'information sur les annuités), D2.2 (déterminer la valeur future d'une annuité simple de fin de période), D2.4 (résoudre des problèmes portant sur la valeur future d'annuités), D2.5 (effet d'un changement des conditions)
+1006|Trouve ⟦1⟧ et ⟦2⟧ : versements mensuels pendant ⟦3⟧ ans à ⟦4⟧ composé mensuellement.
+1007|Additionne ⟦1⟧.
+1008|Annuité
+1009|versements égaux à intervalles égaux
+1010|150 dollars par mois
+1011|Annuité de fin de période
+1012|versements à la FIN de chaque période
+1013|dépôt le dernier jour
+1014|Annuité simple
+1015|période de versement = période de capitalisation
+1016|mensuelle et mensuelle
+1017|Versement régulier R
+1018|le montant de chaque versement
+1019|Valeur future FV
+1020|valeur totale de tous les versements plus l'intérêt, à la fin
+1021|📌 Additionner les versements
+1022|1000 dollars à la fin de chaque année, 5% composé annuellement
+1023|Versement à la fin de l'année
+1024|Années d'intérêt
+1025|Valeur à l'année 4
+1026|total
+1027|Le dernier versement ne rapporte rien; le premier rapporte pendant ⟦1⟧ périodes. En les additionnant tous, on obtient ⟦2⟧ avec ⟦3⟧ et ⟦4⟧.
+1028|Dans une annuité de fin de période, le DERNIER versement ne rapporte pas d'intérêt.
+1029|Utilise le taux par période de versement i et le nombre de versements n.
+1030|Total des dépôts = n × R; intérêt = FV − nR.
+1031|Entre toute la formule en une seule ligne dans la calculatrice, avec des parenthèses autour de (1 + i)ⁿ − 1.
+1032|La FV d'une annuité n'est pas P(1 + i)ⁿ : il n'y a pas de montant de départ unique.
+1033|Additionner les versements
+1034|On dépose ⟦1⟧ dollars à la fin de chaque année pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement. Trouve la valeur future en additionnant, puis vérifie avec la formule.
+1035|<b>Chaque versement.</b> ⟦1⟧.
+1036|<b>Somme.</b> ⟦1⟧ dollars.
+1037|<b>Formule.</b> ⟦1⟧ ✓
+1038|FV ≈ 4310.13 dollars
+1039|Épargne mensuelle
+1040|Mia épargne ⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans dans un compte à ⟦3⟧ composé mensuellement. Trouve la valeur future.
+1041|<b>Vraisemblance.</b> Plus que les ⟦1⟧ déposés ✓
+1042|FV ≈ 22 321.97 dollars
+1043|Pour le plan de Mia, quel est le total des dépôts et combien d'intérêt a été gagné?
+1044|<b>Dépôts.</b> ⟦1⟧ dollars.
+1045|<b>Part.</b> Environ ⟦1⟧ du montant final est de l'intérêt.
+1046|<b>Graphique.</b> La courbe du solde se redresse au-dessus de la droite des dépôts ✓
+1047|dépôts 18 000 dollars; intérêt ≈ 4321.97 dollars
+1048|dépôts 18 000
+1049|Versement pour un objectif
+1050|Combien faut-il déposer à la fin de chaque mois à ⟦1⟧ composé mensuellement pour avoir ⟦2⟧ dollars dans ⟦3⟧ ans?
+1051|<b>Valeurs.</b> ⟦1⟧, ⟦2⟧.
+1052|<b>Évaluer.</b> ⟦1⟧ dollars par mois.
+1053|R ≈ 295.59 dollars par mois
+1054|Commencer tôt
+1055|Compare ⟦1⟧ dollars par mois pendant ⟦2⟧ ans avec ⟦3⟧ dollars par mois pendant ⟦4⟧ ans, les deux à ⟦5⟧ composé mensuellement.
+1056|<b>Même total des dépôts.</b> ⟦1⟧ dollars.
+1057|<b>40 ans.</b> ⟦1⟧.
+1058|<b>20 ans.</b> ⟦1⟧.
+1059|<b>Leçon.</b> Le même argent déposé, mais plus du double à la fin : c'est le temps qui fait le travail.
+1060|≈ 199 149.07 contre ≈ 92 408.18 dollars
+1061|Trouve la valeur future de ⟦1⟧ dollars déposés à la fin de chaque année pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement.
+1062|Versements mensuels pendant ⟦1⟧ ans : combien de versements?
+1063|dép.
+1064|Quel est le total déposé avec ⟦1⟧ dollars par mois pendant ⟦2⟧ ans?
+1065|Trouve la valeur future de ⟦1⟧ dollars à la fin de chaque trimestre pendant ⟦2⟧ ans à ⟦3⟧ composé trimestriellement.
+1066|Dans une annuité de fin de période, les versements sont faits …
+1067|à la fin de chaque période
+1068|au début de chaque période
+1069|une seule fois
+1070|à des moments aléatoires
+1071|À la fin.
+1072|Épargne mensuelle pour une voiture
+1073|Raj veut ⟦1⟧ dollars dans ⟦2⟧ ans. En épargnant ⟦3⟧ dollars par mois à ⟦4⟧ composé mensuellement, Raj atteindra-t-il l'objectif?
+1074|<b>Par période.</b> ⟦1⟧, ⟦2⟧.
+1075|<b>Décision.</b> Non — il manque environ ⟦1⟧ dollars; il faut environ ⟦2⟧ dollars par mois.
+1076|Non : ≈ 16 407.90 dollars
+1077|objectif
+1078|Épargner tôt ou épargner tard
+1079|Ana dépose ⟦1⟧ dollars à la fin de chaque année de ⟦2⟧ à ⟦3⟧ ans (⟦4⟧ dépôts), puis arrête. Ben dépose ⟦5⟧ par an de ⟦6⟧ à ⟦7⟧ ans (⟦8⟧ dépôts). Les deux obtiennent ⟦9⟧ composé annuellement. Qui a le plus d'argent à ⟦10⟧ ans?
+1080|<b>Ana à 35 ans.</b> ⟦1⟧.
+1081|<b>Ana à 65 ans.</b> Laissé pendant ⟦1⟧ ans : ⟦2⟧.
+1082|<b>Ben à 65 ans.</b> ⟦1⟧.
+1083|<b>Conclusion.</b> Ana a déposé ⟦1⟧, Ben ⟦2⟧ — pourtant, Ana a plus d'argent.
+1084|Ana ≈ 210 348.65 contre Ben ≈ 188 921.57 dollars
+1085|Trouve la valeur future de ⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1086|⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement. Combien d'intérêt gagne-t-on?
+1087|Quel dépôt trimestriel à ⟦1⟧ composé trimestriellement atteint ⟦2⟧ dollars en ⟦3⟧ ans?
+1088|Combien de dépôts de fin d'année de ⟦1⟧ dollars à ⟦2⟧ composé annuellement faut-il pour atteindre ⟦3⟧ dollars pour la première fois?
+1089|Qu'est-ce qu'une annuité simple de fin de période?
+1090|Des versements égaux à la fin de chaque période, avec une capitalisation qui correspond à la période de versement.
+1091|Comment trouver le versement pour un objectif?
+1092|Pourquoi commencer à épargner tôt?
+1093|Les premiers versements sont capitalisés plus longtemps; le temps les multiplie.
+1094|Annuité : versements égaux, intervalles égaux.
+1095|Intérêt = FV − nR.
+1096|la leçon 8.6 trouve la valeur actuelle d'une annuité : le prêt que tu peux te permettre.
+1097|En additionnant
+1098|⟦1⟧ dollars à la fin de chaque année pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement. Trouve la FV en additionnant.
+1099|Vérification avec la formule
+1100|Vérifie l'exemple précédent avec la formule.
+1101|⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1102|Intérêt
+1103|Pour le plan mensuel, trouve les dépôts et l'intérêt.
+1104|Dépôts ⟦1⟧.
+1105|Intérêt ⟦1⟧.
+1106|⟦1⟧ dollars à la fin de chaque trimestre pendant ⟦2⟧ ans à ⟦3⟧ composé trimestriellement.
+1107|Quel dépôt mensuel à ⟦1⟧ composé mensuellement donne ⟦2⟧ dollars en ⟦3⟧ ans?
+1108|⟦1⟧ par mois.
+1109|Le taux compte
+1110|⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ ou à ⟦4⟧ composé mensuellement.
+1111|Le temps compte
+1112|⟦1⟧ dollars par mois à ⟦2⟧ composé mensuellement pendant ⟦3⟧, ⟦4⟧ et ⟦5⟧ ans.
+1113|Tripler le temps multiplie la FV par environ ⟦1⟧.
+1114|croît beaucoup plus vite que les dépôts
+1115|Combien de versements?
+1116|Combien de dépôts de fin d'année de ⟦1⟧ à ⟦2⟧ composé annuellement faut-il pour atteindre ⟦3⟧ dollars pour la première fois?
+1117|Essaie ⟦1⟧ : FV⟦2⟧, FV⟦3⟧.
+1118|⟦1⟧ dépôts.
+1119|FV de ⟦1⟧ à la fin de chaque année pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement.
+1120|Trouve ⟦1⟧ et ⟦2⟧ : dépôts mensuels pendant ⟦3⟧ ans à ⟦4⟧ composé mensuellement.
+1121|Total des dépôts : ⟦1⟧ dollars par semaine pendant ⟦2⟧ an.
+1122|FV de ⟦1⟧ par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1123|FV de ⟦1⟧ par trimestre pendant ⟦2⟧ ans à ⟦3⟧ composé trimestriellement.
+1124|Intérêt gagné avec ⟦1⟧ par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1125|Dépôt mensuel pour ⟦1⟧ dollars dans ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1126|FV de ⟦1⟧ par an pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement.
+1127|Ali épargne ⟦1⟧ par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement, puis laisse l'argent ⟦4⟧ ans de plus. Trouve la valeur finale.
+1128|Qu'est-ce qui donne le plus après ⟦1⟧ ans à ⟦2⟧ composé mensuellement : ⟦3⟧ par mois pendant ⟦4⟧ ans puis laissé à croître, ou ⟦5⟧ par mois seulement pendant les ⟦6⟧ dernières années?
+1129|tôt : ⟦1⟧; tard : ⟦2⟧ — tôt
+1130|Quel dépôt trimestriel à ⟦1⟧ composé trimestriellement donne ⟦2⟧ dollars en ⟦3⟧ ans?
+1131|Combien de dépôts mensuels de ⟦1⟧ à ⟦2⟧ composé mensuellement faut-il pour atteindre ⟦3⟧ pour la première fois?
+1132|⟦1⟧ dépôts
+1133|Explique pourquoi le dernier versement d'une annuité de fin de période ne rapporte pas d'intérêt.
+1134|il est fait au moment où l'on mesure la FV
+1135|Une annuité simple de fin de période a des versements égaux ⟦1⟧ à la fin de chaque période, capitalisés à chaque période. Chaque versement croît pendant une durée différente; en additionnant, on obtient ⟦2⟧. Intérêt gagné ⟦3⟧. Le versement nécessaire pour un objectif est ⟦4⟧. Commencer tôt a un effet énorme.
+1136|Tracer la droite du temps d'une annuité.
+1137|Calculer FV.
+1138|Trouver le versement pour un objectif.
+1139|versements réguliers égaux
+1140|De fin de période
+1141|versements à la fin de la période
+1142|versement régulier
+1143|Est-ce que ⟦1⟧ dollars par mois pendant ⟦2⟧ ans valent plus que ⟦3⟧ par mois pendant ⟦4⟧ ans?
+1144|1. Additionner des versements qui croissent
+1145|Le premier versement croît pendant ⟦1⟧ périodes, le dernier pendant ⟦2⟧.⏎⟦E1⟧
+1146|2. Formule
+1147|Utilise la période des versements pour ⟦1⟧.
+1148|Des parenthèses autour de ⟦1⟧.
+1149|Trouve la valeur future de ⟦E1⟧ dollars déposés à la fin de chaque ⟦E2⟧ pendant ⟦E3⟧ ans à ⟦1⟧ composé ⟦E5⟧.
+1150|semestre
+1151|trimestre
+1152|Total déposé : 50 dollars par mois pendant ⟦1⟧ ans.
+1153|Nombre de versements : trimestriels pendant ⟦1⟧ ans.
+1154|au début
+1155|une période sur deux
+1156|Quel versement d'une annuité de fin de période rapporte le plus d'intérêt?
+1157|le premier
+1158|le dernier
+1159|celui du milieu
+1160|tous également
+1161|La plus longue durée.
+1162|Dans une annuité de fin de période, le dernier versement ne rapporte pas d'intérêt.
+1163|Il est fait à la fin.
+1164|La valeur future d'une annuité est égale au nombre de versements multiplié par le versement.
+1165|Plus l'intérêt.
+1166|Une série de versements égaux à intervalles égaux est une ____.
+1167|annuité
+1168|Annuité.
+1169|La droite du temps montre 500 dollars à la fin de chaque année pendant 3 ans à 4%. Quelle somme est la FV?
+1170|Évalue la FV pour la droite du temps.
+1171|Intérêt gagné quand les dépôts totalisent 6000 et que la FV est de 6750 dollars.
+1172|Trouve ⟦1⟧ et entre-le : versements mensuels à ⟦2⟧ composé mensuellement.
+1173|Trouve la valeur future de 75 dollars à la fin de chaque mois pendant ⟦1⟧ an à ⟦2⟧ composé mensuellement.
+1174|Nombre de versements : dépôts semestriels pendant ⟦1⟧ ans.
+1175|Trouve la valeur future de ⟦E1⟧ dollars à la fin de chaque ⟦E2⟧ pendant ⟦E3⟧ ans à ⟦1⟧ composé ⟦E5⟧.
+1176|Formule de FV.
+1177|Trouve l'intérêt gagné avec 175 dollars par mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement.
+1178|Quel dépôt mensuel à ⟦1⟧ composé mensuellement donne 12000 dollars en ⟦2⟧ ans?
+1179|Quel dépôt trimestriel à ⟦1⟧ composé trimestriellement donne 30000 dollars en ⟦2⟧ ans?
+1180|Fonds d'amortissement.
+1181|Quel dépôt annuel à ⟦1⟧ composé annuellement donne 50000 dollars en ⟦2⟧ ans?
+1182|Le graphique montre le solde de 100 dollars par mois à 6% (violet) et les dépôts seuls (vert). Que représente l'écart?
+1183|l'intérêt gagné
+1184|les dépôts
+1185|le capital
+1186|Pour ce graphique, entre l'intérêt gagné après 20 ans.
+1187|Choisis toutes les façons d'augmenter la valeur future d'une annuité.
+1188|faire de plus gros versements
+1189|épargner pendant plus d'années
+1190|obtenir un taux plus élevé
+1191|faire le dernier versement plus tôt
+1192|Le moment du dernier versement est fixe dans une annuité de fin de période.
+1193|Doubler le versement double la valeur future d'une annuité.
+1194|FV est proportionnelle à R.
+1195|Doubler la durée double la valeur future d'une annuité.
+1196|Elle fait plus que doubler.
+1197|Le versement pour un objectif d'épargne est ⟦1⟧. Le nombre manquant est ____.
+1198|Combien de dépôts de fin d'année de 1000 dollars à ⟦1⟧ composé annuellement faut-il pour atteindre 10000 dollars pour la première fois?
+1199|Trouve la FV de 40 dollars par semaine pendant ⟦1⟧ ans à ⟦2⟧ composé chaque semaine (52 semaines par an).
+1200|Épargner 400 dollars par mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement : trouve la FV.
+1201|Une étudiante dépose 150 dollars à la fin de chaque mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement. Trouve la FV.
+1202|Quel dépôt mensuel à ⟦1⟧ composé mensuellement donne 5000 dollars en ⟦2⟧ ans?
+1203|Lina dépose 200 dollars par mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement, puis laisse l'argent ⟦3⟧ ans de plus. Trouve la valeur finale.
+1204|FV, puis croissance.
+1205|Jon dépose 200 dollars par mois seulement pendant les années ⟦1⟧–⟦2⟧, au même taux. Trouve la valeur de son compte à l'année ⟦3⟧.
+1206|Une seule FV.
+1207|Combien Lina a-t-elle de plus que Jon à l'année ⟦1⟧?
+1208|Ravi a 5000 dollars et en veut 30000 dans ⟦1⟧ ans à ⟦2⟧ composé mensuellement. Quel dépôt mensuel lui faut-il?
+1209|Fais d'abord croître la somme forfaitaire.
+1210|Combien de dépôts mensuels de 250 dollars à ⟦1⟧ composé mensuellement faut-il pour atteindre 20000 dollars pour la première fois?
+1211|Trouve la FV de 1200 dollars par an pendant ⟦1⟧ ans à ⟦2⟧ composé annuellement.
+1212|Pour cette annuité, quelle fraction (en pourcentage) de la FV est de l'intérêt?
+1213|1 − dépôts/FV.
+1214|Le graphique montre 100 dollars par mois à 4% (vert) et à 8% (violet) composé mensuellement. Après 30 ans, le solde à 8% est environ …
+1215|environ 2.1 fois le solde à 4%
+1216|environ 3 fois
+1217|le même
+1218|Calcule les deux.
+1219|Entre le rapport du solde à 8% au solde à 4% après 30 ans (deux décimales).
+1220|Divise.
+1221|la FV d'une annuité croît plus vite que de façon linéaire avec le temps
+1222|le premier dépôt rapporte de l'intérêt pendant n − 1 périodes
+1223|doubler le taux double la FV
+1224|le versement nécessaire pour un objectif diminue si la durée augmente
+1225|L'effet du taux n'est pas proportionnel.
+1226|On trouve le versement d'un fonds d'amortissement en transformant la formule de la FV d'une annuité.
+1227|Deux plans sur 15 ans à ⟦1⟧ composé annuellement : 1000 dollars par an, ou 15000 dollars une seule fois au départ. Entre (valeur de la somme forfaitaire) − (valeur de l'annuité).
+1228|Compare les FV.
+1229|Quel dépôt trimestriel à ⟦1⟧ composé trimestriellement atteint 60000 dollars en ⟦2⟧ ans?
+1230|Mei épargne 80 dollars par semaine pendant ⟦1⟧ ans à ⟦2⟧ composé chaque semaine (52 par an). Trouve la FV.
+1231|La droite du temps montre 5 dépôts de 1000 à 10%. Entre la FV.
+1232|Dépôts de 300 dollars par mois à ⟦1⟧ composé mensuellement. Combien d'intérêt gagne-t-on pendant la ⟦2⟧e année seulement?
+1233|Croissance de l'année 10 moins les dépôts de cette année.
+1234|Quel dépôt annuel pendant ⟦1⟧ ans à ⟦2⟧ composé annuellement atteint un million de dollars?
+1235|Quel est le plus petit nombre entier d'années de dépôts annuels de 5000 dollars à ⟦1⟧ pour atteindre 100000 dollars?
+1236|Trouve la FV de 500 dollars par trimestre pendant ⟦1⟧ ans à ⟦2⟧ composé trimestriellement.
+1237|Un plan : 2000 dollars maintenant plus 100 dollars par mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement. Trouve la FV.
+1238|Somme forfaitaire + annuité.
+1239|8.6 Annuités : valeur actuelle
+1240|Annuités : valeur actuelle
+1241|La <b>valeur actuelle d'une annuité</b> est le montant unique qui, placé maintenant, permet de payer tous les versements réguliers — ou, pour un prêt, la somme empruntée que les versements réguliers rembourseront. On ramène chaque versement à aujourd'hui avec ⟦1⟧, puis on additionne les résultats : ⟦2⟧. Cela répond à des questions comme « combien doit-il y avoir dans le fonds? » et « quel prêt puis-je me permettre? ».
+1242|trouver la valeur actuelle d'une annuité comme une somme de valeurs actuelles;
+1243|utiliser PV = R[1 − (1 + i)⁻ⁿ]/i;
+1244|trouver le montant nécessaire pour financer des retraits réguliers;
+1245|trouver le prêt qu'un versement régulier permet de rembourser et l'intérêt payé;
+1246|comparer une somme forfaitaire à une série de versements.
+1247|D2.3 (déterminer la valeur actuelle d'une annuité simple de fin de période), D2.4 (résoudre des problèmes portant sur la valeur actuelle d'annuités), D2.5 (effet d'un changement des conditions)
+1248|Trouve la ⟦1⟧ de ⟦2⟧ payables dans ⟦3⟧ ans à ⟦4⟧ composé annuellement.
+1249|PV d'une annuité
+1250|valeur aujourd'hui de tous les versements futurs
+1251|Retrait
+1252|une somme retirée d'un fonds
+1253|500 dollars par mois
+1254|Capital du prêt
+1255|somme empruntée : la PV des versements
+1256|17 845.29 dollars
+1257|Intérêt payé
+1258|total des versements − somme empruntée
+1259|Somme forfaitaire
+1260|un seul paiement
+1261|1 000 000 dollars maintenant
+1262|📌 Ramener chaque versement à aujourd'hui
+1263|1000 dollars à la fin de chaque année pendant 4 ans, 5% composé annuellement
+1264|⟦1⟧. Placer ⟦2⟧ dollars aujourd'hui à ⟦3⟧ permet de verser exactement ⟦4⟧ dollars par an pendant ⟦5⟧ ans, et il ne reste rien.
+1265|L'exposant est −n : 1 − (1 + i)⁻ⁿ.
+1266|La PV d'une annuité est INFÉRIEURE au total des versements (nR).
+1267|Utilise i par période de versement et n versements.
+1268|Intérêt d'un prêt = nR − PV.
+1269|Compare une somme forfaitaire à des versements seulement à l'aide des valeurs actuelles.
+1270|Additionner les valeurs actuelles
+1271|Combien faut-il placer maintenant à ⟦1⟧ composé annuellement pour retirer ⟦2⟧ dollars à la fin de chaque année pendant ⟦3⟧ ans?
+1272|<b>Intérêt.</b> Le fonds verse ⟦1⟧, mais n'a besoin que de ⟦2⟧ : l'intérêt fournit ⟦3⟧ dollars.
+1273|PV ≈ 3545.95 dollars
+1274|Financer l'allocation d'une étudiante
+1275|Des parents veulent donner à leur fille ⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans. Combien doivent-ils déposer maintenant à ⟦3⟧ composé mensuellement?
+1276|<b>Comparer.</b> Total versé ⟦1⟧; l'intérêt couvre environ ⟦2⟧ ✓
+1277|≈ 22 589.35 dollars
+1278|Le prêt que tu peux te permettre
+1279|Kai peut se permettre des paiements de voiture de ⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans. Le taux du prêt est de ⟦3⟧ composé mensuellement. Combien Kai peut-il emprunter?
+1280|<b>PV.</b> ⟦1⟧ dollars.
+1281|<b>Signification.</b> Les ⟦1⟧ paiements remboursent exactement un prêt de ⟦2⟧ dollars avec intérêt.
+1282|<b>Graphique.</b> PV augmente avec la durée, mais s'aplatit : les durées plus longues ajoutent de moins en moins ✓
+1283|≈ 17 845.29 dollars
+1284|durée (années)
+1285|prêt
+1286|L'intérêt du prêt
+1287|Pour le prêt de Kai, combien d'intérêt paie-t-on au total?
+1288|<b>Total des paiements.</b> ⟦1⟧ dollars.
+1289|<b>Part.</b> Environ ⟦1⟧ de ce que Kai paie est de l'intérêt.
+1290|<b>Vérification.</b> L'intérêt est positif et inférieur au capital ✓
+1291|≈ 3154.71 dollars
+1292|payé 21 000
+1293|emprunté 17 845.29
+1294|dollars
+1295|Somme forfaitaire ou versements?
+1296|La personne qui gagne un prix peut prendre ⟦1⟧ dollars maintenant ou ⟦2⟧ dollars à la fin de chaque année pendant ⟦3⟧ ans. L'argent rapporte ⟦4⟧ composé annuellement. Qu'est-ce qui vaut le plus?
+1297|<b>PV des versements.</b> ⟦1⟧.
+1298|<b>Décision.</b> La somme forfaitaire vaut plus aujourd'hui, même si les versements totalisent ⟦1⟧.
+1299|<b>Raison.</b> Les versements éloignés valent beaucoup moins aujourd'hui ✓
+1300|prendre la somme forfaitaire
+1301|1 000 000 ou PV 845 636.67
+1302|Trouve la valeur actuelle de ⟦1⟧ dollars à la fin de chaque année pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement.
+1303|Trouve la valeur actuelle de ⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1304|Un prêt de ⟦1⟧ dollars est remboursé en ⟦2⟧ paiements mensuels de ⟦3⟧ dollars. Combien d'intérêt paie-t-on?
+1305|Versements trimestriels pendant ⟦1⟧ ans : combien de versements?
+1306|La valeur actuelle d'une annuité (taux positif) est …
+1307|inférieure au total des versements
+1308|supérieure au total des versements
+1309|égale au total
+1310|toujours nulle
+1311|Les versements sont actualisés.
+1312|Un fonds de retraite
+1313|Une personne retraitée veut retirer ⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans. Le fonds rapporte ⟦3⟧ composé mensuellement. Combien doit-il y avoir dans le fonds au moment de la retraite?
+1314|<b>Comparer.</b> Les retraits totalisent ⟦1⟧; l'intérêt fournit environ ⟦2⟧.
+1315|≈ 308 186.61 dollars
+1316|années après la retraite
+1317|fonds
+1318|Prix comptant
+1319|Un téléviseur se vend en ⟦1⟧ paiements mensuels de ⟦2⟧ dollars, le premier dans un mois, à ⟦3⟧ composé mensuellement. Quel est le prix comptant équivalent?
+1320|<b>Signification.</b> Payer ⟦1⟧ sur deux ans équivaut à payer ⟦2⟧ comptant aujourd'hui à ce taux.
+1321|≈ 1860.58 dollars
+1322|Trouve la valeur actuelle de ⟦1⟧ dollars à la fin de chaque trimestre pendant ⟦2⟧ ans à ⟦3⟧ composé trimestriellement.
+1323|Quel prêt peut-on rembourser avec ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement?
+1324|Un fonds verse ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement. Combien d'intérêt le fonds rapporte-t-il en tout?
+1325|Pour ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement, trouve la valeur actuelle.
+1326|Qu'est-ce qui vaut le plus aujourd'hui à ⟦1⟧ composé annuellement : ⟦2⟧ dollars maintenant, ou ⟦3⟧ dollars à la fin de chaque année pendant ⟦4⟧ ans? Entre la valeur actuelle des versements.
+1327|⟦1⟧ : les ⟦2⟧ maintenant.
+1328|Qu'est-ce que la PV d'une annuité?
+1329|La valeur aujourd'hui de tous les versements : PV = R[1 − (1 + i)⁻ⁿ]/i.
+1330|Quand l'utiliser?
+1331|Pour financer des retraits réguliers, trouver le montant d'un prêt ou comparer des offres aujourd'hui.
+1332|Comment trouver l'intérêt d'un prêt?
+1333|Total des paiements nR moins la somme empruntée PV.
+1334|Pourquoi la PV est-elle inférieure au total des versements?
+1335|Plus un versement est éloigné, plus il est actualisé.
+1336|Comment comparer une somme forfaitaire à des versements?
+1337|Compare la somme forfaitaire à la PV des versements au même taux.
+1338|Prêt = PV de ses paiements.
+1339|Intérêt = nR − PV.
+1340|Compare les offres en dollars d'aujourd'hui.
+1341|la leçon 8.7 planifie l'épargne et les prêts : trouver les versements et comparer les options.
+1342|Trouve la PV de ⟦1⟧ dollars à la fin de chaque année pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement en additionnant.
+1343|Vérifie avec ⟦1⟧.
+1344|Retraits mensuels
+1345|Combien faut-il maintenant pour retirer ⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement?
+1346|Montant du prêt
+1347|Pour ce prêt, combien d'intérêt paie-t-on?
+1348|Payé ⟦1⟧.
+1349|Trouve la PV de ⟦1⟧ dollars par trimestre pendant ⟦2⟧ ans à ⟦3⟧ composé trimestriellement.
+1350|Somme forfaitaire ou versements
+1351|Prendre ⟦1⟧ maintenant ou ⟦2⟧ par an pendant ⟦3⟧ ans à ⟦4⟧ composé annuellement?
+1352|PV des versements ⟦1⟧.
+1353|Les versements valent plus.
+1354|La somme forfaitaire vaut plus.
+1355|les versements
+1356|la somme forfaitaire
+1357|Durée et montant du prêt
+1358|Avec ⟦1⟧ par mois à ⟦2⟧ composé mensuellement, quel prêt peut-on obtenir pour ⟦3⟧, ⟦4⟧ et ⟦5⟧ ans?
+1359|Les durées plus longues aident de moins en moins.
+1360|Taux et montant du prêt
+1361|Avec ⟦1⟧ par mois pendant ⟦2⟧ ans, compare les prêts à ⟦3⟧ et à ⟦4⟧ composé mensuellement.
+1362|un taux plus bas permet un prêt plus élevé
+1363|PV de ⟦1⟧ à la fin de chaque année pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement.
+1364|Écris la formule de la PV d'une annuité.
+1365|Un prêt est remboursé en ⟦1⟧ paiements de ⟦2⟧. Quel est le total payé?
+1366|PV de ⟦1⟧ par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1367|Quel prêt peut-on rembourser avec ⟦1⟧ par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement?
+1368|Intérêt payé sur le prêt de la question précédente.
+1369|PV de ⟦1⟧ par trimestre pendant ⟦2⟧ ans à ⟦3⟧ composé trimestriellement.
+1370|Fonds nécessaire pour ⟦1⟧ par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1371|Une personne retraitée a besoin de ⟦1⟧ par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement. Trouve le fonds nécessaire et l'intérêt total qu'il rapporte.
+1372|Un canapé : ⟦1⟧ comptant, ou ⟦2⟧ paiements mensuels de ⟦3⟧. Quel taux (composé mensuellement) les rend égaux? Essaie ⟦4⟧ et ⟦5⟧.
+1373|PV à ⟦1⟧ ⟦2⟧; à ⟦3⟧ ⟦4⟧ — entre les deux
+1374|Un prix : ⟦1⟧ maintenant ou ⟦2⟧ par an pendant ⟦3⟧ ans à ⟦4⟧ composé annuellement. Qu'est-ce qui est meilleur?
+1375|Explique pourquoi la PV d'une annuité est inférieure au total de ses versements.
+1376|les versements plus éloignés sont davantage actualisés
+1377|Un fonds de bourses verse ⟦1⟧ à la fin de chaque semestre pendant ⟦2⟧ ans à ⟦3⟧ composé semestriellement. Trouve le fonds nécessaire.
+1378|La valeur actuelle d'une annuité est le montant qui, placé maintenant, finance tous les versements — ou le prêt que les versements remboursent : ⟦1⟧. Intérêt d'un prêt ⟦2⟧. Compare une somme forfaitaire à une série de versements en comparant les valeurs actuelles.
+1379|Calculer la PV d'une annuité.
+1380|Financer des retraits.
+1381|Trouver le montant d'un prêt et l'intérêt.
+1382|Comparer des offres.
+1383|PV d'une annuité
+1384|somme retirée d'un fonds
+1385|somme empruntée
+1386|un seul paiement
+1387|Combien te faudrait-il à la banque aujourd'hui pour te verser ⟦1⟧ par mois pendant ⟦2⟧ ans?
+1388|1. Actualiser chaque versement
+1389|Exposant ⟦1⟧.
+1390|Prêt ⟦1⟧ PV des paiements.
+1391|Trouve la valeur actuelle de ⟦E1⟧ dollars à la fin de chaque ⟦E2⟧ pendant ⟦E3⟧ ans à ⟦1⟧ composé ⟦E5⟧.
+1392|Un prêt est remboursé en ⟦1⟧ paiements de 300 dollars. Quel est le total payé?
+1393|Un prêt de 10000 dollars est remboursé en ⟦1⟧ paiements de 310 dollars. Quel est l'intérêt total?
+1394|La valeur actuelle d'une annuité est …
+1395|le montant unique aujourd'hui qui équivaut à tous les versements
+1396|le total des versements
+1397|le dernier versement
+1398|Le montant que tu peux emprunter est la … de tes paiements.
+1399|valeur actuelle
+1400|moyenne
+1401|Prêt = PV.
+1402|La PV d'une annuité est inférieure à la somme de ses versements (taux positif).
+1403|Une durée de prêt plus longue avec le même paiement permet d'emprunter moins.
+1404|Plus.
+1405|L'argent qu'on retire régulièrement d'un fonds est un ____.
+1406|retrait
+1407|Retrait.
+1408|La droite du temps montre 3 versements de 800 à 5% composé annuellement. Quelle somme est la PV?
+1409|Actualise chacun.
+1410|Évalue la PV pour la droite du temps.
+1411|Nombre de versements : mensuels pendant ⟦1⟧ ans.
+1412|Trouve la PV de 1200 dollars à la fin de chaque année pendant ⟦1⟧ ans à ⟦2⟧ composé annuellement.
+1413|Intérêt payé sur un prêt de 5000 dollars remboursé en ⟦1⟧ paiements de 440 dollars.
+1414|Trouve la PV de 2000 dollars à la fin de chaque année pendant ⟦1⟧ ans à ⟦2⟧ composé annuellement.
+1415|Formule de PV.
+1416|Quel prêt peut-on rembourser avec 325 dollars par mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement? Entre l'intérêt payé.
+1417|Un fonds doit verser 600 dollars à la fin de chaque mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement. Quel est le fonds nécessaire?
+1418|Option A : 30000 dollars maintenant. Option B : 4000 dollars par an pendant ⟦1⟧ ans à ⟦2⟧ composé annuellement. Entre la PV de B.
+1419|Si on compare 30 000 dollars maintenant à 4000 dollars par an pendant 9 ans à 6%, qu'est-ce qui vaut le plus?
+1420|Compare à 30 000.
+1421|Le graphique montre le prêt que permettent 500 dollars par mois à 6% pour différentes durées. Que se passe-t-il pour les longues durées?
+1422|le montant du prêt s'aplatit
+1423|il augmente sans limite
+1424|c'est une droite
+1425|S'approche de R/i.
+1426|Pour ce graphique, entre le prêt pour une durée de 20 ans.
+1427|PV avec n = 240.
+1428|intérêt d'un prêt = nR − PV
+1429|un taux plus élevé donne un prêt plus petit pour le même paiement
+1430|PV d'une annuité = FV de l'annuité
+1431|PV utilise l'exposant −n
+1432|Doubler le paiement double le prêt que tu peux te permettre.
+1433|PV est proportionnelle à R.
+1434|⟦1⟧. Entre l'exposant.
+1435|Un téléviseur coûte 24 paiements mensuels de 60 dollars à ⟦1⟧ composé mensuellement. Trouve l'équivalent comptant.
+1436|Une bourse verse 1000 dollars à la fin de chaque semestre pendant ⟦1⟧ ans à ⟦2⟧ composé semestriellement. Quel est le fonds nécessaire?
+1437|Combien peut-on emprunter avec 450 dollars par trimestre pendant ⟦1⟧ ans à ⟦2⟧ composé trimestriellement?
+1438|Trouve la PV de 50 dollars par semaine pendant ⟦1⟧ an à ⟦2⟧ composé chaque semaine (52 par an).

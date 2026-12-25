@@ -54,6 +54,7 @@ const stepFor = (v: View) => (v.ymax - v.ymin > 40 ? 5 : v.ymax - v.ymin > 20 ? 
 /* ---------------------------------------------------------------- 5.1 solving by factoring */
 
 export function ZeroProduct({ init = [1, -2, 5] }: { init?: [number, number, number] }) {
+  const tr = useT();
   const [a, setA] = useState(init[0]), [r, setR] = useState(init[1]), [s, setS] = useState(init[2]);
   const [shape, setShape] = useState<"std" | "moved">("moved");
   const b = -a * (r + s), c = a * r * s;
@@ -63,27 +64,27 @@ export function ZeroProduct({ init = [1, -2, 5] }: { init?: [number, number, num
   const rhs = stdForm(0, -b, -c);
   const v = viewFor(a, b, c);
   const steps = [
-    ...(shape === "moved" ? [`Move every term to one side so the other side is 0: \\(${stdForm(a, b, c)}=0\\).`] : []),
-    `Factor${a !== 1 ? ` (common factor ${a} first)` : ""}: \\(${A}${br(r)}${br(s)}=0\\).`,
-    r === s ? `A product is 0 only when a factor is 0: \\(x${r > 0 ? "-" : "+"}${Math.abs(r)}=0\\).` : `A product is 0 only when a factor is 0: \\(${br(r).replace(/[()]/g, "")}=0\\) or \\(${br(s).replace(/[()]/g, "")}=0\\).`,
-    r === s ? `One (double) root: \\(x=${r}\\).` : `Roots: \\(x=${Math.min(r, s)}\\) or \\(x=${Math.max(r, s)}\\).`,
+    ...(shape === "moved" ? [tr(`Move every term to one side so the other side is 0: \\(${stdForm(a, b, c)}=0\\).`, `Ramène tous les termes du même côté pour obtenir 0 de l'autre : \\(${stdForm(a, b, c)}=0\\).`)] : []),
+    tr(`Factor${a !== 1 ? ` (common factor ${a} first)` : ""}: \\(${A}${br(r)}${br(s)}=0\\).`, `Factorise${a !== 1 ? ` (facteur commun ${a} d'abord)` : ""} : \\(${A}${br(r)}${br(s)}=0\\).`),
+    r === s ? tr(`A product is 0 only when a factor is 0: \\(x${r > 0 ? "-" : "+"}${Math.abs(r)}=0\\).`, `Un produit est nul seulement si un facteur est nul : \\(x${r > 0 ? "-" : "+"}${Math.abs(r)}=0\\).`) : tr(`A product is 0 only when a factor is 0: \\(${br(r).replace(/[()]/g, "")}=0\\) or \\(${br(s).replace(/[()]/g, "")}=0\\).`, `Un produit est nul seulement si un facteur est nul : \\(${br(r).replace(/[()]/g, "")}=0\\) ou \\(${br(s).replace(/[()]/g, "")}=0\\).`),
+    r === s ? tr(`One (double) root: \\(x=${r}\\).`, `Une seule racine (double) : \\(x=${r}\\).`) : tr(`Roots: \\(x=${Math.min(r, s)}\\) or \\(x=${Math.max(r, s)}\\).`, `Racines : \\(x=${Math.min(r, s)}\\) ou \\(x=${Math.max(r, s)}\\).`),
   ];
   return (
-    <WidgetCard title="Solving by factoring" subtitle="standard form = 0 → factor → set each factor to 0">
+    <WidgetCard title={tr("Solving by factoring", "Résoudre par factorisation")} subtitle={tr("standard form = 0 → factor → set each factor to 0", "forme développée = 0 → factorise → pose chaque facteur égal à 0")}>
       <Row gap={10}>
-        <Slider label="common factor" value={a} min={1} max={3} onChange={setA} color={C.blue} />
-        <Slider label="root r" value={r} min={-7} max={7} onChange={setR} color={C.red} />
-        <Slider label="root s" value={s} min={-7} max={7} onChange={setS} color={C.red} />
+        <Slider label={tr("common factor", "facteur commun")} value={a} min={1} max={3} onChange={setA} color={C.blue} />
+        <Slider label={tr("root r", "racine r")} value={r} min={-7} max={7} onChange={setR} color={C.red} />
+        <Slider label={tr("root s", "racine s")} value={s} min={-7} max={7} onChange={setS} color={C.red} />
       </Row>
-      <Segmented options={[{ value: "moved", label: "equation as given" }, { value: "std", label: "already = 0" }]} value={shape} onChange={setShape} />
+      <Segmented options={[{ value: "moved", label: tr("equation as given", "équation donnée") }, { value: "std", label: tr("already = 0", "déjà = 0") }]} value={shape} onChange={setShape} />
       <div style={{ textAlign: "center", fontSize: 18, margin: "6px 0" }}>
         <MathText html={shape === "moved" ? `\\(${A}x^2=${rhs}\\)` : `\\(${stdForm(a, b, c)}=0\\)`} />
       </div>
       <ol style={{ margin: "6px 0 6px 20px", lineHeight: 1.9 }}>{steps.map((t, i) => <li key={i}><MathText html={t} /></li>)}</ol>
-      <Curves view={v} label="Roots are x-intercepts" step={stepFor(v)} fs={[{ f: (x) => a * x * x + b * x + c, color: C.violet }]}>
+      <Curves view={v} label={tr("Roots are x-intercepts", "Les racines sont les abscisses à l'origine")} step={stepFor(v)} fs={[{ f: (x) => a * x * x + b * x + c, color: C.violet }]}>
         {(X, Y) => <>{dot(X, Y, r, 0, C.red, `x = ${r}`, "r")}{s !== r && dot(X, Y, s, 0, C.red, `x = ${s}`, "s")}</>}
       </Curves>
-      <Readout tone="green"><MathText html={`The roots of \\(${stdForm(a, b, c)}=0\\) are the x-intercepts (zeros) of \\(y=${stdForm(a, b, c)}\\). ${shape === "moved" ? "Factoring before moving the terms would not work: the zero product property needs 0 on one side." : ""}`} /></Readout>
+      <Readout tone="green"><MathText html={tr(`The roots of \\(${stdForm(a, b, c)}=0\\) are the x-intercepts (zeros) of \\(y=${stdForm(a, b, c)}\\). ${shape === "moved" ? "Factoring before moving the terms would not work: the zero product property needs 0 on one side." : ""}`, `Les racines de \\(${stdForm(a, b, c)}=0\\) sont les abscisses à l'origine (zéros) de \\(y=${stdForm(a, b, c)}\\). ${shape === "moved" ? "Factoriser avant de déplacer les termes ne marcherait pas : la règle du produit nul exige 0 d'un côté." : ""}`)} /></Readout>
     </WidgetCard>
   );
 }
@@ -158,35 +159,36 @@ export function FormulaLab({ init = [2, -3, -5] }: { init?: [number, number, num
 /* ---------------------------------------------------------------- 5.4 the discriminant */
 
 export function DiscriminantLab({ init = [1, -4, 1] }: { init?: [number, number, number] }) {
+  const tr = useT();
   const [a, setA] = useState(init[0]), [b, setB] = useState(init[1]), [c, setC] = useState(init[2]);
   const A = a === 0 ? 1 : a, D = b * b - 4 * A * c, rs = realRoots(A, b, c);
   const v: View = { xmin: -10, xmax: 10, ymin: -12, ymax: 12 };
   const tone = D > 0 ? C.green : D === 0 ? C.amber : C.red;
   const W = 460, lim = 60, Xd = (d: number) => 20 + ((Math.max(-lim, Math.min(lim, d)) + lim) / (2 * lim)) * (W - 40);
   return (
-    <WidgetCard title="The discriminant" subtitle="D = b² − 4ac: positive → 2 real roots, zero → 1, negative → none (non-real roots)">
+    <WidgetCard title={tr("The discriminant", "Le discriminant")} subtitle={tr("D = b² − 4ac: positive → 2 real roots, zero → 1, negative → none (non-real roots)", "D = b² − 4ac : positif → 2 racines réelles, nul → 1, négatif → aucune (racines non réelles)")}>
       <Row gap={10}>
         <Slider label="a" value={a} min={-3} max={3} onChange={(x) => setA(x === 0 ? 1 : x)} color={C.blue} />
         <Slider label="b" value={b} min={-8} max={8} onChange={setB} color={C.red} />
         <Slider label="c" value={c} min={-8} max={8} onChange={setC} color={C.green} />
       </Row>
       <div style={{ textAlign: "center", fontSize: 18, margin: "6px 0" }}><MathText html={`\\(${stdForm(A, b, c)}=0\\qquad D=${par(b)}^2-4${bk(A)}${bk(c)}=${D}\\)`} /></div>
-      <svg viewBox={`0 0 ${W} 54`} style={{ width: "100%", maxWidth: W, display: "block", margin: "0 auto" }} role="img" aria-label="Discriminant number line">
+      <svg viewBox={`0 0 ${W} 54`} style={{ width: "100%", maxWidth: W, display: "block", margin: "0 auto" }} role="img" aria-label={tr("Discriminant number line", "Droite numérique du discriminant")}>
         <rect x={20} y={18} width={Xd(0) - 20} height={10} fill={C.redSoft} />
         <rect x={Xd(0)} y={18} width={W - 20 - Xd(0)} height={10} fill={C.greenSoft} />
         <line x1={Xd(0)} y1={12} x2={Xd(0)} y2={34} stroke={C.amber} strokeWidth={3} />
-        <text x={Xd(-lim / 2)} y={48} fontSize={12} textAnchor="middle" fill={C.red}>D &lt; 0: no real roots</text>
+        <text x={Xd(-lim / 2)} y={48} fontSize={12} textAnchor="middle" fill={C.red}>{tr("D < 0: no real roots", "D < 0 : aucune racine réelle")}</text>
         <text x={Xd(0)} y={10} fontSize={12} textAnchor="middle" fill={C.amber}>D = 0</text>
-        <text x={Xd(lim / 2)} y={48} fontSize={12} textAnchor="middle" fill={C.green}>D &gt; 0: two real roots</text>
+        <text x={Xd(lim / 2)} y={48} fontSize={12} textAnchor="middle" fill={C.green}>{tr("D > 0: two real roots", "D > 0 : deux racines réelles")}</text>
         <circle cx={Xd(D)} cy={23} r={8} fill={tone} stroke="#fff" strokeWidth={2} />
       </svg>
-      <Curves view={v} label="Discriminant and graph" step={2} fs={[{ f: (x) => A * x * x + b * x + c, color: C.violet }]}>
-        {(X, Y) => <>{rs.map((x, i) => dot(X, Y, x, 0, tone, undefined, i))}{dot(X, Y, -b / (2 * A), D === 0 ? 0 : -D / (4 * A), C.blue, "V", "v")}</>}
+      <Curves view={v} label={tr("Discriminant and graph", "Discriminant et graphique")} step={2} fs={[{ f: (x) => A * x * x + b * x + c, color: C.violet }]}>
+        {(X, Y) => <>{rs.map((x, i) => dot(X, Y, x, 0, tone, undefined, i))}{dot(X, Y, -b / (2 * A), D === 0 ? 0 : -D / (4 * A), C.blue, tr("V", "S"), "v")}</>}
       </Curves>
       <Readout tone={D > 0 ? "green" : D === 0 ? "amber" : "red"}>
-        <MathText html={D > 0 ? `\\(D=${D}>0\\): two real roots — the parabola crosses the x-axis twice. ${Number.isInteger(Math.sqrt(D)) ? "D is a perfect square, so the roots are rational (the equation factors)." : "D is not a perfect square, so the roots are irrational."}`
-          : D === 0 ? `\\(D=0\\): one real root (a double root) — the vertex sits on the x-axis.`
-            : `\\(D=${D}\\lt 0\\): \\(\\sqrt{${D}}\\) is not a real number, so the roots are non-real. The vertex is ${A > 0 ? "above" : "below"} the x-axis and the parabola opens ${A > 0 ? "up" : "down"}, so it never meets it.`} />
+        <MathText html={D > 0 ? tr(`\\(D=${D}>0\\): two real roots — the parabola crosses the x-axis twice. ${Number.isInteger(Math.sqrt(D)) ? "D is a perfect square, so the roots are rational (the equation factors)." : "D is not a perfect square, so the roots are irrational."}`, `\\(D=${D}>0\\) : deux racines réelles — la parabole coupe l'axe des x deux fois. ${Number.isInteger(Math.sqrt(D)) ? "D est un carré parfait, donc les racines sont rationnelles (l'équation se factorise)." : "D n'est pas un carré parfait, donc les racines sont irrationnelles."}`)
+          : D === 0 ? tr(`\\(D=0\\): one real root (a double root) — the vertex sits on the x-axis.`, `\\(D=0\\) : une racine réelle (racine double) — le sommet est sur l'axe des x.`)
+            : tr(`\\(D=${D}\\lt 0\\): \\(\\sqrt{${D}}\\) is not a real number, so the roots are non-real. The vertex is ${A > 0 ? "above" : "below"} the x-axis and the parabola opens ${A > 0 ? "up" : "down"}, so it never meets it.`, `\\(D=${D}\\lt 0\\) : \\(\\sqrt{${D}}\\) n'est pas un nombre réel, donc les racines sont non réelles. Le sommet est ${A > 0 ? "au-dessus" : "au-dessous"} de l'axe des x et la parabole s'ouvre vers le ${A > 0 ? "haut" : "bas"}, donc elle ne le rencontre jamais.`)} />
       </Readout>
     </WidgetCard>
   );

@@ -1,0 +1,1341 @@
+#### ch7/l7_1.mjs
+1|7.1 The Laws of Exponents
+2|The Laws of Exponents
+3|A power such as ⟦1⟧ is shorthand for repeated multiplication: ⟦2⟧. When powers with the same base are multiplied, divided or raised to another power, you can count the factors instead of multiplying them out. That counting gives the <b>exponent laws</b>. They make large calculations quick, and they are the tool you need for exponential functions later in this chapter.
+4|explain the product, quotient and power-of-a-power laws by counting factors;
+5|use the laws to simplify and evaluate numerical expressions;
+6|apply the laws to powers of products and quotients;
+7|simplify algebraic expressions with integer exponents;
+8|simplify before evaluating to avoid huge numbers.
+9|B1.3 (determine the exponent laws for multiplying and dividing numerical expressions and for a power of a power, and use them to simplify expressions)
+10|Write ⟦1⟧ as a power and evaluate.
+11|an expression b^n: base b, exponent n
+12|Base
+13|the factor being repeated
+14|3 in 3⁴
+15|Exponent
+16|how many times the base is a factor
+17|4 in 3⁴
+18|Product law
+19|Power-of-a-power law
+20|📌 Counting factors gives the laws
+21|4 factors + 2 factors = 6 factors
+22|Law
+23|Rule
+24|Quotient
+25|Power of a power
+26|Power of a product
+27|Power of a quotient
+28|The laws only work when the <b>bases are the same</b>. Add exponents when multiplying, subtract when dividing, multiply when raising a power to a power.
+29|3⁴ × 3² is 3⁶, not 9⁶: keep the base, add the exponents.
+30|(2³)⁴ is 2¹², not 2⁷: multiply exponents for a power of a power.
+31|2³ × 5² cannot be combined with a law: the bases differ.
+32|−3² = −9 but (−3)² = 9: the brackets decide what is squared.
+33|In (4x³)², square the 4 too: 16x⁶.
+34|The product law
+35|Simplify ⟦1⟧ as a single power and evaluate.
+36|<b>Count factors.</b> ⟦1⟧ has four factors of ⟦2⟧; ⟦3⟧ has two.
+37|<b>Together.</b> ⟦1⟧ factors: ⟦2⟧.
+38|The quotient law
+39|Simplify ⟦1⟧ and evaluate.
+40|<b>Cancel common factors.</b> Four factors of ⟦1⟧ in the denominator cancel four in the numerator.
+41|<b>Left over.</b> ⟦1⟧ factors: ⟦2⟧.
+42|numerator 5⁷
+43|denominator 5⁴
+44|left: 5³
+45|gray factors cancel
+46|<b>Meaning.</b> ⟦1⟧: four groups of three factors.
+47|<b>Count.</b> ⟦1⟧ factors: ⟦2⟧.
+48|4 groups × 3 factors = 12 factors
+49|Combine the laws
+50|<b>Numerator.</b> ⟦1⟧.
+51|<b>Divide.</b> ⟦1⟧.
+52|<b>Why simplify first?</b> ⟦1⟧; working with exponents avoids fractions like that.
+53|top: (½)⁸
+54|bottom: (½)⁶
+55|left: (½)²
+56|Algebraic expressions
+57|<b>Coefficients.</b> ⟦1⟧.
+58|<b>Powers of x.</b> ⟦1⟧.
+59|<b>Powers of y.</b> ⟦1⟧.
+60|<b>Result and check.</b> ⟦1⟧. Test ⟦2⟧: ⟦3⟧ ✓
+61|x's on top
+62|x's below
+63|y's on top
+64|y's below
+65|prod
+66|Add exponents.
+67|quot
+68|Subtract exponents.
+69|pow
+70|Multiply exponents.
+71|alg
+72|Which expression equals ⟦1⟧?
+73|Negative base
+74|<b>Power of a power.</b> ⟦1⟧.
+75|<b>Product.</b> ⟦1⟧.
+76|<b>Quotient.</b> ⟦1⟧.
+77|<b>Sign check.</b> An odd exponent on a negative base gives a negative result ✓
+78|top: (−2)¹⁰
+79|bottom: (−2)⁷
+80|Powers of products
+81|<b>Expand the powers.</b> ⟦1⟧; ⟦2⟧.
+82|<b>Multiply.</b> ⟦1⟧.
+83|Why do we add exponents when multiplying?
+84|Each exponent counts factors of the same base; putting them together adds the counts.
+85|When can't I use the laws?
+86|When the bases are different, such as 2³ × 5².
+87|What is (b^m)^n?
+88|b^(mn): n groups of m factors.
+89|How do I handle coefficients?
+90|Multiply or divide the numbers normally; apply the laws to each variable separately.
+91|Why simplify before evaluating?
+92|It keeps numbers small and avoids calculator overflow and fraction errors.
+93|Same base needed.
+94|7.2 asks what b⁰ and negative exponents must mean.
+#### ch7/ws/w7_1.mjs
+95|⟦1⟧ factors: ⟦2⟧.
+96|Quotient law
+97|Five factors cancel: ⟦1⟧.
+98|Three groups of two: ⟦1⟧.
+99|Odd exponent, negative base: ⟦1⟧.
+100|Fraction base
+101|top (2/3)⁶
+102|bottom (2/3)⁵
+103|Top: ⟦1⟧.
+104|Divide: ⟦1⟧.
+105|Mixed laws
+106|top 3⁷
+107|bottom 3⁴
+108|Top ⟦1⟧, bottom ⟦2⟧.
+109|Variables
+110|top x¹²
+111|bottom x³
+112|coefficient
+113|Full simplification
+114|Coefficients: ⟦1⟧.
+115|⟦1⟧. Check ⟦2⟧: ⟦3⟧ \checkmark
+116|Write as a single power: ⟦1⟧.
+117|A student wrote ⟦1⟧. Explain the error and give the correct answer.
+118|keep the base: ⟦1⟧
+119|Show that ⟦1⟧ using the power of a quotient law, and evaluate.
+120|A power counts equal factors. For the same base: multiplying adds exponents (⟦1⟧), dividing subtracts them (⟦2⟧), and a power of a power multiplies them (⟦3⟧). A power of a product or quotient applies the exponent to every factor: ⟦4⟧, ⟦5⟧.
+121|Explain the laws by counting factors.
+122|Simplify numerical powers.
+123|Simplify algebraic powers.
+124|Simplify before evaluating.
+125|Without a calculator, which is larger: ⟦1⟧ or ⟦2⟧?
+126|1. Counting factors
+127|2. The laws
+128|Same base only. Coefficients are multiplied or divided normally.
+129|Keep the base; change the exponent.
+130|⟦1⟧, not ⟦2⟧.
+131|Watch brackets on negative bases.
+#### ch7/bank/em7_1.mjs
+132|Keep the base.
+133|Square both factors.
+134|⟦1⟧ can be written as ⟦2⟧.
+135|Different bases.
+136|When multiplying powers with the same base, you ____ the exponents.
+137|Product law.
+138|The diagram shows the factors of a product. Which single power is it?
+139|3 + 2 factors of 7.
+140|The diagram shows (2³)², groups of factors. Enter the total number of factors of 2.
+141|2 groups of 3.
+142|Odd power of a negative.
+143|Cube each factor.
+144|Power of a quotient.
+145|⟦1⟧. The missing letter is ____.
+146|Each factor.
+147|In the diagram, gray factors cancel. Which power is left?
+148|top x⁷
+149|From the diagram (top: 10 factors of y, bottom: 4), enter the exponent left.
+#### ch7/bank/h7_1.mjs
+150|For that same expression, enter ⟦1⟧.
+151|x^(6 + 2 − 5) = x³ and y^(3 + 8 − 8) = y³, so a + b = 6.
+152|The diagram shows (x²)³ · x⁴ ÷ x⁵. Which power is the result?
+153|Find ⟦1⟧: ⟦2⟧.
+154|The strip diagram groups the factors of 2 in 8 × 4². Which single power is it?
+155|How many zeros are at the end of ⟦1⟧?
+#### ch7/l7_2.mjs
+156|7.2 Zero and Negative Exponents
+157|Zero and Negative Exponents
+158|So far an exponent has counted factors, so it had to be a positive whole number. But the quotient law produces ⟦1⟧ and ⟦2⟧. What should these mean? Following the pattern of powers — each step down divides by the base — gives the only sensible answers: ⟦3⟧ and ⟦4⟧. With these, every exponent law from 7.1 keeps working.
+159|explain why b⁰ = 1 (b ≠ 0) using a pattern and the quotient law;
+160|explain why b⁻ⁿ = 1/bⁿ;
+161|evaluate powers with zero and negative integer exponents, including fractional bases;
+162|simplify numerical expressions using all the exponent laws;
+163|simplify algebraic expressions and write answers with positive exponents.
+164|B1.3 (determine the meaning of zero and negative exponents and use the exponent laws to simplify numerical expressions with integral exponents)
+165|What is the reciprocal of ⟦1⟧?
+166|Zero exponent
+167|b⁰ = 1 for any b ≠ 0
+168|Negative exponent
+169|Reciprocal
+170|1 divided by the number; flips a fraction
+171|Integral exponent
+172|an exponent that is an integer: …, −2, −1, 0, 1, 2, …
+173|Positive-exponent form
+174|the final answer written without negative exponents
+175|📌 Following the pattern
+176|⏎  ⟦E1⟧⏎  <p>Each step to the right lowers the exponent by ⟦1⟧ and divides the value by ⟦2⟧. Continuing the pattern past ⟦3⟧ forces ⟦4⟧, ⟦5⟧, ⟦6⟧.</p>⏎  ⟦E2⟧⏎  ⟦E3⟧
+177|Value
+178|For ⟦1⟧: ⟦2⟧ and ⟦3⟧. A negative exponent means <b>reciprocal</b>, not a negative number: ⟦4⟧. For a fraction, ⟦5⟧.
+179|2⁻³ is ⅛, not −8 and not −6.
+180|5⁰ = 1, not 0; but 0⁰ is undefined.
+181|(2/3)⁻² = (3/2)² = 9/4: flip, then square.
+182|In 3x⁻², only the x is negative-powered: 3x⁻² = 3/x².
+183|Write final algebraic answers with positive exponents.
+184|Why b⁰ = 1
+185|Use the quotient law on ⟦1⟧ to explain why ⟦2⟧, and evaluate ⟦3⟧, ⟦4⟧, ⟦5⟧.
+186|<b>Two ways.</b> Any non-zero number divided by itself is ⟦1⟧; by the quotient law ⟦2⟧.
+187|<b>So</b> ⟦1⟧. The same works for any non-zero base.
+188|<b>Evaluate.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧.
+189|<b>Watch the brackets.</b> Only ⟦1⟧ has ⟦2⟧ as its base.
+190|5³ on top
+191|5³ below
+192|left: 5⁰
+193|all factors cancel, leaving 1
+194|Why b⁻ⁿ = 1/bⁿ
+195|Simplify ⟦1⟧ two ways and conclude what ⟦2⟧ means.
+196|<b>Cancel factors.</b> Two ⟦1⟧s cancel, leaving three in the denominator: ⟦2⟧.
+197|<b>Quotient law.</b> ⟦1⟧.
+198|<b>Conclusion.</b> ⟦1⟧.
+199|top: 5²
+200|bottom: 5⁵
+201|left: 1/5³
+202|Evaluating
+203|Evaluate ⟦1⟧, ⟦2⟧ and ⟦3⟧.
+204|<b>⟦1⟧.</b> ⟦2⟧ — negative because the BASE is negative and the exponent odd.
+205|<b>⟦1⟧.</b> Flip: ⟦2⟧.
+206|<b>Check.</b> ⟦1⟧, and its reciprocal is ⟦2⟧ ✓
+207|flip: (5/2)²
+208|Mixed laws, numbers
+209|<b>Check with decimals.</b> ⟦1⟧ ✓
+210|Algebra with negative exponents
+211|Simplify ⟦1⟧ and write it with positive exponents.
+212|<b>Divide x.</b> ⟦1⟧.
+213|<b>Divide y.</b> ⟦1⟧.
+214|<b>Positive exponents.</b> ⟦1⟧. Check ⟦2⟧: ⟦3⟧ ✓
+215|Evaluate ⟦1⟧ as a decimal.
+216|ten
+217|frac
+218|Flip, square.
+219|law
+220|Reciprocal of 81 = 3⁴.
+221|Sums of reciprocals
+222|Evaluate ⟦1⟧ and ⟦2⟧.
+223|<b>Each term.</b> ⟦1⟧.
+224|<b>Add.</b> ⟦1⟧.
+225|<b>Reciprocal.</b> ⟦1⟧.
+226|<b>Caution.</b> ⟦1⟧: the exponent law does not apply to sums.
+227|reciprocal
+228|Algebraic power of a product
+229|Simplify ⟦1⟧ with positive exponents.
+230|<b>Each factor to the power ⟦1⟧.</b> ⟦2⟧.
+231|<b>Positive exponents.</b> ⟦1⟧.
+232|Why is b⁰ = 1?
+233|bⁿ ÷ bⁿ = 1 and also = b⁰ by the quotient law; the power pattern also gives 1.
+234|What does a negative exponent mean?
+235|A reciprocal: b⁻ⁿ = 1/bⁿ. It does not make the answer negative.
+236|How do I handle (a/b)⁻ⁿ?
+237|Flip the fraction and use a positive exponent: (b/a)ⁿ.
+238|Do the 7.1 laws still work?
+239|Yes — add, subtract and multiply exponents exactly as before.
+240|How should I write final answers?
+241|With positive exponents, e.g. x²/y³ instead of x²y⁻³.
+242|All exponent laws hold for integer exponents.
+243|Give answers with positive exponents.
+244|7.3 extends exponents to fractions such as 8^(2/3).
+#### ch7/ws/w7_2.mjs
+245|The pattern
+246|Continue the pattern ⟦1⟧, ⟦2⟧, ⟦3⟧ to ⟦4⟧.
+247|Each step down divides by ⟦1⟧.
+248|Zero exponents
+249|Evaluate ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+250|A negative exponent
+251|Brackets matter
+252|flip
+253|cube
+254|Flip: ⟦1⟧.
+255|Sum of reciprocals
+256|exponents
+257|Algebra
+258|Simplify ⟦1⟧ with a positive exponent.
+259|Explain, with the quotient law, why ⟦1⟧ is not defined while ⟦2⟧.
+260|⟦1⟧ is undefined
+261|To keep the exponent laws working, ⟦1⟧ and ⟦2⟧ for ⟦3⟧. A negative exponent means reciprocal, not a negative value. For fractions, ⟦4⟧. All the laws from 7.1 still apply; write final answers with positive exponents.
+262|Explain ⟦1⟧ and ⟦2⟧.
+263|Evaluate powers with integer exponents.
+264|Apply the laws with negative exponents.
+265|Simplify algebraic expressions.
+266|⟦1⟧; flips a fraction
+267|Positive form
+268|no negative exponents
+269|⟦1⟧ and ⟦2⟧. What must ⟦3⟧ be?
+270|1. The pattern
+271|Going down by one in the exponent divides by the base.⏎⟦E1⟧
+272|2. Using the laws
+273|Negative exponent → reciprocal.
+274|Flip fractions.
+275|Check brackets on negative bases.
+#### ch7/bank/em7_2.mjs
+276|Base −15.
+277|Reciprocal of 3².
+278|⟦1⟧ written with a positive exponent is …
+279|Reciprocal.
+280|A negative exponent always makes the value negative.
+281|It makes a reciprocal.
+282|⟦1⟧ for any non-zero ⟦2⟧.
+283|Zero exponent.
+284|Reciprocal of bⁿ.
+285|The graph shows y = 2ˣ. Enter the y-value at x = −3 (decimal).
+286|Using the graph of y = 2ˣ, what is 2⁰?
+287|undefined
+288|y-intercept.
+289|1 to any power.
+290|Evaluate ⟦1⟧ (four decimals).
+291|Only x has the −2: 5/x².
+292|Flip.
+293|The diagram shows the factors left after dividing 5² by 5⁵. Which power is it?
+294|top 5²
+295|bottom 5⁵
+296|Using the same diagram, enter 5² ÷ 5⁵ as a decimal.
+#### ch7/bank/h7_2.mjs
+297|exponents of 2
+298|Evaluate ⟦1⟧ (decimal).
+299|Inside: 2x⁻⁵y³; then to the −2.
+300|⟦1⟧ for all non-zero ⟦2⟧.
+301|Try a = b = 2: (1)⁻¹ = 1 ≠ 4.
+302|The graph of y = 4ˣ is shown. Enter y at x = −1.5 (decimal).
+303|The diagram compares 3⁻² and −3². Which is correct?
+304|3⁻² = 1/9 and −3² = −9
+305|both equal −9
+306|both equal 1/9
+307|3⁻² = −9 and −3² = 1/9
+308|Negative exponent vs negative sign.
+309|If ⟦1⟧ and ⟦2⟧, find ⟦3⟧.
+310|The value of ⟦1⟧ is ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+#### ch7/l7_3.mjs
+311|7.3 Rational Exponents
+312|violet: y = x^(1/2) · green: y = x^(1/3)
+313|Rational Exponents
+314|What could ⟦1⟧ mean? If the product law still works, ⟦2⟧, so ⟦3⟧ is the number that multiplies by itself to give ⟦4⟧: the square root, ⟦5⟧. In the same way ⟦6⟧ is the ⟦7⟧th root of ⟦8⟧, and ⟦9⟧ is that root raised to the power ⟦10⟧. Fractional exponents connect powers and roots, and they let every exponent law work with fractions too.
+315|explain why b^(1/2) = √b and b^(1/n) = ⁿ√b;
+316|evaluate b^(m/n) as (ⁿ√b)^m;
+317|evaluate powers with negative rational exponents;
+318|simplify expressions with rational exponents using the exponent laws;
+319|use rational exponents in measurement problems.
+320|B1.3 (extension: use the exponent laws to simplify and evaluate expressions with rational exponents)
+321|nth root
+322|a number whose nth power is b
+323|the nth root of b
+324|(ⁿ√b)^m: root first, then power
+325|Rational exponent
+326|an exponent that is a fraction
+327|Radical
+328|a root symbol √, ∛, ⁿ√
+329|📌 Fractions as exponents
+330|Meaning
+331|⟦1⟧: the <b>denominator</b> is the root, the <b>numerator</b> is the power. Take the root first to keep numbers small. A negative exponent still means reciprocal.
+332|9^(1/2) is 3, not 4.5: it is a root, not half.
+333|In b^(m/n), n is the root and m the power — not the other way round.
+334|Root first: 16^(3/4) = 2³ = 8 is easier than ⁴√4096.
+335|25^(−1/2) = 1/5, not −5.
+336|An even root of a negative number is not a real number: (−16)^(1/2) is undefined.
+337|Unit fractions
+338|Use the product law to explain why ⟦1⟧, then evaluate ⟦2⟧ and ⟦3⟧.
+339|<b>Product law.</b> ⟦1⟧.
+340|<b>So</b> ⟦1⟧ is a number that squares to ⟦2⟧: ⟦3⟧.
+341|<b>Cube root.</b> ⟦1⟧, so ⟦2⟧.
+342|<b>Fourth root.</b> ⟦1⟧, since ⟦2⟧.
+343|Root, then power
+344|<b>⟦1⟧.</b> Fourth root: ⟦2⟧; cube: ⟦3⟧.
+345|<b>⟦1⟧.</b> Fifth root: ⟦2⟧; cube: ⟦3⟧.
+346|<b>Same answer?</b> Yes: ⟦1⟧ and ⟦2⟧, so both are ⟦3⟧.
+347|root first, then power
+348|Negative rational exponents
+349|<b>Reciprocal first.</b> ⟦1⟧.
+350|<b>Root, power.</b> ⟦1⟧, ⟦2⟧: ⟦3⟧.
+351|<b>Fraction base.</b> Flip: ⟦1⟧. Cube roots ⟦2⟧; square: ⟦3⟧.
+352|<b>Check.</b> ⟦1⟧, the reciprocal of ⟦2⟧ ✓
+353|cube root
+354|Laws with fractions
+355|<b>Note.</b> Neither ⟦1⟧ nor ⟦2⟧ is a whole number, but the results are.
+356|Cubes and squares
+357|A cube has volume ⟦1⟧ cm³. Use rational exponents to find its edge length and total surface area.
+358|<b>Edge.</b> ⟦1⟧ cm.
+359|<b>One face.</b> ⟦1⟧ cm².
+360|<b>Surface area.</b> ⟦1⟧ cm².
+361|edge 5 cm; surface area 150 cm²
+362|sqrt
+363|Square root.
+364|cbrt
+365|Cube root.
+366|⁴√81 = 3, cube.
+367|Which is equal to ⟦1⟧?
+368|Exponent ½ = square root.
+369|A negative base
+370|Evaluate ⟦1⟧, and explain why ⟦2⟧ is not a real number.
+371|<b>Cube root first.</b> ⟦1⟧ (odd roots of negatives exist).
+372|<b>Square.</b> ⟦1⟧.
+373|<b>Even root.</b> No real number squares to ⟦1⟧, so ⟦2⟧ is undefined in the real numbers.
+374|4; not real
+375|What does b^(1/n) mean?
+376|The nth root of b, because (b^(1/n))ⁿ = b.
+377|How do I evaluate b^(m/n)?
+378|Take the nth root, then raise to the power m.
+379|What about a negative rational exponent?
+380|Take the reciprocal first, then root and power.
+381|Do the exponent laws still apply?
+382|Yes: add, subtract or multiply fractional exponents.
+383|When is b^(1/n) not real?
+384|When b < 0 and n is even.
+385|Same exponent laws.
+386|7.4 graphs the exponential function y = bˣ.
+#### ch7/ws/w7_3.mjs
+387|Square roots
+388|Explain why ⟦1⟧ and evaluate ⟦2⟧.
+389|⟦1⟧, so ⟦2⟧ squares to ⟦3⟧: ⟦4⟧.
+390|Cube root
+391|Root then power
+392|power 4
+393|Larger root
+394|⟦1⟧ (since ⟦2⟧).
+395|Negative rational
+396|Area and side
+397|A square has area ⟦1⟧ cm⟦2⟧. Write its side as a power of ⟦3⟧ and evaluate to two decimals. Then find its diagonal.
+398|Diagonal ⟦1⟧ cm.
+399|Write ⟦1⟧ as a power of ⟦2⟧.
+400|A cube has surface area ⟦1⟧ cm⟦2⟧. Use exponents to find its volume.
+401|face ⟦1⟧, side ⟦2⟧, volume ⟦3⟧ cm⟦4⟧
+402|Explain why ⟦1⟧ is not a real number but ⟦2⟧ is.
+403|even root of a negative vs odd root
+404|If the exponent laws are to hold, ⟦1⟧ must be the ⟦2⟧th root: ⟦3⟧. Then ⟦4⟧ — the denominator is the root and the numerator the power. A negative rational exponent means take the reciprocal. Even roots of negative numbers are not real.
+405|Connect ⟦1⟧ to roots.
+406|Handle negative rational exponents.
+407|Simplify with the laws.
+408|B1.3 (extension)
+409|a root expression
+410|a fraction exponent
+411|If ⟦1⟧, what must ⟦2⟧ be? What is ⟦3⟧?
+412|1. Roots as powers
+413|2. Root, then power
+414|⟦1⟧ keeps numbers small.
+415|Denominator = root.
+416|Negative exponent → reciprocal first.
+417|Odd roots of negatives are fine.
+#### ch7/bank/em7_3.mjs
+418|⟦1⟧ means …
+419|In ⟦1⟧, the denominator ⟦2⟧ tells you …
+420|which root to take
+421|the power
+422|what to multiply by
+423|the reciprocal
+424|It is 7.
+425|⟦1⟧ is the square ____ of ⟦2⟧.
+426|The graph shows y = x^(1/2). Enter y at x = 64.
+427|Using the graph of y = x^(1/2), which point is on it?
+428|Evaluate ⟦1⟧ (as a whole number).
+429|Evaluate ⟦1⟧ to two decimals.
+430|Write ⟦1⟧ as a power.
+431|Root 5, power 2.
+432|All equal 4.
+433|⟦1⟧ is a real number.
+434|Even root of a negative.
+435|Power.
+436|The diagram shows the steps for 81^(3/4). Which value is the result?
+437|⁴√81 = 3, then cube.
+438|Using the diagram, enter ⁴√81.
+439|Solve ⟦1⟧; enter ⟦2⟧ as a decimal.
+440|A square has area ⟦1⟧ cm⟦2⟧. Enter its side length ⟦3⟧ (two decimals).
+441|A cube has volume ⟦1⟧ cm⟦2⟧. Enter its edge ⟦3⟧ (two decimals).
+#### ch7/bank/h7_3.mjs
+442|Solve ⟦1⟧ (decimal, four places).
+443|⟦1⟧ for ⟦2⟧
+444|2√a ≠ a in general.
+445|The graph shows y = x^(3/2). Enter y at x = 6 (two decimals).
+446|From the same graph of y = x^(3/2), enter the x-value where y = 8.
+447|A cube has surface area ⟦1⟧ cm⟦2⟧. Find its volume using ⟦3⟧.
+448|A sphere-shaped tank needs ⟦1⟧ litres. If its radius is ⟦2⟧, enter ⟦3⟧ for ⟦4⟧ (two decimals).
+449|Find ⟦1⟧: ⟦2⟧ (four decimals).
+450|The diagram shows 2^(1/2) · 2^(1/2) · 2^(1/2) · 2^(1/2). What is the product?
+451|factors
+#### ch7/l7_4.mjs
+452|7.4 Exponential Functions and Their Graphs
+453|Exponential Functions and Their Graphs
+454|In an <b>exponential function</b> ⟦1⟧ the variable is the exponent. Each time ⟦2⟧ increases by ⟦3⟧, ⟦4⟧ is multiplied by the same number ⟦5⟧. That constant <b>ratio</b> — instead of a constant difference — makes the graph curve upward faster and faster when ⟦6⟧, or decay toward zero when ⟦7⟧. Thanks to 7.2 and 7.3, ⟦8⟧ makes sense for negative and fractional ⟦9⟧, so the graph is one smooth curve.
+455|make a table of values and graph y = bˣ for b > 1 and 0 < b < 1;
+456|state the domain, range, y-intercept, asymptote and whether the function increases or decreases;
+457|interpret a in y = a·bˣ as the y-intercept (initial value);
+458|tell exponential, linear and quadratic relations apart using differences and ratios;
+459|compare how fast exponential and quadratic functions grow.
+460|B1.1 (graph y = aˣ and explain why it is a function), B1.2 (key properties: domain, range, intercepts, increasing/decreasing, asymptote), B1.4 (distinguish exponential from linear and quadratic functions using tables, finite differences and graphs)
+461|What are the first differences of ⟦1⟧?
+462|⟦1⟧: linear.
+463|What are the second differences of ⟦1⟧?
+464|⟦1⟧: quadratic.
+465|Exponential function
+466|y = bˣ with b > 0, b ≠ 1
+467|Base b
+468|the growth factor per unit of x
+469|Asymptote
+470|a line the graph approaches but never reaches
+471|Initial value
+472|a in y = a·bˣ: the y-intercept
+473|5 in y = 5(2)ˣ
+474|Common ratio
+475|y-value ÷ previous y-value in a table with equal x-steps
+476|constant for exponential
+477|📌 Two shapes
+478|asymptote y = 0
+479|violet: y = 2ˣ (growth) · green: y = (½)ˣ (decay)
+480|all real x
+481|y-intercept
+482|asymptote
+483|y = 0 (on the left)
+484|y = 0 (on the right)
+485|behaviour
+486|increasing
+487|decreasing
+488|Equal steps in ⟦1⟧ give a constant <b>ratio</b> in ⟦2⟧ for an exponential function. Linear: constant first differences. Quadratic: constant second differences. Exponential: constant ratios (and the differences themselves grow by that ratio).
+489|2ˣ is not 2x: at x = 5, 2⁵ = 32 but 2(5) = 10.
+490|The graph never touches y = 0, so the range is y > 0, not y ≥ 0.
+491|Every y = bˣ passes through (0, 1); y = a·bˣ passes through (0, a).
+492|A base between 0 and 1 gives DECAY, not negative values.
+493|Check ratios only when the x-values go up in equal steps.
+494|Graph a growth function
+495|Make a table for ⟦1⟧, ⟦2⟧, graph it, and state its key properties.
+496|<b>Table.</b> ⟦1⟧: ⟦2⟧.
+497|<b>Shape.</b> Each step right multiplies by ⟦1⟧; to the left the values shrink toward ⟦2⟧ but stay positive.
+498|<b>Properties.</b> Domain all real numbers; range ⟦1⟧; ⟦2⟧-intercept ⟦3⟧; asymptote ⟦4⟧; increasing.
+499|<b>Check.</b> ⟦1⟧ is on the curve ✓
+500|range y > 0, y-int 1, asymptote y = 0, increasing
+501|Graph a decay function
+502|Graph ⟦1⟧ and compare it with ⟦2⟧.
+503|<b>Shape.</b> Decreasing: each step right halves ⟦1⟧.
+504|<b>Compare.</b> ⟦1⟧, so it is ⟦2⟧ reflected in the ⟦3⟧-axis.
+505|<b>Shared features.</b> Both have range ⟦1⟧, ⟦2⟧-intercept ⟦3⟧ and asymptote ⟦4⟧.
+506|decreasing; mirror image of y = 2ˣ in the y-axis
+507|Which kind of relation?
+508|Classify each table (⟦1⟧): A: ⟦2⟧; B: ⟦3⟧; C: ⟦4⟧.
+509|<b>A.</b> First differences ⟦1⟧: linear.
+510|<b>B.</b> First differences ⟦1⟧ (not constant), ratios ⟦2⟧: exponential.
+511|<b>C.</b> First differences ⟦1⟧; second differences ⟦2⟧: quadratic.
+512|<b>Graph check.</b> B overtakes the others quickly ✓
+513|A linear, B exponential, C quadratic
+514|green A · violet B · amber C
+515|The initial value a
+516|Graph ⟦1⟧ and compare it with ⟦2⟧. What does the ⟦3⟧ do?
+517|<b>Intercept.</b> At ⟦1⟧, ⟦2⟧: the initial value.
+518|<b>Effect.</b> Every ⟦1⟧-value of ⟦2⟧ is multiplied by ⟦3⟧: a vertical stretch. The ratio is still ⟦4⟧.
+519|<b>Unchanged.</b> Asymptote ⟦1⟧, range ⟦2⟧.
+520|y-int 5; vertical stretch by 5
+521|Exponential beats quadratic
+522|Compare ⟦1⟧ and ⟦2⟧ for ⟦3⟧. Where are they equal, and which is larger for big ⟦4⟧?
+523|<b>Table.</b> ⟦1⟧: ⟦2⟧; ⟦3⟧.
+524|<b>Equal.</b> At ⟦1⟧ (⟦2⟧) and ⟦3⟧ (⟦4⟧).
+525|<b>Between.</b> For ⟦1⟧, ⟦2⟧ is larger (e.g. ⟦3⟧).
+526|<b>Beyond 4.</b> ⟦1⟧ wins and the gap explodes: at ⟦2⟧, ⟦3⟧ vs ⟦4⟧.
+527|equal at x = 2 and 4; 2ˣ larger for x > 4
+528|yint
+529|The table ⟦1⟧ (equal ⟦2⟧-steps) is exponential. Find the common ratio.
+530|decay
+531|Which function is decreasing?
+532|Base ⟦1⟧.
+533|Find a and b
+534|An exponential function ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧, then ⟦6⟧ at ⟦7⟧.
+535|<b>a.</b> At ⟦1⟧, ⟦2⟧.
+536|<b>Value.</b> ⟦1⟧.
+537|Model from a table
+538|A table has ⟦1⟧ and ⟦2⟧. Show it is exponential, write the equation and predict ⟦3⟧ at ⟦4⟧.
+539|<b>Ratios.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+540|<b>Predict.</b> ⟦1⟧.
+541|For ⟦1⟧, how many times do ⟦2⟧ and ⟦3⟧ intersect?
+542|x = 2 and x = 4.
+543|What makes a function exponential?
+544|Equal steps in x multiply y by the same ratio b: y = a·bˣ.
+545|What are the key properties of y = bˣ?
+546|Domain all reals, range y > 0, y-intercept 1, asymptote y = 0.
+547|Growth or decay?
+548|b > 1: increasing (growth); 0 < b < 1: decreasing (decay).
+549|How do I tell linear, quadratic and exponential tables apart?
+550|Constant first differences, constant second differences, constant ratios.
+551|What does a do in y = a·bˣ?
+552|It is the y-intercept (initial value) and stretches the graph vertically.
+553|y = bˣ: range y > 0, y-int 1, asymptote y = 0.
+554|b > 1 grows; 0 < b < 1 decays.
+555|Constant ratio ⇒ exponential.
+556|y = a·bˣ starts at a.
+557|7.5 uses y = a(1 + r)ᵗ to model growth.
+#### ch7/ws/w7_4.mjs
+558|Growth graph
+559|Make a table for ⟦1⟧, ⟦2⟧, graph it and state its properties.
+560|Domain all real ⟦1⟧; range ⟦2⟧; ⟦3⟧-intercept ⟦4⟧; asymptote ⟦5⟧; increasing.
+561|range ⟦1⟧, asymptote ⟦2⟧, increasing
+562|Decay graph
+563|Graph ⟦1⟧, ⟦2⟧.
+564|Decreasing; range ⟦1⟧; asymptote ⟦2⟧ on the right.
+565|decreasing, ⟦1⟧-int ⟦2⟧
+566|Reflections
+567|Compare ⟦1⟧ and ⟦2⟧.
+568|The graphs are reflections in the ⟦1⟧-axis; both pass through ⟦2⟧.
+569|mirror images in the ⟦1⟧-axis
+570|Classify tables
+571|Classify (⟦1⟧): D: ⟦2⟧; E: ⟦3⟧; F: ⟦4⟧.
+572|D: ratios ⟦1⟧: exponential.
+573|E: differences ⟦1⟧, second differences ⟦2⟧: quadratic.
+574|F: differences ⟦1⟧: linear.
+575|D exponential, E quadratic, F linear
+576|Graph ⟦1⟧ and find its ⟦2⟧-intercept and the value at ⟦3⟧.
+577|⟦1⟧-intercept ⟦2⟧.
+578|Decay with a
+579|Graph ⟦1⟧; find the value at ⟦2⟧ and at ⟦3⟧.
+580|Find the equation
+581|An exponential function ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Find it and ⟦4⟧.
+582|Exponential vs cubic
+583|Compare ⟦1⟧ and ⟦2⟧ for ⟦3⟧.
+584|Equal at ⟦1⟧; ⟦2⟧ pulls ahead after that.
+585|equal at ⟦1⟧; ⟦2⟧ larger for ⟦3⟧
+586|Solve from a graph
+587|Use the graph of ⟦1⟧ to solve ⟦2⟧ and ⟦3⟧.
+588|State the ⟦1⟧-intercept and asymptote of ⟦2⟧.
+589|Is ⟦1⟧ increasing or decreasing?
+590|Classify the table ⟦1⟧: ⟦2⟧.
+591|exponential, ratio ⟦1⟧
+592|Make a table for ⟦1⟧, ⟦2⟧.
+593|State the range of ⟦1⟧ and its ⟦2⟧-intercept.
+594|⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Find ⟦4⟧, ⟦5⟧ and ⟦6⟧.
+595|⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧.
+596|For which whole ⟦1⟧ is ⟦2⟧ first larger than ⟦3⟧ for ⟦4⟧? Use a table.
+597|equal at ⟦1⟧; ⟦2⟧: ⟦3⟧
+598|Explain why ⟦1⟧ is not called an exponential function.
+599|⟦1⟧: a horizontal line, constant ratio ⟦2⟧
+600|Sketch ⟦1⟧ and ⟦2⟧. Describe the relationship and the range of each.
+601|reflection in the ⟦1⟧-axis; ⟦2⟧ and ⟦3⟧
+602|An exponential function ⟦1⟧ (⟦2⟧, ⟦3⟧) multiplies ⟦4⟧ by ⟦5⟧ for each step of ⟦6⟧ in ⟦7⟧. If ⟦8⟧ it increases (growth); if ⟦9⟧ it decreases (decay). Every ⟦10⟧ has domain all reals, range ⟦11⟧, ⟦12⟧-intercept ⟦13⟧ and asymptote ⟦14⟧; ⟦15⟧ is the ⟦16⟧-intercept. Tables: constant differences — linear; constant second differences — quadratic; constant ratios — exponential.
+603|State key properties.
+604|Interpret ⟦1⟧.
+605|Classify relations from tables.
+606|constant ⟦1⟧
+607|One grain of rice on the first square of a chessboard, two on the second, four on the third\dots{} How many on square ⟦1⟧?
+608|1. Growth and decay
+609|⟦1⟧ rises, ⟦2⟧ falls; both pass through ⟦3⟧ and never touch ⟦4⟧.⏎⟦E1⟧
+610|2. Identifying from a table
+611|Equal ⟦1⟧-steps: check differences, then second differences, then ratios.
+612|Range is ⟦1⟧.
+613|Use ratios only with equal ⟦1⟧-steps.
+#### ch7/bank/em7_4.mjs
+614|Evaluate ⟦1⟧ at ⟦2⟧ (decimal).
+615|The asymptote of ⟦1⟧ is …
+616|Approaches 0.
+617|Always positive.
+618|Which is increasing?
+619|⟦1⟧ is a decay function.
+620|The graph of ⟦1⟧ crosses the ⟦2⟧-axis.
+621|For an exponential relation with equal ⟦1⟧-steps, the ⟦2⟧-values have a constant ____.
+622|Constant ratio.
+623|The graph shown is y = 5ˣ. What is its value at x = 2?
+624|For the graph shown (y = 5ˣ), enter the y-intercept.
+625|The table ⟦1⟧ (equal ⟦2⟧-steps) is …
+626|Ratio 2.
+627|Difference 3.
+628|Enter the common ratio of ⟦1⟧.
+629|The domain of ⟦1⟧ is all real numbers. How many ⟦2⟧-intercepts does it have?
+630|Never 0.
+631|The table ⟦1⟧ is …
+632|periodic
+633|Second differences 2.
+634|exponential with ratio 1.5
+635|exponential with ratio 2
+636|For the table ⟦1⟧ (⟦2⟧), predict ⟦3⟧ at ⟦4⟧.
+637|Select every property of ⟦1⟧.
+638|y-intercept 1
+639|range y > 0
+640|x-intercept at 1
+641|No x-intercept.
+642|⟦1⟧ is the reflection of ⟦2⟧ in the ⟦3⟧-axis.
+643|For ⟦1⟧, increasing ⟦2⟧ by ⟦3⟧ multiplies ⟦4⟧ by ⟦5⟧.
+644|By 2³ = 8.
+645|The graph shown is y = a·bˣ. Which equation?
+646|y-int 2, halves each step.
+647|For the graph shown, enter y at x = 1.
+648|For which positive integer ⟦1⟧ is ⟦2⟧ besides ⟦3⟧?
+649|How many times larger is ⟦1⟧ at ⟦2⟧ than at ⟦3⟧?
+650|Which grows fastest for large x?
+651|Exponential eventually wins.
+652|In ⟦1⟧, ⟦2⟧ is the ____ (two words, or 'y-intercept').
+653|initial value
+654|y intercept
+655|Value at x = 0.
+656|The first differences of an exponential table with ratio ⟦1⟧ are ⟦2⟧. Enter the next first difference.
+657|Differences also grow by 3.
+#### ch7/bank/h7_4.mjs
+658|⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧ (four decimals).
+659|For the function through ⟦1⟧ and ⟦2⟧, enter ⟦3⟧.
+660|y-int 3, doubles.
+661|The graph shows y = a·bˣ through (0, 81) and (2, 9). Enter y at x = 3.
+662|For which smallest integer ⟦1⟧ is ⟦2⟧ beyond the crossing near ⟦3⟧? (Use a table.)
+663|Select every exponential relation (equal ⟦1⟧-steps).
+664|⟦1⟧ has range ⟦2⟧.
+665|Evaluate ⟦1⟧ at ⟦2⟧ (two decimals).
+666|Calculator.
+667|The graph shows y = 2ˣ and y = x² for x ≥ 0. On which interval is x² larger?
+668|Between the crossings.
+669|A table has ⟦1⟧ and ⟦2⟧. Enter the growth factor per unit of ⟦3⟧.
+670|Ratio per 2 steps is 4.
+671|For that table, enter ⟦1⟧ at ⟦2⟧.
+672|Which statement about y = bˣ (b > 1) and y = (1/b)ˣ is correct?
+673|they are reflections in the y-axis
+674|they are reflections in the x-axis
+675|they never meet
+676|both are decreasing
+677|A function ⟦1⟧ has ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+678|The second differences of an exponential table with ratio ⟦1⟧ starting ⟦2⟧ are ⟦3⟧. Enter the next one.
+679|They also double.
+680|How many integer ⟦1⟧-values satisfy ⟦2⟧ and ⟦3⟧?
+681|For ⟦1⟧, by what factor does ⟦2⟧ change when ⟦3⟧ decreases by ⟦4⟧? Enter as a decimal.
+#### ch7/l7_5.mjs
+682|7.5 Exponential Growth
+683|Exponential Growth
+684|When a quantity grows by the same <b>percent</b> each period — a town growing ⟦1⟧ a year, bacteria doubling every ⟦2⟧ minutes — it is multiplied by the same factor each time. Starting from ⟦3⟧ and growing at rate ⟦4⟧ per period, after ⟦5⟧ periods ⟦6⟧. The growth factor ⟦7⟧ is the base ⟦8⟧ from 7.4. This lesson builds such models, reads them, and uses them to predict.
+685|write a growth model A = A₀(1 + r)ᵗ from a percent rate;
+686|write a doubling model A = A₀·2^(t/d) from a doubling time;
+687|identify the initial value and growth rate from an equation or a table;
+688|predict values and find when a target is reached using tables or graphs;
+689|compare linear and exponential growth.
+690|B2.2 (identify exponential functions arising from real-world growth situations), B2.3 (solve problems using given equations of exponential functions by substituting values for the exponent and interpreting graphs)
+691|Increase ⟦1⟧ by ⟦2⟧ in one step.
+692|What is the ratio in ⟦1⟧?
+693|Initial value A₀
+694|the amount at t = 0
+695|25 000 people
+696|Growth rate r
+697|the percent increase per period, as a decimal
+698|Growth factor
+699|1 + r: what you multiply by each period
+700|Doubling time
+701|the time for the amount to double
+702|20 min
+703|Exponential growth
+704|repeated multiplication by a factor > 1
+705|📌 Percent growth is repeated multiplication
+706|Year t
+707|Population
+708|t (years)
+709|Situation
+710|Model
+711|grows r% per period
+712|doubles every d time units
+713|triples every d time units
+714|Turn the percent into a factor: grows ⟦1⟧ → multiply by ⟦2⟧; grows ⟦3⟧ → multiply by ⟦4⟧. The exponent counts how many periods have passed.
+715|growth
+716|3% growth is a factor of 1.03, not 0.03 or 3.
+717|Use the number of PERIODS as the exponent: 2 hours of 20-minute doublings is 6 doublings.
+718|Do not add the same amount each year — that is linear growth.
+719|Round only at the end; keep full calculator values.
+720|Populations are whole numbers: round sensibly in the final answer.
+721|A growing town
+722|A town of ⟦1⟧ people grows ⟦2⟧ per year. Write a model and find the population after ⟦3⟧ years.
+723|<b>Values.</b> ⟦1⟧, ⟦2⟧, factor ⟦3⟧.
+724|<b>Answer.</b> About ⟦1⟧ people. Check: more than ⟦2⟧, as growth compounds ✓
+725|P = 25 000(1.03)ᵗ; about 33 598 people
+726|Doubling bacteria
+727|A culture of ⟦1⟧ bacteria doubles every ⟦2⟧ minutes. How many are there after ⟦3⟧ hours?
+728|<b>Model.</b> ⟦1⟧, ⟦2⟧ in minutes.
+729|<b>Number of doublings.</b> ⟦1⟧.
+730|<b>Check by steps.</b> ⟦1⟧ ✓
+731|25 600 bacteria
+732|Reading a model
+733|(a) State the initial value and growth rate of ⟦1⟧. (b) A table has values ⟦2⟧ for ⟦3⟧. Find its growth rate and model.
+734|<b>(a)</b> Initial value ⟦1⟧; factor ⟦2⟧.
+735|<b>(b) Ratios.</b> ⟦1⟧, ⟦2⟧.
+736|<b>Rate.</b> ⟦1⟧.
+737|When is the target reached?
+738|For ⟦1⟧, in which year does the population first exceed ⟦2⟧?
+739|<b>Try values.</b> ⟦1⟧: ⟦2⟧.
+740|<b>Next year.</b> ⟦1⟧: ⟦2⟧.
+741|<b>Conclusion.</b> The population first exceeds ⟦1⟧ during year ⟦2⟧.
+742|<b>Graph check.</b> The curve crosses ⟦1⟧ between ⟦2⟧ and ⟦3⟧ ✓
+743|during year 16
+744|Linear vs exponential
+745|Town A has ⟦1⟧ people and gains ⟦2⟧ per year. Town B has ⟦3⟧ and grows ⟦4⟧ per year. Compare them after ⟦5⟧ years.
+746|<b>Town A (linear).</b> ⟦1⟧.
+747|<b>Town B (exponential).</b> ⟦1⟧.
+748|<b>Early years.</b> In year 1, B gains only ⟦1⟧ — fewer than A — but B's yearly gain keeps growing.
+749|<b>Conclusion.</b> B overtakes A in year ⟦1⟧ and stays ahead.
+750|A: 54 000; B: about 59 694
+751|green: linear · violet: exponential
+752|rate
+753|What percent growth rate does ⟦1⟧ represent?
+754|init
+755|State the initial value of ⟦1⟧.
+756|double
+757|⟦1⟧ bacteria double every hour. How many after ⟦2⟧ hours?
+758|⟦1⟧ grows ⟦2⟧ per year. Find the amount after ⟦3⟧ years.
+759|Which models ⟦1⟧ growth from ⟦2⟧?
+760|Factor 1.04.
+761|A population doubles every ⟦1⟧ years. It is ⟦2⟧ now. Find the population in ⟦3⟧ years.
+762|<b>Doublings.</b> ⟦1⟧.
+763|<b>Sense check.</b> Between ⟦1⟧ and ⟦2⟧ times: between ⟦3⟧ and ⟦4⟧ ✓
+764|about 101 823
+765|Finding the rate
+766|A colony grows from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years at a constant percent rate. Find the rate.
+767|<b>Square root.</b> ⟦1⟧.
+768|<b>Rate.</b> ⟦1⟧ per year.
+769|<b>Check.</b> ⟦1⟧, ⟦2⟧ ✓
+770|12.5% per year
+771|Find ⟦1⟧ (two decimals).
+772|⟦1⟧ cells triple every ⟦2⟧ h. How many after ⟦3⟧ h?
+773|For which whole ⟦1⟧ does ⟦2⟧ first exceed ⟦3⟧?
+774|What is the percent growth rate of ⟦1⟧?
+775|An amount grows from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years at a constant rate. Find the percent rate.
+776|What is the growth model?
+777|A = A₀(1 + r)ᵗ: start A₀, factor 1 + r per period, t periods.
+778|How do I write a doubling model?
+779|A = A₀·2^(t/d), where d is the doubling time.
+780|How do I read the rate from y = 1200(1.065)ᵗ?
+781|Subtract 1 from the factor: 0.065 = 6.5%.
+782|How do I find when a target is reached?
+783|Try whole values of t (or read the graph) until the model passes the target.
+784|Why does exponential growth beat linear?
+785|The yearly gain itself grows, because it is a percent of a growing amount.
+786|Doubling: A₀·2^(t/d).
+787|Factor − 1 = rate.
+788|Exponential eventually beats linear.
+789|7.6 models decay: half-lives and depreciation.
+#### ch7/ws/w7_5.mjs
+790|A growing city
+791|A city of ⟦1⟧ grows ⟦2⟧ per year. Write a model and find the population after ⟦3⟧ years.
+792|Doubling
+793|A sample of ⟦1⟧ cells doubles every ⟦2⟧ h. How many after ⟦3⟧ day?
+794|⟦1⟧ doublings: ⟦2⟧.
+795|Tripling
+796|A rumour reaches ⟦1⟧ people and triples every day. How many know after ⟦2⟧ days?
+797|t (days)
+798|State the initial value and growth rate of ⟦1⟧.
+799|Initial value ⟦1⟧.
+800|Factor ⟦1⟧: rate ⟦2⟧.
+801|From a table
+802|Years ⟦1⟧: ⟦2⟧. Find the growth rate and model.
+803|Rate ⟦1⟧: ⟦2⟧.
+804|Reaching a target
+805|For ⟦1⟧, in which year does ⟦2⟧ first exceed ⟦3⟧?
+806|⟦1⟧: ⟦2⟧: year ⟦3⟧.
+807|year ⟦1⟧
+808|Doubling time from a rate
+809|About how long does ⟦1⟧ take to double at ⟦2⟧ growth per year? Use a table.
+810|It doubles during year ⟦1⟧.
+811|about ⟦1⟧ years
+812|Plan A adds ⟦1⟧ subscribers a month from ⟦2⟧. Plan B grows ⟦3⟧ a month from ⟦4⟧. Compare after ⟦5⟧ months.
+813|An amount grows from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years at a constant rate. Find the rate.
+814|Write a model: ⟦1⟧ growing ⟦2⟧ per year.
+815|State the growth rate of ⟦1⟧.
+816|⟦1⟧ bacteria double every hour. How many after ⟦2⟧ h?
+817|A population of ⟦1⟧ doubles every ⟦2⟧ years. Find it after ⟦3⟧ years.
+818|Table ⟦1⟧: ⟦2⟧. Find the rate and model.
+819|A video has ⟦1⟧ views and views grow ⟦2⟧ per day. After how many whole days does it pass ⟦3⟧?
+820|A colony triples every ⟦1⟧ h from ⟦2⟧. Find it after ⟦3⟧ h.
+821|Town C: ⟦1⟧, ⟦2⟧ per year. Town D: ⟦3⟧, ⟦4⟧ per year. In which whole year does D first have more people?
+822|A population doubles every ⟦1⟧ years. By what percent does it grow in ⟦2⟧ years?
+823|⟦1⟧: about ⟦2⟧
+824|A culture of ⟦1⟧ grows to ⟦2⟧ in ⟦3⟧ h by doubling. Find the doubling time.
+825|Explain why a ⟦1⟧ increase followed by a ⟦2⟧ increase is a ⟦3⟧ increase overall.
+826|Growing by ⟦1⟧ per period means multiplying by ⟦2⟧ each period: ⟦3⟧. Doubling every ⟦4⟧ units gives ⟦5⟧. Read the initial value from the coefficient and the rate from the factor minus ⟦6⟧. Find when a target is reached by trying whole periods or reading the graph.
+827|Write growth models.
+828|Use doubling and tripling models.
+829|Read rates.
+830|Find times; compare with linear growth.
+831|time to double
+832|Would you rather have ⟦1⟧ cent doubled every day for ⟦2⟧ days, or ⟦3⟧ cents today?
+833|1. Percent growth
+834|⟦1⟧ each period: multiply by ⟦2⟧.⏎⟦E1⟧
+835|2. Doubling
+836|⟦1⟧: the exponent counts doublings.
+837|Exponent counts periods.
+838|Round at the end.
+#### ch7/bank/em7_5.mjs
+839|What percent growth does ⟦1⟧ show?
+840|Enter the initial value of ⟦1⟧.
+841|Enter the growth factor for ⟦1⟧ growth.
+842|⟦1⟧ grows ⟦2⟧ per year. Enter the amount after ⟦3⟧ year.
+843|⟦1⟧ grows ⟦2⟧ per year. Enter the amount after ⟦3⟧ years.
+844|⟦1⟧ bacteria double every hour. Enter the number after ⟦2⟧ hours.
+845|⟦1⟧ cells triple every day. Enter the number after ⟦2⟧ days.
+846|A population doubles every ⟦1⟧ years. How many doublings in ⟦2⟧ years?
+847|Factor 1.07.
+848|In A = A₀(1 + r)ᵗ, what does t count?
+849|the number of growth periods
+850|the rate
+851|the starting amount
+852|the percent
+853|Exponent.
+854|Growing ⟦1⟧ per year for ⟦2⟧ years is the same as growing ⟦3⟧ once.
+855|Exponential growth adds the same amount each period.
+856|Multiplies by the same factor.
+857|The time for a quantity to double is called the doubling ____.
+858|time
+859|Doubling time.
+860|The graph shows A = 600(1.2)ᵗ. What is the growth rate?
+861|From the graph of A = 600(1.2)ᵗ, enter A at t = 2.
+862|Enter the doubling-model value ⟦1⟧ at ⟦2⟧.
+863|Two doublings.
+864|A town grows from ⟦1⟧ by ⟦2⟧ a year. Which expression gives the population after ⟦3⟧ years?
+865|Factor 1.02.
+866|What percent growth rate gives a factor of ⟦1⟧?
+867|A city of ⟦1⟧ grows ⟦2⟧ per year. Enter its population after ⟦3⟧ years (two decimals).
+868|⟦1⟧ bacteria double every ⟦2⟧ min. Enter the number after ⟦3⟧ hour.
+869|4 doublings.
+870|Table: ⟦1⟧: ⟦2⟧. Enter the percent growth rate.
+871|Plan A adds 100 each year from 1000; plan B grows 8% from 1000. After 20 years …
+872|B is larger
+873|A is larger
+874|Select every growth model.
+875|Factor > 1, exponential.
+876|A doubling time of ⟦1⟧ years means the quantity is ⟦2⟧ times larger after ⟦3⟧ years.
+877|⟦1⟧ with ⟦2⟧ gives ⟦3⟧ growth per period.
+878|If a quantity triples every ⟦1⟧ hours, ⟦2⟧. The missing number is ____.
+879|Base 3.
+880|The graph shows linear (green) and exponential (violet) growth from the same start. Which is true?
+881|the exponential overtakes the linear
+882|the linear always stays ahead
+883|both are linear
+884|Exponential wins eventually.
+885|For the graph (violet: 1000(1.08)ᵗ, green: 1000 + 100t), enter the first whole year when violet is ahead.
+886|Year 6: 1586.87 < 1600; year 7: 1713.82 > 1700.
+887|A population doubles every ⟦1⟧ years from ⟦2⟧. Enter it after ⟦3⟧ years.
+888|An amount grows from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years at a constant rate. Enter the percent rate.
+889|A rumour starts with ⟦1⟧ people and triples every hour. Enter the number after ⟦2⟧ hours.
+890|A colony of ⟦1⟧ doubles every ⟦2⟧ h. After how many hours does it reach ⟦3⟧?
+891|32 = 2⁵: 5 doublings.
+892|What single growth factor is the same as ⟦1⟧ growth for ⟦2⟧ years? (decimal)
+#### ch7/bank/h7_5.mjs
+893|An amount grows from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years at a constant rate. Enter the percent rate (two decimals).
+894|A population triples every ⟦1⟧ years. By what factor does it grow in ⟦2⟧ years? (two decimals)
+895|Town A: ⟦1⟧, ⟦2⟧ per year. Town B: ⟦3⟧, ⟦4⟧ per year. Enter the first whole year B is larger.
+896|Compare year by year.
+897|⟦1⟧ bacteria double every ⟦2⟧ min. How many minutes until there are ⟦3⟧?
+898|64 = 2⁶: 6 doublings.
+899|⟦1⟧: enter the amount at ⟦2⟧.
+900|Doubling at 3.5%.
+901|The graph shows A = A₀·2^(t/d). Using the marked points, what is d?
+902|A doubles from 500 to 1000 in 6.
+903|For that graph, enter A at t = 15.
+904|it grows 6% per period
+905|after 2 periods it has grown 12.36%
+906|it doubles in under 12 periods
+907|it adds 6 each period
+908|If a quantity grows ⟦1⟧ each year, it more than doubles in ⟦2⟧ years.
+909|A video's views grow ⟦1⟧ per day from ⟦2⟧. On which whole day does it first pass ⟦3⟧?
+910|Find the yearly rate (percent, two decimals) at which an amount doubles in exactly ⟦1⟧ years.
+911|The table shows t = 0, 1, 2, 3 and A = 50, 65, 84.5, 109.85. Which model?
+912|Ratio 1.3.
+913|Using ⟦1⟧, enter ⟦2⟧ at ⟦3⟧ (two decimals).
+914|A colony grows from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ h by doubling. Enter the doubling time (h).
+915|Growth of ⟦1⟧ per year makes ⟦2⟧ into ⟦3⟧ in ⟦4⟧ years. Enter ⟦5⟧.
+916|A tree's height grows ⟦1⟧ per year from ⟦2⟧ m. In which whole year does it first exceed ⟦3⟧ m?
+917|⟦1⟧ grows ⟦2⟧ per quarter. Enter the amount after ⟦3⟧ years.
+918|12 quarters.
+919|What percent growth per year gives ⟦1⟧ growth over ⟦2⟧ years?
+920|A population is ⟦1⟧ now and grows ⟦2⟧ per year. What was it (to the nearest whole) ⟦3⟧ years ago?
+#### ch7/l7_6.mjs
+921|7.6 Exponential Decay
+922|Exponential Decay
+923|Some quantities shrink by the same <b>percent</b> each period: a car loses value, a medicine leaves the body, air leaks from a tire. Losing ⟦1⟧ per period means keeping ⟦2⟧, so after ⟦3⟧ periods ⟦4⟧. When a quantity halves every ⟦5⟧ time units, ⟦6⟧ — the <b>half-life</b> model. The graphs fall quickly at first, then level off toward an asymptote.
+924|write a decay model A = A₀(1 − r)ᵗ from a percent loss;
+925|write and use a half-life model A = A₀(½)^(t/h);
+926|identify the decay rate and initial value from an equation or table;
+927|find when a quantity falls below a level using tables or graphs;
+928|model cooling as a decaying difference from room temperature.
+929|B2.2 (identify exponential functions arising from decay situations: radioactive decay, cooling rates, pressure in a leaking tire), B2.3 (solve problems using given exponential equations and graphs)
+930|Decrease ⟦1⟧ by ⟦2⟧ in one step.
+931|Decreasing: ⟦1⟧.
+932|Decay rate r
+933|the percent lost per period, as a decimal
+934|Decay factor
+935|1 − r: the fraction kept each period
+936|Half-life h
+937|time for the amount to halve
+938|Depreciation
+939|loss of value over time
+940|a car
+941|the level the graph approaches
+942|0, or room temperature
+943|📌 Losing a percent each period
+944|Value ($)
+945|loses r% per period
+946|half-life h
+947|cooling to room temperature R
+948|Losing ⟦1⟧ means keeping ⟦2⟧: the decay factor is ⟦3⟧. The exponent counts periods (years, half-lives, hours). The graph approaches its asymptote but never reaches it.
+949|Losing 15% is a factor of 0.85, not 0.15 or 1.15.
+950|For half-life h, the exponent is t/h, not t.
+951|Decay never reaches 0 in the model; it only gets close.
+952|For cooling, the DIFFERENCE from room temperature decays, not the temperature itself.
+953|Read 'below' carefully: find the first whole period past the level.
+954|A ⟦1⟧ dollar car loses ⟦2⟧ of its value each year. Write a model and find its value after ⟦3⟧ years.
+955|<b>Factor.</b> Keeps ⟦1⟧: ⟦2⟧.
+956|<b>Check.</b> The yearly loss shrinks: ⟦1⟧ in year 1, only about ⟦2⟧ in year 5 ✓
+957|V = 32 000(0.85)ᵗ; about 14 198.57 dollars
+958|Half-life
+959|A patient takes ⟦1⟧ mg of a drug with a half-life of ⟦2⟧ h. How much remains after ⟦3⟧ h? After ⟦4⟧ h?
+960|<b>24 h.</b> ⟦1⟧ half-lives: ⟦2⟧ mg.
+961|<b>Check.</b> ⟦1⟧ lies between ⟦2⟧ and ⟦3⟧ ✓
+962|5 mg; about 14.14 mg
+963|Reading decay rates
+964|(a) Find the initial value and decay rate of ⟦1⟧. (b) A table has ⟦2⟧ for ⟦3⟧. Find the decay rate and model.
+965|<b>(a)</b> Initial ⟦1⟧; factor ⟦2⟧ loses ⟦3⟧ per period.
+966|<b>Rate.</b> ⟦1⟧ per period.
+967|A leaking tire
+968|A tire at ⟦1⟧ kPa loses ⟦2⟧ of its pressure each hour. After how many whole hours is it first below ⟦3⟧ kPa?
+969|<b>Try values.</b> ⟦1⟧: ⟦2⟧ — still above.
+970|<b>Next hour.</b> ⟦1⟧: ⟦2⟧ — below.
+971|<b>Answer.</b> After ⟦1⟧ hours.
+972|8 hours
+973|180 kPa
+974|p (kPa)
+975|Cooling
+976|Tea at ⟦1⟧ °C cools in a ⟦2⟧ °C room. The difference from room temperature halves every ⟦3⟧ min. Write a model and find the temperature after ⟦4⟧ min.
+977|<b>Difference.</b> Starts at ⟦1⟧ °C and halves every ⟦2⟧ min: ⟦3⟧.
+978|<b>16 min.</b> ⟦1⟧: ⟦2⟧ °C.
+979|<b>Asymptote.</b> ⟦1⟧: the tea approaches room temperature ✓
+980|room 20 °C
+981|What percent decay rate does ⟦1⟧ represent?
+982|⟦1⟧ g of a substance has a half-life of ⟦2⟧ days. How much is left after ⟦3⟧ days?
+983|Three halvings.
+984|Two half-lives.
+985|Which equation shows decay?
+986|Factor between 0 and 1.
+987|Finding a half-life
+988|A sample decays from ⟦1⟧ mg to ⟦2⟧ mg in ⟦3⟧ h. Find its half-life.
+989|<b>Fraction left.</b> ⟦1⟧: three half-lives.
+990|<b>Half-life.</b> ⟦1⟧ h.
+991|<b>Check.</b> ⟦1⟧ at ⟦2⟧ h ✓
+992|7 hours
+993|Finding a depreciation rate
+994|A machine worth ⟦1⟧ dollars is worth ⟦2⟧ dollars two years later. Find the yearly depreciation rate.
+995|15% per year
+996|⟦1⟧ atoms have a half-life of ⟦2⟧ years. How many remain after ⟦3⟧ years?
+997|Four halvings.
+998|For which whole ⟦1⟧ is ⟦2⟧ first below ⟦3⟧?
+999|⟦1⟧. Find ⟦2⟧ at ⟦3⟧.
+1000|A quantity decays from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years at a constant rate. Find the percent rate.
+1001|What is the decay model?
+1002|A = A₀(1 − r)ᵗ: keep 1 − r of the amount each period.
+1003|How does a half-life model work?
+1004|A = A₀(½)^(t/h): t/h counts the number of half-lives.
+1005|How do I get the rate from y = 650(0.92)ᵗ?
+1006|1 − 0.92 = 0.08: 8% lost per period.
+1007|How do I model cooling?
+1008|T = room + (start − room)(½)^(t/h): the difference decays.
+1009|Does the amount ever reach zero?
+1010|Not in the model: the graph approaches its asymptote.
+1011|Half-life: A₀(½)^(t/h).
+1012|1 − factor = decay rate.
+1013|Cooling: the difference from room temperature decays.
+1014|7.7 reviews the whole chapter.
+#### ch7/ws/w7_6.mjs
+1015|A phone bought for ⟦1⟧ dollars loses ⟦2⟧ of its value per year. Find its value after ⟦3⟧ years.
+1016|A ⟦1⟧ mg sample has a half-life of ⟦2⟧ days. How much is left after ⟦3⟧ days? After ⟦4⟧ days?
+1017|⟦1⟧ half-lives: ⟦2⟧ mg.
+1018|State the initial value and decay rate of ⟦1⟧.
+1019|⟦1⟧: ⟦2⟧ per period.
+1020|Hours ⟦1⟧: ⟦2⟧. Find the decay rate and model.
+1021|Ratios ⟦1⟧.
+1022|⟦1⟧ per hour: ⟦2⟧.
+1023|Below a level
+1024|A pool's chlorine level is ⟦1⟧ ppm and drops ⟦2⟧ per day. On which day is it first below ⟦3⟧ ppm?
+1025|ppm
+1026|day ⟦1⟧
+1027|Soup at ⟦1⟧ °C cools in a ⟦2⟧ °C room; the difference halves every ⟦3⟧ min. Find the temperature after ⟦4⟧ min.
+1028|A sample decays from ⟦1⟧ g to ⟦2⟧ g in ⟦3⟧ min. Find the half-life.
+1029|⟦1⟧ min.
+1030|⟦1⟧ min
+1031|Finding a rate
+1032|A car worth ⟦1⟧ dollars is worth ⟦2⟧ dollars two years later. Find the yearly depreciation rate.
+1033|Decay vs linear
+1034|Machine A loses ⟦1⟧ dollars a year from ⟦2⟧; machine B loses ⟦3⟧ a year from ⟦4⟧. Which is worth more after ⟦5⟧ years?
+1035|Write a model: ⟦1⟧ losing ⟦2⟧ per year.
+1036|State the decay rate of ⟦1⟧.
+1037|⟦1⟧ g with a half-life of ⟦2⟧ h: how much after ⟦3⟧ h?
+1038|A drug has a half-life of ⟦1⟧ h. What percent remains after ⟦2⟧ h?
+1039|A tire at ⟦1⟧ kPa loses ⟦2⟧ per hour. Find the pressure after ⟦3⟧ h.
+1040|⟦1⟧ kPa
+1041|Table: ⟦1⟧. Find the rate and model.
+1042|A ⟦1⟧ mg dose has a half-life of ⟦2⟧ h. After how many whole hours is less than ⟦3⟧ mg left?
+1043|A value drops from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years. Find the yearly rate.
+1044|A sample loses ⟦1⟧ of its mass in ⟦2⟧ days. Find its half-life.
+1045|⟦1⟧ left: ⟦2⟧ half-lives, ⟦3⟧ days
+1046|Explain why a ⟦1⟧ loss followed by a ⟦2⟧ gain does not return to the start.
+1047|⟦1⟧: a ⟦2⟧ loss
+1048|Coffee at ⟦1⟧ °C in a ⟦2⟧ °C room is at ⟦3⟧ °C after ⟦4⟧ min. Find the halving time of the difference and the temperature at ⟦5⟧ min.
+1049|⟦1⟧: ⟦2⟧ min; ⟦3⟧ °C
+1050|Losing ⟦1⟧ per period means keeping ⟦2⟧: ⟦3⟧. A half-life ⟦4⟧ gives ⟦5⟧. In cooling, the difference from room temperature decays: ⟦6⟧. Decay graphs fall quickly and level off toward an asymptote.
+1051|Write decay models.
+1052|Use half-life models.
+1053|Read decay rates.
+1054|Find when a level is passed; model cooling.
+1055|time to halve
+1056|loss of value
+1057|level approached
+1058|If a medicine halves every ⟦1⟧ hours, is it ever completely gone?
+1059|1. Percent decay
+1060|Keep ⟦1⟧ each period.⏎⟦E1⟧
+1061|2. Half-life and cooling
+1062|Exponent ⟦1⟧ counts half-lives; for cooling, the difference decays.
+1063|Cooling: add room temperature back.
+#### ch7/bank/em7_6.mjs
+1064|What percent decay does ⟦1⟧ show?
+1065|Enter the decay factor for a ⟦1⟧ loss per year.
+1066|⟦1⟧ loses ⟦2⟧ per year. Enter the amount after ⟦3⟧ year.
+1067|⟦1⟧ loses ⟦2⟧ per year. Enter the amount after ⟦3⟧ years.
+1068|⟦1⟧ g with a half-life of ⟦2⟧ day: enter the mass after ⟦3⟧ days.
+1069|A drug has a half-life of ⟦1⟧ h. How many half-lives in ⟦2⟧ h?
+1070|⟦1⟧. Enter ⟦2⟧ at ⟦3⟧.
+1071|Two halvings.
+1072|Which models a ⟦1⟧ loss per year from ⟦2⟧?
+1073|Keep 91%.
+1074|A half-life is …
+1075|the time for half of the amount to remain
+1076|half the total time
+1077|the time to reach zero
+1078|the decay rate
+1079|An exponential decay model eventually reaches exactly ⟦1⟧.
+1080|It approaches 0.
+1081|⟦1⟧ is decreasing.
+1082|The loss of value of an item over time is called ____.
+1083|depreciation
+1084|Depreciation.
+1085|The graph shows a half-life model. What is the half-life?
+1086|400 → 200 in 3 h.
+1087|From the same graph, enter A at t = 9.
+1088|A car worth ⟦1⟧ dollars loses ⟦2⟧ per year. Enter its value after ⟦3⟧ years.
+1089|What percent loss per period gives a factor of ⟦1⟧?
+1090|Tea cools toward room temperature ⟦1⟧ °C. Its graph levels off at …
+1091|it never levels off
+1092|Asymptote at room temperature.
+1093|A phone loses ⟦1⟧ per year from ⟦2⟧ dollars. Enter its value after ⟦3⟧ years.
+1094|⟦1⟧ mg with a half-life of ⟦2⟧ h: enter the amount after ⟦3⟧ h.
+1095|2.5 half-lives.
+1096|Table: ⟦1⟧: ⟦2⟧. Enter the percent decay rate.
+1097|Select every decay model.
+1098|Losing ⟦1⟧ two years in a row is the same as losing ⟦2⟧ once.
+1099|0.81: a 19% loss.
+1100|After ⟦1⟧ half-lives, ⟦2⟧ of a substance remains.
+1101|For a half-life ⟦1⟧, ⟦2⟧. The missing letter is ____.
+1102|The graph shows a decaying amount. What is the decay rate per year?
+1103|Using that graph (A = 500(0.8)ᵗ), enter A at t = 3.
+1104|A sample decays from ⟦1⟧ g to ⟦2⟧ g in ⟦3⟧ days. Enter the half-life (days).
+1105|1/8: three halvings.
+1106|A value drops from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years. Enter the percent rate.
+1107|Pressure ⟦1⟧ kPa. Enter ⟦2⟧ after ⟦3⟧ h.
+1108|What percent of a drug remains after ⟦1⟧ h if its half-life is ⟦2⟧ h?
+1109|Coffee: ⟦1⟧. Enter ⟦2⟧ at ⟦3⟧.
+1110|A machine worth ⟦1⟧ dollars loses ⟦2⟧ per year. Enter its value after ⟦3⟧ years.
+#### ch7/bank/h7_6.mjs
+1111|A car loses ⟦1⟧ per year. What percent of its value is left after ⟦2⟧ years?
+1112|A value falls from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years. Enter the percent rate.
+1113|A sample loses ⟦1⟧ of its mass in ⟦2⟧ h. Enter the half-life (h).
+1114|1/16: 4 halvings.
+1115|Soup at ⟦1⟧ °C in a ⟦2⟧ °C room is ⟦3⟧ °C after ⟦4⟧ min. Using the halving-difference model, enter ⟦5⟧ at ⟦6⟧ min.
+1116|Difference 70 → 35 in 8 min.
+1117|For the soup above, after how many whole minutes is it first below ⟦1⟧ °C?
+1118|The graph shows A = A₀(1 − r)ᵗ with marked points. Which r?
+1119|For that graph, enter A at t = 5.
+1120|a 30% loss is a factor of 0.7
+1121|half-life does not depend on the starting amount
+1122|after 2 half-lives, 25% remains
+1123|a decay graph has an x-intercept
+1124|A ⟦1⟧ loss followed by a ⟦2⟧ gain returns to the start.
+1125|Machine A loses ⟦1⟧ a year from ⟦2⟧; machine B loses ⟦3⟧ a year from ⟦4⟧. Enter the first whole year B is worth MORE than A.
+1126|Find the yearly decay rate (percent, two decimals) that halves a value in exactly ⟦1⟧ years.
+1127|⟦1⟧ atoms, half-life ⟦2⟧ min. After how many minutes are ⟦3⟧ atoms left?
+1128|64 = 4096/64: 6 halvings.
+1129|A tire loses ⟦1⟧ per hour from ⟦2⟧ kPa. After how many whole hours is it first below ⟦3⟧ kPa?
+1130|A medicine's level halves every 6 h and a new dose is needed below 25% of the start. When?
+1131|after 12 h
+1132|after 6 h
+1133|after 24 h
+1134|after 3 h
+1135|Water in a leaky tank: ⟦1⟧ L after ⟦2⟧ min. Enter the litres lost in the first ⟦3⟧ min.
+1136|A value is ⟦1⟧ now after losing ⟦2⟧ per year for ⟦3⟧ years. What was it originally?
+1137|A decay model has ⟦1⟧ and ⟦2⟧. Enter ⟦3⟧.
+1138|Factor 0.9: 360 ÷ 0.81.
+1139|Light loses ⟦1⟧ of its intensity for each metre of murky water. What percent remains at ⟦2⟧ m?
+1140|A substance has a half-life of ⟦1⟧ years. What percent remains after ⟦2⟧ years?
+#### ch7/l7_7.mjs
+1141|7.7 Chapter 7 Review
+1142|Chapter 7 Review
+1143|Chapter 7 built exponents from counting factors to fractions and negatives, then used them in exponential functions. The key ideas: the exponent laws (same base: add, subtract, multiply exponents); ⟦1⟧, ⟦2⟧, ⟦3⟧; graphs of ⟦4⟧ with a constant ratio; and the growth and decay models ⟦5⟧ and half-life/doubling models.
+1144|simplify and evaluate with all the exponent laws;
+1145|evaluate zero, negative and rational exponents;
+1146|graph exponential functions and state their properties;
+1147|identify exponential relations from tables;
+1148|solve growth and decay problems.
+1149|B1.1–B1.4, B2.1–B2.3 (chapter 7 review)
+1150|Growth factor for ⟦1⟧ growth? For ⟦2⟧ decay?
+1151|Exponent laws
+1152|add, subtract, multiply exponents (same base)
+1153|denominator = root, numerator = power
+1154|y = a·bˣ, constant ratio b
+1155|Growth / decay
+1156|factor 1 + r / 1 − r
+1157|Half-life / doubling time
+1158|time to halve / double
+1159|same base: × add, ÷ subtract, power of a power multiply
+1160|y = a·bˣ: range y > 0, asymptote y = 0, constant ratio
+1161|growth A₀(1 + r)ᵗ, doubling A₀·2^(t/d)
+1162|decay A₀(1 − r)ᵗ, half-life A₀(½)^(t/h)
+1163|Write everything with the same base when possible (⟦1⟧, ⟦2⟧); then the laws do the work. In a word problem, find ⟦3⟧, the factor, and what one period is — then the exponent counts periods.
+1164|Same base first
+1165|<b>Base 2.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+1166|Algebraic simplification
+1167|<b>Positive form.</b> ⟦1⟧.
+1168|Graph and properties
+1169|Graph ⟦1⟧ and state the ⟦2⟧-intercept, asymptote, range and whether it increases.
+1170|<b>Intercept.</b> ⟦1⟧.
+1171|<b>Asymptote and range.</b> ⟦1⟧; ⟦2⟧.
+1172|<b>Behaviour.</b> Decreasing (base ⟦1⟧).
+1173|y-int 4, asymptote y = 0, range y > 0, decreasing
+1174|Growth problem
+1175|A colony of ⟦1⟧ grows ⟦2⟧ per day. Find its size after ⟦3⟧ week and the first whole day it exceeds ⟦4⟧.
+1176|<b>1 week.</b> ⟦1⟧.
+1177|<b>Target.</b> ⟦1⟧: ⟦2⟧; ⟦3⟧: ⟦4⟧.
+1178|<b>Answer.</b> About ⟦1⟧ after a week; first above ⟦2⟧ on day ⟦3⟧.
+1179|≈ 2571; day 13
+1180|Decay problem
+1181|A radioactive sample of ⟦1⟧ g has a half-life of ⟦2⟧ years. How much is left after ⟦3⟧ years, and after how many half-lives is less than ⟦4⟧ g left?
+1182|<b>75 years.</b> ⟦1⟧ half-lives: ⟦2⟧ g.
+1183|<b>Below 20 g.</b> ⟦1⟧: after ⟦2⟧ half-lives (⟦3⟧ years).
+1184|≈ 88.39 g; after 5 half-lives (150 years)
+1185|rat
+1186|A table with equal ⟦1⟧-steps has values ⟦2⟧. What kind of relation is it?
+1187|Constant ratio 3.
+1188|Ratio ⟦1⟧: exponential.
+1189|Solving with a common base
+1190|<b>Base 3.</b> ⟦1⟧.
+1191|<b>Equate exponents.</b> ⟦1⟧.
+1192|Growth versus decay
+1193|Town A: ⟦1⟧ growing ⟦2⟧ per year. Town B: ⟦3⟧ shrinking ⟦4⟧ per year. In which whole year does A first have more people?
+1194|<b>Models.</b> ⟦1⟧, ⟦2⟧.
+1195|<b>Try.</b> ⟦1⟧: A ⟦2⟧, B ⟦3⟧ (B still ahead).
+1196|<b>Next.</b> ⟦1⟧: A ⟦2⟧, B ⟦3⟧: A ahead.
+1197|year 9
+1198|A drug has a half-life of ⟦1⟧ h. What percent of a dose remains after ⟦2⟧ h?
+1199|An investment doubles every ⟦1⟧ years. By what factor does it grow in ⟦2⟧ years?
+1200|What is the first step in a messy exponent expression?
+1201|Write every base as a power of the same prime, then apply the laws.
+1202|How do I deal with b^(−m/n)?
+1203|Reciprocal, root, power.
+1204|How do I know a table is exponential?
+1205|Equal x-steps give a constant ratio.
+1206|How do I set up a word problem?
+1207|Find A₀, the factor (1 ± r, 2, ½), and what the exponent counts.
+1208|Try whole periods (or read the graph) until the model passes the target.
+1209|Laws: add, subtract, multiply exponents.
+1210|y = a·bˣ: constant ratio, asymptote y = 0.
+1211|Growth (1 + r), decay (1 − r), half-life (½)^(t/h).
+1212|Chapter 8 applies exponential growth to money: compound interest and annuities.
+#### ch7/asg.mjs
+1213|Assignment 7.1 — The Laws of Exponents
+1214|1. The diagram shows the factors of ⟦1⟧ and ⟦2⟧. Write ⟦3⟧ as a single power and explain the product law. [[s1|Factors of 6³ and 6⁴]]
+1215|2. Write as a single power: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1216|3. Use the diagram to explain why ⟦1⟧. [[s2|Groups of factors]]
+1217|4. Evaluate without a calculator: ⟦1⟧.
+1218|5. Find ⟦1⟧: (a) ⟦2⟧; (b) ⟦3⟧.
+1219|6. Explain why ⟦1⟧ can be written as ⟦2⟧, but ⟦3⟧ cannot be written as ⟦4⟧.
+1220|7. Explain the difference between ⟦1⟧ and ⟦2⟧.
+1221|8. Simplify ⟦1⟧.
+1222|9. Simplify ⟦1⟧.
+1223|10. A bacterium splits into ⟦1⟧ every hour. Write the number of bacteria from one cell after ⟦2⟧ h, and after ⟦3⟧ more hours, as powers of ⟦4⟧. By what factor did the number grow in the second ⟦5⟧ h?
+1224|11. Evaluate ⟦1⟧.
+1225|12. Simplify ⟦1⟧.
+1226|Assignment 7.2 — Zero and Negative Exponents
+1227|top 4²
+1228|bottom 4⁵
+1229|1. Evaluate: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1230|2. The graph of ⟦1⟧ is shown. Use the pattern to state ⟦2⟧ and ⟦3⟧. [[g|y = 3ˣ]]
+1231|3. Evaluate: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1232|4. Use the diagram to explain why ⟦1⟧. [[s|Cancelling factors]]
+1233|5. Evaluate ⟦1⟧.
+1234|6. A student says ⟦1⟧. Explain the error.
+1235|7. Explain why ⟦1⟧ is undefined but ⟦2⟧.
+1236|8. Evaluate ⟦1⟧.
+1237|9. Simplify with positive exponents: ⟦1⟧.
+1238|10. A grain of sand has mass about ⟦1⟧ kg. How many grains make ⟦2⟧ tonne (⟦3⟧ kg)?
+1239|11. Simplify ⟦1⟧.
+1240|12. Find ⟦1⟧ if ⟦2⟧.
+1241|Assignment 7.3 — Rational Exponents
+1242|1. Use the graph to evaluate ⟦1⟧ and ⟦2⟧. [[g|y = x^(1/2) and y = x^(1/3)]]
+1243|2. Evaluate: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1244|4. Explain, using the product law, why ⟦1⟧ must be ⟦2⟧.
+1245|6. Explain why it is easier to evaluate ⟦1⟧ by taking the root first.
+1246|7. Explain why ⟦1⟧ is not a real number while ⟦2⟧ is.
+1247|8. The graph shows the edge ⟦1⟧ of a cube with volume ⟦2⟧. Find the edge of a ⟦3⟧ cm³ cube and its surface area. [[cube|Edge vs volume]]
+1248|9. A square field has area ⟦1⟧ m². Find its perimeter using a rational exponent.
+1249|10. Simplify ⟦1⟧.
+1250|11. Solve ⟦1⟧.
+1251|12. Evaluate ⟦1⟧.
+1252|Assignment 7.4 — Exponential Functions and Their Graphs
+1253|1. The graph of ⟦1⟧ is shown. State its domain, range, ⟦2⟧-intercept, asymptote and whether it increases. [[g1|y = 2.5ˣ]]
+1254|2. Make a table of values for ⟦1⟧, ⟦2⟧, and sketch it.
+1255|3. Classify each table (⟦1⟧): (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+1256|4. Find the equation ⟦1⟧ of the graph shown. [[g2|An exponential graph]]
+1257|5. ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧.
+1258|6. Explain why the graph of ⟦1⟧ never touches the ⟦2⟧-axis.
+1259|7. Explain how to tell from a table whether a relation is linear, quadratic or exponential.
+1260|8. Compare ⟦1⟧ and ⟦2⟧ for ⟦3⟧. Where are they equal, and which grows faster?
+1261|9. Solve ⟦1⟧ and ⟦2⟧ using a graph or a table.
+1262|11. ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧.
+1263|12. For which positive integers ⟦1⟧ is ⟦2⟧? Use a table and explain.
+1264|Assignment 7.5 — Exponential Growth
+1265|1. State the initial value and growth rate: (a) ⟦1⟧; (b) ⟦2⟧.
+1266|2. Write a growth model: ⟦1⟧ growing ⟦2⟧ per year.
+1267|3. A culture of ⟦1⟧ cells doubles every ⟦2⟧ min. Find the number after ⟦3⟧ h.
+1268|4. The graph shows ⟦1⟧. Find the population after ⟦2⟧ years and estimate when it reaches ⟦3⟧. [[pop|Population growth]]
+1269|5. A table has ⟦1⟧ and ⟦2⟧. Show it is exponential and write the model.
+1270|6. Explain why ⟦1⟧ growth for two years is more than ⟦2⟧ growth once.
+1271|7. The graph shows linear (green) and exponential (violet) growth. Describe what happens over time and why. [[two|Linear vs exponential]]
+1272|8. A town of ⟦1⟧ grows ⟦2⟧ a year. In which year does it first pass ⟦3⟧?
+1273|9. A video has ⟦1⟧ views and the views grow ⟦2⟧ per day. How many views after a week?
+1274|10. Investment A grows ⟦1⟧ per year; investment B doubles every ⟦2⟧ years. Which grows faster? Explain with numbers.
+1275|11. An amount grows from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years at a constant rate. Find the rate.
+1276|12. A population doubles every ⟦1⟧ years. Find its percent growth per year (two decimals).
+1277|Assignment 7.6 — Exponential Decay
+1278|1. State the initial value and decay rate: (a) ⟦1⟧; (b) ⟦2⟧.
+1279|2. Write a decay model: a ⟦1⟧ dollar truck losing ⟦2⟧ per year.
+1280|3. The graph shows a drug in the body. Find the half-life and the amount after ⟦1⟧ h. [[hl|Drug level]]
+1281|4. A table has ⟦1⟧ and ⟦2⟧. Find the decay rate and model.
+1282|5. A sample decays from ⟦1⟧ g to ⟦2⟧ g in ⟦3⟧ days. Find its half-life.
+1283|6. Explain why a decay model never reaches zero.
+1284|7. Explain why, for cooling, it is the difference from room temperature that decays.
+1285|8. The graph shows tea cooling in a ⟦1⟧ °C room. Write its model and find the temperature after ⟦2⟧ min. [[cool|Cooling tea]]
+1286|9. A tire at ⟦1⟧ kPa loses ⟦2⟧ per hour. After how many whole hours is it first below ⟦3⟧ kPa?
+1287|10. Compare a ⟦1⟧ dollar car losing ⟦2⟧ dollars per year with one losing ⟦3⟧ per year. Which is worth more after ⟦4⟧ years?
+1288|11. A value drops from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years. Find the yearly rate and the value after ⟦4⟧ years.
+1289|12. A drug's half-life is ⟦1⟧ h and a patient needs at least ⟦2⟧ of a dose. Find, to the nearest hour, when the next dose is due.
+#### ch7/efig.mjs
+1290|width="$1" style="max-width:100%;height:auto;" height
+#### ch7/written.mjs
+1291|(a) Use the diagram to explain the quotient law for ⟦1⟧. (b) Evaluate ⟦2⟧. (c) Simplify ⟦3⟧.
+1292|(a) two factors cancel, leaving ⟦1⟧. (b) ⟦2⟧. (c) ⟦3⟧. [1, 2, 1.]
+1293|(a) Evaluate ⟦1⟧. (b) Simplify ⟦2⟧. (c) Find ⟦3⟧ if ⟦4⟧.
+1294|(a) Use the pattern on the graph of ⟦1⟧ to explain why ⟦2⟧ and ⟦3⟧. (b) Evaluate ⟦4⟧ and ⟦5⟧.
+1295|(a) each step left halves: ⟦1⟧. (b) ⟦2⟧; ⟦3⟧. [2, 2.]
+1296|(a) Evaluate ⟦1⟧. (b) Simplify ⟦2⟧ with positive exponents. (c) Evaluate ⟦3⟧.
+1297|(a) ⟦1⟧. (b) inside ⟦2⟧; answer ⟦3⟧. (c) ⟦4⟧. [2, 2, 1.]
+1298|exponents of 3
+1299|(a) Explain why ⟦1⟧. (b) Evaluate ⟦2⟧ and ⟦3⟧. (c) Write ⟦4⟧ as a power.
+1300|(a) ⟦1⟧, so it squares to ⟦2⟧. (b) ⟦3⟧; ⟦4⟧. (c) ⟦5⟧. [1, 2, 1.]
+1301|(a) Evaluate ⟦1⟧. (b) Solve ⟦2⟧. (c) A cube has volume ⟦3⟧ cm³; use exponents to find its surface area.
+1302|(a) ⟦1⟧. (b) ⟦2⟧, ⟦3⟧. (c) edge ⟦4⟧, area ⟦5⟧ cm². [2, 2, 1.]
+1303|(a) Graph ⟦1⟧ for ⟦2⟧. (b) State domain, range, ⟦3⟧-intercept and asymptote. (c) Is it growth or decay?
+1304|(a) points ⟦1⟧. (b) all reals; ⟦2⟧; ⟦3⟧; ⟦4⟧. (c) decay. [2, 1, 1.]
+1305|The graph passes through ⟦1⟧ and ⟦2⟧. (a) Find ⟦3⟧. (b) Find ⟦4⟧ at ⟦5⟧ and ⟦6⟧. (c) Show with a table why it is not quadratic.
+1306|(a) ⟦1⟧, ⟦2⟧: ⟦3⟧. (b) ⟦4⟧; ⟦5⟧. (c) values ⟦6⟧: ratios constant ⟦7⟧, second differences ⟦8⟧ not constant. [2, 2, 1.]
+1307|A town of ⟦1⟧ grows ⟦2⟧ per year. (a) Write a model. (b) Find the population after ⟦3⟧ years. (c) In which year does it first pass ⟦4⟧?
+1308|(a) ⟦1⟧. (b) ⟦2⟧. (c) year ⟦3⟧. [1, 1, 2.]
+1309|Culture A starts with ⟦1⟧ cells and doubles every ⟦2⟧ h. Culture B starts with ⟦3⟧ and grows ⟦4⟧ per hour. (a) Write both models. (b) Which is larger after ⟦5⟧ h? (c) After how many whole hours does A first pass B?
+1310|A ⟦1⟧ dollar car loses ⟦2⟧ of its value each year. (a) Write a model. (b) Find its value after ⟦3⟧ years. (c) After how many whole years is it first worth less than half?
+1311|(a) ⟦1⟧. (b) ⟦2⟧ dollars. (c) ⟦3⟧ years. [1, 1, 2.]
+1312|Hot chocolate at ⟦1⟧ °C cools in a ⟦2⟧ °C room; the difference halves every ⟦3⟧ min. (a) Write a model. (b) Find the temperature at ⟦4⟧ min. (c) When is it first below ⟦5⟧ °C (whole minutes)? (d) Why does it never reach ⟦6⟧ °C?
+1313|(a) ⟦1⟧. (b) ⟦2⟧ °C. (c) ⟦3⟧ min. (d) the difference only halves. [1, 1, 2, 1.]

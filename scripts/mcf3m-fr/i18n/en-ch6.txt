@@ -1,0 +1,1523 @@
+#### ch6/l6_1.mjs
+1|6.1 Periodic Functions
+2|Periodic Functions
+3|Many things repeat: tides, heartbeats, the height of a Ferris-wheel seat, the length of daylight over a year. A function whose graph repeats the same pattern over and over is called <b>periodic</b>. Once you know one complete <b>cycle</b>, you know the whole graph — and you can predict values far into the future. This lesson builds the vocabulary used for the rest of the chapter: period, maximum, minimum, axis and amplitude.
+4|decide whether a graph or a situation is periodic;
+5|identify a cycle and state the period;
+6|find the maximum, minimum, equation of the axis and amplitude;
+7|predict values using f(x + period) = f(x);
+8|sketch a periodic graph from a description.
+9|C2.1 (describe key properties of periodic functions arising from real-world applications), C2.2 (predict, by extrapolating, future behaviour of a periodic relationship)
+10|Find the mean of ⟦1⟧ and ⟦2⟧.
+11|Find half the difference of ⟦1⟧ and ⟦2⟧.
+12|What is the remainder when ⟦1⟧ is divided by ⟦2⟧?
+13|⟦1⟧, remainder ⟦2⟧.
+14|Periodic function
+15|a function whose graph repeats a pattern at regular intervals
+16|tides, heartbeats
+17|Cycle
+18|one complete repetition of the pattern
+19|peak to next peak
+20|Period
+21|the horizontal length of one cycle
+22|12 h for a tide
+23|the horizontal line halfway between max and min: y = (max + min)/2
+24|Amplitude
+25|half the distance from max to min: (max − min)/2
+26|📌 Reading a periodic graph
+27|⏎  <p>The graph shows the water depth in a canal lock that fills for ⟦1⟧ minutes, stays full for ⟦2⟧ minutes and then drains for ⟦3⟧ minutes, over and over.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+28|axis y = 6
+29|depth (m)
+30|A periodic graph: every 12 minutes the pattern repeats.
+31|Property
+32|How to find it
+33|Lock
+34|period
+35|horizontal distance between matching points
+36|12 min
+37|maximum / minimum
+38|highest / lowest y-value
+39|equation of the axis
+40|amplitude
+41|If the period is ⟦1⟧, then ⟦2⟧ for every ⟦3⟧. To predict a far-off value, subtract whole periods until you land inside the first cycle.
+42|pulse
+43|The period is a horizontal length (time), not a height.
+44|Measure the period between MATCHING points (peak to peak, not peak to trough — that is half a period).
+45|Amplitude is half of max − min, not the maximum itself.
+46|The axis is a line: write it as an equation y = …
+47|A pattern that changes size each time (a damped bounce) is not periodic.
+48|Periodic or not?
+49|Decide whether each is periodic: (a) the canal-lock depth shown above; (b) the height of a bouncing ball that loses height each bounce; (c) the time shown on a digital clock's minute digit over an hour.
+50|<b>(a)</b> The same shape repeats every ⟦1⟧ min, so it is periodic.
+51|<b>(b)</b> Each bounce is lower than the one before, so no single cycle repeats exactly: not periodic.
+52|<b>(c)</b> The units-of-minute digit runs ⟦1⟧ and starts again every ⟦2⟧ minutes: periodic with period ⟦3⟧ min.
+53|<b>Test used.</b> A graph is periodic only if one piece, shifted by a fixed amount, lands exactly on the next piece.
+54|(a) periodic; (b) not periodic; (c) periodic, period 10 min
+55|All the properties
+56|For the canal lock, state the period, maximum, minimum, equation of the axis and amplitude, and the domain and range for the first hour.
+57|<b>Period.</b> The rises start at ⟦1⟧: period ⟦2⟧ min.
+58|<b>Max and min.</b> Highest depth ⟦1⟧ m, lowest ⟦2⟧ m.
+59|<b>Amplitude.</b> ⟦1⟧ m — the axis is ⟦2⟧ m from both the max and the min.
+60|<b>Domain and range.</b> ⟦1⟧; ⟦2⟧.
+61|period 12 min, max 10 m, min 2 m, axis y = 6, amplitude 4 m
+62|max 10
+63|min 2
+64|axis 6
+65|Predicting far ahead
+66|For the canal lock, find the depth at ⟦1⟧ min and at ⟦2⟧ min.
+67|<b>Remove whole periods.</b> ⟦1⟧, so ⟦2⟧.
+68|<b>Read the first cycle.</b> On ⟦1⟧ the depth rises ⟦2⟧ m in ⟦3⟧ min, i.e. ⟦4⟧ m/min: ⟦5⟧ m.
+69|<b>Second value.</b> ⟦1⟧, so ⟦2⟧ m.
+70|<b>Check.</b> At ⟦1⟧ the lock is half-way through filling, so it should be on the axis ⟦2⟧ ✓
+71|A bicycle pedal
+72|The height of a pedal above the ground is graphed for the first ⟦1⟧ s of a ride. Use the graph (peaks at ⟦2⟧ s and ⟦3⟧ s, highest ⟦4⟧ cm, lowest ⟦5⟧ cm) to find the period, axis and amplitude, and the height at ⟦6⟧ s.
+73|<b>Period.</b> Peak to peak: ⟦1⟧ s.
+74|<b>Axis.</b> ⟦1⟧ cm — the height of the crank's centre.
+75|<b>Amplitude.</b> ⟦1⟧ cm — the crank's length.
+76|<b>Prediction.</b> ⟦1⟧, so ⟦2⟧. At ⟦3⟧ s (half-way between the peak at ⟦4⟧ and the trough at ⟦5⟧) the pedal is on the axis: ⟦6⟧ cm.
+77|period 3 s, axis y = 28, amplitude 17 cm, h(7.5) = 28 cm
+78|Sketch from a description
+79|A Ferris wheel has radius ⟦1⟧ m and its hub is ⟦2⟧ m above the ground. It turns once every ⟦3⟧ s, and a rider boards at the bottom at ⟦4⟧. Sketch two cycles of height vs time and state the height at ⟦5⟧, ⟦6⟧ and ⟦7⟧ s.
+80|<b>Key values.</b> Minimum ⟦1⟧ m (bottom), maximum ⟦2⟧ m (top), axis ⟦3⟧, amplitude ⟦4⟧ m, period ⟦5⟧ s.
+81|<b>Quarter points.</b> A quarter turn takes ⟦1⟧ s: ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, then repeat.
+82|<b>Read values.</b> ⟦1⟧ m (top), ⟦2⟧ m (level with the hub).
+83|<b>Far value.</b> ⟦1⟧ m.
+84|min 2 m, max 18 m, period 40 s; h(20) = 18, h(30) = 10, h(130) = 10 m
+85|axis y = 10
+86|amp
+87|A periodic graph has maximum ⟦1⟧ and minimum ⟦2⟧. Find the amplitude.
+88|(max − min)/2.
+89|axis
+90|A tide goes between ⟦1⟧ m and ⟦2⟧ m. Find ⟦3⟧ if the axis is ⟦4⟧.
+91|(max + min)/2.
+92|Consecutive peaks of a periodic graph occur at ⟦1⟧ and ⟦2⟧. Find the period.
+93|Peak to peak.
+94|⟦1⟧ is periodic with period ⟦2⟧ and ⟦3⟧. Find ⟦4⟧.
+95|Which is periodic?
+96|the height of a point on a turning wheel
+97|the height of a bouncing ball that loses energy
+98|the population of a growing town
+99|the temperature of cooling coffee
+100|Does one cycle repeat exactly?
+101|Only the wheel repeats the same cycle.
+102|Tide timetable
+103|High tide of ⟦1⟧ m occurs at 2:00 a.m., and the next low tide of ⟦2⟧ m is at 8:15 a.m. Find the amplitude, the axis, the period, and the time of the next high tide.
+104|<b>Amplitude.</b> ⟦1⟧ m.
+105|<b>Period.</b> High to low is half a cycle: ⟦1⟧ h ⟦2⟧ min, so the period is ⟦3⟧ h ⟦4⟧ min ⟦5⟧ h.
+106|<b>Next high.</b> 2:00 a.m. ⟦1⟧ h ⟦2⟧ min ⟦3⟧ 2:30 p.m.
+107|amplitude 1.8 m, axis y = 2.4, period 12.5 h, next high 2:30 p.m.
+108|Counting cycles
+109|A lighthouse beam sweeps past a boat every ⟦1⟧ s. (a) How many times does it pass the boat in ⟦2⟧ minutes, if the first pass is at ⟦3⟧? (b) If the beam's brightness at the boat is periodic with ⟦4⟧, find ⟦5⟧.
+110|<b>(a)</b> ⟦1⟧ complete periods; passes at ⟦2⟧: ⟦3⟧ passes.
+111|<b>(b)</b> ⟦1⟧, a whole number of periods.
+112|So ⟦1⟧.
+113|81 passes; B(902) = 40
+114|Consecutive maximums of a periodic function are at ⟦1⟧ and ⟦2⟧. Find the period.
+115|A function has maximum ⟦1⟧ and minimum ⟦2⟧. Find the amplitude.
+116|For the same function, the axis is ⟦1⟧. Find ⟦2⟧.
+117|⟦1⟧ has period ⟦2⟧ and ⟦3⟧. Find ⟦4⟧.
+118|Add two periods.
+119|A Ferris wheel takes ⟦1⟧ s per turn. How many turns does it make in ⟦2⟧ minutes?
+120|What makes a function periodic?
+121|One cycle repeats exactly at regular intervals: f(x + p) = f(x).
+122|How do I find the period?
+123|Measure the horizontal distance between two matching points, such as consecutive peaks.
+124|How do I find the axis?
+125|y = (max + min)/2.
+126|How do I find the amplitude?
+127|(max − min)/2: the distance from the axis to a peak.
+128|How do I predict a far value?
+129|Subtract whole periods until x is in the first cycle, then read the graph.
+130|Periodic: repeats the same cycle.
+131|Period = length of one cycle.
+132|Axis y = (max + min)/2; amplitude = (max − min)/2.
+133|f(x + p) = f(x) predicts far-off values.
+134|6.2 builds the most important periodic function: y = sin x.
+#### ch6/ws/w6_1.mjs
+135|Is it periodic?
+136|The graph shows a signal that is flat at ⟦1⟧, spikes to ⟦2⟧ and drops back, then stays flat. Is it periodic? If so, what is one cycle?
+137|The shape from ⟦1⟧ to ⟦2⟧ (flat, spike, flat) appears again from ⟦3⟧ to ⟦4⟧, ⟦5⟧ to ⟦6⟧, \dots
+138|Shifting the graph ⟦1⟧ s to the right lands it exactly on itself.
+139|periodic; one cycle is ⟦1⟧
+140|Properties
+141|For the same signal, find the period, max, min, axis and amplitude.
+142|Period: spikes at ⟦1⟧: ⟦2⟧ s.
+143|Max ⟦1⟧, min ⟦2⟧.
+144|Axis ⟦1⟧; amplitude ⟦2⟧.
+145|period ⟦1⟧ s, max ⟦2⟧, min ⟦3⟧, axis ⟦4⟧, amplitude ⟦5⟧
+146|Predict
+147|For the same signal find ⟦1⟧ and ⟦2⟧.
+148|⟦1⟧ (a spike).
+149|A pendulum
+150|A pendulum's horizontal position (cm from the rest point) is graphed for ⟦1⟧ s. Read the period, the amplitude and the axis.
+151|Peaks at ⟦1⟧ and ⟦2⟧: period ⟦3⟧ s.
+152|Max ⟦1⟧, min ⟦2⟧: amplitude ⟦3⟧ cm.
+153|Axis ⟦1⟧ (the rest position).
+154|period ⟦1⟧ s, amplitude ⟦2⟧ cm, axis ⟦3⟧
+155|Period from two peaks
+156|A graph has consecutive maximums at ⟦1⟧ s and ⟦2⟧ s. How many complete cycles are in ⟦3⟧ minute?
+157|Period ⟦1⟧ s.
+158|⟦1⟧ cycles.
+159|⟦1⟧ cycles
+160|Sketch a wheel
+161|A wheel of radius ⟦1⟧ m has its hub ⟦2⟧ m up and turns once every ⟦3⟧ s; a rider boards at the bottom. Sketch two turns and give the quarter-turn points.
+162|hub
+163|Min ⟦1⟧ m, max ⟦2⟧ m, period ⟦3⟧ s.
+164|Quarter turn ⟦1⟧ s: ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, then repeat.
+165|Tide times
+166|High tide ⟦1⟧ m at 3:00 a.m.; the next low tide ⟦2⟧ m at 9:10 a.m. Find amplitude, axis, period and the next high tide.
+167|Amplitude ⟦1⟧ m; axis ⟦2⟧.
+168|High to low is half a period: ⟦1⟧ h ⟦2⟧ min, so the period is ⟦3⟧ h ⟦4⟧ min.
+169|Next high: 3:00 a.m. ⟦1⟧ h ⟦2⟧ min ⟦3⟧ 3:20 p.m.
+170|⟦1⟧ m, ⟦2⟧, ⟦3⟧ h ⟦4⟧ min, 3:20 p.m.
+171|Not periodic
+172|A spring's motion is shown. Explain why it is not periodic even though it goes up and down.
+173|Each peak is lower: about ⟦1⟧, then ⟦2⟧, then ⟦3⟧, \dots
+174|No piece of the graph repeats exactly, so ⟦1⟧ for every ⟦2⟧.
+175|not periodic (the swings shrink)
+176|Working backwards
+177|⟦1⟧ has period ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧.
+178|A graph has max ⟦1⟧ and min ⟦2⟧. Find the axis and amplitude.
+179|Consecutive minimums occur at ⟦1⟧ and ⟦2⟧. Find the period.
+180|A blood-pressure graph peaks at ⟦1⟧ and drops to ⟦2⟧ every ⟦3⟧ s. Find the amplitude, axis and the number of beats per minute.
+181|⟦1⟧, ⟦2⟧, ⟦3⟧ beats
+182|A wheel of radius ⟦1⟧ m with hub ⟦2⟧ m turns every ⟦3⟧ s from the bottom. Give its quarter-turn points for one turn.
+183|A lock fills from ⟦1⟧ m to ⟦2⟧ m in ⟦3⟧ min, stays full ⟦4⟧ min, drains in ⟦5⟧ min, and repeats. Find the period and the depth at ⟦6⟧ min.
+184|⟦1⟧ min; ⟦2⟧ m
+185|Is the height of the sun above the horizon at noon each day, over several years, periodic? Explain.
+186|yes, period about ⟦1⟧ days
+187|A pendulum swings ⟦1⟧ cm either side of rest with period ⟦2⟧ s. Find its position at ⟦3⟧ s if it starts at rest position moving right.
+188|⟦1⟧: back at rest, ⟦2⟧ cm
+189|High tide of ⟦1⟧ m is at 1:40 a.m.; the next low of ⟦2⟧ m is at 7:55 a.m. Find the amplitude, the axis, the period and the times of the next two high tides.
+190|⟦1⟧ m, ⟦2⟧, ⟦3⟧ h; 2:10 p.m. and 2:40 a.m.
+191|A wheel turns at ⟦1⟧ rev/min, has radius ⟦2⟧ m and hub ⟦3⟧ m. Find the period, the max and min heights, and the height after ⟦4⟧ s if the rider boards at the bottom.
+192|⟦1⟧ s; ⟦2⟧ m, ⟦3⟧ m; ⟦4⟧: quarter turn, ⟦5⟧ m
+193|⟦1⟧ has period ⟦2⟧, ⟦3⟧, ⟦4⟧. Find ⟦5⟧, ⟦6⟧ and ⟦7⟧ given ⟦8⟧.
+194|Sketch a periodic graph with period ⟦1⟧, max ⟦2⟧, min ⟦3⟧ that is NOT sinusoidal, and state its axis and amplitude.
+195|e.g. a square wave; axis ⟦1⟧, amplitude ⟦2⟧
+196|A Ferris wheel's highest point is ⟦1⟧ m and lowest ⟦2⟧ m; it makes ⟦3⟧ turns in ⟦4⟧ min. Find its radius, hub height and period.
+197|A periodic function repeats one cycle at regular intervals: ⟦1⟧, where ⟦2⟧ is the period. From the highest and lowest values we get the axis ⟦3⟧ and the amplitude ⟦4⟧. Knowing one cycle lets you predict any value: subtract whole periods until you are back in the first cycle.
+198|Recognize periodic graphs.
+199|Find period, max, min, axis, amplitude.
+200|Predict values with the period.
+201|Sketch a periodic graph from a description.
+202|one complete repetition
+203|length of one cycle
+204|A lighthouse beam passes your boat every ⟦1⟧ s. If it passed at exactly 9:00:00, will it pass at 9:03:00?
+205|1. Reading a periodic graph
+206|Find two matching points (two peaks) for the period. The axis is midway between max and min; the amplitude is the distance from the axis to a peak.⏎⟦E1⟧
+207|axis y = 4
+208|2. Predicting
+209|Because ⟦1⟧, ⟦2⟧ for any whole number ⟦3⟧. Divide by the period and keep the remainder.
+210|Period is horizontal.
+211|Peak to peak, not peak to trough.
+212|Amplitude is half of max ⟦1⟧ min.
+#### ch6/bank/em6_1.mjs
+213|A periodic graph has max ⟦1⟧ and min ⟦2⟧. Enter the amplitude.
+214|A periodic graph has max ⟦1⟧ and min ⟦2⟧. The axis is ⟦3⟧. Enter ⟦4⟧.
+215|Consecutive peaks are at ⟦1⟧ and ⟦2⟧. Enter the period.
+216|⟦1⟧ has period ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+217|the position of a clock's second hand
+218|the height of a growing tree
+219|a car's distance travelled
+220|the price of a stock
+221|It repeats every minute.
+222|The period of a periodic function is …
+223|the highest value
+224|half of max − min
+225|the y-intercept
+226|Measured along the x-axis.
+227|The amplitude is half the distance between the maximum and the minimum.
+228|The period can be measured from a peak to the next trough.
+229|That is half a period.
+230|One complete repetition of a periodic pattern is called a ____.
+231|cycle
+232|Cycle.
+233|For the graph shown, what is the period?
+234|The pattern repeats every 3 units.
+235|For the graph shown, enter the amplitude.
+236|A tide goes from ⟦1⟧ m to ⟦2⟧ m. Enter the amplitude.
+237|A Ferris wheel takes ⟦1⟧ s per turn. How many turns in ⟦2⟧ min?
+238|A heart beats ⟦1⟧ times per minute. Enter the period in seconds (two decimals).
+239|Which graph feature tells you the average level?
+240|the axis
+241|the period
+242|the amplitude
+243|Axis = (max + min)/2.
+244|The axis is ⟦1⟧ and the amplitude is ⟦2⟧. Enter the maximum.
+245|The axis is ⟦1⟧ and the amplitude is ⟦2⟧. Enter the minimum.
+246|A bouncing ball that loses height each bounce is periodic.
+247|The cycles shrink.
+248|For the triangle wave shown, enter the period.
+249|Peaks at 4 and 12.
+250|For the triangle wave shown, enter the value at x = 22.
+251|22 − 16 = 6; on the way down from 6 at x = 4 to −2 at x = 8: 6 − 2(2) = 2.
+252|High tide at 4:00 a.m. and next low at 10:15 a.m. Enter the period in hours.
+253|Half-period 6.25 h.
+254|A wheel: radius ⟦1⟧ m, hub ⟦2⟧ m. Enter the maximum height.
+255|A wheel: radius ⟦1⟧ m, hub ⟦2⟧ m. Enter the minimum height.
+256|A pattern has period ⟦1⟧ s. How many cycles in ⟦2⟧ min?
+257|A function has max ⟦1⟧ and min ⟦2⟧. Enter the axis value ⟦3⟧ (⟦4⟧).
+258|A function has max ⟦1⟧ and min ⟦2⟧. Enter the amplitude.
+259|A wheel speeds up. What happens to the period of the height graph?
+260|it decreases
+261|it increases
+262|it stays the same
+263|it becomes zero
+264|Less time per turn.
+265|Select every periodic situation.
+266|tides at a harbour
+267|a person's height over a lifetime
+268|phases of the moon
+269|the temperature of a cooling pie
+270|a car's turn signal blinking
+271|Repeating cycles.
+272|If ⟦1⟧ for all ⟦2⟧, then ⟦3⟧ is a period of ⟦4⟧.
+273|A pendulum swings ⟦1⟧ cm either side of rest. Its amplitude is …
+274|Distance from axis to peak.
+275|A lighthouse light flashes every ⟦1⟧ s starting at ⟦2⟧. How many flashes in the first ⟦3⟧ minutes, counting ⟦4⟧ and ⟦5⟧?
+276|120/6 = 20 intervals, 21 flashes.
+277|The wave shown has max 5 and min −1. Its axis is …
+278|For the wave shown (max 5, min −1), enter the period in degrees.
+279|One cycle per 360°.
+280|The axis of a periodic function is ⟦1⟧. The missing word is ____.
+281|min
+282|Average of max and min.
+283|A tide's high is ⟦1⟧ m and its amplitude is ⟦2⟧ m. Enter the low tide depth.
+284|A wheel turns at ⟦1⟧ rev/min. Enter its period in seconds.
+285|⟦1⟧ has period ⟦2⟧. If ⟦3⟧, how many values of ⟦4⟧ in ⟦5⟧ are guaranteed to have ⟦6⟧?
+#### ch6/bank/h6_1.mjs
+286|The pump pressure shown rises from 40 to 100 in 2 s, holds for 1 s, and falls back in 3 s. Find the pressure at t = 47 s.
+287|47 = 7·6 + 5; falling 20 per second from t = 3: 100 − 20(2) = 60.
+288|For the pump graph shown, enter the number of complete cycles in 1 minute.
+289|High tide ⟦1⟧ m at 5:20 a.m.; next low ⟦2⟧ m at 11:35 a.m. Enter the time of the next high tide in hours after midnight.
+290|Period 12.5 h: 17.83 h (5:50 p.m.).
+291|For that tide, enter the axis value.
+292|A wheel: radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s per turn, boarding at the bottom. Find the height at ⟦4⟧ s.
+293|Quarter turn: level with the hub.
+294|Same wheel: height at ⟦1⟧ s.
+295|130 = 2(52) + 26: the top, 28 m.
+296|Same wheel: height at ⟦1⟧ s (two decimals).
+297|135° past the bottom: 15 + 13 cos 45°.
+298|⟦1⟧ has period ⟦2⟧; ⟦3⟧ and ⟦4⟧. Enter ⟦5⟧.
+299|The graph shown is …
+300|periodic with period 4 and amplitude 3
+301|periodic with period 2 and amplitude 6
+302|not periodic
+303|periodic with period 8 and amplitude 3
+304|Peaks every 4, from −1 to 5.
+305|A function has amplitude ⟦1⟧ and minimum ⟦2⟧. Enter its maximum.
+306|A function has axis ⟦1⟧ and maximum ⟦2⟧. Enter its minimum.
+307|Amplitude 5.5.
+308|amplitude is always positive
+309|the axis lies halfway between max and min
+310|a periodic graph must be smooth
+311|f(x + 2p) = f(x) if p is a period
+312|Square waves are periodic but not smooth.
+313|If a function has period ⟦1⟧, then it also repeats every ⟦2⟧ units.
+314|Any whole multiple.
+315|Two gears: one completes a cycle every ⟦1⟧ s, the other every ⟦2⟧ s. Both start together. After how many seconds are they first together again?
+316|LCM of 8 and 12.
+317|A pendulum swings out ⟦1⟧ cm and back with period ⟦2⟧ s, starting at the far right. How far right of centre is it at ⟦3⟧ s?
+318|6 = 2.5 periods: far left, −14 cm.
+319|A Ferris wheel's highest point is ⟦1⟧ m and its diameter ⟦2⟧ m. Enter the hub height (two decimals).
+320|A heart monitor shows a spike every 0.75 s. What is the heart rate in beats per minute?
+321|A tidal river's depth has period ⟦1⟧ h. It is ⟦2⟧ m at noon. Find the next time (in hours after noon) it must again be ⟦3⟧ m and rising in the same way.
+322|One period later.
+323|For the square wave shown, enter f(99.5).
+324|Period 3; 99.5 − 33(3) = 0.5, which is on the top part of the cycle: 5.
+325|A wheel turns once every ⟦1⟧ s. Through how many degrees does it turn in ⟦2⟧ s?
+#### ch6/l6_2.mjs
+326|6.2 The Sine Function
+327|The Sine Function
+328|In chapter 5 the sine of an angle was opposite ÷ hypotenuse in a right triangle, so the angle had to be acute. To describe anything that turns, we extend the idea: rotate a radius of length ⟦1⟧ by an angle ⟦2⟧ from the positive ⟦3⟧-axis; the end point is ⟦4⟧, and ⟦5⟧. Now every angle has a sine, and graphing ⟦6⟧ gives the smooth wave that models wheels, tides and sound.
+329|define sin x for any angle of rotation as y/r;
+330|make a table of values and graph y = sin x for 0° ≤ x ≤ 360°;
+331|state the period, amplitude, axis, max, min, zeros, domain and range of y = sin x;
+332|use symmetry to relate sines of angles in different quadrants;
+333|read solutions of sin x = k from the graph.
+334|C2.3 (make connections between the sine ratio and the sine function by graphing the relationship between angles from 0° to 360° and the corresponding sine ratios), C2.4 (define the sine function and describe its key properties)
+335|In a right triangle with hypotenuse ⟦1⟧ and angle ⟦2⟧, find the opposite side.
+336|Find ⟦1⟧ to two decimals.
+337|If ⟦1⟧, find the acute angle ⟦2⟧.
+338|Angle of rotation
+339|angle turned counterclockwise from the positive x-axis
+340|sin x (any angle)
+341|y-coordinate ÷ radius of the rotated point
+342|Sine function
+343|a wave of period 360°
+344|Zeros
+345|x-values where sin x = 0
+346|Related acute angle
+347|the acute angle between the radius and the x-axis
+348|30° for 150°
+349|📌 From a turning radius to a wave
+350|⏎  ⟦E1⟧⏎  <p>For a rotation of ⟦1⟧ on a circle of radius ⟦2⟧, the end point is ⟦3⟧, so ⟦4⟧. As the radius turns, the height ⟦5⟧ rises, falls, goes negative and comes back — exactly one wave per turn.</p>⏎  ⟦E2⟧⏎  ⟦E3⟧⏎  ⟦E4⟧⏎  ⟦E5⟧
+351|y = sin x for 0° ≤ x ≤ 360°
+352|1 at x = 90° (+ 360°n)
+353|−1 at x = 270° (+ 360°n)
+354|0°, 180°, 360° (every 180°)
+355|domain / range
+356|all real x / −1 ≤ y ≤ 1
+357|Five key points draw one cycle: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧. By symmetry, ⟦6⟧ and ⟦7⟧.
+358|Set the calculator to DEGREE mode.
+359|sin x is negative between 180° and 360° (the point is below the x-axis).
+360|sin⁻¹ gives only ONE angle (between −90° and 90°); the graph shows the second one, 180° − x.
+361|The period of y = sin x is 360°, not 180° (180° is the gap between zeros).
+362|sin x never exceeds 1 or goes below −1.
+363|Sine of an angle of rotation
+364|A radius of length ⟦1⟧ is rotated ⟦2⟧ from the positive ⟦3⟧-axis. Find the end point and ⟦4⟧. Compare with ⟦5⟧.
+365|<b>Related acute angle.</b> The radius makes ⟦1⟧ with the negative ⟦2⟧-axis.
+366|<b>Coordinates.</b> Height ⟦1⟧ (above the axis); horizontal ⟦2⟧ to the left: ⟦3⟧.
+367|<b>Sine.</b> ⟦1⟧.
+368|<b>Compare.</b> ⟦1⟧ too — mirror-image points have the same height.
+369|Table and graph
+370|Complete a table of ⟦1⟧ for ⟦2⟧ and graph it.
+371|<b>Values.</b> ⟦1⟧.
+372|<b>Pattern.</b> Up to ⟦1⟧ at ⟦2⟧, back to ⟦3⟧ at ⟦4⟧, down to ⟦5⟧ at ⟦6⟧, back to ⟦7⟧ at ⟦8⟧.
+373|<b>Graph.</b> Plot the nine points and join with a smooth curve (rounded at the top and bottom, not pointed).
+374|<b>Check.</b> The values in ⟦1⟧–⟦2⟧ are the negatives of those in ⟦3⟧–⟦4⟧ ✓
+375|one smooth wave from (0, 0) up to (90, 1), down to (270, −1), back to (360, 0)
+376|Properties over two cycles
+377|For ⟦1⟧, ⟦2⟧, list the maximum points, minimum points and zeros, and state the range.
+378|<b>Maximums.</b> ⟦1⟧ and ⟦2⟧: ⟦3⟧, ⟦4⟧.
+379|<b>Minimums.</b> ⟦1⟧ and ⟦2⟧.
+380|<b>Zeros.</b> Every ⟦1⟧: ⟦2⟧.
+381|<b>Range.</b> ⟦1⟧; the axis is ⟦2⟧ and the amplitude ⟦3⟧.
+382|max (90, 1), (450, 1); min (270, −1), (630, −1); zeros 0, 180, 360, 540, 720; range −1 ≤ y ≤ 1
+383|Using symmetry
+384|Without a calculator (use ⟦1⟧, ⟦2⟧), find ⟦3⟧, ⟦4⟧ and ⟦5⟧.
+385|<b>⟦1⟧.</b> ⟦2⟧: mirror point above the axis, so ⟦3⟧.
+386|<b>⟦1⟧.</b> ⟦2⟧: point below the axis, so ⟦3⟧.
+387|<b>⟦1⟧.</b> ⟦2⟧, below the axis: ⟦3⟧.
+388|<b>Check on the graph.</b> The points ⟦1⟧, ⟦2⟧, ⟦3⟧ lie on the wave ✓
+389|Solving sin x = k
+390|Solve ⟦1⟧ for ⟦2⟧.
+391|<b>Calculator.</b> ⟦1⟧.
+392|<b>Second solution.</b> The line ⟦1⟧ crosses the first hump twice, symmetrically about ⟦2⟧: ⟦3⟧.
+393|<b>No others.</b> Between ⟦1⟧ and ⟦2⟧, ⟦3⟧.
+394|x ≈ 36.87° or 143.13°
+395|val
+396|Find ⟦1⟧.
+397|Lowest point.
+398|rel
+399|Same as sin 30°.
+400|How many zeros does ⟦1⟧ have for ⟦2⟧?
+401|Every 180°.
+402|At what ⟦1⟧ in ⟦2⟧ does ⟦3⟧ reach its maximum?
+403|Top of the hump.
+404|Amplitude 1 about y = 0.
+405|A point on a wheel
+406|A wheel of radius ⟦1⟧ m turns about its hub. A marker starts level with the hub on the right and turns counterclockwise. How far above or below the hub is it after turning ⟦2⟧? After ⟦3⟧?
+407|<b>Height relative to the hub.</b> ⟦1⟧.
+408|<b>⟦1⟧.</b> ⟦2⟧: ⟦3⟧ m below the hub.
+409|<b>⟦1⟧.</b> ⟦2⟧: ⟦3⟧ m above.
+410|8.49 m below; 10.39 m above
+411|Negative value
+412|<b>Related angle.</b> ⟦1⟧.
+413|<b>Where sine is negative.</b> Below the axis: ⟦1⟧ and ⟦2⟧.
+414|x ≈ 203.58° or 336.42°
+415|360 − 30, below the axis.
+416|⟦1⟧ has solutions ⟦2⟧ and ⟦3⟧ in ⟦4⟧. Find ⟦5⟧ (two decimals).
+417|How many solutions does ⟦1⟧ have for ⟦2⟧?
+418|Two per cycle.
+419|Two cycles, two each: ⟦1⟧.
+420|Subtract 3 × 360°.
+421|A radius of ⟦1⟧ is rotated ⟦2⟧. Find the ⟦3⟧-coordinate of its end (two decimals).
+422|How is sin x defined for any angle?
+423|Rotate a radius r by x; sin x = y-coordinate ÷ r.
+424|What are the five key points?
+425|What is the period of y = sin x?
+426|360°: the wave repeats every full turn.
+427|Why does sin x = k usually have two solutions in one cycle?
+428|The horizontal line crosses the hump (or the trough) twice, symmetric about 90° (or 270°).
+429|When is sin x negative?
+430|For 180° < x < 360°, when the point is below the x-axis.
+431|sin x = y/r for any angle of rotation.
+432|y = sin x: period 360°, amplitude 1, axis y = 0, range −1 ≤ y ≤ 1.
+433|sin x = k: x₁ = sin⁻¹k, x₂ = 180° − x₁ (for k > 0).
+434|6.3 stretches and shifts the sine wave up and down: y = a sin x + c.
+#### ch6/ws/w6_2.mjs
+435|Angle in quadrant 2
+436|A radius of ⟦1⟧ is rotated ⟦2⟧. Find the end point and ⟦3⟧.
+437|Related angle ⟦1⟧.
+438|Height ⟦1⟧, horizontal ⟦2⟧.
+439|Angle in quadrant 4
+440|Related angle ⟦1⟧, below the ⟦2⟧-axis.
+441|Point ⟦1⟧.
+442|Table every 60°
+443|Make a table of ⟦1⟧ for ⟦2⟧ and sketch.
+444|Add the key points ⟦1⟧ and ⟦2⟧ and join smoothly.
+445|Negative angles
+446|Sketch ⟦1⟧ for ⟦2⟧. List the max and min points and zeros.
+447|One period to the left repeats the wave.
+448|Max ⟦1⟧, ⟦2⟧; min ⟦3⟧, ⟦4⟧.
+449|Zeros: ⟦1⟧.
+450|max at ⟦1⟧; min at ⟦2⟧; zeros every ⟦3⟧
+451|Symmetry
+452|Given ⟦1⟧, find ⟦2⟧, ⟦3⟧, ⟦4⟧.
+453|⟦1⟧: same height, ⟦2⟧.
+454|Solve sin x = 0.25
+455|Solve ⟦1⟧, ⟦2⟧.
+456|Solve sin x = −0.75
+457|Negative below the axis: ⟦1⟧, ⟦2⟧.
+458|Large angles
+459|Find ⟦1⟧ and ⟦2⟧.
+460|A wheel of radius ⟦1⟧ m turns counterclockwise from the level position. How far above or below the hub is a marker after ⟦2⟧?
+461|⟦1⟧ m below the hub
+462|Find ⟦1⟧, ⟦2⟧, ⟦3⟧.
+463|State the period, amplitude and range of ⟦1⟧.
+464|A radius of ⟦1⟧ is rotated ⟦2⟧. Find the end point.
+465|List all zeros of ⟦1⟧ for ⟦2⟧.
+466|Without a calculator, given ⟦1⟧, find ⟦2⟧ and ⟦3⟧.
+467|How many solutions does ⟦1⟧ have for ⟦2⟧? List them.
+468|A wheel of radius ⟦1⟧ m turns from the level position. For which angles ⟦2⟧ is the marker at least ⟦3⟧ m above the hub?
+469|Find ⟦1⟧ and ⟦2⟧ to two decimals.
+470|Explain why ⟦1⟧ has no solution, using the circle definition.
+471|⟦1⟧, so ⟦2⟧
+472|Rotate a radius ⟦1⟧ by an angle ⟦2⟧; if the end point is ⟦3⟧, then ⟦4⟧. Graphing ⟦5⟧ gives a wave with period ⟦6⟧, amplitude ⟦7⟧, axis ⟦8⟧ and range ⟦9⟧. Key points: ⟦10⟧, ⟦11⟧, ⟦12⟧, ⟦13⟧, ⟦14⟧. Because of symmetry, ⟦15⟧, so ⟦16⟧ usually has two solutions per cycle.
+473|Define sine for any angle.
+474|Graph ⟦1⟧.
+475|State its properties.
+476|Use symmetry; solve ⟦1⟧.
+477|counterclockwise from the positive ⟦1⟧-axis
+478|Related angle
+479|acute angle to the ⟦1⟧-axis
+480|A seat on a wheel starts level with the hub. Its height above the hub after turning ⟦1⟧ is ⟦2⟧. What does the graph look like over two turns?
+481|1. Sine of any angle
+482|⟦1⟧. Positive above the ⟦2⟧-axis (⟦3⟧), negative below.⏎⟦E1⟧
+483|2. The graph
+484|Period ⟦1⟧; max ⟦2⟧ at ⟦3⟧; min ⟦4⟧ at ⟦5⟧; zeros every ⟦6⟧.⏎⟦E1⟧
+485|Second solution: ⟦1⟧ (or place the related angle where sine has the right sign).
+486|Subtract ⟦1⟧ for large angles.
+#### ch6/bank/em6_2.mjs
+487|Enter ⟦1⟧.
+488|Top of the wave.
+489|A zero.
+490|End of one cycle.
+491|Enter ⟦1⟧ (two decimals).
+492|Same as sin 45°.
+493|Below the axis.
+494|Enter the period of ⟦1⟧ in degrees.
+495|One turn.
+496|Enter the amplitude of ⟦1⟧.
+497|Max 1, min −1.
+498|The range of ⟦1⟧ is …
+499|For ⟦1⟧, ⟦2⟧ is negative when …
+500|Below the x-axis.
+501|⟦1⟧ can be greater than ⟦2⟧.
+502|Mirror points have the same height.
+503|For a rotated radius ⟦1⟧ with end point ⟦2⟧, ⟦3⟧. Fill in the numerator (one symbol).
+504|Height over radius.
+505|How many maximum points does ⟦1⟧ have for ⟦2⟧?
+506|At 90° and 450°.
+507|In the graph shown, where is the minimum?
+508|Bottom of the trough.
+509|For the graph shown, enter the x-intercept between 0° and 360° (not at the ends).
+510|Middle zero.
+511|A radius of ⟦1⟧ is rotated ⟦2⟧. Enter the ⟦3⟧-coordinate of its end.
+512|Clockwise quarter turn.
+513|Top only.
+514|Bottom only.
+515|Left of the origin.
+516|Solve ⟦1⟧: enter the larger solution in ⟦2⟧.
+517|Solve ⟦1⟧: enter the smaller solution in ⟦2⟧.
+518|180° + related angle.
+519|360° − related angle.
+520|Two per cycle, three cycles.
+521|Given ⟦1⟧, enter ⟦2⟧.
+522|180 + 35: negative.
+523|Same as sin 330°.
+524|Select every angle with ⟦1⟧.
+525|⟦1⟧ is increasing on ⟦2⟧.
+526|From the trough up to the next peak.
+527|Which angle has the same sine as ⟦1⟧?
+528|Both have related angle 50° below the axis.
+529|The wave shown is y = sin x. At which marked point is sin x ≈ −0.71?
+530|Below the axis, related angle 45°.
+531|Using the graph shown, enter sin 315° (two decimals).
+532|Related angle 45°, negative.
+533|If ⟦1⟧ has solution ⟦2⟧ (acute), the other solution in ⟦3⟧–⟦4⟧ is ⟦5⟧. The number is ____.
+534|Symmetry about 90°.
+535|A wheel of radius ⟦1⟧ m turns from level. How far below the hub is a marker after ⟦2⟧ (positive number)?
+536|For which angle in ⟦1⟧ is ⟦2⟧ at its maximum?
+537|Top.
+538|The wave ⟦1⟧ goes from its max to the next zero. Over how many degrees?
+539|90° to 180°.
+#### ch6/bank/h6_2.mjs
+540|A radius of ⟦1⟧ cm is rotated ⟦2⟧. Enter the ⟦3⟧-coordinate of its end.
+541|Solve ⟦1⟧: enter the sum of the two solutions in ⟦2⟧.
+542|Solve ⟦1⟧ for ⟦2⟧. Enter the largest solution.
+543|A marker on a wheel of radius ⟦1⟧ m starts level with the hub and turns ⟦2⟧. How far above (+) or below (−) the hub is it?
+544|Enter ⟦1⟧ if the radius ⟦2⟧ ends at ⟦3⟧.
+545|If ⟦1⟧ and ⟦2⟧, then ⟦3⟧ …
+546|it is periodic with period 360°
+547|its zeros are 180° apart
+548|its maximum value is 360
+549|Max value is 1.
+550|⟦1⟧ for every ⟦2⟧.
+551|Two periods.
+552|Which marked point on the graph has sin x = sin 20°?
+553|Solve ⟦1⟧; enter the solution between ⟦2⟧ and ⟦3⟧.
+554|Add 360 to the acute solution.
+555|A ⟦1⟧ m crank turns from horizontal. Find the height of its end above the axle after ⟦2⟧.
+556|For how many degrees of each turn is ⟦1⟧?
+557|From 30° to 150°.
+558|What is the smallest positive ⟦1⟧ with ⟦2⟧?
+559|A seat on a wheel of radius ⟦1⟧ m is at height ⟦2⟧ m relative to the hub, below and right of it. Find the angle of rotation from the level right position.
+560|sin x = −0.5, fourth quadrant.
+561|The graph shows y = sin x with two marked points at height 0.8. Enter the distance between them (two decimals).
+562|If ⟦1⟧, then ⟦2⟧ always.
+563|⟦1⟧ with ⟦2⟧. Enter ⟦3⟧ (two decimals).
+564|How many times does ⟦1⟧ cross the line ⟦2⟧ for ⟦3⟧?
+565|Five cycles, two each.
+#### ch6/l6_3.mjs
+566|6.3 Vertical Transformations of the Sine Function
+567|Vertical Transformations of the Sine Function
+568|The wave ⟦1⟧ always swings between ⟦2⟧ and ⟦3⟧ about ⟦4⟧. Real waves are taller, shorter, or centred higher up. Multiplying by ⟦5⟧ stretches the wave vertically (and flips it if ⟦6⟧); adding ⟦7⟧ moves it up or down. In ⟦8⟧, the amplitude is ⟦9⟧ and the axis is ⟦10⟧ — so you can read the size and the centre of a wave straight from its equation.
+569|describe the effect of a on y = a sin x (stretch, compression, reflection);
+570|describe the effect of c on y = sin x + c;
+571|map key points with (x, y) → (x, ay + c) and sketch y = a sin x + c;
+572|state amplitude, axis, maximum, minimum and range from the equation;
+573|write y = a sin x + c from a graph or a description.
+574|C2.5 (determine, through investigation, the effects of a and c in y = a sin x + c and describe them as stretches, reflections and translations), C2.6 (sketch graphs of y = a sin x + c by applying transformations to y = sin x)
+575|List the five key points of ⟦1⟧ on ⟦2⟧–⟦3⟧.
+576|What does ⟦1⟧ do to the graph of ⟦2⟧?
+577|Shifts it up ⟦1⟧.
+578|What does ⟦1⟧ do?
+579|Reflects it in the ⟦1⟧-axis.
+580|multiplying every y-value by |a| > 1
+581|multiplying by 0 < |a| < 1
+582|a < 0 flips the wave in its axis
+583|adding c moves the wave up (c > 0) or down
+584|Amplitude / axis
+585|y = −2 sin x + 1: 2 and y = 1
+586|📌 What a and c do
+587|gray: y = sin x · violet: y = 3 sin x · green: y = sin x + 2
+588|Max
+589|Min
+590|Key points map by ⟦1⟧: multiply the ⟦2⟧-value by ⟦3⟧ first, then add ⟦4⟧. The ⟦5⟧-values — and so the period ⟦6⟧ — do not change.
+591|Stretch before you shift: y-value × a, THEN + c.
+592|Amplitude is |a|, never negative.
+593|If a < 0 the wave starts by going DOWN from the axis, so the maximum moves to 270°.
+594|c moves the axis, not the amplitude.
+595|The period stays 360°: a and c only change y-values.
+596|A vertical stretch
+597|Sketch ⟦1⟧ for ⟦2⟧ using key points, and state its amplitude and range.
+598|<b>Map.</b> ⟦1⟧.
+599|<b>Key points.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+600|<b>Properties.</b> Amplitude ⟦1⟧; axis ⟦2⟧; range ⟦3⟧.
+601|<b>Check.</b> At ⟦1⟧: ⟦2⟧, three times ⟦3⟧ ✓
+602|amplitude 3, range −3 ≤ y ≤ 3
+603|A vertical translation
+604|Sketch ⟦1⟧ and state the axis, maximum, minimum and range.
+605|<b>Properties.</b> Axis ⟦1⟧; max ⟦2⟧; min ⟦3⟧; amplitude still ⟦4⟧.
+606|<b>Range.</b> ⟦1⟧ — the whole wave is below the ⟦2⟧-axis.
+607|axis y = −2, max −1, min −3, range −3 ≤ y ≤ −1
+608|Reflection, stretch and shift
+609|Sketch ⟦1⟧. Give the key points, the max and min points, and the range.
+610|<b>Key points.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧; ⟦4⟧; ⟦5⟧: ⟦6⟧, ⟦7⟧, ⟦8⟧, ⟦9⟧, ⟦10⟧.
+611|<b>Max and min.</b> Maximum ⟦1⟧, minimum ⟦2⟧ — the reflection swapped them.
+612|<b>Range.</b> Amplitude ⟦1⟧, axis ⟦2⟧: ⟦3⟧.
+613|max (270, 3), min (90, −1), range −1 ≤ y ≤ 3
+614|A sine wave on ⟦1⟧ has maximum ⟦2⟧ at ⟦3⟧, minimum ⟦4⟧ at ⟦5⟧, and passes through ⟦6⟧. Write its equation in the form ⟦7⟧.
+615|<b>Amplitude.</b> ⟦1⟧.
+616|<b>Sign of a.</b> The max is at ⟦1⟧, like ⟦2⟧, so no reflection: ⟦3⟧.
+617|<b>Equation and check.</b> ⟦1⟧: at ⟦2⟧, ⟦3⟧ ✓; at ⟦4⟧, ⟦5⟧ ✓
+618|A turning wheel
+619|A water wheel has radius ⟦1⟧ m and its hub is ⟦2⟧ m above the water channel floor. A paddle's height is ⟦3⟧, where ⟦4⟧ is the angle turned from the level position. Find the height after ⟦5⟧, and the angles in ⟦6⟧ where the paddle is ⟦7⟧ m up.
+620|<b>Height at ⟦1⟧.</b> ⟦2⟧ m.
+621|<b>Set up.</b> ⟦1⟧.
+622|h(210°) = 3.5 m; x = 30° or 150°
+623|State the amplitude of ⟦1⟧.
+624|Find the maximum value of ⟦1⟧.
+625|The point ⟦1⟧ on ⟦2⟧ maps to ⟦3⟧ on ⟦4⟧. Find ⟦5⟧.
+626|Which equation has range ⟦1⟧?
+627|Axis 3, amplitude 2.
+628|Reflected wave from a graph
+629|A sine wave has maximum ⟦1⟧, minimum ⟦2⟧, and its minimum occurs at ⟦3⟧. Write ⟦4⟧.
+630|<b>Reflection.</b> ⟦1⟧ has its MAX at ⟦2⟧; this wave has its MIN there, so ⟦3⟧.
+631|How long above a level?
+632|A rider's height on a wheel is ⟦1⟧ (metres), ⟦2⟧ the angle turned. For what angles in ⟦3⟧ is the rider higher than ⟦4⟧ m, and what fraction of a turn is that?
+633|<b>Above.</b> Between them the wave is higher: ⟦1⟧.
+634|<b>Fraction.</b> ⟦1⟧ of a turn.
+635|30° < x < 150°; one third of each turn
+636|Find ⟦1⟧ when ⟦2⟧ for ⟦3⟧.
+637|⟦1⟧ has max ⟦2⟧, min ⟦3⟧ and ⟦4⟧. Find ⟦5⟧.
+638|For that same wave, find ⟦1⟧.
+639|Find max − min for ⟦1⟧.
+640|Twice the amplitude.
+641|⟦1⟧ or ⟦2⟧; only ⟦3⟧ is in the interval.
+642|What does a do in y = a sin x + c?
+643|It stretches the wave vertically by |a| and reflects it if a < 0. Amplitude = |a|.
+644|What does c do?
+645|It shifts the wave up or down; the axis becomes y = c.
+646|How do I map key points?
+647|(x, y) → (x, ay + c): multiply, then add.
+648|How do I find a and c from a graph?
+649|c = (max + min)/2, |a| = (max − min)/2; a < 0 if the wave goes down first from x = 0.
+650|Does the period change?
+651|No — a and c change only y-values; the period stays 360°.
+652|Amplitude |a|, axis y = c.
+653|Max c + |a|, min c − |a|.
+654|a < 0 reflects: max at 270°, min at 90°.
+655|Key points: (x, y) → (x, ay + c).
+656|6.4 shifts the sine wave left and right: y = sin(x − d).
+#### ch6/ws/w6_3.mjs
+657|Sketch ⟦1⟧ and state amplitude and range.
+658|Amplitude ⟦1⟧; range ⟦2⟧.
+659|amplitude ⟦1⟧; ⟦2⟧
+660|Sketch ⟦1⟧. Where are the max and min?
+661|max ⟦1⟧, min ⟦2⟧
+662|Shift up
+663|Sketch ⟦1⟧. State the axis, max, min and range.
+664|Axis ⟦1⟧; max ⟦2⟧; min ⟦3⟧; range ⟦4⟧.
+665|axis ⟦1⟧, range ⟦2⟧
+666|Stretch and shift
+667|Sketch ⟦1⟧ using key points.
+668|Amplitude ⟦1⟧, axis ⟦2⟧, range ⟦3⟧.
+669|range ⟦1⟧
+670|All three
+671|Sketch ⟦1⟧ and give max and min points.
+672|Max ⟦1⟧, min ⟦2⟧, range ⟦3⟧.
+673|A wave has max ⟦1⟧ at ⟦2⟧ and min ⟦3⟧ at ⟦4⟧. Find ⟦5⟧.
+674|Max at ⟦1⟧ like ⟦2⟧: ⟦3⟧.
+675|⟦1⟧. Check: ⟦2⟧ \checkmark
+676|Reflected equation
+677|Min at ⟦1⟧: reflected, ⟦2⟧.
+678|Solve an equation
+679|A wheel
+680|A seat's height is ⟦1⟧ (m), ⟦2⟧ the angle from level. Find ⟦3⟧ at ⟦4⟧ and when ⟦5⟧.
+681|State amplitude and axis of ⟦1⟧.
+682|Find max and min of ⟦1⟧.
+683|Sketch ⟦1⟧; give the key points.
+684|Sketch ⟦1⟧; give max and min points.
+685|Write ⟦1⟧: max ⟦2⟧ at ⟦3⟧, min ⟦4⟧.
+686|Write ⟦1⟧: max ⟦2⟧ at ⟦3⟧, min ⟦4⟧ at ⟦5⟧.
+687|A float on a wave has height ⟦1⟧ m above the sea floor. Find its range and the angles where it is exactly ⟦2⟧ m up.
+688|Find ⟦1⟧ and ⟦2⟧ if ⟦3⟧ passes through ⟦4⟧ and ⟦5⟧.
+689|For what values of ⟦1⟧ does ⟦2⟧ lie entirely above the ⟦3⟧-axis?
+690|For ⟦1⟧, what fraction of a full turn has ⟦2⟧?
+691|In ⟦1⟧, ⟦2⟧ stretches the wave vertically (amplitude ⟦3⟧) and reflects it in its axis if ⟦4⟧; ⟦5⟧ moves it up or down (axis ⟦6⟧). Key points map by ⟦7⟧. The maximum is ⟦8⟧ and the minimum ⟦9⟧; the period stays ⟦10⟧.
+692|Describe the effect of ⟦1⟧ and ⟦2⟧.
+693|Map key points.
+694|Find max, min, range.
+695|Write the equation from a graph.
+696|Mapping
+697|Two wheels have the same speed. One has radius ⟦1⟧ m and hub ⟦2⟧ m; the other radius ⟦3⟧ m and hub ⟦4⟧ m. How do their height graphs differ?
+698|1. The effect of a
+699|⟦1⟧ stretches, ⟦2⟧ compresses, ⟦3⟧ reflects.⏎⟦E1⟧
+700|2. The effect of c
+701|⟦1⟧ moves the axis to ⟦2⟧; the shape is unchanged.⏎⟦E1⟧
+702|Multiply first, then add.
+703|Amplitude is never negative.
+704|⟦1⟧: max at ⟦2⟧.
+#### ch6/bank/em6_3.mjs
+705|The axis of ⟦1⟧ is ⟦2⟧. Enter ⟦3⟧.
+706|Enter ⟦1⟧ at ⟦2⟧ for ⟦3⟧.
+707|What does the negative sign in ⟦1⟧ do?
+708|reflects the wave in the x-axis
+709|shifts it down 1
+710|shifts it left
+711|halves the period
+712|⟦1⟧ is ⟦2⟧ …
+713|shifted up 5
+714|shifted right 5
+715|stretched by 5
+716|shifted down 5
+717|⟦1⟧ has period ⟦2⟧ for any ⟦3⟧ and any ⟦4⟧.
+718|a and c change only y-values.
+719|The amplitude of ⟦1⟧ is ⟦2⟧.
+720|It is 8.
+721|Key points map by ⟦1⟧. The missing letter is ____.
+722|Multiply by a.
+723|The graph shown is y = a sin x. What is a?
+724|Peak 2 at 90°.
+725|The graph shown is y = sin x + c. Enter c.
+726|Axis y = −1.
+727|Which has range ⟦1⟧?
+728|Axis 2, amplitude 4.
+729|The point ⟦1⟧ maps to ⟦2⟧ on ⟦3⟧. Enter ⟦4⟧.
+730|Enter max − min for ⟦1⟧.
+731|A sine wave has max ⟦1⟧ at ⟦2⟧ and min ⟦3⟧. Its equation is …
+732|Axis 4, amplitude 5, not reflected.
+733|A sine wave has min ⟦1⟧ at ⟦2⟧ and max ⟦3⟧. Its equation is …
+734|Axis −3, reflected.
+735|⟦1⟧ has max ⟦2⟧, min ⟦3⟧, ⟦4⟧. Enter ⟦5⟧.
+736|⟦1⟧ has max ⟦2⟧, min ⟦3⟧. Enter ⟦4⟧.
+737|Enter ⟦1⟧ at ⟦2⟧ for ⟦3⟧ (two decimals).
+738|Select every equation whose graph lies entirely above the ⟦1⟧-axis.
+739|Need c > |a|.
+740|⟦1⟧ and ⟦2⟧ have the same range.
+741|Both 3 ≤ y ≤ 7.
+742|The graph shown has equation …
+743|Min at 90°, axis 1, amplitude 2.
+744|For the graph shown (y = 1.5 sin x + 2.5), enter the minimum.
+745|A paddle's height is ⟦1⟧ m. Enter the height at ⟦2⟧.
+746|For ⟦1⟧, what is the lowest height?
+747|Which transformation maps ⟦1⟧ to ⟦2⟧?
+748|compress vertically by 0.25, then shift down 4
+749|shift down 4 then compress by 4
+750|stretch by 4 then shift up 4
+751|shift right 4
+752|For ⟦1⟧, the maximum value is ⟦2⟧. The missing letter is ____.
+753|Amplitude.
+754|For that same wave, enter ⟦1⟧.
+755|Add the equations.
+756|sin x = 1 at 90°, 450°.
+#### ch6/bank/h6_3.mjs
+757|Solve ⟦1⟧: enter the smaller solution (two decimals).
+758|Solve ⟦1⟧: enter the larger solution in ⟦2⟧ (two decimals).
+759|The graph shown is y = a sin x + c. Which equation?
+760|Max 5 at 270°, min −1 at 90°.
+761|For the graph shown (max 5, min −1), enter the y-value at x = 30°.
+762|For ⟦1⟧ (⟦2⟧) the range is ⟦3⟧. Enter ⟦4⟧.
+763|a = 5, c = −2; a + c is the max.
+764|A buoy's height is ⟦1⟧ m. For what fraction of each cycle is it above ⟦2⟧ m? Enter as a decimal.
+765|sin x > 0.5: 120° out of 360°.
+766|For what value of ⟦1⟧ does ⟦2⟧ just touch the ⟦3⟧-axis from above?
+767|Min c − 3 = 0.
+768|For what value of ⟦1⟧ does ⟦2⟧ have minimum ⟦3⟧?
+769|Select every TRUE statement for ⟦1⟧.
+770|amplitude 4
+771|max at 270°
+772|range −3 ≤ y ≤ 5
+773|y-intercept −3
+774|The graphs of ⟦1⟧ and ⟦2⟧ intersect at every multiple of ⟦3⟧.
+775|Where sin x = 0, both equal 1.
+776|How many points of intersection do ⟦1⟧ and ⟦2⟧ have for ⟦3⟧?
+777|A wheel seat has ⟦1⟧ m. Find the angle in ⟦2⟧ where ⟦3⟧ (two decimals).
+778|⟦1⟧ has its maximum at ⟦2⟧. What must be true?
+779|Reflection.
+780|The wave ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+781|For the wave through ⟦1⟧ and ⟦2⟧, enter ⟦3⟧.
+782|Which graph is shown?
+783|Max −0.5 at 90°.
+784|Find the total length of ⟦1⟧-values in ⟦2⟧ where ⟦3⟧.
+785|sin x > 0.5 on (30°, 150°).
+786|The equation ⟦1⟧ has exactly one solution in ⟦2⟧. Enter the positive ⟦3⟧ that does this.
+787|sin x = −1 only at 270°.
+788|The wave shown is a vertical transformation of y = sin x. Which statement is correct?
+789|it is stretched by 3 and shifted up 1
+790|it is shifted right 1
+791|it is reflected
+792|its period is 120°
+793|Max 4, min −2.
+#### ch6/l6_4.mjs
+794|6.4 Horizontal Translations of the Sine Function
+795|Horizontal Translations of the Sine Function
+796|Two Ferris-wheel riders on the same wheel follow the same wave — one is just a little behind the other. Sliding a wave left or right is a <b>horizontal translation</b>, also called a <b>phase shift</b>. In ⟦1⟧ the wave moves ⟦2⟧ units to the right (left if ⟦3⟧). Together with the vertical changes from 6.3, ⟦4⟧ can match any sine wave of period ⟦5⟧.
+797|describe the effect of d in y = sin(x − d) as a horizontal translation (phase shift);
+798|map key points with (x, y) → (x + d, ay + c);
+799|sketch y = a sin(x − d) + c and state its properties;
+800|write an equation from a graph using the position of a maximum;
+801|use a phase shift to model a wheel that starts at the bottom.
+802|C2.5 (determine the effect of d in y = sin(x − d) and describe it as a horizontal translation), C2.6 (sketch graphs of y = a sin(x − d) + c by applying transformations), C3.2 (identify sinusoidal functions arising from real-world applications)
+803|Shifts it ⟦1⟧ right.
+804|State the amplitude and axis of ⟦1⟧.
+805|Where is the maximum of ⟦1⟧ on ⟦2⟧–⟦3⟧?
+806|sliding the graph left or right
+807|Phase shift
+808|the horizontal translation d of a sinusoid
+809|60° right
+810|d > 0: right; d < 0: left
+811|sin(x + 45°): 45° left
+812|General form
+813|amplitude |a|, shift d, axis y = c
+814|📌 Sliding the wave
+815|⏎  ⟦E1⟧⏎  <p>In ⟦1⟧, the ⟦2⟧-value that ⟦3⟧ had at ⟦4⟧ now appears at ⟦5⟧: you need ⟦6⟧. Everything happens ⟦7⟧ later, so the graph moves right.</p>⏎  ⟦E2⟧⏎  ⟦E3⟧
+816|gray: y = sin x · violet: y = sin(x − 60°), 60° right · green: y = sin(x + 45°), 45° left
+817|Shift
+818|Key points
+819|45° left
+820|d right
+821|The sign inside is the opposite of the direction: ⟦1⟧ moves RIGHT by ⟦2⟧, ⟦3⟧ moves LEFT. The amplitude, axis and period do not change with ⟦4⟧.
+822|y = sin(x − 30°) moves RIGHT 30°, not left.
+823|y = sin(x + 30°) has d = −30°.
+824|Add d to the x-values; multiply and add for the y-values.
+825|The phase shift moves the maximum from 90° to 90° + d.
+826|Shifting by 360° gives the same graph, so many values of d can work; use the one asked for.
+827|Shift right
+828|Sketch ⟦1⟧ for ⟦2⟧. Give the maximum and minimum points and the zeros.
+829|<b>Max and min.</b> Max ⟦1⟧, min ⟦2⟧.
+830|<b>Zeros.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧. Check: ⟦4⟧ ✓
+831|max (150, 1), min (330, −1), zeros 60°, 240°, 420°
+832|Shift left
+833|Sketch ⟦1⟧ and find ⟦2⟧ at ⟦3⟧.
+834|<b>Rewrite.</b> ⟦1⟧, so ⟦2⟧: ⟦3⟧ left.
+835|<b>At ⟦1⟧.</b> ⟦2⟧.
+836|<b>Check.</b> The max moved from ⟦1⟧ to ⟦2⟧, ⟦3⟧ earlier ✓
+837|max (45, 1), min (225, −1); y(0) ≈ 0.71
+838|All three transformations
+839|Sketch ⟦1⟧ and state the amplitude, phase shift, axis, maximum and minimum points, and range.
+840|<b>Read the equation.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧: amplitude ⟦4⟧, ⟦5⟧ right, axis ⟦6⟧.
+841|<b>Map.</b> ⟦1⟧: ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧.
+842|<b>Max and min.</b> ⟦1⟧ and ⟦2⟧.
+843|<b>Range.</b> ⟦1⟧. Check: ⟦2⟧ ✓
+844|amplitude 2, 30° right, axis y = 1, max (120, 3), min (300, −1), range −1 ≤ y ≤ 3
+845|A sine wave has a maximum at ⟦1⟧ and the next minimum at ⟦2⟧. Write it as ⟦3⟧ with ⟦4⟧.
+846|<b>Axis and amplitude.</b> ⟦1⟧, ⟦2⟧.
+847|<b>Phase shift.</b> ⟦1⟧ peaks at ⟦2⟧; this wave peaks at ⟦3⟧: ⟦4⟧.
+848|<b>Check the minimum.</b> ⟦1⟧ ✓
+849|A wheel that starts at the bottom
+850|A Ferris wheel has radius ⟦1⟧ m and hub height ⟦2⟧ m. A rider boards at the bottom. Explain why ⟦3⟧ models the height after turning ⟦4⟧ degrees, and find the height after ⟦5⟧.
+851|<b>Size and centre.</b> Amplitude ⟦1⟧ (radius), axis ⟦2⟧ (hub).
+852|<b>Start.</b> At ⟦1⟧: ⟦2⟧ m — the bottom ✓
+853|<b>Top.</b> The max is at ⟦1⟧: half a turn later, ⟦2⟧ m ✓
+854|<b>After ⟦1⟧.</b> ⟦2⟧ m.
+855|h(0) = 2 m (bottom), h(180) = 18 m (top), h(150) ≈ 16.93 m
+856|hub 10 m
+857|Find the ⟦1⟧-coordinate of the maximum of ⟦2⟧ in ⟦3⟧.
+858|Find the first positive zero of ⟦1⟧.
+859|Zeros at −30°, 150°, 330°.
+860|Write ⟦1⟧ as ⟦2⟧. Find ⟦3⟧.
+861|⟦1⟧: ⟦2⟧ left.
+862|maxv
+863|Which equation is ⟦1⟧ moved ⟦2⟧ right?
+864|Opposite sign inside.
+865|⟦1⟧ moves right.
+866|Half a turn is a reflection
+867|Use key points to show that ⟦1⟧ has the same graph as ⟦2⟧.
+868|<b>Shift right 180°.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧; one period back gives ⟦5⟧.
+869|<b>Reflect.</b> ⟦1⟧: ⟦2⟧.
+870|<b>Compare.</b> Both have max ⟦1⟧ at ⟦2⟧, min ⟦3⟧ at ⟦4⟧, zeros at ⟦5⟧: the same graph.
+871|High on the wheel
+872|For the rider ⟦1⟧, find the angles ⟦2⟧ where the rider is at least ⟦3⟧ m up.
+873|<b>Solve for the angle inside.</b> ⟦1⟧ or ⟦2⟧.
+874|<b>Back to x.</b> ⟦1⟧ or ⟦2⟧; the top (⟦3⟧) lies between, so ⟦4⟧.
+875|Find the ⟦1⟧-coordinate of the minimum of ⟦2⟧ in ⟦3⟧.
+876|Find ⟦1⟧ at ⟦2⟧ for ⟦3⟧ (two decimals).
+877|Where in ⟦1⟧ is the maximum of ⟦2⟧?
+878|Reflection: max where sin is −1.
+879|Find the smallest positive ⟦1⟧ so that ⟦2⟧ has a maximum at ⟦3⟧.
+880|Find ⟦1⟧ at ⟦2⟧ for ⟦3⟧.
+881|What does d do in y = sin(x − d)?
+882|It moves the wave d units right (left if d < 0).
+883|Why does x − 60° move the graph right?
+884|You need x − 60 = 90 to reach the peak, so the peak happens at x = 150°: 60° later.
+885|How do I find d from a graph?
+886|d = (x of a maximum) − 90° when a > 0.
+887|How do I model a wheel boarding at the bottom?
+888|h = r sin(x − 90°) + hub: the minimum is at x = 0.
+889|y = a sin(x − d) + c: amplitude |a|, phase shift d, axis y = c.
+890|x − d: right; x + d: left.
+891|d does not change amplitude, axis or period.
+892|6.5 uses sinusoidal functions to model real data.
+#### ch6/ws/w6_4.mjs
+893|Shift right 90°
+894|Sketch ⟦1⟧ for ⟦2⟧ using key points.
+895|Value at ⟦1⟧: ⟦2⟧, so the graph starts at a minimum.
+896|max ⟦1⟧, min ⟦2⟧ and ⟦3⟧
+897|Shift left 30°
+898|Sketch ⟦1⟧ and give the zeros in ⟦2⟧.
+899|Zeros in the interval: ⟦1⟧, ⟦2⟧.
+900|zeros ⟦1⟧, ⟦2⟧
+901|Max ⟦1⟧, min ⟦2⟧; zeros ⟦3⟧.
+902|Shift left and down
+903|Sketch ⟦1⟧; state the range.
+904|Range ⟦1⟧.
+905|Reflected and shifted
+906|Equation from max and min
+907|A wave has max ⟦1⟧ and next min ⟦2⟧. Write ⟦3⟧, ⟦4⟧.
+908|⟦1⟧. Check min: ⟦2⟧ \checkmark
+909|A left shift from a graph
+910|A wave has max ⟦1⟧ and min ⟦2⟧. Write ⟦3⟧, ⟦4⟧.
+911|Find ⟦1⟧ at ⟦2⟧ and at ⟦3⟧ for ⟦4⟧.
+912|Boarding at the top
+913|A seat on a wheel (radius ⟦1⟧ m, hub ⟦2⟧ m) starts at the top. Show ⟦3⟧ fits, and find ⟦4⟧ after ⟦5⟧.
+914|⟦1⟧: ⟦2⟧, the top \checkmark
+915|⟦1⟧: ⟦2⟧, the bottom \checkmark
+916|Describe the translation in ⟦1⟧.
+917|⟦1⟧ right
+918|⟦1⟧ left
+919|Where is the max of ⟦1⟧ in ⟦2⟧?
+920|Give the key points of ⟦1⟧.
+921|Write ⟦1⟧ (⟦2⟧): max ⟦3⟧, min ⟦4⟧.
+922|Where is the minimum of ⟦1⟧ in ⟦2⟧?
+923|Which value of ⟦1⟧ between ⟦2⟧ and ⟦3⟧ makes ⟦4⟧ the same as ⟦5⟧?
+924|⟦1⟧ or ⟦2⟧: ⟦3⟧, ⟦4⟧
+925|A wheel has radius ⟦1⟧ m, hub ⟦2⟧ m, and the rider boards at the bottom. Write ⟦3⟧ in terms of the angle ⟦4⟧ turned, and find ⟦5⟧ at ⟦6⟧.
+926|Write two different equations ⟦1⟧ for a wave with max ⟦2⟧ and min ⟦3⟧.
+927|For ⟦1⟧, find all ⟦2⟧ in ⟦3⟧ with ⟦4⟧.
+928|Explain why ⟦1⟧ and ⟦2⟧ have the same graph.
+929|shifting by one full period gives the same wave
+930|In ⟦1⟧ the wave moves ⟦2⟧ units right (left if ⟦3⟧); this is the phase shift. Combined with 6.3: ⟦4⟧ has amplitude ⟦5⟧, phase shift ⟦6⟧, axis ⟦7⟧ and period ⟦8⟧. Key points map by ⟦9⟧, and a maximum of ⟦10⟧ at ⟦11⟧ moves to ⟦12⟧.
+931|Describe the effect of ⟦1⟧.
+932|Write equations from graphs.
+933|horizontal translation ⟦1⟧
+934|right ⟦1⟧
+935|left ⟦1⟧
+936|Two riders sit a quarter-turn apart on the same wheel. How are their height graphs related?
+937|1. The effect of d
+938|The inside sign is opposite to the direction: ⟦1⟧ is ⟦2⟧ right.⏎⟦E1⟧
+939|2. All transformations
+940|⟦1⟧: stretch/reflect by ⟦2⟧, shift by ⟦3⟧ and ⟦4⟧.
+941|Max at ⟦1⟧ when ⟦2⟧.
+942|Check one point by substitution.
+#### ch6/bank/em6_4.mjs
+943|⟦1⟧ is ⟦2⟧ moved …
+944|35° right
+945|35° left
+946|35 up
+947|35 down
+948|x − d: right.
+949|80° left
+950|80° right
+951|80 up
+952|80 down
+953|x + d: left.
+954|Write ⟦1⟧ as ⟦2⟧. Enter ⟦3⟧.
+955|Enter the ⟦1⟧-coordinate of the maximum of ⟦2⟧ in ⟦3⟧.
+956|Enter the ⟦1⟧-coordinate of the minimum of ⟦2⟧ in ⟦3⟧.
+957|Enter the first positive zero of ⟦1⟧.
+958|d doesn't change it.
+959|The phase shift changes the amplitude.
+960|Only position changes.
+961|⟦1⟧ has the same graph as ⟦2⟧.
+962|One full period.
+963|Under ⟦1⟧, the point ⟦2⟧ maps to ⟦3⟧. The missing letter is ____.
+964|Add d to x.
+965|The graph shown is y = sin(x − d). What is d?
+966|Max moved from 90° to 135°.
+967|The graph shown is y = sin(x − d) with its max at x = 30°. Enter d.
+968|The point ⟦1⟧ on ⟦2⟧ maps to which ⟦3⟧ on ⟦4⟧?
+969|Which equation moves ⟦1⟧ ⟦2⟧ left?
+970|Plus inside: left.
+971|Enter the ⟦1⟧-coordinate of the max of ⟦2⟧ in ⟦3⟧.
+972|270 + 20 (reflected).
+973|Enter the min value of ⟦1⟧.
+974|A wave has max ⟦1⟧ and min ⟦2⟧. Which equation fits (⟦3⟧)?
+975|A wave ⟦1⟧ (⟦2⟧) has max ⟦3⟧ and min ⟦4⟧. Enter ⟦5⟧.
+976|For that wave, enter ⟦1⟧.
+977|Solve ⟦1⟧: enter the smaller positive solution.
+978|x + 30 = 30 or 150 → x = 0 or 120; smallest positive 120.
+979|Select every equation with a maximum at ⟦1⟧.
+980|Check x − d = 90 (or 270 when reflected).
+981|⟦1⟧ has a maximum at ⟦2⟧.
+982|Max (150, 3), axis 1.
+983|For the graph shown, enter the x-coordinate of the minimum in 0° ≤ x ≤ 360°.
+984|For ⟦1⟧, the phase shift is ⟦2⟧. The number is ____.
+985|Max of sin x is at 90°.
+986|A rider boards at the bottom of a wheel: $h=r\sin(x-d)+\text{hub}$. Enter the smallest positive ⟦1⟧.
+987|Min at x = 0 needs x − d = −90.
+988|Which is the same graph as ⟦1⟧?
+989|−270 + 360 = 90 left.
+990|For ⟦1⟧, the zero at ⟦2⟧ moves to ⟦3⟧. Enter ⟦4⟧.
+991|Right 55.
+#### ch6/bank/h6_4.mjs
+992|x + 40 = 210 or 330 → 170 or 290.
+993|A wave has min ⟦1⟧ and the next max ⟦2⟧. For ⟦3⟧ with ⟦4⟧, enter ⟦5⟧.
+994|Max of sin at 90 → 255: d = 165.
+995|Which equation matches the graph shown?
+996|Min (120, −2), max (300, 4).
+997|For the graph shown, enter y at x = 210°.
+998|A rider boards at the bottom: ⟦1⟧. Enter ⟦2⟧ after ⟦3⟧.
+999|For that rider, enter the angle in ⟦1⟧ where the height is first ⟦2⟧ m.
+1000|Select every equation that has the same graph as ⟦1⟧.
+1001|Shifts differ by 360°, or a 180° shift with a reflection.
+1002|For any ⟦1⟧, ⟦2⟧ and ⟦3⟧ are reflections of each other in the ⟦4⟧-axis.
+1003|⟦1⟧ passes through ⟦2⟧ with ⟦3⟧. Enter ⟦4⟧.
+1004|⟦1⟧ has max ⟦2⟧ and min ⟦3⟧, ⟦4⟧. Enter ⟦5⟧.
+1005|Two riders on the same wheel are a quarter turn apart. If one has ⟦1⟧, the other could be …
+1006|Shifted 90°.
+1007|Find the total length of ⟦1⟧-intervals in ⟦2⟧ where ⟦3⟧.
+1008|Half of each cycle.
+1009|sin(x − 70°) = −0.5: x − 70 = −30 or 210, so x = 40° or 280°.
+1010|The graph shows y = sin(x − d) + c. Which values?
+1011|Max (60, 3).
+1012|Find the smallest positive ⟦1⟧ where ⟦2⟧ reaches its minimum.
+1013|Two waves: ⟦1⟧ and ⟦2⟧. Find the first positive ⟦3⟧ where they are equal.
+1014|Midway: sin 135° = sin 45°.
+1015|⟦1⟧ never goes below ⟦2⟧.
+1016|Min 3 − 3 = 0.
+#### ch6/l6_5.mjs
+1017|6.5 Sinusoidal Models
+1018|Sinusoidal Models
+1019|A <b>sinusoidal</b> function is any wave with the smooth shape of a sine curve. Ferris-wheel heights, tides, hours of daylight and a bouncing spring all follow such waves over time. To use a model you read four things — maximum, minimum, period and starting position — and then predict: the height at a given time, or the times when a level is reached. You also need to say how the wave changes when the situation changes: a bigger wheel, a faster turn, a higher tide.
+1020|identify sinusoidal and non-sinusoidal periodic situations;
+1021|sketch a height–time graph for a turning wheel from its radius, hub height and period;
+1022|read max, min, axis, amplitude and period from a model, a table or a graph;
+1023|predict values and solve for times using a given model;
+1024|describe how the graph changes when the conditions change.
+1025|C3.1 (collect data that can be modelled as a sinusoidal function), C3.2 (identify periodic and sinusoidal functions in real-world applications), C3.5 (predict the effects on a model when the conditions are varied), C3.6 (pose and solve problems using a given graph or a sine model)
+1026|A wave has max ⟦1⟧ and min ⟦2⟧. Find its axis and amplitude.
+1027|Sinusoidal function
+1028|a periodic function with the shape of a sine wave
+1029|tide depth
+1030|Period (in time)
+1031|time for one cycle
+1032|80 s per turn
+1033|Maximum / minimum
+1034|the highest / lowest value of the quantity
+1035|the middle level, (max + min)/2
+1036|the hub height
+1037|(max − min)/2
+1038|the wheel's radius
+1039|📌 Building a model from a situation
+1040|⏎  <p>A Ferris wheel of radius ⟦1⟧ m has its hub ⟦2⟧ m above the ground and turns once every ⟦3⟧ s. A rider boards at the bottom. Every quarter-turn (⟦4⟧ s) we know the height exactly:</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧⏎  ⟦E4⟧
+1041|axis: hub 14 m
+1042|Two turns of the wheel
+1043|Feature of the situation
+1044|Feature of the graph
+1045|radius
+1046|hub height
+1047|hub + radius / hub − radius
+1048|time for one turn
+1049|where the rider boards
+1050|starting point of the graph
+1051|Change the situation, change one feature: a bigger radius stretches the wave vertically, a higher hub moves it up, a faster wheel squeezes it horizontally (shorter period), and a different boarding point shifts it sideways.
+1052|The period is a TIME (seconds, hours, days), read along the horizontal axis.
+1053|Amplitude = radius, axis = hub height — not the other way round.
+1054|A rider boarding at the bottom starts at the minimum, not on the axis.
+1055|Faster turning means a SHORTER period.
+1056|Not every repeating pattern is sinusoidal: it needs the smooth sine shape.
+1057|Sketch a Ferris-wheel model
+1058|For the wheel above (radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s per turn, boarding at the bottom), state the max, min, axis, amplitude and period, and find the height at ⟦4⟧ s.
+1059|<b>Max and min.</b> ⟦1⟧ m and ⟦2⟧ m.
+1060|<b>Axis, amplitude, period.</b> ⟦1⟧, ⟦2⟧ m, ⟦3⟧ s.
+1061|<b>Angle turned at ⟦1⟧.</b> ⟦2⟧ past the bottom.
+1062|<b>Height.</b> The rider is ⟦1⟧ m above the hub: ⟦2⟧ m. On the graph, ⟦3⟧ s lies between ⟦4⟧ and ⟦5⟧ ✓
+1063|max 26 m, min 2 m, axis h = 14, amplitude 12 m, period 80 s; h(30) ≈ 22.49 m
+1064|Changing the conditions
+1065|The wheel is replaced by one with radius ⟦1⟧ m and hub ⟦2⟧ m (boarding still ⟦3⟧ m up) that turns once every ⟦4⟧ s. Describe how the graph changes and sketch both.
+1066|<b>Amplitude.</b> ⟦1⟧: the wave is taller.
+1067|<b>Axis and max.</b> Axis ⟦1⟧; max ⟦2⟧ m; min stays ⟦3⟧ m.
+1068|<b>Period.</b> ⟦1⟧ s: the cycles are narrower — ⟦2⟧ turns in ⟦3⟧ s instead of ⟦4⟧.
+1069|<b>Check.</b> New top reached at ⟦1⟧ s (half a turn) ✓
+1070|taller (amplitude 15), axis 17, max 32 m, period 60 s
+1071|gray: old wheel · violet: new wheel
+1072|A tide model
+1073|The depth of water in a harbour is ⟦1⟧ metres, ⟦2⟧ hours after midnight. Find the max and min depths, the period, the depth at 6:00 a.m., and the first time the depth is ⟦3⟧ m.
+1074|<b>Max/min.</b> ⟦1⟧: ⟦2⟧ m and ⟦3⟧ m.
+1075|<b>Period.</b> One cycle when ⟦1⟧ increases by ⟦2⟧: ⟦3⟧ h.
+1076|<b>Depth ⟦1⟧.</b> ⟦2⟧: 8:00 a.m. (the earlier angle ⟦3⟧ gives ⟦4⟧, which is midnight — check: ⟦5⟧ ✓, so midnight is the very first time and 8:00 a.m. the next).
+1077|max 8.5 m, min 2.5 m, period 12 h; d(6) = 7 m; depth 4 m at midnight and again at 8:00 a.m.
+1078|Hours of daylight
+1079|In one Canadian city the hours of daylight on day ⟦1⟧ of the year are modelled by the graph shown (longest day ⟦2⟧, ⟦3⟧ h; shortest day ⟦4⟧, ⟦5⟧ h). Find the amplitude, the axis and the period, and explain what each means.
+1080|<b>Amplitude.</b> ⟦1⟧ h: daylight varies ⟦2⟧ h above and below the average.
+1081|<b>Axis.</b> ⟦1⟧ h: the average day length.
+1082|<b>Period.</b> ⟦1⟧ days: the pattern repeats each year.
+1083|<b>Check.</b> ⟦1⟧ days ≈ half a period ✓
+1084|amplitude 3.4 h, axis 12.1 h, period 365 days
+1085|day
+1086|A spring
+1087|A weight on a spring bobs so that its height above the floor is ⟦1⟧ cm after ⟦2⟧ seconds. Find the highest and lowest points, the period, and the height at ⟦3⟧ s.
+1088|<b>Highest/lowest.</b> ⟦1⟧ cm and ⟦2⟧ cm.
+1089|<b>Period.</b> ⟦1⟧ s.
+1090|<b>At ⟦1⟧.</b> ⟦2⟧, and ⟦3⟧: ⟦4⟧ cm.
+1091|<b>Check with the period.</b> ⟦1⟧ since ⟦2⟧: ⟦3⟧ ✓
+1092|max 46 cm, min 34 cm, period 3 s, h(4) ≈ 45.20 cm
+1093|A Ferris wheel has radius ⟦1⟧ m and hub ⟦2⟧ m. Find the maximum height.
+1094|hub + radius.
+1095|For the same wheel, find the minimum height.
+1096|hub − radius.
+1097|half
+1098|A wheel turns once every ⟦1⟧ s. How many seconds from the bottom to the top?
+1099|Half a period.
+1100|eval
+1101|change
+1102|A Ferris wheel speeds up. Which feature of the height graph changes?
+1103|the period gets shorter
+1104|the amplitude gets larger
+1105|the axis moves up
+1106|the minimum moves down
+1107|Speed affects time per turn.
+1108|Less time per turn: shorter period.
+1109|Two wheels
+1110|Wheel A: radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s per turn. Wheel B: radius ⟦4⟧ m, hub ⟦5⟧ m, ⟦6⟧ s per turn. Riders board both at the bottom at ⟦7⟧. Who is higher at ⟦8⟧ s?
+1111|<b>Wheel A.</b> ⟦1⟧ turn ⟦2⟧: level with the hub, ⟦3⟧ m.
+1112|<b>Wheel B.</b> ⟦1⟧ turn ⟦2⟧ past the bottom: ⟦3⟧ m.
+1113|<b>Compare.</b> ⟦1⟧: the rider on wheel B is higher by about ⟦2⟧ m.
+1114|violet: wheel A · green: wheel B
+1115|Safe harbour times
+1116|A boat needs at least ⟦1⟧ m of water. With ⟦2⟧, when can it use the harbour in the first ⟦3⟧ hours, and for how long?
+1117|<b>Angles.</b> ⟦1⟧ or ⟦2⟧ or ⟦3⟧.
+1118|<b>Interval.</b> Deeper between them (high tide at ⟦1⟧): 2:00 a.m. to 6:00 a.m., ⟦2⟧ hours.
+1119|For ⟦1⟧, find ⟦2⟧ (two decimals).
+1120|Daylight ranges from ⟦1⟧ h to ⟦2⟧ h. Find the amplitude.
+1121|Radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s per turn, boarding at the bottom. Find the height at ⟦4⟧ s (two decimals).
+1122|315° past the bottom.
+1123|High tide is at 3:00 and the period is ⟦1⟧ h. Enter the time of the next high tide in hours after midnight.
+1124|A wheel turns at ⟦1⟧ revolutions per minute. Find its period in seconds.
+1125|How do I build a Ferris-wheel graph?
+1126|Max = hub + radius, min = hub − radius, period = time per turn; plot quarter-turn points.
+1127|What does each parameter mean in context?
+1128|Amplitude = radius (or half the range), axis = average level, period = time for one cycle.
+1129|How do I predict with a model?
+1130|Substitute t; for large t, subtract whole periods first.
+1131|How do I find when a level is reached?
+1132|Set the model equal to the level, solve for the angle, then for t; check with the graph.
+1133|What happens when the wheel is faster or bigger?
+1134|Faster: shorter period. Bigger radius: larger amplitude. Higher hub: higher axis.
+1135|Sinusoidal = smooth sine-shaped periodic graph.
+1136|Read max, min, axis, amplitude, period.
+1137|Predict by substitution or by using the period.
+1138|Changing conditions changes one feature of the graph.
+1139|6.6 reviews the whole chapter.
+#### ch6/ws/w6_5.mjs
+1140|\\begin{center}\\begin{tabular}{|c|⟦E1⟧}\\hline ⟦1⟧ & ⟦E2⟧\\\\\\hline ⟦2⟧ & ⟦E3⟧\\\\\\hline\\end{tabular}\\end{center}
+1141|Build a wheel model
+1142|A wheel has radius ⟦1⟧ m, hub ⟦2⟧ m and turns once every ⟦3⟧ s; riders board at the bottom. State the max, min and period, and find the height at ⟦4⟧ s.
+1143|Max ⟦1⟧ m, min ⟦2⟧ m, period ⟦3⟧ s.
+1144|At ⟦1⟧ s the wheel has turned ⟦2⟧ from the bottom.
+1145|max ⟦1⟧ m, min ⟦2⟧ m, period ⟦3⟧ s; ⟦4⟧ m
+1146|Change the wheel
+1147|The same wheel slows to ⟦1⟧ s per turn. Separately, a new wheel has radius ⟦2⟧ m and hub ⟦3⟧ m at ⟦4⟧ s per turn. Describe each change to the graph.
+1148|Slower: period ⟦1⟧ s, waves wider; heights unchanged (violet).
+1149|Bigger: amplitude ⟦1⟧, axis ⟦2⟧, max ⟦3⟧ m; min still ⟦4⟧ m; period unchanged (green).
+1150|slower ⟦1⟧ longer period; bigger ⟦2⟧ larger amplitude and higher axis
+1151|Tide model
+1152|⟦1⟧ m, ⟦2⟧ in hours after midnight. Find max, min, period, ⟦3⟧, and the times in the first ⟦4⟧ h when ⟦5⟧.
+1153|Max ⟦1⟧ m, min ⟦2⟧ m, period ⟦3⟧ h.
+1154|⟦1⟧ or ⟦2⟧ or ⟦3⟧.
+1155|⟦1⟧, ⟦2⟧, ⟦3⟧ h; ⟦4⟧ m; 7:00 and 11:00
+1156|Monthly temperature
+1157|The mean temperature in month ⟦1⟧ (⟦2⟧ is January) is ⟦3⟧ °C. Find the warmest and coldest months and ⟦4⟧.
+1158|month
+1159|Max when ⟦1⟧ (July): ⟦2⟧ °C.
+1160|Min when ⟦1⟧ (January): ⟦2⟧ °C.
+1161|July ⟦1⟧ °C, January ⟦2⟧ °C, ⟦3⟧ °C
+1162|Pedal height
+1163|A pedal's height is ⟦1⟧ cm. Find the period, the max and min heights and ⟦2⟧.
+1164|Max ⟦1⟧ cm, min ⟦2⟧ cm.
+1165|⟦1⟧ s; ⟦2⟧ and ⟦3⟧ cm; ⟦4⟧ cm
+1166|Sinusoidal or not?
+1167|Which table could be sinusoidal? Table A: ⟦1⟧: ⟦2⟧. Table B: ⟦3⟧.
+1168|A rises and falls symmetrically about ⟦1⟧ with period ⟦2⟧: sinusoidal shape (violet).
+1169|B climbs steadily then drops suddenly (a sawtooth): periodic but not sinusoidal (green).
+1170|A sinusoidal; B periodic, not sinusoidal
+1171|Reading a buoy graph
+1172|A buoy's height graph peaks at ⟦1⟧ s and ⟦2⟧ s at ⟦3⟧ m, with troughs at ⟦4⟧ m. Find the period, amplitude and axis, and the height at ⟦5⟧ s.
+1173|Period ⟦1⟧ s; amplitude ⟦2⟧ m; axis ⟦3⟧.
+1174|⟦1⟧: a peak, so ⟦2⟧ m.
+1175|Household voltage
+1176|A voltage is ⟦1⟧ volts, ⟦2⟧ in seconds. Find the peak voltage and the period, and the number of cycles per second.
+1177|Amplitude ⟦1⟧ V.
+1178|⟦1⟧ cycles per second.
+1179|Time above a level
+1180|For the wheel in Example 1 (radius ⟦1⟧, hub ⟦2⟧, ⟦3⟧ s), how long per turn is a rider above ⟦4⟧ m?
+1181|⟦1⟧ m is ⟦2⟧ m above the hub, half the radius: ⟦3⟧ either side of the top.
+1182|From ⟦1⟧ to ⟦2⟧ past the bottom: ⟦3⟧ s to ⟦4⟧ s.
+1183|⟦1⟧ s per turn.
+1184|A wheel has radius ⟦1⟧ m and hub ⟦2⟧ m. Find the max and min heights.
+1185|A tide graph has highs ⟦1⟧ h apart. What is its period?
+1186|⟦1⟧. Find ⟦2⟧ and ⟦3⟧.
+1187|A wheel turns once every ⟦1⟧ s from the bottom, radius ⟦2⟧ m, hub ⟦3⟧ m. Give the quarter-turn points.
+1188|For the wheel in the previous question, find ⟦1⟧.
+1189|⟦1⟧. Find the warmest month and its temperature.
+1190|July (⟦1⟧), ⟦2⟧ °C
+1191|A spring has ⟦1⟧ cm. Find the period and ⟦2⟧.
+1192|How does a wheel's graph change if the boarding platform is raised ⟦1⟧ m and the hub raised ⟦2⟧ m?
+1193|whole graph up ⟦1⟧ m (axis ⟦2⟧)
+1194|With ⟦1⟧, a ship needs at least ⟦2⟧ m. Find the safe interval in ⟦3⟧.
+1195|Wheel A: radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s. Wheel B: radius ⟦4⟧ m, hub ⟦5⟧ m, ⟦6⟧ s. Both riders board at the bottom at ⟦7⟧. Who is higher at ⟦8⟧ s?
+1196|A: top, ⟦1⟧ m; B: ⟦2⟧, ⟦3⟧ m; B
+1197|A pendulum's distance from a wall is ⟦1⟧ cm. Find the closest and farthest distances and the first time it is ⟦2⟧ cm away.
+1198|⟦1⟧ and ⟦2⟧ cm; ⟦3⟧: ⟦4⟧ s
+1199|Daylight in a city varies from ⟦1⟧ h to ⟦2⟧ h. Find the amplitude and axis, and explain what happens to both for a city closer to the equator.
+1200|⟦1⟧ h, ⟦2⟧ h; amplitude smaller, axis about ⟦3⟧ h
+1201|A wheel of radius ⟦1⟧ m and hub ⟦2⟧ m turns once every ⟦3⟧ s, boarding at the bottom. For how many seconds per turn is the rider below ⟦4⟧ m?
+1202|⟦1⟧ is ⟦2⟧ below the hub: within ⟦3⟧ of the bottom: ⟦4⟧ s
+1203|Sinusoidal functions model smooth repeating changes over time. For a turning wheel: amplitude ⟦1⟧ radius, axis ⟦2⟧ hub height, period ⟦3⟧ time per turn, and the boarding point sets where the graph starts. For a given model such as ⟦4⟧: max ⟦5⟧, min ⟦6⟧, period ⟦7⟧. Predict by substituting ⟦8⟧, and find times by solving for the angle first.
+1204|Build a wheel model.
+1205|Read features from a model or graph.
+1206|Predict and solve for times.
+1207|Describe the effect of changed conditions.
+1208|Sinusoidal
+1209|smooth sine-shaped periodic function
+1210|radius / half the range
+1211|average level
+1212|On a wheel, are you above the hub for exactly half of each ride? Above the halfway point between hub and top for a third? Why?
+1213|1. From situation to graph
+1214|Max = hub ⟦1⟧ radius; min = hub ⟦2⟧ radius; period = time per turn; quarter-turn points.⏎⟦E1⟧
+1215|2. Using a model
+1216|Substitute for heights; solve $\sin(\text{angle})=k$ for times. For ⟦1⟧, period ⟦2⟧.
+1217|Period is a time.
+1218|Boarding at the bottom ⟦1⟧ start at the minimum.
+1219|Use the period to reduce large ⟦1⟧.
+#### ch6/bank/em6_5.mjs
+1220|A wheel has radius ⟦1⟧ m and hub ⟦2⟧ m. Enter the maximum height.
+1221|A wheel has radius ⟦1⟧ m and hub ⟦2⟧ m. Enter the minimum height.
+1222|A wheel turns once every ⟦1⟧ s. How long from the bottom to the top (s)?
+1223|A wheel turns once every ⟦1⟧ s. How long from the bottom to hub level (s)?
+1224|Quarter period.
+1225|For a Ferris wheel, the amplitude of the height graph equals …
+1226|the radius
+1227|the diameter
+1228|the time per turn
+1229|Distance from the hub to a seat.
+1230|For a Ferris wheel, the axis of the height graph is at …
+1231|the ground
+1232|the top
+1233|Average height.
+1234|⟦1⟧. Enter the maximum depth.
+1235|⟦1⟧. Enter the period in hours.
+1236|A faster wheel has a longer period.
+1237|Shorter.
+1238|Raising a wheel's hub moves the whole height graph up.
+1239|Axis moves up.
+1240|The time for one complete cycle of a sinusoidal model is the ____.
+1241|Period.
+1242|The graph shows a rider's height. What is the period?
+1243|Bottom to bottom.
+1244|The graph shows a rider's height. Enter the radius of the wheel.
+1245|A spring's height ⟦1⟧ cm. Enter the lowest height.
+1246|A spring's height ⟦1⟧ cm. Enter the period in seconds.
+1247|Which situation is best modelled by a sinusoidal function?
+1248|the height of a seat on a turning wheel
+1249|the balance of a loan
+1250|a car's distance from home on a straight trip
+1251|the number of people in a growing city
+1252|Smooth repeating motion.
+1253|Daylight varies from ⟦1⟧ h to ⟦2⟧ h. Enter the amplitude.
+1254|Daylight varies from ⟦1⟧ h to ⟦2⟧ h. Enter the axis value.
+1255|Wheel: radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s per turn, boarding at the bottom. Enter the height at ⟦4⟧ s.
+1256|60° past the bottom: 12 − 10 cos 60°.
+1257|Same wheel: enter the height at ⟦1⟧ s.
+1258|270°: level with the hub.
+1259|⟦1⟧. Enter the first time (h) the depth is ⟦2⟧ m.
+1260|⟦1⟧. Enter the first time after ⟦2⟧ when ⟦3⟧ m.
+1261|⟦1⟧. Enter the period in seconds.
+1262|A wheel is replaced by one with a bigger radius but the same hub. What changes?
+1263|max goes up and min goes down
+1264|only the period
+1265|only the max
+1266|Amplitude increases.
+1267|Select every change that shortens the period of a wheel's height graph.
+1268|turning faster
+1269|a larger radius
+1270|fewer seconds per turn
+1271|a higher hub
+1272|Period = time per turn.
+1273|For ⟦1⟧, the period is ⟦2⟧.
+1274|One cycle when kt grows by 360.
+1275|The graph shows a tide. Which is correct?
+1276|max 7 m, min 1 m, period 12 h
+1277|max 7 m, min 1 m, period 6 h
+1278|max 8 m, min 0 m, period 12 h
+1279|max 4 m, min 1 m, period 24 h
+1280|Read peaks and troughs.
+1281|Using the tide graph, enter the depth at t = 20 h (two decimals).
+1282|A pedal: ⟦1⟧ cm. Enter the period in seconds.
+1283|A wheel makes ⟦1⟧ turns in ⟦2⟧ minutes. Enter the period in seconds.
+1284|A rider who boards at the bottom starts the graph at its ____ (one word).
+1285|lowest
+1286|⟦1⟧ °C. Enter the warmest month number.
+1287|⟦1⟧ °C. Enter the coldest temperature.
+1288|Wheel: radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s per turn. Enter the height at ⟦4⟧ s.
+1289|A tide has high water every ⟦1⟧ h. How many high tides occur in ⟦2⟧ h, starting with one at ⟦3⟧?
+#### ch6/bank/h6_5.mjs
+1290|Wheel: radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s per turn, boarding at the bottom. For how many seconds per turn is a rider above ⟦4⟧ m?
+1291|26 is 8 above the hub (half the radius): 120° of the turn.
+1292|Same wheel: enter the height at ⟦1⟧ s (two decimals).
+1293|75° past the bottom.
+1294|⟦1⟧. Enter the time of the first high tide after ⟦2⟧ (h).
+1295|For that tide, enter the time of the first low tide after ⟦1⟧ (h).
+1296|For that tide, a boat needs ⟦1⟧ m. Enter the length of the first safe window (h).
+1297|sin ≥ 0.5: t from 3 to 7.
+1298|Wheels A (radius ⟦1⟧, hub ⟦2⟧, ⟦3⟧ s) and B (radius ⟦4⟧, hub ⟦5⟧, ⟦6⟧ s) both board at the bottom at ⟦7⟧. Enter B's height minus A's at ⟦8⟧ s.
+1299|The graph shows a model. Which statement fits?
+1300|period 8 s, amplitude 5, axis 12
+1301|period 4 s, amplitude 10, axis 12
+1302|period 8 s, amplitude 17, axis 7
+1303|period 16 s, amplitude 5, axis 12
+1304|Peaks at 2 and 10.
+1305|For the model shown (y = 5 sin(45t) + 12), enter the first t > 0 when y = 9.5.
+1306|A pendulum: ⟦1⟧ cm. Enter the period (s).
+1307|For that pendulum, enter ⟦1⟧ (cm).
+1308|A wheel with radius 10 m, hub 12 m, 50 s per turn is changed to radius 10 m, hub 15 m, 40 s per turn. Select every TRUE statement.
+1309|the max goes from 22 to 25 m
+1310|the amplitude is unchanged
+1311|the period decreases by 10 s
+1312|the min stays 2 m
+1313|Min becomes 5 m.
+1314|If a tide model is ⟦1⟧ and the moon causes high tides every ⟦2⟧ h, then ⟦3⟧.
+1315|Period 360/k.
+1316|Enter ⟦1⟧ for a tide with period ⟦2⟧ h (two decimals).
+1317|A wheel turns at ⟦1⟧ rev/min. Through how many degrees does it turn in ⟦2⟧ s?
+1318|Period 40 s: a quarter turn.
+1319|A seat starts at hub level going up on a wheel of radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s per turn. Enter its height at ⟦4⟧ s (two decimals).
+1320|45° above hub level.
+1321|⟦1⟧ with July high ⟦2⟧ °C and January low ⟦3⟧ °C. Which values?
+1322|Half the range; average.
+1323|For that temperature model, enter ⟦1⟧ (°C, two decimals).
+1324|Daylight: ⟦1⟧ h. Enter the longest day length.
+1325|The graph shows a rider who did NOT board at the bottom. At what time is the rider first at the top?
+1326|Peak at t = 5.
+1327|A wheel of radius ⟦1⟧ m and hub ⟦2⟧ m turns every ⟦3⟧ s. For how many seconds per turn is the rider below ⟦4⟧ m?
+1328|6 is 4 below the hub: within 60° of the bottom.
+#### ch6/l6_6.mjs
+1329|6.6 Chapter 6 Review
+1330|Chapter 6 Review
+1331|Chapter 6 started with any repeating pattern and narrowed down to the sine wave. You can now read a periodic graph (period, axis, amplitude), graph ⟦1⟧, transform it to ⟦2⟧, and use sinusoidal models for wheels, tides, daylight and springs. This review mixes all of these; every example asks you to connect a graph, an equation and a situation.
+1332|find period, max, min, axis and amplitude of periodic graphs;
+1333|use key properties and symmetry of y = sin x;
+1334|graph and describe y = a sin(x − d) + c;
+1335|write equations from graphs;
+1336|solve problems with sinusoidal models.
+1337|C2.1–C2.6, C3.1–C3.6 (chapter 6 review)
+1338|Axis and amplitude from max ⟦1⟧ and min ⟦2⟧?
+1339|Key points of ⟦1⟧?
+1340|Mapping rule for ⟦1⟧?
+1341|360° for sin x
+1342||a| = (max − min)/2
+1343|radius of a wheel
+1344|y = c = (max + min)/2
+1345|d: right if positive
+1346|Sinusoidal model
+1347|a sine-shaped periodic function of time
+1348|tides
+1349|periodic: f(x + p) = f(x); axis (max + min)/2; amplitude (max − min)/2
+1350|sin x = y/r; y = sin x has period 360°, range −1 ≤ y ≤ 1
+1351|y = a sin x + c: amplitude |a|, axis y = c, a < 0 reflects
+1352|y = sin(x − d): d right; (x, y) → (x + d, ay + c)
+1353|models: radius ↔ amplitude, hub ↔ axis, time per turn ↔ period
+1354|For any sine wave, find the axis and amplitude from the max and min first; then find the phase shift from where a maximum is (⟦1⟧ when ⟦2⟧).
+1355|Reading a periodic graph
+1356|A pattern rises from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ s, falls back to ⟦4⟧ in ⟦5⟧ s, and repeats. Find the period, the axis and the amplitude, and ⟦6⟧.
+1357|<b>Axis and amplitude.</b> ⟦1⟧; ⟦2⟧.
+1358|<b>Remove periods.</b> ⟦1⟧.
+1359|<b>Read.</b> ⟦1⟧ is the top of the rise: ⟦2⟧.
+1360|period 5 s, axis y = 4, amplitude 3, f(23) = 7
+1361|Sine of any angle
+1362|Find ⟦1⟧ and solve ⟦2⟧ for ⟦3⟧.
+1363|<b>Related angle.</b> ⟦1⟧, below the axis: ⟦2⟧.
+1364|<b>Equation.</b> ⟦1⟧ needs related angle ⟦2⟧ where sine is negative.
+1365|<b>Solutions.</b> ⟦1⟧ and ⟦2⟧.
+1366|<b>Check.</b> Both points lie on the trough of the wave, symmetric about ⟦1⟧ ✓
+1367|sin 240° ≈ −0.87; x = 240° or 300°
+1368|Graph a transformed wave
+1369|Graph ⟦1⟧ for ⟦2⟧. State the max and min points and the range.
+1370|<b>Max and min.</b> Max ⟦1⟧; min ⟦2⟧ (reflection swaps them).
+1371|<b>Range.</b> ⟦1⟧.
+1372|max (315, 5), min (135, −1), range −1 ≤ y ≤ 5
+1373|A wave has a minimum at ⟦1⟧ and the next maximum at ⟦2⟧. Write it as ⟦3⟧ with ⟦4⟧.
+1374|<b>Shift.</b> With ⟦1⟧, the max of ⟦2⟧ at ⟦3⟧ moves to ⟦4⟧: ⟦5⟧.
+1375|<b>Check the minimum.</b> At ⟦1⟧: ⟦2⟧ ✓
+1376|A model problem
+1377|A wheel of radius ⟦1⟧ m, hub ⟦2⟧ m, turns once every ⟦3⟧ s; the rider boards at the bottom. Sketch one turn and find the total time per turn the rider is above ⟦4⟧ m.
+1378|<b>Graph.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1379|<b>Above ⟦1⟧ m.</b> ⟦2⟧ is ⟦3⟧ m above the hub, i.e. ⟦4⟧ of the radius: that happens ⟦5⟧ either side of the top (⟦6⟧).
+1380|<b>Angle range.</b> From ⟦1⟧ to ⟦2⟧ past the bottom: ⟦3⟧ of the turn.
+1381|<b>Time.</b> ⟦1⟧ s, from ⟦2⟧ to ⟦3⟧ s.
+1382|16 s per turn (16 s to 32 s)
+1383|Find the amplitude of a wave with max ⟦1⟧ and min ⟦2⟧.
+1384|Find ⟦1⟧ if the axis of ⟦2⟧ is ⟦3⟧.
+1385|shift
+1386|Below the axis, related angle 30°.
+1387|model
+1388|A wheel's height graph has period ⟦1⟧ s. How many full turns does it make in ⟦2⟧ minutes?
+1389|Two descriptions, one wave
+1390|Show that ⟦1⟧ has its minimum at ⟦2⟧, and find all ⟦3⟧ in ⟦4⟧ with ⟦5⟧.
+1391|<b>Minimum.</b> ⟦1⟧ ✓
+1392|<b>Equation.</b> ⟦1⟧ or ⟦2⟧.
+1393|<b>Solutions.</b> ⟦1⟧ or ⟦2⟧.
+1394|min (0, 1); x = 120° or 240°
+1395|Changing a tide
+1396|A tide is ⟦1⟧. A storm surge raises the water by ⟦2⟧ m and increases the swing by ⟦3⟧. Write the new model and give its max and min.
+1397|<b>Model.</b> ⟦1⟧; max ⟦2⟧ m, min ⟦3⟧ m. The period (⟦4⟧ h) is unchanged.
+1398|d(t) = 3 sin(30t) + 7.2; max 10.2 m, min 4.2 m
+1399|A wave has max at ⟦1⟧ and min ⟦2⟧. Find ⟦3⟧ for ⟦4⟧, ⟦5⟧.
+1400|Add 4 periods.
+1401|A wheel of radius ⟦1⟧ m, hub ⟦2⟧ m, ⟦3⟧ s per turn, rider boards at the bottom. Height at ⟦4⟧ s?
+1402|Quarter turn.
+1403|Level with the hub: ⟦1⟧ m.
+1404|sin x = 1/3, two per cycle.
+1405|What is the first step for any periodic graph?
+1406|Find max and min; then the axis and amplitude follow.
+1407|How do I find d?
+1408|d = x-coordinate of a maximum − 90° (when a > 0).
+1409|What does a negative a do?
+1410|Reflects the wave in its axis: the max moves to 270° + d.
+1411|How do I solve sin x = k on 0°–360°?
+1412|Find the related angle; place it in the two quadrants where sine has the right sign.
+1413|What do the parts of a wheel model mean?
+1414|Radius = amplitude, hub = axis, time per turn = period, boarding point = start.
+1415|Axis (max + min)/2; amplitude (max − min)/2.
+1416|y = sin x: period 360°, range −1 ≤ y ≤ 1.
+1417|Models: predict by substitution and the period.
+1418|Chapter 7 turns to exponential functions.
+#### ch6/asg.mjs
+1419|Assignment 6.1 — Periodic Functions
+1420|1. The volume of water in a tank is shown. State the period, the maximum, the minimum, the equation of the axis and the amplitude. [[saw|Tank volume over time]]
+1421|2. A function has period ⟦1⟧ and ⟦2⟧. Find ⟦3⟧ and ⟦4⟧.
+1422|3. Decide whether each is periodic, and explain: (a) the number of hours of daylight in Thunder Bay over 5 years; (b) the height of a ball dropped and allowed to bounce; (c) the position of a pendulum in a clock.
+1423|4. Sketch two cycles of a periodic function with period ⟦1⟧, maximum ⟦2⟧, minimum ⟦3⟧, that is NOT a smooth wave. State its axis and amplitude.
+1424|5. High tide of ⟦1⟧ m occurs at 3:45 a.m. and the following low of ⟦2⟧ m at 9:57 a.m. Find the amplitude, the axis and the period, and predict the next two high tides.
+1425|6. Explain why the period should be measured between two peaks and not between a peak and a trough.
+1426|7. Explain how ⟦1⟧ lets you find ⟦2⟧ for a function with period ⟦3⟧ without drawing ⟦4⟧ cycles.
+1427|8. The graph shows the height of a rider on a Ferris wheel. Find the radius, the hub height and the time for one turn, and predict the height at ⟦1⟧ s. [[ride|Rider height]]
+1428|9. A heart beats with a period of ⟦1⟧ s. How many beats are there in one hour?
+1429|10. A car's turn signal flashes on for ⟦1⟧ s and off for ⟦2⟧ s. Sketch three cycles of brightness against time and state the period.
+1430|11. Two lighthouses flash every ⟦1⟧ s and every ⟦2⟧ s. They flash together at ⟦3⟧. When do they next flash together, and how many times do they flash together in an hour (including ⟦4⟧)?
+1431|12. A periodic function has period ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Find ⟦7⟧.
+1432|Assignment 6.2 — The Sine Function
+1433|1. Find the exact or two-decimal value of ⟦1⟧ for ⟦2⟧.
+1434|2. The graph of ⟦1⟧ is shown. State its period, amplitude, axis, maximum and minimum points, zeros and range for ⟦2⟧. [[grid|y = sin x]]
+1435|3. A radius of length ⟦1⟧ is rotated ⟦2⟧ from the positive ⟦3⟧-axis. Find the coordinates of its end point and ⟦4⟧.
+1436|4. Use the line ⟦1⟧ on the graph to solve ⟦2⟧ for ⟦3⟧. Check with a calculator. [[line|y = sin x and y = −0.3]]
+1437|5. Explain why ⟦1⟧ using the circle definition, and use it to find a second angle with the same sine as ⟦2⟧.
+1438|6. Explain why ⟦1⟧ is negative for ⟦2⟧.
+1439|7. A calculator gives ⟦1⟧. Explain why this is not the only answer to ⟦2⟧ and find the others in ⟦3⟧.
+1440|8. A marker on a wheel of radius ⟦1⟧ m starts level with the hub on the right. Find its height relative to the hub after turning ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+1441|9. For the same wheel, at which angles in one turn is the marker exactly ⟦1⟧ m below the hub?
+1442|10. Make a table of ⟦1⟧ for ⟦2⟧ and graph it carefully.
+1443|11. Solve ⟦1⟧ for ⟦2⟧.
+1444|12. For how many degrees of each turn is ⟦1⟧? Explain with a sketch.
+1445|Assignment 6.3 — Vertical Transformations of the Sine Function
+1446|1. State the amplitude, the axis, the maximum, the minimum and the range of (a) ⟦1⟧; (b) ⟦2⟧.
+1447|2. Map the five key points of ⟦1⟧ to ⟦2⟧ and sketch it.
+1448|3. Describe the transformations that map ⟦1⟧ to ⟦2⟧.
+1449|4. Write the equation of each graph in the form ⟦1⟧. [[g1|Graph A]] [[g2|Graph B]]
+1450|5. Find ⟦1⟧ and ⟦2⟧ if ⟦3⟧ passes through ⟦4⟧ and ⟦5⟧.
+1451|6. Explain why changing ⟦1⟧ and ⟦2⟧ does not change the period of the sine function.
+1452|7. A student says ⟦1⟧ has amplitude ⟦2⟧. Correct the error and explain what the negative sign does.
+1453|8. A float's height above the sea bed is ⟦1⟧ m as a wave passes (⟦2⟧ in degrees). Find the highest and lowest heights and the angles where ⟦3⟧ m.
+1454|9. Solve ⟦1⟧ for ⟦2⟧.
+1455|10. Sketch ⟦1⟧ and ⟦2⟧ on the same axes. Where do they intersect?
+1456|11. For what values of ⟦1⟧ does ⟦2⟧ cross the ⟦3⟧-axis? Explain.
+1457|12. For ⟦1⟧, find the fraction of a turn for which ⟦2⟧.
+1458|Assignment 6.4 — Horizontal Translations of the Sine Function
+1459|1. Describe the translation in (a) ⟦1⟧; (b) ⟦2⟧.
+1460|2. Map the key points of ⟦1⟧ to ⟦2⟧.
+1461|3. Write the equation of the graph shown in the form ⟦1⟧. [[g1|Graph A]]
+1462|4. Write the equation of the graph shown in the form ⟦1⟧ with ⟦2⟧. Then write a second equation with ⟦3⟧. [[g2|Graph B]]
+1463|5. Solve ⟦1⟧ for ⟦2⟧.
+1464|6. Explain why ⟦1⟧ moves the graph to the right and not to the left.
+1465|7. Explain why ⟦1⟧ and ⟦2⟧ have the same graph.
+1466|8. A Ferris wheel has radius ⟦1⟧ m and hub ⟦2⟧ m. A rider boards at the bottom. Write ⟦3⟧ in terms of the angle ⟦4⟧ turned, and find ⟦5⟧ at ⟦6⟧, ⟦7⟧, ⟦8⟧.
+1467|9. A second rider is a quarter-turn ahead of the first. Write their equation and find who is higher at ⟦1⟧.
+1468|10. Sketch ⟦1⟧ for ⟦2⟧; give max and min points.
+1469|11. Find all ⟦1⟧ in ⟦2⟧ with ⟦3⟧.
+1470|12. Find the smallest positive ⟦1⟧ so that ⟦2⟧ has a maximum at ⟦3⟧, and write two other values of ⟦4⟧ that work.
+1471|Assignment 6.5 — Sinusoidal Models
+1472|1. A wheel has radius ⟦1⟧ m and hub ⟦2⟧ m and turns once every ⟦3⟧ s; riders board at the bottom. State the max, min, axis, amplitude and period of the height graph.
+1473|2. Sketch two cycles of the height graph in question 1 using quarter-turn points.
+1474|3. ⟦1⟧. Find the max, the min, the period and ⟦2⟧.
+1475|4. The graph shows two wheels (violet and green). For each, find the radius, the hub height and the period, and say which wheel is faster. [[two|Two wheels]]
+1476|5. For the green wheel, find the first time the rider reaches ⟦1⟧ m.
+1477|6. Explain how each feature of a Ferris wheel (radius, hub height, speed, boarding point) appears on its height graph.
+1478|7. Explain why the graph of a heartbeat is periodic but not sinusoidal.
+1479|8. The tide graph is shown. Find the high and low tides, the period, and the times of the high tides in the first day. [[tide|Harbour depth]]
+1480|9. A boat needs ⟦1⟧ m of water. Using the graph, estimate when it can enter the harbour in the first ⟦2⟧ h, then check with ⟦3⟧.
+1481|10. Monthly mean temperature is ⟦1⟧ °C. Find the warmest and coldest months and temperatures, and ⟦2⟧.
+1482|11. A wheel of radius ⟦1⟧ m, hub ⟦2⟧ m, turns every ⟦3⟧ s. For how long per turn is a rider above ⟦4⟧ m, and for how long below ⟦5⟧ m?
+1483|12. The wheel in question 11 is sped up to ⟦1⟧ s per turn and its hub raised by ⟦2⟧ m. Describe how each feature of the graph changes and find the new answers to question 11 (using ⟦3⟧ m and ⟦4⟧ m).
+#### ch6/written.mjs
+1484|The graph shows a repeating pattern. (a) State the period, axis and amplitude. (b) Find ⟦1⟧. (c) Explain how you used the period.
+1485|(a) period ⟦1⟧, axis ⟦2⟧, amplitude ⟦3⟧. (b) ⟦4⟧, so ⟦5⟧; the graph falls ⟦6⟧ per unit from ⟦7⟧: ⟦8⟧. (c) ⟦9⟧, remove whole periods. [2, 1, 1.]
+1486|High tide of ⟦1⟧ m is at 2:10 a.m.; the next low of ⟦2⟧ m is at 8:25 a.m. (a) Find the amplitude and the axis. (b) Find the period. (c) Predict the times of the next two high tides. (d) Sketch one cycle.
+1487|(a) ⟦1⟧ m, ⟦2⟧. (b) ⟦3⟧ h ⟦4⟧ min ⟦5⟧ h. (c) 2:40 p.m., 3:10 a.m. (d) smooth wave from ⟦6⟧ down to ⟦7⟧ and back. [1, 1, 2, 1.]
+1488|(a) A radius of ⟦1⟧ is rotated ⟦2⟧. Find the end point and ⟦3⟧. (b) Solve ⟦4⟧ for ⟦5⟧.
+1489|(a) Solve ⟦1⟧ for ⟦2⟧. (b) Explain, using the graph, why there are four solutions. (c) Find ⟦3⟧.
+1490|(a) ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. (b) two crossings per cycle, two cycles. (c) ⟦5⟧: ⟦6⟧. [3, 1, 1.]
+1491|For ⟦1⟧: (a) state amplitude, axis and range; (b) give the key points and sketch; (c) find the maximum point.
+1492|The graph shown has the form ⟦1⟧. (a) Find ⟦2⟧ and ⟦3⟧. (b) Solve ⟦4⟧ for ⟦5⟧. (c) For what fraction of the cycle is ⟦6⟧?
+1493|For ⟦1⟧: (a) describe the transformations; (b) give the key points; (c) state the max and min points.
+1494|(a) stretch by ⟦1⟧, right ⟦2⟧, up ⟦3⟧. (b) ⟦4⟧. (c) max ⟦5⟧, min ⟦6⟧. [1, 2, 1.]
+1495|The graph shows a sine wave. (a) Write its equation as ⟦1⟧ with ⟦2⟧. (b) Write a second equation with ⟦3⟧. (c) Find ⟦4⟧ at ⟦5⟧.
+1496|(a) ⟦1⟧ (max ⟦2⟧). (b) ⟦3⟧. (c) ⟦4⟧. [2, 2, 1.]
+1497|A wheel has radius ⟦1⟧ m, hub ⟦2⟧ m, turns every ⟦3⟧ s, and riders board at the bottom. (a) Sketch two turns. (b) Find the height at ⟦4⟧ s and ⟦5⟧ s.
+1498|(a) ⟦1⟧, repeat. (b) ⟦2⟧ s ⟦3⟧: ⟦4⟧ m; ⟦5⟧ s ⟦6⟧: ⟦7⟧ m. [2, 2.]
+1499|Harbour depth is ⟦1⟧ m, ⟦2⟧ in hours after midnight. (a) Find the high and low depths and the period. (b) A ship needs at least ⟦3⟧ m: find the safe interval in the first ⟦4⟧ h. (c) How would the graph change if a storm raised every depth by ⟦5⟧ m?
+1500|(a) ⟦1⟧ m, ⟦2⟧ m, ⟦3⟧ h. (b) ⟦4⟧: ⟦5⟧ (2:00–6:00 a.m.). (c) shifted up ⟦6⟧ (axis ⟦7⟧), same amplitude and period. [1, 3, 1.]

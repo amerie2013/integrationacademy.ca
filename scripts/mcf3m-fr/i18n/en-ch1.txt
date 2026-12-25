@@ -1,0 +1,2281 @@
+#### ch1/l1_1.mjs
+1|1.1 Relations and Functions
+2|Relations and Functions
+3|A <b>relation</b> is any set of ordered pairs ⟦1⟧ that connects two quantities. A <b>function</b> is a special relation: every input ⟦2⟧ has <b>exactly one</b> output ⟦3⟧. Functions are the language of the whole course, because quadratic, sinusoidal and exponential models all predict one value for each input. This lesson shows how to recognise a function in a table, a mapping diagram, a list of points, a graph and an equation.
+4|explain the difference between a relation and a function;
+5|decide whether a table, a mapping diagram or a set of ordered pairs is a function;
+6|use the vertical-line test on a graph and explain why it works;
+7|decide from an equation whether ⟦1⟧ is a function of ⟦2⟧ by solving for ⟦3⟧;
+8|decide which quantity should be the input in a real situation.
+9|A2.1 (explain the meaning of the term function and distinguish a function from a relation that is not a function, using tables of values, mapping diagrams, graphs, function machines and equations, including the vertical-line test)
+10|What are the coordinates of the point 3 units right of the origin and 2 units down?
+11|If ⟦1⟧, what is ⟦2⟧ when ⟦3⟧?
+12|Which numbers square to ⟦1⟧?
+13|Both ⟦1⟧ and ⟦2⟧, because ⟦3⟧ and ⟦4⟧.
+14|Relation
+15|a set of ordered pairs (x, y)
+16|Function
+17|a relation in which each x has exactly one y
+18|Domain
+19|the set of all inputs (first coordinates)
+20|Range
+21|the set of all outputs (second coordinates)
+22|Vertical-line test
+23|a graph is a function if no vertical line meets it more than once
+24|a parabola passes; a circle fails
+25|📌 What makes a relation a function?
+26|⏎  <p>Think of a function as a machine: you put in one value of ⟦1⟧ and exactly one value of ⟦2⟧ comes out. If the same input could give two different outputs, the machine would be unpredictable, and the relation is <b>not</b> a function.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">⏎  ⟦E3⟧⏎  ⟦E4⟧⏎  </div>
+27|A relation is a <b>function</b> when no ⟦1⟧-value is paired with two different ⟦2⟧-values. Repeated ⟦3⟧-values are allowed: two different inputs may share an output.
+28|Representation
+29|How to test it
+30|Not a function if…
+31|Ordered pairs / table
+32|look down the x-values
+33|an x-value repeats with a different y
+34|Mapping diagram
+35|count the arrows leaving each x
+36|some x has two or more arrows
+37|Graph
+38|slide a vertical line across
+39|a vertical line meets the graph twice
+40|Equation
+41|solve for y
+42|one x gives two y-values (for example ±)
+43|A function: each x has one arrow (two x's may share a y).
+44|Not a function: x = 1 and x = 4 each have two arrows.
+45|📌 The vertical-line test
+46|⏎  <p>On a graph, every point directly above or below a given ⟦1⟧ lies on one vertical line. If a vertical line meets the graph at two points, those two points have the same ⟦2⟧ and different ⟦3⟧, so the relation is not a function.</p>⏎  <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  </div>⏎  ⟦E3⟧
+47|one point
+48|y = x² − 1: every vertical line meets it once — a function.
+49|x = y²: the line x = 3 meets it twice — not a function.
+50|A horizontal line meeting a graph twice does NOT matter: y = x² has f(−2) = f(2) = 4 and is still a function.
+51|Test with every vertical line, not just one: a graph can pass at x = 0 and fail at x = 3.
+52|A single isolated point is still part of the relation; check it too.
+53|x = 5 (a vertical line) is a relation but not a function: the input 5 has infinitely many outputs.
+54|Ordered pairs and a mapping diagram
+55|Decide whether each relation is a function, and state its domain and range.<br>(a) ⟦1⟧ &nbsp; (b) ⟦2⟧
+56|<b>Rule.</b> A relation is a function when no first coordinate (⟦1⟧) appears with two different second coordinates (⟦2⟧). So the test is: list the ⟦3⟧-values and look for a repeat.
+57|<b>Relation A.</b> The ⟦1⟧-values are ⟦2⟧. None repeats, so each input has exactly one output. The two pairs ⟦3⟧ and ⟦4⟧ share the output ⟦5⟧, but that is allowed: different inputs may give the same output.
+58|<b>Domain and range of A.</b> Domain = set of inputs = ⟦1⟧. Range = set of outputs, each listed once = ⟦2⟧.
+59|<b>Relation B.</b> The ⟦1⟧-value ⟦2⟧ appears twice: ⟦3⟧ and ⟦4⟧. One input has two outputs, so B is <b>not</b> a function. In the mapping diagram, ⟦5⟧ has two arrows leaving it.
+60|<b>Domain and range of B.</b> A relation still has a domain and range: domain ⟦1⟧, range ⟦2⟧.
+61|<b>Check.</b> In the diagram for B, count the arrows from each ⟦1⟧: ⟦2⟧ two arrows, ⟦3⟧ one, ⟦4⟧ one. Any count above one confirms "not a function" ✓
+62|A is a function (D = {−3, −1, 0, 4}, R = {2, 5, 7}); B is not a function because x = 2 has two outputs (D = {2, 5, 6}, R = {−4, 0, 1, 3}).
+63|Relation B: the input 2 has two arrows.
+64|A table of values
+65|A tutor records the number of lessons ⟦1⟧ taught on each day and the hours ⟦2⟧ worked:
+66|lessons x
+67|hours y
+68|Is ⟦1⟧ a function of ⟦2⟧? Explain using the table and the graph of the points.
+69|<b>Goal.</b> ⟦1⟧ is a function of ⟦2⟧ only if every value of ⟦3⟧ in the table has one value of ⟦4⟧.
+70|<b>Scan the inputs.</b> The ⟦1⟧-values are ⟦2⟧. The value ⟦3⟧ appears twice.
+71|<b>Compare their outputs.</b> For ⟦1⟧ the table gives ⟦2⟧ on one day and ⟦3⟧ on another. The same input has two different outputs.
+72|<b>Conclusion from the rule.</b> Because ⟦1⟧ is paired with two outputs, ⟦2⟧ is <b>not</b> a function of ⟦3⟧. (A repeated ⟦4⟧ with the <i>same</i> ⟦5⟧ would just be the same point twice.)
+73|<b>Check with the graph.</b> Plot the five points. The vertical line ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧, two points, so the graph fails the vertical-line test ✓
+74|<b>Why it makes sense.</b> Lessons can have different lengths, so knowing the number of lessons does not determine the hours exactly.
+75|Not a function: the input x = 3 has two outputs, 4.5 and 5 (the line x = 3 meets two plotted points).
+76|lessons
+77|hours
+78|Vertical-line test on three graphs
+79|Use the vertical-line test to decide which graphs are functions: (a) the parabola ⟦1⟧; (b) the circle ⟦2⟧; (c) the sideways parabola ⟦3⟧.
+80|<b>Rule.</b> If some vertical line ⟦1⟧ meets a graph twice, the input ⟦2⟧ has two outputs, so the graph is not a function. If every vertical line meets it at most once, it is a function.
+81|<b>(a) Parabola opening down.</b> For each ⟦1⟧ the formula computes exactly one value ⟦2⟧. Every vertical line therefore crosses it once. For example ⟦3⟧ gives only ⟦4⟧. It <b>is</b> a function.
+82|<b>(b) Circle.</b> The line ⟦1⟧ meets the circle at ⟦2⟧ and ⟦3⟧, because ⟦4⟧ and ⟦5⟧. Two outputs for one input: <b>not</b> a function.
+83|<b>(c) Sideways parabola.</b> The line ⟦1⟧ needs ⟦2⟧, so ⟦3⟧ or ⟦4⟧, giving ⟦5⟧ or ⟦6⟧. Two points, ⟦7⟧ and ⟦8⟧: <b>not</b> a function.
+84|<b>Check the points.</b> ⟦1⟧: ⟦2⟧ ✓. ⟦3⟧: ⟦4⟧ ✓. Both really lie on the curve, so the test is valid.
+85|Only (a) is a function; the circle and the sideways parabola each fail at some vertical line (x = 0 and x = 2).
+86|Deciding from an equation
+87|Decide whether ⟦1⟧ is a function of ⟦2⟧: (a) ⟦3⟧; (b) ⟦4⟧.
+88|<b>Plan.</b> Solve the equation for ⟦1⟧. If some ⟦2⟧ produces two values of ⟦3⟧, it is not a function.
+89|<b>(a)</b> ⟦1⟧ is already solved for ⟦2⟧. Substituting any ⟦3⟧ and following the order of operations gives one number. For example ⟦4⟧: ⟦5⟧. There is no choice of sign anywhere, so (a) <b>is</b> a function.
+90|<b>(b) Solve for ⟦1⟧.</b> ⟦2⟧. The ⟦3⟧ means two outputs whenever ⟦4⟧.
+91|<b>Test one input.</b> Let ⟦1⟧: ⟦2⟧, so ⟦3⟧ or ⟦4⟧. The points ⟦5⟧ and ⟦6⟧ both satisfy ⟦7⟧, since ⟦8⟧ and ⟦9⟧. So (b) is <b>not</b> a function.
+92|<b>Check on the graph.</b> The graph of (b) is a parabola opening right; the line ⟦1⟧ cuts it twice ✓. The graph of (a) opens up and passes the test ✓
+93|(a) is a function; (b) is not, because x = 5 gives y = 2 and y = −2.
+94|Which way round? A thrown ball
+95|A ball is thrown upward. Its height is ⟦1⟧ metres after ⟦2⟧ seconds. (a) Is ⟦3⟧ a function of ⟦4⟧? (b) Is ⟦5⟧ a function of ⟦6⟧? Use ⟦7⟧ to explain.
+96|<b>(a) Input ⟦1⟧, output ⟦2⟧.</b> At each instant the ball is at exactly one height, and the formula gives one value for each ⟦3⟧. So ⟦4⟧ <b>is</b> a function of ⟦5⟧. For example ⟦6⟧: ⟦7⟧.
+97|<b>(b) Input ⟦1⟧, output ⟦2⟧.</b> Ask when the height is ⟦3⟧ m: ⟦4⟧.
+98|<b>Solve.</b> ⟦1⟧, so ⟦2⟧ or ⟦3⟧. Check ⟦4⟧: ⟦5⟧ ✓
+99|<b>Conclusion.</b> The height ⟦1⟧ m happens at two times, going up at ⟦2⟧ and coming down at ⟦3⟧. One input (⟦4⟧) has two outputs, so ⟦5⟧ is <b>not</b> a function of ⟦6⟧.
+100|<b>Graph check.</b> On the ⟦1⟧–⟦2⟧ graph, the horizontal line ⟦3⟧ meets the curve twice. That does not affect (a) (vertical lines meet once), but it is exactly the vertical-line failure when the axes are swapped ✓
+101|(a) yes: one height at each time; (b) no: h = 16 m occurs at t = 1 s and t = 3 s.
+102|pairs
+103|Is ⟦1⟧ a function?
+104|Yes
+105|No
+106|Look for a repeated x-value, not a repeated y-value.
+107|The x-values ⟦1⟧ are all different, so each input has one output. Sharing the output ⟦2⟧ is allowed.
+108|How many elements are in the range of ⟦1⟧?
+109|List each output once.
+110|Range ⟦1⟧: three values.
+111|equation
+112|For ⟦1⟧, which ⟦2⟧-values go with ⟦3⟧?
+113|4 and −4
+114|4 only
+115|8 and −8
+116|Solve y² = x + 4.
+117|graph
+118|Which relation is <b>not</b> a function?
+119|Which graph is cut twice by a vertical line?
+120|The circle ⟦1⟧ meets ⟦2⟧ at ⟦3⟧.
+121|context
+122|Is a person's age a function of their height? Type yes or no.
+123|NO
+124|Can two people of the same height have different ages?
+125|Two people who are both 160 cm tall can be 14 and 40. One input, two outputs.
+126|Make it a function
+127|The relation ⟦1⟧ must be a function. Which values of ⟦2⟧ are <b>not</b> allowed? Then find the value of ⟦3⟧ that also makes the range have exactly two elements, if it exists.
+128|<b>Function condition.</b> ⟦1⟧ must not equal an existing input that already has a different output. The inputs in use are ⟦2⟧ with outputs ⟦3⟧.
+129|<b>Test each.</b> If ⟦1⟧: ⟦2⟧ and ⟦3⟧ clash, not allowed. If ⟦4⟧: ⟦5⟧ and ⟦6⟧ clash, not allowed. If ⟦7⟧: ⟦8⟧ appears twice, the same point, which is allowed.
+130|<b>Range.</b> The outputs are ⟦1⟧, so the range is ⟦2⟧ for every allowed ⟦3⟧: always three elements. No value of ⟦4⟧ gives exactly two.
+131|k ≠ 1 and k ≠ 4 (k = 7 is allowed); the range always has 3 elements, so no k gives exactly two
+132|Where does the test fail?
+133|For the relation ⟦1⟧, find every input ⟦2⟧ that has exactly one output, and the outputs for ⟦3⟧.
+134|<b>Solve for ⟦1⟧.</b> ⟦2⟧.
+135|<b>Count the outputs.</b> If ⟦1⟧ there are two values (⟦2⟧ a positive root). If ⟦3⟧ the root is ⟦4⟧ and there is one value. If ⟦5⟧ there is none.
+136|<b>Exactly one output:</b> only ⟦1⟧, giving ⟦2⟧ (the vertex ⟦3⟧).
+137|<b>⟦1⟧:</b> ⟦2⟧, so ⟦3⟧ or ⟦4⟧. Check: ⟦5⟧ ✓ and ⟦6⟧ ✓
+138|only x = −1 has a single output (y = 2); x = 8 gives y = 5 and y = −1
+139|How many outputs does ⟦1⟧ have in the relation ⟦2⟧?
+140|Solve y² = 100 − 81.
+141|⟦1⟧: two outputs.
+142|⟦1⟧ is a function for every value of ⟦2⟧ except two. Enter the sum of those two values.
+143|The input a could equal 3 or 5.
+144|If ⟦1⟧: ⟦2⟧ and ⟦3⟧ clash. If ⟦4⟧: ⟦5⟧ and ⟦6⟧ clash. Any other ⟦7⟧ is fine.
+145|Sum ⟦1⟧.
+146|For ⟦1⟧, enter the smallest input ⟦2⟧ that has exactly one output.
+147|Complete the square: x = (y − 3)² − 9.
+148|⟦1⟧, so only the vertex input ⟦2⟧ gives one ⟦3⟧ (⟦4⟧).
+149|For the relation ⟦1⟧, enter the larger output when ⟦2⟧.
+150|⟦1⟧ or ⟦2⟧.
+151|How many of these are functions: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧?
+152|Solve each for y.
+153|Functions: ⟦1⟧, ⟦2⟧, ⟦3⟧. Not functions: ⟦4⟧ (gives ⟦5⟧) and ⟦6⟧ (vertical line).
+154|Can a function have two inputs with the same output?
+155|Yes. y = x² gives 4 for both x = 2 and x = −2, and it is still a function.
+156|Why does the vertical-line test work?
+157|All points on one vertical line share the same x; meeting the graph twice means one x has two y-values.
+158|How do I test an equation?
+159|Solve for y. A ± sign (or two solutions for y) for some x means it is not a function.
+160|Is a vertical line a function?
+161|No. x = 5 pairs the input 5 with every y-value.
+162|Does the choice of input matter?
+163|Yes. Height is a function of time for a thrown ball, but time is not a function of height.
+164|A function gives exactly one output for each input.
+165|Repeated x with different y ⇒ not a function; repeated y is fine.
+166|Vertical-line test for graphs; solve for y for equations.
+167|Domain = all inputs, range = all outputs.
+168|1.2 introduces function notation f(x), a compact way to name a function and evaluate it.
+#### ch1/ws/w1_1.mjs
+169|Ordered pairs
+170|Is ⟦1⟧ a function? State the domain and range.
+171|\textbf{Rule:} a relation is a function when no ⟦1⟧-value is paired with two different ⟦2⟧-values.
+172|\textbf{Inputs:} ⟦1⟧ are all different, so each input has exactly one output.
+173|\textbf{Shared output:} ⟦1⟧ and ⟦2⟧ have the same ⟦3⟧; that is allowed (two inputs, one output).
+174|\textbf{Domain:} ⟦1⟧. \textbf{Range:} ⟦2⟧ (each value once).
+175|\textbf{Check:} the four points lie on four different vertical lines \checkmark
+176|function; ⟦1⟧, ⟦2⟧
+177|The mapping diagram pairs ⟦1⟧ with ⟦2⟧ as shown: ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Is it a function?
+178|\textbf{Rule:} in a mapping diagram, a function has exactly one arrow leaving each input.
+179|\textbf{Count arrows:} ⟦1⟧: one arrow; ⟦2⟧: two arrows (to ⟦3⟧ and to ⟦4⟧); ⟦5⟧: one arrow.
+180|\textbf{Decide:} the input ⟦1⟧ has two outputs, so the relation is \textbf{not} a function.
+181|\textbf{Note:} ⟦1⟧ and ⟦2⟧ both point to ⟦3⟧; that alone would not break the function rule.
+182|\textbf{Fix:} removing either arrow from ⟦1⟧ would make it a function \checkmark
+183|not a function (⟦1⟧ and ⟦2⟧)
+184|Table of values
+185|A gym records members' ages ⟦1⟧ and the number of visits ⟦2⟧ last month: ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Is ⟦7⟧ a function of ⟦8⟧?
+186|age
+187|visits
+188|\textbf{Rule:} look for a repeated input with different outputs.
+189|\textbf{Repeat:} the age ⟦1⟧ appears twice, with ⟦2⟧ visits and ⟦3⟧ visits.
+190|\textbf{Decide:} one input, two outputs, so ⟦1⟧ is \textbf{not} a function of ⟦2⟧.
+191|\textbf{Graph check:} the vertical line ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧ \checkmark
+192|\textbf{Sense:} two members of the same age can visit a different number of times.
+193|not a function
+194|Use the vertical-line test on ⟦1⟧ and on the circle ⟦2⟧.
+195|\textbf{Why the test works:} points on one vertical line share the same ⟦1⟧; two such points on a graph mean two outputs for one input.
+196|\textbf{Parabola:} each ⟦1⟧ gives one value ⟦2⟧, so every vertical line meets it once: a function.
+197|\textbf{Circle:} the line ⟦1⟧ meets it at ⟦2⟧ and ⟦3⟧, because ⟦4⟧. Not a function.
+198|\textbf{Check another line:} ⟦1⟧ on the circle gives ⟦2⟧, ⟦3⟧: again two points \checkmark
+199|parabola: function; circle: not a function
+200|Equation solved for y
+201|Is ⟦1⟧ a function of ⟦2⟧ for (a) ⟦3⟧; (b) ⟦4⟧?
+202|\textbf{Method:} solve for ⟦1⟧; a ⟦2⟧ for some ⟦3⟧ means two outputs.
+203|\textbf{(a)} ⟦1⟧ gives one ⟦2⟧ for each ⟦3⟧: a function.
+204|\textbf{(b)} ⟦1⟧, so ⟦2⟧. For ⟦3⟧: ⟦4⟧.
+205|\textbf{Check:} ⟦1⟧ and ⟦2⟧, so ⟦3⟧ and ⟦4⟧ are both on (b): not a function \checkmark
+206|(a) function; (b) not a function
+207|Vertical lines and horizontal lines
+208|Classify ⟦1⟧ and ⟦2⟧ as functions or not, with a reason.
+209|\textbf{⟦1⟧:} every input gives the single output ⟦2⟧. Each vertical line meets the horizontal line once: a function (a constant function).
+210|\textbf{⟦1⟧:} the only input is ⟦2⟧, and it is paired with every ⟦3⟧: ⟦4⟧, ⟦5⟧, ⟦6⟧ Not a function.
+211|\textbf{Domain and range:} ⟦1⟧: ⟦2⟧, ⟦3⟧. ⟦4⟧: ⟦5⟧, ⟦6⟧.
+212|\textbf{Check:} the vertical line test applied to ⟦1⟧ uses the line itself: infinitely many common points \checkmark
+213|⟦1⟧ is a function; ⟦2⟧ is not
+214|Which variable is the input?
+215|A stone is dropped from a bridge; its height is ⟦1⟧ m after ⟦2⟧ s. Is ⟦3⟧ a function of ⟦4⟧? Is ⟦5⟧ a function of ⟦6⟧ for ⟦7⟧?
+216|\textbf{⟦1⟧ from ⟦2⟧:} the formula gives one height at each time, so ⟦3⟧ is a function of ⟦4⟧.
+217|\textbf{⟦1⟧ from ⟦2⟧:} on ⟦3⟧ the stone only falls, so each height happens once. Example: ⟦4⟧ (the root ⟦5⟧ is outside the domain).
+218|\textbf{Decide:} with this domain, ⟦1⟧ is also a function of ⟦2⟧.
+219|\textbf{Contrast:} for a ball thrown upward, a height can occur twice (up and down), and then ⟦1⟧ would not be a function of ⟦2⟧.
+220|both are functions on ⟦1⟧
+221|Find the forbidden value
+222|For which values of ⟦1⟧ is ⟦2⟧ not a function?
+223|\textbf{Rule:} the new pair ⟦1⟧ breaks the rule only if ⟦2⟧ equals an input already paired with an output other than ⟦3⟧.
+224|\textbf{⟦1⟧:} ⟦2⟧ and ⟦3⟧ clash. \textbf{⟦4⟧:} ⟦5⟧ and ⟦6⟧ clash.
+225|\textbf{Any other ⟦1⟧:} the inputs are all different, so it is a function.
+226|\textbf{Check:} with ⟦1⟧, the inputs ⟦2⟧ are distinct \checkmark
+227|⟦1⟧ or ⟦2⟧
+228|Graph read: how many outputs?
+229|For ⟦1⟧, how many outputs does each of ⟦2⟧, ⟦3⟧, ⟦4⟧ have?
+230|\textbf{Solve for ⟦1⟧:} ⟦2⟧, so ⟦3⟧.
+231|\textbf{⟦1⟧:} ⟦2⟧: no real square root, so no output.
+232|\textbf{⟦1⟧:} ⟦2⟧: one output, ⟦3⟧ (the vertex).
+233|\textbf{⟦1⟧:} ⟦2⟧: two outputs, ⟦3⟧ and ⟦4⟧.
+234|\textbf{Check:} ⟦1⟧ \checkmark and ⟦2⟧ \checkmark
+235|⟦1⟧, ⟦2⟧, ⟦3⟧ outputs
+236|Is ⟦1⟧ a function? State its domain and range.
+237|not a function (⟦1⟧); ⟦2⟧, ⟦3⟧
+238|Use the vertical-line test to decide whether ⟦1⟧ is a function.
+239|function: each vertical line meets it once
+240|Draw a mapping diagram for ⟦1⟧ and decide whether it is a function.
+241|function (each input has one arrow)
+242|Solve for ⟦1⟧ and decide whether ⟦2⟧ is a function. Give two points that share an ⟦3⟧-value.
+243|⟦1⟧; not a function, e.g. ⟦2⟧ and ⟦3⟧
+244|Is ⟦1⟧ a function? Find all points on it with ⟦2⟧.
+245|not a function; ⟦1⟧ and ⟦2⟧
+246|A table lists student number ⟦1⟧ and test mark ⟦2⟧. Explain why ⟦3⟧ is a function of ⟦4⟧ but ⟦5⟧ may not be a function of ⟦6⟧.
+247|each student has one mark; two students can share a mark
+248|Which values of ⟦1⟧ make ⟦2⟧ not a function?
+249|Explain whether ⟦1⟧ and ⟦2⟧ are functions, and give the domain and range of each.
+250|⟦1⟧: function, ⟦2⟧, ⟦3⟧; ⟦4⟧: not, ⟦5⟧, ⟦6⟧
+251|A ball's height is ⟦1⟧ m. Show that the height ⟦2⟧ m happens at two times, and explain what this says about ⟦3⟧ as a function of ⟦4⟧.
+252|⟦1⟧: ⟦2⟧ and ⟦3⟧; ⟦4⟧ is not a function of ⟦5⟧
+253|For ⟦1⟧, find the only input with exactly one output, and the outputs for ⟦2⟧.
+254|⟦1⟧ (⟦2⟧); ⟦3⟧: ⟦4⟧ or ⟦5⟧
+255|Give an example of a relation that passes the vertical-line test but whose inverse (swap ⟦1⟧ and ⟦2⟧) fails it. Explain with a graph.
+256|e.g. ⟦1⟧: inverse ⟦2⟧ fails at ⟦3⟧
+257|⟦1⟧. Find every value of ⟦2⟧ for which ⟦3⟧ is not a function.
+258|⟦1⟧ gives ⟦2⟧; ⟦3⟧ gives ⟦4⟧: ⟦5⟧ or ⟦6⟧
+259|Explain why every non-vertical straight line is a function, but a circle never is.
+260|⟦1⟧ gives one ⟦2⟧ per ⟦3⟧; a circle has two points above and below the centre for interior ⟦4⟧
+261|A \textbf{relation} pairs inputs with outputs. A \textbf{function} is a relation in which every input has exactly one output. Functions can be shown as ordered pairs, tables, mapping diagrams, graphs or equations; each representation has its own test, and they all ask the same question: can one input give two different outputs?
+262|Explain the difference between a relation and a function.
+263|Test ordered pairs, tables and mapping diagrams.
+264|Use and explain the vertical-line test.
+265|Decide from an equation by solving for ⟦1⟧.
+266|Choose the input variable sensibly in a context.
+267|a set of ordered pairs ⟦1⟧
+268|each ⟦1⟧ has exactly one ⟦2⟧
+269|Domain / range
+270|set of inputs / set of outputs
+271|no vertical line meets the graph twice
+272|A vending machine: you press B4 and get a granola bar. What would be wrong with a machine where B4 sometimes gives a granola bar and sometimes gives chips? Which one is like a function?
+273|1. Relations and functions
+274|A relation is any set of pairs ⟦1⟧. It is a \textbf{function} when no ⟦2⟧ appears with two different ⟦3⟧-values. Repeated ⟦4⟧-values are allowed: ⟦5⟧ is a function, but ⟦6⟧ is not.⏎⟦E1⟧
+275|2. Testing each representation
+276|\begin{center}\begin{tabular}{@{}lll@{}}\textbf{Representation} & \textbf{Test} & \textbf{Fails when}\\ ordered pairs / table & scan the inputs & an input repeats with a new output\\ mapping diagram & count arrows from each input & some input has two arrows\\ graph & vertical-line test & a vertical line meets it twice\\ equation & solve for ⟦1⟧ & a ⟦2⟧ gives two outputs\end{tabular}\end{center}
+277|3. The vertical-line test
+278|All points on the vertical line ⟦1⟧ have input ⟦2⟧. If the line meets the graph twice, ⟦3⟧ has two outputs. Parabolas opening up or down pass; circles and sideways parabolas fail.⏎⟦E1⟧
+279|x = y² − 1 fails at x = 3.
+280|4. Context
+281|In a situation, ask: does knowing the input fix the output? Height is a function of time for a thrown ball, but time is not a function of height, because the ball passes most heights twice.
+282|Students often think a repeated ⟦1⟧ breaks the rule; stress that only a repeated ⟦2⟧ (with different ⟦3⟧) does.
+283|Require a reason for every decision, such as naming the two points that share an input.
+284|For equations, solving for ⟦1⟧ is more reliable than guessing the graph.
+285|⟦1⟧ is never a function; ⟦2⟧ always is.
+#### ch1/bank/em1_1.mjs
+286|⟦1⟧ is a function.
+287|All the x-values are different.
+288|x = 4 has two outputs.
+289|Repeated outputs are allowed.
+290|A graph that a vertical line crosses twice is not a function.
+291|That vertical line is one input with two outputs.
+292|A graph that a horizontal line crosses twice cannot be a function.
+293|Only vertical lines matter; y = x² is a function.
+294|How many elements are in the domain of ⟦1⟧?
+295|List each x once: {2, 3, 7}.
+296|Range = {4, 9}.
+297|Which relation is a function?
+298|Only the first has no repeated x.
+299|Which test is used on a graph to decide whether it is a function?
+300|the vertical-line test
+301|the horizontal-line test
+302|the slope test
+303|the intercept test
+304|A vertical line = one input.
+305|Which equation is NOT a function?
+306|x = 3 pairs one input with every y.
+307|The mapping diagram pairs {1, 2, 5} with {3, 4, 6}. Is it a function?
+308|No: one input has two arrows
+309|Yes: every output has an arrow
+310|Yes: there are four arrows
+311|No: two inputs share an output
+312|The input 2 has two arrows.
+313|The mapping diagram pairs {−2, 0, 3} with {0, 7}. Is it a function?
+314|No: two inputs share the output 0
+315|No: there are more inputs than outputs
+316|Cannot tell
+317|Each input has exactly one arrow.
+318|In the relation ⟦1⟧, the domain is ⟦2⟧. The missing number is ____.
+319|Domain = first coordinates.
+320|A relation in which each input has exactly one output is called a ____.
+321|function
+322|a function
+323|Definition of a function.
+324|Identify the graph shown and decide whether it is a function.
+325|a parabola opening up: a function
+326|a circle: not a function
+327|a sideways parabola: not a function
+328|a vertical line: not a function
+329|Every vertical line meets it once.
+330|For ⟦1⟧, enter the largest number in the domain.
+331|Domain {3, 5, 9}.
+332|Every non-vertical line is a function.
+333|The circle ⟦1⟧ is a function.
+334|x = 0 gives y = ±1.
+335|Which pair should be removed to make ⟦1⟧ a function?
+336|none
+337|all of them
+338|x = 1 has two outputs.
+339|For ⟦1⟧, enter the smallest number in the range.
+340|Range {1, 3, 8}.
+341|For ⟦1⟧, which outputs go with the input ⟦2⟧?
+342|⟦1⟧ and ⟦2⟧
+343|⟦1⟧ only
+344|⟦1⟧ (positive root only) is a function.
+345|One output for each allowed input.
+346|How many outputs does ⟦1⟧ have in ⟦2⟧?
+347|y² = 0: only y = 0.
+348|Select every relation that is a function.
+349|Solve for y; a ± means not a function.
+350|The graph shown is a sideways parabola. Which vertical line shows it is not a function?
+351|no vertical line works
+352|x = 4 meets the curve at two points; x = −3 and x = −5 meet it at most once.
+353|A table pairs a student's ID number with their homeroom. Which statement is true?
+354|Homeroom is a function of ID
+355|ID is a function of homeroom
+356|Neither is a function
+357|Both are functions
+358|Each student has one homeroom, but a homeroom has many students.
+359|Which statement about a ball thrown straight up is true?
+360|Height is a function of time
+361|Time is a function of height
+362|Height is not defined at the top
+363|At each instant the ball has one height; most heights occur twice.
+364|⟦1⟧ is NOT a function for exactly one value of ⟦2⟧. Enter it.
+365|k = 6 just repeats (6, 3); k = 4 clashes with (4, 1).
+366|If two different inputs have the same output, the relation is not a function.
+367|That is allowed: f(−2) = f(2) for y = x².
+368|For ⟦1⟧, enter the larger output when ⟦2⟧.
+369|The relation ⟦1⟧ is reversed (swap ⟦2⟧ and ⟦3⟧). Is the reversed relation a function?
+370|Only if x > 0
+371|{(4,1),(5,2),(6,3)} has distinct inputs.
+372|⟦1⟧ is reversed. Is the reversed relation a function?
+373|Only for x = 7
+374|It is empty
+375|(7, 1) and (7, 2): one input, two outputs.
+376|Solving ⟦1⟧ for ⟦2⟧ gives ⟦3⟧. The missing number is ____.
+377|Name the curve in the figure and say whether it passes the vertical-line test.
+378|a parabola: a function
+379|a line: a function
+380|an ellipse: a function
+381|x = 0 meets it twice.
+382|The domain of ⟦1⟧ has only two elements and the relation is still a function. Enter ⟦2⟧.
+383|a = 3 repeats the point (3, 1); a = 5 would give (5, 1) and (5, 8), a clash.
+384|Is the relation “person → their birthday” a function?
+385|Only for leap years
+386|Only for adults
+387|Each person has exactly one birthday.
+388|Is the relation “birthday → person born that day” a function?
+389|Only in small groups
+390|Only for twins
+391|Many people share a birthday.
+392|Every relation has a domain and a range, even if it is not a function.
+393|Domain and range are defined for any relation.
+#### ch1/bank/h1_1.mjs
+394|For ⟦1⟧, enter the only input ⟦2⟧ that has exactly one output.
+395|Only the vertex input gives (y + 2)² = 0.
+396|For ⟦1⟧, enter the sum of the two outputs when ⟦2⟧.
+397|y − 1 = ±4: y = 5 and y = −3.
+398|⟦1⟧ fails to be a function for two values of ⟦2⟧. Enter their product.
+399|p = 4 gives (4, 2), (4, 4); p = 7 gives (7, 2), (7, 0). Product 28.
+400|How many points of the circle ⟦1⟧ have ⟦2⟧?
+401|A ball's height is ⟦1⟧. Enter the later time at which ⟦2⟧.
+402|t² − 4t + 3 = 0: t = 1 or 3.
+403|The graph shows a sideways parabola. Which input has exactly one output?
+404|The vertex (−2, 1) is the only point on its vertical line.
+405|Which description gives a relation that is NOT a function?
+406|Each number is paired with every number whose square equals it
+407|Each number is paired with its square
+408|Each number is paired with its double
+409|Each number is paired with 0
+410|4 is paired with 2 and −2.
+411|Select every relation for which y is a function of x.
+412|x = |y| gives y = ±x; x = y³ gives one real cube root.
+413|The mapping diagram is reversed (arrows point the other way). Is the reversed relation a function?
+414|Only if the outputs are positive
+415|Cannot tell from a diagram
+416|Two inputs share an output, so reversed, that output has two arrows.
+417|Every function's reverse (swap x and y) is also a function.
+418|y = x² is a function; x = y² is not.
+419|For the relation ⟦1⟧, the input ⟦2⟧ has exactly one output.
+420|y² = 0 gives y = 0.
+421|For ⟦1⟧, how many inputs among ⟦2⟧ have at least one output?
+422|x = −10 gives y² = −1: none.
+423|A function contains (2, 5), and you do not know its other pairs. Which added pair is guaranteed to keep it a function?
+424|⟦1⟧ again
+425|Repeating (2, 5) adds nothing new. A new input (5 or 3) might clash with an unknown pair, and (2, 6) certainly clashes.
+426|For ⟦1⟧, enter the input with exactly one output.
+427|x = (y − 3)² − 4: vertex input −4.
+428|The graph shows a semicircle (top half). Is it a function?
+429|Yes: each x has one y
+430|No: it is part of a circle
+431|No: it fails the horizontal-line test
+432|Only on the right half
+433|Removing the bottom half leaves one point per vertical line.
+434|Which restriction makes ⟦1⟧ a function of ⟦2⟧?
+435|Keep only one branch: y = √x.
+436|For the relation ⟦1⟧, enter the larger output at ⟦2⟧.
+437|(y + 1)² = 16: y = 3 or −5.
+438|A relation with exactly one ordered pair is always a function.
+439|One input, one output.
+440|The graph shows two pieces. What makes it fail the vertical-line test?
+441|both pieces have points with ⟦1⟧
+442|the pieces are different colours
+443|one piece is a line
+444|the pieces do not touch
+445|At x = 1 there is a point on each piece.
+446|A rectangle has perimeter ⟦1⟧. Its area ⟦2⟧ is a function of its width ⟦3⟧: ⟦4⟧. Enter the other width that gives the same area as ⟦5⟧.
+447|3(7) = 21 = 7(3): two inputs, one output (allowed).
+#### ch1/l1_2.mjs
+448|1.2 Function Notation
+449|Function Notation
+450|Writing ⟦1⟧ instead of ⟦2⟧ does two jobs at once: it gives the function a name, ⟦3⟧, and it shows the input in brackets. Then ⟦4⟧ means "the output of ⟦5⟧ when the input is ⟦6⟧", and ⟦7⟧ records both numbers in one short statement. In this lesson you evaluate linear and quadratic functions, read values from graphs, work backwards from an output, and interpret the results in real situations.
+451|read and write statements such as ⟦1⟧ and explain what each number means;
+452|evaluate linear and quadratic functions at integers, negatives, fractions and expressions;
+453|read ⟦1⟧ from a graph, and find the inputs where ⟦2⟧ equals a given value;
+454|solve ⟦1⟧ for linear and simple quadratic functions;
+455|interpret function values in context (units, meaning, reasonableness).
+456|A2.2 (substitute into and evaluate linear and quadratic functions represented using function notation, including functions arising from real-world applications)
+457|Evaluate ⟦1⟧.
+458|⟦1⟧. Square first, then multiply.
+459|Solve ⟦1⟧.
+460|⟦1⟧, so ⟦2⟧.
+461|Which numbers satisfy ⟦1⟧?
+462|⟦1⟧ and ⟦2⟧.
+463|the output of the function f for the input x (read “f of x”)
+464|Evaluate
+465|replace x by a value and simplify
+466|Argument
+467|whatever is inside the brackets
+468|in ⟦1⟧ the argument is ⟦2⟧
+469|Point on the graph
+470|f(a) = b means (a, b) is on the graph
+471|Solve f(x) = k
+472|find every input whose output is k
+473|📌 Reading function notation
+474|⏎  <p>⟦1⟧ is <b>not</b> "⟦2⟧ times ⟦3⟧". The letter ⟦4⟧ is the name of the rule and the brackets hold the input. Other letters are common: ⟦5⟧, ⟦6⟧ for height at time ⟦7⟧, ⟦8⟧ for the cost of ⟦9⟧ items.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+475|Statement
+476|Input
+477|Output
+478|⟦1⟧: an x-intercept
+479|⟦1⟧: the y-intercept
+480|To evaluate, replace <b>every</b> ⟦1⟧ by the input <b>in brackets</b>, then follow the order of operations. To solve ⟦2⟧, set the rule equal to ⟦3⟧ and solve for ⟦4⟧ — there may be zero, one or two answers.
+481|f(x) = x² − 2x − 1. Up from x = 4 reads f(4) = 7; across from y = 2 finds both solutions of f(x) = 2.
+482|⚠️ Careful substitution
+483|Bracket negative inputs: for f(x) = x², f(−3) = (−3)² = 9, not −3² = −9.
+484|f(2) + 3 (add 3 to the output) is different from f(2 + 3) = f(5) (change the input).
+485|2f(x) doubles the output; f(2x) doubles the input — they are different functions.
+486|f(a) = b and f(b) = a are different statements; keep inputs and outputs in their places.
+487|A quadratic equation f(x) = k can have two answers; always look for both.
+488|Evaluate a quadratic
+489|For ⟦1⟧, find ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+490|<b>Method.</b> Replace every ⟦1⟧ by the input in brackets. Then square first, multiply next, and add or subtract last.
+491|<b>⟦1⟧:</b> ⟦2⟧. The bracket makes ⟦3⟧, and ⟦4⟧.
+492|<b>⟦1⟧:</b> ⟦2⟧. So ⟦3⟧ is a zero of ⟦4⟧.
+493|<b>Read as points.</b> The results are the points ⟦1⟧, ⟦2⟧ and ⟦3⟧ on the graph of ⟦4⟧.
+494|<b>Check on the graph.</b> The parabola passes through all three marked points, and it crosses the ⟦1⟧-axis at ⟦2⟧, agreeing with ⟦3⟧ ✓
+495|An expression as the input
+496|For ⟦1⟧, find and simplify ⟦2⟧. Then use it to find ⟦3⟧.
+497|<b>Rule.</b> The argument is now ⟦1⟧. Every ⟦2⟧ is replaced by the whole bracket ⟦3⟧.
+498|<b>Substitute.</b> ⟦1⟧.
+499|<b>Expand.</b> ⟦1⟧ and ⟦2⟧.
+500|<b>Collect like terms.</b> ⟦1⟧. So ⟦2⟧.
+501|<b>Use it.</b> ⟦1⟧ means ⟦2⟧, so ⟦3⟧: ⟦4⟧.
+502|<b>Check directly.</b> ⟦1⟧ ✓. The point ⟦2⟧ is on the graph of ⟦3⟧.
+503|Reading values from a graph
+504|The graph shows ⟦1⟧. Find ⟦2⟧, ⟦3⟧, and every ⟦4⟧ with ⟦5⟧.
+505|<b>Rule.</b> ⟦1⟧ is the ⟦2⟧-coordinate of the point of the graph above (or below) ⟦3⟧. To solve ⟦4⟧, draw the horizontal line ⟦5⟧ and read the ⟦6⟧-coordinates where it meets the graph.
+506|<b>⟦1⟧.</b> Go up from ⟦2⟧: the graph is at ⟦3⟧, so ⟦4⟧ (the ⟦5⟧-intercept).
+507|<b>⟦1⟧.</b> Go up from ⟦2⟧: the graph is at ⟦3⟧, so ⟦4⟧.
+508|<b>⟦1⟧.</b> The line ⟦2⟧ meets the curve twice, at about ⟦3⟧ and ⟦4⟧. A horizontal line can meet a parabola twice, so two inputs share the output ⟦5⟧.
+509|<b>Exact check with the rule.</b> This curve is ⟦1⟧: it passes through ⟦2⟧, and ⟦3⟧ ✓. Solving ⟦4⟧ gives ⟦5⟧, so ⟦6⟧ and ⟦7⟧ ✓
+510|<b>Conclusion.</b> Reading a graph is fast but only approximate (⟦1⟧). The rule gives exact values (⟦2⟧), and the two methods agree.
+511|⟦1⟧, ⟦2⟧, ⟦3⟧ at ⟦4⟧
+512|Solving f(x) = k
+513|For ⟦1⟧ and ⟦2⟧: (a) solve ⟦3⟧; (b) solve ⟦4⟧; (c) solve ⟦5⟧.
+514|<b>Rule.</b> ⟦1⟧ asks for the input(s) whose output is ⟦2⟧. Replace ⟦3⟧ by its rule and solve the equation.
+515|<b>(a) Linear.</b> ⟦1⟧. Check: ⟦2⟧ ✓. A non-horizontal line meets each horizontal line once, so there is exactly one answer.
+516|<b>(b) Quadratic.</b> ⟦1⟧ or ⟦2⟧. Check: ⟦3⟧ ✓ and ⟦4⟧ ✓.
+517|<b>(c) No solution.</b> ⟦1⟧. A square is never negative, so there is no real ⟦2⟧.
+518|<b>Check with the graph.</b> The lowest point of ⟦1⟧ is ⟦2⟧. The line ⟦3⟧ is above it and meets the parabola twice; the line ⟦4⟧ is below it and misses ✓
+519|(a) ⟦1⟧; (b) ⟦2⟧; (c) no real solution
+520|Function notation in context
+521|A drone's height in metres ⟦1⟧ seconds after launch is ⟦2⟧. (a) Find and interpret ⟦3⟧. (b) Is ⟦4⟧ meaningful? (c) When is the drone ⟦5⟧ m high?
+522|<b>(a)</b> ⟦1⟧. Meaning: <b>3 seconds</b> after launch the drone is <b>30 m</b> above the ground. The input has units of seconds, the output units of metres.
+523|<b>(b)</b> ⟦1⟧. A negative height is impossible, so the model does not apply at ⟦2⟧: the drone landed before then.
+524|<b>(c) Solve ⟦1⟧.</b> ⟦2⟧.
+525|<b>Factor.</b> ⟦1⟧, so ⟦2⟧ or ⟦3⟧.
+526|<b>Interpret and check.</b> The drone passes ⟦1⟧ m going up at ⟦2⟧ s and coming down at ⟦3⟧ s. Check: ⟦4⟧ ✓. The graph shows the line ⟦5⟧ crossing the curve twice ✓
+527|(a) H(3) = 30: 30 m high after 3 s; (b) no, H(10) = −40 is impossible; (c) at t = 3 s and t = 5 s
+528|lands (8, 0)
+529|evaluate
+530|If ⟦1⟧, find ⟦2⟧.
+531|Bracket the −2: 3(−2)² − (−2) + 4.
+532|Evaluate each, then add.
+533|expression
+534|If ⟦1⟧, simplify ⟦2⟧.
+535|Replace every x by (2a).
+536|solve
+537|Solve ⟦1⟧. Enter both values.
+538|The cost to print ⟦1⟧ posters is ⟦2⟧ dollars. For how many posters is ⟦3⟧?
+539|Solve 0.75n + 20 = 65.
+540|Find the coefficients
+541|A quadratic ⟦1⟧ has ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧, then find ⟦6⟧.
+542|<b>Use ⟦1⟧:</b> ⟦2⟧.
+543|<b>Add the two equations:</b> ⟦1⟧, then ⟦2⟧.
+544|<b>So</b> ⟦1⟧ and ⟦2⟧.
+545|<b>Check:</b> ⟦1⟧ ✓, ⟦2⟧ ✓
+546|When do two functions agree?
+547|For ⟦1⟧ and ⟦2⟧, solve ⟦3⟧ and give the points where the graphs meet.
+548|<b>Set the outputs equal:</b> ⟦1⟧.
+549|<b>Factor:</b> ⟦1⟧ or ⟦2⟧.
+550|<b>Outputs:</b> ⟦1⟧ and ⟦2⟧. Check in ⟦3⟧: ⟦4⟧ ✓, ⟦5⟧ ✓
+551|<b>Meaning:</b> the parabola and the line cross at ⟦1⟧ and ⟦2⟧.
+552|x = 4 or x = −1; the graphs meet at (4, 8) and (−1, 3)
+553|⟦1⟧ and ⟦2⟧. Find ⟦3⟧.
+554|First find k from f(2) = −3.
+555|For ⟦1⟧, solve ⟦2⟧. Enter both roots.
+556|f(x²) = 2x² + 1 and f(3x) = 6x + 1.
+557|⟦1⟧ or ⟦2⟧. Check ⟦3⟧: ⟦4⟧ and ⟦5⟧ ✓
+558|⟦1⟧ is a height in metres. Enter the time (s) when the height is ⟦2⟧ m on the way <b>down</b>.
+559|Solve −5t² + 30t + 2 = 42.
+560|Going down is the later time, ⟦1⟧.
+561|⟦1⟧ with ⟦2⟧ and ⟦3⟧. Find ⟦4⟧.
+562|f(0) gives c.
+563|⟦1⟧. Solve ⟦2⟧.
+564|Check: ⟦1⟧, ⟦2⟧ ✓
+565|Does f(x) mean f times x?
+566|No. f names the function and x is the input; f(x) is the output.
+567|What does f(5) = 2 tell me about the graph?
+568|The point (5, 2) is on the graph of f.
+569|Why bracket negative inputs?
+570|So the sign is squared too: (−3)² = 9, while −3² = −9.
+571|How many answers can f(x) = k have?
+572|A line usually gives one; a parabola can give two, one or none.
+573|How do I know if a value makes sense in context?
+574|Check units and the real situation: negative heights or fractions of people mean the model does not apply there.
+575|f(a) = output for input a; it is the point (a, f(a)).
+576|Substitute in brackets, then use the order of operations.
+577|f(x) = k: set the rule equal to k and solve; quadratics may give two answers.
+578|Always interpret values with units in a context.
+579|1.3 studies the domain and range of a function: which inputs are allowed and which outputs are produced.
+#### ch1/ws/w1_2.mjs
+580|Evaluate a linear function
+581|For ⟦1⟧, find ⟦2⟧, ⟦3⟧ and ⟦4⟧, and interpret each as a point.
+582|\textbf{Rule:} replace ⟦1⟧ by the input in brackets, then simplify.
+583|\textbf{Points:} ⟦1⟧, ⟦2⟧ and ⟦3⟧; ⟦4⟧ is the ⟦5⟧-intercept.
+584|\textbf{Check:} the three points lie on one line of slope ⟦1⟧ \checkmark
+585|Evaluate a quadratic carefully
+586|For ⟦1⟧, find ⟦2⟧ and ⟦3⟧.
+587|\textbf{Bracket the input} so the square applies to the sign: ⟦1⟧.
+588|\textbf{Common error:} ⟦1⟧ at ⟦2⟧ is ⟦3⟧, not ⟦4⟧: the negative is outside the square.
+589|\textbf{Check:} the graph passes through ⟦1⟧ and ⟦2⟧ \checkmark
+590|Expression inputs
+591|For ⟦1⟧, simplify ⟦2⟧.
+592|\textbf{Substitute the whole bracket:} ⟦1⟧.
+593|\textbf{Expand:} ⟦1⟧.
+594|\textbf{Collect:} ⟦1⟧.
+595|\textbf{Check with ⟦1⟧:} ⟦2⟧ and ⟦3⟧ \checkmark (the marked point ⟦4⟧).
+596|f(2)+3 versus f(2+3)
+597|For ⟦1⟧, compare ⟦2⟧, ⟦3⟧, ⟦4⟧ and ⟦5⟧.
+598|⟦1⟧ (change the output).
+599|⟦1⟧ (change the input).
+600|⟦1⟧ (double the output); ⟦2⟧ (double the input).
+601|\textbf{Conclusion:} where the operation sits (inside or outside the brackets) matters \checkmark
+602|Read from a graph
+603|The graph of ⟦1⟧ is a parabola with vertex ⟦2⟧ through ⟦3⟧. Find ⟦4⟧, ⟦5⟧, ⟦6⟧, and solve ⟦7⟧.
+604|\textbf{Read outputs:} ⟦1⟧ (vertex), ⟦2⟧, and by symmetry about ⟦3⟧, ⟦4⟧.
+605|\textbf{Solve ⟦1⟧:} the line ⟦2⟧ meets the graph at ⟦3⟧ and ⟦4⟧.
+606|\textbf{Confirm with a rule:} ⟦1⟧; ⟦2⟧ or ⟦3⟧ \checkmark
+607|⟦1⟧; ⟦2⟧ or ⟦3⟧
+608|Solve f(x) = k (linear)
+609|For ⟦1⟧, solve ⟦2⟧.
+610|\textbf{Set the rule equal:} ⟦1⟧.
+611|\textbf{Solve:} ⟦1⟧.
+612|\textbf{Check:} ⟦1⟧ \checkmark
+613|Solve f(x) = k (quadratic)
+614|For ⟦1⟧, solve ⟦2⟧ and ⟦3⟧ and ⟦4⟧.
+615|⟦1⟧ (two inputs).
+616|⟦1⟧ (one input: the vertex).
+617|⟦1⟧: no real solution, since the minimum output is ⟦2⟧.
+618|⟦1⟧; ⟦2⟧; none
+619|The profit (thousands of dollars) from selling ⟦1⟧ thousand units is ⟦2⟧. Find and interpret ⟦3⟧, and find the break-even points (⟦4⟧).
+620|⟦1⟧: selling 5000 units gives a profit of 21 000 dollars.
+621|\textbf{Break-even:} ⟦1⟧.
+622|⟦1⟧ or ⟦2⟧: 2000 or 12 000 units give zero profit.
+623|⟦1⟧; ⟦2⟧ and ⟦3⟧
+624|Two functions equal
+625|For ⟦1⟧ and ⟦2⟧, solve ⟦3⟧.
+626|⟦1⟧ or ⟦2⟧. Outputs: ⟦3⟧, ⟦4⟧.
+627|\textbf{Check in ⟦1⟧:} ⟦2⟧ \checkmark, ⟦3⟧ \checkmark. The graphs cross at ⟦4⟧ and ⟦5⟧.
+628|If ⟦1⟧, name a point on the graph of ⟦2⟧.
+629|For ⟦1⟧, find ⟦2⟧ and explain its meaning.
+630|⟦1⟧: the output drops 12 as ⟦2⟧ goes from ⟦3⟧ to ⟦4⟧
+631|⟦1⟧ is a height in metres. Find ⟦2⟧ and interpret it.
+632|⟦1⟧: 30 m high after 2 s
+633|⟦1⟧ satisfies ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧, then ⟦6⟧.
+634|A company's revenue is ⟦1⟧ dollars at price ⟦2⟧. Find ⟦3⟧ and the prices where ⟦4⟧.
+635|Explain why ⟦1⟧ for ⟦2⟧, and what this shows about the graph.
+636|only even powers: symmetric about the ⟦1⟧-axis
+637|⟦1⟧. Find ⟦2⟧ so that ⟦3⟧ has exactly one solution, and give that solution.
+638|Function notation ⟦1⟧ names a function and its input at the same time. The statement ⟦2⟧ says “the input ⟦3⟧ gives the output ⟦4⟧”, so the point ⟦5⟧ is on the graph. Evaluating means substituting; solving ⟦6⟧ means finding every input whose output is ⟦7⟧, and for a quadratic there can be two, one or none.
+639|Read and write statements such as ⟦1⟧.
+640|Evaluate linear and quadratic functions at numbers and expressions.
+641|Read values from a graph and solve ⟦1⟧.
+642|Interpret function values in context.
+643|the output of ⟦1⟧ at input ⟦2⟧
+644|substitute the input and simplify
+645|what is inside the brackets
+646|Solve ⟦1⟧
+647|find every input with output ⟦1⟧
+648|A phone plan charges ⟦1⟧ dollars for ⟦2⟧ minutes. What do ⟦3⟧ and ⟦4⟧ ask? Which is a question about the input, and which about the output?
+649|1. Reading the notation
+650|⟦1⟧ is the name, ⟦2⟧ the input and ⟦3⟧ the output. ⟦4⟧ is not multiplication. A statement ⟦5⟧ is the point ⟦6⟧. Common letters: ⟦7⟧ for height at time ⟦8⟧, ⟦9⟧ for cost of ⟦10⟧ items.
+651|2. Evaluating
+652|Replace every ⟦1⟧ by the input in brackets, then use the order of operations. Bracketing negatives matters: for ⟦2⟧, ⟦3⟧. An expression as the input is substituted as a whole: ⟦4⟧.
+653|3. Solving ⟦1⟧
+654|Set the rule equal to ⟦1⟧. A non-horizontal line gives one solution; a parabola gives two, one or none, depending on whether ⟦2⟧ is beyond, at, or short of the vertex.⏎⟦E1⟧
+655|y = 7 meets y = x² − 2 twice; y = −2.5 misses it.
+656|4. Inside versus outside
+657|⟦1⟧ changes outputs; ⟦2⟧ changes inputs. ⟦3⟧ doubles outputs; ⟦4⟧ doubles inputs. Keep track of where the operation is written.
+658|Insist on brackets when substituting negatives.
+659|Ask students to say every result as a sentence: “when ⟦1⟧ is 3, ⟦2⟧ is 10”.
+660|In context, state units for both input and output.
+661|When solving a quadratic ⟦1⟧, always look for a second solution.
+#### ch1/bank/em1_2.mjs
+662|⟦1⟧. Find ⟦2⟧.
+663|The y-intercept.
+664|What does ⟦1⟧ mean?
+665|When the input is 5, the output is 12
+666|f times 5 equals 12
+667|When the input is 12, the output is 5
+668|The slope is 12/5
+669|f(input) = output.
+670|If ⟦1⟧, which point is on the graph of ⟦2⟧?
+671|(input, output).
+672|For ⟦1⟧, ⟦2⟧.
+673|⟦1⟧ means ⟦2⟧ multiplied by ⟦3⟧.
+674|f(x) is the output of f at x.
+675|The graph of y = f(x) is shown. What is f(2)?
+676|Go up from x = 2 to the graph.
+677|The graph of y = g(x) is a line through the points shown. What is g(0)?
+678|⟦1⟧ is the cost of ⟦2⟧ tickets. ⟦3⟧ means 4 tickets cost ____ dollars.
+679|Output = cost.
+680|⟦1⟧. Simplify ⟦2⟧ (use ⟦3⟧).
+681|⟦1⟧. Simplify ⟦2⟧.
+682|Replace x by 3a.
+683|For ⟦1⟧, which is equal to ⟦2⟧?
+684|For ⟦1⟧, which is ⟦2⟧?
+685|⟦1⟧. Enter the positive solution of ⟦2⟧.
+686|⟦1⟧. How many real solutions does ⟦2⟧ have?
+687|x² = −3 has none.
+688|⟦1⟧ and ⟦2⟧. Enter ⟦3⟧.
+689|⟦1⟧ m. Find ⟦2⟧.
+690|⟦1⟧ m. Enter the time (other than ⟦2⟧) when ⟦3⟧.
+691|The graph of y = f(x) is shown. Which values of x give f(x) = 3?
+692|x = 0 and x = 4
+693|x = 3 only
+694|x = 1 and x = 3
+695|x = −1 and x = 5
+696|Read across from y = 3.
+697|The graph of y = g(x) is shown. Which value is g(−1)?
+698|Go up from x = −1.
+699|⟦1⟧ dollars. For how many items is ⟦2⟧?
+700|f(2x) = 4x², but 2f(x) = 2x².
+701|⟦1⟧, ⟦2⟧. Enter the positive solution of ⟦3⟧.
+702|⟦1⟧ (thousands of dollars). Find ⟦2⟧.
+703|⟦1⟧ and ⟦2⟧. Then ⟦3⟧ ____.
+#### ch1/bank/h1_2.mjs
+704|⟦1⟧ with ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+705|⟦1⟧. Solve ⟦2⟧. Enter the larger root.
+706|⟦1⟧. Enter the time on the way DOWN when the height is ⟦2⟧ m.
+707|⟦1⟧. Enter the larger price with ⟦2⟧.
+708|The graph of ⟦1⟧ is shown. How many solutions does ⟦2⟧ have?
+709|The line y = 2 crosses the curve twice.
+710|The graph of ⟦1⟧ is shown. Find ⟦2⟧.
+711|f(1) = 0, then f(0) = 3.
+712|For ⟦1⟧, which value of ⟦2⟧ makes ⟦3⟧ have exactly one solution?
+713|Only at the vertex value.
+714|⟦1⟧. Select every true statement.
+715|⟦1⟧ has no solution
+716|If ⟦1⟧, then ⟦2⟧ for all ⟦3⟧.
+717|⟦1⟧ is profit (thousands of dollars) for ⟦2⟧ thousand items. Enter the smaller break-even value of ⟦3⟧.
+718|The graph shows y = f(x) and y = g(x). Where is f(x) = g(x)?
+719|x = −1 and x = 2
+720|x = 0 only
+721|x = 1 and x = 4
+722|never
+723|Read the x-coordinates of the crossings.
+724|⟦1⟧ has ⟦2⟧ with exactly one solution. Enter ⟦3⟧.
+725|A pool drains so that its volume after t hours is V(t) = 5000 − 400t litres. What does V(t) = 0 tell you?
+726|the time when the pool is empty
+727|the starting volume
+728|the drain rate
+729|the volume after 0 hours
+730|Solve 5000 − 400t = 0: t = 12.5 h.
+#### ch1/l1_3.mjs
+731|1.3 Domain and Range
+732|Domain and Range
+733|The <b>domain</b> of a function is the set of inputs it accepts, and the <b>range</b> is the set of outputs it actually produces. For a line or a parabola written as an equation, every real ⟦1⟧ is allowed, but a parabola's outputs stop at its vertex. In a real situation the context adds limits: a ball's height model only makes sense from the throw until it lands. This lesson shows how to find and write domains and ranges from lists, graphs, equations and contexts.
+734|state the domain and range of a relation given as points, a graph or an equation;
+735|write domains and ranges in set notation such as ⟦1⟧;
+736|explain why every linear function has range ⟦1⟧ (unless horizontal) and every quadratic has a range bounded by its vertex;
+737|find the range of ⟦1⟧ from the sign of ⟦2⟧ and the value of ⟦3⟧;
+738|explain and state restrictions on the domain and range in real-world contexts.
+739|A2.3 (explain the meaning of domain and range, and describe the domain and range of linear and quadratic functions), A2.4 (explain any restrictions on the domain and range of a quadratic function in contexts arising from real-world applications)
+740|What is the vertex of ⟦1⟧?
+741|Does ⟦1⟧ open up or down?
+742|Down, because the coefficient of ⟦1⟧ is negative.
+743|What does the symbol ⟦1⟧ mean?
+744|The set of all real numbers.
+745|set of all possible inputs (x-values)
+746|set of all outputs (y-values) produced
+747|Set notation
+748|\\(\\{x\\in\\mathbb{R}\\mid\\text{condition}\\}\\), read “x in R such that…”
+749|Closed / open dot
+750|endpoint included (●, ≤) or not included (○, <)
+751|Restriction
+752|a limit on x or y forced by the situation
+753|time ⟦1⟧, height ⟦2⟧
+754|📌 Reading domain and range from a graph
+755|⏎  <p>Squash the graph onto the ⟦1⟧-axis: the shadow it makes is the <b>domain</b>. Squash it onto the ⟦2⟧-axis: that shadow is the <b>range</b>. A solid dot includes the endpoint (⟦3⟧); an open dot leaves it out (⟦4⟧); an arrow means the graph keeps going.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+756|Why
+757|a slanted line reaches every height
+758|a horizontal line has one output
+759|opens up: the vertex is the lowest point
+760|opens down: the vertex is the highest point
+761|For ⟦1⟧: the domain is always ⟦2⟧. If ⟦3⟧ the range is ⟦4⟧; if ⟦5⟧ the range is ⟦6⟧. The ⟦7⟧-coordinate of the vertex is the boundary.
+762|vertex (1, 3)
+763|y = (x − 1)² + 3: every x is allowed, but no output is below 3, so the range is y ≥ 3.
+764|quad
+765|⚠️ Common slips
+766|Do not list the range from the endpoints only: a parabola on −1 ≤ x ≤ 4 can reach its vertex in between.
+767|Range uses y, domain uses x — keep the letters straight in set notation.
+768|An open dot at an end means < (or >), not ≤.
+769|For a context, the formula is often defined for all x but the situation is not (time before the throw, negative lengths).
+770|Write the smaller number first: −2 ≤ x ≤ 5, not 5 ≥ x ≥ −2 squeezed the wrong way.
+771|From a set of points
+772|State the domain and range of ⟦1⟧. Is it a function?
+773|<b>Definitions.</b> The domain is the set of first coordinates and the range is the set of second coordinates. Each value is listed once, usually in increasing order.
+774|<b>Domain.</b> First coordinates: ⟦1⟧. So ⟦2⟧.
+775|<b>Range.</b> Second coordinates: ⟦1⟧. Listing each once in order: ⟦2⟧.
+776|<b>Function?</b> No ⟦1⟧-value repeats, so each input has one output: it is a function. The repeated outputs ⟦2⟧ and ⟦3⟧ are allowed.
+777|<b>Check with the graph.</b> The five plotted points sit on five different vertical lines ✓, and their heights are only ⟦1⟧, ⟦2⟧ and ⟦3⟧ ✓
+778|D = {−4, −1, 0, 2, 6}, R = {−5, 1, 3}; it is a function.
+779|A graph with endpoints
+780|The graph is the line segment from a closed dot at ⟦1⟧ to an open dot at ⟦2⟧. State the domain and range in set notation.
+781|<b>Read the ends.</b> The graph starts at ⟦1⟧ with a closed dot (included) and ends at ⟦2⟧ with an open dot (not included).
+782|<b>Domain.</b> Every ⟦1⟧ from ⟦2⟧ up to, but not including, ⟦3⟧: ⟦4⟧.
+783|<b>Range.</b> The segment rises steadily, so its ⟦1⟧-values run from ⟦2⟧ (included) up to ⟦3⟧ (not included): ⟦4⟧.
+784|<b>Why the order matters.</b> Because the segment always increases, the lowest output is at the left end and the highest at the right end. (For a parabola this is not true; see the next example.)
+785|<b>Check.</b> The line through the ends has slope ⟦1⟧, so ⟦2⟧. At ⟦3⟧: ⟦4⟧ ✓; as ⟦5⟧: ⟦6⟧ ✓
+786|Range of a quadratic from its equation
+787|State the domain and range of (a) ⟦1⟧ and (b) ⟦2⟧. Explain each range.
+788|<b>Domain.</b> Any real ⟦1⟧ can be substituted into a polynomial, so both domains are ⟦2⟧.
+789|<b>(a) Range.</b> ⟦1⟧ for every ⟦2⟧, because a square is never negative. Multiply by ⟦3⟧: ⟦4⟧. Subtract ⟦5⟧: ⟦6⟧. The value ⟦7⟧ is reached at ⟦8⟧. So ⟦9⟧.
+790|<b>(b) Range.</b> ⟦1⟧. Multiplying by ⟦2⟧ reverses the inequality: ⟦3⟧. Add ⟦4⟧: ⟦5⟧, with ⟦6⟧ reached at ⟦7⟧. So ⟦8⟧.
+791|<b>Shortcut.</b> The vertex ⟦1⟧-value is the boundary and the sign of ⟦2⟧ gives the direction: up (⟦3⟧) for ⟦4⟧, down (⟦5⟧) for ⟦6⟧.
+792|<b>Check on the graphs.</b> ⟦1⟧ has its lowest point at ⟦2⟧ and ⟦3⟧ its highest at ⟦4⟧ ✓
+793|both domains ⟦1⟧; ⟦2⟧, ⟦3⟧
+794|A parabola on a restricted domain
+795|⟦1⟧ is graphed only for ⟦2⟧. Find the range.
+796|<b>Warning.</b> The range is not simply ⟦1⟧ to ⟦2⟧: the vertex lies inside the interval and gives the lowest value.
+797|<b>Vertex.</b> ⟦1⟧. Since ⟦2⟧, the vertex is part of the graph, so the minimum output is ⟦3⟧.
+798|<b>Endpoints.</b> ⟦1⟧ and ⟦2⟧.
+799|<b>Largest output.</b> The larger endpoint value is ⟦1⟧ (at ⟦2⟧), because ⟦3⟧ is farther from the axis ⟦4⟧ than ⟦5⟧ is.
+800|<b>Range.</b> ⟦1⟧. Check: the graph's lowest point is ⟦2⟧ and highest ⟦3⟧ ✓
+801|Restrictions in context
+802|A soccer ball is kicked from the ground. Its height is ⟦1⟧ metres after ⟦2⟧ seconds. Find a sensible domain and range.
+803|<b>The formula versus the situation.</b> As an equation, ⟦1⟧ accepts every real ⟦2⟧. But time starts at the kick (⟦3⟧) and the model stops when the ball lands (⟦4⟧).
+804|<b>When does it land?</b> ⟦1⟧ or ⟦2⟧. So the domain is ⟦3⟧.
+805|<b>Highest point.</b> The zeros are ⟦1⟧ and ⟦2⟧, so by symmetry the vertex is at ⟦3⟧: ⟦4⟧ m.
+806|<b>Range.</b> The height goes from ⟦1⟧ up to ⟦2⟧ and back to ⟦3⟧: ⟦4⟧.
+807|<b>Check.</b> Outside ⟦1⟧, for example ⟦2⟧: ⟦3⟧, a negative height — impossible, which confirms the restriction ✓
+808|points
+809|List each x once.
+810|quadratic
+811|What is the range of ⟦1⟧?
+812|all real numbers
+813|a > 0, so the vertex (2, 5) is the minimum.
+814|Lowest output ⟦1⟧: ⟦2⟧.
+815|⟦1⟧ has range ⟦2⟧. Find ⟦3⟧.
+816|The boundary of the range is the vertex y-value.
+817|⟦1⟧, so the maximum is ⟦2⟧.
+818|restricted
+819|⟦1⟧ on ⟦2⟧. Enter the largest value in the range.
+820|Compare (−3)² and 2².
+821|⟦1⟧, and the minimum is ⟦2⟧ at ⟦3⟧. Range ⟦4⟧.
+822|A rocket's height is ⟦1⟧ m. The domain is ⟦2⟧. Enter ⟦3⟧.
+823|When is h = 0 again?
+824|Design a function from its range
+825|Write a quadratic in the form ⟦1⟧ that has range ⟦2⟧, axis of symmetry ⟦3⟧, and passes through ⟦4⟧.
+826|<b>Range ⟦1⟧:</b> the parabola opens down with maximum ⟦2⟧, so ⟦3⟧ and ⟦4⟧.
+827|<b>Axis ⟦1⟧:</b> ⟦2⟧, so ⟦3⟧.
+828|<b>Use ⟦1⟧:</b> ⟦2⟧. (Negative, as required ✓)
+829|<b>Answer:</b> ⟦1⟧. Check: ⟦2⟧ ✓
+830|Fencing a pen
+831|A farmer has ⟦1⟧ m of fencing for three sides of a rectangular pen against a barn wall. If ⟦2⟧ is the width of each side perpendicular to the wall, the area is ⟦3⟧. State the domain and range in context.
+832|<b>Lengths must be positive:</b> ⟦1⟧ and ⟦2⟧. Domain ⟦3⟧.
+833|<b>Maximum area:</b> the zeros of ⟦1⟧ are ⟦2⟧ and ⟦3⟧, so the vertex is at ⟦4⟧: ⟦5⟧ m².
+834|<b>Range:</b> areas are positive and at most ⟦1⟧: ⟦2⟧. (The ends are open because ⟦3⟧ and ⟦4⟧ give no pen.)
+835|⟦1⟧ on ⟦2⟧. Enter the largest value of ⟦3⟧.
+836|Check both endpoints and the vertex.
+837|⟦1⟧, ⟦2⟧, vertex ⟦3⟧.
+838|Largest ⟦1⟧.
+839|For which value of ⟦1⟧ does ⟦2⟧ have the same range as ⟦3⟧?
+840|Both open down: compare maxima.
+841|Both ranges are ⟦1⟧ (max); ⟦2⟧.
+842|A ball's height is ⟦1⟧ m. Enter the largest value of the range (in metres) for ⟦2⟧.
+843|Vertex at t = 1.
+844|⟦1⟧ on ⟦2⟧. Enter the smallest value of ⟦3⟧.
+845|Opens down: the minimum is at the endpoint farther from x = 2.
+846|Minimum ⟦1⟧.
+847|A rectangle has perimeter ⟦1⟧ m. Enter its largest possible area (m²).
+848|Zeros ⟦1⟧ and ⟦2⟧: vertex at ⟦3⟧, ⟦4⟧.
+849|What is the domain of every quadratic function written as an equation?
+850|All real numbers, {x ∈ ℝ}; restrictions only come from a context or a stated interval.
+851|How do I find the range of a quadratic quickly?
+852|Use the vertex y-value k: y ≥ k if it opens up, y ≤ k if it opens down.
+853|What changes on a restricted interval?
+854|Check the endpoints AND the vertex (if it lies inside); the extreme outputs come from those.
+855|Why can't time be negative in a model?
+856|The model starts at the event (t = 0); earlier times have no meaning in the situation.
+857|How do I show an endpoint is not included?
+858|Use an open dot on the graph and < or > in set notation.
+859|Domain = all inputs; range = all outputs.
+860|Linear: D and R are ℝ (unless horizontal); quadratic: D = ℝ, R bounded by the vertex.
+861|Set notation: {x ∈ ℝ | condition}.
+862|Contexts restrict D and R to values that make sense.
+863|1.4 compares linear and quadratic relations using tables of values and finite differences.
+#### ch1/ws/w1_3.mjs
+864|Points
+865|State the domain and range of ⟦1⟧.
+866|\textbf{Definitions:} domain = first coordinates, range = second coordinates, each listed once.
+867|\textbf{Check:} the outputs ⟦1⟧ appear twice but are listed once \checkmark
+868|Segment with open and closed ends
+869|A line segment runs from an open dot at ⟦1⟧ to a closed dot at ⟦2⟧. State ⟦3⟧ and ⟦4⟧.
+870|(−4, 6) open
+871|(2, −3) closed
+872|\textbf{Inputs:} from ⟦1⟧ (excluded) to ⟦2⟧ (included): ⟦3⟧.
+873|\textbf{Outputs:} the segment falls from ⟦1⟧ (excluded) to ⟦2⟧ (included): ⟦3⟧.
+874|\textbf{Order:} write the smaller number on the left, so the range starts at ⟦1⟧ even though that end is on the right of the graph \checkmark
+875|Linear function
+876|State the domain and range of ⟦1⟧ and of ⟦2⟧.
+877|\textbf{⟦1⟧:} a slanted line continues forever in both directions, reaching every height: ⟦2⟧, ⟦3⟧.
+878|\textbf{⟦1⟧:} horizontal: every input gives ⟦2⟧. ⟦3⟧, ⟦4⟧.
+879|\textbf{Check:} to get output ⟦1⟧ from ⟦2⟧, solve ⟦3⟧: ⟦4⟧ exists \checkmark
+880|Quadratic opening up
+881|Find the range of ⟦1⟧ and justify it.
+882|\textbf{Square is never negative:} ⟦1⟧, so ⟦2⟧.
+883|\textbf{Subtract 2:} ⟦1⟧, with equality at ⟦2⟧.
+884|\textbf{Check:} vertex ⟦1⟧ is the lowest point of the graph \checkmark
+885|Quadratic opening down
+886|Find the range of ⟦1⟧.
+887|⟦1⟧; multiplying by ⟦2⟧ reverses it: ⟦3⟧.
+888|Add ⟦1⟧: ⟦2⟧. ⟦3⟧.
+889|Restricted domain, vertex inside
+890|Find the range of ⟦1⟧ for ⟦2⟧.
+891|\textbf{Vertex:} the zeros are ⟦1⟧ and ⟦2⟧, so the axis is ⟦3⟧; ⟦4⟧. ⟦5⟧ is inside the interval.
+892|\textbf{Endpoints:} ⟦1⟧; ⟦2⟧.
+893|\textbf{Range:} smallest ⟦1⟧ (vertex), largest ⟦2⟧ (left end): ⟦3⟧.
+894|\textbf{Warning:} using only the endpoints would give ⟦1⟧, which misses the vertex \checkmark
+895|Restricted domain, vertex outside
+896|\textbf{Vertex:} ⟦1⟧, which is outside ⟦2⟧.
+897|\textbf{On the interval} the function only increases, so the extremes are at the ends: ⟦1⟧, ⟦2⟧.
+898|Context: a launched ball
+899|A ball is launched from a 10 m platform: ⟦1⟧ m. Find the domain and range in context.
+900|\textbf{Landing time:} ⟦1⟧. Reject ⟦2⟧ (before launch), so the ball lands at ⟦3⟧ s.
+901|\textbf{Maximum:} the zeros ⟦1⟧ and ⟦2⟧ are symmetric about ⟦3⟧: ⟦4⟧ m.
+902|\textbf{Note:} the platform height ⟦1⟧ m is not the lowest value; the ball falls past it to the ground. Check: ⟦2⟧ \checkmark
+903|Context: a fenced area
+904|A rectangle has perimeter ⟦1⟧ m and width ⟦2⟧. Its area is ⟦3⟧. Give ⟦4⟧ and ⟦5⟧.
+905|\textbf{Lengths positive:} ⟦1⟧ and ⟦2⟧: ⟦3⟧.
+906|\textbf{Maximum:} vertex at ⟦1⟧ (midway between zeros ⟦2⟧ and ⟦3⟧): ⟦4⟧.
+907|⟦1⟧; the area is largest for a ⟦2⟧ square \checkmark
+908|State the range of ⟦1⟧.
+909|A segment joins a closed dot at ⟦1⟧ to an open dot at ⟦2⟧. State ⟦3⟧ and ⟦4⟧.
+910|Find the range of ⟦1⟧ on ⟦2⟧.
+911|A stone is thrown: ⟦1⟧ m. Find the domain and range in context.
+912|Write a quadratic in vertex form with range ⟦1⟧ that passes through ⟦2⟧ and has axis ⟦3⟧.
+913|A garden uses ⟦1⟧ m of fencing on three sides against a wall. With width ⟦2⟧, ⟦3⟧. Find the domain, the maximum area and the range.
+914|⟦1⟧; max ⟦2⟧ m⟦3⟧ at ⟦4⟧; ⟦5⟧
+915|For which values of ⟦1⟧ does ⟦2⟧ have range ⟦3⟧? For this ⟦4⟧, how many ⟦5⟧-intercepts are there?
+916|⟦1⟧; one intercept ⟦2⟧
+917|⟦1⟧ on ⟦2⟧ has range ⟦3⟧. Find ⟦4⟧.
+918|Explain why a ball's height model ⟦1⟧ can have range starting at ⟦2⟧ even though ⟦3⟧.
+919|the ball falls below the launch height to the ground, where ⟦1⟧
+920|The \textbf{domain} is the set of inputs a function accepts; the \textbf{range} is the set of outputs it produces. For any line or parabola given by an equation the domain is ⟦1⟧, but a parabola's range stops at its vertex. Restricted intervals and real contexts cut the domain down, and then the range must be found from the endpoints and the vertex.
+921|Find domain and range from points, graphs and equations.
+922|Use set notation and open/closed endpoints.
+923|Use the vertex to find the range of a quadratic.
+924|State restrictions in a real situation.
+925|all inputs
+926|all outputs
+927|a limit forced by the situation
+928|A water slide is modelled by a parabola. Why does the model need a “start” and a “finish” even though the equation works for any ⟦1⟧?
+929|1. Shadows on the axes
+930|Project the graph onto the ⟦1⟧-axis to get the domain and onto the ⟦2⟧-axis to get the range. Closed dot: included (⟦3⟧). Open dot: excluded (⟦4⟧). Arrow: continues.
+931|2. Quadratics
+932|For ⟦1⟧: ⟦2⟧; if ⟦3⟧, ⟦4⟧; if ⟦5⟧, ⟦6⟧. Reason: ⟦7⟧, and multiplying by a negative reverses the inequality.⏎⟦E1⟧
+933|y = −(x − 2)² + 3: range y ≤ 3.
+934|3. Restricted domains
+935|On ⟦1⟧, compute the function at both ends, and also at the vertex if ⟦2⟧ is between ⟦3⟧ and ⟦4⟧. The smallest and largest of these values bound the range.
+936|4. Contexts
+937|Time starts at ⟦1⟧; lengths, areas and heights are not negative; a model ends when the object lands or the process stops. Solve the equation for those events to get the domain, then find the range.
+938|Students often take the range from the endpoints only; always ask where the vertex is.
+939|Insist on ⟦1⟧ for the range and ⟦2⟧ for the domain in set notation.
+940|In contexts, ask “what would ⟦1⟧ mean?” to motivate restrictions.
+941|Write intervals with the smaller number first.
+#### ch1/bank/em1_3.mjs
+942|What is the domain of ⟦1⟧?
+943|First coordinates.
+944|Second coordinates, each once.
+945|Any real x can be substituted.
+946|Squares are never negative; 0 is reached.
+947|Opens up from the vertex (4, 1).
+948|Opens down from the vertex (−2, 6).
+949|The domain of every quadratic function written as an equation is ⟦1⟧.
+950|Any x can be squared.
+951|The range of ⟦1⟧ is ⟦2⟧.
+952|Range {5}.
+953|Enter the minimum value of ⟦1⟧.
+954|The vertex y-value.
+955|Enter the maximum value of ⟦1⟧.
+956|The graph is a segment with a closed dot at (−2, 1) and an open dot at (3, 4). What is its domain?
+957|Closed: ≤; open: <.
+958|closed
+959|open
+960|For the same segment from (−2, 1) closed to (3, 4) open, what is the range?
+961|Heights from 1 (included) to 4 (excluded).
+962|The set of all inputs of a function is called its ____.
+963|domain
+964|the domain
+965|Definition.
+966|The set of all outputs of a function is called its ____.
+967|range
+968|the range
+969|In context, time is usually restricted to ⟦1⟧.
+970|Models start at t = 0.
+971|Range {2}.
+972|Which inequality describes “⟦1⟧ is at least ⟦2⟧”?
+973|“At least” includes −3.
+974|A slanted line reaches every height.
+975|A ball's model ⟦1⟧ is valid from ⟦2⟧ until it lands. Enter the landing time.
+976|An open dot at an endpoint means the endpoint is included.
+977|Open = excluded.
+978|Vertex at x = 3: 9 − 18 = −9.
+979|Enter the largest value of ⟦1⟧ on ⟦2⟧.
+980|Enter the smallest value of ⟦1⟧ on ⟦2⟧.
+981|The vertex x = 0 is in the interval.
+982|The vertex is outside; the function increases on [1, 3].
+983|Range of ⟦1⟧ on ⟦2⟧?
+984|Vertex −1 inside; ends 3 and 8.
+985|Vertex x = −1 is outside: y(0) = 3, y(2) = −5.
+986|⟦1⟧ m. Enter the maximum height.
+987|Vertex at t = 1: −5 + 10 + 40.
+988|⟦1⟧ m. Enter the landing time (s).
+989|⟦1⟧ m with ⟦2⟧. What is the range in context?
+990|From the ground (0) up to the max.
+991|A rectangle has perimeter 16 m and width x. What is the domain of its area A(x) = x(8 − x)?
+992|Both sides must be positive.
+993|A rectangle has area ⟦1⟧. Enter the maximum area.
+994|At x = 4: 4 · 4.
+995|The graph shows a parabola restricted to −1 ≤ x ≤ 4. What is its range?
+996|Lowest at the vertex (1, −4), highest at x = 4.
+997|The graph shows a downward parabola on its whole domain. What is its range?
+998|Maximum at the vertex (−1, 3).
+999|The range of ⟦1⟧ with ⟦2⟧ is ⟦3⟧.
+1000|Opens down; k is the maximum.
+1001|Select every function with range ⟦1⟧.
+1002|Opens up with k = −2.
+1003|⟦1⟧ has range ⟦2⟧. Enter ⟦3⟧.
+1004|Minimum = k.
+1005|A bridge cable hangs as a parabola between towers at x = 0 and x = 100 m. What is the natural domain?
+1006|Only between the towers.
+1007|A diver's height is ⟦1⟧ m. Enter the time (s) at which the diver enters the water.
+1008|Which is the domain of the diver model ⟦1⟧ in context?
+1009|From leaving the board (t = 0) to entry (t = 2).
+1010|In set notation, all real numbers greater than ⟦1⟧ are written ⟦2⟧. The symbol is ____.
+1011|Strictly greater.
+#### ch1/bank/h1_3.mjs
+1012|f(0) = 18 − 5 = 13; f(4) = −3; vertex −5.
+1013|f(−2) = −16 + 9 = −7; f(3) = 8; vertex 9.
+1014|⟦1⟧ on ⟦2⟧. Enter the length of the range interval (max − min).
+1015|Vertex (−2, −4); y(−5) = 5, y(1) = 5: 5 − (−4) = 9.
+1016|⟦1⟧ on ⟦2⟧ has range ⟦3⟧, and ⟦4⟧. Enter ⟦5⟧.
+1017|Vertex at a in [0, 6]; farther end gives 16: (6 − a)² = 16 ⇒ a = 2 (then (0 − 2)² = 4 ≤ 16).
+1018|A ball: ⟦1⟧ m. Enter the maximum height.
+1019|Vertex t = 3: −45 + 90 + 35.
+1020|A ball: ⟦1⟧ m. Enter the time it lands.
+1021|A fence of ⟦1⟧ m encloses three sides of a pen against a wall: ⟦2⟧. Enter the maximum area (m²).
+1022|Zeros 0, 40; vertex x = 20: 20 · 40.
+1023|For ⟦1⟧ in context, what is the domain?
+1024|⟦1⟧ has range ⟦2⟧ and passes through ⟦3⟧. Enter ⟦4⟧.
+1025|The graph shows a parabola restricted to −3 ≤ x < 2 (open dot at x = 2). What is its range?
+1026|Minimum −1 at the vertex; the largest value 8 would occur at the open end x = 2, so it is excluded (x = −3 only gives 3).
+1027|(2, 8) open
+1028|A model ⟦1⟧ for a rocket is valid for ⟦2⟧ and its vertex is at ⟦3⟧ with ⟦4⟧. If ⟦5⟧, the range is:
+1029|Ground to peak.
+1030|Select every TRUE statement about ⟦1⟧.
+1031|its range is ⟦1⟧
+1032|its domain is ⟦1⟧
+1033|it has two ⟦1⟧-intercepts
+1034|its maximum occurs at ⟦1⟧
+1035|Domain is ℝ; maximum at x = −3; f(0) = −18 + 5 = −13.
+1036|⟦1⟧ has range ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+1037|Vertex at x = b/2: −b²/4 + b²/2 = b²/4 = 9 ⇒ b = 6.
+1038|On a restricted domain, the range of a quadratic always comes from the two endpoints.
+1039|If the vertex lies inside the interval, it gives one extreme.
+1040|Water from a hose follows ⟦1⟧ m. Enter the horizontal distance (m) where it hits the ground.
+1041|Multiply by −4: x² − 8x − 9 = 0 ⇒ (x − 9)(x + 1) = 0; reject x = −1.
+1042|The graph shows a model of a dolphin's jump. Which domain fits the jump?
+1043|The dolphin is above water between the two zeros.
+1044|A rectangular field uses ⟦1⟧ m of fencing on all four sides. Enter its maximum possible area (m²).
+1045|A = x(60 − x), max at x = 30.
+1046|⟦1⟧ on ⟦2⟧ has range ⟦3⟧. Enter the smallest possible ⟦4⟧.
+1047|Why is ⟦1⟧ the range of a ball thrown from ⟦2⟧ m, even though ⟦3⟧?
+1048|the ball falls below the launch height to the ground
+1049|the ball cannot go above 40 m
+1050|time can be negative
+1051|the range must start at 0 for every function
+1052|Heights between 0 and 40 occur on the way down.
+1053|The vertex of ⟦1⟧ is ⟦2⟧ and the range is ⟦3⟧. If ⟦4⟧, enter ⟦5⟧.
+#### ch1/l1_4.mjs
+1054|1.4 Comparing Linear and Quadratic Relations
+1055|1st diff
+1056|2nd diff
+1057|Comparing Linear and Quadratic Relations
+1058|A table of values hides the shape of a relation in its <b>differences</b>. If ⟦1⟧ changes by the same amount every time ⟦2⟧ goes up by ⟦3⟧, the relation is linear and its graph is a line. If those changes themselves change by a constant amount, the relation is quadratic and its graph is a parabola. This lesson uses first and second differences, graphs and equations to tell the two apart, and connects the second difference to the coefficient ⟦4⟧.
+1059|compute first and second differences from a table with equally spaced ⟦1⟧-values;
+1060|classify a relation as linear, quadratic or neither from its differences;
+1061|explain the rate of change of a linear relation and how it changes for a quadratic;
+1062|recognise linear and quadratic relations from their graphs and equations;
+1063|use the fact that the second difference equals ⟦1⟧ (for steps of 1) to find ⟦2⟧.
+1064|A1.1 (pose and solve problems involving quadratic relations represented by tables of values and graphs), A3.1 (collect data that can be modelled as a quadratic function), B1.6 (distinguish linear and quadratic relations using finite differences — preparing for exponential relations)
+1065|What is the slope of ⟦1⟧?
+1066|⟦1⟧: ⟦2⟧ goes up ⟦3⟧ every time ⟦4⟧ goes up ⟦5⟧.
+1067|Complete: ⟦1⟧
+1068|⟦1⟧ (the squares).
+1069|Evaluate ⟦1⟧ at ⟦2⟧.
+1070|First differences
+1071|changes in y between consecutive table rows
+1072|Second differences
+1073|changes in the first differences
+1074|Rate of change
+1075|change in y per unit change in x
+1076|slope of a line
+1077|Linear relation
+1078|constant first differences; graph is a line
+1079|Quadratic relation
+1080|constant (non-zero) second differences; graph is a parabola
+1081|📌 Differences reveal the shape
+1082|⏎  <p>Make sure the ⟦1⟧-values go up by the same step (usually ⟦2⟧). Subtract each ⟦3⟧ from the next one to get the first differences; subtract those again for the second differences.</p>⏎  <div style="display:flex;flex-wrap:wrap;gap:18px;justify-content:center;">⏎  <div><p style="text-align:center;margin:0;"><b>Linear:</b> ⟦4⟧</p>⟦E1⟧</div>⏎  <div><p style="text-align:center;margin:0;"><b>Quadratic:</b> ⟦5⟧</p>⟦E2⟧</div>⏎  </div>⏎  ⟦E3⟧⏎  ⟦E4⟧
+1083|Constant first differences ⟦1⟧ <b>linear</b> (the first difference is the slope when the step is 1). Constant non-zero second differences ⟦2⟧ <b>quadratic</b>, and for ⟦3⟧-steps of ⟦4⟧ the second difference equals ⟦5⟧, where ⟦6⟧ is the coefficient of ⟦7⟧.
+1084|(4, 9) line
+1085|(4, 17) parabola
+1086|The line rises by the same amount each step; the parabola rises faster and faster.
+1087|⚠️ Before you trust the differences
+1088|The x-values must be equally spaced; sort the table first if it is out of order.
+1089|If the step is not 1, the second difference is 2a × (step)², not 2a.
+1090|A relation with constant second difference 0 is linear, not quadratic.
+1091|Real data are never perfect: differences that are almost constant suggest a model, not an exact rule.
+1092|Neither row constant? The relation is neither linear nor quadratic (it may be exponential — see chapter 7).
+1093|Classify from a table
+1094|Decide whether each relation is linear, quadratic or neither.
+1095|<b>Method.</b> The ⟦1⟧-values go up by ⟦2⟧ in every table, so differences can be used directly.
+1096|<b>A.</b> First differences: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. All equal ⟦5⟧, so A is <b>linear</b> with slope ⟦6⟧: ⟦7⟧.
+1097|<b>B.</b> First differences: ⟦1⟧ — not constant. Second differences: ⟦2⟧, ⟦3⟧, ⟦4⟧ — constant, so B is <b>quadratic</b>.
+1098|<b>C.</b> First differences: ⟦1⟧. Second differences: ⟦2⟧. Neither row is constant, so C is <b>neither</b>. (Each ⟦3⟧ is double the previous one — an exponential pattern.)
+1099|<b>Check with the graphs.</b> A plots on a straight line, B curves like a parabola, and C grows faster than both ✓
+1100|A linear, B quadratic, C neither
+1101|Find a from the second difference
+1102|A quadratic relation has the table below. Find the value of ⟦1⟧ in ⟦2⟧, then find ⟦3⟧.
+1103|<b>Rule.</b> With ⟦1⟧-steps of ⟦2⟧, the second difference equals ⟦3⟧. The value at ⟦4⟧ is ⟦5⟧, since ⟦6⟧.
+1104|<b>First differences.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+1105|<b>Second differences.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧. Constant, so the relation is quadratic.
+1106|<b>Solve for ⟦1⟧.</b> ⟦2⟧. The negative value matches a parabola that opens down.
+1107|<b>Find ⟦1⟧ and ⟦2⟧.</b> ⟦3⟧. Using ⟦4⟧: ⟦5⟧. So ⟦6⟧.
+1108|<b>Check.</b> ⟦1⟧: ⟦2⟧ ✓. ⟦3⟧: ⟦4⟧ ✓
+1109|⟦1⟧, ⟦2⟧ (and ⟦3⟧): ⟦4⟧
+1110|Rate of change: line versus parabola
+1111|Compare how fast ⟦1⟧ and ⟦2⟧ grow from ⟦3⟧ to ⟦4⟧. When is ⟦5⟧ growing faster than ⟦6⟧?
+1112|<b>Rate of change.</b> Over one step, the rate of change is the first difference: the change in ⟦1⟧ when ⟦2⟧ goes up by ⟦3⟧.
+1113|<b>Line.</b> ⟦1⟧ changes by ⟦2⟧ on every step: the rate is constant, ⟦3⟧ per unit.
+1114|<b>Parabola.</b> ⟦1⟧: ⟦2⟧, so the first differences are ⟦3⟧. The rate keeps increasing by ⟦4⟧ (the second difference, ⟦5⟧).
+1115|<b>Compare.</b> ⟦1⟧ grows faster once its first difference passes ⟦2⟧: the step from ⟦3⟧ to ⟦4⟧ gives ⟦5⟧. From then on the parabola's steps are always larger.
+1116|<b>Check with the graph.</b> The curves meet where ⟦1⟧, i.e. ⟦2⟧, at ⟦3⟧ and ⟦4⟧. After ⟦5⟧ the parabola is above the line and pulling away ✓
+1117|f grows at a constant 4 per unit; g's growth increases by 2 each step and exceeds 4 from x = 2 → 3 onward; g overtakes f at x = 4.
+1118|Recognise from the equation
+1119|Classify each relation without a table: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1120|<b>Rule.</b> After expanding and collecting like terms, the highest power of ⟦1⟧ decides the type: power ⟦2⟧ is linear, power ⟦3⟧ (with non-zero coefficient) is quadratic.
+1121|<b>(a)</b> ⟦1⟧: highest power ⟦2⟧, so <b>linear</b> (slope ⟦3⟧).
+1122|<b>(b)</b> Expand: ⟦1⟧. Highest power ⟦2⟧, so <b>quadratic</b> with ⟦3⟧.
+1123|<b>(c)</b> Expand: ⟦1⟧. The ⟦2⟧ terms cancel, so it is <b>linear</b>.
+1124|<b>Check (c) with differences.</b> ⟦1⟧ give ⟦2⟧: constant first difference ⟦3⟧ ✓
+1125|(a) linear; (b) quadratic; (c) linear (the x² terms cancel)
+1126|Data from an experiment
+1127|A ball rolls down a ramp. The distance ⟦1⟧ (cm) after ⟦2⟧ seconds is recorded.
+1128|Show the relation is quadratic, find an equation, and predict ⟦1⟧ at ⟦2⟧.
+1129|<b>Differences.</b> First: ⟦1⟧. Second: ⟦2⟧. Constant, so the relation is <b>quadratic</b>.
+1130|<b>Find ⟦1⟧.</b> ⟦2⟧.
+1131|<b>Other coefficients.</b> At ⟦1⟧, ⟦2⟧, so ⟦3⟧. At ⟦4⟧: ⟦5⟧. So ⟦6⟧.
+1132|<b>Predict.</b> ⟦1⟧ cm. Or extend the table: next first difference ⟦2⟧, and ⟦3⟧ ✓
+1133|<b>Check.</b> ⟦1⟧ ✓. The points lie on the half-parabola ⟦2⟧, ⟦3⟧ ✓
+1134|second differences constant (12): ⟦1⟧; ⟦2⟧ cm
+1135|classify
+1136|The ⟦1⟧-values for ⟦2⟧ are ⟦3⟧. Classify the relation.
+1137|linear
+1138|neither
+1139|Compute two rows of differences.
+1140|First: ⟦1⟧. Second: ⟦2⟧.
+1141|The ⟦1⟧-values for ⟦2⟧ are ⟦3⟧. Enter the first difference.
+1142|Subtract consecutive y-values.
+1143|⟦1⟧, constant.
+1144|A quadratic table (step 1) has constant second difference ⟦1⟧. Enter ⟦2⟧.
+1145|Second difference = 2a.
+1146|extend
+1147|For ⟦1⟧ a quadratic has ⟦2⟧. Enter ⟦3⟧ at ⟦4⟧.
+1148|First differences 2, 6, 10 grow by 4.
+1149|Next first difference ⟦1⟧; ⟦2⟧.
+1150|Which relation is quadratic?
+1151|Expand and look for x² that does not cancel.
+1152|Steps of 2
+1153|A quadratic has values ⟦1⟧ at ⟦2⟧. Find ⟦3⟧ in ⟦4⟧ and the full equation.
+1154|<b>Differences.</b> First: ⟦1⟧. Second: ⟦2⟧.
+1155|<b>Step size.</b> With ⟦1⟧-steps of ⟦2⟧, the second difference is ⟦3⟧. So ⟦4⟧.
+1156|<b>Other coefficients.</b> ⟦1⟧ (value at ⟦2⟧). At ⟦3⟧: ⟦4⟧. So ⟦5⟧.
+1157|<b>Check:</b> ⟦1⟧: ⟦2⟧ ✓. (Using ⟦3⟧ would wrongly give ⟦4⟧.)
+1158|Painted cubes
+1159|A cube of edge ⟦1⟧ is built from ⟦2⟧ unit cubes and dipped in paint. The number of unit cubes with exactly one painted face is ⟦3⟧ for ⟦4⟧. Show that ⟦5⟧ is quadratic using differences for ⟦6⟧ to ⟦7⟧, and find ⟦8⟧.
+1160|<b>Values.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1161|<b>First differences:</b> ⟦1⟧. <b>Second:</b> ⟦2⟧ — constant, so quadratic.
+1162|<b>⟦1⟧:</b> ⟦2⟧, matching ⟦3⟧.
+1163|<b>Meaning:</b> each face has an ⟦1⟧ square of single-painted cubes, and there are ⟦2⟧ faces.
+1164|second differences constant (12), a = 6
+1165|At ⟦1⟧ a quadratic takes ⟦2⟧. Enter ⟦3⟧.
+1166|Second difference = 2a·(step)² with step 3.
+1167|First: ⟦1⟧; second: ⟦2⟧. ⟦3⟧.
+1168|A quadratic has ⟦1⟧, first difference from ⟦2⟧ to ⟦3⟧ equal to ⟦4⟧, and constant second difference ⟦5⟧. Enter ⟦6⟧.
+1169|Build the first differences −1, 3, 7.
+1170|For ⟦1⟧ with ⟦2⟧-steps of 1, the first difference from ⟦3⟧ to ⟦4⟧ is ⟦5⟧. If it is ⟦6⟧ and the second difference is ⟦7⟧, enter ⟦8⟧.
+1171|A quadratic has ⟦1⟧ at ⟦2⟧. Enter ⟦3⟧ at ⟦4⟧.
+1172|Find the equation from the differences.
+1173|Second difference ⟦1⟧; ⟦2⟧; ⟦3⟧.
+1174|At ⟦1⟧ a quadratic has ⟦2⟧. Enter ⟦3⟧.
+1175|Second difference = 2a·h² with h = 0.5.
+1176|First: ⟦1⟧; second ⟦2⟧. ⟦3⟧.
+1177|What do constant first differences tell me?
+1178|The relation is linear; with steps of 1, the difference is the slope.
+1179|What do constant second differences tell me?
+1180|The relation is quadratic, and with steps of 1 the second difference is 2a.
+1181|What if neither row is constant?
+1182|The relation is neither linear nor quadratic; it may be exponential (constant ratios).
+1183|Why must the x-values be equally spaced?
+1184|Differences compare equal steps; uneven steps give misleading changes.
+1185|How does the rate of change differ?
+1186|A line changes at a constant rate; a parabola's rate of change itself changes steadily.
+1187|Linear: constant first differences; graph is a line.
+1188|Quadratic: constant second differences (= 2a for step 1); graph is a parabola.
+1189|Step h: second difference = 2a·h².
+1190|Expand equations to see the highest power of x.
+1191|1.5 starts from y = x² and studies how a, h and k move and stretch the parabola.
+#### ch1/ws/w1_4.mjs
+1192|\begin{center}\begin{tabular}{|c|⟦E1⟧}\hline ⟦1⟧ & ⟦E2⟧\\\hline ⟦E3⟧ & ⟦E4⟧\\\hline\end{tabular}\end{center}
+1193|Linear table
+1194|Classify the relation and find its equation.
+1195|\textbf{First differences:} ⟦1⟧: constant, so linear.
+1196|\textbf{Slope:} with steps of 1, the first difference is the slope: ⟦1⟧. Intercept ⟦2⟧.
+1197|⟦1⟧. \textbf{Check:} ⟦2⟧: ⟦3⟧ \checkmark
+1198|linear, ⟦1⟧
+1199|Quadratic table
+1200|Classify the relation.
+1201|\textbf{First differences:} ⟦1⟧ (not constant).
+1202|\textbf{Second differences:} ⟦1⟧: constant, so quadratic.
+1203|\textbf{Find ⟦1⟧:} ⟦2⟧. With ⟦3⟧ and ⟦4⟧: ⟦5⟧, so ⟦6⟧.
+1204|quadratic, ⟦1⟧
+1205|Neither
+1206|\textbf{First differences:} ⟦1⟧. \textbf{Second:} ⟦2⟧. Neither constant.
+1207|\textbf{Ratios:} ⟦1⟧, ⟦2⟧, \dots: each value is ⟦3⟧ times the previous.
+1208|\textbf{Conclusion:} neither linear nor quadratic; it is exponential (studied in chapter 7).
+1209|neither (constant ratio 3)
+1210|Unordered table
+1211|Sort the data and classify: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1212|\textbf{Sort by ⟦1⟧:} ⟦2⟧ for ⟦3⟧.
+1213|\textbf{Differences:} first ⟦1⟧; second ⟦2⟧. Quadratic with ⟦3⟧.
+1214|\textbf{Equation:} ⟦1⟧, ⟦2⟧: ⟦3⟧. \textbf{Check:} ⟦4⟧ \checkmark
+1215|Step of 2
+1216|A quadratic takes the values ⟦1⟧ at ⟦2⟧. Find ⟦3⟧.
+1217|\textbf{Differences:} first ⟦1⟧; second ⟦2⟧.
+1218|\textbf{Step ⟦1⟧:} second difference ⟦2⟧, so ⟦3⟧.
+1219|\textbf{Equation:} ⟦1⟧; ⟦2⟧: ⟦3⟧. \textbf{Check:} ⟦4⟧ \checkmark
+1220|For ⟦1⟧ and ⟦2⟧, compare the change in ⟦3⟧ from ⟦4⟧ to ⟦5⟧ and from ⟦6⟧ to ⟦7⟧.
+1221|\textbf{Line:} each unit step adds ⟦1⟧: ⟦2⟧ and ⟦3⟧.
+1222|\textbf{Parabola:} ⟦1⟧; ⟦2⟧.
+1223|\textbf{Meaning:} the line changes at a constant rate; the parabola's rate grows by ⟦1⟧ per step.
+1224|\textbf{Crossing:} ⟦1⟧: after ⟦2⟧ the parabola is above the line \checkmark
+1225|line: ⟦1⟧ and ⟦2⟧; parabola: ⟦3⟧ and ⟦4⟧
+1226|Expand to classify
+1227|Classify ⟦1⟧ and ⟦2⟧.
+1228|⟦1⟧: \textbf{linear}.
+1229|⟦1⟧: \textbf{quadratic} with ⟦2⟧.
+1230|\textbf{Check (first):} ⟦1⟧ give ⟦2⟧: constant first difference ⟦3⟧ \checkmark
+1231|linear; quadratic
+1232|Building a pattern
+1233|Squares are arranged in a pattern: figure ⟦1⟧ has ⟦2⟧ squares. Show the relation is quadratic with a difference table for ⟦3⟧ to ⟦4⟧.
+1234|\textbf{Values:} ⟦1⟧.
+1235|\textbf{First differences:} ⟦1⟧. \textbf{Second:} ⟦2⟧: quadratic, ⟦3⟧.
+1236|\textbf{Predict figure 6:} next first difference ⟦1⟧: ⟦2⟧; formula ⟦3⟧ \checkmark
+1237|second differences constant (2); figure 6 has 48 squares
+1238|Real data
+1239|A car's stopping distance ⟦1⟧ (m) at speed ⟦2⟧ (tens of km/h) is: ⟦3⟧; ⟦4⟧. Is a quadratic model reasonable?
+1240|\textbf{First differences:} ⟦1⟧. \textbf{Second:} ⟦2⟧: constant, so quadratic fits exactly here.
+1241|\textbf{Model:} ⟦1⟧; try ⟦2⟧: ⟦3⟧: ⟦4⟧ \checkmark, ⟦5⟧: ⟦6⟧ \checkmark.
+1242|\textbf{Predict ⟦1⟧ (70 km/h):} ⟦2⟧ m. Real data would only be close to a model, not exact.
+1243|yes; ⟦1⟧, about ⟦2⟧ m at 70 km/h
+1244|Classify: ⟦1⟧; ⟦2⟧.
+1245|linear (first difference ⟦1⟧)
+1246|quadratic (second difference ⟦1⟧)
+1247|A quadratic table (step 1) has second difference ⟦1⟧. Find ⟦2⟧.
+1248|Find the equation of the quadratic with ⟦1⟧ at ⟦2⟧.
+1249|Classify ⟦1⟧.
+1250|linear: ⟦1⟧
+1251|A quadratic has ⟦1⟧ at ⟦2⟧, first difference ⟦3⟧ from ⟦4⟧ to ⟦5⟧, and second difference ⟦6⟧. Find ⟦7⟧ at ⟦8⟧.
+1252|Compare the rates of change of ⟦1⟧ and ⟦2⟧ from ⟦3⟧ to ⟦4⟧.
+1253|⟦1⟧ versus ⟦2⟧
+1254|Sort and classify: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1255|quadratic (⟦1⟧)
+1256|At ⟦1⟧ a quadratic has ⟦2⟧. Find ⟦3⟧ and the equation.
+1257|second difference ⟦1⟧, ⟦2⟧; ⟦3⟧
+1258|Figure ⟦1⟧ of a pattern has ⟦2⟧ tiles: ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Find a rule, then the figure with ⟦7⟧ tiles.
+1259|⟦1⟧; figure ⟦2⟧
+1260|Explain why a linear relation always has second differences equal to ⟦1⟧.
+1261|its first differences are all equal, so their differences are ⟦1⟧
+1262|For ⟦1⟧ with step 1, show that the first difference from ⟦2⟧ to ⟦3⟧ is ⟦4⟧, and use it to explain why the second difference is ⟦5⟧.
+1263|⟦1⟧; it grows by ⟦2⟧ each step
+1264|A ball's heights at ⟦1⟧ s are ⟦2⟧ m. Show the data are quadratic, find ⟦3⟧, and predict when the ball lands to the nearest tenth of a second.
+1265|second difference ⟦1⟧, ⟦2⟧; ⟦3⟧; lands at about ⟦4⟧ s
+1266|Differences in a table of values reveal the type of relation. Constant \textbf{first differences} mean the relation is linear: it grows at a constant rate. Constant \textbf{second differences} mean it is quadratic: its rate of change itself changes steadily, and for ⟦1⟧-steps of ⟦2⟧ the second difference is ⟦3⟧. If neither row is constant, the relation is neither.
+1267|Compute first and second differences.
+1268|Classify relations as linear, quadratic or neither.
+1269|Use the second difference to find ⟦1⟧.
+1270|Compare rates of change in context.
+1271|changes in ⟦1⟧ between consecutive rows
+1272|change in ⟦1⟧ per unit of ⟦2⟧
+1273|Stack cups: 1 cup, then 3, then 6, then 10 in a pyramid. How many for 8 rows? Is the growth steady?
+1274|1. Building a difference table
+1275|Use equally spaced ⟦1⟧-values. Subtract each ⟦2⟧ from the next to get first differences; repeat for second differences.⏎\begin{center}\begin{tabular}{|c|c|c|c|c|c|}\hline ⟦3⟧ & 0 & 1 & 2 & 3 & 4\\\hline ⟦4⟧ & 3 & 4 & 7 & 12 & 19\\\hline 1st & & 1 & 3 & 5 & 7\\\hline 2nd & & & 2 & 2 & 2\\\hline\end{tabular}\end{center}
+1276|2. Classifying
+1277|Constant first differences: linear (slope = first difference for step 1). Constant non-zero second differences: quadratic. Second difference ⟦1⟧ for step 1, ⟦2⟧ for step ⟦3⟧.⏎⟦E1⟧
+1278|Line: steady rise. Parabola: rise increases each step.
+1279|3. Equations
+1280|Expand and collect like terms. Highest power ⟦1⟧: linear; highest power ⟦2⟧: quadratic. Watch for cancelling ⟦3⟧ terms.
+1281|Always check that the ⟦1⟧-values are equally spaced and sorted.
+1282|Have students predict the next value by extending the difference table and then verify with the equation.
+1283|Real data give nearly constant differences; discuss what “close enough” means.
+#### ch1/bank/em1_4.mjs
+1284|Classify the relation: ⟦E1⟧.
+1285|cannot tell
+1286|First differences are all ⟦E1⟧.
+1287|Second differences are all ⟦E1⟧.
+1288|Classify the relation: ⟦1⟧: ⟦2⟧.
+1289|Neither difference row is constant (ratio 3).
+1290|Enter the first difference of ⟦E1⟧.
+1291|Enter the second difference of ⟦E1⟧.
+1292|Constant first differences mean the relation is linear.
+1293|The rate of change is constant.
+1294|Constant second differences (not zero) mean the relation is quadratic.
+1295|A relation whose first differences are 2, 4, 6, 8 is linear.
+1296|First differences change; second differences are constant (2): quadratic.
+1297|A quadratic table (step 1) has second difference ⟦1⟧. Enter ⟦2⟧.
+1298|Which equation is quadratic?
+1299|Highest power 2.
+1300|Which equation is linear?
+1301|Highest power 1.
+1302|The change in y between consecutive rows of a table is called the first ____.
+1303|difference
+1304|differences
+1305|First differences.
+1306|Linear table: ⟦1⟧; ⟦2⟧. Enter ⟦3⟧ at ⟦4⟧.
+1307|Add the first difference 4.
+1308|Quadratic table: ⟦1⟧; ⟦2⟧. Enter ⟦3⟧ at ⟦4⟧.
+1309|First differences 1, 3, 5, next 7.
+1310|The graph shows a set of data points. Which relation fits?
+1311|constant
+1312|The points curve like a parabola.
+1313|These five data points were measured in an experiment. Which type of relation fits them?
+1314|exponential
+1315|The points lie on a straight line.
+1316|⟦1⟧ is quadratic.
+1317|It simplifies to y = x.
+1318|For ⟦1⟧, by how much does ⟦2⟧ change when ⟦3⟧ increases by ⟦4⟧?
+1319|The slope.
+1320|Enter ⟦1⟧ for the quadratic ⟦E1⟧ (⟦2⟧).
+1321|Second difference ⟦E1⟧ = 2a.
+1322|Enter ⟦1⟧ for the quadratic ⟦E1⟧.
+1323|Enter ⟦1⟧ for ⟦E1⟧.
+1324|Second difference −2.
+1325|Second difference 1 = 2a.
+1326|First differences 5, 7, 9, next 11.
+1327|Second difference 16 = 2a(2)² = 8a.
+1328|Sort and classify: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+1329|Sorted: 1, 5, 9, 13 — first difference 4.
+1330|Sorted: 1, 3, 9, 19 — first 2, 6, 10; second 4, 4.
+1331|Select every quadratic relation.
+1332|Expand: (x + 2)² − x² = 4x + 4 and x(2 − x) + x² = 2x are linear.
+1333|Between ⟦1⟧ and ⟦2⟧, which grows more: ⟦3⟧ or ⟦4⟧?
+1334|⟦1⟧ (by 11)
+1335|⟦1⟧ (by 10)
+1336|they grow equally
+1337|neither grows
+1338|The first difference of ⟦1⟧ from ⟦2⟧ to ⟦3⟧ is ⟦4⟧. Enter it for ⟦5⟧.
+1339|For any quadratic with step 1, second difference ⟦1⟧.
+1340|(a(x+2)² − 2a(x+1)² + ax²) simplifies to 2a.
+1341|A ball is filmed: heights at ⟦1⟧ are ⟦2⟧ m. Enter the second difference.
+1342|First: 20, 10, 0; second: −10.
+1343|For the ball above (heights ⟦1⟧), enter ⟦2⟧.
+1344|The data points in the figure come from a pattern. Which statement is true?
+1345|second differences are constant
+1346|first differences are constant
+1347|both rows are constant
+1348|neither row is constant
+1349|The points 0, 2, 6, 12, 20 have first differences 2, 4, 6, 8.
+1350|Which relation is shown by the graph?
+1351|quadratic opening down
+1352|linear decreasing
+1353|quadratic opening up
+1354|A parabola with a maximum.
+1355|If the ⟦1⟧-values go up by ⟦2⟧ each step, the second difference of ⟦3⟧ is ⟦4⟧. The missing number is ____.
+1356|Pattern: figure ⟦1⟧ has ⟦2⟧ dots. How many dots are in figure ⟦3⟧?
+1357|A linear relation passes through ⟦1⟧ with first difference ⟦2⟧ (step 1). Enter ⟦3⟧ at ⟦4⟧.
+#### ch1/bank/h1_4.mjs
+1358|Second difference 54 = 2a(3)² = 18a.
+1359|A quadratic has ⟦1⟧, first difference ⟦2⟧ from ⟦3⟧ to ⟦4⟧, and second difference ⟦5⟧. Enter ⟦6⟧.
+1360|First differences −5, −1, 3, 7: 3, −2, −3, 0, 7.
+1361|Find the quadratic ⟦1⟧ through ⟦2⟧: ⟦3⟧.
+1362|Second difference 4 ⇒ a = 2; c = 5; 2 + b + 5 = 4 ⇒ b = −3.
+1363|Find the quadratic through ⟦1⟧: ⟦2⟧.
+1364|Second difference −2 ⇒ a = −1; c = −1; −1 + b − 1 = −4 ⇒ b = −2.
+1365|For ⟦1⟧ (step 1), the first difference from ⟦2⟧ to ⟦3⟧ is ⟦4⟧. If the differences from ⟦5⟧ are ⟦6⟧, enter ⟦7⟧.
+1366|2a = 4 ⇒ a = 2; first difference at x = 0 is a + b = 7.
+1367|Heights of a ball at ⟦1⟧ s are ⟦2⟧ m. Enter the maximum height (m).
+1368|a = −5, h = −5t² + 25t + 3; vertex t = 2.5: −31.25 + 62.5 + 3.
+1369|For the same ball (⟦1⟧), enter the time of maximum height (s).
+1370|Symmetry: h(2) = h(3), so the vertex is at t = 2.5.
+1371|The table shows the number of handshakes H when n people each shake hands once: n = 2, 3, 4, 5 give H = 1, 3, 6, 10. What type of relation is it?
+1372|First 2, 3, 4; second 1, 1: quadratic with a = ½.
+1373|Handshakes: ⟦1⟧. Enter the number of handshakes among ⟦2⟧ people.
+1374|Select every TRUE statement.
+1375|a linear relation has second differences 0
+1376|a quadratic relation can have a constant first difference
+1377|if second differences are −6 (step 1), the parabola opens down
+1378|the second difference does not depend on b or c
+1379|Quadratics have changing first differences.
+1380|Which graph matches a relation with first differences 9, 7, 5, 3 (step 1)?
+1381|a parabola opening down
+1382|a line falling
+1383|a parabola opening up
+1384|a line rising
+1385|Second differences −2: a = −1.
+1386|A tiling pattern has ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Enter ⟦5⟧.
+1387|For ⟦1⟧, which figure number has ⟦2⟧ tiles?
+1388|The data in the figure: is a quadratic model exact or approximate?
+1389|approximate: second differences are close but not equal
+1390|exact: second differences are equal
+1391|linear: first differences are equal
+1392|neither: no pattern
+1393|Values 2, 6.1, 14, 25.9, 42 give second differences 3.8, 4.0, 4.2.
+1394|At ⟦1⟧ a relation has ⟦2⟧. Enter its slope.
+1395|First difference 4 per step of 2.
+1396|If a table with step ⟦1⟧ has second difference ⟦2⟧, then ⟦3⟧.
+1397|The table for ⟦1⟧ with step ⟦2⟧ has second difference ⟦3⟧. Enter ⟦4⟧.
+1398|Painted cubes: an n × n × n cube is dipped in paint. Which count is quadratic in n?
+1399|cubes with exactly one painted face
+1400|cubes with three painted faces
+1401|cubes with no paint
+1402|total number of cubes
+1403|One face: 6(n − 2)²; three faces: always 8; none: (n − 2)³.
+1404|Profit data: ⟦1⟧ (thousand units) give ⟦2⟧ (thousand dollars). Enter ⟦3⟧.
+1405|First 7, 3, −1; second −4: a = −2.
+1406|For the profit data P = 5, 12, 15, 14 at x = 1, 2, 3, 4, where is the profit greatest, by symmetry?
+1407|P = −2x² + 13x − 6; vertex x = 13/4.
+#### ch1/l1_5.mjs
+1408|1.5 Transformations of Quadratic Functions
+1409|Transformations of Quadratic Functions
+1410|Every parabola in this course is the basic parabola ⟦1⟧ moved, stretched or flipped. In ⟦2⟧ each letter has one job: ⟦3⟧ slides the graph up or down, ⟦4⟧ slides it left or right, and ⟦5⟧ stretches, compresses or reflects it vertically. This lesson studies the three parameters one at a time, using key points of ⟦6⟧ and the reason behind each rule.
+1411|describe the effect of ⟦1⟧ in ⟦2⟧ as a vertical translation;
+1412|describe the effect of ⟦1⟧ in ⟦2⟧ as a horizontal translation, and explain the sign;
+1413|describe the effect of ⟦1⟧ in ⟦2⟧ as a vertical stretch or compression, with a reflection when ⟦3⟧;
+1414|map key points of ⟦1⟧ to the transformed graph;
+1415|write the equation of a transformed parabola from a description or a graph.
+1416|A2.5 (determine, through investigation, the roles of a, h and k in f(x) = a(x − h)² + k and describe these roles as transformations of f(x) = x²: translations, reflections in the x-axis, vertical stretches and compressions)
+1417|List the points of ⟦1⟧ for ⟦2⟧.
+1418|What is the vertex and axis of symmetry of ⟦1⟧?
+1419|Vertex ⟦1⟧; axis ⟦2⟧.
+1420|Transformation
+1421|a change in position, size or orientation of a graph
+1422|shift, stretch, reflection
+1423|Vertical translation
+1424|every point moves up or down by k
+1425|⟦1⟧: up 3
+1426|Horizontal translation
+1427|every point moves left or right by h
+1428|⟦1⟧: right 2
+1429|Vertical stretch / compression
+1430|every y-coordinate is multiplied by |a|
+1431|⟦1⟧: stretch by 3
+1432|Reflection in the x-axis
+1433|every y-coordinate changes sign (a < 0)
+1434|📌 The key points of y = x²
+1435|⏎  <p>Use five points of the parent: ⟦1⟧, ⟦2⟧, ⟦3⟧. From the vertex, the pattern is <b>over 1, up 1; over 2, up 4</b>. Every transformation moves these points by a rule.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+1436|Transformation of y = x²
+1437|Point rule
+1438|Vertex
+1439|vertical translation by k (up if k > 0, down if k < 0)
+1440|horizontal translation by h (right if h > 0, left if h < 0)
+1441|vertical stretch by |a| if |a| > 1, compression if 0 < |a| < 1; reflection in the x-axis if a < 0
+1442|Why does ⟦1⟧ move <b>right</b>? Its vertex is where the bracket is zero, ⟦2⟧, so ⟦3⟧. The new graph reaches each output ⟦4⟧ units later than ⟦5⟧ does, so every point moves ⟦6⟧ to the right. The sign inside the bracket looks opposite to the direction.
+1443|Grey y = x²; blue y = x² + 2 (up 2); violet y = (x − 3)² (right 3).
+1444|⚠️ Watch the signs
+1445|y = (x + 4)² moves LEFT 4, because x + 4 = x − (−4), so h = −4.
+1446|y = x² − 5 moves DOWN 5 (k = −5); the sign outside the bracket acts directly.
+1447|a multiplies the y-coordinates, not the x-coordinates: (2, 4) → (2, 4a).
+1448|y = −x² is a reflection, NOT a shift down: the vertex stays at (0, 0).
+1449|0 < a < 1 makes the parabola wider (compression), a > 1 makes it narrower (stretch).
+1450|Describe the graph of ⟦1⟧ as a transformation of ⟦2⟧, give the image of the five key points, and state the vertex and range.
+1451|<b>Rule.</b> ⟦1⟧: every output of ⟦2⟧ is decreased by ⟦3⟧, so every point moves ⟦4⟧ units <b>down</b>: ⟦5⟧.
+1452|<b>Images.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1453|<b>Vertex and axis.</b> The vertex moves from ⟦1⟧ to ⟦2⟧; the axis of symmetry stays ⟦3⟧.
+1454|<b>Range.</b> The lowest output is now ⟦1⟧: ⟦2⟧.
+1455|<b>Check by substituting.</b> ⟦1⟧ ✓, so ⟦2⟧ really is on ⟦3⟧. The graph also shows the new ⟦4⟧-intercepts at ⟦5⟧ ✓
+1456|translation 4 units down; vertex (0, −4); range y ≥ −4
+1457|Describe ⟦1⟧ as a transformation of ⟦2⟧. Find its vertex, axis of symmetry and the images of ⟦3⟧ and ⟦4⟧.
+1458|<b>Write in the form ⟦1⟧.</b> ⟦2⟧, so ⟦3⟧.
+1459|<b>Reason.</b> The vertex is where the bracket equals zero: ⟦1⟧. Every output of ⟦2⟧ now happens ⟦3⟧ units earlier, so every point moves ⟦4⟧ units <b>left</b>: ⟦5⟧.
+1460|<b>Images.</b> ⟦1⟧ and ⟦2⟧. Vertex ⟦3⟧; axis ⟦4⟧.
+1461|<b>Check by substituting.</b> ⟦1⟧ ✓, so ⟦2⟧ is on the graph. ⟦3⟧ ✓
+1462|<b>Note.</b> The shape and the range ⟦1⟧ do not change; only the position does.
+1463|translation 2 units left; vertex (−2, 0); axis x = −2; (1, 1) → (−1, 1), (2, 4) → (0, 4)
+1464|Vertical stretch
+1465|Graph ⟦1⟧ and ⟦2⟧ using key points, and compare them with ⟦3⟧.
+1466|<b>Rule.</b> ⟦1⟧ multiplies every ⟦2⟧-coordinate by ⟦3⟧: ⟦4⟧. The vertex ⟦5⟧ does not move, because ⟦6⟧.
+1467|<b>⟦1⟧ (stretch by 3).</b> ⟦2⟧, ⟦3⟧. From the vertex: over 1, up 3. The graph is <b>narrower</b>.
+1468|<b>⟦1⟧ (compression by ⟦2⟧).</b> ⟦3⟧, ⟦4⟧. From the vertex: over 1, up ⟦5⟧. The graph is <b>wider</b>.
+1469|<b>Check by substituting.</b> ⟦1⟧ ✓ and ⟦2⟧ ✓
+1470|<b>Compare.</b> Same vertex and axis for all three; the bigger ⟦1⟧ is, the faster the arms rise ✓
+1471|3x²: stretch by 3 (narrower); ½x²: compression by ½ (wider); vertex (0, 0) for both
+1472|Reflection and stretch
+1473|Describe ⟦1⟧ as transformations of ⟦2⟧, map the key points and state the range.
+1474|<b>Split ⟦1⟧.</b> The size ⟦2⟧ gives a vertical stretch by ⟦3⟧; the negative sign gives a reflection in the ⟦4⟧-axis.
+1475|<b>Point rule.</b> ⟦1⟧: ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1476|<b>Shape.</b> The parabola opens <b>down</b>; from the vertex the pattern is over 1, down 2; over 2, down 8.
+1477|<b>Range.</b> The vertex ⟦1⟧ is now the highest point: ⟦2⟧.
+1478|<b>Check.</b> ⟦1⟧ ✓. The order of stretch and reflection does not matter here: both multiply the ⟦2⟧-coordinate ✓
+1479|vertical stretch by 2 and reflection in the x-axis; range y ≤ 0
+1480|Equation from a graph
+1481|Each red parabola is ⟦1⟧ after one transformation. Write its equation: (a) vertex ⟦2⟧, same shape; (b) vertex ⟦3⟧, passes through ⟦4⟧.
+1482|<b>(a) Plan.</b> The shape is unchanged and the vertex moved from ⟦1⟧ to ⟦2⟧: a horizontal translation of ⟦3⟧ right, so ⟦4⟧.
+1483|<b>(a) Equation.</b> ⟦1⟧. Check: ⟦2⟧ gives ⟦3⟧, so ⟦4⟧ is on it — the image of ⟦5⟧ ✓
+1484|<b>(b) Plan.</b> The vertex did not move, so only ⟦1⟧ changed: ⟦2⟧.
+1485|<b>(b) Find ⟦1⟧.</b> Substitute ⟦2⟧: ⟦3⟧. So ⟦4⟧: a compression by ⟦5⟧ and a reflection.
+1486|<b>(b) Check.</b> ⟦1⟧: ⟦2⟧ ✓ — symmetric point ⟦3⟧ is also on the curve.
+1487|The graph of ⟦1⟧ is translated 6 units down. Enter the ⟦2⟧-coordinate of the new vertex.
+1488|Vertex ⟦1⟧.
+1489|In which direction does ⟦1⟧ move compared with ⟦2⟧?
+1490|7 left
+1491|7 right
+1492|7 up
+1493|7 down
+1494|Where is the bracket zero?
+1495|⟦1⟧: left 7.
+1496|The point ⟦1⟧ on ⟦2⟧ is mapped by ⟦3⟧. Enter the new ⟦4⟧-coordinate.
+1497|Multiply y by a.
+1498|Is ⟦1⟧ a vertical stretch or a vertical compression of ⟦2⟧? Type stretch or compression.
+1499|compression
+1500|Compression
+1501|a compression
+1502|Compare |a| with 1.
+1503|⟦1⟧: compression (wider).
+1504|⟦1⟧ passes through ⟦2⟧. Enter ⟦3⟧.
+1505|Substitute the point.
+1506|Same image, different rule?
+1507|Show that translating ⟦1⟧ up ⟦2⟧ does <b>not</b> give the same graph as ⟦3⟧, even though both pass through ⟦4⟧. Then find all points the two graphs share.
+1508|<b>Vertices differ:</b> ⟦1⟧ has vertex ⟦2⟧; ⟦3⟧ has vertex ⟦4⟧. Different vertices, different graphs.
+1509|<b>Shared points:</b> solve ⟦1⟧.
+1510|<b>Conclusion:</b> they meet only at ⟦1⟧. Two different transformations can produce graphs that cross at one point without being the same.
+1511|different vertices (0, 9) and (−3, 0); only common point (0, 9)
+1512|Find a from two points
+1513|A parabola ⟦1⟧ has vertex on the ⟦2⟧-axis and passes through ⟦3⟧ and ⟦4⟧. Find ⟦5⟧ and ⟦6⟧.
+1514|<b>Symmetry:</b> the points have the same ⟦1⟧, so the axis is halfway: ⟦2⟧.
+1515|<b>Find ⟦1⟧:</b> ⟦2⟧.
+1516|<b>Check:</b> ⟦1⟧ ✓. Equation ⟦2⟧.
+1517|The point ⟦1⟧ of ⟦2⟧ is mapped to ⟦3⟧ and lands on the ⟦4⟧-axis. Enter ⟦5⟧.
+1518|A parabola ⟦1⟧ passes through ⟦2⟧ and its vertex has a positive ⟦3⟧-coordinate less than ⟦4⟧. Enter ⟦5⟧.
+1519|(7 − h)² = 9 gives two choices.
+1520|⟦1⟧ or ⟦2⟧. Only ⟦3⟧ is less than ⟦4⟧.
+1521|⟦1⟧ and ⟦2⟧ meet where ⟦3⟧. Enter ⟦4⟧.
+1522|Equal outputs at x = 2.
+1523|⟦1⟧ has ⟦2⟧-intercept ⟦3⟧ and its vertex is right of the ⟦4⟧-axis. Enter ⟦5⟧.
+1524|Why does (x − h)² move right when h > 0?
+1525|The vertex is where x − h = 0, i.e. x = h; every output happens h units later.
+1526|What does k do?
+1527|It adds k to every output: the graph moves up (k > 0) or down (k < 0).
+1528|What does a do?
+1529|Multiplies every y-coordinate: |a| > 1 stretches, |a| < 1 compresses, a < 0 reflects in the x-axis.
+1530|Does a change the vertex of y = ax²?
+1531|No: (0, 0) maps to (0, 0).
+1532|How do I find a from a graph?
+1533|Substitute one non-vertex point into the equation and solve for a.
+1534|k: vertical translation (x, y) → (x, y + k).
+1535|h: horizontal translation (x, y) → (x + h, y); the sign in the bracket is opposite.
+1536|a: vertical stretch/compression by |a|, reflection in the x-axis if a < 0.
+1537|Key points of y = x²: (0, 0), (±1, 1), (±2, 4).
+1538|1.6 combines all three parameters to graph y = a(x − h)² + k in one sweep.
+#### ch1/ws/w1_5.mjs
+1539|Translate up
+1540|Describe ⟦1⟧ as a transformation of ⟦2⟧ and map ⟦3⟧.
+1541|\textbf{Rule:} adding ⟦1⟧ to every output moves each point ⟦2⟧ units up: ⟦3⟧.
+1542|⟦1⟧ and ⟦2⟧; vertex ⟦3⟧.
+1543|\textbf{Check:} ⟦1⟧ \checkmark. Range becomes ⟦2⟧.
+1544|up 5; ⟦1⟧
+1545|Translate down
+1546|Describe ⟦1⟧ and find its ⟦2⟧-intercepts.
+1547|⟦1⟧: translation ⟦2⟧ units down; vertex ⟦3⟧.
+1548|\textbf{Intercepts:} ⟦1⟧.
+1549|\textbf{Check with points:} ⟦1⟧ on ⟦2⟧ move down ⟦3⟧ to ⟦4⟧ \checkmark
+1550|down 9; intercepts ⟦1⟧
+1551|Translate right
+1552|Describe ⟦1⟧ and map ⟦2⟧ and ⟦3⟧.
+1553|\textbf{Reason:} the vertex is where ⟦1⟧, at ⟦2⟧. Every output happens ⟦3⟧ units later: right ⟦4⟧.
+1554|right 4; ⟦1⟧, ⟦2⟧
+1555|Translate left
+1556|Describe ⟦1⟧ and give its axis of symmetry.
+1557|⟦1⟧, so ⟦2⟧: ⟦3⟧ unit left.
+1558|Axis ⟦1⟧; vertex ⟦2⟧.
+1559|\textbf{Check:} ⟦1⟧ and ⟦2⟧ \checkmark
+1560|left 1; axis ⟦1⟧
+1561|Graph ⟦1⟧ using key points and compare with ⟦2⟧.
+1562|\textbf{Rule:} ⟦1⟧: every height is multiplied by ⟦2⟧.
+1563|⟦1⟧, ⟦2⟧; vertex unchanged.
+1564|\textbf{Shape:} narrower; over 1, up 4. \textbf{Check:} ⟦1⟧ \checkmark
+1565|stretch by 4
+1566|Vertical compression
+1567|Graph ⟦1⟧ and give the image of ⟦2⟧.
+1568|⟦1⟧: heights are quartered, so the graph is wider.
+1569|compression by ⟦1⟧; ⟦2⟧
+1570|Reflection
+1571|Describe ⟦1⟧ and ⟦2⟧.
+1572|⟦1⟧: every ⟦2⟧ changes sign: reflection in the ⟦3⟧-axis; ⟦4⟧.
+1573|⟦1⟧: stretch by ⟦2⟧ and reflect: ⟦3⟧.
+1574|\textbf{Range} of both: ⟦1⟧; vertex stays ⟦2⟧ \checkmark
+1575|reflection; stretch by 3 + reflection
+1576|Find a from a point
+1577|⟦1⟧ passes through ⟦2⟧. Find ⟦3⟧ and describe the transformation.
+1578|\textbf{Substitute:} ⟦1⟧.
+1579|\textbf{Describe:} compression by ⟦1⟧ and reflection in the ⟦2⟧-axis.
+1580|\textbf{Check:} ⟦1⟧ \checkmark; by symmetry ⟦2⟧ is also on it.
+1581|Equation from a description
+1582|Write the equation after ⟦1⟧ is (a) moved ⟦2⟧ left; (b) stretched by ⟦3⟧ and reflected; (c) moved ⟦4⟧ down.
+1583|(a) left ⟦1⟧ means ⟦2⟧: ⟦3⟧.
+1584|\textbf{Check (a):} vertex where ⟦1⟧, at ⟦2⟧ \checkmark
+1585|Describe ⟦1⟧ as a transformation of ⟦2⟧.
+1586|7 units down
+1587|Describe ⟦1⟧ and give its vertex.
+1588|3 left; ⟦1⟧
+1589|Map ⟦1⟧ under ⟦2⟧.
+1590|Write the equation of ⟦1⟧ moved ⟦2⟧ right.
+1591|⟦1⟧ passes through ⟦2⟧. Find ⟦3⟧.
+1592|Sketch ⟦1⟧ and ⟦2⟧ on the same grid, and compare their widths.
+1593|⟦1⟧ wider, ⟦2⟧ narrower
+1594|Which transformation maps ⟦1⟧ to ⟦2⟧ on ⟦3⟧? Find ⟦4⟧.
+1595|⟦1⟧: stretch by 7 and reflection
+1596|Find the ⟦1⟧-intercepts of ⟦2⟧ and explain them with a translation.
+1597|⟦1⟧: ⟦2⟧ moved down 16
+1598|⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Find ⟦4⟧.
+1599|axis midway: ⟦1⟧
+1600|Explain, using the input that gives output ⟦1⟧, why ⟦2⟧ is a translation to the right and not to the left.
+1601|output ⟦1⟧ needs ⟦2⟧, ⟦3⟧: the vertex is at ⟦4⟧
+1602|⟦1⟧ and ⟦2⟧ meet at ⟦3⟧. Find ⟦4⟧.
+1603|A transformation of ⟦1⟧ maps ⟦2⟧ to ⟦3⟧ and keeps the vertex at ⟦4⟧. Find the equation and the image of ⟦5⟧.
+1604|Is a vertical stretch by ⟦1⟧ the same as a horizontal compression by ⟦2⟧ for ⟦3⟧? Test with the point ⟦4⟧ and with algebra.
+1605|yes for ⟦1⟧: ⟦2⟧
+1606|Every parabola ⟦1⟧ is the graph of ⟦2⟧ transformed. The parameter ⟦3⟧ moves it up or down, ⟦4⟧ moves it right or left (the sign in the bracket is the opposite of the direction), and ⟦5⟧ stretches or compresses it vertically, reflecting it in the ⟦6⟧-axis when ⟦7⟧.
+1607|Describe the effect of ⟦1⟧, ⟦2⟧ and ⟦3⟧ separately.
+1608|Map key points of ⟦1⟧.
+1609|Explain why ⟦1⟧ moves right when ⟦2⟧.
+1610|Write equations from descriptions and graphs.
+1611|⟦1⟧: ⟦2⟧ changes sign
+1612|Graph ⟦1⟧, ⟦2⟧ and ⟦3⟧ on one screen. Which one moved the way you expected, and which surprised you?
+1613|1. Key points
+1614|Use ⟦1⟧, ⟦2⟧, ⟦3⟧. From the vertex: over 1 up 1, over 2 up 4.⏎⟦E1⟧
+1615|Key points of y = x².
+1616|2. Translations
+1617|⟦1⟧: up ⟦2⟧ (⟦3⟧) or down. ⟦4⟧: right ⟦5⟧ (⟦6⟧) or left. The vertex is where the bracket is zero, so ⟦7⟧ has vertex at ⟦8⟧.
+1618|3. Stretches and reflections
+1619|⟦1⟧ multiplies heights by ⟦2⟧. ⟦3⟧: narrower (stretch). ⟦4⟧: wider (compression). ⟦5⟧: reflection in the ⟦6⟧-axis. The vertex ⟦7⟧ never moves under ⟦8⟧.
+1620|Have students test the direction of ⟦1⟧ by finding where the bracket is zero.
+1621|“⟦1⟧” is a reflection, not a translation; ask for the vertex to check.
+1622|Use one non-vertex point to find ⟦1⟧; the vertex alone cannot give it.
+#### ch1/bank/em1_5.mjs
+1623|How does ⟦1⟧ compare with ⟦2⟧?
+1624|6 units up
+1625|6 units down
+1626|6 units right
+1627|6 units left
+1628|2 units down
+1629|2 units up
+1630|2 units left
+1631|2 units right
+1632|5 units right
+1633|5 units left
+1634|5 units up
+1635|5 units down
+1636|Vertex where x − 5 = 0.
+1637|1 unit left
+1638|1 unit right
+1639|1 unit up
+1640|1 unit down
+1641|Vertex where x + 1 = 0.
+1642|vertical stretch by 4
+1643|vertical compression by 4
+1644|4 units up
+1645|4 units right
+1646|vertical compression by ⟦1⟧
+1647|vertical stretch by 3
+1648|3 units down
+1649|reflection
+1650|reflection in the x-axis
+1651|reflection in the y-axis
+1652|Enter the ⟦1⟧-coordinate of the vertex of ⟦2⟧.
+1653|Vertex (0, −9).
+1654|Add 3.
+1655|Add 3 to x.
+1656|Multiply by −5.
+1657|⟦1⟧ is wider than ⟦2⟧.
+1658|Compression by 0.25.
+1659|⟦1⟧ has the same vertex as ⟦2⟧.
+1660|(0, 0) is unchanged.
+1661|⟦1⟧ moves ⟦2⟧ two units right.
+1662|It moves 2 left.
+1663|The axis of symmetry of ⟦1⟧ is ⟦2⟧ ____.
+1664|Write the equation of ⟦1⟧ translated 8 units up.
+1665|Write the equation of ⟦1⟧ translated 3 units left.
+1666|The red parabola is a translation of y = x² (grey). Which equation fits?
+1667|Vertex (0, −3).
+1668|The red curve is y = x² (grey) moved sideways. Which equation fits?
+1669|Vertex (2, 0).
+1670|⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+1671|1 − h = ±4 ⇒ h = 5 or −3.
+1672|Which describes ⟦1⟧?
+1673|compression by ½ and reflection in the x-axis
+1674|stretch by 2 and reflection
+1675|½ unit down
+1676|Under ⟦1⟧, which point is the image of ⟦2⟧?
+1677|Only y is multiplied.
+1678|Subtract 4 from x.
+1679|How many ⟦1⟧-intercepts does ⟦2⟧ have?
+1680|Minimum 5 > 0.
+1681|Vertex on the x-axis.
+1682|Enter the positive ⟦1⟧-intercept of ⟦2⟧.
+1683|Select every equation whose graph is narrower than ⟦1⟧.
+1684|The red parabola has vertex (0, 0) and passes through (1, 3). Which equation fits?
+1685|The red parabola opens down with vertex (0, 0) through (2, −2). Which equation fits?
+1686|⟦1⟧ and ⟦2⟧ are the same graph.
+1687|Vertices (0, −4) and (4, 0).
+1688|Opens down from (0, 0).
+1689|The vertex of ⟦1⟧ is moved to ⟦2⟧. Enter ⟦3⟧.
+1690|Write the equation of ⟦1⟧ stretched by ⟦2⟧ and reflected in the ⟦3⟧-axis.
+1691|Write the equation of ⟦1⟧ translated 6 units right.
+1692|In ⟦1⟧, the vertex is at ⟦2⟧. Write the missing letter.
+1693|Under ⟦1⟧, the points ⟦2⟧ are ⟦3⟧-intercepts with ⟦4⟧. Enter ⟦5⟧.
+#### ch1/bank/h1_5.mjs
+1694|Axis midway: (2 + 12)/2.
+1695|⟦1⟧ passes through ⟦2⟧. Enter ⟦3⟧ as a decimal.
+1696|⟦1⟧ and ⟦2⟧ meet when ⟦3⟧. Enter ⟦4⟧.
+1697|⟦1⟧ touches ⟦2⟧ at exactly one point. Enter ⟦3⟧.
+1698|x² − 2x + k = 0 has one root when k = 1: (x − 1)² = 0.
+1699|The image of ⟦1⟧ under some transformation of ⟦2⟧ is ⟦3⟧, and the vertex does not move. Which equation?
+1700|a · 9 = −27; vertex fixed means only a changes.
+1701|The image of ⟦1⟧ under a translation of ⟦2⟧ is ⟦3⟧. Which equation?
+1702|Translation down 36.
+1703|Select every transformation that does NOT move the vertex of ⟦1⟧.
+1704|a vertical stretch
+1705|a reflection in the x-axis
+1706|a translation up 2
+1707|a vertical compression
+1708|a translation right 1
+1709|a only multiplies y; (0, 0) stays.
+1710|For ⟦1⟧, a vertical stretch by ⟦2⟧ gives the same graph as a horizontal compression by ⟦3⟧.
+1711|The parabola ⟦1⟧ has ⟦2⟧-intercept ⟦3⟧ and ⟦4⟧. Enter ⟦5⟧.
+1712|h² = 36 with h < 0.
+1713|The vertex of ⟦1⟧ is ⟦2⟧ units below the ⟦3⟧-axis. Enter the distance between its ⟦4⟧-intercepts as a decimal (two places).
+1714|x = ±√5; distance 2√5 ≈ 4.47.
+1715|The red parabola is a single transformation of y = x² (grey). What is it?
+1716|a translation 3 units left
+1717|a translation 3 units right
+1718|a stretch by 3
+1719|a translation 3 units up
+1720|The vertex moved from (0, 0) to (−3, 0); the shape is unchanged.
+1721|The red parabola is y = ax². Use the marked point to find a.
+1722|Which parabola in the figure is y = 2x²?
+1723|the narrowest one (blue)
+1724|the widest one (green)
+1725|the grey one
+1726|none of them
+1727|Stretch by 2 is narrower than y = x².
+1728|A parabola ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Enter ⟦4⟧.
+1729|⟦1⟧ is reflected in the ⟦2⟧-axis and then translated 4 units up. Write the equation.
+1730|Reflect: −x²; up 4.
+1731|⟦1⟧ is translated 4 units up and THEN reflected in the ⟦2⟧-axis. Write the equation.
+1732|x² + 4, then negate every output: −x² − 4.
+1733|For ⟦1⟧, the image of ⟦2⟧ is ⟦3⟧. Enter ⟦4⟧.
+1734|⟦1⟧ and ⟦2⟧ are the same function.
+1735|A satellite dish has cross-section ⟦1⟧; it is ⟦2⟧ m wide and ⟦3⟧ m deep. Enter ⟦4⟧ to two decimals.
+1736|Edge (0.9, 0.27): 0.81a = 0.27 ⇒ a = 1/3.
+#### ch1/l1_6.mjs
+1737|1.6 Graphing Quadratics in Vertex Form
+1738|Graphing Quadratics in Vertex Form
+1739|The equation ⟦1⟧ is called <b>vertex form</b> because the vertex ⟦2⟧ can be read straight from it. Combining the three transformations from 1.5 gives a fast and reliable way to sketch any parabola: plot the vertex, then step out from it using the pattern ⟦3⟧ multiplied by ⟦4⟧. Working backwards, a vertex and one more point are enough to find the equation of a parabola, including parabolas that model real arches and jumps.
+1740|state the vertex, axis of symmetry, direction of opening, and stretch factor from ⟦1⟧;
+1741|apply the mapping rule ⟦1⟧ to key points of ⟦2⟧;
+1742|sketch ⟦1⟧ with the step pattern ⟦2⟧;
+1743|state the domain and range, and the number of ⟦1⟧-intercepts, from vertex form;
+1744|determine the equation of a parabola from its vertex and one other point, including in context.
+1745|A2.6 (sketch graphs of g(x) = a(x − h)² + k by applying one or more transformations to the graph of f(x) = x²), A2.4 (restrictions on domain and range in context), A3.2 (determine the equation of a quadratic model using the vertex and transformations)
+1746|What does ⟦1⟧ do to ⟦2⟧?
+1747|Moves it ⟦1⟧ units left; the bracket is ⟦2⟧.
+1748|Vertex form
+1749|⟦1⟧, the turning point
+1750|Axis of symmetry
+1751|the vertical line ⟦1⟧
+1752|Mapping rule
+1753|Step pattern
+1754|from the vertex: over 1, 2, 3 → up a, 4a, 9a
+1755|a = 2: up 2, 8, 18
+1756|📌 One rule for all three transformations
+1757|⏎  <p>Apply the stretch/reflection first (multiply ⟦1⟧ by ⟦2⟧), then the translations (add ⟦3⟧ to ⟦4⟧ and ⟦5⟧ to ⟦6⟧). In one line, the <b>mapping rule</b> is</p>⏎  <p style="text-align:center;font-size:1.15em;">⟦7⟧</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+1758|Point of y = x²
+1759|Multiply y by a = 2
+1760|Then shift h = 1, k = −8
+1761|⟦1⟧ vertex
+1762|<b>Step pattern.</b> For ⟦1⟧, moving ⟦2⟧ units from the vertex raises the graph by ⟦3⟧. For ⟦4⟧ those rises become ⟦5⟧: equivalently, consecutive steps of ⟦6⟧.
+1763|y = 2(x − 1)² − 8 from y = x²: stretch by 2, right 1, down 8.
+1764|⚠️ Common errors
+1765|Read h with the opposite sign: y = −(x + 5)² + 2 has vertex (−5, 2).
+1766|Multiply by a BEFORE adding k: (2, 4) → (2 + h, 4a + k), not (2 + h, 4 + k)·a.
+1767|a stretches vertical distances from the vertex, not from the x-axis.
+1768|Opening up with k > 0 means NO x-intercepts; opening down with k > 0 means two.
+1769|To find a, use a point that is not the vertex.
+1770|Read the features
+1771|For ⟦1⟧, state the vertex, axis of symmetry, direction of opening, stretch factor, domain, range and number of ⟦2⟧-intercepts.
+1772|<b>Match the form.</b> Compare with ⟦1⟧: ⟦2⟧, so ⟦3⟧, ⟦4⟧, ⟦5⟧.
+1773|<b>Vertex and axis.</b> Vertex ⟦1⟧; axis of symmetry ⟦2⟧.
+1774|<b>Shape.</b> ⟦1⟧: opens down; ⟦2⟧: vertical stretch by ⟦3⟧ (narrower than ⟦4⟧).
+1775|<b>Domain and range.</b> ⟦1⟧; the vertex is a maximum, so ⟦2⟧.
+1776|<b>⟦1⟧-intercepts.</b> The highest point is above the ⟦2⟧-axis and the graph opens down, so it crosses the axis <b>twice</b>.
+1777|<b>Check.</b> ⟦1⟧ and ⟦2⟧: symmetric about ⟦3⟧ ✓. ⟦4⟧, so the graph has indeed crossed the axis ✓
+1778|vertex (−2, 5), axis x = −2, opens down, stretch 3, D = ℝ, R: y ≤ 5, two x-intercepts
+1779|Sketch with the mapping rule
+1780|Sketch ⟦1⟧ by mapping the five key points of ⟦2⟧.
+1781|<b>Parameters.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧. Rule: ⟦4⟧.
+1782|<b>Map.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧; ⟦4⟧; ⟦5⟧.
+1783|<b>Interpret.</b> Vertex ⟦1⟧, opens up, compressed by ⟦2⟧ (wider). The points ⟦3⟧ and ⟦4⟧ are the ⟦5⟧-intercepts.
+1784|<b>Check by substituting.</b> ⟦1⟧ ✓, ⟦2⟧ ✓
+1785|<b>Extra point.</b> For a wider view: ⟦1⟧ and ⟦2⟧, so the ⟦3⟧-intercept is ⟦4⟧ ✓
+1786|vertex (3, −2); points (2, −1.5), (4, −1.5), (1, 0), (5, 0); y-intercept 2.5
+1787|Order of transformations in words
+1788|Describe, in order, the transformations that take ⟦1⟧ to ⟦2⟧, and give the image of ⟦3⟧.
+1789|<b>Stretch/reflection first.</b> ⟦1⟧: a vertical stretch by a factor of ⟦2⟧ and a reflection in the ⟦3⟧-axis. The point becomes ⟦4⟧.
+1790|<b>Horizontal translation.</b> ⟦1⟧: ⟦2⟧ units right. The point becomes ⟦3⟧.
+1791|<b>Vertical translation.</b> ⟦1⟧: ⟦2⟧ units up. The point becomes ⟦3⟧.
+1792|<b>Same answer in one line.</b> ⟦1⟧: ⟦2⟧ ✓
+1793|<b>Check by substituting.</b> ⟦1⟧ ✓
+1794|<b>Why the order.</b> Translating up first and then stretching would also stretch the ⟦1⟧ to ⟦2⟧ — a different graph. Stretch before shifting.
+1795|stretch by 2, reflect in the x-axis, right 4, up 7; (−1, 1) → (3, 5)
+1796|Equation from vertex and a point
+1797|A parabola has vertex ⟦1⟧ and passes through ⟦2⟧. Find its equation in vertex form and its ⟦3⟧-intercept.
+1798|<b>Start from the vertex.</b> ⟦1⟧, ⟦2⟧: ⟦3⟧. Only ⟦4⟧ is unknown.
+1799|<b>Substitute the other point.</b> ⟦1⟧: ⟦2⟧.
+1800|<b>Solve.</b> ⟦1⟧. So ⟦2⟧.
+1801|<b>⟦1⟧-intercept.</b> ⟦2⟧: ⟦3⟧.
+1802|<b>Check.</b> Symmetric point of ⟦1⟧ across ⟦2⟧ is ⟦3⟧: ⟦4⟧ ✓
+1803|⟦1⟧; y-intercept ⟦2⟧
+1804|A bridge arch
+1805|A parabolic arch spans ⟦1⟧ m at ground level and is ⟦2⟧ m high at its centre. Place the origin at the left foot and find its equation, then find the height ⟦3⟧ m from either foot.
+1806|<b>Set up.</b> Feet at ⟦1⟧ and ⟦2⟧; the centre is halfway, ⟦3⟧, so the vertex is ⟦4⟧: ⟦5⟧.
+1807|<b>Find ⟦1⟧.</b> Use ⟦2⟧: ⟦3⟧.
+1808|<b>Equation.</b> ⟦1⟧, domain ⟦2⟧, range ⟦3⟧.
+1809|<b>Height at 5 m.</b> ⟦1⟧ m. By symmetry ⟦2⟧ m too.
+1810|<b>Check.</b> ⟦1⟧ ✓ (right foot).
+1811|⟦1⟧; 7 m high, 5 m from each foot
+1812|features
+1813|Vertex (h, k).
+1814|Opens down from a vertex below the axis.
+1815|Maximum ⟦1⟧: the graph never reaches the ⟦2⟧-axis.
+1816|map
+1817|Under ⟦1⟧, the point ⟦2⟧ of ⟦3⟧ maps to ⟦4⟧. Enter ⟦5⟧.
+1818|A parabola has vertex ⟦1⟧ and passes through ⟦2⟧. Enter its equation.
+1819|y = a(x − 2)² + 1; substitute (4, 13).
+1820|Which is the range of ⟦1⟧?
+1821|Opens down; maximum is k.
+1822|A basketball shot
+1823|A ball leaves a player's hands at ⟦1⟧ (metres) and reaches its maximum height of ⟦2⟧ m at a horizontal distance of ⟦3⟧ m. The rim is ⟦4⟧ m high and ⟦5⟧ m away. Does the ball pass through the rim height at the rim's distance?
+1824|<b>Vertex form:</b> ⟦1⟧.
+1825|<b>At ⟦1⟧:</b> ⟦2⟧ m.
+1826|<b>Compare:</b> ⟦1⟧: at the rim's distance the ball is about ⟦2⟧ m above the rim, so this shot is slightly long.
+1827|h(x) = −0.1(x − 5)² + 4.5 gives 3.275 m at 8.5 m: about 0.23 m above the rim
+1828|Which k gives a given intercept?
+1829|For ⟦1⟧, find ⟦2⟧ so that ⟦3⟧ is an ⟦4⟧-intercept, and then find the other intercept.
+1830|<b>Substitute ⟦1⟧:</b> ⟦2⟧.
+1831|<b>Symmetry:</b> the axis is ⟦1⟧; ⟦2⟧ is ⟦3⟧ units left, so the other intercept is ⟦4⟧ units right, ⟦5⟧.
+1832|<b>Check:</b> ⟦1⟧ ✓
+1833|k = −8; the other x-intercept is x = 5
+1834|A parabola has vertex ⟦1⟧ and ⟦2⟧-intercept ⟦3⟧. Enter ⟦4⟧.
+1835|Substitute (0, −10).
+1836|⟦1⟧ passes through ⟦2⟧, ⟦3⟧ and ⟦4⟧, where ⟦5⟧ is the vertex. Enter ⟦6⟧.
+1837|Axis x = 3; use (1, 5).
+1838|An arch ⟦1⟧ (metres) stands on the ground. Enter the width of its base.
+1839|Solve h(x) = 0.
+1840|Width ⟦1⟧ m.
+1841|Two equations in a and k.
+1842|An arch ⟦1⟧ (metres) is ⟦2⟧ m wide at its base. Enter its height ⟦3⟧.
+1843|The feet are at x = 0 and x = 12.
+1844|What can I read directly from vertex form?
+1845|The vertex (h, k), axis x = h, direction (sign of a) and stretch factor |a|.
+1846|What is the mapping rule?
+1847|(x, y) → (x + h, ay + k): multiply y by a, then translate.
+1848|How do I sketch quickly?
+1849|Plot the vertex, then step out 1, 2, 3 units and go up a, 4a, 9a (down if a < 0).
+1850|How do I find the equation from a graph?
+1851|Read the vertex, write y = a(x − h)² + k, substitute another point to find a.
+1852|How do I know the number of x-intercepts without solving?
+1853|Compare the direction of opening with the sign of k: up with k < 0 or down with k > 0 gives two; k = 0 gives one; otherwise none.
+1854|Vertex form y = a(x − h)² + k: vertex (h, k), axis x = h.
+1855|Transform in order: stretch/reflect, then translate.
+1856|Step pattern from the vertex: a, 3a, 5a.
+1857|Vertex + one point determines the parabola.
+1858|1.7 reviews the whole chapter with mixed problems.
+#### ch1/ws/w1_6.mjs
+1859|For ⟦1⟧, state the vertex, axis, direction, stretch, domain, range and number of ⟦2⟧-intercepts.
+1860|\textbf{Match:} ⟦1⟧, ⟦2⟧, ⟦3⟧.
+1861|Vertex ⟦1⟧; axis ⟦2⟧; opens up; stretch by ⟦3⟧.
+1862|\textbf{Intercepts:} opens up from below the axis: two.
+1863|\textbf{Check:} ⟦1⟧: symmetric \checkmark
+1864|⟦1⟧, ⟦2⟧, up, 2, ⟦3⟧, ⟦4⟧, two
+1865|Map the key points of ⟦1⟧ under ⟦2⟧.
+1866|\textbf{Rule:} ⟦1⟧.
+1867|Sketch ⟦1⟧ using the step pattern.
+1868|\textbf{Vertex} ⟦1⟧. Steps from the vertex for ⟦2⟧: over 1 up ⟦3⟧, over 2 up ⟦4⟧, over 3 up ⟦5⟧.
+1869|Points ⟦1⟧, ⟦2⟧, ⟦3⟧ and their mirror images ⟦4⟧, ⟦5⟧, ⟦6⟧.
+1870|\textbf{Check:} ⟦1⟧ \checkmark (⟦2⟧-intercept)
+1871|vertex ⟦1⟧, ⟦2⟧-intercept ⟦3⟧
+1872|Transformations in order
+1873|List the transformations from ⟦1⟧ to ⟦2⟧ and map ⟦3⟧.
+1874|Stretch by ⟦1⟧: ⟦2⟧.
+1875|Right ⟦1⟧: ⟦2⟧. Down ⟦3⟧: ⟦4⟧.
+1876|stretch 3, right 1, down 6; ⟦1⟧
+1877|Equation from vertex and point
+1878|Find the parabola with vertex ⟦1⟧ through ⟦2⟧.
+1879|⟦1⟧. Substitute ⟦2⟧: ⟦3⟧.
+1880|\textbf{Check:} mirror point ⟦1⟧: ⟦2⟧ \checkmark
+1881|Equation from intercepts
+1882|A parabola has ⟦1⟧-intercepts ⟦2⟧ and ⟦3⟧ and ⟦4⟧-intercept ⟦5⟧. Find its vertex form.
+1883|\textbf{Axis:} the vertex is midway between the zeros: ⟦1⟧, so ⟦2⟧.
+1884|\textbf{Two conditions:} ⟦1⟧ gives ⟦2⟧; ⟦3⟧ gives ⟦4⟧.
+1885|\textbf{Subtract:} ⟦1⟧; then ⟦2⟧.
+1886|⟦1⟧. \textbf{Check:} ⟦2⟧ \checkmark; zeros ⟦3⟧ \checkmark
+1887|Number of zeros
+1888|Without solving, give the number of ⟦1⟧-intercepts of (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+1889|(a) opens down from ⟦1⟧: none.
+1890|(b) vertex on the axis (⟦1⟧): one.
+1891|(c) opens up from ⟦1⟧: two.
+1892|\textbf{Check (c):} ⟦1⟧ \checkmark
+1893|A projectile
+1894|A golf ball reaches a maximum height of ⟦1⟧ m at a horizontal distance of ⟦2⟧ m and is hit from the ground. Find a model and the landing distance.
+1895|⟦1⟧; through ⟦2⟧: ⟦3⟧.
+1896|\textbf{Landing:} by symmetry, ⟦1⟧ m from the tee.
+1897|⟦1⟧; lands at ⟦2⟧ m
+1898|Domain and range in context
+1899|A water jet follows ⟦1⟧ m from a nozzle at ⟦2⟧. State ⟦3⟧ and ⟦4⟧.
+1900|\textbf{Start:} ⟦1⟧ \checkmark. \textbf{End:} by symmetry about ⟦2⟧, ⟦3⟧.
+1901|State the vertex, axis and direction of ⟦1⟧.
+1902|⟦1⟧, ⟦2⟧, down
+1903|Map ⟦1⟧ and ⟦2⟧ under ⟦3⟧.
+1904|Sketch ⟦1⟧ on the grid and label the intercepts.
+1905|vertex ⟦1⟧; ⟦2⟧-intercepts ⟦3⟧ and ⟦4⟧
+1906|Describe in order the transformations from ⟦1⟧ to ⟦2⟧.
+1907|compression ⟦1⟧, reflection, 6 left, 1 up
+1908|How many ⟦1⟧-intercepts does ⟦2⟧ have? Explain.
+1909|none: opens up, minimum 2
+1910|Find ⟦1⟧ so that ⟦2⟧ passes through ⟦3⟧.
+1911|A parabola has ⟦1⟧-intercepts ⟦2⟧ and ⟦3⟧ and maximum value ⟦4⟧. Find its equation in vertex form.
+1912|A tunnel is a parabolic arch ⟦1⟧ m wide at the base and ⟦2⟧ m high. Can a truck ⟦3⟧ m wide and ⟦4⟧ m tall pass through the centre?
+1913|⟦1⟧; at ⟦2⟧: ⟦3⟧: yes
+1914|For ⟦1⟧, the points ⟦2⟧ and ⟦3⟧ lie on the graph. Find ⟦4⟧ and ⟦5⟧.
+1915|Explain why the order “stretch, then translate” matters for ⟦1⟧ by mapping ⟦2⟧ both ways.
+1916|stretch first: ⟦1⟧ (correct); translate first then stretch: ⟦2⟧
+1917|A ball thrown from ⟦1⟧ m reaches ⟦2⟧ m after ⟦3⟧ m of horizontal travel. Find a model and the horizontal distance where it lands.
+1918|In vertex form ⟦1⟧ the vertex ⟦2⟧, the axis ⟦3⟧, the direction of opening and the stretch factor ⟦4⟧ can all be read directly. The mapping rule ⟦5⟧ moves every point of ⟦6⟧ at once, and the step pattern ⟦7⟧ sketches the curve quickly. A vertex and one more point determine the whole parabola.
+1919|Read features from vertex form.
+1920|Apply the mapping rule and step pattern.
+1921|Describe transformations in the correct order.
+1922|Find equations from features and contexts.
+1923|rises ⟦1⟧ from the vertex
+1924|A fountain's jet rises 3 m and lands 4 m from the nozzle. What two facts would you need to write its equation?
+1925|1. Reading vertex form
+1926|Vertex ⟦1⟧, axis ⟦2⟧; ⟦3⟧ opens up, ⟦4⟧ down; ⟦5⟧ narrower, ⟦6⟧ wider. Range ⟦7⟧ or ⟦8⟧.
+1927|2. Mapping rule and order
+1928|Stretch/reflect first, then translate: ⟦1⟧.⏎⟦E1⟧
+1929|y = 2(x − 2)² − 1: vertex (2, −1), then up 2 and 8.
+1930|3. Finding the equation
+1931|Write ⟦1⟧ with the vertex, substitute one other point, and solve for ⟦2⟧. If only the intercepts are known, the axis is halfway between them.
+1932|4. Number of zeros
+1933|Two if ⟦1⟧ and ⟦2⟧ have opposite signs, one if ⟦3⟧, none if ⟦4⟧ and ⟦5⟧ have the same sign.
+1934|Insist on writing ⟦1⟧ with ⟦2⟧'s sign reversed.
+1935|Have students verify each equation with a point not used to find it.
+1936|In contexts, ask where the origin is before writing the model.
+#### ch1/bank/em1_6.mjs
+1937|Enter the axis of symmetry ⟦1⟧ of ⟦2⟧.
+1938|down
+1939|up
+1940|both
+1941|What is the stretch factor of ⟦1⟧?
+1942|Opens up, k = −8.
+1943|Opens down, k = 10.
+1944|Opens up from above the axis.
+1945|Opens down from above the axis.
+1946|Vertex on the axis.
+1947|Enter the ⟦1⟧-intercept of ⟦2⟧.
+1948|The vertex of ⟦1⟧ is ⟦2⟧.
+1949|Vertex form.
+1950|⟦1⟧ has its vertex at ⟦2⟧.
+1951|Vertex (−5, −1).
+1952|For ⟦1⟧, the mapping rule is ⟦2⟧. The missing number is ____.
+1953|The graph shows a parabola. What is its vertex form?
+1954|Vertex (1, −4), opens up with a = 1.
+1955|The graph shows a parabola opening down. What is its vertex?
+1956|Read the highest point.
+1957|Which equation has vertex ⟦1⟧ and opens down?
+1958|Which transformation is applied FIRST in the usual order for ⟦1⟧?
+1959|the vertical stretch by 2
+1960|the translation 1 right
+1961|the translation 5 up
+1962|a reflection
+1963|Stretch/reflect, then translate.
+1964|A parabola has vertex ⟦1⟧ and passes through ⟦2⟧. Enter ⟦3⟧.
+1965|Write the vertex form of the parabola with vertex ⟦1⟧ through ⟦2⟧.
+1966|Under ⟦1⟧, the point ⟦2⟧ maps to ⟦3⟧. Enter ⟦4⟧.
+1967|Enter the larger ⟦1⟧-intercept of ⟦2⟧.
+1968|Enter the smaller ⟦1⟧-intercept of ⟦2⟧.
+1969|(x + 1)² = 16 ⇒ x = 3 or −5.
+1970|⟦1⟧ has ⟦2⟧-intercepts ⟦3⟧ and ⟦4⟧. Enter the axis of symmetry.
+1971|Midway.
+1972|Select every equation with exactly two ⟦1⟧-intercepts.
+1973|Opposite signs of a and k.
+1974|Using the step pattern, from the vertex of ⟦1⟧ move 2 right. How far up?
+1975|The parabola shown passes through the marked points. Which equation fits?
+1976|Vertex (2, −2); (4, 0): 4a − 2 = 0 ⇒ a = ½.
+1977|The arch shown is a parabola. Which equation fits?
+1978|Vertex (4, 4); (0, 0): 16a + 4 = 0.
+1979|⟦1⟧ is the same as translating ⟦2⟧ first and then stretching by 2.
+1980|Stretching after translating would also double the 3.
+1981|An arch ⟦1⟧ m. Enter its height ⟦2⟧ m from the centre.
+1982|An arch ⟦1⟧ m. Enter its width at ground level.
+1983|The range of ⟦1⟧ is ⟦2⟧ ____.
+1984|Opens down, k = 2.
+1985|A ball is thrown from ⟦1⟧ and reaches a maximum height ⟦2⟧ m at ⟦3⟧ m. Enter ⟦4⟧ in ⟦5⟧.
+1986|Which equation has range ⟦1⟧ and axis ⟦2⟧?
+1987|Opens up with vertex (−3, −1).
+#### ch1/bank/h1_6.mjs
+1988|A parabola has ⟦1⟧-intercepts ⟦2⟧ and ⟦3⟧ and a maximum value of ⟦4⟧. Write it in vertex form.
+1989|Axis x = 3; 16a + 8 = 0 ⇒ a = −½.
+1990|A parabola has vertex ⟦1⟧ and ⟦2⟧-intercept ⟦3⟧. Write it in vertex form.
+1991|4a + k = 1 and 9a + k = 6 ⇒ 5a = 5.
+1992|For ⟦1⟧, find ⟦2⟧ so that ⟦3⟧ is an ⟦4⟧-intercept.
+1993|A tunnel is a parabolic arch ⟦1⟧ m wide and ⟦2⟧ m high. Enter the height (m) ⟦3⟧ m from one edge.
+1994|h = −⅛(x − 8)² + 8; at x = 2: −36/8 + 8 = 3.5.
+1995|A truck ⟦1⟧ m wide and ⟦2⟧ m tall drives through the centre of the tunnel ⟦3⟧. Does it fit?
+1996|yes: the height at 1.5 m from the centre is about 7.72 m
+1997|no: the tunnel is only 7 m high at the edges of the truck
+1998|no: the truck is too wide
+1999|yes: the tunnel is 8 m high everywhere
+2000|At x = 9.5: −(2.25)/8 + 8 ≈ 7.72 > 7.
+2001|A ball is thrown from ⟦1⟧ m and reaches ⟦2⟧ m when it has travelled ⟦3⟧ m horizontally. With ⟦4⟧, enter ⟦5⟧.
+2002|For the ball ⟦1⟧, enter the horizontal distance where it lands, to two decimals.
+2003|its x-intercepts are −6 and −2
+2004|its y-intercept is −6
+2005|it is the image of y = x² after a compression, reflection, 4 left and 2 up
+2006|its range is y ≥ 2
+2007|(x + 4)² = 4 ⇒ x = −2, −6; y(0) = −8 + 2 = −6; range y ≤ 2.
+2008|The parabola in the figure has the marked vertex and point. Which equation fits?
+2009|Vertex (−1, 5); (0, 2): a + 5 = 2 ⇒ a = −3.
+2010|Which equation produced the red graph from y = x² (grey)?
+2011|Vertex (3, −4); (4, −2): a + (−4) = −2 ⇒ a = 2.
+2012|The image of ⟦1⟧ under ⟦2⟧ is ⟦3⟧, and the vertex is ⟦4⟧. Enter ⟦5⟧.
+2013|Two parabolas ⟦1⟧ and ⟦2⟧ touch at exactly one point. Enter ⟦3⟧.
+2014|(x − 2)² + 1 + (x − 4)² − k = 0 ⇒ 2x² − 12x + 21 − k = 0; one root when 144 = 8(21 − k) ⇒ k = 3.
+2015|A suspension cable ⟦1⟧ (m) hangs between towers at ⟦2⟧ and ⟦3⟧. Enter the tower height.
+2016|If ⟦1⟧ and ⟦2⟧ have the same sign, ⟦3⟧ has no ⟦4⟧-intercepts.
+2017|The vertex is on the side of the axis the parabola opens away from.
+2018|For ⟦1⟧, find ⟦2⟧ so that the ⟦3⟧-intercepts are ⟦4⟧ and ⟦5⟧.
+2019|A fountain jet leaves the nozzle at ground level, rises to ⟦1⟧ m and lands ⟦2⟧ m away. Enter the height (m) ⟦3⟧ m from the nozzle.
+2020|h = −0.2(x − 4)² + 3.2; at x = 2: −0.8 + 3.2.
+2021|Which change to ⟦1⟧ removes both ⟦2⟧-intercepts?
+2022|changing −8 to +8
+2023|changing 2 to 3
+2024|changing (x − 1) to (x + 1)
+2025|changing 2 to 0.5
+2026|Then a and k are both positive.
+2027|⟦1⟧ has the same ⟦2⟧-intercepts as ⟦3⟧ and vertex ⟦4⟧-value ⟦5⟧. Enter ⟦6⟧.
+2028|Axis x = 3; 4a + 8 = 0.
+#### ch1/l1_7.mjs
+2029|1.7 Chapter 1 Review
+2030|Chapter 1 Review
+2031|This review pulls the chapter together. A function gives one output per input; function notation names it and evaluates it; domain and range describe its inputs and outputs; finite differences recognise a quadratic in a table; and vertex form ⟦1⟧ shows how the parabola is a transformed ⟦2⟧. The examples mix several of these ideas in one question, as a chapter test will.
+2032|decide whether a relation is a function in any representation;
+2033|evaluate and solve with function notation, including in context;
+2034|state domains and ranges, with restrictions from a context;
+2035|classify relations with finite differences and find ⟦1⟧;
+2036|graph ⟦1⟧ and find its equation from features.
+2037|A2.1–A2.6, A1.1, A3.2 (chapter 1 review)
+2038|No: ⟦1⟧ gives ⟦2⟧.
+2039|Range of ⟦1⟧?
+2040|Second difference of ⟦1⟧ (step 1)?
+2041|exactly one output per input
+2042|vertical-line test
+2043|the point (a, b) is on the graph
+2044|inputs / outputs
+2045|Second difference
+2046|2a for x-steps of 1
+2047|constant ⇒ quadratic
+2048|⟦1⟧, mapping ⟦2⟧
+2049|vertex ⟦1⟧
+2050|📌 Chapter summary
+2051|Lesson
+2052|Big idea
+2053|Quick test
+2054|1.1 Relations and functions
+2055|one output for each input
+2056|repeated x with different y? vertical line meets twice?
+2057|1.2 Function notation
+2058|f(a) is the output at a; solve f(x) = k for inputs
+2059|bracket negatives; quadratics may give two inputs
+2060|1.3 Domain and range
+2061|D = inputs, R = outputs; context restricts both
+2062|vertex gives the boundary of R
+2063|1.4 Linear vs quadratic
+2064|constant 1st differences ⇒ linear; constant 2nd ⇒ quadratic
+2065|2nd difference = 2a (step 1)
+2066|1.5 Transformations
+2067|a stretches/reflects, h shifts sideways, k shifts up/down
+2068|(x − h): opposite sign
+2069|1.6 Vertex form
+2070|(x, y) → (x + h, ay + k); vertex + point ⇒ equation
+2071|step pattern a, 3a, 5a
+2072|A parabola has three descriptions that must agree: its <b>table</b> (second differences ⟦1⟧), its <b>graph</b> (vertex, direction, width) and its <b>equation</b> ⟦2⟧. Checking one against another catches most errors.
+2073|Function test and range together
+2074|For the relation ⟦1⟧: (a) explain why it is a function; (b) state its domain and range; (c) find the inputs with output ⟦2⟧.
+2075|<b>(a)</b> For each ⟦1⟧, the expression gives one value, so every vertical line meets the parabola once: a function.
+2076|<b>(b)</b> Domain ⟦1⟧. Since ⟦2⟧, the vertex ⟦3⟧ is a maximum: range ⟦4⟧.
+2077|<b>(c)</b> ⟦1⟧ or ⟦2⟧.
+2078|<b>Check.</b> ⟦1⟧ ✓ and ⟦2⟧ ✓. The intercepts are symmetric about ⟦3⟧ ✓
+2079|(a) one output per x; (b) D = ℝ, R: y ≤ 8; (c) x = 3, x = −1
+2080|Notation with a transformation
+2081|⟦1⟧ and ⟦2⟧. Write ⟦3⟧ in vertex form, find ⟦4⟧, and solve ⟦5⟧.
+2082|<b>Translate the notation.</b> ⟦1⟧, so ⟦2⟧: ⟦3⟧ moved ⟦4⟧ left and ⟦5⟧ down, vertex ⟦6⟧.
+2083|<b>Evaluate.</b> ⟦1⟧.
+2084|<b>Solve.</b> ⟦1⟧ or ⟦2⟧.
+2085|<b>Check.</b> ⟦1⟧ ✓, ⟦2⟧ ✓
+2086|⟦1⟧; ⟦2⟧; ⟦3⟧ or ⟦4⟧
+2087|From a table to vertex form
+2088|A quadratic has the values below. Use differences to find ⟦1⟧, use symmetry to find the vertex, and write the equation.<br>⟦2⟧ &nbsp; ⟦3⟧
+2089|<b>Differences.</b> First: ⟦1⟧. Second: ⟦2⟧. So ⟦3⟧.
+2090|<b>Vertex by symmetry.</b> ⟦1⟧ at ⟦2⟧ and ⟦3⟧, so the axis is ⟦4⟧ and the vertex is ⟦5⟧.
+2091|<b>Equation.</b> ⟦1⟧.
+2092|<b>Check.</b> ⟦1⟧: ⟦2⟧ ✓; ⟦3⟧: ⟦4⟧ ✓
+2093|A parabola has ⟦1⟧-intercepts ⟦2⟧ and ⟦3⟧ and passes through ⟦4⟧. Find its equation in vertex form and its range.
+2094|<b>Axis.</b> Midway between the intercepts: ⟦1⟧. So ⟦2⟧.
+2095|<b>Set up.</b> ⟦1⟧. Use ⟦2⟧: ⟦3⟧. Use ⟦4⟧: ⟦5⟧.
+2096|<b>Solve.</b> Subtract: ⟦1⟧, then ⟦2⟧.
+2097|<b>Equation and range.</b> ⟦1⟧; opens up with minimum ⟦2⟧: ⟦3⟧.
+2098|<b>Check.</b> ⟦1⟧ ✓ and ⟦2⟧ ✓
+2099|⟦1⟧; range ⟦2⟧
+2100|A model with restrictions
+2101|A diver's height above the water is ⟦1⟧ metres, ⟦2⟧ seconds after leaving the board. (a) How high is the board? (b) When does the diver enter the water? (c) State the domain and range.
+2102|<b>(a)</b> At ⟦1⟧: ⟦2⟧ m.
+2103|<b>(b)</b> ⟦1⟧ (the root ⟦2⟧ is before the dive, so rejected).
+2104|<b>(c)</b> Domain ⟦1⟧. The maximum ⟦2⟧ m occurs at ⟦3⟧ (inside the domain), and the lowest height is ⟦4⟧ at entry: range ⟦5⟧.
+2105|<b>Check.</b> ⟦1⟧ ✓
+2106|Vertical-line test.
+2107|A parabola opening up or down passes the test.
+2108|notation
+2109|Bracket the −3.
+2110|a < 0: the vertex is a maximum.
+2111|A quadratic table with step 1 has second difference ⟦1⟧. Enter ⟦2⟧.
+2112|Two parabolas, one point
+2113|⟦1⟧ and ⟦2⟧. Find ⟦3⟧ so that the graphs touch at exactly the point where ⟦4⟧, and confirm there is no other common point.
+2114|<b>Touch at ⟦1⟧:</b> ⟦2⟧, so ⟦3⟧.
+2115|<b>Other common points:</b> ⟦1⟧.
+2116|<b>Only ⟦1⟧:</b> a double root, so the graphs touch at ⟦2⟧ and nowhere else.
+2117|k = 4; the only common point is (2, 3)
+2118|A restricted range
+2119|⟦1⟧ is used only for ⟦2⟧. Find the range and explain which endpoint gives the largest value.
+2120|<b>Vertex inside:</b> ⟦1⟧ is in ⟦2⟧, so the minimum is ⟦3⟧.
+2121|<b>Endpoints:</b> ⟦1⟧; ⟦2⟧.
+2122|<b>Range:</b> ⟦1⟧. The endpoint farther from the axis ⟦2⟧ (⟦3⟧, distance 3) gives the larger value.
+2123|−5 ≤ y ≤ 13; x = 6 is farther from the axis
+2124|A parabola has vertex ⟦1⟧ and passes through ⟦2⟧. Enter its ⟦3⟧-intercept.
+2125|Find a first.
+2126|Expand both sides.
+2127|At ⟦1⟧ a quadratic takes values ⟦2⟧. Enter the ⟦3⟧-value of its vertex.
+2128|Use symmetry of the table.
+2129|Values ⟦1⟧ at ⟦2⟧ and ⟦3⟧: axis ⟦4⟧, vertex ⟦5⟧.
+2130|⟦1⟧. Enter the positive ⟦2⟧-intercept.
+2131|Solve f(x) = 0.
+2132|What is the fastest function test?
+2133|Look for one input with two outputs (repeated x, vertical line, ± when solving for y).
+2134|How do I find the range of a parabola?
+2135|Find the vertex y-value and the direction of opening (and check endpoints on a restricted domain).
+2136|How do differences connect to the equation?
+2137|Second difference = 2a (step 1), so the table gives the stretch factor.
+2138|What does the mapping rule do?
+2139|(x, y) → (x + h, ay + k) takes every point of y = x² to the transformed graph.
+2140|How many points determine a parabola in vertex form?
+2141|The vertex and one other point.
+2142|Function: one output per input.
+2143|f(a), f(x) = k, and their meaning in context.
+2144|Domain/range from graphs, equations and contexts.
+2145|Vertex form, mapping rule and equation from features.
+2146|Chapter 2 develops the algebra of quadratic expressions: expanding and factoring.
+#### ch1/asg.mjs
+2147|Assignment 1.1 — Relations and Functions
+2148|Knowledge & Understanding
+2149|1. State the domain and range of ⟦1⟧ and decide whether it is a function.
+2150|2. Decide whether the relation in the mapping diagram is a function. Explain. [[map|Mapping diagram for question 2]]
+2151|3. Solve for ⟦1⟧ and decide whether each is a function: (a) ⟦2⟧; (b) ⟦3⟧.
+2152|Thinking
+2153|4. The figure shows three graphs: a parabola, a sideways parabola and a horizontal line. Use the vertical-line test on each and name a vertical line that shows any failure. [[three|Three relations for question 4]]
+2154|5. Find every value of ⟦1⟧ for which ⟦2⟧ is not a function.
+2155|Communication
+2156|6. Explain why a repeated output does not stop a relation from being a function, but a repeated input can. Give one example of each.
+2157|7. A classmate says, "⟦1⟧ is a function because it is a straight line." Explain the error.
+2158|Application
+2159|8. The height of a ball is shown. Is height a function of time? Is time a function of height? Use the height ⟦1⟧ m in your answer. [[ball|h(t) = −5t² + 20t + 10]]
+2160|9. A store records each customer's receipt number and the total spent. Explain which quantity is a function of the other.
+2161|10. Is the relation ⟦1⟧ a function? Find all points with ⟦2⟧ and with ⟦3⟧.
+2162|Hard Level
+2163|11. For ⟦1⟧: (a) find the only input with exactly one output; (b) find the outputs for ⟦2⟧; (c) explain which inputs have no outputs.
+2164|12. Give a rule that pairs each real number ⟦1⟧ with an output so that the relation is a function, but swapping ⟦2⟧ and ⟦3⟧ gives a relation that is not a function. Prove both claims with specific points.
+2165|Assignment 1.2 — Function Notation
+2166|1. For ⟦1⟧, find ⟦2⟧, ⟦3⟧ and ⟦4⟧.
+2167|2. For ⟦1⟧, find ⟦2⟧ and solve ⟦3⟧.
+2168|3. Use the graph of ⟦1⟧ to find ⟦2⟧, ⟦3⟧ and every ⟦4⟧ with ⟦5⟧. [[read|y = p(x)]]
+2169|4. For ⟦1⟧, simplify ⟦2⟧ and use it to find ⟦3⟧. Check your answer by direct substitution.
+2170|5. ⟦1⟧ has ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧.
+2171|6. Explain the difference between ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ for ⟦5⟧, with the value of each.
+2172|7. Explain what ⟦1⟧ tells you about the graph of ⟦2⟧.
+2173|8. A drone's height is ⟦1⟧ m (graph shown). Find and interpret ⟦2⟧; find when the drone is ⟦3⟧ m high; state when it lands. [[drone|H(t) = −2t² + 18t]]
+2174|9. A caterer charges ⟦1⟧ dollars for ⟦2⟧ guests. Find ⟦3⟧, and the number of guests for a bill of ⟦4⟧ dollars.
+2175|10. For ⟦1⟧ and ⟦2⟧, solve ⟦3⟧ and state the points where the graphs meet.
+2176|11. ⟦1⟧. Solve ⟦2⟧ and check both answers.
+2177|12. ⟦1⟧ is the revenue (dollars) at ticket price ⟦2⟧. Find ⟦3⟧, the prices with ⟦4⟧, and explain why the price ⟦5⟧ makes no sense for this model.
+2178|Assignment 1.3 — Domain and Range
+2179|(−3, 5) closed
+2180|(5, 6) open
+2181|1. State the domain and range of ⟦1⟧.
+2182|2. State the domain and range of (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+2183|3. The graph has a closed end at ⟦1⟧, a corner at ⟦2⟧ and an open end at ⟦3⟧. State its domain and range. [[seg|Graph for question 3]]
+2184|4. Find the range of ⟦1⟧ on ⟦2⟧. Explain why the endpoints alone do not give the answer.
+2185|5. Write a quadratic in vertex form with domain ⟦1⟧, range ⟦2⟧, and axis of symmetry ⟦3⟧ that passes through ⟦4⟧.
+2186|6. Explain why every quadratic function has domain ⟦1⟧ but never has range ⟦2⟧.
+2187|7. Explain the meaning of open and closed dots, and how each is written in set notation.
+2188|8. A stone is thrown from a ⟦1⟧ m cliff: ⟦2⟧. Find the time it hits the ground, its maximum height, and the domain and range in context.
+2189|9. A pen is built against a wall with ⟦1⟧ m of fencing: ⟦2⟧. State the domain, find the maximum area, and state the range. Sketch the graph on the grid. [[pen|Grid for question 9]]
+2190|10. A company's profit ⟦1⟧ (thousands of dollars) is valid for ⟦2⟧. Find the range on this domain.
+2191|11. ⟦1⟧ on ⟦2⟧ has range ⟦3⟧. Find every possible value of ⟦4⟧.
+2192|12. A diver jumps from a ⟦1⟧ m board: ⟦2⟧. Find the domain and range in context, and explain why the range is not ⟦3⟧.
+2193|Assignment 1.4 — Comparing Linear and Quadratic Relations
+2194|1. Classify each relation as linear, quadratic or neither: (a) ⟦1⟧, ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+2195|2. A quadratic table (step 1) has second difference ⟦1⟧. Find ⟦2⟧.
+2196|3. Classify by expanding: (a) ⟦1⟧; (b) ⟦2⟧.
+2197|4. The plotted points are ⟦1⟧. Show with differences that they are quadratic and find the equation. [[data|Data for question 4]]
+2198|5. At ⟦1⟧ a quadratic has ⟦2⟧. Find ⟦3⟧, then the equation.
+2199|6. Explain the difference between constant first differences and constant second differences, using the words "rate of change".
+2200|7. Explain why the ⟦1⟧-values must be equally spaced before using differences.
+2201|8. A cart rolls down a ramp; its distance ⟦1⟧ (cm) at ⟦2⟧ s is ⟦3⟧. Show the relation is quadratic, find ⟦4⟧, and predict ⟦5⟧. Graph the data on the grid. [[ramp|Grid for question 8]]
+2202|9. Compare ⟦1⟧ and ⟦2⟧: find where they meet, and after which ⟦3⟧ the parabola grows faster per step.
+2203|10. A pattern has ⟦1⟧ tiles. Make a difference table for ⟦2⟧ to ⟦3⟧ and predict ⟦4⟧.
+2204|11. For ⟦1⟧ with step 1, show that the first difference from ⟦2⟧ to ⟦3⟧ is ⟦4⟧. Use it to find ⟦5⟧ and ⟦6⟧ if the first differences from ⟦7⟧ are ⟦8⟧.
+2205|12. A ball's heights at ⟦1⟧ s are ⟦2⟧ m. Find the model, its maximum height, and the time it lands (to one decimal).
+2206|Assignment 1.5 — Transformations of Quadratic Functions
+2207|1. Describe each as a transformation of ⟦1⟧: (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+2208|2. Map the key points ⟦1⟧, ⟦2⟧, ⟦3⟧ under ⟦4⟧.
+2209|3. Write the equation of ⟦1⟧ after (a) ⟦2⟧ units left; (b) a reflection in the ⟦3⟧-axis; (c) ⟦4⟧ units up.
+2210|4. The red and blue parabolas are each one transformation of ⟦1⟧ (grey). Write their equations and justify with a point. [[two|Red and blue are transformations of y = x²]]
+2211|5. ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and explain your method.
+2212|6. Explain, using the input that makes the bracket zero, why ⟦1⟧ moves left even though there is a plus sign.
+2213|7. Explain the difference between a vertical stretch by ⟦1⟧ and a vertical compression by ⟦2⟧, using the point ⟦3⟧.
+2214|8. Sketch ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ on the grid and label each vertex. [[grid|Grid for question 8]]
+2215|9. A satellite dish has cross-section ⟦1⟧. It is ⟦2⟧ m wide and ⟦3⟧ m deep. Find ⟦4⟧.
+2216|10. ⟦1⟧ passes through ⟦2⟧. Find ⟦3⟧, describe the transformation and give the image of ⟦4⟧.
+2217|11. ⟦1⟧ and ⟦2⟧ intersect where ⟦3⟧. Find ⟦4⟧, then the distance between the two vertices.
+2218|12. Show that for ⟦1⟧, a vertical stretch by ⟦2⟧ gives the same graph as a horizontal compression by ⟦3⟧. Then explain why this is not true for ⟦4⟧.
+2219|Assignment 1.6 — Graphing Quadratics in Vertex Form
+2220|1. For ⟦1⟧, state the vertex, axis of symmetry, direction of opening, stretch factor, domain and range.
+2221|2. Map ⟦1⟧ and ⟦2⟧ under ⟦3⟧.
+2222|3. Without solving, state the number of ⟦1⟧-intercepts of (a) ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+2223|4. Find the equation of the parabola shown (vertex and one point marked). [[find|Parabola for question 4]]
+2224|5. A parabola has ⟦1⟧-intercepts ⟦2⟧ and ⟦3⟧ and passes through ⟦4⟧. Find its vertex form.
+2225|6. Describe, in order, the transformations from ⟦1⟧ to ⟦2⟧, and explain why the stretch must come before the vertical translation.
+2226|7. Explain how the signs of ⟦1⟧ and ⟦2⟧ tell you the number of ⟦3⟧-intercepts.
+2227|8. Graph ⟦1⟧ on the grid using the step pattern; label the vertex and intercepts. [[grid|Grid for question 8]]
+2228|9. A parabolic arch is ⟦1⟧ m wide and ⟦2⟧ m high. Place it on the grid, find its equation, and find the height ⟦3⟧ m from one foot. [[arch|Grid for question 9]]
+2229|10. A ball thrown from ⟦1⟧ m reaches its maximum height of ⟦2⟧ m after travelling ⟦3⟧ m horizontally. Find a model and the height after ⟦4⟧ m of travel.
+2230|11. A truck ⟦1⟧ m wide and ⟦2⟧ m tall approaches a parabolic tunnel ⟦3⟧ m wide at the base and ⟦4⟧ m high. Can it pass through the centre? Show your work.
+2231|12. ⟦1⟧ passes through ⟦2⟧, ⟦3⟧ and ⟦4⟧. Find ⟦5⟧, ⟦6⟧ and ⟦7⟧, and explain how symmetry helps.
+#### ch1/written.mjs
+2232|(a) Decide whether the mapping diagram shows a function, and explain. (b) State its domain and range. (c) Change one arrow so that it becomes a function.
+2233|(a) Not a function: the input ⟦1⟧ has two outputs. (b) ⟦2⟧, ⟦3⟧. (c) e.g. remove ⟦4⟧. [2, 1, 1.]
+2234|For ⟦1⟧: (a) solve for ⟦2⟧; (b) explain with the vertical-line test why it is not a function, naming two points with the same input; (c) state the only input with one output.
+2235|(a) ⟦1⟧. (b) ⟦2⟧ gives ⟦3⟧ and ⟦4⟧. (c) ⟦5⟧. [2, 2, 1.]
+2236|⟦1⟧ (graph shown). (a) Find ⟦2⟧ and ⟦3⟧. (b) Solve ⟦4⟧. (c) Explain how part (b) appears on the graph.
+2237|(a) ⟦1⟧, ⟦2⟧. (b) ⟦3⟧: ⟦4⟧ or ⟦5⟧. (c) the line ⟦6⟧ meets the curve at ⟦7⟧ and ⟦8⟧. [1, 2, 1.]
+2238|A rocket's height is ⟦1⟧ m. (a) Find and interpret ⟦2⟧. (b) Find when the rocket is ⟦3⟧ m high. (c) Find ⟦4⟧ and explain why it shows a limit of the model.
+2239|(a) ⟦1⟧: ⟦2⟧ m after ⟦3⟧ s. (b) ⟦4⟧: ⟦5⟧, ⟦6⟧. (c) ⟦7⟧: negative height, the rocket has landed at ⟦8⟧. [1, 2, 2.]
+2240|State the domain and range of each: (a) ⟦1⟧; (b) the graph shown (closed dot at ⟦2⟧, open dot at ⟦3⟧); (c) ⟦4⟧.
+2241|A ball is kicked from the ground: ⟦1⟧. (a) When does it land? (b) Find its maximum height. (c) State the domain and range in context and explain each restriction.
+2242|(a) ⟦1⟧ s. (b) at ⟦2⟧: ⟦3⟧ m. (c) ⟦4⟧ (from the kick to landing); ⟦5⟧ (ground to peak). [1, 2, 2.]
+2243|For ⟦1⟧ the values are ⟦2⟧. (a) Show with a difference table that the relation is quadratic. (b) Find ⟦3⟧, ⟦4⟧, ⟦5⟧. (c) Predict ⟦6⟧ at ⟦7⟧.
+2244|(a) First ⟦1⟧; second ⟦2⟧. (b) ⟦3⟧, ⟦4⟧, ⟦5⟧: ⟦6⟧. (c) ⟦7⟧. [2, 1, 1.]
+2245|A pattern of dots has ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. (a) Show the pattern is quadratic. (b) Find a formula. (c) Which figure has ⟦5⟧ dots?
+2246|(a) First ⟦1⟧; second ⟦2⟧. (b) ⟦3⟧. (c) ⟦4⟧: ⟦5⟧. [1, 2, 2.]
+2247|The red and blue parabolas are each a single transformation of ⟦1⟧ (grey). (a) Write both equations. (b) Describe each transformation. (c) Give the image of ⟦2⟧ under each.
+2248|(a) red ⟦1⟧; blue ⟦2⟧. (b) 3 right; compression by ⟦3⟧. (c) ⟦4⟧; ⟦5⟧. [2, 1, 1.]
+2249|(a) ⟦1⟧ passes through ⟦2⟧ and ⟦3⟧; find ⟦4⟧. (b) ⟦5⟧ passes through ⟦6⟧; find ⟦7⟧ and describe it. (c) ⟦8⟧ touches the line ⟦9⟧; find ⟦10⟧.
+2250|(a) ⟦1⟧. (b) ⟦2⟧: compression by ⟦3⟧, reflection. (c) ⟦4⟧ has one root: ⟦5⟧. [1, 2, 2.]
+2251|Graph ⟦1⟧ on the grid using the step pattern. State the vertex, axis, intercepts, domain and range.
+2252|Vertex ⟦1⟧; axis ⟦2⟧; ⟦3⟧-intercepts ⟦4⟧, ⟦5⟧; ⟦6⟧-intercept ⟦7⟧; ⟦8⟧; ⟦9⟧. [2, 2.]
+2253|A parabolic bridge arch spans ⟦1⟧ m and is ⟦2⟧ m high. (a) Choose axes and write its equation in vertex form. (b) Find the height ⟦3⟧ m from one foot. (c) A boat ⟦4⟧ m wide and ⟦5⟧ m tall passes under the centre. Will it fit?
+2254|(a) feet ⟦1⟧, vertex ⟦2⟧: ⟦3⟧. (b) ⟦4⟧ m. (c) at ⟦5⟧: ⟦6⟧: fits. [2, 2, 2.]

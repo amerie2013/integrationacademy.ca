@@ -1,0 +1,676 @@
+580|4.4 Le discriminant et le nombre de racines
+581|Le discriminant et le nombre de racines
+582|Dans la formule quadratique, l'expression sous le radical, ⟦1⟧, s'appelle le <b>discriminant</b>. Il détermine le nombre de racines réelles de l'équation sans la résoudre : un nombre positif a deux racines carrées, zéro en a une seule et un nombre négatif n'en a aucune. Sur le graphique, c'est le nombre de points d'intersection avec l'axe des ⟦2⟧. Le discriminant répond aussi, en une ligne de calcul, à des questions comme « cette balle peut-elle atteindre 30 m? ».
+583|calculer le discriminant ⟦1⟧;
+584|relier ⟦1⟧, ⟦2⟧, ⟦3⟧ à deux racines réelles, une seule ou aucune, et aux abscisses à l'origine;
+585|utiliser le discriminant pour décider si une expression du second degré se factorise sur les entiers;
+586|trouver les valeurs d'un paramètre k qui donnent un nombre de racines voulu;
+587|utiliser le discriminant pour décider si une valeur peut être atteinte en contexte.
+588|A1.7 (relier les racines réelles d'une équation du second degré aux abscisses à l'origine du graphique, et relier le nombre de racines réelles à la valeur du discriminant)
+589|Combien d'abscisses à l'origine ⟦1⟧ a-t-elle?
+590|Une.
+591|Oui, ⟦1⟧.
+592|Deux racines distinctes
+593|le graphique coupe l'axe deux fois
+594|Une racine (double)
+595|le graphique manque l'axe
+596|D est un carré parfait (a, b, c entiers)
+597|se factorise sur les entiers
+598|📌 Ce que t'apprend le discriminant
+599|Racines réelles
+600|Graphique de y = ax² + bx + c
+601|deux différentes
+602|une (répétée)
+603|touche l'axe des x au sommet
+604|ne coupe pas l'axe des x
+605|Violet D = 16 (deux), bleu D = 0 (une), rouge D = −11 (aucune).
+606|Pourquoi ça fonctionne : la formule donne ⟦1⟧. Si ⟦2⟧, le ⟦3⟧ donne deux valeurs différentes; si ⟦4⟧, les deux valent ⟦5⟧; si ⟦6⟧, la racine carrée n'est pas un nombre réel. De plus, lorsque ⟦7⟧ sont des entiers et que ⟦8⟧ est un carré parfait, les racines sont rationnelles et l'expression se factorise sur les entiers.
+607|Réécris sous la forme ax² + bx + c = 0 avant de lire a, b, c.
+608|Élève b au carré avec son signe : b = −7 donne b² = 49.
+609|−4ac est négatif lorsque a et c sont tous deux négatifs : a = −2, c = −3 donne −4ac = −24.
+610|D = 0 signifie quand même une racine RÉELLE, pas aucune.
+611|Un D positif qui n'est pas un carré parfait donne quand même deux racines réelles (irrationnelles).
+612|Compter les racines
+613|Trouve le nombre de racines réelles de (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+614|<b>(a)</b> ⟦1⟧ : deux racines réelles.
+615|<b>(b)</b> ⟦1⟧ : une racine réelle (le graphique touche l'axe en ⟦2⟧).
+616|<b>(c)</b> ⟦1⟧ : aucune racine réelle.
+617|(a) deux; (b) une; (c) aucune
+618|Se factorise-t-elle?
+619|Utilise le discriminant pour décider si chacune se factorise sur les entiers : (a) ⟦1⟧; (b) ⟦2⟧.
+620|<b>(a)</b> ⟦1⟧ : un carré parfait, donc elle se factorise. Racines ⟦2⟧ ou ⟦3⟧ : ⟦4⟧.
+621|<b>(b)</b> ⟦1⟧, pas un carré parfait : aucun facteur à coefficients entiers (les racines sont irrationnelles).
+622|(a) se factorise : (3x − 4)(2x + 3); (b) ne se factorise pas sur les entiers
+623|Trouver k pour une seule racine
+624|Pour quelles valeurs de ⟦1⟧ l'équation ⟦2⟧ a-t-elle exactement une racine réelle?
+625|<b>Condition.</b> Une seule racine signifie ⟦1⟧.
+626|<b>Vérification.</b> ⟦1⟧ : ⟦2⟧; ⟦3⟧ : ⟦4⟧ ✓
+627|k = 8 ou k = −8
+628|Trouver k pour deux racines
+629|<b>Condition.</b> ⟦1⟧.
+630|<b>Inéquation.</b> ⟦1⟧.
+631|<b>Vérifier avec le graphique.</b> ⟦1⟧ a pour minimum ⟦2⟧ en ⟦3⟧; additionner ⟦4⟧ le fait monter à ⟦5⟧. Pour deux points d'intersection, il faut ⟦6⟧ ✓
+632|Peut-elle atteindre cette hauteur?
+633|La hauteur d'une balle est ⟦1⟧ m. Peut-elle atteindre ⟦2⟧ m? ⟦3⟧ m?
+634|<b>18 m.</b> ⟦1⟧ : ⟦2⟧. Non.
+635|<b>17 m.</b> ⟦1⟧ : ⟦2⟧. Oui, à deux moments.
+636|<b>Interpréter.</b> La hauteur maximale est entre ⟦1⟧ et ⟦2⟧ m : sommet en ⟦3⟧, ⟦4⟧ m ✓
+637|<b>Temps pour 17 m.</b> ⟦1⟧ ou ⟦2⟧.
+638|18 m : non (D < 0); 17 m : oui, à t = 1.6 s et 2 s
+639|Entre le discriminant de ⟦1⟧.
+640|Entre la valeur positive de ⟦1⟧ pour laquelle ⟦2⟧ a une seule racine.
+641|Est-ce que ⟦1⟧ se factorise sur les entiers?
+642|⟦1⟧ n'est pas un carré parfait.
+643|Un intervalle de valeurs de k
+644|Pour quelles valeurs de ⟦1⟧ l'équation ⟦2⟧ n'a-t-elle aucune racine réelle?
+645|<b>Condition.</b> ⟦1⟧ : ⟦2⟧.
+646|<b>Vérifier ⟦1⟧.</b> ⟦2⟧ ✓; ⟦3⟧ : ⟦4⟧ (une racine).
+647|<b>Réponse.</b> ⟦1⟧.
+648|Une droite et une parabole
+649|Trouve les valeurs de ⟦1⟧ pour lesquelles la droite ⟦2⟧ touche la parabole ⟦3⟧ en exactement un point.
+650|<b>Égaler.</b> ⟦1⟧.
+651|<b>Un seul point d'intersection.</b> ⟦1⟧.
+652|<b>Vérifier ⟦1⟧.</b> ⟦2⟧ : contact en ⟦3⟧ ✓
+653|m = 4 ou m = −4
+654|Entre le plus grand entier ⟦1⟧ pour lequel ⟦2⟧ a deux racines réelles.
+655|Pour quel ⟦1⟧ l'équation ⟦2⟧ a-t-elle une seule racine, avec ⟦3⟧?
+656|⟦1⟧. Entre le plus grand nombre entier de mètres que l'objet atteint.
+657|Maximum à t = 2.
+658|⟦1⟧; pour ⟦2⟧, ⟦3⟧.
+659|Combien de fois la droite ⟦1⟧ coupe-t-elle ⟦2⟧?
+660|Pour quel ⟦1⟧ le discriminant de ⟦2⟧ est-il égal à ⟦3⟧? (Elle se factorise alors.)
+661|Qu'est-ce que le discriminant?
+662|D = b² − 4ac, l'expression sous le radical dans la formule quadratique.
+663|Comment D compte-t-il les racines?
+664|D > 0 : deux; D = 0 : une; D < 0 : aucune.
+665|Que signifie D sur le graphique?
+666|Le nombre d'abscisses à l'origine de y = ax² + bx + c.
+667|Comment D montre-t-il qu'une expression se factorise?
+668|Avec des coefficients entiers, D doit être un carré parfait.
+669|Comment trouver k pour une seule racine?
+670|Pose D = 0 et isole k.
+671|D > 0 deux racines; D = 0 une; D < 0 aucune.
+672|D carré parfait ⇒ racines rationnelles ⇒ se factorise.
+673|Utilise D pour savoir si une valeur est atteinte ou si une droite touche la courbe.
+674|la leçon 4.5 résout des problèmes de maximum et de minimum à l'aide du sommet.
+675|Trouve ⟦1⟧ et le nombre de racines de ⟦2⟧.
+676|⟦1⟧ : deux racines.
+677|⟦1⟧ est un carré parfait, donc elles sont rationnelles : ⟦2⟧.
+678|Le graphique coupe l'axe deux fois \checkmark
+679|⟦1⟧; deux
+680|Une racine
+681|Trouve ⟦1⟧ pour ⟦2⟧.
+682|⟦1⟧ : une racine.
+683|Le sommet est sur l'axe \checkmark
+684|⟦1⟧; une
+685|Aucune racine
+686|Aucune racine réelle.
+687|Le maximum ⟦1⟧ est sous l'axe \checkmark
+688|⟦1⟧; aucune
+689|Factorisable?
+690|⟦1⟧ : oui.
+691|Racines ⟦1⟧.
+692|oui : ⟦1⟧
+693|k pour une seule racine
+694|Trouve ⟦1⟧ pour que ⟦2⟧ ait une seule racine.
+695|k pour deux racines
+696|Trouve ⟦1⟧ pour que ⟦2⟧ ait deux racines.
+697|La violette (⟦1⟧) coupe l'axe, la bleue (⟦2⟧) le touche, la rouge (⟦3⟧) le manque \checkmark
+698|k pour aucune racine
+699|Pour quel ⟦1⟧ l'équation ⟦2⟧ n'a-t-elle aucune racine réelle?
+700|\textbf{Vérifier ⟦1⟧ :} ⟦2⟧ \checkmark (graphique illustré)
+701|Droite et parabole
+702|Combien de fois ⟦1⟧ coupe-t-elle ⟦2⟧?
+703|⟦1⟧ : un point.
+704|La droite est tangente en ⟦1⟧ \checkmark
+705|une fois, en ⟦1⟧
+706|Atteindre une hauteur?
+707|⟦1⟧. L'objet peut-il atteindre une hauteur de ⟦2⟧ m?
+708|Non : le maximum est ⟦1⟧ m.
+709|non (maximum ⟦1⟧ m)
+710|Trouve le discriminant de ⟦1⟧.
+711|Combien de racines ⟦1⟧ a-t-elle?
+712|aucune (⟦1⟧)
+713|Est-ce que ⟦1⟧ se factorise? Utilise ⟦2⟧.
+714|⟦1⟧ : oui, ⟦2⟧
+715|Trouve ⟦1⟧ pour que ⟦2⟧ n'ait aucune racine.
+716|⟦1⟧ : une fois
+717|⟦1⟧. Trouve la plus grande hauteur ⟦2⟧ (à une décimale près) pour laquelle ⟦3⟧ a une solution.
+718|Trouve les valeurs de ⟦1⟧ pour lesquelles ⟦2⟧ est tangente à ⟦3⟧.
+719|Explique, à l'aide de la formule, pourquoi ⟦1⟧ signifie aucune racine réelle. Illustre avec un graphique.
+720|⟦1⟧ n'est pas réel
+721|Pour quels ⟦1⟧ l'équation ⟦2⟧ a-t-elle des racines entières? Donne trois valeurs.
+722|⟦1⟧ carré parfait : p. ex. ⟦2⟧
+723|Montre que ⟦1⟧ a deux racines réelles pour chaque ⟦2⟧.
+724|Le discriminant ⟦1⟧ détermine le nombre de racines réelles : deux si ⟦2⟧, une si ⟦3⟧, aucune si ⟦4⟧. Ce sont les points d'intersection de ⟦6⟧ avec l'axe des ⟦5⟧. Avec des coefficients entiers, un ⟦7⟧ carré parfait signifie que l'expression se factorise. En posant des conditions sur ⟦8⟧, on trouve des paramètres et on sait si une valeur peut être atteinte.
+725|Calculer ⟦1⟧.
+726|Compter les racines et les points d'intersection avec l'axe.
+727|Décider si l'expression se factorise.
+728|Trouver des paramètres à partir de conditions.
+729|Tangente
+730|touche en un seul point
+731|Sans résoudre, lesquelles des expressions ⟦1⟧, ⟦2⟧ et ⟦3⟧ sont égales à zéro pour un certain ⟦4⟧? Esquisse pour vérifier.
+732|1. Le test
+733|\begin{center}\begin{tabular}{@{}lll@{}}⟦1⟧ & deux racines & coupe deux fois\\ ⟦2⟧ & une racine & touche\\ ⟦3⟧ & aucune & manque\end{tabular}\end{center}⏎⟦E1⟧
+734|2. Paramètres
+735|Remplace la condition par une équation ou une inéquation en ⟦1⟧ et isole le paramètre.
+736|Mettez des parenthèses pour les coefficients négatifs.
+737|⟦1⟧ correspond à une seule racine réelle.
+738|Reliez chaque réponse au graphique.
+739|Si ⟦1⟧, le graphique de ⟦2⟧ …
+740|touche l'axe des x une seule fois
+741|manque l'axe des x
+742|est une droite
+743|Deux racines.
+744|Si ⟦1⟧, l'équation a …
+745|une racine réelle
+746|deux racines réelles
+747|une infinité de racines
+748|Si ⟦1⟧, la parabole ne coupe pas l'axe des ⟦2⟧.
+749|Pour ⟦1⟧, ⟦2⟧ ____.
+750|La figure montre le graphique de y = ax² + bx + c. Que peux-tu dire de D?
+751|Il manque l'axe des x.
+752|Cette parabole touche l'axe des x en (2, 0). Quelle est la valeur de son discriminant?
+753|Elle touche l'axe des x une seule fois.
+754|Entre le plus petit entier ⟦1⟧ pour lequel ⟦2⟧ n'a aucune racine réelle.
+755|Pour quel ⟦1⟧ l'équation ⟦2⟧ a-t-elle une seule racine?
+756|seulement avec des décimales
+757|seulement si x > 0
+758|D = 9 + 32 = 41, pas un carré parfait.
+759|Si ⟦1⟧ et ⟦2⟧, alors ⟦3⟧ a deux racines réelles.
+760|−4ac > 0, donc D > b² ≥ 0.
+761|En combien de points la droite y = 2x coupe-t-elle la parabole y = x² + 1?
+762|La figure montre la parabole y = x² − 4x + k pour k = 3, 4 et 5. Quelle valeur ne donne aucune racine réelle?
+763|⟦1⟧. Entre le discriminant de ⟦2⟧.
+764|⟦1⟧ n'a aucune solution réelle lorsque ⟦2⟧ est plus ____ que ⟦3⟧.
+765|petit
+766|inférieur
+767|Pour quel ⟦1⟧ la droite ⟦2⟧ est-elle tangente à ⟦3⟧?
+768|Pour combien d'entiers ⟦1⟧ l'équation ⟦2⟧ n'a-t-elle aucune racine réelle?
+769|Pour ⟦1⟧ sans racine réelle, entre le plus petit entier ⟦2⟧.
+770|⟦1⟧. Entre le plus grand nombre entier de mètres que ⟦2⟧ atteint.
+771|Maximum à t = 2 : 20.6 m; D est négatif pour 21 m.
+772|L'équation ⟦1⟧ a une seule racine. Entre la valeur positive de ⟦2⟧.
+773|Choisis toutes les valeurs de ⟦1⟧ pour lesquelles ⟦2⟧ a exactement une racine.
+774|Le graphique montre y = ax² + bx + c avec a > 0 et le sommet sous l'axe des x. Qu'est-ce qui est nécessairement vrai?
+775|Elle coupe l'axe deux fois.
+776|La figure montre la hauteur d'une balle h(t) = −5t² + 20t et la droite h = 25. Utilise D pour expliquer.
+777|D = 400 − 500 < 0 : elle n'atteint jamais 25 m
+778|D = 0 : elle atteint tout juste 25 m
+779|D > 0 : elle passe à 25 m deux fois
+780|on ne peut pas utiliser D
+781|La hauteur maximale est de 20 m.
+782|⟦1⟧ a deux racines réelles pour chaque ⟦2⟧ réel.
+783|Si ⟦1⟧ est un carré parfait, les racines sont nécessairement entières.
+784|Elles sont rationnelles, p. ex. 2x² − x − 1 = 0 : 1 et −½.
+785|Pour quel ⟦1⟧ la droite ⟦2⟧ coupe-t-elle ⟦3⟧ exactement une fois, avec ⟦4⟧?
+786|Pour ⟦1⟧, le sommet est sur l'axe des ⟦2⟧. Entre ⟦3⟧.
+787|Pour quelle valeur de ⟦1⟧ l'équation ⟦2⟧ a-t-elle une seule racine, avec ⟦3⟧?
+788|Un rectangle a un périmètre de ⟦1⟧ m. Quelle est la plus grande aire ⟦2⟧ pour laquelle ⟦3⟧ a une solution réelle?
+789|La figure montre trois paraboles y = x² + 4x + c pour c = 2, 4, 6. Laquelle a D = 0?
+790|Pour ⟦1⟧, entre la plus grande puissance ⟦2⟧ pour laquelle ⟦3⟧ a une solution.
+791|4.5 Problèmes de maximum et de minimum
+792|Problèmes de maximum et de minimum
+793|Bien des questions réelles demandent la <b>meilleure</b> valeur : la plus grande hauteur, la plus grande aire, le revenu le plus élevé, le coût le plus bas. Lorsque la quantité est modélisée par une fonction du second degré, la meilleure valeur est au <b>sommet</b> : un maximum si la parabole est ouverte vers le bas, un minimum si elle est ouverte vers le haut. On peut trouver le sommet en complétant le carré, en faisant la moyenne des zéros ou par factorisation partielle — puis il faut l'interpréter : à la fois la valeur optimale et l'entrée qui la produit.
+794|écrire un modèle du second degré pour une situation de maximum ou de minimum;
+795|trouver le sommet en complétant le carré, à l'aide des zéros ou par factorisation partielle;
+796|donner à la fois la valeur optimale et l'entrée qui la produit, avec les unités;
+797|résoudre des problèmes de revenu avec des hausses ou des baisses de prix;
+798|vérifier que l'optimum est dans le domaine permis.
+799|A3.3 (résoudre des problèmes tirés d'applications réelles à partir de la représentation algébrique d'une fonction du second degré, portant sur la hauteur maximale et d'autres valeurs optimales), A2.4, A2.11
+800|⟦1⟧ et ⟦2⟧; axe ⟦3⟧.
+801|le maximum ou le minimum de la quantité
+802|plus grande aire 200 m²
+803|Entrée optimale
+804|la valeur de la variable qui donne l'optimum
+805|largeur 10 m
+806|prix × nombre vendu
+807|Maximum
+808|sommet d'une parabole ouverte vers le bas
+809|Minimum
+810|sommet d'une parabole ouverte vers le haut
+811|📌 Trois façons de trouver le sommet
+812|Méthode
+813|Idéale lorsque
+814|Faire la moyenne des zéros
+815|le modèle est sous forme factorisée
+816|zéros 0 et 20 → x = 10
+817|forme générale, il faut le sommet exact
+818|Factorisation partielle / x = −b/(2a)
+819|vérification rapide à partir de la forme générale
+820|Une réponse complète donne les <b>deux</b> nombres : « L'aire maximale est de ⟦1⟧ m², lorsque la largeur est de ⟦2⟧ m. » Vérifie toujours que l'entrée est permise (un prix négatif ou une largeur plus grande que la clôture n'a aucun sens).
+821|max. (10, 200)
+822|A = x(40 − 2x) : le maximum est à mi-chemin entre les zéros.
+823|Le maximum est la valeur de y au sommet; la valeur de x te dit QUAND ou OÙ il se produit.
+824|Dans les problèmes de revenu, le nouveau prix est (ancien prix + x) et la nouvelle quantité est (ancienne quantité − taux·x).
+825|Réponds à la question posée : « quel prix? » demande le prix, pas seulement x.
+826|Vérifie que l'optimum est dans le domaine (p. ex. des largeurs entre 0 et la moitié de la clôture).
+827|Une parabole ouverte vers le haut a un minimum, pas un maximum.
+828|Hauteur maximale
+829|La hauteur d'une balle est ⟦1⟧ m. Trouve sa hauteur maximale et le moment où elle l'atteint.
+830|<b>Plan.</b> ⟦1⟧ : le sommet est un maximum.
+831|<b>Compléter le carré.</b> ⟦1⟧.
+832|<b>Forme canonique.</b> ⟦1⟧.
+833|<b>Réponse.</b> Maximum de ⟦1⟧ m à ⟦2⟧ s.
+834|<b>Vérification.</b> ⟦1⟧ ✓; symétrie : ⟦2⟧ ✓
+835|47 m à 3 s
+836|Clôturer un rectangle
+837|Une fermière a ⟦1⟧ m de clôture pour un champ rectangulaire séparé en deux parties égales par une clôture parallèle à la largeur. Trouve l'aire totale maximale.
+838|<b>Modéliser.</b> Soit ⟦1⟧ la largeur (trois clôtures de longueur ⟦2⟧); la longueur est ⟦3⟧.
+839|<b>Aire.</b> ⟦1⟧.
+840|<b>Zéros.</b> ⟦1⟧ et ⟦2⟧; sommet en ⟦3⟧.
+841|<b>Maximum.</b> ⟦1⟧ m²; dimensions ⟦2⟧ m sur ⟦3⟧ m.
+842|<b>Vérification.</b> ⟦1⟧ : ⟦2⟧ ✓
+843|600 m² avec une largeur de 20 m et une longueur de 30 m
+844|Revenu avec des hausses de prix
+845|Un centre d'entraînement demande ⟦1⟧ dollars par mois et a ⟦2⟧ membres. À chaque augmentation de ⟦3⟧ dollars, il perd ⟦4⟧ membres. Quel prix maximise le revenu?
+846|<b>Modéliser.</b> Après ⟦1⟧ augmentations : prix ⟦2⟧, membres ⟦3⟧. ⟦4⟧.
+847|<b>Optimum.</b> Prix de ⟦1⟧ dollars, ⟦2⟧ membres.
+848|<b>Revenu maximal.</b> ⟦1⟧ dollars par mois.
+849|<b>Vérification.</b> En ⟦1⟧ : ⟦2⟧; en ⟦3⟧ : ⟦4⟧ ✓ les deux sont plus petits.
+850|45 dollars par mois (revenu de 20 250 dollars)
+851|Deux nombres
+852|Deux nombres diffèrent de ⟦1⟧. Trouve les nombres dont le produit est le plus petit possible.
+853|<b>Modéliser.</b> Nombres ⟦1⟧ et ⟦2⟧; produit ⟦3⟧.
+854|<b>Ouverte vers le haut.</b> ⟦1⟧ : le sommet est un minimum.
+855|<b>Compléter le carré.</b> ⟦1⟧ : minimum ⟦2⟧ en ⟦3⟧.
+856|<b>Nombres.</b> ⟦1⟧ et ⟦2⟧.
+857|<b>Vérification.</b> ⟦1⟧; essaie ⟦2⟧ et ⟦3⟧ : ⟦4⟧ ✓
+858|−6 et 6 (produit −36)
+859|Un appareil dans un circuit de ⟦1⟧ V et de résistance ⟦2⟧ Ω utilise une puissance de ⟦3⟧ watts pour un courant de ⟦4⟧ ampères. Trouve le courant qui donne la puissance maximale.
+860|<b>Ouverte vers le bas.</b> ⟦1⟧.
+861|<b>Zéros.</b> ⟦1⟧ ou ⟦2⟧.
+862|<b>Sommet.</b> ⟦1⟧ A : ⟦2⟧ W.
+863|<b>Vérifier en complétant le carré.</b> ⟦1⟧ ✓
+864|8 A donne la puissance maximale, 96 W
+865|⟦1⟧. Entre la hauteur maximale (m).
+866|Sommet t = 4.
+867|Un rectangle a un périmètre de ⟦1⟧ m. Entre son aire maximale (m²).
+868|Sommet ⟦1⟧ : ⟦2⟧.
+869|revenu
+870|⟦1⟧. Entre la valeur de ⟦2⟧ qui donne le revenu maximal.
+871|Zéros −20 et 40.
+872|La somme de deux nombres est ⟦1⟧. Entre leur produit maximal.
+873|max. ou min.
+874|Est-ce que ⟦1⟧ a un maximum ou un minimum?
+875|minimum
+876|maximum
+877|Ouverte vers le haut : minimum ⟦1⟧ en ⟦2⟧.
+878|Une baisse de prix
+879|Un théâtre vend ⟦1⟧ billets à ⟦2⟧ dollars. Chaque baisse de ⟦3⟧ dollar fait vendre ⟦4⟧ billets de plus. Trouve le prix qui donne le revenu maximal.
+880|<b>Modéliser.</b> Après ⟦1⟧ baisses : prix ⟦2⟧, billets ⟦3⟧ : ⟦4⟧.
+881|<b>Zéros.</b> ⟦1⟧ et ⟦2⟧; sommet ⟦3⟧.
+882|<b>Optimum.</b> Prix de ⟦1⟧ dollars, ⟦2⟧ billets, revenu de ⟦3⟧ dollars.
+883|30 dollars (revenu de 13 500 dollars)
+884|Une clôture le long d'une rivière
+885|⟦1⟧ m de clôture entourent un rectangle le long d'une rivière droite (pas de clôture du côté de la rivière). Trouve l'aire maximale et les dimensions.
+886|<b>Modéliser.</b> Deux largeurs ⟦1⟧, longueur ⟦2⟧ : ⟦3⟧.
+887|<b>Sommet.</b> Zéros ⟦1⟧ et ⟦2⟧ : ⟦3⟧.
+888|<b>Réponse.</b> ⟦1⟧ m sur ⟦2⟧ m, aire de ⟦3⟧ m².
+889|Un magasin vend ⟦1⟧ articles à ⟦2⟧ dollars; chaque hausse de ⟦3⟧ dollar fait perdre ⟦4⟧ ventes. Entre le prix optimal (en dollars).
+890|Zéros ⟦1⟧ et ⟦2⟧ : ⟦3⟧.
+891|Prix ⟦1⟧.
+892|Deux nombres diffèrent de ⟦1⟧. Entre le minimum de leur produit.
+893|⟦1⟧. Entre la puissance maximale.
+894|Sommet I = 4.5.
+895|Un rectangle a deux côtés sur les axes positifs et son coin opposé sur la droite ⟦1⟧. Entre son aire maximale.
+896|Zéros ⟦1⟧ et ⟦2⟧ : ⟦3⟧, ⟦4⟧.
+897|Un modèle de coût est ⟦1⟧ dollars. Entre le coût minimal.
+898|Sommet x = 30.
+899|Où se trouve le maximum ou le minimum d'une fonction du second degré?
+900|Au sommet : maximum si a < 0, minimum si a > 0.
+901|Quelles sont les façons les plus rapides de trouver le sommet?
+902|Faire la moyenne des zéros, compléter le carré ou utiliser x = −b/(2a).
+903|Comment construire un modèle de revenu?
+904|R = (nouveau prix)(nouvelle quantité), chacun écrit en fonction du nombre de changements x.
+905|Qu'est-ce qui rend une réponse complète?
+906|La valeur optimale et l'entrée qui la donne, avec les unités.
+907|Pourquoi vérifier le domaine?
+908|Le sommet pourrait se trouver là où le modèle n'a pas de sens.
+909|Optimum = sommet.
+910|Forme factorisée → moyenne des zéros; forme générale → compléter le carré.
+911|Revenu : (prix)(quantité).
+912|Donne la valeur et l'endroit où elle se produit.
+913|la leçon 4.6 révise le chapitre 4.
+914|⟦1⟧. Trouve la hauteur maximale.
+915|Maximum de ⟦1⟧ m à ⟦2⟧ s.
+916|Rectangle de périmètre fixe
+917|Trouve la plus grande aire d'un rectangle de périmètre ⟦1⟧ m.
+918|⟦1⟧; zéros ⟦2⟧, ⟦3⟧.
+919|Un carré de ⟦1⟧.
+920|Clôture contre un mur
+921|⟦1⟧ m de clôture ferment trois côtés d'un enclos contre un mur. Trouve l'aire maximale.
+922|Dimensions ⟦1⟧ m sur ⟦2⟧ m.
+923|Revenu (hausse)
+924|On vend ⟦1⟧ billets à ⟦2⟧ dollars; chaque hausse de ⟦3⟧ dollar fait perdre ⟦4⟧ ventes. Trouve le meilleur prix.
+925|⟦1⟧ : prix ⟦2⟧, ventes ⟦3⟧.
+926|⟦1⟧ dollars.
+927|⟦1⟧ dollars
+928|Revenu (baisse)
+929|Un café vend ⟦1⟧ boissons à ⟦2⟧ dollars; chaque baisse de ⟦3⟧ en fait vendre ⟦4⟧ de plus. Trouve le meilleur prix.
+930|⟦1⟧; zéros ⟦2⟧, ⟦3⟧; sommet à mi-chemin, en ⟦4⟧.
+931|Prix de ⟦1⟧ dollars; boissons ⟦2⟧.
+932|⟦1⟧ dollars, en hausse par rapport à ⟦2⟧ \checkmark
+933|environ ⟦1⟧ dollars (revenu ⟦2⟧)
+934|La somme de deux nombres est ⟦1⟧. Trouve leur produit maximal.
+935|Coût minimal
+936|⟦1⟧ dollars pour produire ⟦2⟧ articles. Trouve le coût minimal.
+937|Minimum de ⟦1⟧ dollars en ⟦2⟧.
+938|⟦1⟧ dollars pour ⟦2⟧ articles
+939|Puissance
+940|⟦1⟧ watts. Trouve la puissance maximale.
+941|Zéros ⟦1⟧ et ⟦2⟧; ⟦3⟧.
+942|⟦1⟧ W à ⟦2⟧ A
+943|Le sommet est-il permis?
+944|⟦1⟧ pour un enclos, mais les règlements locaux exigent ⟦2⟧. Trouve l'aire maximale permise.
+945|Le sommet ⟦1⟧ n'est pas permis.
+946|Sur ⟦1⟧, l'aire augmente, donc le maximum est en ⟦2⟧.
+947|⟦1⟧ en ⟦2⟧
+948|Trouve deux nombres de somme ⟦1⟧ dont le produit est maximal.
+949|Trouve la valeur minimale de ⟦1⟧.
+950|Un rectangle a un périmètre de ⟦1⟧ cm. Trouve son aire maximale.
+951|⟦1⟧. Trouve le meilleur prix.
+952|⟦1⟧ : ⟦2⟧ dollars
+953|⟦1⟧. Trouve le coût minimal et la quantité.
+954|⟦1⟧ m de clôture contre un mur. Aire maximale?
+955|Deux nombres diffèrent de ⟦1⟧. Produit minimal?
+956|Une compagnie d'autobus transporte ⟦1⟧ passagers à ⟦2⟧ dollars. Chaque hausse de ⟦3⟧ lui fait perdre ⟦4⟧ passagers. Trouve le tarif qui donne le revenu maximal.
+957|Un champ rectangulaire utilise ⟦1⟧ m de clôture et est séparé en trois parties égales par deux clôtures parallèles à la largeur. Trouve l'aire maximale.
+958|⟦1⟧. Trouve la puissance maximale et les courants qui donnent ⟦2⟧ W.
+959|⟦1⟧ W à ⟦2⟧ A; ⟦3⟧ A et ⟦4⟧ A
+960|La hauteur maximale d'une balle lancée du sol est de ⟦1⟧ m à ⟦2⟧ s. Trouve son modèle et le moment où elle touche le sol.
+961|Montre que, de tous les rectangles de périmètre ⟦1⟧, c'est le carré qui a la plus grande aire.
+962|⟦1⟧, sommet ⟦2⟧
+963|Lorsqu'une quantité est modélisée par une fonction du second degré, sa plus grande ou sa plus petite valeur est au sommet : un maximum lorsque ⟦1⟧, un minimum lorsque ⟦2⟧. Trouve le sommet en faisant la moyenne des zéros, en complétant le carré ou à l'aide de ⟦3⟧, et donne à la fois la valeur optimale et l'entrée qui la produit, en vérifiant qu'elle est dans le domaine permis.
+964|Modéliser des situations d'optimisation.
+965|Trouver le sommet efficacement.
+966|Interpréter la valeur et l'entrée optimales.
+967|Vérifier le domaine.
+968|prix ⟦1⟧ quantité
+969|point où la courbe change de direction
+970|entrées permises
+971|Avec ⟦1⟧ m de corde, quel rectangle entoure la plus grande aire? Essaie ⟦2⟧, ⟦3⟧, ⟦4⟧. Que remarques-tu?
+972|1. Trouver l'optimum
+973|Forme factorisée : fais la moyenne des zéros. Forme générale : complète le carré ou utilise ⟦1⟧.⏎⟦E1⟧
+974|2. Modèles de revenu
+975|$R=(\text{prix})(\text{quantité})$, chacun écrit en fonction du nombre de changements de prix ⟦1⟧.
+976|3. Répondre en contexte
+977|Donne la valeur optimale avec les unités et l'entrée qui la produit; vérifie le domaine.
+978|Faites d'abord écrire séparément les expressions du prix et de la quantité.
+979|Demandez l'optimum et l'endroit où il se produit.
+980|Discutez des cas où le sommet est à l'extérieur du domaine.
+981|⟦1⟧. Entre la hauteur maximale.
+982|⟦1⟧. Entre le temps du maximum.
+983|⟦1⟧. Entre la valeur de ⟦2⟧ qui donne l'aire maximale.
+984|Zéros 0, 20.
+985|⟦1⟧. Entre la valeur de ⟦2⟧ pour le revenu maximal.
+986|Zéros −10, 20.
+987|⟦1⟧ a …
+988|un maximum de 7
+989|un minimum de 7
+990|un maximum de 2
+991|un minimum de −3
+992|un minimum de −5
+993|un maximum de −5
+994|un minimum de 1
+995|Le maximum d'une parabole ouverte vers le bas est à son sommet.
+996|Là où la courbe change de direction.
+997|Une parabole ouverte vers le haut a une valeur maximale.
+998|Elle a un minimum.
+999|Revenu = prix × ____.
+1000|quantité
+1001|nombre vendu
+1002|nombre d'articles
+1003|Le graphique montre h(t). Quelle est la hauteur maximale?
+1004|Lis le sommet (3, 45).
+1005|Le graphique montre l'aire d'un enclos. Quelle largeur donne la plus grande aire?
+1006|Sommet en x = 15.
+1007|⟦1⟧. Entre l'aire maximale.
+1008|⟦1⟧ m de clôture ferment trois côtés d'un enclos contre un mur. Entre l'aire maximale.
+1009|x(100 − 2x) en x = 25.
+1010|Un magasin vend ⟦1⟧ chapeaux à ⟦2⟧ dollars; chaque hausse de ⟦3⟧ dollar fait perdre ⟦4⟧ ventes. Entre le meilleur prix.
+1011|(20 + x)(300 − 10x) : zéros −20, 30 ⇒ x = 5.
+1012|Pour les chapeaux ci-dessus, entre le revenu maximal (en dollars).
+1013|Une boulangerie vend ⟦1⟧ tartes à ⟦2⟧ dollars; chaque baisse de ⟦3⟧ dollar en fait vendre ⟦4⟧ de plus. Entre le meilleur prix.
+1014|(12 − x)(200 + 20x) : zéros 12, −10 ⇒ x = 1.
+1015|⟦1⟧. Entre la hauteur maximale (deux décimales).
+1016|⟦1⟧. Entre le nombre d'articles qui minimise le coût.
+1017|Pour ⟦1⟧, entre le coût minimal.
+1018|Un rectangle a un côté contre un mur et ⟦1⟧ m de clôture pour les trois autres côtés. Entre l'aire maximale.
+1019|x(36 − 2x) en x = 9.
+1020|La somme de deux nombres est ⟦1⟧. Entre le maximum de leur produit (forme décimale).
+1021|les zéros sont x = −10 et x = 20
+1022|le maximum est en x = 5
+1023|le meilleur prix est 15
+1024|le revenu maximal est 4500
+1025|Pour ⟦1⟧ avec ⟦2⟧, l'aire maximale permise est en ⟦3⟧.
+1026|Le sommet x = 10 est à l'extérieur; A augmente jusqu'à x = 5.
+1027|Le graphique montre une fonction de coût. Quand le coût est-il le plus bas?
+1028|à x = 15 articles
+1029|à x = 0 article
+1030|à x = 30 articles
+1031|il n'a pas de minimum
+1032|Sommet d'une parabole ouverte vers le haut.
+1033|Le graphique montre le revenu en fonction de l'augmentation de prix x. Quel est le meilleur prix si le prix actuel est de 8 dollars?
+1034|11 dollars
+1035|3 dollars
+1036|8 dollars
+1037|1210 dollars
+1038|Sommet en x = 3.
+1039|⟦1⟧. Entre le courant (A) qui donne la puissance maximale.
+1040|On lance une balle du sol et elle retombe après ⟦1⟧ s, avec ⟦2⟧. Entre sa hauteur maximale.
+1041|Pour trouver le sommet de ⟦1⟧, on fait la moyenne de ____ et de ⟦2⟧.
+1042|Une fermière a ⟦1⟧ m de clôture pour un rectangle séparé en deux par une clôture parallèle à la largeur. Entre l'aire totale maximale.
+1043|La somme d'un nombre et du double d'un autre est ⟦1⟧. Entre le produit maximal des deux nombres.
+1044|Pourquoi le sommet pourrait-il ne pas être la réponse dans un contexte?
+1045|il peut se trouver à l'extérieur du domaine permis
+1046|le sommet n'est jamais la réponse
+1047|les paraboles n'ont pas de sommet
+1048|on ne peut pas maximiser un revenu
+1049|⟦1⟧. Entre le meilleur prix (en dollars).
+1050|Zéros −10, 20 ⇒ x = 5 : 5 + 2.5.
+1051|Un centre d'entraînement a ⟦1⟧ membres à ⟦2⟧ dollars par mois. Chaque hausse de ⟦3⟧ dollars lui fait perdre ⟦4⟧ membres. Entre le meilleur prix mensuel.
+1052|(40 + 2x)(500 − 10x) : zéros −20, 50 ⇒ x = 15 : 40 + 30.
+1053|Pour le centre d'entraînement ci-dessus, entre le revenu mensuel maximal.
+1054|Un théâtre vend ⟦1⟧ places à ⟦2⟧ dollars; chaque baisse de ⟦3⟧ en fait vendre ⟦4⟧ de plus. Entre le meilleur prix (en dollars).
+1055|(30 − 1.5x)(400 + 40x) : zéros 20, −10 ⇒ x = 5.
+1056|⟦1⟧ m de clôture entourent un rectangle séparé en trois enclos égaux par deux clôtures parallèles à la largeur. Entre l'aire totale maximale.
+1057|Une fenêtre est un rectangle de largeur ⟦1⟧, de hauteur ⟦2⟧ et de périmètre ⟦3⟧ m (sans arche au-dessus). L'aire est ⟦4⟧. Entre l'aire maximale.
+1058|Zéros 0, 3 : x = 1.5 : 3 × 3.
+1059|La somme de deux nombres positifs est ⟦1⟧. Entre la valeur maximale du produit de l'un et du double de l'autre.
+1060|La somme de deux nombres est ⟦1⟧. Entre le minimum de la somme de leurs carrés.
+1061|⟦1⟧ (en dollars, ⟦2⟧ articles). Entre le coût minimal.
+1062|Un rectangle est inscrit sous la droite ⟦1⟧, avec un coin à l'origine. Entre son aire maximale.
+1063|maximum à I = 4.5
+1064|puissance maximale 81
+1065|P = 0 à I = 9
+1066|P est la plus grande à I = 9
+1067|Zéros 0 et 9.
+1068|Le graphique montre le profit P(x) (en milliers de dollars). Quel est le profit maximal?
+1069|18 mille dollars
+1070|7 mille dollars
+1071|4 mille dollars
+1072|10 mille dollars
+1073|Sommet (7, 18).
+1074|La figure montre l'aire d'un enclos contre un mur, mais les règlements limitent x à au plus 10 m. Quelle est la plus grande aire permise?
+1075|400 m² à x = 10
+1076|450 m² à x = 15
+1077|300 m² à x = 5
+1078|A = x(60 − 2x) augmente jusqu'à x = 15.
+1079|Si les zéros d'un modèle de revenu sont ⟦1⟧ et ⟦2⟧, le meilleur changement de prix est une baisse.
+1080|Sommet en x = −5.
+1081|Zéros −25, 15 ⇒ x = −5.
+1082|Le maximum d'une balle est de ⟦1⟧ m à ⟦2⟧ s, et on l'a lancée d'une hauteur de ⟦3⟧ m. Entre ⟦4⟧ dans ⟦5⟧.
+1083|Pour ⟦1⟧, entre le temps d'arrivée au sol (deux décimales).
+1084|L'aire d'un rectangle est ⟦1⟧. Entre le périmètre du rectangle d'aire maximale.
+1085|x = 9 : un carré de 9 × 9.
+1086|On clôture un terrain rectangulaire le long d'une route sur trois côtés (pas du côté de la route) avec ⟦1⟧ m de clôture. Entre l'aire maximale (m²).
+1087|A = x(120 − 2x) : zéros 0, 60 ⇒ x = 30 : 30 × 60.
+1088|4.6 Révision du chapitre 4
+1089|Révision du chapitre 4
+1090|Le chapitre 4 a complété la boîte à outils du second degré. On relie la forme canonique et la forme générale en développant et en complétant le carré; compléter le carré dans l'équation générale donne la formule quadratique; le discriminant ⟦1⟧ compte les racines; et le sommet donne la meilleure valeur dans les problèmes de maximum et de minimum. Cette révision mélange ces habiletés et te demande de choisir la meilleure méthode.
+1091|passer de la forme canonique à la forme générale et inversement;
+1092|compléter le carré, y compris avec a ≠ 1;
+1093|résoudre toute équation du second degré avec la formule;
+1094|utiliser le discriminant pour compter les racines et trouver des paramètres;
+1095|résoudre des problèmes de maximum et de minimum.
+1096|A1.6–A1.8, A2.7, A2.8, A2.10, A2.11, A3.3 (révision du chapitre 4)
+1097|Discriminant de ⟦1⟧?
+1098|⟦1⟧ : aucune racine réelle.
+1099|Axe de ⟦1⟧?
+1100|sommet (h, k)
+1101|Complétion du carré
+1102|additionner et soustraire (b/2)²
+1103|fonctionne toujours
+1104|nombre de racines
+1105|max. ou min. au sommet
+1106|plus grand revenu
+1107|📌 Choisir une méthode
+1108|Tâche
+1109|Meilleure méthode
+1110|Trouver le sommet à partir de la forme générale
+1111|compléter le carré (ou factorisation partielle)
+1112|Résoudre lorsque l'expression se factorise
+1113|Résoudre lorsqu'elle ne se factorise pas ou qu'il faut des décimales
+1114|formule quadratique
+1115|Combien de racines?
+1116|le discriminant
+1117|Meilleure valeur dans un contexte
+1118|sommet (compléter le carré ou moyenne des zéros)
+1119|Toutes les méthodes concordent : pour ⟦1⟧, compléter le carré donne ⟦2⟧, la formule donne ⟦3⟧, le discriminant ⟦4⟧ indique deux racines, et le sommet ⟦5⟧ est le minimum.
+1120|De la forme générale à la forme canonique et à l'esquisse
+1121|Écris ⟦1⟧ sous forme canonique; donne le sommet, l'image et le nombre de points d'intersection avec l'axe des ⟦2⟧.
+1122|<b>Points d'intersection.</b> Minimum sous l'axe et ouverte vers le haut : deux. Vérification avec ⟦1⟧ ✓
+1123|⟦1⟧; sommet (−3, −5); y ≥ −5; deux abscisses à l'origine
+1124|La formule avec des racines exactes
+1125|<b>Valeurs décimales.</b> ⟦1⟧ et ⟦2⟧.
+1126|Le discriminant avec un paramètre
+1127|<b>Aucune racine.</b> ⟦1⟧.
+1128|<b>Vérifier ⟦1⟧.</b> ⟦2⟧ : aucune racine réelle ✓. ⟦3⟧ : ⟦4⟧, une racine.
+1129|Revenu maximal
+1130|Une boulangerie vend ⟦1⟧ pains par jour à ⟦2⟧ dollars. Chaque hausse de ⟦3⟧ dollar fait perdre ⟦4⟧ ventes. Trouve le prix qui maximise le revenu.
+1131|<b>Optimum.</b> Prix de ⟦1⟧ dollars; ⟦2⟧ pains; revenu de ⟦3⟧ dollars.
+1132|<b>Vérification.</b> Revenu actuel ⟦1⟧ ✓
+1133|6.25 dollars (revenu de 1250 dollars)
+1134|Peut-elle atteindre la cible?
+1135|La hauteur d'une fusée est ⟦1⟧. Peut-elle atteindre ⟦2⟧ m? Trouve son maximum.
+1136|<b>Discriminant.</b> ⟦1⟧ : ⟦2⟧. Non.
+1137|<b>Maximum.</b> Zéros ⟦1⟧ et ⟦2⟧ : sommet ⟦3⟧, ⟦4⟧ m.
+1138|<b>Cohérence.</b> ⟦1⟧ ✓
+1139|non; maximum de 78.4 m à 4 s
+1140|carré
+1141|Additionne et soustrais 36.
+1142|formule
+1143|max.
+1144|Sommet x = 4.
+1145|Concevoir une parabole
+1146|Trouve ⟦1⟧ pour que la valeur minimale de ⟦2⟧ soit égale à ⟦3⟧, avec ⟦4⟧.
+1147|<b>Minimum.</b> ⟦1⟧.
+1148|Combiner les outils
+1149|Pour ⟦1⟧ : trouve ⟦2⟧ pour que le maximum soit ⟦3⟧, puis trouve les zéros exacts.
+1150|<b>Sommet.</b> Axe ⟦1⟧ : ⟦2⟧.
+1151|<b>Zéros.</b> ⟦1⟧ : ⟦2⟧; ⟦3⟧.
+1152|k = 8; zéros 2 ± (2√15)/3 ≈ 4.58, −0.58
+1153|Écris ⟦1⟧ sous forme canonique et entre la valeur minimale.
+1154|⟦1⟧. Entre le moment de l'arrivée au sol avec deux décimales.
+1155|Un rectangle a un périmètre de ⟦1⟧ cm. Entre l'aire maximale (cm²).
+1156|Les racines de ⟦1⟧ sont opposées (même grandeur, signes contraires). Entre ⟦2⟧.
+1157|Axe en x = 0.
+1158|Racines symétriques ⟦1⟧ axe ⟦2⟧.
+1159|Quel est le lien entre la forme canonique et la forme générale?
+1160|Développe la forme canonique; complète le carré dans la forme générale.
+1161|Que m'apprend le discriminant?
+1162|Le nombre de racines réelles (et si l'expression se factorise).
+1163|Comment trouver un revenu maximal?
+1164|Modélise R = (prix)(quantité) et trouve le sommet.
+1165|Quelle méthode est la meilleure?
+1166|Factorise si c'est facile; sinon, utilise la formule; utilise D pour compter; le sommet pour l'optimum.
+1167|Canonique ↔ générale : développer / compléter le carré.
+1168|Formule : x = (−b ± √(b² − 4ac)) / 2a.
+1169|D > 0, = 0, < 0 : deux racines, une seule, aucune.
+1170|L'optimum est au sommet.
+1171|le chapitre 5 aborde la trigonométrie des triangles acutangles.
+1172|Devoir 4.1 — Forme canonique et forme générale
+1173|1. Écris sous forme générale : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1174|2. Trouve le sommet de ⟦1⟧ par factorisation partielle.
+1175|3. La figure montre le graphique de ⟦1⟧ et la droite ⟦2⟧. Utilise les points marqués pour trouver l'axe et le sommet. [[par|y = x² − 6x + 4]]
+1176|4. Trouve ⟦1⟧ et ⟦2⟧ pour que ⟦3⟧ ait pour sommet ⟦4⟧.
+1177|5. Le sommet de ⟦1⟧ est sur ⟦2⟧. Trouve ⟦3⟧ et le sommet.
+1178|6. Explique pourquoi les points ⟦1⟧ et ⟦2⟧ sont sur ⟦3⟧, et comment cela donne l'axe de symétrie.
+1179|7. Quelle forme (générale, canonique ou factorisée) utiliserais-tu pour trouver (a) la hauteur maximale d'une balle; (b) sa hauteur de départ; (c) le moment où elle touche le sol? Explique.
+1180|8. La hauteur d'une balle est ⟦1⟧ (graphique illustré). Trouve son maximum, sa hauteur de départ, et écris ⟦2⟧ sous forme générale. [[ball|h(t) = −5(t − 2.2)² + 26]]
+1181|9. Vérifie que ⟦1⟧, ⟦2⟧ et ⟦3⟧ sont la même fonction.
+1182|10. Une arche est modélisée par ⟦1⟧. Trouve sa hauteur maximale et sa largeur à la base.
+1183|11. Une parabole coupe l'axe des ⟦1⟧ en ⟦2⟧ et a pour sommet ⟦3⟧. Trouve sa forme générale et ses zéros (deux décimales).
+1184|12. Montre que, pour ⟦1⟧, la coordonnée ⟦2⟧ du sommet est ⟦3⟧. Vérifie avec ⟦4⟧.
+1185|Devoir 4.2 — Compléter le carré
+1186|Complète : x² + 10x + ?
+1187|1. Complète le modèle d'aire pour faire de ⟦1⟧ un carré parfait, et écris ce carré. [[box|Modèle d'aire]]
+1188|2. Écris sous forme canonique : (a) ⟦1⟧; (b) ⟦2⟧.
+1189|3. Écris sous forme canonique : (a) ⟦1⟧; (b) ⟦2⟧.
+1190|4. Écris ⟦1⟧ et ⟦2⟧ sous forme canonique.
+1191|5. Trouve ⟦1⟧ pour que la valeur minimale de ⟦2⟧ soit ⟦3⟧.
+1192|6. Explique chaque étape de la complétion du carré pour ⟦1⟧, y compris pourquoi on multiplie le nombre soustrait par ⟦2⟧.
+1193|7. Explique pourquoi ⟦1⟧ complète le carré pour ⟦2⟧, à l'aide d'un modèle d'aire.
+1194|8. Esquisse ⟦1⟧ dans le plan après avoir complété le carré; indique le sommet, les zéros et l'intersection avec l'axe des ⟦2⟧, et donne les intervalles où ⟦3⟧. [[grid|Plan pour la question 8]]
+1195|9. La hauteur d'une balle est ⟦1⟧. Complète le carré pour trouver sa hauteur maximale et le moment où elle l'atteint.
+1196|10. L'aire d'un jardin est ⟦1⟧. Trouve l'aire maximale.
+1197|11. Écris ⟦1⟧ sous forme canonique et donne l'image.
+1198|12. Complète le carré dans ⟦1⟧ pour montrer que le sommet est ⟦2⟧.
+1199|Devoir 4.3 — La formule quadratique
+1200|1. Résous avec la formule : (a) ⟦1⟧; (b) ⟦2⟧.
+1201|2. Résous de façon exacte : (a) ⟦1⟧; (b) ⟦2⟧.
+1202|3. Résous ⟦1⟧ avec deux décimales et marque les racines sur le graphique. [[graph|y = 2x² − 3x − 4]]
+1203|4. Suis le développement de la formule en complétant le carré dans ⟦1⟧ étape par étape, puis vérifie avec la formule.
+1204|5. Résous ⟦1⟧ et décide si l'on aurait pu résoudre l'équation en factorisant.
+1205|6. Compare la factorisation, le graphique et la formule quadratique : donne un avantage et un inconvénient de chaque méthode.
+1206|7. Explique ce qui se passe dans la formule lorsque ⟦1⟧.
+1207|8. La hauteur d'une balle est ⟦1⟧ (graphique illustré). Trouve quand elle touche le sol et quand elle est à ⟦2⟧ m de hauteur (deux décimales). [[ball|h(t) = −4.9t² + 16t + 2]]
+1208|9. La longueur d'un rectangle dépasse sa largeur de ⟦1⟧ m et son aire est de ⟦2⟧ m². Trouve les dimensions (deux décimales).
+1209|10. La puissance d'un appareil est ⟦1⟧. Trouve les courants qui donnent ⟦2⟧ W.
+1210|11. Les racines de ⟦1⟧ sont ⟦2⟧. Trouve ⟦3⟧ et ⟦4⟧.
+1211|12. Résous ⟦1⟧ et ⟦2⟧; donne des réponses exactes et décimales.
+1212|Devoir 4.4 — Le discriminant et le nombre de racines
+1213|1. Trouve le discriminant et le nombre de racines réelles : (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧.
+1214|2. Lesquelles se factorisent sur les entiers? Utilise le discriminant : (a) ⟦1⟧; (b) ⟦2⟧.
+1215|3. La figure montre ⟦1⟧ pour ⟦2⟧, ⟦3⟧ et ⟦4⟧. Associe chacune à ⟦5⟧, ⟦6⟧, ⟦7⟧. [[three|Trois paraboles]]
+1216|4. Trouve ⟦1⟧ pour que ⟦2⟧ ait exactement une racine, et résous-la.
+1217|5. Trouve les valeurs de ⟦1⟧ pour lesquelles ⟦2⟧ a deux racines réelles.
+1218|6. Explique le lien entre le discriminant et le nombre de points d'intersection avec l'axe des ⟦1⟧.
+1219|7. La figure montre la droite ⟦1⟧ et la parabole ⟦2⟧. Utilise le discriminant pour expliquer pourquoi elles se touchent une seule fois. [[tan|y = x² + 4 et y = 4x]]
+1220|8. La hauteur d'une balle est ⟦1⟧. Utilise le discriminant pour décider si elle atteint ⟦2⟧ m et ⟦3⟧ m.
+1221|9. Un modèle de revenu est ⟦1⟧. Le revenu peut-il être de ⟦2⟧? De ⟦3⟧?
+1222|10. Trouve les valeurs de ⟦1⟧ pour lesquelles ⟦2⟧ coupe ⟦3⟧ deux fois.
+1223|11. Trouve tous les ⟦1⟧ pour lesquels ⟦2⟧ a exactement une racine.
+1224|12. Montre que ⟦1⟧ a toujours deux racines réelles lorsque ⟦2⟧.
+1225|Devoir 4.5 — Problèmes de maximum et de minimum
+1226|1. Trouve la hauteur maximale de ⟦1⟧ et le moment où elle est atteinte.
+1227|2. Trouve la valeur minimale de ⟦1⟧.
+1228|3. La somme de deux nombres est ⟦1⟧. Trouve leur produit maximal.
+1229|4. Le graphique montre le revenu ⟦1⟧. Trouve le meilleur prix et le revenu maximal, et explique comment les zéros t'aident. [[rev|R = (20 + x)(400 − 10x)]]
+1230|5. Deux nombres diffèrent de ⟦1⟧. Trouve le minimum de leur produit.
+1231|6. Explique pourquoi le sommet donne le maximum d'une parabole ouverte vers le bas.
+1232|7. Un élève dit que l'aire maximale de ⟦1⟧ est en ⟦2⟧. Explique l'erreur.
+1233|8. Un enclos contre un mur utilise ⟦1⟧ m de clôture. Trouve l'aire maximale et esquisse ⟦2⟧ dans le plan. [[pen|Plan pour la question 8]]
+1234|9. Un cinéma vend ⟦1⟧ billets à ⟦2⟧ dollars. Chaque hausse de ⟦3⟧ fait perdre ⟦4⟧ ventes. Trouve le meilleur prix.
+1235|10. Un modèle de puissance est ⟦1⟧. Trouve la puissance maximale.
+1236|11. Un champ est entouré de ⟦1⟧ m de clôture et séparé en trois parties égales par des clôtures parallèles à la largeur. Trouve l'aire totale maximale.
+1237|12. L'aire d'un enclos est ⟦1⟧, mais ⟦2⟧ doit être d'au plus ⟦3⟧ m. Trouve la plus grande aire permise et explique pourquoi le sommet n'est pas la réponse.
+1238|(a) Écris ⟦1⟧ sous forme générale. (b) Trouve le sommet de ⟦2⟧ par factorisation partielle. (c) Vérifie (b) sur le graphique.
+1239|(a) ⟦1⟧. (b) ⟦2⟧ : axe ⟦3⟧, sommet ⟦4⟧. (c) le point le plus bas du graphique est ⟦5⟧. [2, 1, 1.]
+1240|Une parabole a pour sommet ⟦1⟧ et passe par ⟦2⟧. (a) Écris-la sous forme canonique et sous forme générale. (b) Trouve ses zéros (deux décimales). (c) Donne son image.
+1241|Complète le carré : (a) ⟦1⟧; (b) ⟦2⟧. (c) Esquisse (b) dans le plan; indique le sommet et l'intersection avec l'axe des ⟦3⟧.
+1242|(a) ⟦1⟧. (b) ⟦2⟧. (c) sommet ⟦3⟧, coupe l'axe des ⟦4⟧ en ⟦5⟧. [1, 2, 1.]
+1243|(a) Écris ⟦1⟧ sous forme canonique. (b) La hauteur d'une balle est ⟦2⟧; complète le carré pour trouver sa hauteur maximale et le moment où elle l'atteint. (c) Interprète.
+1244|(a) ⟦1⟧. (b) ⟦2⟧ : ⟦3⟧ m à ⟦4⟧ s. (c) le point le plus haut du vol. [2, 2, 1.]
+1245|Résous avec la formule; donne les racines exactes et décimales : (a) ⟦1⟧; (b) ⟦2⟧. Vérifie une racine sur le graphique de (a).
+1246|La hauteur d'une fusée est ⟦1⟧. (a) Quand retombe-t-elle au sol? (b) Quand est-elle à ⟦2⟧ m de hauteur? (c) Compare la formule et la factorisation pour ce problème.
+1247|(a) ⟦1⟧ s. (b) ⟦2⟧ : ⟦3⟧, ⟦4⟧. (c) l'expression ne se factorise pas; il faut la formule. [2, 2, 1.]
+1248|(a) Trouve ⟦1⟧ et le nombre de racines pour ⟦2⟧ et ⟦3⟧. (b) Trouve ⟦4⟧ pour que ⟦5⟧ ait une seule racine.
+1249|(a) ⟦1⟧ : aucune; ⟦2⟧ : une. (b) ⟦3⟧. [2, 2.]
+1250|(a) Pour quels ⟦1⟧ l'équation ⟦2⟧ a-t-elle deux racines réelles? (b) Trouve ⟦3⟧ pour que ⟦4⟧ soit tangente à ⟦5⟧. (c) ⟦6⟧ peut-elle atteindre ⟦7⟧ m? Utilise ⟦8⟧.
+1251|(a) ⟦1⟧ : ⟦2⟧, ⟦3⟧. (b) ⟦4⟧ : ⟦5⟧. (c) ⟦6⟧ : non (maximum ⟦7⟧). [2, 2, 1.]
+1252|Un enclos contre une grange utilise ⟦1⟧ m de clôture. (a) Écris l'aire ⟦2⟧. (b) Trouve l'aire maximale et les dimensions. (c) Esquisse ⟦3⟧.
+1253|(a) ⟦1⟧. (b) ⟦2⟧ : ⟦3⟧ m⟦4⟧, ⟦5⟧. (c) parabole ouverte vers le bas, zéros ⟦6⟧, ⟦7⟧. [1, 2, 1.]
+1254|Un magasin vend ⟦1⟧ articles à ⟦2⟧ dollars. Chaque hausse de ⟦3⟧ dollar fait perdre ⟦4⟧ ventes. (a) Écris le modèle de revenu. (b) Trouve le meilleur prix et le revenu maximal. (c) Quels prix donnent un revenu d'au moins ⟦5⟧ dollars?
+1255|(a) ⟦1⟧. (b) zéros ⟦2⟧, ⟦3⟧ : ⟦4⟧ : ⟦5⟧, ⟦6⟧. (c) ⟦7⟧ : ⟦8⟧ : prix de ⟦9⟧ à ⟦10⟧. [2, 2, 2.]

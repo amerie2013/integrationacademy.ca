@@ -176,15 +176,15 @@ export function WheelLab({ init = [10, 12, 60] }: { init?: [number, number, numb
 
 /* ---------------------------------------------------------------- 6.4 parameters a, k, d, c */
 
-export function SinTransform({ fn = "sin", init = { a: 2, k: 1, d: 0, c: 0 } }: { fn?: "sin" | "cos"; init?: { a: number; k: number; d: number; c: number } }) {
+export function SinTransform({ fn = "sin", init = { a: 2, k: 1, d: 0, c: 0 } , letters }: { letters?: "dc"; fn?: "sin" | "cos"; init?: { a: number; k: number; d: number; c: number } }) {
   const [f, setF] = useState<"sin" | "cos">(fn);
   const [a, setA] = useState(init.a), [k, setK] = useState(init.k), [d, setD] = useState(init.d), [c, setC] = useState(init.c);
   const t = useT(), fr = useLang() === "fr";
-  const hL = fr ? "c" : "d", vL = fr ? "d" : "c"; // displayed letters: French writes y = a sin(k(x − c)) + d (state d = horizontal, c = vertical)
+  const sw = fr && letters !== "dc", hL = sw ? "c" : "d", vL = sw ? "d" : "c"; // displayed letters: French writes y = a sin(k(x − c)) + d (state d = horizontal, c = vertical)
   const g = (x: number) => a * trig(f, k * (x - d)) + c;
   const P = 360 / Math.abs(k), lo = c - Math.abs(a), hi = c + Math.abs(a);
   return (
-    <WidgetCard title={t("The four parameters", "Les quatre paramètres")} subtitle={t("y = a·sin(k(x − d)) + c compared with its parent (grey)", "y = a·sin(k(x − c)) + d comparée à sa fonction parent (en gris)")}>
+    <WidgetCard title={t("The four parameters", "Les quatre paramètres")} subtitle={t("y = a·sin(k(x − d)) + c compared with its parent (grey)", `y = a·sin(k(x − ${hL})) + ${vL} comparée à sa fonction parent (en gris)`)}>
       <Row><Segmented value={f} onChange={setF} options={[{ value: "sin", label: t("sine", "sinus") }, { value: "cos", label: t("cosine", "cosinus") }]} /></Row>
       <Row>
         <Slider label="a" value={a} min={-4} max={4} step={0.5} onChange={setA} color={C.red} />
@@ -205,16 +205,16 @@ export function SinTransform({ fn = "sin", init = { a: 2, k: 1, d: 0, c: 0 } }: 
 
 /* ---------------------------------------------------------------- 6.5 key-point mapping */
 
-export function KeyPointMapper({ fn = "sin", init = { a: 3, k: 2, d: 30, c: 1 } }: { fn?: "sin" | "cos"; init?: { a: number; k: number; d: number; c: number } }) {
+export function KeyPointMapper({ fn = "sin", init = { a: 3, k: 2, d: 30, c: 1 } , letters }: { letters?: "dc"; fn?: "sin" | "cos"; init?: { a: number; k: number; d: number; c: number } }) {
   const [f, setF] = useState<"sin" | "cos">(fn);
   const [a, setA] = useState(init.a), [k, setK] = useState(init.k), [d, setD] = useState(init.d), [c, setC] = useState(init.c);
   const t = useT(), fr = useLang() === "fr";
-  const hL = fr ? "c" : "d", vL = fr ? "d" : "c"; // displayed letters: French writes y = a sin(k(x − c)) + d (state d = horizontal, c = vertical)
+  const sw = fr && letters !== "dc", hL = sw ? "c" : "d", vL = sw ? "d" : "c"; // displayed letters: French writes y = a sin(k(x − c)) + d (state d = horizontal, c = vertical)
   const base = [0, 90, 180, 270, 360].map((x) => [x, Math.round(trig(f, x))] as const);
   const img = base.map(([x, y]) => [x / k + d, a * y + c] as const);
   const xmax = Math.max(400, ...img.map((p) => p[0]) ) + 30, xmin = Math.min(-30, ...img.map((p) => p[0])) - 30;
   return (
-    <WidgetCard title={t("Mapping the five key points", "Transformer les cinq points clés")} subtitle={t("(x, y) → (x/k + d, a·y + c)", "(x, y) → (x/k + c, a·y + d)")}>
+    <WidgetCard title={t("Mapping the five key points", "Transformer les cinq points clés")} subtitle={t("(x, y) → (x/k + d, a·y + c)", `(x, y) → (x/k + ${hL}, a·y + ${vL})`)}>
       <Row><Segmented value={f} onChange={setF} options={[{ value: "sin", label: t("sine", "sinus") }, { value: "cos", label: t("cosine", "cosinus") }]} /></Row>
       <Row>
         <Slider label="a" value={a} min={-4} max={4} step={0.5} onChange={setA} color={C.red} />
@@ -225,13 +225,13 @@ export function KeyPointMapper({ fn = "sin", init = { a: 3, k: 2, d: 30, c: 1 } 
         <Slider label={vL} value={c} min={-3} max={3} step={0.5} onChange={setC} color={C.violet} />
       </Row>
       <table style={{ borderCollapse: "collapse", margin: "6px auto", fontSize: 14 }}>
-        <thead><tr><th style={cell}>{t("parent (x, y)", "parent (x, y)")}</th><th style={cell}>{t("image (x/k + d, ay + c)", "image (x/k + c, ay + d)")}</th></tr></thead>
+        <thead><tr><th style={cell}>{t("parent (x, y)", "parent (x, y)")}</th><th style={cell}>{t("image (x/k + d, ay + c)", `image (x/k + ${hL}, ay + ${vL})`)}</th></tr></thead>
         <tbody>{base.map(([x, y], i) => <tr key={x}><td style={cell}>({x}°, {y})</td><td style={{ ...cell, color: C.red, fontWeight: 700 }}>({n(img[i][0])}°, {n(img[i][1])})</td></tr>)}</tbody>
       </table>
       <Plot xmin={xmin} xmax={xmax} ymin={-8} ymax={8} xs={xmax - xmin > 600 ? 90 : 45} ys={2} curves={[{ f: (x) => a * trig(f, k * (x - d)) + c, color: C.violet }]} pts={img.map(([x, y]) => ({ x, y }))} hl={[{ y: c, color: C.green }]} />
       <Readout tone="green">
         <MathText html={t(`\\(${eqTex(f, a, k, d, c)}\\): one cycle runs from \\(${n(d)}^\\circ\\) to \\(${n(d + 360 / k)}^\\circ\\). Horizontal changes (k, then d) act on x; vertical changes (a, then c) act on y.`,
-          `\\(${eqTex(f, a, k, d, c)}\\) : un cycle va de \\(${n(d)}^\\circ\\) à \\(${n(d + 360 / k)}^\\circ\\). Les transformations horizontales (k, puis c) agissent sur x; les transformations verticales (a, puis d) agissent sur y.`)} />
+          `\\(${eqTex(f, a, k, d, c)}\\) : un cycle va de \\(${n(d)}^\\circ\\) à \\(${n(d + 360 / k)}^\\circ\\). Les transformations horizontales (k, puis ${hL}) agissent sur x; les transformations verticales (a, puis ${vL}) agissent sur y.`)} />
       </Readout>
     </WidgetCard>
   );
@@ -239,11 +239,11 @@ export function KeyPointMapper({ fn = "sin", init = { a: 3, k: 2, d: 30, c: 1 } 
 
 /* ---------------------------------------------------------------- 6.6 fit an equation to a graph */
 
-export function FitSinusoid({ target = { fn: "sin", a: 3, k: 2, d: 45, c: 1 } }: { target?: { fn: "sin" | "cos"; a: number; k: number; d: number; c: number } }) {
+export function FitSinusoid({ target = { fn: "sin", a: 3, k: 2, d: 45, c: 1 } , letters }: { letters?: "dc"; target?: { fn: "sin" | "cos"; a: number; k: number; d: number; c: number } }) {
   const [f, setF] = useState<"sin" | "cos">(target.fn);
   const [a, setA] = useState(1), [k, setK] = useState(1), [d, setD] = useState(0), [c, setC] = useState(0);
   const t = useT(), fr = useLang() === "fr";
-  const hL = fr ? "c" : "d", vL = fr ? "d" : "c"; // displayed letters: French writes y = a sin(k(x − c)) + d (state d = horizontal, c = vertical)
+  const sw = fr && letters !== "dc", hL = sw ? "c" : "d", vL = sw ? "d" : "c"; // displayed letters: French writes y = a sin(k(x − c)) + d (state d = horizontal, c = vertical)
   const tg = (x: number) => target.a * trig(target.fn, target.k * (x - target.d)) + target.c;
   const me = (x: number) => a * trig(f, k * (x - d)) + c;
   let err = 0; for (let i = 0; i <= 120; i++) { const x = -180 + 6 * i; err = Math.max(err, Math.abs(tg(x) - me(x))); }
@@ -261,7 +261,7 @@ export function FitSinusoid({ target = { fn: "sin", a: 3, k: 2, d: 45, c: 1 } }:
       </Row>
       <Plot xmin={-180} xmax={540} ymin={-9} ymax={9} xs={45} ys={1} curves={[{ f: tg, color: C.amber, dash: true, width: 4 }, { f: me, color: C.violet }]} />
       <Readout tone={ok ? "green" : "amber"}>
-        <MathText html={ok ? t(`Match! \\(${eqTex(f, a, k, d, c)}\\). There are many correct equations — try switching between sine and cosine and find another.`, `Bravo! \\(${eqTex(f, a, k, d, c)}\\). Il existe plusieurs équations correctes — passe de sinus à cosinus et trouves-en une autre.`) : t(`Your graph: \\(${eqTex(f, a, k, d, c)}\\). Read the max and min first: amplitude = (max − min)/2, axis = (max + min)/2. Then measure one period and use k = 360°/period. Last, find a starting point for d.`, `Ton graphique : \\(${eqTex(f, a, k, d, c)}\\). Lis d'abord le max et le min : amplitude = (max − min)/2, axe = (max + min)/2. Mesure ensuite une période et utilise k = 360°/période. Enfin, trouve un point de départ pour c.`)} />
+        <MathText html={ok ? t(`Match! \\(${eqTex(f, a, k, d, c)}\\). There are many correct equations — try switching between sine and cosine and find another.`, `Bravo! \\(${eqTex(f, a, k, d, c)}\\). Il existe plusieurs équations correctes — passe de sinus à cosinus et trouves-en une autre.`) : t(`Your graph: \\(${eqTex(f, a, k, d, c)}\\). Read the max and min first: amplitude = (max − min)/2, axis = (max + min)/2. Then measure one period and use k = 360°/period. Last, find a starting point for d.`, `Ton graphique : \\(${eqTex(f, a, k, d, c)}\\). Lis d'abord le max et le min : amplitude = (max − min)/2, axe = (max + min)/2. Mesure ensuite une période et utilise k = 360°/période. Enfin, trouve un point de départ pour ${hL}.`)} />
       </Readout>
     </WidgetCard>
   );

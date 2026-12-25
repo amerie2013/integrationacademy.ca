@@ -1,0 +1,16 @@
+2188|8. On lance une pierre du haut d'une falaise de ⟦1⟧ m : ⟦2⟧. Trouve le temps auquel elle touche le sol, sa hauteur maximale, ainsi que le domaine et l'image en contexte.
+2189|9. On construit un enclos contre un mur avec ⟦1⟧ m de clôture : ⟦2⟧. Donne le domaine, trouve l'aire maximale et donne l'image. Esquisse le graphique dans le plan. [[pen|Plan pour la question 9]]
+2190|10. Le profit d'une entreprise, ⟦1⟧ (en milliers de dollars), est valable pour ⟦2⟧. Trouve l'image sur ce domaine.
+2191|11. ⟦1⟧ sur ⟦2⟧ a pour image ⟦3⟧. Trouve toutes les valeurs possibles de ⟦4⟧.
+2192|12. Un plongeur saute d'un tremplin de ⟦1⟧ m : ⟦2⟧. Trouve le domaine et l'image en contexte, et explique pourquoi l'image n'est pas ⟦3⟧.
+2193|Devoir 1.4 — Comparer les relations affines et du second degré
+2194|1. Classe chaque relation (affine, du second degré ou ni l'une ni l'autre) : (a) ⟦1⟧, ⟦2⟧; (b) ⟦3⟧; (c) ⟦4⟧.
+2195|2. Une table du second degré (pas de 1) a une deuxième différence de ⟦1⟧. Trouve ⟦2⟧.
+2196|3. Classe en développant : (a) ⟦1⟧; (b) ⟦2⟧.
+2197|4. Les points placés sont ⟦1⟧. Montre à l'aide des différences qu'ils suivent une relation du second degré et trouve l'équation. [[data|Données de la question 4]]
+2198|5. En ⟦1⟧, une fonction du second degré prend les valeurs ⟦2⟧. Trouve ⟦3⟧, puis l'équation.
+2199|6. Explique la différence entre des premières différences constantes et des deuxièmes différences constantes, en utilisant l'expression « taux de variation ».
+2200|7. Explique pourquoi les valeurs de ⟦1⟧ doivent être également espacées avant d'utiliser les différences.
+2201|8. Un chariot descend une rampe; sa distance ⟦1⟧ (cm) à ⟦2⟧ s est ⟦3⟧. Montre que la relation est du second degré, trouve ⟦4⟧ et prédis ⟦5⟧. Trace les données dans le plan. [[ramp|Plan pour la question 8]]
+2202|9. Compare ⟦1⟧ et ⟦2⟧ : trouve où elles se coupent, et à partir de quel ⟦3⟧ la parabole croît plus vite à chaque pas.
+2203|10. Une régularité comporte ⟦1⟧ carreaux. Fais une table de différences pour ⟦2⟧ à ⟦3⟧ et prédis ⟦4⟧.

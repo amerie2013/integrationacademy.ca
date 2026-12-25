@@ -1,0 +1,498 @@
+1439|Quel prêt peut-on rembourser avec 210 dollars par mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement?
+1440|Un fonds verse 3000 dollars à la fin de chaque trimestre pendant ⟦1⟧ ans à ⟦2⟧ composé trimestriellement. Quel est le fonds nécessaire?
+1441|Une personne retraitée a besoin de 1800 dollars par mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement. Trouve le fonds nécessaire.
+1442|Combien d'intérêt ce fonds rapporte-t-il pendant les ⟦1⟧ ans?
+1443|Un prix offre 400000 dollars maintenant ou 30000 dollars par an pendant ⟦1⟧ ans à ⟦2⟧ composé annuellement. Entre la PV des versements.
+1444|Pour le prix de 400 000 dollars, quelle option vaut le plus aujourd'hui?
+1445|les versements
+1446|la somme forfaitaire
+1447|Des versements de 500 dollars par mois pendant ⟦1⟧ ans commencent dans ⟦2⟧ an (premier versement au mois 13). À ⟦3⟧ composé mensuellement, trouve leur valeur aujourd'hui.
+1448|PV au mois 12, puis actualise de 12 mois.
+1449|Une voiture coûte 26000 dollars. Tu verses un acompte de 4000 dollars et tu finances le reste sur ⟦1⟧ ans à ⟦2⟧ composé mensuellement. Entre le paiement mensuel.
+1450|R pour 22 000.
+1451|Quel paiement par trimestre rembourse 15000 dollars sur ⟦1⟧ ans à ⟦2⟧ composé trimestriellement?
+1452|Formule de PV transformée.
+1453|Quelle est la somme maximale qu'une personne pourrait emprunter si elle payait 300 dollars par mois pour toujours à ⟦1⟧ composé mensuellement? (la limite ⟦2⟧)
+1454|Choisis tous les énoncés VRAIS au sujet de la valeur actuelle d'une annuité.
+1455|la PV d'une annuité s'approche de R/i pour de très longues durées
+1456|la PV du premier versement est la plus grande
+1457|un taux de 0% donne PV = nR
+1458|la PV d'une annuité peut dépasser nR à un taux positif
+1459|Ne dépasse jamais nR.
+1460|Au même taux, la PV de 100 dollars par mois pendant ⟦1⟧ ans est plus du double de la PV pour ⟦2⟧ ans.
+1461|Les versements plus éloignés valent moins.
+1462|Compare : PV de 100 dollars par mois pendant ⟦1⟧ ans moins le double de la PV pour ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1463|Négatif.
+1464|La droite du temps montre deux options. A : 5000 maintenant. B : 1100 à la fin de chaque année pendant 5 ans à 4%. Laquelle est la meilleure?
+1465|PV de B.
+1466|Pour le choix entre 5000 maintenant et 1100 par an, entre la PV des versements de 1100.
+1467|Combien de retraits mensuels de 1000 dollars un fonds de 50000 dollars à ⟦1⟧ composé mensuellement permet-il (retraits complets)?
+1468|Le plus grand n tel que PV ≤ 50 000.
+1469|Un prêt de 18000 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans : trouve le paiement.
+1470|Après ⟦1⟧ ans de paiements sur ce prêt, quel est le solde? (PV des 24 paiements restants)
+1471|PV des paiements restants.
+1472|mois 24
+1473|solde
+1474|Un fonds de 100000 dollars à ⟦1⟧ composé annuellement verse des montants égaux à la fin de chaque année pendant ⟦2⟧ ans. Trouve chaque versement.
+1475|Choix : 200 dollars par mois pendant ⟦1⟧ ans, ou un seul versement de 13000 dollars dans ⟦2⟧ ans, à ⟦3⟧ composé mensuellement. Entre (PV des versements mensuels) − (PV du versement unique).
+1476|Compare en dollars d'aujourd'hui.
+1477|Trouve la PV de 2500 dollars par semestre pendant ⟦1⟧ ans à ⟦2⟧ composé semestriellement.
+1478|Quel est le premier taux entier (en pourcentage, composé annuellement) pour lequel la PV de 1000 dollars par an pendant ⟦1⟧ ans passe sous 7000 dollars?
+1479|8.7 Plans d'épargne et prêts
+1480|Plans d'épargne et prêts
+1481|Les vraies décisions financières combinent tout ce que contient ce chapitre. Un <b>prêt</b> est une annuité dont la valeur actuelle est la somme empruntée, donc le paiement est ⟦1⟧. Un <b>tableau d'amortissement</b> montre comment chaque paiement se partage entre l'intérêt et le capital. Un <b>plan d'épargne</b> combine souvent une somme forfaitaire (qui croît selon ⟦2⟧) et des dépôts réguliers (qui croissent comme une annuité). Comparer les options — prêts plus courts ou plus longs, paiements supplémentaires, épargne plus élevée — montre le vrai coût d'un emprunt.
+1482|trouver le paiement régulier d'un prêt;
+1483|construire les premières lignes d'un tableau d'amortissement;
+1484|comparer des durées de prêt selon le paiement et l'intérêt total;
+1485|planifier une épargne qui combine une somme forfaitaire et des dépôts réguliers;
+1486|expliquer l'effet de payer davantage ou d'épargner plus longtemps.
+1487|D2.4 (résoudre des problèmes portant sur des annuités, y compris des prêts et des plans d'épargne), D2.5 (déterminer les effets d'un changement des conditions : versement, taux, durée)
+1488|Trouve la PV de ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1489|Trouve l'intérêt d'un mois sur ⟦1⟧ dollars à ⟦2⟧ composé mensuellement.
+1490|Paiement R d'un prêt
+1491|417.80 dollars par mois
+1492|Amortissement
+1493|rembourser un prêt par des paiements réguliers
+1494|48 paiements mensuels
+1495|Part d'intérêt
+1496|solde × i pour cette période
+1497|81 dollars
+1498|Part de capital
+1499|paiement − part d'intérêt
+1500|336.80 dollars
+1501|Durée
+1502|la longueur du prêt ou du plan
+1503|4 ans
+1504|📌 Où va un paiement de prêt
+1505|Mois
+1506|Paiement
+1507|Intérêt (solde × 0.0045)
+1508|Solde
+1509|solde du prêt : diminue lentement au début, plus vite à la fin
+1510|Les premiers paiements contiennent la plus grande part d'intérêt; les derniers, presque uniquement du capital. Intérêt total ⟦1⟧. Une durée plus longue réduit le paiement, mais augmente l'intérêt total.
+1511|La formule du paiement utilise PV (le prêt), et non FV.
+1512|L'intérêt de chaque mois est le solde ACTUEL × i, et non le prêt initial × i.
+1513|Un paiement plus petit signifie habituellement plus d'intérêt au total.
+1514|Dans un plan d'épargne, fais croître la somme forfaitaire et les dépôts séparément, puis additionne.
+1515|Arrondis les paiements au cent près à la fin; le dernier paiement peut être légèrement différent.
+1516|Un paiement de prêt automobile
+1517|Ella emprunte ⟦1⟧ dollars à ⟦2⟧ composé mensuellement, à rembourser en ⟦3⟧ ans par des paiements mensuels. Trouve le paiement et l'intérêt total.
+1518|<b>Paiement.</b> ⟦1⟧ dollars.
+1519|<b>Total payé.</b> ⟦1⟧ dollars.
+1520|R ≈ 417.80 dollars; intérêt ≈ 2054.24 dollars
+1521|18 000 empruntés
+1522|Tableau d'amortissement
+1523|Construis les trois premières lignes du tableau d'amortissement d'Ella.
+1524|<b>Mois 1.</b> Intérêt ⟦1⟧; capital ⟦2⟧; solde ⟦3⟧.
+1525|<b>Mois 2.</b> Intérêt ⟦1⟧; capital ⟦2⟧; solde ⟦3⟧.
+1526|<b>Mois 3.</b> Intérêt ⟦1⟧; capital ⟦2⟧; solde ⟦3⟧.
+1527|<b>Régularité.</b> L'intérêt diminue et le capital augmente chaque mois ✓
+1528|soldes 17 663.20, 17 324.89, 16 985.06 dollars
+1529|intérêt 81.00
+1530|capital 336.80
+1531|Comparer des durées
+1532|Compare le prêt d'Ella sur ⟦1⟧ ans et sur ⟦2⟧ ans au même taux.
+1533|<b>3 ans.</b> ⟦1⟧; intérêt ⟦2⟧.
+1534|<b>5 ans.</b> ⟦1⟧; intérêt ⟦2⟧.
+1535|<b>Compromis.</b> Le prêt plus long réduit le paiement d'environ ⟦1⟧ dollars par mois, mais coûte environ ⟦2⟧ de plus en intérêt.
+1536|<b>Choix.</b> Prends la durée la plus courte dont le paiement convient au budget.
+1537|3 ans : 542.71/mois, 1537.73 d'intérêt; 5 ans : 342.99/mois, 2579.44 d'intérêt
+1538|vert : prêt de 3 ans · violet : prêt de 5 ans
+1539|Un plan d'épargne combiné
+1540|Sam dépose ⟦1⟧ dollars maintenant et ⟦2⟧ dollars à la fin de chaque mois pendant ⟦3⟧ ans à ⟦4⟧ composé mensuellement. Trouve la valeur à la fin.
+1541|<b>Somme forfaitaire.</b> ⟦1⟧.
+1542|<b>Dépôts.</b> ⟦1⟧.
+1543|<b>Vérification.</b> Argent déposé : ⟦1⟧; intérêt ⟦2⟧ ✓
+1544|≈ 8787.90 dollars
+1545|Épargner pour une mise de fonds
+1546|Leo a ⟦1⟧ dollars et veut ⟦2⟧ dollars dans ⟦3⟧ ans à ⟦4⟧ composé mensuellement. Quel dépôt mensuel lui faut-il?
+1547|<b>La somme forfaitaire devient.</b> ⟦1⟧.
+1548|<b>Il manque encore.</b> ⟦1⟧, à obtenir par les dépôts.
+1549|<b>Versement.</b> ⟦1⟧ dollars par mois.
+1550|≈ 288.41 dollars par mois
+1551|vert : somme forfaitaire seule · violet : somme forfaitaire + dépôts
+1552|pmt
+1553|Trouve le paiement mensuel d'un prêt de ⟦1⟧ dollars remboursé en ⟦2⟧ mois à ⟦3⟧ composé mensuellement.
+1554|Un prêt de ⟦1⟧ dollars est à ⟦2⟧ composé mensuellement. Trouve l'intérêt du premier mois.
+1555|tot
+1556|Un prêt de ⟦1⟧ dollars est remboursé en ⟦2⟧ paiements de ⟦3⟧ dollars. Trouve l'intérêt total.
+1557|plan
+1558|On dépose ⟦1⟧ dollars maintenant et ⟦2⟧ dollars à la fin de chaque année pendant ⟦3⟧ ans à ⟦4⟧ composé annuellement. Trouve la valeur après ⟦5⟧ ans.
+1559|Pour le même prêt et le même taux, une durée plus longue donne …
+1560|un paiement plus petit, mais plus d'intérêt au total
+1561|un paiement plus grand et plus d'intérêt
+1562|un paiement plus petit et moins d'intérêt
+1563|Compromis.
+1564|Paiement plus petit, plus d'intérêt.
+1565|Une hypothèque
+1566|Une famille emprunte ⟦1⟧ dollars à ⟦2⟧ composé mensuellement pour ⟦3⟧ ans. Trouve le paiement mensuel et l'intérêt total.
+1567|<b>Total payé.</b> ⟦1⟧.
+1568|<b>Intérêt.</b> ⟦1⟧ dollars — plus de ⟦2⟧ de la somme empruntée.
+1569|R ≈ 1432.49 dollars; intérêt ≈ 179 747.72 dollars
+1570|Payer davantage
+1571|Ella (⟦1⟧ dollars à ⟦2⟧ composé mensuellement) paie ⟦3⟧ dollars par mois au lieu de ⟦4⟧. Après combien de mois le prêt est-il remboursé?
+1572|<b>Solde de chaque mois.</b> Nouveau solde ⟦1⟧ ancien solde ⟦2⟧.
+1573|<b>Essais.</b> En répétant ce calcul, le solde tombe à ⟦1⟧ ou moins pour la première fois au mois ⟦2⟧ (le dernier paiement est inférieur à ⟦3⟧).
+1574|<b>Économie.</b> Environ ⟦1⟧ mois plus tôt, et moins d'intérêt parce que le solde diminue plus vite.
+1575|40 mois
+1576|Trouve le paiement mensuel d'un prêt de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement sur ⟦3⟧ ans.
+1577|Trouve le paiement mensuel d'un prêt de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement sur ⟦3⟧ ans.
+1578|⟦1⟧ dollars maintenant plus ⟦2⟧ dollars par mois pendant ⟦3⟧ ans à ⟦4⟧ composé mensuellement. Trouve la valeur finale.
+1579|Comment trouver le paiement d'un prêt?
+1580|Comment chaque paiement se partage-t-il?
+1581|Intérêt = solde actuel × i; capital = paiement − intérêt.
+1582|Comment comparer des durées de prêt?
+1583|Compare le paiement mensuel et l'intérêt total nR − PV.
+1584|Comment traiter une somme forfaitaire et des dépôts?
+1585|Fais croître chacun séparément jusqu'à la même date, puis additionne.
+1586|Pourquoi payer davantage?
+1587|Le solde diminue plus vite, donc il y a moins d'intérêt et le prêt se termine plus tôt.
+1588|Paiement : R = PV·i/[1 − (1 + i)⁻ⁿ].
+1589|Part d'intérêt = solde × i.
+1590|Durée plus longue : paiement plus petit, plus d'intérêt.
+1591|Plan d'épargne = FV de la somme forfaitaire + FV de l'annuité.
+1592|la leçon 8.8 révise tout le chapitre.
+1593|Trouve le paiement mensuel d'un prêt de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement sur ⟦3⟧ ans.
+1594|Intérêt total
+1595|Trouve l'intérêt total de ce prêt.
+1596|Lignes d'amortissement
+1597|Trouve l'intérêt, le capital et le solde pour les ⟦1⟧ premiers paiements.
+1598|Mois ⟦1⟧ : intérêt ⟦2⟧, capital ⟦3⟧, solde ⟦4⟧.
+1599|solde après 3 mois ⟦1⟧
+1600|Durée plus courte
+1601|Compare le prêt de ⟦1⟧ sur ⟦2⟧ ans.
+1602|⟦1⟧; intérêt ⟦2⟧.
+1603|Économise ⟦1⟧ en intérêt.
+1604|paiement plus grand, moins d'intérêt
+1605|Paie plutôt ⟦1⟧ par mois sur le prêt de ⟦2⟧. Combien de mois faut-il?
+1606|Solde ⟦1⟧ solde ⟦2⟧, à répéter.
+1607|Remboursé en ⟦1⟧ mois.
+1608|Somme forfaitaire + dépôts
+1609|⟦1⟧ maintenant plus ⟦2⟧ par mois pendant ⟦3⟧ ans à ⟦4⟧ composé mensuellement.
+1610|Un objectif avec une avance
+1611|Tu as ⟦1⟧ et tu veux ⟦2⟧ dans ⟦3⟧ ans à ⟦4⟧ composé mensuellement. Quel est le dépôt mensuel?
+1612|Hypothèque
+1613|Trouve le paiement d'une hypothèque de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement sur ⟦3⟧ ans.
+1614|⟦1⟧ par mois
+1615|Comparaison de taux
+1616|Un prêt de ⟦1⟧ sur ⟦2⟧ ans : ⟦3⟧ ou ⟦4⟧ composé mensuellement?
+1617|⟦1⟧ : ⟦2⟧, intérêt ⟦3⟧.
+1618|doubler le taux double à peu près l'intérêt
+1619|Paiement mensuel : prêt de ⟦1⟧, ⟦2⟧ an, ⟦3⟧ composé mensuellement.
+1620|Intérêt du premier mois sur ⟦1⟧ à ⟦2⟧ composé mensuellement.
+1621|Intérêt : prêt de ⟦1⟧ remboursé en ⟦2⟧ paiements de ⟦3⟧.
+1622|Paiement mensuel : prêt de ⟦1⟧, ⟦2⟧ ans, ⟦3⟧ composé mensuellement.
+1623|Intérêt total de ce prêt.
+1624|Deux premières lignes d'amortissement du prêt de ⟦1⟧.
+1625|intérêt ⟦1⟧, puis ⟦2⟧
+1626|Paiement trimestriel : prêt de ⟦1⟧, ⟦2⟧ ans, ⟦3⟧ composé trimestriellement.
+1627|Hypothèque de ⟦1⟧ à ⟦2⟧ composé mensuellement : compare 20 et 25 ans (paiement et intérêt).
+1628|Un prêt de ⟦1⟧ à ⟦2⟧ composé mensuellement est remboursé à raison de ⟦3⟧ par mois. Combien de paiements faut-il?
+1629|Épargner pour avoir ⟦1⟧ dans ⟦2⟧ ans à ⟦3⟧ composé mensuellement, avec ⟦4⟧ au départ. Quel est le dépôt mensuel?
+1630|Explique pourquoi les premiers paiements d'un prêt contiennent la plus grande part d'intérêt.
+1631|l'intérêt est calculé sur le solde élevé du début
+1632|Acheter une voiture de ⟦1⟧ avec un prêt de ⟦2⟧ ans à ⟦3⟧ composé mensuellement, ou épargner ⟦4⟧ par mois à ⟦5⟧ composé mensuellement jusqu'à avoir ⟦6⟧. Compare.
+1633|paiement du prêt ⟦1⟧; l'épargne prend ⟦E2⟧ mois
+1634|Le paiement d'un prêt est ⟦1⟧. Chaque paiement couvre d'abord l'intérêt sur le solde actuel; le reste réduit le capital. Une durée plus longue réduit les paiements, mais augmente l'intérêt total ⟦2⟧; payer davantage raccourcit le prêt. Dans un plan d'épargne, on ajoute la croissance d'une somme forfaitaire à la valeur future des dépôts réguliers.
+1635|Trouver des paiements de prêt.
+1636|Construire des lignes d'amortissement.
+1637|Comparer des prêts.
+1638|Planifier une épargne.
+1639|rembourser par versements
+1640|solde ⟦1⟧
+1641|paiement ⟦1⟧ intérêt
+1642|Pourquoi paie-t-on autant d'intérêt pendant les premières années d'une hypothèque?
+1643|1. Solde d'un prêt
+1644|Il diminue lentement, puis plus vite.⏎⟦E1⟧
+1645|2. Plans d'épargne
+1646|Somme forfaitaire ⟦1⟧ plus dépôts ⟦2⟧.
+1647|Le paiement utilise PV.
+1648|Intérêt sur le solde actuel.
+1649|Fais croître chaque partie séparément, puis additionne.
+1650|Trouve le paiement par ⟦E1⟧ d'un prêt de ⟦E2⟧ dollars à ⟦1⟧ composé ⟦E4⟧ sur ⟦E5⟧ an⟦E6⟧.
+1651|Intérêt du premier mois sur un prêt de 6000 dollars à ⟦1⟧ composé mensuellement.
+1652|Intérêt du premier mois sur un prêt de 15000 dollars à ⟦1⟧ composé mensuellement.
+1653|Un paiement de 400 dollars comprend 60 dollars d'intérêt. Combien va au capital?
+1654|Intérêt total d'un prêt de 7000 dollars remboursé en ⟦1⟧ paiements de 315 dollars.
+1655|Dans les premiers paiements d'un prêt, quelle est la plus grande part?
+1656|frais
+1657|parts égales
+1658|Le solde est le plus élevé au début.
+1659|Une durée de prêt plus longue au même taux signifie …
+1660|des paiements plus petits, plus d'intérêt au total
+1661|des paiements plus grands, moins d'intérêt
+1662|des paiements plus petits, moins d'intérêt
+1663|aucun changement
+1664|L'intérêt de chaque mois est calculé sur le solde actuel.
+1665|Solde × i.
+1666|Payer davantage chaque mois prolonge le prêt.
+1667|Un tableau qui montre l'intérêt, le capital et le solde de chaque paiement est un tableau d'____.
+1668|amortissement
+1669|amortissements
+1670|Amortissement.
+1671|Le graphique montre le solde d'un prêt sur 36 mois. Pourquoi est-il courbe?
+1672|on rembourse plus de capital dans les derniers paiements
+1673|le taux change
+1674|les paiements augmentent
+1675|l'intérêt est fixe
+1676|L'intérêt diminue.
+1677|Pour le prêt du graphique (12 000 dollars à 6% composé mensuellement, 36 mois), entre le solde au mois 36.
+1678|Entièrement remboursé.
+1679|Valeur de 1500 dollars maintenant plus 50 dollars par mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement.
+1680|Un prêt de 2000 dollars a un solde de 1500 dollars après quelques paiements. Combien de capital a-t-on remboursé?
+1681|Combien de paiements mensuels y a-t-il dans une hypothèque de ⟦1⟧ ans?
+1682|Part d'intérêt d'un paiement quand le solde est de 9000 dollars et ⟦1⟧.
+1683|Trouve le paiement par ⟦E1⟧ d'un prêt de ⟦E2⟧ dollars à ⟦1⟧ composé ⟦E4⟧ sur ⟦E5⟧ ans.
+1684|Formule du paiement.
+1685|Intérêt total du prêt de 16500 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans.
+1686|Pour un prêt de 20000 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans, trouve le solde après le premier paiement.
+1687|Pour le même prêt, trouve le capital remboursé par le premier paiement.
+1688|Combien d'intérêt paie-t-on de moins sur un prêt de 25000 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans au lieu de ⟦3⟧ ans?
+1689|Tu as 4000 dollars et tu veux 20000 dollars dans ⟦1⟧ ans à ⟦2⟧ composé mensuellement. Quel dépôt mensuel te faut-il?
+1690|Fais d'abord croître les 4000.
+1691|Le graphique compare les soldes d'un même prêt pour des durées de 3 ans (vert) et de 6 ans (violet). Lequel coûte le plus d'intérêt?
+1692|le prêt de 6 ans
+1693|le prêt de 3 ans
+1694|Le solde reste élevé plus longtemps.
+1695|Pour ces prêts, entre le paiement mensuel sur 6 ans (deux décimales).
+1696|Choisis toutes les façons de réduire l'intérêt total d'un prêt.
+1697|une durée plus courte
+1698|des paiements supplémentaires
+1699|une durée plus longue
+1700|Une durée plus longue ajoute de l'intérêt.
+1701|Dans un prêt, la part d'intérêt de chaque paiement diminue avec le temps.
+1702|Le solde diminue.
+1703|L'intérêt total d'un prêt est égal à ⟦1⟧. Entre les deux lettres.
+1704|Somme empruntée.
+1705|2500 dollars maintenant plus 200 dollars par trimestre pendant ⟦1⟧ ans à ⟦2⟧ composé trimestriellement. Quelle est la valeur finale?
+1706|Un prêt automobile de 30000 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans : quel est le total payé?
+1707|Le même prêt automobile sur ⟦1⟧ ans : combien d'intérêt de plus que sur ⟦2⟧ ans?
+1708|Trouve la part d'intérêt du deuxième paiement d'un prêt de 10000 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans.
+1709|Solde après 1 × i.
+1710|Trouve le paiement par mois d'un prêt de 6800 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans.
+1711|Une hypothèque de 320000 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans. Trouve le paiement mensuel.
+1712|Pour cette hypothèque, trouve l'intérêt total.
+1713|Pour cette hypothèque, trouve le solde après ⟦1⟧ ans.
+1714|Pour cette hypothèque, combien de capital rembourse-t-on pendant les ⟦1⟧ premières années?
+1715|320 000 − solde.
+1716|Un prêt de 15000 dollars à ⟦1⟧ composé mensuellement est remboursé à raison de 500 dollars par mois. Combien de paiements faut-il (le dernier peut être plus petit)?
+1717|Répète solde × 1.005 − 500.
+1718|Même prêt, avec le paiement régulier sur ⟦1⟧ ans : combien d'intérêt économise-t-on en payant plutôt 500 dollars par mois? (Approximation : compare les valeurs n·R, dernier paiement complet.)
+1719|Comparaison approximative.
+1720|Un couple a besoin de 60000 dollars pour une mise de fonds dans ⟦1⟧ ans. Il a déjà 15000 dollars. À ⟦2⟧ composé mensuellement, quel dépôt mensuel faut-il?
+1721|Fais croître la somme forfaitaire, puis fonds d'amortissement.
+1722|Quel choix économise le plus d'intérêt sur un prêt de 20 000 dollars à 6% composé mensuellement?
+1723|une durée de 3 ans
+1724|une durée de 5 ans
+1725|une durée de 7 ans
+1726|une durée de 5 ans avec des demi-paiements
+1727|La durée la plus courte.
+1728|intérêt total
+1729|Pour ce graphique, entre l'intérêt total pour la durée de 5 ans.
+1730|Choisis tous les énoncés VRAIS au sujet de l'amortissement.
+1731|le paiement reste le même à chaque période
+1732|la part d'intérêt diminue avec le temps
+1733|la part de capital augmente avec le temps
+1734|le solde diminue de montants égaux à chaque période
+1735|Le solde diminue plus vite vers la fin.
+1736|À la moitié de la durée d'un prêt, on doit encore plus de la moitié du capital.
+1737|La part d'intérêt est la plus grande dans les premiers paiements.
+1738|Un prêt de 12000 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans : trouve l'intérêt du mois ⟦3⟧.
+1739|Solde après 12 × i.
+1740|Compare : louer une voiture à 389 dollars par mois pendant ⟦1⟧ ans, ou emprunter 18000 dollars à ⟦2⟧ composé mensuellement sur ⟦3⟧ ans. Entre (paiement du prêt) − (paiement de location).
+1741|Paiement du prêt − 389.
+1742|En épargnant 350 dollars par mois à ⟦1⟧ composé mensuellement, combien a-t-on après ⟦2⟧ ans?
+1743|En épargnant 350 dollars par mois à ⟦1⟧ composé mensuellement, combien de mois faut-il pour atteindre 25000 dollars?
+1744|Un prêt étudiant de 28000 dollars à ⟦1⟧ composé mensuellement est remboursé sur ⟦2⟧ ans. Trouve le paiement.
+1745|Si l'on paie plutôt 400 dollars par mois sur ce prêt étudiant, entre le nombre de paiements nécessaires.
+1746|Après un paiement de 525 dollars, le solde d'un prêt est de 17000 dollars à ⟦1⟧ composé mensuellement. Combien a-t-on emprunté?
+1747|Un plan : 3000 dollars maintenant et 250 dollars par mois pendant ⟦1⟧ ans à ⟦2⟧ composé mensuellement. Combien d'intérêt gagne-t-on au total?
+1748|FV − dépôts.
+1749|Paiement mensuel d'un prêt de 40000 dollars à ⟦1⟧ composé mensuellement sur ⟦2⟧ ans.
+1750|8.8 Révision du chapitre 8
+1751|Révision du chapitre 8
+1752|Le chapitre 8 a transformé la croissance exponentielle en outils financiers. Une somme forfaitaire : ⟦1⟧ vers l'avant, ⟦2⟧ vers l'arrière. Des versements réguliers : ⟦3⟧ vers l'avant, ⟦4⟧ vers l'arrière. Avec ⟦5⟧ et ⟦6⟧, et une droite du temps tracée d'abord, presque tous les problèmes se ramènent à l'un de ces quatre cas.
+1753|comparer l'intérêt simple et l'intérêt composé;
+1754|trouver la valeur future et la valeur actuelle d'une somme forfaitaire;
+1755|trouver un taux ou un temps inconnu;
+1756|trouver la valeur future et la valeur actuelle d'annuités;
+1757|résoudre des problèmes de prêt et d'épargne.
+1758|D1.1–D1.5, D2.1–D2.5 (révision du chapitre 8)
+1759|Quels sont ⟦1⟧ et ⟦2⟧ pour ⟦3⟧ composé trimestriellement sur ⟦4⟧ ans?
+1760|Quel est l'intérêt simple sur ⟦1⟧ à ⟦2⟧ pendant ⟦3⟧ ans?
+1761|Quelle formule contient ⟦1⟧?
+1762|PV d'une annuité.
+1763|un seul montant
+1764|formules de FV et de PV
+1765|valeur aujourd'hui
+1766|actualiser par (1 + i)⁻ⁿ
+1767|valeur à la fin
+1768|faire croître par (1 + i)ⁿ
+1769|rembourser un prêt par versements
+1770|intérêt + capital
+1771|📌 Choisir la formule
+1772|Vers le futur
+1773|Retour à aujourd'hui
+1774|une somme forfaitaire
+1775|des versements réguliers
+1776|Trace une droite du temps. Demande-toi : un seul versement ou plusieurs? Vers la fin ou retour à aujourd'hui? Puis pose ⟦1⟧, ⟦2⟧.
+1777|Simple ou composé
+1778|Compare ⟦1⟧ dollars pendant ⟦2⟧ ans à ⟦3⟧ d'intérêt simple et à ⟦4⟧ composé annuellement.
+1779|<b>Différence.</b> ⟦1⟧ dollars de plus avec la capitalisation.
+1780|<b>Graphique.</b> Droite et courbe qui se redresse vers le haut ✓
+1781|5445 contre ≈ 5531.65 dollars
+1782|Combien faut-il placer maintenant à ⟦1⟧ composé trimestriellement pour avoir ⟦2⟧ dollars dans ⟦3⟧ ans?
+1783|≈ 7020.08 dollars
+1784|Un placement est passé de ⟦1⟧ à ⟦2⟧ dollars en ⟦3⟧ ans, composé semestriellement. Trouve le taux annuel.
+1785|<b>Annuel.</b> ⟦1⟧ composé semestriellement.
+1786|≈ 10.40% composé semestriellement
+1787|Valeur future d'une annuité
+1788|Zoé épargne ⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement. Trouve la valeur future et l'intérêt.
+1789|<b>FV.</b> ⟦1⟧ dollars.
+1790|≈ 23 351.07 dollars; intérêt ≈ 4151.07 dollars
+1791|Un prêt
+1792|Un prêt de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement est remboursé chaque mois pendant ⟦3⟧ ans. Trouve le paiement et l'intérêt total.
+1793|R ≈ 456.33 dollars; intérêt ≈ 1427.88 dollars
+1794|15 000 empruntés
+1795|Prt.
+1796|Pour trouver combien tu peux emprunter si tu peux payer ⟦1⟧ dollars par mois, utilise …
+1797|la valeur actuelle d'une annuité
+1798|la valeur future d'une annuité
+1799|Prêt = PV des paiements.
+1800|Les moyens d'acheter une voiture?
+1801|Nora peut payer ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement. Quel prêt Nora peut-elle se permettre, et combien d'intérêt paiera-t-elle?
+1802|≈ 23 276.50 dollars; intérêt ≈ 3723.50 dollars
+1803|Épargner et dépenser
+1804|Omar épargne ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement, puis utilise l'argent comme somme forfaitaire. Trouve le montant épargné et l'intérêt gagné.
+1805|≈ 15 745.15 dollars; intérêt ≈ 1345.15 dollars
+1806|Combien d'années entières faut-il pour que ⟦1⟧ dollars à ⟦2⟧ composé annuellement atteignent ⟦3⟧ dollars pour la première fois?
+1807|Trouve le taux effectif annuel (en pourcentage, deux décimales) de ⟦1⟧ composé mensuellement.
+1808|Quel dépôt mensuel à ⟦1⟧ composé mensuellement atteint ⟦2⟧ dollars en ⟦3⟧ ans?
+1809|Un prêt de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement est remboursé sur ⟦3⟧ ans. Trouve le paiement mensuel.
+1810|Comment choisir une formule?
+1811|Un seul versement ou plusieurs? Vers le futur ou retour à aujourd'hui?
+1812|i = r/m et n = mt.
+1813|Comment trouver un taux?
+1814|i = (A/P)^(1/n) − 1, puis r = m·i.
+1815|Comment trouver un temps?
+1816|Essaie des périodes entières jusqu'à ce que l'objectif soit atteint.
+1817|Trace d'abord une droite du temps.
+1818|Intérêt = ce que tu paies ou reçois − ce que tu as mis.
+1819|Félicitations — le cours MCF3M est maintenant terminé.
+1820|Devoir 8.1 — Intérêt simple et intérêt composé
+1821|1. Trouve l'intérêt simple et le montant pour ⟦1⟧ dollars à ⟦2⟧ par an pendant ⟦3⟧ ans.
+1822|2. Le graphique montre un placement à intérêt simple. Trouve le capital, l'intérêt annuel et le taux. [[line|Intérêt simple]]
+1823|3. Trouve le montant pour ⟦1⟧ dollars à ⟦2⟧ composé annuellement pendant ⟦3⟧ ans.
+1824|4. Le graphique compare ⟦1⟧ dollars à ⟦2⟧ d'intérêt simple (vert) et à ⟦3⟧ composé annuellement (violet). Trouve les deux montants après ⟦4⟧ ans et explique l'écart. [[g|Simple ou composé]]
+1825|5. Combien d'années entières faut-il pour que l'argent double à ⟦1⟧ composé annuellement? à ⟦2⟧ d'intérêt simple?
+1826|6. Explique dans tes mots pourquoi l'intérêt composé croît de façon exponentielle.
+1827|7. Un ami dit : « ⟦1⟧ pendant ⟦2⟧ ans, c'est ⟦3⟧ d'intérêt de toute façon ». Explique quand c'est vrai et quand ce ne l'est pas.
+1828|8. Un prêt de ⟦1⟧ dollars à ⟦2⟧ d'intérêt simple est remboursé après ⟦3⟧ mois. Combien rembourse-t-on?
+1829|9. Fais une table année par année pour ⟦1⟧ dollars à ⟦2⟧ composé annuellement pendant ⟦3⟧ ans.
+1830|10. Trouve l'intérêt gagné pendant l'année ⟦1⟧ seulement sur ⟦2⟧ dollars à ⟦3⟧ composé annuellement.
+1831|11. Offre A : ⟦1⟧ d'intérêt simple. Offre B : ⟦2⟧ composé annuellement. Pour ⟦3⟧ dollars, trouve la première année entière où B vaut plus.
+1832|12. Quel taux d'intérêt simple donne le même montant que ⟦1⟧ composé annuellement sur ⟦2⟧ ans?
+1833|Devoir 8.2 — Intérêt composé : valeur future
+1834|1. Trouve ⟦1⟧ et ⟦2⟧ : (a) ⟦3⟧ composé mensuellement pendant ⟦4⟧ ans; (b) ⟦5⟧ composé trimestriellement pendant ⟦6⟧ ans.
+1835|2. La droite du temps montre ⟦1⟧ dollars à ⟦2⟧ composé trimestriellement. Trouve la valeur future. [[tl|5 ans, trimestriel]]
+1836|3. Trouve l'intérêt gagné sur ⟦1⟧ dollars à ⟦2⟧ composé semestriellement pendant ⟦3⟧ ans.
+1837|4. Compare ⟦1⟧ dollars pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement, trimestriellement et mensuellement.
+1838|5. Trouve le taux effectif annuel de ⟦1⟧ composé mensuellement et de ⟦2⟧ composé semestriellement. Lequel est le meilleur?
+1839|6. Le graphique montre ⟦1⟧ dollars à ⟦2⟧ composé annuellement (vert) et mensuellement (violet). Explique pourquoi les courbes sont si proches. [[freq|Annuel et mensuel]]
+1840|7. Explique pourquoi ⟦1⟧ et ⟦2⟧.
+1841|8. Un CPG de ⟦1⟧ ans paie ⟦2⟧ composé semestriellement sur ⟦3⟧ dollars. Trouve sa valeur à l'échéance.
+1842|9. Une dette de ⟦1⟧ dollars croît à ⟦2⟧ composé mensuellement, sans paiement. Combien doit-on après ⟦3⟧ ans?
+1843|10. On place ⟦1⟧ dollars à ⟦2⟧ composé trimestriellement pendant ⟦3⟧ ans, puis à ⟦4⟧ composé mensuellement pendant ⟦5⟧ ans. Trouve le montant final.
+1844|11. Combien ⟦1⟧ dollars rapportent-ils de plus en ⟦2⟧ ans à ⟦3⟧ composé mensuellement qu'avec une capitalisation annuelle?
+1845|12. Quel capital placé à ⟦1⟧ composé mensuellement rapporte exactement ⟦2⟧ dollars d'intérêt en ⟦3⟧ ans?
+1846|Devoir 8.3 — La valeur actuelle
+1847|1. La droite du temps montre un objectif de ⟦1⟧ dollars dans ⟦2⟧ ans à ⟦3⟧ composé annuellement. Trouve la valeur actuelle. [[tl|Épargner pour un objectif]]
+1848|2. Trouve la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧ mois à ⟦3⟧ composé mensuellement.
+1849|3. Explique pourquoi la formule de la valeur actuelle contient un exposant négatif.
+1850|4. Qu'est-ce qui vaut le plus à ⟦1⟧ composé trimestriellement : ⟦2⟧ dollars maintenant ou ⟦3⟧ dollars dans ⟦4⟧ ans?
+1851|5. Quel montant unique maintenant couvre ⟦1⟧ dollars dans ⟦2⟧ ans et ⟦3⟧ dollars dans ⟦4⟧ ans à ⟦5⟧ composé annuellement?
+1852|6. Le graphique montre la PV de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ et à ⟦4⟧. Décris et explique les deux effets montrés. [[pv|PV en fonction du temps]]
+1853|7. Explique comment la valeur actuelle permet de comparer de l'argent à des moments différents.
+1854|8. Des parents veulent ⟦1⟧ dollars pour des droits de scolarité dans ⟦2⟧ ans. Combien doivent-ils placer maintenant à ⟦3⟧ composé semestriellement?
+1855|9. On règle maintenant une dette de ⟦1⟧ dollars payable dans ⟦2⟧ ans, à ⟦3⟧ composé mensuellement. Combien paie-t-on, et combien économise-t-on?
+1856|10. Trouve l'intérêt gagné quand on place la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé trimestriellement.
+1857|11. Option A : ⟦1⟧ dollars maintenant. Option B : ⟦2⟧ dollars dans ⟦3⟧ ans et ⟦4⟧ dollars dans ⟦5⟧ ans. À ⟦6⟧ composé mensuellement, laquelle est la meilleure?
+1858|12. On remplace un paiement de ⟦1⟧ dollars payable dans ⟦2⟧ ans par un paiement payable dans ⟦3⟧ ans, à ⟦4⟧ composé annuellement. Trouve le nouveau paiement.
+1859|Devoir 8.4 — Trouver le taux d'intérêt et le temps
+1860|1. ⟦1⟧ dollars sont devenus ⟦2⟧ dollars en ⟦3⟧ ans, composé annuellement. Trouve le taux.
+1861|2. Utilise la règle de 72 pour estimer les temps de doublement à ⟦1⟧, à ⟦2⟧ et à ⟦3⟧.
+1862|3. Le graphique montre ⟦1⟧ dollars à ⟦2⟧ composé annuellement. Lis sur le graphique, puis vérifie par essais, quand le montant atteint ⟦3⟧ dollars pour la première fois. [[g|Croissance vers un objectif]]
+1863|4. La droite du temps montre ⟦1⟧ dollars qui deviennent ⟦2⟧ dollars en ⟦3⟧ ans avec une capitalisation mensuelle. Trouve le taux annuel. [[tl|Croissance mensuelle]]
+1864|5. Combien de trimestres entiers faut-il pour que ⟦1⟧ dollars atteignent ⟦2⟧ dollars à ⟦3⟧ composé trimestriellement? Convertis en années.
+1865|6. Explique pourquoi on peut trouver le taux à l'aide d'une racine, mais que le temps doit être trouvé par essais (dans ce cours).
+1866|7. Explique pourquoi on arrondit le temps à la hausse, à une période entière.
+1867|8. Quel taux annuel composé mensuellement double l'argent en ⟦1⟧ ans?
+1868|9. Une collectionneuse a acheté un tableau pour ⟦1⟧ dollars et l'a vendu ⟦2⟧ ans plus tard pour ⟦3⟧ dollars. Trouve le taux de croissance annuel.
+1869|10. Combien d'années entières faut-il pour que ⟦1⟧ dollars atteignent ⟦2⟧ dollars à ⟦3⟧ composé annuellement?
+1870|11. Qu'est-ce qui double l'argent le plus vite : ⟦1⟧ composé mensuellement ou ⟦2⟧ composé annuellement? Donne les deux temps de doublement en mois.
+1871|12. Un placement est passé de ⟦1⟧ dollars à ⟦2⟧ dollars en ⟦3⟧ ans, composé trimestriellement. Trouve le taux annuel et le taux effectif annuel.
+1872|Devoir 8.5 — Annuités : valeur future
+1873|1. La droite du temps montre ⟦1⟧ dollars à la fin de chaque année pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement. Trouve la FV en additionnant, puis avec la formule. [[tl|Dépôts annuels]]
+1874|2. Trouve la FV de ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1875|3. Trouve les dépôts et l'intérêt pour la question 2.
+1876|4. Le graphique montre ⟦1⟧ dollars par mois à ⟦2⟧ composé mensuellement (violet) et les dépôts (vert). Trouve l'écart à ⟦3⟧ ans et explique-le. [[g|Croissance de l'épargne]]
+1877|5. Quel dépôt mensuel à ⟦1⟧ composé mensuellement donne ⟦2⟧ dollars en ⟦3⟧ ans?
+1878|6. Explique pourquoi le premier versement d'une annuité de fin de période rapporte le plus d'intérêt.
+1879|7. Explique, à l'aide d'un exemple, pourquoi il est important de commencer à épargner tôt.
+1880|8. Trouve la FV de ⟦1⟧ dollars par trimestre pendant ⟦2⟧ ans à ⟦3⟧ composé trimestriellement.
+1881|9. Combien de dépôts de fin d'année de ⟦1⟧ dollars à ⟦2⟧ composé annuellement faut-il pour atteindre ⟦3⟧ dollars pour la première fois?
+1882|10. Compare ⟦1⟧ dollars par mois pendant ⟦2⟧ ans avec ⟦3⟧ par mois pendant ⟦4⟧ ans à ⟦5⟧ composé mensuellement.
+1883|11. Sana a ⟦1⟧ dollars et veut ⟦2⟧ dollars dans ⟦3⟧ ans à ⟦4⟧ composé mensuellement. Trouve le dépôt mensuel.
+1884|12. Des dépôts de ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement sont laissés à croître ⟦4⟧ ans de plus. Trouve la valeur finale.
+1885|Devoir 8.6 — Annuités : valeur actuelle
+1886|1. La droite du temps montre ⟦1⟧ dollars à la fin de chaque année pendant ⟦2⟧ ans à ⟦3⟧ composé annuellement. Trouve la PV en additionnant, puis avec la formule. [[tl|Retraits]]
+1887|2. Trouve la PV de ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement.
+1888|3. Un prêt est remboursé en ⟦1⟧ paiements de ⟦2⟧ dollars. Si le prêt était de ⟦3⟧ dollars, trouve l'intérêt.
+1889|4. Le graphique montre le prêt que ⟦1⟧ dollars par mois permettent de rembourser à ⟦2⟧ pour différentes durées. Explique la forme et trouve le prêt pour ⟦3⟧ ans. [[g|Prêt en fonction de la durée]]
+1890|5. Un prix : ⟦1⟧ dollars maintenant ou ⟦2⟧ dollars par an pendant ⟦3⟧ ans à ⟦4⟧ composé annuellement. Qu'est-ce qui est meilleur?
+1891|6. Explique pourquoi la somme que tu peux emprunter est la valeur actuelle de tes paiements.
+1892|7. Explique pourquoi la PV d'une annuité est inférieure au total de ses versements.
+1893|8. Une personne retraitée a besoin de ⟦1⟧ dollars par mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement. Trouve le fonds nécessaire.
+1894|9. Quel prêt peut-on rembourser avec ⟦1⟧ dollars par trimestre pendant ⟦2⟧ ans à ⟦3⟧ composé trimestriellement?
+1895|10. Un canapé coûte ⟦1⟧ paiements mensuels de ⟦2⟧ dollars à ⟦3⟧ composé mensuellement. Trouve l'équivalent comptant.
+1896|11. Des versements de ⟦1⟧ dollars par mois pendant ⟦2⟧ ans commencent dans ⟦3⟧ an (premier versement au mois ⟦4⟧). À ⟦5⟧ composé mensuellement, trouve leur valeur aujourd'hui.
+1897|12. Un fonds de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement verse ⟦3⟧ dollars par mois. Combien de versements complets peut-il faire?
+1898|Devoir 8.7 — Plans d'épargne et prêts
+1899|1. Trouve le paiement mensuel d'un prêt de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement sur ⟦3⟧ ans.
+1900|2. Trouve l'intérêt total de ce prêt.
+1901|3. Le graphique montre le solde de ce prêt. Construis les trois premières lignes du tableau d'amortissement et explique la courbe. [[bal|Solde du prêt]]
+1902|4. Le graphique compare une durée de ⟦1⟧ ans (vert) et une durée de ⟦2⟧ ans (violet) pour le même prêt. Trouve chaque paiement et l'intérêt total. [[two|Deux durées]]
+1903|5. Si l'on paie plutôt ⟦1⟧ dollars par mois, combien de paiements faut-il?
+1904|6. Explique pourquoi les premiers paiements contiennent la plus grande part d'intérêt.
+1905|7. Explique le compromis entre une durée de prêt courte et une durée longue.
+1906|8. Une hypothèque de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement sur ⟦3⟧ ans : trouve le paiement et l'intérêt total.
+1907|9. Mo a ⟦1⟧ dollars et épargne ⟦2⟧ dollars par mois à ⟦3⟧ composé mensuellement. Combien y a-t-il après ⟦4⟧ ans?
+1908|10. Un couple a ⟦1⟧ dollars et a besoin de ⟦2⟧ dollars dans ⟦3⟧ ans à ⟦4⟧ composé mensuellement. Trouve le dépôt mensuel.
+1909|11. Pour l'hypothèque de la question 8, trouve le solde après ⟦1⟧ ans et le capital remboursé jusque-là.
+1910|12. Compare : emprunter ⟦1⟧ dollars maintenant à ⟦2⟧ composé mensuellement sur ⟦3⟧ ans, ou épargner le même montant mensuel à ⟦4⟧ composé mensuellement et acheter plus tard. Combien de temps faudrait-il épargner?
+1911|périodes
+1912|On place ⟦1⟧ dollars pendant ⟦2⟧ ans à ⟦3⟧. (a) Trouve le montant avec l'intérêt simple. (b) Trouve le montant composé annuellement. (c) Explique la différence à l'aide du graphique.
+1913|(a) ⟦1⟧. (b) ⟦2⟧. (c) le composé rapporte de l'intérêt sur l'intérêt : courbe au-dessus de la droite. [1, 2, 1.]
+1914|Offre A : ⟦1⟧ d'intérêt simple. Offre B : ⟦2⟧ composé annuellement, sur ⟦3⟧ dollars. (a) Trouve les deux montants après ⟦4⟧ ans. (b) Trouve la première année entière où B est plus grand. (c) Recommande une offre pour un placement de ⟦5⟧ ans.
+1915|(a) A ⟦1⟧; B ⟦2⟧. (b) année ⟦3⟧. (c) B : la capitalisation l'emporte sur de longues durées. [2, 2, 1.]
+1916|On place ⟦1⟧ dollars à ⟦2⟧ composé mensuellement pendant ⟦3⟧ ans. (a) Donne ⟦4⟧ et ⟦5⟧. (b) Trouve la valeur future. (c) Trouve l'intérêt gagné.
+1917|Pour ⟦1⟧ dollars sur ⟦2⟧ ans : (a) trouve le montant à ⟦3⟧ composé annuellement et mensuellement; (b) trouve chaque taux effectif annuel; (c) explique pourquoi le gain de la capitalisation mensuelle est petit.
+1918|(a) ⟦1⟧; ⟦2⟧. (b) ⟦3⟧; ⟦4⟧. (c) l'intérêt sur l'intérêt arrive seulement un peu plus tôt. [2, 2, 1.]
+1919|(a) Trouve la valeur actuelle de ⟦1⟧ dollars payables dans ⟦2⟧ ans à ⟦3⟧ composé trimestriellement. (b) Trouve l'intérêt gagné. (c) Explique pourquoi PV est inférieure à ⟦4⟧.
+1920|(a) ⟦1⟧. (b) ⟦2⟧. (c) l'argent placé maintenant croît. [2, 1, 1.]
+1921|Option A : ⟦1⟧ dollars maintenant. Option B : ⟦2⟧ dollars dans ⟦3⟧ an et ⟦4⟧ dollars dans ⟦5⟧ ans. L'argent rapporte ⟦6⟧ composé mensuellement. (a) Trouve la PV de l'option B. (b) Quelle option est la meilleure? (c) À quel taux seraient-elles à peu près égales — plus élevé ou plus bas que ⟦7⟧? Explique.
+1922|plus élevé : un taux plus élevé diminue la PV de B
+1923|plus bas : un taux plus bas augmente la PV de B
+1924|(a) ⟦1⟧ dollars sont devenus ⟦2⟧ dollars en ⟦3⟧ ans, composé annuellement. Trouve le taux. (b) Estime le temps de doublement à ce taux avec la règle de 72.
+1925|(a) ⟦1⟧. (b) ⟦2⟧ ans. [2, 2.]
+1926|(a) Combien de mois entiers faut-il pour que ⟦1⟧ dollars atteignent ⟦2⟧ dollars à ⟦3⟧ composé mensuellement? Montre les essais. (b) Quel taux annuel composé mensuellement permettrait d'atteindre ⟦4⟧ en exactement ⟦5⟧ ans? (c) Explique la méthode pour chaque partie.
+1927|(a) ⟦1⟧ mois. (b) ⟦2⟧. (c) le temps par essais; le taux par une racine. [2, 2, 1.]
+1928|Ben dépose ⟦1⟧ dollars à la fin de chaque mois pendant ⟦2⟧ ans à ⟦3⟧ composé mensuellement. (a) Trace une droite du temps. (b) Trouve la valeur future. (c) Trouve l'intérêt gagné.
+1929|(a) ⟦1⟧ versements de ⟦2⟧. (b) ⟦3⟧. (c) ⟦4⟧. [1, 2, 1.]
+1930|Ana veut ⟦1⟧ dollars dans ⟦2⟧ ans. Ana a ⟦3⟧ dollars maintenant. L'argent rapporte ⟦4⟧ composé mensuellement. (a) Trouve ce que deviennent les ⟦5⟧. (b) Trouve le dépôt mensuel nécessaire. (c) Trouve l'intérêt total gagné.
+1931|(a) Trouve la valeur actuelle de ⟦1⟧ dollars à la fin de chaque trimestre pendant ⟦2⟧ ans à ⟦3⟧ composé trimestriellement. (b) Interprète-la comme un prêt et trouve l'intérêt payé.
+1932|Une personne retraitée a ⟦1⟧ dollars à ⟦2⟧ composé mensuellement. (a) Trouve le versement mensuel que ce montant permet pendant ⟦3⟧ ans. (b) Trouve le fonds nécessaire pour ⟦4⟧ dollars par mois pendant ⟦5⟧ ans. (c) Est-ce que ⟦6⟧ suffisent pour cela?
+1933|Un prêt de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement est remboursé sur ⟦3⟧ ans. (a) Trouve le paiement. (b) Trouve les deux premières lignes du tableau d'amortissement. (c) Trouve l'intérêt total.
+1934|(a) ⟦1⟧. (b) intérêt ⟦2⟧, capital ⟦3⟧; puis intérêt ⟦4⟧. (c) ⟦5⟧. [1, 2, 1.]
+1935|Une hypothèque de ⟦1⟧ dollars à ⟦2⟧ composé mensuellement. (a) Trouve le paiement pour ⟦3⟧ et pour ⟦4⟧ ans. (b) Trouve l'intérêt total pour chacun. (c) Recommande une durée et justifie ton choix.
+1936|(a) ⟦1⟧; ⟦2⟧. (b) ⟦3⟧; ⟦4⟧. (c) la durée courte économise de l'intérêt si le paiement est abordable. [2, 2, 1.]

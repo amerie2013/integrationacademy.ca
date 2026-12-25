@@ -5,6 +5,7 @@
 // completing the square, and comparing y = x² with y = 2ˣ (zero and negative exponents).
 
 import { useState, type ReactNode } from "react";
+import { useT } from "@/lib/lang";
 import { C, MathText, Readout, Row, Segmented, Slider, WidgetCard, btn } from "./kit";
 import { Plane, fr, r2, type View } from "./Systems";
 
@@ -93,23 +94,24 @@ export function DiffTable({ init = [1, 0, 0] }: { init?: [number, number, number
 
 const BALL: [number, number][] = [[0, 1.5], [0.5, 7.6], [1, 11.2], [1.5, 12.4], [2, 11.1], [2.5, 7.4], [3, 1.3]];
 export function QuadFit() {
+  const tr = useT();
   const [a, setA] = useState(-3), [h, setH] = useState(1.2), [k, setK] = useState(10);
   const f = (t: number) => a * (t - h) ** 2 + k;
   const rms = Math.sqrt(BALL.reduce((s, [t, y]) => s + (y - f(t)) ** 2, 0) / BALL.length);
   const land = h + Math.sqrt(-k / a);
   return (
-    <WidgetCard title="Fit a parabola to data" subtitle="the height of a tossed ball, measured every half second">
+    <WidgetCard title={tr("Fit a parabola to data", "Ajuster une parabole à des données")} subtitle={tr("the height of a tossed ball, measured every half second", "la hauteur d'une balle lancée, mesurée chaque demi-seconde")}>
       <Row gap={10}>
         <Slider label="a" value={a} min={-8} max={-1} step={0.1} onChange={setA} color={C.blue} />
-        <Slider label="h (time of max)" value={h} min={0.5} max={2.5} step={0.05} onChange={setH} color={C.red} />
-        <Slider label="k (max height)" value={k} min={8} max={16} step={0.1} onChange={setK} color={C.green} />
+        <Slider label={tr("h (time of max)", "h (temps du max.)")} value={h} min={0.5} max={2.5} step={0.05} onChange={setH} color={C.red} />
+        <Slider label={tr("k (max height)", "k (hauteur max.)")} value={k} min={8} max={16} step={0.1} onChange={setK} color={C.green} />
       </Row>
-      <Curves view={{ xmin: -0.2, xmax: 3.6, ymin: -1, ymax: 16 }} label="Ball height data" step={1} fs={[{ f, color: C.violet }]}>
+      <Curves view={{ xmin: -0.2, xmax: 3.6, ymin: -1, ymax: 16 }} label={tr("Ball height data", "Hauteur de la balle")} step={1} fs={[{ f, color: C.violet }]}>
         {(X, Y) => BALL.map(([t, y], i) => dot(X, Y, t, y, C.blue, undefined, i))}
       </Curves>
       <Readout tone={rms < 0.4 ? "green" : rms < 1.2 ? "blue" : "amber"}>
-        <MathText block html={`Model: \\(h=${vertexForm(Math.round(a * 10) / 10, h, k).replace(/x/g, "t")}\\). Average distance from the data: <strong>${r2(rms)} m</strong>${rms < 0.4 ? " — a very good fit." : " — keep adjusting."}`} />
-        <MathText block html={`With this model the ball is highest (${r2(k)} m) at \\(t=${r2(h)}\\) s and lands at about \\(t=${r2(land)}\\) s. The data has constant second differences of about \\(-4.9\\) per half-second step squared, a sign it is quadratic.`} />
+        <MathText block html={tr(`Model: \\(h=${vertexForm(Math.round(a * 10) / 10, h, k).replace(/x/g, "t")}\\). Average distance from the data: <strong>${r2(rms)} m</strong>${rms < 0.4 ? " — a very good fit." : " — keep adjusting."}`, `Modèle : \\(h=${vertexForm(Math.round(a * 10) / 10, h, k).replace(/x/g, "t")}\\). Distance moyenne aux données : <strong>${r2(rms)} m</strong>${rms < 0.4 ? " — un très bon ajustement." : " — continue d'ajuster."}`)} />
+        <MathText block html={tr(`With this model the ball is highest (${r2(k)} m) at \\(t=${r2(h)}\\) s and lands at about \\(t=${r2(land)}\\) s. The data has constant second differences of about \\(-4.9\\) per half-second step squared, a sign it is quadratic.`, `Selon ce modèle, la balle est à son plus haut (${r2(k)} m) à \\(t=${r2(h)}\\) s et touche le sol à environ \\(t=${r2(land)}\\) s. Les données ont des deuxièmes différences à peu près constantes (environ \\(-2.45\\)), un signe que la relation est du second degré.`)} />
       </Readout>
     </WidgetCard>
   );
@@ -118,6 +120,7 @@ export function QuadFit() {
 /* ---------------------------------------------------------------- 4.2 key features */
 
 export function ParabolaFeatures({ init = [1, -4, -5] }: { init?: [number, number, number] }) {
+  const tr = useT();
   const [a, setA] = useState(init[0]), [b, setB] = useState(init[1]), [c, setC] = useState(init[2]);
   const A = a === 0 ? 0.5 : a, h = -b / (2 * A), k = A * h * h + b * h + c, D = b * b - 4 * A * c;
   const zeros = D < 0 ? [] : D === 0 ? [h] : [(-b - Math.sqrt(D)) / (2 * A), (-b + Math.sqrt(D)) / (2 * A)].sort((p, q) => p - q);
@@ -125,26 +128,26 @@ export function ParabolaFeatures({ init = [1, -4, -5] }: { init?: [number, numbe
   const ymin = Math.min(k, c, 0) - 3, ymax = Math.max(k, c, 0) + 3;
   const view: View = { xmin: Math.floor(h - 7), xmax: Math.ceil(h + 7), ymin: Math.max(ymin, -30), ymax: Math.min(ymax, 30) };
   return (
-    <WidgetCard title="Key features of a parabola" subtitle="vertex, axis of symmetry, zeros, y-intercept, maximum or minimum">
+    <WidgetCard title={tr("Key features of a parabola", "Caractéristiques d'une parabole")} subtitle={tr("vertex, axis of symmetry, zeros, y-intercept, maximum or minimum", "sommet, axe de symétrie, zéros, ordonnée à l'origine, maximum ou minimum")}>
       <Row gap={10}>
         <Slider label="a" value={a} min={-3} max={3} step={0.5} onChange={(v) => setA(v === 0 ? 0.5 : v)} color={C.blue} />
         <Slider label="b" value={b} min={-10} max={10} onChange={setB} color={C.red} />
         <Slider label="c" value={c} min={-10} max={10} onChange={setC} color={C.green} />
       </Row>
       <div style={{ textAlign: "center", fontSize: 18 }}><MathText html={`\\(y=${stdForm(A, b, c)}\\)`} /></div>
-      <Curves view={view} label="Parabola features" step={view.ymax - view.ymin > 24 ? 5 : view.ymax - view.ymin > 12 ? 2 : 1} fs={[{ f, color: C.violet }, { f: () => NaN, color: "none" }]}>
+      <Curves view={view} label={tr("Parabola features", "Caractéristiques de la parabole")} step={view.ymax - view.ymin > 24 ? 5 : view.ymax - view.ymin > 12 ? 2 : 1} fs={[{ f, color: C.violet }, { f: () => NaN, color: "none" }]}>
         {(X, Y) => (
           <>
             <line x1={X(h)} y1={Y(view.ymin)} x2={X(h)} y2={Y(view.ymax)} stroke={C.faint} strokeDasharray="6 5" strokeWidth={2} />
             {zeros.map((z, i) => dot(X, Y, z, 0, C.red, `(${r2(z)}, 0)`, i))}
             {dot(X, Y, 0, c, C.green, `(0, ${r2(c)})`, "y")}
-            {dot(X, Y, h, k, C.blue, `V(${r2(h)}, ${r2(k)})`, "v")}
+            {dot(X, Y, h, k, C.blue, `${tr("V", "S")}(${r2(h)}, ${r2(k)})`, "v")}
           </>
         )}
       </Curves>
       <Readout tone="green">
-        <MathText block html={`Axis of symmetry: \\(x=-\\dfrac{b}{2a}=-\\dfrac{${b}}{2(${r2(A)})}=${r2(h)}\\). Vertex \\((${r2(h)},\\ ${r2(k)})\\) — a <strong>${A > 0 ? "minimum" : "maximum"}</strong> because the parabola opens ${A > 0 ? "up (a &gt; 0)" : "down (a &lt; 0)"}.`} />
-        <MathText block html={`Zeros: ${zeros.length === 0 ? "none — the parabola does not cross the x-axis" : zeros.map((z) => `\\(x=${r2(z)}\\)`).join(" and ")}. y-intercept \\(${r2(c)}\\). Domain: all real numbers. Range: \\(y${A > 0 ? "\\ge" : "\\le"}${r2(k)}\\).`} />
+        <MathText block html={tr(`Axis of symmetry: \\(x=-\\dfrac{b}{2a}=-\\dfrac{${b}}{2(${r2(A)})}=${r2(h)}\\). Vertex \\((${r2(h)},\\ ${r2(k)})\\) — a <strong>${A > 0 ? "minimum" : "maximum"}</strong> because the parabola opens ${A > 0 ? "up (a &gt; 0)" : "down (a &lt; 0)"}.`, `Axe de symétrie : \\(x=-\\dfrac{b}{2a}=-\\dfrac{${b}}{2(${r2(A)})}=${r2(h)}\\). Sommet \\((${r2(h)},\\ ${r2(k)})\\) — un <strong>${A > 0 ? "minimum" : "maximum"}</strong>, car la parabole s'ouvre vers le ${A > 0 ? "haut (a &gt; 0)" : "bas (a &lt; 0)"}.`)} />
+        <MathText block html={tr(`Zeros: ${zeros.length === 0 ? "none — the parabola does not cross the x-axis" : zeros.map((z) => `\\(x=${r2(z)}\\)`).join(" and ")}. y-intercept \\(${r2(c)}\\). Domain: all real numbers. Range: \\(y${A > 0 ? "\\ge" : "\\le"}${r2(k)}\\).`, `Zéros : ${zeros.length === 0 ? "aucun — la parabole ne coupe pas l'axe des x" : zeros.map((z) => `\\(x=${r2(z)}\\)`).join(" et ")}. Ordonnée à l'origine : \\(${r2(c)}\\). Domaine : tous les nombres réels. Image : \\(y${A > 0 ? "\\ge" : "\\le"}${r2(k)}\\).`)} />
       </Readout>
     </WidgetCard>
   );
@@ -153,29 +156,30 @@ export function ParabolaFeatures({ init = [1, -4, -5] }: { init?: [number, numbe
 /* ---------------------------------------------------------------- 4.3 transformations */
 
 export function TransformLab({ init = [2, 3, -4] }: { init?: [number, number, number] }) {
+  const tr = useT();
   const [a, setA] = useState(init[0]), [h, setH] = useState(init[1]), [k, setK] = useState(init[2]);
   const A = a === 0 ? 0.25 : a;
   const base: [number, number][] = [[-2, 4], [-1, 1], [0, 0], [1, 1], [2, 4]];
   const words: string[] = [];
-  if (A < 0) words.push("a reflection in the x-axis");
-  if (Math.abs(A) > 1) words.push(`a vertical stretch by a factor of ${r2(Math.abs(A))}`);
-  if (Math.abs(A) < 1) words.push(`a vertical compression by a factor of ${r2(Math.abs(A))}`);
-  if (h) words.push(`a translation ${Math.abs(h)} unit${Math.abs(h) === 1 ? "" : "s"} ${h > 0 ? "right" : "left"}`);
-  if (k) words.push(`a translation ${Math.abs(k)} unit${Math.abs(k) === 1 ? "" : "s"} ${k > 0 ? "up" : "down"}`);
+  if (A < 0) words.push(tr("a reflection in the x-axis", "une réflexion par rapport à l'axe des x"));
+  if (Math.abs(A) > 1) words.push(tr(`a vertical stretch by a factor of ${r2(Math.abs(A))}`, `un étirement vertical de facteur ${r2(Math.abs(A))}`));
+  if (Math.abs(A) < 1) words.push(tr(`a vertical compression by a factor of ${r2(Math.abs(A))}`, `une compression verticale de facteur ${r2(Math.abs(A))}`));
+  if (h) words.push(tr(`a translation ${Math.abs(h)} unit${Math.abs(h) === 1 ? "" : "s"} ${h > 0 ? "right" : "left"}`, `une translation de ${Math.abs(h)} unité${Math.abs(h) === 1 ? "" : "s"} vers la ${h > 0 ? "droite" : "gauche"}`));
+  if (k) words.push(tr(`a translation ${Math.abs(k)} unit${Math.abs(k) === 1 ? "" : "s"} ${k > 0 ? "up" : "down"}`, `une translation de ${Math.abs(k)} unité${Math.abs(k) === 1 ? "" : "s"} vers le ${k > 0 ? "haut" : "bas"}`));
   return (
-    <WidgetCard title="Transformations of y = x²" subtitle="y = a(x − h)² + k: stretch or reflect with a, shift with h and k">
+    <WidgetCard title={tr("Transformations of y = x²", "Transformations de y = x²")} subtitle={tr("y = a(x − h)² + k: stretch or reflect with a, shift with h and k", "y = a(x − h)² + k : a étire ou réfléchit, h et k déplacent")}>
       <Row gap={10}>
         <Slider label="a" value={a} min={-3} max={3} step={0.25} onChange={(v) => setA(v === 0 ? 0.25 : v)} color={C.blue} />
         <Slider label="h" value={h} min={-6} max={6} onChange={setH} color={C.red} />
         <Slider label="k" value={k} min={-8} max={8} onChange={setK} color={C.green} />
       </Row>
       <div style={{ textAlign: "center", fontSize: 18 }}><MathText html={`\\(y=${vertexForm(A, h, k)}\\)`} /></div>
-      <Curves view={V10} label="Transformed parabola" step={1} fs={[{ f: (x) => x * x, color: C.faint, dash: "6 5", width: 2 }, { f: (x) => A * (x - h) ** 2 + k, color: C.violet }]}>
+      <Curves view={V10} label={tr("Transformed parabola", "Parabole transformée")} step={1} fs={[{ f: (x) => x * x, color: C.faint, dash: "6 5", width: 2 }, { f: (x) => A * (x - h) ** 2 + k, color: C.violet }]}>
         {(X, Y) => base.map(([x, y], i) => dot(X, Y, x + h, A * y + k, C.blue, undefined, i))}
       </Curves>
       <Readout tone="green">
-        <MathText block html={`From \\(y=x^2\\) (dashed): ${words.length ? words.join(", then ") : "no change"}. Vertex \\((${h},\\ ${k})\\); axis of symmetry \\(x=${h}\\); ${A > 0 ? "minimum" : "maximum"} value \\(${k}\\).`} />
-        <MathText block html={`Each point \\((x,\\ y)\\) of \\(y=x^2\\) moves to \\((x${h ? sgn(h) : ""},\\ ${r2(A) === "1" ? "" : `${r2(A)}`}y${k ? sgn(k) : ""})\\): for example \\((2,4)\\to(${2 + h},\\ ${r2(4 * A + k)})\\).`} />
+        <MathText block html={tr(`From \\(y=x^2\\) (dashed): ${words.length ? words.join(", then ") : "no change"}. Vertex \\((${h},\\ ${k})\\); axis of symmetry \\(x=${h}\\); ${A > 0 ? "minimum" : "maximum"} value \\(${k}\\).`, `À partir de \\(y=x^2\\) (en pointillé) : ${words.length ? words.join(", puis ") : "aucun changement"}. Sommet \\((${h},\\ ${k})\\); axe de symétrie \\(x=${h}\\); valeur ${A > 0 ? "minimale" : "maximale"} \\(${k}\\).`)} />
+        <MathText block html={tr(`Each point \\((x,\\ y)\\) of \\(y=x^2\\) moves to \\((x${h ? sgn(h) : ""},\\ ${r2(A) === "1" ? "" : `${r2(A)}`}y${k ? sgn(k) : ""})\\): for example \\((2,4)\\to(${2 + h},\\ ${r2(4 * A + k)})\\).`, `Chaque point \\((x,\\ y)\\) de \\(y=x^2\\) devient \\((x${h ? sgn(h) : ""},\\ ${r2(A) === "1" ? "" : `${r2(A)}`}y${k ? sgn(k) : ""})\\) : par exemple \\((2,4)\\to(${2 + h},\\ ${r2(4 * A + k)})\\).`)} />
       </Readout>
     </WidgetCard>
   );
@@ -247,26 +251,27 @@ export function FactoredForm({ init = [1, -2, 4] }: { init?: [number, number, nu
 /* ---------------------------------------------------------------- 4.6 completing the square */
 
 export function CompleteSquare({ init = [1, -3, 4] }: { init?: [number, number, number] }) {
+  const tr = useT();
   const [a, setA] = useState(init[0]), [p, setP] = useState(init[1]), [c, setC] = useState(init[2]);
   const b = 2 * a * p, k = c - a * p * p;
   const P = Math.abs(p), S = 200, u = S / (5 + P);
   const pTex = p < 0 ? `-${P}` : `+${P}`;
   const steps = [
-    a !== 1 ? `Factor \\(${a}\\) from the first two terms: \\(y=${a}(x^2${2 * p < 0 ? "" : "+"}${2 * p}x)${sgn(c)}\\).` : `Group the first two terms: \\(y=(x^2${2 * p < 0 ? "" : "+"}${2 * p}x)${sgn(c)}\\).`,
-    `Half of \\(${2 * p}\\) is \\(${p}\\); add and subtract \\(${p < 0 ? `(${p})` : p}^2=${p * p}\\) inside: \\(y=${a === 1 ? "" : a}(x^2${2 * p < 0 ? "" : "+"}${2 * p}x+${p * p}-${p * p})${sgn(c)}\\).`,
-    `The first three terms are a perfect square: \\(y=${a === 1 ? "" : a}(x${pTex})^2-${a === 1 ? "" : `${a}\\times`}${p * p}${sgn(c)}\\).`,
-    `Simplify: \\(y=${vertexForm(a, -p, k)}\\). Vertex \\((${-p},\\ ${k})\\).`,
+    a !== 1 ? tr(`Factor \\(${a}\\) from the first two terms: \\(y=${a}(x^2${2 * p < 0 ? "" : "+"}${2 * p}x)${sgn(c)}\\).`, `Mets \\(${a}\\) en évidence dans les deux premiers termes : \\(y=${a}(x^2${2 * p < 0 ? "" : "+"}${2 * p}x)${sgn(c)}\\).`) : tr(`Group the first two terms: \\(y=(x^2${2 * p < 0 ? "" : "+"}${2 * p}x)${sgn(c)}\\).`, `Groupe les deux premiers termes : \\(y=(x^2${2 * p < 0 ? "" : "+"}${2 * p}x)${sgn(c)}\\).`),
+    tr(`Half of \\(${2 * p}\\) is \\(${p}\\); add and subtract \\(${p < 0 ? `(${p})` : p}^2=${p * p}\\) inside: \\(y=${a === 1 ? "" : a}(x^2${2 * p < 0 ? "" : "+"}${2 * p}x+${p * p}-${p * p})${sgn(c)}\\).`, `La moitié de \\(${2 * p}\\) est \\(${p}\\); ajoute et soustrais \\(${p < 0 ? `(${p})` : p}^2=${p * p}\\) à l'intérieur : \\(y=${a === 1 ? "" : a}(x^2${2 * p < 0 ? "" : "+"}${2 * p}x+${p * p}-${p * p})${sgn(c)}\\).`),
+    tr(`The first three terms are a perfect square: \\(y=${a === 1 ? "" : a}(x${pTex})^2-${a === 1 ? "" : `${a}\\times`}${p * p}${sgn(c)}\\).`, `Les trois premiers termes forment un trinôme carré parfait : \\(y=${a === 1 ? "" : a}(x${pTex})^2-${a === 1 ? "" : `${a}\\times`}${p * p}${sgn(c)}\\).`),
+    tr(`Simplify: \\(y=${vertexForm(a, -p, k)}\\). Vertex \\((${-p},\\ ${k})\\).`, `Simplifie : \\(y=${vertexForm(a, -p, k)}\\). Sommet \\((${-p},\\ ${k})\\).`),
   ];
   return (
-    <WidgetCard title="Completing the square" subtitle="from standard form to vertex form, with no fractions">
+    <WidgetCard title={tr("Completing the square", "Compléter le carré")} subtitle={tr("from standard form to vertex form, with no fractions", "de la forme développée à la forme canonique, sans fractions")}>
       <Row gap={10}>
         <Slider label="a" value={a} min={1} max={3} onChange={setA} color={C.blue} />
-        <Slider label="half of b ÷ a" value={p} min={-5} max={5} onChange={setP} color={C.red} />
+        <Slider label={tr("half of b ÷ a", "moitié de b ÷ a")} value={p} min={-5} max={5} onChange={setP} color={C.red} />
         <Slider label="c" value={c} min={-10} max={10} onChange={setC} color={C.green} />
       </Row>
       <div style={{ textAlign: "center", fontSize: 18 }}><MathText html={`\\(y=${stdForm(a, b, c)}\\)`} /></div>
       {P > 0 && (
-        <svg viewBox={`-30 -24 ${S + 70} ${S + 44}`} style={{ width: "100%", maxWidth: 300, display: "block", margin: "6px auto" }} role="img" aria-label="Completing the square diagram">
+        <svg viewBox={`-30 -24 ${S + 70} ${S + 44}`} style={{ width: "100%", maxWidth: 300, display: "block", margin: "6px auto" }} role="img" aria-label={tr("Completing the square diagram", "Schéma pour compléter le carré")}>
           <rect x={0} y={0} width={5 * u} height={5 * u} fill={C.blueSoft} stroke={C.blue} strokeWidth={2} />
           <rect x={5 * u} y={0} width={P * u} height={5 * u} fill={C.violetSoft} stroke={C.violet} strokeWidth={2} />
           <rect x={0} y={5 * u} width={5 * u} height={P * u} fill={C.violetSoft} stroke={C.violet} strokeWidth={2} />
@@ -280,7 +285,7 @@ export function CompleteSquare({ init = [1, -3, 4] }: { init?: [number, number, 
         </svg>
       )}
       <ol style={{ margin: "6px 0 6px 20px", lineHeight: 1.9 }}>{steps.map((t, i) => <li key={i}><MathText html={t} /></li>)}</ol>
-      <Readout tone="green"><MathText html={`The amber corner \\(${p * p}\\) is the piece that completes the square \\((x${pTex})^2\\). Both forms describe the same parabola: check by expanding \\(${vertexForm(a, -p, k)}\\).`} /></Readout>
+      <Readout tone="green"><MathText html={tr(`The amber corner \\(${p * p}\\) is the piece that completes the square \\((x${pTex})^2\\). Both forms describe the same parabola: check by expanding \\(${vertexForm(a, -p, k)}\\).`, `Le coin ambre \\(${p * p}\\) est le morceau qui complète le carré \\((x${pTex})^2\\). Les deux formes décrivent la même parabole : vérifie en développant \\(${vertexForm(a, -p, k)}\\).`)} /></Readout>
     </WidgetCard>
   );
 }
@@ -288,13 +293,14 @@ export function CompleteSquare({ init = [1, -3, 4] }: { init?: [number, number, 
 /* ---------------------------------------------------------------- 4.7 y = x² vs y = bˣ, zero and negative exponents */
 
 export function ExpCompare({ init = 2 }: { init?: number }) {
+  const tr = useT();
   const [base, setBase] = useState(init);
   const xs = [-3, -2, -1, 0, 1, 2, 3, 4, 5];
   const pw = (n: number) => (n >= 0 ? String(base ** n) : fr(1, base ** -n));
   return (
-    <WidgetCard title="Comparing y = x² and y = bˣ" subtitle="where the exponent is the variable, growth eventually wins — and b⁰ = 1, b⁻ⁿ = 1/bⁿ">
+    <WidgetCard title={tr("Comparing y = x² and y = bˣ", "Comparer y = x² et y = bˣ")} subtitle={tr("where the exponent is the variable, growth eventually wins — and b⁰ = 1, b⁻ⁿ = 1/bⁿ", "quand la variable est l'exposant, la croissance finit par l'emporter — et b⁰ = 1, b⁻ⁿ = 1/bⁿ")}>
       <Slider label="base b" value={base} min={2} max={5} onChange={setBase} color={C.red} />
-      <Curves view={{ xmin: -4, xmax: 6, ymin: -2, ymax: 34 }} label="Quadratic and exponential" step={2} fs={[{ f: (x) => x * x, color: C.blue }, { f: (x) => base ** x, color: C.red }]}>
+      <Curves view={{ xmin: -4, xmax: 6, ymin: -2, ymax: 34 }} label={tr("Quadratic and exponential", "Fonction du second degré et fonction exponentielle")} step={2} fs={[{ f: (x) => x * x, color: C.blue }, { f: (x) => base ** x, color: C.red }]}>
         {(X, Y) => (
           <>
             {dot(X, Y, 0, 1, C.red, "(0, 1)", "a")}
@@ -312,8 +318,8 @@ export function ExpCompare({ init = 2 }: { init?: number }) {
         </table>
       </div>
       <Readout tone="green">
-        <MathText block html={`Reading the \\(${base}^x\\) row from right to left, each value is divided by \\(${base}\\). That forces \\(${base}^0=1\\), \\(${base}^{-1}=\\tfrac{1}{${base}}\\), \\(${base}^{-2}=\\tfrac{1}{${base * base}}\\): a negative exponent means a reciprocal.`} />
-        <MathText block html={`\\(y=x^2\\) is symmetric and has constant second differences; \\(y=${base}^x\\) is never negative, never zero, passes through \\((0,1)\\), and is multiplied by \\(${base}\\) at every step — so it eventually passes any quadratic.`} />
+        <MathText block html={tr(`Reading the \\(${base}^x\\) row from right to left, each value is divided by \\(${base}\\). That forces \\(${base}^0=1\\), \\(${base}^{-1}=\\tfrac{1}{${base}}\\), \\(${base}^{-2}=\\tfrac{1}{${base * base}}\\): a negative exponent means a reciprocal.`, `En lisant la ligne \\(${base}^x\\) de droite à gauche, on divise chaque valeur par \\(${base}\\). On obtient donc \\(${base}^0=1\\), \\(${base}^{-1}=\\tfrac{1}{${base}}\\), \\(${base}^{-2}=\\tfrac{1}{${base * base}}\\) : un exposant négatif signifie un inverse.`)} />
+        <MathText block html={tr(`\\(y=x^2\\) is symmetric and has constant second differences; \\(y=${base}^x\\) is never negative, never zero, passes through \\((0,1)\\), and is multiplied by \\(${base}\\) at every step — so it eventually passes any quadratic.`, `\\(y=x^2\\) est symétrique et a des deuxièmes différences constantes; \\(y=${base}^x\\) n'est jamais négative ni nulle, passe par \\((0,1)\\) et est multipliée par \\(${base}\\) à chaque pas — elle finit donc par dépasser toute fonction du second degré.`)} />
       </Readout>
     </WidgetCard>
   );

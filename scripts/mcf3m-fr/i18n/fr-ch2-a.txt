@@ -1,0 +1,670 @@
+1|2.1 Développer et simplifier des expressions du second degré
+2|Développer et simplifier des expressions du second degré
+3|<b>Développer</b>, c'est enlever les parenthèses en multipliant; <b>simplifier</b>, c'est regrouper les termes semblables pour que le résultat soit sous la forme générale ⟦1⟧. Tout développement est une application soignée de la distributivité : chaque terme d'une parenthèse multiplie chaque terme de l'autre. Un modèle d'aire (un rectangle découpé en morceaux) garde la trace de chaque produit, et les produits remarquables ⟦2⟧ et ⟦3⟧ offrent des raccourcis. Dans ce chapitre, développer est l'inverse de factoriser; c'est donc la base de tout ce qui suit.
+4|développer le produit d'un monôme et d'un binôme, et celui de deux binômes;
+5|utiliser un modèle d'aire pour organiser les quatre produits de deux binômes;
+6|développer des carrés parfaits ⟦1⟧ et des différences de carrés ⟦2⟧;
+7|simplifier des expressions qui combinent plusieurs produits, en faisant attention aux signes;
+8|écrire une expression du second degré pour une situation réelle (comme un cadre) et la simplifier.
+9|A1.2 (représenter des situations à l'aide d'expressions du second degré à une variable; développer et simplifier des expressions du second degré à une variable)
+10|Simplifie ⟦1⟧.
+11|⟦1⟧ : regroupe les termes en ⟦2⟧ et les constantes.
+12|Simplifie ⟦1⟧ et ⟦2⟧.
+13|Développe ⟦1⟧.
+14|⟦1⟧ : le ⟦2⟧ multiplie les deux termes.
+15|Développer
+16|effectuer les multiplications pour enlever les parenthèses
+17|Termes semblables
+18|termes ayant la même partie littérale
+19|Forme générale
+20|⟦1⟧, puissances décroissantes
+21|Binôme
+22|une expression à deux termes
+23|Modèle d'aire
+24|un rectangle dont les côtés sont les facteurs et dont l'aire est le produit
+25|📌 La distributivité et le modèle d'aire
+26|⏎  <p>Pour deux binômes, chaque terme du premier multiplie chaque terme du second; il y a donc <b>quatre</b> produits. En dessinant les facteurs comme côtés d'un rectangle, on voit les quatre morceaux d'un coup; le développement est l'aire totale.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+27|Produit
+28|Modèle
+29|Exemple
+30|monôme × binôme
+31|binôme × binôme
+32|carré parfait
+33|différence de carrés
+34|Deux expressions sont <b>équivalentes</b> si elles donnent la même valeur pour chaque ⟦1⟧. Pour vérifier rapidement un développement, substitue un nombre (comme ⟦2⟧) dans les deux formes; les deux résultats doivent être égaux. Leurs graphiques forment la même courbe.
+35|(x + 4)² n'est PAS x² + 16 : il manque le terme du milieu 2(4)x = 8x.
+36|Un signe moins devant une parenthèse change CHAQUE signe à l'intérieur : −(x − 3)(x + 2) = −(x² − x − 6) = −x² + x + 6.
+37|Développe d'abord, puis multiplie par le nombre devant : 3(x + 1)² = 3(x² + 2x + 1), et non (3x + 3)².
+38|x · x = x², mais x + x = 2x; ne confonds pas exposants et coefficients.
+39|Regroupe seulement les termes semblables : 2x² et 2x ne s'additionnent pas.
+40|Monômes et binômes
+41|Développe et simplifie ⟦1⟧.
+42|<b>Règle.</b> La distributivité ⟦1⟧ : le terme à l'extérieur multiplie chaque terme à l'intérieur. Traite ⟦2⟧ comme un seul nombre, signe compris.
+43|<b>Premier produit.</b> ⟦1⟧ et ⟦2⟧, donc ⟦3⟧.
+44|<b>Deuxième produit.</b> ⟦1⟧ et ⟦2⟧, donc ⟦3⟧.
+45|<b>Regrouper les termes semblables.</b> ⟦1⟧.
+46|<b>Vérifier avec ⟦1⟧.</b> Expression de départ : ⟦2⟧. Expression simplifiée : ⟦3⟧ ✓
+47|Le modèle d'aire du premier produit.
+48|Deux binômes avec un modèle d'aire
+49|<b>Plan.</b> Chacun des deux termes de ⟦1⟧ multiplie chacun des deux termes de ⟦2⟧ : quatre produits. Place-les dans un modèle d'aire ⟦3⟧.
+50|<b>Les quatre produits.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧; ⟦4⟧.
+51|<b>Regrouper.</b> Les deux produits du milieu sont des termes semblables : ⟦1⟧. Donc ⟦2⟧.
+52|<b>Vérifier avec ⟦1⟧.</b> Expression de départ : ⟦2⟧. Expression développée : ⟦3⟧ ✓
+53|<b>Vérifier avec le graphique.</b> Les deux formes valent zéro en ⟦1⟧ et en ⟦2⟧, là où une parenthèse vaut zéro; le graphique de ⟦3⟧ coupe l'axe à ces endroits ✓
+54|Quatre produits; les deux du milieu se combinent en −5x.
+55|Un carré parfait
+56|Développe ⟦1⟧ et explique pourquoi la réponse a trois termes.
+57|<b>Sens.</b> ⟦1⟧ : un binôme multiplié par lui-même.
+58|<b>Modèle d'aire.</b> Produits : ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Les deux produits du milieu sont égaux, car les facteurs sont identiques.
+59|<b>Regrouper.</b> ⟦1⟧.
+60|<b>Modèle.</b> ⟦1⟧ avec ⟦2⟧, ⟦3⟧ : ⟦4⟧ donne le même résultat.
+61|<b>Pourquoi trois termes?</b> Les deux produits du milieu sont des termes semblables et se combinent en un seul. Une erreur fréquente, ⟦1⟧, les oublie. Vérification en ⟦2⟧ : ⟦3⟧ et ⟦4⟧ ✓, alors que ⟦5⟧ ✗
+62|Les deux morceaux −6x forment le terme du milieu −12x.
+63|Simplifier une combinaison
+64|<b>Priorité des opérations.</b> Développe d'abord chaque produit; multiplie ensuite par ⟦1⟧ et applique le signe moins.
+65|<b>Première partie.</b> ⟦1⟧, donc ⟦2⟧.
+66|<b>Deuxième partie.</b> ⟦1⟧ (différence de carrés). Le signe moins devant change les deux signes : ⟦2⟧.
+67|<b>Vérifier avec ⟦1⟧.</b> Départ : ⟦2⟧. Simplifiée : ⟦3⟧ ✓. Avec ⟦4⟧ : départ ⟦5⟧; simplifiée ⟦6⟧ ✓
+68|Un cadre
+69|Une photo de ⟦1⟧ cm sur ⟦2⟧ cm est entourée d'un cadre de ⟦3⟧ cm de largeur. Écris et simplifie une expression pour (a) l'aire totale et (b) l'aire du cadre seul. Trouve l'aire du cadre lorsque ⟦4⟧.
+70|<b>Modéliser.</b> Le cadre ajoute ⟦1⟧ de chaque côté, donc les dimensions extérieures sont ⟦2⟧ sur ⟦3⟧.
+71|<b>(a) Aire totale.</b> ⟦1⟧.
+72|<b>(b) Aire du cadre.</b> Aire totale moins la photo : ⟦1⟧.
+73|<b>En ⟦1⟧.</b> ⟦2⟧ cm².
+74|<b>Vérifier directement.</b> Extérieur ⟦1⟧; photo ⟦2⟧; cadre ⟦3⟧ cm² ✓
+75|(a) ⟦1⟧; (b) ⟦2⟧; 336 cm² lorsque x = 3
+76|La photo est le morceau de 600; le cadre est tout le reste.
+77|développer
+78|Distribue −2x, puis regroupe.
+79|binômes
+80|Quatre produits.
+81|carré
+82|Un jardin carré de côté ⟦1⟧ m est bordé d'un sentier de ⟦2⟧ m de largeur sur chaque côté. Écris l'aire totale du jardin et du sentier sous forme générale.
+83|Côté extérieur x + 2.
+84|Un raccourci de calcul
+85|Montre que ⟦1⟧, et sers-t'en pour évaluer ⟦2⟧ sans calculatrice.
+86|<b>Développer les deux.</b> ⟦1⟧ et ⟦2⟧.
+87|<b>Soustraire.</b> ⟦1⟧.
+88|<b>Choisir ⟦1⟧.</b> ⟦2⟧.
+89|Choisir la constante
+90|Trouve ⟦1⟧ pour que ⟦2⟧ n'ait aucun terme en ⟦3⟧, et donne l'expression obtenue.
+91|<b>Développer avec ⟦1⟧.</b> ⟦2⟧.
+92|<b>Aucun terme en ⟦1⟧ :</b> ⟦2⟧.
+93|<b>Résultat :</b> ⟦1⟧. Vérification : ⟦2⟧ ✓
+94|k = 6, ce qui donne 2x² − 18
+95|Les termes en x, −6x et kx, doivent s'annuler.
+96|Développe chaque produit avant de multiplier par la constante.
+97|⟦1⟧. Si ⟦2⟧, entre ⟦3⟧.
+98|Un rectangle mesure ⟦1⟧ sur ⟦2⟧; on y découpe un carré de côté ⟦3⟧. Entre l'aire restante sous forme générale.
+99|Soustrais les deux aires.
+100|Trouve ⟦1⟧ si ⟦2⟧.
+101|Compare les termes en x ou les constantes.
+102|⟦1⟧; vérification : ⟦2⟧ ✓
+103|Une photo de ⟦1⟧ sur ⟦2⟧ cm a un cadre de largeur ⟦3⟧. L'aire du cadre est ⟦4⟧. Entre ⟦5⟧ si l'aire du cadre est de ⟦6⟧ cm².
+104|Combien y a-t-il de produits dans (a + b)(c + d)?
+105|Quatre : chaque terme du premier fois chaque terme du second.
+106|Pourquoi (x + 4)² n'est-il pas x² + 16?
+107|Élever un binôme au carré donne le terme du milieu 2ab = 8x; vérifie avec x = 1 : 25 ≠ 17.
+108|Que se passe-t-il avec un signe moins devant un produit?
+109|Développe d'abord le produit entre parenthèses, puis change chaque signe.
+110|Comment vérifier un développement?
+111|Substitue une valeur comme x = 2 dans les deux formes; les résultats doivent être égaux.
+112|Pourquoi apprendre à développer avant de factoriser?
+113|Factoriser défait le développement; bien connaître les modèles dans un sens permet de les inverser facilement.
+114|Distribue chaque terme : (a + b)(c + d) = ac + ad + bc + bd.
+115|Développe d'abord les produits, puis multiplie par les constantes et regroupe les termes semblables.
+116|Vérifie en substituant une valeur.
+117|la leçon 2.2 inverse la distributivité : mettre un facteur commun en évidence.
+118|Monôme fois binôme
+119|\textbf{Règle :} ⟦1⟧; garde le signe avec chaque nombre.
+120|⟦1⟧ \quad et \quad ⟦2⟧.
+121|\textbf{Vérification avec ⟦1⟧ :} ⟦2⟧ et ⟦3⟧ \checkmark
+122|Binôme fois binôme
+123|\textbf{Quatre produits :} ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+124|\textbf{Regrouper le milieu :} ⟦1⟧.
+125|⟦1⟧. \textbf{Vérification avec ⟦2⟧ :} ⟦3⟧ \checkmark
+126|Coefficients dominants
+127|\textbf{Produits :} ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧.
+128|Carré parfait
+129|\textbf{Modèle :} ⟦1⟧ avec ⟦2⟧, ⟦3⟧.
+130|\textbf{Pourquoi pas ⟦1⟧?} Le modèle d'aire a deux cases ⟦2⟧ \checkmark
+131|Carré parfait avec un moins
+132|⟦1⟧ avec ⟦2⟧.
+133|Différence de carrés
+134|\textbf{Modèle :} ⟦1⟧.
+135|Les cases du milieu ⟦1⟧ et ⟦2⟧ s'annulent : ⟦3⟧.
+136|\textbf{Vérification avec ⟦1⟧ :} ⟦2⟧ \checkmark
+137|Combinaison
+138|\textbf{Développer d'abord :} ⟦1⟧, donc ⟦2⟧.
+139|⟦1⟧; la soustraction change chaque signe : ⟦2⟧.
+140|\textbf{Vérification avec ⟦1⟧ :} ⟦2⟧ et ⟦3⟧ \checkmark (le point ⟦4⟧ du graphique).
+141|Jardin avec sentier
+142|Un jardin de ⟦1⟧ m sur ⟦2⟧ m est entouré d'un sentier de largeur ⟦3⟧ m. Trouve l'aire du sentier sous forme générale.
+143|\textbf{Rectangle extérieur :} ⟦1⟧.
+144|\textbf{Sentier} = extérieur ⟦1⟧ jardin ⟦2⟧.
+145|\textbf{Vérification avec ⟦1⟧ :} extérieur ⟦2⟧, sentier ⟦3⟧; formule ⟦4⟧ \checkmark
+146|Modèle de revenu
+147|Un théâtre vend ⟦1⟧ billets à ⟦2⟧ dollars chacun, où ⟦3⟧ est le nombre d'augmentations de prix d'un dollar. Écris le revenu sous forme générale.
+148|\textbf{Revenu} = prix ⟦1⟧ billets ⟦2⟧.
+149|\textbf{Forme générale :} ⟦1⟧.
+150|Un rectangle mesure ⟦1⟧ sur ⟦2⟧. Écris son aire sous forme générale.
+151|Trouve ⟦1⟧ pour que ⟦2⟧ n'ait aucun terme en ⟦3⟧. Quelle est alors l'expression?
+152|Une affiche de ⟦1⟧ cm sur ⟦2⟧ cm a une bordure de largeur ⟦3⟧. Trouve l'aire de la bordure sous forme générale et évalue-la pour ⟦4⟧.
+153|Montre que ⟦1⟧ et sers-t'en pour calculer ⟦2⟧.
+154|⟦1⟧ avec ⟦2⟧ : ⟦3⟧
+155|⟦1⟧ avec ⟦2⟧. Trouve ⟦3⟧ et ⟦4⟧.
+156|Développer utilise la distributivité : chaque terme d'une parenthèse multiplie chaque terme de l'autre. Un modèle d'aire organise les produits, et les produits remarquables ⟦1⟧ et ⟦2⟧ sont des raccourcis. On simplifie le résultat sous la forme générale ⟦3⟧, et on peut toujours le vérifier en substituant un nombre.
+157|Développer des produits monôme–binôme et binôme–binôme.
+158|Utiliser le modèle d'aire.
+159|Développer des produits remarquables.
+160|Simplifier des combinaisons et modéliser des situations réelles.
+161|enlever les parenthèses en multipliant
+162|même variable et même exposant
+163|rectangle dont les côtés sont les facteurs
+164|Est-ce que ⟦1⟧ est égal à ⟦2⟧? Teste avec ⟦3⟧ et ⟦4⟧, puis dessine un carré de côté ⟦5⟧ pour l'expliquer.
+165|1. La distributivité
+166|⟦1⟧. Pour deux binômes, ⟦2⟧ : quatre produits.⏎⟦E1⟧
+167|2. Produits remarquables
+168|⟦1⟧, \quad ⟦2⟧, \quad ⟦3⟧. Le terme du milieu d'un carré est le \textbf{double} du produit des deux termes; dans une différence de carrés, les termes du milieu s'annulent.
+169|3. Simplifier des combinaisons
+170|Développe d'abord chaque produit, multiplie ensuite par la constante devant, applique le signe moins à chaque terme, puis regroupe les termes semblables. Vérifie en substituant une valeur comme ⟦1⟧.
+171|Exigez les quatre produits avant de regrouper.
+172|Les élèves qui écrivent ⟦1⟧ devraient tester ⟦2⟧.
+173|Traitez un signe moins devant un produit comme ⟦1⟧ qui multiplie tout le développement.
+174|Problèmes en contexte : nommez ce que chaque facteur représente avant de développer.
+175|Développe⟦E1⟧ ⟦1⟧.
+176|Les deux termes changent de signe.
+177|Différence de carrés.
+178|Il manque 6x.
+179|Les termes du milieu s'annulent.
+180|Combien de produits écris-tu avant de regrouper lorsque tu développes ⟦1⟧?
+181|Chaque terme fois chaque terme.
+182|Dans ⟦1⟧, entre ⟦2⟧.
+183|Quel est le développement de ⟦1⟧?
+184|Quel produit le modèle d'aire montre-t-il?
+185|Côtés x + 3 et x + 4.
+186|⟦1⟧. Le nombre manquant est ____.
+187|⟦1⟧. Entre ⟦2⟧.
+188|Laquelle est égale à ⟦1⟧?
+189|Le modèle d'aire montre un produit. Quelle est sa forme développée?
+190|Choisis toutes les expressions égales à ⟦1⟧.
+191|Différence de carrés (l'ordre n'a pas d'importance).
+192|Un rectangle mesure ⟦1⟧ m sur ⟦2⟧ m. Écris son aire sous forme générale.
+193|Dans un carré de côté ⟦1⟧ cm, on découpe un carré de ⟦2⟧ cm sur ⟦3⟧ cm. Écris l'aire restante sous forme générale.
+194|Évalue ⟦1⟧ en ⟦2⟧ en développant d'abord : entre la valeur.
+195|x² − 2x − 15 en 7 : 49 − 14 − 15.
+196|⟦1⟧. Alors ⟦2⟧ ____.
+197|⟦1⟧ avec ⟦2⟧. Entre ⟦3⟧.
+198|Pour quel ⟦1⟧ l'expression ⟦2⟧ n'a-t-elle aucun terme en ⟦3⟧?
+199|Pour quel ⟦1⟧ l'expression ⟦2⟧ a-t-elle ⟦3⟧ comme terme constant?
+200|Utilise ⟦1⟧ pour calculer ⟦2⟧.
+201|Utilise une différence de carrés pour calculer ⟦1⟧.
+202|Une piscine de ⟦1⟧ m sur ⟦2⟧ m est entourée d'une terrasse de largeur ⟦3⟧ m. Écris l'aire de la terrasse sous forme générale.
+203|La terrasse autour d'une piscine de ⟦1⟧ m sur ⟦2⟧ m a une aire de ⟦3⟧. Entre l'aire de la terrasse lorsque ⟦4⟧ (m²).
+204|À ⟦1⟧ dollars le billet, on vend ⟦2⟧ billets. Écris le revenu sous forme générale.
+205|Le modèle d'aire est rempli en partie. Quel produit de binômes montre-t-il?
+206|Colonnes 2x et −3, rangées x et +5.
+207|Choisis toutes les identités VRAIES.
+208|(a − b)² a un terme du milieu; (b − a)² est le même carré.
+209|⟦1⟧ et ⟦2⟧ ont le même graphique.
+210|Ce sont des expressions équivalentes.
+211|Le graphique montre y = (x − 2)(x + 4). Quelle forme générale lui correspond?
+212|−2 · 4 = −8; −2 + 4 = 2. L'ordonnée à l'origine du graphique est −8.
+213|Dans un rectangle de ⟦1⟧ sur ⟦2⟧, on enlève un carré de côté ⟦3⟧. Entre l'aire restante lorsque ⟦4⟧.
+214|x² (enlevé)
+215|2.2 Mise en évidence d'un facteur commun
+216|Mise en évidence d'un facteur commun
+217|<b>Factoriser</b>, c'est développer à l'envers : on réécrit une somme sous forme de produit. La première chose à chercher est toujours le <b>plus grand facteur commun</b> (PGFC) : le plus grand nombre et la plus grande puissance de la variable qui divisent chaque terme. Le mettre en évidence laisse une parenthèse plus simple, et une forme factorisée montre tout de suite où une expression vaut zéro. La mise en évidence est aussi la première étape de toutes les méthodes de factorisation plus difficiles de ce chapitre.
+218|trouver le PGFC de deux monômes ou plus;
+219|mettre en évidence un PGFC qui est un monôme, même négatif, et vérifier en développant;
+220|mettre en évidence un facteur commun qui est un binôme;
+221|factoriser un polynôme de quatre termes par groupement;
+222|utiliser une forme factorisée pour trouver où une quantité (comme une hauteur) vaut zéro.
+223|A1.3 (factoriser des expressions du second degré à une variable en choisissant et en appliquant une stratégie appropriée), A1.2 (le développement comme processus inverse)
+224|Quel est le PGFC de ⟦1⟧ et de ⟦2⟧?
+225|Combien vaut ⟦1⟧?
+226|Factoriser
+227|écrire sous forme de produit
+228|PGFC
+229|plus grand facteur commun de tous les termes
+230|le PGFC de ⟦1⟧ et de ⟦2⟧ est ⟦3⟧
+231|Facteur commun binôme
+232|la même parenthèse apparaît dans chaque terme
+233|Groupement
+234|groupe les termes deux par deux, mets un facteur commun en évidence dans chaque paire, puis la parenthèse
+235|Complètement factorisée
+236|aucun facteur ne peut être factorisé davantage
+237|⟦1⟧, et non ⟦2⟧
+238|📌 Mettre le plus grand facteur commun en évidence
+239|⏎  <p>Pour factoriser ⟦1⟧ : le PGFC de ⟦2⟧ et de ⟦3⟧ est ⟦4⟧; les deux termes contiennent ⟦5⟧, donc le PGFC est ⟦6⟧. Divise chaque terme par ⟦7⟧ pour remplir la parenthèse : ⟦8⟧ et ⟦9⟧. Donc ⟦10⟧.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+240|Factoriser revient à trouver les côtés d'un rectangle dont on connaît l'aire.
+241|Expression
+242|Forme factorisée
+243|Vérifie toujours une factorisation en la développant. Si le coefficient dominant est négatif, on met habituellement en évidence un PGFC négatif pour que la parenthèse commence par un terme positif; chaque signe à l'intérieur change alors.
+244|Lorsqu'un terme entier est le PGFC, il reste un 1 : 3x + 3 = 3(x + 1), et non 3(x).
+245|Mets en évidence le PLUS GRAND facteur : 12x² + 18x = 6x(2x + 3); 2x(6x + 9) n'est pas complètement factorisée.
+246|Mettre un facteur négatif en évidence change chaque signe dans la parenthèse : −2x² + 8x = −2x(x − 4).
+247|Dans un groupement, les deux parenthèses doivent être identiques avant d'être mises en évidence.
+248|x(x + 4) + (x + 4) cache un 1 : c'est (x + 4)(x + 1).
+249|Trouver le PGFC et factoriser
+250|Factorise complètement : ⟦1⟧.
+251|<b>Nombres.</b> Les facteurs de ⟦1⟧ sont ⟦2⟧; ceux de ⟦3⟧ : ⟦4⟧. Le plus grand facteur commun est ⟦5⟧.
+252|<b>Variable.</b> ⟦1⟧ et ⟦2⟧ ont en commun un facteur ⟦3⟧ (la plus petite puissance). Donc le PGFC est ⟦4⟧.
+253|<b>Diviser chaque terme.</b> ⟦1⟧ et ⟦2⟧. Donc ⟦3⟧.
+254|<b>Complètement factorisée?</b> ⟦1⟧ et ⟦2⟧ n'ont aucun facteur commun, et ⟦3⟧ n'a pas de ⟦4⟧ : oui.
+255|<b>Vérifier en développant.</b> ⟦1⟧ ✓
+256|Le PGFC 6x est le côté commun.
+257|Une expression à trois termes
+258|Factorise ⟦1⟧.
+259|<b>PGFC.</b> ⟦1⟧ ont en commun ⟦2⟧; le dernier terme n'a pas de ⟦3⟧, donc le PGFC est simplement ⟦4⟧.
+260|<b>Diviser.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+261|<b>Forme factorisée.</b> ⟦1⟧.
+262|<b>Remarque.</b> La parenthèse est un trinôme; les prochaines leçons montrent comment factoriser davantage certains trinômes (celui-ci, ⟦1⟧, ne se factorise pas sur les entiers).
+263|Le facteur commun 5 est le côté commun des trois morceaux.
+264|Un facteur commun négatif dans un modèle de hauteur
+265|On lance une balle vers le haut : ⟦1⟧. Factorise ⟦2⟧ avec un PGFC négatif et sers-t'en pour trouver quand la balle est au niveau du sol.
+266|<b>PGFC.</b> ⟦1⟧ et ⟦2⟧ divisent les deux termes; le coefficient dominant est négatif, donc mets ⟦3⟧ en évidence.
+267|<b>Diviser.</b> ⟦1⟧ et ⟦2⟧. Donc ⟦3⟧.
+268|<b>Utiliser les facteurs.</b> Un produit est nul lorsqu'un facteur est nul : ⟦1⟧, ou ⟦2⟧.
+269|<b>Sens.</b> La balle quitte le sol à ⟦1⟧ s et retombe à ⟦2⟧ s. Le graphique coupe l'axe des ⟦3⟧ à ces deux endroits ✓
+270|⟦1⟧; au niveau du sol à ⟦2⟧ et ⟦3⟧ s
+271|Un facteur commun binôme
+272|<b>Observer les termes.</b> Les deux termes sont ⟦1⟧ et ⟦2⟧. Les deux contiennent le facteur ⟦3⟧.
+273|<b>Le mettre en évidence.</b> Considère ⟦1⟧ comme un seul bloc ⟦2⟧ : ⟦3⟧.
+274|<b>Résultat.</b> ⟦1⟧.
+275|<b>Vérifier en développant.</b> ⟦1⟧, et l'expression de départ est ⟦2⟧ ✓
+276|<b>Vérifier avec le graphique.</b> Les deux formes valent zéro en ⟦1⟧ et en ⟦2⟧ ✓
+277|Factoriser par groupement
+278|Factorise ⟦1⟧ par groupement.
+279|<b>Grouper deux par deux.</b> ⟦1⟧.
+280|<b>Facteur commun de chaque paire.</b> ⟦1⟧ et ⟦2⟧.
+281|<b>Parenthèses identiques.</b> Les deux paires contiennent ⟦1⟧, donc ⟦2⟧.
+282|<b>Vérifier en développant.</b> ⟦1⟧, et l'expression de départ se simplifie en ⟦2⟧ ✓
+283|<b>Pourquoi c'est important.</b> Le groupement est exactement la façon de factoriser les trinômes ⟦1⟧ à la leçon 2.4 : décompose le terme du milieu, puis groupe.
+284|Le groupement reconstruit les quatre morceaux du modèle d'aire.
+285|PGFC
+286|PGFC 7x.
+287|Factorise complètement : ⟦1⟧ (mets en évidence un PGFC négatif).
+288|PGFC −3x.
+289|Quel est le PGFC de ⟦1⟧, ⟦2⟧ et ⟦3⟧?
+290|Le dernier terme n'a pas de x.
+291|Le PGFC de ⟦1⟧ est ⟦2⟧; ce ne sont pas tous les termes qui ont ⟦3⟧.
+292|binôme
+293|Parenthèse commune (x − 2).
+294|groupement
+295|Factorise par groupement : ⟦1⟧.
+296|Factoriser, puis évaluer astucieusement
+297|Factorise ⟦1⟧ et utilise le résultat pour l'évaluer en ⟦2⟧ sans calculatrice.
+298|<b>Factoriser.</b> ⟦1⟧.
+299|<b>Vérifier.</b> ⟦1⟧; ⟦2⟧ ✓
+300|x(x − 17) = 11 700 en x = 117
+301|Groupement avec des négatifs
+302|<b>Grouper.</b> ⟦1⟧.
+303|<b>Factoriser chaque paire.</b> ⟦1⟧ et ⟦2⟧ : mets ⟦3⟧ en évidence pour que les parenthèses soient identiques.
+304|<b>Parenthèse commune.</b> ⟦1⟧.
+305|PGFC 6x².
+306|Le deuxième terme est −1·(2x − 1).
+307|Un rectangle a une aire de ⟦1⟧ et une largeur de ⟦2⟧. Entre sa longueur.
+308|Aire ÷ largeur.
+309|La hauteur d'une fusée est ⟦1⟧. Factorise et entre le temps (s) auquel elle retombe au sol.
+310|Mets −4.9t en évidence.
+311|Que dois-je toujours chercher en premier pour factoriser?
+312|Un plus grand facteur commun à tous les termes.
+313|Comment vérifier ma factorisation?
+314|Développe-la; tu dois retrouver l'expression de départ.
+315|Quand mettre un facteur négatif en évidence?
+316|Habituellement lorsque le premier terme est négatif, pour que la parenthèse commence par un terme positif.
+317|Qu'est-ce que le groupement?
+318|Groupe les termes deux par deux, mets le facteur commun de chaque paire en évidence, puis la parenthèse commune.
+319|Pourquoi la forme factorisée est-elle utile?
+320|Un produit est nul lorsqu'un facteur est nul; elle montre donc les zéros d'un coup d'œil.
+321|PGFC = plus grand nombre × plus petite puissance de chaque variable commune.
+322|Divise chaque terme par le PGFC pour remplir la parenthèse.
+323|On peut mettre une parenthèse commune en évidence comme un seul terme.
+324|Groupement : deux paires → deux parenthèses identiques → produit.
+325|la leçon 2.3 factorise les trinômes de la forme x² + bx + c.
+326|PGFC numérique
+327|\textbf{PGFC de ⟦1⟧ et ⟦2⟧ :} ⟦3⟧. Un seul terme contient ⟦4⟧, donc le PGFC est ⟦5⟧.
+328|\textbf{Diviser :} ⟦1⟧, ⟦2⟧.
+329|⟦1⟧. \textbf{Vérification :} ⟦2⟧ \checkmark
+330|PGFC monôme
+331|\textbf{PGFC :} nombres ⟦1⟧; variable : plus petite puissance ⟦2⟧. PGFC ⟦3⟧.
+332|Trois termes
+333|\textbf{PGFC :} ⟦1⟧ (la constante n'a pas de ⟦2⟧).
+334|\textbf{Vérification :} ⟦1⟧ \checkmark. La parenthèse ne se factorise pas davantage (aucune paire n'a pour produit ⟦2⟧ et pour somme ⟦3⟧).
+335|PGFC négatif
+336|Factorise ⟦1⟧ avec un PGFC négatif.
+337|\textbf{PGFC :} ⟦1⟧ (coefficient dominant négatif).
+338|⟦1⟧. Les zéros ⟦2⟧ et ⟦3⟧ correspondent au graphique \checkmark
+339|Puissance plus élevée
+340|\textbf{PGFC :} ⟦1⟧ et ⟦2⟧ (plus petite puissance) : ⟦3⟧.
+341|Facteur commun binôme
+342|\textbf{Parenthèse commune :} ⟦1⟧ apparaît dans les deux termes.
+343|\textbf{Vérification :} ⟦1⟧; départ ⟦2⟧ \checkmark
+344|Le 1 caché
+345|Le deuxième terme est ⟦1⟧.
+346|\textbf{Vérification :} zéros ⟦1⟧ et ⟦2⟧ sur le graphique \checkmark
+347|\textbf{Paires :} ⟦1⟧.
+348|⟦1⟧ : mets ⟦2⟧ en évidence pour que les parenthèses soient identiques.
+349|Modèle de hauteur
+350|On tire une flèche vers le haut : ⟦1⟧. Factorise et trouve quand elle retombe au sol.
+351|\textbf{PGFC :} ⟦1⟧ : ⟦2⟧.
+352|\textbf{Zéros :} ⟦1⟧ (départ) et ⟦2⟧ (arrivée au sol).
+353|⟦1⟧; retombe au sol à ⟦2⟧ s
+354|Factorise ⟦1⟧ et donne ses zéros.
+355|Un rectangle a une aire de ⟦1⟧ et une largeur de ⟦2⟧. Trouve sa longueur.
+356|Factorise ⟦1⟧ en mettant le PGFC en évidence.
+357|La hauteur d'une balle est ⟦1⟧. Factorise et trouve quand elle retombe au sol. Esquisse le graphique.
+358|Utilise la factorisation pour évaluer ⟦1⟧ en ⟦2⟧ sans calculatrice.
+359|Explique pourquoi ⟦1⟧ n'est pas complètement factorisée, et factorise ⟦2⟧ complètement.
+360|⟦1⟧ a encore un facteur ⟦2⟧; ⟦3⟧
+361|Factoriser est l'inverse de développer. La première étape est toujours de mettre en évidence le \textbf{plus grand facteur commun} : le plus grand nombre et la plus petite puissance de chaque variable qui divisent chaque terme. On peut mettre une parenthèse commune en évidence comme un seul terme, et on factorise les expressions à quatre termes en les groupant deux par deux.
+362|Trouver le PGFC de plusieurs termes.
+363|Mettre en évidence un PGFC monôme ou négatif.
+364|Mettre en évidence un binôme commun.
+365|Factoriser par groupement.
+366|plus grand facteur commun
+367|paires → parenthèses identiques
+368|on ne peut plus rien mettre en évidence
+369|Un rectangle a une aire de ⟦1⟧. Nomme trois paires différentes de côtés possibles. Quelle paire utilise le PGFC?
+370|1. Le PGFC
+371|Nombres : plus grand diviseur commun. Variables : la plus petite puissance qui apparaît dans chaque terme. Divise chaque terme par le PGFC pour remplir la parenthèse.⏎⟦E1⟧
+372|2. PGFC négatif
+373|Si le premier terme est négatif, mets en évidence un PGFC négatif; chaque signe à l'intérieur de la parenthèse change : ⟦1⟧.
+374|3. Facteurs binômes et groupement
+375|⟦1⟧. Pour quatre termes, groupe-les deux par deux, mets le facteur commun de chaque paire en évidence, puis la parenthèse commune.
+376|Demandez toujours : est-ce le PLUS GRAND facteur commun?
+377|Vérifiez chaque fois en développant.
+378|Lorsque le groupement échoue, vérifiez le signe du deuxième PGFC.
+379|Entre le PGFC de ⟦1⟧ et de ⟦2⟧.
+380|7 divise les deux.
+381|Le PGFC de 6 et 9 est 3; plus petite puissance x.
+382|PGFC x.
+383|PGFC 3x.
+384|PGFC 5x.
+385|Un terme entier divisé par lui-même laisse 1.
+386|⟦1⟧ est complètement factorisée.
+387|4x + 6 a encore un facteur 2 : 4x(2x + 3).
+388|Parenthèse commune.
+389|⟦1⟧. Le signe manquant est ____.
+390|⟦1⟧. Entre la valeur non nulle de ⟦2⟧ qui la rend égale à zéro.
+391|Factorise ⟦1⟧ et écris le résultat.
+392|Le modèle d'aire montre 8x² + 12x. Quelle est la longueur du côté manquant?
+393|8x² ÷ 4x = 2x et 12x ÷ 4x = 3.
+394|Mets (x + 5) en évidence.
+395|8 divise les trois.
+396|PGFC 5.
+397|Le graphique montre y = x² − 6x. Quelle forme factorisée donne ses abscisses à l'origine?
+398|Zéros 0 et 6.
+399|Factorise complètement ⟦1⟧.
+400|PGFC 9x.
+401|Divise les deux termes par −6x.
+402|PGFC 4.
+403|PGFC 4x².
+404|Factorise par groupement ⟦1⟧.
+405|⟦1⟧. Factorise et entre le temps non nul où ⟦2⟧.
+406|⟦1⟧ est l'aire d'un rectangle de largeur ⟦2⟧. Entre sa longueur lorsque ⟦3⟧.
+407|A = 2x(x + 5) : longueur x + 5.
+408|Choisis toutes les factorisations correctes de ⟦1⟧.
+409|Les trois sont égales, mais seule 4x(3x + 4) est complètement factorisée.
+410|Factorise ⟦1⟧ avec un PGFC négatif et écris le résultat.
+411|Factorise ⟦1⟧ et sers-t'en pour l'évaluer en ⟦2⟧.
+412|L'aire du rectangle est 15x² − 10x et un côté mesure 5x. Quel est l'autre côté?
+413|Divise par 5x.
+414|La figure montre la parabole y = −2x² + 8x. Quelle forme factorisée explique ses abscisses à l'origine?
+415|Zéros 0 et 4.
+416|Le terme constant n'a pas de x.
+417|Le groupement fonctionne seulement lorsque les deux parenthèses sont identiques.
+418|On peut alors mettre la parenthèse en évidence.
+419|PGFC 15x; le dernier terme laisse 1.
+420|−1 caché.
+421|⟦1⟧ en ⟦2⟧ : factorise d'abord et entre la valeur.
+422|⟦1⟧ en ⟦2⟧ : entre la valeur.
+423|5x(x + 7) a un zéro en −7.
+424|La hauteur d'une balle est ⟦1⟧. Entre le temps (s) auquel elle touche le sol.
+425|Pour la balle ⟦1⟧, entre la hauteur maximale (m) en utilisant la symétrie des zéros.
+426|Sommet en t = 2 : −19.6 + 39.2.
+427|Un rectangle a une aire de ⟦1⟧ et une largeur de ⟦2⟧. Écris sa longueur.
+428|PGFC −4x².
+429|Quelles expressions ont ⟦1⟧ comme facteur?
+430|Factorise chacune; x² + 5x = x(x + 5).
+431|L'aire d'un rectangle est ⟦1⟧; sa longueur est ⟦2⟧. Entre sa largeur lorsque ⟦3⟧.
+432|Largeur 3x.
+433|Le modèle d'aire montre une expression à quatre termes. Quel groupement donne ses facteurs?
+434|Cases x², 6x, −2x, −12.
+435|Le graphique montre y = 3x² + 12x. Quelle forme factorisée et quels zéros sont corrects?
+436|⟦1⟧; zéros ⟦2⟧, ⟦3⟧
+437|⟦1⟧; zéro ⟦2⟧
+438|Pour quelle valeur de ⟦1⟧ a-t-on ⟦2⟧?
+439|Factorise ⟦1⟧ et évalue-la en ⟦2⟧.
+440|Mets 2(x + 1) en évidence : x(x + 1) − 3.
+441|PGFC −x.
+442|Un jardin d'aire ⟦1⟧ m² mesure ⟦2⟧ m de largeur. S'il mesure ⟦3⟧ m de longueur, entre ⟦4⟧.
+443|Longueur x + 12 = 20.
+444|2.3 Factoriser des trinômes simples
+445|Factoriser des trinômes simples
+446|Développer ⟦1⟧ donne ⟦2⟧ : le coefficient du milieu est la <b>somme</b> des deux nombres et la constante est leur <b>produit</b>. Pour factoriser un trinôme ⟦3⟧, cherche donc deux entiers dont le produit est ⟦4⟧ et la somme est ⟦5⟧. Les signes de ⟦6⟧ et de ⟦7⟧ t'indiquent les signes des deux nombres avant même de commencer. Lorsque le coefficient dominant n'est pas 1 mais qu'il est un facteur commun, mets-le d'abord en évidence.
+447|expliquer pourquoi ⟦1⟧ exige ⟦2⟧ et ⟦3⟧;
+448|utiliser les signes de ⟦1⟧ et de ⟦2⟧ pour prédire les signes de ⟦3⟧ et de ⟦4⟧;
+449|factoriser des trinômes ⟦1⟧, et reconnaître ceux qui ne se factorisent pas sur les entiers;
+450|mettre d'abord un facteur commun en évidence, puis factoriser le trinôme qui reste;
+451|relier les facteurs aux points d'intersection de ⟦2⟧ avec l'axe des ⟦1⟧.
+452|A1.3 (factoriser des expressions du second degré à une variable en choisissant et en appliquant une stratégie appropriée), A1.5 (lien entre les facteurs et les abscisses à l'origine)
+453|Quels deux entiers ont pour produit ⟦1⟧ et pour somme ⟦2⟧?
+454|Mets en évidence le PGFC de ⟦1⟧.
+455|Trinôme
+456|un polynôme à trois termes
+457|Trinôme simple
+458|coefficient dominant 1
+459|Paire produit–somme
+460|r et s tels que rs = c et r + s = b
+461|Non factorisable
+462|aucune paire d'entiers ne convient
+463|Zéro d'un facteur
+464|valeur de x qui annule un facteur
+465|📌 Produit et somme
+466|⏎  <p>Dans ⟦1⟧, les termes du milieu ⟦2⟧ se combinent en ⟦3⟧. À l'envers : pour ⟦4⟧, trouve ⟦5⟧ avec ⟦6⟧ et ⟦7⟧.</p>⏎  ⟦E1⟧⏎  ⟦E2⟧⏎  ⟦E3⟧
+467|La constante est rs; les deux morceaux du milieu donnent (r + s)x.
+468|Signe de c
+469|Signe de b
+470|Signes de r et de s
+471|les deux +
+472|les deux −
+473|opposés; le plus grand est +
+474|opposés; le plus grand est −
+475|Énumère les paires de facteurs de ⟦1⟧ de façon systématique, à partir de ⟦2⟧, et arrête-toi lorsqu'une paire a la bonne somme. Si aucune paire ne convient, le trinôme ne se factorise pas sur les entiers.
+476|Vérifie la SOMME autant que le produit : x² + 10x + 24 est (x + 4)(x + 6), et non (x + 3)(x + 8).
+477|Si c est négatif, les deux nombres sont de signes opposés.
+478|Mets d'abord un facteur commun en évidence : 3x² − 3x − 36 = 3(x² − x − 12) = 3(x − 4)(x + 3).
+479|Mets en évidence un −1 dominant : −x² + 5x + 6 = −(x² − 5x − 6).
+480|(x − 2)(x + 7) et (x + 7)(x − 2) sont identiques; l'ordre n'a pas d'importance.
+481|Deux nombres positifs
+482|<b>Cibles.</b> Produit ⟦1⟧, somme ⟦2⟧. Les deux sont positifs, donc les deux nombres sont positifs.
+483|<b>Paires de facteurs de 28.</b> ⟦1⟧ (somme ⟦2⟧), ⟦3⟧ (somme ⟦4⟧), ⟦5⟧ (somme ⟦6⟧) ✓
+484|<b>Écrire les facteurs.</b> ⟦1⟧.
+485|<b>Vérifier avec le graphique.</b> Les facteurs valent zéro en ⟦1⟧ et en ⟦2⟧; la parabole ⟦3⟧ coupe l'axe des ⟦4⟧ exactement à ces endroits ✓
+486|Deux nombres négatifs
+487|<b>Signes.</b> ⟦1⟧, donc les nombres sont de même signe; ⟦2⟧, donc les deux sont négatifs.
+488|<b>Paires de 36 (négatives).</b> ⟦1⟧ (somme ⟦2⟧); ⟦3⟧ (⟦4⟧); ⟦5⟧ (⟦6⟧); ⟦7⟧ (⟦8⟧) ✓
+489|<b>Facteurs.</b> ⟦1⟧.
+490|<b>Vérifier avec le graphique.</b> Zéros en ⟦1⟧ et ⟦2⟧; le sommet est à mi-chemin, en ⟦3⟧ ✓
+491|Signes opposés
+492|<b>Signes.</b> ⟦1⟧ : un nombre positif et un nombre négatif. ⟦2⟧ : le nombre négatif a la plus grande grandeur.
+493|<b>Paires de 40 dont la différence est 3.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧; ⟦4⟧ — les derniers diffèrent de ⟦5⟧.
+494|<b>Attribuer les signes.</b> Le plus grand est négatif : ⟦1⟧ et ⟦2⟧. Vérification : ⟦3⟧, ⟦4⟧ ✓
+495|<b>Vérifier avec le graphique.</b> Zéros en ⟦1⟧ et ⟦2⟧ ✓; intersection avec l'axe des ⟦3⟧ : ⟦4⟧ ✓
+496|Facteur commun d'abord
+497|<b>PGFC.</b> ⟦1⟧ divise chaque terme : ⟦2⟧.
+498|<b>Trinôme.</b> Produit ⟦1⟧, somme ⟦2⟧ : signes opposés, le plus grand positif. Paires : ⟦3⟧ diffèrent de ⟦4⟧, donc ⟦5⟧ et ⟦6⟧.
+499|<b>Complètement factorisée.</b> ⟦1⟧.
+500|<b>Pourquoi d'abord?</b> Sans le PGFC, il faudrait chercher des paires pour ⟦1⟧; mettre ⟦2⟧ en évidence garde les nombres petits.
+501|Dimensions à partir d'une aire
+502|Un rectangle a une aire de ⟦1⟧ unités carrées, et ses deux côtés sont des binômes ⟦2⟧. Trouve les dimensions, puis évalue-les lorsque ⟦3⟧.
+503|<b>Factoriser.</b> Produit ⟦1⟧, somme ⟦2⟧ : paires ⟦3⟧; ⟦4⟧; ⟦5⟧ — somme ⟦6⟧ ✓
+504|<b>Dimensions.</b> ⟦1⟧ : les côtés mesurent ⟦2⟧ et ⟦3⟧.
+505|<b>En ⟦1⟧.</b> Côtés ⟦2⟧ et ⟦3⟧; aire ⟦4⟧.
+506|⟦1⟧ sur ⟦2⟧; 7 sur 10 lorsque x = 4
+507|6x + 3x = 9x et 3 × 6 = 18.
+508|positifs
+509|Produit 35, somme 12.
+510|négatifs
+511|Les deux sont négatifs.
+512|⟦1⟧, somme ⟦2⟧.
+513|mixtes
+514|Signes opposés, le plus grand positif.
+515|Mets d'abord 3 en évidence.
+516|lequel
+517|Quel trinôme ne se factorise PAS sur les entiers?
+518|Cherche une paire de produit 7 et de somme 5.
+519|Paires de ⟦1⟧ : seulement ⟦2⟧ (somme ⟦3⟧). Aucune paire n'a pour somme ⟦4⟧.
+520|Un −1 dominant
+521|<b>Mettre ⟦1⟧ en évidence.</b> ⟦2⟧.
+522|<b>Factoriser le trinôme.</b> Produit ⟦1⟧, somme ⟦2⟧ : ⟦3⟧ et ⟦4⟧.
+523|<b>Vérification.</b> ⟦1⟧ ✓. La parabole est ouverte vers le bas, de zéros ⟦2⟧ et ⟦3⟧.
+524|Quelles valeurs de b?
+525|Trouve chaque entier ⟦1⟧ pour lequel ⟦2⟧ se factorise sur les entiers.
+526|<b>Paires de 12.</b> ⟦1⟧ et leurs opposés.
+527|<b>Sommes.</b> ⟦1⟧ et ⟦2⟧.
+528|<b>Réponse.</b> ⟦1⟧. Exemple : ⟦2⟧ donne ⟦3⟧.
+529|Mets −1 en évidence.
+530|Combien d'entiers ⟦1⟧ rendent ⟦2⟧ factorisable sur les entiers?
+531|Paires de −18.
+532|⟦1⟧ : sommes ⟦2⟧.
+533|Factorise ⟦1⟧ en un produit de deux facteurs en ⟦2⟧, comme un trinôme.
+534|Pose u = x².
+535|L'aire d'un rectangle est ⟦1⟧ et un côté mesure ⟦2⟧. Entre l'autre côté lorsque ⟦3⟧.
+536|Factorise l'aire.
+537|⟦1⟧; en ⟦2⟧ : ⟦3⟧.
+538|Quels deux nombres est-ce que je cherche dans x² + bx + c?
+539|Deux entiers de produit c et de somme b.
+540|Comment les signes aident-ils?
+541|c > 0 : mêmes signes (le signe de b). c < 0 : signes opposés, le plus grand a le signe de b.
+542|Et si le coefficient dominant est 3?
+543|Si 3 divise chaque terme, mets-le d'abord en évidence; sinon, utilise la méthode de la leçon 2.4.
+544|Comment savoir que le trinôme ne se factorise pas?
+545|Aucune paire de facteurs de c n'a pour somme b.
+546|Que m'apprennent les facteurs sur le graphique?
+547|Chaque facteur x − r donne une abscisse à l'origine x = r.
+548|x² + bx + c = (x + r)(x + s) avec rs = c, r + s = b.
+549|Utilise la régularité des signes avant de chercher.
+550|Facteur commun d'abord, y compris −1.
+551|Facteurs ↔ abscisses à l'origine de la parabole.
+552|la leçon 2.4 factorise les trinômes ax² + bx + c avec a ≠ 1.
+553|Les deux positifs
+554|\textbf{Cibles :} produit ⟦1⟧, somme ⟦2⟧; deux nombres positifs.
+555|\textbf{Paires :} ⟦1⟧ (somme 22), ⟦2⟧ (somme 10) \checkmark
+556|Les deux négatifs
+557|\textbf{Signes :} ⟦1⟧, ⟦2⟧ : les deux négatifs.
+558|\textbf{Paires de 24 :} ⟦1⟧ donnent la somme ⟦2⟧ \checkmark
+559|⟦1⟧; zéros ⟦2⟧ et ⟦3⟧ sur le graphique \checkmark
+560|Signes opposés, b > 0
+561|\textbf{Signes :} ⟦1⟧ : signes opposés; ⟦2⟧ : le plus grand est positif.
+562|\textbf{Paire :} ⟦1⟧ et ⟦2⟧ : ⟦3⟧, ⟦4⟧ \checkmark
+563|Signes opposés, b < 0
+564|\textbf{Paire :} produit ⟦1⟧, somme ⟦2⟧ : ⟦3⟧ et ⟦4⟧.
+565|\textbf{PGFC :} ⟦1⟧.
+566|\textbf{Paire :} ⟦1⟧ et ⟦2⟧.
+567|⟦1⟧. \textbf{Vérification en ⟦2⟧ :} ⟦3⟧ \checkmark
+568|−1 dominant
+569|\textbf{Mettre ⟦1⟧ en évidence :} ⟦2⟧.
+570|⟦1⟧; la parabole est ouverte vers le bas, de zéros ⟦2⟧ et ⟦3⟧ \checkmark
+571|Montre que ⟦1⟧ ne se factorise pas sur les entiers.
+572|\textbf{Paires de 6 :} ⟦1⟧ (somme 7); ⟦2⟧ (somme 5); les négatifs donnent des sommes négatives.
+573|Aucune paire n'a pour somme ⟦1⟧.
+574|\textbf{Graphique :} le sommet ⟦1⟧ est au-dessus de l'axe et la parabole est ouverte vers le haut : aucun zéro, donc aucun facteur ⟦2⟧ \checkmark
+575|Un trinôme en contexte
+576|Une terrasse rectangulaire a une aire de ⟦1⟧ m⟦2⟧. Trouve des expressions pour ses dimensions, puis l'aire lorsque ⟦3⟧.
+577|Dimensions ⟦1⟧ sur ⟦2⟧.
+578|En ⟦1⟧ : ⟦2⟧; et ⟦3⟧ \checkmark
+579|⟦1⟧ sur ⟦2⟧; ⟦3⟧ m⟦4⟧
+580|Substitution
+581|\textbf{Poser ⟦1⟧ :} ⟦2⟧.
+582|\textbf{Revenir à ⟦1⟧ :} ⟦2⟧.
+583|Chacun est une différence de carrés : ⟦1⟧. Quatre zéros, comme le montre le graphique \checkmark
+584|Donne les points d'intersection de ⟦2⟧ avec l'axe des ⟦1⟧ en factorisant.
+585|Trouve tous les entiers ⟦1⟧ pour lesquels ⟦2⟧ se factorise sur les entiers.
+586|Factorise ⟦1⟧ complètement.
+587|Un modèle de profit est ⟦1⟧ (en milliers de dollars). Factorise-le et trouve les seuils de rentabilité. Esquisse le graphique.
+588|Explique pourquoi ⟦1⟧, où ⟦2⟧ est premier, a au plus deux valeurs possibles de ⟦3⟧ (pour une factorisation sur les entiers), et donne-les pour ⟦4⟧.
+589|seulement les paires ⟦1⟧ : ⟦2⟧
+590|Puisque ⟦1⟧, un trinôme ⟦2⟧ se factorise lorsque deux entiers ont pour produit ⟦3⟧ et pour somme ⟦4⟧. Les signes de ⟦5⟧ et de ⟦6⟧ montrent les signes des deux nombres, on met d'abord en évidence un facteur commun (y compris ⟦7⟧), et chaque facteur ⟦8⟧ donne un point d'intersection avec l'axe des ⟦9⟧ en ⟦10⟧.
+591|Trouver des paires produit–somme.
+592|Utiliser la régularité des signes.
+593|Factoriser complètement, avec un PGFC d'abord.
+594|Relier les facteurs aux points d'intersection avec l'axe des ⟦1⟧.
+595|Produit–somme
+596|Zéro
+597|valeur qui rend un facteur égal à 0
+598|Trouve deux nombres de produit ⟦1⟧ et de somme ⟦2⟧. Développe maintenant ⟦3⟧. Que remarques-tu?
+599|1. Produit et somme
+600|2. Régularité des signes
+601|\begin{center}\begin{tabular}{@{}lll@{}}⟦1⟧ & les deux ⟦2⟧ & ⟦3⟧\\ ⟦4⟧ & les deux ⟦5⟧ & ⟦6⟧\\ ⟦7⟧ & opposés; le plus grand a le signe de ⟦8⟧ & ⟦9⟧ ou ⟦10⟧\end{tabular}\end{center}
+602|3. Facteurs et graphiques
+603|⟦1⟧ coupe l'axe des ⟦2⟧ en ⟦3⟧ et ⟦4⟧. Si aucune paire ne convient, la parabole peut quand même avoir des zéros irrationnels (chapitres suivants) ou n'en avoir aucun.
+604|Énumérez les paires de facteurs de façon systématique.
+605|Vérifiez la somme, pas seulement le produit.
+606|Mettez ⟦1⟧ en évidence lorsque le premier terme est négatif.
+607|Produit ⟦E1⟧, somme ⟦E2⟧ : ⟦E3⟧ et ⟦E4⟧.
+608|Deux nombres ont pour produit ⟦1⟧ et pour somme ⟦2⟧. Entre le plus grand.
+609|2 et 9.
+610|Deux nombres ont pour produit ⟦1⟧ et pour somme ⟦2⟧. Entre celui qui est positif.
+611|5 et −4.
+612|Deux nombres ont pour produit ⟦1⟧ et pour somme ⟦2⟧. Entre le plus petit.
+613|−4 et −6.
+614|La somme est 7, pas 8 : (x + 2)(x + 6).
+615|Si ⟦1⟧ et ⟦2⟧ dans ⟦3⟧, quels sont les signes des deux nombres?
+616|les deux négatifs
+617|les deux positifs
+618|opposés
+619|Produit +, somme −.
+620|Si ⟦1⟧ dans ⟦2⟧, les deux nombres…
+621|sont de signes opposés
+622|sont tous deux négatifs
+623|sont tous deux positifs
+624|sont égaux
+625|Un produit négatif.
+626|Le modèle d'aire montre x² + 9x + 20. Quels sont ses facteurs?
+627|Les cases 5x et 4x donnent 9x.
+628|La figure montre le graphique de y = x² − 2x − 8. Quelle forme factorisée correspond à ses abscisses à l'origine?
+629|Zéros 4 et −2.
+630|Quel trinôme ne se factorise pas sur les entiers?
+631|Les paires de 5 ont pour somme ±6 ou ±4.
+632|Entre la coordonnée ⟦1⟧ négative du point où ⟦2⟧ coupe cet axe.
+633|Combien de valeurs entières de ⟦1⟧ rendent ⟦2⟧ factorisable?
+634|Paires (1,10), (2,5) et leurs opposés : b = ±11, ±7.
+635|Choisis toutes les valeurs de ⟦1⟧ qui rendent ⟦2⟧ factorisable sur les entiers.
+636|Sommes des paires de −12 : ±1, ±4, ±11.
+637|−7 · −7 = 49, somme −14.
+638|⟦1⟧, donc ⟦2⟧ ____.
+639|−4 et −8.
+640|Un rectangle a une aire de ⟦1⟧ et un côté de ⟦2⟧. Entre l'autre côté lorsque ⟦3⟧.
+641|Le modèle d'aire montre un trinôme. Lequel est-ce, sous forme factorisée?
+642|Cases 7x et −3x : x² + 4x − 21.
+643|La parabole illustrée a pour zéros −6 et 1. Quelle est son équation?
+644|Factorise ⟦1⟧ et entre sa valeur en ⟦2⟧.
+645|Pose u = x² : u² − 11u + 18.
+646|(x² − 1)(x² − 9), puis deux différences de carrés.
+647|Combien d'entiers ⟦1⟧ rendent ⟦2⟧ factorisable?
+648|Paires (1,−30),(−1,30),(2,−15),(−2,15),(3,−10),(−3,10),(5,−6),(−5,6).
+649|Entre le plus grand entier ⟦1⟧ pour lequel ⟦2⟧ se factorise sur les entiers.
+650|⟦1⟧ a pour zéros ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+651|⟦1⟧ (en milliers de dollars). Entre le plus grand seuil de rentabilité.
+652|Pour ⟦1⟧, entre le profit maximal (en milliers de dollars).
+653|Sommet en x = 9 : −81 + 162 − 72.
+654|Factorise ⟦1⟧ (traite ⟦2⟧ comme un nombre) et écris le résultat.
+655|Produit −15y², somme 2y : 5y et −3y.
+656|elle se factorise en (x − 8)(x + 2)
+657|ses zéros sont 8 et −2
+658|son ordonnée à l'origine est 16
+659|son axe de symétrie est x = 3
+660|Ordonnée à l'origine −16; axe à mi-chemin entre 8 et −2.
+661|Si ⟦1⟧ et si ⟦2⟧ est premier, alors ⟦3⟧.
+662|Les seules paires sont ±1 et ±c.
+663|La figure montre les abscisses à l'origine de la parabole. De quel trinôme s'agit-il (coefficient dominant 1)?
+664|Le modèle d'aire est complet. Quelle forme factorisée montre-t-il?
+665|Cases −2x, −6x et +12 : x² − 8x + 12.
+666|Un rectangle a une aire de ⟦1⟧ m² et un côté de ⟦2⟧ m. Entre l'autre côté (m) lorsque ⟦3⟧.
+667|Pour quel ⟦1⟧ est-ce que ⟦2⟧ est un facteur de ⟦3⟧?
+668|x = 4 doit être un zéro : 16 + 4k − 28 = 0 ⇒ k = 3.
+669|Pose u = x + 1 : (u − 5)(u + 2).
+670|Le produit de deux entiers consécutifs est ⟦1⟧. Entre le plus petit entier positif.

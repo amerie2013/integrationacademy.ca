@@ -121,3 +121,6 @@ scripts/_ftce/fulltext.txt
 
 # MFM2P Hard-level loader: pre-load lesson block backups
 /scripts/mfm2p-hard/backup/
+/scripts/mcf3m-fr/ws/out/
+/scripts/mcf3m-fr/bank/out/
+/scripts/mcf3m-fr/backup/

@@ -1,0 +1,518 @@
+1|7.1 Les lois des exposants
+2|Les lois des exposants
+3|Une puissance comme ⟦1⟧ est une façon abrégée d'écrire une multiplication répétée : ⟦2⟧. Quand on multiplie ou divise des puissances de même base, ou qu'on élève une puissance à un autre exposant, on peut compter les facteurs au lieu d'effectuer les multiplications. Ce comptage donne les <b>lois des exposants</b>. Elles accélèrent les grands calculs, et ce sont les outils dont tu as besoin pour les fonctions exponentielles plus loin dans ce chapitre.
+4|expliquer les lois du produit, du quotient et de la puissance d'une puissance en comptant les facteurs;
+5|utiliser les lois pour simplifier et évaluer des expressions numériques;
+6|appliquer les lois aux puissances de produits et de quotients;
+7|simplifier des expressions algébriques à exposants entiers;
+8|simplifier avant d'évaluer pour éviter des nombres énormes.
+9|B1.3 (déterminer les lois des exposants pour multiplier et diviser des expressions numériques et pour la puissance d'une puissance, et les utiliser pour simplifier des expressions)
+10|Écris ⟦1⟧ sous forme de puissance et évalue.
+11|une expression b^n : base b, exposant n
+12|Base
+13|le facteur qui se répète
+14|3 dans 3⁴
+15|Exposant
+16|combien de fois la base est un facteur
+17|4 dans 3⁴
+18|Loi du produit
+19|Loi de la puissance d'une puissance
+20|📌 Compter les facteurs donne les lois
+21|4 facteurs + 2 facteurs = 6 facteurs
+22|Loi
+23|Règle
+24|Quotient
+25|Puissance d'une puissance
+26|Puissance d'un produit
+27|Puissance d'un quotient
+28|Les lois fonctionnent seulement quand les <b>bases sont les mêmes</b>. Additionne les exposants quand tu multiplies, soustrais-les quand tu divises, multiplie-les quand tu élèves une puissance à une puissance.
+29|3⁴ × 3² est 3⁶, et non 9⁶ : garde la base, additionne les exposants.
+30|(2³)⁴ est 2¹², et non 2⁷ : multiplie les exposants pour la puissance d'une puissance.
+31|On ne peut pas combiner 2³ × 5² à l'aide d'une loi : les bases sont différentes.
+32|−3² = −9 mais (−3)² = 9 : les parenthèses décident de ce qui est élevé au carré.
+33|Dans (4x³)², élève aussi le 4 au carré : 16x⁶.
+34|La loi du produit
+35|Simplifie ⟦1⟧ en une seule puissance et évalue.
+36|<b>Compter les facteurs.</b> ⟦1⟧ a quatre facteurs de ⟦2⟧; ⟦3⟧ en a deux.
+37|<b>Ensemble.</b> ⟦1⟧ facteurs : ⟦2⟧.
+38|La loi du quotient
+39|Simplifie ⟦1⟧ et évalue.
+40|<b>Simplifier les facteurs communs.</b> Quatre facteurs de ⟦1⟧ au dénominateur s'annulent avec quatre du numérateur.
+41|<b>Ce qui reste.</b> ⟦1⟧ facteurs : ⟦2⟧.
+42|numérateur 5⁷
+43|dénominateur 5⁴
+44|reste : 5³
+45|les facteurs gris s'annulent
+46|<b>Signification.</b> ⟦1⟧ : quatre groupes de trois facteurs.
+47|<b>Compter.</b> ⟦1⟧ facteurs : ⟦2⟧.
+48|4 groupes × 3 facteurs = 12 facteurs
+49|Combiner les lois
+50|<b>Numérateur.</b> ⟦1⟧.
+51|<b>Diviser.</b> ⟦1⟧.
+52|<b>Pourquoi simplifier d'abord?</b> ⟦1⟧; travailler avec les exposants évite ce genre de fractions.
+53|haut : (½)⁸
+54|bas : (½)⁶
+55|reste : (½)²
+56|Expressions algébriques
+57|<b>Coefficients.</b> ⟦1⟧.
+58|<b>Puissances de x.</b> ⟦1⟧.
+59|<b>Puissances de y.</b> ⟦1⟧.
+60|<b>Résultat et vérification.</b> ⟦1⟧. Teste ⟦2⟧ : ⟦3⟧ ✓
+61|x en haut
+62|x en bas
+63|y en haut
+64|y en bas
+65|prod.
+66|Additionne les exposants.
+67|quot.
+68|Soustrais les exposants.
+69|puiss.
+70|Multiplie les exposants.
+71|alg.
+72|Quelle expression est égale à ⟦1⟧?
+73|Base négative
+74|<b>Puissance d'une puissance.</b> ⟦1⟧.
+75|<b>Produit.</b> ⟦1⟧.
+76|<b>Quotient.</b> ⟦1⟧.
+77|<b>Vérifier le signe.</b> Un exposant impair sur une base négative donne un résultat négatif ✓
+78|haut : (−2)¹⁰
+79|bas : (−2)⁷
+80|Puissances de produits
+81|<b>Développer les puissances.</b> ⟦1⟧; ⟦2⟧.
+82|<b>Multiplier.</b> ⟦1⟧.
+83|Pourquoi additionne-t-on les exposants quand on multiplie?
+84|Chaque exposant compte des facteurs de la même base; les réunir additionne les quantités.
+85|Quand ne peut-on pas utiliser les lois?
+86|Quand les bases sont différentes, comme dans 2³ × 5².
+87|Que vaut (b^m)^n?
+88|b^(mn) : n groupes de m facteurs.
+89|Que faire avec les coefficients?
+90|Multiplie ou divise les nombres normalement; applique les lois à chaque variable séparément.
+91|Pourquoi simplifier avant d'évaluer?
+92|Les nombres restent petits, et on évite les dépassements de la calculatrice et les erreurs de fractions.
+93|Il faut la même base.
+94|la leçon 7.2 cherche ce que doivent signifier b⁰ et les exposants négatifs.
+95|⟦1⟧ facteurs : ⟦2⟧.
+96|Loi du quotient
+97|Cinq facteurs s'annulent : ⟦1⟧.
+98|Trois groupes de deux : ⟦1⟧.
+99|Exposant impair, base négative : ⟦1⟧.
+100|Base fractionnaire
+101|haut (2/3)⁶
+102|bas (2/3)⁵
+103|Haut : ⟦1⟧.
+104|Diviser : ⟦1⟧.
+105|Lois combinées
+106|haut 3⁷
+107|bas 3⁴
+108|Haut ⟦1⟧, bas ⟦2⟧.
+109|Variables
+110|haut x¹²
+111|bas x³
+112|coefficient
+113|Simplification complète
+114|Coefficients : ⟦1⟧.
+115|⟦1⟧. Vérification ⟦2⟧ : ⟦3⟧ \checkmark
+116|Écris sous forme d'une seule puissance : ⟦1⟧.
+117|Un élève a écrit ⟦1⟧. Explique l'erreur et donne la bonne réponse.
+118|on garde la base : ⟦1⟧
+119|Montre que ⟦1⟧ à l'aide de la loi de la puissance d'un quotient, puis évalue.
+120|Une puissance compte des facteurs égaux. Pour une même base : multiplier additionne les exposants (⟦1⟧), diviser les soustrait (⟦2⟧), et la puissance d'une puissance les multiplie (⟦3⟧). La puissance d'un produit ou d'un quotient applique l'exposant à chaque facteur : ⟦4⟧, ⟦5⟧.
+121|Expliquer les lois en comptant les facteurs.
+122|Simplifier des puissances numériques.
+123|Simplifier des puissances algébriques.
+124|Simplifier avant d'évaluer.
+125|Sans calculatrice, lequel est le plus grand : ⟦1⟧ ou ⟦2⟧?
+126|1. Compter les facteurs
+127|2. Les lois
+128|Même base seulement. Les coefficients se multiplient ou se divisent normalement.
+129|Garde la base; change l'exposant.
+130|⟦1⟧, et non ⟦2⟧.
+131|Attention aux parenthèses avec les bases négatives.
+132|Garde la base.
+133|Élève les deux facteurs au carré.
+134|⟦1⟧ peut s'écrire ⟦2⟧.
+135|Bases différentes.
+136|Quand on multiplie des puissances de même base, il faut ____ les exposants.
+137|Loi du produit.
+138|Le schéma montre les facteurs d'un produit. De quelle puissance s'agit-il?
+139|3 + 2 facteurs de 7.
+140|Le schéma montre (2³)² sous forme de groupes de facteurs. Entre le nombre total de facteurs de 2.
+141|2 groupes de 3.
+142|Puissance impaire d'un nombre négatif.
+143|Élève chaque facteur au cube.
+144|Puissance d'un quotient.
+145|⟦1⟧. La lettre manquante est ____.
+146|Chaque facteur.
+147|Dans le schéma, les facteurs gris s'annulent. Quelle puissance reste-t-il?
+148|haut x⁷
+149|D'après le schéma (haut : 10 facteurs de y, bas : 4), entre l'exposant qui reste.
+150|Pour cette même expression, entre ⟦1⟧.
+151|x^(6 + 2 − 5) = x³ et y^(3 + 8 − 8) = y³, donc a + b = 6.
+152|Le schéma montre (x²)³ · x⁴ ÷ x⁵. Quelle puissance est le résultat?
+153|Trouve ⟦1⟧ : ⟦2⟧.
+154|Le schéma en bande regroupe les facteurs de 2 dans 8 × 4². De quelle puissance s'agit-il?
+155|Combien y a-t-il de zéros à la fin de ⟦1⟧?
+156|7.2 Les exposants nuls et négatifs
+157|Les exposants nuls et négatifs
+158|Jusqu'ici, un exposant comptait des facteurs, donc il devait être un nombre entier positif. Mais la loi du quotient produit ⟦1⟧ et ⟦2⟧. Que devraient-ils signifier? Suivre la régularité des puissances — chaque pas vers le bas divise par la base — donne les seules réponses sensées : ⟦3⟧ et ⟦4⟧. Avec celles-ci, toutes les lois des exposants de la leçon 7.1 continuent de fonctionner.
+159|expliquer pourquoi b⁰ = 1 (b ≠ 0) à l'aide d'une régularité et de la loi du quotient;
+160|expliquer pourquoi b⁻ⁿ = 1/bⁿ;
+161|évaluer des puissances à exposants entiers nuls et négatifs, y compris avec des bases fractionnaires;
+162|simplifier des expressions numériques à l'aide de toutes les lois des exposants;
+163|simplifier des expressions algébriques et écrire les réponses avec des exposants positifs.
+164|B1.3 (déterminer la signification des exposants nuls et négatifs et utiliser les lois des exposants pour simplifier des expressions numériques à exposants entiers)
+165|Quel est l'inverse de ⟦1⟧?
+166|Exposant zéro
+167|b⁰ = 1 pour tout b ≠ 0
+168|Exposant négatif
+169|Inverse
+170|1 divisé par le nombre; renverse une fraction
+171|Exposant entier
+172|un exposant qui est un nombre entier : …, −2, −1, 0, 1, 2, …
+173|Forme à exposants positifs
+174|la réponse finale écrite sans exposants négatifs
+175|📌 Suivre la régularité
+176|⏎  ⟦E1⟧⏎  <p>Chaque pas vers la droite diminue l'exposant de ⟦1⟧ et divise la valeur par ⟦2⟧. Poursuivre la régularité au-delà de ⟦3⟧ impose ⟦4⟧, ⟦5⟧, ⟦6⟧.</p>⏎  ⟦E2⟧⏎  ⟦E3⟧
+177|Valeur
+178|Pour ⟦1⟧ : ⟦2⟧ et ⟦3⟧. Un exposant négatif signifie <b>inverse</b>, et non un nombre négatif : ⟦4⟧. Pour une fraction, ⟦5⟧.
+179|2⁻³ est ⅛, et non −8 ni −6.
+180|5⁰ = 1, et non 0; mais 0⁰ n'est pas défini.
+181|(2/3)⁻² = (3/2)² = 9/4 : renverse, puis élève au carré.
+182|Dans 3x⁻², seul le x a l'exposant négatif : 3x⁻² = 3/x².
+183|Écris les réponses algébriques finales avec des exposants positifs.
+184|Pourquoi b⁰ = 1
+185|Applique la loi du quotient à ⟦1⟧ pour expliquer pourquoi ⟦2⟧, et évalue ⟦3⟧, ⟦4⟧, ⟦5⟧.
+186|<b>Deux façons.</b> Tout nombre non nul divisé par lui-même donne ⟦1⟧; selon la loi du quotient, ⟦2⟧.
+187|<b>Donc</b> ⟦1⟧. C'est vrai pour toute base non nulle.
+188|<b>Évaluer.</b> ⟦1⟧; ⟦2⟧; ⟦3⟧.
+189|<b>Attention aux parenthèses.</b> Seul ⟦1⟧ a ⟦2⟧ comme base.
+190|5³ en haut
+191|5³ en bas
+192|reste : 5⁰
+193|tous les facteurs s'annulent, il reste 1
+194|Pourquoi b⁻ⁿ = 1/bⁿ
+195|Simplifie ⟦1⟧ de deux façons et conclus ce que signifie ⟦2⟧.
+196|<b>Simplifier les facteurs.</b> Deux ⟦1⟧ s'annulent, il en reste trois au dénominateur : ⟦2⟧.
+197|<b>Loi du quotient.</b> ⟦1⟧.
+198|<b>Conclusion.</b> ⟦1⟧.
+199|haut : 5²
+200|bas : 5⁵
+201|reste : 1/5³
+202|Évaluer
+203|Évalue ⟦1⟧, ⟦2⟧ et ⟦3⟧.
+204|<b>⟦1⟧.</b> ⟦2⟧ — négatif parce que la BASE est négative et l'exposant, impair.
+205|<b>⟦1⟧.</b> Renverse : ⟦2⟧.
+206|<b>Vérification.</b> ⟦1⟧, et son inverse est ⟦2⟧ ✓
+207|renverse : (5/2)²
+208|Lois combinées, nombres
+209|<b>Vérification avec des nombres décimaux.</b> ⟦1⟧ ✓
+210|Algèbre avec des exposants négatifs
+211|Simplifie ⟦1⟧ et écris le résultat avec des exposants positifs.
+212|<b>Diviser les x.</b> ⟦1⟧.
+213|<b>Diviser les y.</b> ⟦1⟧.
+214|<b>Exposants positifs.</b> ⟦1⟧. Vérification ⟦2⟧ : ⟦3⟧ ✓
+215|Évalue ⟦1⟧ sous forme décimale.
+216|dix
+217|frac.
+218|Renverse, élève au carré.
+219|loi
+220|Inverse de 81 = 3⁴.
+221|Sommes d'inverses
+222|Évalue ⟦1⟧ et ⟦2⟧.
+223|<b>Chaque terme.</b> ⟦1⟧.
+224|<b>Additionner.</b> ⟦1⟧.
+225|<b>Inverse.</b> ⟦1⟧.
+226|<b>Attention.</b> ⟦1⟧ : la loi des exposants ne s'applique pas aux sommes.
+227|inverse
+228|Puissance algébrique d'un produit
+229|Simplifie ⟦1⟧ avec des exposants positifs.
+230|<b>Chaque facteur à l'exposant ⟦1⟧.</b> ⟦2⟧.
+231|<b>Exposants positifs.</b> ⟦1⟧.
+232|Pourquoi b⁰ = 1?
+233|bⁿ ÷ bⁿ = 1 et aussi = b⁰ selon la loi du quotient; la régularité des puissances donne aussi 1.
+234|Que signifie un exposant négatif?
+235|Un inverse : b⁻ⁿ = 1/bⁿ. Il ne rend pas la réponse négative.
+236|Que faire avec (a/b)⁻ⁿ?
+237|Renverse la fraction et utilise un exposant positif : (b/a)ⁿ.
+238|Les lois de la leçon 7.1 fonctionnent-elles encore?
+239|Oui — on additionne, soustrait et multiplie les exposants exactement comme avant.
+240|Comment écrire les réponses finales?
+241|Avec des exposants positifs, p. ex. x²/y³ au lieu de x²y⁻³.
+242|Toutes les lois des exposants sont valables pour les exposants entiers.
+243|Donne les réponses avec des exposants positifs.
+244|la leçon 7.3 étend les exposants à des fractions comme 8^(2/3).
+245|La régularité
+246|Poursuis la régularité ⟦1⟧, ⟦2⟧, ⟦3⟧ jusqu'à ⟦4⟧.
+247|Chaque pas vers le bas divise par ⟦1⟧.
+248|Exposants nuls
+249|Évalue ⟦1⟧, ⟦2⟧, ⟦3⟧ et ⟦4⟧.
+250|Un exposant négatif
+251|Les parenthèses comptent
+252|renverser
+253|cube
+254|Renverse : ⟦1⟧.
+255|Somme d'inverses
+256|exposants
+257|Algèbre
+258|Simplifie ⟦1⟧ avec un exposant positif.
+259|Explique, à l'aide de la loi du quotient, pourquoi ⟦1⟧ n'est pas défini alors que ⟦2⟧.
+260|⟦1⟧ n'est pas défini
+261|Pour que les lois des exposants continuent de fonctionner, ⟦1⟧ et ⟦2⟧ pour ⟦3⟧. Un exposant négatif signifie inverse, et non une valeur négative. Pour les fractions, ⟦4⟧. Toutes les lois de la leçon 7.1 s'appliquent encore; écris les réponses finales avec des exposants positifs.
+262|Expliquer ⟦1⟧ et ⟦2⟧.
+263|Évaluer des puissances à exposants entiers.
+264|Appliquer les lois avec des exposants négatifs.
+265|Simplifier des expressions algébriques.
+266|⟦1⟧; renverse une fraction
+267|Forme positive
+268|aucun exposant négatif
+269|⟦1⟧ et ⟦2⟧. Que doit valoir ⟦3⟧?
+270|1. La régularité
+271|Diminuer l'exposant de un divise par la base.⏎⟦E1⟧
+272|2. Utiliser les lois
+273|Exposant négatif → inverse.
+274|Renverse les fractions.
+275|Vérifie les parenthèses avec les bases négatives.
+276|Base −15.
+277|Inverse de 3².
+278|⟦1⟧ écrit avec un exposant positif est …
+279|Inverse.
+280|Un exposant négatif rend toujours la valeur négative.
+281|Il donne un inverse.
+282|⟦1⟧ pour tout ⟦2⟧ non nul.
+283|Exposant zéro.
+284|Inverse de bⁿ.
+285|Le graphique montre y = 2ˣ. Entre la valeur de y à x = −3 (forme décimale).
+286|À l'aide du graphique de y = 2ˣ, que vaut 2⁰?
+287|non défini
+288|Ordonnée à l'origine.
+289|1 à n'importe quelle puissance.
+290|Évalue ⟦1⟧ (quatre décimales).
+291|Seul x a l'exposant −2 : 5/x².
+292|Renverse.
+293|Le schéma montre les facteurs qui restent après la division de 5² par 5⁵. De quelle puissance s'agit-il?
+294|haut 5²
+295|bas 5⁵
+296|À l'aide du même schéma, entre 5² ÷ 5⁵ sous forme décimale.
+297|exposants de 2
+298|Évalue ⟦1⟧ (forme décimale).
+299|À l'intérieur : 2x⁻⁵y³; puis à l'exposant −2.
+300|⟦1⟧ pour tous les ⟦2⟧ non nuls.
+301|Essaie a = b = 2 : (1)⁻¹ = 1 ≠ 4.
+302|On montre le graphique de y = 4ˣ. Entre y à x = −1.5 (forme décimale).
+303|Le schéma compare 3⁻² et −3². Lequel est correct?
+304|3⁻² = 1/9 et −3² = −9
+305|les deux valent −9
+306|les deux valent 1/9
+307|3⁻² = −9 et −3² = 1/9
+308|Exposant négatif ou signe négatif.
+309|Si ⟦1⟧ et ⟦2⟧, trouve ⟦3⟧.
+310|La valeur de ⟦1⟧ est ⟦2⟧ et ⟦3⟧. Entre ⟦4⟧.
+311|7.3 Les exposants rationnels
+312|violet : y = x^(1/2) · vert : y = x^(1/3)
+313|Les exposants rationnels
+314|Que pourrait signifier ⟦1⟧? Si la loi du produit est encore valable, ⟦2⟧, donc ⟦3⟧ est le nombre qui, multiplié par lui-même, donne ⟦4⟧ : la racine carrée, ⟦5⟧. De la même façon, ⟦6⟧ est la racine ⟦7⟧-ième de ⟦8⟧, et ⟦9⟧ est cette racine élevée à la puissance ⟦10⟧. Les exposants fractionnaires relient les puissances et les racines, et toutes les lois des exposants fonctionnent aussi avec des fractions.
+315|expliquer pourquoi b^(1/2) = √b et b^(1/n) = ⁿ√b;
+316|évaluer b^(m/n) comme (ⁿ√b)^m;
+317|évaluer des puissances à exposants rationnels négatifs;
+318|simplifier des expressions à exposants rationnels à l'aide des lois des exposants;
+319|utiliser des exposants rationnels dans des problèmes de mesure.
+320|B1.3 (approfondissement : utiliser les lois des exposants pour simplifier et évaluer des expressions à exposants rationnels)
+321|racine n-ième
+322|un nombre dont la puissance n-ième est b
+323|la racine n-ième de b
+324|(ⁿ√b)^m : la racine d'abord, puis la puissance
+325|Exposant rationnel
+326|un exposant qui est une fraction
+327|Radical
+328|un symbole de racine √, ∛, ⁿ√
+329|📌 Des fractions comme exposants
+330|Signification
+331|⟦1⟧ : le <b>dénominateur</b> est la racine, le <b>numérateur</b> est la puissance. Prends la racine d'abord pour garder de petits nombres. Un exposant négatif signifie toujours inverse.
+332|9^(1/2) est 3, et non 4.5 : c'est une racine, pas une moitié.
+333|Dans b^(m/n), n est la racine et m, la puissance — et non l'inverse.
+334|La racine d'abord : 16^(3/4) = 2³ = 8 est plus facile que ⁴√4096.
+335|25^(−1/2) = 1/5, et non −5.
+336|La racine paire d'un nombre négatif n'est pas un nombre réel : (−16)^(1/2) n'est pas défini.
+337|Fractions unitaires
+338|Sers-toi de la loi du produit pour expliquer pourquoi ⟦1⟧, puis évalue ⟦2⟧ et ⟦3⟧.
+339|<b>Loi du produit.</b> ⟦1⟧.
+340|<b>Donc</b> ⟦1⟧ est un nombre dont le carré est ⟦2⟧ : ⟦3⟧.
+341|<b>Racine cubique.</b> ⟦1⟧, donc ⟦2⟧.
+342|<b>Racine quatrième.</b> ⟦1⟧, puisque ⟦2⟧.
+343|Racine, puis puissance
+344|<b>⟦1⟧.</b> Racine quatrième : ⟦2⟧; cube : ⟦3⟧.
+345|<b>⟦1⟧.</b> Racine cinquième : ⟦2⟧; cube : ⟦3⟧.
+346|<b>Même réponse?</b> Oui : ⟦1⟧ et ⟦2⟧, donc les deux valent ⟦3⟧.
+347|la racine d'abord, puis la puissance
+348|Exposants rationnels négatifs
+349|<b>L'inverse d'abord.</b> ⟦1⟧.
+350|<b>Racine, puissance.</b> ⟦1⟧, ⟦2⟧ : ⟦3⟧.
+351|<b>Base fractionnaire.</b> Renverse : ⟦1⟧. Racines cubiques ⟦2⟧; carré : ⟦3⟧.
+352|<b>Vérification.</b> ⟦1⟧, l'inverse de ⟦2⟧ ✓
+353|racine cubique
+354|Les lois avec des fractions
+355|<b>Remarque.</b> Ni ⟦1⟧ ni ⟦2⟧ n'est un nombre entier, mais les résultats le sont.
+356|Cubes et carrés
+357|Un cube a un volume de ⟦1⟧ cm³. Utilise des exposants rationnels pour trouver la longueur de son arête et son aire totale.
+358|<b>Arête.</b> ⟦1⟧ cm.
+359|<b>Une face.</b> ⟦1⟧ cm².
+360|<b>Aire totale.</b> ⟦1⟧ cm².
+361|arête 5 cm; aire totale 150 cm²
+362|rac. carrée
+363|Racine carrée.
+364|rac. cubique
+365|Racine cubique.
+366|⁴√81 = 3, puis cube.
+367|Lequel est égal à ⟦1⟧?
+368|Exposant ½ = racine carrée.
+369|Une base négative
+370|Évalue ⟦1⟧, et explique pourquoi ⟦2⟧ n'est pas un nombre réel.
+371|<b>La racine cubique d'abord.</b> ⟦1⟧ (les racines impaires de nombres négatifs existent).
+372|<b>Carré.</b> ⟦1⟧.
+373|<b>Racine paire.</b> Aucun nombre réel n'a pour carré ⟦1⟧, donc ⟦2⟧ n'est pas défini dans les nombres réels.
+374|4; non réel
+375|Que signifie b^(1/n)?
+376|La racine n-ième de b, parce que (b^(1/n))ⁿ = b.
+377|Comment évaluer b^(m/n)?
+378|Prends la racine n-ième, puis élève à la puissance m.
+379|Et un exposant rationnel négatif?
+380|Prends d'abord l'inverse, puis la racine et la puissance.
+381|Les lois des exposants s'appliquent-elles encore?
+382|Oui : additionne, soustrais ou multiplie les exposants fractionnaires.
+383|Quand b^(1/n) n'est-il pas réel?
+384|Quand b < 0 et que n est pair.
+385|Les mêmes lois des exposants.
+386|la leçon 7.4 trace la fonction exponentielle y = bˣ.
+387|Racines carrées
+388|Explique pourquoi ⟦1⟧ et évalue ⟦2⟧.
+389|⟦1⟧, donc ⟦2⟧ a pour carré ⟦3⟧ : ⟦4⟧.
+390|Racine cubique
+391|Racine puis puissance
+392|puissance 4
+393|Racine plus grande
+394|⟦1⟧ (puisque ⟦2⟧).
+395|Rationnel négatif
+396|Aire et côté
+397|Un carré a une aire de ⟦1⟧ cm⟦2⟧. Écris son côté sous forme de puissance de ⟦3⟧ et évalue à deux décimales près. Trouve ensuite sa diagonale.
+398|Diagonale ⟦1⟧ cm.
+399|Écris ⟦1⟧ sous forme de puissance de ⟦2⟧.
+400|Un cube a une aire totale de ⟦1⟧ cm⟦2⟧. Utilise des exposants pour trouver son volume.
+401|face ⟦1⟧, côté ⟦2⟧, volume ⟦3⟧ cm⟦4⟧
+402|Explique pourquoi ⟦1⟧ n'est pas un nombre réel alors que ⟦2⟧ en est un.
+403|racine paire d'un nombre négatif, par opposition à une racine impaire
+404|Pour que les lois des exposants soient valables, ⟦1⟧ doit être la racine ⟦2⟧-ième : ⟦3⟧. Alors ⟦4⟧ — le dénominateur est la racine et le numérateur, la puissance. Un exposant rationnel négatif signifie qu'on prend l'inverse. Les racines paires de nombres négatifs ne sont pas réelles.
+405|Relier ⟦1⟧ aux racines.
+406|Travailler avec des exposants rationnels négatifs.
+407|Simplifier à l'aide des lois.
+408|B1.3 (approfondissement)
+409|une expression avec une racine
+410|un exposant fractionnaire
+411|Si ⟦1⟧, que doit valoir ⟦2⟧? Que vaut ⟦3⟧?
+412|1. Les racines comme puissances
+413|2. La racine, puis la puissance
+414|⟦1⟧ garde de petits nombres.
+415|Dénominateur = racine.
+416|Exposant négatif → l'inverse d'abord.
+417|Les racines impaires de nombres négatifs sont permises.
+418|⟦1⟧ signifie …
+419|Dans ⟦1⟧, le dénominateur ⟦2⟧ indique …
+420|quelle racine prendre
+421|la puissance
+422|par quoi multiplier
+423|l'inverse
+424|C'est 7.
+425|⟦1⟧ est la ____ carrée de ⟦2⟧.
+426|Le graphique montre y = x^(1/2). Entre y à x = 64.
+427|D'après le graphique de y = x^(1/2), quel point y est situé?
+428|Évalue ⟦1⟧ (nombre entier).
+429|Évalue ⟦1⟧ à deux décimales près.
+430|Écris ⟦1⟧ sous forme de puissance.
+431|Racine 5, puissance 2.
+432|Toutes valent 4.
+433|⟦1⟧ est un nombre réel.
+434|Racine paire d'un nombre négatif.
+435|Puissance.
+436|Le schéma montre les étapes pour 81^(3/4). Quelle valeur est le résultat?
+437|⁴√81 = 3, puis le cube.
+438|À l'aide du schéma, entre ⁴√81.
+439|Résous ⟦1⟧; entre ⟦2⟧ sous forme décimale.
+440|Un carré a une aire de ⟦1⟧ cm⟦2⟧. Entre la longueur de son côté ⟦3⟧ (deux décimales).
+441|Un cube a un volume de ⟦1⟧ cm⟦2⟧. Entre son arête ⟦3⟧ (deux décimales).
+442|Résous ⟦1⟧ (forme décimale, quatre décimales).
+443|⟦1⟧ pour ⟦2⟧
+444|2√a ≠ a en général.
+445|Le graphique montre y = x^(3/2). Entre y à x = 6 (deux décimales).
+446|D'après le même graphique de y = x^(3/2), entre la valeur de x où y = 8.
+447|Un cube a une aire totale de ⟦1⟧ cm⟦2⟧. Trouve son volume à l'aide de ⟦3⟧.
+448|Un réservoir en forme de sphère doit contenir ⟦1⟧ litres. Si son rayon est ⟦2⟧, entre ⟦3⟧ pour ⟦4⟧ (deux décimales).
+449|Trouve ⟦1⟧ : ⟦2⟧ (quatre décimales).
+450|Le schéma montre 2^(1/2) · 2^(1/2) · 2^(1/2) · 2^(1/2). Quel est le produit?
+451|facteurs
+452|7.4 Les fonctions exponentielles et leurs graphiques
+453|Les fonctions exponentielles et leurs graphiques
+454|Dans une <b>fonction exponentielle</b> ⟦1⟧, la variable est l'exposant. Chaque fois que ⟦2⟧ augmente de ⟦3⟧, ⟦4⟧ est multiplié par le même nombre ⟦5⟧. Ce <b>rapport</b> constant — au lieu d'une différence constante — fait monter la courbe de plus en plus vite quand ⟦6⟧, ou la fait décroître vers zéro quand ⟦7⟧. Grâce aux leçons 7.2 et 7.3, ⟦8⟧ a un sens pour des ⟦9⟧ négatifs et fractionnaires, donc le graphique est une seule courbe lisse.
+455|faire une table de valeurs et tracer y = bˣ pour b > 1 et 0 < b < 1;
+456|donner le domaine, l'image, l'ordonnée à l'origine et l'asymptote, et dire si la fonction est croissante ou décroissante;
+457|interpréter a dans y = a·bˣ comme l'ordonnée à l'origine (valeur initiale);
+458|distinguer les relations exponentielles, affines et du second degré à l'aide des différences et des rapports;
+459|comparer la vitesse de croissance des fonctions exponentielles et du second degré.
+460|B1.1 (tracer y = aˣ et expliquer pourquoi c'est une fonction), B1.2 (propriétés clés : domaine, image, coordonnées à l'origine, croissance/décroissance, asymptote), B1.4 (distinguer les fonctions exponentielles des fonctions affines et du second degré à l'aide de tables, de différences finies et de graphiques)
+461|Quelles sont les premières différences de ⟦1⟧?
+462|⟦1⟧ : affine.
+463|Quelles sont les deuxièmes différences de ⟦1⟧?
+464|⟦1⟧ : du second degré.
+465|Fonction exponentielle
+466|y = bˣ avec b > 0, b ≠ 1
+467|Base b
+468|le facteur de croissance par unité de x
+469|Asymptote
+470|une droite dont le graphique s'approche sans jamais l'atteindre
+471|Valeur initiale
+472|a dans y = a·bˣ : l'ordonnée à l'origine
+473|5 dans y = 5(2)ˣ
+474|Rapport commun
+475|valeur de y ÷ valeur de y précédente dans une table où x augmente par pas égaux
+476|constant pour une exponentielle
+477|📌 Deux formes
+478|asymptote y = 0
+479|violet : y = 2ˣ (croissance) · vert : y = (½)ˣ (décroissance)
+480|tous les x réels
+481|ordonnée à l'origine
+482|asymptote
+483|y = 0 (à gauche)
+484|y = 0 (à droite)
+485|comportement
+486|croissante
+487|décroissante
+488|Pour une fonction exponentielle, des pas égaux en ⟦1⟧ donnent un <b>rapport</b> constant en ⟦2⟧. Affine : premières différences constantes. Second degré : deuxièmes différences constantes. Exponentielle : rapports constants (et les différences elles-mêmes augmentent selon ce rapport).
+489|2ˣ n'est pas 2x : à x = 5, 2⁵ = 32 mais 2(5) = 10.
+490|Le graphique ne touche jamais y = 0, donc l'image est y > 0, et non y ≥ 0.
+491|Toute fonction y = bˣ passe par (0, 1); y = a·bˣ passe par (0, a).
+492|Une base entre 0 et 1 donne une DÉCROISSANCE, et non des valeurs négatives.
+493|Vérifie les rapports seulement quand les valeurs de x augmentent par pas égaux.
+494|Tracer une fonction de croissance
+495|Fais une table de valeurs pour ⟦1⟧, ⟦2⟧, trace le graphique et donne ses propriétés clés.
+496|<b>Table.</b> ⟦1⟧ : ⟦2⟧.
+497|<b>Forme.</b> Chaque pas vers la droite multiplie par ⟦1⟧; vers la gauche, les valeurs diminuent vers ⟦2⟧, mais restent positives.
+498|<b>Propriétés.</b> Domaine : tous les nombres réels; image ⟦1⟧; coordonnée ⟦2⟧ à l'origine ⟦3⟧; asymptote ⟦4⟧; croissante.
+499|<b>Vérification.</b> ⟦1⟧ est sur la courbe ✓
+500|image y > 0, ordonnée à l'origine 1, asymptote y = 0, croissante
+501|Tracer une fonction de décroissance
+502|Trace ⟦1⟧ et compare-la à ⟦2⟧.
+503|<b>Forme.</b> Décroissante : chaque pas vers la droite réduit ⟦1⟧ de moitié.
+504|<b>Comparer.</b> ⟦1⟧, donc c'est la réflexion de ⟦2⟧ par rapport à l'axe des ⟦3⟧.
+505|<b>Points communs.</b> Les deux ont l'image ⟦1⟧, la coordonnée ⟦2⟧ à l'origine ⟦3⟧ et l'asymptote ⟦4⟧.
+506|décroissante; image miroir de y = 2ˣ par rapport à l'axe des y
+507|Quel type de relation?
+508|Classe chaque table (⟦1⟧) : A : ⟦2⟧; B : ⟦3⟧; C : ⟦4⟧.
+509|<b>A.</b> Premières différences ⟦1⟧ : affine.
+510|<b>B.</b> Premières différences ⟦1⟧ (non constantes), rapports ⟦2⟧ : exponentielle.
+511|<b>C.</b> Premières différences ⟦1⟧; deuxièmes différences ⟦2⟧ : du second degré.
+512|<b>Vérification graphique.</b> B dépasse rapidement les autres ✓
+513|A affine, B exponentielle, C du second degré
+514|vert A · violet B · ambre C
+515|La valeur initiale a
+516|Trace ⟦1⟧ et compare-la à ⟦2⟧. Quel est l'effet du ⟦3⟧?
+517|<b>Ordonnée à l'origine.</b> À ⟦1⟧, ⟦2⟧ : la valeur initiale.
+518|<b>Effet.</b> Chaque valeur de ⟦1⟧ de ⟦2⟧ est multipliée par ⟦3⟧ : un étirement vertical. Le rapport est toujours ⟦4⟧.

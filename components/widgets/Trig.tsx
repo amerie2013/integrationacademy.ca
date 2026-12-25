@@ -5,6 +5,7 @@
 // and angles of elevation and depression.
 
 import { useState, type ReactNode } from "react";
+import { useLang, useT } from "@/lib/lang";
 import { C, MathText, Readout, Row, Segmented, Slider, WidgetCard } from "./kit";
 import { r2 } from "./Systems";
 
@@ -167,8 +168,10 @@ export function RatioLab({ init = [35, 6] }: { init?: [number, number] }) {
 /* ---------------------------------------------------------------- 6.4 finding a side */
 
 type Side = "opp" | "adj" | "hyp";
-const NAME: Record<Side, string> = { opp: "opposite", adj: "adjacent", hyp: "hypotenuse" };
+const NAME_EN: Record<Side, string> = { opp: "opposite", adj: "adjacent", hyp: "hypotenuse" };
+const NAME_FR: Record<Side, string> = { opp: "opposé", adj: "adjacent", hyp: "hypoténuse" };
 export function SideFinder({ init = [40, 10] }: { init?: [number, number] }) {
+  const tr = useT(), NAME = useLang() === "fr" ? NAME_FR : NAME_EN;
   const [t, setT] = useState(init[0]), [len, setLen] = useState(init[1]);
   const [known, setKnown] = useState<Side>("hyp"), [want, setWant] = useState<Side>("opp");
   const W: Side = want === known ? (known === "opp" ? "adj" : "opp") : want;
@@ -183,14 +186,14 @@ export function SideFinder({ init = [40, 10] }: { init?: [number, number] }) {
   const A: P = [0, 0], B: P = [sides.adj, 0], Cc: P = [sides.adj, sides.opp], g = cent(A, B, Cc);
   const lab = (sd: Side) => (sd === known ? r2(len) : sd === W ? "x" : "");
   return (
-    <WidgetCard title="Finding a side" subtitle="label the sides from θ, pick the ratio that uses the known side and the unknown, then solve">
+    <WidgetCard title={tr("Finding a side", "Trouver un côté")} subtitle={tr("label the sides from θ, pick the ratio that uses the known side and the unknown, then solve", "nomme les côtés à partir de θ, choisis le rapport qui contient le côté connu et l'inconnue, puis résous")}>
       <Row gap={10}>
-        <Slider label="angle θ" value={t} min={10} max={80} onChange={setT} color={C.amber} format={(v) => `${v}°`} />
-        <Slider label="known side length" value={len} min={2} max={20} onChange={setLen} color={C.blue} />
+        <Slider label={tr("angle θ", "angle θ")} value={t} min={10} max={80} onChange={setT} color={C.amber} format={(v) => `${v}°`} />
+        <Slider label={tr("known side length", "longueur du côté connu")} value={len} min={2} max={20} onChange={setLen} color={C.blue} />
       </Row>
-      <Segmented label="Known side" options={[{ value: "hyp", label: "hypotenuse" }, { value: "adj", label: "adjacent" }, { value: "opp", label: "opposite" }]} value={known} onChange={setKnown} />
-      <Segmented label="Find" options={(["opp", "adj", "hyp"] as Side[]).filter((x) => x !== known).map((x) => ({ value: x, label: NAME[x] }))} value={W} onChange={setWant} />
-      <Scene pts={[A, B, Cc]} label="Right triangle for finding a side" w={420} h={250}>
+      <Segmented label={tr("Known side", "Côté connu")} options={[{ value: "hyp", label: tr("hypotenuse", "hypoténuse") }, { value: "adj", label: tr("adjacent", "adjacent") }, { value: "opp", label: tr("opposite", "opposé") }]} value={known} onChange={setKnown} />
+      <Segmented label={tr("Find", "Trouver")} options={(["opp", "adj", "hyp"] as Side[]).filter((x) => x !== known).map((x) => ({ value: x, label: NAME[x] }))} value={W} onChange={setWant} />
+      <Scene pts={[A, B, Cc]} label={tr("Right triangle for finding a side", "Triangle rectangle pour trouver un côté")} w={420} h={250}>
         {(X) => (
           <>
             {poly(X, [A, B, Cc], C.blueSoft, C.blue)}
@@ -202,8 +205,8 @@ export function SideFinder({ init = [40, 10] }: { init?: [number, number] }) {
         )}
       </Scene>
       <Readout tone="green">
-        <MathText block html={`Known: ${NAME[known]}; unknown: ${NAME[W]} → use <strong>${ratio}</strong> (${ratio === "sin" ? "SOH" : ratio === "cos" ? "CAH" : "TOA"}).`} />
-        <MathText block html={`\\(${eq}\\;\\Rightarrow\\; ${solve}\\approx${r2(sides[W], 2)}\\)${unknownOnTop ? "" : " (the unknown is in the denominator, so divide)"}.`} />
+        <MathText block html={tr(`Known: ${NAME[known]}; unknown: ${NAME[W]} → use <strong>${ratio}</strong> (${ratio === "sin" ? "SOH" : ratio === "cos" ? "CAH" : "TOA"}).`, `Connu : ${NAME[known]}; inconnu : ${NAME[W]} → utilise <strong>${ratio}</strong> (${ratio === "sin" ? "SOH" : ratio === "cos" ? "CAH" : "TOA"}).`)} />
+        <MathText block html={tr(`\\(${eq}\\;\\Rightarrow\\; ${solve}\\approx${r2(sides[W], 2)}\\)${unknownOnTop ? "" : " (the unknown is in the denominator, so divide)"}.`, `\\(${eq}\\;\\Rightarrow\\; ${solve}\\approx${r2(sides[W], 2)}\\)${unknownOnTop ? "" : " (l'inconnue est au dénominateur, donc on divise)"}.`)} />
       </Readout>
     </WidgetCard>
   );
@@ -249,6 +252,7 @@ export function AngleFinder({ init = [5, 12] }: { init?: [number, number] }) {
 /* ---------------------------------------------------------------- 6.6 elevation and depression */
 
 export function ElevationLab({ init = [30, 35] }: { init?: [number, number] }) {
+  const tr = useT();
   const [mode, setMode] = useState<"elev" | "dep">("elev");
   const [d, setD] = useState(init[0]), [t, setT] = useState(init[1]), [e, setE] = useState(1.6);
   const [cliff, setCliff] = useState(60);
@@ -256,14 +260,14 @@ export function ElevationLab({ init = [30, 35] }: { init?: [number, number] }) {
     const h = e + d * Math.tan(rad(t));
     const O: P = [0, e], G: P = [0, 0], T: P = [d, h], Bb: P = [d, 0], Hh: P = [d, e];
     return (
-      <WidgetCard title="Angles of elevation and depression" subtitle="measured from the horizontal, up (elevation) or down (depression)">
-        <Segmented options={[{ value: "elev", label: "angle of elevation" }, { value: "dep", label: "angle of depression" }]} value={mode} onChange={setMode} />
+      <WidgetCard title={tr("Angles of elevation and depression", "Angles d'élévation et de dépression")} subtitle={tr("measured from the horizontal, up (elevation) or down (depression)", "mesurés à partir de l'horizontale, vers le haut (élévation) ou vers le bas (dépression)")}>
+        <Segmented options={[{ value: "elev", label: tr("angle of elevation", "angle d'élévation") }, { value: "dep", label: tr("angle of depression", "angle de dépression") }]} value={mode} onChange={setMode} />
         <Row gap={10}>
-          <Slider label="distance to building (m)" value={d} min={10} max={80} onChange={setD} color={C.blue} />
-          <Slider label="angle of elevation" value={t} min={10} max={70} onChange={setT} color={C.amber} format={(v) => `${v}°`} />
-          <Slider label="eye height (m)" value={e} min={0} max={2} step={0.1} onChange={setE} color={C.green} />
+          <Slider label={tr("distance to building (m)", "distance à l'édifice (m)")} value={d} min={10} max={80} onChange={setD} color={C.blue} />
+          <Slider label={tr("angle of elevation", "angle d'élévation")} value={t} min={10} max={70} onChange={setT} color={C.amber} format={(v) => `${v}°`} />
+          <Slider label={tr("eye height (m)", "hauteur des yeux (m)")} value={e} min={0} max={2} step={0.1} onChange={setE} color={C.green} />
         </Row>
-        <Scene pts={[G, T, Bb, [-d * 0.08, 0]]} label="Angle of elevation" w={460} h={270}>
+        <Scene pts={[G, T, Bb, [-d * 0.08, 0]]} label={tr("Angle of elevation", "Angle d'élévation")} w={460} h={270}>
           {(X) => (
             <>
               <rect x={X([d, h])[0]} y={X([d, h])[1]} width={X([d + d * 0.12, 0])[0] - X([d, 0])[0]} height={X([d, 0])[1] - X([d, h])[1]} fill="#e2e8f0" stroke={C.muted} />
@@ -278,8 +282,8 @@ export function ElevationLab({ init = [30, 35] }: { init?: [number, number] }) {
           )}
         </Scene>
         <Readout tone="green">
-          <MathText block html={`Above eye level: \\(\\tan ${t}^\\circ=\\dfrac{x}{${d}}\\Rightarrow x=${d}\\tan ${t}^\\circ\\approx${r2(d * Math.tan(rad(t)), 2)}\\) m.`} />
-          <MathText block html={`Building height \\(\\approx${r2(d * Math.tan(rad(t)), 2)}+${e}=${r2(h, 2)}\\) m. ${e ? "Remember to add the eye height." : ""}`} />
+          <MathText block html={tr(`Above eye level: \\(\\tan ${t}^\\circ=\\dfrac{x}{${d}}\\Rightarrow x=${d}\\tan ${t}^\\circ\\approx${r2(d * Math.tan(rad(t)), 2)}\\) m.`, `Au-dessus des yeux : \\(\\tan ${t}^\\circ=\\dfrac{x}{${d}}\\Rightarrow x=${d}\\tan ${t}^\\circ\\approx${r2(d * Math.tan(rad(t)), 2)}\\) m.`)} />
+          <MathText block html={tr(`Building height \\(\\approx${r2(d * Math.tan(rad(t)), 2)}+${e}=${r2(h, 2)}\\) m. ${e ? "Remember to add the eye height." : ""}`, `Hauteur de l'édifice \\(\\approx${r2(d * Math.tan(rad(t)), 2)}+${e}=${r2(h, 2)}\\) m. ${e ? "N'oublie pas d'ajouter la hauteur des yeux." : ""}`)} />
         </Readout>
       </WidgetCard>
     );
@@ -287,20 +291,20 @@ export function ElevationLab({ init = [30, 35] }: { init?: [number, number] }) {
   const dist = cliff / Math.tan(rad(t));
   const Top: P = [0, cliff], Base: P = [0, 0], Boat: P = [dist, 0], Hz: P = [dist, cliff];
   return (
-    <WidgetCard title="Angles of elevation and depression" subtitle="measured from the horizontal, up (elevation) or down (depression)">
-      <Segmented options={[{ value: "elev", label: "angle of elevation" }, { value: "dep", label: "angle of depression" }]} value={mode} onChange={setMode} />
+    <WidgetCard title={tr("Angles of elevation and depression", "Angles d'élévation et de dépression")} subtitle={tr("measured from the horizontal, up (elevation) or down (depression)", "mesurés à partir de l'horizontale, vers le haut (élévation) ou vers le bas (dépression)")}>
+      <Segmented options={[{ value: "elev", label: tr("angle of elevation", "angle d'élévation") }, { value: "dep", label: tr("angle of depression", "angle de dépression") }]} value={mode} onChange={setMode} />
       <Row gap={10}>
-        <Slider label="cliff height (m)" value={cliff} min={20} max={120} step={5} onChange={setCliff} color={C.green} />
-        <Slider label="angle of depression" value={t} min={10} max={70} onChange={setT} color={C.amber} format={(v) => `${v}°`} />
+        <Slider label={tr("cliff height (m)", "hauteur de la falaise (m)")} value={cliff} min={20} max={120} step={5} onChange={setCliff} color={C.green} />
+        <Slider label={tr("angle of depression", "angle de dépression")} value={t} min={10} max={70} onChange={setT} color={C.amber} format={(v) => `${v}°`} />
       </Row>
-      <Scene pts={[Top, Base, Boat, Hz]} label="Angle of depression" w={460} h={270}>
+      <Scene pts={[Top, Base, Boat, Hz]} label={tr("Angle of depression", "Angle de dépression")} w={460} h={270}>
         {(X) => (
           <>
             <line x1={X(Base)[0]} y1={X(Base)[1]} x2={X(Top)[0]} y2={X(Top)[1]} stroke={C.green} strokeWidth={4} />
             <line x1={X(Base)[0]} y1={X(Base)[1]} x2={X([dist * 1.08, 0])[0]} y2={X(Base)[1]} stroke="#60a5fa" strokeWidth={3} />
             <line x1={X(Top)[0]} y1={X(Top)[1]} x2={X(Hz)[0]} y2={X(Hz)[1]} stroke={C.muted} strokeWidth={1.6} strokeDasharray="6 4" />
             <line x1={X(Top)[0]} y1={X(Top)[1]} x2={X(Boat)[0]} y2={X(Boat)[1]} stroke={C.red} strokeWidth={2.4} />
-            {arc(X, Top, Hz, Boat, C.amber, `${t}°`, 44)}<text x={X(Hz)[0]} y={X(Hz)[1] - 8} fontSize={12} textAnchor="end" fill={C.muted}>horizontal</text>{arc(X, Boat, Top, Base, C.violet, `${t}°`, 32)}
+            {arc(X, Top, Hz, Boat, C.amber, `${t}°`, 44)}<text x={X(Hz)[0]} y={X(Hz)[1] - 8} fontSize={12} textAnchor="end" fill={C.muted}>{tr("horizontal", "horizontale")}</text>{arc(X, Boat, Top, Base, C.violet, `${t}°`, 32)}
             {rightMark(X, Base, Top, Boat)}
             <circle cx={X(Boat)[0]} cy={X(Boat)[1]} r={6} fill={C.blue} />
             {sideText(X, Base, Top, [dist / 2, cliff / 3], `${cliff} m`, C.green, 1)}
@@ -308,8 +312,8 @@ export function ElevationLab({ init = [30, 35] }: { init?: [number, number] }) {
         )}
       </Scene>
       <Readout tone="green">
-        <MathText block html={`The horizontal line and the ground are parallel, so the angle of depression equals the angle of elevation from the boat (alternate angles): \\(${t}^\\circ\\).`} />
-        <MathText block html={`\\(\\tan ${t}^\\circ=\\dfrac{${cliff}}{x}\\Rightarrow x=\\dfrac{${cliff}}{\\tan ${t}^\\circ}\\approx${r2(dist, 2)}\\) m from the base of the cliff.`} />
+        <MathText block html={tr(`The horizontal line and the ground are parallel, so the angle of depression equals the angle of elevation from the boat (alternate angles): \\(${t}^\\circ\\).`, `L'horizontale et le sol sont parallèles, donc l'angle de dépression est égal à l'angle d'élévation à partir du bateau (angles alternes-internes) : \\(${t}^\\circ\\).`)} />
+        <MathText block html={tr(`\\(\\tan ${t}^\\circ=\\dfrac{${cliff}}{x}\\Rightarrow x=\\dfrac{${cliff}}{\\tan ${t}^\\circ}\\approx${r2(dist, 2)}\\) m from the base of the cliff.`, `\\(\\tan ${t}^\\circ=\\dfrac{${cliff}}{x}\\Rightarrow x=\\dfrac{${cliff}}{\\tan ${t}^\\circ}\\approx${r2(dist, 2)}\\) m du pied de la falaise.`)} />
       </Readout>
     </WidgetCard>
   );

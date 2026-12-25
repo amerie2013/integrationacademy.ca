@@ -1,0 +1,30 @@
+1464|1. Des données ont pour zéros ⟦1⟧ et ⟦2⟧ et passent par ⟦3⟧. Écris un modèle sous forme factorisée.
+1465|2. Des données ont un sommet près de ⟦1⟧ et passent par ⟦2⟧. Écris un modèle sous forme canonique.
+1466|3. Un modèle prédit ⟦1⟧ là où les données montrent ⟦2⟧. Trouve le résidu et interprète-le.
+1467|4. Construis un modèle pour les données du nuage de points à l'aide de ses zéros, puis à l'aide de son sommet. Compare les résidus des deux modèles en ⟦1⟧ et ⟦2⟧. [[data|Données de la question 4]]
+1468|5. Explique pourquoi on ne peut pas utiliser le sommet pour trouver ⟦1⟧ dans la forme canonique.
+1469|6. Explique la différence entre l'interpolation et l'extrapolation, avec un exemple.
+1470|7. Le nuage de points montre une boisson qui refroidit. Explique pourquoi un modèle du second degré est un mauvais choix à long terme. [[cool|Température (°C) en fonction du temps (min)]]
+1471|8. Un câble est suspendu entre deux tours distantes de ⟦1⟧ m, à ⟦2⟧ m au-dessus de la route au milieu et à ⟦3⟧ m aux tours. Modélise-le et trouve sa hauteur à ⟦4⟧ m d'une tour.
+1472|9. Les distances d'arrêt à ⟦1⟧ km/h sont ⟦2⟧ m. Montre que les données sont du second degré, trouve ⟦3⟧ et prédis ⟦4⟧ à ⟦5⟧ km/h.
+1473|10. La technologie donne ⟦1⟧ pour une fusée. Compare sa prédiction en ⟦2⟧ avec ton modèle de la question 4 (si les données de la question 4 étaient celles de la fusée).
+1474|11. Un projectile passe par ⟦1⟧ et ⟦2⟧ et sa hauteur maximale est ⟦3⟧. Trouve son modèle et l'endroit où il touche le sol.
+1475|12. Recueille (ou invente) huit points de données pour une balle qui monte une rampe, place-les, construis un modèle et donne deux résidus.
+1476|Pour ⟦1⟧ : (a) zéros; (b) axe et sommet; (c) intersection avec l'axe des ⟦2⟧; (d) esquisse dans le plan.
+1477|(a) ⟦1⟧, ⟦2⟧. (b) ⟦3⟧; ⟦4⟧. (c) ⟦5⟧. (d) parabole ouverte vers le bas qui passe par ces points. [1, 1, 1, 1.]
+1478|La parabole illustrée a pour zéros ⟦1⟧ et ⟦2⟧ et passe par ⟦3⟧. (a) Trouve son équation sous forme factorisée et sous forme générale. (b) Trouve son sommet. (c) Trouve une deuxième parabole qui a les mêmes zéros et pour sommet ⟦4⟧.
+1479|Utilise le graphique de ⟦1⟧ pour résoudre ⟦2⟧ et ⟦3⟧. Vérifie une racine de chacune.
+1480|⟦1⟧, ⟦2⟧; la droite ⟦3⟧ coupe la courbe en ⟦4⟧, ⟦5⟧. Vérifications : ⟦6⟧, ⟦7⟧. [2, 2.]
+1481|(a) Pour quelles valeurs de ⟦1⟧ l'équation ⟦2⟧ a-t-elle deux racines, une seule ou aucune? (b) Estime les racines de ⟦3⟧ à une décimale près. (c) Explique les deux réponses à l'aide du graphique de ⟦4⟧.
+1482|(a) deux si ⟦1⟧, une si ⟦2⟧, aucune si ⟦3⟧. (b) ⟦4⟧, ⟦5⟧. (c) la droite ⟦6⟧ coupe ⟦7⟧ (minimum ⟦8⟧) deux fois, une fois ou jamais. [2, 2, 1.]
+1483|Résous en factorisant et vérifie : (a) ⟦1⟧; (b) ⟦2⟧. (c) Marque les racines de (b) sur son graphique.
+1484|(a) ⟦1⟧ : ⟦2⟧, ⟦3⟧. (b) ⟦4⟧ : ⟦5⟧, ⟦6⟧. (c) points d'intersection à ces valeurs. [2, 1, 1.]
+1485|(a) Résous ⟦1⟧. (b) Résous ⟦2⟧. (c) Explique pourquoi diviser ⟦3⟧ par ⟦4⟧ est une erreur, et résous-la correctement.
+1486|(a) ⟦1⟧ : ⟦2⟧, ⟦3⟧. (b) ⟦4⟧ : ⟦5⟧, ⟦6⟧. (c) on perd ⟦7⟧; ⟦8⟧ : ⟦9⟧, ⟦10⟧. [2, 2, 1.]
+1487|Un jardin de ⟦1⟧ m sur ⟦2⟧ m est entouré d'un sentier de largeur uniforme; l'aire totale est de ⟦3⟧ m². (a) Écris une équation. (b) Trouve la largeur du sentier, en rejetant toute racine impossible.
+1488|La hauteur d'une balle est ⟦1⟧ (graphique illustré). (a) Quand est-elle à plus de ⟦2⟧ m? (b) Quelle est sa hauteur maximale? (c) Quand touche-t-elle le sol (une décimale)? (d) Explique pourquoi on rejette une racine.
+1489|(a) ⟦1⟧ : ⟦2⟧. (b) ⟦3⟧ : ⟦4⟧ m. (c) ⟦5⟧ s. (d) la racine négative est avant le lancer. [2, 1, 2, 1.]
+1490|On modélise les données illustrées à l'aide de leurs zéros. (a) Estime les zéros et écris ⟦1⟧ à l'aide du point ⟦2⟧. (b) Trouve le résidu en ⟦3⟧.
+1491|(a) zéros ⟦1⟧, ⟦2⟧ : ⟦3⟧, ⟦4⟧ : ⟦5⟧. (b) valeur prédite ⟦6⟧; résidu ⟦7⟧. [3, 1.]
+1492|Un câble est suspendu entre deux tours distantes de ⟦1⟧ m, à ⟦2⟧ m au-dessus de la route au milieu et à ⟦3⟧ m aux tours. (a) Modélise-le. (b) Trouve sa hauteur à ⟦4⟧ m d'une tour. (c) Explique pourquoi il ne faut pas utiliser le modèle au-delà des tours.
+1493|(a) ⟦1⟧. (b) ⟦2⟧ m. (c) le câble se termine aux tours : extrapolation. [2, 2, 1.]

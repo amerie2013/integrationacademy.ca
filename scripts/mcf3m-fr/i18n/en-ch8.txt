@@ -1,0 +1,1968 @@
+#### ch8/l8_1.mjs
+1|8.1 Simple and Compound Interest
+2|Simple and Compound Interest
+3|Interest is the price of using money. With <b>simple interest</b>, you earn interest only on the original <b>principal</b>, so the amount grows by the same number of dollars each year — a straight line. With <b>compound interest</b>, each year's interest is added to the balance and then earns interest itself, so the amount is multiplied by the same factor each year — an exponential curve. Over a long time the difference is large.
+4|calculate simple interest with I = Prt and the amount A = P + I;
+5|find an unknown rate or time in a simple-interest problem;
+6|calculate compound interest year by year;
+7|use A = P(1 + i)ⁿ for annual compounding;
+8|compare simple and compound interest with tables and graphs.
+9|D1.1 (simple interest as linear growth), D1.2 (compound interest as exponential growth), D1.3 (solve problems using the formulas for simple and compound interest)
+10|Write ⟦1⟧ as a decimal.
+11|What kind of growth adds the same amount each step?
+12|Linear.
+13|Principal P
+14|the money invested or borrowed at the start
+15|2000 dollars
+16|Interest I
+17|money earned or charged for the use of money
+18|100 dollars per year
+19|Simple interest
+20|I = Prt: interest on the principal only
+21|linear growth
+22|Compound interest
+23|interest added to the balance and earning interest
+24|exponential growth
+25|Amount A
+26|principal plus interest
+27|future value
+28|📌 Two ways to earn interest
+29|Year
+30|Simple (5% of 2000 each year)
+31|Compound (×1.05 each year)
+32|green: simple interest · violet: compound interest (2000 dollars at 5%)
+33|Simple
+34|Compound (annual)
+35|interest
+36|amount
+37|linear: + Pr each year
+38|exponential: × (1 + i) each year
+39|Write the rate as a decimal and the time in years. Simple: add ⟦1⟧ every year. Compound: multiply by ⟦2⟧ every period.
+40|Use r as a decimal: 5% → 0.05.
+41|Time must match the rate: months ÷ 12 for an annual rate.
+42|The amount A includes the principal; the interest I does not.
+43|Compound interest is not P × r × t: multiply by (1 + i) each period.
+44|Round money to the nearest cent only at the end.
+45|Find the simple interest and the amount when ⟦1⟧ dollars is invested at ⟦2⟧ per year for ⟦3⟧ years.
+46|<b>Values.</b> ⟦1⟧, ⟦2⟧, ⟦3⟧.
+47|<b>Interest.</b> ⟦1⟧ dollars.
+48|<b>Amount.</b> ⟦1⟧ dollars.
+49|<b>Graph.</b> ⟦1⟧: a line with slope ⟦2⟧ dollars per year ✓
+50|I = 300 dollars, A = 2800 dollars
+51|A loan of ⟦1⟧ dollars costs ⟦2⟧ dollars in simple interest over ⟦3⟧ years. What is the annual rate?
+52|<b>Percent.</b> ⟦1⟧ per year.
+53|7.5% per year
+54|Compound interest year by year
+55|⟦1⟧ dollars earns ⟦2⟧ compounded annually. Find the balance after each of the first ⟦3⟧ years.
+56|<b>Year 1.</b> Interest ⟦1⟧; balance ⟦2⟧.
+57|<b>Year 2.</b> Interest ⟦1⟧; balance ⟦2⟧.
+58|<b>Year 3.</b> Interest ⟦1⟧; balance ⟦2⟧.
+59|<b>Pattern.</b> Each balance is ⟦1⟧ times the one before: ⟦2⟧ ✓
+60|2100, 2205, 2315.25 dollars
+61|The compound-interest formula
+62|Use ⟦1⟧ to find the amount after ⟦2⟧ years for ⟦3⟧ dollars at ⟦4⟧ compounded annually. Compare with simple interest.
+63|<b>Compound.</b> ⟦1⟧ dollars.
+64|<b>Simple.</b> ⟦1⟧ dollars.
+65|<b>Difference.</b> ⟦1⟧ dollars more with compounding — interest earned on interest.
+66|<b>Graph.</b> The curve rises above the line, and the gap keeps widening ✓
+67|3257.79 vs 3000 dollars
+68|simple 3000
+69|compound 3257.79
+70|Interest in one year
+71|For ⟦1⟧ dollars at ⟦2⟧ compounded annually, how much interest is earned in year ⟦3⟧ alone? How does that compare with simple interest?
+72|<b>Balances.</b> ⟦1⟧; ⟦2⟧.
+73|<b>Year 10 interest.</b> ⟦1⟧ dollars.
+74|<b>Simple.</b> Always ⟦1⟧ dollars a year.
+75|<b>Why.</b> Compound interest in year 10 is ⟦1⟧ of the larger balance ⟦2⟧ ✓
+76|155.13 dollars (vs 100 dollars)
+77|Find the simple interest on ⟦1⟧ dollars at ⟦2⟧ per year for ⟦3⟧ years.
+78|I = Prt.
+79|Find the amount: ⟦1⟧ dollars at ⟦2⟧ simple interest for ⟦3⟧ years.
+80|Find the amount: ⟦1⟧ dollars at ⟦2⟧ compounded annually for ⟦3⟧ years.
+81|⟦1⟧ dollars earns ⟦2⟧ dollars simple interest in ⟦3⟧ years. Find the rate in percent.
+82|Which type of interest gives a straight-line graph of the amount?
+83|simple interest
+84|compound interest
+85|Same amount each year.
+86|Simple interest adds ⟦1⟧ each year.
+87|Which offer is better?
+88|You can invest ⟦1⟧ dollars at ⟦2⟧ simple interest or at ⟦3⟧ compounded annually. Which is better for ⟦4⟧ years? For ⟦5⟧ years?
+89|<b>8 years.</b> Simple: ⟦1⟧. Compound: ⟦2⟧. Simple is better by ⟦3⟧ dollars.
+90|<b>10 years.</b> Simple: ⟦1⟧. Compound: ⟦2⟧. Compound is better.
+91|<b>Conclusion.</b> A lower compound rate eventually beats a higher simple rate; the crossover is between ⟦1⟧ and ⟦2⟧ years.
+92|8 years: simple; 10 years: compound
+93|How many whole years does it take money to double at ⟦1⟧ compounded annually? At ⟦2⟧ simple interest?
+94|<b>Compound.</b> ⟦1⟧ (just short), ⟦2⟧: it doubles during year ⟦3⟧.
+95|<b>Simple.</b> ⟦1⟧ years.
+96|<b>Compare.</b> Compounding doubles the money about ⟦1⟧ years sooner.
+97|10 years (compound) vs 12.5 years (simple)
+98|How many years does it take ⟦1⟧ dollars at ⟦2⟧ simple interest to earn ⟦3⟧ dollars?
+99|Find the compound interest earned on ⟦1⟧ dollars at ⟦2⟧ compounded annually for ⟦3⟧ years.
+100|Find ⟦1⟧ to the nearest cent.
+101|For ⟦1⟧ dollars at ⟦2⟧ for ⟦3⟧ years, how much more does compound (annual) earn than simple?
+102|What simple-interest rate (percent) gives the same amount after ⟦1⟧ years as ⟦2⟧ compounded annually?
+103|What is simple interest?
+104|Interest on the principal only: I = Prt, so the amount grows linearly.
+105|What is compound interest?
+106|Interest added to the balance each period, so the amount grows exponentially: A = P(1 + i)ⁿ.
+107|How do I find an unknown rate in simple interest?
+108|r = I ÷ (Pt), then convert to a percent.
+109|Why does compound interest grow faster?
+110|Each period's interest also earns interest.
+111|How do the graphs differ?
+112|Simple: a straight line. Compound: a curve that bends upward.
+113|Simple: I = Prt, A = P(1 + rt).
+114|Compound (annual): A = P(1 + i)ⁿ.
+115|Simple is linear, compound is exponential.
+116|Compound eventually earns more.
+117|8.2 compounds more often than once a year: semi-annually, monthly and more.
+#### ch8/ws/w8_1.mjs
+118|Find the simple interest and amount for ⟦1⟧ dollars at ⟦2⟧ per year for ⟦3⟧ years.
+119|⟦1⟧, ⟦2⟧ dollars
+120|Months
+121|Find the simple interest on ⟦1⟧ dollars at ⟦2⟧ per year for ⟦3⟧ months.
+122|⟦1⟧ year.
+123|Find the rate
+124|⟦1⟧ dollars earns ⟦2⟧ dollars simple interest in ⟦3⟧ years. Find the rate.
+125|⟦1⟧ per year.
+126|Find the time
+127|How long does ⟦1⟧ dollars take to earn ⟦2⟧ dollars at ⟦3⟧ simple interest?
+128|⟦1⟧ years.
+129|⟦1⟧ years
+130|Compound, year by year
+131|⟦1⟧ dollars earns ⟦2⟧ compounded annually. Find the balance after each of ⟦3⟧ years.
+132|⟦1⟧, ⟦2⟧, ⟦3⟧ dollars
+133|Formula
+134|Find ⟦1⟧ for ⟦2⟧ dollars at ⟦3⟧ compounded annually for ⟦4⟧ years.
+135|Compare
+136|Compare ⟦1⟧ dollars at ⟦2⟧ for ⟦3⟧ years: simple vs compounded annually.
+137|simple 7400
+138|Simple: ⟦1⟧.
+139|Compound: ⟦1⟧; difference ⟦2⟧.
+140|compound earns ⟦1⟧ dollars more
+141|One year's interest
+142|For ⟦1⟧ dollars at ⟦2⟧ compounded annually, find the interest earned in year ⟦3⟧ alone.
+143|⟦1⟧ dollars (vs ⟦2⟧ simple).
+144|How many whole years until money doubles at ⟦1⟧ compounded annually? At ⟦2⟧ simple?
+145|⟦1⟧, ⟦2⟧: compound reaches double during year ⟦3⟧.
+146|Simple: ⟦1⟧ years.
+147|⟦1⟧ years vs ⟦2⟧ years
+148|Find the simple interest on ⟦1⟧ dollars at ⟦2⟧ for ⟦3⟧ years.
+149|Find ⟦1⟧: ⟦2⟧ dollars at ⟦3⟧ compounded annually for ⟦4⟧ years.
+150|⟦1⟧ dollars earns ⟦2⟧ dollars in ⟦3⟧ years at simple interest. Find the rate.
+151|Find the compound interest on ⟦1⟧ dollars at ⟦2⟧ compounded annually for ⟦3⟧ years.
+152|Make a year-by-year table for ⟦1⟧ dollars at ⟦2⟧ compounded annually for ⟦3⟧ years.
+153|How long for ⟦1⟧ dollars to earn ⟦2⟧ dollars at ⟦3⟧ simple interest?
+154|Offer A: ⟦1⟧ simple. Offer B: ⟦2⟧ compounded annually. For ⟦3⟧ dollars, which is better after ⟦4⟧ years? After ⟦5⟧ years?
+155|What simple rate gives the same amount as ⟦1⟧ compounded annually over ⟦2⟧ years?
+156|How many whole years for money to triple at ⟦1⟧ compounded annually?
+157|Explain, using the graphs, why compound interest is exponential and simple interest is linear.
+158|compound multiplies by ⟦1⟧; simple adds ⟦2⟧
+159|A bank lends ⟦1⟧ dollars at ⟦2⟧ compounded annually; a friend lends it for ⟦3⟧ dollars of simple interest per year. Which costs less over ⟦4⟧ years?
+160|bank: ⟦1⟧; friend: ⟦2⟧ — the bank
+161|Simple interest is earned on the principal only: ⟦1⟧, ⟦2⟧ — linear growth. Compound interest is added to the balance, which then earns interest: with annual compounding ⟦3⟧ — exponential growth. Over a long time compound interest earns much more.
+162|Use ⟦1⟧.
+163|Find an unknown rate or time.
+164|Compound year by year and by formula.
+165|Compare the two.
+166|Principal
+167|starting amount ⟦1⟧
+168|interest on interest
+169|Amount
+170|Would you rather earn ⟦1⟧ simple or ⟦2⟧ compounded annually for ⟦3⟧ years?
+171|1. Simple vs compound
+172|Simple: same interest every year. Compound: interest grows with the balance.⏎⟦E1⟧
+173|2. Formulas
+174|⟦1⟧; ⟦2⟧ with ⟦3⟧ the rate per year, ⟦4⟧ the years.
+175|Rate as a decimal.
+176|Months ÷ 12.
+#### ch8/bank/em8_1.mjs
+177|Find the simple interest on ⟦E1⟧ dollars at ⟦1⟧ per year for ⟦E3⟧ years.
+178|Find the amount: ⟦E1⟧ dollars at ⟦1⟧ compounded annually for ⟦E3⟧ years.
+179|Divide by 100.
+180|Write ⟦1⟧ months as a fraction of a year (decimal).
+181|Simple interest is calculated on …
+182|the principal only
+183|the balance including interest
+184|the interest only
+185|the final amount
+186|Principal only.
+187|Compound interest grows …
+188|exponentially
+189|linearly
+190|not at all
+191|quadratically
+192|Multiply by 1 + i.
+193|With simple interest the amount grows by the same number of dollars each year.
+194|Pr each year.
+195|Compound interest at 5% earns 5% of the original principal every year.
+196|5% of the current balance.
+197|The money first invested or borrowed is called the ____.
+198|principal
+199|Principal.
+200|The graph shows a simple-interest investment. What is the yearly interest?
+201|60 dollars
+202|300 dollars
+203|1200 dollars
+204|5 dollars
+205|Slope 60.
+206|For the graph shown, enter the annual rate in percent.
+207|Find the amount: 1200 dollars at ⟦1⟧ simple interest for ⟦2⟧ years.
+208|A loan of 2500 dollars costs 300 dollars in simple interest over ⟦1⟧ years. Enter the rate in percent.
+209|How many years for 4000 dollars to earn 600 dollars at ⟦1⟧ simple interest?
+210|What principal earns 180 dollars of simple interest at ⟦1⟧ in ⟦2⟧ years?
+211|Find the simple interest on 2600 dollars at ⟦1⟧ for ⟦2⟧ months.
+212|Find the compound interest on 3500 dollars at ⟦1⟧ compounded annually for ⟦2⟧ years.
+213|Find the amount: 12000 dollars at ⟦1⟧ compounded annually for ⟦2⟧ years.
+214|How much more does 6000 dollars earn at ⟦1⟧ compounded annually than at ⟦2⟧ simple interest over ⟦3⟧ years?
+215|Compound − simple.
+216|For 1000 dollars at ⟦1⟧ compounded annually, find the interest earned in year ⟦2⟧ alone.
+217|Year-by-year: 2000 dollars at ⟦1⟧ compounded annually. Enter the balance after year ⟦2⟧.
+218|The graph shows simple (green) and compound (violet) interest at 8% on 1000 dollars. Which is true?
+219|the compound curve pulls away over time
+220|the line is always higher
+221|they never differ
+222|both are straight
+223|Exponential vs linear.
+224|Using the graph's models, enter the compound amount minus the simple amount at t = 10.
+225|I = Prt gives simple interest
+226|A = P(1 + i)ⁿ gives compound amounts
+227|simple interest graphs are curved
+228|compound interest earns interest on interest
+229|Simple is a line.
+230|At the same rate, compound interest always beats simple interest after one full year.
+231|After exactly one year with annual compounding they are equal.
+232|In ⟦1⟧, ⟦2⟧ must be measured in ____ when ⟦3⟧ is an annual rate.
+233|years
+234|Years.
+235|How many whole years until 1000 dollars first doubles at ⟦1⟧ compounded annually?
+236|How many years until money doubles at ⟦1⟧ simple interest? (decimal)
+237|What simple rate (percent) gives the same amount as ⟦1⟧ compounded annually after ⟦2⟧ years?
+238|Which earns more over ⟦1⟧ year on 1000 dollars: ⟦2⟧ simple or ⟦3⟧ compounded annually? Enter the difference.
+239|Equal after one year.
+240|Find the amount: 750 dollars at ⟦1⟧ compounded annually for ⟦2⟧ years.
+241|A 3000 dollar loan charges ⟦1⟧ compounded annually. How much is owed after ⟦2⟧ years?
+#### ch8/bank/h8_1.mjs
+242|Offer A pays ⟦1⟧ simple interest; offer B pays ⟦2⟧ compounded annually. For which first whole year is B's amount larger?
+243|2000 dollars at ⟦1⟧ compounded annually for ⟦2⟧ years, then the total at ⟦3⟧ simple interest for ⟦4⟧ years. Find the final amount.
+244|Compound, then simple.
+245|How many whole years to triple at ⟦1⟧ compounded annually?
+246|How many years to triple at ⟦1⟧ simple interest?
+247|A balance grows from 5000 dollars to 5832 dollars in ⟦1⟧ years compounded annually. Find the rate (percent).
+248|The interest in year ⟦1⟧ of a compound investment is 120 dollars and in year ⟦2⟧ is 126 dollars. Find the rate (percent).
+249|For that investment, find the principal.
+250|year 1: 120
+251|year 2: 126
+252|The graph shows two investments of 1000 dollars. Which describes the violet curve?
+253|compound interest at 7%
+254|simple interest at 7%
+255|simple interest at 10%
+256|no interest
+257|Curves upward through (10, 1967).
+258|What simple rate (percent) matches ⟦1⟧ compounded annually over ⟦2⟧ years?
+259|Select every TRUE statement about 1000 dollars at 5%.
+260|simple: 1500 after 10 years
+261|compound annually: about 1628.89 after 10 years
+262|both give 1050 after 1 year
+263|simple earns more after 20 years
+264|Compound ≈ 2653.30 at 20 years.
+265|Doubling the time doubles the simple interest but more than doubles the compound interest.
+266|Linear vs exponential.
+267|Find the interest earned in years ⟦1⟧ through ⟦2⟧ (inclusive) on 4000 dollars at ⟦3⟧ compounded annually.
+268|A friend lends 1000 dollars and wants 1150 dollars back in ⟦1⟧ years. What simple rate (percent) is that?
+269|For the same loan, what annually compounded rate gives 1150 in ⟦1⟧ years (percent)?
+270|A deposit at ⟦1⟧ compounded annually is worth 5000 dollars after ⟦2⟧ years. What was deposited?
+271|Compound annual growth makes 800 dollars into 968 dollars in ⟦1⟧ years. How much will it be in year ⟦2⟧?
+272|Ratio 1.21 per 2 years.
+273|Find the amount after ⟦1⟧ years for 1000 dollars at ⟦2⟧ compounded annually.
+274|At ⟦1⟧ simple interest, how many years until the interest equals the principal?
+275|Compound interest on 10000 dollars at ⟦1⟧ compounded annually for ⟦2⟧ years, minus simple interest for the same time.
+276|What is the smallest whole rate (percent, compounded annually) that at least doubles money in ⟦1⟧ years?
+277|Try rates.
+#### ch8/l8_2.mjs
+278|8.2 Compound Interest: Future Value
+279|Compound Interest: Future Value
+280|Banks rarely compound only once a year. A rate such as "⟦1⟧ per year, compounded monthly" means ⟦2⟧ is added every month. The <b>future value</b> after ⟦3⟧ years is ⟦4⟧, where ⟦5⟧ is the rate per compounding period and ⟦6⟧ is the number of periods. More frequent compounding earns a little more, because interest starts earning interest sooner.
+281|find the interest rate per period i = r/m and the number of periods n = mt;
+282|calculate the future value A = P(1 + i)ⁿ for any compounding frequency;
+283|calculate the interest earned I = A − P;
+284|compare the effect of compounding annually, semi-annually, quarterly, monthly and daily;
+285|find and use the effective annual rate.
+286|D1.2 (compound interest as exponential growth), D1.3 (solve problems using the compound-interest formula), D1.5 (effect of the compounding frequency)
+287|Write ⟦1⟧ as a decimal and divide by ⟦2⟧.
+288|How many months are in ⟦1⟧ years?
+289|Compounding period
+290|how often interest is added
+291|monthly
+292|number of compounding periods per year
+293|12 for monthly
+294|interest rate per compounding period
+295|total number of compounding periods
+296|Future value A
+297|the amount after n periods
+298|📌 Rate per period, number of periods
+299|Compounded
+300|i for r = 6%
+301|n for t = 5 years
+302|annually
+303|semi-annually
+304|quarterly
+305|daily
+306|half-years
+307|4000 dollars at 6% compounded semi-annually for 5 years
+308|⟦1⟧ with ⟦2⟧, ⟦3⟧. Everything is counted in <b>compounding periods</b>, not years.
+309|Divide the annual rate by m; multiply the years by m.
+310|Use 1 + i, not 1 + r, as the base.
+311|Interest earned is A − P, not A.
+312|Round i only if it terminates; otherwise type r/m into the calculator.
+313|More frequent compounding helps, but by less each time (monthly vs daily is tiny).
+314|Semi-annual compounding
+315|Find the future value of ⟦1⟧ dollars invested at ⟦2⟧ per year compounded semi-annually for ⟦3⟧ years.
+316|<b>Per period.</b> ⟦1⟧; ⟦2⟧.
+317|<b>Evaluate.</b> ⟦1⟧: ⟦2⟧ dollars.
+318|A ≈ 5375.67 dollars
+319|Monthly compounding
+320|Repeat for ⟦1⟧ compounded monthly. How much more is earned than with semi-annual compounding?
+321|<b>Formula.</b> ⟦1⟧ dollars.
+322|<b>Compare.</b> ⟦1⟧ dollars more.
+323|<b>Reason.</b> Interest is added sooner, so it starts earning interest sooner ✓
+324|A ≈ 5395.40 dollars (19.73 more)
+325|months
+326|Comparing frequencies
+327|⟦1⟧ dollars is invested at ⟦2⟧ for ⟦3⟧ years. Compare annual, semi-annual, quarterly, monthly and daily compounding.
+328|<b>Annual.</b> ⟦1⟧.
+329|<b>Semi-annual / quarterly.</b> ⟦1⟧; ⟦2⟧.
+330|<b>Monthly / daily.</b> ⟦1⟧; ⟦2⟧.
+331|<b>Pattern.</b> More frequent compounding earns more, but the gains shrink: daily beats monthly by only about ⟦1⟧ dollars.
+332|frequency
+333|annual
+334|semi
+335|Interest earned
+336|⟦1⟧ dollars is invested at ⟦2⟧ compounded quarterly for ⟦3⟧ years. Find the interest earned.
+337|<b>Future value.</b> ⟦1⟧ dollars.
+338|<b>Check against simple interest.</b> ⟦1⟧; compound earns a bit more ✓
+339|I ≈ 1156.05 dollars
+340|simple 8580
+341|A GIC
+342|A ⟦1⟧-year GIC pays ⟦2⟧ compounded monthly on ⟦3⟧ dollars. Find its value at maturity and the interest earned.
+343|<b>Value.</b> ⟦1⟧ dollars.
+344|<b>Sense check.</b> Roughly ⟦1⟧ of ⟦2⟧ is ⟦3⟧ a year, about ⟦4⟧ over ⟦5⟧ years, plus a little compounding ✓
+345|2686.45 dollars; 186.45 dollars interest
+346|An investment earns ⟦1⟧ compounded quarterly for ⟦2⟧ years. Find ⟦3⟧.
+347|Find ⟦1⟧ (decimal) for ⟦2⟧ compounded monthly.
+348|Find the future value of ⟦1⟧ dollars at ⟦2⟧ compounded monthly for ⟦3⟧ year.
+349|Find the future value of ⟦1⟧ dollars at ⟦2⟧ compounded semi-annually for ⟦3⟧ years.
+350|At the same annual rate, more frequent compounding gives …
+351|more interest
+352|less interest
+353|the same interest
+354|a lower rate
+355|Interest on interest sooner.
+356|More interest.
+357|Effective annual rate
+358|What annual rate, compounded once a year, gives the same growth as ⟦1⟧ compounded monthly?
+359|<b>One year of monthly growth.</b> ⟦1⟧.
+360|<b>Effective rate.</b> ⟦1⟧.
+361|<b>Meaning.</b> ⟦1⟧ monthly is worth the same as ⟦2⟧ annually.
+362|the curves coincide: 6% monthly ≈ 6.17% annually
+363|Rate vs frequency
+364|For ⟦1⟧ dollars over ⟦2⟧ years, which is better: ⟦3⟧ compounded annually or ⟦4⟧ compounded monthly?
+365|<b>Monthly.</b> ⟦1⟧.
+366|<b>Decision.</b> ⟦1⟧ monthly is better by about ⟦2⟧ dollars — its effective rate (⟦3⟧) is higher.
+367|5% compounded monthly
+368|Find the future value of ⟦1⟧ dollars at ⟦2⟧ compounded daily for ⟦3⟧ years (365 days per year).
+369|Find the interest earned on ⟦1⟧ dollars at ⟦2⟧ compounded quarterly for ⟦3⟧ years.
+370|Find the effective annual rate (percent, two decimals) of ⟦1⟧ compounded quarterly.
+371|How many compounding periods are there in ⟦1⟧ years of monthly compounding?
+372|Find the future value of ⟦1⟧ dollars at ⟦2⟧ compounded semi-annually for ⟦3⟧ months.
+373|What are i and n?
+374|i = r/m is the rate per compounding period; n = mt is the number of periods.
+375|What is the future-value formula?
+376|How do I find the interest earned?
+377|Does compounding more often always help?
+378|Yes, but the extra gain gets smaller and smaller.
+379|What is the effective annual rate?
+380|(1 + i)ᵐ − 1: the equivalent rate compounded once a year.
+381|More frequent compounding earns more.
+382|Effective rate = (1 + i)ᵐ − 1.
+383|8.3 works backwards: how much must be invested now to reach a goal?
+#### ch8/ws/w8_2.mjs
+384|i and n
+385|Find ⟦1⟧ and ⟦2⟧ for ⟦3⟧ compounded monthly for ⟦4⟧ years.
+386|Quarterly
+387|Find the future value of ⟦1⟧ dollars at ⟦2⟧ compounded quarterly for ⟦3⟧ years.
+388|quarters
+389|Semi-annual
+390|Monthly
+391|Find the future value of ⟦1⟧ dollars at ⟦2⟧ compounded monthly for ⟦3⟧ years.
+392|How much interest does ⟦1⟧ dollars earn at ⟦2⟧ compounded quarterly for ⟦3⟧ years?
+393|Frequency
+394|Compare ⟦1⟧ dollars at ⟦2⟧ for ⟦3⟧ years compounded annually, quarterly and monthly.
+395|Annual ⟦1⟧; quarterly ⟦2⟧.
+396|Monthly ⟦1⟧: more frequent is better.
+397|monthly is largest
+398|Effective rate
+399|Find the effective annual rate of ⟦1⟧ compounded quarterly.
+400|Effective rate ⟦1⟧.
+401|A ⟦1⟧-year GIC pays ⟦2⟧ compounded semi-annually on ⟦3⟧ dollars. Find its maturity value.
+402|Daily
+403|Find the future value of ⟦1⟧ dollars at ⟦2⟧ compounded daily for ⟦3⟧ years.
+404|Find ⟦1⟧ and ⟦2⟧: ⟦3⟧ compounded quarterly for ⟦4⟧ years.
+405|Find ⟦1⟧: ⟦2⟧ dollars at ⟦3⟧ compounded semi-annually for ⟦4⟧ years.
+406|Find ⟦1⟧: ⟦2⟧ dollars at ⟦3⟧ compounded monthly for ⟦4⟧ year.
+407|Find ⟦1⟧: ⟦2⟧ dollars at ⟦3⟧ compounded monthly for ⟦4⟧ years.
+408|Find the interest: ⟦1⟧ dollars at ⟦2⟧ compounded quarterly for ⟦3⟧ years.
+409|Find the effective annual rate of ⟦1⟧ compounded monthly.
+410|Find ⟦1⟧: ⟦2⟧ dollars at ⟦3⟧ compounded semi-annually for ⟦4⟧ months.
+411|Which is better for ⟦1⟧ dollars over ⟦2⟧ years: ⟦3⟧ compounded annually or ⟦4⟧ compounded monthly?
+412|⟦1⟧ dollars is invested at ⟦2⟧ compounded quarterly for ⟦3⟧ years, then the total at ⟦4⟧ compounded monthly for ⟦5⟧ more years. Find the final amount.
+413|How much more does ⟦1⟧ dollars earn at ⟦2⟧ for ⟦3⟧ years compounded monthly rather than annually?
+414|Explain why the gain from compounding daily instead of monthly is very small.
+415|the extra interest-on-interest per year is tiny
+416|Find the effective annual rate of ⟦1⟧ compounded semi-annually, and use it to find the value of ⟦2⟧ dollars after ⟦3⟧ years.
+417|⟦1⟧; ⟦2⟧ dollars
+418|For compounding ⟦1⟧ times a year at annual rate ⟦2⟧ for ⟦3⟧ years: ⟦4⟧, ⟦5⟧, and ⟦6⟧. Interest earned is ⟦7⟧. More frequent compounding earns more, but by less and less. The effective annual rate ⟦8⟧ compares offers fairly.
+419|Compute future value.
+420|Find interest earned.
+421|Compare frequencies; effective rate.
+422|periods per year
+423|Does ⟦1⟧ compounded monthly really mean more than ⟦2⟧ a year?
+424|1. Counting periods
+425|Everything is in periods.⏎⟦E1⟧
+426|2. Frequency
+427|Annual < semi-annual < quarterly < monthly < daily, with shrinking gains.
+428|One calculator line.
+#### ch8/bank/em8_2.mjs
+429|Find the future value of ⟦E1⟧ dollars at ⟦1⟧ compounded ⟦E3⟧ for ⟦E4⟧ years.
+430|Find ⟦1⟧ for ⟦2⟧ compounded quarterly.
+431|Find ⟦1⟧ for ⟦2⟧ compounded semi-annually.
+432|Find ⟦1⟧ for monthly compounding over ⟦2⟧ years.
+433|Find ⟦1⟧ for quarterly compounding over ⟦2⟧ years.
+434|How many compounding periods per year does "semi-annually" mean?
+435|Twice a year.
+436|At the same annual rate, which compounding gives the most interest?
+437|Most frequent.
+438|The rate per compounding period is …
+439|r divided by m
+440|r times m
+441|r plus m
+442|Interest earned equals A − P.
+443|6% compounded monthly means 6% is added each month.
+444|0.5% each month.
+445|The amount an investment grows to is called its future ____.
+446|value
+447|Future value.
+448|The timeline shows 2500 dollars at 4% compounded quarterly. What is n?
+449|For the timeline shown (2500 dollars, 4% compounded quarterly, 3 years), find A.
+450|Find ⟦1⟧ for daily compounding over ⟦2⟧ years (365 days per year).
+451|Find ⟦1⟧ for ⟦2⟧ compounded monthly.
+452|Find the interest earned on 4800 dollars at ⟦1⟧ compounded monthly for ⟦2⟧ years.
+453|Find the interest earned on 15000 dollars at ⟦1⟧ compounded semi-annually for ⟦2⟧ years.
+454|Find the effective annual rate (percent) of ⟦1⟧ compounded quarterly.
+455|Find the effective annual rate (percent) of ⟦1⟧ compounded monthly.
+456|How much more does 10000 dollars earn in ⟦1⟧ years at ⟦2⟧ compounded monthly than compounded annually?
+457|Find the future value of 2000 dollars at ⟦1⟧ compounded semi-annually for ⟦2⟧ months.
+458|The graph compares 5000 dollars at 6% compounded annually (green) and monthly (violet). Which is true?
+459|monthly ends a little higher
+460|annual ends higher
+461|they are identical
+462|monthly is much lower
+463|More frequent compounding.
+464|Using those models, enter the monthly amount minus the annual amount at t = 20.
+465|Select every pair (i, n) that is correct for 9 years.
+466|7.2% monthly: i = 0.006, n = 108
+467|5% quarterly: i = 0.0125, n = 36
+468|4% semi-annually: i = 0.04, n = 18
+469|3% annually: i = 0.03, n = 9
+470|Semi-annual i = 0.02.
+471|Doubling the number of compounding periods per year doubles the interest earned.
+472|Only a small increase.
+473|The effective annual rate is ⟦1⟧. The missing letter is ____.
+474|Periods per year.
+475|A GIC: 8000 dollars at ⟦1⟧ compounded semi-annually for ⟦2⟧ years. Find its value.
+476|Find the future value of 650 dollars at ⟦1⟧ compounded monthly for ⟦2⟧ years.
+477|Find the future value of 3300 dollars at ⟦1⟧ compounded quarterly for ⟦2⟧ years.
+478|Find the interest earned on 900 dollars at ⟦1⟧ compounded monthly for ⟦2⟧ years.
+#### ch8/bank/h8_2.mjs
+479|5000 dollars is invested at ⟦1⟧ compounded quarterly for ⟦2⟧ years, then the total at ⟦3⟧ compounded monthly for ⟦4⟧ more years. Find the final value.
+480|Two stages.
+481|4% quarterly ends
+482|Which effective rate is higher, ⟦1⟧ compounded monthly or ⟦2⟧ compounded annually? Enter the monthly one (percent).
+483|2000 dollars is deposited now and 3000 dollars in ⟦1⟧ years, both at ⟦2⟧ compounded semi-annually. Find the total value at ⟦3⟧ years.
+484|Grow each separately.
+485|Find the interest earned in the third year only on 10000 dollars at ⟦1⟧ compounded monthly.
+486|What principal grows to exactly 8000 dollars in ⟦1⟧ years at ⟦2⟧ compounded monthly?
+487|Work backwards.
+488|Which offer is best for 10 000 dollars over 10 years?
+489|5.9% compounded monthly
+490|6% compounded annually
+491|5.95% compounded semi-annually
+492|6.05% simple interest
+493|Compare amounts.
+494|offer
+495|5.9% monthly
+496|6% annual
+497|5.95% semi
+498|simple
+499|For 10000 dollars at ⟦1⟧ compounded monthly for ⟦2⟧ years, find the future value.
+500|more frequent compounding increases the effective rate
+501|the effective rate of 4% compounded annually is 4%
+502|daily compounding doubles the interest of annual compounding
+503|Daily is only slightly more.
+504|If two accounts have the same effective annual rate, they grow equally over whole years.
+505|Same yearly factor.
+506|How many whole quarters until 3000 dollars first exceeds 3600 dollars at ⟦1⟧ compounded quarterly?
+507|Find the future value of 1500 dollars at ⟦1⟧ compounded daily for ⟦2⟧ year (365 days).
+508|What annual rate compounded annually equals ⟦1⟧ compounded semi-annually (percent)?
+509|An account doubles 5000 dollars with monthly compounding at ⟦1⟧. Enter the value after ⟦2⟧ years 7 months (⟦3⟧ months).
+510|Compare 12000 dollars at ⟦1⟧ for ⟦2⟧ years: monthly amount minus annual amount.
+511|The timeline shows deposits of 1000 at times 0 and 2 (years), 6% compounded annually. What is the value at year 4?
+512|Each grows for its own time.
+513|Evaluate that value.
+514|A loan of 4000 dollars accumulates interest at ⟦1⟧ compounded monthly with no payments for ⟦2⟧ years. How much is owed?
+515|At ⟦1⟧ compounded monthly, by what whole number of months is the balance first at least ⟦2⟧ times the deposit?
+516|Find the future value of 25000 dollars at ⟦1⟧ compounded monthly for ⟦2⟧ months.
+517|What deposit now at ⟦1⟧ compounded quarterly grows by exactly 1000 dollars of interest in ⟦2⟧ years?
+#### ch8/l8_3.mjs
+518|8.3 Present Value
+519|Present Value
+520|Future value answers "what will my money grow to?". <b>Present value</b> answers the reverse question: "how much must I invest <i>now</i> to have a certain amount later?". Since ⟦1⟧, solving for ⟦2⟧ gives ⟦3⟧. Present value is also the fair way to compare money paid at different times: move every amount to today and compare.
+521|explain present value as the reverse of future value;
+522|calculate PV = A(1 + i)⁻ⁿ for any compounding frequency;
+523|find the interest that the investment will earn;
+524|compare payments at different times using present value;
+525|describe how present value changes with time and rate.
+526|D1.3 (solve problems involving compound interest, including present value), D1.4 (determine the principal needed to reach a goal)
+527|Find ⟦1⟧ and ⟦2⟧: ⟦3⟧ compounded monthly, ⟦4⟧ years.
+528|Present value PV
+529|the amount needed now to grow to A
+530|the amount at the end
+531|the goal
+532|Discounting
+533|moving money back in time by dividing by (1 + i)ⁿ
+534|PV of 12 000
+535|Maturity
+536|the date the investment ends
+537|in 6 years
+538|Equivalent values
+539|amounts at different times worth the same at a given rate
+540|10 000 now ≈ 12 000 later
+541|📌 Going back in time
+542|How much now grows to 8000 dollars in 6 years at 4.5%?
+543|Future value
+544|Present value
+545|multiply by the growth factor n times
+546|divide by the growth factor n times
+547|To compare amounts at different times, move them all to the same date. Moving back ⟦1⟧ periods means multiplying by ⟦2⟧.
+548|The exponent is NEGATIVE for present value: (1 + i)⁻ⁿ.
+549|PV is always smaller than A when the rate is positive.
+550|Use the same i and n as for future value: i = r/m, n = mt.
+551|Compare payments only after moving them to the same date.
+552|Interest earned = A − PV.
+553|Saving for a goal
+554|How much must be invested now at ⟦1⟧ compounded annually to have ⟦2⟧ dollars in ⟦3⟧ years?
+555|<b>Check forward.</b> ⟦1⟧ ✓
+556|PV ≈ 6143.17 dollars
+557|Find the present value of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded monthly.
+558|<b>Evaluate.</b> ⟦1⟧ dollars.
+559|<b>Reasonable?</b> About ⟦1⟧ less than ⟦2⟧ ✓
+560|PV ≈ 12 991.12 dollars
+561|For the investment in the previous example, how much interest is earned?
+562|<b>Interest.</b> ⟦1⟧.
+563|<b>Compute.</b> ⟦1⟧ dollars.
+564|<b>Fraction of the goal.</b> About ⟦1⟧ of the ⟦2⟧ is interest.
+565|<b>Graph.</b> The balance curve rises from ⟦1⟧ to ⟦2⟧ ✓
+566|I ≈ 2008.88 dollars
+567|Now or later?
+568|You are offered ⟦1⟧ dollars now or ⟦2⟧ dollars in ⟦3⟧ years. Money can earn ⟦4⟧ compounded quarterly. Which is worth more?
+569|<b>Move the later payment to today.</b> ⟦1⟧.
+570|<b>Compare.</b> ⟦1⟧.
+571|<b>Decision.</b> The ⟦1⟧ in ⟦2⟧ years is worth more today (by about ⟦3⟧ dollars).
+572|take 12 000 dollars later
+573|10 000 now
+574|12 000 later
+575|Present value and time
+576|Find the present value of ⟦1⟧ dollars due in ⟦2⟧, ⟦3⟧, ⟦4⟧ and ⟦5⟧ years at ⟦6⟧ compounded annually. Describe the pattern.
+577|<b>Values.</b> ⟦1⟧: ⟦2⟧; ⟦3⟧: ⟦4⟧; ⟦5⟧: ⟦6⟧; ⟦7⟧: ⟦8⟧.
+578|<b>Pattern.</b> Each extra ⟦1⟧ years multiplies the PV by ⟦2⟧.
+579|<b>Graph.</b> PV is an exponential decay function of time.
+580|<b>Meaning.</b> The further away a goal, the less you need now.
+581|7472.58, 5583.95, 4172.65, 3118.05 dollars
+582|Find the present value of ⟦1⟧ dollars due in ⟦2⟧ year at ⟦3⟧ compounded annually.
+583|Find the present value of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded annually.
+584|Find the present value of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded semi-annually.
+585|For a present value due in ⟦1⟧ years with quarterly compounding, how many periods ⟦2⟧ are there?
+586|For a positive rate, the present value of an amount is …
+587|less than the future amount
+588|more than the future amount
+589|equal to it
+590|Divide by a factor > 1.
+591|Less.
+592|Two goals
+593|You need ⟦1⟧ dollars in ⟦2⟧ years and another ⟦3⟧ dollars in ⟦4⟧ years. Money earns ⟦5⟧ compounded annually. What single amount invested now covers both?
+594|<b>First goal.</b> ⟦1⟧.
+595|<b>Second goal.</b> ⟦1⟧.
+596|<b>Total.</b> ⟦1⟧ dollars.
+597|<b>Why add PVs?</b> Both are now at the same date (today), so they can be added.
+598|≈ 8452.78 dollars
+599|Pay now or later?
+600|A car costs ⟦1⟧ dollars now, or ⟦2⟧ dollars paid in ⟦3⟧ years. Your savings earn ⟦4⟧ compounded monthly. Which option is cheaper?
+601|<b>Present value of the later price.</b> ⟦1⟧.
+602|<b>Decision.</b> Paying ⟦1⟧ now is cheaper by about ⟦2⟧ dollars in today's money.
+603|pay now
+604|Find the present value of ⟦1⟧ dollars due in ⟦2⟧ months at ⟦3⟧ compounded monthly.
+605|How much must be invested now at ⟦1⟧ compounded annually to have one million dollars in ⟦2⟧ years?
+606|An investment will be worth ⟦1⟧ dollars in ⟦2⟧ years at ⟦3⟧ compounded quarterly. How much interest will it earn?
+607|At ⟦1⟧ compounded annually, is ⟦2⟧ dollars now worth more than ⟦3⟧ dollars in ⟦4⟧ years? Enter the present value of the ⟦5⟧.
+608|⟦1⟧: the ⟦2⟧ now is worth more.
+609|What is present value?
+610|The amount needed now to grow to a given future amount: PV = A(1 + i)⁻ⁿ.
+611|How is it related to future value?
+612|It undoes it: divide by (1 + i)ⁿ instead of multiplying.
+613|How do I compare payments at different times?
+614|Find all their present values (same date) and compare.
+615|What happens to PV as the time grows?
+616|It decreases exponentially.
+617|Same i and n as future value.
+618|Compare money at the same date.
+619|Further away ⇒ smaller PV.
+620|8.4 finds the rate or the time when the others are known.
+#### ch8/ws/w8_3.mjs
+621|Annual
+622|Find the present value of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded quarterly.
+623|For the quarterly example, how much interest is earned?
+624|Now or later
+625|Which is worth more at ⟦1⟧ compounded monthly: ⟦2⟧ dollars now or ⟦3⟧ dollars in ⟦4⟧ years?
+626|7000 now
+627|⟦1⟧ of ⟦2⟧: ⟦3⟧.
+628|⟦1⟧: the ⟦2⟧ later.
+629|⟦1⟧ in ⟦2⟧ years
+630|Two payments
+631|What single amount now covers ⟦1⟧ dollars in ⟦2⟧ year and ⟦3⟧ dollars in ⟦4⟧ years at ⟦5⟧ compounded annually?
+632|Total ⟦1⟧.
+633|Time and PV
+634|Find the PV of ⟦1⟧ dollars due in ⟦2⟧, ⟦3⟧ and ⟦4⟧ years at ⟦5⟧ compounded annually.
+635|PV decreases exponentially with time.
+636|Rate and PV
+637|Find the PV of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ and at ⟦4⟧ compounded annually.
+638|⟦1⟧: ⟦2⟧: higher rate, smaller PV.
+639|Find the PV of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded annually.
+640|Find the PV of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded semi-annually.
+641|Write the PV formula and explain the negative exponent.
+642|⟦1⟧: dividing by growth
+643|Find the PV of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded monthly.
+644|Find the PV of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded quarterly, and the interest earned.
+645|Which is worth more at ⟦1⟧ compounded annually: ⟦2⟧ now or ⟦3⟧ in ⟦4⟧ years?
+646|PV ⟦1⟧: the ⟦2⟧ now
+647|Find the PV of ⟦1⟧ dollars due in ⟦2⟧ months at ⟦3⟧ compounded monthly.
+648|A student needs ⟦1⟧ dollars in ⟦2⟧ year and ⟦3⟧ dollars in ⟦4⟧ years. At ⟦5⟧ compounded monthly, how much must be invested now?
+649|A debt of ⟦1⟧ dollars due in ⟦2⟧ years is paid off now at ⟦3⟧ compounded quarterly. How much is paid now, and how much is saved?
+650|Option A: ⟦1⟧ dollars now. Option B: ⟦2⟧ dollars in ⟦3⟧ year and ⟦4⟧ dollars in ⟦5⟧ years. At ⟦6⟧ compounded annually, which is better?
+651|How does doubling the time change the PV of a fixed amount? Show with ⟦1⟧ dollars at ⟦2⟧ annually for ⟦3⟧ and ⟦4⟧ years.
+652|⟦1⟧ and ⟦2⟧: the factor is squared
+653|Explain why lenders and savers both care about present value.
+654|it compares money at different times fairly
+655|Present value is the amount needed now to grow to a future amount: ⟦1⟧, with ⟦2⟧ and ⟦3⟧. It is smaller when the time is longer or the rate higher. To compare payments made at different times, move them all to today and compare present values.
+656|Compute present value.
+657|Compare payments at different times.
+658|Describe the effect of time and rate.
+659|moving money back
+660|end date
+661|same value at a rate
+662|How much would you pay today for a promise of ⟦1⟧ dollars in ⟦2⟧ years?
+663|1. Back in time
+664|Divide by ⟦1⟧ once for each period.⏎⟦E1⟧
+665|2. Comparing
+666|Move all payments to the same date, then add or compare.
+667|Negative exponent.
+668|Same ⟦1⟧, ⟦2⟧ as FV.
+669|Compare at one date.
+#### ch8/bank/em8_3.mjs
+670|Find the present value of ⟦E1⟧ dollars due in ⟦E2⟧ year⟦E3⟧ at ⟦1⟧ compounded ⟦E5⟧.
+671|The present value formula is …
+672|PV = A − Prt
+673|For a positive rate, the present value is …
+674|more than it
+675|Discounting.
+676|A longer time until payment gives a smaller present value.
+677|More discounting.
+678|A higher interest rate gives a larger present value.
+679|Smaller.
+680|Moving money back in time by dividing by (1 + i)ⁿ is called ____.
+681|discounting
+682|The timeline shows a goal of 4000 dollars in 5 years at 4% compounded annually. Which expression gives PV?
+683|Discount 5 years.
+684|Evaluate the PV for the timeline shown.
+685|Find ⟦1⟧ for a present value due in ⟦2⟧ years with monthly compounding.
+686|Which is worth more today at ⟦1⟧ compounded annually: 900 dollars now or 1000 dollars in ⟦2⟧ year? Enter the PV of the 1000.
+687|Find the interest earned if 4500 dollars grows to 5000 dollars.
+688|How many half-years are there in ⟦1⟧ years?
+689|Evaluate ⟦1⟧ to the nearest cent.
+690|Find the present value of ⟦E1⟧ dollars due in ⟦E2⟧ years at ⟦1⟧ compounded ⟦E4⟧.
+691|How much interest is earned if the present value of 25000 dollars due in ⟦1⟧ years at ⟦2⟧ compounded monthly is invested?
+692|Find the single amount now that covers 2000 dollars in ⟦1⟧ year and 2000 dollars in ⟦2⟧ years at ⟦3⟧ compounded annually.
+693|Add PVs.
+694|Option A: 5000 dollars now. Option B: 5800 dollars in ⟦1⟧ years. At ⟦2⟧ compounded quarterly, enter the PV of B.
+695|For the previous question, which option is better?
+696|Compare PVs.
+697|The graph shows PV of 10 000 dollars vs time at two rates. Which curve is the higher rate?
+698|the lower (violet) curve
+699|the upper (green) curve
+700|both are the same
+701|Higher rate, smaller PV.
+702|For those curves (3% and 7% compounded annually), enter the difference in PV at t = 10.
+703|Select every expression equal to the PV of 1000 dollars due in 2 years at 5% compounded annually.
+704|0.95² is not the same.
+705|The present value of a debt due later is what you would pay to settle it now.
+706|Equivalent value today.
+707|Periods.
+708|A debt of 7500 dollars is due in ⟦1⟧ months at ⟦2⟧ compounded monthly. What settles it today?
+709|Find the PV of 100000 dollars due in ⟦1⟧ years at ⟦2⟧ compounded annually.
+710|Find the PV of 3000 dollars due in ⟦1⟧ months at ⟦2⟧ compounded monthly.
+711|A parent wants 20000 dollars for a child in ⟦1⟧ years at ⟦2⟧ compounded semi-annually. Deposit now?
+712|If the PV of an amount is 5000 dollars and the interest earned is 1200 dollars, what is the amount?
+713|Find the present value of 4400 dollars due in ⟦1⟧ years at ⟦2⟧ compounded quarterly.
+#### ch8/bank/h8_3.mjs
+714|Find the single deposit now that covers 3000 dollars in ⟦1⟧, ⟦2⟧ and ⟦3⟧ years at ⟦4⟧ compounded annually.
+715|Add three PVs.
+716|Option A: 10000 dollars now. Option B: 6000 dollars in ⟦1⟧ years and 6000 dollars in ⟦2⟧ years. At ⟦3⟧ compounded quarterly, enter the PV of option B.
+717|Using the previous result, which option is better?
+718|equal
+719|Compare to 10 000.
+720|A debt of 5000 dollars due in ⟦1⟧ years is paid off now instead, at ⟦2⟧ compounded monthly. How much is saved?
+721|5000 due
+722|What deposit now at ⟦1⟧ compounded annually grows to the same amount as 5000 dollars deposited in ⟦2⟧ years and left until year ⟦3⟧?
+723|Move 5000 from year 2 to year 0.
+724|A payment of 2500 dollars due in ⟦1⟧ years is to be replaced by an equivalent payment in ⟦2⟧ years at ⟦3⟧ compounded semi-annually. Find it.
+725|Move back 3 years.
+726|A payment of 2500 dollars due in ⟦1⟧ years is replaced by one in ⟦2⟧ years at the same rate (⟦3⟧ semi-annually). Find it.
+727|Move forward 3 years.
+728|The graph shows PV of 5000 dollars due in t years at 5% compounded annually. About when is PV half of 5000?
+729|about 14 years
+730|about 5 years
+731|about 28 years
+732|For that graph, the first whole year with PV below 2500 dollars.
+733|PV of 1000 due in 0 years is 1000
+734|PV halves when the time doubles
+735|PV is the reciprocal growth of FV
+736|at 0% interest PV equals A
+737|Halving is not tied to doubling time.
+738|At ⟦1⟧ compounded monthly, 1000 dollars in ⟦2⟧ year is worth more today than 1000 dollars in ⟦3⟧ year at ⟦4⟧ compounded annually.
+739|Monthly discounts more.
+740|Find the PV of 1000 dollars due in ⟦1⟧ year at ⟦2⟧ compounded monthly.
+741|A lottery pays 50000 dollars now plus 50000 dollars in ⟦1⟧ years. At ⟦2⟧ compounded annually, find its total present value.
+742|A bond pays 10000 dollars in ⟦1⟧ years. If it sells for 7500 dollars today, what annual rate (compounded annually, percent) does the buyer earn?
+743|Find the PV of 12000 dollars due in ⟦1⟧ years at ⟦2⟧ compounded quarterly.
+744|Which payment has the largest present value at 5% compounded annually?
+745|1100 dollars in 1 year
+746|1200 dollars in 3 years
+747|1300 dollars in 5 years
+748|1400 dollars in 7 years
+749|Compute each PV.
+750|year
+751|Find the PV of 1300 dollars due in ⟦1⟧ years at ⟦2⟧ compounded annually.
+752|What amount due in ⟦1⟧ years at ⟦2⟧ compounded monthly has a present value of 9000 dollars?
+753|Grow forward.
+754|How many whole years must pass for the PV of a payment at ⟦1⟧ compounded annually to fall below ⟦2⟧ of the payment?
+755|A store offers 0 dollars down and 2400 dollars due in ⟦1⟧ year, or a 2200 dollar cash price. At ⟦2⟧ compounded monthly, enter the PV of the 2400.
+#### ch8/l8_4.mjs
+756|8.4 Finding the Interest Rate and the Time
+757|Finding the Interest Rate and the Time
+758|The formula ⟦1⟧ has four quantities. In 8.2 and 8.3 we found ⟦2⟧ or ⟦3⟧. Now we find the other two. The <b>rate</b> can be found exactly with a rational exponent: ⟦4⟧. The <b>number of periods</b> sits in the exponent, so we find it the way a financial calculator does — by trying values of ⟦5⟧ systematically (or reading a graph) until the amount reaches the goal.
+759|find the interest rate per period with i = (A/P)^(1/n) − 1 and convert it to an annual rate;
+760|find the number of compounding periods by a table of values;
+761|use a graph to estimate the time to reach a goal;
+762|estimate doubling time with the rule of 72;
+763|interpret results in whole compounding periods.
+764|D1.4 (determine, using technology such as a TVM solver or systematic trial, the interest rate or the number of compounding periods), D1.3 (solve compound-interest problems)
+765|For which whole ⟦1⟧ is ⟦2⟧ first greater than ⟦3⟧?
+766|Convert ⟦1⟧ per month to an annual rate.
+767|Growth ratio A/P
+768|how many times the money grows
+769|Rate per period i
+770|Annual rate r
+771|Systematic trial
+772|testing whole n in order until the goal is passed
+773|Rule of 72
+774|doubling time ≈ 72 ÷ (annual rate in %)
+775|72 ÷ 8 = 9 years
+776|📌 Two unknowns, two methods
+777|Unknown
+778|rate i
+779|⟦1⟧ in ⟦2⟧ years: ⟦3⟧
+780|time n
+781|try n = 1, 2, 3, … until ⟦1⟧
+782|goal 5000
+783|3000 dollars at 6%: the goal is passed during year 9
+784|Rate: divide, take the ⟦1⟧th root, subtract ⟦2⟧, then multiply by ⟦3⟧. Time: interest is only added at the end of each period, so the answer is the first <b>whole</b> period at which the goal is reached.
+785|The root is the number of PERIODS n, not the number of years (unless compounding is annual).
+786|After finding i, multiply by m for the annual rate.
+787|Round the time UP to the next whole period: interest arrives at the end of a period.
+788|Convert periods back to years: 70 quarters = 17.5 years.
+789|The rule of 72 is an estimate, not an exact answer.
+790|Rate, annual compounding
+791|⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years, compounded annually. Find the annual interest rate.
+792|≈ 5.39% per year
+793|Rate, monthly compounding
+794|⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years, compounded monthly. Find the annual rate.
+795|<b>Periods.</b> ⟦1⟧; ⟦2⟧.
+796|<b>Annual rate.</b> ⟦1⟧ compounded monthly.
+797|≈ 6.09% compounded monthly
+798|Time by systematic trial
+799|How many years does it take ⟦1⟧ dollars at ⟦2⟧ compounded annually to reach ⟦3⟧ dollars?
+800|<b>Target ratio.</b> ⟦1⟧.
+801|<b>Table.</b> ⟦1⟧ (short); ⟦2⟧ (enough).
+802|<b>Answer.</b> ⟦1⟧ years: ⟦2⟧.
+803|<b>Graph.</b> The curve crosses ⟦1⟧ between ⟦2⟧ and ⟦3⟧ ✓
+804|9 years
+805|Time with quarterly compounding
+806|How long does it take ⟦1⟧ dollars to double at ⟦2⟧ compounded quarterly?
+807|<b>Per period.</b> ⟦1⟧; need ⟦2⟧.
+808|<b>Trial.</b> ⟦1⟧; ⟦2⟧.
+809|<b>Answer.</b> ⟦1⟧ quarters ⟦2⟧ years.
+810|<b>Value.</b> ⟦1⟧ dollars ✓
+811|70 quarters = 17.5 years
+812|The rule of 72
+813|Estimate the doubling time at ⟦1⟧ and at ⟦2⟧ using the rule of 72, and compare with exact trials.
+814|<b>8%.</b> ⟦1⟧ years. Exact: ⟦2⟧, so very nearly ⟦3⟧ years (passed in year ⟦4⟧).
+815|<b>4%.</b> ⟦1⟧ years. Exact (quarterly, Example 4): ⟦2⟧ years.
+816|<b>Use.</b> A quick mental check of a calculator answer.
+817|<b>Limit.</b> It is only an approximation; it works best for rates between about ⟦1⟧ and ⟦2⟧.
+818|≈ 9 years and ≈ 18 years
+819|⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years, compounded annually. Find the rate (percent).
+820|⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years, compounded annually. Find the rate (percent, two decimals).
+821|⟦1⟧ dollars at ⟦2⟧ compounded annually: after how many whole years is it first worth at least ⟦3⟧ dollars?
+822|Use the rule of 72 to estimate the doubling time at ⟦1⟧.
+823|Which method finds the number of periods ⟦1⟧ in this course?
+824|systematic trial or a graph
+825|taking the nth root
+826|dividing A by P
+827|multiplying by m
+828|n is in the exponent.
+829|Try whole values of ⟦1⟧.
+830|Rate for a goal
+831|What annual rate, compounded monthly, turns ⟦1⟧ dollars into ⟦2⟧ dollars in ⟦3⟧ years?
+832|<b>Annual.</b> ⟦1⟧ compounded monthly.
+833|≈ 6.78% compounded monthly
+834|Time in months
+835|How long does it take ⟦1⟧ dollars at ⟦2⟧ compounded monthly to reach ⟦3⟧ dollars?
+836|<b>Answer.</b> ⟦1⟧ months, i.e. ⟦2⟧ years ⟦3⟧ month.
+837|61 months
+838|⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years, compounded semi-annually. Find the annual rate (percent, two decimals).
+839|How many whole years does it take money to triple at ⟦1⟧ compounded annually?
+840|⟦1⟧ dollars at ⟦2⟧ compounded quarterly: after how many quarters is it first at least ⟦3⟧ dollars?
+841|Money doubles in exactly ⟦1⟧ years with annual compounding. Find the rate (percent, two decimals).
+842|How do I find the rate?
+843|(1 + i)ⁿ = A/P, so 1 + i = (A/P)^(1/n); then r = m·i.
+844|How do I find the time?
+845|Try whole n until P(1 + i)ⁿ reaches A, or read the graph.
+846|Why round the time up?
+847|Interest is added only at the end of each period.
+848|How do I convert periods to years?
+849|Divide n by m.
+850|What is the rule of 72?
+851|Doubling time ≈ 72 ÷ rate (%), a quick estimate.
+852|n by systematic trial or a graph.
+853|Round time up to whole periods.
+854|Rule of 72 for a quick check.
+855|8.5 adds regular deposits: annuities.
+#### ch8/ws/w8_4.mjs
+856|Rate, annual
+857|⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years, compounded annually. Find the rate.
+858|Rate, quarterly
+859|⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years, compounded quarterly. Find the annual rate.
+860|⟦1⟧ compounded quarterly
+861|Rate, monthly
+862|⟦1⟧ compounded monthly
+863|Time, annual
+864|How many whole years until ⟦1⟧ dollars at ⟦2⟧ compounded annually reaches ⟦3⟧ dollars?
+865|Need ⟦1⟧: ⟦2⟧, ⟦3⟧.
+866|Time, monthly
+867|How many months until ⟦1⟧ dollars at ⟦2⟧ compounded monthly reaches ⟦3⟧ dollars?
+868|Need ⟦1⟧.
+869|⟦1⟧ months (⟦2⟧).
+870|⟦1⟧ months
+871|Doubling, quarterly
+872|How long to double at ⟦1⟧ compounded quarterly?
+873|Need ⟦1⟧: ⟦2⟧ quarters.
+874|⟦1⟧ quarters
+875|Estimate doubling times at ⟦1⟧ and ⟦2⟧ with the rule of 72; check ⟦3⟧ annually.
+876|⟦1⟧ years; ⟦2⟧ years.
+877|⟦1⟧: very close to ⟦2⟧.
+878|⟦1⟧ and ⟦2⟧ years
+879|Tripling rate
+880|What annual rate (compounded annually) triples money in ⟦1⟧ years?
+881|Goal with a deadline
+882|Can ⟦1⟧ dollars reach ⟦2⟧ dollars in ⟦3⟧ years at ⟦4⟧ compounded monthly?
+883|Reached after ⟦1⟧ months.
+884|⟦E1⟧; ⟦1⟧ months
+885|Find the rate: ⟦1⟧ grows to ⟦2⟧ in ⟦3⟧ years, compounded annually.
+886|Estimate the doubling time at ⟦1⟧ with the rule of 72.
+887|How many whole years for ⟦1⟧ to reach ⟦2⟧ at ⟦3⟧ compounded annually?
+888|Find the annual rate: ⟦1⟧ grows to ⟦2⟧ in ⟦3⟧ years, compounded monthly.
+889|Find the annual rate: ⟦1⟧ grows to ⟦2⟧ in ⟦3⟧ years, compounded semi-annually.
+890|How many quarters for ⟦1⟧ to reach ⟦2⟧ at ⟦3⟧ compounded quarterly?
+891|How many months for ⟦1⟧ to reach ⟦2⟧ at ⟦3⟧ compounded monthly?
+892|What annual rate doubles money in ⟦1⟧ years (annual compounding)?
+893|An investment of ⟦1⟧ grew to ⟦2⟧ in ⟦3⟧ years compounded quarterly. Find the annual rate and the effective annual rate.
+894|⟦1⟧; effective ⟦2⟧
+895|How many whole years to quadruple money at ⟦1⟧ compounded annually? Compare with two rule-of-72 doublings.
+896|⟦1⟧ years; estimate ⟦2⟧
+897|Two accounts: ⟦1⟧ compounded annually and ⟦2⟧ compounded monthly. Which reaches ⟦3⟧ times the deposit first? Give both times.
+898|annual: ⟦1⟧ yr; monthly: ⟦2⟧ months
+899|Explain why the time is rounded up to the next whole period.
+900|interest is added only at the end of each period
+901|Find the monthly-compounded annual rate that turns ⟦1⟧ into ⟦2⟧ in ⟦3⟧ years, and check it.
+902|From ⟦1⟧: the rate per period is ⟦2⟧, and the annual rate is ⟦3⟧. The number of periods sits in the exponent, so we find it by systematic trial (or a graph or financial calculator), taking the first whole period that reaches the goal. The rule of 72 estimates doubling time: ⟦4⟧ rate.
+903|Find the rate with a root.
+904|Find the time by trial.
+905|Convert periods to years.
+906|Use the rule of 72.
+907|test whole ⟦1⟧
+908|doubling ⟦1⟧
+909|At what rate does money double in ⟦1⟧ years?
+910|1. Rate
+911|Divide, root, subtract ⟦1⟧, multiply by ⟦2⟧.
+912|2. Time
+913|Try ⟦1⟧ until ⟦2⟧.⏎⟦E1⟧
+914|Root by number of periods.
+915|Round time up.
+916|Rule of 72 only estimates.
+#### ch8/bank/em8_4.mjs
+917|⟦E1⟧ dollars grew to ⟦E2⟧ dollars in ⟦E3⟧ years, compounded annually. Find the rate (percent).
+918|At ⟦1⟧ compounded annually, how many whole years until money first grows to at least ⟦E2⟧ times its value?
+919|Try whole years.
+920|A rate per month is ⟦1⟧. What is the annual rate (percent)?
+921|A rate per quarter is ⟦1⟧. What is the annual rate (percent)?
+922|To find the rate, after computing (A/P)^(1/n) you …
+923|subtract 1
+924|add 1
+925|multiply by n
+926|divide by A
+927|The number of periods n is found by …
+928|taking a root
+929|dividing r by m
+930|subtracting P
+931|Time should be rounded up to the next whole compounding period.
+932|Interest arrives at period end.
+933|The rule of 72 gives exact doubling times.
+934|An estimate.
+935|To convert quarters to years, divide by ____.
+936|4 quarters per year.
+937|The timeline shows 5000 growing to 6077.53 in 4 years, compounded annually. Which is the rate?
+938|For the timeline, enter the growth ratio A/P.
+939|⟦E1⟧ dollars grew to ⟦E2⟧ dollars in ⟦E3⟧ years, compounded ⟦E4⟧. Find the annual rate (percent).
+940|At a rate of ⟦1⟧ per ⟦E2⟧, how many whole ⟦E3⟧ until money first grows by a factor of ⟦E4⟧?
+941|Trial.
+942|What annual rate compounded annually doubles money in exactly ⟦1⟧ years (percent)?
+943|What annual rate compounded monthly doubles money in exactly ⟦1⟧ years (percent)?
+944|How many whole quarters until 2000 dollars reaches 3000 dollars at ⟦1⟧ compounded quarterly?
+945|Convert ⟦1⟧ quarters to years (decimal).
+946|The graph shows 1000 dollars at 7% compounded annually and the line A = 2000. In which year is the line first passed?
+947|year 11
+948|year 7
+949|year 10
+950|year 14
+951|For that graph, enter the rule-of-72 estimate of the doubling time (two decimals).
+952|Select every correct step to find an annual rate compounded monthly.
+953|divide A by P
+954|take the root with index n = 12t
+955|multiply by 12
+956|divide by t
+957|No division by t.
+958|If ⟦1⟧ per month, the annual rate is ____ percent.
+959|An investment triples in ⟦1⟧ years compounded annually. Find the rate (percent).
+960|900 dollars grew to 1000 dollars in ⟦1⟧ years compounded quarterly. Find the annual rate (percent).
+961|How many whole years for 2500 dollars to reach 4000 dollars at ⟦1⟧ compounded annually?
+#### ch8/bank/h8_4.mjs
+962|8000 dollars grew to 11500 dollars in ⟦1⟧ years compounded semi-annually. Find the annual rate (percent).
+963|For that investment, find the effective annual rate (percent).
+964|How many whole months until 4500 dollars reaches 6000 dollars at ⟦1⟧ compounded monthly?
+965|How many whole years to quadruple money at ⟦1⟧ compounded annually?
+966|What monthly-compounded annual rate turns 2500 dollars into 4000 dollars in ⟦1⟧ years (percent)?
+967|Which rate doubles money fastest?
+968|7.9% compounded semi-annually
+969|7.5% compounded monthly
+970|7.8% compounded quarterly
+971|8% compounded annually
+972|Effective rates: 7.76%, 8.03%, 8.06%, 8.00%.
+973|effective %
+974|8% annual
+975|7.5% monthly
+976|7.8% quarterly
+977|7.9% semi
+978|Rule of 72: how many doublings in ⟦1⟧ years at ⟦2⟧, and so what growth factor? Enter the factor.
+979|72/6 = 12 years per doubling: 3 doublings.
+980|For 1000 dollars at ⟦1⟧ compounded annually, enter the exact value after ⟦2⟧ years to the nearest dollar.
+981|Compare with 8000.
+982|a higher rate shortens the doubling time
+983|the rule of 72 works for any rate exactly
+984|n must be a whole number of periods
+985|Only an estimate.
+986|If money doubles in ⟦1⟧ years, it quadruples in ⟦2⟧ years at the same compound rate.
+987|The graph shows 3000 dollars at 4.8% compounded monthly and the target 4500 dollars. Enter the first whole month the target is reached.
+988|Convert that number of months to years (two decimals).
+989|A debt grew from 1200 dollars to 1500 dollars in ⟦1⟧ months with monthly compounding. Find the annual rate (percent).
+990|At what whole percent rate compounded annually does money first double within ⟦1⟧ years?
+991|Two deposits: 2000 dollars at ⟦1⟧ annually and 1800 dollars at ⟦2⟧ annually. Enter the first whole year the second is larger.
+992|Compare.
+993|What rate per quarter (percent) makes money grow ⟦1⟧ in one year?
+994|How many whole years does it take for 500 dollars at ⟦1⟧ compounded annually to earn at least 200 dollars of interest?
+995|An account earns ⟦1⟧ compounded monthly. What growth ratio after ⟦2⟧ years?
+996|How many whole half-years for 10000 dollars to reach 12000 dollars at ⟦1⟧ compounded semi-annually?
+#### ch8/l8_5.mjs
+997|8.5 Annuities: Future Value
+998|Annuities: Future Value
+999|An <b>annuity</b> is a series of equal payments made at equal time intervals: saving ⟦1⟧ dollars every month, or depositing ⟦2⟧ dollars every year. In an <b>ordinary simple annuity</b>, payments are made at the <b>end</b> of each period and the compounding period matches the payment period. Each payment earns compound interest for a different length of time; adding all of them gives the <b>future value</b> ⟦3⟧.
+1000|describe an ordinary simple annuity with a timeline;
+1001|find the future value by adding compound amounts, then by the formula;
+1002|calculate total deposits and interest earned;
+1003|find the regular payment needed to reach a savings goal;
+1004|explain why starting early matters.
+1005|D2.1 (gather and interpret information about annuities), D2.2 (determine the future value of an ordinary simple annuity), D2.4 (solve problems involving the future value of annuities), D2.5 (effect of changing the conditions)
+1006|Find ⟦1⟧ and ⟦2⟧: monthly payments for ⟦3⟧ years at ⟦4⟧ compounded monthly.
+1007|Add ⟦1⟧.
+1008|Annuity
+1009|equal payments at equal intervals
+1010|150 dollars a month
+1011|Ordinary annuity
+1012|payments at the END of each period
+1013|deposit on the last day
+1014|Simple annuity
+1015|payment period = compounding period
+1016|monthly and monthly
+1017|Regular payment R
+1018|the size of each payment
+1019|Future value FV
+1020|total value of all payments plus interest at the end
+1021|📌 Adding up the payments
+1022|1000 dollars at the end of each year, 5% compounded annually
+1023|Payment at end of year
+1024|Years earning interest
+1025|Value at year 4
+1026|total
+1027|The last payment earns nothing; the first earns for ⟦1⟧ periods. Adding them all gives ⟦2⟧ with ⟦3⟧ and ⟦4⟧.
+1028|In an ordinary annuity the LAST payment earns no interest.
+1029|Use the rate per payment period i and the number of payments n.
+1030|Total deposits = n × R; interest = FV − nR.
+1031|Do the whole formula in one calculator line, with brackets around (1 + i)ⁿ − 1.
+1032|FV of an annuity is not P(1 + i)ⁿ: there is no single starting amount.
+1033|Add the payments
+1034|⟦1⟧ dollars is deposited at the end of each year for ⟦2⟧ years at ⟦3⟧ compounded annually. Find the future value by adding, then check with the formula.
+1035|<b>Each payment.</b> ⟦1⟧.
+1036|<b>Sum.</b> ⟦1⟧ dollars.
+1037|<b>Formula.</b> ⟦1⟧ ✓
+1038|FV ≈ 4310.13 dollars
+1039|Monthly savings
+1040|Mia saves ⟦1⟧ dollars at the end of every month for ⟦2⟧ years in an account paying ⟦3⟧ compounded monthly. Find the future value.
+1041|<b>Sense check.</b> More than the ⟦1⟧ deposited ✓
+1042|FV ≈ 22 321.97 dollars
+1043|For Mia's plan, how much did she deposit and how much interest did she earn?
+1044|<b>Deposits.</b> ⟦1⟧ dollars.
+1045|<b>Share.</b> About ⟦1⟧ of the final amount is interest.
+1046|<b>Graph.</b> The balance curve bends upward above the straight line of deposits ✓
+1047|deposits 18 000 dollars; interest ≈ 4321.97 dollars
+1048|deposits 18 000
+1049|Payment for a goal
+1050|How much must be deposited at the end of each month at ⟦1⟧ compounded monthly to have ⟦2⟧ dollars in ⟦3⟧ years?
+1051|<b>Values.</b> ⟦1⟧, ⟦2⟧.
+1052|<b>Evaluate.</b> ⟦1⟧ dollars per month.
+1053|R ≈ 295.59 dollars per month
+1054|Start early
+1055|Compare ⟦1⟧ dollars a month for ⟦2⟧ years with ⟦3⟧ dollars a month for ⟦4⟧ years, both at ⟦5⟧ compounded monthly.
+1056|<b>Same total deposits.</b> ⟦1⟧ dollars.
+1057|<b>40 years.</b> ⟦1⟧.
+1058|<b>20 years.</b> ⟦1⟧.
+1059|<b>Lesson.</b> Same money in, but more than twice as much out: time does the work.
+1060|≈ 199 149.07 vs ≈ 92 408.18 dollars
+1061|Find the future value of ⟦1⟧ dollars deposited at the end of each year for ⟦2⟧ years at ⟦3⟧ compounded annually.
+1062|Monthly payments for ⟦1⟧ years: how many payments?
+1063|dep
+1064|Total deposited by ⟦1⟧ dollars a month for ⟦2⟧ years?
+1065|Find the future value of ⟦1⟧ dollars at the end of each quarter for ⟦2⟧ years at ⟦3⟧ compounded quarterly.
+1066|In an ordinary annuity, payments are made …
+1067|at the end of each period
+1068|at the start of each period
+1069|only once
+1070|at random times
+1071|At the end.
+1072|Monthly saving for a car
+1073|Raj wants ⟦1⟧ dollars in ⟦2⟧ years. If he saves ⟦3⟧ dollars a month at ⟦4⟧ compounded monthly, will he reach the goal?
+1074|<b>Per period.</b> ⟦1⟧, ⟦2⟧.
+1075|<b>Decision.</b> No — he is about ⟦1⟧ dollars short; he needs about ⟦2⟧ dollars a month.
+1076|No: ≈ 16 407.90 dollars
+1077|goal
+1078|Early saver vs late saver
+1079|Ana deposits ⟦1⟧ dollars at the end of each year from age ⟦2⟧ to ⟦3⟧ (⟦4⟧ deposits), then stops. Ben deposits ⟦5⟧ a year from ⟦6⟧ to ⟦7⟧ (⟦8⟧ deposits). Both earn ⟦9⟧ compounded annually. Who has more at ⟦10⟧?
+1080|<b>Ana at 35.</b> ⟦1⟧.
+1081|<b>Ana at 65.</b> Left ⟦1⟧ years: ⟦2⟧.
+1082|<b>Ben at 65.</b> ⟦1⟧.
+1083|<b>Conclusion.</b> Ana deposited ⟦1⟧, Ben ⟦2⟧ — yet Ana has more.
+1084|Ana ≈ 210 348.65 vs Ben ≈ 188 921.57 dollars
+1085|Find the future value of ⟦1⟧ dollars at the end of each month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1086|⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly. How much interest is earned?
+1087|What quarterly deposit at ⟦1⟧ compounded quarterly grows to ⟦2⟧ dollars in ⟦3⟧ years?
+1088|How many end-of-year deposits of ⟦1⟧ dollars at ⟦2⟧ compounded annually are needed to first reach ⟦3⟧ dollars?
+1089|What is an ordinary simple annuity?
+1090|Equal payments at the end of each period, with compounding matching the payment period.
+1091|How do I find the payment for a goal?
+1092|Why start saving early?
+1093|Early payments compound for longer; time multiplies them.
+1094|Annuity: equal payments, equal intervals.
+1095|Interest = FV − nR.
+1096|8.6 finds the present value of an annuity: the loan you can afford.
+#### ch8/ws/w8_5.mjs
+1097|By adding
+1098|⟦1⟧ dollars at the end of each year for ⟦2⟧ years at ⟦3⟧ compounded annually. Find the FV by adding.
+1099|Formula check
+1100|Check the previous example with the formula.
+1101|⟦1⟧ dollars at the end of each month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1102|Interest
+1103|For the monthly plan, find the deposits and interest.
+1104|Deposits ⟦1⟧.
+1105|Interest ⟦1⟧.
+1106|⟦1⟧ dollars at the end of each quarter for ⟦2⟧ years at ⟦3⟧ compounded quarterly.
+1107|What monthly deposit at ⟦1⟧ compounded monthly gives ⟦2⟧ dollars in ⟦3⟧ years?
+1108|⟦1⟧ per month.
+1109|Rate matters
+1110|⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ vs ⟦4⟧ compounded monthly.
+1111|Time matters
+1112|⟦1⟧ dollars a month at ⟦2⟧ compounded monthly for ⟦3⟧, ⟦4⟧ and ⟦5⟧ years.
+1113|Tripling the time multiplies the FV by about ⟦1⟧.
+1114|grows much faster than the deposits
+1115|How many payments?
+1116|How many end-of-year deposits of ⟦1⟧ at ⟦2⟧ compounded annually first reach ⟦3⟧ dollars?
+1117|Try ⟦1⟧: FV⟦2⟧, FV⟦3⟧.
+1118|⟦1⟧ deposits.
+1119|FV of ⟦1⟧ at the end of each year for ⟦2⟧ years at ⟦3⟧ annually.
+1120|Find ⟦1⟧ and ⟦2⟧: monthly deposits for ⟦3⟧ years at ⟦4⟧ compounded monthly.
+1121|Total deposits: ⟦1⟧ dollars a week for ⟦2⟧ year.
+1122|FV of ⟦1⟧ a month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1123|FV of ⟦1⟧ a quarter for ⟦2⟧ years at ⟦3⟧ compounded quarterly.
+1124|Interest earned by ⟦1⟧ a month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1125|Monthly deposit for ⟦1⟧ dollars in ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1126|FV of ⟦1⟧ a year for ⟦2⟧ years at ⟦3⟧ compounded annually.
+1127|Ali saves ⟦1⟧ a month for ⟦2⟧ years at ⟦3⟧ compounded monthly, then leaves it for ⟦4⟧ more years. Find the final value.
+1128|Which gives more after ⟦1⟧ years at ⟦2⟧ compounded monthly: ⟦3⟧ a month for ⟦4⟧ years then left to grow, or ⟦5⟧ a month only for the last ⟦6⟧ years?
+1129|early: ⟦1⟧; late: ⟦2⟧ — early
+1130|What quarterly deposit at ⟦1⟧ compounded quarterly gives ⟦2⟧ dollars in ⟦3⟧ years?
+1131|How many monthly deposits of ⟦1⟧ at ⟦2⟧ compounded monthly first reach ⟦3⟧?
+1132|⟦1⟧ deposits
+1133|Explain why the last payment of an ordinary annuity earns no interest.
+1134|it is made at the moment the FV is measured
+1135|An ordinary simple annuity has equal payments ⟦1⟧ at the end of each period, compounded each period. Each payment grows for a different time; adding gives ⟦2⟧. Interest earned ⟦3⟧. The payment needed for a goal is ⟦4⟧. Starting early has a huge effect.
+1136|Draw annuity timelines.
+1137|Compute FV.
+1138|Find the payment for a goal.
+1139|equal regular payments
+1140|Ordinary
+1141|payments at period end
+1142|regular payment
+1143|Is ⟦1⟧ dollars a month for ⟦2⟧ years worth more than ⟦3⟧ a month for ⟦4⟧ years?
+1144|1. Adding growing payments
+1145|First payment grows ⟦1⟧ periods, last grows ⟦2⟧.⏎⟦E1⟧
+1146|2. Formula
+1147|Use payments' period for ⟦1⟧.
+1148|Brackets around ⟦1⟧.
+#### ch8/bank/em8_5.mjs
+1149|Find the future value of ⟦E1⟧ dollars deposited at the end of each ⟦E2⟧ for ⟦E3⟧ years at ⟦1⟧ compounded ⟦E5⟧.
+1150|half-year
+1151|quarter
+1152|Total deposited: 50 dollars a month for ⟦1⟧ years.
+1153|Number of payments: quarterly for ⟦1⟧ years.
+1154|at the start
+1155|every other period
+1156|Which payment of an ordinary annuity earns the most interest?
+1157|the first
+1158|the last
+1159|the middle
+1160|all equal
+1161|Longest time.
+1162|In an ordinary annuity the last payment earns no interest.
+1163|Made at the end.
+1164|The future value of an annuity equals the number of payments times the payment.
+1165|Plus interest.
+1166|A series of equal payments at equal intervals is an ____.
+1167|annuity
+1168|Annuity.
+1169|The timeline shows 500 dollars at the end of each year for 3 years at 4%. Which sum is the FV?
+1170|Evaluate the FV for the timeline.
+1171|Interest earned when deposits total 6000 and the FV is 6750 dollars.
+1172|Find ⟦1⟧ and enter it: monthly payments at ⟦2⟧ compounded monthly.
+1173|Find the future value of 75 dollars at the end of each month for ⟦1⟧ year at ⟦2⟧ compounded monthly.
+1174|Number of payments: semi-annual deposits for ⟦1⟧ years.
+1175|Find the future value of ⟦E1⟧ dollars at the end of each ⟦E2⟧ for ⟦E3⟧ years at ⟦1⟧ compounded ⟦E5⟧.
+1176|FV formula.
+1177|Find the interest earned by 175 dollars a month for ⟦1⟧ years at ⟦2⟧ compounded monthly.
+1178|What monthly deposit at ⟦1⟧ compounded monthly gives 12000 dollars in ⟦2⟧ years?
+1179|What quarterly deposit at ⟦1⟧ compounded quarterly gives 30000 dollars in ⟦2⟧ years?
+1180|Sinking fund.
+1181|What yearly deposit at ⟦1⟧ compounded annually gives 50000 dollars in ⟦2⟧ years?
+1182|The graph shows the balance of 100 dollars a month at 6% (violet) and the deposits alone (green). What is the gap?
+1183|the interest earned
+1184|the deposits
+1185|the principal
+1186|For that graph, enter the interest earned after 20 years.
+1187|Select every way to increase an annuity's future value.
+1188|make larger payments
+1189|save for more years
+1190|earn a higher rate
+1191|make the last payment earlier
+1192|Last payment timing is fixed in an ordinary annuity.
+1193|Doubling the payment doubles the future value of an annuity.
+1194|FV is proportional to R.
+1195|Doubling the term doubles the future value of an annuity.
+1196|More than doubles.
+1197|The payment for a savings goal is ⟦1⟧. The missing number is ____.
+1198|How many end-of-year deposits of 1000 dollars at ⟦1⟧ compounded annually first reach 10000 dollars?
+1199|Find the FV of 40 dollars a week for ⟦1⟧ years at ⟦2⟧ compounded weekly (52 weeks per year).
+1200|Saving 400 dollars a month for ⟦1⟧ years at ⟦2⟧ compounded monthly: find the FV.
+1201|A student deposits 150 dollars at the end of each month for ⟦1⟧ years at ⟦2⟧ compounded monthly. Find the FV.
+1202|What monthly deposit at ⟦1⟧ compounded monthly gives 5000 dollars in ⟦2⟧ years?
+#### ch8/bank/h8_5.mjs
+1203|Lina deposits 200 dollars a month for ⟦1⟧ years at ⟦2⟧ compounded monthly, then leaves the money for ⟦3⟧ more years. Find the final value.
+1204|FV, then grow.
+1205|Jon deposits 200 dollars a month only during years ⟦1⟧–⟦2⟧ at the same rate. Find his value at year ⟦3⟧.
+1206|One FV.
+1207|How much more does Lina have than Jon at year ⟦1⟧?
+1208|Ravi has 5000 dollars and wants 30000 dollars in ⟦1⟧ years at ⟦2⟧ compounded monthly. What monthly deposit does he need?
+1209|Grow the lump sum first.
+1210|How many monthly deposits of 250 dollars at ⟦1⟧ compounded monthly first reach 20000 dollars?
+1211|Find the FV of 1200 dollars a year for ⟦1⟧ years at ⟦2⟧ compounded annually.
+1212|For that annuity, what fraction (percent) of the FV is interest?
+1213|1 − deposits/FV.
+1214|The graph shows 100 dollars a month at 4% (green) and 8% (violet) compounded monthly. After 30 years, the 8% balance is about …
+1215|about 2.1 times the 4% balance
+1216|about 3 times
+1217|the same
+1218|Compute both.
+1219|Enter the ratio of the 8% balance to the 4% balance at 30 years (two decimals).
+1220|Divide.
+1221|FV of an annuity grows faster than linearly in time
+1222|the first deposit earns interest for n − 1 periods
+1223|doubling the rate doubles the FV
+1224|the payment needed for a goal falls if the term grows
+1225|Rate effect is not proportional.
+1226|A sinking-fund payment is found by rearranging the FV-of-an-annuity formula.
+1227|Two plans for 15 years at ⟦1⟧ compounded annually: 1000 dollars a year, or 15000 dollars once at the start. Enter (lump-sum value) − (annuity value).
+1228|Compare FVs.
+1229|What quarterly deposit at ⟦1⟧ compounded quarterly grows to 60000 dollars in ⟦2⟧ years?
+1230|Mei saves 80 dollars a week for ⟦1⟧ years at ⟦2⟧ compounded weekly (52 per year). Find the FV.
+1231|The timeline shows 5 deposits of 1000 at 10%. Enter the FV.
+1232|Deposits of 300 dollars a month at ⟦1⟧ compounded monthly. How much interest is earned in the ⟦2⟧th year alone?
+1233|Growth in year 10 minus that year's deposits.
+1234|What annual deposit for ⟦1⟧ years at ⟦2⟧ compounded annually reaches one million dollars?
+1235|What is the smallest whole number of years of 5000 dollar annual deposits at ⟦1⟧ to reach 100000 dollars?
+1236|Find the FV of 500 dollars a quarter for ⟦1⟧ years at ⟦2⟧ compounded quarterly.
+1237|A plan: 2000 dollars now plus 100 dollars a month for ⟦1⟧ years at ⟦2⟧ compounded monthly. Find the FV.
+1238|Lump sum + annuity.
+#### ch8/l8_6.mjs
+1239|8.6 Annuities: Present Value
+1240|Annuities: Present Value
+1241|The <b>present value of an annuity</b> is the single amount that, invested now, can pay out all the regular payments — or, for a loan, the amount borrowed that the regular payments will repay. Each payment is moved back to today with ⟦1⟧ and the results are added: ⟦2⟧. This answers questions like "how much must be in the fund?" and "how big a loan can I afford?".
+1242|find the present value of an annuity as a sum of present values;
+1243|use PV = R[1 − (1 + i)⁻ⁿ]/i;
+1244|find the amount needed to fund regular withdrawals;
+1245|find the loan a regular payment can support and the interest paid;
+1246|compare a lump sum with a series of payments.
+1247|D2.3 (determine the present value of an ordinary simple annuity), D2.4 (solve problems involving the present value of annuities), D2.5 (effect of changing the conditions)
+1248|Find ⟦1⟧ of ⟦2⟧ due in ⟦3⟧ years at ⟦4⟧ annually.
+1249|PV of an annuity
+1250|value today of all future payments
+1251|Withdrawal
+1252|a payment taken out of a fund
+1253|500 dollars a month
+1254|Loan principal
+1255|amount borrowed: the PV of the payments
+1256|17 845.29 dollars
+1257|Interest paid
+1258|total of payments − amount borrowed
+1259|Lump sum
+1260|one single payment
+1261|1 000 000 dollars now
+1262|📌 Bringing each payment back to today
+1263|1000 dollars at the end of each year for 4 years, 5% compounded annually
+1264|⟦1⟧. Investing ⟦2⟧ dollars today at ⟦3⟧ pays exactly ⟦4⟧ dollars a year for ⟦5⟧ years and leaves nothing.
+1265|The exponent is −n: 1 − (1 + i)⁻ⁿ.
+1266|PV of an annuity is LESS than the total of the payments (nR).
+1267|Use i per payment period and n payments.
+1268|Interest on a loan = nR − PV.
+1269|Compare a lump sum with payments only through present values.
+1270|Add the present values
+1271|How much must be invested now at ⟦1⟧ compounded annually to withdraw ⟦2⟧ dollars at the end of each year for ⟦3⟧ years?
+1272|<b>Interest.</b> The fund pays out ⟦1⟧ but needs only ⟦2⟧: interest supplies ⟦3⟧ dollars.
+1273|PV ≈ 3545.95 dollars
+1274|Funding a student allowance
+1275|Parents want to give a student ⟦1⟧ dollars at the end of every month for ⟦2⟧ years. How much must they deposit now at ⟦3⟧ compounded monthly?
+1276|<b>Compare.</b> Total paid out ⟦1⟧; interest covers about ⟦2⟧ ✓
+1277|≈ 22 589.35 dollars
+1278|The loan you can afford
+1279|Kai can afford car payments of ⟦1⟧ dollars at the end of each month for ⟦2⟧ years. The loan rate is ⟦3⟧ compounded monthly. How much can Kai borrow?
+1280|<b>PV.</b> ⟦1⟧ dollars.
+1281|<b>Meaning.</b> The ⟦1⟧ payments exactly repay a loan of ⟦2⟧ dollars with interest.
+1282|<b>Graph.</b> PV grows with the term, but levels off: longer terms add less and less ✓
+1283|≈ 17 845.29 dollars
+1284|term (years)
+1285|loan
+1286|Interest on the loan
+1287|For Kai's loan, how much interest is paid in total?
+1288|<b>Total payments.</b> ⟦1⟧ dollars.
+1289|<b>Share.</b> About ⟦1⟧ of what Kai pays is interest.
+1290|<b>Check.</b> Interest is positive and less than the principal ✓
+1291|≈ 3154.71 dollars
+1292|paid 21 000
+1293|borrowed 17 845.29
+1294|dollars
+1295|Lump sum or payments?
+1296|A prize winner may take ⟦1⟧ dollars now or ⟦2⟧ dollars at the end of each year for ⟦3⟧ years. Money earns ⟦4⟧ compounded annually. Which is worth more?
+1297|<b>PV of the payments.</b> ⟦1⟧.
+1298|<b>Decision.</b> The lump sum is worth more today, even though the payments total ⟦1⟧.
+1299|<b>Reason.</b> Distant payments are worth much less today ✓
+1300|take the lump sum
+1301|1 000 000 or PV 845 636.67
+1302|Find the present value of ⟦1⟧ dollars at the end of each year for ⟦2⟧ years at ⟦3⟧ compounded annually.
+1303|Find the present value of ⟦1⟧ dollars at the end of each month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1304|A loan of ⟦1⟧ dollars is repaid with ⟦2⟧ monthly payments of ⟦3⟧ dollars. How much interest is paid?
+1305|Quarterly payments for ⟦1⟧ years: how many payments?
+1306|The present value of an annuity (positive rate) is …
+1307|less than the total of the payments
+1308|more than the total of the payments
+1309|equal to the total
+1310|always zero
+1311|Payments are discounted.
+1312|A retirement fund
+1313|A retiree wants to withdraw ⟦1⟧ dollars at the end of each month for ⟦2⟧ years. The fund earns ⟦3⟧ compounded monthly. How much must be in the fund at retirement?
+1314|<b>Compare.</b> Withdrawals total ⟦1⟧; interest supplies about ⟦2⟧.
+1315|≈ 308 186.61 dollars
+1316|years after retiring
+1317|fund
+1318|Cash price
+1319|A TV is sold for ⟦1⟧ monthly payments of ⟦2⟧ dollars, the first in one month, at ⟦3⟧ compounded monthly. What is the equivalent cash price?
+1320|<b>Meaning.</b> Paying ⟦1⟧ over two years equals ⟦2⟧ cash today at this rate.
+1321|≈ 1860.58 dollars
+1322|Find the present value of ⟦1⟧ dollars at the end of each quarter for ⟦2⟧ years at ⟦3⟧ compounded quarterly.
+1323|What loan can be repaid by ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly?
+1324|A fund pays ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly. How much interest does the fund earn over its life?
+1325|For ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly, find the present value.
+1326|Which is worth more today at ⟦1⟧ compounded annually: ⟦2⟧ dollars now, or ⟦3⟧ dollars at the end of each year for ⟦4⟧ years? Enter the present value of the payments.
+1327|⟦1⟧: the ⟦2⟧ now.
+1328|What is the PV of an annuity?
+1329|The value today of all the payments: PV = R[1 − (1 + i)⁻ⁿ]/i.
+1330|When do I use it?
+1331|To fund regular withdrawals, to find a loan amount, or to compare offers today.
+1332|How do I find the interest on a loan?
+1333|Total payments nR minus the amount borrowed PV.
+1334|Why is the PV less than the total payments?
+1335|Each later payment is discounted more.
+1336|How do I compare a lump sum with payments?
+1337|Compare the lump sum with the PV of the payments at the same rate.
+1338|Loan = PV of its payments.
+1339|Interest = nR − PV.
+1340|Compare offers in today's dollars.
+1341|8.7 plans savings and loans: finding payments and comparing options.
+#### ch8/ws/w8_6.mjs
+1342|Find the PV of ⟦1⟧ dollars at the end of each year for ⟦2⟧ years at ⟦3⟧ compounded annually by adding.
+1343|Check with ⟦1⟧.
+1344|Monthly withdrawals
+1345|How much is needed now to withdraw ⟦1⟧ dollars at the end of each month for ⟦2⟧ years at ⟦3⟧ compounded monthly?
+1346|Loan size
+1347|For that loan, how much interest is paid?
+1348|Paid ⟦1⟧.
+1349|Find the PV of ⟦1⟧ dollars each quarter for ⟦2⟧ years at ⟦3⟧ compounded quarterly.
+1350|Lump sum vs payments
+1351|Take ⟦1⟧ now or ⟦2⟧ a year for ⟦3⟧ years at ⟦4⟧ compounded annually?
+1352|PV of payments ⟦1⟧.
+1353|The payments are worth more.
+1354|The lump sum is worth more.
+1355|payments
+1356|lump sum
+1357|Term and loan size
+1358|With ⟦1⟧ a month at ⟦2⟧ compounded monthly, how big a loan for ⟦3⟧, ⟦4⟧ and ⟦5⟧ years?
+1359|Longer terms help less and less.
+1360|Rate and loan size
+1361|With ⟦1⟧ a month for ⟦2⟧ years, compare loans at ⟦3⟧ and ⟦4⟧ compounded monthly.
+1362|a lower rate supports a bigger loan
+1363|PV of ⟦1⟧ at the end of each year for ⟦2⟧ years at ⟦3⟧ annually.
+1364|Write the PV formula for an annuity.
+1365|A loan is repaid by ⟦1⟧ payments of ⟦2⟧. Total paid?
+1366|PV of ⟦1⟧ a month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1367|What loan can ⟦1⟧ a month for ⟦2⟧ years at ⟦3⟧ compounded monthly repay?
+1368|Interest paid on the loan in the previous question.
+1369|PV of ⟦1⟧ a quarter for ⟦2⟧ years at ⟦3⟧ compounded quarterly.
+1370|Fund needed for ⟦1⟧ a month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1371|A retiree needs ⟦1⟧ a month for ⟦2⟧ years at ⟦3⟧ compounded monthly. Find the fund needed and the total interest earned by it.
+1372|A couch: ⟦1⟧ cash, or ⟦2⟧ monthly payments of ⟦3⟧. What rate (compounded monthly) makes them equal? Test ⟦4⟧ and ⟦5⟧.
+1373|PV at ⟦1⟧ ⟦2⟧; at ⟦3⟧ ⟦4⟧ — between
+1374|A prize: ⟦1⟧ now or ⟦2⟧ a year for ⟦3⟧ years at ⟦4⟧ compounded annually. Which is better?
+1375|Explain why the PV of an annuity is less than the total of its payments.
+1376|later payments are discounted more
+1377|A scholarship fund pays ⟦1⟧ at the end of each half-year for ⟦2⟧ years at ⟦3⟧ compounded semi-annually. Find the fund needed.
+1378|The present value of an annuity is the amount that, invested now, funds all the payments — or the loan the payments repay: ⟦1⟧. Interest on a loan ⟦2⟧. Compare a lump sum with a stream of payments by comparing present values.
+1379|Compute PV of an annuity.
+1380|Fund withdrawals.
+1381|Find loan size and interest.
+1382|Compare offers.
+1383|PV of annuity
+1384|payment out of a fund
+1385|amount borrowed
+1386|one payment
+1387|How much would you need in the bank today to pay yourself ⟦1⟧ a month for ⟦2⟧ years?
+1388|1. Discounting each payment
+1389|Exponent ⟦1⟧.
+1390|Loan ⟦1⟧ PV of payments.
+#### ch8/bank/em8_6.mjs
+1391|Find the present value of ⟦E1⟧ dollars at the end of each ⟦E2⟧ for ⟦E3⟧ years at ⟦1⟧ compounded ⟦E5⟧.
+1392|A loan is repaid by ⟦1⟧ payments of 300 dollars. Total paid?
+1393|A 10000 dollar loan is repaid by ⟦1⟧ payments of 310 dollars. Total interest?
+1394|The present value of an annuity is …
+1395|the single amount today equal to all the payments
+1396|the total of the payments
+1397|the last payment
+1398|The amount you can borrow is the … of your payments.
+1399|present value
+1400|average
+1401|Loan = PV.
+1402|The PV of an annuity is less than the sum of its payments (positive rate).
+1403|A longer loan term at the same payment lets you borrow less.
+1404|More.
+1405|Money taken out of a fund regularly is a ____.
+1406|withdrawal
+1407|Withdrawal.
+1408|The timeline shows 3 payments of 800 at 5% compounded annually. Which sum is PV?
+1409|Discount each.
+1410|Evaluate the PV for the timeline.
+1411|Number of payments: monthly for ⟦1⟧ years.
+1412|Find the PV of 1200 dollars at the end of each year for ⟦1⟧ years at ⟦2⟧ compounded annually.
+1413|Interest paid on a loan of 5000 dollars repaid by ⟦1⟧ payments of 440 dollars.
+1414|Find the PV of 2000 dollars at the end of each year for ⟦1⟧ years at ⟦2⟧ compounded annually.
+1415|PV formula.
+1416|What loan can 325 dollars a month for ⟦1⟧ years at ⟦2⟧ compounded monthly repay? Enter the interest paid.
+1417|A fund must pay 600 dollars at the end of each month for ⟦1⟧ years at ⟦2⟧ compounded monthly. Fund needed?
+1418|Option A: 30000 dollars now. Option B: 4000 dollars a year for ⟦1⟧ years at ⟦2⟧ compounded annually. Enter the PV of B.
+1419|Comparing 30 000 dollars now with 4000 dollars a year for 9 years at 6%, which is worth more?
+1420|Compare to 30 000.
+1421|The graph shows the loan supported by 500 dollars a month at 6% for different terms. What happens for long terms?
+1422|the loan size levels off
+1423|it grows without limit
+1424|it is a straight line
+1425|Approaches R/i.
+1426|For that graph, enter the loan for a 20-year term.
+1427|PV with n = 240.
+1428|interest on a loan = nR − PV
+1429|a higher rate means a smaller loan for the same payment
+1430|PV of an annuity = FV of the annuity
+1431|PV uses the exponent −n
+1432|Doubling the payment doubles the loan you can afford.
+1433|PV is proportional to R.
+1434|⟦1⟧. Enter the exponent.
+1435|A TV costs 24 monthly payments of 60 dollars at ⟦1⟧ compounded monthly. Find the cash equivalent.
+1436|A scholarship pays 1000 dollars at the end of each half-year for ⟦1⟧ years at ⟦2⟧ compounded semi-annually. Fund needed?
+1437|What can be borrowed with 450 dollars a quarter for ⟦1⟧ years at ⟦2⟧ compounded quarterly?
+1438|Find the PV of 50 dollars a week for ⟦1⟧ year at ⟦2⟧ compounded weekly (52 per year).
+1439|What loan can 210 dollars a month for ⟦1⟧ years at ⟦2⟧ compounded monthly repay?
+1440|A fund pays 3000 dollars at the end of each quarter for ⟦1⟧ years at ⟦2⟧ compounded quarterly. Fund needed?
+#### ch8/bank/h8_6.mjs
+1441|A retiree needs 1800 dollars a month for ⟦1⟧ years at ⟦2⟧ compounded monthly. Find the fund needed.
+1442|For that fund, how much interest does it earn over the ⟦1⟧ years?
+1443|A prize offers 400000 dollars now or 30000 dollars a year for ⟦1⟧ years at ⟦2⟧ compounded annually. Enter the PV of the payments.
+1444|For the 400 000 dollar prize, which option is worth more today?
+1445|the payments
+1446|the lump sum
+1447|Payments of 500 dollars a month for ⟦1⟧ years start in ⟦2⟧ year (first payment at month 13). At ⟦3⟧ compounded monthly, find their value today.
+1448|PV at month 12, then discount 12 months.
+1449|A car costs 26000 dollars. You pay 4000 dollars down and finance the rest over ⟦1⟧ years at ⟦2⟧ compounded monthly. Enter the monthly payment.
+1450|R on 22 000.
+1451|What payment per quarter repays 15000 dollars over ⟦1⟧ years at ⟦2⟧ compounded quarterly?
+1452|Rearranged PV.
+1453|What is the most a person could borrow forever if they pay 300 dollars a month at ⟦1⟧ compounded monthly? (the limit ⟦2⟧)
+1454|Select every TRUE statement about the present value of an annuity.
+1455|PV of an annuity approaches R/i for very long terms
+1456|the PV of the first payment is the largest
+1457|a 0% rate makes PV = nR
+1458|PV of an annuity can exceed nR at a positive rate
+1459|Never exceeds nR.
+1460|At the same rate, the PV of 100 dollars a month for ⟦1⟧ years is more than twice the PV for ⟦2⟧ years.
+1461|Later payments are worth less.
+1462|Compare: PV of 100 dollars a month for ⟦1⟧ years minus twice the PV for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1463|Negative.
+1464|The timeline shows two options. A: 5000 now. B: 1100 at the end of each year for 5 years at 4%. Which is better?
+1465|PV of B.
+1466|For the 5000-now versus 1100-a-year choice, enter the PV of the 1100 payments.
+1467|How many monthly withdrawals of 1000 dollars can a 50000 dollar fund at ⟦1⟧ compounded monthly support (whole withdrawals)?
+1468|Largest n with PV ≤ 50 000.
+1469|A loan of 18000 dollars at ⟦1⟧ compounded monthly over ⟦2⟧ years: find the payment.
+1470|After paying for ⟦1⟧ years on that loan, what is the balance? (PV of the remaining 24 payments)
+1471|PV of remaining payments.
+1472|month 24
+1473|balance
+1474|A fund of 100000 dollars at ⟦1⟧ compounded annually pays equal amounts at the end of each year for ⟦2⟧ years. Find each payment.
+1475|Option: 200 dollars a month for ⟦1⟧ years, or one payment of 13000 dollars in ⟦2⟧ years, at ⟦3⟧ compounded monthly. Enter (PV of the monthly payments) − (PV of the single payment).
+1476|Compare in today's dollars.
+1477|Find the PV of 2500 dollars a half-year for ⟦1⟧ years at ⟦2⟧ compounded semi-annually.
+1478|Which whole rate (percent, compounded annually) makes the PV of 1000 dollars a year for ⟦1⟧ years first fall below 7000 dollars?
+#### ch8/l8_7.mjs
+1479|8.7 Savings Plans and Loans
+1480|Savings Plans and Loans
+1481|Real money decisions combine everything in this chapter. A <b>loan</b> is an annuity whose present value is the amount borrowed, so the payment is ⟦1⟧. An <b>amortization table</b> shows how each payment is split between interest and principal. A <b>savings plan</b> often mixes a lump sum (which grows as ⟦2⟧) with regular deposits (which grow as an annuity). Comparing options — shorter or longer loans, paying extra, saving more — shows the true cost of borrowing.
+1482|find the regular payment on a loan;
+1483|build the first rows of an amortization table;
+1484|compare loan terms by payment and total interest;
+1485|plan savings that combine a lump sum with regular deposits;
+1486|explain the effect of paying extra or saving longer.
+1487|D2.4 (solve problems involving annuities, including loans and savings plans), D2.5 (determine the effects of changing the conditions: payment, rate, term)
+1488|Find the PV of ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1489|Find one month's interest on ⟦1⟧ dollars at ⟦2⟧ compounded monthly.
+1490|Loan payment R
+1491|417.80 dollars a month
+1492|Amortization
+1493|paying off a loan with regular payments
+1494|48 monthly payments
+1495|Interest portion
+1496|balance × i for that period
+1497|81 dollars
+1498|Principal portion
+1499|payment − interest portion
+1500|336.80 dollars
+1501|Term
+1502|the length of the loan or plan
+1503|4 years
+1504|📌 Where a loan payment goes
+1505|Month
+1506|Payment
+1507|Interest (balance × 0.0045)
+1508|Balance
+1509|loan balance: falls slowly at first, faster at the end
+1510|Early payments are mostly interest; later payments are mostly principal. Total interest ⟦1⟧. A longer term lowers the payment but raises the total interest.
+1511|The payment formula uses PV (the loan), not FV.
+1512|Interest each month is the CURRENT balance × i, not the original loan × i.
+1513|A lower payment usually means more total interest.
+1514|In a savings plan, grow the lump sum and the deposits separately, then add.
+1515|Round payments to the cent at the end; the last payment may differ slightly.
+1516|A car-loan payment
+1517|Ella borrows ⟦1⟧ dollars at ⟦2⟧ compounded monthly, to be repaid in ⟦3⟧ years with monthly payments. Find the payment and the total interest.
+1518|<b>Payment.</b> ⟦1⟧ dollars.
+1519|<b>Total paid.</b> ⟦1⟧ dollars.
+1520|R ≈ 417.80 dollars; interest ≈ 2054.24 dollars
+1521|18 000 borrowed
+1522|Amortization table
+1523|Build the first three rows of Ella's amortization table.
+1524|<b>Month 1.</b> Interest ⟦1⟧; principal ⟦2⟧; balance ⟦3⟧.
+1525|<b>Month 2.</b> Interest ⟦1⟧; principal ⟦2⟧; balance ⟦3⟧.
+1526|<b>Month 3.</b> Interest ⟦1⟧; principal ⟦2⟧; balance ⟦3⟧.
+1527|<b>Pattern.</b> Interest shrinks and principal grows each month ✓
+1528|balances 17 663.20, 17 324.89, 16 985.06 dollars
+1529|interest 81.00
+1530|principal 336.80
+1531|Comparing terms
+1532|Compare Ella's loan over ⟦1⟧ years and over ⟦2⟧ years at the same rate.
+1533|<b>3 years.</b> ⟦1⟧; interest ⟦2⟧.
+1534|<b>5 years.</b> ⟦1⟧; interest ⟦2⟧.
+1535|<b>Trade-off.</b> The longer loan saves about ⟦1⟧ dollars a month but costs about ⟦2⟧ more in interest.
+1536|<b>Choice.</b> Pick the shortest term whose payment fits the budget.
+1537|3 yr: 542.71/month, 1537.73 interest; 5 yr: 342.99/month, 2579.44 interest
+1538|green: 3-year loan · violet: 5-year loan
+1539|A combined savings plan
+1540|Sam deposits ⟦1⟧ dollars now and ⟦2⟧ dollars at the end of each month for ⟦3⟧ years at ⟦4⟧ compounded monthly. Find the value at the end.
+1541|<b>Lump sum.</b> ⟦1⟧.
+1542|<b>Deposits.</b> ⟦1⟧.
+1543|<b>Check.</b> Money put in: ⟦1⟧; interest ⟦2⟧ ✓
+1544|≈ 8787.90 dollars
+1545|Saving for a down payment
+1546|Leo has ⟦1⟧ dollars and wants ⟦2⟧ dollars in ⟦3⟧ years at ⟦4⟧ compounded monthly. What monthly deposit does he need?
+1547|<b>Lump sum grows to.</b> ⟦1⟧.
+1548|<b>Still needed.</b> ⟦1⟧ from deposits.
+1549|<b>Payment.</b> ⟦1⟧ dollars a month.
+1550|≈ 288.41 dollars per month
+1551|green: lump sum alone · violet: lump sum + deposits
+1552|pmt
+1553|Find the monthly payment on a ⟦1⟧ dollar loan repaid in ⟦2⟧ months at ⟦3⟧ compounded monthly.
+1554|A ⟦1⟧ dollar loan is at ⟦2⟧ compounded monthly. Find the interest in the first month.
+1555|tot
+1556|A ⟦1⟧ dollar loan is repaid with ⟦2⟧ payments of ⟦3⟧ dollars. Find the total interest.
+1557|plan
+1558|⟦1⟧ dollars is deposited now and ⟦2⟧ dollars at the end of each year for ⟦3⟧ years at ⟦4⟧ compounded annually. Find the value after ⟦5⟧ years.
+1559|For the same loan and rate, a longer term gives …
+1560|a smaller payment but more total interest
+1561|a larger payment and more interest
+1562|a smaller payment and less interest
+1563|Trade-off.
+1564|Smaller payment, more interest.
+1565|A mortgage
+1566|A family borrows ⟦1⟧ dollars at ⟦2⟧ compounded monthly for ⟦3⟧ years. Find the monthly payment and the total interest.
+1567|<b>Total paid.</b> ⟦1⟧.
+1568|<b>Interest.</b> ⟦1⟧ dollars — over ⟦2⟧ of the amount borrowed.
+1569|R ≈ 1432.49 dollars; interest ≈ 179 747.72 dollars
+1570|Paying extra
+1571|Ella (⟦1⟧ dollars at ⟦2⟧ compounded monthly) pays ⟦3⟧ dollars a month instead of ⟦4⟧. How many months until the loan is paid off?
+1572|<b>Balance each month.</b> New balance ⟦1⟧ old balance ⟦2⟧.
+1573|<b>Trial.</b> Repeating this, the balance first drops to ⟦1⟧ or below at month ⟦2⟧ (the last payment is smaller than ⟦3⟧).
+1574|<b>Saving.</b> About ⟦1⟧ months sooner, and less interest because the balance falls faster.
+1575|40 months
+1576|Find the monthly payment on a ⟦1⟧ dollar loan at ⟦2⟧ compounded monthly for ⟦3⟧ years.
+1577|Find the monthly payment on an ⟦1⟧ dollar loan at ⟦2⟧ compounded monthly for ⟦3⟧ years.
+1578|⟦1⟧ dollars now plus ⟦2⟧ dollars a month for ⟦3⟧ years at ⟦4⟧ compounded monthly. Find the final value.
+1579|How do I find a loan payment?
+1580|How is each payment split?
+1581|Interest = current balance × i; principal = payment − interest.
+1582|How do I compare loan terms?
+1583|Compare monthly payment and total interest nR − PV.
+1584|How do I handle a lump sum plus deposits?
+1585|Grow each separately to the same date and add.
+1586|Why pay extra?
+1587|The balance falls faster, so less interest is charged and the loan ends sooner.
+1588|Payment: R = PV·i/[1 − (1 + i)⁻ⁿ].
+1589|Interest portion = balance × i.
+1590|Longer term: lower payment, more interest.
+1591|Savings plan = lump-sum FV + annuity FV.
+1592|8.8 reviews the whole chapter.
+#### ch8/ws/w8_7.mjs
+1593|Find the monthly payment on a ⟦1⟧ dollar loan at ⟦2⟧ compounded monthly over ⟦3⟧ years.
+1594|Total interest
+1595|Find the total interest on that loan.
+1596|Amortization rows
+1597|Find the interest, principal and balance for the first ⟦1⟧ payments.
+1598|Month ⟦1⟧: interest ⟦2⟧, principal ⟦3⟧, balance ⟦4⟧.
+1599|balance after 3 months ⟦1⟧
+1600|Shorter term
+1601|Compare the ⟦1⟧ loan over ⟦2⟧ years.
+1602|⟦1⟧; interest ⟦2⟧.
+1603|Saves ⟦1⟧ in interest.
+1604|higher payment, less interest
+1605|Pay ⟦1⟧ a month instead on the ⟦2⟧ loan. How many months?
+1606|Balance ⟦1⟧ balance ⟦2⟧, repeated.
+1607|Paid off in ⟦1⟧ months.
+1608|Lump sum + deposits
+1609|⟦1⟧ now plus ⟦2⟧ a month for ⟦3⟧ years at ⟦4⟧ compounded monthly.
+1610|Goal with a head start
+1611|Have ⟦1⟧, want ⟦2⟧ in ⟦3⟧ years at ⟦4⟧ compounded monthly. Monthly deposit?
+1612|Mortgage
+1613|Find the payment on a ⟦1⟧ dollar mortgage at ⟦2⟧ compounded monthly over ⟦3⟧ years.
+1614|⟦1⟧ per month
+1615|Rate comparison
+1616|A ⟦1⟧ loan over ⟦2⟧ years: ⟦3⟧ or ⟦4⟧ compounded monthly?
+1617|⟦1⟧: ⟦2⟧, interest ⟦3⟧.
+1618|doubling the rate roughly doubles the interest
+1619|Monthly payment: ⟦1⟧ loan, ⟦2⟧ year, ⟦3⟧ compounded monthly.
+1620|First month's interest on ⟦1⟧ at ⟦2⟧ compounded monthly.
+1621|Interest: ⟦1⟧ loan repaid by ⟦2⟧ payments of ⟦3⟧.
+1622|Monthly payment: ⟦1⟧ loan, ⟦2⟧ years, ⟦3⟧ compounded monthly.
+1623|Total interest on that loan.
+1624|First two amortization rows for the ⟦1⟧ loan.
+1625|interest ⟦1⟧, then ⟦2⟧
+1626|Quarterly payment: ⟦1⟧ loan, ⟦2⟧ years, ⟦3⟧ compounded quarterly.
+1627|⟦1⟧ mortgage at ⟦2⟧ compounded monthly: compare 20 and 25 years (payment and interest).
+1628|A ⟦1⟧ loan at ⟦2⟧ compounded monthly is repaid at ⟦3⟧ a month. How many payments?
+1629|Save for ⟦1⟧ in ⟦2⟧ years at ⟦3⟧ compounded monthly with ⟦4⟧ to start. Monthly deposit?
+1630|Explain why early payments on a loan are mostly interest.
+1631|interest is charged on the large early balance
+1632|Buy a car for ⟦1⟧ with a ⟦2⟧-year loan at ⟦3⟧ compounded monthly, or save ⟦4⟧ a month at ⟦5⟧ compounded monthly until you have ⟦6⟧. Compare.
+1633|loan payment ⟦1⟧; saving takes ⟦E2⟧ months
+1634|A loan payment is ⟦1⟧. Each payment covers the interest on the current balance first; the rest reduces the principal. Longer terms lower payments but raise total interest ⟦2⟧; paying extra shortens the loan. Savings plans add the growth of a lump sum to the future value of regular deposits.
+1635|Find loan payments.
+1636|Build amortization rows.
+1637|Compare loans.
+1638|Plan savings.
+1639|paying off by instalments
+1640|balance ⟦1⟧
+1641|payment ⟦1⟧ interest
+1642|Why do mortgages charge so much interest in the first years?
+1643|1. Loan balance
+1644|Falls slowly, then faster.⏎⟦E1⟧
+1645|2. Savings plans
+1646|Lump sum ⟦1⟧ plus deposits ⟦2⟧.
+1647|Payment uses PV.
+1648|Interest on current balance.
+1649|Grow pieces separately, then add.
+#### ch8/bank/em8_7.mjs
+1650|Find the payment per ⟦E1⟧ on a loan of ⟦E2⟧ dollars at ⟦1⟧ compounded ⟦E4⟧ over ⟦E5⟧ year⟦E6⟧.
+1651|First month's interest on a 6000 dollar loan at ⟦1⟧ compounded monthly.
+1652|First month's interest on a 15000 dollar loan at ⟦1⟧ compounded monthly.
+1653|A payment of 400 dollars includes 60 dollars of interest. How much goes to principal?
+1654|Total interest on a 7000 dollar loan repaid by ⟦1⟧ payments of 315 dollars.
+1655|Early loan payments are mostly …
+1656|fees
+1657|equal parts
+1658|Balance is largest early.
+1659|A longer loan term at the same rate means …
+1660|lower payments, more total interest
+1661|higher payments, less interest
+1662|lower payments, less interest
+1663|no change
+1664|Each month's interest is charged on the current balance.
+1665|Balance × i.
+1666|Paying extra each month makes a loan last longer.
+1667|A table showing each payment's interest, principal and balance is an ____ table.
+1668|amortization
+1669|amortisation
+1670|Amortization.
+1671|The graph shows a loan balance over 36 months. Why is it curved?
+1672|more principal is repaid in later payments
+1673|the rate changes
+1674|payments grow
+1675|interest is fixed
+1676|Interest shrinks.
+1677|For the loan graphed (12 000 dollars at 6% compounded monthly, 36 months), enter the balance at month 36.
+1678|Fully repaid.
+1679|Value of 1500 dollars now plus 50 dollars a month for ⟦1⟧ years at ⟦2⟧ compounded monthly.
+1680|A 2000 dollar loan has a 1500 dollar balance after some payments. How much principal has been repaid?
+1681|How many monthly payments are in a ⟦1⟧-year mortgage?
+1682|Interest portion of a payment when the balance is 9000 dollars and ⟦1⟧.
+1683|Find the payment per ⟦E1⟧ on a loan of ⟦E2⟧ dollars at ⟦1⟧ compounded ⟦E4⟧ over ⟦E5⟧ years.
+1684|Payment formula.
+1685|Total interest on the 16500 dollar loan at ⟦1⟧ compounded monthly over ⟦2⟧ years.
+1686|For a 20000 dollar loan at ⟦1⟧ compounded monthly over ⟦2⟧ years, find the balance after the first payment.
+1687|For the same loan, find the principal repaid in the first payment.
+1688|How much less interest is paid on a 25000 dollar loan at ⟦1⟧ compounded monthly over ⟦2⟧ years instead of ⟦3⟧ years?
+1689|You have 4000 dollars and want 20000 dollars in ⟦1⟧ years at ⟦2⟧ compounded monthly. Monthly deposit needed?
+1690|Grow the 4000 first.
+1691|The graph compares loan balances for 3-year (green) and 6-year (violet) terms on the same loan. Which pays more interest?
+1692|the 6-year loan
+1693|the 3-year loan
+1694|Balance stays high longer.
+1695|For those loans, enter the 6-year monthly payment (two decimals).
+1696|Select every way to reduce the total interest on a loan.
+1697|a shorter term
+1698|extra payments
+1699|a longer term
+1700|Longer terms add interest.
+1701|On a loan, the interest portion of each payment decreases over time.
+1702|Balance falls.
+1703|Total interest on a loan equals ⟦1⟧. Enter the two letters.
+1704|Amount borrowed.
+1705|2500 dollars now plus 200 dollars a quarter for ⟦1⟧ years at ⟦2⟧ compounded quarterly. Final value?
+1706|A 30000 dollar car loan at ⟦1⟧ compounded monthly over ⟦2⟧ years: total paid?
+1707|The same car loan over ⟦1⟧ years: how much more interest than over ⟦2⟧ years?
+1708|Find the interest portion of the second payment on a 10000 dollar loan at ⟦1⟧ compounded monthly over ⟦2⟧ years.
+1709|Balance after 1 × i.
+1710|Find the payment per month on a 6800 dollar loan at ⟦1⟧ compounded monthly over ⟦2⟧ years.
+#### ch8/bank/h8_7.mjs
+1711|A 320000 dollar mortgage at ⟦1⟧ compounded monthly over ⟦2⟧ years. Find the monthly payment.
+1712|For that mortgage, find the total interest.
+1713|For that mortgage, find the balance after ⟦1⟧ years.
+1714|For that mortgage, how much principal is repaid in the first ⟦1⟧ years?
+1715|320 000 − balance.
+1716|A 15000 dollar loan at ⟦1⟧ compounded monthly is repaid at 500 dollars a month. How many payments (the last may be smaller)?
+1717|Repeat balance × 1.005 − 500.
+1718|Same loan at the regular ⟦1⟧-year payment: how much interest is saved by paying 500 dollars a month instead? (Approximate: compare n·R values, last payment full.)
+1719|Approximate comparison.
+1720|A couple needs 60000 dollars for a down payment in ⟦1⟧ years. They have 15000 dollars. At ⟦2⟧ compounded monthly, what monthly deposit is needed?
+1721|Grow lump sum, then sinking fund.
+1722|Which choice saves the most interest on a 20 000 dollar loan at 6% compounded monthly?
+1723|a 3-year term
+1724|a 5-year term
+1725|a 7-year term
+1726|a 5-year term with half payments
+1727|Shortest term.
+1728|total interest
+1729|For that graph, enter the total interest on the 5-year term.
+1730|Select every TRUE statement about amortization.
+1731|the payment stays the same each period
+1732|the interest portion falls over time
+1733|the principal portion rises over time
+1734|the balance falls by equal amounts each period
+1735|The balance falls faster later.
+1736|Halfway through the term of a loan, more than half the principal is still owed.
+1737|Early payments are mostly interest.
+1738|A 12000 dollar loan at ⟦1⟧ compounded monthly over ⟦2⟧ years: find the interest in month ⟦3⟧.
+1739|Balance after 12 × i.
+1740|Compare: lease a car for 389 dollars a month for ⟦1⟧ years, or borrow 18000 dollars at ⟦2⟧ compounded monthly over ⟦3⟧ years. Enter (loan payment) − (lease payment).
+1741|Loan payment − 389.
+1742|Saving 350 dollars a month at ⟦1⟧ compounded monthly, how much is there after ⟦2⟧ years?
+1743|Saving 350 dollars a month at ⟦1⟧ compounded monthly, how many months to reach 25000 dollars?
+1744|A student loan of 28000 dollars at ⟦1⟧ compounded monthly is repaid over ⟦2⟧ years. Find the payment.
+1745|If that student instead pays 400 dollars a month, enter the number of payments needed.
+1746|A loan's balance after one payment of 525 dollars is 17000 dollars at ⟦1⟧ compounded monthly. What was borrowed?
+1747|A plan: 3000 dollars now and 250 dollars a month for ⟦1⟧ years at ⟦2⟧ compounded monthly. How much interest is earned in total?
+1748|FV − deposits.
+1749|Monthly payment on a 40000 dollar loan at ⟦1⟧ compounded monthly over ⟦2⟧ years.
+#### ch8/l8_8.mjs
+1750|8.8 Chapter 8 Review
+1751|Chapter 8 Review
+1752|Chapter 8 turned exponential growth into money tools. One lump sum: ⟦1⟧ forward, ⟦2⟧ back. Regular payments: ⟦3⟧ forward, ⟦4⟧ back. With ⟦5⟧ and ⟦6⟧, and a timeline drawn first, almost every problem becomes one of these four.
+1753|compare simple and compound interest;
+1754|find future and present values of a lump sum;
+1755|find an unknown rate or time;
+1756|find future and present values of annuities;
+1757|solve loan and savings problems.
+1758|D1.1–D1.5, D2.1–D2.5 (chapter 8 review)
+1759|⟦1⟧ and ⟦2⟧ for ⟦3⟧ quarterly over ⟦4⟧ years?
+1760|Simple interest on ⟦1⟧ at ⟦2⟧ for ⟦3⟧ years?
+1761|Which formula has ⟦1⟧?
+1762|PV of an annuity.
+1763|one amount
+1764|FV / PV formulas
+1765|value today
+1766|discount by (1 + i)⁻ⁿ
+1767|value at the end
+1768|grow by (1 + i)ⁿ
+1769|paying off a loan by instalments
+1770|interest + principal
+1771|📌 Choosing the formula
+1772|Toward the future
+1773|Back to today
+1774|one lump sum
+1775|regular payments
+1776|Draw a timeline. Ask: one payment or many? Toward the end or back to today? Then set ⟦1⟧, ⟦2⟧.
+1777|Simple vs compound
+1778|Compare ⟦1⟧ dollars for ⟦2⟧ years at ⟦3⟧ simple interest and at ⟦4⟧ compounded annually.
+1779|<b>Difference.</b> ⟦1⟧ dollars more with compounding.
+1780|<b>Graph.</b> Line vs upward curve ✓
+1781|5445 vs ≈ 5531.65 dollars
+1782|What must be invested now at ⟦1⟧ compounded quarterly to have ⟦2⟧ dollars in ⟦3⟧ years?
+1783|≈ 7020.08 dollars
+1784|An investment grew from ⟦1⟧ to ⟦2⟧ dollars in ⟦3⟧ years, compounded semi-annually. Find the annual rate.
+1785|<b>Annual.</b> ⟦1⟧ compounded semi-annually.
+1786|≈ 10.40% compounded semi-annually
+1787|Annuity future value
+1788|Zoe saves ⟦1⟧ dollars at the end of each month for ⟦2⟧ years at ⟦3⟧ compounded monthly. Find the future value and the interest.
+1789|<b>FV.</b> ⟦1⟧ dollars.
+1790|≈ 23 351.07 dollars; interest ≈ 4151.07 dollars
+1791|A loan
+1792|A ⟦1⟧ dollar loan at ⟦2⟧ compounded monthly is repaid monthly over ⟦3⟧ years. Find the payment and the total interest.
+1793|R ≈ 456.33 dollars; interest ≈ 1427.88 dollars
+1794|15 000 borrowed
+1795|Prt.
+1796|To find how much you can borrow if you can pay ⟦1⟧ dollars a month, use …
+1797|the present value of an annuity
+1798|the future value of an annuity
+1799|Loan = PV of payments.
+1800|Afford a car?
+1801|Nora can pay ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly. What loan can she afford, and how much interest will she pay?
+1802|≈ 23 276.50 dollars; interest ≈ 3723.50 dollars
+1803|Saving and spending
+1804|Omar saves ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly, then uses the money as a lump sum. Find the amount saved and the interest earned.
+1805|≈ 15 745.15 dollars; interest ≈ 1345.15 dollars
+1806|How many whole years for ⟦1⟧ dollars at ⟦2⟧ compounded annually to first reach ⟦3⟧ dollars?
+1807|Find the effective annual rate (percent, two decimals) of ⟦1⟧ compounded monthly.
+1808|What monthly deposit at ⟦1⟧ compounded monthly grows to ⟦2⟧ dollars in ⟦3⟧ years?
+1809|A ⟦1⟧ dollar loan at ⟦2⟧ compounded monthly is repaid over ⟦3⟧ years. Find the monthly payment.
+1810|How do I choose a formula?
+1811|One payment or many? Toward the future or back to today?
+1812|i = r/m and n = mt.
+1813|How do I find a rate?
+1814|i = (A/P)^(1/n) − 1, then r = m·i.
+1815|How do I find a time?
+1816|Try whole periods until the goal is reached.
+1817|Draw a timeline first.
+1818|Interest = what you pay or receive − what you put in.
+1819|Congratulations — this completes MCF3M.
+#### ch8/asg.mjs
+1820|Assignment 8.1 — Simple and Compound Interest
+1821|1. Find the simple interest and the amount for ⟦1⟧ dollars at ⟦2⟧ per year for ⟦3⟧ years.
+1822|2. The graph shows a simple-interest investment. Find the principal, the yearly interest and the rate. [[line|Simple interest]]
+1823|3. Find the amount for ⟦1⟧ dollars at ⟦2⟧ compounded annually for ⟦3⟧ years.
+1824|4. The graph compares ⟦1⟧ dollars at ⟦2⟧ simple interest (green) and ⟦3⟧ compounded annually (violet). Find both amounts after ⟦4⟧ years and explain the gap. [[g|Simple vs compound]]
+1825|5. How many whole years until money doubles at ⟦1⟧ compounded annually? At ⟦2⟧ simple interest?
+1826|6. Explain in your own words why compound interest grows exponentially.
+1827|7. A friend says "⟦1⟧ for ⟦2⟧ years is ⟦3⟧ interest either way". Explain when this is and is not true.
+1828|8. A loan of ⟦1⟧ dollars at ⟦2⟧ simple interest is repaid after ⟦3⟧ months. How much is repaid?
+1829|9. Make a year-by-year table for ⟦1⟧ dollars at ⟦2⟧ compounded annually for ⟦3⟧ years.
+1830|10. Find the interest earned in year ⟦1⟧ alone on ⟦2⟧ dollars at ⟦3⟧ compounded annually.
+1831|11. Offer A: ⟦1⟧ simple interest. Offer B: ⟦2⟧ compounded annually. For ⟦3⟧ dollars, find the first whole year B is worth more.
+1832|12. What simple-interest rate gives the same amount as ⟦1⟧ compounded annually over ⟦2⟧ years?
+1833|Assignment 8.2 — Compound Interest: Future Value
+1834|1. Find ⟦1⟧ and ⟦2⟧: (a) ⟦3⟧ compounded monthly for ⟦4⟧ years; (b) ⟦5⟧ compounded quarterly for ⟦6⟧ years.
+1835|2. The timeline shows ⟦1⟧ dollars at ⟦2⟧ compounded quarterly. Find the future value. [[tl|5 years, quarterly]]
+1836|3. Find the interest earned on ⟦1⟧ dollars at ⟦2⟧ compounded semi-annually for ⟦3⟧ years.
+1837|4. Compare ⟦1⟧ dollars for ⟦2⟧ years at ⟦3⟧ compounded annually, quarterly and monthly.
+1838|5. Find the effective annual rate of ⟦1⟧ compounded monthly and of ⟦2⟧ compounded semi-annually. Which is better?
+1839|6. The graph shows ⟦1⟧ dollars at ⟦2⟧ compounded annually (green) and monthly (violet). Explain why the curves are so close. [[freq|Annual vs monthly]]
+1840|7. Explain why ⟦1⟧ and ⟦2⟧.
+1841|8. A ⟦1⟧-year GIC pays ⟦2⟧ compounded semi-annually on ⟦3⟧ dollars. Find its maturity value.
+1842|9. A debt of ⟦1⟧ dollars grows at ⟦2⟧ compounded monthly with no payments. How much is owed after ⟦3⟧ years?
+1843|10. ⟦1⟧ dollars is invested at ⟦2⟧ compounded quarterly for ⟦3⟧ years, then at ⟦4⟧ compounded monthly for ⟦5⟧ years. Find the final amount.
+1844|11. How much more does ⟦1⟧ dollars earn in ⟦2⟧ years at ⟦3⟧ compounded monthly than compounded annually?
+1845|12. What principal invested at ⟦1⟧ compounded monthly earns exactly ⟦2⟧ dollars of interest in ⟦3⟧ years?
+1846|Assignment 8.3 — Present Value
+1847|1. The timeline shows a goal of ⟦1⟧ dollars in ⟦2⟧ years at ⟦3⟧ compounded annually. Find the present value. [[tl|Saving for a goal]]
+1848|2. Find the present value of ⟦1⟧ dollars due in ⟦2⟧ months at ⟦3⟧ compounded monthly.
+1849|3. Explain why the present-value formula has a negative exponent.
+1850|4. Which is worth more at ⟦1⟧ compounded quarterly: ⟦2⟧ dollars now or ⟦3⟧ dollars in ⟦4⟧ years?
+1851|5. What single amount now covers ⟦1⟧ dollars in ⟦2⟧ years and ⟦3⟧ dollars in ⟦4⟧ years at ⟦5⟧ compounded annually?
+1852|6. The graph shows the PV of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ and ⟦4⟧. Describe and explain both effects shown. [[pv|PV vs time]]
+1853|7. Explain how present value lets you compare money at different times.
+1854|8. Parents want ⟦1⟧ dollars for tuition in ⟦2⟧ years. How much must they invest now at ⟦3⟧ compounded semi-annually?
+1855|9. A debt of ⟦1⟧ dollars due in ⟦2⟧ years is settled now at ⟦3⟧ compounded monthly. How much is paid, and how much saved?
+1856|10. Find the interest earned when the present value of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded quarterly is invested.
+1857|11. Option A: ⟦1⟧ dollars now. Option B: ⟦2⟧ dollars in ⟦3⟧ years and ⟦4⟧ dollars in ⟦5⟧ years. At ⟦6⟧ compounded monthly, which is better?
+1858|12. A payment of ⟦1⟧ dollars due in ⟦2⟧ years is replaced by one due in ⟦3⟧ years at ⟦4⟧ compounded annually. Find the new payment.
+1859|Assignment 8.4 — Finding the Interest Rate and the Time
+1860|1. ⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years compounded annually. Find the rate.
+1861|2. Use the rule of 72 to estimate doubling times at ⟦1⟧, ⟦2⟧ and ⟦3⟧.
+1862|3. The graph shows ⟦1⟧ dollars at ⟦2⟧ compounded annually. Read and then check by trial when it first reaches ⟦3⟧ dollars. [[g|Growth to a goal]]
+1863|4. The timeline shows ⟦1⟧ dollars growing to ⟦2⟧ dollars in ⟦3⟧ years with monthly compounding. Find the annual rate. [[tl|Monthly growth]]
+1864|5. How many whole quarters until ⟦1⟧ dollars reaches ⟦2⟧ dollars at ⟦3⟧ compounded quarterly? Convert to years.
+1865|6. Explain why the rate can be found with a root but the time must be found by trial (in this course).
+1866|7. Explain why the time is rounded up to a whole period.
+1867|8. What annual rate compounded monthly doubles money in ⟦1⟧ years?
+1868|9. A collector bought a painting for ⟦1⟧ dollars and sold it ⟦2⟧ years later for ⟦3⟧ dollars. Find the annual growth rate.
+1869|10. How many whole years for ⟦1⟧ dollars to reach ⟦2⟧ dollars at ⟦3⟧ compounded annually?
+1870|11. Which doubles money faster: ⟦1⟧ compounded monthly or ⟦2⟧ compounded annually? Give both doubling times in months.
+1871|12. An investment grew from ⟦1⟧ dollars to ⟦2⟧ dollars in ⟦3⟧ years, compounded quarterly. Find the annual rate and the effective annual rate.
+1872|Assignment 8.5 — Annuities: Future Value
+1873|1. The timeline shows ⟦1⟧ dollars at the end of each year for ⟦2⟧ years at ⟦3⟧ compounded annually. Find the FV by adding, then by the formula. [[tl|Yearly deposits]]
+1874|2. Find the FV of ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1875|3. Find the deposits and interest for question 2.
+1876|4. The graph shows ⟦1⟧ dollars a month at ⟦2⟧ compounded monthly (violet) and the deposits (green). Find the gap at ⟦3⟧ years and explain it. [[g|Savings growth]]
+1877|5. What monthly deposit at ⟦1⟧ compounded monthly gives ⟦2⟧ dollars in ⟦3⟧ years?
+1878|6. Explain why the first payment of an ordinary annuity earns the most interest.
+1879|7. Explain why starting to save early matters, using an example.
+1880|8. Find the FV of ⟦1⟧ dollars a quarter for ⟦2⟧ years at ⟦3⟧ compounded quarterly.
+1881|9. How many end-of-year deposits of ⟦1⟧ dollars at ⟦2⟧ compounded annually are needed to first reach ⟦3⟧ dollars?
+1882|10. Compare ⟦1⟧ dollars a month for ⟦2⟧ years with ⟦3⟧ a month for ⟦4⟧ years at ⟦5⟧ compounded monthly.
+1883|11. Sana has ⟦1⟧ dollars and wants ⟦2⟧ dollars in ⟦3⟧ years at ⟦4⟧ compounded monthly. Find the monthly deposit.
+1884|12. Deposits of ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly are left to grow ⟦4⟧ more years. Find the final value.
+1885|Assignment 8.6 — Annuities: Present Value
+1886|1. The timeline shows ⟦1⟧ dollars at the end of each year for ⟦2⟧ years at ⟦3⟧ compounded annually. Find the PV by adding, then by the formula. [[tl|Withdrawals]]
+1887|2. Find the PV of ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly.
+1888|3. A loan is repaid by ⟦1⟧ payments of ⟦2⟧ dollars. If the loan was ⟦3⟧ dollars, find the interest.
+1889|4. The graph shows the loan that ⟦1⟧ dollars a month can repay at ⟦2⟧ for different terms. Explain the shape and find the loan for ⟦3⟧ years. [[g|Loan vs term]]
+1890|5. A prize: ⟦1⟧ dollars now or ⟦2⟧ dollars a year for ⟦3⟧ years at ⟦4⟧ compounded annually. Which is better?
+1891|6. Explain why the amount you can borrow is the present value of your payments.
+1892|7. Explain why the PV of an annuity is less than the total of its payments.
+1893|8. A retiree needs ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ compounded monthly. Find the fund needed.
+1894|9. What loan can ⟦1⟧ dollars a quarter for ⟦2⟧ years at ⟦3⟧ compounded quarterly repay?
+1895|10. A sofa costs ⟦1⟧ monthly payments of ⟦2⟧ dollars at ⟦3⟧ compounded monthly. Find the cash equivalent.
+1896|11. Payments of ⟦1⟧ dollars a month for ⟦2⟧ years start in ⟦3⟧ year (first payment at month ⟦4⟧). At ⟦5⟧ compounded monthly, find their value today.
+1897|12. A ⟦1⟧ dollar fund at ⟦2⟧ compounded monthly pays ⟦3⟧ dollars a month. How many full payments can it make?
+1898|Assignment 8.7 — Savings Plans and Loans
+1899|1. Find the monthly payment on a ⟦1⟧ dollar loan at ⟦2⟧ compounded monthly over ⟦3⟧ years.
+1900|2. Find the total interest on that loan.
+1901|3. The graph shows that loan's balance. Build the first three rows of the amortization table and explain the curve. [[bal|Loan balance]]
+1902|4. The graph compares a ⟦1⟧-year (green) and a ⟦2⟧-year (violet) term for the same loan. Find each payment and total interest. [[two|Two terms]]
+1903|5. If the borrower pays ⟦1⟧ dollars a month instead, how many payments are needed?
+1904|6. Explain why early payments are mostly interest.
+1905|7. Explain the trade-off between a short and a long loan term.
+1906|8. A ⟦1⟧ dollar mortgage at ⟦2⟧ compounded monthly over ⟦3⟧ years: find the payment and total interest.
+1907|9. Mo has ⟦1⟧ dollars and saves ⟦2⟧ dollars a month at ⟦3⟧ compounded monthly. How much after ⟦4⟧ years?
+1908|10. A couple has ⟦1⟧ dollars and needs ⟦2⟧ dollars in ⟦3⟧ years at ⟦4⟧ compounded monthly. Find the monthly deposit.
+1909|11. For the mortgage in question 8, find the balance after ⟦1⟧ years and the principal repaid so far.
+1910|12. Compare: borrow ⟦1⟧ dollars now at ⟦2⟧ compounded monthly over ⟦3⟧ years, or save the same monthly amount at ⟦4⟧ compounded monthly and buy later. How long would saving take?
+#### ch8/ffig.mjs
+1911|periods
+#### ch8/written.mjs
+1912|⟦1⟧ dollars is invested for ⟦2⟧ years at ⟦3⟧. (a) Find the amount with simple interest. (b) Find the amount compounded annually. (c) Explain the difference using the graph.
+1913|(a) ⟦1⟧. (b) ⟦2⟧. (c) compound earns interest on interest: curve above the line. [1, 2, 1.]
+1914|Offer A: ⟦1⟧ simple interest. Offer B: ⟦2⟧ compounded annually, on ⟦3⟧ dollars. (a) Find both amounts after ⟦4⟧ years. (b) Find the first whole year B is larger. (c) Recommend an offer for a ⟦5⟧-year investment.
+1915|(a) A ⟦1⟧; B ⟦2⟧. (b) year ⟦3⟧. (c) B: compounding wins over long terms. [2, 2, 1.]
+1916|⟦1⟧ dollars is invested at ⟦2⟧ compounded monthly for ⟦3⟧ years. (a) State ⟦4⟧ and ⟦5⟧. (b) Find the future value. (c) Find the interest earned.
+1917|For ⟦1⟧ dollars over ⟦2⟧ years: (a) find the amount at ⟦3⟧ compounded annually and monthly; (b) find each effective annual rate; (c) explain why the gain from monthly compounding is small.
+1918|(a) ⟦1⟧; ⟦2⟧. (b) ⟦3⟧; ⟦4⟧. (c) interest on interest is only slightly earlier. [2, 2, 1.]
+1919|(a) Find the present value of ⟦1⟧ dollars due in ⟦2⟧ years at ⟦3⟧ compounded quarterly. (b) Find the interest earned. (c) Explain why PV is less than ⟦4⟧.
+1920|(a) ⟦1⟧. (b) ⟦2⟧. (c) money invested now grows. [2, 1, 1.]
+1921|Option A: ⟦1⟧ dollars now. Option B: ⟦2⟧ dollars in ⟦3⟧ year and ⟦4⟧ dollars in ⟦5⟧ years. Money earns ⟦6⟧ compounded monthly. (a) Find the PV of option B. (b) Which option is better? (c) At what rate would they be about equal — higher or lower than ⟦7⟧? Explain.
+1922|higher: a higher rate lowers B's PV
+1923|lower: a lower rate raises B's PV
+1924|(a) ⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years compounded annually. Find the rate. (b) Estimate the doubling time at that rate with the rule of 72.
+1925|(a) ⟦1⟧. (b) ⟦2⟧ years. [2, 2.]
+1926|(a) How many whole months until ⟦1⟧ dollars reaches ⟦2⟧ dollars at ⟦3⟧ compounded monthly? Show the trial. (b) What annual rate compounded monthly would reach ⟦4⟧ in exactly ⟦5⟧ years? (c) Explain the method for each part.
+1927|(a) ⟦1⟧ months. (b) ⟦2⟧. (c) time by trial; rate by root. [2, 2, 1.]
+1928|Ben deposits ⟦1⟧ dollars at the end of each month for ⟦2⟧ years at ⟦3⟧ compounded monthly. (a) Draw a timeline. (b) Find the future value. (c) Find the interest earned.
+1929|(a) ⟦1⟧ payments of ⟦2⟧. (b) ⟦3⟧. (c) ⟦4⟧. [1, 2, 1.]
+1930|Ana wants ⟦1⟧ dollars in ⟦2⟧ years. She has ⟦3⟧ dollars now. Money earns ⟦4⟧ compounded monthly. (a) Find what the ⟦5⟧ grows to. (b) Find the monthly deposit needed. (c) Find the total interest earned.
+1931|(a) Find the present value of ⟦1⟧ dollars at the end of each quarter for ⟦2⟧ years at ⟦3⟧ compounded quarterly. (b) Interpret it as a loan and find the interest paid.
+1932|A retiree has ⟦1⟧ dollars at ⟦2⟧ compounded monthly. (a) Find the monthly payment it can make for ⟦3⟧ years. (b) Find the fund needed for ⟦4⟧ dollars a month for ⟦5⟧ years. (c) Is ⟦6⟧ enough for that?
+1933|A ⟦1⟧ dollar loan at ⟦2⟧ compounded monthly is repaid over ⟦3⟧ years. (a) Find the payment. (b) Find the first two rows of the amortization table. (c) Find the total interest.
+1934|(a) ⟦1⟧. (b) interest ⟦2⟧, principal ⟦3⟧; then interest ⟦4⟧. (c) ⟦5⟧. [1, 2, 1.]
+1935|A ⟦1⟧ dollar mortgage at ⟦2⟧ compounded monthly. (a) Find the payment for ⟦3⟧ and for ⟦4⟧ years. (b) Find the total interest for each. (c) Recommend a term and justify.
+1936|(a) ⟦1⟧; ⟦2⟧. (b) ⟦3⟧; ⟦4⟧. (c) shorter saves interest if affordable. [2, 2, 1.]
