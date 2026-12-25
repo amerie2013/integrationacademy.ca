@@ -113,11 +113,11 @@ export const ALGEBRA: Template[] = [
     const a = ri(r, 3, 6), c = pick(r, [2, 3].filter((v) => v < a)), b = ri(r, 2, 6), d = ri(r, 1, 5), A = a - c, B = a * b + c * d, q = (u: number, v: number) => tex(`${lead(u, "x^{2}")}${plus(v, "x")}`);
     return mc(r, `Which expression is equivalent to $${a}x(x + ${b}) - ${c}x(x - ${d})$?`, q(A, B), [q(A, a * b - c * d), q(a + c, B), q(A, b + d), q(a + c, a * b - c * d)], null, steps(`Distribute: $${a}x^{2} + ${a * b}x - ${c}x^{2} + ${c * d}x$`, `Note that $-${c}x \\times (-${d}) = +${c * d}x$.`, `Collect like terms: ${q(A, B)}`));
   }),
-  T("ab_consecutive", "hard", (r) => {
+  T("ab_consecutive", "medium", (r) => {
     const even = r() > 0.5, n = ri(r, 10, 40) * 2 + (even ? 0 : 1), s = 3 * n + 6;
     return num(`The sum of three consecutive ${even ? "even" : "odd"} integers is ${s}. What is the greatest of the three integers?`, n + 4, 0, null, steps("Let the integers be $n$, $n + 2$ and $n + 4$.", `$n + (n + 2) + (n + 4) = ${s}$`, `$3n + 6 = ${s}$, so $n = ${n}$`, `The greatest is $${n} + 4 = ${n + 4}$.`));
   }),
-  T("ab_rearrange", "hard", (r) => {
+  T("ab_rearrange", "medium", (r) => {
     const v = pick(r, [0, 1, 2, 2]);
     if (v === 0) return mc(r, "The formula $P = 2l + 2w$ gives the perimeter of a rectangle. Which equation gives $w$ in terms of $P$ and $l$?", "$w = \\dfrac{P - 2l}{2}$", ["$w = \\dfrac{P}{2} - 2l$", "$w = P - l$", "$w = \\dfrac{P + 2l}{2}$"], null, steps("Subtract $2l$: $P - 2l = 2w$", "Divide by 2: $w = \\dfrac{P - 2l}{2}$"));
     if (v === 1) return mc(r, "The formula $V = \\dfrac{1}{3}\\pi r^{2}h$ gives the volume of a cone. Which equation gives $h$ in terms of $V$ and $r$?", "$h = \\dfrac{3V}{\\pi r^{2}}$", ["$h = \\dfrac{V}{3\\pi r^{2}}$", "$h = 3V - \\pi r^{2}$", "$h = \\dfrac{\\pi r^{2}}{3V}$"], null, steps("Multiply by 3: $3V = \\pi r^{2}h$", "Divide by $\\pi r^{2}$: $h = \\dfrac{3V}{\\pi r^{2}}$"));

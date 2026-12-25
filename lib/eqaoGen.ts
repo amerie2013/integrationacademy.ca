@@ -10,9 +10,10 @@ import { ALGEBRA } from "./eqaoBank/algebra";
 import { DATA } from "./eqaoBank/data";
 import { GEOMETRY } from "./eqaoBank/geometry";
 import { FINANCE } from "./eqaoBank/finance";
+import { TOUGH } from "./eqaoBank/tough";
 
 export type { Generated } from "./eqaoBank/core";
-export const TEMPLATES: Template[] = [...NUMBER, ...ALGEBRA, ...DATA, ...GEOMETRY, ...FINANCE, ...CLASSIC];
+export const TEMPLATES: Template[] = [...NUMBER, ...ALGEBRA, ...DATA, ...GEOMETRY, ...FINANCE, ...TOUGH, ...CLASSIC];
 
 export type Level = Difficulty | "mixed";
 export type ExamQuestion = Generated & { field?: boolean };
@@ -73,7 +74,7 @@ const PLANS: [Plan, Plan] = [
   { number: 3, algebra: 4, data: 2, geometry_measurement: 2, financial_literacy: 2 },
 ];
 // share of easy / medium / hard questions in each module
-const MIX: Record<Module, [number, number, number]> = { medium: [0.3, 0.45, 0.25], lower: [0.45, 0.45, 0.1], higher: [0.05, 0.4, 0.55], challenge: [0, 0.1, 0.9] };
+const MIX: Record<Module, [number, number, number]> = { medium: [0.15, 0.45, 0.4], lower: [0.3, 0.5, 0.2], higher: [0, 0.3, 0.7], challenge: [0, 0, 1] };
 
 function difficulties(n: number, [e, m]: [number, number, number]): Difficulty[] {
   const ne = Math.round(n * e), nm = Math.round(n * m);
@@ -114,7 +115,7 @@ export function estimateLevel(items: { difficulty: Difficulty; correct: boolean 
 // ── practice sets ────────────────────────────────────────────
 /** Practice set of distinct question types at one level, or mixed (leaning harder, like the test). */
 export function generateSet(strand: Strand, n = 10, level: Level = "mixed", seen: Seen = new Map()): Generated[] {
-  const diffs: Difficulty[] = level === "mixed" ? difficulties(n, [0.2, 0.4, 0.4]) : Array(n).fill(level);
+  const diffs: Difficulty[] = level === "mixed" ? difficulties(n, [0.1, 0.3, 0.6]) : Array(n).fill(level);
   const used = new Set<string>(), out: Generated[] = [];
   for (const d of diffs) {
     let t = choose(strand, d, used, seen);

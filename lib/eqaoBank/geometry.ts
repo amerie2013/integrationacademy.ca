@@ -60,7 +60,7 @@ export const GEOMETRY: Template[] = [
     return v ? dropdown(r, `The radius of a cylinder is multiplied by ${k}, and its height stays the same.`, "The volume is multiplied by {0}, and the area of the curved surface is multiplied by {1}.", [[k * k, k, k ** 3, 2 * k + 1], [k, k * k, 2 * k + 1]], f, steps("Volume: $V = \\pi r^{2}h$. Replace $r$ by " + `$${k}r$: $\\pi(${k}r)^{2}h = ${k * k}\\pi r^{2}h$`, `Curved surface: $2\\pi rh$ becomes $2\\pi(${k}r)h = ${k} \\times 2\\pi rh$`))
       : dropdown(r, `The radius of a cylinder is multiplied by ${k}, and its height is divided by ${k}.`, "The volume is multiplied by {0}, and the area of the curved surface is multiplied by {1}.", [[k, 1, k * k, k ** 3], [1, k, k * k]], f, steps(`Volume: $\\pi(${k}r)^{2}\\left(\\dfrac{h}{${k}}\\right) = \\dfrac{${k * k}}{${k}}\\pi r^{2}h = ${k}\\pi r^{2}h$`, `Curved surface: $2\\pi(${k}r)\\left(\\dfrac{h}{${k}}\\right) = 2\\pi rh$, so it does not change (multiplied by 1).`));
   }),
-  T("gb_pyramid_height", "hard", (r) => {
+  T("gb_pyramid_height", "medium", (r) => {
     const s = pick(r, [6, 9, 10, 12]), pr = ri(r, 4, 12), hp = 3 * pr;
     return num(`A square-based prism and a square-based pyramid have equal volumes and identical bases with sides of ${s} cm. The prism is ${pr} cm high. How high is the pyramid, in centimetres?`, hp, 0, draw(290, 150, [prism(25, 75, 75, 48, 30), pyramid(165, 15, 75, 108, 30)], 320), steps("$V_{\\text{prism}} = (\\text{area of base}) \\times h$ and $V_{\\text{pyramid}} = \\dfrac{1}{3}(\\text{area of base}) \\times h$", `Prism: $${s}^{2} \\times ${pr} = ${s * s * pr}$ cm³`, `Pyramid: $\\dfrac{1}{3}(${s * s})h = ${s * s * pr}$`, `$h = ${hp}$ cm, which is 3 times the height of the prism.`));
   }),
@@ -69,11 +69,11 @@ export const GEOMETRY: Template[] = [
     return num(`A window is a rectangle with a semicircle on top. What is the ${per ? "PERIMETER of the window, in centimetres" : "AREA of the window, in square centimetres"}? Round to the nearest whole number.`, per ? P : A, per ? 1 : 5, draw(220, 200, [{ raw: `<path d="M60 170V80A45 45 0 0 1 150 80V170Z" fill="${K.fill}" stroke="${K.ink}" stroke-width="1.7"/>` }, { seg: [[60, 80], [150, 80]], dash: true }, { t: `${w} cm`, at: [105, 188] }, { t: `${h} cm`, at: [158, 130], anchor: "start" }], 240),
       per ? steps(`Radius of the semicircle: $${w} \\div 2 = ${R}$ cm`, `Half the circumference: $\\pi(${R}) \\approx ${rd(PI * R, 1)}$ cm`, `The dashed line is inside the window, so it is not part of the perimeter.`, `$P = ${w} + ${h} + ${h} + ${rd(PI * R, 1)} \\approx ${P}$ cm`) : steps(`Rectangle: $${w} \\times ${h} = ${w * h}$ cm²`, `Semicircle with radius ${R} cm: $\\dfrac{1}{2}\\pi(${R})^{2} \\approx ${rd((PI * R * R) / 2, 1)}$ cm²`, `Total $\\approx ${A}$ cm²`));
   }),
-  T("gb_shaded", "hard", (r) => {
+  T("gb_shaded", "medium", (r) => {
     const R = ri(r, 4, 10), s = 2 * R, a = rd(s * s - PI * R * R, 1);
     return num(`The circle touches all four sides of the square. The area of the square is ${s * s} cm². What is the area of the shaded region, in square centimetres? Round to one decimal place.`, a, 0.2, draw(200, 170, [{ poly: [[35, 15], [175, 15], [175, 155], [35, 155]], fill: K.a }, { raw: `<circle cx="105" cy="85" r="70" fill="#fff" stroke="${K.ink}" stroke-width="1.7"/>` }], 200), steps(`Side of the square: $\\sqrt{${s * s}} = ${s}$ cm`, `The diameter of the circle is ${s} cm, so its radius is ${R} cm.`, `Circle: $\\pi(${R})^{2} \\approx ${rd(PI * R * R)}$ cm²`, `Shaded: $${s * s} - ${rd(PI * R * R)} \\approx ${a}$ cm²`));
   }),
-  T("gb_isosceles", "hard", (r) => {
+  T("gb_isosceles", "medium", (r) => {
     const [a, b, c] = pick(r, TRI);
     return num(`An isosceles triangle has two sides of ${c} cm and a base of ${2 * a} cm. What is its area, in square centimetres?`, a * b, 0, draw(240, 160, [{ poly: [[40, 130], [200, 130], [120, 20]] }, { seg: [[120, 20], [120, 130]], dash: true, color: K.a }, { right: [120, 130] }, { t: `${c} cm`, at: [68, 72], anchor: "end" }, { t: `${c} cm`, at: [172, 72], anchor: "start" }, { t: `${2 * a} cm`, at: [120, 150] }], 270), steps(`The height splits the base into two parts of ${a} cm.`, `$h = \\sqrt{${c}^{2} - ${a}^{2}} = ${b}$ cm`, `Area $= \\dfrac{${2 * a} \\times ${b}}{2} = ${a * b}$ cm²`));
   }),
@@ -103,7 +103,7 @@ export const GEOMETRY: Template[] = [
     return drag(r, `Cylinder X has radius ${R} cm and height ${h} cm. Let $V$ be its volume. Drag the correct volume beside each solid.`, [[`cone with radius ${R} cm and height ${h} cm`, "$\\dfrac{1}{3}V$"], [`cylinder with radius ${R * k} cm and height ${h} cm`, `$${k * k}V$`], [`cone with radius ${R} cm and height ${h * 3 * k} cm`, `$${k}V$`], [`cylinder with radius ${R} cm and height ${h / 3} cm, and a cone with radius ${R} cm and height ${h * 2} cm on top`, "$V$"]], [`$${k * 3}V$`, "$\\dfrac{2}{3}V$"], null,
       steps(`$V = \\pi(${R})^{2}(${h})$, and a cone has one third of the volume of a cylinder with the same radius and height.`, `Radius multiplied by ${k}: the volume is multiplied by $${k}^{2} = ${k * k}$.`, `Cone with ${3 * k} times the height: $\\dfrac{1}{3} \\times ${3 * k}V = ${k}V$`, `Last solid: $\\dfrac{1}{3}V + \\dfrac{1}{3}(2V) = V$`));
   }),
-  T("gb_true_shapes", "hard", (r) => {
+  T("gb_true_shapes", "medium", (r) => {
     const s = ri(r, 4, 9), k = pick(r, [2, 3]);
     return ms(r, `The side length of a cube is ${s} cm. Each side length is multiplied by ${k}. Select the TWO statements that are true.`, [`The surface area is multiplied by ${k * k}.`, `The volume is multiplied by ${k ** 3}.`], [`The surface area is multiplied by ${k * 6}.`, `The volume is multiplied by ${k * 3 === k ** 3 ? k * 4 : k * 3 === k * k ? k * k + 1 : k * 3}.`], draw(260, 130, [prism(25, 70, 34, 34, 16), prism(130, 45, 66, 66, 32)], 280), steps(`Surface area: $6(${s})^{2} = ${6 * s * s}$ cm² becomes $6(${s * k})^{2} = ${6 * s * s * k * k}$ cm²: multiplied by ${k * k}.`, `Volume: $${s}^{3} = ${s ** 3}$ cm³ becomes $${s * k}^{3} = ${(s * k) ** 3}$ cm³: multiplied by ${k ** 3}.`));
   }),

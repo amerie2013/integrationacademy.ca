@@ -15,6 +15,8 @@ import { GradeResult, gradeAttempt, shuffle } from "../../../../lib/quiz";
 type Phase = "loading" | "empty" | "playing" | "results";
 type Tool = null | "calc" | "graph" | "formula";
 const SET_SIZE = 10;
+// the starter questions seeded before the new bank are too easy for their labels, so only later additions are used
+const CUSTOM_SINCE = "2026-12-19";
 const LEVELS: { id: Level; label: string }[] = [{ id: "mixed", label: "Mixed" }, { id: "easy", label: "Easy" }, { id: "medium", label: "Medium" }, { id: "hard", label: "Hard" }];
 
 export default function EqaoPracticePage() {
@@ -41,7 +43,7 @@ export default function EqaoPracticePage() {
       setUserId(session.user.id);
       if (!meta) return setPhase("empty");
       const [{ data: dbRows }, { data: past }] = await Promise.all([
-        supabase.from("eqao_questions").select("*").eq("strand", meta.id).limit(100),
+        supabase.from("eqao_questions").select("*").eq("strand", meta.id).gte("created_at", CUSTOM_SINCE).limit(100),
         supabase.from("eqao_attempts").select("answers").eq("student_id", session.user.id).order("created_at", { ascending: false }).limit(60),
       ]);
       custom.current = (dbRows ?? []).map((r: any) => ({

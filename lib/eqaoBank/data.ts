@@ -58,7 +58,7 @@ export const DATA: Template[] = [
     return ms(r, "The box plots show the test marks of two classes. Select the TWO statements that must be true.", ["The median mark of Class B is greater than that of Class A.", "The middle 50% of the marks are more spread out in Class A than in Class B."], ["Class B has more students than Class A.", `More than half of Class A scored above ${a[2] + 2}%.`], boxes([{ label: "Class A", five: a }, { label: "Class B", five: b }], [30, 100, 10], "Mark (%)"),
       steps(`Medians: Class A ${a[2]}, Class B ${m2}.`, `IQR of Class A $= 78 - 56 = 22$; IQR of Class B $= 82 - 64 = 18$`, "A box plot does not show how many students are in a class.", `Only half of Class A scored above the median, ${a[2]}%, so no more than half can be above ${a[2] + 2}%.`));
   }),
-  T("db_box_count", "hard", (r) => {
+  T("db_box_count", "medium", (r) => {
     const n = pick(r, [80, 120, 160, 200]), five = [10, 25, 40, 60, 85].map((v) => v + pick(r, [0, 5])), v = pick(r, [0, 1, 2]);
     const [txt, f, w] = [[`more than ${five[1]} minutes`, 0.75, "above $Q_1$ is 75% of the data"], [`between ${five[1]} and ${five[3]} minutes`, 0.5, "between $Q_1$ and $Q_3$ is 50% of the data"], [`more than ${five[3]} minutes`, 0.25, "above $Q_3$ is 25% of the data"]][v] as [string, number, string];
     return num(`The box plot represents the daily screen time of ${n} students. About how many of the students have a screen time of ${txt}?`, n * f, 0, boxes([{ five }], [0, 100, 10], "Screen time (minutes)"), steps("Each section of a box plot represents about 25% of the data, even when the sections have different lengths.", `${w[0].toUpperCase() + w.slice(1)}.`, `$${f} \\times ${n} = ${n * f}$ students`));
@@ -77,7 +77,7 @@ export const DATA: Template[] = [
       plane({ x: [0, 10, 1], y: [0, top, 10], lines: [{ pts: [[0, b], [10, m * 10 + b]] }], pts: [...pts.map((at) => ({ at })), { at: [0, b] as P, label: `(0, ${b})`, color: K.red }, { at: [5, 5 * m + b] as P, label: `(5, ${5 * m + b})`, color: K.red }], xlab: "Hours studied", ylab: "Mark (%)" }),
       steps(`Slope $= \\dfrac{${5 * m + b} - ${b}}{5 - 0} = ${m}$`, `Line of best fit: $y = ${m}x + ${b}$`, `When $x = ${X}$: $y = ${m}(${X}) + ${b} = ${m * X + b}$`));
   }),
-  T("db_extrapolate", "hard", (r) => {
+  T("db_extrapolate", "medium", (r) => {
     const m = pick(r, [5, 6, 7]), b = pick(r, [75, 78, 80]), x = pick(r, [30, 35, 40]);
     return mc(r, `The heights, $h$, in centimetres, of children aged 2 to 12 are modelled by $h = ${m}a + ${b}$, where $a$ is the age in years. The model predicts a height of ${m * x + b} cm for a person aged ${x}. Which statement best explains this result?`, `The model is not reliable for age ${x}, because that age is far outside the data.`, ["The calculation is wrong, because a linear model can never give a large value.", "The correlation between age and height for these children must be negative.", `The model is reliable, so a person aged ${x} will be that tall.`], null, steps(`The calculation is correct: $${m}(${x}) + ${b} = ${m * x + b}$`, "But the data only covers ages 2 to 12. Predicting far beyond the data (extrapolating) assumes that growth never stops, which is false."));
   }),
@@ -95,7 +95,7 @@ export const DATA: Template[] = [
     return dropdown(r, `The hourly wages, in dollars, of six workers are ${v.join(", ")}. The manager, who earns ${big} dollars per hour, is then included in the data.`, "Including the manager's wage increases the {0} the most. The best measure of a typical wage is now the {1}.", [["mean", "median", "lower quartile"], ["median", "mean", "maximum"]], null,
       steps(`Mean: from ${m1} to ${m2} dollars`, `Median: $${b + 2}$ dollars before and $${b + 2}$ dollars after`, "An outlier pulls the mean toward it but hardly changes the median, so the median is the better description."));
   }),
-  T("db_model_choice", "hard", (r) => {
+  T("db_model_choice", "medium", (r) => {
     const s = pick(r, [40, 50, 80]), v = pick(r, [0, 1, 2]), f = [(x: number) => s + 12 * x, (x: number) => s * 2 ** x, (x: number) => s + 3 * x * x][v];
     const A = ["a linear model, because the first differences are constant", "an exponential model, because each value is the previous value multiplied by the same number", "a quadratic model, because the second differences are constant"], ys = [0, 1, 2, 3, 4].map(f), d = ys.slice(1).map((y, i) => y - ys[i]);
     return mc(r, "Which type of model best represents the data in the table?", A[v], [...A.filter((_, i) => i !== v), "no model, because the values increase"], table(["x", "y"], ys.map((y, i) => [i, y])), steps(`First differences: $${d.join(",\\ ")}$`, v === 0 ? "They are constant, so the relation is linear." : v === 1 ? `They are not constant. Each $y$-value is 2 times the one before it, so the relation is exponential.` : `They are not constant. Second differences: $${d.slice(1).map((y, i) => y - d[i]).join(",\\ ")}$, which are constant, so the relation is quadratic.`));
@@ -104,12 +104,12 @@ export const DATA: Template[] = [
     const a = pick(r, [18, 20, 24]), b = pick(r, [30, 32, 36]), m1 = ri(r, 78, 84), m2 = ri(r, 66, 72), t = rd((a * m1 + b * m2) / (a + b), 1);
     return num(`Class A has ${a} students with a mean mark of ${m1}%. Class B has ${b} students with a mean mark of ${m2}%. What is the mean mark of all ${a + b} students, in percent? Round to one decimal place.`, t, 0.051, null, steps(`Total for Class A: $${a} \\times ${m1} = ${a * m1}$`, `Total for Class B: $${b} \\times ${m2} = ${b * m2}$`, `Combined mean: $\\dfrac{${a * m1} + ${b * m2}}{${a + b}} \\approx ${t}$`, "The answer is not halfway between the two means, because the classes have different sizes."));
   }),
-  T("db_quartile_change", "hard", (r) => {
+  T("db_quartile_change", "medium", (r) => {
     const s = [0, 0, 0, 0, 0, 0, 0]; s[0] = ri(r, 10, 16); for (let i = 1; i < 7; i++) s[i] = s[i - 1] + ri(r, 2, 5);
     const k = ri(r, 10, 25);
     return ms(r, `A data set in order is $${s.join(",\\ ")}$. The greatest value, ${s[6]}, was recorded incorrectly and should be ${s[6] + k}. Select the TWO measures that change when the error is corrected.`, ["the mean", "the range"], ["the median", "the interquartile range"], null, steps(`The sum increases by ${k}, so the mean changes.`, `The maximum increases by ${k}, so the range changes.`, `The order of the other values is the same: the median is still ${s[3]}, $Q_1 = ${s[1]}$ and $Q_3 = ${s[5]}$.`));
   }),
-  T("db_cool", "hard", (r) => {
+  T("db_cool", "medium", (r) => {
     const a = pick(r, [80, 84, 88]), room = 20, y = [0, 10, 20, 30].map((t) => Math.round(room + (a - room) * 0.6 ** (t / 10)));
     return mc(r, `The table shows the temperature of a cup of tea in a room at ${room} °C. Which prediction for the temperature after 2 hours is the most reasonable?`, "about 20 °C", [`about ${y[3] - 45} °C`, `about ${y[3]} °C`, "about 0 °C"], table(["Time (min)", "Temperature (°C)"], y.map((v, i) => [i * 10, v])), steps(`The temperature drops by ${y[0] - y[1]}, then ${y[1] - y[2]}, then ${y[2] - y[3]} degrees: the drops get smaller, so the model is non-linear.`, "The tea cannot become colder than the room, so the temperature levels off at about 20 °C."));
   }),

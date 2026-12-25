@@ -193,7 +193,7 @@ export default function EqaoExamPage() {
                 <h2 style={h2}>Choose a test</h2>
                 <div role="radiogroup" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: 12 }}>
                   <Pick on={mode === "standard"} onClick={() => setMode("standard")} title="Standard">Like the real test. Stage 2 becomes easier or harder depending on how Stage 1 went.</Pick>
-                  <Pick on={mode === "challenge"} onClick={() => setMode("challenge")} title="Challenge">Almost every question is at the hardest level. For students aiming for Level 4.</Pick>
+                  <Pick on={mode === "challenge"} onClick={() => setMode("challenge")} title="Challenge">Every question is at the hardest level. For students aiming for Level 4.</Pick>
                 </div>
                 <label style={{ display: "block", margin: "18px 0", fontSize: 15, color: "#334155", fontWeight: 600 }}>
                   Time per session{" "}

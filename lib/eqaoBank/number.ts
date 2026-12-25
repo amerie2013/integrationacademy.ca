@@ -106,7 +106,7 @@ export const NUMBER: Template[] = [
     return mc(r, `A grain of pollen is $${sci(m, e + eb)}$ m wide. A bacterium is $${sci(b, eb)}$ m wide. How many times as wide as the bacterium is the grain of pollen?`, k, [k / 10, k * 10, k * 2], null,
       steps(`Divide the widths: $\\dfrac{${sci(m, e + eb)}}{${sci(b, eb)}}$`, `Divide the decimals: $${m} \\div ${b} = ${rd(m / b, 4)}$`, `Subtract the exponents: $10^{${e + eb} - (${eb})} = 10^{${e}}$`, `$${rd(m / b, 4)} \\times 10^{${e}} = ${k}$ times as wide`));
   }),
-  T("nb_density_true", "hard", (r) => {
+  T("nb_density_true", "medium", (r) => {
     const n = pick(r, [40, 50, 60, 80]), k = pick(r, [4, 5, 8]);
     const ok = r() > 0.5 ? ["Between any two different rational numbers there is always another rational number.", `The integers between 0 and ${n} are more dense than the multiples of ${k}.`] : ["There are infinitely many rational numbers between 0 and 1.", `The multiples of ${k} are less dense than the integers between 0 and ${n}.`];
     return ms(r, `The dots show the multiples of ${k} between 0 and ${n}. Select the TWO statements that are true.`, ok, [`The perfect squares and the integers between 0 and ${n} are equally dense.`, "Between any two consecutive integers there is always another integer."],
