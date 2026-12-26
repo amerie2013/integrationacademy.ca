@@ -1,0 +1,300 @@
+561|*Règle :* le sens négatif veut dire §1 (la position diminue).
+562|*Vitesse :* §1.
+563|*Résous :* §1.
+564|*Vérification :* §1 descend jusqu'à §2, puis monte ✓
+565|*Règle :* l'objet accélère quand §1 et §2 ont le même signe; il ralentit quand les signes diffèrent.
+566|*Factorise :* §1 et §2.
+567|*Compare les signes* (tableau ci-dessous).
+568|*Vérification :* §1 et §2 : plus rapide sur §3 ✓
+569|*Dérivée première :* §1.
+570|*Dérivée seconde :* §1.
+571|*Signification :* §1, donc la pente y augmente et le graphique se courbe vers le haut à §2 ✓
+572|*Puissances :* §1.
+573|*Dérive deux fois :* §1, §2.
+574|*Signification :* §1 pour §2 (la branche de droite se courbe vers le haut) et §3 pour §4 (la branche de gauche se courbe vers le bas) ✓
+575|impact
+576|*Vitesse :* §1; au sommet, §2 s.
+577|*Hauteur maximale :* §1 m.
+578|*Retour au sol :* §1 s.
+579|*Impact :* §1 m/s (vers le bas). Vérification : §2 diminue de 10 m/s chaque seconde à partir de §3 ✓
+580|*Moment du demi-tour :* §1 à §2; l'objet y change de sens.
+581|*Positions :* §1, §2, §3.
+582|*Déplacement :* §1 m.
+583|*Distance :* §1 m. Vérification : distance §2 déplacement ✓
+584|*Au repos :* §1 à §2 et à §3 s.
+585|*Vers l'arrière :* §1 là où le graphique est sous l'axe, sur §2.
+586|*L'accélération* est la pente du graphique de la vitesse : §1, donc §2 m/s§3.
+587|*Vérification :* la tangente ambrée à §1 à §2 a une pente de §3 ✓
+588|*§1 pour §2 :* §3 s.
+589|*Vitesse à ce moment :* §1 m/s.
+590|*Signification :* §1 passe du négatif au positif à §2, donc c'est la vitesse la plus négative : l'objet recule le plus vite à ce moment ✓
+591|horizontale
+592|*Règle de dérivation en chaîne :* §1. Extérieure §2; intérieure §3 avec §4.
+593|*Vérification du signe :* pour §1, §2, donc §3 et le graphique descend; pour §4, il monte. Tangente horizontale à §5.
+594|*Erreur courante :* oublier le facteur §1 donne §2, qui a le mauvais signe partout ✓
+595|*Couches :* extérieure §1, intérieure §2, §3.
+596|*Simplifie :* §1.
+597|*Vérification :* §1 toujours, donc §2 seulement là où §3 : §4, le bas à tangente horizontale de la figure ✓
+598|tangente verticale
+599|*Forme de puissance :* §1.
+600|*Règle de dérivation en chaîne :* §1.
+601|*Où elle n'existe pas :* à §1, le dénominateur est 0 : une tangente verticale.
+602|*Vérification :* à §1, §2; sécante §3 ✓
+603|*Récris :* §1 (la règle du quotient n'est pas nécessaire).
+604|*Exposant positif :* §1.
+605|*Vérification du signe :* pour §1, le cube est positif, donc §2 (la branche de droite descend); pour §3, §4 (la branche de gauche monte) ✓
+606|*Les taux se multiplient :* §1, avec §2 et §3.
+607|*À §1 :* §2, donc §3.
+608|*Vérification :* quand §1, la pente s'approche de 1, car le graphique se redresse le long de §2 ✓
+609|*§1 :* §2. Ici, §3, §4, §5.
+610|*Donc* §1.
+611|*§1 :* §2 pour §3, une droite de pente §4.
+612|*Conclusion :* compositions différentes, dérivées différentes. Vérification : §1 en 4 ✓
+613|*Règle du produit, avec dérivation en chaîne à l'intérieur :* §1.
+614|*Zéros :* §1 et §2. §3, §4.
+615|*Classe :* §1, donc le signe de §2 est celui de §3 : un minimum à §4, mais aucun changement de sens à §5 (tangente horizontale, puis la courbe continue de monter) ✓
+616|*Zéro :* §1; §2.
+617|*Pourquoi un maximum :* le dénominateur §1 est le plus petit à §2, donc l'inverse y est le plus grand ✓
+618|*Règle du quotient :* §1 avec §2, §3, §4, §5.
+619|*Numérateur :* §1.
+620|*Vérification :* §1 partout où elle est définie : les deux branches montent, comme le montre le graphique ✓
+621|*Vérification :* §1 quand §2, c'est-à-dire §3 et §4 : le point le plus bas de la branche de droite et le point le plus haut de la branche de gauche ✓
+622|*Même chose avec la dérivation en chaîne :* §1 ✓
+623|*Vérification :* §1 seulement à §2 : le sommet du morceau du milieu, §3 ✓
+624|*Forme radicale :* §1.
+625|*Vérification :* §1, la tangente verte à §2 ✓
+626|*Vérification :* §1, pente §2 ✓
+627|*Équation :* §1. Vérification : §2 ✓
+628|*Numérateur nul :* §1, donc §2 ou §3.
+629|*Classe* (tableau ci-dessous) : un sommet à §1 et un creux à §2 ✓
+630|*Égale à §1 :* §2.
+631|*Donc* §1 ou §2; §3, §4.
+632|*Vérification :* les deux tangentes sont parallèles (pente §1 toutes les deux), une sur chaque branche ✓
+633|*À §1 :* §2 milliers de personnes par année; §3 milliers.
+634|*À long terme :* §1 et §2.
+635|*Vérification :* §1 : la croissance continue de ralentir ✓
+636|*Coût marginal :* §1, donc §2 dollars par article.
+637|*Coût réel de l'article 201 :* §1.
+638|*Compare :* la pente de la tangente (29) sous-estime d'un cent la pente de la sécante (29.01).
+639|*Pourquoi :* la courbe se courbe vers le haut, donc chaque nouvel article coûte un peu plus que la pente à son point de départ ✓
+640|coût moyen C(x)/x
+641|$ par article
+642|*Coût moyen :* §1 dollars par article.
+643|*Pourquoi sont-ils égaux ici :* tant que l'article suivant coûte moins que la moyenne, il tire la moyenne vers le bas; dès qu'il coûte plus, il la pousse vers le haut. La moyenne est donc la plus basse là où les deux sont égaux.
+644|*Vérification :* la moyenne à 80 est §1 et à 120, §2 : les deux sont au-dessus de 14 ✓
+645|*Revenu = quantité §1 prix :* §2.
+646|*Revenu marginal :* §1, donc §2 dollars par article.
+647|*Maximum :* §1 à §2; prix §3 dollars; §4 dollars.
+648|*Vérification :* §1 et §2, les deux inférieurs à 3200 ✓
+649|*Profit :* §1.
+650|*Profit marginal :* §1, donc §2 : le 101e article ajoute environ 10 \$ de profit.
+651|*Maximum :* §1 à §2; §3 dollars.
+652|*Vérification :* à 200 articles, §1 et §2 : le revenu marginal est égal au coût marginal ✓
+653|*Taux :* §1 personnes par année.
+654|*2030 veut dire §1 :* §2 personnes par année.
+655|*Population à ce moment :* §1.
+656|*Vérification :* §1, un peu plus que 550 parce que la croissance elle-même s'accélère ✓
+657|*À §1 :* §2 L/min.
+658|*Signification :* le signe négatif veut dire que le volume diminue : le réservoir se vide à 600 L/min.
+659|*Vérification :* le taux diminue jusqu'à 0 à §1, quand le réservoir est vide et que la tangente est horizontale ✓
+660|*Le courant est le débit de charge :* §1.
+661|*À §1 :* §2 A.
+662|*Vérifie les unités :* des coulombs par seconde sont des ampères.
+663|*Remarque :* §1 a un discriminant négatif, donc le courant ne change jamais de sens ✓
+664|*À §1 :* §2 cm§3 par cm.
+665|*Interprète :* §1 est l'aire de la surface : ajouter une mince couche d'épaisseur §2 ajoute un volume d'environ (aire de la surface)§3.
+666|*Vérification :* §1 cm§2, et §3 ✓
+667|*Forme de puissance :* §1, donc §2.
+668|*À §1 :* §2 N/m.
+669|*Interprète :* à 20 m, la force est de 10 N et diminue d'environ 1 N pour chaque mètre de séparation supplémentaire.
+670|*Vérification :* §1, une diminution d'environ §2 N ✓
+671|§1 (extrémité)
+672|§1 (critique)
+673|forme
+674|type
+675|point
+676|ordonnée à l'origine
+677|cloison y
+678|Clôture : deux côtés de longueur x, trois de longueur y.
+679|Matériau = base + quatre côtés (sans dessus).
+680|Aire totale A = 2πr² + 2πrh.
+681|billets
+682|verdict
+683|test non concluant
+684|L'affiche ajoute 4 + 4 = 8 cm à la largeur et 6 + 6 = 12 cm à la hauteur.
+685|§1 (extrémité)
+686|prix
+687|locations
+688|*Méthode.* On obtient une approximation du taux instantané à §1 avec la pente d'une courte sécante, §2. Les angles sont en <em>radians</em>; en degrés, les nombres seraient faux.
+689|*Les deux valeurs.* §1 exactement, et §2.
+690|*Pente de la sécante.* §1.
+691|*Compare avec le cosinus.* §1. L'estimation concorde à trois décimales, un premier indice que la pente de §2 est §3.
+692|*Vérification avec une sécante centrée.* §1, encore plus près ✓
+693|*Lis le graphique.* La pente est l'inclinaison de la tangente : positive quand la courbe monte, 0 à un sommet ou à un creux, négative quand elle descend.
+694|*À §1.* La courbe traverse sa droite médiane en montant aussi fortement que possible. Près de 0, §2, donc la pente est §3.
+695|*À §1.* C'est le sommet §2 : la tangente est horizontale, pente §3.
+696|*À §1.* La courbe traverse la droite médiane en descendant, l'image miroir de §2 : pente §3.
+697|*Régularité.* §1 Les pentes sont exactement les valeurs de §2 ✓
+698|pente de §1
+699|*Pourquoi c'est important.* La dérivée de §1 en 0 est §2. La substitution donne §3; on examine donc des valeurs.
+700|*Tableau.* §1
+701|*Tendance.* L'écart avec 1 est divisé par environ 100 chaque fois que §1 est divisé par 10 (il est près de §2).
+702|*Raison géométrique.* Près de 0, le graphique de §1 colle à la droite §2 (figure), donc §3 et le rapport est presque 1.
+703|*Vérification avec §1 négatif.* §2 : la même valeur, puisque les deux parties changent de signe ✓
+704|près de l'origine, les deux graphiques sont presque identiques
+705|*Valeurs.* §1; §2.
+706|*Compare.* §1. La pente est l'<em>opposé</em> de cette valeur.
+707|*Pourquoi négative?* Entre 0 et §1, la courbe du cosinus descend, donc ses pentes sont négatives, tandis que §2 y est positif. La courbe bleue §3 suit ces pentes.
+708|*Vérification à un sommet.* À §1, le cosinus atteint son maximum (pente 0), et §2 ✓
+709|*Lis le modèle.* Amplitude 3 m, droite médiane 5 m, période §1 h. À §2, la profondeur est de 5 m et augmente; à §3, elle atteint son maximum de 8 m.
+710|*Taux moyen.* §1 m/h (sécante ambrée).
+711|*Taux instantané.* §1, donc §2 m/h (tangente verte).
+712|*Compare.* La marée monte le plus vite à minuit (au passage de la droite médiane) et ralentit jusqu'à 0 à marée haute; le taux instantané au début est donc plus grand que la moyenne sur 3 heures.
+713|*Vérification.* §1 : l'amplitude fois le coefficient de §2, une régularité que la section 4.3 expliquera ✓
+714|*Règles.* §1 et §2. Les multiples constants et les sommes se traitent exactement comme pour les polynômes.
+715|*Terme à terme.* §1; §2.
+716|*Résultat.* §1.
+717|*Attention au signe.* Le moins de §1 se combine avec le §2 pour donner §3.
+718|*Vérification à §1.* §2. Sécante : §3, §4; pente §5 ✓
+719|y′ traverse 0 exactement là où y a son sommet et son creux
+720|*Forme décimale.* §1, donc §2.
+721|*Vérification.* À §1 : §2 ✓
+722|*Structure.* Un produit de §1 et de §2; utilise donc §3.
+723|*Erreur courante.* §1 n'est pas la dérivée d'un produit.
+724|*Vérification à §1.* §2. Le graphique traverse l'axe en §3 en descendant fortement ✓
+725|*Identité de Pythagore.* §1, donc la dérivée est §2.
+726|*Interprète.* §1 : §2 est croissante sur chaque branche, jamais plus lentement qu'avec une pente de 1 (en §3).
+727|*Vérification.* À §1 : §2. Sécante : §3 ✓
+728|*Le cycle.* En dérivant plusieurs fois : §1. Après 4 étapes, on revient au point de départ.
+729|*Utilise le reste.* §1 : deux cycles complets (qui ne changent rien) plus 2 étapes.
+730|*Deux étapes à partir de §1.* §2.
+731|*Vérification.* §1 ✓
+732|ordre
+733|dérivée
+734|dérivée 10e : −cos x
+735|*Règle de dérivation en chaîne.* Fonction extérieure §1; intérieure §2, §3. Dérive l'extérieure, garde l'intérieur, multiplie par §4.
+736|*Multiplie par 3.* §1.
+737|*Pourquoi le 3 apparaît.* §1 parcourt son cycle 3 fois plus vite que §2 (période §3), donc ses pentes sont 3 fois plus fortes.
+738|*Vérification.* La pente la plus forte de §1 est §2 (amplitude fois fréquence). À §3, §4 : la courbe y traverse la droite médiane en descendant ✓
+739|*Couches.* Extérieure §1, intérieure §2, §3.
+740|*Différent de §1.* §2 met l'angle au carré; §3 met la valeur au carré (exemple suivant).
+741|*Interprète.* Le facteur §1 augmente, donc les oscillations deviennent plus rapides et plus raides quand §2 augmente (figure).
+742|*Vérification.* À §1, §2 : la tangente est horizontale à l'origine, contrairement à §3 ✓
+743|les vagues se resserrent quand |x| augmente, parce que la fonction intérieure x² s'accélère
+744|*Récris.* §1 veut dire §2. Extérieure §3, intérieure §4, §5.
+745|*Règle de dérivation en chaîne.* §1.
+746|*Identité de l'angle double.* §1, donc §2.
+747|*Interprète.* §1 a une période de §2 et se situe entre 0 et 1; sa tangente est horizontale là où §3 : à §4 — ses minimums et ses maximums.
+748|*Vérification.* À §1 : §2, sa montée la plus forte, à mi-chemin entre le minimum à 0 et le maximum à §3 ✓
+749|*Règle de dérivation en chaîne.* Intérieure §1, §2. Le §3 déplace le graphique vers le haut et a pour dérivée 0.
+750|*À §1.* §2. (cos 1 veut dire 1 radian.)
+751|*Vérification.* §1 ✓. La plus grande pente possible est §2, donc 0.849 est raisonnable.
+752|*Dérivée.* Règle du produit, avec la dérivation en chaîne pour §1 : §2.
+753|*Vérification.* §1; la droite donne §2 : presque la même valeur ✓
+754|*Vitesse (règle de dérivation en chaîne).* §1 cm/s.
+755|*Accélération.* §1 cm/s².
+756|*Module maximal de la vitesse.* §1, avec égalité quand §2. Alors §3, donc §4 : la masse va le plus vite quand elle passe par la position de repos.
+757|*Relation.* §1. L'accélération est toujours dirigée vers le centre et proportionnelle au déplacement : c'est un mouvement harmonique simple, §2 avec §3.
+758|*Vérification avec des valeurs.* §1 Aux extrémités, la vitesse est 0 et la force de rappel est la plus grande; au milieu, c'est l'inverse ✓
+759|vitesse max
+760|*Lis le modèle.* Droite médiane 20 m, rayon 18 m, période §1 s. À §2, le passager est au point le plus bas, §3 m.
+761|*Taux (règle de dérivation en chaîne).* §1 m/s.
+762|*À 15 s.* §1 m/s. La hauteur est de §2 m, au niveau du moyeu.
+763|*Montée la plus rapide.* §1 est au plus 1, donc §2, atteint quand §3 : §4
+764|*Vérification.* Au niveau du moyeu, le mouvement du passager est vertical, à la pleine vitesse de la roue, §1 m/s ✓
+765|*Règle de dérivation en chaîne.* §1 heures par jour.
+766|*Jour 80.* L'angle est 0 et §1 : §2 h/jour.
+767|*Convertis.* §1 minutes par jour.
+768|*Interprète.* Le jour 80 (vers le 21 mars) est l'équinoxe du printemps : la courbe de la durée du jour traverse sa droite médiane de 12 h, là où une sinusoïde varie le plus vite.
+769|*Vérification.* Le jour le plus long, §1, l'angle est §2, donc §3 : la durée du jour change à peine près du solstice ✓
+770|pente ≈ 0.052 h/jour
+771|jour
+772|heures
+773|*Modèle.* Aire §1, donc §2, pour §3.
+774|*Nombre critique.* §1 (la seule solution dans §2).
+775|*Classe.* §1 sur §2, donc §3 est un maximum.
+776|*Aire maximale.* §1 cm².
+777|*Vérification géométrique.* Si on prend un côté comme base, la hauteur est §1, la plus grande (10 cm) quand l'autre côté est perpendiculaire à la base ✓ §2
+778|*Vitesse angulaire.* §1 rad/s.
+779|*Grandeur maximale.* §1, avec égalité quand §2 : §3, donc §4.
+780|*Où est alors le pendule?* §1, donc §2 : il passe par la verticale, le point le plus bas de son oscillation.
+781|*Aux extrémités* (§1), §2 et le pendule est momentanément au repos.
+782|*Vérification.* §1 rad/s ✓
+783|*Dérivée.* §1 (dérivation en chaîne pour §2).
+784|*Tangente.* Pente 0 en passant par §1 : §2.
+785|*Pourquoi un maximum.* §1 et §2, donc §3 toujours; les deux bornes sont atteintes à §4 ✓
+786|*Dérivée première (règle du produit).* §1.
+787|*Dérivée seconde.* Dérive chaque terme : §1; §2.
+788|*Combine.* §1.
+789|*À §1.* §2.
+790|*Interprète.* §1 : à §2, le graphique se courbe vers le bas, et §3, donc il y descend ✓
+791|*Méthode.* Sur un intervalle fermé, compare §1 aux nombres critiques et aux extrémités.
+792|*Nombres critiques.* §1.
+793|*Valeurs.* §1
+794|*Conclusion.* Plus petite valeur : §1 à §2; plus grande : §3 à §4. Remarque que l'extrémité §5 n'est <em>pas</em> le maximum, même si elle est la plus à droite ✓
+795|*Dérivée première.* §1. Comme §2, §3 partout.
+796|*Croissante.* §1 seulement en des points isolés (§2), où le graphique devient horizontal un instant sans jamais descendre. Donc §3 est croissante.
+797|*Points d'inflexion.* §1 change de signe à §2 et à §3; §4 et §5.
+798|*Vérification.* Les deux points sont sur la droite §1 (en gris), parce que §2 à cet endroit; la courbe ondule autour de cette droite ✓
+799|*Règle de dérivation en chaîne.* §1 m/h.
+800|*À §1.* §2 m/h.
+801|*Interprète.* Le signe négatif veut dire que l'eau descend : environ 0.68 m par heure. La hauteur est alors de §1 m.
+802|*Compare.* La descente la plus rapide est §1 m/h à §2 h, à mi-marée.
+803|*Vérification.* §1 m en 0.01 h, c'est-à-dire §2 m/h ✓
+804|*Quotient :* §1 avec §2, §3 (radians).
+805|*Compare :* §1. Le petit écart est l'erreur du quotient à droite, environ §2 ✓
+806|*Pourquoi centrer :* une sécante de §1 à §2 équilibre la courbure des deux côtés, donc son erreur est beaucoup plus petite.
+807|*Compare :* §1 : concordance à cinq décimales ✓
+808|pente = cos x
+809|*Règle :* la pente de §1 à tout §2 est §3.
+810|*Évalue* (tableau ci-dessous).
+811|*Régularité :* positive avant §1 (la courbe monte), négative après (elle descend); les pentes sont symétriques par rapport à §2, comme la bosse de la courbe du sinus.
+812|*Vérification :* la courbe est la plus raide près de 0 et de §1, où §2 est presque 1 ✓
+813|*Pourquoi c'est important :* c'est la pente de §1 à §2, qui devrait être 0 parce que le cosinus y atteint son sommet.
+814|*Valeurs* (tableau ci-dessous) : §1, §2, §3.
+815|*Tendance :* chaque valeur est environ §1, donc elle diminue vers 0.
+816|*Conclusion :* §1; le graphique a un trou à l'origine ✓
+817|x (degrés)
+818|*Convertis :* §1 degrés égalent §2 radians, donc §3.
+819|*Règle de dérivation en chaîne :* pente §1; en 0, c'est §2.
+820|*Signification :* en degrés, le graphique est étiré horizontalement 57.3 fois; il est donc 57.3 fois moins incliné.
+821|*Conclusion :* c'est seulement en radians que la pente de §1 est exactement §2; voilà pourquoi le calcul différentiel utilise les radians ✓
+822|monte
+823|descend
+824|*La pente est §1 :* il faut §2.
+825|*Cercle unitaire :* le cosinus est positif dans les quadrants I et IV : §1 et §2.
+826|*Sur le graphique :* les parties vertes montent; la courbe change de sens au sommet §1 et au creux §2.
+827|*Idée :* ajouter 1 déplace chaque point de 1 vers le haut; chaque tangente se déplace donc aussi vers le haut, en gardant sa pente.
+828|*Vérification :* la courbe grise §1 a la même pente §2 à §3 ✓
+829|*La vitesse est la pente :* §1.
+830|*À §1 :* §2, donc §3 cm/s.
+831|*Position à ce moment :* §1 cm, après son sommet de 12 cm.
+832|*Signification :* déplacement positif, vitesse négative : la masse revient vers le centre ✓
+833|sécante
+834|*Moyen (sécante) :* §1.
+835|*Instantané (tangente) :* §1.
+836|*Compare :* la tangente au milieu de l'intervalle est plus raide que la sécante.
+837|*Pourquoi :* le cosinus descend lentement près de 0 et vite près de §1; la moyenne combine les deux, tandis que la pente au milieu est déjà assez forte ✓
+838|*Règles :* §1, §2, §3; les sommes et les multiples constants se conservent.
+839|*Terme à terme :* §1.
+840|*Vérification :* §1, la pente de la tangente verte à §2 ✓
+841|*Vérification décimale :* ordonnée à l'origine §1; à §2 : §3 ✓
+842|*Règle du produit :* §1, §2 : §3.
+843|*Identité :* §1.
+844|*Vérification par une autre méthode :* §1, donc §2 ✓
+845|*Règle du quotient :* §1, §2; §3, §4.
+846|*Vérification à §1 :* §2 : la courbe remonte du creux près de §3 ✓
+847|*Vérification :* toujours négative, donc §1 descend sur chaque branche; à §2, la pente est §3 ✓
+848|*Écris sous forme de quotient :* §1, donc §2, §3.
+849|*Vérification :* à §1, §2, donc la pente est 0 : le bas de la branche en forme de U ✓
+850|*Règle du produit :* §1, §2; §3, §4.
+851|*Vérification à §1 :* §2 : la courbe traverse l'axe en descendant ✓
+852|*Dérive plusieurs fois :* §1; §2; §3.
+853|*En 0 :* §1.
+854|*Quatrième :* §1.
+855|*Pourquoi :* §1 et §2 redeviennent eux-mêmes après quatre dérivées, donc leur somme aussi ✓
+856|*Pose §1 :* §2.
+857|*Résous sur §1 :* le sinus est négatif dans les quadrants III et IV : §2 et §3.
+858|*Hauteurs :* §1; §2.
+859|*Classe :* §1 passe de §2 à §3 (max) et de §4 à §5 (min) ✓
+860|*Règle de dérivation en chaîne :* extérieure §1, intérieure §2, §3.

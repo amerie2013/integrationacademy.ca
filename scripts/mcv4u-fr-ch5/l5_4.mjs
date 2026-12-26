@@ -3,6 +3,7 @@
 // logarithmique (x^x), les dérivées secondes et les caractéristiques des courbes
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { chart } from "../mcv4u-fr-ch3/csign.mjs";
 
 export const TITLE = "5.4 Règles de dérivation des fonctions exponentielles";
 export const ID = lessonId(5, 4);
@@ -61,24 +62,46 @@ export const blocks = () => [
   ])}`),
 
   examples([
-    ["Produit et dérivation en chaîne", S`Dérive \(y=e^{3x}\sin(2x)\).`,
-      [S`\(3e^{3x}\sin2x+e^{3x}\cdot2\cos2x\).`],
-      S`\(y'=e^{3x}(3\sin2x+2\cos2x)\)`],
+    ["Produit et chaîne", S`Dérive \(y=e^{3x}\sin(2x)\).`,
+      [S`<b>Structure.</b> Un produit \(uv\) avec \(u=e^{3x}\) et \(v=\sin2x\); chaque facteur nécessite la dérivation en chaîne.`,
+        S`<b>Morceaux.</b> \(u'=3e^{3x}\); \(v'=2\cos2x\).`,
+        S`<b>Règle du produit.</b> \(y'=3e^{3x}\sin2x+e^{3x}\cdot2\cos2x\).`,
+        S`<b>Factorise.</b> \(y'=e^{3x}(3\sin2x+2\cos2x)\). Comme \(e^{3x}\gt0\), le signe de \(y'\) est le signe de \(3\sin2x+2\cos2x\).`,
+        S`<b>Vérification en 0.</b> \(y'(0)=1\cdot(0+2)=2\). Sécante : \(\frac{e^{0.003}\sin0.002}{0.001}\approx2.006\) ✓`],
+      S`\(y'=e^{3x}(3\sin2x+2\cos2x)\)`,
+      plane({ view: { xmin: -1, xmax: 1.6, ymin: -6, ymax: 12 }, curves: [{ f: (x) => Math.exp(3 * x) * Math.sin(2 * x), color: "violet", label: "y = e³ˣ sin 2x" }, { f: (x) => 2 * x, a: -0.6, b: 0.6, color: "green", label: "pente 2" }], points: [{ x: 0, y: 0, label: "(0, 0)", color: "red" }], step: { x: 0.5, y: 2 } })],
     ["Dérivation logarithmique", S`Dérive \(y=x^x\) (\(x\gt0\)) et trouve \(y'(2)\).`,
-      [S`\(\ln y=x\ln x\Rightarrow\frac{y'}{y}=\ln x+1\).`, S`\(y'=x^x(\ln x+1)\); en 2 : \(4(\ln2+1)\).`],
+      [S`<b>Pourquoi une nouvelle méthode?</b> La règle de la puissance exige un exposant constant; la règle de l'exponentielle exige une base constante. Ici, les deux varient.`,
+        S`<b>Prends ln.</b> \(\ln y=\ln(x^x)=x\ln x\).`,
+        S`<b>Dérive les deux membres.</b> À gauche (dérivation en chaîne) : \(\frac{1}{y}y'\). À droite (règle du produit) : \(\ln x+x\cdot\frac1x=\ln x+1\).`,
+        S`<b>Résous.</b> \(y'=y(\ln x+1)=x^x(\ln x+1)\). En 2 : \(4(\ln2+1)\approx4(1.693)\approx6.773\).`,
+        S`<b>Vérification.</b> \(\frac{2.001^{2.001}-4}{0.001}\approx6.78\) ✓. De plus, \(y'=0\) à \(\ln x=-1\), \(x=\frac1e\) : le point le plus bas de la figure.`],
       S`\(y'=x^x(\ln x+1)\); \(y'(2)\approx6.773\)`,
-      plane({ view: { xmin: -0.1, xmax: 2.5, ymin: -0.5, ymax: 8 }, curves: [{ f: (x) => x ** x, a: 0.01, b: 2.5, color: "violet" }, { f: (x) => 4 + 6.773 * (x - 2), color: "green", a: 1.5, b: 2.5 }], points: [{ x: 1 / E, y: (1 / E) ** (1 / E), label: "min (1/e, 0.69)", color: "blue" }, { x: 2, y: 4, label: "(2, 4)", color: "red" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -0.1, xmax: 2.5, ymin: -0.5, ymax: 8 }, curves: [{ f: (x) => x ** x, a: 0.01, b: 2.5, color: "violet", label: "y = xˣ" }, { f: (x) => 4 + 6.773 * (x - 2), color: "green", a: 1.5, b: 2.5, label: "pente ≈ 6.77" }], points: [{ x: 1 / E, y: (1 / E) ** (1 / E), label: "min (1/e, 0.69)", color: "blue" }, { x: 2, y: 4, label: "(2, 4)", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Toujours décroissante", S`Montre que \(y=\frac{x^2+1}{e^x}\) n'est jamais croissante.`,
-      [S`\(y=(x^2+1)e^{-x}\Rightarrow y'=2xe^{-x}-(x^2+1)e^{-x}\).`, S`\(=-(x^2-2x+1)e^{-x}=-(x-1)^2e^{-x}\le0\).`],
+      [S`<b>Récris.</b> \(y=(x^2+1)e^{-x}\), un produit (plus facile que la règle du quotient).`,
+        S`<b>Règle du produit.</b> \(y'=2xe^{-x}+(x^2+1)(-e^{-x})=e^{-x}(2x-x^2-1)\).`,
+        S`<b>Factorise.</b> \(2x-x^2-1=-(x^2-2x+1)=-(x-1)^2\), donc \(y'=-(x-1)^2e^{-x}\).`,
+        S`<b>Signe.</b> \((x-1)^2\ge0\) et \(e^{-x}\gt0\), donc \(y'\le0\) partout, égale à 0 seulement à \(x=1\). ${chart({ cuts: [[1, "1"]], d: ["y'", (x) => -((x - 1) ** 2) * Math.exp(-x)], f: "y" })}`,
+        S`<b>Conclusion.</b> Le graphique devient horizontal à \((1,\frac2e)\), mais il descend des deux côtés : aucun changement de sens ✓`],
       S`\(y'=-(x-1)^2e^{-x}\le0\) : décroissante partout, avec un point à tangente horizontale en \(x=1\)`,
-      plane({ view: { xmin: -2, xmax: 5, ymin: -0.5, ymax: 6 }, curves: [{ f: (x) => (x * x + 1) * Math.exp(-x), a: -1.6, b: 5, color: "violet" }], points: [{ x: 1, y: 2 / E, label: "plat (1, 2/e)", color: "red" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -2, xmax: 5, ymin: -0.5, ymax: 6 }, curves: [{ f: (x) => (x * x + 1) * Math.exp(-x), a: -1.6, b: 5, color: "violet", label: "y = (x² + 1)/eˣ" }], points: [{ x: 1, y: 2 / E, label: "plat (1, 2/e)", color: "red" }], step: { x: 1, y: 1 } })],
     ["ln d'une somme d'exponentielles", S`Pour \(y=\ln(e^{2x}+1)\), trouve \(y'(0)\).`,
-      [S`\(y'=\frac{2e^{2x}}{e^{2x}+1}\); en 0 : \(\frac22\).`],
-      S`\(y'(0)=1\)`],
+      [S`<b>ln à l'extérieur.</b> \(\frac{d}{dx}\ln g=\frac{g'}{g}\) avec \(g=e^{2x}+1\).`,
+        S`<b>Dérivée intérieure.</b> \(g'=2e^{2x}\).`,
+        S`<b>Donc</b> \(y'=\dfrac{2e^{2x}}{e^{2x}+1}\); en 0 : \(\dfrac{2}{1+1}=1\).`,
+        S`<b>Comportement à long terme.</b> Pour un grand \(x\), \(y'\to2\) (le graphique s'approche de la droite \(y=2x\)); pour un \(x\) très négatif, \(y'\to0\) (il s'aplatit vers \(y=0\)).`,
+        S`<b>Vérification.</b> \(y(0)=\ln2\approx0.693\); \(\frac{y(0.001)-y(0)}{0.001}\approx1.000\) ✓`],
+      S`\(y'(0)=1\)`,
+      plane({ view: { xmin: -3, xmax: 2.5, ymin: -0.5, ymax: 5.5 }, curves: [{ f: (x) => Math.log(Math.exp(2 * x) + 1), color: "violet", label: "y = ln(e²ˣ + 1)" }, { f: (x) => 2 * x, a: 0.5, b: 2.5, color: "gray", label: "y = 2x" }, { f: (x) => Math.log(2) + x, a: -1.2, b: 1, color: "green", label: "pente 1" }], points: [{ x: 0, y: Math.log(2), label: "(0, ln 2)", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Les points d'inflexion de la courbe en cloche", S`Trouve les points d'inflexion de \(y=e^{-x^2}\).`,
-      [S`\(y'=-2xe^{-x^2}\); \(y''=-2e^{-x^2}+4x^2e^{-x^2}=(4x^2-2)e^{-x^2}\).`, S`\(y''=0\Rightarrow x=\pm\frac1{\sqrt2}\approx\pm0.707\); \(y=e^{-1/2}\approx0.607\).`],
+      [S`<b>Dérivée première.</b> \(y'=e^{-x^2}\cdot(-2x)=-2xe^{-x^2}\).`,
+        S`<b>Dérivée seconde (règle du produit).</b> \(y''=-2e^{-x^2}+(-2x)(-2x)e^{-x^2}=(4x^2-2)e^{-x^2}\).`,
+        S`<b>Zéros.</b> \(4x^2-2=0\Rightarrow x=\pm\frac{1}{\sqrt2}\approx\pm0.707\); hauteur \(e^{-1/2}\approx0.607\).`,
+        S`<b>Changement de signe.</b> ${chart({ kind: "conc", cuts: [[-Math.SQRT1_2, "-\\tfrac{1}{\\sqrt2}"], [Math.SQRT1_2, "\\tfrac{1}{\\sqrt2}"]], d: ["y''", (x) => (4 * x * x - 2) * Math.exp(-x * x)], f: "y" })}`,
+        S`<b>Interprète.</b> La cloche se courbe vers le bas au milieu et vers le haut aux extrémités; le changement se produit à \(x=\pm0.707\), où elle est la plus raide ✓`],
       S`points d'inflexion \(\left(\pm0.707,0.607\right)\)`,
-      plane({ view: { xmin: -3, xmax: 3, ymin: -0.2, ymax: 1.3 }, curves: [{ f: (x) => Math.exp(-x * x), color: "violet" }], points: [{ x: Math.SQRT1_2, y: Math.exp(-0.5), label: "inflexion", color: "red" }, { x: -Math.SQRT1_2, y: Math.exp(-0.5), label: "inflexion", color: "red" }], step: { x: 0.5, y: 0.25 } })],
+      plane({ view: { xmin: -3, xmax: 3, ymin: -0.2, ymax: 1.3 }, curves: [{ f: (x) => Math.exp(-x * x), color: "violet", label: "y = e^(−x²)" }], points: [{ x: Math.SQRT1_2, y: Math.exp(-0.5), label: "inflexion", color: "red" }, { x: -Math.SQRT1_2, y: Math.exp(-0.5), label: "inflexion", color: "red" }], step: { x: 0.5, y: 0.25 } })],
   ]),
 
   practice([

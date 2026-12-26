@@ -2,6 +2,7 @@
 // infinies, lois des limites, limites par factorisation et rationalisation, et choix de paramètres pour assurer la continuité
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "1.4 Limites et continuité";
 export const ID = lessonId(1, 4);
@@ -58,23 +59,45 @@ export const blocks = () => [
 
   examples([
     ["Une discontinuité non essentielle", S`La fonction \(f(x)=\dfrac{x^2-1}{x-1}\) est-elle continue en \(x=1\)? Comment peut-on la rendre continue?`,
-      [S`\(f(1)\) n'est pas définie, donc la fonction n'est pas continue.`, S`\(\lim_{x\to1}\frac{(x-1)(x+1)}{x-1}=\lim_{x\to1}(x+1)=2\).`, S`En définissant \(f(1)=2\), on bouche le trou.`],
+      [S`<b>Règle.</b> \(f\) est continue en \(x=a\) lorsque trois conditions sont remplies : (1) \(f(a)\) est définie; (2) \(\lim_{x\to a}f(x)\) existe; (3) les deux sont égales.`,
+        S`<b>Condition 1.</b> \(f(1)=\frac{0}{0}\) n'est pas définie, donc \(f\) n'est <em>pas</em> continue en 1.`,
+        S`<b>Condition 2 : la limite.</b> Factorise : \(\dfrac{(x-1)(x+1)}{x-1}=x+1\) pour \(x\ne1\), donc \(\displaystyle\lim_{x\to1}f(x)=\lim_{x\to1}(x+1)=2\).`,
+        S`<b>Classe la discontinuité.</b> La limite existe, mais il manque le point : le graphique est la droite \(y=x+1\) avec un trou en \((1,2)\). C'est une discontinuité <em>réductible</em>.`,
+        S`<b>Répare.</b> Définis \(f(1)=2\). Les trois conditions sont maintenant remplies. Vérification : \(f(0.99)=1.99\) et \(f(1.01)=2.01\) sont tous deux près de la nouvelle valeur 2 ✓`],
       S`non essentielle; définir \(f(1)=2\)`,
-      plane({ view: { xmin: -2, xmax: 4, ymin: -1, ymax: 5 }, curves: [{ f: (x) => x + 1, a: -2, b: 0.97, color: "violet" }, { f: (x) => x + 1, a: 1.03, b: 4, color: "violet" }], points: [{ x: 1, y: 2, label: "(1, 2) trou", color: "amber", open: true }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -2, xmax: 4, ymin: -1, ymax: 5 }, curves: [{ f: (x) => x + 1, a: -2, b: 0.97, color: "violet", label: "y = (x² − 1)/(x − 1)" }, { f: (x) => x + 1, a: 1.03, b: 4, color: "violet" }], points: [{ x: 1, y: 2, label: "(1, 2) trou", color: "amber", open: true }], step: { x: 1, y: 1 } })],
     ["Choisir k pour la continuité", S`Trouve \(k\) pour que \(f(x)=2x+1\) pour \(x\le2\) et \(f(x)=x^2+k\) pour \(x>2\) soit continue.`,
-      [S`Limite à gauche et \(f(2)\) : \(2(2)+1=5\). Limite à droite : \(4+k\).`, S`\(4+k=5\Rightarrow k=1\).`],
+      [S`<b>Où peut-il y avoir une rupture?</b> Chaque morceau est un polynôme, donc il est continu sur son propre intervalle. Le seul danger est le raccord à \(x=2\).`,
+        S`<b>Côté gauche et valeur.</b> \(f(2)=2(2)+1=5\), et \(\displaystyle\lim_{x\to2^-}(2x+1)=5\).`,
+        S`<b>Côté droit.</b> \(\displaystyle\lim_{x\to2^+}(x^2+k)=4+k\).`,
+        S`<b>Fais-les se rejoindre.</b> La continuité exige \(4+k=5\), donc \(k=1\).`,
+        S`<b>Vérification.</b> Avec \(k=1\) : \(f(2.01)=4.0401+1=5.0401\), près de \(f(2)=5\); \(f(1.99)=4.98\), aussi près ✓. Les deux morceaux se rejoignent en \((2,5)\) sans saut.`],
       S`\(k=1\)`,
-      plane({ view: { xmin: -1, xmax: 4, ymin: -1, ymax: 18 }, curves: [{ f: (x) => 2 * x + 1, a: -1, b: 2, color: "violet" }, { f: (x) => x * x + 1, a: 2, b: 4, color: "green" }], points: [{ x: 2, y: 5, label: "(2, 5)", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -1, xmax: 4, ymin: -1, ymax: 18 }, curves: [{ f: (x) => 2 * x + 1, a: -1, b: 2, color: "violet", label: "y = 2x + 1" }, { f: (x) => x * x + 1, a: 2, b: 4, color: "green", label: "y = x² + 1" }], points: [{ x: 2, y: 5, label: "(2, 5)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Lois des limites", S`Évalue \(\displaystyle\lim_{x\to2}\dfrac{x^3+1}{x+2}\) et nomme les lois utilisées.`,
-      [S`La limite du dénominateur est \(4\ne0\), donc la loi du quotient s'applique.`, S`Lois de la somme et de la puissance : \(\lim(x^3+1)=8+1=9\); \(\lim(x+2)=4\).`],
-      S`\(\tfrac94=2.25\)`],
+      [S`<b>Vérifie d'abord le dénominateur.</b> La loi du quotient \(\lim\frac{f}{g}=\frac{\lim f}{\lim g}\) ne fonctionne que si \(\lim g\ne0\). Ici, \(\lim_{x\to2}(x+2)=4\ne0\) ✓`,
+        S`<b>Numérateur.</b> Loi de la somme : \(\lim(x^3+1)=\lim x^3+\lim1\). Loi de la puissance : \(\lim x^3=(\lim x)^3=2^3=8\). Loi de la constante : \(\lim1=1\). Total : \(9\).`,
+        S`<b>Dénominateur.</b> Encore la loi de la somme : \(\lim x+\lim2=2+2=4\).`,
+        S`<b>Loi du quotient.</b> \(\dfrac{9}{4}=2.25\).`,
+        S`<b>Vérification.</b> Les lois montrent que, pour une fonction rationnelle dont le dénominateur n'est pas nul, la limite est simplement la valeur : \(\frac{2^3+1}{2+2}=\frac94\) ✓. Numériquement, \(x=2.01\) donne \(\frac{9.120601}{4.01}\approx2.2745\), et \(x=1.99\) donne \(\approx2.2255\) : on se rapproche de 2.25.`],
+      S`\(\tfrac94=2.25\)`,
+      plane({ view: { xmin: -1, xmax: 4, ymin: -1, ymax: 6 }, curves: [{ f: (x) => (x ** 3 + 1) / (x + 2), a: -1, b: 4, color: "violet", label: "y = (x³ + 1)/(x + 2)" }], points: [{ x: 2, y: 2.25, label: "(2, 2.25)", color: "red" }], step: { x: 1, y: 1 } }, "ni trou ni asymptote près de x = 2 : la substitution fonctionne")],
     ["Factoriser un polynôme du troisième degré", S`Évalue \(\displaystyle\lim_{x\to-2}\dfrac{x^3+8}{x+2}\).`,
-      [S`Somme de cubes : \(x^3+8=(x+2)(x^2-2x+4)\).`, S`\(\lim_{x\to-2}(x^2-2x+4)=4+4+4\).`],
-      S`\(12\)`],
+      [S`<b>Substitution.</b> \(\frac{-8+8}{-2+2}=\frac00\) : forme indéterminée, donc \(x+2\) doit être un facteur du numérateur.`,
+        S`<b>Somme de cubes.</b> \(a^3+b^3=(a+b)(a^2-ab+b^2)\) avec \(a=x\), \(b=2\) : \(x^3+8=(x+2)(x^2-2x+4)\).`,
+        S`<b>Simplifie.</b> Pour \(x\ne-2\), l'expression est égale à \(x^2-2x+4\).`,
+        S`<b>Évalue.</b> \(\displaystyle\lim_{x\to-2}(x^2-2x+4)=4+4+4=12\).`,
+        S`<b>Vérification.</b> Développe pour confirmer la factorisation : \((x+2)(x^2-2x+4)=x^3-2x^2+4x+2x^2-4x+8=x^3+8\) ✓. Numériquement, \(x=-1.99\) donne \(\frac{0.119401}{0.01}\approx11.94\) ✓`],
+      S`\(12\)`,
+      plane({ view: { xmin: -4, xmax: 2, ymin: -1, ymax: 16 }, curves: [{ f: (x) => x * x - 2 * x + 4, a: -4, b: -2.06, color: "violet", label: "y = (x³ + 8)/(x + 2)" }, { f: (x) => x * x - 2 * x + 4, a: -1.94, b: 2, color: "violet" }], points: [{ x: -2, y: 12, label: "trou (−2, 12)", color: "amber", open: true }], step: { x: 1, y: 2 } })],
     ["Classer chaque discontinuité", S`Classe les discontinuités de \(f(x)=\dfrac{x-2}{x^2-4}\).`,
-      [S`\(f(x)=\frac{x-2}{(x-2)(x+2)}=\frac1{x+2}\) pour \(x\ne2\).`, S`En \(x=2\) : la limite \(\frac14\) existe, \(f(2)\) n'est pas définie → non essentielle. En \(x=-2\) : \(\frac1{x+2}\to\pm\infty\) → infinie.`],
+      [S`<b>Où f n'est-elle pas définie?</b> \(x^2-4=0\) à \(x=2\) et \(x=-2\). Ce sont les seuls candidats.`,
+        S`<b>Simplifie.</b> \(f(x)=\dfrac{x-2}{(x-2)(x+2)}=\dfrac{1}{x+2}\) pour \(x\ne\pm2\).`,
+        S`<b>À \(x=2\).</b> \(\lim_{x\to2}\frac1{x+2}=\frac14\) existe, mais \(f(2)\) n'est pas définie : une discontinuité <em>réductible</em>, un trou en \((2,\tfrac14)\).`,
+        S`<b>À \(x=-2\).</b> Le dénominateur simplifié est 0 tandis que le numérateur est 1, donc \(\frac1{x+2}\to\pm\infty\) : une discontinuité <em>infinie</em> (asymptote verticale).`,
+        S`<b>Vérifie les signes à \(-2\).</b> ${tv(["\\(x\\)", "−2.01", "−1.99"], ["\\(\\frac1{x+2}\\)", "−100", "100"])} Vers le bas à gauche, vers le haut à droite ✓`],
       S`non essentielle en 2 (trou en \((2,\tfrac14)\)); infinie en \(-2\)`,
-      plane({ view: { xmin: -6, xmax: 4, ymin: -4, ymax: 4 }, curves: [{ f: (x) => 1 / (x + 2), a: -6, b: -2.25, color: "violet" }, { f: (x) => 1 / (x + 2), a: -1.75, b: 1.97, color: "violet" }, { f: (x) => 1 / (x + 2), a: 2.03, b: 4, color: "violet" }], vlines: [{ x: -2, color: "red", dash: true }], points: [{ x: 2, y: 0.25, label: "trou (2, ¼)", color: "amber", open: true }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -6, xmax: 4, ymin: -4, ymax: 4 }, curves: [{ f: (x) => 1 / (x + 2), a: -6, b: -2.25, color: "violet" }, { f: (x) => 1 / (x + 2), a: -1.75, b: 1.97, color: "violet", label: "y = (x − 2)/(x² − 4)" }, { f: (x) => 1 / (x + 2), a: 2.03, b: 4, color: "violet" }], vlines: [{ x: -2, color: "red", dash: true, label: "x = −2" }], points: [{ x: 2, y: 0.25, label: "trou (2, ¼)", color: "amber", open: true }], step: { x: 1, y: 1 } })],
   ]),
 
   practice([

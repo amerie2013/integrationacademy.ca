@@ -2,6 +2,7 @@
 // du produit et de dérivation en chaîne, tangentes horizontales des fonctions rationnelles, tangentes, optimisation d'un modèle rationnel
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr, hard, plane, rat } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { chart } from "../mcv4u-fr-ch3/csign.mjs";
 
 export const TITLE = "2.5 Dérivées de quotients";
 export const ID = lessonId(2, 5);
@@ -59,22 +60,45 @@ export const blocks = () => [
 
   examples([
     ["Linéaire sur linéaire", S`Dérive \(h(x)=\dfrac{2x+1}{x-3}\).`,
-      [S`\(u=2x+1\), \(u'=2\); \(v=x-3\), \(v'=1\).`, S`\(h'=\dfrac{2(x-3)-(2x+1)(1)}{(x-3)^2}=\dfrac{-7}{(x-3)^2}\).`],
-      S`\(h'(x)=-\dfrac{7}{(x-3)^2}\)`],
+      [S`<b>Règle du quotient.</b> Pour \(h=\dfrac{u}{v}\) : \(h'=\dfrac{u'v-uv'}{v^2}\). L'ordre au numérateur est important : « dérivée du haut fois le bas, moins le haut fois la dérivée du bas, sur le bas au carré ».`,
+        S`<b>Parties.</b> \(u=2x+1\), \(u'=2\); \(v=x-3\), \(v'=1\).`,
+        S`<b>Applique.</b> \(h'=\dfrac{2(x-3)-(2x+1)(1)}{(x-3)^2}=\dfrac{2x-6-2x-1}{(x-3)^2}=\dfrac{-7}{(x-3)^2}\).`,
+        S`<b>Interprète.</b> Le numérateur est \(-7\) et le dénominateur est un carré, donc \(h'\lt0\) partout où elle est définie : \(h\) descend de chaque côté de son asymptote \(x=3\).`,
+        S`<b>Vérification.</b> \(h'(4)=-7\). \(h(4)=9\), \(h(4.01)=\frac{9.02}{1.01}\approx8.930\,69\); pente \(\approx-6.93\) ✓`],
+      S`\(h'(x)=-\dfrac{7}{(x-3)^2}\)`,
+      plane({ view: { xmin: -4, xmax: 10, ymin: -8, ymax: 12 }, curves: rat((x) => (2 * x + 1) / (x - 3), [3], { xmin: -4, xmax: 10 }).map((c, i) => (i === 1 ? { ...c, label: "h(x) = (2x + 1)/(x − 3)" } : c)), vlines: [{ x: 3, color: "red", dash: true, label: "x = 3" }], lines: [{ m: 0, b: 2, color: "gray", dash: true }], points: [{ x: 4, y: 9, label: "(4, 9)", color: "red" }], step: { x: 1, y: 2 } }, "décroissante sur les deux branches, comme le prédit h′ < 0")],
     ["Quadratique sur linéaire", S`Dérive \(y=\dfrac{x^2}{x+1}\).`,
-      [S`\(y'=\dfrac{2x(x+1)-x^2(1)}{(x+1)^2}=\dfrac{x^2+2x}{(x+1)^2}\).`],
-      S`\(y'=\dfrac{x(x+2)}{(x+1)^2}\)`],
+      [S`<b>Parties.</b> \(u=x^2\), \(u'=2x\); \(v=x+1\), \(v'=1\).`,
+        S`<b>Applique.</b> \(y'=\dfrac{2x(x+1)-x^2(1)}{(x+1)^2}=\dfrac{2x^2+2x-x^2}{(x+1)^2}=\dfrac{x^2+2x}{(x+1)^2}\).`,
+        S`<b>Factorise le numérateur.</b> \(y'=\dfrac{x(x+2)}{(x+1)^2}\). Nul à \(x=0\) et à \(x=-2\); non défini à \(x=-1\).`,
+        S`<b>Signes.</b> ${chart({ cuts: [[-2, "-2"], [-1, "-1"], [0, "0"]], undef: [-1], d: ["y'", (x) => (x * x + 2 * x) / (x + 1) ** 2], f: "y" })}`,
+        S`<b>Vérification.</b> \(y(0)=0\) et \(y(-2)=\frac{4}{-1}=-4\) sont les points à tangente horizontale de la figure ✓`],
+      S`\(y'=\dfrac{x(x+2)}{(x+1)^2}\)`,
+      plane({ view: { xmin: -5, xmax: 3, ymin: -10, ymax: 6 }, curves: rat((x) => (x * x) / (x + 1), [-1], { xmin: -5, xmax: 3 }).map((c, i) => (i === 1 ? { ...c, label: "y = x²/(x + 1)" } : c)), vlines: [{ x: -1, color: "red", dash: true }], points: [{ x: 0, y: 0, label: "(0, 0)", color: "red" }, { x: -2, y: -4, label: "(−2, −4)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Évaluer la pente", S`Trouve la pente de \(f(x)=\dfrac{x+2}{x-1}\) en \(x=2\).`,
-      [S`\(f'(x)=\dfrac{(x-1)-(x+2)}{(x-1)^2}=\dfrac{-3}{(x-1)^2}\).`, S`\(f'(2)=-3\).`],
-      S`pente \(-3\)`],
+      [S`<b>Parties.</b> \(u=x+2\), \(u'=1\); \(v=x-1\), \(v'=1\).`,
+        S`<b>Règle du quotient.</b> \(f'(x)=\dfrac{(1)(x-1)-(x+2)(1)}{(x-1)^2}=\dfrac{-3}{(x-1)^2}\).`,
+        S`<b>Évalue.</b> \(f'(2)=\dfrac{-3}{1^2}=-3\).`,
+        S`<b>Tangente (en prime).</b> \(f(2)=4\), donc la tangente est \(y-4=-3(x-2)\), c'est-à-dire \(y=-3x+10\).`,
+        S`<b>Vérification.</b> \(f(2.01)=\frac{4.01}{1.01}\approx3.970\,30\); pente \(\approx\frac{-0.0297}{0.01}=-2.97\) ✓`],
+      S`pente \(-3\)`,
+      plane({ view: { xmin: -3, xmax: 6, ymin: -6, ymax: 10 }, curves: [...rat((x) => (x + 2) / (x - 1), [1], { xmin: -3, xmax: 6 }).map((c, i) => (i === 1 ? { ...c, label: "f(x) = (x + 2)/(x − 1)" } : c)), { f: (x) => -3 * x + 10, a: 1.3, b: 4, color: "green", label: "pente −3" }], vlines: [{ x: 1, color: "red", dash: true }], points: [{ x: 2, y: 4, label: "(2, 4)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Une tangente horizontale", S`Trouve la tangente à \(y=\dfrac{x}{x^2+1}\) en \(x=1\).`,
-      [S`\(y'=\dfrac{(x^2+1)-x(2x)}{(x^2+1)^2}=\dfrac{1-x^2}{(x^2+1)^2}\).`, S`\(y'(1)=0\), \(y(1)=\tfrac12\).`],
+      [S`<b>Parties.</b> \(u=x\), \(u'=1\); \(v=x^2+1\), \(v'=2x\).`,
+        S`<b>Règle du quotient.</b> \(y'=\dfrac{(1)(x^2+1)-x(2x)}{(x^2+1)^2}=\dfrac{1-x^2}{(x^2+1)^2}\).`,
+        S`<b>À \(x=1\).</b> \(y'(1)=\dfrac{0}{4}=0\), et \(y(1)=\tfrac12\).`,
+        S`<b>Tangente.</b> Pente 0 en passant par \((1,\tfrac12)\) : la droite horizontale \(y=\tfrac12\).`,
+        S`<b>Vérification.</b> \(y(0.9)=\frac{0.9}{1.81}\approx0.4972\) et \(y(1.1)=\frac{1.1}{2.21}\approx0.4977\) : les deux juste au-dessous de \(\tfrac12\), donc \((1,\tfrac12)\) est un sommet et la tangente y est horizontale ✓`],
       S`\(y=\tfrac12\) (horizontale)`,
-      plane({ view: { xmin: -5, xmax: 5, ymin: -1, ymax: 1 }, curves: [{ f: (x) => x / (x * x + 1), color: "violet" }, { f: () => 0.5, color: "green" }], points: [{ x: 1, y: 0.5, label: "(1, ½)", color: "red" }], step: { x: 1, y: 0.25 } })],
+      plane({ view: { xmin: -5, xmax: 5, ymin: -1, ymax: 1 }, curves: [{ f: (x) => x / (x * x + 1), color: "violet", label: "y = x/(x² + 1)" }, { f: () => 0.5, color: "green", label: "y = ½" }], points: [{ x: 1, y: 0.5, label: "(1, ½)", color: "red" }], step: { x: 1, y: 0.25 } })],
     ["Toutes les tangentes horizontales", S`Trouve les points où \(y=\dfrac{x^2+3}{x-1}\) a une tangente horizontale.`,
-      [S`\(y'=\dfrac{2x(x-1)-(x^2+3)}{(x-1)^2}=\dfrac{x^2-2x-3}{(x-1)^2}\).`, S`\(x^2-2x-3=(x-3)(x+1)=0\Rightarrow x=3,\,-1\).`, S`\(y(3)=6\), \(y(-1)=-2\).`],
+      [S`<b>Horizontale veut dire \(y'=0\).</b> Une fraction est 0 quand son numérateur est 0 (et que son dénominateur ne l'est pas).`,
+        S`<b>Règle du quotient.</b> \(y'=\dfrac{2x(x-1)-(x^2+3)(1)}{(x-1)^2}=\dfrac{x^2-2x-3}{(x-1)^2}\).`,
+        S`<b>Résous.</b> \(x^2-2x-3=(x-3)(x+1)=0\Rightarrow x=3\) ou \(x=-1\). Aucune des deux valeurs n'annule le dénominateur ✓`,
+        S`<b>Points.</b> \(y(3)=\frac{12}{2}=6\) et \(y(-1)=\frac{4}{-2}=-2\).`,
+        S`<b>Classe à l'aide des signes.</b> ${chart({ cuts: [[-1, "-1"], [1, "1"], [3, "3"]], undef: [1], d: ["y'", (x) => (x * x - 2 * x - 3) / (x - 1) ** 2], f: "y" })} Un sommet en \((-1,-2)\) sur la branche de gauche et un creux en \((3,6)\) sur celle de droite ✓`],
       S`\((3,6)\) et \((-1,-2)\)`,
-      plane({ view: { xmin: -5, xmax: 7, ymin: -12, ymax: 16 }, curves: rat((x) => (x * x + 3) / (x - 1), [1], { xmin: -5, xmax: 7 }), vlines: [{ x: 1, color: "red", dash: true }], points: [{ x: 3, y: 6, label: "(3, 6)", color: "red" }, { x: -1, y: -2, label: "(−1, −2)", color: "red" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -5, xmax: 7, ymin: -12, ymax: 16 }, curves: rat((x) => (x * x + 3) / (x - 1), [1], { xmin: -5, xmax: 7 }).map((c, i) => (i === 1 ? { ...c, label: "y = (x² + 3)/(x − 1)" } : c)), vlines: [{ x: 1, color: "red", dash: true }], points: [{ x: 3, y: 6, label: "(3, 6)", color: "red" }, { x: -1, y: -2, label: "(−1, −2)", color: "red" }], step: { x: 1, y: 4 } })],
   ]),
 
   practice([

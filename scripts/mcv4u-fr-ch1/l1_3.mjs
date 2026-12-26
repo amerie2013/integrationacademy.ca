@@ -2,6 +2,7 @@
 // discontinuité non essentielle, limites infinies, limites à l'infini et limites de suites ((1 + 1/n)^n, rapports de Fibonacci)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "1.3 Limites";
 export const ID = lessonId(1, 3);
@@ -59,24 +60,45 @@ export const blocks = () => [
 
   examples([
     ["Un trou", S`Trouve \(\displaystyle\lim_{x\to3}\dfrac{x^2-9}{x-3}\).`,
-      [S`La substitution directe donne \(\frac00\).`, S`\(\frac{(x-3)(x+3)}{x-3}=x+3\) pour \(x\ne3\); quand \(x\to3\), \(x+3\to6\).`, S`Table : \(x=2.99\) : \(5.99\); \(x=3.01\) : \(6.01\).`],
-      S`\(6\)`],
+      [S`<b>Essaie d'abord la substitution.</b> À \(x=3\) : \(\frac{9-9}{3-3}=\frac00\). C'est une <em>forme indéterminée</em> : elle ne nous apprend rien encore, il faut donc simplifier.`,
+        S`<b>Factorise.</b> \(x^2-9=(x-3)(x+3)\), une différence de carrés.`,
+        S`<b>Simplifie.</b> Pour \(x\ne3\), \(\dfrac{(x-3)(x+3)}{x-3}=x+3\). Une limite n'utilise que les valeurs <em>près</em> de 3, jamais en 3; la simplification est donc permise.`,
+        S`<b>Évalue.</b> \(\displaystyle\lim_{x\to3}(x+3)=6\).`,
+        S`<b>Vérification avec un tableau.</b> ${tv(["\\(x\\)", "2.9", "2.99", "3", "3.01", "3.1"], ["\\(\\frac{x^2-9}{x-3}\\)", "5.9", "5.99", "non défini", "6.01", "6.1"])} Les deux côtés s'approchent de 6 ✓. Le graphique est la droite \(y=x+3\) avec un trou en \((3,6)\).`],
+      S`\(6\)`,
+      plane({ view: { xmin: -1, xmax: 6, ymin: -1, ymax: 10 }, curves: [{ f: (x) => x + 3, a: -1, b: 2.95, color: "violet", label: "y = (x² − 9)/(x − 3)" }, { f: (x) => x + 3, a: 3.05, b: 6, color: "violet" }], points: [{ x: 3, y: 6, label: "trou (3, 6)", color: "amber", open: true }], step: { x: 1, y: 1 } })],
     ["Limites à gauche et à droite", S`\(f(x)=x^2\) pour \(x\lt2\) et \(f(x)=x+1\) pour \(x\ge2\). Trouve les limites à gauche et à droite en 2. Est-ce que \(\displaystyle\lim_{x\to2}f(x)\) existe?`,
-      [S`À gauche : \(x^2\to4\). À droite : \(x+1\to3\).`, S`\(4\ne3\).`],
+      [S`<b>Règle.</b> \(\lim_{x\to a}f(x)\) existe seulement si la limite à gauche et la limite à droite existent toutes les deux et sont égales.`,
+        S`<b>À gauche de 2.</b> Pour \(x\lt2\), la formule est \(x^2\), donc \(\displaystyle\lim_{x\to2^-}f(x)=2^2=4\).`,
+        S`<b>À droite de 2.</b> Pour \(x\ge2\), la formule est \(x+1\), donc \(\displaystyle\lim_{x\to2^+}f(x)=2+1=3\).`,
+        S`<b>Compare.</b> \(4\ne3\) : les deux morceaux s'approchent de hauteurs différentes. Le graphique fait un saut à \(x=2\).`,
+        S`<b>Vérification avec des valeurs.</b> \(f(1.99)=3.9601\) est près de 4; \(f(2.01)=3.01\) est près de 3 ✓. Remarque que \(f(2)=3\) existe, mais la valeur d'une fonction n'est pas la même chose qu'une limite.`],
       S`à gauche 4, à droite 3 : la limite n'existe pas`,
-      plane({ view: { xmin: -1, xmax: 4, ymin: -1, ymax: 6 }, curves: [{ f: (x) => x * x, a: -1, b: 1.98, color: "violet" }, { f: (x) => x + 1, a: 2, b: 4, color: "violet" }], points: [{ x: 2, y: 4, label: "(2, 4) vide", color: "amber", open: true }, { x: 2, y: 3, label: "(2, 3)", color: "red" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -1, xmax: 4, ymin: -1, ymax: 6 }, curves: [{ f: (x) => x * x, a: -1, b: 1.98, color: "violet", label: "y = x²" }, { f: (x) => x + 1, a: 2, b: 4, color: "green", label: "y = x + 1" }], points: [{ x: 2, y: 4, label: "(2, 4) vide", color: "amber", open: true }, { x: 2, y: 3, label: "(2, 3)", color: "red" }], step: { x: 1, y: 1 } })],
     ["Une limite infinie", S`Décris \(\displaystyle\lim_{x\to0}\dfrac1{x^2}\).`,
-      [S`\(x=\pm0.1\) : 100; \(x=\pm0.01\) : 10 000. Les valeurs croissent sans borne des deux côtés.`],
+      [S`<b>La substitution échoue.</b> \(\frac10\) n'est pas un nombre, mais contrairement à \(\frac00\), cette forme indique que les valeurs explosent. On examine les signes et les grandeurs.`,
+        S`<b>Tableau des deux côtés.</b> ${tv(["\\(x\\)", "±0.5", "±0.1", "±0.01", "±0.001"], ["\\(\\frac1{x^2}\\)", "4", "100", "10 000", "1 000 000"])}`,
+        S`<b>Raison.</b> \(x^2\) est positif et minuscule quand \(x\) est près de 0, et diviser 1 par un minuscule nombre positif donne un énorme nombre positif. Réduire \(x\) de moitié rend \(\frac1{x^2}\) quatre fois plus grand.`,
+        S`<b>Conclusion.</b> Les valeurs augmentent sans borne des deux côtés. On écrit \(\lim_{x\to0}\frac1{x^2}=\infty\). C'est une façon de dire <em>comment</em> la limite n'existe pas; \(\infty\) n'est pas un nombre.`,
+        S`<b>Graphique.</b> La droite \(x=0\) est une asymptote verticale, et les deux branches montent le long de celle-ci ✓`],
       S`\(\lim_{x\to0}\frac1{x^2}=\infty\) : la limite n'existe pas; asymptote verticale \(x=0\)`,
-      plane({ view: { xmin: -3, xmax: 3, ymin: -1, ymax: 10 }, curves: [{ f: (x) => 1 / (x * x), a: -3, b: -0.31, color: "violet" }, { f: (x) => 1 / (x * x), a: 0.31, b: 3, color: "violet" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -3, xmax: 3, ymin: -1, ymax: 10 }, curves: [{ f: (x) => 1 / (x * x), a: -3, b: -0.31, color: "violet" }, { f: (x) => 1 / (x * x), a: 0.31, b: 3, color: "violet", label: "y = 1/x²" }], points: [{ x: 0.5, y: 4, label: "(0.5, 4)", color: "red" }, { x: -0.5, y: 4, color: "red" }], step: { x: 1, y: 1 } })],
     ["Une limite à l'infini", S`Trouve \(\displaystyle\lim_{x\to\infty}\dfrac{2x+1}{x-3}\).`,
-      [S`Divise par \(x\) : \(\dfrac{2+\frac1x}{1-\frac3x}\to\dfrac{2+0}{1-0}\).`],
+      [S`<b>Idée.</b> Pour un \(x\) énorme, \(+1\) et \(-3\) comptent à peine; la fraction devrait donc se comporter comme \(\frac{2x}{x}=2\). Pour le montrer avec précision, divise chaque terme par la plus grande puissance de \(x\) du dénominateur.`,
+        S`<b>Divise par \(x\).</b> \(\dfrac{2x+1}{x-3}=\dfrac{2+\frac1x}{1-\frac3x}\).`,
+        S`<b>Utilise \(\frac{c}{x}\to0\).</b> Quand \(x\to\infty\), \(\frac1x\to0\) et \(\frac3x\to0\), donc l'expression s'approche de \(\dfrac{2+0}{1-0}=2\).`,
+        S`<b>Vérification avec des valeurs.</b> ${tv(["\\(x\\)", "10", "100", "1000"], ["\\(\\frac{2x+1}{x-3}\\)", "3", "2.0722…", "2.0070…"])} Les valeurs s'approchent de 2 par le haut ✓`,
+        S`<b>Graphique.</b> La droite \(y=2\) est une asymptote horizontale. (Il y a aussi une asymptote verticale à \(x=3\), où le dénominateur est 0.)`],
       S`\(2\) : l'asymptote horizontale \(y=2\)`,
-      plane({ view: { xmin: -6, xmax: 20, ymin: -6, ymax: 10 }, curves: [{ f: (x) => (2 * x + 1) / (x - 3), a: -6, b: 2.3, color: "violet" }, { f: (x) => (2 * x + 1) / (x - 3), a: 3.8, b: 20, color: "violet" }], lines: [{ m: 0, b: 2, color: "red", dash: true }], vlines: [{ x: 3, color: "red", dash: true }], step: { x: 2, y: 2 } })],
+      plane({ view: { xmin: -6, xmax: 20, ymin: -6, ymax: 10 }, curves: [{ f: (x) => (2 * x + 1) / (x - 3), a: -6, b: 2.3, color: "violet" }, { f: (x) => (2 * x + 1) / (x - 3), a: 3.8, b: 20, color: "violet", label: "y = (2x + 1)/(x − 3)" }], lines: [{ m: 0, b: 2, color: "red", dash: true, label: "y = 2", lx: 16 }], vlines: [{ x: 3, color: "red", dash: true, label: "x = 3" }], step: { x: 2, y: 2 } })],
     ["La limite d'une suite", S`Estime la limite de \(t_n=\left(1+\frac1n\right)^n\).`,
-      [S`\(t_1=2\), \(t_{10}\approx2.5937\), \(t_{100}\approx2.7048\), \(t_{1000}\approx2.7169\), \(t_{10\,000}\approx2.7181\).`],
+      [S`<b>Pourquoi c'est intéressant.</b> Deux effets s'opposent : la base \(1+\frac1n\) diminue vers 1 (ce qui tirerait la puissance vers 1), tandis que l'exposant \(n\) augmente (ce qui la pousserait vers le haut). Aucun des deux ne l'emporte complètement.`,
+        S`<b>Calcule des termes.</b> ${tv(["\\(n\\)", "1", "10", "100", "1000", "10 000"], ["\\(t_n\\)", "2", "2.5937", "2.7048", "2.7169", "2.7181"])}`,
+        S`<b>Lis la tendance.</b> Les termes augmentent, mais de moins en moins : les gains sont 0.59, 0.11, 0.012, 0.0012. Ils se stabilisent près de 2.718.`,
+        S`<b>Nomme la limite.</b> Cette limite est le nombre \(e\approx2.71828\), la base des logarithmes naturels (chapitre 5).`,
+        S`<b>Vérification.</b> \(t_{10\,000}\approx2.7181\) diffère de \(e\) d'environ 0.0001 ✓. Le graphique montre les points qui s'approchent de la droite pointillée \(y=e\).`],
       S`les termes s'approchent de \(e\approx2.718\)`,
-      plane({ view: { xmin: 0, xmax: 21, ymin: 1.8, ymax: 2.9 }, points: Array.from({ length: 20 }, (_, i) => ({ x: i + 1, y: (1 + 1 / (i + 1)) ** (i + 1), color: "blue" })), lines: [{ m: 0, b: Math.E, color: "red", dash: true }], step: { x: 2, y: 0.1 }, xlabel: "n", ylabel: "tₙ" })],
+      plane({ view: { xmin: 0, xmax: 21, ymin: 1.8, ymax: 2.9 }, points: Array.from({ length: 20 }, (_, i) => ({ x: i + 1, y: (1 + 1 / (i + 1)) ** (i + 1), color: "blue" })), lines: [{ m: 0, b: Math.E, color: "red", dash: true, label: "y = e ≈ 2.718", lx: 14 }], step: { x: 2, y: 0.1 }, xlabel: "n", ylabel: "tₙ" }, "tₙ = (1 + 1/n)ⁿ pour n = 1 à 20")],
   ]),
 
   practice([

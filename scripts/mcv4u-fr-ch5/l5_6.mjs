@@ -3,6 +3,7 @@
 // une pratique variée et un niveau difficile
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { chart } from "../mcv4u-fr-ch3/csign.mjs";
 
 export const TITLE = "5.6 Révision du chapitre 5";
 export const ID = lessonId(5, 6);
@@ -51,23 +52,45 @@ export const blocks = () => [
 
   examples([
     ["Une tangente", S`Trouve la tangente à \(y=e^{2x}-x\) en \(x=0\).`,
-      [S`\(y(0)=1\); \(y'=2e^{2x}-1\Rightarrow y'(0)=1\).`],
+      [S`<b>Point.</b> \(y(0)=e^0-0=1\).`,
+        S`<b>Dérivée.</b> \(y'=2e^{2x}-1\) (dérivation en chaîne pour \(e^{2x}\)).`,
+        S`<b>Pente.</b> \(y'(0)=2-1=1\).`,
+        S`<b>Équation.</b> \(y-1=1(x-0)\Rightarrow y=x+1\).`,
+        S`<b>En prime.</b> \(y'=0\) quand \(e^{2x}=\frac12\), \(x=-\frac{\ln2}{2}\approx-0.347\) : le point le plus bas (en bleu) ✓`],
       S`\(y=x+1\)`,
-      plane({ view: { xmin: -2, xmax: 1.2, ymin: -0.5, ymax: 5 }, curves: [{ f: (x) => Math.exp(2 * x) - x, color: "violet" }, { f: (x) => x + 1, color: "green", a: -1.5, b: 1.2 }], points: [{ x: 0, y: 1, label: "(0, 1)", color: "red" }, { x: -Math.log(2) / 2, y: 0.5 + Math.log(2) / 2, label: "min", color: "blue" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -2, xmax: 1.2, ymin: -0.5, ymax: 5 }, curves: [{ f: (x) => Math.exp(2 * x) - x, color: "violet", label: "y = e²ˣ − x" }, { f: (x) => x + 1, color: "green", a: -1.5, b: 1.2, label: "y = x + 1" }], points: [{ x: 0, y: 1, label: "(0, 1)", color: "red" }, { x: -Math.log(2) / 2, y: 0.5 + Math.log(2) / 2, label: "min", color: "blue" }], step: { x: 0.5, y: 1 } })],
     ["Une dérivée logarithmique", S`Pour \(y=\ln(x^2+4)\), trouve \(y'\) et \(y'(2)\).`,
-      [S`\(y'=\frac{2x}{x^2+4}\); \(y'(2)=\frac48\).`],
-      S`\(y'=\frac{2x}{x^2+4}\); \(\frac12\) en \(x=2\)`],
+      [S`<b>Règle.</b> \(\frac{d}{dx}\ln g=\frac{g'}{g}\) avec \(g=x^2+4\), \(g'=2x\).`,
+        S`<b>Dérivée.</b> \(y'=\dfrac{2x}{x^2+4}\).`,
+        S`<b>À \(x=2\).</b> \(\dfrac{4}{8}=\dfrac12\).`,
+        S`<b>Forme.</b> \(y'\) a le signe de \(x\) : le graphique descend puis monte, avec son minimum \(\ln4\) à \(x=0\).`,
+        S`<b>Vérification.</b> \(\frac{\ln8.0401-\ln8}{0.01}\approx0.50\) ✓`],
+      S`\(y'=\frac{2x}{x^2+4}\); \(\frac12\) en \(x=2\)`,
+      plane({ view: { xmin: -5, xmax: 5, ymin: 0, ymax: 4 }, curves: [{ f: (x) => Math.log(x * x + 4), color: "violet", label: "y = ln(x² + 4)" }, { f: (x) => Math.log(8) + 0.5 * (x - 2), a: 0.5, b: 3.6, color: "green", label: "pente ½" }], points: [{ x: 2, y: Math.log(8), label: "(2, ln 8)", color: "red" }], step: { x: 1, y: 0.5 } })],
     ["Un maximum", S`Trouve le maximum de \(f(x)=xe^{-2x}\).`,
-      [S`\(f'=e^{-2x}-2xe^{-2x}=e^{-2x}(1-2x)\).`, S`Nulle en \(x=\frac12\) : \(f=\frac12e^{-1}\approx0.184\).`],
+      [S`<b>Règle du produit.</b> \(f'=e^{-2x}+x(-2)e^{-2x}=e^{-2x}(1-2x)\).`,
+        S`<b>Nombre critique.</b> \(1-2x=0\Rightarrow x=\frac12\).`,
+        S`<b>Classe.</b> ${chart({ cuts: [[0.5, "\\tfrac12"]], d: ["f'(x)", (x) => Math.exp(-2 * x) * (1 - 2 * x)] })}`,
+        S`<b>Valeur.</b> \(f\left(\frac12\right)=\frac12e^{-1}=\frac{1}{2e}\approx0.184\).`,
+        S`<b>Vérification.</b> \(f(0.4)\approx0.180\) et \(f(0.6)\approx0.181\) : les deux sont plus petites ✓`],
       S`maximum \(\left(\frac12,\frac1{2e}\right)\approx(0.5,0.184)\)`,
-      plane({ view: { xmin: -0.3, xmax: 4, ymin: -0.3, ymax: 0.25 }, curves: [{ f: (x) => x * Math.exp(-2 * x), a: -0.15, b: 4, color: "violet" }], points: [{ x: 0.5, y: 0.5 / E, label: "max (0.5, 0.184)", color: "red" }], step: { x: 0.5, y: 0.05 } })],
+      plane({ view: { xmin: -0.3, xmax: 4, ymin: -0.3, ymax: 0.25 }, curves: [{ f: (x) => x * Math.exp(-2 * x), a: -0.15, b: 4, color: "violet", label: "f(x) = xe⁻²ˣ" }], points: [{ x: 0.5, y: 0.5 / E, label: "max (0.5, 0.184)", color: "red" }], step: { x: 0.5, y: 0.05 } })],
     ["Une puissance variable", S`Pour \(y=(x+1)^x\), trouve \(y'(1)\).`,
-      [S`\(\ln y=x\ln(x+1)\Rightarrow\frac{y'}{y}=\ln(x+1)+\frac{x}{x+1}\).`, S`En 1 : \(y=2\), donc \(y'=2\left(\ln2+\frac12\right)\).`],
-      S`\(y'(1)=2\ln2+1\approx2.386\)`],
-    ["Le refroidissement", S`Un thé refroidit selon \(T(t)=22+60e^{-0.1t}\) °C. Quand refroidit-il à raison de 3 °C par minute?`,
-      [S`\(T'(t)=-6e^{-0.1t}=-3\Rightarrow e^{-0.1t}=\frac12\).`],
+      [S`<b>Dérivation logarithmique.</b> \(\ln y=x\ln(x+1)\).`,
+        S`<b>Dérive.</b> \(\frac{y'}{y}=\ln(x+1)+x\cdot\frac{1}{x+1}\).`,
+        S`<b>Résous.</b> \(y'=(x+1)^x\left[\ln(x+1)+\frac{x}{x+1}\right]\).`,
+        S`<b>À \(x=1\).</b> \(y=2\), donc \(y'(1)=2\left(\ln2+\frac12\right)=2\ln2+1\approx2.386\).`,
+        S`<b>Vérification.</b> \(\frac{2.001^{1.001}-2}{0.001}\approx2.388\) ✓`],
+      S`\(y'(1)=2\ln2+1\approx2.386\)`,
+      plane({ view: { xmin: -0.5, xmax: 2.5, ymin: 0, ymax: 8 }, curves: [{ f: (x) => (x + 1) ** x, a: -0.5, b: 2.5, color: "violet", label: "y = (x + 1)ˣ" }, { f: (x) => 2 + 2.386 * (x - 1), a: 0.3, b: 1.8, color: "green", label: "pente ≈ 2.39" }], points: [{ x: 1, y: 2, label: "(1, 2)", color: "red" }], step: { x: 0.5, y: 1 } })],
+    ["Refroidissement", S`Un thé refroidit selon \(T(t)=22+60e^{-0.1t}\) °C. Quand refroidit-il à raison de 3 °C par minute?`,
+      [S`<b>Taux.</b> \(T'(t)=60(-0.1)e^{-0.1t}=-6e^{-0.1t}\).`,
+        S`<b>Mise en place.</b> Un refroidissement de 3 °C/min veut dire \(T'=-3\) : \(-6e^{-0.1t}=-3\Rightarrow e^{-0.1t}=\frac12\).`,
+        S`<b>Résous avec ln.</b> \(-0.1t=\ln\frac12=-\ln2\Rightarrow t=10\ln2\approx6.93\) min.`,
+        S`<b>Température à ce moment.</b> \(T=22+60\cdot\frac12=52\) °C.`,
+        S`<b>Vérification.</b> Le taux est réduit de moitié quand l'excédent de chaleur est réduit de moitié (de 60 à 30 °C au-dessus de la pièce); c'est donc une demi-vie de 6.93 min ✓`],
       S`\(t=10\ln2\approx6.93\) minutes`,
-      plane({ view: { xmin: 0, xmax: 40, ymin: 0, ymax: 90 }, curves: [{ f: (t) => 22 + 60 * Math.exp(-0.1 * t), a: 0, b: 40, color: "violet" }, { f: (t) => 52 - 3 * (t - 10 * Math.log(2)), color: "green", a: 1, b: 14 }, { f: () => 22, color: "gray" }], points: [{ x: 10 * Math.log(2), y: 52, label: "(6.93, 52)", color: "red" }], step: { x: 5, y: 10 } })],
+      plane({ view: { xmin: 0, xmax: 40, ymin: 0, ymax: 90 }, curves: [{ f: (t) => 22 + 60 * Math.exp(-0.1 * t), a: 0, b: 40, color: "violet", label: "T(t) = 22 + 60e^(−0.1t)" }, { f: (t) => 52 - 3 * (t - 10 * Math.log(2)), color: "green", a: 1, b: 14, label: "pente −3" }, { f: () => 22, color: "gray", label: "pièce 22 °C" }], points: [{ x: 10 * Math.log(2), y: 52, label: "(6.93, 52)", color: "red" }], step: { x: 5, y: 10 }, xlabel: "t (min)", ylabel: "T (°C)" })],
   ]),
 
   practice([

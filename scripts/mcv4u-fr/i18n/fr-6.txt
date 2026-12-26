@@ -1,0 +1,570 @@
+1451|*Composantes.* §1.
+1452|*Direction.* Angle de référence §1. Le vecteur va vers la gauche et vers le haut (quadrant II), donc l'angle à partir de l'axe des x positifs est §2.
+1453|*Vérification.* §1 et §2 ✓
+1454|*Règles.* En composantes, les multiples scalaires et les sommes se calculent composante par composante : §1 et §2.
+1455|*Multiplie.* §1 et §2.
+1456|*Vérification géométrique.* Bout à bout dans la figure : §1 puis §2 se termine en §3 ✓
+1457|3u puis −2v, bout à bout
+1458|*Règle.* Un vecteur de norme §1 à un angle de §2 à partir de l'axe des x positifs est §3.
+1459|*Substitue.* §1.
+1460|*Valeurs exactes.* §1, §2 : §3.
+1461|*Signes.* 150° est dans le quadrant II : x négatif, y positif ✓
+1462|*Règle.* §1 a une longueur de 1 et la direction de §2.
+1463|*Vecteur unitaire.* §1. Vérification : §2 ✓
+1464|*Longueur 39.* Multiplie le vecteur unitaire par 39 : §1.
+1465|*Vérification.* §1, et §2 ✓
+1466|vecteur unitaire (longueur 1)
+1467|le vecteur unitaire est le premier treizième de w
+1468|*Définition.* §1, où §2 est l'angle entre les vecteurs placés avec une origine commune. Le résultat est un scalaire.
+1469|*Signe.* §1, donc le produit scalaire est positif ✓
+1470|*Signification.* §1 indique jusqu'où §2 s'étend le long de §3; multiplié par §4, on obtient 19.28.
+1471|*Formule avec les composantes.* §1.
+1472|*Calcule.* §1.
+1473|*Normes.* §1 et §2.
+1474|*Angle.* §1, donc §2.
+1475|*Vérification.* Directions : §1 est à §2, §3 à §4; la différence est §5 ✓
+1476|*Test.* Des vecteurs non nuls sont perpendiculaires exactement quand §1, parce que §2.
+1477|*Conclusion.* Les vecteurs sont perpendiculaires.
+1478|*Vérification avec les pentes.* Le produit des pentes §1 et §2 est §3 ✓
+1479|*Condition.* Perpendiculaires veut dire que le produit scalaire est 0.
+1480|un angle droit entre [8, 4] et [3, −6]
+1481|*Propriétés.* Le produit scalaire est distributif comme la multiplication, commutatif (§1), et §2.
+1482|*Remarque.* On n'a jamais eu besoin de l'angle ni des composantes — seulement des trois nombres donnés ✓
+1483|a · b = 1.5 veut dire cos θ = 0.75, θ ≈ 41.4°
+1484|*Travail.* §1 : seule la composante de la force dans la direction du mouvement fait un travail.
+1485|*Dans la direction du mouvement.* §1 N.
+1486|*Travail.* §1 J.
+1487|*Interprète.* La composante verticale, §1 N, soulève mais ne fait aucun travail, puisque le traîneau ne monte pas.
+1488|*Produit scalaire.* §1 J.
+1489|*Signification.* Les joules sont des newtons-mètres.
+1490|*Vérification avec l'angle.* §1, §2; §3 : presque alignés, donc le travail est près de §4 ✓
+1491|[12, 5] (à l'échelle)
+1492|*Formules.* Projection scalaire de §1 sur §2 : §3. Projection vectorielle : §4.
+1493|*Projection scalaire.* §1. Négative : l'angle entre les vecteurs est obtus.
+1494|*Projection vectorielle.* §1, de sens contraire à §2.
+1495|*Vérification.* Sa longueur est §1 ✓
+1496|(échelle 1/2)
+1497|proj
+1498|*Projection vectorielle.* §1, §2, donc §3.
+1499|*Composante perpendiculaire.* Soustrais : §1.
+1500|*Vérifie la perpendicularité.* §1 ✓
+1501|*Vérifie la somme.* §1 ✓
+1502|*Image.* §1 est séparé en une composante le long de §2 et une composante à angle droit, comme lorsqu'on décompose une force sur une rampe.
+1503|*Idée.* La plus courte distance de §1 à la droite est le long de la perpendiculaire. C'est la longueur de la composante de §2 perpendiculaire à la direction §3.
+1504|*Projection sur la droite.* §1.
+1505|*Composante perpendiculaire.* §1.
+1506|*Distance.* §1.
+1507|*Vérification avec l'équation de la droite.* La droite est §1; distance §2 ✓
+1508|*Définition.* Les angles directeurs §1 sont les angles entre §2 et les axes des x, des y et des z positifs : §3, etc.
+1509|*Angles.* §1; §2; §3.
+1510|*Identité.* §1 ✓
+1511|*Interprète.* §1 est le plus petit : §2 pointe surtout vers le haut (z), et §3 parce que §4.
+1512|*Signification.* La distance de §1 à §2 est de 13 unités.
+1513|*Vérification.* §1 puis §2 : deux triplets pythagoriciens combinés ✓
+1514|tracé à l'échelle d'un tiers
+1515|*Composante par composante.* §1, donc §2.
+1516|*Produit scalaire.* §1.
+1517|*Signification.* Négatif : l'angle entre §1 et §2 est obtus.
+1518|*Vérification.* §1, §2 : §3, §4 ✓
+1519|*Formule.* §1, la même qu'en 2D.
+1520|*Normes.* §1; §2.
+1521|*Angle.* §1.
+1522|*Vérification.* Produit scalaire négatif, angle obtus ✓
+1523|*Formule.* §1. Un truc pour t'en souvenir : pour chaque composante, cache sa colonne et fais le produit croisé des deux autres, dans l'ordre cyclique.
+1524|*Vérification avec §1.* Le produit vectoriel est perpendiculaire aux deux vecteurs : §2 ✓
+1525|*Vérification avec §1.* §2 ✓
+1526|a × b (à l'échelle d'un quart) est perpendiculaire à a et à b
+1527|*Calcule §1.* §2.
+1528|*Inverse l'ordre.* Le produit vectoriel est anticommutatif, §1, donc §2.
+1529|*Un vecteur avec lui-même.* §1, donc §2.
+1530|*Vérification avec la règle de la main droite.* Enroule les doigts de §1 vers §2 : le pouce pointe vers le haut, le long de §3 ✓
+1531|*Formule.* §1.
+1532|*Signification.* C'est l'aire du parallélogramme engendré par les vecteurs : base 5, hauteur §1.
+1533|*Compare.* Le produit scalaire serait §1 : le cosinus mesure l'alignement, le sinus mesure l'écartement ✓
+1534|aire 10
+1535|*Fait.* L'aire du parallélogramme engendré par §1 et §2 est §3.
+1536|*Produit vectoriel.* §1.
+1537|*Aire.* §1 unités carrées.
+1538|*Test.* Deux vecteurs sont colinéaires exactement quand leur produit vectoriel est §1 (l'angle est 0° ou 180°, donc §2).
+1539|*Conclusion.* Colinéaires.
+1540|*Vérification.* §1 : parallèles et de sens contraires ✓
+1541|échelle 1/2 : les deux vecteurs sont sur une même droite passant par O
+1542|*Moment de force.* §1, de norme §2, où §3 est l'angle entre le manche et la force.
+1543|*Substitue.* §1 N·m.
+1544|*Pourquoi le sinus.* Seule la composante de la force perpendiculaire au manche, §1 N, fait tourner le boulon.
+1545|*Compare.* Pousser à 90° donnerait le maximum, 10 N·m ✓
+1546|*Produit vectoriel.* §1 N·m.
+1547|*Norme.* §1 N·m.
+1548|*Direction.* Le vecteur moment de force est l'axe de rotation (règle de la main droite), perpendiculaire à §1 et à §2.
+1549|pas à l'échelle
+1550|*Fait.* Un triangle est la moitié d'un parallélogramme, donc son aire est §1.
+1551|*Vecteurs des côtés.* §1, §2.
+1552|*Produit mixte.* Volume §1 : aire de la base §2 fois la hauteur (la projection de §3 sur la normale).
+1553|*Produit scalaire avec §1.* §2.
+1554|*Volume.* 25 unités cubes.
+1555|*Vérification.* Un résultat non nul veut aussi dire que les trois vecteurs ne sont pas coplanaires ✓
+1556|*Interprète.* Le terme §1 veut dire que la composante en y de la force s'oppose au déplacement en y; les autres composantes aident.
+1557|*Vérification.* §1, §2 : §3 ✓
+1558|force et déplacement à partir d'une origine commune
+1559|*Longueur.* §1.
+1560|*Vecteur unitaire.* §1.
+1561|*Vérification.* Le produit scalaire est petit et négatif : l'angle est un peu plus grand qu'un angle droit ✓
+1562|*Produit scalaire.* §1; §2.
+1563|*Projection scalaire.* §1.
+1564|*Projection vectorielle.* §1.
+1565|*Vérification.* Sa longueur est §1, la projection scalaire ✓
+1566|*Vérifie la perpendicularité.* §1 et §2 ✓
+1567|*Aire.* §1.
+1568|*Signification.* Le parallélogramme de côtés §1 et §2 a une aire de 4.69 unités carrées.
+1569|*Substitue.* §1 J.
+1570|*Interprète.* Seulement §1 N agissent dans la direction du mouvement.
+1571|*Vérification.* Moins que les 300 J que ferait une force dans la direction du mouvement ✓
+1572|*Règle :* le vecteur position de §1 est §2.
+1573|*Écris-le :* §1.
+1574|*Vérification :* §1 est la moitié du triangle 12:5:13 ✓
+1575|*Extrémité moins origine :* §1.
+1576|*Direction :* vers la droite et vers le haut (quadrant I) : §1.
+1577|*Vérification :* §1, §2 ✓
+1578|*Multiplie :* §1 et §2.
+1579|*Additionne composante par composante :* §1.
+1580|*Image :* bout à bout, §1 puis §2 se termine en §3 ✓
+1581|*Règle :* deux vecteurs sont égaux exactement quand leurs composantes sont égales.
+1582|*Composantes en x :* §1.
+1583|*Composantes en y :* §1.
+1584|*Signes :* 235° est dans le quadrant III, les deux sont négatives ✓
+1585|unitaire
+1586|*Divise :* §1.
+1587|*Même sens :* un multiple positif du vecteur initial ✓
+1588|*Rapports :* §1 et §2 : égaux.
+1589|*Signification :* parallèles, de sens contraires ✓
+1590|*Mise en place :* §1.
+1591|*Équations :* §1 et §2.
+1592|*Résous :* l'addition donne §1, §2; puis §3.
+1593|AM
+1594|*Milieu :* fais la moyenne des coordonnées : §1.
+1595|*Vecteur :* §1.
+1596|*Longueur :* §1, la moitié de §2 ✓
+1597|*Signe :* l'angle est obtus, donc le produit scalaire est négatif ✓
+1598|*Produit scalaire :* §1.
+1599|*Normes :* §1 et §2.
+1600|*Cosinus :* §1, donc §2.
+1601|*Vérification :* les directions §1 et §2 diffèrent de §3 ✓
+1602|*Test :* perpendiculaires exactement quand le produit scalaire est 0.
+1603|*Conclusion :* oui, perpendiculaires.
+1604|*Vérification avec les pentes :* le produit de §1 et de §2 est §3 ✓
+1605|*Condition :* §1.
+1606|*Résous :* §1, donc §2 ou §3.
+1607|*Vérifie §1 :* §2 ✓
+1608|*Annule :* §1, donc les termes du milieu s'annulent.
+1609|*Utilise §1 :* §2.
+1610|*Remarque :* on n'a jamais eu besoin de l'angle entre §1 et §2 ✓
+1611|*Raison :* l'angle entre un vecteur et lui-même est 0 et §1, donc §2 ✓
+1612|*Normes :* §1, §2.
+1613|*Vérification :* pente §1 ✓
+1614|*Truc :* échange les composantes et change un signe : §1 ou §2.
+1615|*Toutes les réponses :* tout multiple §1, §2, est aussi perpendiculaire.
+1616|*Élève la longueur au carré :* §1.
+1617|*Vérification :* entre §1 et §2; plus que §3 (le cas de l'angle droit) parce que l'angle est obtus ✓
+1618|*Travail :* §1, où §2 est l'angle entre la force et le mouvement.
+1619|*Angle :* la poussée est à §1 sous l'horizontale et le mouvement est horizontal : §2.
+1620|*Calcule :* §1 J.
+1621|*Remarque :* la composante vers le bas, §1 N, ne fait aucun travail ✓
+1622|(à l'échelle)
+1623|*Travail :* §1 J.
+1624|*Interprète :* la composante en y de la force, négative, s'oppose au mouvement vers le haut.
+1625|*Vérification :* §1, plus grand que 215, comme il se doit ✓
+1626|*Produit scalaire :* §1; §2.
+1627|*Projection scalaire :* §1.
+1628|*Projection vectorielle :* §1.
+1629|*Vérification :* sa longueur est §1 ✓
+1630|*Signification :* l'ombre de §1 sur l'axe des x pointe vers la gauche, dans le sens contraire de §2 ✓
+1631|*Projection sur §1 :* §2.
+1632|*Composante perpendiculaire :* §1.
+1633|*Vérifie la perpendicularité :* §1 ✓
+1634|*Vérifie la somme :* §1 ✓
+1635|pied (6, 2)
+1636|*Idée :* la distance est la longueur de la composante de §1 perpendiculaire à la droite.
+1637|*Projection :* §1.
+1638|*Composante perpendiculaire :* §1, longueur §2.
+1639|*Vérification :* la droite est §1; §2 ✓
+1640|*Angle :* le poids pointe vers le bas; le mouvement est à §1 sous l'horizontale, donc l'angle entre les deux est §2.
+1641|*La même idée :* la boîte descend de §1 m, et poids §2 descente §3 J.
+1642|*Signe :* positif, puisque la gravité aide le mouvement ✓
+1643|*Directions :* la force sur le plateau est verticale; le mouvement est horizontal.
+1644|*Angle :* §1, et §2.
+1645|*Remarque :* la personne ressent un effort, mais en physique, cette force ne fait aucun travail sur le plateau ✓
+1646|*§1 sur §2 :* §3.
+1647|*Conclusion :* on divise par la longueur du vecteur \emph{sur lequel} on projette, donc l'ordre compte ✓
+1648|*Trace :* 4 le long de x (vers toi), §1 le long de y (vers la gauche), puis 1 vers le haut.
+1649|*Boîte :* §1 est le coin opposé à l'origine d'une boîte de §2.
+1650|*Vérification :* plus grand que chaque coordonnée, plus petit que leur somme, 7 ✓
+1651|*Signes :* §1, §2, §3.
+1652|*Signification :* devant le plan yz, à gauche du plan xz, sous le plan xy.
+1653|*Octant :* celui où §1, §2, §3.
+1654|*Distance à O :* §1 ✓
+1655|*Longueur :* §1.
+1656|*Formule de la distance :* la même que §1.
+1657|*Vérification :* 2–3–6–7 est un quadruplet pythagoricien connu en 3D ✓
+1658|*Multiplie :* §1.
+1659|*Additionne :* §1.
+1660|*Remarque :* la composante en x est 0, donc le résultat est dans le plan yz ✓
+1661|*Angle :* §1.
+1662|*Vérification :* produit scalaire positif, angle aigu ✓
+1663|*Cosinus :* §1, §2, §3.
+1664|*Angles :* §1, §2.
+1665|*Remarque :* la composante en y reste 0, donc le vecteur unitaire est dans le plan xz.
+1666|*Règle :* le milieu est la moyenne de chaque coordonnée.
+1667|*Milieu :* §1.
+1668|*Vérification :* les deux moitiés sont §1, chacune de longueur 6 ✓
+1669|*Test :* produit scalaire égal à 0.
+1670|*Conclusion :* perpendiculaires.
+1671|*Remarque :* en 3D, il y a une infinité de directions perpendiculaires à un vecteur donné ✓
+1672|*Formule :* §1.
+1673|*Vérification avec §1 :* §2 ✓
+1674|*Inverse l'ordre :* §1.
+1675|*Cycle :* §1, §2, §3.
+1676|*Règle de la main droite :* enroule les doigts de §1 vers §2; le pouce pointe le long de §3 ✓
+1677|*Résultat :* 7.
+1678|*Remarque :* §1, donc 30° donnerait la même aire ✓
+1679|*Produit vectoriel :* §1.
+1680|*Signification :* la norme du produit vectoriel est l'aire du parallélogramme.
+1681|*Côtés issus de §1 :* §2 et §3.
+1682|*Aire du parallélogramme :* §1.
+1683|*Triangle :* la moitié : §1 ✓
+1684|*Test :* colinéaires exactement quand le produit vectoriel est §1.
+1685|*Conclusion :* colinéaires.
+1686|*Normale :* un vecteur perpendiculaire aux deux est leur produit vectoriel : §1.
+1687|*Normale unitaire :* §1; son opposé convient aussi.
+1688|*Les scalaires se mettent en évidence :* §1.
+1689|*Anticommutatif :* §1.
+1690|*Longueurs :* §1, donc §2 : l'aire du parallélogramme est multipliée par §3.
+1691|*Vérification :* inverser l'ordre inverse la normale, sans changer sa longueur ✓
+1692|*Deux angles :* §1 ou §2 (le sinus des deux est §3).
+1693|*Pour décider :* il faudrait connaître le signe de §1 ✓
+1694|*Substitue :* §1 N·m.
+1695|*Force efficace :* seulement §1 N sont perpendiculaires au manche.
+1696|*Compare :* à §1, le moment de force serait de 10.5 N·m, le maximum ✓
+1697|*Produit vectoriel :* §1 N·m.
+1698|*Norme :* §1 N·m.
+1699|*Vérification :* §1 (§2), donc §3 ✓
+1700|*Direction :* le vecteur moment de force est perpendiculaire à §1 et à §2 : l'axe de rotation.
+1701|*Arêtes :* §1, §2.
+1702|*Produit mixte :* volume §1.
+1703|*Produit scalaire avec §1 :* §2.
+1704|*Volume :* 13 unités cubes ✓
+1705|*Test :* trois vecteurs sont coplanaires exactement quand la boîte qu'ils engendrent a un volume de 0.
+1706|*Produit scalaire avec §1 :* §2 : coplanaires.
+1707|*Déplacement :* §1.
+1708|*Tous les termes sont positifs :* chaque composante de la force aide le mouvement.
+1709|*Volume = base §1 hauteur :* la base est la face engendrée par §2, §3.
+1710|*Aire de la base :* §1.
+1711|*Hauteur :* §1.
+1712|*Signification :* c'est la projection scalaire de §1 sur la normale §2 ✓
+1713|*Plus grand sinus :* §1, égal à 1 à §2.
+1714|*Maximum :* §1 N·m.
+1715|*En pratique :* tire à angle droit par rapport au manche, à son extrémité ✓
+1716|*Côtés issus de §1 :* §2 et §3 (le quatrième sommet est leur somme).
+1717|*Vérification :* base 3 fois hauteur §1 avec §2 : §3 ✓
+1718|*Forme vectorielle.* Une droite est déterminée par un point et une direction : §1. Ici, §2 : chaque valeur de §3 donne un point.
+1719|*Forme paramétrique.* Lis chaque coordonnée : §1, §2.
+1720|*Forme cartésienne.* Une normale (perpendiculaire) à §1 est §2, puisque §3. La droite est donc §4.
+1721|*Trouve §1.* Substitue §2 : §3. La droite est §4.
+1722|*Vérification.* §1 donne §2 : §3 ✓
+1723|*Direction.* §1. Tout multiple non nul convient; §2 est plus simple.
+1724|*Teste §1.* À partir de §2 : §3. Alors §4 ✓
+1725|*Conclusion.* Les deux coordonnées concordent avec le même §1, donc le point est sur la droite.
+1726|*Vérification.* §1 donne §2 ✓
+1727|*Normale.* Dans §1, le vecteur §2 est perpendiculaire à la droite.
+1728|*Direction.* Échange les composantes et change un signe : §1. Vérification : §2 ✓
+1729|*Un point.* Pose §1 : §2, §3, donc §4.
+1730|*Pourquoi la forme vectorielle.* En 3D, une seule équation cartésienne décrit un plan et non une droite; on utilise donc la forme vectorielle ou paramétrique pour les droites.
+1731|*Direction.* §1.
+1732|*Équations.* §1; §2.
+1733|*§1.* §2, de l'autre côté de §3 par rapport à §4.
+1734|échelle 1/2
+1735|*Teste un point.* Résous une coordonnée pour trouver §1, puis vérifie les autres avec le même §2.
+1736|*§1.* §2. Alors §3 ✓ et §4 ✓ : le point est sur la droite.
+1737|*Plan xy.* Tous ses points ont §1 : §2.
+1738|*Point d'intersection.* §1, §2 : §3.
+1739|*Vérification.* Les deux points §1 et §2 diffèrent de §3, la direction ✓
+1740|*Forme vectorielle d'un plan.* §1, où §2 et §3 sont des directions non parallèles du plan. Deux paramètres, parce qu'un plan a deux dimensions.
+1741|*Forme paramétrique.* §1, §2, §3.
+1742|*Le point §1.* §2, §3, §4 : §5.
+1743|*Vérification.* Les directions ne sont pas parallèles (§1 n'est pas un multiple de §2), donc elles engendrent bien un plan ✓
+1744|échelle 1/2 : une portion du plan engendré par a et b
+1745|*Deux directions à partir d'un point.* §1 et §2.
+1746|*Non parallèles.* §1, donc les trois points ne sont pas colinéaires et déterminent bien un plan.
+1747|*Vérification.* §1 donne §2; §3 donne §4 ✓
+1748|*Méthode.* Écris les trois équations des coordonnées; résous-en deux pour trouver §1 et §2; teste la troisième.
+1749|*x et y.* §1; §2, §3.
+1750|*z.* §1 : cela correspond à la coordonnée z du point ✓
+1751|*Conclusion.* Le point est dans le plan, à §1, §2.
+1752|*Remarque.* Si la troisième équation n'était pas vérifiée, le point ne serait pas dans le plan.
+1753|(2, 4, 5) à l'échelle 1/2
+1754|*Ce qu'il faut.* Un point et deux directions non parallèles du plan.
+1755|*À partir de la droite.* Le point §1 et la direction §2 sont dans le plan.
+1756|*Deuxième direction.* De §1 à §2 : §3, non parallèle à §4.
+1757|*Plan xz.* Tous les points où §1. Il contient l'origine et les directions §2 et §3 : §4.
+1758|*Le plan §1.* Horizontal, 3 unités vers le haut : il contient §2 et est parallèle à §3 et à §4.
+1759|*Vérification.* Dans le deuxième, §1 pour tout §2 ✓; dans le premier, §3 toujours ✓
+1760|*Idée.* Un point §1 est dans le plan exactement quand §2 est perpendiculaire à la normale : §3.
+1761|*Relis la normale.* Les coefficients §1 sont la normale ✓
+1762|*Vérification.* §1 : §2 ✓
+1763|échelle 1/2 : la normale est perpendiculaire au plan
+1764|*Normale.* Elle est perpendiculaire aux deux vecteurs directeurs, donc prends leur produit vectoriel : §1.
+1765|*Trouve §1.* Utilise le point §2 : §3.
+1766|*On compare les plans à l'aide de leurs normales.* Des plans parallèles ont des normales parallèles; des plans perpendiculaires ont des normales perpendiculaires.
+1767|*Première paire.* §1 : normales parallèles.
+1768|*Même plan?* Multiplier la première équation par §1 donne §2, et non §3 : parallèles et distincts.
+1769|*Deuxième paire.* §1 : normales perpendiculaires, donc plans perpendiculaires.
+1770|*Règle.* L'angle entre deux plans est égal à l'angle entre leurs normales (on prend l'angle aigu).
+1771|*Normales.* §1 et §2.
+1772|*Cosinus.* §1.
+1773|*Vérification.* Ni 0 (non parallèles) ni 90° (produit scalaire non nul) ✓
+1774|*Coordonnées à l'origine.* Pose deux variables égales à 0 : §1; §2; §3.
+1775|*Esquisse.* Marque §1, §2, §3 et relie-les : le triangle est la partie du plan située dans le premier octant.
+1776|*Forme avec les coordonnées à l'origine.* En divisant par 12 : §1.
+1777|*Vérification.* Le centre de gravité §1 : §2 ✓
+1778|*Méthode.* À une intersection, les deux équations donnent le même point; pose donc l'égalité des coordonnées (avec des paramètres différents, §1 et §2).
+1779|*Équations.* §1 et §2.
+1780|*Résous.* Substitue §1 : §2, §3.
+1781|*Point.* D'après la première droite : §1.
+1782|*Vérification.* D'après la deuxième : §1 ✓
+1783|*Directions.* §1 : droites parallèles.
+1784|*Deux possibilités.* Des droites parallèles sont soit distinctes (aucun point commun), soit confondues (tous les points communs). Teste un point.
+1785|*Teste §1 sur la première droite.* §2; alors §3 ✓
+1786|*Conclusion.* Un point de la deuxième droite est sur la première, donc c'est la même droite.
+1787|une seule droite, deux équations
+1788|*Trois équations, deux inconnues.* §1, §2, §3. Résous-en deux, puis la troisième décide.
+1789|*Résous.* §1 : §2. §3 : §4.
+1790|*Teste §1.* §2 et §3 ✓ : les droites se coupent.
+1791|*Vérification.* §1 à §2 : §3 ✓
+1792|*Non parallèles.* §1 n'est pas un multiple de §2.
+1793|*Se coupent-elles?* §1 : §2; §3 : §4. Alors §5, §6. §7 : §8, mais §9 a §10. Contradiction : droites gauches.
+1794|*Normale commune.* §1, perpendiculaire aux deux droites.
+1795|*Distance.* Projette §1 sur §2 : §3.
+1796|droites gauches : non parallèles, sans point commun
+1797|*Règle.* L'angle entre deux droites est l'angle entre leurs vecteurs directeurs (l'angle aigu).
+1798|*Normes.* 3 et 5.
+1799|*Méthode.* Substitue les équations paramétriques de la droite dans l'équation du plan; résous pour trouver §1.
+1800|(5, 1, 0) échelle 1/2
+1801|*Interprète.* Les termes en §1 s'annulent et il reste l'énoncé « 5 est égal à 4 », qui est faux pour tout §2. Aucune intersection.
+1802|*Pourquoi.* §1 : la direction est perpendiculaire à la normale, donc la droite est parallèle au plan.
+1803|*Distance.* À partir du point §1 de la droite : §2.
+1804|*Résultat.* §1, vrai pour tout §2.
+1805|*Signification.* Tous les points de la droite vérifient l'équation du plan : la droite est contenue dans le plan.
+1806|*Compare.* C'est la même droite que dans l'exemple précédent, mais ce plan a §1 au lieu de 4 : en déplaçant le plan, on lui fait contenir la droite.
+1807|la droite rouge est contenue dans le plan bleu
+1808|*Formule.* La distance de §1 à §2 est §3.
+1809|*Écris le plan sous la forme §1.* §2; §3.
+1810|*Substitue §1.* §2.
+1811|la distance se mesure le long de la normale
+1812|*Idée.* Le point le plus proche est sur la droite qui passe par §1 le long de la normale §2.
+1813|*Cette droite.* §1.
+1814|*Intersection avec le plan.* §1 : pied §2.
+1815|*Vérification.* Formule : §1 ✓
+1816|*Direction.* La droite est dans les deux plans, donc elle est perpendiculaire aux deux normales : §1, ou §2.
+1817|*Un point.* Choisis §1 : §2 et §3. En additionnant : §4, §5, §6.
+1818|*Droite.* §1.
+1819|*Vérification.* §1 donne §2 : §3 ✓ et §4 ✓
+1820|*Normales.* §1 pour les deux deuxièmes plans : chacun est parallèle au premier.
+1821|*Compare les constantes.* §1 fois la première équation donne §2.
+1822|*Deuxième plan.* Le membre de droite est 3, et non §1 : parallèle et distinct (aucun point commun).
+1823|*Troisième plan.* Le membre de droite est §1 : exactement §2 fois la première équation, donc le même plan.
+1824|plans parallèles et distincts
+1825|*Élimine §1.* (1)+(3) : §2. (2)+(3) : §3.
+1826|*Résous les deux équations.* §1, §2.
+1827|*Substitue de nouveau.* §1.
+1828|*Vérifie les trois équations.* §1, §2, §3 ✓
+1829|*Image.* Trois plans qui se rencontrent en un seul coin, comme deux murs et un plancher.
+1830|(1, 2, 3) à l'échelle
+1831|deux des plans et leur point commun
+1832|*Cherche une dépendance.* (1)+(2) donne §1, qui est l'équation (3) : le troisième plan contient la droite d'intersection des deux premiers.
+1833|*Résous les deux premières.* Soustrais : §1; puis §2.
+1834|*Paramètre.* Pose §1 : §2, §3.
+1835|*Vérification.* §1 : §2 vérifie les trois équations ✓
+1836|les plans ont la droite rouge en commun
+1837|*Combine.* L'addition des deux premières donne §1, mais la troisième dit §2 : une contradiction, donc aucun point commun.
+1838|*Non parallèles.* Les normales §1, §2, §3 : aucune n'est un multiple d'une autre.
+1839|*Normales coplanaires.* §1, donc chaque paire de plans se coupe selon une droite, et les trois droites ont la même direction.
+1840|*Configuration.* Trois droites d'intersection parallèles : un prisme triangulaire sans point commun.
+1841|*Remarque.* La composante en z est 0, donc la droite est horizontale à la hauteur §1.
+1842|*Directions.* §1, §2.
+1843|*Normale.* §1.
+1844|*Équation.* §1 avec §2 : §3. Donc §4.
+1845|*Vérification.* §1 : §2 ✓; §3 : §4 ✓
+1846|(2, 4, 3) échelle 1/2
+1847|*Formule.* §1, avec le plan écrit sous la forme §2.
+1848|*Longueur de la normale.* §1.
+1849|*Un point.* Avec §1 : §2, §3 : §4.
+1850|*Vérification.* §1 : §2 : §3 ✓ et §4 ✓
+1851|*Vectorielle :* §1 (un point plus des multiples de la direction).
+1852|*Paramétrique :* §1, §2.
+1853|*Cartésienne :* une normale à §1 est §2, donc §3; avec §4 : §5, §6.
+1854|*Vérification :* §1 donne §2 : §3 ✓
+1855|*Direction :* §1, simplifiée en §2.
+1856|*Pente :* montée sur course de la direction : §1.
+1857|*Vérification :* §1 donne §2 ✓
+1858|*Normale :* §1, d'après les coefficients.
+1859|*Direction :* échange les composantes et change un signe : §1 (vérification : §2).
+1860|*Point :* §1, §2 : §3.
+1861|*Équation :* §1. Vérifie §2 : §3, §4 ✓
+1862|*Résous avec §1 :* §2.
+1863|*Teste §1 :* §2 ✓
+1864|*Conclusion :* le même §1 convient aux deux, donc §2 est sur la droite.
+1865|*Sinon :* un §1 différent pour chaque coordonnée voudrait dire que le point n'est pas sur la droite.
+1866|*Paramétrique :* §1, §2, §3.
+1867|*Direction :* §1.
+1868|*Teste §1 :* §2 : §3; §4 : §5 ✓; §6 : §7 ✓.
+1869|*Conclusion :* sur la droite, à §1 ✓
+1870|*Des droites parallèles ont la même direction :* §1.
+1871|*Distinctes?* §1 n'est pas sur la première droite (§2 : §3, puis §4) ✓
+1872|*Plan xy (§1) :* §2 : §3.
+1873|*Plan yz (§1) :* §2 : §3.
+1874|*Méthode :* pose égale à 0 la coordonnée qui est nulle dans ce plan, résous pour trouver §1, puis substitue.
+1875|*Vérification :* les deux points diffèrent de §1 ✓
+1876|*Règle :* l'angle entre les vecteurs directeurs.
+1877|*Produit scalaire :* §1; normes §2 toutes les deux.
+1878|*Cosinus :* §1.
+1879|*Vérification :* les droites font des angles de §1 et de §2 avec l'axe des x; différence §3 ✓
+1880|*Forme :* §1 avec deux directions non parallèles.
+1881|*Point :* §1 ✓
+1882|*Directions :* §1, §2.
+1883|*Non parallèles :* §1, donc les points ne sont pas colinéaires.
+1884|*Vérification :* §1 donne §2; §3 donne §4 ✓
+1885|*Équations :* §1, §2, §3.
+1886|*Résous les deux premières :* l'addition donne §1, §2, §3.
+1887|*Teste la troisième :* §1.
+1888|*Conclusion :* pas dans le plan ✓
+1889|*Résous :* §1 et §2 : §3.
+1890|*Conclusion :* dans le plan, avec §1.
+1891|*Une direction :* la direction commune §1.
+1892|*Deuxième direction :* de §1 à §2 : §3, non parallèle à §4.
+1893|*Reconnais-le :* §1 pour tout §2 : le plan horizontal §3 ✓
+1894|*À partir de la droite :* le point §1 et la direction §2.
+1895|*Deuxième direction :* §1, non parallèle à §2.
+1896|*Vérification :* avec §1, l'équation est celle de la droite donnée, donc la droite est contenue dans le plan ✓
+1897|*Point :* l'origine, donc aucun vecteur constant n'est nécessaire.
+1898|*Directions :* les vecteurs position §1 et §2 (non parallèles).
+1899|*Vérification :* §1 et §2 donnent les deux points ✓
+1900|*Description :* §1 est l'ensemble des points situés 4 unités devant le plan yz.
+1901|*Directions :* le plan est parallèle aux axes des y et des z : §1 et §2.
+1902|*Vérification :* §1 pour tout §2 ✓
+1903|*Compare :* §1 : parallèles, donc §2, §3, §4 sont colinéaires.
+1904|*Conséquence :* une seule direction est disponible; un plan en exige deux.
+1905|*Conclusion :* une infinité de plans contiennent la droite qui passe par ces points ✓
+1906|*Forme :* §1 où §2 est la normale.
+1907|*Normale :* §1.
+1908|*Trouve §1 :* avec §2 : §3.
+1909|*Résultat :* §1. Vérification : le point vérifie l'équation ✓
+1910|*Équation :* §1; avec §2 : §3.
+1911|*Simplifie :* multiplie par §1 : §2.
+1912|*Forme avec les coordonnées à l'origine :* §1 avec les coordonnées à l'origine 1, 2 et 4.
+1913|*Élimine les fractions :* multiplie par 4 : §1.
+1914|*Normales :* §1 : parallèles.
+1915|*Fais correspondre les normales :* le premier plan est §1; le deuxième a §2 : distincts.
+1916|*Distance :* §1.
+1917|*Vérification :* à partir du point §1 du premier plan : §2 ✓
+1918|*Test :* des plans perpendiculaires ont des normales perpendiculaires.
+1919|*Normales :* §1 et §2.
+1920|*Conclusion :* perpendiculaires ✓
+1921|*Produit scalaire :* §1, valeur absolue 2.
+1922|*Normes :* §1 et §2; §3.
+1923|*Angle :* §1 (l'angle aigu) ✓
+1924|ord. à l'origine −10 (à l'échelle)
+1925|*Abscisse à l'origine :* §1 : §2, §3.
+1926|*Ordonnée à l'origine :* §1, §2.
+1927|*Cote à l'origine (axe des z) :* §1, §2.
+1928|*Remarque :* l'ordonnée à l'origine négative veut dire que le plan coupe l'axe des y du côté négatif, derrière l'origine ✓
+1929|*Longueur de la normale :* §1.
+1930|*Distance :* §1 ✓
+1931|*Des plans parallèles ont la même normale :* §1.
+1932|*Trouve §1 :* §2.
+1933|*Vérification :* des §1 différents (8 et 7), donc distincts et parallèles ✓
+1934|*Pose l'égalité :* §1 et §2.
+1935|*Substitue §1 :* §2, §3, §4.
+1936|*Vérification :* deuxième droite à §1 : §2 ✓
+1937|*Directions :* §1 : parallèles.
+1938|*Teste un point :* §1 est-il sur la première droite? §2, puis §3.
+1939|*Conclusion :* parallèles et distinctes : aucune intersection.
+1940|*Vérification cartésienne :* les droites sont §1 et §2 ✓
+1941|*Résous-en deux :* §1 et §2.
+1942|*Teste la troisième :* §1 et §2 ✓ : elles se coupent.
+1943|*Point :* §1, d'après l'une ou l'autre droite ✓
+1944|*Cherche un point commun :* §1 : §2; §3 : §4; §5 : §6 mais §7 : contradiction.
+1945|*Non parallèles :* §1 et §2 ne sont pas des multiples. Les droites sont donc gauches.
+1946|*Normale commune :* §1.
+1947|*Distance :* projette §1 : §2 ✓
+1948|*Teste un point :* §1, sur la première droite à §2.
+1949|*Conclusion :* parallèles avec un point commun : confondues.
+1950|*Remarque :* deux équations différentes peuvent décrire une même droite ✓
+1951|*Attention :* en 3D, des directions perpendiculaires ne veulent pas dire que les droites se coupent; elles peuvent être gauches.
+1952|*Normes :* 3 toutes les deux, une paire commode ✓
+1953|*Directions :* §1 et §2 : toutes les deux parallèles à l'axe des x.
+1954|*Première droite :* l'axe des x lui-même.
+1955|*Distance :* de n'importe quel point de la deuxième droite, p. ex. §1, à l'axe des x : §2.
+1956|*Vérification :* chaque point §1 est à la même distance, 5 unités, de l'axe ✓
+1957|*D'après la deuxième :* §1.
+1958|*Substitue :* §1, §2, §3.
+1959|*Équations :* §1 (x), §2 (y), §3 (z).
+1960|*Résous :* §1, §2.
+1961|*Exige que les z concordent :* §1.
+1962|intersection
+1963|*Direction et normale :* §1 : la droite est parallèle au plan.
+1964|*Teste le point :* §1 donne §2 : pas dans le plan, donc aucune intersection.
+1965|*Signification :* chaque point de la droite est à 0.80 du plan ✓
+1966|*Simplifie :* §1, vrai pour tout §2.
+1967|*Conclusion :* tous les points de la droite sont dans le plan.
+1968|*Compare :* même normale que dans l'exemple précédent, mais ce plan passe par §1 ✓
+1969|*Récris :* §1, §2.
+1970|*Signe :* la valeur §1 est négative, donc le point est du côté opposé à la normale ✓
+1971|*Droite normale passant par le point :* §1.
+1972|*Intersection avec le plan :* §1.
+1973|*Pied :* §1; distance §2.
+1974|*Utilise la normale :* l'angle §1 entre une droite et un plan vérifie §2.
+1975|*Ici :* §1, §2, §3.
+1976|*Angle :* §1, §2.
+1977|*Vérification :* la montée est de 2 pour une course horizontale de §1 : §2, §3 ✓
+1978|*Sur l'axe des z :* §1.
+1979|*Point :* §1, l'intersection du plan avec l'axe des z.
+1980|*Distance :* §1 est à §2 sous le plan §3.
+1981|*Réfléchis le point :* traverse le plan (le long de la normale §1) sur la même distance : §2.
+1982|*Image :* §1.
+1983|*Vérification :* le milieu §1 est dans le plan ✓
+1984|*À §1 :* le point est §2.
+1985|*Dans le plan :* §1.
+1986|*Direction :* perpendiculaire aux deux normales : §1.
+1987|*Point :* avec §1 : §2, §3, §4.
+1988|*Droite :* §1.
+1989|*Vérification :* §1 : §2 : §3 ✓, §4 ✓
+1990|*Compare :* §1 et §2.
+1991|*Donc* la deuxième équation est exactement §1 fois la première.
+1992|*Conclusion :* toute solution de l'une est solution de l'autre : le même plan.
+1993|*Contraste :* si la constante était différente, les plans seraient parallèles et distincts ✓
+1994|(2, 2, 3) échelle 1/2
+1995|*Élimine :* (1)+(2) : §1, §2.
+1996|*Réduis :* (1) donne §1; (3) donne §2.
+1997|*Résous :* en additionnant, §1, §2, §3.
+1998|*Vérification :* §1, §2, §3 ✓
+1999|*Dépendance :* (1)+(2) donne §1, qui est (3).
+2000|*Donc* seulement deux équations indépendantes : la solution est une droite.
+2001|*Paramètre :* pose §1 : §2, §3.
+2002|*Droite :* §1. Vérifie §2 : §3 vérifie les trois équations ✓
+2003|*Combine :* (1)+(2) donne §1, mais (3) dit §2 : aucun point commun.
+2004|*Non parallèles :* les normales §1, §2, §3 ne sont pas des multiples l'une de l'autre.
+2005|*Normales coplanaires :* §1.
+2006|*Configuration :* chaque paire se coupe selon une droite, et les trois droites sont parallèles : un prisme triangulaire ✓
+2007|*Les deux premiers :* même normale §1, constantes 1 et 4 : parallèles et distincts.
+2008|*Aucun point commun :* un point ne peut pas vérifier à la fois §1 et §2.
+2009|*Le troisième :* sa normale §1 n'est pas parallèle à §2, donc il coupe chacun des deux autres selon une droite.
+2010|*Image :* deux feuilles parallèles traversées par une troisième ✓
+2011|*Normales :* §1, §2, §3 : toutes parallèles à §4.
+2012|*Récris la troisième :* §1.
+2013|*Constantes :* 0, 1 et 3 sont toutes différentes : trois plans horizontaux distincts.
+2014|*Conclusion :* aucun point commun ✓
+2015|*Test :* trois plans se coupent en un seul point quand leurs normales ne sont pas coplanaires, c'est-à-dire §1.
+2016|*Produit scalaire :* §1.
+2017|*Conclusion :* §1, donc exactement un point, ce qui concorde avec l'exemple 3 ✓
+2018|*Produit scalaire :* §1, valeur absolue 1.
+2019|*Normes :* §1 toutes les deux : §2.
+2020|*Angle :* §1 ✓

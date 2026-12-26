@@ -1,0 +1,260 @@
+1|*Règle.* La vitesse moyenne sur §1 est la variation de la distance divisée par la variation du temps, §2. Sur le graphique, c'est la pente de la sécante qui joint les deux points de données.
+2|*Lis le tableau.* §1 Les deux extrémités de §2 sont §3 et §4; pour §5, ce sont §6 et §7.
+3|*Intervalle §1.* §2 m/s. C'est la pente de la sécante ambrée dans la figure.
+4|*Intervalle §1.* §2 m/s.
+5|*Interprète.* La vitesse moyenne est plus grande sur le dernier intervalle : la personne à vélo accélère. Le tableau montre la même chose : les écarts entre les distances sont 4, 8, 12, 16, 20 m — chaque seconde couvre plus de terrain que la précédente.
+6|*Vérification.* Sur §1, les trois écarts d'une seconde sont 8, 12 et 16 m. Leur moyenne est §2 m/s ✓
+7|sécante ambrée : pente 12 m/s sur [1, 4]; sécante verte : pente 20 m/s sur [4, 5]
+8|*Règle.* Le taux de variation instantané en un point est égal à la pente de la tangente en ce point. Une tangente tracée est une droite : deux de ses points, n'importe lesquels, donnent sa pente.
+9|*Le point de tangence.* §1, donc la tangente touche la courbe en §2.
+10|*Un deuxième point.* Choisis un point éloigné du premier pour réduire l'erreur de lecture. La droite verte passe par §1.
+11|*Pente.* §1. Le signe négatif indique que §2 diminue à §3 : la courbe descend.
+12|*Vérification avec une très petite sécante.* §1. Pente de la sécante : §2, très près de §3 ✓
+13|course 2, descente 2 le long de la tangente verte : pente −1
+14|*Plan.* La vitesse à §1 est la pente de la tangente à cet endroit. On ne peut pas la calculer avec un seul point; on calcule donc les pentes de sécantes §2 pour des deuxièmes points de plus en plus près de §3 et on observe vers quelle valeur elles tendent.
+15|*Point fixe.* §1 m.
+16|*Deuxièmes points.* §1, §2, §3, §4.
+17|*Pentes des sécantes.* §1
+18|deuxième point §1
+19|pente §1 (m/s)
+20|*Régularité.* Chaque fois que §1 est divisé par 10, la pente se rapproche 10 fois plus de 15 : les écarts sont 5, 2.5, 0.5, 0.05. En fait, la pente est §2.
+21|*Vérification.* Une sécante de l'autre côté, §1 : §2, pente §3. Les pentes par la gauche et par la droite encadrent la réponse entre 14.95 et 15.05 ✓
+22|la sécante ambrée (pente 10) et la sécante bleue (12.5) pivotent vers la tangente verte (pente 15)
+23|*Règle.* Un taux instantané existe seulement si les pentes des sécantes des <em>deux</em> côtés s'approchent du même nombre. Il y a alors une seule tangente.
+24|*Écris f sans valeur absolue.* Pour §1, §2, donc §3. Pour §4, §5, donc §6. Le point est §7.
+25|*Sécantes à droite.* Vers §1 avec §2 : pente §3 pour tout §4.
+26|*Sécantes à gauche.* Vers §1 : pente §2 pour tout §3.
+27|*Conclusion.* Les pentes à droite restent à §1 et les pentes à gauche restent à §2. Aucune droite ne convient aux deux côtés : le graphique a un point anguleux en §3 et n'y a pas de tangente.
+28|*Vérification avec des nombres.* §1 et §2 : pentes §3 et §4 ✓
+29|les deux branches ont des pentes différentes, donc il n'y a pas de tangente unique au point anguleux
+30|*Règle.* Le signe du taux instantané est le signe de la pente de la tangente : une tangente qui monte (courbe croissante) a une pente positive; qui descend, négative; horizontale, nulle.
+31|*Avant le sommet, §1.* Le graphique monte, donc chaque tangente monte : le taux est positif. Les ventes augmentent encore chaque semaine, mais plus lentement à l'approche du sommet.
+32|*Au sommet, §1.* La courbe est lisse à cet endroit, donc la tangente est le segment vert horizontal : le taux est 0.
+33|*Après le sommet, §1.* Le graphique descend, donc le taux est négatif.
+34|*Vérification avec des sécantes.* Le modèle de la figure est §1. Sur §2 : §3. Sur §4 : §5. Sur l'intervalle symétrique §6 : §7 ✓
+35|tangente bleue : pente positive; verte : nulle au sommet; ambrée : négative
+36|*Règle.* Le taux instantané à §1 est la valeur dont s'approche le quotient de différence §2 quand §3. C'est la pente de la sécante de §4 à §5; quand §6 rétrécit, la sécante devient la tangente.
+37|*Les deux valeurs de la fonction.* §1. Développe avec soin : §2.
+38|*Forme le quotient.* §1.
+39|*Simplifie avant de faire tendre §1.* On peut diviser par §2 parce que §3 dans une sécante : §4.
+40|*Fais tendre §1.* §2. La tangente à la parabole en §3 a une pente de 11.
+41|*Vérification numérique.* Avec §1 : §2, et §3 ✓
+42|la tangente en (2, 10) monte de 11 pour chaque unité vers la droite
+43|*Deux façons de trouver une limite.* Les nombres peuvent <em>suggérer</em> la valeur dont s'approche le quotient; l'algèbre peut la <em>prouver</em>. On fait les deux, puis on compare.
+44|*Numériquement.* §1. §2 Les quotients s'approchent de plus en plus de 3.
+45|*Algébriquement.* Développe le cube : §1. Alors §2 pour §3.
+46|*Fais tendre §1.* §2.
+47|*Compare.* La formule §1 explique chaque nombre du tableau : pour §2, elle donne §3 ✓. Le tableau montrait seulement la tendance; l'algèbre montre que la limite est <em>exactement</em> 3.
+48|la sécante ambrée (h = 0.1, pente 3.31) est déjà près de la tangente verte (pente 3)
+49|*Signification.* La vitesse est le taux de variation instantané de la hauteur; il faut donc §1. On utilise §2 pour l'accroissement parce que §3 désigne déjà la fonction hauteur.
+50|*Les valeurs.* §1. §2.
+51|*Quotient.* §1.
+52|*Limite.* Quand §1, §2 m/s.
+53|*Interprète.* La vitesse est positive mais petite : la balle monte encore, juste avant le sommet. Au sommet, la vitesse est 0. D'après §1 (la même méthode à un temps quelconque), cela se produit à §2 s, juste après §3 ✓
+54|près du sommet, la tangente est presque horizontale
+55|*Mise en place.* §1 et §2. Le quotient de différence est §3.
+56|*Combine les fractions du numérateur.* Utilise le dénominateur commun §1 : §2.
+57|*Divise par §1.* §2 (permis, car §3).
+58|*Interprète.* Le taux est négatif, ce qui concorde avec le graphique : §1 diminue quand §2 augmente, pour §3.
+59|*Vérification.* §1 : §2, près de §3 ✓
+60|*Mise en place.* §1. La substitution de §2 donne §3; il faut donc d'abord récrire l'expression.
+61|*Rationalise le numérateur.* Multiplie le haut et le bas par le conjugué §1. Le haut devient une différence de carrés : §2.
+62|*Simplifie.* §1.
+63|*Vérification.* §1 : §2, quotient §3 ✓. La tangente en §4 est §5.
+64|*Essaie d'abord la substitution.* À §1 : §2. C'est une <em>forme indéterminée</em> : elle ne nous apprend rien encore, il faut donc simplifier.
+65|*Factorise.* §1, une différence de carrés.
+66|*Simplifie.* Pour §1, §2. Une limite n'utilise que les valeurs <em>près</em> de 3, jamais en 3; la simplification est donc permise.
+67|*Évalue.* §1.
+68|*Vérification avec un tableau.* §1 Les deux côtés s'approchent de 6 ✓. Le graphique est la droite §2 avec un trou en §3.
+69|non défini
+70|*Règle.* §1 existe seulement si la limite à gauche et la limite à droite existent toutes les deux et sont égales.
+71|*À gauche de 2.* Pour §1, la formule est §2, donc §3.
+72|*À droite de 2.* Pour §1, la formule est §2, donc §3.
+73|*Compare.* §1 : les deux morceaux s'approchent de hauteurs différentes. Le graphique fait un saut à §2.
+74|*Vérification avec des valeurs.* §1 est près de 4; §2 est près de 3 ✓. Remarque que §3 existe, mais la valeur d'une fonction n'est pas la même chose qu'une limite.
+75|*La substitution échoue.* §1 n'est pas un nombre, mais contrairement à §2, cette forme indique que les valeurs explosent. On examine les signes et les grandeurs.
+76|*Tableau des deux côtés.* §1
+77|*Raison.* §1 est positif et minuscule quand §2 est près de 0, et diviser 1 par un minuscule nombre positif donne un énorme nombre positif. Réduire §3 de moitié rend §4 quatre fois plus grand.
+78|*Conclusion.* Les valeurs augmentent sans borne des deux côtés. On écrit §1. C'est une façon de dire <em>comment</em> la limite n'existe pas; §2 n'est pas un nombre.
+79|*Graphique.* La droite §1 est une asymptote verticale, et les deux branches montent le long de celle-ci ✓
+80|*Idée.* Pour un §1 énorme, §2 et §3 comptent à peine; la fraction devrait donc se comporter comme §4. Pour le montrer avec précision, divise chaque terme par la plus grande puissance de §5 du dénominateur.
+81|*Divise par §1.* §2.
+82|*Utilise §1.* Quand §2, §3 et §4, donc l'expression s'approche de §5.
+83|*Vérification avec des valeurs.* §1 Les valeurs s'approchent de 2 par le haut ✓
+84|*Graphique.* La droite §1 est une asymptote horizontale. (Il y a aussi une asymptote verticale à §2, où le dénominateur est 0.)
+85|*Pourquoi c'est intéressant.* Deux effets s'opposent : la base §1 diminue vers 1 (ce qui tirerait la puissance vers 1), tandis que l'exposant §2 augmente (ce qui la pousserait vers le haut). Aucun des deux ne l'emporte complètement.
+86|*Calcule des termes.* §1
+87|*Lis la tendance.* Les termes augmentent, mais de moins en moins : les gains sont 0.59, 0.11, 0.012, 0.0012. Ils se stabilisent près de 2.718.
+88|*Nomme la limite.* Cette limite est le nombre §1, la base des logarithmes naturels (chapitre 5).
+89|*Vérification.* §1 diffère de §2 d'environ 0.0001 ✓. Le graphique montre les points qui s'approchent de la droite pointillée §3.
+90|tₙ = (1 + 1/n)ⁿ pour n = 1 à 20
+91|*Règle.* §1 est continue en §2 lorsque trois conditions sont remplies : (1) §3 est définie; (2) §4 existe; (3) les deux sont égales.
+92|*Condition 1.* §1 n'est pas définie, donc §2 n'est <em>pas</em> continue en 1.
+93|*Condition 2 : la limite.* Factorise : §1 pour §2, donc §3.
+94|*Classe la discontinuité.* La limite existe, mais il manque le point : le graphique est la droite §1 avec un trou en §2. C'est une discontinuité <em>réductible</em>.
+95|*Répare.* Définis §1. Les trois conditions sont maintenant remplies. Vérification : §2 et §3 sont tous deux près de la nouvelle valeur 2 ✓
+96|*Où peut-il y avoir une rupture?* Chaque morceau est un polynôme, donc il est continu sur son propre intervalle. Le seul danger est le raccord à §1.
+97|*Côté gauche et valeur.* §1, et §2.
+98|*Côté droit.* §1.
+99|*Fais-les se rejoindre.* La continuité exige §1, donc §2.
+100|*Vérification.* Avec §1 : §2, près de §3; §4, aussi près ✓. Les deux morceaux se rejoignent en §5 sans saut.
+101|*Vérifie d'abord le dénominateur.* La loi du quotient §1 ne fonctionne que si §2. Ici, §3 ✓
+102|*Numérateur.* Loi de la somme : §1. Loi de la puissance : §2. Loi de la constante : §3. Total : §4.
+103|*Dénominateur.* Encore la loi de la somme : §1.
+104|*Loi du quotient.* §1.
+105|*Vérification.* Les lois montrent que, pour une fonction rationnelle dont le dénominateur n'est pas nul, la limite est simplement la valeur : §1 ✓. Numériquement, §2 donne §3, et §4 donne §5 : on se rapproche de 2.25.
+106|ni trou ni asymptote près de x = 2 : la substitution fonctionne
+107|*Substitution.* §1 : forme indéterminée, donc §2 doit être un facteur du numérateur.
+108|*Somme de cubes.* §1 avec §2, §3 : §4.
+109|*Simplifie.* Pour §1, l'expression est égale à §2.
+110|*Vérification.* Développe pour confirmer la factorisation : §1 ✓. Numériquement, §2 donne §3 ✓
+111|*Où f n'est-elle pas définie?* §1 à §2 et §3. Ce sont les seuls candidats.
+112|*Simplifie.* §1 pour §2.
+113|*À §1.* §2 existe, mais §3 n'est pas définie : une discontinuité <em>réductible</em>, un trou en §4.
+114|*À §1.* Le dénominateur simplifié est 0 tandis que le numérateur est 1, donc §2 : une discontinuité <em>infinie</em> (asymptote verticale).
+115|*Vérifie les signes à §1.* §2 Vers le bas à gauche, vers le haut à droite ✓
+116|*Définition.* §1. C'est la pente de la tangente en un point <em>quelconque</em> §2; la réponse est donc une fonction.
+117|*Développe §1.* §2.
+118|*Soustrais §1.* Les §2 et §3 s'annulent : §4. Chaque terme restant a un facteur §5 — bon signe.
+119|*Divise par §1 et prends la limite.* §2 quand §3.
+120|*Vérification en un point.* À §1 : §2. Une petite sécante : §3 ✓. La dérivée est 0 à §4, le sommet de la parabole, où la tangente est horizontale ✓
+121|f′ traverse zéro exactement sous le sommet de f
+122|*Développe le cube.* §1 (développement du binôme, coefficients 1, 3, 3, 1).
+123|*Différence.* §1.
+124|*Limite.* Quand §1, les deux derniers termes disparaissent : §2.
+125|*Interprète et vérifie.* §1 : la fonction cubique ne descend jamais, et sa tangente est horizontale seulement à §2. À §3, la pente devrait être 12 : §4 ✓
+126|horizontale en (0, 0)
+127|*Mise en place.* §1.
+128|*Dénominateur commun.* §1.
+129|*Limite.* Quand §1, §2, donc §3, pour §4.
+130|*Interprète et vérifie.* §1 pour tout §2 : §3 descend sur chaque branche, comme le montre le graphique. À §4 : §5; sécante §6 ✓
+131|*Définition de la dérivée.* §1, donc §2. La dérivée est la droite §3.
+132|*Où la tangente est-elle horizontale?* §1 à §2. C'est le sommet : §3.
+133|*Signes.* §1 Là où §2 descend, §3 est négative; là où §4 monte, §5 est positive.
+134|*Esquisse.* Trace la droite de pente 2 qui passe par §1 : sous l'axe pour §2, au-dessus pour §3.
+135|*Vérification par symétrie.* §1 : des points symétriques de la parabole. Leurs pentes sont opposées, §2 et §3 ✓
+136|*Règle.* §1 existe seulement si §2 existe comme nombre fini, avec la même valeur des deux côtés.
+137|*§1 en 1.* §2. Pour §3, c'est §4; pour §5, c'est §6. Les limites à gauche et à droite diffèrent, donc il y a un <em>point anguleux</em>.
+138|*§1 en 0.* §2. Quand §3 de chaque côté, §4 est un minuscule nombre positif, donc le quotient §5.
+139|*Interprète.* Le graphique de la racine cubique est lisse, mais il devient vertical à l'origine : une <em>tangente verticale</em>, de pente infinie.
+140|*Vérification avec des nombres.* §1 : §2. §3 : §4. Les pentes continuent d'augmenter ✓
+141|points rouges : le point anguleux de f en (1, 0) et la tangente verticale de g en (0, 0)
+142|*Deux questions différentes.* Le taux moyen est la pente d'une sécante sur un intervalle; le taux instantané est la pente d'une tangente en un point (une limite).
+143|*Valeurs.* §1 et §2.
+144|*Taux moyen sur §1.* §2.
+145|*Taux instantané en 1.* §1. Donc §2.
+146|*Compare et vérifie.* La sécante (pente 5) est beaucoup plus raide que la tangente (pente 1), parce que la fonction cubique devient plus raide quand §1 augmente. Avec §2, la formule §3 donne §4, le taux moyen sur §5 ✓
+147|*Substitution.* §1 : forme indéterminée.
+148|*Repère une différence de carrés.* §1 pour §2. (Multiplier le haut et le bas par le conjugué §3 donne la même chose.)
+149|*Simplifie.* §1 pour §2.
+150|*Vérifie et fais le lien.* À §1 : §2 ✓. Cette limite est la pente de §3 en §4, trouvée de la même façon en 1.2.
+151|*Seul le raccord compte.* Les deux morceaux sont des polynômes; la seule rupture possible est à §1.
+152|*Limite à gauche.* §1.
+153|*Limite à droite et valeur.* §1.
+154|*Pose l'égalité et résous.* §1.
+155|*Vérification.* Avec §1 : morceau de gauche §2, morceau de droite §3. Ils se rejoignent en §4 ✓
+156|*Développe.* §1.
+157|*Soustrais.* §1 : les termes §2, §3 et §4 s'annulent.
+158|*Limite.* §1 donne §2.
+159|*Vérification.* §1 à §2. Le sommet de la parabole est à §3 ✓. À §4 : §5; sécante §6 ✓
+160|*Règle.* §1 est la pente de la tangente : positive là où §2 monte, négative là où elle descend, nulle là où la tangente est horizontale.
+161|*Morceau de gauche.* Sur §1, §2 monte, donc §3.
+162|*Points de retournement.* À §1 (un sommet) et à §2 (un creux), la tangente est horizontale : §3.
+163|*Milieu et droite.* Sur §1, §2 descend : §3. Sur §4, elle monte : §5.
+164|*Vérification avec un modèle.* Une fonction de cette forme est §1. Sa dérivée, §2, est nulle à §3 et à §4, et négative entre les deux ✓ §5
+165|signe de §1
+166|*Règle :* le taux moyen sur §1 §2, la pente de la sécante qui passe par les deux points de données.
+167|*Sur §1 :* §2 personnes par année.
+168|*Interprète :* le taux récent est plus élevé que le taux global, donc la croissance s'accélère. Les gains sur deux ans, 250, 350, 500 et 650, le confirment ✓
+169|§1 (années)
+170|gain sur les 2 années suivantes
+171|*Extrémités :* §1 m et §2 m.
+172|*Vitesse moyenne :* §1 m/s.
+173|*Signification :* une voiture qui roule à une vitesse constante de 21 m/s pendant 3 s parcourrait les mêmes 63 m. C'est la pente de la sécante ambrée.
+174|*Vérification :* pour une fonction quadratique, le taux moyen sur §1 est égal à la vitesse au milieu de l'intervalle. À §2, la vitesse est §3 m/s ✓
+175|tangente
+176|*Règle :* le taux instantané en un point est la pente de la tangente en ce point.
+177|*Deux points sur la tangente :* le point de tangence §1 et le point donné §2.
+178|*Pente :* §1.
+179|*Vérification :* une très petite sécante, §1 ✓
+180|*Point fixe :* §1. La pente de chaque sécante est §2.
+181|*Calcule* (tableau ci-dessous) : les pentes sont §1, §2, §3, §4.
+182|*Régularité :* l'excédent par rapport à 12 diminue (7, 3.25, 0.61, 0.0601) quand le deuxième point se rapproche, donc les pentes s'approchent de 12.
+183|*Vérification :* la sécante à gauche, §1 : §2. Les estimations des deux côtés encadrent 12 ✓
+184|*Pourquoi centrer :* une sécante de §1 à §2 équilibre l'erreur de chaque côté; elle est donc habituellement beaucoup plus précise qu'une sécante d'un seul côté.
+185|*Compare :* la sécante d'un seul côté sur §1 donne §2, un peu trop, parce que §3 se courbe vers le haut ✓
+186|*Enlève la valeur absolue :* pour §1, §2; pour §3, §4.
+187|*Les sécantes à droite* de §1 ont toutes la pente §2 (elles sont sur §3).
+188|*Les sécantes à gauche* ont toutes la pente §1 (elles sont sur §2).
+189|*Conclusion :* les pentes §1 et §2 de chaque côté ne concordent jamais; il n'y a donc pas de tangente unique au point anguleux §3.
+190|*Taux moyen :* §1.
+191|*Unités :* unités de sortie (dollars) par unité d'entrée (article) : 9 dollars par article.
+192|*Signification :* les articles 101 à 200 coûtent en moyenne 9 \$ chacun. C'est moins que 12 \$, parce que le terme §1 rend chaque article supplémentaire un peu moins cher ✓
+193|*Règle :* le signe du taux est le signe de la pente de la tangente.
+194|*Avant 6 h,* le graphique monte : les tangentes montent, donc le taux est positif.
+195|*Au sommet,* la tangente est horizontale : le taux est 0.
+196|*Après 6 h,* le graphique descend : le taux est négatif. Vérification avec le modèle : la pente de la sécante sur §1 est §2 ✓
+197|*Morceaux droits :* sur un segment de droite, le taux est constant et égal à la pente du segment.
+198|*Première partie :* §1 m/min.
+199|*Deuxième partie :* §1 m/min : la personne s'est arrêtée.
+200|*Troisième partie :* §1 m/min. Vérification : la moyenne globale §2 m/min se situe entre la partie la plus lente et la partie la plus rapide ✓
+201|*Règle :* le taux à §1 §2.
+202|*Valeurs :* §1; §2.
+203|*Quotient :* §1 (divise par §2).
+204|*Limite :* §1. Vérification : §2 donne §3 ✓
+205|*Développe :* §1, donc §2; §3.
+206|*Quotient :* §1.
+207|*Limite :* quand §1, §2.
+208|*Vérification :* §1 : §2, près de 11 ✓
+209|*Calcule* (tableau ci-dessous) : §1, §2, §3.
+210|*Tendance :* chaque valeur est plus près de 0.5, par le bas.
+211|*L'algèbre le confirme :* la rationalisation donne §1 ✓
+212|*Mise en place :* §1, donc le quotient est §2.
+213|*Combine :* §1.
+214|*Divise par §1 :* §2; quand §3, cela tend vers §4.
+215|*Vérification :* §1 : §2. Négatif, comme le montre la branche qui descend ✓
+216|*Mise en place :* §1, donc le quotient est §2, soit §3 à §4.
+217|*Rationalise :* multiplie par §1; le numérateur devient §2.
+218|*Simplifie :* §1.
+219|*Limite :* §1 m/s.
+220|*Interprète :* la position est encore négative, mais elle augmente : l'objet se déplace dans le sens positif à 4 m/s ✓
+221|*Point :* §1, donc la tangente passe par §2.
+222|*Équation :* forme point-pente §1, donc §2.
+223|*Vérification :* à §1, §2 ✓. À §3, la droite donne 11 tandis que §4 : la parabole se courbe au-dessus de sa tangente ✓
+224|*Quotient général :* §1.
+225|*Limite :* §1 : une seule formule pour la pente en chaque point.
+226|*À §1 :* §2.
+227|*Vérification :* négative sur la branche de gauche, 0 au sommet (§1), et §2 donne §3 ✓
+228|*Taux à §1 :* §2.
+229|*Horizontale veut dire pente 0 :* §1.
+230|*Point :* §1.
+231|*Vérification :* le sommet de §1 est à §2, où la tangente d'une parabole est horizontale ✓
+232|*Substitue :* §1, forme indéterminée; il faut donc simplifier.
+233|*Factorise :* §1; pour §2, la fraction est égale à §3.
+234|*Limite :* §1. Le graphique est une droite avec un trou en §2.
+235|*Vérification :* §1 donne §2 et §3 donne §4 ✓
+236|*Règle :* la limite existe seulement si les limites à gauche et à droite existent et sont égales.
+237|*À gauche (§1, utilise §2) :* §3 (cercle ouvert en §4).
+238|*À droite (§1, utilise §2) :* §3 (point plein §4).
+239|*Compare :* §1, un saut. Vérification : §2, §3 ✓
+240|*Près de 2,* le numérateur est 1 et le dénominateur est près de 0; la grandeur de la fraction explose donc. Le signe détermine le sens.
+241|*À gauche de 2 :* §1 est un minuscule nombre négatif, donc §2.
+242|*À droite de 2 :* §1 est minuscule et positif, donc §2.
+243|*Vérification :* §1 donne §2; §3 donne §4 ✓. La droite §5 est une asymptote verticale.
+244|*Divise chaque terme par §1 :* §2.
+245|*Utilise §1 :* quand §2, §3 et §4.
+246|*Limite :* §1 : l'asymptote horizontale est §2.
+247|*Vérification :* §1 : §2; §3 : §4. On s'approche de 3 par le bas ✓
+248|*Le dénominateur :* quand §1, §2 est positif et augmente sans borne, donc §3.
+249|*La fraction :* le nombre fixe 2 divisé par un nombre toujours plus grand diminue vers 0.
+250|*Signe :* toutes les valeurs sont positives, donc le graphique s'approche de l'axe des x par le haut.
+251|*Vérification :* §1 : §2; §3 : §4 ✓
+252|*La substitution* donne §1, et il n'y a rien à factoriser; utilise donc des valeurs des deux côtés.
+253|*Tableau* (ci-dessous) : les valeurs à droite diminuent et les valeurs à gauche augmentent.
+254|*Encadre :* à §1, les valeurs sont §2 et §3, donc la limite est entre les deux : environ §4.
+255|*Remarque :* ce nombre est §1. C'est la pente de §2 à §3 (chapitre 5) ✓
+256|*Substitue :* §1, donc §2 est un facteur du numérateur.
+257|*Factorise :* §1 (deux nombres dont le produit est §2 et la somme est §3).
+258|*Simplifie et évalue :* §1.
+259|*Vérification :* §1 ✓; §2 donne §3 ✓
+260|*Substitue :* §1.

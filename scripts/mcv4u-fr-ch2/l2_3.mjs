@@ -2,6 +2,8 @@
 // accélérer / ralentir, mouvement vertical sous l'effet de la gravité, déplacement et distance totale, dérivées d'ordre supérieur
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { chart } from "../mcv4u-fr-ch3/csign.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "2.3 Vitesse, accélération et dérivées secondes";
 export const ID = lessonId(2, 3);
@@ -59,22 +61,45 @@ export const blocks = () => [
 
   examples([
     ["v et a", S`Pour \(s(t)=t^3-6t^2+9t\) (m, s), trouve \(v\), \(a\) et les moments où l'objet est au repos.`,
-      [S`\(v=3t^2-12t+9=3(t-1)(t-3)\); \(a=6t-12\).`, S`Au repos à \(t=1\) s et à \(t=3\) s.`],
-      S`\(v=3(t-1)(t-3)\), \(a=6t-12\); au repos à 1 s et à 3 s`],
+      [S`<b>Définitions.</b> La vitesse est le taux de variation de la position, \(v=s'(t)\). L'accélération est le taux de variation de la vitesse, \(a=v'(t)=s''(t)\). « Au repos » veut dire \(v=0\).`,
+        S`<b>Vitesse.</b> \(v(t)=3t^2-12t+9=3(t^2-4t+3)=3(t-1)(t-3)\) m/s.`,
+        S`<b>Accélération.</b> \(a(t)=6t-12\) m/s².`,
+        S`<b>Au repos.</b> \(3(t-1)(t-3)=0\) à \(t=1\) s et à \(t=3\) s. Positions : \(s(1)=1-6+9=4\) m et \(s(3)=27-54+27=0\) m.`,
+        S`<b>Sens du mouvement.</b> ${chart({ v: "t", f: "s", from: [0, "0"], cuts: [[1, "1"], [3, "3"]], d: ["v(t)", (t) => 3 * t * t - 12 * t + 9] })} L'objet avance, s'arrête à 4 m, recule jusqu'à 0 m, s'arrête, puis avance de nouveau ✓`],
+      S`\(v=3(t-1)(t-3)\), \(a=6t-12\); au repos à 1 s et à 3 s`,
+      plane({ view: { xmin: 0, xmax: 4.5, ymin: -4, ymax: 10 }, curves: [{ f: (t) => t ** 3 - 6 * t * t + 9 * t, a: 0, b: 4.5, color: "violet", label: "s(t) = t³ − 6t² + 9t" }, { f: (t) => 3 * t * t - 12 * t + 9, a: 0, b: 4.5, color: "blue", label: "v(t)" }], points: [{ x: 1, y: 4, label: "repos (1, 4)", color: "red" }, { x: 3, y: 0, label: "repos (3, 0)", color: "red" }], step: { x: 0.5, y: 2 }, xlabel: "t (s)", ylabel: "s, v" })],
     ["Accélère ou ralentit", S`Pour le même objet, quand accélère-t-il?`,
-      [S`\(v\) : + sur \((0,1)\), − sur \((1,3)\), + après 3. \(a\) : − avant 2, + après 2.`, S`Mêmes signes sur \((1,2)\) et \((3,\infty)\).`],
-      S`il accélère pour \(1\lt t\lt2\) et \(t>3\); il ralentit pour \(0\lt t\lt1\) et \(2\lt t\lt3\)`],
+      [S`<b>Règle.</b> Le module de la vitesse est \(|v|\). L'objet accélère quand \(v\) et \(a\) ont le <em>même</em> signe (la poussée est dans le sens du mouvement) et ralentit quand ils ont des signes contraires.`,
+        S`<b>Signe de \(v=3(t-1)(t-3)\).</b> Positif sur \((0,1)\), négatif sur \((1,3)\), positif après 3.`,
+        S`<b>Signe de \(a=6t-12\).</b> Négatif avant 2, positif après 2.`,
+        S`<b>Compare.</b> ${tv(["intervalle", "(0, 1)", "(1, 2)", "(2, 3)", "(3, ∞)"], ["\\(v\\)", "+", "−", "−", "+"], ["\\(a\\)", "−", "−", "+", "+"], ["module de la vitesse", "diminue", "augmente", "diminue", "augmente"])}`,
+        S`<b>Vérification avec les modules.</b> \(|v(1.5)|=|3(0.5)(-1.5)|=2.25\) et \(|v(1.9)|=|3(0.9)(-1.1)|=2.97\) : plus rapide ✓. \(|v(2.5)|=2.25\) : de nouveau plus lent ✓`],
+      S`il accélère pour \(1\lt t\lt2\) et \(t>3\); il ralentit pour \(0\lt t\lt1\) et \(2\lt t\lt3\)`,
+      plane({ view: { xmin: 0, xmax: 4.2, ymin: -14, ymax: 12 }, curves: [{ f: (t) => 3 * t * t - 12 * t + 9, a: 0, b: 4.2, color: "blue", label: "v(t) = 3t² − 12t + 9" }, { f: (t) => 6 * t - 12, a: 0, b: 4.2, color: "amber", label: "a(t) = 6t − 12" }], points: [{ x: 1, y: 0, color: "red" }, { x: 2, y: 0, color: "red" }, { x: 3, y: 0, color: "red" }], step: { x: 0.5, y: 2 }, xlabel: "t (s)", ylabel: "v, a" }, "l'objet accélère là où les graphiques bleu et ambré sont du même côté de l'axe")],
     ["Une dérivée seconde", S`Trouve \(f''(x)\) pour \(f(x)=x^4-2x^3\).`,
-      [S`\(f'=4x^3-6x^2\); \(f''=12x^2-12x\).`],
-      S`\(f''(x)=12x^2-12x\)`],
+      [S`<b>Signification.</b> \(f''\) est la dérivée de \(f'\) : elle mesure à quelle vitesse la pente elle-même change.`,
+        S`<b>Dérivée première.</b> \(f'(x)=4x^3-6x^2\).`,
+        S`<b>Dérivée seconde.</b> Dérive de nouveau : \(f''(x)=12x^2-12x=12x(x-1)\).`,
+        S`<b>Interprète.</b> \(f''\lt0\) sur \((0,1)\) : les pentes y diminuent et le graphique se courbe vers le bas. À l'extérieur de \([0,1]\), \(f''\gt0\) : il se courbe vers le haut.`,
+        S`<b>Vérification.</b> \(f'(0.25)=0.0625-0.375=-0.3125\) et \(f'(0.75)=1.6875-3.375=-1.6875\) : la pente a diminué, comme le prédit \(f''\lt0\) ✓`],
+      S`\(f''(x)=12x^2-12x\)`,
+      plane({ view: { xmin: -1, xmax: 2, ymin: -3, ymax: 5 }, curves: [{ f: (x) => x ** 4 - 2 * x ** 3, color: "violet", label: "f(x) = x⁴ − 2x³" }, { f: (x) => 12 * x * x - 12 * x, color: "amber", label: "f″(x) = 12x² − 12x" }], step: { x: 0.5, y: 1 } })],
     ["Une balle lancée vers le haut", S`La hauteur d'une balle est \(h(t)=-4.9t^2+19.6t+2\) m. Trouve sa hauteur maximale et sa vitesse quand elle touche le sol.`,
-      [S`\(v=-9.8t+19.6=0\Rightarrow t=2\); \(h(2)=21.6\) m.`, S`\(h=0\) : \(t=\frac{19.6+\sqrt{19.6^2+39.2}}{9.8}\approx4.10\) s; \(v\approx-9.8(4.10)+19.6\approx-20.6\) m/s.`],
+      [S`<b>Vitesse.</b> \(v(t)=h'(t)=-9.8t+19.6\).`,
+        S`<b>Sommet de la trajectoire.</b> Au sommet, la balle cesse de monter : \(v=0\Rightarrow t=2\) s. Hauteur \(h(2)=-19.6+39.2+2=21.6\) m.`,
+        S`<b>Moment de l'impact.</b> Résous \(-4.9t^2+19.6t+2=0\) avec la formule quadratique : \(t=\dfrac{19.6+\sqrt{19.6^2+4(4.9)(2)}}{9.8}=\dfrac{19.6+\sqrt{423.36}}{9.8}\approx\dfrac{19.6+20.58}{9.8}\approx4.10\) s (l'autre racine est négative).`,
+        S`<b>Vitesse à l'impact.</b> \(v(4.10)\approx-9.8(4.10)+19.6\approx-20.6\) m/s. Le signe moins veut dire vers le bas.`,
+        S`<b>Vérification avec l'accélération.</b> \(a=-9.8\) m/s² tout au long du vol, donc la vitesse diminue de 9.8 m/s chaque seconde : \(19.6\) au départ, \(0\) à \(t=2\), et environ \(-20.6\) à \(t\approx4.1\) ✓. La balle atterrit plus vite qu'elle n'a été lancée, parce qu'elle tombe 2 m de plus qu'elle n'est montée.`],
       S`21.6 m; environ \(-20.6\) m/s (vers le bas)`,
-      plane({ view: { xmin: 0, xmax: 4.5, ymin: -1, ymax: 24 }, curves: [{ f: (t) => -4.9 * t * t + 19.6 * t + 2, a: 0, b: 4.1, color: "violet" }], points: [{ x: 2, y: 21.6, label: "max (2, 21.6)", color: "red" }, { x: 4.1, y: 0, label: "touche le sol t ≈ 4.10", color: "blue" }], step: { x: 0.5, y: 4 }, xlabel: "t (s)", ylabel: "h (m)" })],
+      plane({ view: { xmin: 0, xmax: 4.5, ymin: -1, ymax: 24 }, curves: [{ f: (t) => -4.9 * t * t + 19.6 * t + 2, a: 0, b: 4.1, color: "violet", label: "h(t) = −4.9t² + 19.6t + 2" }, { f: () => 21.6, a: 1.4, b: 2.6, color: "green", label: "v = 0" }], points: [{ x: 2, y: 21.6, label: "max (2, 21.6)", color: "red" }, { x: 4.1, y: 0, label: "touche le sol t ≈ 4.10", color: "blue" }], step: { x: 0.5, y: 4 }, xlabel: "t (s)", ylabel: "h (m)" })],
     ["Déplacement et distance", S`Pour \(s(t)=t^2-4t\) m sur \([0,5]\) s, trouve le déplacement et la distance totale parcourue.`,
-      [S`\(v=2t-4=0\) à \(t=2\). \(s(0)=0\), \(s(2)=-4\), \(s(5)=5\).`, S`Déplacement \(5-0=5\) m. Distance \(|{-4}-0|+|5-(-4)|=4+9=13\) m.`],
+      [S`<b>Différence.</b> Le déplacement est la position finale moins la position initiale. La distance additionne chaque mètre parcouru; si l'objet fait demi-tour, il faut donc diviser le trajet au moment du demi-tour.`,
+        S`<b>Moment du demi-tour.</b> \(v=2t-4=0\) à \(t=2\). ${chart({ v: "t", f: "s", from: [0, "0"], to: [5, "5"], cuts: [[2, "2"]], d: ["v(t)", (t) => 2 * t - 4] })}`,
+        S`<b>Positions.</b> \(s(0)=0\), \(s(2)=4-8=-4\), \(s(5)=25-20=5\).`,
+        S`<b>Déplacement.</b> \(s(5)-s(0)=5-0=5\) m.`,
+        S`<b>Distance.</b> Trajet 1 : \(|{-4}-0|=4\) m vers l'arrière. Trajet 2 : \(|5-(-4)|=9\) m vers l'avant. Total : \(4+9=13\) m. Vérification : distance ≥ |déplacement| ✓, avec égalité seulement si l'objet ne fait jamais demi-tour.`],
       S`déplacement 5 m; distance 13 m`,
-      plane({ view: { xmin: -0.3, xmax: 5.5, ymin: -5, ymax: 6 }, curves: [{ f: (t) => t * t - 4 * t, a: 0, b: 5, color: "violet" }], points: [{ x: 0, y: 0, color: "blue" }, { x: 2, y: -4, label: "demi-tour en (2, −4)", color: "red" }, { x: 5, y: 5, label: "(5, 5)", color: "blue" }], step: { x: 1, y: 1 }, xlabel: "t (s)", ylabel: "s (m)" })],
+      plane({ view: { xmin: -0.3, xmax: 5.5, ymin: -5, ymax: 6 }, curves: [{ f: (t) => t * t - 4 * t, a: 0, b: 5, color: "violet", label: "s(t) = t² − 4t" }], points: [{ x: 0, y: 0, color: "blue" }, { x: 2, y: -4, label: "demi-tour en (2, −4)", color: "red" }, { x: 5, y: 5, label: "(5, 5)", color: "blue" }], step: { x: 1, y: 1 }, xlabel: "t (s)", ylabel: "s (m)" })],
   ]),
 
   practice([

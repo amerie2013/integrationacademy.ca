@@ -42,7 +42,7 @@ export const blocks = () => [
     ["\\(f'(x)\\lt0\\)", "décroît (descend)", "descendent"],
     ["\\(f'(x)=0\\) en un point", "peut tourner, ou seulement s'aplatir", "horizontale"],
   ])}
-  ${plane({ view: { xmin: -4, xmax: 4, ymin: -18, ymax: 18 }, curves: [{ f: (x) => x ** 3 - 12 * x + 1, a: -4, b: -2, color: "green" }, { f: (x) => x ** 3 - 12 * x + 1, a: -2, b: 2, color: "red" }, { f: (x) => x ** 3 - 12 * x + 1, a: 2, b: 4, color: "green" }, { f: (x) => 3 * x * x - 12, color: "blue" }], points: [{ x: -2, y: 17, label: "(−2, 17)", color: "violet" }, { x: 2, y: -15, label: "(2, −15)", color: "violet" }], step: { x: 1, y: 3 } }, "f(x) = x³ − 12x + 1 : en vert là où f′ > 0, en rouge là où f′ < 0. Le graphique bleu est celui de f′(x) = 3x² − 12.")}
+  ${plane({ view: { xmin: -4, xmax: 4, ymin: -18, ymax: 18 }, curves: [{ f: (x) => x ** 3 - 12 * x + 1, a: -4, b: -2, color: "green" , label: "y = x³ − 12x + 1" }, { f: (x) => x ** 3 - 12 * x + 1, a: -2, b: 2, color: "red"  }, { f: (x) => x ** 3 - 12 * x + 1, a: 2, b: 4, color: "green"  }, { f: (x) => 3 * x * x - 12, color: "blue" , label: "y = 3x² − 12" }], points: [{ x: -2, y: 17, label: "(−2, 17)", color: "violet" }, { x: 2, y: -15, label: "(2, −15)", color: "violet" }], step: { x: 1, y: 3 } }, "f(x) = x³ − 12x + 1 : en vert là où f′ > 0, en rouge là où f′ < 0. Le graphique bleu est celui de f′(x) = 3x² − 12.")}
   ${keyIdea(S`Si \(f'(x)\gt0\) pour tout \(x\) d'un intervalle, \(f\) y est croissante; si \(f'(x)\lt0\), \(f\) y est décroissante. Pour trouver les intervalles : (1) trouve \(f'\); (2) résous \(f'(x)=0\) (et trouve où \(f'\) n'est pas définie); (3) teste une valeur dans chaque intervalle.`)}`),
 
   section("📌 Explore", S`<p>Modifie les coefficients de la fonction cubique. Le graphique devient vert là où \(f'\gt0\) et rouge là où \(f'\lt0\); la courbe bleue pointillée est \(f'\). Remarque que la couleur ne change qu'à un zéro de \(f'\) — et que certaines cubiques ne changent jamais de couleur.</p>`),
@@ -67,7 +67,7 @@ export const blocks = () => [
         S`<b>Tableau de signes.</b> Le signe de chaque facteur dans chaque intervalle donne le signe de \(f'\). La constante 3 est toujours positive. ${chart({ cuts: [[-2, "-2"], [2, "2"]], factors: [["x+2", (x) => x + 2], ["x-2", (x) => x - 2]], d: ["f'(x)", (x) => 3 * x * x - 12] })}`,
         S`<b>Vérifie avec des valeurs de \(f\).</b> \(f(-3)=10\) et \(f(-2)=17\) : les valeurs augmentent ✓. \(f(-2)=17\), \(f(0)=1\), \(f(2)=-15\) : elles diminuent ✓. \(f(3)=-8\) est au-dessus de \(-15\) : la fonction remonte ✓`],
       S`croissante sur \((-\infty,-2)\) et \((2,\infty)\); décroissante sur \((-2,2)\)`,
-      plane({ view: { xmin: -4, xmax: 4, ymin: -20, ymax: 22 }, curves: [{ f: (x) => x ** 3 - 12 * x + 1, color: "violet" }, { f: (x) => 3 * x * x - 12, color: "blue" }], points: [{ x: -2, y: 17, label: "(−2, 17)", color: "red" }, { x: 2, y: -15, label: "(2, −15)", color: "red" }, { x: -2, y: 0, color: "blue" }, { x: 2, y: 0, color: "blue" }], step: { x: 1, y: 4 } }, "violet : f; bleu : f′. f monte exactement là où le graphique bleu est au-dessus de l'axe des x.")],
+      plane({ view: { xmin: -4, xmax: 4, ymin: -20, ymax: 22 }, curves: [{ f: (x) => x ** 3 - 12 * x + 1, color: "violet" , label: "y = x³ − 12x + 1" }, { f: (x) => 3 * x * x - 12, color: "blue" , label: "y = 3x² − 12" }], points: [{ x: -2, y: 17, label: "(−2, 17)", color: "red" }, { x: 2, y: -15, label: "(2, −15)", color: "red" }, { x: -2, y: 0, color: "blue" }, { x: 2, y: 0, color: "blue" }], step: { x: 1, y: 4 } }, "violet : f; bleu : f′. f monte exactement là où le graphique bleu est au-dessus de l'axe des x.")],
     ["Une fonction du quatrième degré", S`Trouve les intervalles de croissance et de décroissance de \(f(x)=x^4-8x^2\).`,
       [S`<b>Plan.</b> Trouve \(f'\), factorise-la complètement et construis un tableau de signes. Chaque changement de signe de \(f'\) est un changement de direction de \(f\).`,
         S`<b>Dérive et factorise.</b> \(f'(x)=4x^3-16x=4x(x^2-4)=4x(x-2)(x+2)\).`,
@@ -76,7 +76,7 @@ export const blocks = () => [
         S`<b>Valeurs aux changements de direction.</b> \(f(-2)=16-32=-16\), \(f(0)=0\), \(f(2)=-16\).`,
         S`<b>Vérifie par symétrie.</b> \(f(-x)=f(x)\), donc \(f\) est paire et son graphique est symétrique par rapport à l'axe des y. La réflexion échange montée et descente, ce que montre exactement le tableau : \(-,+\) à gauche et \(-,+\) en miroir à droite ✓`],
       S`décroissante sur \((-\infty,-2)\) et \((0,2)\); croissante sur \((-2,0)\) et \((2,\infty)\)`,
-      plane({ view: { xmin: -3.2, xmax: 3.2, ymin: -18, ymax: 10 }, curves: [{ f: (x) => x ** 4 - 8 * x * x, color: "violet" }], points: [{ x: -2, y: -16, label: "(−2, −16)", color: "red" }, { x: 0, y: 0, label: "(0, 0)", color: "red" }, { x: 2, y: -16, label: "(2, −16)", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -3.2, xmax: 3.2, ymin: -18, ymax: 10 }, curves: [{ f: (x) => x ** 4 - 8 * x * x, color: "violet" , label: "y = x⁴ − 8x²" }], points: [{ x: -2, y: -16, label: "(−2, −16)", color: "red" }, { x: 0, y: 0, label: "(0, 0)", color: "red" }, { x: 2, y: -16, label: "(2, −16)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Lire le graphique de f′", S`Le graphique de \(f'(x)=(x+1)(x-3)\) est illustré. Où \(f\) est-elle croissante, et où \(f\) change-t-elle de direction?`,
       [S`<b>Ce que montre le graphique.</b> C'est le graphique de la <em>dérivée</em>. Sa hauteur en chaque \(x\) est la pente de \(f\) à cet endroit. Au-dessus de l'axe des x, \(f'\gt0\), donc \(f\) monte; en dessous, \(f\) descend.`,
         S`<b>Lis les zéros.</b> Le graphique bleu coupe l'axe des x en \(x=-1\) et \(x=3\). Ce sont les nombres critiques de \(f\).`,
@@ -84,7 +84,7 @@ export const blocks = () => [
         S`<b>Interprète les changements de signe.</b> En \(x=-1\), \(f'\) passe de \(+\) à \(-\) : \(f\) cesse de monter et commence à descendre, donc elle a un maximum relatif. En \(x=3\), \(f'\) passe de \(-\) à \(+\) : un minimum relatif.`,
         S`<b>Vérifie avec une fonction \(f\) possible.</b> \(f(x)=\tfrac13x^3-x^2-3x\) a \(f'(x)=x^2-2x-3=(x+1)(x-3)\) ✓. Dans la figure (violet), elle atteint un sommet en \(x=-1\) et un creux en \(x=3\) ✓`],
       S`croissante sur \((-\infty,-1)\) et \((3,\infty)\); maximum relatif en \(x=-1\), minimum relatif en \(x=3\)`,
-      plane({ view: { xmin: -3, xmax: 5, ymin: -10, ymax: 6 }, curves: [{ f: (x) => (x + 1) * (x - 3), color: "blue" }, { f: (x) => x ** 3 / 3 - x * x - 3 * x, color: "violet" }], points: [{ x: -1, y: 0, label: "−1", color: "red" }, { x: 3, y: 0, label: "3", color: "red" }, { x: -1, y: 5 / 3, label: "max", color: "green" }, { x: 3, y: -9, label: "min", color: "green" }], step: { x: 1, y: 2 } }, "bleu : la dérivée f′ donnée; violet : une fonction f qui a cette dérivée")],
+      plane({ view: { xmin: -3, xmax: 5, ymin: -10, ymax: 6 }, curves: [{ f: (x) => (x + 1) * (x - 3), color: "blue" , label: "y = (x + 1)(x − 3)" }, { f: (x) => x ** 3 / 3 - x * x - 3 * x, color: "violet" , label: "y = x³/3 − x² − 3x" }], points: [{ x: -1, y: 0, label: "−1", color: "red" }, { x: 3, y: 0, label: "3", color: "red" }, { x: -1, y: 5 / 3, label: "max", color: "green" }, { x: 3, y: -9, label: "min", color: "green" }], step: { x: 1, y: 2 } }, "bleu : la dérivée f′ donnée; violet : une fonction f qui a cette dérivée")],
     ["Une fonction rationnelle", S`Trouve les intervalles de croissance et de décroissance de \(f(x)=\dfrac{x}{x^2+4}\).`,
       [S`<b>D'abord le domaine.</b> \(x^2+4\ge4\) n'est jamais 0, donc le domaine est l'ensemble des nombres réels et il n'y a aucune asymptote verticale où découper.`,
         S`<b>Règle du quotient.</b> \(f'(x)=\dfrac{(1)(x^2+4)-x(2x)}{(x^2+4)^2}=\dfrac{4-x^2}{(x^2+4)^2}=\dfrac{(2-x)(2+x)}{(x^2+4)^2}\).`,
@@ -93,7 +93,7 @@ export const blocks = () => [
         S`<b>Valeurs aux changements de direction.</b> \(f(2)=\tfrac{2}{8}=\tfrac14\) et \(f(-2)=-\tfrac14\).`,
         S`<b>Vérifie.</b> \(f(1)=\tfrac15=0.2\) est entre \(f(0)=0\) et \(f(2)=0.25\) : la fonction monte ✓. \(f(4)=\tfrac{4}{20}=0.2\lt0.25\) : elle descend après 2 ✓`],
       S`croissante sur \((-2,2)\); décroissante sur \((-\infty,-2)\) et \((2,\infty)\)`,
-      plane({ view: { xmin: -8, xmax: 8, ymin: -0.4, ymax: 0.4 }, curves: [{ f: (x) => x / (x * x + 4), color: "violet" }], points: [{ x: 2, y: 0.25, label: "(2, ¼)", color: "red" }, { x: -2, y: -0.25, label: "(−2, −¼)", color: "red" }, { x: 4, y: 0.2, label: "(4, 0.2)", color: "amber" }], step: { x: 1, y: 0.1 } })],
+      plane({ view: { xmin: -8, xmax: 8, ymin: -0.4, ymax: 0.4 }, curves: [{ f: (x) => x / (x * x + 4), color: "violet" , label: "y = x/(x² + 4)" }], points: [{ x: 2, y: 0.25, label: "(2, ¼)", color: "red" }, { x: -2, y: -0.25, label: "(−2, −¼)", color: "red" }, { x: 4, y: 0.2, label: "(4, 0.2)", color: "amber" }], step: { x: 1, y: 0.1 } })],
     ["Un modèle de population", S`Un troupeau compte \(P(t)=-t^3+9t^2+48t+500\) animaux après \(t\) années, \(0\le t\le12\). Quand grandit-il, et quand diminue-t-il?`,
       [S`<b>Signification.</b> \(P'(t)\) est le taux de croissance en animaux par année. Le troupeau grandit là où \(P'(t)\gt0\) et diminue là où \(P'(t)\lt0\).`,
         S`<b>Dérive et factorise.</b> \(P'(t)=-3t^2+18t+48=-3(t^2-6t-16)=-3(t-8)(t+2)\).`,
@@ -101,7 +101,7 @@ export const blocks = () => [
         S`<b>Tableau de signes.</b> ${chart({ v: "t", f: "P", from: [0, "0"], to: [12, "12"], cuts: [[8, "8"]], d: ["P'(t)", (t) => -3 * t * t + 18 * t + 48] })}`,
         S`<b>Vérifie avec une table de valeurs.</b> ${tv(["\\(t\\)", "0", "4", "8", "10", "12"], ["\\(P(t)\\)", "500", "772", "948", "880", "644"])} Les valeurs augmentent jusqu'à \(t=8\) et diminuent ensuite ✓`],
       S`il grandit pour \(0\le t\lt8\) et diminue pour \(8\lt t\le12\); le plus grand troupeau compte 948 animaux en \(t=8\)`,
-      plane({ view: { xmin: 0, xmax: 12.5, ymin: 400, ymax: 1100 }, curves: [{ f: (t) => -(t ** 3) + 9 * t * t + 48 * t + 500, a: 0, b: 12, color: "violet" }], points: [{ x: 8, y: 948, label: "(8, 948)", color: "red" }, { x: 0, y: 500, label: "(0, 500)", color: "amber" }, { x: 12, y: 644, label: "(12, 644)", color: "amber" }], step: { x: 1, y: 100 }, xlabel: "t", ylabel: "P" })],
+      plane({ view: { xmin: 0, xmax: 12.5, ymin: 400, ymax: 1100 }, curves: [{ f: (t) => -(t ** 3) + 9 * t * t + 48 * t + 500, a: 0, b: 12, color: "violet" , label: "y = −t³ + 9t² + 48t + 500" }], points: [{ x: 8, y: 948, label: "(8, 948)", color: "red" }, { x: 0, y: 500, label: "(0, 500)", color: "amber" }, { x: 12, y: 644, label: "(12, 644)", color: "amber" }], step: { x: 1, y: 100 }, xlabel: "t", ylabel: "P" })],
   ]),
 
   practice([
@@ -121,11 +121,11 @@ export const blocks = () => [
     ["Toujours croissante", S`Pour quelles valeurs de \(k\) la fonction \(f(x)=x^3-kx^2+3x\) est-elle croissante pour tout \(x\)?`,
       [S`\(f'(x)=3x^2-2kx+3\) ne doit jamais être négative.`, S`Une fonction quadratique ouverte vers le haut n'est jamais négative lorsque son discriminant est au plus 0 : \(4k^2-36\le0\).`, S`Donc \(k^2\le9\).`],
       S`\(-3\le k\le3\)`,
-      plane({ view: { xmin: -2, xmax: 4, ymin: -4, ymax: 10 }, curves: [{ f: (x) => x ** 3 - 3 * x * x + 3 * x, color: "violet" }, { f: (x) => x ** 3 - 5 * x * x + 3 * x, color: "amber" }], points: [{ x: 1, y: 1, label: "k = 3 : s'aplatit en (1, 1)", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -2, xmax: 4, ymin: -4, ymax: 10 }, curves: [{ f: (x) => x ** 3 - 3 * x * x + 3 * x, color: "violet" , label: "y = x³ − 3x² + 3x" }, { f: (x) => x ** 3 - 5 * x * x + 3 * x, color: "amber" , label: "y = x³ − 5x² + 3x" }], points: [{ x: 1, y: 1, label: "k = 3 : s'aplatit en (1, 1)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Une fonction à partir de son tableau de signes", S`Trouve une fonction cubique telle que \(f(0)=1\), \(f'\gt0\) pour \(x\lt-1\) et \(x\gt2\), et \(f'\lt0\) sur \((-1,2)\).`,
       [S`Choisis \(f'(x)=6(x+1)(x-2)=6x^2-6x-12\).`, S`Applique la règle de la puissance à l'envers : \(f(x)=2x^3-3x^2-12x+C\), et \(f(0)=1\) donne \(C=1\).`],
       S`par exemple \(f(x)=2x^3-3x^2-12x+1\)`,
-      plane({ view: { xmin: -3, xmax: 4, ymin: -22, ymax: 12 }, curves: [{ f: (x) => 2 * x ** 3 - 3 * x * x - 12 * x + 1, color: "violet" }], points: [{ x: -1, y: 8, label: "(−1, 8)", color: "red" }, { x: 2, y: -19, label: "(2, −19)", color: "red" }, { x: 0, y: 1, label: "(0, 1)", color: "blue" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -3, xmax: 4, ymin: -22, ymax: 12 }, curves: [{ f: (x) => 2 * x ** 3 - 3 * x * x - 12 * x + 1, color: "violet" , label: "y = 2x³ − 3x² − 12x + 1" }], points: [{ x: -1, y: 8, label: "(−1, 8)", color: "red" }, { x: 2, y: -19, label: "(2, −19)", color: "red" }, { x: 0, y: 1, label: "(0, 1)", color: "blue" }], step: { x: 1, y: 4 } })],
   ], [
     q("difficile", S`\(f(x)=x^4-8x^3\) est décroissante pour tout \(x\lt a\). Trouve \(a\).`, num(6),
       "f′(x) = 4x²(x − 6); le zéro en 0 ne change pas le signe.", [S`\(f'\lt0\) pour \(x\lt6\), \(x\ne0\).`], S`\(6\)`),

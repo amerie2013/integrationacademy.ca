@@ -2,6 +2,8 @@
 // vitesse et accélération, problèmes de taux de variation; exemples à plusieurs règles, exercices mixtes, liste de vérification, niveau difficile
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, expr, hard, plane, rat } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { chart } from "../mcv4u-fr-ch3/csign.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "2.7 Révision du chapitre 2";
 export const ID = lessonId(2, 7);
@@ -58,24 +60,45 @@ export const blocks = () => [
 
   examples([
     ["Produit et chaîne", S`Dérive \(y=x^3\sqrt{2x+1}\) et écris la réponse sous la forme d'une seule fraction.`,
-      [S`\(y'=3x^2(2x+1)^{1/2}+x^3\cdot\tfrac12(2x+1)^{-1/2}\cdot2\).`, S`Dénominateur commun \(\sqrt{2x+1}\) : \(\dfrac{3x^2(2x+1)+x^3}{\sqrt{2x+1}}\).`],
-      S`\(y'=\dfrac{x^2(7x+3)}{\sqrt{2x+1}}\)`],
+      [S`<b>Structure.</b> Un produit \(uv\) avec \(u=x^3\) et \(v=(2x+1)^{1/2}\); \(v\) nécessite lui-même la règle de dérivation en chaîne.`,
+        S`<b>Morceaux.</b> \(u'=3x^2\); \(v'=\tfrac12(2x+1)^{-1/2}\cdot2=(2x+1)^{-1/2}\).`,
+        S`<b>Règle du produit.</b> \(y'=3x^2(2x+1)^{1/2}+x^3(2x+1)^{-1/2}\).`,
+        S`<b>Une seule fraction.</b> Multiplie le premier terme par \(\frac{\sqrt{2x+1}}{\sqrt{2x+1}}\) : \(y'=\dfrac{3x^2(2x+1)+x^3}{\sqrt{2x+1}}=\dfrac{7x^3+3x^2}{\sqrt{2x+1}}=\dfrac{x^2(7x+3)}{\sqrt{2x+1}}\).`,
+        S`<b>Vérification.</b> À \(x=4\) : \(\frac{16(31)}{3}=\frac{496}{3}\approx165.3\). Sécante : \(y(4)=192\), \(y(4.001)\approx192.1653\) ✓`],
+      S`\(y'=\dfrac{x^2(7x+3)}{\sqrt{2x+1}}\)`,
+      plane({ view: { xmin: -0.5, xmax: 2.2, ymin: -1, ymax: 20 }, curves: [{ f: (x) => x ** 3 * Math.sqrt(2 * x + 1), a: -0.5, b: 2.2, color: "violet", label: "y = x³√(2x + 1)" }, { f: (x) => (x * x * (7 * x + 3)) / Math.sqrt(2 * x + 1), a: -0.45, b: 2.2, color: "blue", label: "y′" }], step: { x: 0.5, y: 2 } })],
     ["Quotient et chaîne", S`Trouve les tangentes horizontales de \(y=\dfrac{(x+1)^2}{x-2}\).`,
-      [S`\(y'=\dfrac{2(x+1)(x-2)-(x+1)^2}{(x-2)^2}=\dfrac{(x+1)(x-5)}{(x-2)^2}\).`, S`Nulle en \(x=-1\) et en \(x=5\); \(y(-1)=0\), \(y(5)=12\).`],
+      [S`<b>Règle du quotient, avec la dérivation en chaîne au numérateur.</b> \(u=(x+1)^2\), \(u'=2(x+1)\); \(v=x-2\), \(v'=1\).`,
+        S`<b>Applique.</b> \(y'=\dfrac{2(x+1)(x-2)-(x+1)^2}{(x-2)^2}\).`,
+        S`<b>Mets \((x+1)\) en évidence au lieu de développer.</b> Numérateur : \(=(x+1)[2(x-2)-(x+1)]=(x+1)(x-5)\). Donc \(y'=\dfrac{(x+1)(x-5)}{(x-2)^2}\).`,
+        S`<b>Résous \(y'=0\).</b> \(x=-1\) ou \(x=5\). Points : \(y(-1)=0\), \(y(5)=\frac{36}{3}=12\).`,
+        S`<b>Classe.</b> ${chart({ cuts: [[-1, "-1"], [2, "2"], [5, "5"]], undef: [2], d: ["y'", (x) => ((x + 1) * (x - 5)) / (x - 2) ** 2], f: "y" })}`],
       S`\((-1,0)\) et \((5,12)\)`,
-      plane({ view: { xmin: -4, xmax: 9, ymin: -12, ymax: 28 }, curves: rat((x) => (x + 1) ** 2 / (x - 2), [2], { xmin: -4, xmax: 9 }), vlines: [{ x: 2, color: "red", dash: true }], points: [{ x: -1, y: 0, label: "(−1, 0)", color: "red" }, { x: 5, y: 12, label: "(5, 12)", color: "red" }], step: { x: 1, y: 4 } })],
+      plane({ view: { xmin: -4, xmax: 9, ymin: -12, ymax: 28 }, curves: rat((x) => (x + 1) ** 2 / (x - 2), [2], { xmin: -4, xmax: 9 }).map((c, i) => (i === 1 ? { ...c, label: "y = (x + 1)²/(x − 2)" } : c)), vlines: [{ x: 2, color: "red", dash: true }], points: [{ x: -1, y: 0, label: "(−1, 0)", color: "red" }, { x: 5, y: 12, label: "(5, 12)", color: "red" }], step: { x: 1, y: 4 } })],
     ["Mouvement", S`Une particule se déplace selon \(s(t)=2t^3-9t^2+12t\) m. Quand est-elle au repos, et quelle est son accélération au premier de ces moments?`,
-      [S`\(v=6t^2-18t+12=6(t-1)(t-2)\) : au repos à \(t=1\) s et à \(t=2\) s.`, S`\(a=12t-18\Rightarrow a(1)=-6\).`],
+      [S`<b>Vitesse.</b> \(v=s'=6t^2-18t+12=6(t^2-3t+2)=6(t-1)(t-2)\) m/s.`,
+        S`<b>Au repos.</b> \(v=0\) à \(t=1\) s et à \(t=2\) s. Positions : \(s(1)=5\) m et \(s(2)=4\) m.`,
+        S`<b>Accélération.</b> \(a=v'=12t-18\), donc \(a(1)=-6\) m/s².`,
+        S`<b>Interprète.</b> À \(t=1\), la particule est momentanément arrêtée tandis que l'accélération est dirigée vers l'arrière : elle est sur le point de faire demi-tour. ${chart({ v: "t", f: "s", from: [0, "0"], cuts: [[1, "1"], [2, "2"]], d: ["v(t)", (t) => 6 * t * t - 18 * t + 12] })}`,
+        S`<b>Vérification.</b> \(v(0.9)=6(-0.1)(-1.1)=0.66\gt0\) et \(v(1.1)=6(0.1)(-0.9)=-0.54\lt0\) : vers l'avant, puis vers l'arrière ✓`],
       S`au repos à 1 s et à 2 s; \(a(1)=-6\) m/s²`,
-      plane({ view: { xmin: 0, xmax: 3, ymin: -8, ymax: 14 }, curves: [{ f: (t) => 2 * t ** 3 - 9 * t * t + 12 * t, color: "violet" }, { f: (t) => 6 * t * t - 18 * t + 12, color: "blue" }, { f: (t) => 12 * t - 18, color: "amber" }], points: [{ x: 1, y: 0, label: "v = 0", color: "red" }, { x: 2, y: 0, label: "v = 0", color: "red" }], step: { x: 0.5, y: 2 } })],
+      plane({ view: { xmin: 0, xmax: 3, ymin: -8, ymax: 14 }, curves: [{ f: (t) => 2 * t ** 3 - 9 * t * t + 12 * t, color: "violet", label: "s(t)" }, { f: (t) => 6 * t * t - 18 * t + 12, color: "blue", label: "v(t)" }, { f: (t) => 12 * t - 18, color: "amber", label: "a(t)" }], points: [{ x: 1, y: 0, label: "v = 0", color: "red" }, { x: 2, y: 0, label: "v = 0", color: "red" }], step: { x: 0.5, y: 2 }, xlabel: "t (s)" })],
     ["Coût marginal", S`\(C(x)=0.001x^3-0.3x^2+40x+1000\) dollars. Trouve \(C'(100)\) et le niveau de production où le coût marginal est le plus bas.`,
-      [S`\(C'(x)=0.003x^2-0.6x+40\Rightarrow C'(100)=30-60+40=10\).`, S`\(C'\) est une parabole; son sommet est en \(x=\tfrac{0.6}{0.006}=100\).`],
+      [S`<b>Coût marginal.</b> \(C'(x)=0.003x^2-0.6x+40\).`,
+        S`<b>À 100 articles.</b> \(C'(100)=0.003(10\,000)-60+40=30-60+40=10\) dollars par article.`,
+        S`<b>Coût marginal minimal.</b> \(C'\) est une parabole ouverte vers le haut, donc son minimum est au sommet : \(x=-\dfrac{b}{2a}=\dfrac{0.6}{0.006}=100\).`,
+        S`<b>Même réponse avec les dérivées.</b> \(C''(x)=0.006x-0.6=0\) à \(x=100\) : c'est là que la courbe du coût, d'abord courbée vers le bas, commence à se courber vers le haut.`,
+        S`<b>Vérification.</b> ${tv(["\\(x\\)", "50", "100", "150"], ["\\(C'(x)\\)", "17.5", "10", "17.5"])} La plus petite valeur est à 100 ✓`],
       S`\(C'(100)=10\) dollars par article, le coût marginal le plus bas, à 100 articles`,
-      plane({ view: { xmin: 0, xmax: 200, ymin: 0, ymax: 60 }, curves: [{ f: (x) => 0.003 * x * x - 0.6 * x + 40, color: "blue" }], points: [{ x: 100, y: 10, label: "(100, 10)", color: "red" }], step: { x: 25, y: 10 } })],
+      plane({ view: { xmin: 0, xmax: 200, ymin: 0, ymax: 60 }, curves: [{ f: (x) => 0.003 * x * x - 0.6 * x + 40, color: "blue", label: "C′(x) = 0.003x² − 0.6x + 40" }], points: [{ x: 100, y: 10, label: "(100, 10)", color: "red" }], step: { x: 25, y: 10 }, xlabel: "x (articles)", ylabel: "C′ ($/article)" })],
     ["Tangente à un quotient", S`Trouve la tangente à \(y=\dfrac{3x}{x+2}\) en \(x=1\).`,
-      [S`\(y(1)=1\).`, S`\(y'=\dfrac{3(x+2)-3x}{(x+2)^2}=\dfrac6{(x+2)^2}\Rightarrow y'(1)=\tfrac23\).`, S`\(y-1=\tfrac23(x-1)\).`],
+      [S`<b>Point.</b> \(y(1)=\frac{3}{3}=1\).`,
+        S`<b>Règle du quotient.</b> \(y'=\dfrac{3(x+2)-3x(1)}{(x+2)^2}=\dfrac{6}{(x+2)^2}\).`,
+        S`<b>Pente.</b> \(y'(1)=\frac{6}{9}=\frac23\).`,
+        S`<b>Équation.</b> \(y-1=\tfrac23(x-1)\Rightarrow y=\tfrac23x+\tfrac13\).`,
+        S`<b>Vérification.</b> \(y(1.01)=\frac{3.03}{3.01}\approx1.006\,64\); la droite donne \(1.006\,67\) — les quatre décimales concordent ✓`],
       S`\(y=\tfrac23x+\tfrac13\)`,
-      plane({ view: { xmin: -1.5, xmax: 5, ymin: -2, ymax: 4 }, curves: [{ f: (x) => (3 * x) / (x + 2), color: "violet", a: -1.5, b: 5 }, { f: (x) => (2 * x + 1) / 3, color: "green" }], points: [{ x: 1, y: 1, label: "(1, 1)", color: "red" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -1.5, xmax: 5, ymin: -2, ymax: 4 }, curves: [{ f: (x) => (3 * x) / (x + 2), color: "violet", a: -1.5, b: 5, label: "y = 3x/(x + 2)" }, { f: (x) => (2 * x + 1) / 3, color: "green", label: "y = ⅔x + ⅓" }], points: [{ x: 1, y: 1, label: "(1, 1)", color: "red" }], step: { x: 1, y: 1 } })],
   ]),
 
   practice([

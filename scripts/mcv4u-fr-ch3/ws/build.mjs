@@ -4,6 +4,7 @@
 //   node scripts/mcv4u-fr-ch3/ws/build.mjs 3.1 3.2      -> compile only (PDFs in ws/out/, nothing uploaded)
 //   node scripts/mcv4u-fr-ch3/ws/build.mjs --all          -> compile every PDF (dry: nothing uploaded)
 //   node scripts/mcv4u-fr-ch3/ws/build.mjs --all --apply  -> compile, upload to worksheets/CID_FR/<code>_worksheet.pdf, insert/update the MCV4U-FR rows
+import { fitAll } from "../../mcf3m/fit.mjs";
 import fs from "fs";
 import path from "path";
 import { execFileSync } from "child_process";
@@ -176,7 +177,7 @@ for (const code of codes) {
   // render the figures used by this worksheet (figs6 SVG -> PNG next to the .tex)
   const { PENDING } = await import(pathToFileURL(path.join(HERE, "figT.mjs")).href);
   const sharp = (await import("sharp")).default;
-  for (const [name, svg] of PENDING) if (!fs.existsSync(path.join(OUT, name))) await sharp(Buffer.from(svg), { density: 300 }).png().toFile(path.join(OUT, name));
+  for (const [name, svg] of PENDING) await sharp(Buffer.from(fitAll(svg)), { density: 300 }).png().toFile(path.join(OUT, name));
   if (t.examples.length !== 9) throw new Error(`${code}: need 9 examples (has ${t.examples.length})`);
   if (t.problems.length !== 13 || [[1, 3], [2, 5], [3, 5]].some(([lv, k]) => t.problems.filter((p) => p.level === lv).length !== k)) throw new Error(`${code}: need 13 problems (3 + 5 + 5 by level)`);
   const name = `ws_${code}`;

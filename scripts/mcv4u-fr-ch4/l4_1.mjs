@@ -2,6 +2,7 @@
 // numériquement, le graphique des pentes, les deux limites clés sin h / h → 1 et (cos h − 1)/h → 0, taux dans des modèles
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "4.1 Taux de variation instantanés des fonctions sinusoïdales";
 export const ID = lessonId(4, 1);
@@ -58,25 +59,46 @@ export const blocks = () => [
   ])}`),
 
   examples([
-    ["Un quotient de différence", S`Estime le taux de variation instantané de \(y=\sin x\) en \(x=\frac\pi6\) avec \(h=0.001\).`,
-      [S`\(\frac{\sin(\frac\pi6+0.001)-\sin\frac\pi6}{0.001}=\frac{0.5008658-0.5}{0.001}\).`, S`Comparaison : \(\cos\frac\pi6=\frac{\sqrt3}{2}\approx0.8660\).`],
-      S`environ 0.8658, très proche de \(\cos\frac\pi6\approx0.8660\)`],
+    ["Un quotient de différence", S`Estime le taux de variation instantané de \(y=\sin x\) en \(x=\frac\pi6\) à l'aide de \(h=0.001\).`,
+      [S`<b>Méthode.</b> On obtient une approximation du taux instantané à \(a\) avec la pente d'une courte sécante, \(\dfrac{f(a+h)-f(a)}{h}\). Les angles sont en <em>radians</em>; en degrés, les nombres seraient faux.`,
+        S`<b>Les deux valeurs.</b> \(\sin\frac\pi6=0.5\) exactement, et \(\sin\left(\frac\pi6+0.001\right)\approx0.500\,865\,8\).`,
+        S`<b>Pente de la sécante.</b> \(\dfrac{0.5008658-0.5}{0.001}=0.8658\).`,
+        S`<b>Compare avec le cosinus.</b> \(\cos\frac\pi6=\frac{\sqrt3}{2}\approx0.8660\). L'estimation concorde à trois décimales, un premier indice que la pente de \(\sin x\) est \(\cos x\).`,
+        S`<b>Vérification avec une sécante centrée.</b> \(\frac{\sin(\frac\pi6+0.001)-\sin(\frac\pi6-0.001)}{0.002}\approx0.86603\), encore plus près ✓`],
+      S`environ 0.8658, très proche de \(\cos\frac\pi6\approx0.8660\)`,
+      plane({ view: { xmin: -0.3, xmax: 3.4, ymin: -0.4, ymax: 1.4 }, curves: [{ f: Math.sin, color: "violet", label: "y = sin x" }, { f: (x) => 0.5 + 0.866 * (x - PI / 6), a: -0.2, b: 1.3, color: "green", label: "pente ≈ 0.866" }], points: [{ x: PI / 6, y: 0.5, label: "(π/6, 0.5)", color: "red" }], step: { x: 0.5, y: 0.5 } })],
     ["La pente aux points clés", S`Utilise la forme de \(y=\sin x\) pour donner sa pente en \(x=0,\ \frac\pi2,\ \pi\).`,
-      [S`En 0, la courbe traverse son axe en montant aussi abruptement que possible : pente 1.`, S`En \(\frac\pi2\), elle est à son sommet : pente 0. En \(\pi\), elle traverse son axe en descendant : pente \(-1\).`],
+      [S`<b>Lis le graphique.</b> La pente est l'inclinaison de la tangente : positive quand la courbe monte, 0 à un sommet ou à un creux, négative quand elle descend.`,
+        S`<b>À \(x=0\).</b> La courbe traverse sa droite médiane en montant aussi fortement que possible. Près de 0, \(\sin x\approx x\), donc la pente est \(1\).`,
+        S`<b>À \(x=\frac\pi2\).</b> C'est le sommet \((\frac\pi2,1)\) : la tangente est horizontale, pente \(0\).`,
+        S`<b>À \(x=\pi\).</b> La courbe traverse la droite médiane en descendant, l'image miroir de \(x=0\) : pente \(-1\).`,
+        S`<b>Régularité.</b> ${tv(["\\(x\\)", "0", "\\(\\frac\\pi2\\)", "\\(\\pi\\)"], ["pente de \\(\\sin x\\)", "1", "0", "−1"], ["\\(\\cos x\\)", "1", "0", "−1"])} Les pentes sont exactement les valeurs de \(\cos x\) ✓`],
       S`\(1,\ 0,\ -1\) — les valeurs de \(\cos x\) en ces points`,
-      plane({ view: { xmin: -0.5, xmax: 3.8, ymin: -1.6, ymax: 1.6 }, curves: [{ f: Math.sin, color: "violet" }, { f: (x) => x, a: -0.5, b: 1, color: "green" }, { f: () => 1, a: 0.8, b: 2.4, color: "green" }, { f: (x) => -(x - PI), a: 2.6, b: 3.8, color: "green" }], points: [{ x: 0, y: 0, label: "pente 1", color: "red" }, { x: PI / 2, y: 1, label: "pente 0", color: "red" }, { x: PI, y: 0, label: "pente −1", color: "red" }], step: { x: 0.5, y: 0.5 } })],
+      plane({ view: { xmin: -0.5, xmax: 3.8, ymin: -1.6, ymax: 1.6 }, curves: [{ f: Math.sin, color: "violet", label: "y = sin x" }, { f: (x) => x, a: -0.5, b: 1, color: "green" }, { f: () => 1, a: 0.8, b: 2.4, color: "green" }, { f: (x) => -(x - PI), a: 2.6, b: 3.8, color: "green" }], points: [{ x: 0, y: 0, label: "pente 1", color: "red" }, { x: PI / 2, y: 1, label: "pente 0", color: "red" }, { x: PI, y: 0, label: "pente −1", color: "red" }], step: { x: 0.5, y: 0.5 } })],
     ["La limite clé", S`Évalue \(\dfrac{\sin h}{h}\) pour \(h=0.1,\ 0.01,\ 0.001\) (en radians) et donne la limite.`,
-      [S`\(0.998334\), \(0.999983\), \(0.9999998\).`, S`Près de 0, le graphique de \(y=\sin x\) se confond presque avec la droite \(y=x\).`],
+      [S`<b>Pourquoi c'est important.</b> La dérivée de \(\sin x\) en 0 est \(\lim_{h\to0}\frac{\sin h-\sin0}{h}=\lim_{h\to0}\frac{\sin h}{h}\). La substitution donne \(\frac00\); on examine donc des valeurs.`,
+        S`<b>Tableau.</b> ${tv(["\\(h\\)", "0.1", "0.01", "0.001"], ["\\(\\sin h\\)", "0.0998334", "0.00999983", "0.000999999833"], ["\\(\\frac{\\sin h}{h}\\)", "0.998334", "0.999983", "0.9999998"])}`,
+        S`<b>Tendance.</b> L'écart avec 1 est divisé par environ 100 chaque fois que \(h\) est divisé par 10 (il est près de \(\frac{h^2}{6}\)).`,
+        S`<b>Raison géométrique.</b> Près de 0, le graphique de \(\sin x\) colle à la droite \(y=x\) (figure), donc \(\sin h\approx h\) et le rapport est presque 1.`,
+        S`<b>Vérification avec \(h\) négatif.</b> \(\frac{\sin(-0.01)}{-0.01}=\frac{-0.00999983}{-0.01}=0.999983\) : la même valeur, puisque les deux parties changent de signe ✓`],
       S`\(\lim_{h\to0}\frac{\sin h}{h}=1\)`,
-      plane({ view: { xmin: -1.5, xmax: 1.5, ymin: -1.5, ymax: 1.5 }, curves: [{ f: Math.sin, color: "violet" }, { f: (x) => x, color: "green" }], step: { x: 0.5, y: 0.5 } })],
+      plane({ view: { xmin: -1.5, xmax: 1.5, ymin: -1.5, ymax: 1.5 }, curves: [{ f: Math.sin, color: "violet", label: "y = sin x" }, { f: (x) => x, color: "green", label: "y = x" }], step: { x: 0.5, y: 0.5 } }, "près de l'origine, les deux graphiques sont presque identiques")],
     ["La pente du cosinus", S`Estime la pente de \(y=\cos x\) en \(x=\frac\pi3\) avec \(h=0.001\), et compare-la avec \(\sin\frac\pi3\).`,
-      [S`\(\frac{\cos(\frac\pi3+0.001)-0.5}{0.001}\approx\frac{0.4991337-0.5}{0.001}\approx-0.8663\).`, S`\(\sin\frac\pi3\approx0.8660\).`],
+      [S`<b>Valeurs.</b> \(\cos\frac\pi3=0.5\); \(\cos\left(\frac\pi3+0.001\right)\approx0.499\,133\,7\).`,
+        S`<b>Pente de la sécante.</b> \(\dfrac{0.4991337-0.5}{0.001}\approx-0.8663\).`,
+        S`<b>Compare.</b> \(\sin\frac\pi3=\frac{\sqrt3}2\approx0.8660\). La pente est l'<em>opposé</em> de cette valeur.`,
+        S`<b>Pourquoi négative?</b> Entre 0 et \(\pi\), la courbe du cosinus descend, donc ses pentes sont négatives, tandis que \(\sin x\) y est positif. La courbe bleue \(-\sin x\) suit ces pentes.`,
+        S`<b>Vérification à un sommet.</b> À \(x=0\), le cosinus atteint son maximum (pente 0), et \(-\sin0=0\) ✓`],
       S`environ \(-0.866=-\sin\frac\pi3\) : les pentes du cosinus suivent \(-\sin x\)`,
-      plane({ view: { xmin: -0.3, xmax: 6.6, ymin: -1.5, ymax: 1.5 }, curves: [{ f: Math.cos, a: 0, b: 2 * PI, color: "violet" }, { f: (x) => -Math.sin(x), a: 0, b: 2 * PI, color: "blue" }, { f: (x) => 0.5 - 0.866 * (x - PI / 3), a: 0.4, b: 1.7, color: "green" }], points: [{ x: PI / 3, y: 0.5, label: "(π/3, 0.5)", color: "red" }], step: { x: 0.5, y: 0.5 } })],
+      plane({ view: { xmin: -0.3, xmax: 6.6, ymin: -1.5, ymax: 1.5 }, curves: [{ f: Math.cos, a: 0, b: 2 * PI, color: "violet", label: "y = cos x" }, { f: (x) => -Math.sin(x), a: 0, b: 2 * PI, color: "blue", label: "y = −sin x" }, { f: (x) => 0.5 - 0.866 * (x - PI / 3), a: 0.4, b: 1.7, color: "green" }], points: [{ x: PI / 3, y: 0.5, label: "(π/3, 0.5)", color: "red" }], step: { x: 0.5, y: 0.5 } })],
     ["Une marée", S`La profondeur de l'eau dans un port est \(d(t)=3\sin\left(\frac{\pi}{6}t\right)+5\) m, \(t\) heures après minuit. Trouve le taux de variation moyen de \(t=0\) à \(t=3\), et estime le taux instantané en \(t=0\).`,
-      [S`Moyen : \(\frac{d(3)-d(0)}{3}=\frac{8-5}{3}=1\) m/h.`, S`Instantané : \(\frac{d(0.001)-d(0)}{0.001}\approx\frac{5.0015708-5}{0.001}\approx1.571\) m/h.`],
+      [S`<b>Lis le modèle.</b> Amplitude 3 m, droite médiane 5 m, période \(\frac{2\pi}{\pi/6}=12\) h. À \(t=0\), la profondeur est de 5 m et augmente; à \(t=3\), elle atteint son maximum de 8 m.`,
+        S`<b>Taux moyen.</b> \(\dfrac{d(3)-d(0)}{3-0}=\dfrac{8-5}{3}=1\) m/h (sécante ambrée).`,
+        S`<b>Taux instantané.</b> \(d(0.001)=3\sin(0.000\,523\,6)+5\approx5.001\,570\,8\), donc \(\dfrac{5.0015708-5}{0.001}\approx1.571\) m/h (tangente verte).`,
+        S`<b>Compare.</b> La marée monte le plus vite à minuit (au passage de la droite médiane) et ralentit jusqu'à 0 à marée haute; le taux instantané au début est donc plus grand que la moyenne sur 3 heures.`,
+        S`<b>Vérification.</b> \(1.571\approx\frac\pi2=3\cdot\frac\pi6\) : l'amplitude fois le coefficient de \(t\), une régularité que la section 4.3 expliquera ✓`],
       S`taux moyen de 1 m/h; à minuit, la marée monte à environ 1.57 m/h`,
-      plane({ view: { xmin: 0, xmax: 24, ymin: 0, ymax: 9 }, curves: [{ f: (t) => 3 * Math.sin((PI / 6) * t) + 5, a: 0, b: 24, color: "violet" }, { f: (t) => 5 + t, a: 0, b: 3, color: "amber" }, { f: (t) => 5 + (PI / 2) * t, a: 0, b: 2.3, color: "green" }], points: [{ x: 0, y: 5, label: "(0, 5)", color: "red" }, { x: 3, y: 8, label: "(3, 8)", color: "amber" }], step: { x: 2, y: 1 } })],
+      plane({ view: { xmin: 0, xmax: 24, ymin: 0, ymax: 9 }, curves: [{ f: (t) => 3 * Math.sin((PI / 6) * t) + 5, a: 0, b: 24, color: "violet", label: "d(t) = 3 sin(πt/6) + 5" }, { f: (t) => 5 + t, a: 0, b: 3, color: "amber", label: "pente 1" }, { f: (t) => 5 + (PI / 2) * t, a: 0, b: 2.3, color: "green", label: "pente ≈ 1.57" }], points: [{ x: 0, y: 5, label: "(0, 5)", color: "red" }, { x: 3, y: 8, label: "(3, 8)", color: "amber" }], step: { x: 2, y: 1 }, xlabel: "t (h)", ylabel: "d (m)" })],
   ]),
 
   practice([

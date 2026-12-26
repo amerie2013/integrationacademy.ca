@@ -2,6 +2,7 @@
 // partir de la définition
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, expr, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "1.6 Révision du chapitre 1";
 export const ID = lessonId(1, 6);
@@ -49,23 +50,45 @@ export const blocks = () => [
 
   examples([
     ["Moyen et instantané", S`Pour \(f(x)=x^3-2x\), trouve le taux moyen sur \([1,2]\) et le taux instantané en \(x=1\).`,
-      [S`\(\frac{f(2)-f(1)}{1}=\frac{4-(-1)}1=5\).`, S`\(\frac{f(1+h)-f(1)}{h}=\frac{(1+3h+3h^2+h^3)-2-2h+1}{h}=1+3h+h^2\to1\).`],
+      [S`<b>Deux questions différentes.</b> Le taux moyen est la pente d'une sécante sur un intervalle; le taux instantané est la pente d'une tangente en un point (une limite).`,
+        S`<b>Valeurs.</b> \(f(1)=1-2=-1\) et \(f(2)=8-4=4\).`,
+        S`<b>Taux moyen sur \([1,2]\).</b> \(\dfrac{f(2)-f(1)}{2-1}=\dfrac{4-(-1)}{1}=5\).`,
+        S`<b>Taux instantané en 1.</b> \(f(1+h)=(1+3h+3h^2+h^3)-2-2h=-1+h+3h^2+h^3\). Donc \(\dfrac{f(1+h)-f(1)}{h}=\dfrac{h+3h^2+h^3}{h}=1+3h+h^2\to1\).`,
+        S`<b>Compare et vérifie.</b> La sécante (pente 5) est beaucoup plus raide que la tangente (pente 1), parce que la fonction cubique devient plus raide quand \(x\) augmente. Avec \(h=1\), la formule \(1+3h+h^2\) donne \(1+3+1=5\), le taux moyen sur \([1,2]\) ✓`],
       S`moyen 5; instantané 1`,
-      plane({ view: { xmin: -2, xmax: 2.5, ymin: -3, ymax: 7 }, curves: [{ f: (x) => x ** 3 - 2 * x, color: "violet" }, { f: (x) => -1 + 5 * (x - 1), color: "amber" }, { f: (x) => -1 + (x - 1), color: "green" }], points: [{ x: 1, y: -1, label: "(1, −1)", color: "red" }, { x: 2, y: 4, label: "(2, 4)", color: "amber" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -2, xmax: 2.5, ymin: -3, ymax: 7 }, curves: [{ f: (x) => x ** 3 - 2 * x, color: "violet", label: "f(x) = x³ − 2x" }, { f: (x) => -1 + 5 * (x - 1), color: "amber", label: "sécante : pente 5" }, { f: (x) => -1 + (x - 1), color: "green", label: "tangente : pente 1" }], points: [{ x: 1, y: -1, label: "(1, −1)", color: "red" }, { x: 2, y: 4, label: "(2, 4)", color: "amber" }], step: { x: 0.5, y: 1 } })],
     ["Une limite par rationalisation", S`Évalue \(\displaystyle\lim_{x\to4}\dfrac{\sqrt x-2}{x-4}\).`,
-      [S`\(\frac{\sqrt x-2}{(\sqrt x-2)(\sqrt x+2)}=\frac1{\sqrt x+2}\to\frac14\).`],
-      S`\(\tfrac14\)`],
+      [S`<b>Substitution.</b> \(\frac{2-2}{4-4}=\frac00\) : forme indéterminée.`,
+        S`<b>Repère une différence de carrés.</b> \(x-4=(\sqrt x)^2-2^2=(\sqrt x-2)(\sqrt x+2)\) pour \(x\ge0\). (Multiplier le haut et le bas par le conjugué \(\sqrt x+2\) donne la même chose.)`,
+        S`<b>Simplifie.</b> \(\dfrac{\sqrt x-2}{(\sqrt x-2)(\sqrt x+2)}=\dfrac1{\sqrt x+2}\) pour \(x\ne4\).`,
+        S`<b>Évalue.</b> \(\dfrac1{\sqrt4+2}=\dfrac14\).`,
+        S`<b>Vérifie et fais le lien.</b> À \(x=4.01\) : \(\frac{2.0024984-2}{0.01}\approx0.2498\) ✓. Cette limite est la pente de \(y=\sqrt x\) en \(x=4\), trouvée de la même façon en 1.2.`],
+      S`\(\tfrac14\)`,
+      plane({ view: { xmin: -0.5, xmax: 10, ymin: -0.05, ymax: 0.6 }, curves: [{ f: (x) => 1 / (Math.sqrt(x) + 2), a: 0, b: 3.9, color: "violet", label: "y = (√x − 2)/(x − 4)" }, { f: (x) => 1 / (Math.sqrt(x) + 2), a: 4.1, b: 10, color: "violet" }], points: [{ x: 4, y: 0.25, label: "trou (4, ¼)", color: "amber", open: true }], step: { x: 1, y: 0.1 } })],
     ["Continuité avec un paramètre", S`Trouve \(c\) pour que \(f(x)=x^2-c\) pour \(x\lt3\) et \(f(x)=cx+1\) pour \(x\ge3\) soit continue.`,
-      [S`\(9-c=3c+1\Rightarrow4c=8\Rightarrow c=2\).`],
+      [S`<b>Seul le raccord compte.</b> Les deux morceaux sont des polynômes; la seule rupture possible est à \(x=3\).`,
+        S`<b>Limite à gauche.</b> \(\displaystyle\lim_{x\to3^-}(x^2-c)=9-c\).`,
+        S`<b>Limite à droite et valeur.</b> \(f(3)=\displaystyle\lim_{x\to3^+}(cx+1)=3c+1\).`,
+        S`<b>Pose l'égalité et résous.</b> \(9-c=3c+1\Rightarrow8=4c\Rightarrow c=2\).`,
+        S`<b>Vérification.</b> Avec \(c=2\) : morceau de gauche \(9-2=7\), morceau de droite \(3(2)+1=7\). Ils se rejoignent en \((3,7)\) ✓`],
       S`\(c=2\)`,
-      plane({ view: { xmin: -1, xmax: 5, ymin: -3, ymax: 12 }, curves: [{ f: (x) => x * x - 2, a: -1, b: 3, color: "violet" }, { f: (x) => 2 * x + 1, a: 3, b: 5, color: "green" }], points: [{ x: 3, y: 7, label: "(3, 7)", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -1, xmax: 5, ymin: -3, ymax: 12 }, curves: [{ f: (x) => x * x - 2, a: -1, b: 3, color: "violet", label: "y = x² − 2" }, { f: (x) => 2 * x + 1, a: 3, b: 5, color: "green", label: "y = 2x + 1" }], points: [{ x: 3, y: 7, label: "(3, 7)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Définition de la dérivée", S`Trouve \(f'(x)\) pour \(f(x)=3x^2-5x+2\) à partir de la définition.`,
-      [S`\(f(x+h)-f(x)=6xh+3h^2-5h\).`, S`\(\frac{6xh+3h^2-5h}{h}=6x+3h-5\to6x-5\).`],
-      S`\(f'(x)=6x-5\)`],
+      [S`<b>Développe.</b> \(f(x+h)=3(x^2+2xh+h^2)-5x-5h+2=3x^2+6xh+3h^2-5x-5h+2\).`,
+        S`<b>Soustrais.</b> \(f(x+h)-f(x)=6xh+3h^2-5h\) : les termes \(3x^2\), \(-5x\) et \(2\) s'annulent.`,
+        S`<b>Divise par \(h\).</b> \(6x+3h-5\).`,
+        S`<b>Limite.</b> \(h\to0\) donne \(f'(x)=6x-5\).`,
+        S`<b>Vérification.</b> \(f'=0\) à \(x=\frac56\). Le sommet de la parabole est à \(x=-\frac{b}{2a}=\frac{5}{6}\) ✓. À \(x=2\) : \(f'(2)=7\); sécante \(\frac{f(2.01)-f(2)}{0.01}=\frac{4.0703-4}{0.01}=7.03\) ✓`],
+      S`\(f'(x)=6x-5\)`,
+      plane({ view: { xmin: -1, xmax: 3, ymin: -4, ymax: 10 }, curves: [{ f: (x) => 3 * x * x - 5 * x + 2, color: "violet", label: "f(x) = 3x² − 5x + 2" }, { f: (x) => 6 * x - 5, color: "blue", label: "f′(x) = 6x − 5" }], points: [{ x: 5 / 6, y: 3 * 25 / 36 - 25 / 6 + 2, label: "sommet x = 5/6", color: "red" }], step: { x: 0.5, y: 2 } })],
     ["Lire f′ à partir de f", S`Le graphique de \(f\) monte jusqu'à \(x=-1\), descend jusqu'à \(x=2\), puis monte. Décris le signe de \(f'\).`,
-      [S`\(f'>0\) sur \((-\infty,-1)\) et \((2,\infty)\); \(f'\lt0\) sur \((-1,2)\); \(f'=0\) en \(x=-1\) et \(x=2\).`],
+      [S`<b>Règle.</b> \(f'(x)\) est la pente de la tangente : positive là où \(f\) monte, négative là où elle descend, nulle là où la tangente est horizontale.`,
+        S`<b>Morceau de gauche.</b> Sur \((-\infty,-1)\), \(f\) monte, donc \(f'\gt0\).`,
+        S`<b>Points de retournement.</b> À \(x=-1\) (un sommet) et à \(x=2\) (un creux), la tangente est horizontale : \(f'=0\).`,
+        S`<b>Milieu et droite.</b> Sur \((-1,2)\), \(f\) descend : \(f'\lt0\). Sur \((2,\infty)\), elle monte : \(f'\gt0\).`,
+        S`<b>Vérification avec un modèle.</b> Une fonction de cette forme est \(f(x)=\tfrac12(x^3-1.5x^2-6x)\). Sa dérivée, \(f'(x)=1.5(x+1)(x-2)\), est nulle à \(-1\) et à \(2\), et négative entre les deux ✓ ${tv(["\\(x\\)", "−2", "−1", "0", "2", "3"], ["signe de \\(f'\\)", "+", "0", "−", "0", "+"])}`],
       S`+, 0, −, 0, +`,
-      plane({ view: { xmin: -3, xmax: 4, ymin: -6, ymax: 6 }, curves: [{ f: (x) => 0.5 * (x ** 3 - 1.5 * x * x - 6 * x), color: "violet" }, { f: (x) => 0.5 * (3 * x * x - 3 * x - 6), color: "blue" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -3, xmax: 4, ymin: -6, ymax: 6 }, curves: [{ f: (x) => 0.5 * (x ** 3 - 1.5 * x * x - 6 * x), color: "violet", label: "f(x) = ½(x³ − 1.5x² − 6x)" }, { f: (x) => 0.5 * (3 * x * x - 3 * x - 6), color: "blue", label: "f′(x) = 1.5(x + 1)(x − 2)" }], points: [{ x: -1, y: 0, color: "blue" }, { x: 2, y: 0, color: "blue" }], step: { x: 1, y: 1 } })],
   ]),
 
   practice([

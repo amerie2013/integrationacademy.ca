@@ -1,0 +1,300 @@
+261|*Conjugué :* multiplie par §1. Le numérateur devient §2.
+262|*Vérification :* §1 : §2 ✓
+263|*§1 :* divise le haut et le bas par §2 : §3. Vérification : §4 ✓
+264|*§1 :* comme dans §2, la base diminue vers 1 pendant que l'exposant augmente.
+265|*Calcule* (tableau ci-dessous) : les termes augmentent et se stabilisent près de 7.389.
+266|*Reconnais la limite :* §1. Les termes tracés s'approchent de la droite pointillée ✓
+267|*Test :* la continuité à §1 exige que §2 soit définie, que §3 existe et que les deux soient égales.
+268|*Valeur :* §1 n'est pas définie, donc §2 n'est pas continue en 4.
+269|*Limite :* §1 pour §2, donc la limite est §3.
+270|*Répare :* la limite existe, donc la discontinuité est réductible : définis §1 pour boucher le trou ✓
+271|*Limite à gauche :* §1.
+272|*Limite à droite :* §1.
+273|*Valeur :* §1 (la règle pour §2).
+274|*Conclusion :* les trois valent 5, donc les morceaux se rejoignent en §1 sans interruption. Le graphique y a aussi un point anguleux (pentes 4 et 3), mais un point anguleux ne brise pas la continuité ✓
+275|*Limite à droite :* §1, et §2.
+276|*Compare :* les limites à gauche et à droite existent, mais diffèrent de 1; le graphique saute donc de la hauteur 3 à la hauteur 2.
+277|*Classe :* une discontinuité par saut. Aucun choix de §1 ne peut la réparer, parce que la limite elle-même n'existe pas ✓
+278|*Valeur :* à §1, le dénominateur est 0 et le numérateur est 1 : non défini.
+279|*Près de §1 :* §2 est un minuscule nombre positif des deux côtés, donc §3 des deux côtés.
+280|*Vérification :* §1 et §2 donnent tous deux §3 ✓
+281|*Classe :* une discontinuité infinie, avec l'asymptote verticale §1.
+282|*Loi du produit :* §1, lorsque les deux limites existent.
+283|*Premier facteur :* §1.
+284|*Deuxième facteur :* §1.
+285|*Multiplie :* §1. Vérification : un polynôme est continu, donc la substitution directe doit donner la même chose : §2 ✓
+286|*Factorise :* §1, donc §2.
+287|avec §1
+288|*Morceau de gauche en 2 :* §1, qui est aussi la limite à gauche.
+289|*Pose l'égalité :* §1.
+290|*Vérification :* avec §1, les deux morceaux donnent 5 à §2 ✓
+291|*Conjugué :* multiplie par §1; le numérateur devient §2.
+292|*Non définie là où* §1 : à §2 et à §3.
+293|*Simplifie :* §1 pour §2.
+294|*À §1 :* la limite est §2, donc la discontinuité est réductible (un trou en §3).
+295|*En 2 :* §1 (p. ex. §2 donne 100), donc la discontinuité est infinie : asymptote verticale §3 ✓
+296|*Définition :* §1.
+297|*Développe et soustrais :* §1, donc §2.
+298|*Divise et prends la limite :* §1.
+299|*Vérification :* §1 à §2, le sommet ✓. §3 et §4 ✓
+300|*Développe :* §1.
+301|*Divise par §1 :* §2.
+302|*Limite :* §1.
+303|*Interprète :* §1, donc chaque tangente a une pente d'au moins 1 et §2 est toujours croissante; la pente est la plus faible à §3 ✓
+304|*Limite :* §1, pour §2.
+305|*Vérification :* toujours négative (chaque branche descend). §1; §2 ✓
+306|*Quotient :* §1, soit §2 à §3.
+307|*Simplifie et prends la limite :* §1.
+308|*Vérification :* à §1, §2; §3 ✓. §4 n'est pas définie à §5 : une tangente verticale.
+309|*Développement du binôme* (ligne 1, 4, 6, 4, 1) : §1.
+310|*Soustrais et divise :* §1.
+311|*Limite :* chaque terme sauf §1 a un facteur §2, donc §3.
+312|*Vérification :* §1, près de §2 ✓
+313|*Zéros de §1 :* la tangente est horizontale aux points de retournement, donc §2 et §3.
+314|*Signes :* §1 monte avant §2 et après §3 (§4) et descend entre les deux (§5).
+315|*Forme :* la dérivée d'une fonction cubique est une fonction quadratique; positive à l'extérieur de ses zéros veut dire une parabole ouverte vers le haut (en bleu).
+316|*Vérification :* ici, §1 est §2, dont la dérivée est §3 ✓
+317|intervalle
+318|monte
+319|sommet
+320|descend
+321|creux
+322|un exemple : une parabole et sa dérivée
+323|*Parabole générale :* §1.
+324|*Définition de la dérivée :* §1, donc le quotient est §2.
+325|*Conclusion :* §1 est du premier degré : le degré diminue de 1.
+326|*Vérification :* la droite traverse zéro à §1, le sommet. Dans la figure, §2 est 0 à §3, le sommet de §4 ✓
+327|fonction en escalier g
+328|*Règle :* §1 exige que les limites à gauche et à droite du quotient de différence existent et soient égales.
+329|*§1 à §2 :* §3 est §4 pour §5 et §6 pour §7 : un point anguleux, donc non dérivable à §8.
+330|*La fonction en escalier :* à chaque saut, la fonction n'est même pas continue. Une fonction dérivable doit être continue; elle échoue donc à chaque saut.
+331|*Partout ailleurs,* les deux graphiques sont formés de droites, donc la dérivée existe (pente §1 ou 0) ✓
+332|*Dérivée :* selon la définition, §1 (quotient §2).
+333|*Pente et point :* §1; §2, donc le point est §3.
+334|*Équation :* §1.
+335|*Vérification :* à §1, §2 ✓. La droite touche la parabole seulement en §3 : §4 ✓
+336|*Règles utilisées.* Règle de la puissance §1; règle du multiple constant §2; règle de la somme et de la différence (dérive terme à terme); et la dérivée d'une constante est 0.
+337|*Terme à terme.* §1; §2; §3; §4.
+338|*Assemble.* §1.
+339|*Pourquoi la constante disparaît.* §1 ne fait que déplacer le graphique vers le bas; un déplacement ne change aucune pente.
+340|*Vérification en un point.* §1. Sécante : §2, §3, donc §4 ✓
+341|*Plan.* La règle de la puissance fonctionne pour tout exposant réel, mais seulement sur des puissances de §1. Récris donc d'abord les racines et les inverses sous forme de puissances.
+342|*Récris.* §1 et §2. Donc §3.
+343|*Règle de la puissance.* §1 (soustrais 1 de §2); §3.
+344|*Écris avec des exposants positifs.* §1, pour §2.
+345|*Vérification.* À §1 : §2. Sécante : §3, §4; pente §5 ✓
+346|*Ce qu'il faut pour une tangente.* Un point et une pente. Le point vient de §1; la pente vient de §2.
+347|*Point.* §1 : le point §2.
+348|*Pente.* §1, donc §2.
+349|*Équation.* Forme point-pente : §1, donc §2.
+350|*Vérification.* À §1, la droite donne §2 ✓. Près du point, la droite et la courbe concordent presque : à §3, la courbe donne §4 et la droite donne §5.
+351|*Traduis.* « Une tangente de pente 4 » veut dire §1. On résout pour trouver §2, puis on trouve §3.
+352|*Résous.* §1, donc §2 ou §3.
+353|*Points.* §1 et §2 : les points sont §3 et §4.
+354|*Vérification.* Les tangentes sont §1 et §2, c'est-à-dire §3. Elles sont parallèles (pente 4 toutes les deux), comme le montre la figure ✓
+355|*Idée.* La règle de la puissance s'applique aux sommes de puissances. On peut souvent transformer d'abord un produit ou un quotient de morceaux simples en une telle somme (les règles du produit et du quotient viennent en 2.2 et 2.5).
+356|*Développe le produit.* §1, donc §2.
+357|*Sépare le quotient.* §1, donc §2.
+358|*Vérifie §1.* §2 : la tangente est horizontale à §3, le point le plus bas de la branche de droite ✓ §4
+359|g′ est 0 à x = ±1, où g change de sens
+360|*Règle du produit.* Si §1, alors §2 : « la dérivée du premier fois le second, plus le premier fois la dérivée du second ». Ce n'est <em>pas</em> §3.
+361|*Nomme les parties.* §1, §2; §3, §4.
+362|*Applique.* §1.
+363|*Vérification en développant d'abord.* §1, donc §2 ✓. Remarque que §3 serait faux.
+364|y′ est toujours positive (son discriminant 16 − 108 est négatif), donc y monte toujours
+365|*Parties.* §1, §2; §3, §4.
+366|*Règle du produit.* §1.
+367|*Réduis les termes semblables.* §1, qui se factorise en §2.
+368|*Utilise la forme factorisée.* §1 à §2 et à §3 : le graphique y a des tangentes horizontales.
+369|*Vérification.* En développant d'abord : §1 ✓
+370|horizontale à x = −15/8
+371|horizontale à 0
+372|*Développe le deuxième produit.* §1.
+373|*Additionne.* §1.
+374|*Vérification.* §1 (différence de cubes), dont la dérivée est §2 ✓. Les deux méthodes doivent concorder, puisqu'elles dérivent la même fonction.
+375|horizontale en (0, −1)
+376|*Dérivée.* §1, §2; §3, §4. Donc §5.
+377|*Pente en 1.* §1.
+378|*Équation.* §1.
+379|*Vérification.* §1, donc §2 et §3 ✓. La droite passe par §4 : §5 ✓
+380|*Règle du produit généralisée.* Pour §1 : §2. Dérive un facteur à la fois en gardant les deux autres.
+381|*Parties.* §1, §2, §3; la dérivée de chacune est 1.
+382|*Développe et additionne.* §1.
+383|*Vérification.* §1, donc §2 ✓. §3 La pente change de signe entre §4 et §5 et entre §6 et §7, là où le graphique change de sens.
+384|*Définitions.* La vitesse est le taux de variation de la position, §1. L'accélération est le taux de variation de la vitesse, §2. « Au repos » veut dire §3.
+385|*Vitesse.* §1 m/s.
+386|*Accélération.* §1 m/s².
+387|*Au repos.* §1 à §2 s et à §3 s. Positions : §4 m et §5 m.
+388|*Sens du mouvement.* §1 L'objet avance, s'arrête à 4 m, recule jusqu'à 0 m, s'arrête, puis avance de nouveau ✓
+389|repos (1, 4)
+390|repos (3, 0)
+391|*Règle.* Le module de la vitesse est §1. L'objet accélère quand §2 et §3 ont le <em>même</em> signe (la poussée est dans le sens du mouvement) et ralentit quand ils ont des signes contraires.
+392|*Signe de §1.* Positif sur §2, négatif sur §3, positif après 3.
+393|*Signe de §1.* Négatif avant 2, positif après 2.
+394|*Compare.* §1
+395|module de la vitesse
+396|diminue
+397|augmente
+398|*Vérification avec les modules.* §1 et §2 : plus rapide ✓. §3 : de nouveau plus lent ✓
+399|l'objet accélère là où les graphiques bleu et ambré sont du même côté de l'axe
+400|*Signification.* §1 est la dérivée de §2 : elle mesure à quelle vitesse la pente elle-même change.
+401|*Dérivée première.* §1.
+402|*Dérivée seconde.* Dérive de nouveau : §1.
+403|*Interprète.* §1 sur §2 : les pentes y diminuent et le graphique se courbe vers le bas. À l'extérieur de §3, §4 : il se courbe vers le haut.
+404|*Vérification.* §1 et §2 : la pente a diminué, comme le prédit §3 ✓
+405|*Vitesse.* §1.
+406|*Sommet de la trajectoire.* Au sommet, la balle cesse de monter : §1 s. Hauteur §2 m.
+407|*Moment de l'impact.* Résous §1 avec la formule quadratique : §2 s (l'autre racine est négative).
+408|*Vitesse à l'impact.* §1 m/s. Le signe moins veut dire vers le bas.
+409|*Vérification avec l'accélération.* §1 m/s² tout au long du vol, donc la vitesse diminue de 9.8 m/s chaque seconde : §2 au départ, §3 à §4, et environ §5 à §6 ✓. La balle atterrit plus vite qu'elle n'a été lancée, parce qu'elle tombe 2 m de plus qu'elle n'est montée.
+410|*Différence.* Le déplacement est la position finale moins la position initiale. La distance additionne chaque mètre parcouru; si l'objet fait demi-tour, il faut donc diviser le trajet au moment du demi-tour.
+411|*Moment du demi-tour.* §1 à §2. §3
+412|*Positions.* §1, §2, §3.
+413|*Déplacement.* §1 m.
+414|*Distance.* Trajet 1 : §1 m vers l'arrière. Trajet 2 : §2 m vers l'avant. Total : §3 m. Vérification : distance ≥ |déplacement| ✓, avec égalité seulement si l'objet ne fait jamais demi-tour.
+415|*Règle de dérivation en chaîne.* Pour une fonction composée §1 : §2 — dérive la fonction extérieure, laisse l'intérieur tel quel, puis multiplie par la dérivée de l'intérieur.
+416|*Repère les couches.* Extérieure : §1. Intérieure : §2, avec §3.
+417|*Dérivée extérieure.* §1 (l'intérieur est recopié sans changement).
+418|*Multiplie par la dérivée intérieure.* §1.
+419|*Vérification à §1.* §2. Sécante : §3, §4; pente §5, juste au-dessus de 192 parce que la courbe se courbe vers le haut ✓
+420|y′ = 0 à x = 0 et là où 3x² − 1 = 0 (en bleu), ce qui correspond aux points à tangente horizontale
+421|*Récris sous forme de puissance.* §1. Extérieure : §2; intérieure : §3, §4.
+422|*Dérivée extérieure.* §1.
+423|*Fois la dérivée intérieure.* §1.
+424|*Domaine.* Définie pour §1, c'est-à-dire §2. À §3, la tangente est verticale.
+425|*Vérification.* À §1 : §2. §3, §4; pente §5 ✓
+426|*La règle en notation de Leibniz.* §1 : les taux se multiplient. Si §2 change 3 fois plus vite que §3, et que §4 change 2 fois plus vite que §5, alors §6 change 6 fois plus vite que §7.
+427|*Chaque taux.* §1 et §2.
+428|*Multiplie.* §1.
+429|*Écris en fonction de §1.* Substitue §2 : §3.
+430|*Vérification en développant.* §1, donc §2 ✓
+431|horizontale à x = −½
+432|*Règle.* §1.
+433|*Morceaux.* §1, donc §2. Et §3.
+434|*Vérification en formant d'abord §1.* §2, donc §3 ✓
+435|*L'ordre compte.* §1 a pour dérivée §2 : une fonction différente, donc une dérivée différente.
+436|*Dérivée (règle de dérivation en chaîne).* Extérieure §1, intérieure §2, §3 : §4.
+437|*Pente.* §1.
+438|*Vérification.* À §1 : courbe §2; droite §3. Tout près, comme il se doit pour une tangente ✓
+439|*Règle du quotient.* Pour §1 : §2. L'ordre au numérateur est important : « dérivée du haut fois le bas, moins le haut fois la dérivée du bas, sur le bas au carré ».
+440|*Interprète.* Le numérateur est §1 et le dénominateur est un carré, donc §2 partout où elle est définie : §3 descend de chaque côté de son asymptote §4.
+441|*Vérification.* §1. §2, §3; pente §4 ✓
+442|décroissante sur les deux branches, comme le prédit h′ < 0
+443|*Factorise le numérateur.* §1. Nul à §2 et à §3; non défini à §4.
+444|*Signes.* §1
+445|*Vérification.* §1 et §2 sont les points à tangente horizontale de la figure ✓
+446|*Tangente (en prime).* §1, donc la tangente est §2, c'est-à-dire §3.
+447|*Vérification.* §1; pente §2 ✓
+448|*À §1.* §2, et §3.
+449|*Tangente.* Pente 0 en passant par §1 : la droite horizontale §2.
+450|*Vérification.* §1 et §2 : les deux juste au-dessous de §3, donc §4 est un sommet et la tangente y est horizontale ✓
+451|*Horizontale veut dire §1.* Une fraction est 0 quand son numérateur est 0 (et que son dénominateur ne l'est pas).
+452|*Résous.* §1 ou §2. Aucune des deux valeurs n'annule le dénominateur ✓
+453|*Points.* §1 et §2.
+454|*Classe à l'aide des signes.* §1 Un sommet en §2 sur la branche de gauche et un creux en §3 sur celle de droite ✓
+455|*Signification.* Le coût marginal §1 est le taux auquel le coût augmente par article supplémentaire. Il donne une approximation du coût d'un article de plus : §2.
+456|*Dérivée.* §1, donc §2 dollars par article.
+457|*Coût exact de l'article 101.* §1; §2. Différence : §3.
+458|*Compare.* L'estimation n'est qu'à 2 cents près. Le coût marginal est la pente de la tangente; le vrai coût supplémentaire est la pente de la sécante de 100 à 101.
+459|*Pourquoi si près?* Sur un seul article, la courbe est presque droite : l'erreur est §1, la courbure du terme §2 ✓
+460|x (articles)
+461|*À 100 articles.* §1 : la vente du 101e article ajoute environ 30 \$.
+462|*Revenu maximal.* Le revenu augmente tant que §1 et diminue quand §2. §3.
+463|*Valeur du revenu maximal.* §1 dollars.
+464|*Vérification.* §1 et §2 : les deux sont inférieurs à 6250 ✓
+465|*Profit.* §1.
+466|*Profit marginal.* §1. De façon équivalente, §2.
+467|*Résous.* §1.
+468|*Interprète.* En dessous de 158 articles, un article de plus ajoute plus de revenu que de coût (§1); au-dessus, c'est l'inverse. Le profit est donc maximal près de 158 articles.
+469|*Vérification.* §1 La valeur du milieu est la plus grande ✓
+470|max près de x ≈ 158
+471|*Taux de croissance.* §1 cellules par heure.
+472|*À 10 h.* §1 cellules par heure.
+473|*La croissance s'arrête.* §1 h. Avant, §2; après, §3 et la culture décline.
+474|*Population maximale.* §1 cellules.
+475|*Vérification.* La tangente verte à §1 passe par §2 avec une pente de 90 ✓. Le taux diminue de 6 cellules/h chaque heure, de 150 à §3 jusqu'à 0 à §4.
+476|*Récris.* §1.
+477|*Dérive (règle de dérivation en chaîne).* §1.
+478|*À 3 minutes.* §1 °C/min. La température est de §2 °C.
+479|*Interprète.* À §1, la boisson refroidit de 5 °C par minute. Le taux diminue avec le temps : §2. La boisson s'approche de la température de la pièce, 20 °C (la droite grise).
+480|*Vérification.* §1 : au cours de la minute suivante, elle perd en réalité 4 °C, un peu moins que 5, parce que le refroidissement ralentit ✓
+481|pièce 20 °C
+482|*Structure.* Un produit §1 avec §2 et §3; §4 nécessite lui-même la règle de dérivation en chaîne.
+483|*Morceaux.* §1; §2.
+484|*Une seule fraction.* Multiplie le premier terme par §1 : §2.
+485|*Vérification.* À §1 : §2. Sécante : §3, §4 ✓
+486|*Règle du quotient, avec la dérivation en chaîne au numérateur.* §1, §2; §3, §4.
+487|*Mets §1 en évidence au lieu de développer.* Numérateur : §2. Donc §3.
+488|*Résous §1.* §2 ou §3. Points : §4, §5.
+489|*Classe.* §1
+490|*Au repos.* §1 à §2 s et à §3 s. Positions : §4 m et §5 m.
+491|*Accélération.* §1, donc §2 m/s².
+492|*Interprète.* À §1, la particule est momentanément arrêtée tandis que l'accélération est dirigée vers l'arrière : elle est sur le point de faire demi-tour. §2
+493|*Vérification.* §1 et §2 : vers l'avant, puis vers l'arrière ✓
+494|*Coût marginal.* §1.
+495|*À 100 articles.* §1 dollars par article.
+496|*Coût marginal minimal.* §1 est une parabole ouverte vers le haut, donc son minimum est au sommet : §2.
+497|*Même réponse avec les dérivées.* §1 à §2 : c'est là que la courbe du coût, d'abord courbée vers le bas, commence à se courber vers le haut.
+498|*Vérification.* §1 La plus petite valeur est à 100 ✓
+499|C′ ($/article)
+500|*Point.* §1.
+501|*Vérification.* §1; la droite donne §2 — les quatre décimales concordent ✓
+502|*Règles :* règle de la puissance §1; les multiples constants se conservent; on dérive une somme terme à terme; et les constantes donnent 0.
+503|*Chaque terme :* §1; §2; §3; §4.
+504|*Résultat :* §1.
+505|*Vérification :* §1, ce qui correspond à la tangente verte à §2 ✓
+506|*Récris sous forme de puissances :* §1.
+507|*Règle de la puissance :* §1.
+508|*Exposants positifs :* §1.
+509|*Vérification :* §1 quand §2, §3, le point le plus bas de la figure ✓
+510|*Domaine de §1 :* non définie à §2, où la tangente est verticale.
+511|*Vérification :* §1, et §2 : la tangente verte ✓
+512|*Dérive :* §1.
+513|*Factorise :* §1, nulle à §2 et à §3.
+514|*Vérification :* ce sont le sommet §1 et les deux points les plus bas, sur l'axe des x ✓
+515|*Sépare la fraction :* §1.
+516|*Vérification :* quand §1 augmente, §2 : le graphique se redresse le long de la droite §3 ✓
+517|*Substitue §1 :* §2.
+518|*Signification :* à §1, la courbe descend fortement quand §2 augmente.
+519|*Vérification par symétrie :* §1 est paire, donc §2 est la pente opposée ✓
+520|*Pente :* §1, donc §2.
+521|*Vérification :* §1 ✓. La droite recoupe la courbe cubique là où §2 : en §3 ✓
+522|*Horizontale veut dire §1 :* §2.
+523|*Résous :* §1 ou §2.
+524|*Points :* §1; §2.
+525|*Vérification :* §1 entre les deux et §2 après : un sommet, puis un creux ✓
+526|normale
+527|*Pente de la tangente :* §1, donc §2.
+528|*Pente de la normale :* le produit de pentes perpendiculaires est §1, donc §2.
+529|*Vérification :* §1 ✓, et §2 ✓
+530|*Règle du produit :* §1 avec §2, §3, §4, §5.
+531|*Applique :* §1.
+532|*Vérification :* en développant d'abord, §1 donne la même §2 ✓
+533|*Parties :* §1, §2; §3, §4.
+534|*Vérification :* §1 à §2, le sommet dans la figure ✓
+535|*Une seule fraction :* §1, donc §2.
+536|*Vérification :* §1; et §2 donne §3 ✓
+537|f (près de 1)
+538|g (près de 1)
+539|tangentes de f et de g à x = 1
+540|*Règle du produit en un point :* §1. Seules les valeurs à §2 sont nécessaires.
+541|*Erreur courante :* §1 n'est pas la dérivée d'un produit ✓
+542|*Équation :* §1 ✓
+543|*Résous §1 :* §2, donc §3 ou §4.
+544|*Points :* §1 et §2.
+545|*Vérification :* §1 entre les deux : le graphique descend de §2 à §3 ✓
+546|*Règle du produit généralisée :* dérive un facteur à la fois : §1.
+547|*Vérification :* §1, donc §2 et §3 ✓
+548|*L'aire est un produit :* §1, donc §2.
+549|*Valeurs à §1 :* §2, §3, §4, §5.
+550|*Taux :* §1 cm§2/s.
+551|*Signification :* le grand côté augmente de 2 cm/s le long d'une largeur de 9 cm (18 cm§1/s), et la largeur augmente de 1 cm/s le long d'une longueur de 16 cm (16 cm§2/s) ✓
+552|*Règle du produit avec §1 :* §2.
+553|*Ici,* §1, §2 : §3.
+554|*Aperçu :* c'est la règle de dérivation en chaîne pour un carré, qui vient en 2.4 ✓
+555|repos
+556|*Définitions :* §1 et §2.
+557|*Formules :* §1, §2. Donc §3 m/s et §4 m/s§5.
+558|*Au repos :* §1 s (rejette §2). Position §3 m.
+559|*Interprète :* à §1, l'objet recule (§2), mais §3 le ralentit; il s'arrête à §4 et fait demi-tour ✓
+560|demi-tour

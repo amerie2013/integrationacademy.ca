@@ -1,0 +1,300 @@
+1151|*140° en relèvement par quadrant.* 140° dépasse l'est (90°) sans atteindre le sud (180°); la direction est donc dans le quadrant sud-est. L'angle à partir du sud est §1, tourné vers l'est : S40°E.
+1152|*N25°O en relèvement vrai.* Pars du nord et tourne de 25° vers l'ouest, c'est-à-dire dans le sens antihoraire. Dans le sens horaire à partir du nord, c'est §1.
+1153|*Vérification.* En sens inverse : 335° est dans le quadrant nord-ouest, à §1 à l'ouest du nord ✓; S40°E donne §2 ✓
+1154|*Échelle.* 1 cm représente 50 m, donc une longueur de §1 mètres se trace avec §2 cm.
+1155|*Longueur.* §1 cm.
+1156|*Direction.* Trace une ligne vers le nord, place le rapporteur à l'origine du vecteur et mesure 60° dans le sens horaire à partir du nord.
+1157|*Trace.* Une flèche de 5 cm dans cette direction, avec la pointe à l'autre bout; indique sa vraie grandeur, 250 m.
+1158|*Vérification.* La composante est de la flèche mesure §1 cm et sa composante nord, §2 cm : plus vers l'est que vers le nord, comme il se doit pour un relèvement de 060° ✓
+1159|*Définitions.* Deux vecteurs sont <em>égaux</em> s'ils ont la même norme et la même direction, peu importe où ils sont tracés. L'<em>opposé</em> d'un vecteur a la même norme et le sens contraire.
+1160|*Égal à §1.* Dans un parallélogramme, les côtés opposés sont parallèles et de même longueur. §2 va dans le même sens que §3 (de gauche à droite), donc §4.
+1161|*Égal à §1.* De même, §2 (les flèches bleues).
+1162|*Opposé à §1.* Inverse-le : §2. Comme §3 va de C vers D, il est aussi égal à §4.
+1163|*Vérification.* §1, comme il se doit pour des vecteurs opposés ✓
+1164|*Composantes.* De §1 à §2 : §3 vers la droite, §4 vers le haut.
+1165|*Norme.* La course et la montée sont perpendiculaires, donc selon Pythagore, §1.
+1166|*Angle.* Au-dessus de l'est : §1, §2.
+1167|*Relèvement vrai.* Les relèvements se mesurent à partir du nord, donc le relèvement est §1, c'est-à-dire §2.
+1168|*Vérification.* §1 vers l'est et §2 vers le nord ✓
+1169|*Règle.* Les vecteurs s'additionnent bout à bout : §1. Tout trajet entre deux points donne le même vecteur.
+1170|*Utilise le parallélogramme.* Les côtés opposés sont des vecteurs égaux : §1 et §2.
+1171|*§1.* Va A → B → C : §2.
+1172|*§1.* Va D → A → B : §2.
+1173|*Vérification avec un autre trajet.* D → C → B : §1 ✓
+1174|*Trace bout à bout.* Place l'origine de §1 à l'extrémité de §2. La somme va de l'origine de §3 à l'extrémité de §4.
+1175|*Angle dans le triangle.* L'angle entre les vecteurs est de 60° quand leurs origines coïncident. Bout à bout, l'angle intérieur du triangle au point de jonction est le supplément : §1.
+1176|*Loi des cosinus.* §1.
+1177|*Norme.* §1.
+1178|*Vérification.* La somme doit se situer entre §1 et §2; 11.36 est près de 13 parce que les vecteurs pointent dans des directions semblables ✓
+1179|*Image.* Avec les origines au même point, §1 est le vecteur qui va de l'extrémité de §2 à l'extrémité de §3 (puisque §4).
+1180|*Angle.* Dans ce triangle, l'angle à l'origine commune est l'angle de 60° entre §1 et §2 lui-même.
+1181|*Compare.* La différence (7) est beaucoup plus courte que la somme (11.36) : les vecteurs pointent à peu près dans la même direction, donc la soustraction en annule une grande partie ✓
+1182|*Schéma.* Le trajet vers l'est et le trajet vers le nord sont perpendiculaires, donc la résultante est l'hypoténuse d'un triangle rectangle.
+1183|*Norme.* §1 km.
+1184|*Angle au départ.* Au nord de l'est : §1.
+1185|*Relèvement.* À partir du nord : §1, relèvement §2.
+1186|*Bout à bout.* §1, puis §2.
+1187|*Soustrais.* §1.
+1188|*La même idée autrement.* §1, donc la somme est le trajet fermé A → B → C → D → A.
+1189|*Règle.* Un trajet qui revient à son point de départ a un déplacement nul, si sinueux soit-il.
+1190|*Résultat.* §1 ✓
+1191|*Règle.* Pour un scalaire §1, §2 a une norme de §3. Si §4, il pointe dans le même sens que §5; si §6, dans le sens contraire.
+1192|*Direction.* §1, donc inverse le relèvement : §2.
+1193|*Décris.* §1 est deux fois plus long que §2 et pointe vers S50°O (relèvement 230°).
+1194|*Définition.* Un vecteur unitaire a une norme de 1. Pour en obtenir un dans la direction de §1, divise §2 par sa norme.
+1195|*Même sens.* §1.
+1196|*Vérifie sa longueur.* §1 ✓
+1197|*Sens contraire.* Multiplie par §1 : §2, toujours de longueur 1.
+1198|*Image.* Les deux vecteurs unitaires sont sur la droite de §1 et mesurent un huitième de sa longueur (figure).
+1199|*Règles.* La multiplication par un scalaire est distributive sur l'addition vectorielle, §1, et les vecteurs semblables se regroupent comme des termes algébriques.
+1200|*Développe.* §1 et §2.
+1201|*Regroupe.* §1.
+1202|*Vérification avec des nombres.* Si §1 et §2 étaient les nombres 1 et 1 : §3 et §4 ✓
+1203|avec u = 1 unité vers l'est et v = 0.4 unité vers le nord, tracés bout à bout
+1204|*Test pour des points colinéaires.* §1, §2, §3 sont sur une même droite si §4 est un multiple scalaire de §5 (parallèles) <em>et</em> si les deux vecteurs ont un point commun.
+1205|*Compare.* §1.
+1206|*Parallèles et reliés.* Les vecteurs sont parallèles et passent tous deux par §1, donc les points sont sur une même droite.
+1207|*Rapport.* §1, donc §2. Le scalaire est positif, donc §3 est au-delà de §4, et non du côté de §5.
+1208|*Vérification.* §1 : §2 est au quart du chemin de §3 à §4 ✓
+1209|*Mise en place.* Choisis deux vecteurs issus d'un même sommet : §1, §2. Tous les autres vecteurs de la figure s'écrivent avec ces deux-là.
+1210|*Milieux.* §1 est au milieu de §2, donc §3; de même, §4.
+1211|*Conclus.* §1 : un multiple scalaire positif, donc §2, et §3 ✓
+1212|*Résultante.* La force unique qui a le même effet que les deux forces ensemble. Trace les forces bout à bout : 30 N vers l'est, puis 40 N vers le nord.
+1213|*Norme.* Les forces sont perpendiculaires : §1 N.
+1214|*Direction.* Angle au-dessus de l'est : §1, donc à partir du nord, c'est §2 : N36.9°E, relèvement §3.
+1215|*Équilibrante.* La force qui annule la résultante : même grandeur, sens contraire. Relèvement §1.
+1216|*Vérification.* Les trois forces, 30 N, 40 N et l'équilibrante de 50 N, forment un triangle 3–4–5 fermé ✓
+1217|*Triangle des forces.* Place la force de 15 N à l'extrémité de la force de 25 N. L'angle entre les forces est de 70°, donc l'angle intérieur du triangle est §1.
+1218|*Loi des cosinus.* §1, donc §2 N.
+1219|*Loi des sinus pour la direction.* §1, §2.
+1220|*Interprète.* La résultante penche vers la plus grande force, celle de 25 N (à 25° de celle-ci et à 45° de la force de 15 N).
+1221|*Vérification avec les composantes.* x : §1; y : §2; §3 ✓
+1222|*Vecteurs.* Vitesse dans l'air de 500 km/h au cap 045°; un vent « de l'ouest » souffle <em>vers</em> l'est, 090°. Vitesse au sol = vitesse dans l'air + vent.
+1223|*Angle du triangle.* Le cap et la direction du vent diffèrent de §1, donc bout à bout, l'angle intérieur du triangle est §2.
+1224|*Vitesse au sol.* §1, §2 km/h.
+1225|*Route.* Angle de dérive §1 : §2, §3, poussé vers l'est : route §4.
+1226|*Vérification avec les composantes.* Est §1, nord §2 : §3 ✓
+1227|*Vecteurs.* La vitesse propre de la personne qui nage (2 m/s vers l'autre rive) plus le courant (1.5 m/s vers l'aval) donne la vitesse par rapport au sol.
+1228|*Résultante.* Vecteurs perpendiculaires : §1 m/s, à §2 vers l'aval par rapport à la traversée directe.
+1229|*Durée de la traversée.* Seule la composante perpendiculaire aux rives rapproche de l'autre rive : §1 s. Le courant n'y change rien.
+1230|*Dérive.* Pendant ces 30 s, le courant entraîne la personne de §1 m vers l'aval.
+1231|*Vérification.* Distance parcourue par rapport au sol : §1 m, et §2 s ✓
+1232|*Équilibre.* L'enseigne est au repos, donc la somme des forces est §1 : les composantes horizontales s'annulent et les composantes verticales aussi.
+1233|*Horizontalement.* §1.
+1234|*Verticalement.* §1.
+1235|*Résous.* §1 N et §2 N.
+1236|*Vérification.* Verticalement : §1 ✓. Le câble le plus incliné (45°) supporte une plus grande partie de la charge.
+1237|*Décompose.* Tout vecteur peut être séparé en composantes perpendiculaires dont la somme redonne ce vecteur. Pour une norme §1 à un angle de §2 au-dessus de l'horizontale : composante horizontale §3, composante verticale §4.
+1238|*Horizontale.* §1 N.
+1239|*Verticale.* §1 N.
+1240|*Signification.* La traction fait avancer l'objet avec 49.15 N et le soulève avec 34.41 N.
+1241|*Convertis le relèvement.* Un relèvement §1 se mesure à partir du nord, donc la composante est est §2 et la composante nord est §3.
+1242|*Est.* §1 km/h.
+1243|*Nord.* §1 km/h : une composante nord négative veut dire 150 km/h vers le sud.
+1244|*Vraisemblance.* 120° est entre l'est (90°) et le sud (180°), donc l'avion devrait aller vers l'est et vers le sud ✓
+1245|*Vérifie la norme.* §1 ✓
+1246|*Choisis des axes le long de la rampe.* Sur un plan incliné, les directions utiles sont celle de la pente et celle qui lui est perpendiculaire.
+1247|*Angle.* Le poids pointe vers le bas; l'angle entre le poids et la perpendiculaire à la rampe est égal à l'angle de la rampe, 20°.
+1248|*Le long de la pente.* §1 N — cette composante tend à faire glisser la boîte vers le bas.
+1249|*Perpendiculairement à la rampe.* §1 N — équilibrée par la réaction de la rampe.
+1250|*Vérification.* §1 ✓. Sur une rampe plus raide, la composante qui fait glisser augmente (sin augmente).
+1251|*Méthode.* Additionne séparément les composantes en x et les composantes en y, puis reconstruis la norme et la direction.
+1252|*Résultante.* §1 N, à §2.
+1253|*Vérification avec la loi des cosinus.* Angle du triangle §1 : §2 ✓
+1254|*Ce qui est connu.* On donne seulement la composante horizontale de la tension (90 N); l'angle de la corde est de 30°.
+1255|*Relation.* Composante horizontale §1.
+1256|*Résous.* §1 N.
+1257|*Pourquoi plus de 90 N?* Une partie de la traction, §1 N, soulève au lieu de tirer vers l'avant.
+1258|*Du quadrant au relèvement vrai.* S20°O part du sud (180°) et tourne de 20° vers l'ouest, donc dans le sens horaire : §1.
+1259|*Vecteur opposé.* §1 a la même longueur et le sens contraire : ajoute ou soustrais 180°.
+1260|*Relèvement de §1.* §2.
+1261|*Forme par quadrant.* 020° est à 20° à l'est du nord : N20°E.
+1262|*Vérification.* S20°O et N20°E sont des directions symétriques par rapport à l'origine ✓
+1263|*Image.* Avec les origines au même point, §1 va de l'extrémité de §2 à l'extrémité de §3 et ferme un triangle.
+1264|*Angle.* L'angle compris est l'angle de 50° entre §1 et §2.
+1265|*Vérification.* La norme doit se situer entre §1 et §2 ✓, plus près de 5 parce que l'angle est petit.
+1266|*Test de colinéarité.* Deux vecteurs sont colinéaires si l'un est un multiple scalaire de l'autre.
+1267|*Compare.* §1 : un multiple avec §2.
+1268|*Conclusion.* Colinéaires, de même sens, deux fois plus long ✓
+1269|avec a vers l'est et b vers le nord : des flèches parallèles, la rouge deux fois plus longue
+1270|*Vecteurs.* Vitesse par rapport à la rive = vitesse du bateau dans l'eau + courant.
+1271|*Composantes perpendiculaires.* 5 m/s vers l'autre rive et 2 m/s vers l'aval.
+1272|*Module de la vitesse.* §1 m/s.
+1273|*Direction.* §1 vers l'aval par rapport à la traversée directe.
+1274|*Vérification.* §1 vers l'autre rive et §2 vers l'aval ✓
+1275|*Formule.* Pour une norme §1 à un angle de §2 à partir de l'axe des x positifs : §3, §4. Les signes s'occupent du quadrant.
+1276|*x.* §1 N : vers la gauche.
+1277|*y.* §1 N : vers le haut.
+1278|*Vraisemblance.* 140° est dans le quadrant II (gauche et haut) ✓
+1279|*Test :* un vecteur exige une direction en plus d'une grandeur; un scalaire est seulement un nombre avec une unité.
+1280|*(a)* 12 N vers la gauche : une force avec une direction, vecteur. \textbf{(b)} 3 h : une durée, scalaire.
+1281|*(c)* 70 km/h au relèvement 210° : une vitesse, vecteur. \textbf{(d)} 2 L : un volume, scalaire.
+1282|*(e)* 400 m vers le haut d'une colline : un déplacement, vecteur. \textbf{(f)} 15 m/s sans direction : le module d'une vitesse, scalaire ✓
+1283|*Situe :* 230° dépasse le sud (180°) sans atteindre l'ouest (270°) : le quadrant sud-ouest.
+1284|*Angle à partir du sud :* §1.
+1285|*Sens de la rotation :* dans le sens horaire à partir du sud, on va vers l'ouest, donc S50°O.
+1286|*Vérification :* S50°O en relèvement vrai : §1 ✓
+1287|*N70°E :* pars du nord et tourne de 70° vers l'est (sens horaire) : relèvement vrai §1.
+1288|*S15°E :* pars du sud (180°) et tourne de 15° vers l'est, donc dans le sens antihoraire.
+1289|*Donc* le relèvement vrai est §1.
+1290|*Vérification :* 165° est dans le quadrant sud-est, à 15° du sud ✓
+1291|*Échelle :* 1 cm : 6 km, donc la longueur est §1 cm.
+1292|*Direction :* §1 est à §2 à l'ouest du nord : N60°O.
+1293|*Trace :* une ligne vers le nord, une rotation de 60° dans le sens antihoraire et une flèche de 6 cm.
+1294|*Vérification :* composante ouest §1 cm, composante nord §2 cm : plus vers l'ouest que vers le nord ✓
+1295|*Composantes :* course §1, montée §2.
+1296|*Norme :* §1.
+1297|*Angle au nord de l'est :* §1.
+1298|*Relèvement :* à partir du nord, §1. Vérification : §2 ✓
+1299|*Faits :* un hexagone régulier se divise en six triangles équilatéraux autour de §1, donc chaque côté est égal à §2 et les côtés opposés sont parallèles.
+1300|*Direction de §1 :* du centre vers la droite.
+1301|*Trouve les segments parallèles, égaux et de même sens :* §1, §2 et §3 vont tous vers la droite, avec une longueur égale à un côté.
+1302|*Vérification :* §1 et §2 sont sur la même droite §3 et pointent dans le même sens ✓
+1303|*Vecteur opposé :* même norme, direction tournée de §1.
+1304|*Relèvement vrai :* §1.
+1305|*Quadrant :* 125° est à §1 du sud, vers l'est : S55°E.
+1306|*Vérification :* §1 (305°) est N55°O, la direction symétrique ✓
+1307|*Définition :* deux vecteurs sont égaux quand ils ont la même norme et la même direction.
+1308|*Normes :* 18 nœuds tous les deux.
+1309|*Directions :* tous les deux au relèvement §1.
+1310|*La position n'a pas d'importance :* un vecteur peut être déplacé n'importe où, donc l'écart de 50 km ne compte pas ✓
+1311|*Positions :* avec le 12 au nord, le 3 est à l'est du centre et le 9 est à l'ouest, chacun à 15 cm.
+1312|*Déplacement :* du 3 au 9, on traverse le cadran en ligne droite, un diamètre : §1 cm.
+1313|*Direction :* de l'est vers l'ouest, relèvement §1.
+1314|*Remarque :* l'extrémité de l'aiguille parcourt la moitié de la circonférence, §1 cm, mais son déplacement n'est que de 30 cm ✓
+1315|*Loi du triangle :* §1 — l'extrémité du premier rejoint l'origine du deuxième.
+1316|*Première :* §1.
+1317|*Deuxième :* soustraire, c'est ajouter l'opposé : §1.
+1318|*Vérification :* §1 donne le même résultat après réarrangement ✓
+1319|*Bout à bout :* l'angle intérieur du triangle est §1.
+1320|*Loi des cosinus :* §1, donc §2.
+1321|*Loi des sinus :* §1, §2 par rapport à §3.
+1322|*Vérification avec les composantes* (§1 le long de x) : §2, longueur §3 ✓
+1323|*Image :* les origines au même point, §1 joint l'extrémité de §2 à l'extrémité de §3.
+1324|*Angle :* le triangle utilise l'angle de §1 entre les vecteurs.
+1325|*Loi des cosinus :* §1.
+1326|*Résultat :* §1. Vérification : entre §2 et §3 ✓
+1327|*Angle entre les trajets :* les relèvements diffèrent de §1, donc le virage est un angle droit.
+1328|*Distance :* §1 km.
+1329|*Direction :* au départ, la résultante est à §1 dans le sens horaire par rapport au premier trajet.
+1330|*Relèvement :* §1 ✓
+1331|PS
+1332|*Inverse le vecteur soustrait :* §1.
+1333|*Bout à bout :* P → Q → R → S, donc la somme est §1.
+1334|*Vérification :* chaque lettre intérieure apparaît comme extrémité puis comme origine, et s'annule ✓
+1335|*Bout à bout :* §1.
+1336|*Ajoute le dernier vecteur :* §1.
+1337|*Signification :* un trajet qui se termine à son point de départ a un déplacement nul.
+1338|*Résultat :* §1, le vecteur nul (et non le nombre 0) ✓
+1339|*Construis un parallélogramme* sur §1 et §2 avec une origine commune.
+1340|*Trajet 1 :* le long de §1, puis le long du côté opposé, qui est égal à §2.
+1341|*Trajet 2 :* le long de §1, puis le long du côté opposé, qui est égal à §2.
+1342|*Les deux trajets* se terminent au coin opposé, donc les deux sommes sont égales à la diagonale : §1 ✓
+1343|*Loi des cosinus* avec l'angle entre les vecteurs, §1 : §2.
+1344|*Comme* §1 : §2.
+1345|*Vérification :* c'est la diagonale d'un carré de §1 ✓
+1346|*Reconnais un triplet pythagoricien :* §1.
+1347|*Donc* le triangle bout à bout a un angle droit opposé à la somme.
+1348|*Convertis :* l'angle intérieur du triangle est le supplément de l'angle entre les vecteurs : §1.
+1349|*Vérification :* la loi des cosinus avec §1 donne §2 ✓
+1350|*Règle :* §1; §2 conserve le sens, §3 l'inverse.
+1351|*§1 :* norme §2, relèvement §3.
+1352|*Vérification :* §1 et §2 sont parallèles et de sens contraires ✓
+1353|0.4w (longueur 1)
+1354|*Règle :* divise un vecteur par sa norme pour obtenir une longueur de 1 dans le même sens.
+1355|*Calcule :* §1.
+1356|*Vérifie la longueur :* §1 ✓
+1357|*Vecteur unitaire opposé :* §1.
+1358|*Distribue :* §1.
+1359|*Regroupe §1 :* §2. \textbf{Regroupe §3 :} §4.
+1360|*Vérification avec des nombres* (§1) : §2 et §3 ✓
+1361|*Les mêmes étapes qu'en algèbre :* ajoute §1 aux deux membres : §2.
+1362|*Soustrais §1 :* §2.
+1363|*Divise par 3 :* §1.
+1364|*Test :* colinéaires si l'un est un multiple scalaire de l'autre.
+1365|*Compare les coefficients :* §1 et §2 : le même rapport.
+1366|*Signification :* parallèles, de sens contraires, le deuxième 1.5 fois plus long ✓
+1367|*Vecteurs issus de §1 :* §2.
+1368|*Et* §1.
+1369|*Compare :* §1, des vecteurs parallèles qui ont le point §2 en commun.
+1370|*Conclusion :* §1, §2, §3 sont colinéaires avec §4 (§5 est au tiers du chemin) ✓
+1371|*Échelle :* §1 va de 4 vers la droite et de 2 vers le haut; §2 va de 1 vers la droite et de 2 vers le bas.
+1372|*Bout à bout :* additionne les déplacements : vers la droite §1, vers le haut §2.
+1373|*Résultat :* §1 va de 5 unités vers la droite, longueur 5.
+1374|*Vérification avec les composantes :* §1 ✓
+1375|OM
+1376|*Trajet :* §1.
+1377|*Moitié de §1 :* §2.
+1378|*Vérification :* c'est la moyenne des deux vecteurs position, symétrique en §1 et §2 ✓
+1379|*Côtés connus :* §1, §2, §3 (parallèle à §4, deux fois plus long).
+1380|*Vérification :* A → B → C donne §1 ✓
+1381|*Résultante :* les forces sont à angle droit, donc §1 N.
+1382|*Direction :* §1 par rapport à la force de 45 N.
+1383|*Signification :* la résultante penche vers la plus grande force, celle de 60 N.
+1384|*Vérification :* 45–60–75 est un triangle 3–4–5 agrandi 15 fois ✓
+1385|*Angle du triangle :* bout à bout, §1.
+1386|*Loi des cosinus :* §1, §2 N.
+1387|*Loi des sinus :* §1, §2.
+1388|*Vérification avec les composantes :* §1, longueur §2 ✓
+1389|*Résultante :* §1 N.
+1390|*Direction :* composantes est et nord égales : exactement le nord-est, relèvement §1.
+1391|*Équilibrante :* la force qui l'annule : même grandeur, sens contraire, relèvement §1.
+1392|*Vérification :* les trois forces forment un triangle fermé ✓
+1393|*Vecteurs :* vitesse dans l'air de 350 km/h vers l'ouest (270°); un vent du nord souffle \emph{vers} le sud, 40 km/h.
+1394|*Perpendiculaires :* vitesse au sol §1 km/h.
+1395|*Dérive :* §1 au sud de l'ouest.
+1396|*Route :* §1 ✓
+1397|courant 2.5
+1398|*But :* la composante du bateau vers l'amont doit annuler le courant de 2.5 m/s, pour qu'il accoste juste en face.
+1399|*Angle :* §1 vers l'amont par rapport à la traversée directe.
+1400|*Vitesse de traversée :* §1 m/s.
+1401|*Durée :* §1 s. Sans le courant, il faudrait 20 s ✓
+1402|*Symétrie :* les cordes font des angles égaux de chaque côté, donc leurs composantes latérales s'annulent.
+1403|*Composante de chacune vers l'avant :* §1 N.
+1404|*Résultante :* §1 N droit devant.
+1405|*Compare :* moins que 300 N, parce qu'une partie de chaque traction est perdue latéralement ✓
+1406|*Équilibre :* les composantes horizontales s'annulent par symétrie; les composantes verticales doivent soutenir 500 N.
+1407|*Composante verticale de chaque corde :* §1.
+1408|*Équation :* §1 N.
+1409|*Remarque :* chaque tension dépasse la moitié du poids; des cordes moins inclinées exigeraient une tension encore plus grande ✓
+1410|*Bout à bout :* chaque force tourne de 120° par rapport à la précédente, donc les trois flèches forment un triangle équilatéral.
+1411|*Triangle fermé :* le trajet revient à son point de départ, donc la résultante est §1.
+1412|*Vérification avec les composantes :* x : §1; y : §2.
+1413|*Conclusion :* les forces sont en équilibre ✓
+1414|*But :* route au sol plein est (090°). Un vent du sud souffle vers le nord à 60 km/h, donc l'avion doit viser au sud de l'est.
+1415|*Angle du cap :* la composante sud de la vitesse dans l'air annule le vent : §1, §2.
+1416|*Cap :* §1.
+1417|*Vitesse au sol :* la composante est, §1 km/h ✓
+1418|*Règle :* à un angle de §1 au-dessus de l'horizontale, §2 et §3.
+1419|*Horizontale :* §1 N.
+1420|*Verticale :* §1 N.
+1421|*Vérification :* §1 ✓; la composante verticale est plus grande que l'horizontale puisque §2.
+1422|*À partir d'un relèvement §1 :* est §2, nord §3.
+1423|*Est :* §1 : 90 km/h vers l'ouest.
+1424|*Nord :* §1 : 155.88 km/h vers le sud.
+1425|*Vraisemblance :* 210° est S30°O, surtout vers le sud et un peu vers l'ouest ✓
+1426|*Angle de référence :* §1 (avec l'axe des x négatifs).
+1427|*Quadrant :* gauche et haut, c'est le quadrant II, donc l'angle est §1.
+1428|*Axes le long de la rampe :* l'angle entre le poids et la normale à la rampe est égal à l'angle de la rampe, §1.
+1429|*Le long de la pente :* §1 N.
+1430|*Perpendiculairement à la rampe :* §1 N.
+1431|*Norme :* §1 N.
+1432|*Angle :* quadrant II : §1 ✓
+1433|*Direction de la poussée :* le long du manche, à §1 sous l'horizontale.
+1434|*Vers l'avant :* §1 N font avancer la tondeuse.
+1435|*Vers le bas :* §1 N l'appuient contre le sol.
+1436|*Connue :* seulement la composante verticale, §1.
+1437|*Résous :* §1 N.
+1438|*Composante horizontale :* §1 N.
+1439|*Interprète le vent :* « de 240° » veut dire qu'il souffle vers §1.
+1440|*Est :* §1 km/h.
+1441|*Nord :* §1 km/h.
+1442|*Ce qu'il faut équilibrer :* la composante du poids le long de la rampe, qui tire le chariot vers le bas de la pente.
+1443|*Composante :* §1 N.
+1444|*Force de retenue :* 62.37 N vers le haut de la rampe, parallèle à celle-ci.
+1445|*Remarque :* la composante perpendiculaire, §1 N, est soutenue par la rampe elle-même ✓
+1446|*Définition.* Le vecteur position de §1 est §2, de l'origine à §3. Ses composantes sont simplement les coordonnées : §4, où §5, §6.
+1447|*Écris-le.* §1.
+1448|*Norme.* Les composantes sont les cathètes perpendiculaires : §1.
+1449|*Vérification.* §1 se situe entre la plus longue cathète, 5, et la somme des cathètes, 8, comme il se doit pour une hypoténuse ✓
+1450|*Règle.* §1 : soustrais les coordonnées de l'origine du vecteur de celles de son extrémité.

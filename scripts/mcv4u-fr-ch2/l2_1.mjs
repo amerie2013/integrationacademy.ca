@@ -2,6 +2,7 @@
 // fractionnaires compris), du multiple constant, de la somme et de la différence; tangentes et points de pente donnée
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "2.1 Dérivée d'une fonction polynomiale";
 export const ID = lessonId(2, 1);
@@ -60,22 +61,44 @@ export const blocks = () => [
 
   examples([
     ["Terme par terme", S`Dérive \(f(x)=4x^5-3x^2+7x-2\).`,
-      [S`\(4\cdot5x^4-3\cdot2x+7-0\).`],
-      S`\(f'(x)=20x^4-6x+7\)`],
+      [S`<b>Règles utilisées.</b> Règle de la puissance \(\frac{d}{dx}x^n=nx^{n-1}\); règle du multiple constant \(\frac{d}{dx}[cf]=cf'\); règle de la somme et de la différence (dérive terme à terme); et la dérivée d'une constante est 0.`,
+        S`<b>Terme à terme.</b> \(\frac{d}{dx}4x^5=4\cdot5x^4=20x^4\); \(\frac{d}{dx}(-3x^2)=-3\cdot2x=-6x\); \(\frac{d}{dx}7x=7\); \(\frac{d}{dx}(-2)=0\).`,
+        S`<b>Assemble.</b> \(f'(x)=20x^4-6x+7\).`,
+        S`<b>Pourquoi la constante disparaît.</b> \(-2\) ne fait que déplacer le graphique vers le bas; un déplacement ne change aucune pente.`,
+        S`<b>Vérification en un point.</b> \(f'(1)=20-6+7=21\). Sécante : \(f(1)=6\), \(f(1.001)\approx6.021\,05\), donc \(\frac{6.02104-6}{0.001}\approx21.04\) ✓`],
+      S`\(f'(x)=20x^4-6x+7\)`,
+      plane({ view: { xmin: -1.3, xmax: 1.3, ymin: -12, ymax: 14 }, curves: [{ f: (x) => 4 * x ** 5 - 3 * x * x + 7 * x - 2, color: "violet", label: "f(x) = 4x⁵ − 3x² + 7x − 2" }, { f: (x) => 6 + 21 * (x - 1), a: 0.55, b: 1.3, color: "green", label: "pente 21" }], points: [{ x: 1, y: 6, label: "(1, 6)", color: "red" }], step: { x: 0.5, y: 2 } })],
     ["Racines et inverses", S`Dérive \(y=\sqrt x+\dfrac3{x^2}\).`,
-      [S`Réécris : \(y=x^{1/2}+3x^{-2}\).`, S`\(\frac{dy}{dx}=\tfrac12x^{-1/2}-6x^{-3}\).`],
-      S`\(\dfrac{dy}{dx}=\dfrac1{2\sqrt x}-\dfrac6{x^3}\)`],
+      [S`<b>Plan.</b> La règle de la puissance fonctionne pour tout exposant réel, mais seulement sur des puissances de \(x\). Récris donc d'abord les racines et les inverses sous forme de puissances.`,
+        S`<b>Récris.</b> \(\sqrt x=x^{1/2}\) et \(\dfrac3{x^2}=3x^{-2}\). Donc \(y=x^{1/2}+3x^{-2}\).`,
+        S`<b>Règle de la puissance.</b> \(\frac{d}{dx}x^{1/2}=\tfrac12x^{-1/2}\) (soustrais 1 de \(\tfrac12\)); \(\frac{d}{dx}3x^{-2}=3(-2)x^{-3}=-6x^{-3}\).`,
+        S`<b>Écris avec des exposants positifs.</b> \(\dfrac{dy}{dx}=\dfrac1{2\sqrt x}-\dfrac6{x^3}\), pour \(x\gt0\).`,
+        S`<b>Vérification.</b> À \(x=1\) : \(\frac12-6=-5.5\). Sécante : \(y(1)=4\), \(y(1.001)=\sqrt{1.001}+\frac3{1.002001}\approx1.0005+2.994\,01=3.994\,51\); pente \(\approx\frac{-0.00549}{0.001}=-5.49\) ✓`],
+      S`\(\dfrac{dy}{dx}=\dfrac1{2\sqrt x}-\dfrac6{x^3}\)`,
+      plane({ view: { xmin: 0, xmax: 4, ymin: 0, ymax: 8 }, curves: [{ f: (x) => Math.sqrt(x) + 3 / (x * x), a: 0.62, b: 4, color: "violet", label: "y = √x + 3/x²" }, { f: (x) => 4 - 5.5 * (x - 1), a: 0.5, b: 1.6, color: "green", label: "pente −5.5" }], points: [{ x: 1, y: 4, label: "(1, 4)", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Une tangente", S`Trouve la tangente à \(y=x^3-2x+1\) en \(x=2\).`,
-      [S`\(y'=3x^2-2\); \(y'(2)=10\). Point : \(y(2)=8-4+1=5\).`, S`\(y-5=10(x-2)\).`],
+      [S`<b>Ce qu'il faut pour une tangente.</b> Un point et une pente. Le point vient de \(y\); la pente vient de \(y'\).`,
+        S`<b>Point.</b> \(y(2)=8-4+1=5\) : le point \((2,5)\).`,
+        S`<b>Pente.</b> \(y'=3x^2-2\), donc \(y'(2)=12-2=10\).`,
+        S`<b>Équation.</b> Forme point-pente : \(y-5=10(x-2)\), donc \(y=10x-15\).`,
+        S`<b>Vérification.</b> À \(x=2\), la droite donne \(20-15=5\) ✓. Près du point, la droite et la courbe concordent presque : à \(x=2.1\), la courbe donne \(9.261-4.2+1=6.061\) et la droite donne \(6\).`],
       S`\(y=10x-15\)`,
-      plane({ view: { xmin: -2, xmax: 3, ymin: -6, ymax: 14 }, curves: [{ f: (x) => x ** 3 - 2 * x + 1, color: "violet" }, { f: (x) => 10 * x - 15, color: "green" }], points: [{ x: 2, y: 5, label: "(2, 5)", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -2, xmax: 3, ymin: -6, ymax: 14 }, curves: [{ f: (x) => x ** 3 - 2 * x + 1, color: "violet", label: "y = x³ − 2x + 1" }, { f: (x) => 10 * x - 15, color: "green", label: "y = 10x − 15" }], points: [{ x: 2, y: 5, label: "(2, 5)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Où la pente vaut-elle 4?", S`Trouve les points de \(y=x^3-3x^2+4x\) où la tangente a une pente de 4.`,
-      [S`\(y'=3x^2-6x+4=4\Rightarrow3x(x-2)=0\).`, S`\(x=0\) : \((0,0)\); \(x=2\) : \((2,4)\).`],
+      [S`<b>Traduis.</b> « Une tangente de pente 4 » veut dire \(y'(x)=4\). On résout pour trouver \(x\), puis on trouve \(y\).`,
+        S`<b>Dérivée.</b> \(y'=3x^2-6x+4\).`,
+        S`<b>Résous.</b> \(3x^2-6x+4=4\Rightarrow3x^2-6x=0\Rightarrow3x(x-2)=0\), donc \(x=0\) ou \(x=2\).`,
+        S`<b>Points.</b> \(y(0)=0\) et \(y(2)=8-12+8=4\) : les points sont \((0,0)\) et \((2,4)\).`,
+        S`<b>Vérification.</b> Les tangentes sont \(y=4x\) et \(y-4=4(x-2)\), c'est-à-dire \(y=4x-4\). Elles sont parallèles (pente 4 toutes les deux), comme le montre la figure ✓`],
       S`\((0,0)\) et \((2,4)\)`,
-      plane({ view: { xmin: -1, xmax: 3, ymin: -3, ymax: 9 }, curves: [{ f: (x) => x ** 3 - 3 * x * x + 4 * x, color: "violet" }, { f: (x) => 4 * x, color: "green" }, { f: (x) => 4 * x - 4, color: "green" }], points: [{ x: 0, y: 0, color: "red" }, { x: 2, y: 4, label: "(2, 4)", color: "red" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -1, xmax: 3, ymin: -3, ymax: 9 }, curves: [{ f: (x) => x ** 3 - 3 * x * x + 4 * x, color: "violet", label: "y = x³ − 3x² + 4x" }, { f: (x) => 4 * x, color: "green", label: "y = 4x" }, { f: (x) => 4 * x - 4, color: "green", label: "y = 4x − 4" }], points: [{ x: 0, y: 0, label: "(0, 0)", color: "red" }, { x: 2, y: 4, label: "(2, 4)", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Simplifier d'abord", S`Dérive \(y=(2x-1)(x+3)\) et \(g(x)=\dfrac{x^2+1}{x}\).`,
-      [S`\(y=2x^2+5x-3\Rightarrow y'=4x+5\).`, S`\(g(x)=x+x^{-1}\Rightarrow g'(x)=1-x^{-2}\).`],
-      S`\(y'=4x+5\); \(g'(x)=1-\dfrac1{x^2}\)`],
+      [S`<b>Idée.</b> La règle de la puissance s'applique aux sommes de puissances. On peut souvent transformer d'abord un produit ou un quotient de morceaux simples en une telle somme (les règles du produit et du quotient viennent en 2.2 et 2.5).`,
+        S`<b>Développe le produit.</b> \((2x-1)(x+3)=2x^2+6x-x-3=2x^2+5x-3\), donc \(y'=4x+5\).`,
+        S`<b>Sépare le quotient.</b> \(\dfrac{x^2+1}{x}=\dfrac{x^2}{x}+\dfrac1x=x+x^{-1}\), donc \(g'(x)=1-x^{-2}=1-\dfrac1{x^2}\).`,
+        S`<b>Vérifie \(g\).</b> \(g'(1)=0\) : la tangente est horizontale à \((1,2)\), le point le plus bas de la branche de droite ✓ ${tv(["\\(x\\)", "0.5", "1", "2"], ["\\(g(x)\\)", "2.5", "2", "2.5"], ["\\(g'(x)\\)", "−3", "0", "0.75"])}`],
+      S`\(y'=4x+5\); \(g'(x)=1-\dfrac1{x^2}\)`,
+      plane({ view: { xmin: -4, xmax: 4, ymin: -6, ymax: 6 }, curves: [{ f: (x) => x + 1 / x, a: -4, b: -0.2, color: "violet" }, { f: (x) => x + 1 / x, a: 0.2, b: 4, color: "violet", label: "g(x) = (x² + 1)/x" }, { f: (x) => 1 - 1 / (x * x), a: -4, b: -0.4, color: "blue" }, { f: (x) => 1 - 1 / (x * x), a: 0.4, b: 4, color: "blue", label: "g′(x) = 1 − 1/x²" }], points: [{ x: 1, y: 2, label: "(1, 2)", color: "red" }, { x: -1, y: -2, label: "(−1, −2)", color: "red" }], step: { x: 1, y: 1 } }, "g′ est 0 à x = ±1, où g change de sens")],
   ]),
 
   practice([

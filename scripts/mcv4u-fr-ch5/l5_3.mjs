@@ -2,6 +2,7 @@
 // dérivation en chaîne pour e^(g(x)), (b^x)′ = b^x ln b, produits et quotients avec des exponentielles, tangentes et extremums
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { chart } from "../mcv4u-fr-ch3/csign.mjs";
 
 export const TITLE = "5.3 Dérivées des fonctions exponentielles";
 export const ID = lessonId(5, 3);
@@ -60,22 +61,45 @@ export const blocks = () => [
 
   examples([
     ["Deux dérivées rapides", S`Dérive \(y=e^{3x}\) et \(y=5e^{-2x}\).`,
-      [S`\(3e^{3x}\).`, S`\(5\cdot(-2)e^{-2x}\).`],
-      S`\(3e^{3x}\) et \(-10e^{-2x}\)`],
+      [S`<b>Règle.</b> \(\frac{d}{dx}e^{g(x)}=e^{g(x)}\cdot g'(x)\) : recopie l'exponentielle, puis multiplie par la dérivée de l'exposant.`,
+        S`<b>Première.</b> \(g=3x\), \(g'=3\) : \(y'=3e^{3x}\).`,
+        S`<b>Deuxième.</b> \(g=-2x\), \(g'=-2\) : \(y'=5\cdot(-2)e^{-2x}=-10e^{-2x}\).`,
+        S`<b>Signes.</b> \(e^{(\ )}\) est toujours positif, donc \(e^{3x}\) est toujours croissante et \(5e^{-2x}\) toujours décroissante (décroissance exponentielle).`,
+        S`<b>Vérification en 0.</b> Pentes 3 et \(-10\); les graphiques partent de \((0,1)\) et de \((0,5)\) avec ces pentes ✓`],
+      S`\(3e^{3x}\) et \(-10e^{-2x}\)`,
+      plane({ view: { xmin: -1, xmax: 1.5, ymin: -0.5, ymax: 7 }, curves: [{ f: (x) => Math.exp(3 * x), color: "violet", label: "y = e³ˣ" }, { f: (x) => 5 * Math.exp(-2 * x), color: "blue", label: "y = 5e⁻²ˣ" }], points: [{ x: 0, y: 1, label: "pente 3", color: "red" }, { x: 0, y: 5, label: "pente −10", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Un carré dans l'exposant", S`Dérive \(y=e^{x^2}\).`,
-      [S`\(g=x^2\), \(g'=2x\).`],
-      S`\(y'=2xe^{x^2}\)`],
+      [S`<b>Exposant.</b> \(g=x^2\), \(g'=2x\).`,
+        S`<b>Règle de dérivation en chaîne.</b> \(y'=e^{x^2}\cdot2x=2xe^{x^2}\).`,
+        S`<b>Signes.</b> \(e^{x^2}\gt0\), donc \(y'\) a le signe de \(x\) : la courbe descend pour \(x\lt0\) et monte pour \(x\gt0\).`,
+        S`<b>Minimum.</b> \(y'=0\) seulement à \(x=0\) : le point le plus bas est \((0,1)\).`,
+        S`<b>Vérification.</b> À \(x=1\) : \(y'=2e\approx5.44\). Sécante : \(\frac{e^{1.0201}-e}{0.01}\approx5.52\) — tout près, un peu plus grand parce que la courbe se courbe vers le haut ✓`],
+      S`\(y'=2xe^{x^2}\)`,
+      plane({ view: { xmin: -1.6, xmax: 1.6, ymin: -0.5, ymax: 8 }, curves: [{ f: (x) => Math.exp(x * x), color: "violet", label: "y = eˣ²" }, { f: (x) => E + 2 * E * (x - 1), a: 0.6, b: 1.5, color: "green", label: "pente 2e" }], points: [{ x: 0, y: 1, label: "min (0, 1)", color: "red" }, { x: 1, y: E, label: "(1, e)", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Une autre base", S`Dérive \(y=3^x\) et trouve la pente en \(x=2\).`,
-      [S`\(y'=3^x\ln3\).`, S`En 2 : \(9\ln3\approx9.888\).`],
-      S`\(3^x\ln3\); pente d'environ 9.89 en \(x=2\)`],
+      [S`<b>Récris avec la base e.</b> \(3=e^{\ln3}\), donc \(3^x=e^{x\ln3}\).`,
+        S`<b>Règle de dérivation en chaîne.</b> \(y'=e^{x\ln3}\cdot\ln3=3^x\ln3\).`,
+        S`<b>À \(x=2\).</b> \(9\ln3\approx9\times1.0986\approx9.888\).`,
+        S`<b>Fais le lien avec 5.1.</b> \(\ln3\approx1.099\) est exactement la pente de \(3^x\) en 0 qu'on y avait estimée.`,
+        S`<b>Vérification.</b> \(\frac{3^{2.001}-9}{0.001}\approx9.893\) ✓`],
+      S`\(3^x\ln3\); pente d'environ 9.89 en \(x=2\)`,
+      plane({ view: { xmin: -1, xmax: 2.6, ymin: -1, ymax: 16 }, curves: [{ f: (x) => 3 ** x, color: "violet", label: "y = 3ˣ" }, { f: (x) => 9 + 9.888 * (x - 2), a: 1.4, b: 2.6, color: "green", label: "pente ≈ 9.89" }], points: [{ x: 2, y: 9, label: "(2, 9)", color: "red" }], step: { x: 0.5, y: 2 } })],
     ["Un produit", S`Trouve le minimum de \(y=xe^x\).`,
-      [S`\(y'=e^x+xe^x=(x+1)e^x\).`, S`Nulle seulement en \(x=-1\); \(-\) puis \(+\). \(y(-1)=-\frac1e\).`],
+      [S`<b>Règle du produit.</b> \(y'=(1)e^x+x\cdot e^x=(x+1)e^x\).`,
+        S`<b>Nombre critique.</b> \(e^x\) n'est jamais 0, donc \(y'=0\) seulement quand \(x+1=0\) : \(x=-1\).`,
+        S`<b>Classe.</b> ${chart({ cuts: [[-1, "-1"]], factors: [["x+1", (x) => x + 1], ["e^x", Math.exp]], d: ["y'", (x) => (x + 1) * Math.exp(x)], f: "y" })}`,
+        S`<b>Valeur.</b> \(y(-1)=-e^{-1}=-\frac1e\approx-0.368\).`,
+        S`<b>Vérification.</b> Quand \(x\to-\infty\), \(xe^x\to0\) par le bas, et quand \(x\to\infty\), elle augmente : donc \(-\frac1e\) est la plus petite valeur de toutes ✓`],
       S`minimum \(\left(-1,-\frac1e\right)\approx(-1,-0.368)\)`,
-      plane({ view: { xmin: -5, xmax: 1.5, ymin: -0.6, ymax: 4 }, curves: [{ f: (x) => x * Math.exp(x), color: "violet" }], points: [{ x: -1, y: -1 / E, label: "min (−1, −1/e)", color: "red" }], step: { x: 0.5, y: 0.5 } })],
+      plane({ view: { xmin: -5, xmax: 1.5, ymin: -0.6, ymax: 4 }, curves: [{ f: (x) => x * Math.exp(x), color: "violet", label: "y = xeˣ" }], points: [{ x: -1, y: -1 / E, label: "min (−1, −1/e)", color: "red" }], step: { x: 0.5, y: 0.5 } })],
     ["Une tangente à une décroissance", S`Trouve la tangente à \(y=e^{-x}\) en \(x=0\).`,
-      [S`Point \((0,1)\); pente \(-e^0=-1\).`],
+      [S`<b>Point.</b> \(e^0=1\) : \((0,1)\).`,
+        S`<b>Pente.</b> \(y'=e^{-x}\cdot(-1)=-e^{-x}\), donc \(y'(0)=-1\).`,
+        S`<b>Équation.</b> \(y-1=-1(x-0)\Rightarrow y=1-x\).`,
+        S`<b>Utilise-la.</b> Près de 0, \(e^{-x}\approx1-x\) : p. ex. \(e^{-0.05}\approx0.95\) (valeur exacte 0.9512).`,
+        S`<b>Vérification.</b> La courbe reste au-dessus de la droite (elle se courbe vers le haut); c'est pourquoi l'estimation est un peu trop petite ✓`],
       S`\(y=1-x\)`,
-      plane({ view: { xmin: -1.5, xmax: 3, ymin: -0.8, ymax: 4 }, curves: [{ f: (x) => Math.exp(-x), color: "violet" }, { f: (x) => 1 - x, color: "green", a: -1, b: 1.8 }], points: [{ x: 0, y: 1, label: "(0, 1)", color: "red" }], step: { x: 0.5, y: 0.5 } })],
+      plane({ view: { xmin: -1.5, xmax: 3, ymin: -0.8, ymax: 4 }, curves: [{ f: (x) => Math.exp(-x), color: "violet", label: "y = e⁻ˣ" }, { f: (x) => 1 - x, color: "green", a: -1, b: 1.8, label: "y = 1 − x" }], points: [{ x: 0, y: 1, label: "(0, 1)", color: "red" }], step: { x: 0.5, y: 0.5 } })],
   ]),
 
   practice([

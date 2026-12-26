@@ -2,6 +2,7 @@
 // polynomiales, inverses et racines par la définition, graphiques de f et de f′, et points où la dérivée n'existe pas
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "1.5 Introduction aux dérivées";
 export const ID = lessonId(1, 5);
@@ -58,23 +59,45 @@ export const blocks = () => [
 
   examples([
     ["Une fonction du second degré à partir de la définition", S`Trouve \(f'(x)\) pour \(f(x)=x^2+3x\).`,
-      [S`\(f(x+h)-f(x)=(x^2+2xh+h^2+3x+3h)-(x^2+3x)=2xh+h^2+3h\).`, S`\(\dfrac{2xh+h^2+3h}{h}=2x+h+3\to2x+3\).`],
-      S`\(f'(x)=2x+3\)`],
+      [S`<b>Définition.</b> \(f'(x)=\displaystyle\lim_{h\to0}\frac{f(x+h)-f(x)}{h}\). C'est la pente de la tangente en un point <em>quelconque</em> \(x\); la réponse est donc une fonction.`,
+        S`<b>Développe \(f(x+h)\).</b> \((x+h)^2+3(x+h)=x^2+2xh+h^2+3x+3h\).`,
+        S`<b>Soustrais \(f(x)\).</b> Les \(x^2\) et \(3x\) s'annulent : \(f(x+h)-f(x)=2xh+h^2+3h\). Chaque terme restant a un facteur \(h\) — bon signe.`,
+        S`<b>Divise par \(h\) et prends la limite.</b> \(\dfrac{h(2x+h+3)}{h}=2x+h+3\to2x+3\) quand \(h\to0\).`,
+        S`<b>Vérification en un point.</b> À \(x=1\) : \(f'(1)=5\). Une petite sécante : \(\frac{f(1.01)-f(1)}{0.01}=\frac{4.0501-4}{0.01}=5.01\) ✓. La dérivée est 0 à \(x=-1.5\), le sommet de la parabole, où la tangente est horizontale ✓`],
+      S`\(f'(x)=2x+3\)`,
+      plane({ view: { xmin: -4.5, xmax: 2, ymin: -6, ymax: 8 }, curves: [{ f: (x) => x * x + 3 * x, color: "violet", label: "f(x) = x² + 3x" }, { f: (x) => 2 * x + 3, color: "blue", label: "f′(x) = 2x + 3" }], points: [{ x: -1.5, y: -2.25, label: "sommet (−1.5, −2.25)", color: "red" }, { x: -1.5, y: 0, color: "blue" }], step: { x: 1, y: 2 } }, "f′ traverse zéro exactement sous le sommet de f")],
     ["Une fonction cubique", S`Trouve \(\dfrac{dy}{dx}\) pour \(y=x^3\).`,
-      [S`\(\dfrac{(x+h)^3-x^3}{h}=\dfrac{3x^2h+3xh^2+h^3}{h}=3x^2+3xh+h^2\).`, S`Quand \(h\to0\) : \(3x^2\).`],
-      S`\(\dfrac{dy}{dx}=3x^2\)`],
+      [S`<b>Développe le cube.</b> \((x+h)^3=x^3+3x^2h+3xh^2+h^3\) (développement du binôme, coefficients 1, 3, 3, 1).`,
+        S`<b>Différence.</b> \((x+h)^3-x^3=3x^2h+3xh^2+h^3\).`,
+        S`<b>Divise par \(h\).</b> \(3x^2+3xh+h^2\).`,
+        S`<b>Limite.</b> Quand \(h\to0\), les deux derniers termes disparaissent : \(\dfrac{dy}{dx}=3x^2\).`,
+        S`<b>Interprète et vérifie.</b> \(3x^2\ge0\) : la fonction cubique ne descend jamais, et sa tangente est horizontale seulement à \(x=0\). À \(x=2\), la pente devrait être 12 : \(\frac{2.01^3-8}{0.01}=\frac{8.120601-8}{0.01}=12.0601\) ✓`],
+      S`\(\dfrac{dy}{dx}=3x^2\)`,
+      plane({ view: { xmin: -2.5, xmax: 2.5, ymin: -8, ymax: 12 }, curves: [{ f: (x) => x ** 3, color: "violet", label: "y = x³" }, { f: (x) => 3 * x * x, color: "blue", label: "dy/dx = 3x²" }], points: [{ x: 0, y: 0, label: "horizontale en (0, 0)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Une fonction inverse", S`Trouve \(f'(x)\) pour \(f(x)=\dfrac1x\).`,
-      [S`\(\dfrac{\frac1{x+h}-\frac1x}{h}=\dfrac{x-(x+h)}{hx(x+h)}=\dfrac{-1}{x(x+h)}\).`, S`Quand \(h\to0\) : \(-\dfrac1{x^2}\).`],
+      [S`<b>Mise en place.</b> \(\dfrac{f(x+h)-f(x)}{h}=\dfrac{\frac1{x+h}-\frac1x}{h}\).`,
+        S`<b>Dénominateur commun.</b> \(\dfrac1{x+h}-\dfrac1x=\dfrac{x-(x+h)}{x(x+h)}=\dfrac{-h}{x(x+h)}\).`,
+        S`<b>Divise par \(h\).</b> \(\dfrac{-h}{x(x+h)}\cdot\dfrac1h=\dfrac{-1}{x(x+h)}\).`,
+        S`<b>Limite.</b> Quand \(h\to0\), \(x(x+h)\to x^2\), donc \(f'(x)=-\dfrac1{x^2}\), pour \(x\ne0\).`,
+        S`<b>Interprète et vérifie.</b> \(-\frac1{x^2}\lt0\) pour tout \(x\ne0\) : \(\frac1x\) descend sur chaque branche, comme le montre le graphique. À \(x=2\) : \(f'(2)=-\frac14\); sécante \(\frac{1/2.01-0.5}{0.01}\approx-0.2488\) ✓`],
       S`\(f'(x)=-\dfrac1{x^2}\) (négative partout : \(\frac1x\) descend sur chaque branche)`,
-      plane({ view: { xmin: -4, xmax: 4, ymin: -5, ymax: 5 }, curves: [{ f: (x) => 1 / x, a: -4, b: -0.21, color: "violet" }, { f: (x) => 1 / x, a: 0.21, b: 4, color: "violet" }, { f: (x) => -1 / (x * x), a: -4, b: -0.45, color: "blue" }, { f: (x) => -1 / (x * x), a: 0.45, b: 4, color: "blue" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -4, xmax: 4, ymin: -5, ymax: 5 }, curves: [{ f: (x) => 1 / x, a: -4, b: -0.21, color: "violet" }, { f: (x) => 1 / x, a: 0.21, b: 4, color: "violet", label: "f(x) = 1/x" }, { f: (x) => -1 / (x * x), a: -4, b: -0.45, color: "blue" }, { f: (x) => -1 / (x * x), a: 0.45, b: 4, color: "blue", label: "f′(x) = −1/x²" }], step: { x: 1, y: 1 } })],
     ["Esquisser f′ à partir de f", S`Esquisse la dérivée de \(f(x)=x^2-4x+1\).`,
-      [S`À partir de la définition, \(f'(x)=2x-4\) : une droite.`, S`\(f'\) est négative pour \(x\lt2\) (f descend), nulle au sommet \(x=2\), positive pour \(x>2\).`],
+      [S`<b>Définition de la dérivée.</b> \(f(x+h)-f(x)=2xh+h^2-4h\), donc \(\dfrac{f(x+h)-f(x)}{h}=2x+h-4\to2x-4\). La dérivée est la droite \(f'(x)=2x-4\).`,
+        S`<b>Où la tangente est-elle horizontale?</b> \(2x-4=0\) à \(x=2\). C'est le sommet : \(f(2)=4-8+1=-3\).`,
+        S`<b>Signes.</b> ${tv(["\\(x\\)", "0", "1", "2", "3", "4"], ["\\(f(x)\\)", "1", "−2", "−3", "−2", "1"], ["\\(f'(x)\\)", "−4", "−2", "0", "2", "4"])} Là où \(f\) descend, \(f'\) est négative; là où \(f\) monte, \(f'\) est positive.`,
+        S`<b>Esquisse.</b> Trace la droite de pente 2 qui passe par \((2,0)\) : sous l'axe pour \(x\lt2\), au-dessus pour \(x\gt2\).`,
+        S`<b>Vérification par symétrie.</b> \(f(1)=f(3)=-2\) : des points symétriques de la parabole. Leurs pentes sont opposées, \(-2\) et \(2\) ✓`],
       S`\(f'(x)=2x-4\), qui s'annule en \(x=2\)`,
-      plane({ view: { xmin: -1, xmax: 5, ymin: -5, ymax: 6 }, curves: [{ f: (x) => x * x - 4 * x + 1, color: "violet" }, { f: (x) => 2 * x - 4, color: "blue" }], points: [{ x: 2, y: -3, label: "sommet (2, −3)", color: "red" }, { x: 2, y: 0, label: "f′(2) = 0", color: "blue" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -1, xmax: 5, ymin: -5, ymax: 6 }, curves: [{ f: (x) => x * x - 4 * x + 1, color: "violet", label: "f(x) = x² − 4x + 1" }, { f: (x) => 2 * x - 4, color: "blue", label: "f′(x) = 2x − 4" }], points: [{ x: 2, y: -3, label: "sommet (2, −3)", color: "red" }, { x: 2, y: 0, label: "f′(2) = 0", color: "blue" }], step: { x: 1, y: 1 } })],
     ["Non dérivable", S`Explique pourquoi \(f(x)=|x-1|\) n'est pas dérivable en \(x=1\), et pourquoi \(g(x)=\sqrt[3]{x}\) n'est pas dérivable en \(x=0\).`,
-      [S`\(|x-1|\) : les pentes à gauche et à droite sont \(-1\) et \(+1\) — un coin.`, S`\(\sqrt[3]x\) : \(\frac{\sqrt[3]h-0}{h}=h^{-2/3}\to\infty\) — une tangente verticale.`],
+      [S`<b>Règle.</b> \(f'(a)\) existe seulement si \(\displaystyle\lim_{h\to0}\frac{f(a+h)-f(a)}{h}\) existe comme nombre fini, avec la même valeur des deux côtés.`,
+        S`<b>\(|x-1|\) en 1.</b> \(\dfrac{|h|-0}{h}=\dfrac{|h|}{h}\). Pour \(h\gt0\), c'est \(1\); pour \(h\lt0\), c'est \(-1\). Les limites à gauche et à droite diffèrent, donc il y a un <em>point anguleux</em>.`,
+        S`<b>\(\sqrt[3]x\) en 0.</b> \(\dfrac{\sqrt[3]h-0}{h}=h^{1/3-1}=h^{-2/3}=\dfrac{1}{\sqrt[3]{h^2}}\). Quand \(h\to0\) de chaque côté, \(h^2\) est un minuscule nombre positif, donc le quotient \(\to+\infty\).`,
+        S`<b>Interprète.</b> Le graphique de la racine cubique est lisse, mais il devient vertical à l'origine : une <em>tangente verticale</em>, de pente infinie.`,
+        S`<b>Vérification avec des nombres.</b> \(h=0.001\) : \(\frac{\sqrt[3]{0.001}}{0.001}=\frac{0.1}{0.001}=100\). \(h=0.000001\) : \(\frac{0.01}{0.000001}=10\,000\). Les pentes continuent d'augmenter ✓`],
       S`coin en \(x=1\); tangente verticale en \(x=0\)`,
-      plane({ view: { xmin: -3, xmax: 3, ymin: -2, ymax: 3 }, curves: [{ f: (x) => Math.abs(x - 1), color: "violet" }, { f: (x) => Math.cbrt(x), color: "green" }], points: [{ x: 1, y: 0, label: "coin", color: "red" }, { x: 0, y: 0, label: "tangente verticale", color: "red" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -3, xmax: 3, ymin: -2, ymax: 3 }, curves: [{ f: (x) => Math.abs(x - 1), color: "violet", label: "f(x) = |x − 1|" }, { f: (x) => Math.cbrt(x), color: "green", label: "g(x) = ∛x" }], points: [{ x: 1, y: 0, label: "point anguleux (1, 0)", color: "red" }, { x: 0, y: 0, color: "red" }], step: { x: 1, y: 1 } }, "points rouges : le point anguleux de f en (1, 0) et la tangente verticale de g en (0, 0)")],
   ]),
 
   practice([

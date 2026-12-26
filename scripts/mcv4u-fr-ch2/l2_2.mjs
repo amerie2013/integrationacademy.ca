@@ -2,6 +2,7 @@
 // trois facteurs, tangentes, tangentes horizontales et taux de variation d'un produit (revenu = prix × quantité)
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, expr, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "2.2 La règle du produit";
 export const ID = lessonId(2, 2);
@@ -58,22 +59,45 @@ export const blocks = () => [
 
   examples([
     ["Deux facteurs polynomiaux", S`Dérive \(y=(x^2+1)(3x-2)\).`,
-      [S`\(u=x^2+1\), \(u'=2x\); \(v=3x-2\), \(v'=3\).`, S`\(y'=2x(3x-2)+3(x^2+1)=9x^2-4x+3\).`],
-      S`\(y'=9x^2-4x+3\)`],
+      [S`<b>Règle du produit.</b> Si \(y=uv\), alors \(y'=u'v+uv'\) : « la dérivée du premier fois le second, plus le premier fois la dérivée du second ». Ce n'est <em>pas</em> \(u'v'\).`,
+        S`<b>Nomme les parties.</b> \(u=x^2+1\), \(u'=2x\); \(v=3x-2\), \(v'=3\).`,
+        S`<b>Applique.</b> \(y'=2x(3x-2)+(x^2+1)(3)=6x^2-4x+3x^2+3\).`,
+        S`<b>Simplifie.</b> \(y'=9x^2-4x+3\).`,
+        S`<b>Vérification en développant d'abord.</b> \(y=3x^3-2x^2+3x-2\), donc \(y'=9x^2-4x+3\) ✓. Remarque que \(u'v'=6x\) serait faux.`],
+      S`\(y'=9x^2-4x+3\)`,
+      plane({ view: { xmin: -1.5, xmax: 2, ymin: -8, ymax: 12 }, curves: [{ f: (x) => (x * x + 1) * (3 * x - 2), color: "violet", label: "y = (x² + 1)(3x − 2)" }, { f: (x) => 9 * x * x - 4 * x + 3, color: "blue", label: "y′ = 9x² − 4x + 3" }], step: { x: 0.5, y: 2 } }, "y′ est toujours positive (son discriminant 16 − 108 est négatif), donc y monte toujours")],
     ["Une puissance fois un binôme", S`Dérive \(y=x^3(2x+5)\).`,
-      [S`\(3x^2(2x+5)+x^3(2)=6x^3+15x^2+2x^3\).`],
-      S`\(y'=8x^3+15x^2\)`],
+      [S`<b>Parties.</b> \(u=x^3\), \(u'=3x^2\); \(v=2x+5\), \(v'=2\).`,
+        S`<b>Règle du produit.</b> \(y'=3x^2(2x+5)+x^3(2)=6x^3+15x^2+2x^3\).`,
+        S`<b>Réduis les termes semblables.</b> \(y'=8x^3+15x^2\), qui se factorise en \(x^2(8x+15)\).`,
+        S`<b>Utilise la forme factorisée.</b> \(y'=0\) à \(x=0\) et à \(x=-\tfrac{15}{8}\) : le graphique y a des tangentes horizontales.`,
+        S`<b>Vérification.</b> En développant d'abord : \(y=2x^4+5x^3\Rightarrow y'=8x^3+15x^2\) ✓`],
+      S`\(y'=8x^3+15x^2\)`,
+      plane({ view: { xmin: -3, xmax: 1, ymin: -6, ymax: 6 }, curves: [{ f: (x) => x ** 3 * (2 * x + 5), color: "violet", label: "y = x³(2x + 5)" }], points: [{ x: -15 / 8, y: (-15 / 8) ** 3 * (2 * (-15 / 8) + 5), label: "horizontale à x = −15/8", color: "red" }, { x: 0, y: 0, label: "horizontale à 0", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Vérifier en développant", S`Dérive \(f(x)=(x-1)(x^2+x+1)\) avec la règle du produit, puis vérifie.`,
-      [S`\(f'=(1)(x^2+x+1)+(x-1)(2x+1)=x^2+x+1+2x^2-x-1=3x^2\).`, S`Vérification : \(f(x)=x^3-1\Rightarrow f'=3x^2\) ✓.`],
-      S`\(f'(x)=3x^2\)`],
+      [S`<b>Parties.</b> \(u=x-1\), \(u'=1\); \(v=x^2+x+1\), \(v'=2x+1\).`,
+        S`<b>Règle du produit.</b> \(f'=(1)(x^2+x+1)+(x-1)(2x+1)\).`,
+        S`<b>Développe le deuxième produit.</b> \((x-1)(2x+1)=2x^2+x-2x-1=2x^2-x-1\).`,
+        S`<b>Additionne.</b> \(x^2+x+1+2x^2-x-1=3x^2\).`,
+        S`<b>Vérification.</b> \((x-1)(x^2+x+1)=x^3-1\) (différence de cubes), dont la dérivée est \(3x^2\) ✓. Les deux méthodes doivent concorder, puisqu'elles dérivent la même fonction.`],
+      S`\(f'(x)=3x^2\)`,
+      plane({ view: { xmin: -2, xmax: 2, ymin: -6, ymax: 8 }, curves: [{ f: (x) => x ** 3 - 1, color: "violet", label: "f(x) = x³ − 1" }, { f: (x) => 3 * x * x, color: "blue", label: "f′(x) = 3x²" }], points: [{ x: 0, y: -1, label: "horizontale en (0, −1)", color: "red" }], step: { x: 0.5, y: 2 } })],
     ["Une tangente", S`Trouve la tangente à \(y=(x+2)(x^2-3)\) en \(x=1\).`,
-      [S`\(y(1)=3(-2)=-6\).`, S`\(y'=(1)(x^2-3)+(x+2)(2x)\); \(y'(1)=-2+6=4\).`, S`\(y+6=4(x-1)\).`],
+      [S`<b>Point.</b> \(y(1)=(3)(1-3)=-6\) : le point \((1,-6)\).`,
+        S`<b>Dérivée.</b> \(u=x+2\), \(u'=1\); \(v=x^2-3\), \(v'=2x\). Donc \(y'=(1)(x^2-3)+(x+2)(2x)\).`,
+        S`<b>Pente en 1.</b> \(y'(1)=(1-3)+(3)(2)=-2+6=4\).`,
+        S`<b>Équation.</b> \(y-(-6)=4(x-1)\Rightarrow y=4x-10\).`,
+        S`<b>Vérification.</b> \(y=x^3+2x^2-3x-6\), donc \(y'=3x^2+4x-3\) et \(y'(1)=4\) ✓. La droite passe par \((1,-6)\) : \(4-10=-6\) ✓`],
       S`\(y=4x-10\)`,
-      plane({ view: { xmin: -3, xmax: 2.5, ymin: -12, ymax: 6 }, curves: [{ f: (x) => (x + 2) * (x * x - 3), color: "violet" }, { f: (x) => 4 * x - 10, color: "green" }], points: [{ x: 1, y: -6, label: "(1, −6)", color: "red" }], step: { x: 1, y: 2 } })],
+      plane({ view: { xmin: -3, xmax: 2.5, ymin: -12, ymax: 6 }, curves: [{ f: (x) => (x + 2) * (x * x - 3), color: "violet", label: "y = (x + 2)(x² − 3)" }, { f: (x) => 4 * x - 10, color: "green", label: "y = 4x − 10" }], points: [{ x: 1, y: -6, label: "(1, −6)", color: "red" }], step: { x: 1, y: 2 } })],
     ["Trois facteurs", S`Dérive \(y=x(x+1)(x-2)\).`,
-      [S`\((1)(x+1)(x-2)+x(1)(x-2)+x(x+1)(1)\).`, S`\(=(x^2-x-2)+(x^2-2x)+(x^2+x)=3x^2-2x-2\).`],
+      [S`<b>Règle du produit généralisée.</b> Pour \(y=uvw\) : \(y'=u'vw+uv'w+uvw'\). Dérive un facteur à la fois en gardant les deux autres.`,
+        S`<b>Parties.</b> \(u=x\), \(v=x+1\), \(w=x-2\); la dérivée de chacune est 1.`,
+        S`<b>Applique.</b> \(y'=(1)(x+1)(x-2)+x(1)(x-2)+x(x+1)(1)\).`,
+        S`<b>Développe et additionne.</b> \((x^2-x-2)+(x^2-2x)+(x^2+x)=3x^2-2x-2\).`,
+        S`<b>Vérification.</b> \(y=x^3-x^2-2x\), donc \(y'=3x^2-2x-2\) ✓. ${tv(["\\(x\\)", "−1", "0", "1", "2"], ["\\(y'(x)\\)", "3", "−2", "−1", "6"])} La pente change de signe entre \(-1\) et \(0\) et entre \(1\) et \(2\), là où le graphique change de sens.`],
       S`\(y'=3x^2-2x-2\)`,
-      plane({ view: { xmin: -2, xmax: 3, ymin: -4, ymax: 4 }, curves: [{ f: (x) => x * (x + 1) * (x - 2), color: "violet" }, { f: (x) => 3 * x * x - 2 * x - 2, color: "blue" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -2, xmax: 3, ymin: -4, ymax: 4 }, curves: [{ f: (x) => x * (x + 1) * (x - 2), color: "violet", label: "y = x(x + 1)(x − 2)" }, { f: (x) => 3 * x * x - 2 * x - 2, color: "blue", label: "y′ = 3x² − 2x − 2" }], step: { x: 0.5, y: 1 } })],
   ]),
 
   practice([

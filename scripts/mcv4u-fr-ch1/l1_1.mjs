@@ -2,6 +2,7 @@
 // d'une sécante, taux instantané comme pente d'une tangente, estimation de pentes de tangentes, points sans tangente
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "1.1 Taux de variation et pente d'une courbe";
 export const ID = lessonId(1, 1);
@@ -58,24 +59,48 @@ export const blocks = () => [
 
   examples([
     ["Vitesse moyenne à partir d'une table", S`La distance d'une cycliste par rapport à un feu de circulation est de 0, 4, 12, 24, 40, 60 m à \(t=0,1,2,3,4,5\) s. Trouve sa vitesse moyenne sur \([1,4]\) et sur \([4,5]\).`,
-      [S`\([1,4]\) : \(\frac{40-4}{4-1}=12\) m/s.`, S`\([4,5]\) : \(\frac{60-40}{1}=20\) m/s.`],
+      [S`<b>Règle.</b> La vitesse moyenne sur \([a,b]\) est la variation de la distance divisée par la variation du temps, \(\dfrac{d(b)-d(a)}{b-a}\). Sur le graphique, c'est la pente de la sécante qui joint les deux points de données.`,
+        S`<b>Lis le tableau.</b> ${tv(["\\(t\\) (s)", "0", "1", "2", "3", "4", "5"], ["\\(d\\) (m)", "0", "4", "12", "24", "40", "60"])} Les deux extrémités de \([1,4]\) sont \((1,4)\) et \((4,40)\); pour \([4,5]\), ce sont \((4,40)\) et \((5,60)\).`,
+        S`<b>Intervalle \([1,4]\).</b> \(\dfrac{40-4}{4-1}=\dfrac{36}{3}=12\) m/s. C'est la pente de la sécante ambrée dans la figure.`,
+        S`<b>Intervalle \([4,5]\).</b> \(\dfrac{60-40}{5-4}=\dfrac{20}{1}=20\) m/s.`,
+        S`<b>Interprète.</b> La vitesse moyenne est plus grande sur le dernier intervalle : la personne à vélo accélère. Le tableau montre la même chose : les écarts entre les distances sont 4, 8, 12, 16, 20 m — chaque seconde couvre plus de terrain que la précédente.`,
+        S`<b>Vérification.</b> Sur \([1,4]\), les trois écarts d'une seconde sont 8, 12 et 16 m. Leur moyenne est \(\frac{8+12+16}{3}=12\) m/s ✓`],
       S`12 m/s, puis 20 m/s : la cycliste accélère`,
-      plane({ view: { xmin: -0.3, xmax: 5.5, ymin: -2, ymax: 65 }, segs: [{ pts: [[1, 4], [4, 40]], color: "amber" }], points: [{ x: 0, y: 0, color: "blue" }, { x: 1, y: 4, color: "blue" }, { x: 2, y: 12, color: "blue" }, { x: 3, y: 24, color: "blue" }, { x: 4, y: 40, color: "blue" }, { x: 5, y: 60, color: "blue" }], step: { x: 1, y: 10 }, xlabel: "t (s)", ylabel: "d (m)" })],
+      plane({ view: { xmin: -0.3, xmax: 5.5, ymin: -2, ymax: 65 }, curves: [{ f: (t) => 4 + 12 * (t - 1), a: 1, b: 4, color: "amber", label: "sécante : pente 12" }, { f: (t) => 40 + 20 * (t - 4), a: 4, b: 5, color: "green", label: "pente 20" }], segs: [{ pts: [[1, 4], [4, 40]], color: "amber" }, { pts: [[4, 40], [5, 60]], color: "green" }], points: [{ x: 0, y: 0, color: "blue" }, { x: 1, y: 4, label: "(1, 4)", color: "blue" }, { x: 2, y: 12, color: "blue" }, { x: 3, y: 24, color: "blue" }, { x: 4, y: 40, label: "(4, 40)", color: "blue" }, { x: 5, y: 60, label: "(5, 60)", color: "blue" }], step: { x: 1, y: 10 }, xlabel: "t (s)", ylabel: "d (m)" }, "sécante ambrée : pente 12 m/s sur [1, 4]; sécante verte : pente 20 m/s sur [4, 5]")],
     ["Pente d'une tangente à partir d'un graphique", S`La tangente à \(y=6-\tfrac12x^2\) en \(x=1\) est tracée. Utilise deux points de cette tangente pour estimer le taux de variation instantané en \(x=1\).`,
-      [S`La tangente passe par \((1,5.5)\) et \((3,3.5)\).`, S`Pente \(\frac{3.5-5.5}{3-1}=-1\).`],
+      [S`<b>Règle.</b> Le taux de variation instantané en un point est égal à la pente de la tangente en ce point. Une tangente tracée est une droite : deux de ses points, n'importe lesquels, donnent sa pente.`,
+        S`<b>Le point de tangence.</b> \(y(1)=6-\tfrac12(1)^2=5.5\), donc la tangente touche la courbe en \((1,5.5)\).`,
+        S`<b>Un deuxième point.</b> Choisis un point éloigné du premier pour réduire l'erreur de lecture. La droite verte passe par \((3,3.5)\).`,
+        S`<b>Pente.</b> \(m=\dfrac{3.5-5.5}{3-1}=\dfrac{-2}{2}=-1\). Le signe négatif indique que \(y\) diminue à \(x=1\) : la courbe descend.`,
+        S`<b>Vérification avec une très petite sécante.</b> \(y(1.01)=6-\tfrac12(1.0201)=5.48995\). Pente de la sécante : \(\dfrac{5.48995-5.5}{0.01}=-1.005\), très près de \(-1\) ✓`],
       S`environ \(-1\)`,
-      plane({ view: { xmin: -3, xmax: 4, ymin: -2, ymax: 8 }, curves: [{ f: (x) => 6 - 0.5 * x * x, color: "violet" }, { f: (x) => 6.5 - x, color: "green" }], points: [{ x: 1, y: 5.5, label: "(1, 5.5)", color: "red" }, { x: 3, y: 3.5, label: "(3, 3.5)", color: "green" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -3, xmax: 4, ymin: -2, ymax: 8 }, curves: [{ f: (x) => 6 - 0.5 * x * x, color: "violet", label: "y = 6 − ½x²" }, { f: (x) => 6.5 - x, color: "green", label: "tangente y = 6.5 − x" }], points: [{ x: 1, y: 5.5, label: "(1, 5.5)", color: "red" }, { x: 3, y: 3.5, label: "(3, 3.5)", color: "green" }], step: { x: 1, y: 1 } }, "course 2, descente 2 le long de la tangente verte : pente −1")],
     ["Des sécantes qui se rapprochent", S`La hauteur d'une pierre est \(h(t)=-5t^2+25t\) m. Estime sa vitesse à \(t=1\) à l'aide de sécantes qui se terminent à \(t=2,\ 1.5,\ 1.1,\ 1.01\).`,
-      [S`\(h(1)=20\). \(t=2\) : \(\frac{30-20}{1}=10\). \(t=1.5\) : \(\frac{26.25-20}{0.5}=12.5\).`, S`\(t=1.1\) : \(\frac{21.45-20}{0.1}=14.5\). \(t=1.01\) : \(\frac{20.1495-20}{0.01}=14.95\).`],
-      S`les pentes s'approchent de 15 m/s`],
+      [S`<b>Plan.</b> La vitesse à \(t=1\) est la pente de la tangente à cet endroit. On ne peut pas la calculer avec un seul point; on calcule donc les pentes de sécantes \(\dfrac{h(t)-h(1)}{t-1}\) pour des deuxièmes points de plus en plus près de \(t=1\) et on observe vers quelle valeur elles tendent.`,
+        S`<b>Point fixe.</b> \(h(1)=-5+25=20\) m.`,
+        S`<b>Deuxièmes points.</b> \(h(2)=-20+50=30\), \(h(1.5)=-11.25+37.5=26.25\), \(h(1.1)=-6.05+27.5=21.45\), \(h(1.01)=-5.1005+25.25=20.1495\).`,
+        S`<b>Pentes des sécantes.</b> ${tv(["deuxième point \\(t\\)", "2", "1.5", "1.1", "1.01"], ["\\(\\Delta t\\)", "1", "0.5", "0.1", "0.01"], ["\\(\\Delta h\\)", "10", "6.25", "1.45", "0.1495"], ["pente \\(\\frac{\\Delta h}{\\Delta t}\\) (m/s)", "10", "12.5", "14.5", "14.95"])}`,
+        S`<b>Régularité.</b> Chaque fois que \(\Delta t\) est divisé par 10, la pente se rapproche 10 fois plus de 15 : les écarts sont 5, 2.5, 0.5, 0.05. En fait, la pente est \(15-5\Delta t\).`,
+        S`<b>Vérification.</b> Une sécante de l'autre côté, \(t=0.99\) : \(h(0.99)=19.8495\), pente \(\frac{19.8495-20}{-0.01}=15.05\). Les pentes par la gauche et par la droite encadrent la réponse entre 14.95 et 15.05 ✓`],
+      S`les pentes s'approchent de 15 m/s`,
+      plane({ view: { xmin: 0, xmax: 5.3, ymin: 0, ymax: 34 }, curves: [{ f: (t) => -5 * t * t + 25 * t, a: 0, b: 5, color: "violet", label: "h(t) = −5t² + 25t" }, { f: (t) => 20 + 10 * (t - 1), a: 0.4, b: 2.6, color: "amber" }, { f: (t) => 20 + 12.5 * (t - 1), a: 0.4, b: 2.1, color: "blue" }, { f: (t) => 20 + 15 * (t - 1), a: 0.4, b: 1.9, color: "green", label: "tangente : pente 15" }], points: [{ x: 1, y: 20, label: "(1, 20)", color: "red" }, { x: 2, y: 30, label: "(2, 30)", color: "amber" }, { x: 1.5, y: 26.25, color: "blue" }], step: { x: 0.5, y: 4 }, xlabel: "t (s)", ylabel: "h (m)" }, "la sécante ambrée (pente 10) et la sécante bleue (12.5) pivotent vers la tangente verte (pente 15)")],
     ["Un coin", S`Explique pourquoi \(f(x)=|x-2|+1\) n'a pas de taux de variation instantané en \(x=2\).`,
-      [S`Les sécantes venant de la gauche ont toutes une pente de \(-1\); celles venant de la droite ont toutes une pente de \(+1\).`, S`Elles ne s'approchent pas d'une seule valeur : il n'y a donc pas de tangente en \((2,1)\).`],
+      [S`<b>Règle.</b> Un taux instantané existe seulement si les pentes des sécantes des <em>deux</em> côtés s'approchent du même nombre. Il y a alors une seule tangente.`,
+        S`<b>Écris f sans valeur absolue.</b> Pour \(x\ge2\), \(|x-2|=x-2\), donc \(f(x)=x-1\). Pour \(x\lt2\), \(|x-2|=2-x\), donc \(f(x)=3-x\). Le point est \((2,1)\).`,
+        S`<b>Sécantes à droite.</b> Vers \((2+h,\ 1+h)\) avec \(h\gt0\) : pente \(\dfrac{(1+h)-1}{h}=1\) pour tout \(h\).`,
+        S`<b>Sécantes à gauche.</b> Vers \((2-h,\ 1+h)\) : pente \(\dfrac{(1+h)-1}{-h}=-1\) pour tout \(h\).`,
+        S`<b>Conclusion.</b> Les pentes à droite restent à \(1\) et les pentes à gauche restent à \(-1\). Aucune droite ne convient aux deux côtés : le graphique a un point anguleux en \((2,1)\) et n'y a pas de tangente.`,
+        S`<b>Vérification avec des nombres.</b> \(f(2.1)=1.1\) et \(f(1.9)=1.1\) : pentes \(\frac{0.1}{0.1}=1\) et \(\frac{0.1}{-0.1}=-1\) ✓`],
       S`pente à gauche \(-1\) ≠ pente à droite \(1\) : pas de tangente`,
-      plane({ view: { xmin: -1, xmax: 5, ymin: -1, ymax: 5 }, curves: [{ f: (x) => Math.abs(x - 2) + 1, color: "violet" }], points: [{ x: 2, y: 1, label: "(2, 1)", color: "red" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -1, xmax: 5, ymin: -1, ymax: 5 }, curves: [{ f: (x) => Math.abs(x - 2) + 1, color: "violet", label: "f(x) = |x − 2| + 1" }, { f: (x) => x - 1, a: 2, b: 5, color: "green", label: "y = x − 1" }, { f: (x) => 3 - x, a: -1, b: 2, color: "amber", label: "y = 3 − x" }], points: [{ x: 2, y: 1, label: "point anguleux (2, 1)", color: "red" }, { x: 3, y: 2, label: "pente 1", color: "green" }, { x: 1, y: 2, label: "pente −1", color: "amber" }], step: { x: 1, y: 1 } }, "les deux branches ont des pentes différentes, donc il n'y a pas de tangente unique au point anguleux")],
     ["Lire le signe du taux", S`Les ventes hebdomadaires suivent le graphique ci-dessous et atteignent un sommet à la semaine 6. Quand le taux de variation instantané est-il positif, nul et négatif?`,
-      [S`Avant la semaine 6, la courbe monte : taux positif. Au sommet, la tangente est horizontale : taux nul. Après la semaine 6, la courbe descend : taux négatif.`],
+      [S`<b>Règle.</b> Le signe du taux instantané est le signe de la pente de la tangente : une tangente qui monte (courbe croissante) a une pente positive; qui descend, négative; horizontale, nulle.`,
+        S`<b>Avant le sommet, \(0\lt t\lt6\).</b> Le graphique monte, donc chaque tangente monte : le taux est positif. Les ventes augmentent encore chaque semaine, mais plus lentement à l'approche du sommet.`,
+        S`<b>Au sommet, \(t=6\).</b> La courbe est lisse à cet endroit, donc la tangente est le segment vert horizontal : le taux est 0.`,
+        S`<b>Après le sommet, \(t\gt6\).</b> Le graphique descend, donc le taux est négatif.`,
+        S`<b>Vérification avec des sécantes.</b> Le modèle de la figure est \(S(t)=40-(t-6)^2\). Sur \([4,5]\) : \(\frac{39-36}{1}=3\gt0\). Sur \([7,8]\) : \(\frac{36-39}{1}=-3\lt0\). Sur l'intervalle symétrique \([5,7]\) : \(\frac{39-39}{2}=0\) ✓`],
       S`positif pour \(t\lt6\); 0 à \(t=6\); négatif pour \(t>6\)`,
-      plane({ view: { xmin: 0, xmax: 12, ymin: 0, ymax: 45 }, curves: [{ f: (t) => 40 - (t - 6) ** 2, a: 0, b: 12, color: "violet" }, { f: () => 40, a: 4, b: 8, color: "green" }], points: [{ x: 6, y: 40, label: "sommet (6, 40)", color: "red" }], step: { x: 1, y: 5 }, xlabel: "semaine", ylabel: "ventes (k)" })],
+      plane({ view: { xmin: 0, xmax: 12, ymin: 0, ymax: 45 }, curves: [{ f: (t) => 40 - (t - 6) ** 2, a: 0, b: 12, color: "violet", label: "S(t) = 40 − (t − 6)²" }, { f: () => 40, a: 4, b: 8, color: "green" }, { f: (t) => 36 + 4 * (t - 4), a: 2.5, b: 5.5, color: "blue" }, { f: (t) => 36 - 4 * (t - 8), a: 6.5, b: 9.5, color: "amber" }], points: [{ x: 6, y: 40, label: "sommet (6, 40)", color: "red" }, { x: 4, y: 36, label: "+", color: "blue" }, { x: 8, y: 36, label: "−", color: "amber" }], step: { x: 1, y: 5 }, xlabel: "semaine", ylabel: "ventes (k)" }, "tangente bleue : pente positive; verte : nulle au sommet; ambrée : négative")],
   ]),
 
   practice([

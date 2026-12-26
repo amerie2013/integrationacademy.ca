@@ -4,6 +4,7 @@
 // Les leçons sont trouvées par ID (lessonId(5, k)). Si l'ID n'existe pas encore, la rangée est insérée à la position
 // 5·100 + k (publiée). Pas de mode --preview (les fichiers .lesson-preview masqueraient la base de données).
 // La comparaison se fait avec la leçon anglaise EN LIGNE (rangée lue par l'ID du fichier anglais, jamais modifiée).
+import { fitAll } from "../mcf3m/fit.mjs";
 import { createClient } from "@supabase/supabase-js";
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "fs";
 import { pathToFileURL } from "url";
@@ -34,7 +35,7 @@ for (const n of names) {
   const M = await import(pathToFileURL(join(DIR, file)).href);
   const E = await import(pathToFileURL(join(EN, file)).href);
   if (M.ID !== lessonId(5, k)) throw new Error(`${file}: ID ${M.ID} ≠ lessonId(5, ${k})`);
-  const blocks = M.blocks();
+  const blocks = fitAll(M.blocks());
   const { data: live, error: e0 } = await db.from("lessons").select("blocks, course_id").eq("id", E.ID).maybeSingle();
   if (e0) throw e0;
   if (!live || live.course_id !== CID_EN) throw new Error(`leçon anglaise ${E.ID} introuvable dans le cours anglais`);

@@ -3,6 +3,7 @@
 // concentration d'un médicament et croissance logistique
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { chart } from "../mcv4u-fr-ch3/csign.mjs";
 
 export const TITLE = "5.5 Établir des liens : modèles exponentiels";
 export const ID = lessonId(5, 5);
@@ -60,23 +61,45 @@ export const blocks = () => [
 
   examples([
     ["Des bactéries", S`Une culture compte \(P(t)=800e^{0.35t}\) bactéries après \(t\) heures. À quelle vitesse croît-elle en \(t=4\)?`,
-      [S`\(P'(t)=0.35\cdot800e^{0.35t}\).`, S`\(P'(4)=280e^{1.4}\approx1135.5\).`],
-      S`environ 1135 bactéries par heure`],
+      [S`<b>Modèle.</b> \(P=P_0e^{kt}\) avec \(P_0=800\) et la constante de croissance \(k=0.35\) par heure.`,
+        S`<b>Dérivée.</b> \(P'(t)=800\cdot0.35e^{0.35t}=280e^{0.35t}\). Remarque que \(P'=0.35P\) : le taux est 35 % de la taille actuelle.`,
+        S`<b>À \(t=4\).</b> \(P(4)=800e^{1.4}\approx3244\); \(P'(4)=280e^{1.4}\approx1135.5\) bactéries/h.`,
+        S`<b>Vérification.</b> \(0.35\times3244\approx1135\) ✓`,
+        S`<b>Interprète.</b> À ce moment, la culture gagne environ 1135 bactéries par heure, et le taux lui-même continue d'augmenter.`],
+      S`environ 1135 bactéries par heure`,
+      plane({ view: { xmin: 0, xmax: 6, ymin: 0, ymax: 7000 }, curves: [{ f: (t) => 800 * Math.exp(0.35 * t), a: 0, b: 6, color: "violet", label: "P(t) = 800e^(0.35t)" }, { f: (t) => 3244 + 1135.5 * (t - 4), a: 2.6, b: 5.6, color: "green", label: "pente ≈ 1135" }], points: [{ x: 4, y: 3244, label: "(4, 3244)", color: "red" }], step: { x: 1, y: 1000 }, xlabel: "t (h)", ylabel: "P" })],
     ["Le carbone 14", S`Le carbone 14 a une demi-vie de 5730 ans. À quelle vitesse un échantillon de 50 g se désintègre-t-il?`,
-      [S`\(k=-\frac{\ln2}{5730}\approx-1.210\times10^{-4}\) par année.`, S`\(P'=kP=-1.210\times10^{-4}\times50\).`],
-      S`environ 0.00605 g par année`],
+      [S`<b>Modèle.</b> \(P(t)=P_0e^{kt}\) avec \(P(5730)=\frac12P_0\).`,
+        S`<b>Trouve \(k\).</b> \(e^{5730k}=\frac12\Rightarrow k=\frac{\ln(1/2)}{5730}=-\frac{\ln2}{5730}\approx-1.210\times10^{-4}\) par année.`,
+        S`<b>Taux.</b> \(P'=kP\), donc pour 50 g : \(P'=-1.210\times10^{-4}\times50\approx-0.00605\) g/année.`,
+        S`<b>Interprète.</b> Environ 6 mg par année — c'est lent; voilà pourquoi le carbone 14 permet de dater des objets vieux de milliers d'années.`,
+        S`<b>Vérification.</b> À ce taux, il faudrait \(\frac{25}{0.00605}\approx4130\) années pour perdre 25 g; la vraie demi-vie est plus longue (5730), parce que le taux diminue à mesure que l'échantillon diminue ✓`],
+      S`environ 0.00605 g par année`,
+      plane({ view: { xmin: 0, xmax: 20000, ymin: 0, ymax: 55 }, curves: [{ f: (t) => 50 * Math.exp((-Math.LN2 / 5730) * t), a: 0, b: 20000, color: "violet", label: "P(t) = 50e^(kt)" }, { f: (t) => 50 - 0.00605 * t, a: 0, b: 6000, color: "green", label: "pente −0.00605" }], points: [{ x: 5730, y: 25, label: "(5730, 25)", color: "red" }], step: { x: 2500, y: 10 }, xlabel: "t (années)", ylabel: "P (g)" })],
     ["L'intérêt continu", S`Un montant de 5000 dollars croît selon \(A(t)=5000e^{0.04t}\). À quelle vitesse croît-il après 10 ans?`,
-      [S`\(A'(t)=0.04\cdot5000e^{0.04t}\); \(A'(10)=200e^{0.4}\).`],
+      [S`<b>Dérivée.</b> \(A'(t)=5000\cdot0.04e^{0.04t}=200e^{0.04t}\) dollars/année.`,
+        S`<b>À 10 ans.</b> \(A(10)=5000e^{0.4}\approx7459.12\); \(A'(10)=200e^{0.4}\approx298.36\).`,
+        S`<b>Interprète.</b> À ce moment, le solde augmente d'environ 298 \$ par année — 4 % de 7459 \$.`,
+        S`<b>Compare.</b> Au début, le taux était de \(A'(0)=200\) dollars/année : l'intérêt sur l'intérêt fait augmenter le taux.`,
+        S`<b>Vérification.</b> \(A(11)-A(10)\approx7763.54-7459.12=304.42\), un peu plus que 298 parce que le taux continue d'augmenter pendant l'année ✓`],
       S`environ 298.36 dollars par année`,
-      plane({ view: { xmin: 0, xmax: 25, ymin: 4, ymax: 14 }, curves: [{ f: (t) => 5 * Math.exp(0.04 * t), a: 0, b: 25, color: "violet" }, { f: (t) => 5 * Math.exp(0.4) + 0.29836 * (t - 10), color: "green", a: 4, b: 16 }], points: [{ x: 10, y: 5 * Math.exp(0.4), label: "(10, 7.46)", color: "red" }], step: { x: 5, y: 1 }, xlabel: "t (années)", ylabel: "A (milliers de dollars)" })],
+      plane({ view: { xmin: 0, xmax: 25, ymin: 4, ymax: 14 }, curves: [{ f: (t) => 5 * Math.exp(0.04 * t), a: 0, b: 25, color: "violet", label: "A(t) = 5e^(0.04t)" }, { f: (t) => 5 * Math.exp(0.4) + 0.29836 * (t - 10), color: "green", a: 4, b: 16, label: "pente ≈ 0.298" }], points: [{ x: 10, y: 5 * Math.exp(0.4), label: "(10, 7.46)", color: "red" }], step: { x: 5, y: 1 }, xlabel: "t (années)", ylabel: "A (milliers de dollars)" })],
     ["Un café qui refroidit", S`Un café refroidit selon \(T(t)=20+70e^{-0.08t}\) °C après \(t\) minutes. Trouve \(T'(5)\).`,
-      [S`\(T'(t)=-0.08\cdot70e^{-0.08t}\); \(T'(5)=-5.6e^{-0.4}\).`],
+      [S`<b>Modèle.</b> Température de la pièce 20 °C; l'excédent de chaleur \(70e^{-0.08t}\) décroît.`,
+        S`<b>Dérivée.</b> \(T'(t)=70(-0.08)e^{-0.08t}=-5.6e^{-0.08t}\).`,
+        S`<b>À 5 minutes.</b> \(T'(5)=-5.6e^{-0.4}\approx-3.75\) °C/min; \(T(5)\approx66.9\) °C.`,
+        S`<b>Loi de Newton.</b> \(T'=-0.08(T-20)\) : \(-0.08(46.9)\approx-3.75\) ✓. Le taux de refroidissement est proportionnel à l'écart avec la température de la pièce.`,
+        S`<b>Interprète.</b> À \(t=0\), le refroidissement était de 5.6 °C/min; à \(t=5\), l'écart est plus petit, donc le refroidissement est plus lent.`],
       S`environ −3.75 °C par minute`,
-      plane({ view: { xmin: 0, xmax: 40, ymin: 0, ymax: 95 }, curves: [{ f: (t) => 20 + 70 * Math.exp(-0.08 * t), a: 0, b: 40, color: "violet" }, { f: () => 20, color: "gray" }], points: [{ x: 5, y: 20 + 70 * Math.exp(-0.4), label: "(5, 66.9)", color: "red" }], step: { x: 5, y: 10 } })],
+      plane({ view: { xmin: 0, xmax: 40, ymin: 0, ymax: 95 }, curves: [{ f: (t) => 20 + 70 * Math.exp(-0.08 * t), a: 0, b: 40, color: "violet", label: "T(t) = 20 + 70e^(−0.08t)" }, { f: () => 20, color: "gray", label: "pièce 20 °C" }, { f: (t) => 66.92 - 3.75 * (t - 5), a: 0, b: 11, color: "green", label: "pente ≈ −3.75" }], points: [{ x: 5, y: 20 + 70 * Math.exp(-0.4), label: "(5, 66.9)", color: "red" }], step: { x: 5, y: 10 }, xlabel: "t (min)", ylabel: "T (°C)" })],
     ["La concentration d'un médicament", S`La concentration d'un médicament est \(C(t)=10te^{-0.5t}\) mg/L après \(t\) heures. Quand est-elle la plus élevée?`,
-      [S`\(C'(t)=10e^{-0.5t}-5te^{-0.5t}=5e^{-0.5t}(2-t)\).`, S`Nulle en \(t=2\) : \(C(2)=20e^{-1}\approx7.36\).`],
+      [S`<b>Règle du produit.</b> \(C'(t)=10e^{-0.5t}+10t(-0.5)e^{-0.5t}=5e^{-0.5t}(2-t)\).`,
+        S`<b>Temps critique.</b> \(e^{-0.5t}\gt0\), donc \(C'=0\) seulement à \(t=2\).`,
+        S`<b>Classe.</b> ${chart({ v: "t", f: "C", from: [0, "0"], cuts: [[2, "2"]], d: ["C'(t)", (t) => 5 * Math.exp(-0.5 * t) * (2 - t)] })}`,
+        S`<b>Maximum.</b> \(C(2)=20e^{-1}\approx7.36\) mg/L.`,
+        S`<b>Vérification.</b> \(C(1)=10e^{-0.5}\approx6.07\) et \(C(3)=30e^{-1.5}\approx6.69\) : les deux sont plus petites ✓`],
       S`après 2 heures, environ 7.36 mg/L`,
-      plane({ view: { xmin: 0, xmax: 14, ymin: 0, ymax: 8.5 }, curves: [{ f: (t) => 10 * t * Math.exp(-0.5 * t), a: 0, b: 14, color: "violet" }], points: [{ x: 2, y: 20 / E, label: "max (2, 7.36)", color: "red" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: 0, xmax: 14, ymin: 0, ymax: 8.5 }, curves: [{ f: (t) => 10 * t * Math.exp(-0.5 * t), a: 0, b: 14, color: "violet", label: "C(t) = 10te^(−0.5t)" }], points: [{ x: 2, y: 20 / E, label: "max (2, 7.36)", color: "red" }], step: { x: 1, y: 1 }, xlabel: "t (h)", ylabel: "C (mg/L)" })],
   ]),
 
   practice([

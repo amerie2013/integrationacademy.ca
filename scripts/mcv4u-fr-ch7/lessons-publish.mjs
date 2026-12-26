@@ -3,6 +3,7 @@
 //   node scripts/mcv4u-fr-ch7/lessons-publish.mjs --all --apply    -> writes title + blocks, matched by the fixed French lesson ID
 // New IDs are inserted at position N·100 + k; existing rows get title + blocks updated (backed up first).
 // No --preview mode: preview files would shadow the database.
+import { fitAll } from "../mcf3m/fit.mjs";
 import { createClient } from "@supabase/supabase-js";
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "fs";
 import { pathToFileURL } from "url";
@@ -29,7 +30,7 @@ for (const n of names) {
   const base = n.endsWith(".mjs") ? n : n + ".mjs";
   const M = await import(pathToFileURL(join(DIR, base)).href);
   const E = await import(pathToFileURL(join(EN, base)).href);
-  const blocks = M.blocks();
+  const blocks = fitAll(M.blocks());
   const k = Number(M.TITLE.split(" ")[0].split(".")[1]);
   // source of truth = the LIVE English lesson (falls back to the English source file if the row is missing)
   const { data: live, error: le } = await db.from("lessons").select("blocks, course_id").eq("id", E.ID).maybeSingle();

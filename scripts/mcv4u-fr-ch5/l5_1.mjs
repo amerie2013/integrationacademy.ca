@@ -3,6 +3,7 @@
 // et les taux dans les modèles exponentiels
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "5.1 Taux de variation et le nombre e";
 export const ID = lessonId(5, 1);
@@ -60,23 +61,45 @@ export const blocks = () => [
 
   examples([
     ["Pentes de 2ˣ", S`Estime la pente de \(y=2^x\) en \(x=0\) et en \(x=3\) avec \(h=0.001\).`,
-      [S`En 0 : \(\frac{2^{0.001}-1}{0.001}\approx0.6934\).`, S`En 3 : \(2^3\times0.6934\approx5.547\).`],
+      [S`<b>Méthode.</b> Obtiens une approximation de la pente de la tangente avec une courte sécante, \(\dfrac{f(a+h)-f(a)}{h}\).`,
+        S`<b>À \(x=0\).</b> \(2^{0.001}\approx1.000\,693\,4\), donc \(\dfrac{2^{0.001}-1}{0.001}\approx0.6934\).`,
+        S`<b>À \(x=3\).</b> \(\dfrac{2^{3.001}-2^3}{0.001}=2^3\cdot\dfrac{2^{0.001}-1}{0.001}\approx8\times0.6934\approx5.547\). La mise en évidence de \(2^3\) est l'étape clé : elle fonctionne pour tout \(a\).`,
+        S`<b>Régularité.</b> La pente à \(x\) est \(2^x\times0.693\ldots\) : la pente d'une fonction exponentielle est proportionnelle à sa propre hauteur.`,
+        S`<b>Vérification.</b> ${tv(["\\(x\\)", "0", "1", "2", "3"], ["hauteur \\(2^x\\)", "1", "2", "4", "8"], ["pente \\(\\approx0.6931\\cdot2^x\\)", "0.693", "1.386", "2.773", "5.545"])} Doubler la hauteur double la pente ✓`],
       S`environ 0.693 en 0 et 5.55 en 3 — huit fois plus abrupte, parce que la hauteur est huit fois plus grande`,
-      plane({ view: { xmin: -1.5, xmax: 3.6, ymin: -1, ymax: 12 }, curves: [{ f: (x) => 2 ** x, color: "violet" }, { f: (x) => 1 + 0.6931 * x, color: "green", a: -1.4, b: 1.5 }, { f: (x) => 8 + 5.545 * (x - 3), color: "green", a: 2.2, b: 3.6 }], points: [{ x: 0, y: 1, label: "pente 0.69", color: "red" }, { x: 3, y: 8, label: "pente 5.55", color: "red" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -1.5, xmax: 3.6, ymin: -1, ymax: 12 }, curves: [{ f: (x) => 2 ** x, color: "violet", label: "y = 2ˣ" }, { f: (x) => 1 + 0.6931 * x, color: "green", a: -1.4, b: 1.5 }, { f: (x) => 8 + 5.545 * (x - 3), color: "green", a: 2.2, b: 3.6 }], points: [{ x: 0, y: 1, label: "pente 0.69", color: "red" }, { x: 3, y: 8, label: "pente 5.55", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["La base 3", S`Estime la pente de \(y=3^x\) en \(x=0\).`,
-      [S`\(\frac{3^{0.001}-1}{0.001}\approx1.0992\).`],
-      S`environ 1.099 — plus grand que 1, donc la base spéciale se trouve entre 2 et 3`],
+      [S`<b>Sécante.</b> \(\dfrac{3^{0.001}-1}{0.001}\approx\dfrac{1.0010992-1}{0.001}\approx1.0992\).`,
+        S`<b>Compare avec la base 2.</b> Pour \(2^x\), la pente en 0 était 0.693, moins que 1; pour \(3^x\), elle est 1.099, plus que 1.`,
+        S`<b>La question.</b> Existe-t-il une base entre 2 et 3 dont la pente en 0 est exactement 1? Sa pente serait alors partout égale à sa hauteur.`,
+        S`<b>Réponse.</b> Oui : cette base est \(e\approx2.718\) (exemple suivant). Son graphique traverse l'axe des y à 45°.`,
+        S`<b>Vérification.</b> \(\frac{3^{0.001}-3^{-0.001}}{0.002}\approx1.0986\) (sécante centrée), ce qui concorde avec 1.099 ✓`],
+      S`environ 1.099 — plus grand que 1, donc la base spéciale se trouve entre 2 et 3`,
+      plane({ view: { xmin: -1.5, xmax: 1.5, ymin: -0.5, ymax: 4 }, curves: [{ f: (x) => 2 ** x, color: "blue", label: "y = 2ˣ" }, { f: (x) => 3 ** x, color: "violet", label: "y = 3ˣ" }, { f: (x) => 1 + x, color: "green", label: "pente 1" }], points: [{ x: 0, y: 1, label: "(0, 1)", color: "red" }], step: { x: 0.5, y: 0.5 } }, "la droite verte de pente 1 se situe entre les deux tangentes en (0, 1)")],
     ["Trouver e", S`Évalue \(\left(1+\frac1n\right)^n\) pour \(n=10,\ 100,\ 1000,\ 1\,000\,000\).`,
-      [S`\(2.59374\), \(2.70481\), \(2.71692\), \(2.71828\).`],
+      [S`<b>Pourquoi cette expression?</b> C'est la base dont la fonction exponentielle a une pente d'exactement 1 en 0. Elle apparaît aussi dans l'intérêt composé : un intérêt de 100 % composé \(n\) fois par année.`,
+        S`<b>Calcule.</b> ${tv(["\\(n\\)", "10", "100", "1000", "1 000 000"], ["\\(\\left(1+\\frac1n\\right)^n\\)", "2.59374", "2.70481", "2.71692", "2.71828"])}`,
+        S`<b>Tendance.</b> Les valeurs augmentent mais se stabilisent : chaque étape ajoute moins (0.111, 0.012, 0.0014).`,
+        S`<b>Nom.</b> La limite est \(e=2.718\,28\ldots\), un nombre irrationnel comme \(\pi\).`,
+        S`<b>Vérification.</b> \(\frac{e^{0.001}-1}{0.001}\approx1.0005\) : la pente de \(e^x\) en 0 est 1 ✓`],
       S`les valeurs s'approchent de \(e\approx2.71828\)`,
-      plane({ view: { xmin: 0, xmax: 52, ymin: 2, ymax: 2.8 }, points: Array.from({ length: 25 }, (_, i) => ({ x: 2 * (i + 1), y: (1 + 1 / (2 * (i + 1))) ** (2 * (i + 1)), color: "blue" })), lines: [{ m: 0, b: E, color: "red", dash: true }], step: { x: 5, y: 0.1 }, xlabel: "n" })],
+      plane({ view: { xmin: 0, xmax: 52, ymin: 2, ymax: 2.8 }, points: Array.from({ length: 25 }, (_, i) => ({ x: 2 * (i + 1), y: (1 + 1 / (2 * (i + 1))) ** (2 * (i + 1)), color: "blue" })), lines: [{ m: 0, b: E, color: "red", dash: true, label: "y = e ≈ 2.718", lx: 30 }], step: { x: 5, y: 0.1 }, xlabel: "n" }, "(1 + 1/n)ⁿ pour n = 2, 4, …, 50")],
     ["Une tangente à eˣ", S`Trouve la tangente à \(y=e^x\) en \(x=1\).`,
-      [S`Point \((1,e)\); pente \(e^1=e\).`, S`\(y-e=e(x-1)\Rightarrow y=ex\).`],
+      [S`<b>Fait clé.</b> \(\frac{d}{dx}e^x=e^x\) : la pente en tout point est égale à la hauteur en ce point.`,
+        S`<b>Point.</b> \((1,e)\approx(1,2.718)\).`,
+        S`<b>Pente.</b> \(e^1=e\).`,
+        S`<b>Équation.</b> \(y-e=e(x-1)\Rightarrow y=ex-e+e=ex\).`,
+        S`<b>Vérification.</b> La tangente passe par l'origine : \(e\cdot0=0\) ✓. C'est la seule tangente à \(e^x\) qui y passe.`],
       S`\(y=ex\) — elle passe par l'origine`,
-      plane({ view: { xmin: -1.5, xmax: 2, ymin: -1, ymax: 6 }, curves: [{ f: Math.exp, color: "violet" }, { f: (x) => E * x, color: "green", a: -0.3, b: 2 }], points: [{ x: 1, y: E, label: "(1, e)", color: "red" }, { x: 0, y: 0, color: "green" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -1.5, xmax: 2, ymin: -1, ymax: 6 }, curves: [{ f: Math.exp, color: "violet", label: "y = eˣ" }, { f: (x) => E * x, color: "green", a: -0.3, b: 2, label: "y = ex" }], points: [{ x: 1, y: E, label: "(1, e)", color: "red" }, { x: 0, y: 0, color: "green" }], step: { x: 0.5, y: 1 } })],
     ["Une colonie qui croît", S`Une colonie compte \(N(t)=200\cdot2^t\) cellules après \(t\) heures. Estime son taux de croissance en \(t=3\).`,
-      [S`La pente de \(2^t\) est environ \(0.6931\cdot2^t\), donc \(N'(t)\approx200\cdot0.6931\cdot2^t\).`, S`En \(t=3\) : \(1600\times0.6931\).`],
-      S`environ 1109 cellules par heure`],
+      [S`<b>D'après l'exemple 1.</b> La pente de \(2^t\) est environ \(0.6931\cdot2^t\).`,
+        S`<b>Mets à l'échelle.</b> \(N(t)=200\cdot2^t\), donc \(N'(t)\approx200\cdot0.6931\cdot2^t\).`,
+        S`<b>À \(t=3\).</b> \(N(3)=1600\) cellules, et \(N'(3)\approx1600\times0.6931\approx1109\) cellules par heure.`,
+        S`<b>Interprète.</b> Le taux de croissance est d'environ 69 % de la taille actuelle par heure : les grandes colonies croissent plus vite.`,
+        S`<b>Vérification.</b> \(N(3.001)-N(3)=1600(2^{0.001}-1)\approx1.109\) cellules en 0.001 h, c'est-à-dire 1109 cellules/h ✓`],
+      S`environ 1109 cellules par heure`,
+      plane({ view: { xmin: 0, xmax: 5, ymin: 0, ymax: 6500 }, curves: [{ f: (t) => 200 * 2 ** t, a: 0, b: 5, color: "violet", label: "N(t) = 200·2ᵗ" }, { f: (t) => 1600 + 1109 * (t - 3), a: 1.8, b: 4.4, color: "green", label: "pente ≈ 1109" }], points: [{ x: 3, y: 1600, label: "(3, 1600)", color: "red" }], step: { x: 0.5, y: 1000 }, xlabel: "t (h)", ylabel: "N" })],
   ]),
 
   practice([

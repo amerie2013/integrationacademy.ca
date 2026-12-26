@@ -2,6 +2,7 @@
 // suivante, taux de variation en sciences (population, température, concentration, pression), interprétation du signe et des unités
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane, rat } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "2.6 Problèmes de taux de variation";
 export const ID = lessonId(2, 6);
@@ -59,23 +60,45 @@ export const blocks = () => [
 
   examples([
     ["Coût marginal", S`\(C(x)=1500+12x+0.02x^2\) dollars pour \(x\) articles. Trouve \(C'(100)\) et compare-le au coût réel du 101e article.`,
-      [S`\(C'(x)=12+0.04x\Rightarrow C'(100)=16\).`, S`\(C(101)-C(100)=(1500+1212+204.02)-(1500+1200+200)=16.02\).`],
-      S`environ 16 dollars par article; le coût réel du 101e article est de 16.02 dollars`],
+      [S`<b>Signification.</b> Le coût marginal \(C'(x)\) est le taux auquel le coût augmente par article supplémentaire. Il donne une approximation du coût d'un article de plus : \(C(x+1)-C(x)\approx C'(x)\).`,
+        S`<b>Dérivée.</b> \(C'(x)=12+0.04x\), donc \(C'(100)=12+4=16\) dollars par article.`,
+        S`<b>Coût exact de l'article 101.</b> \(C(100)=1500+1200+200=2900\); \(C(101)=1500+1212+204.02=2916.02\). Différence : \(16.02\).`,
+        S`<b>Compare.</b> L'estimation n'est qu'à 2 cents près. Le coût marginal est la pente de la tangente; le vrai coût supplémentaire est la pente de la sécante de 100 à 101.`,
+        S`<b>Pourquoi si près?</b> Sur un seul article, la courbe est presque droite : l'erreur est \(0.02(1)^2=0.02\), la courbure du terme \(0.02x^2\) ✓`],
+      S`environ 16 dollars par article; le coût réel du 101e article est de 16.02 dollars`,
+      plane({ view: { xmin: 0, xmax: 250, ymin: 1000, ymax: 5500 }, curves: [{ f: (x) => 1500 + 12 * x + 0.02 * x * x, color: "violet", label: "C(x) = 1500 + 12x + 0.02x²" }, { f: (x) => 2900 + 16 * (x - 100), a: 30, b: 200, color: "green", label: "tangente : pente 16" }], points: [{ x: 100, y: 2900, label: "(100, 2900)", color: "red" }], step: { x: 25, y: 500 }, xlabel: "x (articles)", ylabel: "C ($)" })],
     ["Revenu marginal", S`\(R(x)=50x-0.1x^2\) dollars. Trouve \(R'(100)\) et le nombre d'articles qui donne le revenu le plus élevé.`,
-      [S`\(R'(x)=50-0.2x\Rightarrow R'(100)=30\).`, S`\(R'(x)=0\Rightarrow x=250\).`],
+      [S`<b>Dérivée.</b> \(R'(x)=50-0.2x\).`,
+        S`<b>À 100 articles.</b> \(R'(100)=50-20=30\) : la vente du 101e article ajoute environ 30 \$.`,
+        S`<b>Revenu maximal.</b> Le revenu augmente tant que \(R'\gt0\) et diminue quand \(R'\lt0\). \(R'(x)=0\Rightarrow0.2x=50\Rightarrow x=250\).`,
+        S`<b>Valeur du revenu maximal.</b> \(R(250)=12500-6250=6250\) dollars.`,
+        S`<b>Vérification.</b> \(R(240)=12\,000-5760=6240\) et \(R(260)=13\,000-6760=6240\) : les deux sont inférieurs à 6250 ✓`],
       S`\(R'(100)=30\) dollars par article; revenu maximal à 250 articles`,
-      plane({ view: { xmin: 0, xmax: 500, ymin: 0, ymax: 7000 }, curves: [{ f: (x) => 50 * x - 0.1 * x * x, color: "violet" }], points: [{ x: 250, y: 6250, label: "(250, 6250)", color: "red" }], step: { x: 50, y: 1000 } })],
+      plane({ view: { xmin: 0, xmax: 500, ymin: 0, ymax: 7000 }, curves: [{ f: (x) => 50 * x - 0.1 * x * x, color: "violet", label: "R(x) = 50x − 0.1x²" }, { f: (x) => 4000 + 30 * (x - 100), a: 20, b: 190, color: "green", label: "pente 30" }, { f: () => 6250, a: 190, b: 310, color: "green" }], points: [{ x: 250, y: 6250, label: "(250, 6250)", color: "red" }, { x: 100, y: 4000, label: "(100, 4000)", color: "red" }], step: { x: 50, y: 1000 }, xlabel: "x (articles)", ylabel: "R ($)" })],
     ["Profit marginal", S`\(R(x)=50x-0.1x^2\) et \(C(x)=800+12x+0.02x^2\). Quand le profit marginal est-il nul?`,
-      [S`\(P(x)=-800+38x-0.12x^2\Rightarrow P'(x)=38-0.24x\).`, S`\(P'=0\Rightarrow x=\tfrac{38}{0.24}\approx158.3\).`],
-      S`à environ 158 articles (là où le profit est le plus élevé)`],
+      [S`<b>Profit.</b> \(P=R-C=(50x-0.1x^2)-(800+12x+0.02x^2)=-800+38x-0.12x^2\).`,
+        S`<b>Profit marginal.</b> \(P'(x)=38-0.24x\). De façon équivalente, \(P'=R'-C'=(50-0.2x)-(12+0.04x)\).`,
+        S`<b>Résous.</b> \(38-0.24x=0\Rightarrow x=\dfrac{38}{0.24}\approx158.3\).`,
+        S`<b>Interprète.</b> En dessous de 158 articles, un article de plus ajoute plus de revenu que de coût (\(R'\gt C'\)); au-dessus, c'est l'inverse. Le profit est donc maximal près de 158 articles.`,
+        S`<b>Vérification.</b> ${tv(["\\(x\\)", "150", "158", "166"], ["\\(P(x)\\)", "2200", "2208.32", "2201.28"])} La valeur du milieu est la plus grande ✓`],
+      S`à environ 158 articles (là où le profit est le plus élevé)`,
+      plane({ view: { xmin: 0, xmax: 320, ymin: -1000, ymax: 2600 }, curves: [{ f: (x) => -800 + 38 * x - 0.12 * x * x, color: "violet", label: "P(x) = −800 + 38x − 0.12x²" }], points: [{ x: 158.3, y: -800 + 38 * 158.3 - 0.12 * 158.3 ** 2, label: "max près de x ≈ 158", color: "red" }], step: { x: 40, y: 500 }, xlabel: "x (articles)", ylabel: "P ($)" })],
     ["Croissance d'une population", S`Une culture de bactéries compte \(P(t)=2000+150t-3t^2\) cellules après \(t\) heures. Trouve le taux de croissance à 10 h, et le moment où la croissance s'arrête.`,
-      [S`\(P'(t)=150-6t\Rightarrow P'(10)=90\).`, S`\(P'(t)=0\Rightarrow t=25\).`],
+      [S`<b>Taux de croissance.</b> \(P'(t)=150-6t\) cellules par heure.`,
+        S`<b>À 10 h.</b> \(P'(10)=150-60=90\) cellules par heure.`,
+        S`<b>La croissance s'arrête.</b> \(P'(t)=0\Rightarrow t=25\) h. Avant, \(P'\gt0\); après, \(P'\lt0\) et la culture décline.`,
+        S`<b>Population maximale.</b> \(P(25)=2000+3750-1875=3875\) cellules.`,
+        S`<b>Vérification.</b> La tangente verte à \(t=10\) passe par \(P(10)=2000+1500-300=3200\) avec une pente de 90 ✓. Le taux diminue de 6 cellules/h chaque heure, de 150 à \(t=0\) jusqu'à 0 à \(t=25\).`],
       S`90 cellules par heure à \(t=10\); la croissance s'arrête à \(t=25\) h`,
-      plane({ view: { xmin: 0, xmax: 50, ymin: 0, ymax: 4200 }, curves: [{ f: (t) => 2000 + 150 * t - 3 * t * t, color: "violet" }, { f: (t) => 3200 + 90 * (t - 10), color: "green" }], points: [{ x: 10, y: 3200, label: "t = 10", color: "red" }, { x: 25, y: 3875, label: "t = 25", color: "red" }], step: { x: 5, y: 500 } })],
+      plane({ view: { xmin: 0, xmax: 50, ymin: 0, ymax: 4200 }, curves: [{ f: (t) => 2000 + 150 * t - 3 * t * t, color: "violet", label: "P(t) = 2000 + 150t − 3t²" }, { f: (t) => 3200 + 90 * (t - 10), a: 0, b: 19, color: "green", label: "pente 90" }], points: [{ x: 10, y: 3200, label: "t = 10", color: "red" }, { x: 25, y: 3875, label: "t = 25", color: "red" }], step: { x: 5, y: 500 }, xlabel: "t (h)", ylabel: "P" })],
     ["Refroidissement", S`La température d'une boisson est \(T(t)=20+\dfrac{80}{t+1}\) °C après \(t\) minutes. Trouve \(T'(3)\) et interprète-le.`,
-      [S`\(T'(t)=-\dfrac{80}{(t+1)^2}\).`, S`\(T'(3)=-\dfrac{80}{16}=-5\).`],
+      [S`<b>Récris.</b> \(T(t)=20+80(t+1)^{-1}\).`,
+        S`<b>Dérive (règle de dérivation en chaîne).</b> \(T'(t)=80(-1)(t+1)^{-2}=-\dfrac{80}{(t+1)^2}\).`,
+        S`<b>À 3 minutes.</b> \(T'(3)=-\dfrac{80}{16}=-5\) °C/min. La température est de \(T(3)=20+20=40\) °C.`,
+        S`<b>Interprète.</b> À \(t=3\), la boisson refroidit de 5 °C par minute. Le taux diminue avec le temps : \(T'(9)=-0.8\). La boisson s'approche de la température de la pièce, 20 °C (la droite grise).`,
+        S`<b>Vérification.</b> \(T(3)-T(4)=40-36=4\) : au cours de la minute suivante, elle perd en réalité 4 °C, un peu moins que 5, parce que le refroidissement ralentit ✓`],
       S`\(-5\) °C par minute : après 3 minutes, la boisson refroidit de 5 degrés par minute`,
-      plane({ view: { xmin: 0, xmax: 15, ymin: 0, ymax: 100 }, curves: [{ f: (t) => 20 + 80 / (t + 1), color: "violet" }, { f: (t) => 40 - 5 * (t - 3), color: "green" }, { f: () => 20, color: "gray" }], points: [{ x: 3, y: 40, label: "(3, 40)", color: "red" }], step: { x: 1, y: 10 } })],
+      plane({ view: { xmin: 0, xmax: 15, ymin: 0, ymax: 100 }, curves: [{ f: (t) => 20 + 80 / (t + 1), color: "violet", label: "T(t) = 20 + 80/(t + 1)" }, { f: (t) => 40 - 5 * (t - 3), a: 0, b: 8, color: "green", label: "pente −5" }, { f: () => 20, color: "gray", label: "pièce 20 °C" }], points: [{ x: 3, y: 40, label: "(3, 40)", color: "red" }], step: { x: 1, y: 10 }, xlabel: "t (min)", ylabel: "T (°C)" })],
   ]),
 
   practice([

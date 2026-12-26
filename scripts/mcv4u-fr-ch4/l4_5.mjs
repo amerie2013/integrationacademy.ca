@@ -2,6 +2,8 @@
 // pour les sinusoïdes et applications, avec exemples à plusieurs étapes, pratique mixte, liste de vérification et niveau difficile
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { chart } from "../mcv4u-fr-ch3/csign.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "4.5 Révision du chapitre 4";
 export const ID = lessonId(4, 5);
@@ -50,23 +52,45 @@ export const blocks = () => [
 
   examples([
     ["Une tangente horizontale", S`Trouve la tangente à \(y=2\sin x-\cos(2x)\) en \(x=\frac\pi2\).`,
-      [S`\(y\left(\frac\pi2\right)=2-\cos\pi=3\).`, S`\(y'=2\cos x+2\sin(2x)\); \(y'\left(\frac\pi2\right)=0+0=0\).`],
+      [S`<b>Point.</b> \(y\left(\frac\pi2\right)=2\sin\frac\pi2-\cos\pi=2-(-1)=3\).`,
+        S`<b>Dérivée.</b> \(y'=2\cos x-(-\sin2x)\cdot2=2\cos x+2\sin(2x)\) (dérivation en chaîne pour \(\cos2x\)).`,
+        S`<b>Pente.</b> \(y'\left(\frac\pi2\right)=2\cos\frac\pi2+2\sin\pi=0+0=0\).`,
+        S`<b>Tangente.</b> Pente 0 en passant par \(\left(\frac\pi2,3\right)\) : \(y=3\).`,
+        S`<b>Pourquoi un maximum.</b> \(2\sin x\le2\) et \(-\cos2x\le1\), donc \(y\le3\) toujours; les deux bornes sont atteintes à \(\frac\pi2\) ✓`],
       S`\(y=3\), une tangente horizontale (un maximum de la courbe)`,
-      plane({ view: { xmin: -0.5, xmax: 6.8, ymin: -3.5, ymax: 3.5 }, curves: [{ f: (x) => 2 * Math.sin(x) - Math.cos(2 * x), color: "violet" }, { f: () => 3, a: 0.8, b: 2.4, color: "green" }], points: [{ x: PI / 2, y: 3, label: "(π/2, 3)", color: "red" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -0.5, xmax: 6.8, ymin: -3.5, ymax: 3.5 }, curves: [{ f: (x) => 2 * Math.sin(x) - Math.cos(2 * x), color: "violet", label: "y = 2 sin x − cos 2x" }, { f: () => 3, a: 0.8, b: 2.4, color: "green", label: "y = 3" }], points: [{ x: PI / 2, y: 3, label: "(π/2, 3)", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Une dérivée seconde", S`Pour \(f(x)=x\sin x\), trouve \(f''(x)\) et \(f''(\pi)\).`,
-      [S`\(f'=\sin x+x\cos x\).`, S`\(f''=\cos x+\cos x-x\sin x=2\cos x-x\sin x\).`],
-      S`\(f''(x)=2\cos x-x\sin x\); \(f''(\pi)=-2\)`],
+      [S`<b>Dérivée première (règle du produit).</b> \(f'=(1)\sin x+x\cos x=\sin x+x\cos x\).`,
+        S`<b>Dérivée seconde.</b> Dérive chaque terme : \(\frac{d}{dx}\sin x=\cos x\); \(\frac{d}{dx}(x\cos x)=\cos x-x\sin x\).`,
+        S`<b>Combine.</b> \(f''=\cos x+\cos x-x\sin x=2\cos x-x\sin x\).`,
+        S`<b>À \(\pi\).</b> \(f''(\pi)=2(-1)-\pi(0)=-2\).`,
+        S`<b>Interprète.</b> \(f''(\pi)\lt0\) : à \((\pi,0)\), le graphique se courbe vers le bas, et \(f'(\pi)=0+\pi(-1)=-\pi\), donc il y descend ✓`],
+      S`\(f''(x)=2\cos x-x\sin x\); \(f''(\pi)=-2\)`,
+      plane({ view: { xmin: -0.3, xmax: 6.6, ymin: -5.5, ymax: 3 }, curves: [{ f: (x) => x * Math.sin(x), a: 0, b: 2 * PI, color: "violet", label: "f(x) = x sin x" }, { f: (x) => 2 * Math.cos(x) - x * Math.sin(x), a: 0, b: 2 * PI, color: "amber", label: "f″(x)" }], points: [{ x: PI, y: 0, label: "(π, 0)", color: "red" }, { x: PI, y: -2, label: "f″(π) = −2", color: "amber" }], step: { x: 0.5, y: 1 } })],
     ["Extremums absolus", S`Trouve les extremums absolus de \(f(x)=x-2\sin x\) sur \([0,2\pi]\).`,
-      [S`\(f'(x)=1-2\cos x=0\Rightarrow x=\frac\pi3,\ \frac{5\pi}3\).`, S`\(f(0)=0\), \(f\left(\frac\pi3\right)=\frac\pi3-\sqrt3\approx-0.685\), \(f\left(\frac{5\pi}3\right)=\frac{5\pi}3+\sqrt3\approx6.968\), \(f(2\pi)\approx6.283\).`],
+      [S`<b>Méthode.</b> Sur un intervalle fermé, compare \(f\) aux nombres critiques et aux extrémités.`,
+        S`<b>Nombres critiques.</b> \(f'(x)=1-2\cos x=0\Rightarrow\cos x=\frac12\Rightarrow x=\frac\pi3,\ \frac{5\pi}3\).`,
+        S`<b>Signes.</b> ${chart({ from: [0, "0"], to: [2 * PI, "2\\pi"], cuts: [[PI / 3, "\\frac\\pi3"], [(5 * PI) / 3, "\\frac{5\\pi}3"]], d: ["f'(x)", (x) => 1 - 2 * Math.cos(x)] })}`,
+        S`<b>Valeurs.</b> ${tv(["\\(x\\)", "0", "\\(\\frac\\pi3\\)", "\\(\\frac{5\\pi}3\\)", "\\(2\\pi\\)"], ["\\(f(x)\\)", "0", "\\(\\frac\\pi3-\\sqrt3\\approx-0.685\\)", "\\(\\frac{5\\pi}3+\\sqrt3\\approx6.968\\)", "\\(2\\pi\\approx6.283\\)"])}`,
+        S`<b>Conclusion.</b> Plus petite valeur : \(-0.685\) à \(\frac\pi3\); plus grande : \(6.968\) à \(\frac{5\pi}3\). Remarque que l'extrémité \(2\pi\) n'est <em>pas</em> le maximum, même si elle est la plus à droite ✓`],
       S`minimum absolu \(\approx-0.685\) en \(\frac\pi3\); maximum absolu \(\approx6.968\) en \(\frac{5\pi}3\)`,
-      plane({ view: { xmin: -0.3, xmax: 7.6, ymin: -1.5, ymax: 8 }, curves: [{ f: (x) => x - 2 * Math.sin(x), a: 0, b: 2 * PI, color: "violet" }], points: [{ x: PI / 3, y: PI / 3 - Math.sqrt(3), label: "min", color: "blue" }, { x: (5 * PI) / 3, y: (5 * PI) / 3 + Math.sqrt(3), label: "max", color: "red" }, { x: 2 * PI, y: 2 * PI, label: "(2π, 6.28)", color: "amber" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -0.3, xmax: 7.6, ymin: -1.5, ymax: 8 }, curves: [{ f: (x) => x - 2 * Math.sin(x), a: 0, b: 2 * PI, color: "violet", label: "f(x) = x − 2 sin x" }], points: [{ x: PI / 3, y: PI / 3 - Math.sqrt(3), label: "min", color: "blue" }, { x: (5 * PI) / 3, y: (5 * PI) / 3 + Math.sqrt(3), label: "max", color: "red" }, { x: 2 * PI, y: 2 * PI, label: "(2π, 6.28)", color: "amber" }], step: { x: 0.5, y: 1 } })],
     ["Points d'inflexion", S`Montre que \(f(x)=x+\cos x\) est croissante, et trouve ses points d'inflexion sur \([0,2\pi]\).`,
-      [S`\(f'(x)=1-\sin x\ge0\) : croissante (pente nulle seulement là où \(\sin x=1\)).`, S`\(f''(x)=-\cos x\) : change de signe en \(\frac\pi2\) et en \(\frac{3\pi}2\).`],
+      [S`<b>Dérivée première.</b> \(f'(x)=1-\sin x\). Comme \(\sin x\le1\), \(f'(x)\ge0\) partout.`,
+        S`<b>Croissante.</b> \(f'=0\) seulement en des points isolés (\(x=\frac\pi2+2k\pi\)), où le graphique devient horizontal un instant sans jamais descendre. Donc \(f\) est croissante.`,
+        S`<b>Dérivée seconde.</b> \(f''(x)=-\cos x\). ${chart({ kind: "conc", from: [0, "0"], to: [2 * PI, "2\\pi"], cuts: [[PI / 2, "\\frac\\pi2"], [(3 * PI) / 2, "\\frac{3\\pi}2"]], d: ["f''(x)", (x) => -Math.cos(x)] })}`,
+        S`<b>Points d'inflexion.</b> \(f''\) change de signe à \(\frac\pi2\) et à \(\frac{3\pi}2\); \(f\left(\frac\pi2\right)=\frac\pi2\) et \(f\left(\frac{3\pi}2\right)=\frac{3\pi}2\).`,
+        S`<b>Vérification.</b> Les deux points sont sur la droite \(y=x\) (en gris), parce que \(\cos x=0\) à cet endroit; la courbe ondule autour de cette droite ✓`],
       S`croissante partout; points d'inflexion \(\left(\frac\pi2,\frac\pi2\right)\) et \(\left(\frac{3\pi}2,\frac{3\pi}2\right)\)`,
-      plane({ view: { xmin: -0.3, xmax: 6.7, ymin: -0.5, ymax: 7.5 }, curves: [{ f: (x) => x + Math.cos(x), a: 0, b: 2 * PI, color: "violet" }, { f: (x) => x, a: 0, b: 2 * PI, color: "gray" }], points: [{ x: PI / 2, y: PI / 2, label: "inflexion", color: "violet" }, { x: (3 * PI) / 2, y: (3 * PI) / 2, label: "inflexion", color: "violet" }], step: { x: 0.5, y: 1 } })],
+      plane({ view: { xmin: -0.3, xmax: 6.7, ymin: -0.5, ymax: 7.5 }, curves: [{ f: (x) => x + Math.cos(x), a: 0, b: 2 * PI, color: "violet", label: "f(x) = x + cos x" }, { f: (x) => x, a: 0, b: 2 * PI, color: "gray", label: "y = x" }], points: [{ x: PI / 2, y: PI / 2, label: "inflexion", color: "red" }, { x: (3 * PI) / 2, y: (3 * PI) / 2, label: "inflexion", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Une marée", S`La hauteur de la marée est \(h(t)=1.5\cos\left(\frac\pi6t\right)+4\) m, \(t\) heures après la marée haute. À quelle vitesse l'eau baisse-t-elle 2 heures après la marée haute ?`,
-      [S`\(h'(t)=-1.5\cdot\frac\pi6\sin\left(\frac\pi6t\right)=-\frac\pi4\sin\left(\frac\pi6t\right)\).`, S`\(h'(2)=-\frac\pi4\cdot\frac{\sqrt3}2\approx-0.680\) m/h.`],
-      S`elle baisse d'environ 0.68 m par heure`],
+      [S`<b>Règle de dérivation en chaîne.</b> \(h'(t)=1.5\left(-\sin\frac{\pi t}{6}\right)\cdot\frac\pi6=-\frac\pi4\sin\left(\frac\pi6t\right)\) m/h.`,
+        S`<b>À \(t=2\).</b> \(h'(2)=-\frac\pi4\sin\frac\pi3=-\frac\pi4\cdot\frac{\sqrt3}2\approx-0.680\) m/h.`,
+        S`<b>Interprète.</b> Le signe négatif veut dire que l'eau descend : environ 0.68 m par heure. La hauteur est alors de \(h(2)=1.5(0.5)+4=4.75\) m.`,
+        S`<b>Compare.</b> La descente la plus rapide est \(\frac\pi4\approx0.785\) m/h à \(t=3\) h, à mi-marée.`,
+        S`<b>Vérification.</b> \(h(2.01)-h(2)\approx-0.0068\) m en 0.01 h, c'est-à-dire \(-0.68\) m/h ✓`],
+      S`elle baisse d'environ 0.68 m par heure`,
+      plane({ view: { xmin: 0, xmax: 12.5, ymin: 2, ymax: 6 }, curves: [{ f: (t) => 1.5 * Math.cos((PI / 6) * t) + 4, a: 0, b: 12, color: "violet", label: "h(t) = 1.5 cos(πt/6) + 4" }, { f: (t) => 4.75 - 0.68 * (t - 2), a: 0.6, b: 3.6, color: "green", label: "pente ≈ −0.68" }], points: [{ x: 2, y: 4.75, label: "(2, 4.75)", color: "red" }], step: { x: 1, y: 0.5 }, xlabel: "t (h)", ylabel: "h (m)" })],
   ]),
 
   practice([

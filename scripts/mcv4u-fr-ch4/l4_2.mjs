@@ -2,6 +2,7 @@
 // étapes, combinaison avec les règles de la somme, du produit et du quotient, dérivée de tan x, tangentes horizontales
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { tv } from "../mcr3u-extables.mjs";
 
 export const TITLE = "4.2 Dérivées des fonctions sinus et cosinus";
 export const ID = lessonId(4, 2);
@@ -58,22 +59,45 @@ export const blocks = () => [
 
   examples([
     ["Une somme", S`Dérive \(y=3\sin x-2\cos x\).`,
-      [S`\(y'=3\cos x-2(-\sin x)\).`],
-      S`\(y'=3\cos x+2\sin x\)`],
+      [S`<b>Règles.</b> \(\frac{d}{dx}\sin x=\cos x\) et \(\frac{d}{dx}\cos x=-\sin x\). Les multiples constants et les sommes se traitent exactement comme pour les polynômes.`,
+        S`<b>Terme à terme.</b> \(\frac{d}{dx}3\sin x=3\cos x\); \(\frac{d}{dx}(-2\cos x)=-2(-\sin x)=2\sin x\).`,
+        S`<b>Résultat.</b> \(y'=3\cos x+2\sin x\).`,
+        S`<b>Attention au signe.</b> Le moins de \(\frac{d}{dx}\cos x=-\sin x\) se combine avec le \(-2\) pour donner \(+2\sin x\).`,
+        S`<b>Vérification à \(x=0\).</b> \(y'(0)=3\). Sécante : \(y(0)=-2\), \(y(0.001)\approx3(0.001)-2(0.9999995)=-1.996999\); pente \(\approx3.001\) ✓`],
+      S`\(y'=3\cos x+2\sin x\)`,
+      plane({ view: { xmin: -0.3, xmax: 6.6, ymin: -4, ymax: 4 }, curves: [{ f: (x) => 3 * Math.sin(x) - 2 * Math.cos(x), a: 0, b: 2 * PI, color: "violet", label: "y = 3 sin x − 2 cos x" }, { f: (x) => 3 * Math.cos(x) + 2 * Math.sin(x), a: 0, b: 2 * PI, color: "blue", label: "y′ = 3 cos x + 2 sin x" }], step: { x: 0.5, y: 1 } }, "y′ traverse 0 exactement là où y a son sommet et son creux")],
     ["Une tangente", S`Trouve la tangente à \(y=\sin x\) en \(x=\frac\pi3\).`,
-      [S`Point \(\left(\frac\pi3,\frac{\sqrt3}2\right)\); pente \(\cos\frac\pi3=\frac12\).`, S`\(y-\frac{\sqrt3}2=\frac12\left(x-\frac\pi3\right)\).`],
+      [S`<b>Point.</b> \(\sin\frac\pi3=\frac{\sqrt3}2\approx0.866\) : le point \(\left(\frac\pi3,\frac{\sqrt3}2\right)\).`,
+        S`<b>Pente.</b> \(y'=\cos x\), donc \(m=\cos\frac\pi3=\frac12\).`,
+        S`<b>Équation.</b> \(y-\frac{\sqrt3}2=\frac12\left(x-\frac\pi3\right)\Rightarrow y=\frac12x+\frac{\sqrt3}{2}-\frac{\pi}{6}\).`,
+        S`<b>Forme décimale.</b> \(\frac{\sqrt3}2-\frac\pi6\approx0.866-0.524=0.342\), donc \(y\approx0.5x+0.342\).`,
+        S`<b>Vérification.</b> À \(x=\frac\pi3\approx1.047\) : \(0.5(1.047)+0.342\approx0.866\) ✓`],
       S`\(y=\frac12x+\frac{\sqrt3}{2}-\frac{\pi}{6}\approx0.5x+0.342\)`,
-      plane({ view: { xmin: -0.5, xmax: 3.5, ymin: -0.5, ymax: 1.6 }, curves: [{ f: Math.sin, color: "violet" }, { f: (x) => 0.5 * x + Math.sqrt(3) / 2 - PI / 6, color: "green" }], points: [{ x: PI / 3, y: Math.sqrt(3) / 2, label: "(π/3, 0.87)", color: "red" }], step: { x: 0.5, y: 0.5 } })],
+      plane({ view: { xmin: -0.5, xmax: 3.5, ymin: -0.5, ymax: 1.6 }, curves: [{ f: Math.sin, color: "violet", label: "y = sin x" }, { f: (x) => 0.5 * x + Math.sqrt(3) / 2 - PI / 6, color: "green", label: "y ≈ 0.5x + 0.342" }], points: [{ x: PI / 3, y: Math.sqrt(3) / 2, label: "(π/3, 0.87)", color: "red" }], step: { x: 0.5, y: 0.5 } })],
     ["Un produit", S`Dérive \(y=x^2\sin x\).`,
-      [S`Règle du produit : \(2x\cdot\sin x+x^2\cdot\cos x\).`],
-      S`\(y'=2x\sin x+x^2\cos x\)`],
+      [S`<b>Structure.</b> Un produit de \(u=x^2\) et de \(v=\sin x\); utilise donc \((uv)'=u'v+uv'\).`,
+        S`<b>Morceaux.</b> \(u'=2x\); \(v'=\cos x\).`,
+        S`<b>Applique.</b> \(y'=2x\sin x+x^2\cos x\).`,
+        S`<b>Erreur courante.</b> \(u'v'=2x\cos x\) n'est pas la dérivée d'un produit.`,
+        S`<b>Vérification à \(x=\pi\).</b> \(y'(\pi)=0+\pi^2(-1)\approx-9.87\). Le graphique traverse l'axe en \(\pi\) en descendant fortement ✓`],
+      S`\(y'=2x\sin x+x^2\cos x\)`,
+      plane({ view: { xmin: -0.3, xmax: 4.2, ymin: -8, ymax: 6 }, curves: [{ f: (x) => x * x * Math.sin(x), a: 0, b: 4.2, color: "violet", label: "y = x² sin x" }, { f: (x) => -PI * PI * (x - PI), a: 2.6, b: 3.8, color: "green", label: "pente −π²" }], points: [{ x: PI, y: 0, label: "(π, 0)", color: "red" }], step: { x: 0.5, y: 2 } })],
     ["La dérivée de tan x", S`Applique la règle du quotient à \(\tan x=\frac{\sin x}{\cos x}\).`,
-      [S`\(\frac{\cos x\cdot\cos x-\sin x\cdot(-\sin x)}{\cos^2x}=\frac{\cos^2x+\sin^2x}{\cos^2x}\).`, S`\(=\frac1{\cos^2x}=\sec^2x\).`],
+      [S`<b>Parties.</b> \(u=\sin x\), \(u'=\cos x\); \(v=\cos x\), \(v'=-\sin x\).`,
+        S`<b>Règle du quotient.</b> \(\dfrac{u'v-uv'}{v^2}=\dfrac{\cos x\cdot\cos x-\sin x\cdot(-\sin x)}{\cos^2x}=\dfrac{\cos^2x+\sin^2x}{\cos^2x}\).`,
+        S`<b>Identité de Pythagore.</b> \(\sin^2x+\cos^2x=1\), donc la dérivée est \(\dfrac1{\cos^2x}=\sec^2x\).`,
+        S`<b>Interprète.</b> \(\sec^2x\ge1\gt0\) : \(\tan x\) est croissante sur chaque branche, jamais plus lentement qu'avec une pente de 1 (en \(x=0,\pm\pi,\ldots\)).`,
+        S`<b>Vérification.</b> À \(x=\frac\pi4\) : \(\sec^2\frac\pi4=\frac{1}{(\sqrt2/2)^2}=2\). Sécante : \(\frac{\tan(0.786398)-1}{0.001}\approx2.002\) ✓`],
       S`\(\frac{d}{dx}\tan x=\sec^2x\), toujours positive : tan x est croissante sur chaque branche`,
-      plane({ view: { xmin: -4.6, xmax: 4.6, ymin: -4, ymax: 4 }, curves: [{ f: Math.tan, a: -4.6, b: -PI / 2 - 0.05, color: "violet" }, { f: Math.tan, a: -PI / 2 + 0.05, b: PI / 2 - 0.05, color: "violet" }, { f: Math.tan, a: PI / 2 + 0.05, b: 4.6, color: "violet" }], vlines: [{ x: -PI / 2, color: "red", dash: true }, { x: PI / 2, color: "red", dash: true }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -4.6, xmax: 4.6, ymin: -4, ymax: 4 }, curves: [{ f: Math.tan, a: -4.6, b: -PI / 2 - 0.05, color: "violet" }, { f: Math.tan, a: -PI / 2 + 0.05, b: PI / 2 - 0.05, color: "violet", label: "y = tan x" }, { f: Math.tan, a: PI / 2 + 0.05, b: 4.6, color: "violet" }, { f: (x) => 1 + 2 * (x - PI / 4), a: 0, b: 1.4, color: "green", label: "pente 2" }], vlines: [{ x: -PI / 2, color: "red", dash: true }, { x: PI / 2, color: "red", dash: true }], points: [{ x: PI / 4, y: 1, label: "(π/4, 1)", color: "red" }], step: { x: 1, y: 1 } })],
     ["Une dérivée d'ordre élevé", S`Trouve \(\dfrac{d^{10}}{dx^{10}}\cos x\).`,
-      [S`\(10=4\cdot2+2\) : deux étapes dans le cycle à partir de \(\cos x\).`, S`\(\cos x\to-\sin x\to-\cos x\).`],
-      S`\(-\cos x\)`],
+      [S`<b>Le cycle.</b> En dérivant plusieurs fois : \(\cos x\to-\sin x\to-\cos x\to\sin x\to\cos x\). Après 4 étapes, on revient au point de départ.`,
+        S`<b>Utilise le reste.</b> \(10=4\cdot2+2\) : deux cycles complets (qui ne changent rien) plus 2 étapes.`,
+        S`<b>Deux étapes à partir de \(\cos x\).</b> \(\cos x\to-\sin x\to-\cos x\).`,
+        S`<b>Résultat.</b> \(\dfrac{d^{10}}{dx^{10}}\cos x=-\cos x\).`,
+        S`<b>Vérification.</b> ${tv(["ordre", "0", "1", "2", "3", "4", "…", "8", "9", "10"], ["dérivée", "\\(\\cos x\\)", "\\(-\\sin x\\)", "\\(-\\cos x\\)", "\\(\\sin x\\)", "\\(\\cos x\\)", "…", "\\(\\cos x\\)", "\\(-\\sin x\\)", "\\(-\\cos x\\)"])} ✓`],
+      S`\(-\cos x\)`,
+      plane({ view: { xmin: -0.3, xmax: 6.6, ymin: -1.5, ymax: 1.5 }, curves: [{ f: Math.cos, a: 0, b: 2 * PI, color: "violet", label: "y = cos x" }, { f: (x) => -Math.cos(x), a: 0, b: 2 * PI, color: "blue", label: "dérivée 10e : −cos x" }], step: { x: 0.5, y: 0.5 } })],
   ]),
 
   practice([

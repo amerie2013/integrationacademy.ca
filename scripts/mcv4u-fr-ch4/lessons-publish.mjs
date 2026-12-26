@@ -3,6 +3,7 @@
 //   node scripts/mcv4u-fr-ch4/lessons-publish.mjs --all --apply   -> écrit titre + blocs, ligne repérée par l'ID fixe
 // Ligne absente : insertion (position = 4·100 + k). Ligne présente : mise à jour du titre et des blocs (sauvegarde avant).
 // Pas de mode --preview (les fichiers de prévisualisation masquent la base de données).
+import { fitAll } from "../mcf3m/fit.mjs";
 import { createClient } from "@supabase/supabase-js";
 import { readFileSync, readdirSync, writeFileSync, mkdirSync } from "fs";
 import { pathToFileURL } from "url";
@@ -28,7 +29,7 @@ for (const n of names) {
   const file = n.endsWith(".mjs") ? n : n + ".mjs";
   const M = await import(pathToFileURL(join(DIR, file)).href);
   const E = await import(pathToFileURL(join(EN, file)).href);
-  const blocks = M.blocks(), eb = E.blocks();
+  const blocks = fitAll(M.blocks()), eb = E.blocks();
   const same = blocks.length === eb.length && wl(blocks) === wl(eb) && blocks.every((b, i) => b.type === eb[i].type);
   if (!same) mismatch++;
   const k = Number(file.match(/_(\d+)\.mjs$/)[1]);

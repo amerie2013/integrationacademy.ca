@@ -3,6 +3,7 @@
 // tangentes et extremums de fonctions logarithmiques
 import { intro, section, keyIdea, widget, examples, practice, wrapUp, watchOut, table, q, num, choice, hard, plane } from "./lib.mjs";
 import { lessonId } from "../mcv4u-fr/common.mjs";
+import { chart } from "../mcv4u-fr-ch3/csign.mjs";
 
 export const TITLE = "5.2 Le logarithme naturel et sa dérivée";
 export const ID = lessonId(5, 2);
@@ -61,22 +62,45 @@ export const blocks = () => [
 
   examples([
     ["Résoudre avec ln", S`Résous \(e^{2x}=7\).`,
-      [S`Prends le ln des deux membres : \(2x=\ln7\).`],
-      S`\(x=\frac{\ln7}{2}\approx0.973\)`],
+      [S`<b>Idée.</b> \(\ln\) défait \(e^{(\ )}\) : \(\ln(e^u)=u\). Appliquer \(\ln\) aux deux membres fait descendre l'exposant.`,
+        S`<b>Prends ln.</b> \(\ln(e^{2x})=\ln7\Rightarrow2x=\ln7\).`,
+        S`<b>Résous.</b> \(x=\dfrac{\ln7}{2}\approx\dfrac{1.9459}{2}\approx0.973\).`,
+        S`<b>Vérification.</b> \(e^{2(0.973)}=e^{1.946}\approx7.00\) ✓`,
+        S`<b>Graphiquement.</b> La solution est là où la courbe \(y=e^{2x}\) rencontre la droite \(y=7\).`],
+      S`\(x=\frac{\ln7}{2}\approx0.973\)`,
+      plane({ view: { xmin: -1, xmax: 1.6, ymin: -1, ymax: 10 }, curves: [{ f: (x) => Math.exp(2 * x), color: "violet", label: "y = e²ˣ" }], lines: [{ m: 0, b: 7, color: "green", label: "y = 7", lx: -0.8 }], points: [{ x: Math.log(7) / 2, y: 7, label: "(0.973, 7)", color: "red" }], step: { x: 0.5, y: 1 } })],
     ["Deux dérivées", S`Dérive \(y=\ln(3x)\) et \(y=\ln(x^2+1)\).`,
-      [S`\(\ln(3x)=\ln3+\ln x\Rightarrow y'=\frac1x\).`, S`Règle de dérivation en chaîne : \(\frac{2x}{x^2+1}\).`],
-      S`\(\frac1x\) et \(\frac{2x}{x^2+1}\)`],
+      [S`<b>Règle.</b> \(\frac{d}{dx}\ln x=\frac1x\), et par la dérivation en chaîne, \(\frac{d}{dx}\ln(g(x))=\frac{g'(x)}{g(x)}\).`,
+        S`<b>Première.</b> Loi des logarithmes : \(\ln(3x)=\ln3+\ln x\), et \(\ln3\) est une constante, donc \(y'=\frac1x\). (La dérivation en chaîne concorde : \(\frac{3}{3x}=\frac1x\).)`,
+        S`<b>Deuxième.</b> \(g=x^2+1\), \(g'=2x\) : \(y'=\dfrac{2x}{x^2+1}\).`,
+        S`<b>Interprète la première.</b> \(\ln(3x)\) est \(\ln x\) déplacée de \(\ln3\approx1.10\) vers le haut; un déplacement ne change pas les pentes.`,
+        S`<b>Vérifie la deuxième.</b> À \(x=1\) : \(\frac{2}{2}=1\). Sécante : \(\frac{\ln(2.0201)-\ln2}{0.01}\approx1.00\) ✓`],
+      S`\(\frac1x\) et \(\frac{2x}{x^2+1}\)`,
+      plane({ view: { xmin: -0.2, xmax: 4, ymin: -2, ymax: 3 }, curves: [{ f: (x) => Math.log(3 * x), a: 0.05, b: 4, color: "violet", label: "y = ln(3x)" }, { f: Math.log, a: 0.05, b: 4, color: "gray", label: "y = ln x" }, { f: (x) => Math.log(x * x + 1), a: 0, b: 4, color: "blue", label: "y = ln(x² + 1)" }], step: { x: 0.5, y: 1 } }, "ln(3x) est ln x déplacée de ln 3 vers le haut : mêmes pentes")],
     ["Une tangente qui passe par l'origine", S`Trouve la tangente à \(y=\ln x\) en \(x=e\).`,
-      [S`Point \((e,1)\); pente \(\frac1e\).`, S`\(y-1=\frac1e(x-e)\Rightarrow y=\frac xe\).`],
+      [S`<b>Point.</b> \(\ln e=1\) : le point \((e,1)\approx(2.718,1)\).`,
+        S`<b>Pente.</b> \(y'=\frac1x\), donc \(m=\frac1e\approx0.368\).`,
+        S`<b>Équation.</b> \(y-1=\frac1e(x-e)=\frac xe-1\Rightarrow y=\dfrac{x}{e}\).`,
+        S`<b>Interprète.</b> La tangente passe par l'origine. C'est l'image miroir de l'exemple 4 de 5.1 : \(\ln x\) et \(e^x\) sont symétriques par rapport à \(y=x\), et leurs tangentes \(y=\frac xe\) et \(y=ex\) aussi.`,
+        S`<b>Vérification.</b> À \(x=e\) : \(\frac ee=1\) ✓`],
       S`\(y=\frac{x}{e}\), qui passe par l'origine`,
-      plane({ view: { xmin: -0.5, xmax: 7, ymin: -2, ymax: 3 }, curves: [{ f: Math.log, a: 0.05, b: 7, color: "violet" }, { f: (x) => x / E, color: "green", a: 0, b: 7 }], points: [{ x: E, y: 1, label: "(e, 1)", color: "red" }], step: { x: 1, y: 1 } })],
+      plane({ view: { xmin: -0.5, xmax: 7, ymin: -2, ymax: 3 }, curves: [{ f: Math.log, a: 0.05, b: 7, color: "violet", label: "y = ln x" }, { f: (x) => x / E, color: "green", a: 0, b: 7, label: "y = x/e" }], points: [{ x: E, y: 1, label: "(e, 1)", color: "red" }], step: { x: 1, y: 1 } })],
     ["Un minimum", S`Trouve le minimum de \(f(x)=x\ln x\), \(x\gt0\).`,
-      [S`\(f'=\ln x+x\cdot\frac1x=\ln x+1=0\Rightarrow x=e^{-1}\).`, S`\(f(e^{-1})=-e^{-1}\); \(f'\) passe de \(-\) à \(+\).`],
+      [S`<b>Règle du produit.</b> \(f'(x)=(1)\ln x+x\cdot\frac1x=\ln x+1\).`,
+        S`<b>Nombre critique.</b> \(\ln x+1=0\Rightarrow\ln x=-1\Rightarrow x=e^{-1}=\frac1e\approx0.368\).`,
+        S`<b>Classe.</b> ${chart({ from: [0, "0"], cuts: [[1 / E, "\\frac1e"]], d: ["f'(x)", (x) => Math.log(x) + 1] })}`,
+        S`<b>Valeur minimale.</b> \(f\left(\frac1e\right)=\frac1e\ln\frac1e=\frac1e(-1)=-\frac1e\approx-0.368\).`,
+        S`<b>Vérification.</b> \(f(0.3)=0.3\ln0.3\approx-0.361\) et \(f(0.4)\approx-0.367\) : les deux sont au-dessus de \(-0.368\) ✓`],
       S`minimum \(\left(\frac1e,-\frac1e\right)\approx(0.368,-0.368)\)`,
-      plane({ view: { xmin: -0.2, xmax: 2.5, ymin: -0.6, ymax: 2.2 }, curves: [{ f: (x) => x * Math.log(x), a: 0.005, b: 2.5, color: "violet" }], points: [{ x: 1 / E, y: -1 / E, label: "min (1/e, −1/e)", color: "red" }, { x: 1, y: 0, label: "(1, 0)", color: "blue" }], step: { x: 0.5, y: 0.5 } })],
+      plane({ view: { xmin: -0.2, xmax: 2.5, ymin: -0.6, ymax: 2.2 }, curves: [{ f: (x) => x * Math.log(x), a: 0.005, b: 2.5, color: "violet", label: "f(x) = x ln x" }], points: [{ x: 1 / E, y: -1 / E, label: "min (1/e, −1/e)", color: "red" }, { x: 1, y: 0, label: "(1, 0)", color: "blue" }], step: { x: 0.5, y: 0.5 } })],
     ["Un logarithme de base 10", S`Trouve la pente de \(y=\log x\) (base 10) en \(x=10\).`,
-      [S`\(\log x=\frac{\ln x}{\ln10}\Rightarrow y'=\frac{1}{x\ln10}\).`, S`En 10 : \(\frac{1}{10\ln10}\).`],
-      S`environ 0.0434`],
+      [S`<b>Changement de base.</b> \(\log x=\dfrac{\ln x}{\ln10}\), et \(\frac{1}{\ln10}\) n'est qu'une constante (environ 0.434).`,
+        S`<b>Dérive.</b> \(y'=\dfrac{1}{\ln10}\cdot\dfrac1x=\dfrac{1}{x\ln10}\).`,
+        S`<b>À \(x=10\).</b> \(\dfrac{1}{10\ln10}\approx\dfrac{1}{23.026}\approx0.0434\).`,
+        S`<b>Interprète.</b> \(\log x\) est \(\ln x\) comprimée verticalement par 0.434, donc ses pentes sont 0.434 fois aussi grandes.`,
+        S`<b>Vérification.</b> \(\frac{\log10.01-\log10}{0.01}=\frac{0.000434}{0.01}\approx0.0434\) ✓`],
+      S`environ 0.0434`,
+      plane({ view: { xmin: 0, xmax: 20, ymin: -1, ymax: 3.2 }, curves: [{ f: Math.log, a: 0.3, b: 20, color: "gray", label: "y = ln x" }, { f: Math.log10, a: 0.3, b: 20, color: "violet", label: "y = log x" }, { f: (x) => 1 + 0.0434 * (x - 10), a: 3, b: 17, color: "green", label: "pente 0.0434" }], points: [{ x: 10, y: 1, label: "(10, 1)", color: "red" }], step: { x: 2, y: 0.5 } })],
   ]),
 
   practice([
