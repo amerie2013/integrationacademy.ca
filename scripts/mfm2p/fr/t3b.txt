@@ -1,0 +1,500 @@
+971|Résoudre par élimination
+972|<strong>Aperçu.</strong> L'élimination (aussi appelée méthode de l'addition) consiste à <em>additionner ou soustraire</em> les deux équations pour qu'une variable s'annule; il reste alors une seule équation à résoudre. C'est la méthode la plus efficace quand les deux équations sont sous la forme générale {1} et qu'aucune variable ne s'isole facilement
+973|Écris les deux équations sous la forme générale, avec les termes semblables alignés
+974|Au besoin, multiplie une équation ou les deux pour que les coefficients d'une variable deviennent <strong>égaux</strong> ou <strong>opposés</strong>
+975|<strong>Additionne</strong> les équations si les coefficients sont opposés; <strong>soustrais</strong>-les s'ils sont égaux
+976|Résous l'équation à une variable qui reste, puis substitue de nouveau
+977|Vérifie le couple dans les deux équations de départ
+978|On additionne les lignes : {1} et {2} s'annulent, et il reste {3}
+979|Si les <em>deux</em> variables s'annulent : un énoncé <strong>faux</strong> (p. ex. {1}) veut dire <strong>aucune solution</strong>; un énoncé <strong>vrai</strong> (p. ex. {2}) veut dire une <strong>infinité</strong> de solutions
+980|Droites parallèles : les deux variables s'annulent et il reste une ligne fausse comme {1}
+981|Choisis toi-même les multiplicateurs. Essaie d'annuler une variable
+982|Solution : (4, 2)
+983|Solution : (1, 2)
+984|Additionner pour éliminer (coefficients opposés)
+985|Les coefficients de {1} sont {2} et {3} — opposés, donc on <strong>additionne</strong> : {4}
+986|{1}; on substitue dans {2} : {3}
+987|Soustraire pour éliminer (coefficients égaux)
+988|Les coefficients de {1} sont égaux — on <strong>soustrait</strong> : {2}
+989|{1}; ensuite, {2}
+990|Multiplier d'abord une équation
+991|On multiplie la deuxième par 2 : {1}
+992|On soustrait de la première : {1}
+993|Multiplier les deux équations
+994|On élimine {1} : on multiplie la première par 2 et la deuxième par 3 → {2} et {3}
+995|On soustrait : {1}
+996|Les deux variables s'annulent → aucune solution
+997|On multiplie la première par 2 : {1}
+998|On compare avec {1} : les côtés gauches sont pareils, mais {2}
+999|contradiction → <strong>aucune solution</strong> (droites parallèles)
+1000|On additionne : {1}. <em>Réponse : {2}.</em>
+1001|On soustrait : {1}, puis {2}. <em>Réponse : {3}.</em>
+1002|×3 la deuxième → {1}, on additionne : {2}. <em>Réponse : {3}.</em>
+1003|×2 et ×3 → {1}; on soustrait : {2}. <em>Réponse : {3}.</em>
+1004|Multiplier seulement une <em>partie</em> d'une équation — il faut multiplier <strong>chaque</strong> terme
+1005|Additionner quand il faut soustraire (ou l'inverse) — surveille les signes
+1006|Éliminer une variable, mais oublier de substituer de nouveau pour trouver l'autre
+1007|Quand l'élimination est-elle la meilleure méthode?
+1008|Quand les deux équations sont sous la forme générale et qu'aucune variable n'est déjà isolée
+1009|Faut-il additionner ou soustraire?
+1010|On additionne si les coefficients sont opposés; on soustrait s'ils sont égaux
+1011|Et si aucun coefficient ne correspond?
+1012|On multiplie une équation ou les deux pour créer une paire, puis on élimine
+1013|Que faire après avoir éliminé une variable?
+1014|On trouve l'autre, puis on substitue de nouveau pour finir
+1015|Que veulent dire {1} et {2}?
+1016|{1} : une infinité de solutions. {2} : aucune solution
+1017|Substitution ou élimination?
+1018|La substitution quand une variable est isolée; l'élimination pour des systèmes sous la forme générale
+1019|Résous {1} et {2} par élimination
+1020|On élimine {1} : on multiplie la première équation par {2} et la deuxième par {3} : {4} et {5}
+1021|On additionne : {1}
+1022|Cafés et muffins
+1023|{1} cafés et {2} muffins coûtent {3}. {4} cafés et {5} muffins coûtent {6}. Trouve le prix de chacun
+1024|Soit {1} et {2} les prix : {3} et {4}
+1025|On rend égaux les coefficients de {1} : on multiplie la première équation par {2} et la deuxième par {3} : {4} et {5}
+1026|café {1}, muffin {2}
+1027|Additionne les équations
+1028|additionner
+1029|Multiplie pour rendre égaux les termes en y
+1030|multiplier les deux
+1031|Double la première équation
+1032|cas particulier
+1033|Combien de solutions a {1}, {2}?
+1034|{1} et {2} : le même côté gauche ne peut pas être égal à la fois à {3} et à {4}. Droites parallèles — aucune solution
+3150|L'\textbf{élimination} consiste à additionner ou à soustraire les équations pour qu'une variable s'annule
+3151|On aligne les équations sous la forme {1}
+3152|Si les coefficients d'une variable sont \emph{opposés}, on \textbf{additionne}; s'ils sont \emph{égaux}, on \textbf{soustrait}
+3153|Si rien ne correspond, on \textbf{multiplie} d'abord une équation (ou les deux) pour créer une paire
+3154|On trouve la variable qui reste, puis on substitue de nouveau
+3155|L'\textbf{élimination} consiste à additionner ou à soustraire les équations pour annuler une variable, après une multiplication au besoin
+3156|Aligne les équations, rends opposés les coefficients d'une variable, additionne pour l'éliminer, puis résous
+3157|Quand la choisir
+3158|L'élimination est pratique quand aucune variable n'est déjà isolée
+3159|Additionner pour éliminer
+3160|On additionne : {1}; ensuite, {2}. Solution {3}
+3161|Additionner ({1} opposés)
+3162|Coefficients opposés
+3163|Multiplier une équation
+3164|On multiplie la première par {1} : {2}. On soustrait la deuxième : {3}; ensuite, {4}. Solution {5}
+3165|Multiplier les deux équations
+3166|{1} et {2} : {3} et {4}. On soustrait : {5}; ensuite, {6}. Solution {7}
+3167|On multiplie la deuxième par {1} : {2} --- identique à la première. \textbf{Une infinité de solutions}
+3168|On multiplie la première par {1} : {2}, mais la deuxième dit {3}. Comme {4}, \textbf{aucune solution}
+3169|Deux adultes et trois enfants paient 31~\$; un adulte et deux enfants paient 18~\$. Trouve chaque prix
+3170|{1}, {2}. On multiplie la deuxième par {3} : {4}. On soustrait la première : {5}, puis {6}. Adulte 8~\$, enfant 5~\$
+3171|2e × 2
+3172|Multiplier les deux (plus difficile)
+3173|Résous par élimination : {1} et {2}
+3174|Trois stylos et deux gommes coûtent 13~\$; un stylo et deux gommes coûtent 7~\$. Trouve chaque prix
+3175|On additionne : {1}, {2} : {3}
+3176|On soustrait : {1}, {2} : {3}
+3177|{1} la première, on soustrait : {2}, {3} : {4}
+3178|Une infinité de solutions (la deuxième {1} la première)
+3179|Aucune solution ({1} ne peut pas être égal à la fois à {2} et à {3})
+3180|stylos
+3181|On soustrait : {1} stylo 3~\$, gomme 2~\$
+3182|{1} la deuxième, on soustrait : {2}, {3} : {4}
+3183|{1} : {2}, {3}; on soustrait {4}, {5} : {6}
+3184|Simplifier, aligner, éliminer
+3185|On met les deux sous la forme {1}. Première : {2}
+3186|Deuxième : {1} devient {2}
+3187|Les termes en {1} sont opposés, donc on additionne les équations : {2} et {3}
+3188|On revient à {1} : {2}, donc {3} et {4}
+3189|Vérification dans la première équation telle que donnée : {1} et {2}
+3190|Des nombres décimaux dans les deux équations
+3191|Résous {1} et {2}
+3192|On multiplie les deux équations par {1} : {2} et {3}
+3193|On rend égaux les termes en {1} : on multiplie la première par {2} et la deuxième par {3} : {4} et {5}
+3194|On revient : {1}, donc {2} et {3}
+3195|L'addition de {1} et {2} donne {3}. Trouve {4}, {5}, {6} et {7}
+3196|Les deux balances montrent la masse de boîtes ({1}) et de conserves ({2}). Trouve la masse d'une boîte et d'une conserve
+3197|boîte {1} kg, conserve {2} kg
+3198|balance 1
+3199|balance 2
+3200|Montre que {1} et {2} ne peuvent jamais avoir exactement une solution. Quelle valeur de {3} donne une infinité de solutions?
+3201|Les deux pentes sont {1}; {2}
+4526|Résous par élimination : {1}, {2}
+4527|Pour éliminer {1} dans {2} et {3}, par quoi multiplies-tu la deuxième équation?
+4528|Quand est-ce qu'*additionner* les équations élimine une variable, et quand faut-il *soustraire*?
+4529|Crée un système où il faut multiplier les *deux* équations avant d'éliminer une variable
+4530|Explique pourquoi multiplier une équation par un nombre non nul ne change pas sa solution
+4531|Pendant une élimination, tu obtiens {1}. Explique ce que cela veut dire pour le système
+4532|Un théâtre vend {1} billets pour {2} dollars; un adulte paie 9 dollars et un enfant, 5 dollars. Utilise l'élimination pour trouver combien de billets de chaque sorte ont été vendus
+4533|Deux cafés et un muffin coûtent 11 dollars; un café et un muffin coûtent 7 dollars. Trouve chaque prix
+4534|Le graphique montre {1} et {2}. Le point d'intersection est difficile à lire. Trouve-le exactement par élimination, vérifie-le dans les deux équations et explique pourquoi l'élimination est ici un meilleur choix que le graphique
+4535|Un point d'intersection entre les lignes du quadrillage
+4536|Les prix de deux bouquets sont indiqués. Trouve par élimination le prix d'une rose et celui d'une tulipe. Trouve ensuite combien de bouquets différents de roses et de tulipes coûtent exactement {1} dollars
+4537|Deux bouquets
+4538|4 roses
+4539|3 tulipes
+4540|25 dollars
+4541|2 roses
+4542|5 tulipes
+4543|23 dollars
+5818|On additionne : {1}, {2}. Ensuite, {3} donne {4}
+5819|(4,-\frac{5}{2})
+5820|On multiplie la deuxième par {1} : {2}. On additionne : {3} et {4}
+5821|{1} et {2} : {3} et {4}. On soustrait : {5} et {6}
+5822|Pour éliminer {1} dans {2} et {3}, quels multiplicateurs conviennent?
+5823|{1} et {2}. On élimine des termes égaux en soustrayant
+5824|{1} et {2}, puis soustraire
+5825|{1} et {2}, puis additionner
+5826|Utilise le schéma en bandes. Quel est le prix d'un billet {1}, en dollars?
+5827|{1} et {2}. On soustrait : {3} et {4}
+5828|La somme des équations {1} et {2} est {3}. Trouve {4}
+5829|L'élimination d'une variable dans un système laisse {1}. Qu'est-ce qui est vrai?
+5830|{1} est faux, donc aucun point n'est sur les deux droites
+5831|Les droites sont perpendiculaires
+5832|Les droites se coupent en {1}
+5833|Les droites sont parallèles
+5834|Les droites sont confondues
+5835|{1} et {2}. On additionne : {3} et {4}
+5836|{1}. On soustrait {2} : {3} et {4}
+5837|On soustrait : {1} et {2}. Ensuite, {3} donne {4}
+5838|On multiplie la première par {1} : {2}
+5839|Les droites du graphique sont {1} et {2}. Quelle est la coordonnée exacte en {3} du point d'intersection? Donne un nombre décimal
+5840|On multiplie la deuxième par {1} et on additionne : {2} et {3}
+5841|Soustraire {1} de {2} donne {3}
+5842|{1}, {2} et {3}
+5843|Résous {1} et {2}. Si {3} et {4}, que vaut {5}?
+5844|On additionne : {1} et {2}
+5845|Quelles opérations peut-on utiliser pour résoudre {1} et {2}?
+5846|{1} annule {2} quand on additionne, et {3} s'annule quand on soustrait
+5847|Multiplier la première par {1}, puis additionner
+5848|Multiplier la première par {1}, puis soustraire
+5849|Multiplier par {1} et {2}, puis soustraire
+5850|Les additionner telles quelles
+5851|Trois pommes et quatre poires coûtent {1} dollars. Cinq pommes et deux poires coûtent {2} dollars. Combien coûte une pomme, en dollars?
+5852|On multiplie la deuxième par {1} : {2}. On soustrait : {3} et {4}
+5853|{1} et {2}. On soustrait : {3}, {4}, {5} et {6}
+5854|Les masses sont en kg. Trouve la masse d'un bloc {1}
+5855|{1} et {2}. On multiplie la deuxième par {3} : {4}. On soustrait : {5} et {6}
+5856|On multiplie la deuxième par {1} : {2}. On soustrait : {3}, {4} et {5}
+5857|Quel système peut se résoudre en additionnant, sans rien multiplier?
+5858|Seuls {1} et {2} sont opposés
+5859|Trois stylos et {1} gommes coûtent {2} dollars; {3} stylo et {4} gommes coûtent {5} dollars. Combien de dollars coûte un stylo?
+5860|Pour éliminer en additionnant, les coefficients d'une variable doivent être :
+5861|opposés
+5862|tous deux positifs
+5863|tous deux 1
+5864|On peut multiplier un seul côté d'une équation
+5865|Il faut multiplier toute l'équation
+5866|On peut multiplier une équation par un nombre pour préparer l'élimination
+5867|Additionner {1} et {2} élimine {3}
+5868|Cela élimine {1}
+5869|Pour résoudre {1}, {2}, on pourrait :
+5870|multiplier la 1re par 3
+5871|soustraire les équations
+5872|multiplier la 2e par 2
+5873|additionner directement
+5874|L'élimination enlève une variable en additionnant ou en soustrayant
+5875|Si la soustraction donne {1}, le système n'a aucune solution
+5876|Quelles étapes aident à éliminer une variable?
+5877|multiplier une équation par une constante
+5878|additionner ou soustraire les équations
+5879|aligner les termes semblables
+5880|changer les variables
+5881|À partir de {1}, {2}, le prix d'un enfant {3} est :
+5882|Additionner {1} et {2} donne :
+5883|L'élimination et la substitution donnent la même solution
+5884|Associe chaque paire de coefficients à l'opération qui l'élimine
+5885|soustraire
+5886|Quand les coefficients sont égaux, il faut :
+5887|Pour résoudre {1}, {2} par élimination, on peut :
+5888|multiplier la 1re par 3 et la 2e par 2
+5889|obtenir {1} dans les deux
+5890|soustraire pour enlever {1}
+5891|additionner pour enlever {1}
+5892|Quelles paires s'éliminent en additionnant directement?
+1035|Résoudre des problèmes à l'aide de systèmes linéaires
+1036|nommer x et y
+1037|lire
+1038|deux équations
+1039|algèbre
+1040|vérifier l'histoire
+1041|🧩 Résoudre des problèmes à l'aide de systèmes linéaires
+1042|<strong>Aperçu.</strong> La vraie force des systèmes, c'est la modélisation. L'habileté à développer est la traduction : transforme un problème en mots en deux équations, résous avec la méthode de ton choix, puis interprète la réponse en contexte. Chaque graphique ci-dessous montre les deux conditions qui se rencontrent à la réponse
+1043|Un plan fiable
+1044|<strong>Définis</strong> clairement deux variables, avec leurs unités
+1045|<strong>Écris</strong> une équation par condition (en général deux)
+1046|<strong>Résous</strong> graphiquement, par substitution ou par élimination
+1047|<strong>Interprète et vérifie</strong> — la réponse a-t-elle du sens dans la situation?
+1048|Les quatre mêmes étapes fonctionnent pour tous les problèmes en mots
+1049|Construis les deux équations à partir de l'histoire, puis résous-les
+1050|Les nombres : 12 et 8
+1051|130 adultes, 70 enfants
+1052|5 L à 10 %, 15 L à 30 %
+1053|Longueur 11, largeur 7
+1054|Équilibre : n = 5, 30 $
+1055|Somme et différence
+1056|La somme de deux nombres est {1} et leur différence est {2}. Trouve-les
+1057|Soit {1} et {2} les nombres : {3}, {4}
+1058|On additionne : {1}, donc {2}
+1059|les nombres sont {1} et {2}
+1060|Vente de billets
+1061|Pour un spectacle, on vend {1} billets pour {2}. Un billet d'adulte coûte {3} et un billet d'enfant, {4}. Combien de billets de chaque sorte a-t-on vendus?
+1062|Soit {1}=adultes, {2}=enfants : {3}, {4}
+1063|{1} billets d'adulte et {2} billets d'enfant
+1064|Mélange
+1065|Combien de litres d'une solution acide à {1} et d'une solution à {2} faut-il pour obtenir {3} L à {4}?
+1066|Soit {1}=litres à 10 %, {2}=litres à 30 % : {3}, {4}
+1067|{1} L à 10 % et {2} L à 30 %
+1068|Dimensions d'un rectangle
+1069|Un rectangle a un périmètre de {1} et sa longueur est de {2} de plus que sa largeur. Trouve ses dimensions
+1070|Soit {1}=longueur, {2}=largeur : {3} (la moitié du périmètre), {4}
+1071|longueur {1}, largeur {2}
+1072|Point d'équilibre
+1073|Le coût d'un kiosque est {1} et son revenu est {2} pour {3} articles. Où est le point d'équilibre?
+1074|Le point d'équilibre est là où coût = revenu : {1}
+1075|point d'équilibre à {1} articles ({2})
+1076|La somme de deux nombres est {1} et leur différence est {2}. Trouve-les
+1077|{1}. <em>Réponse : 18 et 12.</em>
+1078|On vend {1} billets pour {2}; adulte {3}, enfant {4}. Combien de billets de chaque sorte?
+1079|{1}. <em>Réponse : 60 adultes, 40 enfants.</em>
+1080|Un rectangle a un périmètre de {1}; sa longueur est de {2} de plus que sa largeur. Trouve ses dimensions
+1081|{1} longueur {2}, largeur {3}. <em>Réponse : 13 sur 7.</em>
+1082|Combien de litres d'acide à {1} et à {2} faut-il pour obtenir {3} L à {4}?
+1083|{1}. <em>Réponse : 5 L de chacun.</em>
+1084|Coût {1}, revenu {2}. Trouve le nombre d'articles au point d'équilibre
+1085|{1} ({2}). <em>Réponse : 25 articles.</em>
+1086|Ne pas définir les variables (et leurs unités) avant d'écrire les équations
+1087|Écrire une seule équation quand le problème donne deux conditions
+1088|Résoudre l'algèbre, mais oublier de répondre à la question posée
+1089|Quelle est la première étape d'un problème en mots?
+1090|Définir clairement deux variables, avec leurs unités
+1091|Combien d'équations faut-il?
+1092|Une par condition — presque toujours deux pour deux inconnues
+1093|Quelle méthode choisir?
+1094|N'importe laquelle — la substitution si une variable est isolée, l'élimination pour la forme générale
+1095|Qu'est-ce que le « point d'équilibre »?
+1096|Le point où le coût est égal au revenu — ni profit ni perte
+1097|Comment savoir si ma réponse est raisonnable?
+1098|Elle doit convenir au contexte — pas de personnes, de longueurs ou de litres négatifs
+1099|On substitue la réponse dans les deux conditions de la situation réelle
+1100|x (L à 20 %)
+1101|y (L à 50 %)
+1102|Mélanger du jus
+1103|Combien de litres d'une boisson à {1} de jus et d'une boisson à {2} de jus faut-il pour obtenir {3} L d'une boisson à {4}?
+1104|Soit {1} L à {2} et {3} L à {4}. Volume : {5}
+1105|Jus pur : {1}
+1106|{1} L à {2}, {3} L à {4}
+1107|Bateau et courant
+1108|Un bateau parcourt {1} km dans le sens du courant en {2} h et revient à contre-courant en {3} h. Trouve la vitesse du bateau en eau calme et la vitesse du courant
+1109|Vitesse avec le courant : {1} km/h {2}. À contre-courant : {3} km/h {4}
+1110|bateau {1} km/h, courant {2} km/h
+1111|x + y = 5000 et 0.03x + 0.05y = 210
+1112|placement
+1114|2l + 2w = 54 et l = 2w + 3
+1115|rectangle
+1116|Le périmètre d'un rectangle est de {1} cm et sa longueur est de {2} cm de plus que le double de sa largeur. Trouve la longueur
+1117|Pose C = R
+1118|point d'équilibre
+1119|Le coût quotidien d'un camion de cuisine de rue est {1} et son revenu est {2} pour {3} repas. Combien de repas faut-il pour atteindre le point d'équilibre?
+3202|Des problèmes réels deviennent des systèmes quand on \textbf{définit deux variables} et qu'on \textbf{écrit deux équations}
+3203|Donne une variable à chaque inconnue; dis clairement ce que chacune représente
+3204|Traduis les deux conditions en deux équations
+3205|Résous par substitution ou par élimination --- la plus simple des deux
+3206|\textbf{Réponds en mots} et vérifie les nombres dans le problème
+3207|Deux inconnues, deux équations
+3208|Un problème à deux inconnues devient un système : donne une variable à chaque inconnue et écris deux équations
+3209|Résoudre au choix
+3210|Utilise la substitution ou l'élimination, selon les équations
+3211|Vérifier l'histoire
+3212|Assure-toi que la réponse a du sens avec les mots de départ, et pas seulement dans l'algèbre
+3213|{1}, {2}. On additionne : {3}, {4}. Les nombres sont {5} et {6}
+3214|Billets
+3215|Un billet d'adulte coûte 10~\$ et un billet d'enfant, 6~\$. On vend {1} billets pour 1640~\$. Combien de billets de chaque sorte?
+3216|{1}, {2}. À partir de la première, {3} : {4}, {5}
+3217|nombre
+3218|adulte
+3219|enfant
+3220|Pièces de monnaie
+3221|Une boîte de {1} pièces de 10 cents et de 25 cents contient 3.65~\$. Combien y a-t-il de pièces de chaque sorte?
+3222|{1}, {2}. On substitue {3} : {4}, {5}
+3223|pièces
+3224|valeur ($)
+3225|10 cents
+3226|25 cents
+3227|Rectangle
+3228|La longueur d'un rectangle est de {1} de plus que sa largeur et son périmètre est {2}. Trouve ses dimensions
+3229|{1}, {2}. Ensuite, {3}, {4}
+3230|Un repas combo
+3231|Deux burgers et trois frites coûtent 12~\$; trois burgers et une frite coûtent 11~\$. Trouve chaque prix
+3232|commande 1
+3233|commande 2
+3234|Quelle quantité d'acide à {1} et à {2} faut-il pour obtenir {3} L d'acide à {4}?
+3235|{1}, {2}. On substitue {3} : {4}, {5}. ({6} L à {7}, {8} L à {9}.)
+3236|acide (L)
+3237|Âges
+3238|Maria a quatre fois l'âge de son fils. Dans {1} ans, elle aura trois fois son âge. Trouve leurs âges
+3239|{1} et {2}. Donc {3}, {4}
+3240|maintenant
+3241|dans 5 ans
+3243|fils
+3244|Courant
+3245|Un canot parcourt {1} km dans le sens du courant en {2} h et {3} km à contre-courant en {4} h. Trouve la vitesse du canot et celle du courant
+3246|Vitesse avec le courant {1}; à contre-courant {2}. On additionne : {3} km/h, {4} km/h
+3247|vitesse
+3248|temps
+3249|distance
+3250|Revenu (plus difficile)
+3251|Un théâtre demande 12~\$ (adulte) et 8~\$ (élève). Un soir, {1} personnes ont payé 5200~\$ en tout. Combien de personnes de chaque sorte?
+3252|personnes
+3253|élève
+3254|Un billet d'adulte coûte 9~\$ et un billet d'enfant, 5~\$. On vend {1} billets pour 1090~\$. Combien de billets de chaque sorte?
+3255|Une boîte de {1} pièces de 10 cents et de 5 cents contient 1.85~\$. Combien y a-t-il de pièces de chaque sorte?
+3256|La longueur d'un rectangle est le double de sa largeur et son périmètre est {1}. Trouve ses dimensions
+3257|Trois cafés et deux muffins coûtent 13~\$; un café et deux muffins coûtent 7~\$. Trouve chaque prix
+3258|Quelle quantité de solution à {1} et à {2} faut-il pour obtenir {3} L d'une solution à {4}?
+3259|Un père a trois fois l'âge de sa fille; dans {1} ans, il aura le double de son âge. Trouve leurs âges
+3260|Un avion parcourt {1} km avec le vent en {2} h et {3} km contre le vent en {4} h. Trouve la vitesse de l'avion et celle du vent
+3261|La somme de deux nombres est {1}; le plus grand est de {2} de plus que le plus petit. Trouve-les
+3262|En solde, {1} chandails et {2} chapeaux coûtent 70~\$; {3} chandails et {4} chapeaux coûtent 50~\$. Trouve chaque prix
+3263|Un test compte {1} questions qui valent {2} ou {3} points chacune, pour un total de {4} points. Combien y a-t-il de questions de chaque sorte?
+3264|Deux angles sont complémentaires (somme de {1}) et l'un mesure {2} de plus que l'autre. Trouve-les
+3265|Un placement de 5000~\$ est partagé entre des comptes à {1} et à {2}, et rapporte 210~\$ d'intérêt. Quel montant est dans chaque compte?
+3266|On soustrait : {1} cafés {2} café 3~\$, muffin 2~\$
+3267|On soustrait : {1} chandails {2} chandail 10~\$, chapeau 15~\$
+3268|{1}, {2} (à 3 points), {3} (à 1 point)
+3269|Deux vitesses, un trajet
+3270|Un autobus fait une partie d'un trajet de {1} km à {2} km/h et le reste à {3} km/h. Le trajet dure {4} heures. Combien de temps roule-t-il à chaque vitesse?
+3271|Soit {1} le nombre d'heures à {2} km/h et {3} le nombre d'heures à {4} km/h
+3272|Temps : {1}. Distance : {2}
+3273|À partir de la première, {1}. On substitue : {2}
+3274|On développe : {1}, donc {2} et {3}
+3275|{1} h à {2} km/h et {3} h à {4} km/h
+3276|Un mélange à prix fixé
+3277|Une boutique mélange des noix à {1} dollars le kg et des raisins secs à {2} dollars le kg pour obtenir {3} kg de mélange du randonneur à {4} dollars le kg. Quelle quantité de chacun faut-il?
+3278|Soit {1} le nombre de kg de noix et {2} le nombre de kg de raisins secs
+3279|Masse : {1}. Valeur : {2}
+3280|On multiplie l'équation de la masse par {1} : {2}
+3281|On soustrait : {1}, donc {2}
+3282|{1} kg de noix et {2} kg de raisins secs
+3283|noix
+3284|raisins
+3285|mélange
+3286|Un avion parcourt {1} km avec le vent en {2} h et revient contre le vent en {3} h. Trouve la vitesse de l'avion en air calme et la vitesse du vent
+3287|avion {1} km/h, vent {2} km/h
+3288|Un pot contient {1} pièces, toutes de un dollar ou de deux dollars, d'une valeur de {2} dollars. Combien y a-t-il de pièces de chaque sorte?
+3289|{1} pièces de un dollar et {2} pièces de deux dollars
+3290|On partage {1} dollars entre deux fonds qui rapportent {2} et {3} par an. L'intérêt après un an est de {4} dollars. Quel montant est dans chaque fonds?
+3291|{1} dollars à {2}, {3} dollars à {4}
+3292|Le périmètre du grand rectangle est de {1} cm et celui du petit morceau de gauche est de {2} cm. Trouve {3} et {4}
+3293|On mélange une solution salée à {1} et une solution salée à {2} pour obtenir {3} mL d'une solution à {4}. Quelle quantité de chacune faut-il?
+3294|{1} mL à {2}, {3} mL à {4}
+4544|Définis deux variables pour : « Un billet d'adulte coûte 10 dollars, un billet d'enfant 6 dollars, et on en a vendu 150 pour 1260 dollars. »
+4545|Écris un système pour : « On partage 5000 dollars entre des comptes à {1} et à {2}, pour un intérêt total de {3} dollars. »
+4546|Pourquoi est-il important de dire ce que représente chaque variable (avec ses unités) avant d'écrire les équations?
+4547|Un problème donne une seule équation pour deux inconnues. Qu'est-ce que cela implique pour la solution?
+4548|Décris les quatre étapes pour résoudre un problème en mots à l'aide d'un système linéaire
+4549|Explique comment tu vérifierais qu'une solution a du sens dans son contexte
+4550|Un bateau parcourt {1} km dans le sens du courant en {2} h et la même distance à contre-courant en {3} h. Trouve la vitesse du bateau et celle du courant
+4551|Le coût d'un vendeur est {1} et son revenu est {2}. Trouve le nombre d'articles {3} au point d'équilibre
+4552|Quelle quantité d'une solution à {1} et d'une solution à {2} faut-il mélanger pour obtenir {3} L d'une solution à {4}?
+4553|Deux robinets remplissent des réservoirs, comme le montre le tableau. Le réservoir A contient déjà de l'eau quand on ouvre le robinet A; le réservoir B est vide au départ. Écris un système, trouve quand les réservoirs contiennent la même quantité et trouve combien d'eau il y a alors dans chacun
+4554|L'eau dans deux réservoirs
+4555|Un bateau descend une rivière sur {1} km en {2} heures et met {3} heures à revenir. Remplis un tableau comme celui de la figure, écris un système et trouve la vitesse du bateau et celle du courant. Trouve ensuite jusqu'où le bateau pourrait descendre la rivière et revenir en {4} heures en tout
+4556|Descendre et remonter la rivière
+4557|temps (min)
+4558|réservoir A (L)
+4559|réservoir B (L)
+5893|À une foire, on a vendu {1} billets pour {2} dollars. Un adulte a payé {3} dollars et un enfant, {4} dollars. Combien de billets d'adulte a-t-on vendus?
+5894|{1} et {2}. {3} donne {4} et {5}
+5895|Le tableau décrit un pot de pièces de monnaie. Combien y a-t-il de pièces de 25 cents?
+5896|Un bateau parcourt {1} km dans le sens du courant en {2} h et revient en {3} h. Quelle est la vitesse du courant, en km/h?
+5897|Combien de litres de jus à {1} mélange-t-on avec du jus à {2} pour obtenir {3} L de jus à {4}?
+5898|On partage {1} dollars entre des comptes à {2} et à {3}. L'intérêt pour un an est de {4} dollars. Quel montant est placé à {5}, en dollars?
+5899|{1} et {2}. {3} donne {4}
+5900|Un père a {1} ans de plus que sa fille. Dans {2} ans, il aura le double de son âge. Quel système est correct?
+5901|Dans {1} ans, les deux auront {2} ans de plus : {3} et {4}
+5902|Un père a {1} ans de plus que sa fille. Dans {2} ans, il aura le double de son âge. Quel âge a la fille maintenant?
+5903|Le périmètre du triangle isocèle est de {1} cm. Chaque côté égal mesure {2} cm de plus que la base. Quelle est la longueur de la base, en cm?
+5904|Deux trains quittent en même temps des villes situées à {1} km l'une de l'autre et roulent l'un vers l'autre à {2} km/h et à {3} km/h. Après combien d'heures se croisent-ils?
+5905|Quatre chaises et une table coûtent {1} dollars. Six chaises et deux tables coûtent {2} dollars. Combien coûte une table, en dollars?
+5906|Un test compte {1} questions qui valent {2} ou {3} points, pour un total de {4} points. Combien de questions valent {5} points?
+5907|Une ferme a des poules et des chèvres : {1} têtes et {2} pattes. Quels énoncés sont vrais?
+5908|{1} avec {2} donne {3} et {4}
+5909|Il y a {1} chèvres
+5910|Il y a {1} poules
+5911|La somme des chiffres d'un nombre à deux chiffres est {1}. Le chiffre des dizaines est de {2} de plus que celui des unités. Quel est ce nombre?
+5912|{1} et {2}. On additionne : {3}, {4} et {5}. Le nombre est {6}
+5913|Un forfait de téléphone demande des frais fixes plus un coût par Go. La facture est de {1} dollars pour {2} Go et de {3} dollars pour {4} Go. Quels sont les frais fixes, en dollars?
+5914|{1} et {2}. On soustrait : {3}, {4} et {5}
+5915|On mélange du café à {1} dollars le kg et du café à {2} dollars le kg pour obtenir {3} kg à {4} dollars le kg. Combien de kilogrammes du café à {5} dollars utilise-t-on?
+5916|Le graphique montre deux comptes d'épargne. Dans combien de semaines les soldes seront-ils égaux?
+5917|Le système {1}, {2} peut décrire une vraie vente de billets
+5918|{1} donne {2}, ce qui est plus que les {3} billets
+5919|Deux angles sont complémentaires (leur somme est de {1} degrés). L'un mesure {2} degrés de plus que la moitié de l'autre. Quelle est la mesure du plus grand, en degrés?
+5920|Une cycliste roule à {1} km/h, puis marche à {2} km/h. Le trajet de {3} km dure {4} h. Pendant combien d'heures marche-t-elle?
+5921|Dans un problème de mélange, que décrivent d'habitude les deux équations?
+5922|Une équation additionne les litres et l'autre additionne la substance pure
+5923|la vitesse et le courant
+5924|le prix et le temps
+5925|la quantité totale et la quantité de substance pure
+5926|les deux pourcentages
+5927|Deux nombres : somme {1}, différence {2}. Trouve le plus petit
+5928|Pour un mélange où {1}, {2}, lesquels sont vrais?
+5929|volume total de 30
+5930|équation de la concentration
+5931|{1} litres à 40 %
+5932|{1} litres à 70 %
+5933|« Un nombre est le double de l'autre » devient :
+5934|Lesquels sont des problèmes de systèmes linéaires?
+5935|mélanger deux solutions
+5936|deux prix de billets
+5937|aire d'un seul carré
+5938|nombre et valeur de pièces de monnaie
+5939|La somme est {1}; le plus grand est de {2} de plus que le plus petit. Le plus grand est :
+5940|Maria : {1} fois l'âge de son fils; dans 5 ans {2}. Âge du fils :
+5941|Périmètre {1} et {2}. Alors {3} ___
+5942|Il faut définir les variables avant d'écrire les équations
+5943|De bons choix de variables pour un problème de billets :
+5944|{1} adultes
+5945|{1} enfants
+5946|{1} argent total
+5947|{1} tout
+5948|Un problème à deux inconnues demande une seule équation
+5949|Un canot parcourt {1} km avec le courant en 2 h et à contre-courant en 3 h. Vitesse du canot (km/h) :
+5950|« Différence » veut dire en général soustraction
+5951|Dans un problème de mélange, on équilibre la quantité totale et le contenu total
+5952|Deux nombres ont pour somme {1} et pour différence {2}. Le plus grand est :
+5953|Il faut accepter en contexte toutes les réponses que donne l'algèbre
+5954|Avion : {1} km avec le vent en 2 h, contre le vent en 3 h. Vitesse de l'avion : ___ km/h
+5955|avec
+5956|contre
+5957|La longueur d'un rectangle est le double de sa largeur, périmètre {1}. Trouve la largeur
+5958|Pour « a+c=200, 10a+6c=1640 » (a=110, c=90), lesquels sont vrais?
+5959|On mélange du 40 % et du 70 % pour obtenir {1} L à 50 %. Litres à 70 % :
+5960|La vitesse à contre-courant est la vitesse du bateau moins celle du courant
+5961|Associe chaque phrase à son équation (nombres {1})
+5962|la somme est 12
+5963|l'un est le double de l'autre
+5964|leur différence est 4
+5965|Une boîte de {1} pièces de 10 cents et de 5 cents contient {2} dollars. Trouve le nombre de pièces de 10 cents
+5966|Associe chaque situation à son équation principale
+5967|mélange de deux liquides
+5968|nombre de billets
+5969|différence de deux nombres
+5970|quantité totale
+5971|nombre total
+5972|différence
+5973|« La longueur est de 3 de plus que la largeur » devient :
+5974|En dollars, un café coûte {1} et un muffin coûte {2} : {3} et {4}. Combien de dollars coûte un café?
+5975|« La somme de deux nombres est 30 » devient :
+5976|Deux angles complémentaires, l'un mesure {1} de plus que l'autre. Trouve le plus grand
+5977|À partir de {1}, {2}, le prix d'un burger {3} est :
+5978|Quelles expressions indiquent une addition?
+5979|Pour « deux nombres : somme 25, différence 7 », quelles équations?
+5980|Père : {1} fois l'âge de sa fille; dans 10 ans {2}. Âge de la fille ___
+5981|Si {1} et {2}, alors {3}
+5982|Si {1} et {2}, alors {3} ___
+5983|Deux nombres : somme {1}, différence {2} : le plus grand est ___
+5984|Un billet d'adulte coûte {1} dollars et un billet d'enfant, {2} dollars. En tout, {3} billets se vendent {4} dollars. Une équation est {5}; l'autre est :
+5985|Une boîte de {1} pièces de 10 cents et de 25 cents contient {2} dollars. Nombre de pièces de 25 cents :
+5986|Un billet d'adulte coûte {1} dollars et un billet d'enfant, {2} dollars. En tout, {3} billets se vendent {4} dollars. Trouve le nombre de billets d'adulte
+5987|Quelles réponses faut-il en général rejeter en contexte?
+5988|longueur négative
+5989|nombre négatif de personnes
+5990|nombre fractionnaire de billets
+5991|une longueur positive

@@ -1,0 +1,453 @@
+2351|Forme factorisée et zéros
+2352|🎯 Forme factorisée et zéros
+2353|<strong>Aperçu.</strong> La forme factorisée {1} donne directement les <strong>zéros</strong> {2} et {3}. L'axe de symétrie est exactement à mi-chemin entre eux, ce qui mène tout de suite au sommet
+2354|Lire la forme factorisée
+2355|<strong>Zéros</strong> : {1} et {2} (les valeurs qui rendent une parenthèse égale à zéro)
+2356|<strong>Axe de symétrie</strong> : {1} — le milieu des zéros
+2357|<strong>Sommet</strong> : substitue la valeur de l'axe à {1}
+2358|<strong>{1}</strong> : direction et largeur (trouve-le à l'aide d'un autre point s'il est inconnu)
+2359|{1} : les zéros sont {2} et {3}, et l'axe {4} est à mi-chemin entre eux
+2360|Déplace les zéros. L'axe reste toujours à mi-chemin entre eux
+2361|Un produit vaut {1} seulement quand un de ses facteurs vaut {2}. Teste chaque parenthèse
+2362|Zéros 1 et 5, sommet (3, −4)
+2363|Zéros −2 et 4, sommet (1, −9)
+2364|Zéros 1 et 3, sommet (2, −2)
+2365|Zéros −1 et 3, max (1, 4)
+2366|a = 2 — passe par (4, −8)
+2367|Zéros, axe, sommet
+2368|Pour {1}, trouve les zéros, l'axe et le sommet
+2369|Zéros {1} et {2}; axe {3}
+2370|zéros {1}; sommet {2}
+2371|Zéros de signes opposés
+2372|Pour {1}, trouve les zéros et le sommet
+2373|Avec un étirement
+2374|Pour {1}, trouve le sommet
+2375|Zéros {1}; axe {2}
+2376|sommet {1}, plus étroite ({2})
+2377|Ouverte vers le bas
+2378|max en {1}
+2379|Trouver a à partir d'un point
+2380|Une parabole a pour zéros {1} et {2} et passe par {3}. Trouve {4}
+2381|{1}; on substitue {2} : {3}
+2382|Zéros {1}, axe {2}, {3}. <em>Réponse : {4}.</em>
+2383|Maximum ou minimum et sommet de {1}
+2384|Vers le bas; axe {1}, {2}. <em>Réponse : max en {3}.</em>
+2385|Le signe des zéros — {1} donne un zéro en {2}, et non {3}
+2386|Oublier que l'axe passe par le <strong>milieu</strong> des zéros
+2387|Oublier {1} en calculant {2} au sommet
+2388|Que donne directement la forme factorisée?
+2389|Les zéros {1} et {2}
+2390|Axe de symétrie?
+2391|{1}, à mi-chemin entre les zéros
+2392|Comment trouver le sommet?
+2393|On trouve l'axe {1}, puis on substitue pour trouver {2}
+2394|Comment trouver {1}?
+2395|On utilise un autre point connu de la parabole
+2396|Est-ce que {1} change les zéros?
+2397|Non — seulement la largeur et la direction
+2398|Qu'est-ce qu'un zéro double?
+2399|Quand {1} — la parabole touche l'axe des {2} une seule fois
+2400|Tout trouver à partir de la forme factorisée
+2401|Pour {1}, trouve les zéros, l'axe de symétrie, le sommet et l'ordonnée à l'origine
+2402|Zéros : {1} et {2}
+2403|Sommet : {1}, donc {2}
+2404|zéros {1}; sommet {2}; ordonnée à l'origine {4}
+2405|Trouver a, puis le sommet
+2406|Une parabole a pour zéros {1} et {2} et passe par {3}. Trouve son équation et son sommet
+2407|Forme factorisée : {1}
+2408|{1}. Axe : {2}
+2409|Sommet : {1}, donc {2} — un maximum
+2410|{1}; sommet {2}
+2411|L'axe est à mi-chemin entre 2 et −8
+2412|Trouve la coordonnée {1} du sommet de {2}
+2413|L'axe est x = 7
+4223|La forme factorisée {1} montre directement les \textbf{zéros} {2} et {3}
+4224|Les zéros sont {1} et {2} (on pose chaque facteur égal à {3})
+4225|L'axe de symétrie passe par le milieu {1}; substitue pour trouver le sommet
+4226|{1} détermine la largeur et la direction; trouve-le à partir d'un point connu, comme l'ordonnée à l'origine
+4227|Si l'expression n'est pas encore factorisée, factorise-la d'abord
+4228|Forme factorisée
+4229|{1} montre les \textbf{zéros} {2} et {3} — les abscisses à l'origine de la parabole
+4230|Trouver le sommet
+4231|L'axe de symétrie est à mi-chemin entre les zéros, en {1}
+4232|Pourquoi les zéros sont importants
+4233|Les zéros répondent à de vraies questions : quand une balle touche le sol, ou quand une quantité devient nulle
+4234|Lire les zéros
+4235|Donne les zéros de {1}
+4236|Zéros et axe
+4237|Donne les zéros et l'axe de symétrie de {1}
+4238|Zéros {1}; axe {2}
+4239|Trouve le sommet
+4240|Zéros {1}, axe {2}; {3}. Sommet {4}.⏎⟪1⟫
+4241|Construire à partir des zéros
+4242|Écris une relation du second degré de zéros {1} et {2} avec {3}
+4243|Factoriser, puis lire les zéros
+4244|{1}, donc zéros {2}
+4245|Le sommet par la factorisation
+4246|{1}, zéros {2}, axe {3}, {4} : sommet {5}.⏎⟪1⟫
+4247|Trouver {1} à partir d'un point
+4248|Une parabole a pour zéros {1} et {2} et passe par {3}. Trouve son équation
+4249|Zéros {1}, axe {2}; {3}. Sommet {4}, ouverte vers le bas
+4250|À partir des coordonnées à l'origine (plus difficile)
+4251|Une parabole a pour abscisses à l'origine {2} et {3} et pour ordonnée à l'origine {5}. Trouve son équation
+4252|{1}; quand {2} : {3}, donc {4}
+4253|Écris une relation du second degré de zéros {1} et {2} ({3})
+4254|Donne les zéros et la direction de {1}
+4255|Écris une relation du second degré de zéros {1} et {2} avec {3}, puis développe-la
+4256|Une parabole a pour zéros {1} et {2} et pour ordonnée à l'origine {4}. Trouve son équation
+4257|Une parabole a pour abscisses à l'origine {2} et {3} et passe par {4}. Trouve son équation et son sommet
+4258|Zéros {1}, axe {2}, {3} : {4}
+4259|{1}, zéros {2}
+4260|Zéros {1}; ouverte vers le bas
+4261|{1} : {2}; sommet {3}
+4262|De la forme développée à l'esquisse
+4263|Factorise {1}, puis trouve les zéros, l'axe, le sommet et l'ordonnée à l'origine
+4264|Deux nombres de produit {1} et de somme {2} : {3} et {4}. Donc {5}
+4265|Zéros : {1} et {2}. Axe : {3}
+4266|Sommet : {1}, donc {2}, un maximum
+4267|Vérification avec la forme développée : {1}
+4268|zéros {1} et {2}; {3}; {4}; {5}
+4269|Une arche à partir de ses mesures
+4270|Une arche a {1} m de large au sol et {2} m de haut. Place un de ses pieds en {3}. Trouve l'équation sous forme factorisée, et décide si un camion de {4} m de large et de {5} m de haut peut passer au milieu
+4271|Zéros : {1} et {2}, donc {3}
+4272|Le sommet est à mi-chemin : {1}. On substitue : {2}, donc {3}
+4273|L'équation est {1}
+4274|Les côtés du camion sont à {1} m du milieu, en {2} et en {3}
+4275|Hauteur à cet endroit : {1} m
+4276|{1}, donc le camion passe, avec {2} m de jeu à ses coins du haut
+4277|{1}; oui, il passe
+4278|Écris l'équation de la parabole sous forme factorisée
+4279|Trouve les zéros et le sommet de {1}
+4280|Une parabole a pour zéros {1} et {2} et une valeur minimale de {3}. Trouve son équation
+4281|Sommet {1} : {2}; {3}
+4282|Résous {1}. (Développe, ramène tout d'un même côté et factorise.)
+4283|Trouve l'ordonnée à l'origine et l'axe de {2}, puis le sommet
+4796|Pourquoi l'axe de symétrie passe-t-il par le milieu des zéros?
+4797|Est-ce que {1} change les zéros? Explique
+4798|Explique comment trouver le sommet à partir de la forme factorisée
+4799|Décris comment trouver {1} à partir des zéros et d'un autre point
+4800|Donne le maximum ou le minimum et le sommet de {1}
+4801|Trois paraboles ont les mêmes zéros. Écris l'équation de chacune sous forme factorisée, en utilisant le sommet pour trouver {1}. Qu'est-ce qui reste pareil quand {2} change, et qu'est-ce qui change?
+4802|Mêmes zéros, valeurs de a différentes
+4803|La somme de deux nombres est {1}. Soit {2} l'un des nombres. Montre que leur produit est {3}, et utilise les zéros de cette parabole pour trouver les deux nombres dont le produit est le plus grand. Explique comment le graphique montre que le produit ne peut jamais être {4}
+4804|Produit de deux nombres dont la somme est 18
+7568|Quelle est la coordonnée {1} du sommet de {2}?
+7569|Une parabole a pour zéros {1} et {2} et passe par {3}. Que vaut {4}?
+7570|Les zéros sont {1} et {2}, et elle s'ouvre vers le haut
+7571|Quel est le plus grand zéro de {1}?
+7572|Le sommet de {1} est {2}. Que vaut {3}?
+7573|Quelle parabole a un seul zéro?
+7574|{1} a le zéro double {2}
+7575|Quelles données viennent directement de {1}?
+7576|Il faut calculer la valeur de {1} au sommet
+7577|les zéros
+7578|l'axe de symétrie
+7579|la direction de l'ouverture
+7580|le sommet, sans aucun calcul
+7581|L'axe de {1} est {2}. Que vaut {3}?
+7582|Résous {1}. Quelle est la solution positive?
+7583|Quelle est la hauteur de l'arche, en mètres?
+7584|À mi-chemin, {1} : {2}
+7585|{1} et {2} ont le même axe de symétrie
+7586|Elles ont les mêmes zéros, donc l'axe est {1} pour les deux
+7587|Une parabole a pour zéros {1} et {2} et une valeur maximale de {3}. Que vaut {4}?
+7588|Sommet {1} : {2} donne {3}
+7589|Quels sont les zéros de {1}?
+7590|Deux nombres ont une somme de {1}. Quel est leur plus grand produit possible?
+7591|{1} a pour zéros {2} et {3}, donc {4} et {5}
+7592|Développe {1}. Donne le membre de droite
+7593|Le graphique passe par {1}. Que vaut {2}? Donne un nombre décimal
+7594|La longueur d'un rectangle dépasse sa largeur de {1} cm, et son aire est de {2} cm{3}. Quelle est sa largeur, en cm?
+7595|{1} : {2}, donc {3}
+7596|Quelle parabole ne coupe pas l'axe des {1}?
+7597|Son point le plus bas est {1}, au-dessus de l'axe
+7598|La distance entre les zéros de {1} est {2}, et {3}. Que vaut {4}?
+7599|Une relation du second degré de zéros {1}, {2} :
+7600|Les zéros de {1} :
+7601|poser chaque facteur égal à {1}
+7602|Pour construire à partir des zéros {1} :
+7603|vérifier un point si {1}
+7604|La valeur de {1} au sommet est la moyenne des zéros
+7605|L'axe de symétrie pour les zéros {1} est {2}
+7606|Lesquelles ont un zéro en {1}?
+7607|L'axe de symétrie de {1} est {2} ___
+7608|Pour trouver un sommet à partir de la forme factorisée :
+7609|trouver les zéros
+7610|calculer leur moyenne pour obtenir l'axe
+7611|substituer la valeur de l'axe à {1}
+7612|utiliser l'ordonnée à l'origine
+7613|Le zéro non nul de {1} est ___
+7614|Les zéros de {1} sont {2}
+7615|Une relation du second degré de zéros {1} ({2}) est {3} ___
+7616|Associe chaque relation à son sommet
+7617|Associe chaque forme factorisée à ses zéros
+7618|3 et -5
+7619|Le produit des zéros de {1} est ___
+7620|Une parabole de zéros {1} qui passe par {2} a {3}
+7621|À partir de {1} :
+7622|les zéros sont {1}
+7623|l'axe passe par le milieu
+7624|{1} donne la largeur et la direction
+7625|{1} sont les abscisses à l'origine
+7626|ordonnée à l'origine {2}
+7627|Une relation du second degré de zéros {1} qui passe par {2} a {3} ___
+7628|Les zéros de {1} sont {2} et {3}
+7629|La forme factorisée est :
+7630|L'ordonnée à l'origine de {2} :
+7631|4 et -1
+7632|Trouve les zéros de {1} :
+2414|Interpréter des graphiques du second degré en contexte
+2415|départ (0, 10)
+2416|point le plus haut
+2417|touche le sol
+2418|🎯 Interpréter des graphiques du second degré en contexte
+2419|<strong>Aperçu.</strong> Les paraboles modélisent des objets lancés, des profits et des arches. Le <strong>sommet</strong> est un maximum ou un minimum, les <strong>zéros</strong> sont là où la quantité vaut {1}, et l'<strong>ordonnée à l'origine</strong> est la valeur de départ
+2420|Ce que signifie chaque caractéristique
+2421|<strong>Sommet :</strong> le plus ou le moins — hauteur maximale, profit maximal, point le plus bas
+2422|<strong>Zéros (abscisses à l'origine) :</strong> quand la hauteur {2} (l'objet touche le sol), points d'équilibre
+2423|<strong>Ordonnée à l'origine :</strong> la valeur au départ ({2})
+2424|Chaque caractéristique a un sens : d'où part l'objet, à quelle hauteur il monte et quand il touche le sol
+2425|Lance la balle. Trouve le point le plus haut et combien de temps la balle reste au-dessus de la ligne
+2426|Augmente le prix. Le revenu augmente, puis diminue : trouve le meilleur prix
+2427|touche le sol (4, 0)
+2428|y = -(x-3)² + 9 : le sommet (3, 9) est la plus grande hauteur
+2429|départ (0, 15)
+2430|touche le sol (3, 0)
+2431|Projectile
+2432|{1}. Trouve la hauteur maximale et le moment où l'objet touche le sol
+2433|Sommet quand {1} : {2}
+2434|max {1} m à {2} s; touche le sol à {3} s
+2435|Profit (point d'équilibre)
+2436|{1} (en milliers). Trouve les points d'équilibre et le profit maximal
+2437|équilibre à {1} et {2}; profit maximal {3} à {4}
+2438|La trajectoire d'une balle est {1}. Quelle est la plus grande hauteur, et où?
+2439|Sommet {1}
+2440|hauteur maximale {1} quand {2}
+2441|Valeur de départ
+2442|{1}. De quelle hauteur l'objet a-t-il été lancé?
+2443|Le graphique commence en {1}
+2444|lancé d'une hauteur de {1} m
+2445|Quand touche-t-il le sol?
+2446|{1}. Trouve le moment où l'objet touche le sol
+2447|{1}. Quand touche-t-il le sol?
+2448|{1}. <em>Réponse : {2} s.</em>
+2449|{1}. Trouve la hauteur maximale
+2450|Sommet {1} : {2}. <em>Réponse : {3} m.</em>
+2451|{1}. Quels sont les zéros?
+2452|{1}. Quel est le profit maximal, et où?
+2453|Sommet {1}. <em>Réponse : {2} quand {3}.</em>
+2454|{1}. Trouve la hauteur maximale et le moment où l'objet touche le sol
+2455|Sommet {1} : {2}. Au sol : {3}. <em>Réponse : max {4} m; touche le sol à {5} s.</em>
+2456|Donner la valeur de {1} comme hauteur (utilise la valeur de {2} au sommet)
+2457|Prendre un temps négatif pour une vraie réponse
+2458|Confondre l'ordonnée à l'origine (départ) et le sommet (maximum ou minimum)
+2459|Que dit le sommet?
+2460|La valeur maximale ou minimale (et où elle se produit)
+2461|Que signifient les zéros?
+2462|Là où la quantité vaut {1} — le moment où l'objet touche le sol, le point d'équilibre
+2463|Qu'est-ce que l'ordonnée à l'origine?
+2464|La valeur de départ, quand {1}
+2465|Hauteur maximale — {1} ou {2}?
+2466|La hauteur est la valeur de {1} au sommet; {2} donne le moment
+2467|Quelle racine rejeter?
+2468|Un temps négatif (ou une autre valeur impossible) dans le contexte
+2469|Une balle lancée d'un toit
+2470|La hauteur d'une balle est de {1} mètres après {2} secondes. Trouve la hauteur de départ, la hauteur maximale et le moment où la balle touche le sol
+2471|Départ : {1} m (le toit)
+2472|On factorise : {1}. Zéros {2} et {3}
+2473|Seul {1} a du sens : la balle touche le sol à {2} s
+2474|Axe : {1}. Maximum : {2} m à {3} s
+2475|départ à {1} m; max {2} m à {3} s; touche le sol à {4} s
+2476|Le prix qui donne le meilleur profit
+2477|Le profit d'un club (en centaines de dollars) quand un billet coûte {1} dollars est {2}. Trouve les prix d'équilibre et le prix qui donne le plus grand profit
+2478|On factorise : {1}
+2479|Équilibre ({1}) : {2} ou {3}
+2480|Meilleur prix : à mi-chemin, {1}
+2481|Profit quand {1} : {2} centaines de dollars {3}
+2482|équilibre à {1} et {2}; meilleur prix {3}
+2483|Zéros 0 et 8, donc l'axe est t = 4
+2484|hauteur maximale
+2485|La hauteur d'une balle est {1}. Quelle est sa hauteur maximale?
+2486|Pose h = 0 et factorise
+2487|arrivée au sol
+2488|Pour {1}, quand la balle touche-t-elle le sol (en secondes)?
+2489|arche
+2490|L'arche d'un pont est {1} (mètres). Quelle est la largeur de l'arche au sol?
+2491|{1} et {2} : largeur {3}
+4284|Les paraboles modélisent des objets lancés, des profits et des arches : le sommet est un maximum ou un minimum, les zéros sont là où la quantité vaut {1}, l'ordonnée à l'origine est la valeur de départ
+4285|Sommet : le maximum ou le minimum (p. ex. la plus grande hauteur, le plus grand profit)
+4286|Zéros : là où la quantité vaut {1} (arrivée au sol, équilibre)
+4287|Ordonnée à l'origine : la valeur au départ ({2})
+4288|Rejette les réponses impossibles (p. ex. un temps négatif)
+4289|Lire le graphique
+4290|Dans une vraie situation du second degré, le sommet est un maximum ou un minimum et les zéros montrent où la quantité est nulle
+4291|Choisir la bonne caractéristique
+4292|Une plus grande hauteur ou une meilleure valeur correspond au sommet; un départ correspond à l'ordonnée à l'origine et une arrivée au sol, à un zéro
+4293|Le dire clairement
+4294|Ramène le sommet ou le zéro à la situation — la hauteur atteinte, le moment de l'arrivée au sol, le point d'équilibre
+4295|{1}. Trouve la hauteur maximale et le moment de l'arrivée au sol
+4296|Sommet {1} : {2}. Zéros : {3}. Max {4} m à {5} s; touche le sol à {6} s.⏎⟪1⟫
+4297|{1}. Trouve les points d'équilibre et le profit maximal
+4298|Zéros {1}; sommet {2}, {3}.⏎⟪1⟫
+4299|La trajectoire d'une balle est {1}. Plus grande hauteur, et où?
+4300|Sommet {1} : max {2} quand {3}
+4301|{1}. De quelle hauteur l'objet a-t-il été lancé?
+4302|Quand {1}, {2} m
+4303|Arrivée au sol
+4304|Hauteur maximale
+4305|Sommet {1} : {2} m
+4306|Les zéros à partir de la forme canonique
+4307|{1}. Trouve les zéros
+4308|Projectile au complet (plus difficile)
+4309|Sommet {1} : {2}. Au sol : {3} s
+4310|{1}. Trouve le profit maximal et où il se produit
+4311|{1}. Donne le sommet et le maximum
+4312|{1}. Trouve les points d'équilibre
+4313|{1}. Trouve le profit maximal
+4314|Sommet {1} : {2} quand {3}
+4315|{1} touche le sol à {2} s
+4316|Sommet {1} : max {2}
+4317|Sommet {1} : {2}
+4318|Sommet {1} : {2} m; touche le sol à {3} s
+4319|Au-dessus d'une certaine hauteur
+4320|La hauteur d'une fusée est de {1} mètres après {2} secondes. Pendant combien de temps est-elle à au moins {3} m de haut? Quelle est sa plus grande hauteur?
+4321|On cherche quand la hauteur est de {1} m : {2}
+4322|On ramène tout d'un même côté et on divise par {1} : {2}
+4323|On factorise : {1}, donc {2} ou {3}
+4324|La fusée est à au moins {1} m de haut pendant {2} s
+4325|Plus grande hauteur : l'axe est {1}, et {2} m
+4326|Le meilleur prix
+4327|Un comptoir vend {1} sandwichs roulés par jour à {2} dollars chacun. Pour chaque augmentation de {3} dollar, il en vend {4} de moins. Quel prix donne le plus grand revenu, et quel est ce revenu?
+4328|Soit {1} le nombre d'augmentations de {2} dollar. Le prix est {3} et le nombre de ventes est {4}
+4329|Revenu : {1}
+4330|Zéros : {1} donne {2}, et {3} donne {4}
+4331|Axe : {1}. Le meilleur prix est de {2} dollars
+4332|Revenu : {1} dollars
+4333|On vérifie les prix voisins : à {1} dollars, {2}; à {3} dollars, {4}
+4334|{1} dollars; revenu de {2} dollars
+4335|x (augmentations de 1 $)
+4336|La hauteur d'un plongeur ou d'une plongeuse est de {1} mètres. Trouve la hauteur de la plateforme, la plus grande hauteur et la durée du plongeon dans les airs
+4337|On a {1} m de clôture pour trois côtés d'un enclos le long d'une grange. Les deux petits côtés mesurent {2}. Montre que {3} et trouve la plus grande aire
+4338|Zéros {1} et {2}; {3}; {4} m{5}
+4339|Le profit d'une entreprise est de {1} milliers de dollars, où {2} est le prix. Pour quels prix fait-elle un profit?
+4340|{1} : entre {2} et {3} dollars
+4341|Un ballon de soccer suit {1} mètres. À quelle hauteur est-il à la marque de {2} m? Passe-t-il au-dessus d'une barre transversale de {3} m à cet endroit?
+4342|{1} m; oui
+4343|Une photo de {1} cm sur {2} cm a une bordure de largeur {3} tout autour. L'aire totale est de {4} cm{5}. Trouve {6}
+4805|Pour {1}, trouve le moment où l'objet touche le sol
+4806|Pour {1}, trouve la hauteur maximale
+4807|Pour {1}, trouve les zéros
+4808|Explique pourquoi le sommet donne la hauteur maximale, et non l'ordonnée à l'origine
+4809|Pourquoi rejette-t-on un temps négatif dans un problème de projectile?
+4810|Explique ce que signifient le sommet, les zéros et l'ordonnée à l'origine pour une balle lancée
+4811|Décris comment lire les points d'équilibre sur une parabole de profit
+4812|Profit {1} (en milliers); trouve les points d'équilibre et le profit maximal
+4813|{1}; trouve la hauteur de départ et le moment où l'objet touche le sol
+4814|{1}; trouve la hauteur maximale et le moment où l'objet touche le sol
+4815|Un ballon de basket suit {1}, où {2} est la distance et {3} la hauteur, en mètres. Le graphique montre sa trajectoire. Trouve la hauteur à laquelle il quitte les mains, sa hauteur quand {4} et sa plus grande hauteur. Le panier est à {5} m de haut et à {6} m de distance : le ballon entre-t-il dans le panier, passe-t-il au-dessus ou au-dessous?
+4816|Trajectoire d'un ballon de basket
+4817|On a {1} m de bordure pour une plate-bande rectangulaire. Soit {2} la largeur. Écris la longueur et l'aire en fonction de {3}, trouve les zéros de la relation de l'aire, et utilise-les pour trouver la meilleure forme et la plus grande aire. Pour quelles largeurs l'aire est-elle d'au moins {4} m{5}?
+4818|Une plate-bande et le graphique de son aire
+7633|La hauteur d'une balle est de {1} mètres. Après combien de secondes touche-t-elle le sol?
+7634|La hauteur d'une balle est de {1} mètres. Quelle est sa plus grande hauteur, en mètres?
+7635|Zéros {1} et {2}; quand {3} : {4}
+7636|D'après le graphique, pendant combien de secondes la balle est-elle à au moins {1} m de haut?
+7637|La droite {1} coupe la courbe en {2} et en {3} : {4}
+7638|Le profit d'un magasin est de {1} dollars à un prix de {2} dollars. Quel prix donne le plus grand profit?
+7639|{1} : l'axe est {2}
+7640|Quel est le plus grand profit, en dollars, si {1}?
+7641|Dans {1}, que signifie {2}?
+7642|La hauteur au départ
+7643|La plus grande hauteur
+7644|La vitesse au départ
+7645|Le moment de l'arrivée au sol
+7646|On utilise {1} m de clôture pour un enclos rectangulaire. Quelle est sa plus grande aire possible, en m{2}?
+7647|Une compagnie d'autobus a {1} passagers à {2} dollars. Chaque augmentation de {3} dollar fait perdre {4} passagers. Quel est le revenu, en dollars, après deux augmentations?
+7648|Prix {1}, passagers {2} : {3}
+7649|L'arche d'un pont suit {1} mètres. Quelle est sa hauteur au milieu?
+7650|Que peut-on lire à partir des zéros d'un graphique de profit?
+7651|Le plus grand profit demande la valeur de {1} au sommet
+7652|les prix d'équilibre
+7653|le meilleur prix, à mi-chemin entre eux
+7654|le plus grand profit, sans calcul
+7655|pour quels prix il y a un profit
+7656|On lance une balle du haut d'une tour de {1} m : {2}. Combien de temps après son point le plus haut touche-t-elle le sol, en secondes?
+7657|{1} : elle touche le sol quand {2} et elle est au plus haut quand {3}, donc {4}
+7658|Un modèle de hauteur {1} décrit encore la balle à {2} s
+7659|La balle touche le sol quand {1}. Après, la formule donne des hauteurs négatives
+7660|Le coût quotidien d'une machine est de {1} dollars pour {2} pièces. Quel est le coût le plus bas, en dollars?
+7661|Une allée de {1} m de large entoure une piscine de {2} m sur {3} m. L'aire totale est de {4} m{5}. Que vaut {6}?
+7662|{1}; {2} donne {3}
+7663|piscine
+7664|L'eau d'une fontaine suit {1} mètres. À quelle distance du départ l'eau retombe-t-elle, en mètres?
+7665|Zéros : {1} donne {2} et {3}
+7666|Deux balles : A suit {1}, et B suit {2}. Quel énoncé est vrai?
+7667|Les sommets sont {1} et {2}
+7668|Les deux montent à la même hauteur
+7669|A monte plus haut et atteint son sommet plus tard
+7670|B monte plus haut et atteint son sommet plus tard
+7671|A monte plus haut, mais B atteint son sommet plus tard
+7672|D'après le graphique, combien d'argent le club perd-il s'il ne vend aucun billet, en dollars?
+7673|L'ordonnée à l'origine est {2} : une perte de {3} dollars
+7674|Deux nombres positifs ont une différence de {1} et un produit de {2}. Quel est le plus petit nombre?
+7675|Une balle rebondit à une hauteur de {1} mètres. Combien de temps est-elle dans les airs, en secondes? Donne un nombre décimal
+7676|Un concert vend {1} billets à {2} dollars. Chaque baisse de {3} dollar fait vendre {4} billets de plus. Quel prix donne le plus grand revenu, en dollars?
+7677|{1} a pour zéros {2} et {3}. L'axe est {4}, donc le prix est {5}
+7678|{1} a pour axe de symétrie {2}
+7679|Les zéros sont :
+7680|les abscisses à l'origine
+7681|là où {1}
+7682|les racines
+7683|le sommet
+7684|La valeur maximale de {1}
+7685|{1} : les zéros sont :
+7686|{1} seulement
+7687|minimum {1}
+7688|{1} : la coordonnée {2} du sommet
+7689|zéros {1} et {2}
+7690|Caractéristiques d'une parabole :
+7691|un sommet
+7692|un axe de symétrie
+7693|des zéros (parfois)
+7694|une pente constante
+7695|{1} : le plus grand zéro
+7696|{1} : le sommet est :
+7697|{1} a une valeur maximale de {2}
+7698|Le sommet est :
+7699|le point maximum ou minimum
+7700|Le graphique d'une relation du second degré est une parabole
+7701|L'axe de symétrie passe par :
+7702|les zéros seulement
+7703|Les zéros sur un graphique :
+7704|là où il coupe l'axe des {1}
+7705|il peut y en avoir {1}, {2} ou {3}
+7706|on les appelle aussi racines
+7707|elle s'ouvre vers le haut
+7708|elle a un minimum
+7709|elle est en forme de U
+7710|Le sommet :
+7711|est le maximum ou le minimum
+7712|est sur l'axe de symétrie
+7713|est le point où la courbe change de direction
+7714|Les abscisses à l'origine d'une parabole sont ses ___
+7715|racines
+7716|Si {1}, le sommet est un ___ (max/min)
+7717|Si {1}, la parabole :
+7718|est une droite
+7719|est plate
+7720|Lire la forme canonique {1} :
+7721|{1} : ouverte vers le haut
+7722|{1} est la valeur maximale ou minimale
+7723|Les zéros sont là où la courbe coupe l'axe des {1}
+7724|L'axe de symétrie de {1} :
+7725|{1} : elle s'ouvre vers ___, de sommet ___
+7726|le haut, {1}
+7727|le bas, {1}
+7728|{1} est un maximum
+7729|le sommet est
+7730|Si {1}, la parabole s'ouvre vers le bas
+7731|Le point où une parabole change de direction est le ___
+7732|{1} : le nombre d'abscisses à l'origine
+7733|point max/min
+7734|abscisses à l'origine
+7735|{1} : la valeur maximale est :

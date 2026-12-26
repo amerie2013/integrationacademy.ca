@@ -1,0 +1,542 @@
+0|Révision des expressions et des nombres entiers
+1|départ
+2|carré
+3|puis
+4|<strong>Aperçu.</strong> Tout le cours de mathématiques appliquées de 10e année repose sur une algèbre solide. Cette leçon revoit les bases : les opérations sur les nombres entiers, l'évaluation d'expressions par substitution et la priorité des opérations
+5|Règles des nombres entiers
+6|<strong>Additionner :</strong> mêmes signes → on additionne et on garde le signe; signes différents → on soustrait et on garde le signe du nombre le plus éloigné de zéro. {1}, {2}
+7|<strong>Soustraire :</strong> on additionne l'opposé. {1}
+8|<strong>Multiplier ou diviser :</strong> mêmes signes → positif; signes différents → négatif. {1}, {2}
+9|Additionner un nombre négatif fait sauter à gauche; additionner un nombre positif fait sauter à droite : {1} et {2}
+10|Évaluer des expressions
+11|Pour <strong>évaluer</strong>, remplace les variables par les valeurs données et calcule. Garde les valeurs négatives entre parenthèses. Pour {1} avec {2} : {3}
+12|Évaluer {1} avec {2} : d'abord le carré, puis la multiplication, puis on soustrait {3}
+13|Priorité des opérations (PEDMAS)
+14|<strong>P</strong>arenthèses, <strong>E</strong>xposants, <strong>D</strong>ivision et <strong>M</strong>ultiplication (gauche→droite), <strong>A</strong>ddition et <strong>S</strong>oustraction (gauche→droite)
+15|PEDMAS est une rue à sens unique. D et M passent ensemble (de gauche à droite), tout comme A et S
+16|Explore (1)
+17|Choisis deux nombres entiers et observe les sauts. Passe ensuite à la soustraction et vois pourquoi enlever un nombre négatif fait avancer vers la droite
+18|Explore (2)
+19|Change les signes des deux facteurs et prédis le signe du produit avant de regarder
+20|fin
+21|signes
+22|résultat
+23|négatif
+24|positif
+25|distance 10
+26|Exemples
+27|Additionner et soustraire des nombres entiers
+28|Évalue {1}
+29|Pars de {1}, saute de {2} vers la droite jusqu'à {3}, puis de {4} vers la gauche jusqu'à {5}
+30|Multiplier et diviser
+31|Évalue {1} et {2}
+32|Les deux lignes en couleur sont celles qu'on utilise ici
+33|Signes différents → négatif : {1}
+34|Mêmes signes → positif : {1}
+35|{1} et {2}
+36|Évaluer par substitution
+37|Évalue {1} avec {2}
+38|L'ordre du travail pour {1} avec {2}
+39|Priorité des opérations
+40|Une opération à la fois, dans l'ordre PEDMAS
+41|<strong>Exposant :</strong> {1}
+42|<strong>Multiplication :</strong> {1}
+43|<strong>Addition et soustraction :</strong> {1}
+44|Une expression à deux variables
+45|{1} est la distance de {2} à {3} : {4} unités
+46|Questions d'entraînement
+47|Voir la réponse
+48|{1}. <em>Réponse : {2}.</em>
+49|Erreurs fréquentes
+50|Perdre un signe négatif en substituant — mets des parenthèses : {1}, et non {2}
+51|Additionner avant de multiplier — suis PEDMAS
+52|Traiter {1} et {2} comme s'ils étaient pareils
+53|Résumé en questions et réponses
+54|Comment soustraire un nombre négatif?
+55|On additionne son opposé : {1}
+56|Pourquoi mettre des parenthèses quand on substitue?
+57|Pour que le signe et l'exposant s'appliquent correctement, p. ex. {1}
+58|Que veut dire PEDMAS?
+59|Parenthèses, Exposants, Division et Multiplication, Addition et Soustraction
+60|Quel est le produit de deux nombres de même signe?
+61|Deux mêmes signes donnent un résultat positif; des signes différents donnent un résultat négatif
+62|De gauche à droite?
+63|À un même niveau (× et ÷, ou + et −), on travaille de gauche à droite
+64|changer le nombre
+65|Niveau difficile
+66|Ces problèmes vont plus loin que les exemples : plusieurs étapes, un contexte nouveau ou une raison à expliquer. Essaie chacun avant d'ouvrir la solution
+67|Trois variables et une barre de fraction
+68|Évalue {1} avec {2}, {3} et {4}
+69|Voir la solution
+70|On substitue en mettant chaque valeur entre parenthèses : {1}
+71|Numérateur — d'abord l'exposant (un nombre négatif au carré est positif) : {1}
+72|Dénominateur : {1}
+73|On divise en dernier (la barre de fraction regroupe le haut et le bas) : {1}
+74|Variations de température
+75|À 6 h, la température était de {1}C. À midi, elle avait monté de {2}; le soir, elle avait baissé de {3}; pendant la nuit, elle a monté de {4}. Trouve la température après chaque changement et la variation totale de la journée
+76|Midi : {1}
+77|Soir : {1}
+78|Nuit : {1}
+79|Variation totale : {1}; vérification : {2} ✓
+80|{1}; variation totale {2}
+81|Pratique : niveau difficile
+82|(−2)³ est négatif; (−2)² est positif
+83|puissances
+84|Évalue {1} avec {2}
+85|Les parenthèses, puis l'exposant, puis × et ÷ de gauche à droite
+86|priorité des opérations
+87|Calcule le haut et le bas séparément
+88|fraction
+89|Évalue {1} avec {2} et {3}
+90|Haut : {1}
+91|Bas : {1}
+2492|Algèbre et résolution d'équations
+2493|L'algèbre repose sur un calcul sûr avec les nombres entiers et sur une évaluation soignée
+2494|Additionner : mêmes signes, on additionne et on garde le signe; signes différents, on soustrait et on garde le signe du nombre le plus éloigné de zéro
+2495|Soustraire, c'est additionner l'opposé : {1}
+2496|Multiplier ou diviser : mêmes signes, résultat positif; signes différents, résultat négatif
+2497|Substitue les valeurs négatives entre parenthèses, puis suis PEDMAS (parenthèses, exposants, {1}, {2})
+2498|Expressions et nombres entiers
+2499|Une \textbf{expression} combine des nombres et des variables à l'aide d'opérations; les \textbf{nombres entiers} comprennent des nombres négatifs dont les signes suivent des règles précises
+2500|Règles des nombres entiers
+2501|Mêmes signes, le produit ou le quotient est positif; signes différents, il est négatif; soustraire, c'est additionner l'opposé, donc {1}
+2502|Suis PEDMAS — parenthèses, exposants, division et multiplication, puis addition et soustraction — pour évaluer correctement
+2503|Additionner des nombres entiers
+2504|{1}, puis {2}
+2505|Soustraire un nombre négatif
+2506|On additionne l'opposé : {1}
+2507|Multiplier
+2508|Signes différents {1} négatif : {2}
+2509|Diviser
+2510|Mêmes signes {1} positif : {2}
+2511|Deux variables
+2512|Signe et exposant
+2513|expression
+2514|signifie
+2515|valeur
+2516|Tout mettre ensemble
+2517|haut
+2518|bas
+2519|Des résultats de golf et une moyenne
+2520|En cinq parties de golf, Priya a obtenu {1}, {2}, {3}, {4} et {5} par rapport à la normale. Trouve le total et la moyenne
+2521|total
+2522|nombre de parties
+2523|La moyenne est {1}, donc on trouve d'abord le total
+2524|On regroupe les nombres négatifs et les nombres positifs : {1} et {2}
+2525|Moyenne : {1}. Des signes différents donnent un résultat négatif
+2526|cinq parties à {1} donnent un total de {2}
+2527|Total {1}; moyenne {2} (trois coups sous la normale)
+2528|négatifs : −19
+2529|Un exposant sur une valeur négative
+2530|D'abord les exposants : {1} et {2}
+2531|On divise : {1}. Mêmes signes, le résultat est positif
+2532|÷ bas
+2533|Un sous-marin est à {1} m. Il monte de {2} m, plonge de {3} m, puis monte de {4} m. (a) Quelle est sa nouvelle profondeur? (b) Quelle distance a-t-il parcourue en tout?
+2534|étape
+2535|profondeur (m)
+2536|Ajoute une paire de parenthèses pour rendre cette égalité vraie : {1}. Montre que ta réponse fonctionne
+2537|Mina dit que {1} et {2} sont toujours égaux. Teste {3} et explique qui a raison
+2538|Pas égaux : {1}, mais {2}
+4344|Connaissance et compréhension
+4345|Habiletés de la pensée
+4346|Explique pourquoi {1} et {2} donnent des résultats différents
+4347|Trouve une valeur de {1} pour laquelle {2} est négatif, et justifie ta réponse
+4348|Communication
+4349|Énonce la priorité des opérations et explique pourquoi elle est importante
+4350|Décris comment substituer une valeur négative sans erreur de signe
+4351|Mise en application
+4352|Un plongeur descend de 8 m, monte de 3 m, puis descend de 5 m. Écris et évalue une expression pour la profondeur finale
+4353|Évalue {1} pour {2}
+4354|Un solde varie de {1}, {2}, {3} dollars. Trouve la variation nette
+4355|Niveau difficile
+4356|Le tableau montre la variation du niveau d'un lac chaque semaine. Trouve le niveau après la semaine {1} s'il était au départ de {2} cm, puis trouve la variation hebdomadaire moyenne
+4357|Variation hebdomadaire du niveau de l'eau
+4358|Évalue {1} avec {2} et {3}. Montre chaque étape de PEDMAS, puis explique où se tromperait un élève qui oublie les parenthèses autour de {4}
+4359|L'ordre du travail
+4360|semaine
+4361|variation (cm)
+4362|exposants
+4363|multiplier
+4364|haut et bas
+4365|diviser
+4819|Le tableau donne la température à midi pendant cinq jours. Quelle est la température moyenne, en °C?
+4820|jour
+4821|lun.
+4822|mar.
+4823|mer.
+4824|jeu.
+4825|ven.
+4826|Si {1}, quelle expression a la plus grande valeur?
+4827|Pour quelle valeur de {1} est-ce que {2} est négatif?
+4828|Un nombre impair de facteurs négatifs donne un produit négatif, donc {1} doit être impair
+4829|Les sauts sur la droite numérique partent de {1}. À quel nombre se terminent-ils?
+4830|Quelles expressions sont égales à {1}?
+4831|{1}, et non {2}. Remarque que {3}
+4832|Une plongeuse est à {1} m. Elle monte de {2} m, puis descend jusqu'au double de cette nouvelle profondeur. Quelle est alors sa profondeur, sous forme de nombre entier?
+4833|Où faut-il placer les parenthèses pour que {1} soit vrai?
+4834|Le produit de deux nombres entiers est {1} et leur somme est {2}. Quel est le plus petit des deux?
+4835|{1} et {2}, donc le plus petit nombre entier est {3}
+4836|Pour tout nombre entier {1}, {2} est un nombre négatif
+4837|Si {1}, alors {2}, qui est positif
+4838|Une action commence à {1} et varie comme le montre le graphique. Quelle est la variation totale après le quatrième jour?
+4839|Si {1} et {2}, lequel est certainement positif?
+4840|Soustraire un nombre négatif revient à additionner un nombre positif, donc {1} est un positif plus un positif
+4841|La chaîne montre ce qui arrive à un nombre. Quel nombre est entré?
+4842|On travaille à rebours : {1} et {2}
+4843|Associe chaque expression à sa valeur
+4844|Lesquels sont vrais?
+4845|C'est {1}
+4846|La priorité des opérations :
+4847|d'abord les parenthèses
+4848|puis les exposants
+4849|puis {1} et {2}
+4850|Pour {1} avec {2} :
+4851|la somme est {1}
+4852|réponse {1}
+4853|Pour {1} ({2}) :
+4854|substituer d'abord
+4855|diviser par {1}
+4856|Associe chaque élément à sa valeur
+4857|Lesquels sont négatifs?
+4858|Lesquels sont égaux à {1}?
+4859|Évaluer {1} avec {2} :
+92|Termes semblables et distributivité
+93|développer
+94|regrouper
+95|<strong>Aperçu.</strong> On simplifie avant de résoudre. Dans cette leçon, tu regroupes les termes semblables et tu enlèves les parenthèses à l'aide de la distributivité
+96|Termes semblables
+97|Les <strong>termes semblables</strong> ont la <em>même variable avec le même exposant</em>. On additionne ou on soustrait seulement leurs coefficients : {1}, mais {2} ne se combinent pas
+98|Les termes semblables se placent bout à bout : trois x et cinq autres x font huit x
+99|La distributivité
+100|{1}. On multiplie le facteur à l'extérieur par <em>chaque</em> terme entre parenthèses : {2}. Un signe négatif devant change tous les signes : {3}
+101|Le modèle d'aire : le facteur à l'extérieur multiplie chaque terme à l'intérieur
+102|Développer, puis regrouper
+103|Souvent, on développe d'abord, puis on regroupe les termes semblables : {1}
+104|On développe d'abord, puis on regroupe
+105|Change le facteur à l'extérieur et les termes à l'intérieur. Chaque rectangle est un produit
+106|Additionne les deux ensembles de tuiles. Seules les tuiles de même forme se combinent, et les tuiles opposées s'annulent
+107|termes en x
+108|nombres
+109|Regrouper les termes semblables
+110|Simplifie {1}
+111|On classe les termes en colonnes, puis on additionne chaque colonne
+112|On regroupe : {1}
+113|Distribuer
+114|Développe {1}
+115|Deux rectangles, deux produits
+116|Facteur négatif
+117|{1} : le signe de chaque terme change
+118|Développer puis regrouper
+119|On développe, puis on regroupe les termes semblables
+120|On développe : {1}
+121|On regroupe : {1}
+122|Deux parenthèses
+123|Chaque parenthèse a son propre modèle d'aire; le deuxième facteur est {1}
+124|Combiner des termes non semblables ({1} ne se simplifie pas)
+125|Distribuer seulement au premier terme
+126|Oublier que le signe négatif change tous les signes à l'intérieur
+127|Que sont des termes semblables?
+128|Des termes qui ont la même variable et le même exposant; seuls leurs coefficients se combinent
+129|Que fait la distributivité?
+130|Elle multiplie le facteur à l'extérieur par chaque terme entre parenthèses
+131|Pourquoi est-ce que {1}?
+132|Le {1} sous-entendu multiplie les deux termes et change chaque signe
+133|Développer ou regrouper en premier?
+134|On développe d'abord les parenthèses, puis on regroupe les termes semblables
+135|Est-ce que {1} est semblable à {2}?
+136|Non — l'un a une variable, l'autre est une constante
+137|Un périmètre en fonction de x
+138|Un rectangle a une longueur de {1} et une largeur de {2}. Écris une expression simplifiée pour son périmètre, puis trouve le périmètre quand {3}
+139|On distribue : {1}
+140|On regroupe les termes semblables : {1}
+141|Avec {1} : {2}. Vérification avec les côtés : {3} sur {4}, {5} ✓
+142|{1}; {2} unités
+143|Trois parenthèses
+144|On distribue chaque facteur en gardant son signe : {1}, {2}, {3}
+145|Termes en {1} : {2}
+146|Constantes : {1}
+147|Vérification avec {1} : expression de départ {2}; expression simplifiée {3} ✓
+148|−5 fois −3 donne +15
+149|simplifier
+150|Le signe moins devant la parenthèse change les deux signes
+151|deux variables
+152|Développe d'abord 3(x − 1)
+153|triangle
+154|Les côtés d'un triangle mesurent {1}, {2} et {3}. Écris son périmètre sous la forme la plus simple
+2539|Simplifie avant de résoudre : regroupe les termes semblables et enlève les parenthèses
+2540|Les termes semblables ont la même variable et le même exposant; on combine seulement leurs coefficients
+2541|Distributivité : {1} — on multiplie chaque terme à l'intérieur
+2542|Un signe négatif devant change tous les signes entre parenthèses
+2543|Termes semblables
+2544|Les \textbf{termes semblables} ont la même partie variable, comme {1} et {2}; seuls les termes semblables se combinent, en additionnant leurs coefficients
+2545|Distributivité
+2546|{1} permet de développer les parenthèses, donc {2}
+2547|Simplifier au complet
+2548|Développe d'abord les parenthèses, puis regroupe les termes semblables pour obtenir l'expression la plus courte possible
+2549|Monôme fois binôme
+2550|termes en a
+2551|termes en b
+2552|Distribuer un moins un
+2553|Écris une expression simplifiée pour le périmètre d'un rectangle de longueur {1} et de largeur {2}
+2554|L'aire d'une figure en L
+2555|Écris une expression simplifiée pour l'aire de la figure en L, puis trouve l'aire quand {1}
+2556|On coupe la figure en deux rectangles : un haut, de {1} de large et {2} de haut, et un bas, de {3} de large et {4} de haut
+2557|Aires : {1} et {2}
+2558|Aire totale : {1}
+2559|Avec {1} : {2}. Vérification : {3}
+2560|Travailler à rebours à partir de la réponse
+2561|Trouve le nombre manquant {1} : {2}
+2562|On développe le côté gauche : {1}
+2563|Les termes en {1} doivent être égaux : {2}, donc {3}
+2564|Les nombres doivent aussi être égaux : {1}
+2565|Vérification avec {1} : côté gauche {2}; côté droit {3}
+2566|−kx
+2567|Écris une expression simplifiée pour le périmètre du trapèze, puis trouve-le quand {1}
+2568|Un billet coûte {1} dollars pour un adulte et {2} dollars pour un élève. Un groupe compte {3} adultes et {4} élèves. Écris une expression simplifiée pour le coût, puis trouve-le pour {5}
+2569|{1}; {2} dollars
+2570|Montre que {1} a la même valeur pour tout {2}. Quelle est cette valeur?
+4366|Explique pourquoi {1} et {2} ne peuvent pas être combinés
+4367|Est-ce que {1} est égal à {2}? Justifie ta réponse
+4368|Décris, étape par étape, comment simplifier {1}
+4369|Explique en mots ce que fait la distributivité
+4370|Un rectangle a une longueur de {1} et une largeur de {2}. Écris et simplifie son périmètre
+4371|Écris une expression simplifiée pour la somme de trois nombres entiers consécutifs {1}
+4372|Écris une expression simplifiée pour l'aire de la région ombrée, puis trouve l'aire quand {1}
+4373|Un rectangle dont on a enlevé un plus petit rectangle
+4374|Trouve les nombres {1} et {2} qui rendent {3} vrai pour tout {4}. Explique comment l'égalité des termes en {5} et celle des nombres donnent deux petites équations
+4375|Les deux produits
+4860|Écris une expression simplifiée pour le périmètre du triangle
+4861|Quelle est la valeur de {1} quand {2}? (Simplifie d'abord.)
+4862|Laquelle est équivalente à {1}?
+4863|{1}. On multiplie avant de soustraire; le {2} ne fait pas partie du facteur
+4864|Quel nombre {1} rend {2} vrai pour tout {3}?
+4865|{1} donne {2}; on vérifie les nombres : {3}
+4866|Écris une expression simplifiée pour l'aire totale des deux rectangles
+4867|Quelles expressions sont équivalentes à {1}?
+4868|Les quatre se développent en {1}
+4869|Le périmètre d'un carré est {1}. Si {2}, combien mesure un côté?
+4870|Un côté mesure {1}
+4871|Un élève écrit {1}. Quelle est l'erreur?
+4872|{1} : un négatif fois un négatif donne un positif
+4873|Le terme en {1} devrait être {2}
+4874|{1} devrait être additionné, et non multiplié
+4875|{1} devrait être {2}
+4876|Il n'y a pas d'erreur
+4877|Il manque au modèle d'aire son facteur extérieur et un terme. Écris le produit complet sous forme développée
+4878|Le facteur extérieur est {1}, et {2}
+4879|Simplifie {1}. Quel nombre reste-t-il?
+4880|Un rectangle a une longueur de {1} et une largeur de {2}. Écris son périmètre sous la forme la plus simple
+4881|{1} et {2} sont équivalentes
+4882|{1}, mais {2}
+4883|La longueur de la bande entière est {1}. Écris une expression pour la partie manquante
+4884|bande
+4885|Si {1} se simplifie en {2}, que vaut {3}?
+4886|Quelle expression n'est pas équivalente aux autres?
+4887|{1}; les autres sont toutes égales à {2}
+4888|Simplifie {1} :
+4889|regrouper pour obtenir {1}
+4890|résultat {1}
+4891|Lesquels sont des termes semblables?
+4892|La distributivité :
+4893|multiplie chaque terme à l'intérieur
+4894|fonctionne aussi avec la soustraction
+4895|multiplie seulement le premier terme
+4896|Associe chaque expression à sa forme simplifiée
+4897|Simplifie {1}; le coefficient est ___
+4898|Développer {1} :
+4899|Le coefficient de {1} dans {2} est ___
+4900|développer pour obtenir {1}
+4901|additionner {1}
+4902|{1} et {2} sont des termes semblables
+4903|Lesquelles se simplifient en {1}?
+4904|Un signe négatif devant des parenthèses :
+4905|change tous les signes
+4906|laisse les signes inchangés
+4907|Le terme constant dans {1} est ___
+4908|Dans {1}, trouve {2}
+155|Résoudre des équations à une et à deux étapes
+156|on enlève 5 de chaque côté : la balance reste en équilibre
+157|<strong>Aperçu.</strong> Une équation est une balance. Pour la résoudre, on <strong>isole la variable</strong> en défaisant les opérations — on fait la même chose des deux côtés
+158|Opérations inverses
+159|On défait {1} avec {2}, et {3} avec {4}. Garde toujours les deux côtés égaux. <strong>Vérifie</strong> en remplaçant la variable par ta réponse
+160|Une équation est une balance : {1}
+161|Stratégie en deux étapes
+162|On défait <em>d'abord</em> l'addition ou la soustraction, puis la multiplication ou la division. Pour {1} : on soustrait {2} ({3}), puis on divise par {4} ({5})
+163|Vers l'avant (en bleu), on construit l'expression. À rebours (en rouge), on la défait : on soustrait d'abord, puis on divise
+164|Résoudre graphiquement
+165|Une équation comme {1} demande : « où est-ce que {2} est égal à {3}? » Les droites se coupent en {4} — explore ci-dessous
+166|Les deux côtés sont égaux là où les droites se coupent, à {1}
+167|Explore
+168|Fais la même chose aux deux plateaux jusqu'à ce qu'un x soit seul. La balance reste en équilibre seulement si tu traites les deux côtés de la même façon
+169|− 5 des deux côtés
+170|÷ 3 : partage égal
+171|Graphique interactif
+172|Une étape (addition)
+173|Résous {1}
+174|On enlève {1} de chaque plateau : un {2} équilibre {3}
+175|On soustrait {1} : {2}
+176|Une étape (multiplication)
+177|Trois {1} égaux se partagent {2}, donc chacun vaut {3}
+178|On divise par {1} : {2}
+179|Deux étapes
+180|Étape avec une division
+181|Si un quart de {1} vaut {2}, le tout vaut {3}
+182|On multiplie par {1} : {2}
+183|Coefficient négatif
+184|Descendre de {1} à {2} est un saut de {3}, donc {4}
+185|Diviser avant de défaire le terme additionné ou soustrait
+186|Faire une opération d'un seul côté
+187|Oublier le signe quand la variable est négative
+188|Que veut dire « isoler la variable »?
+189|Mettre la variable seule d'un côté à l'aide d'opérations inverses
+190|Quelle étape vient en premier dans une équation à deux étapes?
+191|On défait l'addition ou la soustraction, puis la multiplication ou la division
+192|Comment vérifier?
+193|Remplace la variable par ta réponse; les deux côtés doivent être égaux
+194|Et si {1}?
+195|On multiplie les deux côtés par {1} : {2}
+196|Comment un graphique permet-il de la résoudre?
+197|La solution est la valeur de {1} où les deux côtés (tracés comme des droites) se coupent
+198|Une course en taxi
+199|Un taxi demande {1} plus {2} par kilomètre. Une course a coûté {3}. Écris et résous une équation pour la distance {4}
+200|Équation : {1}
+201|Une fraction négative
+202|Soustrais 7, puis divise par −2
+203|x négatif
+204|Additionne 1.2, puis divise par 0.4
+205|nombres décimaux
+206|Soustrais 2, puis multiplie par −6
+207|diviser par un nombre négatif
+2571|Pour résoudre une équation, on isole la variable à l'aide d'opérations inverses
+2572|On défait {1} avec {2}, et {3} avec {4} — la même chose des deux côtés
+2573|Deux étapes : on défait d'abord l'addition ou la soustraction, puis la multiplication ou la division
+2574|Vérifie en remplaçant la variable par ta réponse dans l'équation de départ
+2575|Si la variable est négative ({1}), on multiplie les deux côtés par {2}
+2576|Garder l'équilibre
+2577|Une équation est une balance : tout ce que tu fais d'un côté, fais-le de l'autre pour garder l'égalité
+2578|Défaire dans l'ordre inverse
+2579|Isole la variable à l'aide d'opérations inverses — soustrais pour défaire une addition, divise pour défaire une multiplication
+2580|Vérifier la réponse
+2581|Remplace la variable par ta solution dans l'équation de départ; les deux côtés doivent être égaux
+2582|Soustraction
+2583|Division
+2584|Variable négative
+2585|Encore deux étapes
+2586|Deux étapes avec une fraction
+2587|Un taxi demande {1} dollars plus {2} dollars par km. Écris et résous une équation pour une course de {3} dollars
+2588|Un solde et une carte-cadeau
+2589|Après une carte-cadeau de {1} dollars, trois pots de peinture identiques coûtent {2} dollars. Écris une équation pour le prix {3} d'un pot et résous-la
+2590|Des mots aux symboles : trois pots moins la carte donnent le montant payé, donc {1}
+2591|On additionne {1} des deux côtés : {2}
+2592|On divise les deux côtés par {1} : {2}
+2593|{1} dollars par pot
+2594|3 pots
+2595|payé + carte
+2596|Une fraction devant x
+2597|On soustrait {1} des deux côtés : {2}
+2598|Les deux angles forment un angle plat. Écris une équation et trouve {1}, puis le plus grand angle
+2599|{1}, {2}; plus grand angle {3}
+2600|Un téléphone peut contenir {1} Go. Après {2} vidéos de {3} Go chacune, il reste {4} Go. Écris une équation et trouve {5}
+2601|La solution de {1} est {2}. Trouve {3} et explique tes étapes
+4376|Sans résoudre, décide si {1} a une solution entière, et explique
+4377|Crée une équation à deux étapes dont la solution est {1}
+4378|Explique pourquoi on défait l'addition avant la division quand on résout {1}
+4379|Décris comment vérifier une solution
+4380|Un taxi demande 3 dollars plus 2 dollars par km. Écris et résous une équation pour une course de 15 dollars
+4381|Cinq de plus que le triple d'un nombre donne {1}. Trouve ce nombre
+4382|La balance est en équilibre. Écris l'équation qu'elle montre, résous-la et décris ce que tu fais aux plateaux à chaque étape
+4383|Chaque bloc mauve est x
+4384|Pour résoudre {1}, un élève additionne d'abord {2} et obtient {3}. Trouve l'erreur, résous correctement l'équation et vérifie les deux réponses
+4385|Comment l'expression est construite, et comment la défaire
+4909|La balance est en équilibre. Quelle est la valeur de {1}?
+4910|{1}, donc {2}. On multiplie d'abord par {3} parce que tout le haut est divisé
+4911|La somme des deux angles est {1}, comme le montre la figure. Trouve {2}
+4912|Quelle équation a pour solution {1}?
+4913|Huit de plus que le tiers d'un nombre donne {1}. Quel est ce nombre?
+4914|{1} donne {2} et {3}
+4915|La chaîne montre un nombre qui passe par deux étapes. Trouve le nombre de départ
+4916|On défait dans l'ordre inverse : {1} et {2}
+4917|Pour résoudre {1}, la première étape est de :
+4918|Toute l'expression {1} est divisée par {2}, donc on défait d'abord la division
+4919|additionner {1} des deux côtés
+4920|multiplier les deux côtés par {1}
+4921|La facture d'un plombier est de {1} dollars : {2} dollars pour la visite plus {3} dollars par demi-heure. Combien de demi-heures ont été facturées?
+4922|Si {1}, quelle est la valeur de {2}?
+4923|Quelles équations ont la même solution que {1}?
+4924|La solution est {1}. Elle convient aux trois premières
+4925|Les droites se coupent au point indiqué. Quelle est la solution de {1}?
+4926|Les côtés sont égaux là où {1} rencontre {2}, à {3}
+4927|{1} n'a pas de solution
+4928|{1}, donc {2}. Zéro est une solution
+4929|Le périmètre du triangle isocèle est de {1} cm. Trouve {2}, en cm
+4930|Pour quelle valeur de {1} est-ce que {2} a pour solution {3}?
+4931|Résous {1}. Donne une fraction irréductible : {2} ___
+4932|\frac{2}{3}
+4933|Un élève résout {1} et écrit {2}. Quelle est l'erreur?
+4934|Un nombre et un terme en {1} ne se combinent pas. On soustrait {2} : {3}, {4}
+4935|Ce devrait être {1}
+4936|Il n'y a pas d'erreur
+4937|Il faudrait additionner le {1}
+4938|{1} et {2} ne sont pas des termes semblables
+4939|Associe chaque équation à sa solution
+4940|La résolution de {1} donne {2}
+4941|Quelles équations ont {1}?
+4942|Lesquelles sont des équations à une étape?
+4943|Lesquelles ont {1}?
+4944|Pour résoudre {1}, d'abord :
+4945|soustraire {1}
+4946|multiplier par {1}
+4947|Résoudre {1} :
+4948|Lesquelles sont des équations à deux étapes?
+4949|Lesquels vérifient {1} dans {2}?
+4950|{1} fonctionne
+4951|La stratégie en deux étapes :
+4952|défaire d'abord {1}
+4953|puis {1}
+4954|vérifier la réponse
+4955|toujours diviser en premier
+4956|Pour isoler {1} :
+4957|utiliser des opérations inverses
+4958|faire la même chose des deux côtés
+4959|vérifier par substitution
+4960|changer un seul côté
+4961|Un taxi : {1}. La distance est :
+4962|Pour défaire {1}, on soustrait {2}
+208|Résoudre des équations à plusieurs étapes
+209|🔧 Résoudre des équations à plusieurs étapes
+210|<strong>Aperçu.</strong> Les vraies équations ont des parenthèses, des variables des deux côtés et des fractions. La stratégie est toujours la même : simplifier chaque côté, regrouper la variable d'un côté, puis l'isoler
+211|Le plan
+212|Développer les parenthèses
+213|Regrouper les termes semblables de chaque côté
+214|Amener la variable d'un côté et les nombres de l'autre
+215|Diviser pour isoler la variable; vérifier
+216|Le plan en action : on développe, on regroupe {1} d'un côté, puis on défait
+217|La même équation en image : les deux côtés sont égaux à {1}
+218|Enlève d'abord les x du côté qui en a le moins, puis occupe-toi des nombres. Observe les deux plateaux changer ensemble
+219|− x des deux côtés, puis − 3
+220|− 2x, puis + 7, puis ÷ 2
+221|Variables des deux côtés
+222|On enlève un {1} de chaque plateau, puis {2} de chaque plateau
+223|Parenthèses
+224|On développe avec le modèle d'aire, puis on défait
+225|Des deux côtés, avec regroupement
+226|Le bloc rouge est une dette de {1}; additionner {2} l'efface
+227|Une fraction
+228|On défait dans l'ordre inverse : on additionne {1}, puis on multiplie par {2}
+229|On additionne {1} : {2}
+230|Des parenthèses des deux côtés
+231|Chaque côté est une droite. Elles se rencontrent à {1}, où les deux côtés valent {2}
+232|Oublier de développer les parenthèses avant de regrouper
+233|Déplacer un terme sans changer son signe
+234|Diviser seulement une partie d'un côté
+235|Par où commencer?
+236|On développe les parenthèses et on regroupe d'abord les termes semblables de chaque côté
+237|De quel côté mettre la variable?
+238|Des deux, au choix — en général du côté où le coefficient reste positif
+239|Comment éliminer une fraction?
+240|On multiplie toute l'équation par le dénominateur
+241|Faut-il toujours vérifier?
+242|Oui — la substitution permet de repérer les erreurs de signe
+243|Aucune solution ou toutes les valeurs?
+244|Si les variables s'annulent et qu'il reste un énoncé faux → aucune solution; un énoncé vrai → une infinité de solutions
+245|hauteur (cm)

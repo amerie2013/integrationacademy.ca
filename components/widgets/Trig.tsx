@@ -55,18 +55,19 @@ const cent = (a: P, b: P, c: P): P => [(a[0] + b[0] + c[0]) / 3, (a[1] + b[1] + 
 
 export function SimilarLab({ init = [50, 60, 1.5] }: { init?: [number, number, number] }) {
   const [al, setAl] = useState(init[0]), [be, setBe] = useState(init[1]), [k, setK] = useState(init[2]);
+  const t = useT();
   const ga = 180 - al - be, c = 4, b = (c * Math.sin(rad(be))) / Math.sin(rad(ga)), a = (c * Math.sin(rad(al))) / Math.sin(rad(ga));
   const A: P = [0, 0], B: P = [c, 0], Cc: P = [b * Math.cos(rad(al)), b * Math.sin(rad(al))];
   const off = c + 1.6, D: P = [off, 0], E: P = [off + k * c, 0], F: P = [off + k * Cc[0], k * Cc[1]];
   const g1 = cent(A, B, Cc), g2 = cent(D, E, F);
   return (
-    <WidgetCard title="Similar or congruent?" subtitle="similar: equal angles, proportional sides; congruent: equal angles and equal sides">
+    <WidgetCard title={t("Similar or congruent?", "Semblables ou isométriques?")} subtitle={t("similar: equal angles, proportional sides; congruent: equal angles and equal sides", "semblables : angles égaux, côtés proportionnels; isométriques : angles égaux et côtés égaux")}>
       <Row gap={10}>
         <Slider label="∠A" value={al} min={25} max={85} onChange={(v) => setAl(Math.min(v, 150 - be))} color={C.amber} format={(v) => `${v}°`} />
         <Slider label="∠B" value={be} min={25} max={85} onChange={(v) => setBe(Math.min(v, 150 - al))} color={C.amber} format={(v) => `${v}°`} />
-        <Slider label="scale factor k" value={k} min={0.5} max={2} step={0.25} onChange={setK} color={C.blue} />
+        <Slider label={t("scale factor k", "facteur d'échelle k")} value={k} min={0.5} max={2} step={0.25} onChange={setK} color={C.blue} />
       </Row>
-      <Scene pts={[A, B, Cc, D, E, F]} label="Two triangles" w={480} h={260}>
+      <Scene pts={[A, B, Cc, D, E, F]} label={t("Two triangles", "Deux triangles")} w={480} h={260}>
         {(X) => (
           <>
             {poly(X, [A, B, Cc], C.blueSoft, C.blue)}
@@ -81,8 +82,8 @@ export function SimilarLab({ init = [50, 60, 1.5] }: { init?: [number, number, n
         )}
       </Scene>
       <Readout tone={k === 1 ? "amber" : "green"}>
-        <MathText block html={`Corresponding angles: \\(\\angle A=\\angle D=${al}^\\circ\\), \\(\\angle B=\\angle E=${be}^\\circ\\), \\(\\angle C=\\angle F=${ga}^\\circ\\).`} />
-        <MathText block html={`Side ratios: \\(\\frac{DE}{AB}=\\frac{${r2(k * c, 2)}}{${r2(c, 2)}}=${r2(k)}\\), \\(\\frac{EF}{BC}=${r2(k)}\\), \\(\\frac{DF}{AC}=${r2(k)}\\). ${k === 1 ? "With k = 1 the triangles are <strong>congruent</strong>: same shape and same size." : `\\(\\triangle ABC\\sim\\triangle DEF\\) with scale factor \\(${r2(k)}\\): same shape, ${k > 1 ? "larger" : "smaller"} size.`}`} />
+        <MathText block html={`${t("Corresponding angles:", "Angles correspondants :")} \\(\\angle A=\\angle D=${al}^\\circ\\), \\(\\angle B=\\angle E=${be}^\\circ\\), \\(\\angle C=\\angle F=${ga}^\\circ\\).`} />
+        <MathText block html={`${t("Side ratios:", "Rapports des côtés :")} \\(\\frac{DE}{AB}=\\frac{${r2(k * c, 2)}}{${r2(c, 2)}}=${r2(k)}\\), \\(\\frac{EF}{BC}=${r2(k)}\\), \\(\\frac{DF}{AC}=${r2(k)}\\). ${k === 1 ? t("With k = 1 the triangles are <strong>congruent</strong>: same shape and same size.", "Avec k = 1, les triangles sont <strong>isométriques</strong> : même forme et même taille.") : `\\(\\triangle ABC\\sim\\triangle DEF\\) ${t("with scale factor", "avec un facteur d'échelle de")} \\(${r2(k)}\\): ${t(`same shape, ${k > 1 ? "larger" : "smaller"} size.`, `même forme, ${k > 1 ? "plus grande" : "plus petite"} taille.`)}`}`} />
       </Readout>
     </WidgetCard>
   );
@@ -92,17 +93,18 @@ export function SimilarLab({ init = [50, 60, 1.5] }: { init?: [number, number, n
 
 export function ShadowLab({ init = [1.6, 2.4, 15] }: { init?: [number, number, number] }) {
   const [h1, setH1] = useState(init[0]), [s1, setS1] = useState(init[1]), [s2, setS2] = useState(init[2]);
+  const t = useT();
   const H = (h1 * s2) / s1, gap = 1.5;
   const tB: P = [0, 0], tT: P = [0, H], tS: P = [s2, 0], pB: P = [s2 + gap, 0], pT: P = [s2 + gap, h1], pS: P = [s2 + gap + s1, 0];
   const sunAngle = deg(Math.atan(h1 / s1));
   return (
-    <WidgetCard title="Shadows and similar triangles" subtitle="the sun's rays are parallel, so the two right triangles are similar">
+    <WidgetCard title={t("Shadows and similar triangles", "Ombres et triangles semblables")} subtitle={t("the sun's rays are parallel, so the two right triangles are similar", "les rayons du soleil sont parallèles, donc les deux triangles rectangles sont semblables")}>
       <Row gap={10}>
-        <Slider label="person height (m)" value={h1} min={1.2} max={2} step={0.1} onChange={setH1} color={C.blue} />
-        <Slider label="person's shadow (m)" value={s1} min={0.8} max={4} step={0.2} onChange={setS1} color={C.blue} />
-        <Slider label="tree's shadow (m)" value={s2} min={4} max={24} onChange={setS2} color={C.green} />
+        <Slider label={t("person height (m)", "taille de la personne (m)")} value={h1} min={1.2} max={2} step={0.1} onChange={setH1} color={C.blue} />
+        <Slider label={t("person's shadow (m)", "ombre de la personne (m)")} value={s1} min={0.8} max={4} step={0.2} onChange={setS1} color={C.blue} />
+        <Slider label={t("tree's shadow (m)", "ombre de l'arbre (m)")} value={s2} min={4} max={24} onChange={setS2} color={C.green} />
       </Row>
-      <Scene pts={[tB, tT, tS, pB, pT, pS, [0, H * 1.08]]} label="Tree and person shadows" w={480} h={260}>
+      <Scene pts={[tB, tT, tS, pB, pT, pS, [0, H * 1.08]]} label={t("Tree and person shadows", "Ombres de l'arbre et de la personne")} w={480} h={260}>
         {(X) => (
           <>
             <line x1={X([-1, 0])[0]} y1={X([0, 0])[1]} x2={X([pS[0] + 1, 0])[0]} y2={X([0, 0])[1]} stroke={C.muted} strokeWidth={2} />
@@ -116,8 +118,8 @@ export function ShadowLab({ init = [1.6, 2.4, 15] }: { init?: [number, number, n
         )}
       </Scene>
       <Readout tone="green">
-        <MathText block html={`Both triangles have a right angle and the same sun angle (about \\(${r2(sunAngle, 0)}^\\circ\\)), so they are similar (AA).`} />
-        <MathText block html={`\\(\\dfrac{\\text{tree}}{\\text{person}}=\\dfrac{\\text{tree's shadow}}{\\text{person's shadow}}\\Rightarrow\\dfrac{h}{${h1}}=\\dfrac{${s2}}{${s1}}\\Rightarrow h=\\dfrac{${h1}\\times${s2}}{${s1}}\\approx${r2(H, 2)}\\) m.`} />
+        <MathText block html={`${t("Both triangles have a right angle and the same sun angle (about", "Les deux triangles ont un angle droit et le même angle du soleil (environ")} \\(${r2(sunAngle, 0)}^\\circ\\)), ${t("so they are similar (AA).", "donc ils sont semblables (AA).")}`} />
+        <MathText block html={`\\(\\dfrac{\\text{${t("tree", "arbre")}}}{\\text{${t("person", "personne")}}}=\\dfrac{\\text{${t("tree's shadow", "ombre de l'arbre")}}}{\\text{${t("person's shadow", "ombre de la personne")}}}\\Rightarrow\\dfrac{h}{${h1}}=\\dfrac{${s2}}{${s1}}\\Rightarrow h=\\dfrac{${h1}\\times${s2}}{${s1}}\\approx${r2(H, 2)}\\) m.`} />
       </Readout>
     </WidgetCard>
   );
@@ -127,17 +129,18 @@ export function ShadowLab({ init = [1.6, 2.4, 15] }: { init?: [number, number, n
 
 export function RatioLab({ init = [35, 6] }: { init?: [number, number] }) {
   const [t, setT] = useState(init[0]), [size, setSize] = useState(init[1]);
+  const tr = useT();
   const adj = size, opp = size * Math.tan(rad(t)), hyp = Math.hypot(adj, opp);
   const A: P = [0, 0], B: P = [adj, 0], Cc: P = [adj, opp], g = cent(A, B, Cc);
   // a smaller similar triangle inside for comparison
   const k = 0.5, b2: P = [adj * k, 0], c2: P = [adj * k, opp * k];
   return (
-    <WidgetCard title="Why the ratios are constant" subtitle="every right triangle with the same angle θ is similar, so opp/hyp, adj/hyp and opp/adj never change">
+    <WidgetCard title={tr("Why the ratios are constant", "Pourquoi les rapports sont constants")} subtitle={tr("every right triangle with the same angle θ is similar, so opp/hyp, adj/hyp and opp/adj never change", "tous les triangles rectangles ayant le même angle θ sont semblables, donc opp/hyp, adj/hyp et opp/adj ne changent jamais")}>
       <Row gap={10}>
         <Slider label="angle θ" value={t} min={10} max={75} onChange={setT} color={C.amber} format={(v) => `${v}°`} />
-        <Slider label="size (adjacent side)" value={size} min={2} max={10} onChange={setSize} color={C.blue} />
+        <Slider label={tr("size (adjacent side)", "taille (côté adjacent)")} value={size} min={2} max={10} onChange={setSize} color={C.blue} />
       </Row>
-      <Scene pts={[A, B, Cc]} label="Right triangle with angle theta" w={440} h={280}>
+      <Scene pts={[A, B, Cc]} label={tr("Right triangle with angle theta", "Triangle rectangle avec l'angle thêta")} w={440} h={280}>
         {(X) => (
           <>
             {poly(X, [A, B, Cc], C.blueSoft, C.blue)}
@@ -159,7 +162,7 @@ export function RatioLab({ init = [35, 6] }: { init?: [number, number] }) {
         ))}
       </Row>
       <Readout tone="green">
-        <MathText html={`Change the size: every side changes, but the three ratios do not — the dashed triangle (half the size) is similar, so its sides are in the same ratios. That is why \\(\\sin ${t}^\\circ\\approx${(opp / hyp).toFixed(4)}\\) is a fixed number your calculator knows.`} />
+        <MathText html={`${tr("Change the size: every side changes, but the three ratios do not — the dashed triangle (half the size) is similar, so its sides are in the same ratios. That is why", "Change la taille : chaque côté change, mais pas les trois rapports. Le triangle en tirets (deux fois plus petit) est semblable, donc ses côtés sont dans les mêmes rapports. C'est pourquoi")} \\(\\sin ${t}^\\circ\\approx${(opp / hyp).toFixed(4)}\\) ${tr("is a fixed number your calculator knows.", "est un nombre fixe que ta calculatrice connaît.")}`} />
       </Readout>
     </WidgetCard>
   );

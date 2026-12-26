@@ -1,0 +1,590 @@
+1120|Systèmes de mesure et conversion d'unités
+1121|📏 Systèmes de mesure et conversion d'unités
+1122|<strong>Aperçu.</strong> En mathématiques appliquées, on utilise deux systèmes : le système <strong>métrique</strong> (m, kg, L — des puissances de dix) et le système <strong>impérial</strong> (pouce, pied, livre). Dans cette leçon, tu convertis à l'intérieur d'un système et d'un système à l'autre
+1123|Métrique (puissances de 10)
+1124|km → m → cm → mm : à chaque pas, ×10 (vers le bas) ou ÷10 (vers le haut). {1}, {2}, {3}
+1125|Vers une unité plus petite, on multiplie. Vers une unité plus grande, on divise
+1126|Impérial
+1127|mille
+1128|D'un système à l'autre
+1129|{1}, {2}, {3}. On multiplie ou on divise par le facteur de conversion
+1130|Deux échelles côte à côte : chaque pouce correspond à {1} cm
+1131|Monte l'échelle métrique, puis passe de l'impérial au métrique
+1132|Métrique (m → cm)
+1133|Convertis {1} m en cm
+1134|Les centimètres sont plus petits, donc il y en a plus
+1135|Métrique (mL → L)
+1136|Convertis {1} mL en L
+1137|Les litres sont plus grands, donc il y en a moins
+1138|Impérial (pi → po)
+1139|Convertis {1} pi en pouces
+1140|Chaque pied ajoute {1} pouces
+1141|D'un système à l'autre (po → cm)
+1142|Convertis {1} po en cm
+1143|{1} pouces correspondent à {2} cm
+1144|D'un système à l'autre (km → milles)
+1145|Convertis {1} km en milles
+1146|{1} km correspondent à {2} milles
+1147|{1} milles
+1148|Convertis {1} km en m
+1149|Convertis {1} cm en m
+1150|Convertis {1} vg en pieds
+1151|Convertis {1} kg en livres
+1152|{1}. <em>Réponse : {2} lb.</em>
+1153|Une route mesure {1} milles. Combien de km environ?
+1154|Multiplier quand il faut diviser (vers une unité plus grande)
+1155|Mélanger les systèmes sans convertir d'abord
+1156|Oublier que {1}, et non {2}
+1157|Grandeur d'un pas dans le système métrique?
+1158|Des puissances de dix (×10 ou ÷10 entre deux unités voisines)
+1159|km ↔ milles?
+1160|1 mille ≈ 1.6 km
+1161|Vers une unité plus grande, × ou ÷?
+1162|On divise (il y a moins d'unités plus grandes)
+1163|La limite de vitesse en trois unités
+1164|La limite de vitesse sur une autoroute est de {1} km/h. Écris-la en milles à l'heure ({2} mi {3} km) et en mètres par seconde
+1165|Milles à l'heure : {1} mi/h
+1166|Mètres par seconde : {1} km/h {2} m par {3} s
+1167|Donc, en une seconde, une voiture à la limite parcourt environ {1} m — à peu près la longueur de six voitures
+1168|{1} mi/h; {2} m/s
+1169|Du plancher vendu au mètre carré
+1170|Une pièce mesure {1} pi sur {2} pi. Le plancher se vend en boîtes qui couvrent {3}. Combien de boîtes faut-il ({4} pi {5} m)?
+1171|On convertit les longueurs : {1} pi {2} m et {3} pi {4} m
+1172|Aire {1}
+1173|Boîtes : {1}
+1174|On ne peut pas acheter une partie de boîte, donc on arrondit <em>vers le haut</em> : {1} boîtes
+1175|{1} boîtes
+1176|Change d'abord tout en pouces
+1177|taille
+1178|Convertis une taille de {1} pi {2} po en centimètres ({3} po {4} cm)
+1179|pieds
+1180|Convertis {1} km en pieds ({2} pi {3} m). Arrondis au centième près
+1181|Litres par km × km
+1182|essence
+1183|Une voiture consomme {1} L par {2} km. Combien de litres consomme-t-elle pour un trajet de {3} km?
+3295|Mesure
+3296|En mathématiques appliquées, on utilise des unités métriques (puissances de dix) et impériales; on convertit à l'intérieur d'un système et d'un système à l'autre
+3297|Métrique : {1} m {2} cm, {3} km {4} m, {5} L {6} mL
+3298|Impérial : {1} pi {2} po, {3} vg {4} pi, {5} lb {6} oz
+3299|D'un système à l'autre : {1} po {2} cm, {3} mille {4} km, {5} kg {6} lb
+3300|Vers une unité plus grande, on divise; vers une unité plus petite, on multiplie
+3301|Les unités comptent
+3302|Toute mesure a besoin d'une unité, et une unité bien choisie donne des nombres faciles à utiliser
+3303|Conversions métriques
+3304|Les unités métriques changent par puissances de dix : {1} m {2} cm, {3} km {4} m. Vers une unité plus grande, on divise; vers une plus petite, on multiplie
+3305|Convertir avec soin
+3306|Multiplie par une fraction égale à {1} qui annule l'ancienne unité, et vérifie que l'unité à enlever s'annule bien
+3307|Mètres en cm
+3308|mL en L
+3309|Pieds en pouces
+3310|Pouces en cm
+3311|km en milles
+3312|km en m
+3313|Verges en pieds
+3314|kg en livres
+3315|Milles en km (plus difficile)
+3316|Convertis {1} milles en km
+3317|Convertis {1} L en mL
+3318|Une planche mesure {1} pi de long; convertis en pouces
+3319|Une route mesure {1} milles; combien de km environ?
+3320|Une recette demande {1} tasses; combien de mL environ (1 tasse {2} mL)?
+3321|Convertir avant de multiplier
+3322|Un tapis mesure {1} pi sur {2} pi. Trouve son aire en mètres carrés ({3} pi {4} m)
+3323|On convertit d'abord chaque longueur. Longueur : {1} m
+3324|Largeur : {1} m
+3325|Aire : {1} m{2}
+3326|Autre vérification : l'aire est de {1} pi{2} et {3} pi{4} m{5}, donc {6}
+3327|Multiplier {1} par {2} serait une erreur : pour une aire, il faut le facteur deux fois
+3328|environ {1} m{2}
+3329|Quelle essence est la moins chère?
+3330|L'essence coûte {1} dollar le litre en Ontario. De l'autre côté de la frontière, elle coûte {2} dollars américains le gallon. Un gallon contient {3} L et un dollar américain vaut {4} dollar canadien. Compare les prix au litre
+3331|On change l'argent : {1} dollars canadiens le gallon
+3332|On change le volume : {1} dollars achètent {2} L
+3333|Prix au litre : {1} dollar
+3334|Différence : {1} dollar le litre
+3335|Pour un plein de {1} L, cela fait {2} dollars
+3336|L'essence américaine coûte environ {1} dollar de moins le litre
+3337|Un panneau indique {1} milles à l'heure. Écris cette vitesse en km/h ({2} mille {3} km) et en mètres par seconde
+3338|{1} km/h; environ {2} m/s
+3339|Combien y a-t-il de centimètres carrés dans {1} m{2}? Utilise la figure pour expliquer
+3340|Une recette demande {1} lb de beurre. Combien de grammes est-ce ({2} kg {3} lb)?
+3341|environ {1} g
+3342|Une pièce mesure {1} pi {2} po sur {3} pi. Combien de verges carrées de tapis faut-il pour la couvrir ({4} vg {5} pi)?
+3343|Un camion parcourt {1} milles avec un gallon. Combien de litres consomme-t-il pour {2} km ({3} gallon {4} L)?
+3344|{1} km par gallon; environ {2} L
+4560|Explique pourquoi on divise pour convertir vers une unité plus grande
+4561|Pourquoi ne peut-on pas additionner directement {1} pi et {2} cm?
+4562|Décris comment passer du système métrique au système impérial à l'aide d'un facteur de conversion
+4563|Explique la régularité des préfixes métriques (km, m, cm, mm)
+4564|Une recette demande {1} tasses; combien de mL environ (1 tasse ≈ 250 mL)?
+4565|Une planche mesure {1} pi de long; convertis en cm (1 po = 2.54 cm)
+4566|Le plancher de la figure est mesuré en pieds. Les carreaux se vendent en boîtes qui couvrent {1} m{2} et coûtent {3} dollars chacune. Trouve l'aire en pieds carrés, convertis-la en mètres carrés ({4} pi {5} m), puis trouve le nombre de boîtes et le coût total
+4567|Un plancher en L
+4568|Amir court {1} milles en {2} minutes. Sofia court {3} km en {4} minutes. Utilise les échelles correspondantes pour décider qui est le plus rapide. Donne les deux vitesses en km/h et trouve combien de temps chaque personne mettrait à courir {5} km
+4569|Milles et kilomètres
+5992|Convertis {1} km/h en mètres par seconde
+5993|Combien y a-t-il de centimètres carrés dans {1} m{2}?
+5994|{1} m{2} cm{3}, et {4}
+5995|Une planche mesure {1} pi {2} po de long. Quelle est sa longueur en centimètres? Arrondis à l'unité près
+5996|{1} po et {2} cm
+5997|Un chien pèse {1} lb. Quelle dose lui faut-il, en mg, si la dose est de {2} mg par kg? Utilise {3} kg {4} lb
+5998|{1} kg et {2} mg
+5999|Laquelle est la plus longue?
+6000|{1} milles {2} km; {3} pi {4} km
+6001|Une plate-bande mesure {1} m sur {2} cm sur {3} cm de profondeur. Combien de litres de terre faut-il pour la remplir?
+6002|{1} cm{2} et {3} L
+6003|Une verge carrée vaut combien de pieds carrés?
+6004|{1} vg {2} pi, donc l'aire est de {3} pi{4}
+6005|Un robinet perd {1} mL toutes les {2} s. Combien de litres perd-il en une journée?
+6006|Il y a {1} s dans une journée : {2} mL {3} L
+6007|Si {1} po {2} cm, alors {3} po{4} cm{5}
+6008|Pour une aire, il faut le facteur deux fois : {1} cm{2}
+6009|Une voiture consomme {1} L par {2} km. L'essence coûte {3} dollar le litre. Combien coûte un trajet de {4} km, en dollars?
+6010|{1} L et {2}
+6011|L'échelle d'une carte est de {1} cm pour {2} km. Deux villes sont à {3} cm l'une de l'autre sur la carte. Combien de milles est-ce? Utilise {4} mille {5} km
+6012|{1} km et {2} milles
+6013|D'après les échelles correspondantes, combien de livres font {1} kg?
+6014|Un tissu coûte {1} dollars la verge. Combien coûte-t-il le mètre, en dollars? Utilise {2} vg {3} m
+6015|Lesquelles sont égales à {1} m?
+6016|{1} cm, {2} km et {3} mm
+6017|Une piscine contient {1} m{2} d'eau. Combien d'heures faut-il pour la remplir à {3} L par minute?
+6018|Un cycliste parcourt {1} milles en {2} h. Quelle est sa vitesse en km/h? Utilise {3} mille {4} km
+6019|{1} km et {2} km/h
+6020|Combien de tasses de {1} mL peut-on remplir avec une cruche de {2} gallons? Utilise {3} gallon {4} L (valeur arrondie)
+6021|{1} L {2} mL et {3}
+6022|Quel calcul convertit {1} milles à l'heure en mètres par seconde?
+6023|Un mille vaut {1} m et une heure vaut {2} s
+6024|Un mur mesure {1} m sur {2} m. Un pot de peinture couvre {3} pi{4}. Combien de pots faut-il pour une couche? Utilise {5} m{6} pi{7}
+6025|{1} pi{2} et {3}, donc on achète {4} pots
+6026|La lumière parcourt {1} m en une seconde. Combien de kilomètres parcourt-elle en une minute? Donne la réponse en millions de kilomètres
+6027|{1} km chaque seconde, et {2} km
+6028|Pour convertir des milles et des km :
+6029|{1} mille {2} km
+6030|{1} pour obtenir des km
+6031|{1} pour obtenir des milles
+6032|Lesquelles sont égales à {1} m?
+6033|Pour convertir des cm en m, on multiplie par {1}
+6034|Convertis {1} km en milles ({2})
+6035|Erreurs de conversion fréquentes :
+6036|multiplier quand il faut diviser
+6037|mélanger les systèmes
+6038|utiliser le mauvais facteur
+6039|utiliser le bon facteur
+6040|Une planche de {1} pi de long, en pouces :
+6041|Convertis {1} kg en lb
+6042|Pour convertir des kg en lb :
+6043|le nombre devient plus grand
+6044|Associe chaque facteur de conversion
+6045|mille {1} km
+6046|Associe chaque conversion métrique
+6047|Convertir des unités :
+6048|vers une unité plus petite, on multiplie
+6049|vers une unité plus grande, on divise
+6050|garder des unités cohérentes
+6051|toujours multiplier
+6052|Convertis {1} milles en km ({2})
+6053|{1} po égalent combien de cm?
+6054|Convertis {1} kg en livres ({2})
+6055|Faits sur le système métrique :
+6056|D'un système à l'autre :
+6057|Pour convertir vers une unité plus grande :
+6058|Faits sur le système impérial :
+1184|Aire totale des prismes et des cylindres
+1185|📦 Aire totale des prismes et des cylindres
+1186|<strong>Aperçu.</strong> L'aire totale (AT) est la somme des aires de toutes les faces. Cette leçon porte sur les prismes à base rectangulaire ou triangulaire et sur les cylindres
+1187|Formules
+1188|<strong>Prisme à base rectangulaire :</strong> {1}
+1189|<strong>Cylindre :</strong> {1} (deux cercles + la surface courbe)
+1190|périmètre du triangle
+1191|longueur
+1192|aire du triangle
+1193|<strong>Prisme à base triangulaire :</strong> {1}
+1194|Le développement d'une boîte de {1}. Son aire totale est la somme des six rectangles
+1195|Un cylindre déroulé : deux cercles et un rectangle de {1} de large
+1196|Ouvre le solide pour voir son développement. Associe chaque face à un terme de la formule
+1197|Prisme à base rectangulaire
+1198|{1} d'une boîte de {2}
+1199|Trois paires de faces égales : {1}, {2} et {3}
+1200|{1} unités²
+1201|Cube
+1202|{1} d'un cube de côté {2}
+1203|Six carrés égaux
+1204|Cylindre
+1205|{1} d'un cylindre, {2}
+1206|Deux cercles et une surface courbe
+1207|Prisme à base triangulaire
+1208|Cathètes du triangle {1} (hypoténuse {2}), longueur du prisme {3}
+1209|Deux triangles rectangles et trois rectangles
+1210|Aire latérale : {1}
+1211|Deux triangles : {1}
+1212|Boîte sans couvercle
+1213|{1} d'une boîte de {2} sans couvercle
+1214|Pas de couvercle : on compte la base et quatre côtés
+1215|Base {1} + 4 côtés {2}
+1216|{1} d'un prisme de {2}
+1217|{1}. <em>Réponse : {2} unités².</em>
+1218|{1} d'un cube de côté {2}
+1219|{1} d'un cylindre {2} (valeur exacte)
+1220|Aire latérale d'un cylindre {1} (valeur exacte)
+1221|{1} d'un prisme à base triangulaire : base du triangle {2}, hauteur {3} (côtés {4}), longueur {5}
+1222|Aire latérale {1}; deux triangles {2}. <em>Réponse : {3} unités².</em>
+1223|Compter une face deux fois ou en oublier une
+1224|Utiliser le diamètre au lieu du rayon dans la formule du cylindre
+1225|Oublier les deux bouts triangulaires d'un prisme
+1226|Qu'est-ce que l'aire totale?
+1227|La somme des aires de toutes les faces d'un solide
+1228|Aire totale d'un cylindre?
+1229|Quelles unités?
+1230|Des unités carrées (cm², m², …)
+1231|Rayon ou diamètre?
+1232|Toujours le rayon; divise d'abord le diamètre par 2
+1233|Sans couvercle?
+1234|On laisse de côté la face manquante
+1235|Emballer un cadeau
+1236|Une boîte-cadeau mesure {1} cm sur {2} cm sur {3} cm. Il te faut l'aire totale de la boîte plus {4} de plus pour le chevauchement. Combien de papier est-ce?
+1237|Une conserve et son étiquette
+1238|Une conserve de soupe a un rayon de {1} cm et une hauteur de {2} cm. Trouve l'aire de son étiquette de papier (la surface courbe seulement) et l'aire totale de la conserve
+1239|Étiquette = surface courbe {1}
+1240|Haut et bas : {1}
+1241|Total : {1}
+1242|étiquette {1}; total {2}
+1243|Deux triangles + trois rectangles
+1244|prisme à base triangulaire
+1245|Le bout d'un prisme est un triangle rectangle dont les cathètes mesurent {1} cm et {2} cm (hypoténuse {3} cm); le prisme a {4} cm de long. Trouve son aire totale
+1246|Triangles : {1}
+1247|Rectangles : {1}
+1248|6 faces carrées égales
+1249|cube
+1250|Un cube a une aire totale de {1}. Combien mesure chaque arête?
+1251|Une face : {1}
+1252|Arête {1}
+1253|Un cercle + la surface courbe
+1254|cylindre ouvert
+1255|Un pot de fleurs cylindrique n'a pas de couvercle. Son rayon est de {1} cm et sa hauteur de {2} cm. Trouve l'aire de sa surface extérieure, au centième près
+3345|L'aire totale est la somme des aires de toutes les faces
+3346|Prisme à base rectangulaire : {1}
+3347|Cylindre : {1} (deux cercles + la surface courbe)
+3348|Prisme à base triangulaire : {1}
+3349|Utilise le rayon (et non le diamètre); les unités d'aire sont au carré
+3350|Additionner les faces
+3351|L'\textbf{aire totale} est la somme de toutes les faces extérieures; une boîte a trois paires de faces égales, {1}
+3352|Cylindres
+3353|Un cylindre est formé de deux cercles et d'un rectangle enroulé : {1}
+3354|Unités carrées
+3355|L'aire totale se mesure toujours en unités carrées
+3356|{1} unités{2}
+3357|Cathètes {1} (hypoténuse {2}), longueur {3}
+3358|Aire latérale {1}; bouts {2}. Total {3}
+3359|Base {1} + {2} côtés {3}. Total {4}
+3360|Cube plus petit
+3361|Cylindre (valeur exacte)
+3362|Aire latérale
+3363|Aire latérale d'un cylindre {1}
+3364|Prisme à base triangulaire (plus difficile)
+3365|Base du triangle {1}, hauteur {2} (côtés égaux {3}), longueur {4}
+3366|{1} d'un cylindre {2} (1 décimale)
+3367|{1} d'un prisme à base triangulaire : cathètes {2}, longueur {3}
+3368|Une conserve a {1} cm, {2} cm; trouve l'aire de l'étiquette (aire latérale) (1 décimale)
+3369|{1} d'une boîte sans couvercle de {2}
+3370|Une boîte-cadeau de {1} cm; trouve la quantité de papier (aire totale)
+3371|Deux boîtes collées ensemble
+3372|On colle un cube d'arête {6} cm sur le dessus d'une boîte de {1} cm {2} {3} cm {4} {5} cm. Trouve l'aire totale de la surface extérieure
+3373|Grande boîte : {1}
+3374|Cube : on voit les quatre côtés et le dessus, donc il ajoute {1} cm{2}
+3375|Le cube cache un carré de {1} sur la boîte : on soustrait {2} cm{3}
+3376|Total : {1} cm{2}
+3377|seuls les quatre côtés du cube s'ajoutent, {1}, et {2}
+3378|Travailler à rebours à partir de l'aire totale
+3379|Un cylindre a un rayon de {1} cm et une aire totale de {2} cm{3}. Trouve sa hauteur à une décimale près
+3380|Formule : {1}
+3381|Deux cercles : {1}, donc {2}
+3382|On divise : {1} cm
+3383|Une boîte a une base carrée de {1} cm de côté et une aire totale de {2} cm{3}. Trouve sa hauteur
+3384|Trouve l'aire totale de la tente, plancher compris. Les côtés inclinés mesurent {1} m
+3385|Une pièce mesure {1} m sur {2} m et {3} m de haut. La porte et les fenêtres occupent {4} m{5}. Combien de litres de peinture faut-il pour deux couches sur les murs et le plafond si {6} L couvre {7} m{8}?
+3386|{1} m{2} par couche; {3} m{4}; {5} L
+3387|On double chaque arête d'une boîte. Qu'arrive-t-il à son aire totale? Montre-le avec une boîte de {1}
+3388|Elle est multipliée par {1} : {2} devient {3}
+3389|Un rouleau est un cylindre de {1} cm de diamètre et de {2} cm de long. Quelle aire sa surface courbe couvre-t-elle en {3} tours, en m{4}?
+4570|Trouve l'aire totale d'une boîte de {1}
+4571|Trouve l'aire totale d'un cube de côté {1}
+4572|Trouve l'aire totale d'un cylindre {1} (à 1 décimale près)
+4573|Pourquoi utilise-t-on le rayon, et non le diamètre, dans la formule du cylindre?
+4574|Si on double le côté d'un cube, qu'arrive-t-il à son aire totale? Explique
+4575|Décris comment trouver l'aire totale d'un prisme à base triangulaire
+4576|Explique pourquoi une boîte sans couvercle a une aire totale plus petite qu'une boîte fermée
+4577|Une conserve a {1} cm, {2} cm; trouve l'aire de l'étiquette (aire latérale) à 1 décimale près
+4578|Une boîte-cadeau mesure {1} cm; combien de papier d'emballage (aire totale) faut-il?
+4579|Trouve l'aire totale d'un prisme à base triangulaire dont les cathètes sont {1} et la longueur {2}
+4580|Une piscine a les dimensions indiquées. On couvre de carreaux le fond et les quatre murs, mais il n'y a pas de dessus. Trouve l'aire à carreler. Les carreaux sont des carrés de {1} cm de côté : combien en faut-il, sans compter les bris?
+4581|Une piscine sans dessus
+4582|Une compagnie veut placer {1} conserves dans une boîte, en {2} rangées de {3}. Chaque conserve a un rayon de {4} cm et une hauteur de {5} cm. Trouve les dimensions et l'aire totale de la boîte. Compare-la avec l'aire totale des {6} conserves et explique la différence
+4583|Six conserves vues d'en haut
+4584|3 conserves
+4585|2 conserves
+6059|Un cube a une aire totale de {1} cm{2}. Combien mesure chaque arête, en cm?
+6060|Trouve l'aire totale de la boîte, en cm{1}
+6061|Un cylindre a un rayon de {1} cm et une hauteur de {2} cm. Quelle est son aire totale, sous forme d'un multiple de {3}?
+6062|Le bout du prisme est un triangle rectangle dont les cathètes mesurent {1} et {2}. Quelle est l'aire totale?
+6063|Le troisième côté est {1}. Bouts : {2}. Côtés : {3}. Total {4}
+6064|Une étiquette couvre la surface courbe d'une conserve de {1} cm de diamètre et de {2} cm de haut. Quelle est son aire, en cm{3}, à une décimale près?
+6065|La hauteur d'un cylindre double et son rayon reste le même. Qu'arrive-t-il à l'aire totale?
+6066|Seul {1} double. Les deux cercles ne changent pas
+6067|Elle augmente, mais elle ne double pas
+6068|Elle reste la même
+6069|Elle est multipliée par {1}
+6070|On colle deux cubes d'arête {1} cm face contre face. Quelle est l'aire totale du nouveau solide, en cm{2}?
+6071|{1}, et deux faces de {2} sont cachées : {3}
+6072|Une boîte mesure {1} cm de long et {2} cm de large, et son aire totale est de {3} cm{4}. Quelle est sa hauteur, en cm?
+6073|Une boîte fermée mesure {1} cm sur {2} cm sur {3} cm. Combien de mètres carrés de carton faut-il pour {4} boîtes, sans chevauchement?
+6074|{1} cm{2} et {3} cm{4} m{5}
+6075|Deux boîtes de même volume ont toujours la même aire totale
+6076|{1} et {2} contiennent toutes deux {3}, mais leurs aires totales sont {4} et {5}
+6077|Quelle est l'aire totale du solide formé à partir de ce développement, en unités carrées?
+6078|Un réservoir cylindrique ouvert (sans dessus) a un rayon de {1} m et une hauteur de {2} m. Quelle est l'aire de sa surface extérieure, sous forme d'un multiple de {3}?
+6079|Un cercle et le côté : {1}
+6080|L'aire latérale d'un cylindre est de {1} cm{2} et sa hauteur est de {3} cm. Quel est son rayon, en cm?
+6081|Quelles boîtes ont une aire totale de {1} unités carrées?
+6082|{1} doit être {2} : {3}, {4} et {5} conviennent, mais pas {6}
+6083|Une cale de bois est un prisme à base triangulaire. Le triangle a une base de {1} cm, une hauteur de {2} cm et deux côtés de {3} cm. La cale a {4} cm de long. Quelle est son aire totale, en cm{5}?
+6084|Bouts : {1}. Côtés : {2}. Total {3}
+6085|La peinture coûte {1} dollars le m{2}. Combien coûte-t-il de peindre l'extérieur d'un cylindre fermé de {3} m de rayon et de {4} m de haut, au dollar près?
+6086|{1} m{2} et {3} dollars
+6087|On coupe un cube d'arête {1} cm en deux par une coupe parallèle à une face. De combien de cm{2} l'aire totale augmente-t-elle?
+6088|La coupe crée deux nouvelles faces de {1} : {2}
+6089|Quel changement ajoute le plus d'aire totale à un cube de {1}?
+6090|Le petit cube ajoute {1} unités carrées de nouveaux côtés. Une encoche dans un coin n'ajoute rien
+6091|Le peindre
+6092|Coller un cube de {1} dessus
+6093|Couper une petite encoche dans un coin
+6094|Le tourner sur le côté
+6095|Une tente est un prisme à base triangulaire sans plancher. Le triangle a une base de {1} m, une hauteur de {2} m et des côtés égaux de {3} m. La tente a {4} m de long. Combien de tissu faut-il, en m{5}?
+6096|Bouts : {1}. Deux côtés : {2}. Total {3}
+6097|L'aire totale d'un cube est {1}. Quand on multiplie chaque arête par {2}, l'aire totale devient {3}. Trouve {4}
+6098|L'aire de chaque face est multipliée par {1}
+6099|Aire totale d'un cylindre {1} (1 décimale)
+6100|Parties de l'aire totale d'un cylindre :
+6101|deux cercles {1}
+6102|la surface courbe {1}
+6103|total {1}
+6104|L'aire totale d'un cube de côté {1} est {2}
+6105|Aire totale d'un prisme à base triangulaire, cathètes {1}, longueur {2} :
+6106|Pour l'aire totale d'un prisme à base rectangulaire, on utilise :
+6107|Faits sur l'aire totale :
+6108|elle se mesure en unités carrées
+6109|on additionne toutes les faces
+6110|on utilise le rayon pour les cylindres
+6111|elle se mesure en unités cubes
+6112|L'aire totale se mesure en unités cubes
+6113|Aire totale d'une boîte de {1}
+6114|Une boîte sans couvercle comprend la face du dessus
+6115|Associe chaque solide à son aire totale
+6116|boîte {1}
+6117|cube de côté {1}
+6118|cylindre {1}
+6119|Lesquels demandent le rayon (et non le diamètre)?
+6120|aire totale d'un cylindre
+6121|volume d'un cylindre
+6122|aire d'un cercle
+6123|Associe chaque solide à sa formule d'aire totale
+6124|prisme à base rectangulaire
+6125|cylindre
+6126|Lesquelles sont des formules d'aire totale?
+6127|{1} (cube)
+6128|L'aire totale se mesure en :
+6129|unités carrées
+6130|unités cubes
+6131|unités de longueur
+6132|aucune unité
+6133|Aire totale d'une boîte sans couvercle {1}
+6134|Aire totale d'un prisme à base triangulaire (cathètes {1}, hypoténuse {2}, longueur {3})
+6135|Aire latérale d'un cylindre {1} (multiple de {2}) :
+6136|Aire totale d'un cube de côté {1}
+6137|Aire totale d'un cylindre {1} (valeur exacte)
+6138|L'aire totale d'un cylindre est {1}
+6139|La formule de l'aire totale d'un cylindre :
+6140|Aire totale d'un prisme à base triangulaire :
+6141|aire latérale {1} (périmètre)(longueur)
+6142|plus {1} bouts triangulaires
+6143|cathètes {1}, aire {2}
+6144|soustraire les bouts
+6145|Aire totale d'un cylindre {1} (valeur exacte, multiple de {2}) :
+6146|Pour l'aire totale d'un cylindre {1} :
+6147|Une boîte sans couvercle :
+6148|n'a pas la face du dessus
+6149|base {1} {2} côtés
+6150|a une aire totale plus petite qu'une boîte fermée
+6151|comprend le dessus
+6152|Pour une boîte de {1}, l'aire totale :
+6153|{1} pour les faces {2}
+6154|L'aire latérale d'un cylindre est {1}
+6155|L'aire totale d'un cylindre {1} est {2}
+1256|Volume des prismes et des cylindres
+1257|🧊 Volume des prismes et des cylindres
+1258|aire de la base
+1259|<strong>Aperçu.</strong> Le volume mesure l'espace à l'intérieur. Pour tout prisme ou cylindre, {1}
+1260|<strong>Cylindre :</strong> {1}
+1261|aire du triangle
+1262|Tous les prismes et cylindres fonctionnent de la même façon : aire de la base fois hauteur
+1263|Change une longueur à la fois et observe le volume. Passe ensuite au cylindre
+1264|aire 6
+1265|La base est {1} et il y a {2} couches
+1266|{1} unités³
+1267|Toutes les arêtes mesurent {1}
+1268|{1} d'un cylindre {2}
+1269|La base est un cercle d'aire {1}
+1270|Aire du triangle {1}, longueur {2}
+1271|La base est le triangle, même quand le prisme est couché sur le côté
+1272|Réservoir d'eau
+1273|Un réservoir cylindrique {1} m, {2} m. Trouve le volume (valeur exacte et à 1 décimale près)
+1274|Un réservoir de {1} m de haut
+1275|{1} d'un prisme à base triangulaire : aire du triangle {2}, longueur {3}
+1276|Un cylindre contient {1} cm³ avec {2}. Trouve sa hauteur
+1277|{1}. <em>Réponse : {2} cm.</em>
+1278|Utiliser des unités carrées pour un volume (ce sont des unités cubes)
+1279|Utiliser le diamètre au lieu du rayon
+1280|Oublier que volume = aire de la base × hauteur
+1281|Règle générale du volume?
+1282|aire de la base
+1283|Volume d'un cylindre?
+1284|Unités?
+1285|Des unités cubes (cm³, m³, …)
+1286|Trouver une hauteur manquante?
+1287|On divise le volume par l'aire de la base
+1288|Remplir une piscine
+1289|Une piscine mesure {1} m de long, {2} m de large et {3} m de profondeur. Un tuyau la remplit à {4} L par minute. Combien de temps faut-il ({5} L)?
+1290|En litres : {1} L
+1291|Temps : {1} min
+1292|{1} min {2} heures
+1293|Conserve ou boîte?
+1294|Un cylindre (rayon {1} cm, hauteur {2} cm) et une boîte ({3} cm sur {4} cm sur {5} cm) ont la même hauteur. Lequel contient le plus, et de combien?
+1295|Cylindre : {1}
+1296|Boîte : {1}
+1297|Même hauteur, donc on compare les bases : {1} contre {2}
+1298|Le cylindre contient environ {1} de plus
+1299|le cylindre, de {1}
+1300|Un cylindre contient {1} et a un rayon de {2} cm. Trouve sa hauteur, au centième près
+1301|Aire du bout × longueur
+1302|prisme
+1303|Le bout d'un prisme est un triangle de {1} cm de base et de {2} cm de hauteur. Le prisme a {3} cm de long. Trouve son volume
+1304|Essaie un côté de 1, puis de 2
+1305|doubler
+1306|On double chaque arête d'un cube. Par quel facteur son volume augmente-t-il?
+3390|Le volume est l'espace à l'intérieur : {1}
+3391|Les unités de volume sont des unités cubes; utilise le rayon pour les cylindres
+3392|La base fois la hauteur
+3393|Le volume d'un prisme ou d'un cylindre est l'\textbf{aire de la base fois la hauteur} : boîte {1}, cylindre {2}
+3394|Garder des unités cohérentes
+3395|Utilise la même unité pour toutes les longueurs, et donne la réponse en unités cubes
+3396|Ce que cela signifie
+3397|Le volume mesure combien un solide contient ou occupe d'espace
+3398|Cylindre {1} m, {2} m
+3399|Boîte
+3400|Trouver une hauteur (plus difficile)
+3401|Un cylindre contient {1} cm{2} avec {3}. Trouve {4}
+3402|Un réservoir {1} m, {2} m; trouve le volume (1 décimale)
+3403|Combien de litres contient une boîte de {1} cm (1 L {2} cm{3})?
+3404|{1} d'un prisme à base triangulaire : base du triangle {2}, hauteur {3}, longueur {4}
+3405|Un cylindre contient {1} cm{2} avec {3}; trouve {4}
+3406|Quelle est la grosseur de la pierre?
+3407|La base d'un aquarium mesure {1} cm sur {2} cm. L'eau a {3} cm de profondeur. On y met une pierre, que l'eau recouvre, et le niveau monte de {4} cm. Trouve le volume de l'eau en litres et le volume de la pierre
+3408|Eau : {1} cm{2}
+3409|La pierre fait monter une couche d'eau de {1} cm sur {2} cm sur {3} cm
+3410|Pierre : {1} cm{2}
+3411|la nouvelle profondeur est de {1} cm et {2}
+3412|{1} L d'eau; la pierre a un volume de {2} cm{3}
+3413|Trouver un rayon
+3414|Une conserve cylindrique doit contenir {1} L et mesurer {2} cm de haut. Trouve son rayon à une décimale près
+3415|On change les unités : {1} L {2} cm{3}
+3416|On prend la racine carrée : {1} cm
+3417|Une auge a le bout triangulaire indiqué. Combien de litres contient-elle quand elle est pleine?
+3418|Il tombe {1} mm de pluie sur un toit plat de {2} m sur {3} m. Combien de litres d'eau est-ce?
+3419|On double le rayon d'un cylindre et on divise sa hauteur par deux. Qu'arrive-t-il au volume? Explique
+3420|Il double : {1}
+3421|Une boîte à base carrée a une hauteur de {1} cm et un volume de {2} cm{3}. Trouve le côté de la base et l'aire totale
+3422|On place des cubes de sucre d'arête {1} cm dans une boîte de {2} cm sur {3} cm sur {4} cm. Combien peut-on en mettre?
+4586|Trouve le volume d'une boîte de {1}
+4587|Trouve le volume d'un cube de côté {1}
+4588|Trouve le volume d'un cylindre {1} (à 1 décimale près)
+4589|Explique pourquoi {1} pour tout prisme
+4590|Deux cylindres ont le même volume, mais des rayons différents — est-ce possible? Explique
+4591|Décris comment trouver la hauteur d'un cylindre à partir de son volume
+4592|Explique la différence entre les unités d'aire totale et les unités de volume
+4593|Un réservoir d'eau a {1} m, {2} m; trouve le volume à 1 décimale près
+4594|Combien de litres contient une boîte de {1} cm (1 L = 1000 cm³)?
+4595|Un cylindre contient {1} cm³ avec {2}; trouve sa hauteur
+4596|On peut enrouler une feuille de papier de {1} cm sur {2} cm de deux façons pour former un cylindre. Trouve le rayon, la hauteur et le volume de chaque cylindre. Lequel contient le plus? Explique pourquoi les deux volumes ne sont pas égaux
+4597|Une feuille, deux cylindres
+4598|La figure montre le côté d'une piscine. La piscine a {1} m de large. Trouve le volume d'eau quand elle est pleine, en mètres cubes et en litres. Combien d'heures faut-il pour la remplir à {2} L par minute?
+4599|Vue de côté de la piscine (pas à l'échelle)
+6156|Un cylindre a un volume de {1} cm{2} et une hauteur de {3} cm. Quel est son rayon, en cm?
+6157|Combien de litres le réservoir contient-il?
+6158|On remplit une piscine de {1} m sur {2} m sur {3} m à {4} L par minute. Combien d'heures faut-il?
+6159|{1} m{2} L et {3} min {4} h
+6160|Une boîte a un volume de {1} cm{2}. Elle mesure {3} cm de long et {4} cm de large. Quelle est son aire totale, en cm{5}?
+6161|{1}. Ensuite, {2}
+6162|Le bout du prisme est un triangle rectangle dont les cathètes mesurent {1} cm et {2} cm. Le volume est de {3} cm{4}. Quelle est la longueur du prisme, en cm?
+6163|Aire de la base {1} et {2}
+6164|Lequel contient le plus?
+6165|{1}; les autres contiennent {2}, {3} et {4}
+6166|un cylindre avec {1}, {2}
+6167|une boîte de {1}
+6168|On multiplie chaque arête d'une boîte par {1}. Par quel facteur le volume augmente-t-il? Donne un nombre décimal
+6169|Un verre est un cylindre de {1} cm de rayon. Quelle est la profondeur de {2} mL de jus dans ce verre, en cm? Arrondis à une décimale près
+6170|Une brique mesure {1} cm. Combien de briques y a-t-il dans une pile dont le volume est de {2} m{3}?
+6171|Une brique a {1} cm{2} et {3} m{4} cm{5}. {6}
+6172|Doubler le rayon d'un cylindre change son volume plus que doubler sa hauteur
+6173|Doubler {1} multiplie le volume par {2}; doubler {3} le multiplie par {4}
+6174|On laisse tomber une pierre dans un cylindre d'eau de {1} cm de rayon, et l'eau monte de {2} cm. Quel est le volume de la pierre, en cm{3}, à une décimale près?
+6175|Le bout du prisme est en forme de L. Le prisme a {1} cm de long. Quel est son volume, en cm{2}?
+6176|Le L a une aire de {1} cm{2}, et {3}
+6177|Le béton coûte {1} dollars le m{2}. Une dalle mesure {3} m sur {4} m et a {5} cm d'épaisseur. Combien coûte-t-elle, en dollars?
+6178|{1} m{2} et {3}
+6179|Un cube a une aire totale de {1} cm{2}. Quel est son volume, en cm{3}?
+6180|{1} donne {2}, et {3}
+6181|Lesquels ont un volume de {1}?
+6182|cylindre {1}, {2}
+6183|Un prisme à base triangulaire a un triangle de {1} cm de base et de {2} cm de hauteur. Il contient autant qu'un cube d'arête {3} cm. Quelle est la longueur du prisme, en cm?
+6184|{1}, le triangle a une aire de {2} et {3}
+6185|Un tuyau d'un rayon intérieur de {1} cm a {2} m de long. Combien de litres d'eau contient-il? Arrondis à une décimale près
+6186|Une boîte mesure {1}. Quel changement donne le plus grand volume?
+6187|Ajouter {1} à l'arête de longueur {2}
+6188|Ils donnent tous le même volume
+6189|Un cylindre entre juste dans une boîte cubique d'arête {1} cm. Quel pourcentage de la boîte remplit-il? Arrondis à une décimale près
+6190|Un réservoir de {1} cm sur {2} cm contient de l'eau jusqu'à une profondeur de {3} cm. On verse l'eau dans un réservoir dont la base mesure {4} cm sur {5} cm. Quelle est maintenant sa profondeur, en cm?
+6191|Nombre de litres dans une boîte de {1} cm
+6192|Volume d'un cube de côté {1}
+6193|Volume d'un cylindre {1} (valeur exacte)
+6194|Associe chaque solide à sa formule de volume
+6195|Volume d'un cylindre {1} (multiple de {2}) :
+6196|Volume d'une boîte de {1}
+6197|Le volume est l'aire de la base divisée par la hauteur
+6198|Lesquels sont des prismes ou des cylindres?
+6199|boîte rectangulaire
+6200|sphère
+6201|Formules de volume :
+6202|{1} (boîte)
+6203|{1} (cylindre)
+6204|(aire du triangle)(longueur)
+6205|Volume d'un prisme à base triangulaire, aire {1}, longueur {2}
+6206|Faits sur les unités :
+6207|le volume est en unités cubes
+6208|Le volume se mesure en unités carrées
+6209|Faits sur le volume :
+6210|aire de la base {1} hauteur
+6211|La formule du volume d'un cylindre :
+6212|Associe chaque solide à son volume
+6213|Volume d'un cylindre {1} (1 décimale)
+6214|Le volume de tout prisme est :
+6215|périmètre {1} hauteur
+6216|Volume d'un prisme à base triangulaire, aire du triangle {1}, longueur {2}
+6217|Volume d'un cylindre {1} :
+6218|Pour une boîte de {1} :
+6219|Le volume d'un cylindre est {1}
+6220|Volume d'un réservoir {1} m (1 décimale)
+6221|Le volume se mesure en :
+6222|Volume d'un prisme :
+6223|convient à tout prisme
+6224|la base d'un cylindre est {1}
+6225|Le volume d'un cube de côté {1} est {2}
+6226|Le volume d'un cylindre {1} est {2}

@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { liveEquation, liveEquationMulti } from "../lib/mathExpr";
+import { useT } from "../lib/lang";
 
 /**
  * A dependency-free interactive function plotter.
@@ -48,6 +49,7 @@ export function FunctionGraph({
   param2Max?: number;
   param2Init?: number;
 }) {
+  const t = useT();
   const [a, setA] = useState(paramInit);
   const [b, setB] = useState(param2Init);
   const has2 = !!param2Name;
@@ -161,7 +163,7 @@ export function FunctionGraph({
       )}
       <p style={{ margin: "8px 0 0", fontSize: 13, color: "#475569", fontWeight: 600 }}>
         {label}
-        {!hideSlider ? " — drag the slider to explore." : ""}
+        {!hideSlider ? t(" — drag the slider to explore.", " — déplace le curseur pour explorer.") : ""}
       </p>
     </div>
   );

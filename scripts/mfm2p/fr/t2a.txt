@@ -1,0 +1,661 @@
+412|Taux de variation et pente
+413|dépl. horiz. 3
+414|dépl. vert. 6
+415|📈 Taux de variation et pente
+416|<strong>Aperçu.</strong> La pente est au cœur des relations linéaires : elle mesure un <strong>taux de variation constant</strong>. Dans cette leçon, tu trouves la pente à partir de points, de tableaux et de graphiques
+417|Pente = déplacement vertical sur déplacement horizontal
+418|dépl. vert.
+419|dépl. horiz.
+420|Elle indique de combien {1} varie chaque fois que {3} augmente de {2} unité. Positive : la droite monte; négative : elle descend; nulle : elle est horizontale. Fais glisser la pente ci-dessous pour le voir
+421|Déplacement vertical {1}, déplacement horizontal {2} : la pente est {3}
+422|Une pente positive monte, une pente négative descend et une pente nulle est horizontale
+423|À partir d'un tableau
+424|Si {1} augmente d'un pas constant, la pente est {2}. Pour {3} et {4} : {5}
+425|Change le déplacement vertical et le déplacement horizontal. Quel changement rend la droite plus raide, et lequel la rend moins raide?
+426|Déplace les deux points. La pente est toujours le déplacement vertical sur le déplacement horizontal entre les deux
+427|bougie
+428|pente m = 2 passant par (1,2),(4,8)
+429|pente -2 passant par (-2,5) et (2,-3)
+430|tableau x : 0..3, y : 1,4,7,10 — une droite de pente 3
+431|par (1,4) et (5,4) : une droite horizontale, pente 0
+432|Pente à partir de deux points
+433|Trouve la pente de la droite qui passe par {1} et {2}
+434|Pente négative
+435|{1} (elle descend)
+436|À partir d'un tableau
+437|{1}, {2}. Trouve le taux de variation
+438|Chaque pas de {1} en {2} ajoute {3} à {4}
+439|Chaque {1} donne {2}
+440|Droite horizontale
+441|{1} — horizontale
+442|Un taux en contexte
+443|Une bougie passe de {1} cm à {2} cm en {3} heures. Trouve le taux de variation
+444|La droite descend de {1} cm en {2} heures
+445|{1} cm/heure (elle raccourcit)
+446|Pente par {1} et {2}
+447|À partir du tableau {1}, {2}, trouve la pente
+448|Pente par {1} et {2}?
+449|Le déplacement horizontal est {1}. <em>Réponse : non définie (verticale).</em>
+450|Une piscine passe de {1} L à {2} L en {3} min. Trouve le taux
+451|{1}. <em>Réponse : {2} L/min.</em>
+452|Écrire le déplacement horizontal sur le déplacement vertical
+453|Soustraire les points dans un ordre différent en haut et en bas
+454|Dire que la pente d'une droite verticale est {1} (elle n'est pas définie)
+455|Que mesure la pente?
+456|Le taux de variation constant de {1} par unité de {2}
+457|Pente d'une droite horizontale?
+458|Pente d'une droite verticale?
+459|Non définie (déplacement horizontal de {1})
+460|À partir d'un tableau?
+461|{1} quand {2} augmente de façon régulière
+462|Unités de la pente?
+463|unités de {1} par unité de {2}, p. ex. cm/heure
+464|y = m·x — fais glisser m pour sentir le taux de variation
+465|Trois points, une seule droite?
+466|Est-ce que {1}, {2} et {3} sont sur une même droite? Utilise les pentes pour décider
+467|Pente {1}
+468|Les pentes sont égales et les segments ont le point {1} en commun, donc il n'y a pas de cassure en {2}
+469|Les trois points sont alignés (sur une même droite)
+470|oui — les deux pentes sont {1}
+471|Des intervalles de temps inégaux
+472|On vide un réservoir. À {1} minutes, il contient {2} L. Montre que le taux de variation est constant et trouve quand le réservoir est vide
+473|Les intervalles de temps sont {1} — pas égaux — donc on divise chaque variation de volume par la variation de temps correspondante
+474|{1}, {2}, {3} L/min. Taux constant : la relation est linéaire
+475|Vide : {1} min
+476|{1} L/min; vide à {2} min
+477|Déplacement vertical sur déplacement horizontal
+478|pente
+479|Trouve la pente de la droite qui passe par {1} et {2}. Donne un nombre décimal
+480|Vertical ÷ horizontal
+481|rampe
+482|Une rampe monte de {1} m sur une distance horizontale de {2} m. Donne sa pente sous forme de fraction
+483|Écris la formule de la pente et résous
+484|coordonnée manquante
+485|La droite qui passe par {1} et {2} a une pente de {3}. Trouve {4}
+2717|Relations linéaires
+2718|La pente mesure un taux de variation constant : {1}
+2719|On soustrait les {1} sur les {2}, dans le même ordre
+2720|Positive : elle monte; négative : elle descend; {1} : horizontale; verticale : non définie
+2721|À partir d'un tableau où {1} augmente régulièrement : {2}
+2722|En contexte, la pente a des unités (p. ex. cm/heure)
+2723|Taux de variation
+2724|Un \textbf{taux de variation} indique de combien une quantité varie par unité d'une autre, comme le coût par article ou la distance par heure
+2725|Pente
+2726|variation de
+2727|Sur un graphique, ce taux est la \textbf{pente} : le déplacement vertical sur le déplacement horizontal, ou {1}
+2728|Lire la direction
+2729|Une pente positive monte, une pente négative descend et une pente nulle est horizontale
+2730|Chaque {1} donne {2}, donc {3}
+2731|{1} (horizontale)
+2732|Un taux en contexte
+2733|Une bougie passe de {1} cm à {2} cm en {3} h. Trouve le taux
+2735|Par l'origine
+2736|Droite verticale
+2737|Le déplacement horizontal est {1}, donc la pente n'est pas définie
+2738|Pente fractionnaire (plus difficile)
+2739|Une voiture parcourt {1} km en {2} h. Trouve le taux (avec les unités)
+2740|À partir de {1}, {2}, trouve le taux de variation
+2741|Un réservoir passe de {1} L à {2} L en {3} min. Trouve le taux
+2742|Une piscine passe de {1} L à {2} L en {3} min. Trouve le taux
+2743|non définie (verticale)
+2744|Trouver une coordonnée manquante
+2745|On écrit la formule de la pente avec les deux points : {1}
+2746|On pose l'égalité avec la pente donnée : {1}
+2747|de {1} à {2}, le déplacement vertical est {3} et le déplacement horizontal est {4}, et {5}
+2748|Les trois parties d'un trajet
+2749|Le graphique montre la distance d'un cycliste à partir de sa maison. Trouve le taux de variation de chaque partie et dis ce qu'il signifie
+2750|Première partie, de {1} à {2} : {3}, donc le cycliste s'éloigne à {4} km/h
+2751|Deuxième partie, de {1} à {2} : {3}, donc le cycliste est arrêté
+2752|Troisième partie, de {1} à {2} : {3}. Le taux négatif veut dire qu'il revient à la maison à {4} km/h
+2753|La partie la plus raide est la plus rapide, peu importe le sens de la pente
+2754|il s'éloigne à {1} km/h, s'arrête, puis revient à {2} km/h
+2755|Les points {1}, {2} et {3} sont sur une même droite. Trouve la pente, puis trouve {4}
+2756|pente {1}; {2}
+2757|Une rampe pour fauteuil roulant peut monter d'au plus {1} m pour {2} m de déplacement horizontal. Une porte est à {3} m de hauteur. Quel est le plus petit déplacement horizontal permis? Est-ce que {4} m suffisent?
+2758|{1} m; non
+2759|Le tableau montre-t-il un taux de variation constant? Montre comment tu le sais : {1} : {2} et {3} : {4}
+2760|Oui : {1}
+2761|L'eau d'un réservoir baisse de {1} L à {2} L en {3} minutes à un taux constant. Combien en reste-t-il après {4} minutes?
+2762|Une droite passe par {1} et a une pente de {2}. Sans équation, trouve deux autres points de la droite à coordonnées entières. Explique
+2763|Par exemple {1} et {2}
+4422|À partir du tableau {1}, {2}, trouve le taux de variation
+4423|Explique pourquoi la pente d'une droite verticale n'est pas définie
+4424|Deux points ont la même valeur de {1}; donne la pente et explique pourquoi
+4425|Explique ce que la pente mesure comme taux de variation
+4426|Décris comment trouver la pente à partir d'un tableau
+4427|Une bougie passe de {1} cm à {2} cm en {3} heures; trouve le taux de variation et sa signification
+4428|Une piscine passe de {1} L à {2} L en {3} min; trouve le taux
+4429|Une voiture parcourt {1} km en {2} h; trouve le taux et explique ses unités
+4430|Le graphique montre le niveau de l'eau dans une baignoire. Trouve le taux de variation de chacune des trois parties, avec les unités, et écris une phrase pour chaque partie de l'histoire
+4431|Niveau de l'eau pendant 12 minutes
+4432|Les points {1}, {2} et {3} sont sur la même droite. Trouve {4} à l'aide des pentes et explique pourquoi la pente de {5} à {6} doit être égale à la pente de {7} à {8}
+4433|Trois points sur une droite
+5140|La pente de la droite qui passe par {1} et {2} est {3}. Trouve {4}
+5141|Trouve la pente de la droite du graphique. Donne un nombre décimal
+5142|De {1} à {2} : {3}
+5143|Un parachutiste est à {1} m après {2} s et à {3} m après {4} s; il descend à un taux constant. Quel est le taux de variation, en m/s?
+5144|Quelle droite est la plus raide?
+5145|Les pentes sont {1}, {2}, {3} et {4}. La raideur ne tient pas compte du signe, et {5} est la plus grande
+5146|par {1} et {2}
+5147|Les points {1}, {2} et {3} sont sur une même droite. Trouve {4}
+5148|La pente est {1}, donc {2}
+5149|Le graphique montre la distance d'une voiture à partir de Barrie. Quelle est sa vitesse pendant la partie la plus rapide, en km/h?
+5150|Les pentes sont {1}, {2} et {3}. La dernière partie est la plus raide
+5151|Un toit monte de {1} m sur un déplacement horizontal de {2} m. Quelle est sa pente? Donne un nombre décimal
+5152|Une droite passe par {1} et a une pente de {2}. Quel autre point est sur la droite?
+5153|On va de {1} vers la droite et de {2} vers le haut : {3}
+5154|À partir du tableau, trouve le taux de variation de {1} par rapport à {2}
+5155|Si le déplacement horizontal entre deux points double et que le déplacement vertical reste le même, la pente double
+5156|Diviser par un déplacement horizontal deux fois plus grand rend la pente deux fois plus petite
+5157|Le coût d'un forfait est linéaire. {1} Go coûtent {2} dollars et {3} Go coûtent {4} dollars. Quel est le taux, en dollars par Go?
+5158|Quels tableaux ont un taux de variation constant?
+5159|Les taux sont {1}; puis {2} (pas constants); puis {3}; puis {4}
+5160|Trouve la pente de la droite qui passe par {1} et {2}
+5161|Un escalier a une pente de {1} et chaque marche a {2} cm de profondeur. Quelle est la hauteur de chaque marche, en cm?
+5162|Déplacement vertical {1}
+5163|La température passe de {1}{2}C à 16 h à {3}{4}C à 2 h du matin. Quel est le taux de variation moyen?
+5164|{1}. Il y a {2} heures de 16 h à 2 h du matin
+5165|{1} degrés par heure
+5166|Le déplacement horizontal est {1}, donc le déplacement vertical est {2} et {3}
+5167|Trouve la pente de la droite qui passe par {1} et {2}. Donne une fraction irréductible
+5168|-\frac{3}{4}
+5169|Les deux droites se coupent en {1}. De combien la pente de la droite bleue dépasse-t-elle celle de la droite verte?
+5170|Bleue : {1}. Verte : {2}. La différence est {3}
+5171|Un sentier de randonnée monte avec une pente constante de {1}. De combien de mètres monte une randonneuse sur un déplacement horizontal de {2} km?
+5172|La pente de la droite par {1} et {2} est {3}
+5173|La pente d'une droite horizontale est :
+5174|non définie
+5175|Une plus grande valeur de {1} est plus raide
+5176|Une bougie passe de {1} cm à {2} cm en {3} h; le taux (avec son signe) est de ___ cm/h
+5177|Quelle pente est la plus raide?
+5178|La pente d'une droite verticale n'est pas définie
+5179|Pour {1}, {2} :
+5180|{1} par {2}
+5181|la relation est linéaire
+5182|La pente mesure :
+5183|un taux de variation
+5184|la raideur
+5185|la direction (son signe)
+5186|l'ordonnée à l'origine
+5187|Une piscine passe de {1} L à {2} L en {3} min. Le taux est :
+5188|La pente d'une droite verticale est {1}
+5189|Lesquelles ont une pente de {1}?
+5190|par {1}
+5191|les droites horizontales
+5192|les droites verticales
+5193|Quelles paires de points donnent une pente de {1}?
+5194|Associe chaque paire de points à sa pente
+5195|Une droite qui descend de gauche à droite a une pente :
+5196|nulle
+5197|Un taux de variation en contexte :
+5198|a des unités
+5199|son signe indique une augmentation ou une diminution
+5200|est toujours positif
+5201|À partir d'un tableau où {1} augmente régulièrement :
+5202|il est constant pour une droite
+5203|il faut deux lignes
+5204|Pente par {1} et {2} (nombre décimal)
+5205|La pente est le déplacement vertical sur :
+5206|Un réservoir passe de {1} L à {2} L en {3} min; le taux est de ___ L/min
+5207|Quelle est la pente de {1}?
+5208|À partir de {1}, {2}, la pente est ___
+5209|Lesquelles ont une pente non définie?
+5210|Une voiture parcourt {1} km en {2} h; le taux est de ___ km/h
+5211|La pente est le déplacement horizontal sur le déplacement vertical
+486|Variation directe et variation partielle
+487|📊 Variation directe et variation partielle
+488|<strong>Aperçu.</strong> Il y a deux types de relations linéaires. Une <strong>variation directe</strong> passe par l'origine; une <strong>variation partielle</strong> a une valeur de départ
+489|Variation directe
+490|{1} : {2} est un multiple constant de {3}, et le graphique passe par {4}. {5} est la constante de variation. Exemple : coût {6}litres
+491|Variation directe : la droite passe par {1}, et doubler {2} double {3}
+492|Variation partielle
+493|{1} : un montant fixe {2} plus un taux {3}. Exemple : coût d'un taxi {4} — 3 $ avant même de rouler. Dans le graphique ci-dessous, fais glisser l'ordonnée à l'origine pour comparer la variation directe (par l'origine) et la variation partielle
+494|Variation partielle : la même pente, mais la droite commence à {1}
+495|Mets l'ordonnée à l'origine à {2} pour obtenir une variation directe. Augmente-la ensuite et regarde la droite quitter l'origine
+496|Compare les deux types côte à côte : graphique, tableau et équation
+497|visites
+498|inscription
+499|y = 4x : variation directe — une droite qui passe par l'origine
+500|Partielle : valeur initiale 5, taux 3
+501|y = 4x passe par (3,12) : la constante de variation est k = 4
+502|égales à x=10
+503|Directe (2x) et partielle (x+10)
+504|Reconnaître le type
+505|Est-ce que {1} est une variation directe ou partielle?
+506|Aucun terme constant → la droite passe par {1}
+507|variation directe, {1}
+508|Partielle
+509|Valeur de départ {1}
+510|partielle; valeur initiale {1}, taux {2}
+511|Trouver {1}
+512|{1} varie directement selon {2}, et {3} quand {4}. Trouve {5} et l'équation
+513|Écrire un modèle de variation partielle
+514|Un gym demande 20 $ pour l'inscription plus 5 $ par visite. Écris l'équation
+515|Le coût commence à {1} et augmente de {2} à chaque visite
+516|Montant fixe {1}, taux {2}
+517|Comparer
+518|Forfait A : {1}. Forfait B : {2}. Lequel est le moins cher à {3}?
+519|Le forfait A est le moins cher à {1}
+520|Directe ({1})
+521|Partielle (valeur initiale {1})
+522|{1} varie directement selon {2}; {3} à {4}. Trouve {5}
+523|Un imprimeur demande 60 $ plus 0.10 $ par page. Écris l'équation
+524|Pour {1}, donne le coût fixe et le taux, et trouve {2} à {3}
+525|Coût fixe {1}, taux {2}; {3}. <em>Réponse : 32 $.</em>
+526|Dire qu'une droite qui passe par l'origine est une variation « partielle »
+527|Oublier la valeur fixe dans un modèle de variation partielle
+528|Calculer {1} comme {2} au lieu de {3}
+529|Directe ou partielle?
+530|Directe : {1} (par l'origine); partielle : {2} (avec une valeur de départ)
+531|Que représente {1}?
+532|La constante de variation, {1}
+533|La valeur initiale ou fixe, là où {1}
+534|Une variation directe est-elle linéaire?
+535|Oui — c'est une droite qui passe par l'origine
+536|Un exemple réel de variation partielle?
+537|Un montant fixe plus un taux par unité (taxi, gym, forfait de téléphone)
+538|h (heures)
+539|Un salaire qui varie directement
+540|Le salaire de Jaden varie directement selon ses heures de travail. Il a gagné {1} en {2} heures. Trouve la constante de variation, écris l'équation et trouve son salaire pour {3} heures
+541|Variation directe : {1}
+542|{1} — son salaire horaire
+543|Pour {1} h : {2}. Le graphique passe par l'origine : {3} heures, {4}
+544|Un camion de déménagement
+545|La location d'un camion de déménagement coûte un montant fixe plus un montant par kilomètre. Un trajet de {1} km a coûté {2} et un trajet de {3} km a coûté {4}. Trouve le taux, le coût fixe et le coût d'un trajet de {5} km
+546|Taux : {1} dollars par km
+547|Coût fixe : {1}
+548|Variation partielle : {1}
+549|{1}/km, {2} de coût fixe; {3}
+550|Trouve d'abord k
+551|directe
+552|{1} varie directement selon {2}, et {3} quand {4}. Trouve {5} quand {6}
+553|Substitue n = 36
+554|partielle
+555|Un plateau de fête coûte {1} dollars pour {2} mini-sandwichs. Trouve {3} quand {4}
+556|Trouve d'abord le taux
+557|partie fixe
+558|Une variation partielle donne {1} quand {2} et {3} quand {4}. Trouve la partie fixe
+559|Taux {1}
+2764|Une variation directe {1} passe par l'origine; une variation partielle {2} a une valeur de départ
+2765|Directe : {1}, constante de variation {2}, le graphique passe par {3}
+2766|Partielle : {1}, valeur initiale {2} plus un taux {3}
+2767|Un montant fixe plus un taux par unité est une variation partielle
+2768|On trouve {1} à partir d'un point; on trouve un modèle partiel à partir de la valeur fixe et du taux
+2769|Variation directe
+2770|Dans une \textbf{variation directe} {1}, la droite passe par l'origine, donc doubler {2} double {3}
+2771|Variation partielle
+2772|Dans une \textbf{variation partielle} {1}, il y a une valeur de départ fixe {2} plus un taux {3}
+2773|Les reconnaître
+2774|Des frais de base plus un montant par unité donnent une variation partielle; un simple taux par unité, sans frais, donne une variation directe
+2775|Reconnaître (directe)
+2776|Aucun terme constant {1} directe, {2}
+2777|Reconnaître (partielle)
+2778|Valeur de départ {1} partielle.⏎⟪1⟫
+2779|Trouver k
+2780|{1} varie directement selon {2}; {3} quand {4}. Trouve {5} et l'équation
+2781|Un gym demande {1} dollars pour l'inscription plus {2} dollars/visite. Écris l'équation
+2782|Graphiques : directe et partielle
+2783|Compare {1} et {2} à {3}
+2784|{1} contre {2} — la variation directe est moins chère ici.⏎⟪1⟫
+2785|Un coût en variation directe
+2786|Le coût varie directement selon le nombre de litres : {1} dollars pour {2} L. Trouve le coût de {3} L
+2787|Lire un modèle de variation partielle
+2788|Pour {1}, donne le coût fixe et le taux
+2789|Coût fixe {1}, taux de {2} par unité
+2790|Par l'origine?
+2791|Est-ce que {1} passe par l'origine?
+2792|À {1}, {2} — non (partielle)
+2793|Construire et utiliser (plus difficile)
+2794|Un imprimeur demande {1} dollars plus {2} dollars/page. Trouve le coût de {3} pages
+2795|{1} dollars
+2797|Un imprimeur demande {1} dollars plus {2} dollars/page. Écris l'équation
+2798|Écris l'équation : variation directe avec {1}
+2799|Un gym : {1} dollars d'inscription plus {2} dollars/visite. Écris le modèle
+2800|{1} varie directement selon {2}; {3} à {4}. Écris l'équation
+2801|Donne le coût fixe et le taux pour {1}
+2802|Le coût varie directement selon la masse : {1} dollars pour {2} kg. Trouve le coût de {3} kg
+2803|Est-ce que le graphique de {1} passe par l'origine? Explique
+2804|Un taxi : {1} dollars plus {2} dollars/km. Trouve le coût de {3} km
+2805|Compare {1} et {2} : trouve où le coût est le même
+2806|directe ({1})
+2807|partielle (valeur initiale {1})
+2808|coût fixe {1}, taux {2}
+2809|Oui — il n'y a pas de terme constant, donc il passe par {1}
+2810|Deux factures, un forfait
+2811|Un forfait de cellulaire coûte {1} dollars pour un mois avec {2} minutes et {3} dollars pour un mois avec {4} minutes. Le coût est une variation partielle. Trouve le taux, le coût fixe et l'équation
+2812|Une variation partielle a la forme {1}. On trouve d'abord le taux
+2813|Taux : {1} dollars par minute
+2814|On substitue une facture pour trouver {1} : {2}, donc {3}
+2815|Vérification avec l'autre facture : {1}
+2816|Est-ce une variation directe?
+2817|Le tableau donne la longueur {1} (cm) d'un ressort selon la masse {2} (g). Est-ce que {3} varie directement selon {4}? Est-ce que l'allongement varie directement selon {5}?
+2818|Dans une variation directe, {1} est constant : {2}, mais {3}. Donc {4} n'est pas une variation directe
+2819|Le taux de variation est constant : {1} et {2}. Donc {3} est une variation partielle
+2820|Longueur de départ : {1}, donc {2}
+2821|L'allongement {1} n'a pas de terme constant, donc c'est une variation directe
+2822|{1} est partielle ({2}); l'allongement est une variation directe
+2823|Une variation partielle passe par {1} et {2}. Trouve son équation
+2824|Associe chaque graphique à une variation directe ou partielle et écris son équation
+2825|Bleu : directe, {1}. Vert : partielle, {2}
+2826|Un traiteur demande {1} dollars pour {2} invités et {3} dollars pour {4} invités. Est-ce une variation directe ou partielle? Combien coûteraient {5} invités?
+2827|Partielle : {1}; {2} dollars
+2828|On additionne les variations directes {1} et {2} pour obtenir {3}. La nouvelle relation est-elle une variation directe? Explique
+2829|Oui : {1} n'a pas de terme constant
+4434|{1} varie directement selon {2} et {3} quand {4}; trouve {5}
+4435|Explique la différence entre le graphique d'une variation directe et celui d'une variation partielle
+4436|Une variation partielle peut-elle passer par l'origine? Justifie ta réponse
+4437|Explique ce que représente la constante de variation {1}
+4438|Décris une situation réelle modélisée par une variation partielle
+4439|Un gym demande 20 dollars pour l'inscription plus 5 dollars par visite; écris l'équation et trouve le coût de {1} visites
+4440|Le coût varie directement selon le nombre de litres : 25 dollars pour {1} L. Trouve le coût de {2} L
+4441|Compare {1} et {2} à {3} et dis laquelle est la moins chère
+4442|Le graphique montre le coût de deux boutiques de location de vélos. Pour chacune, dis si le coût est une variation directe ou partielle, trouve le taux et le coût fixe, et écris une équation. Pour combien d'heures coûtent-elles le même prix?
+4443|Coût de location dans deux boutiques
+4444|Le tableau montre la masse totale d'une boîte et des livres qu'elle contient. Montre que la masse totale est une variation partielle selon le nombre de livres, trouve la masse de la boîte vide et explique pourquoi doubler le nombre de livres ne double pas la masse totale
+4445|Masse d'une boîte de livres
+4446|Boutique A
+4447|Boutique B
+4448|livres
+4449|masse (kg)
+5212|Une variation partielle passe par {1} et {2}. Quelle est sa valeur initiale?
+5213|Le graphique montre une variation partielle. Que vaut {1} quand {2}?
+5214|La valeur initiale est {1} et la pente est {2}, donc {3}
+5215|Quel tableau montre une variation directe?
+5216|Seul {1} donne un rapport constant
+5217|Un banquet coûte {1} dollars pour {2} personnes et {3} dollars pour {4} personnes. Quel est le coût fixe, en dollars?
+5218|Le taux est {1}, donc le coût fixe est {2}
+5219|Toute variation partielle de pente positive a une valeur initiale positive
+5220|{1} a une pente de {2} et une valeur initiale de {3}
+5221|La masse d'un fil varie directement selon sa longueur. La masse est de {1} g pour {2} m. Quelle longueur, en mètres, a une masse de {3} g?
+5222|{1} g par mètre, et {2}
+5223|Dans une variation directe, {1}. Quel point est sur son graphique?
+5224|À partir du tableau, trouve la valeur initiale de la variation partielle
+5225|Le taux est {1}, donc {2}
+5226|Deux forfaits coûtent {1} et {2}. Pour combien de minutes le coût est-il le même?
+5227|{1} donne le coût de {2} chandails. Qu'arrive-t-il au coût quand {3} double, de {4} à {5}?
+5228|{1}. Le montant fixe {2} ne change pas
+5229|Il double
+5230|Il augmente de {1} dollars
+5231|Le graphique montre le coût d'impression. Quel est le coût, en dollars, de {1} copies?
+5232|De {1} à {2}, le taux est {3} et {4}. Ensuite, {5}
+5233|copies
+5234|{1} varie partiellement selon {2}. Quand {3}, {4}. Quand {5}, {6}. Que vaut {7} quand {8}?
+5235|Quelles situations sont des variations directes?
+5236|Le salaire est {1} et le périmètre est {2}. Le taxi a des frais fixes, et l'aire est {3}, ce qui n'est pas linéaire
+5237|Un salaire de {1} dollars par heure
+5238|Un taxi avec {1} dollars de frais de départ
+5239|Le périmètre d'un carré selon son côté
+5240|L'aire d'un carré selon son côté
+5241|La hauteur d'une bougie est une variation partielle selon le temps. Elle mesure {1} cm après {2} h et {3} cm après {4} h. Quelle était sa hauteur au départ, en cm?
+5242|Le taux est {1}, donc la hauteur de départ est {2}
+5243|Si {1} varie directement selon {2} et que {3} augmente de {4} quand {5} augmente de {6}, quelle est la constante de variation?
+5244|Quelle est l'équation de la variation directe du graphique?
+5245|Par {1} et {2} : {3}
+5246|Une facture d'eau est de {1} dollars plus {2} dollars par mètre cube. Une deuxième ville demande {3} dollars par mètre cube, sans coût fixe. Pour combien de mètres cubes les factures sont-elles égales?
+5247|Une variation partielle passe par {1} et {2}. Écris le côté droit de {3}
+5248|{1}, et {2}, donc {3}
+5249|Si {1} et {2} sont sur une droite qui passe par l'origine, la relation est une variation directe
+5250|Lesquels sont des modèles réels de variation partielle?
+5251|taxi : frais fixes + par km
+5252|gym : inscription + par visite
+5253|téléphone : frais + par minute
+5254|périmètre d'un carré
+5255|{1}; {2} à {3}. Trouve {4} à {5}
+5256|{1} est :
+5257|une variation directe
+5258|une variation partielle
+5259|ni l'une ni l'autre
+5260|du second degré
+5261|Associe chaque équation à son type
+5262|{1} à {2} : ___ dollars
+5263|{1} varie directement; {2} à {3}. Écris {4} ___
+5264|{1} est une variation partielle
+5265|Une variation partielle a la forme :
+5266|Un gym demande {1} dollars d'inscription plus {2} dollars/visite. Écris {3} ___
+5267|Le coût varie directement : {1} dollars pour {2} kg. Trouve le coût de {3} kg
+5268|{1} varie directement; {2} à {3}. L'équation est :
+5269|Le graphique d'une variation directe est une droite qui passe par l'origine et dont la pente est :
+5270|Un imprimeur demande {1} dollars plus {2} dollars/page
+5271|Une variation directe passe par :
+5272|l'origine
+5273|elle est partielle
+5274|valeur initiale {1}
+5275|taux {1}
+5276|par l'origine
+5277|{1} varie directement selon {2}; {3} à {4}. Alors {5}
+5278|Pour {1} à {2}, trouve {3}
+5279|{1} varie directement selon {2}; {3} à {4}. Alors {5} ___
+5280|Imprimeur : {1} dollars {2} dollars/page, {3} pages : coût de ___ dollars
+5281|Dans {1}, le coût fixe est ___
+5282|Dans {1}, {2} est :
+5283|la constante de variation
+5284|l'ordonnée à l'origine
+5285|l'exposant
+5286|Lesquelles sont des variations directes?
+5287|Dans {1}, le coût fixe est {2}
+5288|{1} varie directement; {2} à {3}. Trouve {4}
+5289|elle passe par l'origine
+5290|elle a un taux constant
+5291|elle a une valeur de départ fixe
+5292|{1} et {2} sont égales à {3} ___
+5293|Le coût varie directement : {1} dollars pour {2} L. Trouve le coût de {3} L
+5294|Pour écrire un modèle de variation partielle :
+5295|la valeur fixe devient {1}
+5296|le taux devient {1}
+5297|on écrit {1}
+5298|on trouve {1}
+5299|Lesquelles sont des variations partielles?
+5300|Une variation directe passe par l'origine
+5301|Lesquelles passent par l'origine?
+5302|{1} avec {2} : à {3}, {4}
+5303|Dans {1}, le taux est de {2} par unité
+5304|Associe chaque modèle à son coût fixe
+5305|Des frais fixes plus un taux, c'est :
+5306|p. ex. le prix d'un taxi
+5307|constant
+5308|Pour {1}, le coût fixe est :
+5309|{1} contre {2} à {3} : le moins cher est :
+5310|égaux
+5311|on ne peut pas le savoir
+5312|Le graphique d'une variation directe passe par l'origine
+560|Forme pente-ordonnée à l'origine ({1})
+561|horiz. 1
+562|vert. 2
+563|📐 Forme pente-ordonnée à l'origine
+564|<strong>Aperçu.</strong> {1} est la forme la plus utile de l'équation d'une droite : {2} est la pente et {3} est l'ordonnée à l'origine. On les lit directement
+565|La signification de {1} et de {2}
+566|{1} = raideur et direction; {2} = l'endroit où la droite coupe l'axe des {3} ({4}). Pour {5} : pente {6}, ordonnée à l'origine {8}. Fais glisser {9} et {10} dans le graphique ci-dessous
+567|On part de {1} sur l'axe des {2}. Chaque pas vers la droite fait monter de {3}
+568|Reproduis la droite {1}. Fais ensuite une droite qui descend et qui coupe l'axe des {2} au-dessus de {3}
+569|15 fixe
+570|y = -3x + 5 : pente -3, ordonnée à l'origine (0,5)
+571|pente 4, ordonnée à l'origine -2 : y = 4x - 2
+572|4x - 2y = 6 devient y = 2x - 3
+573|Lire {1} et {2}
+574|Donne la pente et l'ordonnée à l'origine de {2}
+575|pente {1}, ordonnée à l'origine {3}
+576|Construire à partir de mots
+577|Pente {1}, ordonnée à l'origine {3}. Écris l'équation
+578|À partir de la forme générale
+579|Écris {1} sous la forme pente-ordonnée à l'origine
+580|pente {1}, {2}
+581|Diviser pour isoler {1}
+582|Écris {1} sous la forme {2}
+583|Interpréter en contexte
+584|Un forfait de téléphone : {1}. Que signifient {2} et {3}?
+585|La droite commence au montant fixe et monte de {1} dollars toutes les {2} minutes
+586|{1} = coût par minute; {2} = frais mensuels fixes
+587|Pente et ordonnée à l'origine de {2}?
+588|Écris l'équation de la droite de pente {1} et d'ordonnée à l'origine {3}
+589|Une droite a une pente de {1} et passe par {2}. Écris son équation et trouve {3} à {4}
+590|{1}; à {2}, {3}. <em>Réponse : {4}.</em>
+591|Oublier de diviser chaque terme pour isoler {1}
+592|Prendre {1} pour la pente
+593|Faire une erreur de signe en déplaçant le terme en {1}
+594|La pente
+595|L'ordonnée à l'origine (la valeur de {2} quand {3})
+596|Pourquoi isoler {1}?
+597|Pour voir la pente et l'ordonnée à l'origine, et tracer le graphique rapidement
+598|Est-ce que diviser change la droite?
+599|Non — c'est la même droite sous une forme plus pratique
+600|{1} négatif?
+601|La droite coupe l'axe des {1} au-dessous de l'origine
+602|y = 1·x + b — fais glisser b : la droite monte et descend en passant par (0, b)
+603|ord. −3
+604|abs. 1.2
+605|De la forme générale à y = mx + b
+606|Écris {1} sous la forme pente-ordonnée à l'origine. Donne la pente et les deux coordonnées à l'origine, puis trace le graphique
+607|On déplace le terme en {1} : {2}
+608|On divise par {1} : {2}, donc {3} et l'ordonnée à l'origine est {5}
+609|Abscisse à l'origine : {2}
+610|Graphique : on part de {2} sur l'axe des {1}, on monte de {3} et on va de {4} vers la droite pour arriver à {5}
+611|Construire le modèle à partir de deux factures
+612|Un plombier a facturé {1} pour un travail de {2} heures et {3} pour un travail de {4} heures. Écris {5} et explique {6} et {7}
+613|Pente : {1}
+614|{1}. Vérification : {2} ✓
+615|{1} : {2} par heure. {3} : des frais de déplacement de {4}, payés même pour un travail très court
+616|Isole y
+617|Quelle est la pente de {1}? Donne un nombre décimal
+618|Pose x = 0
+619|ordonnée à l'origine
+620|Quelle est l'ordonnée à l'origine de {2}?
+621|Substitue le point
+622|trouver m
+623|La droite {1} passe par {2}. Trouve {3}
+2830|Forme pente-ordonnée à l'origine (y = mx + b)
+2831|Dans {1}, {2} est la pente et {3} est l'ordonnée à l'origine — on les lit directement
+2832|{1} = raideur et direction; {2} = l'endroit où la droite coupe l'axe des {3}
+2833|Pour écrire l'équation d'une droite, on met la pente à la place de {1} et l'ordonnée à l'origine à la place de {2}
+2834|À partir de la forme générale, on isole {1} (on divise chaque terme)
+2835|En contexte, {1} est le taux et {2} est la valeur fixe ou initiale
+2836|Lire l'équation
+2837|Dans {1}, la pente {2} est le taux de variation et {3} est l'ordonnée à l'origine, là où la droite coupe l'axe des {5}
+2838|La construire
+2839|On lit la valeur de départ ({1}) et la grandeur du pas ({2}) dans un tableau ou un graphique pour écrire l'équation
+2840|Un modèle rapide
+2841|Cette forme est la façon la plus courante de décrire une relation linéaire d'un coup d'œil
+2842|Lire m et b
+2843|Écris {1} sous la forme {2}
+2844|{1} (pente {2}, {3}).⏎⟪1⟫
+2845|Diviser pour isoler y
+2846|Un forfait est {1}. Que signifient {2} et {3}?
+2847|Ordonnée à l'origine négative
+2848|Écris l'équation de la droite de pente {1} et d'ordonnée à l'origine {3}
+2849|À partir de la forme générale (diviser)
+2850|Trouver y pour une valeur
+2851|Lire un graphique (plus difficile)
+2852|Pente et ordonnée à l'origine de {2}
+2853|Un forfait est {1}. Donne le taux et les frais fixes
+2854|Une droite a une pente de {1} et passe par {2}; écris son équation et trouve {3} à {4}
+2855|taux {1}/min, fixe {2}
+2856|{1}; à {2}, {3}
+2857|Des fractions dans la forme générale
+2858|Écris {1} sous la forme {2} et donne la pente et les deux coordonnées à l'origine
+2859|On élimine les fractions : on multiplie chaque terme par {1} pour obtenir {2}
+2860|On divise chaque terme par {1} : {2}
+2861|Pente {1}; ordonnée à l'origine {3}
+2862|Pour l'abscisse à l'origine, on pose {2} : {3}, donc {4}
+2863|{1}; pente {2}; points d'intersection avec les axes {3} et {4}
+2864|Même pente, nouvelle ordonnée à l'origine
+2865|La droite {1} a pour équation {2}. Écris l'équation de la droite qui a la même pente que {3} et la même ordonnée à l'origine que {5}
+2866|On écrit {1} sous la forme pente-ordonnée à l'origine : {2}
+2867|On divise par {1} : {2}, donc sa pente est {3}
+2868|La droite {1} a pour ordonnée à l'origine {3}
+2869|On combine : {1}. Cette droite est parallèle à {2}, {3} unités plus haut
+2870|nouvelle droite
+2871|Trouve l'équation de chaque droite du graphique
+2872|Bleue : {1}. Verte : {2}
+2873|Pour quelle valeur de {1} est-ce que {2} a une pente de {3}?
+2874|Un plombier demande {1} dollars pour {2} heure et {3} dollars pour {4} heures. Écris {5} et dis ce que signifient {6} et {7}
+2875|{1} : {2} dollars par heure, {3} dollars fixes
+2876|Ravi dit que {1} a une pente de {2} et une ordonnée à l'origine de {4}. Corrige son erreur
+2877|On divise par {1} : {2}; pente {3}, ordonnée à l'origine {4}
+4450|Forme pente-ordonnée à l'origine
+4451|Écris {1} sous la forme {2}
+4452|Explique pourquoi il faut diviser chaque terme quand on isole {1} dans {2}
+4453|Deux droites ont la même pente, mais des ordonnées à l'origine différentes; compare leurs graphiques
+4454|Explique la signification de {1} et de {2}
+4455|Décris comment tracer une droite directement à partir de {1}
+4456|Un forfait de téléphone est {1}; explique ce que signifient {2} et {3}
+4457|Écris {1} sous la forme pente-ordonnée à l'origine
+4458|Le graphique montre deux forfaits de téléphone. Écris l'équation de chacun sous la forme {1}, explique ce que signifient {2} et {3} pour chacun, et trouve le coût de {4} minutes avec chaque forfait
+4459|Coût mensuel de deux forfaits
+4460|Les droites {1} et {2} sont la même droite. Trouve {3} et {4}, et explique chaque étape
+4461|Mettre la première droite sous la forme pente-ordonnée à l'origine
+4462|Forfait B
+5313|On pose {1} : {2}, donc {3}
+5314|Écris le côté droit de l'équation {1} de la droite du graphique
+5315|Elle coupe l'axe des {1} à {2} et monte de {3} pour un déplacement horizontal de {4}
+5316|Pour quelle valeur de {1} est-ce que {2} est parallèle à {3}?
+5317|{1}, et {2} donne {3}
+5318|Quelle droite a la même ordonnée à l'origine que {2}?
+5319|{1} donne {2}, donc l'ordonnée à l'origine est {4}
+5320|Un modèle de coût est linéaire avec des frais fixes de {1} dollars. Le coût de {2} unités est de {3} dollars. Quel est le taux, en dollars par unité?
+5321|Comment s'écrit {1} sous la forme {2}?
+5322|On multiplie par {1} : {2}, donc {3}
+5323|Le graphique montre le volume d'eau dans un réservoir. Quelle est la pente, en litres par minute?
+5324|{1} : le réservoir perd {2} L chaque minute
+5325|Quelles équations décrivent la droite de pente {1} et d'ordonnée à l'origine {3}?
+5326|{1} donne {2}, dont la pente est {3}
+5327|La droite {1} est {2}. La droite {3} a la même pente et une ordonnée à l'origine plus grande de {5}. Que vaut {6} sur la droite {7} quand {8}?
+5328|La droite {1} est {2}, donc {3}
+5329|Les droites {1} et {2} sont la même droite
+5330|L'abscisse à l'origine de {2} est {3}. Trouve {4}
+5331|Dans {1}, {2} est la hauteur d'une bougie en cm après {3} minutes. Que signifie le point où la droite coupe l'axe des {4}, {5}?
+5332|À {1} : {2}, donc {3}
+5333|La bougie a brûlé pendant {1} minutes
+5334|La bougie est finie après {1} minutes
+5335|La bougie mesure {1} cm au départ
+5336|La bougie brûle de {1} cm chaque minute
+5337|À partir du tableau, trouve {1} dans {2}
+5338|Écris le côté droit de {1} pour la droite qui a la pente de {2} et l'ordonnée à l'origine de {4}
+5339|{1} a une pente de {2}; {3} a une ordonnée à l'origine de {5}
+5340|Les droites {1} et {2} se coupent là où {3}. Trouve {4}
+5341|{1}, donc {2} et {3}. La deuxième droite est horizontale
+5342|Une droite a une pente de {1} et une ordonnée à l'origine de {3}. Quelle est son abscisse à l'origine?
+5343|Quel énoncé sur les deux droites du graphique est vrai?
+5344|Les deux montent de {1} pour un déplacement horizontal de {2}; les ordonnées à l'origine sont {3} et {4}
+5345|Leurs pentes ont des signes opposés
+5346|Elles ont la même pente et des ordonnées à l'origine différentes
+5347|Les deux ont une pente de {1}
+5348|Elles ont la même ordonnée à l'origine
+5349|La droite {1} a une pente de {2} et une ordonnée à l'origine de {4}. Trouve {5}
+5350|{1}, et {2} donne {3}. Donc {4}
+5351|Écris {1} : {2} ___
+5352|L'ordonnée à l'origine de {2} est ___
+5353|Dans {1}, {2} est la pente
+5354|pente {1}
+5355|ordonnée à l'origine {2}
+5356|La pente de {1} est ___
+5357|Écris l'équation de la droite de pente {1} et d'ordonnée à l'origine {3} : {4} ___
+5358|Associe chaque droite à sa pente
+5359|L'ordonnée à l'origine de {2} est :
+5360|Pente et ordonnée à l'origine de {2} :
+5361|pente {1}, ordonnée à l'origine {2}
+5362|{1} a une ordonnée à l'origine de {3}
+5363|L'ordonnée à l'origine est l'endroit où :
+5364|la droite coupe l'axe des {1}
+5365|l'origine
+5366|Pour tracer à partir de {1} :
+5367|placer {1}
+5368|suivre la pente
+5369|tracer la droite
+5370|elle descend de gauche à droite
+5371|Pour isoler {1}, on divise seulement le terme en {2}
+5372|Pour écrire la forme générale sous la forme {1} :
+5373|isoler {1}
+5374|diviser chaque terme
+5375|lire {1} et {2}
+5376|Dans {1}, {2} représente :
+5377|le coût par minute
+5378|le coût total
+5379|les minutes
+5380|Associe chaque forme générale à sa forme {1}
+5381|Lire un modèle en contexte {1} :
+5382|{1} est le taux
+5383|{1} est le montant fixe
+5384|à {1}, {2}
+5385|{1} est le total
+5386|Lesquelles sont sous la forme pente-ordonnée à l'origine?
+5387|{1} devient {2}
+5388|L'ordonnée à l'origine de {2} est {3}

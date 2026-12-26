@@ -1,0 +1,653 @@
+624|Tracer des droites
+625|départ : b
+626|✏️ Tracer des droites
+627|<strong>Aperçu.</strong> Une image rend une droite claire. Dans cette leçon, tu traces des droites à partir de la forme pente-ordonnée à l'origine, d'un tableau et des coordonnées à l'origine
+628|À partir de {1}
+629|Place {1} sur l'axe des {2}, puis avance selon la pente {3}. Pour {4} : pars de {5}, monte de {6} et va de {7} vers la droite
+630|Place {1}. Va ensuite de {2} vers la droite et de {3} vers le bas, encore et encore
+631|À partir des coordonnées à l'origine
+632|Pour {1}, trouve les deux points où la droite coupe les axes : pose {2} pour l'axe des {3}, puis {4} pour l'axe des {5}; relie-les
+633|Deux points sur les axes suffisent pour tracer toute la droite
+634|Change les nombres et regarde les deux points sur les axes se déplacer
+635|Refais le premier graphique de cette leçon avec les curseurs
+636|2x + 3y = 6 à partir des coordonnées à l'origine
+637|À partir de la forme pente-ordonnée à l'origine
+638|Trace {1}
+639|On part de {1}, on monte de {2} et on va de {3} vers la droite, jusqu'à {4}
+640|Conclusion ci-dessous
+641|On part de {1}, on descend de {2} et on va de {3} vers la droite
+642|Utiliser les coordonnées à l'origine
+643|On relie {1} et {2}
+644|Horizontale et verticale
+645|Trace {1} et {2}
+646|Les droites se coupent en {1}
+647|{1} est horizontale; {2} est verticale
+648|Pente fractionnaire
+649|On part de {1}, on monte de {2} et on va de {3} vers la droite
+650|Trace {1} : nomme deux points
+651|Trouve les points où {1} coupe les axes
+652|Quelle sorte de droite est {1}?
+653|Horizontale
+654|Trace {1} à l'aide des coordonnées à l'origine
+655|Suivre la pente dans la mauvaise direction
+656|Confondre l'abscisse à l'origine et l'ordonnée à l'origine
+657|Placer un seul point
+658|Sur l'axe des {1}, {2}
+659|Combien de points faut-il pour tracer une droite?
+660|Deux
+661|Meilleure méthode pour {1}?
+662|Les coordonnées à l'origine
+663|Pente de {1}?
+664|Comment tracer une pente de {1}?
+665|On monte de {1} et on va de {2} vers la droite à partir de l'ordonnée à l'origine
+666|Tracer avec les coordonnées à l'origine
+667|Trace {1} à l'aide de ses coordonnées à l'origine, puis utilise-les pour trouver la pente
+668|Sur l'axe des {1} ({2}) : {3}
+669|Pente à partir des deux points sur les axes : déplacement vertical {1} sur déplacement horizontal {2}, donc {3}
+670|Vérification avec un troisième point : {1}, et ce point est sur la droite tracée
+671|points sur les axes {1} et {2}; pente {3}
+672|Où la droite atteint-elle y = 2?
+673|Trace {1} et la droite horizontale {2}. Où se coupent-elles?
+674|On part de {1}; une pente de {2} veut dire {3} vers le bas et {4} vers la droite : {5}, {6}
+675|{1} est horizontale et passe par {2}
+676|Par l'algèbre : {1}
+677|Elles se coupent en {1}, comme le montre le graphique
+678|Pose y = 0
+679|abscisse à l'origine
+680|Trouve l'abscisse à l'origine de {2}
+681|Substitue x = −4
+682|sur la droite?
+683|oui
+684|non
+685|Est-ce que {1} est sur {2}?
+686|Trouve les deux points sur les axes
+687|Trouve l'aire du triangle formé par {1} et les deux axes
+688|Points sur les axes : {1} et {2}
+2878|On trace à partir de {1} (on place {2}, puis on suit la pente) ou à partir des coordonnées à l'origine
+2879|À partir de {1} : on place {2}, puis on avance selon {3}
+2880|À partir de {1} : on trouve les deux points sur les axes et on les relie
+2881|Horizontale : {1}; verticale : {2}
+2882|Deux points suffisent pour tracer une droite
+2883|Partir de l'ordonnée à l'origine
+2884|Place d'abord le point {2} sur l'axe des {1}, puis utilise la pente (vertical sur horizontal) pour trouver un deuxième point
+2885|Tracer la droite
+2886|Relie les deux points par une droite et prolonge-la dans tout le quadrillage
+2887|Vérifier un point
+2888|Choisis une autre valeur de {1}, calcule {2} et confirme que le point tombe sur ta droite
+2889|À partir de la forme pente-ordonnée à l'origine
+2890|On part de {1}, on monte de {2} et on va de {3} vers la droite.⏎⟪1⟫
+2891|On part de {1}, on descend de {2} et on va de {3} vers la droite.⏎⟪1⟫
+2892|Décris {1} et {2}
+2893|Trace la droite qui passe par {1} et {2}
+2894|Pente {1}, {2} : {3}
+2895|Coordonnées à l'origine d'une forme générale
+2896|Les deux coordonnées à l'origine (plus difficile)
+2897|{1} et {2}.⏎⟪1⟫
+2898|Nomme deux points de {1}
+2899|horizontale
+2900|verticale
+2901|pente {1} : {2}
+2902|Le triangle sous une droite
+2903|Trace {1} et trouve l'aire du triangle qu'elle forme avec les deux axes
+2904|Sur l'axe des {1}, on pose {2} : {3}, donc {4}
+2905|On place {1} et {2} et on les relie
+2906|Le triangle a une base de {1} et une hauteur de {2} : {3}
+2907|Vérification de la pente : {1}, la même que dans {2}
+2908|Points sur les axes : {1} et {2}; aire de {3} unités carrées
+2909|Seulement une partie de la droite
+2910|La pile d'un téléphone est à {1} et perd {2} par heure de vidéo. Trace la charge aussi longtemps que le modèle a du sens
+2911|Modèle : {1}, avec {2} en heures
+2912|Début : à {1}, {2}. On place {3}
+2913|Fin : la pile est vide quand {1} : {2}, donc {3}. On place {4}
+2914|On relie les points et on arrête. Un temps inférieur à {1} ou une charge inférieure à {2} n'a pas de sens ici
+2915|Vérification avec un point au milieu : {1} donne {2}, et {3} est sur le segment
+2916|Un segment de {1} à {2}
+2917|Trace {1} à l'aide des coordonnées à l'origine et trouve l'aire du triangle qu'elle forme avec les axes
+2918|{1} et {2}; aire {3}
+2919|Trace {1} et {2} dans le même quadrillage. Où se coupent-elles?
+2920|Écris les équations des quatre droites qui forment ce rectangle
+2921|Une droite coupe l'axe des {1} à {2} et l'axe des {3} à {4}. Trouve sa pente et son équation
+2922|Un baril de {1} L se vide à {2} L/min. Esquisse le graphique et donne les valeurs de {3} qui ont du sens
+2923|Segment de {1} à {2}; {3} va de {4} à {5}
+4463|Trace {1} (donne deux points)
+4464|Explique comment la pente t'indique dans quelle direction avancer quand tu traces une droite
+4465|Comment peux-tu savoir, à partir de son équation, qu'une droite est horizontale?
+4466|Décris comment tracer une droite à l'aide de ses coordonnées à l'origine
+4467|Explique pourquoi deux points suffisent pour tracer une droite
+4468|Une droite passe par {1} et {2}; trace-la et donne sa pente
+4469|Esquisse {1} et nomme deux points à coordonnées entières par lesquels elle passe
+4470|Le graphique montre une droite et le triangle qu'elle forme avec les axes. Trouve l'équation de la droite, l'aire du triangle et l'équation d'une droite parallèle qui forme un triangle d'aire quatre fois plus grande
+4471|Une droite et ses points sur les axes
+4472|Trace {1}, {2} et {3} dans le même quadrillage. Elles délimitent un triangle rectangle. Trouve ses trois sommets et son aire
+4473|Trois droites qui délimitent un triangle
+5389|Quelle est l'aire du triangle formé par {1} et les axes, en unités carrées?
+5390|Les points sur les axes sont {1} et {2} : {3}
+5391|Quelle équation correspond au graphique?
+5392|Les points sur les axes sont {1} et {2}. Les deux vérifient {3}
+5393|Une droite coupe l'axe des {1} à {2} et a une pente de {3}. Où coupe-t-elle l'axe des {4}?
+5394|De {1} en reculant jusqu'à {2}, la droite monte de {3}
+5395|La droite {1} coupe l'axe des {2} à {3}. Trouve {4}
+5396|À {1}, {2} et {3}
+5397|Quelle droite ne coupe pas l'axe des {1}?
+5398|{1} est horizontale et reste {2} unités au-dessous de l'axe des {3}
+5399|Les droites {1}, {2} et {3}, avec l'axe des {4}, délimitent un rectangle. Quelle est son aire?
+5400|Il mesure {1} de large et {2} de haut : {3}
+5401|Quels points sont sur {1}?
+5402|À {1}, {2}, et non {3}. Les trois autres points conviennent
+5403|Le graphique montre l'argent qui reste sur une carte-cadeau. Après combien de semaines est-elle épuisée?
+5404|Elle passe de {1} à {2} en {3} semaines : {4} par semaine. {5}
+5405|semaines
+5406|Quelle est la pente de la droite qui coupe les axes en {1} et {2}?
+5407|Toute droite a à la fois une abscisse à l'origine et une ordonnée à l'origine
+5408|Les droites horizontales comme {1} et les droites verticales comme {2} n'en ont qu'une
+5409|À partir de {1}, quels déplacements tracent {2}?
+5410|La pente est {1} : déplacement vertical {2}, déplacement horizontal {3}
+5411|droite {1}, bas {2}
+5412|droite {1}, haut {2}
+5413|Où la droite du graphique coupe-t-elle l'axe des {1}?
+5414|La pente est {1}. À partir de {2}, on recule de {3} : {4}
+5415|La droite {1} passe par {2}. Où coupe-t-elle l'axe des {3}?
+5416|{1} donne {2}. À {3}, {4} et {5}
+5417|Quelles deux droites se coupent en {1}?
+5418|Chaque point de {1} a {2}; chaque point de {3} a {4}
+5419|Une droite coupe les axes en {1} et {2}, et le triangle qu'elle forme avec les axes a une aire de {3}. Trouve la valeur positive de {4}
+5420|Le graphique de {1} passe par {2}. Trouve {3}
+5421|Les deux coordonnées à l'origine d'une droite sont positives. Que peut-on dire de sa pente?
+5422|La droite descend d'un point de la partie positive de l'axe des {1} à un point de la partie positive de l'axe des {2}
+5423|Elle est nulle
+5424|Elle est positive
+5425|Elle n'est pas définie
+5426|Elle est négative
+5427|Écris le côté droit de {1} pour la droite qui coupe l'axe des {2} à {3} et l'axe des {4} à {5}
+5428|La droite bleue et la droite verte se coupent en un point. Quelle est la coordonnée en {1} de ce point?
+5429|Bleue : {1}. Verte : {2}. {3} donne {4}
+5430|Combien de points dont les deux coordonnées sont des entiers positifs sont sur {1}?
+5431|{1} doit être un multiple de {2} : {3}, {4} et {5}
+5432|Pour {1}, à partir de {2}, on avance de :
+5433|bas {1}, droite {2}
+5434|haut {1}, droite {2}
+5435|haut {1}
+5436|Associe chaque droite à son type
+5437|oblique
+5438|La droite qui passe par {1} et {2} a une pente de :
+5439|La droite {2} coupe l'axe des {1} au point ___
+5440|Droites horizontales et verticales :
+5441|{1} est horizontale
+5442|{1} est verticale
+5443|une pente de {1} est horizontale
+5444|{1} commence à {2}
+5445|À partir de {1}, la pente t'indique :
+5446|comment avancer vers un deuxième point
+5447|l'ordonnée à l'origine
+5448|rien
+5449|l'axe des {1}
+5450|partir de {1}
+5451|vertical {1}, horizontal {2}
+5452|La pente de la droite qui passe par {1} est ___
+5453|Les points où {1} coupe les axes sont ___
+5454|(4,0) et (0,-3)
+5455|Meilleure méthode selon la forme :
+5456|coordonnées à l'origine pour {1}
+5457|pente et ordonnée à l'origine pour {1}
+5458|deux points, ça marche toujours
+5459|aucune de ces méthodes ne marche
+5460|Points de {1} sur les axes :
+5461|mettre l'autre variable à {1}
+5462|La droite qui passe par {1} a une pente de {2}
+5463|À {1} sur {2}, {3} ___
+5464|Pour tracer {1}, on part de :
+5465|poser {1}, puis {2}
+5466|Pour tracer {1}, à partir de {2}, on avance de :
+5467|(4,0) et (0,2)
+5468|Associe chaque droite à un de ses points sur les axes
+5469|Un autre point de {1} que {2} est ___
+5470|{1} est :
+5471|une droite verticale
+5472|une droite horizontale
+5473|une droite oblique
+5474|un point
+5475|{1} est une droite verticale
+5476|Pour tracer {1} :
+5477|Lesquels sont des points de {1}?
+5478|Pour {1}, le point sur l'axe des {2} est :
+5479|Un point de {1} est :
+5480|Deux points de {1} :
+5481|{1} monte de {2} pour chaque {3} vers la droite
+689|Écrire l'équation d'une droite
+690|horiz. 4
+691|✒️ Écrire l'équation d'une droite
+692|<strong>Aperçu.</strong> À partir d'une pente et d'un point, de deux points ou d'un graphique, tu peux écrire l'équation de la droite {1}
+693|À partir de la pente et d'un point
+694|Utilise {1} : substitue {2} et le point pour trouver {3}. Pente {4} par {5} : {6}, donc {7}
+695|La pente {1} et le point {2} déterminent une seule droite. Elle coupe l'axe des {3} à {4}
+696|À partir de deux points
+697|Trouve d'abord la pente, puis {1}. Par {2} et {3} : {4}, puis {5}, donc {6}
+698|Deux points : on trouve d'abord la pente, puis {1}
+699|Choisis deux points et prédis l'équation avant de la lire
+700|pente 4 par (0,-2) : y = 4x - 2
+701|pente −2 par (3, 1)
+702|par (1,2) et (3,8) : y = 3x - 1
+703|coupe l'axe en (0,4) et descend de 1 pour 2 vers la droite : y = -½x + 4
+704|s'éteint
+705|h = −3t + 20 (bougie)
+706|Pente + point
+707|Pente {1} par {2}
+708|{1} (le point est sur l'axe vertical)
+709|Pente + point (cas général)
+710|Deux points
+711|Par {1} et {2}
+712|À partir d'un graphique
+713|Une droite passe par {1} et descend de {2} pour chaque {3} vers la droite. Écris son équation
+714|En contexte
+715|Une bougie mesure {1} cm et brûle de {2} cm/heure. Écris la hauteur {3} selon le temps {4}
+716|Départ {1}, taux {2}
+717|Pente {1}. <em>Réponse : {2}.</em>
+718|{1}; {2}. <em>Réponse : {3}.</em>
+719|Oublier de trouver d'abord la pente à partir des deux points
+720|Faire une erreur de signe en isolant {1}
+721|Confondre la valeur de {1} et celle de {2}
+722|À partir d'une pente et d'un point?
+723|On substitue dans {1} pour trouver {2}
+724|À partir de deux points?
+725|On trouve d'abord la pente, puis {1}
+726|Si le point est sur l'axe des {1}?
+727|La valeur de {1} de ce point donne {2} directement
+728|Deux points avec la même valeur de {1}?
+729|Une droite horizontale {1} cette valeur
+730|Comment vérifier?
+731|Les deux points doivent vérifier ton équation
+732|Par deux points
+733|Trouve l'équation de la droite qui passe par {1} et {2}, et vérifie-la avec les deux points
+734|On utilise {1} : {2}
+735|On vérifie {1} : {2} ✓
+736|Un abonnement à partir de deux relevés
+737|Après {1} mois, une personne inscrite au gym avait payé {2} en tout; après {3} mois, {4}. Écris l'équation et trouve les frais d'inscription
+738|Taux mensuel : {1}
+739|{1} : les frais d'inscription sont de {2}
+740|{1}; {2} de frais
+741|Une droite de pente {1} passe par {2}. Où coupe-t-elle l'axe des {3}?
+742|L'équation d'abord
+743|prédire
+744|Une droite passe par {1} et {2}. Trouve {3} quand {4}
+745|Pente {1}; {2}
+746|Des droites parallèles ont la même pente
+747|parallèle
+748|Une droite parallèle à {1} passe par {2}. Où coupe-t-elle l'axe des {3}?
+2924|À partir d'une pente et d'un point, de deux points ou d'un graphique, écris {1}
+2925|Pente + point : on substitue dans {1} pour trouver {2}
+2926|Deux points : on trouve d'abord la pente, puis {1}
+2927|Si le point est sur l'axe des {1}, sa valeur de {2} est {3}
+2928|les deux points donnés doivent vérifier ton équation
+2929|À partir d'un graphique ou d'un tableau
+2930|Lis la valeur de {1} là où la droite coupe l'axe et la pente entre deux points clairs, puis écris {2}
+2931|À partir de la pente et d'un point
+2932|Substitue la pente et un point connu dans {1}, puis isole {2}
+2933|À partir de deux points
+2934|Trouve d'abord la pente (vertical sur horizontal), puis utilise un des deux points pour trouver {1}
+2935|Pente + point sur l'axe vertical
+2936|Une droite passe par {1} et descend de {2} pour {3} vers la droite
+2937|Modèle en contexte
+2938|Une bougie mesure {1} cm et brûle de {2} cm/h. Écris {3} selon {4}
+2939|Deux points (pente négative)
+2940|Pente {1} : {2}
+2941|Pente + point (fraction)
+2942|Deux points (plus difficile)
+2943|Un réservoir contient {1} L au départ et se vide à {2} L/min. Écris {3} selon {4}
+2944|Une bougie mesure {1} cm et brûle de {2} cm/h. Écris {3} selon {4}
+2945|Une parallèle par un point
+2946|Trouve l'équation de la droite qui passe par {1} et qui est parallèle à {2}
+2947|On trouve la pente : {1}, donc {2} et {3}
+2948|Des droites parallèles ont la même pente, donc la nouvelle droite est {1}
+2949|Donc {1} et {2}
+2950|Des lectures au modèle
+2951|Un thermomètre indique {1} degrés F à {2} degrés C et {3} degrés F à {4} degrés C. Trouve le modèle linéaire {5} et la température en Fahrenheit à {6} degrés C
+2952|On substitue {1} : {2}, donc {3}
+2953|Modèle : {1}
+2954|Vérification avec {1} : {2}
+2955|{1}; {2} degrés F
+2956|Trouve l'équation de la droite qui passe par {1} et {2}
+2957|Trouve l'équation de la droite qui passe par {1} et qui coupe l'axe des {2} au même point que {3}
+2958|Est-ce que {1} est sur la droite qui passe par {2} et {3}? Montre comment tu le sais
+2959|Oui : {1} donne {2} à {3}
+2960|Trouve l'équation de chaque côté de ce triangle
+2961|Une plante mesure {1} cm le jour {2} et {3} cm le jour {4}. Écris un modèle et prédis le jour où elle atteindra {5} cm
+2962|{1}; jour {2}
+4474|Écris l'équation de la droite de pente {1} qui passe par {2}
+4475|Écris l'équation de la droite qui passe par {1} et {2}
+4476|Explique pourquoi il faut d'abord trouver la pente quand on donne deux points
+4477|Deux points ont la même valeur de {1}; quelle équation obtient-on?
+4478|Décris comment écrire l'équation d'une droite à partir d'une pente et d'un point
+4479|Explique comment lire l'équation d'une droite sur son graphique
+4480|Une bougie mesure {1} cm et brûle de {2} cm/h; écris la hauteur selon le temps
+4481|Une droite passe par {1} et descend de {2} pour chaque {3} vers la droite; écris son équation
+4482|{1}, {2} et {3} sont les sommets d'un triangle. Trouve l'équation du côté {4} et l'équation de la droite qui passe par {5} et qui est parallèle à {6}
+4483|Triangle ABC
+4484|Le graphique montre deux lectures de l'altitude d'un avion qui descend. Écris un modèle linéaire, trouve l'altitude au début de la descente et trouve quand l'avion atterrit. Donne une raison pour laquelle le modèle pourrait ne plus convenir près du sol
+4485|Altitude d'un avion
+5482|Écris le côté droit de {1} pour la droite qui passe par {2} et {3}
+5483|Une droite passe par {1} et {2}. Où coupe-t-elle l'axe des {3}?
+5484|Écris le côté droit de {1} pour la droite parallèle à {2} qui passe par {3}
+5485|La pente est {1}, et {2} donne {3}
+5486|La droite descend de {1} pour un déplacement horizontal de {2} et coupe l'axe des {3} à {4}
+5487|Les points {1} et {2} sont sur une droite qui coupe l'axe des {3} à {4}. Trouve {5}
+5488|La valeur d'un téléphone est de {1} dollars après {2} an et de {3} dollars après {4} ans, et elle diminue de façon linéaire. Combien valait-il neuf, en dollars?
+5489|Écris le côté droit de {1} pour la droite qui passe par {2} et qui coupe l'axe des {3} à {4}
+5490|Quelle est l'équation de la droite verticale qui passe par {1}?
+5491|Tous les points d'une droite verticale ont la même coordonnée en {1}
+5492|La droite qui passe par {1} et {2} est parallèle à celle du graphique. Trouve {3}
+5493|La pente du graphique est {1}, donc {2}
+5494|À partir du tableau, trouve {1} quand {2}
+5495|Une seule droite passe par {1} et {2}
+5496|Deux points différents déterminent toujours une seule droite. Ici, c'est {1}
+5497|Une droite a pour équation {1} et passe par {2}. Que vaut {3} quand {4}?
+5498|{1} donne {2}, donc {3}
+5499|Quelles droites passent par {1}?
+5500|À {1}, la dernière donne {2}. Les autres donnent {3}
+5501|Un réservoir contient {1} L après {2} min et {3} L après {4} min; il se vide à un taux constant. Quand contient-il la moitié de son volume de départ? Donne le temps en minutes à une décimale près
+5502|{1} et {2}. La moitié est {3} : {4}, {5}
+5503|Écris le côté droit de {1} pour la droite du graphique
+5504|Entre {1} et {2} : {3} et {4}
+5505|Une droite a une pente de {1} et passe par {2}. Quelle est son équation?
+5506|{1}, donc {2}. On multiplie par {3} : {4}
+5507|Deux droites sont parallèles. L'une passe par {1} et {2}; l'autre passe par {3}. Où la deuxième coupe-t-elle l'axe des {4}?
+5508|Un cycliste est à {1} km de la maison après {2} h et à {3} km après {4} h; il revient à la maison à vitesse constante. À quelle distance de la maison était-il au départ, en km?
+5509|Écrire un modèle réel :
+5510|la valeur de départ est {1}
+5511|le taux est {1}
+5512|ne pas tenir compte du départ
+5513|Par {1} et {2}, la pente est :
+5514|Une bougie mesure {1} cm et brûle de {2} cm/h. Hauteur {3} selon le temps {4} :
+5515|La droite de pente {1} qui passe par {2} est {3}
+5516|Pente {1} par {2} :
+5517|Par {1} et {2} : la pente
+5518|Par {1} et {2} :
+5519|Par {1} et {2}, l'équation est {3}
+5520|Pente {1} par {2} : trouve {3}
+5521|Associe chaque élément à son équation
+5522|Pour une pente de {1} par {2} :
+5523|elle passe par {1}
+5524|Pente {1} par {2} : elle coupe l'axe des {3} à {4} :
+5525|Si un point est sur l'axe des {1}, sa valeur de {2} est :
+5526|Par {1} et {2} : trouve {3}
+5527|Pour écrire l'équation d'une droite à partir de la pente et d'un point :
+5528|utiliser {1}
+5529|substituer pour trouver {1}
+5530|écrire l'équation
+5531|Pente {1} par {2} : {3} ___
+5532|À partir de deux points, on trouve d'abord la pente
+5533|Une bougie de {1} cm qui brûle de {2} cm/h est {3}
+5534|Par {1} et {2} : {3} ___
+5535|Si un point est sur l'axe des {1}, sa valeur de {2} est {3}
+5536|À partir de {1} et {2} :
+5537|Un réservoir contient {1} L au départ et se vide à {2} L/min : {3} ___
+5538|Lesquelles passent par {1}?
+5539|Pour écrire l'équation d'une droite à partir de deux points, on trouve d'abord :
+5540|la pente
+749|Interpréter des modèles linéaires
+750|coût fixe
+751|🔎 Interpréter des modèles linéaires
+752|<strong>Aperçu.</strong> Une droite peut modéliser un coût, une distance ou une température. Dans cette leçon, tu lis la pente et l'ordonnée à l'origine <em>en contexte</em> et tu utilises le modèle pour prédire
+753|Pente et ordonnée à l'origine en contexte
+754|Dans {1} : la pente {2} est le coût par km (le taux); l'ordonnée à l'origine {3} est le montant fixe (la valeur à {4})
+755|L'ordonnée à l'origine est la valeur de départ. La pente est la variation à chaque heure
+756|Prédire
+757|Substitue une valeur pour prédire. Pour trouver le coût à {1} km : {2}. Pour trouver quand le coût est de 23 $ : résous {3}
+758|Prédire une sortie : monte à partir de {1} heures, puis va vers la gauche jusqu'à {2} dollars. Fais le chemin inverse pour trouver une entrée
+759|Deux coûts sur un même graphique. Trouve où ils sont égaux, et lequel est le plus bas avant et après
+760|Lis l'histoire dans le graphique : une pente est une vitesse
+761|frais fixes 20
+762|vide à 25 min
+763|V = −20t + 500 (se vide)
+764|Forfaits égaux à 200 min
+765|Lire le modèle
+766|Une piscine se vide selon {1} (en litres). Que signifient {2} et {3}?
+767|{1} = elle perd {2} L/min; {3} = volume de départ
+768|Prédire une valeur
+769|Pour {1}, trouve le coût d'un trajet de {2} km
+770|À {1} km, le coût est de {2} dollars
+771|Prédire l'entrée
+772|Pour {1}, quelle distance pour 15 $?
+773|On part de {1} dollars, on va jusqu'à la droite, puis on descend jusqu'à {2} km
+774|Interpréter l'ordonnée à l'origine
+775|Un forfait de téléphone est {1}. Quel est le coût pour {2} minute?
+776|L'ordonnée à l'origine est le coût avant d'utiliser des minutes
+777|{1} — les frais mensuels fixes
+778|Comparer deux modèles
+779|Forfait A : {1}; forfait B : {2}. Lequel est le moins cher à {3} min?
+780|Le forfait A
+781|Pour {1}, quels sont les frais fixes?
+782|Pour {1}, trouve {2} à {3}
+783|Pour {1}, trouve {2} quand {3}
+784|{1}. <em>Réponse : {2} h.</em>
+785|Pour {1}, que signifie {2}?
+786|Une diminution de {1} unités par unité de temps
+787|{1} : quand est-ce que {2}?
+788|Confondre la signification de la pente et celle de l'ordonnée à l'origine
+789|Chercher une entrée en substituant la valeur de sortie à sa place
+790|Oublier les unités dans la réponse
+791|Que signifie la pente en contexte?
+792|Le taux de variation (le montant par unité)
+793|Que signifie l'ordonnée à l'origine?
+794|La valeur de départ ou fixe, à {1}
+795|Prédire une sortie?
+796|On substitue l'entrée et on calcule
+797|Prédire une entrée?
+798|On pose le modèle égal à la sortie et on résout
+799|Comparer des forfaits?
+800|On trouve où ils sont égaux, puis on teste de chaque côté
+801|Un modèle de jauge d'essence
+802|L'essence dans le réservoir d'une voiture est modélisée par {1} (en litres, {2} en km). Explique les nombres, trouve quand le témoin s'allume (à {3} L) et trouve l'autonomie avec un plein
+803|{1} : un plein contient {2} L. {3} : la voiture consomme {4} L par km ({5} L par {6} km)
+804|Témoin : {1} km
+805|Vide : {1} km
+806|Donc, le témoin s'allume quand il reste {1} km à parcourir
+807|témoin à {1} km; autonomie de {2} km
+808|Deux forfaits de téléphone
+809|Forfait A : {1}. Forfait B : {2} ({3} en minutes). Pour quelle utilisation chaque forfait est-il le moins cher?
+810|Coûts égaux : {1} min
+811|À {1} : les deux coûtent {2}
+812|On teste {1} : A {2}, B {3} — B est moins cher au-dessous de {4} min
+813|Au-dessus de {1} min, A est moins cher (son taux est plus bas)
+814|B au-dessous de {1} min, A au-dessus
+815|Pose V = 0
+816|vidange
+817|Une piscine contient {1} litres après {2} minutes. Quand est-elle vide? Arrondis au centième près
+818|Isole s
+819|commission
+821|Substitue
+822|croissance
+823|La hauteur d'une plante est de {1} cm après {2} semaines. Quelle est sa hauteur après {3} semaines?
+2963|Une droite modélise un coût, une distance ou un volume. Lis la pente et l'ordonnée à l'origine en contexte, puis prédis
+2964|Pente = taux de variation (montant par unité)
+2965|Ordonnée à l'origine = valeur de départ ou fixe, à {1}
+2966|Prédire une sortie : on substitue l'entrée
+2967|Prédire une entrée : on pose le modèle égal à la sortie et on résout
+2968|Signification de la pente et de l'ordonnée à l'origine
+2969|Dans un modèle réel, la pente est un taux (coût par article, vitesse) et l'ordonnée à l'origine, un montant de départ (des frais de base)
+2970|Faire des prédictions
+2971|Substitue une valeur dans l'équation pour prédire l'autre quantité
+2972|Connaître les limites
+2973|Les prédictions sont fiables dans l'étendue des données; bien au-delà, un modèle linéaire peut ne plus convenir
+2974|Une piscine se vide selon {1}. Que signifient {2} et {3}?
+2975|Elle perd {1} L/min; elle contient {2} L au départ.⏎⟪1⟫
+2976|Prédire une sortie
+2977|Prédire une entrée
+2978|Pour {1}, quelle distance pour {2} dollars?
+2979|Pour {1}, quel est le coût à {2} minute?
+2980|{1} dollars — les frais fixes
+2981|Forfait A : {1}; forfait B : {2}. Le moins cher à {3} min?
+2982|A : {1}; B : {2} — forfait A
+2983|Quand est-ce vide?
+2984|Pour {1}, quand est-ce que {2}?
+2985|Un taux avec ses unités
+2986|Une bougie : {1}. Que signifie {2}?
+2987|Elle brûle de {1} cm par heure
+2988|Pour {1}, quelle est la hauteur de départ?
+2989|À {1}, {2}
+2990|Point d'équilibre (plus difficile)
+2991|Forfait A : {1}; forfait B : {2}. Quand sont-ils égaux?
+2992|Pour {1}, donne les frais fixes et le taux
+2993|Un taxi {1} : trouve le coût de {2} km
+2994|Un taxi {1} : quelle distance pour {2} dollars?
+2995|Pour {1}, trouve la hauteur de départ
+2996|Pour {1}, quand atteint-on {2}?
+2997|Forfait A : {1}; forfait B : {2}. Le moins cher à {3} unités?
+2998|Une piscine se vide selon {1} : quand est-elle vide?
+2999|Pour {1}, interprète {2} et {3}
+3000|diminution de {1} par unité de temps
+3001|A : {1}, B : {2} — forfait A
+3002|taux de {1}/unité, frais fixes de {2}
+3003|Quelle imprimante est la moins chère?
+3004|L'imprimante A coûte {1} dollars et {2} dollars par page. L'imprimante B coûte {3} dollars et {4} dollars par page. Pour combien de pages B est-elle le meilleur achat?
+3005|Soit {1} le nombre de pages. A : {2}. B : {3}
+3006|On pose l'égalité des coûts : {1}
+3007|On soustrait {1} et {2} : {3}, donc {4}
+3008|Après {1} pages, B est moins chère, car sa droite est moins raide
+3009|B est moins chère pour plus de {1} pages
+3010|Le modèle a-t-il encore du sens?
+3011|La glace d'un lac a {1} cm d'épaisseur le {2} mars et {3} cm le {4} mars. Écris un modèle, prédis quand la glace aura disparu et dis quand elle devient dangereuse (moins de {5} cm)
+3012|Soit {1} le nombre de jours après le {2} mars. Les points sont {3} et {4}
+3013|Pente : {1} cm par jour, donc {2}
+3014|Disparue : {1}, donc {2}, soit le {3} mars
+3015|Dangereuse : {1} donne {2}, donc {3}, soit le {4} mars
+3016|Après {1}, le modèle donne une épaisseur négative, donc il s'arrête là
+3017|{1}; disparue le {2} mars; dangereuse après le {3} mars
+3018|jours
+3019|Le camion A coûte {1} dollars plus {2} dollars par km. Le camion B coûte {3} dollars plus {4} dollars par km. Quand les coûts sont-ils égaux? Lequel est le moins cher pour {5} km, et de combien?
+3020|{1} km; B, de {2} dollars
+3021|Utilise le graphique. Écris le modèle, puis trouve quand le réservoir atteint {1} L
+3022|Une personne a gagné {1} dollars pour {2} h et {3} dollars pour {4} h, avec la même prime quotidienne. Trouve le salaire horaire et la prime
+3023|{1} dollars par heure; {2} dollars
+3024|Un modèle du nombre de billets qui restent est {1}, avec {2} en minutes. Que signifient la pente et les deux coordonnées à l'origine?
+3025|{1} vendus chaque minute; {2} au départ; tout est vendu après {3} min
+3026|Un enfant mesurait {1} cm à {2} ans et {3} cm à {4} ans. Écris un modèle linéaire et utilise-le pour l'âge de {5} ans. La réponse est-elle raisonnable?
+3027|{1}; {2} cm; non, la croissance s'arrête
+4486|Explique ce que signifie une pente négative dans le modèle d'une piscine qui se vide
+4487|Explique comment décider lequel de deux forfaits est le moins cher
+4488|Explique ce que signifient la pente et l'ordonnée à l'origine dans un modèle de coût
+4489|Décris comment prédire une entrée à partir d'un modèle
+4490|Une piscine se vide selon {1}; quand est-elle vide?
+4491|Pour {1}, interprète {2} et trouve quand {3}
+4492|Le graphique montre le coût et le revenu d'une vente de chandails. Écris les deux équations, trouve le point d'équilibre et trouve le profit pour {1} chandails
+4493|Coût et revenu d'une vente de chandails
+4494|Deux cyclistes partent en même temps de deux villes situées à {1} km l'une de l'autre et roulent l'un vers l'autre. L'un roule à {2} km/h et l'autre à {3} km/h. Écris un modèle pour la distance de chacun à partir de la première ville, trace les deux graphiques et trouve quand et où ils se rencontrent
+4495|Deux cyclistes sur une même route
+4496|chandails
+4497|coût
+4498|revenu
+4499|les deux
+4500|route
+5541|La location A coûte {1} dollars plus {2} dollars par km. La location B coûte {3} dollars plus {4} dollars par km. Pour combien de km les coûts sont-ils égaux?
+5542|Le graphique montre deux plans d'épargne. Après combien de semaines les épargnes sont-elles égales?
+5543|Une piscine contient {1} L et se vide à {2} L par minute. Après combien de minutes est-elle pleine au quart?
+5544|Un modèle de la masse d'un bloc de glace qui fond est {1} (kg, heures). Pour quels temps a-t-il du sens?
+5545|La masse est {1} à {2}
+5546|{1} de {2} à {3}
+5547|{1} plus grand que {2}
+5548|toutes les valeurs de {1}
+5549|Une vendeuse a gagné {1} dollars pour des ventes de {2} dollars et {3} dollars pour des ventes de {4} dollars. Quel est son salaire de base, en dollars?
+5550|Taux : {1}. Base : {2}
+5551|Un avion est à {1} m et descend de {2} m par minute. Au même moment, un deuxième avion à {3} m monte de {4} m par minute. Après combien de minutes sont-ils à la même altitude?
+5552|Dans le graphique, que signifie le point {1}?
+5553|Le volume est {1} quand {2}
+5554|Le réservoir est vide après {1} minutes
+5555|Le réservoir perd {1} L par minute
+5556|Le réservoir est plein après {1} minutes
+5557|Le réservoir contient {1} L au départ
+5558|Le coût d'une fête est de {1} dollars. Le budget est de {2} dollars. Quel est le plus grand nombre d'invités possible?
+5559|{1} donne {2}, donc {3} invités
+5560|Le son parcourt {1} m en {2} s. On entend le tonnerre {3} s après l'éclair. À quelle distance est l'orage, en mètres?
+5561|{1} m/s et {2}
+5562|Si le modèle A a un coût fixe plus petit et un taux plus grand que le modèle B, A est moins cher pour de petites quantités et B pour de grandes quantités
+5563|A commence plus bas mais monte plus vite, donc les droites se coupent une fois et B est moins cher ensuite
+5564|D'après le tableau, combien coûteraient {1} manèges, en dollars?
+5565|Le taux est {1} et le départ est {2}. Ensuite, {3}
+5566|manèges
+5567|Un graphique de seuil de rentabilité a un coût {1} et un revenu {2}. À combien d'articles y a-t-il équilibre?
+5568|Pour une vente avec un coût {1} et un revenu {2}, quel est le profit pour {3} articles, en dollars?
+5569|Le modèle d'une bougie est {1}. Une deuxième bougie mesure {2} cm et brûle de {3} cm/h. Quand ont-elles la même hauteur?
+5570|{1} donne {2}, et les deux mesurent {3} cm
+5571|après {1} h
+5572|jamais
+5573|Le graphique montre deux coureurs. De combien de mètres le coureur bleu est-il en avance après {1} s?
+5574|La population d'une ville diminue de façon linéaire, de {1} en 2010 à {2} en 2018. Quelle population le modèle prédit-il pour 2030?
+5575|{1} par an, donc {2}
+5576|Pour {1} (L, min), quels énoncés sont vrais?
+5577|Le taux est {1} L par minute, et non {2}
+5578|Le réservoir est vide après {1} min
+5579|Il perd {1} L chaque minute
+5580|Après {1} min, il contient {2} L
+5581|Un gym demande {1} dollars par mois plus {2} dollars par visite, ou {3} dollars par visite sans frais mensuels. Quel est le plus petit nombre entier de visites pour lequel le forfait mensuel est moins cher?
+5582|{1} donne {2}, donc {3} visites
+5583|Un modèle linéaire convient à des données pour les âges de {1} à {2} ans. Pourquoi une prédiction pour l'âge de {3} ans est-elle risquée?
+5584|La régularité peut ne pas continuer bien au-delà des données de départ
+5585|On ne peut pas utiliser des âges dans un modèle linéaire
+5586|Le modèle n'a pas d'ordonnée à l'origine
+5587|Il faut une pente négative
+5588|C'est bien au-delà des données
+5589|L'eau bout à {1} degrés au niveau de la mer et à {2} degrés à {3} m. Si la variation est linéaire, à quelle température bout-elle à {4} m?
+5590|{1} est vide à {2} ___
+5591|La pente en contexte :
+5592|un montant par unité
+5593|la valeur de départ
+5594|Lesquels sont des modèles linéaires?
+5595|Dans {1}, le taux est :
+5596|Comparer deux forfaits :
+5597|trouver le point d'équilibre
+5598|tester de chaque côté
+5599|tracer les deux
+5600|ils ne se croisent jamais
+5601|{1} : quand est-ce que {2}? {3} ___
+5602|Dans {1}, les frais fixes sont de ___
+5603|Dans {1}, les frais fixes sont :
+5604|L'ordonnée à l'origine est la valeur quand {1}
+5605|Une pente négative veut dire que la quantité :
+5606|diminue
+5607|augmente
+5608|Dans un modèle de coût :
+5609|pente {1} taux
+5610|ordonnée à l'origine {1} frais fixes
+5611|on prédit par substitution
+5612|ordonnée à l'origine {1} total
+5613|{1} est vide à {2}
+5614|Une piscine {1} : {2} signifie :
+5615|elle perd {1} L/min
+5616|elle gagne {1}
+5617|elle commence à {1}
+5618|Pour prédire le coût à {1} :
+5619|substituer {1}
+5620|isoler {1}
+5621|Pour {1} à {2} : ___ dollars
+5622|Pour prédire une entrée :
+5623|poser le modèle {1} la sortie
+5624|résoudre l'équation
+5625|substituer l'entrée comme sortie
+5626|{1} : quand est-ce vide?
+5627|{1} à {2} :
+5628|Dans {1}, le taux est ___
+5629|{1} : trouve {2} quand {3}
+5630|Une pente négative veut dire que la quantité diminue
+5631|Dans {1} :
+5632|taux de {1}/km
+5633|frais fixes de {1}
+5634|le total est {1}
+5635|Pour {1} à {2}, {3}
+5636|Dans {1}, les frais fixes sont de {2}
+5637|Forfait A {1}, forfait B {2} à {3} : le moins cher est :
+5638|Associe chaque modèle à la signification de sa pente
+5639|perd {1}/min
+5640|{1} par km
+5641|baisse de {1} par heure
+5642|{1} : la distance pour {2} dollars est de ___ km
+5643|Dans {1}, doubler {2} double {3}
+5644|commence à {1} L
+5645|vide à {1}
+5646|se remplit
+5647|L'ordonnée à l'origine est la valeur quand :
+5648|Associe chaque partie de {1} à sa signification
+5649|le {1}
+5650|à {1}
+5651|taux par km
+5652|Pour prédire une entrée à partir d'un modèle :
+5653|poser le modèle égal à la sortie
+5654|substituer l'entrée

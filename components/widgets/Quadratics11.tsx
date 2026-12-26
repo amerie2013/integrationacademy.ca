@@ -160,16 +160,16 @@ export function RevenueLab({ init = [12, 300, 0.5, 10] }: { init?: [number, numb
   const R = (x: number) => (p0 + dp * x) * (q0 - dq * x);
   const z1 = -p0 / dp, z2 = q0 / dq, best = (z1 + z2) / 2, Rmax = R(best);
   const hi = Math.max(z2, best + 2);
-  const view: View = { xmin: Math.min(-2, z1 < -40 ? -2 : z1 - 2), xmax: hi + 2, ymin: -Rmax * 0.15, ymax: Rmax * 1.2 };
+  const view: View = { xmin: Math.min(-2, z1 < -40 ? -2 : z1 - 2), xmax: hi + Math.max(2, (hi - Math.min(-2, z1 < -40 ? -2 : z1 - 2)) * 0.16), ymin: -Rmax * 0.15, ymax: Rmax * 1.2 };
   const sx = Math.max(1, Math.round((view.xmax - view.xmin) / 10)), sy = Math.max(1, Math.round(Rmax / 6 / 50) * 50);
   return (
     <WidgetCard title={t("Maximum revenue", "Revenu maximal")} subtitle={t("price goes up in steps, sales go down: R(x) = (price)(quantity)", "le prix augmente par paliers, les ventes diminuent : R(x) = (prix)(quantité)")}>
       <Row>
-        <Slider label={t("price", "prix")} value={p0} min={2} max={30} onChange={setP0} format={(v) => `$${v}`} color={C.blue} />
+        <Slider label={t("price", "prix")} value={p0} min={2} max={30} onChange={setP0} format={(v) => t(`$${v}`, `${v} $`)} color={C.blue} />
         <Slider label={t("sales", "ventes")} value={q0} min={100} max={600} step={20} onChange={setQ0} color={C.green} />
       </Row>
       <Row>
-        <Slider label={t("+ per step", "+ par palier")} value={dp} min={0.25} max={2} step={0.25} onChange={setDp} format={(v) => `$${v}`} color={C.blue} />
+        <Slider label={t("+ per step", "+ par palier")} value={dp} min={0.25} max={2} step={0.25} onChange={setDp} format={(v) => t(`$${v}`, `${v} $`)} color={C.blue} />
         <Slider label={t("− sales/step", "− ventes/palier")} value={dq} min={2} max={30} onChange={setDq} color={C.green} />
         <Slider label={t("steps x", "paliers x")} value={k} min={0} max={Math.floor(z2)} onChange={setK} color={C.violet} />
       </Row>

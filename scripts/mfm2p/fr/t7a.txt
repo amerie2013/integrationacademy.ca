@@ -1,0 +1,765 @@
+2115|Introduction aux relations du second degré
+2116|📊 Introduction aux relations du second degré
+2117|<strong>Aperçu.</strong> Dans une <strong>relation du second degré</strong>, la plus grande puissance est un carré. Son graphique est une <strong>parabole</strong>. Dans une table de valeurs, on la reconnaît à ses <em>deuxièmes</em> différences constantes (les premières différences changent, mais à un taux régulier)
+2118|Reconnaître une relation du second degré
+2119|À partir d'une équation : elle contient un terme en {1} et aucune puissance plus grande (p. ex. {2}). À partir d'une table : calcule les premières différences, puis les différences de celles-ci — si les <strong>deuxièmes différences sont constantes</strong>, la relation est du second degré
+2120|Les premières différences {1} changent, mais chacune dépasse la précédente de {2}. La deuxième différence est {3}
+2121|La forme
+2122|Le coefficient {1} détermine la parabole : {2} l'ouvre vers le <strong>haut</strong> (elle a un minimum), {3} l'ouvre vers le <strong>bas</strong> (elle a un maximum), et une plus grande valeur de {4} la rend plus <strong>étroite</strong>. De plus, la deuxième différence constante est égale à {5}
+2123|Le signe de {1} donne la direction, et sa grandeur donne la largeur
+2124|Change {1}, {2} et {3}. Quels nombres changent la deuxième différence?
+2125|Déplace la parabole jusqu'à ce qu'elle passe par les points
+2126|y = x² (sommet à l'origine)
+2127|sommet (0, −3)
+2128|2es différences constantes → second degré
+2129|a < 0 → ouverte vers le bas (max en (0, 4))
+2130|Plus grand |a| → plus étroite
+2131|La parabole de base
+2132|à
+2133|Montre que {1} est du second degré à l'aide d'une table, de {2}
+2134|{1} : {2}. Premières différences : {3}
+2135|Deuxièmes différences : {1} — constantes
+2136|second degré; le graphique est une parabole de sommet {1}
+2137|Repérer la relation du second degré
+2138|Laquelle est du second degré : {1}, {2} ou {3}?
+2139|{1} est linéaire; {2} est du troisième degré
+2140|{1} est la relation du second degré (plus grande puissance {2})
+2141|Table → deuxièmes différences
+2142|Est-ce que {1} est du second degré?
+2143|Premières différences : {1}
+2144|second degré (la règle {1} convient)
+2145|Direction de l'ouverture
+2146|De quel côté {1} s'ouvre-t-elle?
+2147|elle s'ouvre vers le <strong>bas</strong>, avec un maximum en {1}
+2148|Largeur
+2149|Compare {1} et {2}
+2150|Les deux s'ouvrent vers le haut, mais {1}
+2151|{1} est <strong>plus étroite</strong> — plus {2} est grand, plus la parabole est mince
+2152|oui — elle a un terme en {1}
+2153|non — elle est linéaire
+2154|Table {1}. Second degré?
+2155|Premières diff. {1}; deuxièmes diff. {2}. <em>Réponse : oui.</em>
+2156|Est-ce que {1} s'ouvre vers le haut ou vers le bas?
+2157|vers le bas ({1})
+2158|Dans une table, les deuxièmes différences sont toutes égales à {1}. La relation est-elle du second degré, et que vaut {2}?
+2159|{1}. <em>Réponse : oui; {2}.</em>
+2160|Vérifier les <em>premières</em> différences (c'est le test des relations linéaires) au lieu des deuxièmes
+2161|Dire que {1} est du second degré
+2162|Oublier que le signe de {1} donne la direction de l'ouverture
+2163|Qu'est-ce qui rend une relation du second degré?
+2164|Sa plus grande puissance de {1} est {2}
+2165|Comment s'appelle son graphique?
+2166|Une parabole
+2167|Comment la reconnaître dans une table?
+2168|Les deuxièmes différences sont constantes (les premières ne le sont pas)
+2169|Que fait le signe de {1}?
+2170|{1} : ouverture vers le haut; {2} : ouverture vers le bas
+2171|Que fait {1}?
+2172|Un plus grand {1} rend la parabole plus étroite
+2173|Quel est le lien entre la deuxième différence et {1}?
+2174|La deuxième différence constante est égale à {1}
+2175|Trouver la règle à partir d'une table
+2176|Une table contient {1} et {2}. Montre que la relation est du second degré, et vérifie que {3} convient
+2177|Premières différences : {1} — pas constantes, donc la relation n'est pas linéaire
+2178|Deuxièmes différences : {1} — constantes, donc la relation est du second degré
+2179|On teste {1} : {2} : {3} ✓; {4} : {5} ✓
+2180|La deuxième différence constante {1} est le double du coefficient de {2} ({3})
+2181|second degré; {1} convient
+2182|Le plus grand enclos
+2183|On utilise {1} m de clôture pour un enclos rectangulaire. Si la largeur est {2}, montre que l'aire est {3}, fais une table et trouve la plus grande aire
+2184|Longueur + largeur est la moitié de la clôture : {1} m, donc la longueur est {2} et {3}
+2185|Table : {1} : {2}; {3} : {4}; {5} : {6}; {7} : {8}; {9} : {10}; {11} : {12}
+2186|Les valeurs augmentent, puis diminuent de façon symétrique : la relation est du second degré (une parabole ouverte vers le bas)
+2187|La plus grande aire est {1}, quand {2} — un carré de {3} m sur {4} m
+2188|max {1} quand {2}
+2189|Fais la table : 2, 4, 12, 26
+2190|deuxièmes différences
+2191|Pour {1} avec {2}, quelle est la deuxième différence constante?
+2192|Deuxièmes différences : {1}
+2193|Cherche x² comme plus grande puissance
+2194|laquelle est du second degré?
+2195|Quelle relation est du second degré?
+2196|{1} est de degré {2}
+2197|Premières différences 3, 5, 7, 9, …
+2198|régularité
+2199|La suite {1} a des deuxièmes différences constantes. Quel est le terme suivant?
+2200|La première différence suivante est {1}
+4021|Relations du second degré
+4022|Une \textbf{relation du second degré} est de degré {1} et son graphique est une \textbf{parabole}. Ses deuxièmes différences sont constantes
+4023|Forme générale {1} avec {2}; la parabole de base est {3}
+4024|Pour une relation du second degré, les \textbf{premières différences} changent; les \textbf{deuxièmes différences} sont constantes
+4025|{1} : ouverture vers le haut (minimum); {2} : ouverture vers le bas (maximum)
+4026|Qu'est-ce que le second degré
+4027|Une \textbf{relation du second degré} a une variable au carré, et son graphique est une \textbf{parabole}, une courbe et non une droite
+4028|Deuxièmes différences
+4029|Dans une table, les relations du second degré ont des \emph{deuxièmes} différences égales, alors que les relations linéaires ont des premières différences égales
+4030|Où on les trouve
+4031|Les objets lancés et les aires suivent des relations du second degré
+4032|Reconnaître le second degré
+4033|Lesquelles sont du second degré : {1}, {2}, {3}?
+4034|{1} et {2} sont du second degré (degré {3}); {4} est linéaire
+4035|Montre que la relation {1}, {2} est du second degré
+4036|Premières différences {1}; deuxièmes différences {2} --- constantes, donc la relation est du second degré
+4037|Évaluer
+4038|Si {1}, trouve {2}
+4039|Une parabole de sommet {1} ouverte vers le haut.⏎⟪1⟫
+4040|Effet de {1}
+4041|{1} est plus étroite (étirement vertical de facteur {2}); les deux ont le sommet {3}.⏎⟪1⟫
+4042|Ouverture vers le bas
+4043|Réflexion de la parabole de base; sommet {1}, ouverte vers le bas.⏎⟪1⟫
+4044|Évaluer avec des négatifs
+4045|Un modèle de hauteur
+4046|La hauteur d'une balle est {1} (m). Trouve sa hauteur quand {2} et quand {3}
+4047|Utiliser {1} (plus difficile)
+4048|Une relation {1} a une deuxième différence constante de {2}. Trouve {3} et la valeur quand {4}
+4049|{1}, donc {2} et {3}
+4050|Lesquelles sont du second degré : {1}, {2}, {3}, {4}?
+4051|Utilise les deuxièmes différences pour décider si {1}, {2} est du second degré
+4052|Une relation {1} a une deuxième différence constante de {2}. Trouve {3}
+4053|La hauteur d'une balle est {1}. Trouve sa hauteur quand {2}
+4054|Les deuxièmes différences d'une relation \emph{linéaire} sont-elles constantes? Quelle est leur valeur?
+4055|Quelle relation du second degré les points {1}, {2} suivent-ils?
+4056|Est-ce que {1} s'ouvre vers le haut ou vers le bas? Donne sa valeur maximale ou minimale
+4057|{1} et {2} sont du second degré
+4058|Premières diff. {1}; deuxièmes diff. {2} --- oui, second degré
+4059|Parabole, sommet {1}, ouverte vers le haut
+4060|Parabole, sommet {1}, ouverte vers le bas
+4061|Oui, les deuxièmes différences sont {1}
+4062|Ouverte vers le bas; valeur maximale {1}
+4063|D'une régularité à une règle
+4064|Les figures ont {1}, {2}, {3} et {4} points pour {5}. Montre que la relation est du second degré, trouve la règle {6}, et trouve le nombre de points de la figure {7}
+4065|Premières différences : {1}. Deuxièmes différences : {2}, donc la relation est du second degré
+4066|La deuxième différence est {1} : {2} donne {3}
+4067|On soustrait {1} de chaque valeur : {2}, {3}, {4}, {5}
+4068|Ces nombres augmentent de {1}, donc ils suivent {2}. La règle est {3}
+4069|Figure {1} : {2} points
+4070|{1}; {2} points
+4071|points
+4072|Distance de freinage
+4073|Sur une route sèche, la distance de freinage d'une voiture est {1}, avec {2} en mètres et {3} en km/h. Compare les distances à {4} et à {5} km/h. À quelle vitesse roulait une voiture qui a eu besoin de {6} m?
+4074|À {1} km/h : {2} m
+4075|Une vitesse deux fois plus grande demande {1} fois la distance, car {2}
+4076|Pour {1} m : {2}, donc {3} et {4} km/h
+4077|{1} m et {2} m; {3} km/h
+4078|Trouve la valeur manquante : {1} donne {2} et la deuxième différence est {3}
+4079|Premières différences {1}; {2}
+4080|Une relation du second degré {1} passe par {2} et {3}. Trouve {4} et {5}
+4081|L'aire d'une boîte à pizza carrée est {1}. Par quel facteur l'aire augmente-t-elle quand {2} passe de {3} cm à {4} cm?
+4082|{1} fois
+4083|Copie et complète la table de {1} avec {2}. Trouve les premières et les deuxièmes différences
+4084|{1}; premières {2}; deuxièmes {3}
+4085|Quelle table est linéaire, laquelle est du second degré, et laquelle n'est ni l'une ni l'autre? {1} : (a) {2}; (b) {3}; (c) {4}
+4086|(a) linéaire, (b) ni l'une ni l'autre, (c) second degré
+4760|Calcule les deuxièmes différences pour {1}
+4761|Une table a des deuxièmes différences constantes de {1}. Que vaut {2}?
+4762|Pourquoi les premières différences ne sont-elles pas constantes pour une relation du second degré?
+4763|Explique comment reconnaître une relation du second degré à partir d'une table de valeurs
+4764|Décris l'effet de la valeur de {1} sur la forme d'une parabole
+4765|Décris la différence entre {1} et {2}
+4766|Une table de hauteurs a une deuxième différence constante de {1}. Donne la valeur de {2}
+4767|On assemble des tuiles carrées selon la régularité montrée; chaque figure est un carré qui a une tuile de plus par côté que la précédente. Fais une table du nombre de tuiles pour les figures {1} à {2}, trouve les premières et les deuxièmes différences, et écris une règle. Quelle est la première figure qui demande plus de {3} tuiles?
+4768|Figures 1, 2 et 3
+4769|On laisse tomber une pierre d'un pont. Le graphique montre sa hauteur après {1} secondes, et la règle est {2}. Fais une table pour {3} et trouve les premières et les deuxièmes différences. Explique ce que les premières différences, qui changent, disent de la vitesse de la pierre
+4770|Une pierre qui tombe d'un pont
+4771|figure 1
+4772|figure 2
+4773|figure 3
+7276|Quelle est la deuxième différence constante de la table?
+7277|Premières différences : {1}. Deuxièmes différences : {2}
+7278|Une relation du second degré a {1} pour {2}. Que vaut {3} quand {4}?
+7279|Premières différences : {1}, puis {2}. {3}
+7280|La deuxième différence constante d'une relation est {1}. Que vaut {2}? Donne un nombre décimal
+7281|Quelle règle convient à {1} et {2}?
+7282|La deuxième différence {1} donne {2}, {3}, et {4} donne {5}
+7283|La distance de freinage est de {1} mètres. Combien de mètres faut-il à {2} km/h?
+7284|Si la vitesse d'une voiture est multipliée par {1}, par quel nombre une distance de freinage {2} est-elle multipliée?
+7285|Quel graphique est le plus large?
+7286|La largeur dépend de la grandeur de {1} sans son signe. {2} est la plus petite
+7287|La parabole du graphique est {1}. Que vaut {2}? Donne un nombre décimal
+7288|Les points {1} et {2} sont sur la même parabole {3} pour une valeur convenable de {4}
+7289|{1}, donc les valeurs de {2} sont égales
+7290|{1}. Quelle est la somme des {2} premiers nombres entiers positifs?
+7291|Quelles relations ont une deuxième différence constante de {1}?
+7292|La deuxième différence est {1}, donc {2} doit être {3}. Les autres termes ne la changent pas
+7293|Chaque figure est un escalier de carrés. Combien de carrés y a-t-il dans la figure {1}?
+7294|Les nombres sont {1}, avec la règle {2} : {3}
+7295|Une pierre tombe de {1} mètres en {2} secondes. De combien de mètres tombe-t-elle pendant la troisième seconde (de {3} à {4})?
+7296|Une relation {1} a {2} quand {3} et {4} quand {5}. Que vaut {6}?
+7297|Que veulent dire des premières différences de {1}?
+7298|La deuxième différence est constante, {1}. Elle est négative, donc {2}
+7299|La relation est linéaire
+7300|La relation est du second degré et s'ouvre vers le bas
+7301|La relation est du second degré et s'ouvre vers le haut
+7302|La relation n'est ni linéaire ni du second degré
+7303|L'aire d'un cercle est environ {1}. Par quel nombre l'aire est-elle multipliée quand le rayon passe de {2} cm à {3} cm? Donne un nombre décimal
+7304|Quelle valeur de {1} plus grande que {2} donne {3} pour {4}?
+7305|En combien de points la droite {1} coupe-t-elle la parabole?
+7306|{1} donne {2}, donc {3} et {4} : {5} points
+7307|Toute table dont les premières différences changent vient d'une relation du second degré
+7308|{1} a des premières différences {2} et des deuxièmes différences {3}, qui ne sont pas constantes
+7309|Lesquelles sont des relations du second degré?
+7310|{1} comparée à {2} est :
+7311|plus étroite
+7312|plus large
+7313|déplacée vers le haut
+7314|Pour {1}, trouve {2}
+7315|Associe chaque relation à sa comparaison avec {1}
+7316|ouverte vers le bas
+7317|Une relation {1} a une deuxième différence de {2}; trouve {3}
+7318|Si {1}, alors {2} ___
+7319|Le graphique d'une relation du second degré est une parabole
+7320|Deuxièmes différences :
+7321|constantes pour le second degré
+7322|égales à {1} pour {2}
+7323|nulles pour les relations linéaires
+7324|constantes pour le troisième degré
+7325|{1} est ___ que {2} (plus étroite/plus large)
+7326|La relation de base du second degré est {1} ___
+7327|Pour {1}, les deuxièmes différences sont constantes
+7328|Laquelle est du second degré?
+7329|Une balle : {1}; quand {2}, {3}
+7330|La deuxième différence constante de {1} est ___ (en fonction de {2})
+7331|La parabole de base est :
+7332|{1} est une relation du second degré
+7333|Pour {1}, {2} ___
+7334|D'après les deuxièmes différences, {1}, {2} est :
+7335|linéaire
+7336|du troisième degré
+7337|Une relation du second degré est de degré :
+7338|La relation {1} :
+7339|est du second degré
+7340|est plus étroite que {1}
+7341|est linéaire
+7342|Une relation {1} a une deuxième différence constante de {2}; trouve {3}
+7343|Pour une relation du second degré, les ___ différences sont constantes :
+7344|deuxièmes
+7345|premières
+7346|troisièmes
+7347|Pour une relation du second degré :
+7348|degré {1}
+7349|deuxièmes différences constantes
+7350|le graphique est une parabole
+7351|premières différences constantes
+7352|La deuxième différence constante de {1} est égale à :
+7353|Associe chaque relation à son type
+7354|second degré (ouverte vers le haut)
+7355|second degré (ouverte vers le bas)
+7356|{1} s'ouvre vers le haut
+7357|Un plus grand {1} rend une parabole plus étroite
+7358|Lesquels sont vrais pour {1}?
+7359|ouverte vers le haut
+7360|c'est une parabole
+7361|c'est une droite
+7362|Le graphique d'une relation du second degré est :
+7363|une parabole
+7364|une droite
+7365|un cercle
+7366|Les deuxièmes différences d'une relation linéaire sont {1}
+7367|Lesquelles sont du second degré?
+7368|Lesquelles s'ouvrent vers le bas?
+7369|Quels points sont sur la courbe {1}?
+7370|Le graphique de {1} s'appelle une ___
+7371|{1} s'ouvre vers :
+7372|la gauche
+2201|Caractéristiques d'une parabole
+2202|🔑 Caractéristiques d'une parabole
+2203|<strong>Aperçu.</strong> Toutes les paraboles se décrivent avec le même vocabulaire : le <strong>sommet</strong> (là où la courbe change de direction), l'<strong>axe de symétrie</strong>, les <strong>zéros</strong> (abscisses à l'origine), l'<strong>ordonnée à l'origine</strong>, un maximum ou un minimum, ainsi que le <strong>domaine</strong> et l'<strong>image</strong>
+2204|Trouver le sommet à partir de {1}
+2205|L'axe de symétrie est {1}; substitue cette valeur dans l'équation pour trouver {2} au sommet. Le sommet est un <strong>minimum</strong> si {3} et un <strong>maximum</strong> si {4}
+2206|Le sommet {1}, l'axe {2}, les zéros {3} et {4}, et l'ordonnée à l'origine {6} de {7}
+2207|Domaine et image
+2208|Le <strong>domaine</strong> de toute parabole est l'ensemble des nombres réels. Son <strong>image</strong> dépend du sommet : {1} si elle s'ouvre vers le haut, {2} si elle s'ouvre vers le bas, où {3} est la valeur de {4} au sommet
+2209|Ouverture vers le haut : l'image est {1}. Ouverture vers le bas : l'image est {2}
+2210|Change l'équation. Quelles caractéristiques bougent, et lesquelles restent?
+2211|sommet
+2212|Sommet (2, −1), zéros 1 et 3
+2213|Sommet (1, 4) — maximum
+2214|Axe x = −3, sommet (−3, −4)
+2215|Image y ≥ −8
+2216|Sommet (2, 5), image y ≤ 5
+2217|Toutes les caractéristiques (ouverte vers le haut)
+2218|Décris {1}
+2219|Axe {1}; sommet {2} → minimum {3}
+2220|Zéros : {1}; ordonnée à l'origine {2}
+2221|sommet {1}, axe {2}, domaine {3}, image {4}
+2222|Ouverte vers le bas (maximum)
+2223|Axe {1}; sommet {2} → maximum {3}
+2224|Zéros : {1}
+2225|sommet {1}, image {2}
+2226|Axe et sommet
+2227|Trouve l'axe de symétrie et le sommet de {1}
+2228|Axe {1}
+2229|axe {1}, sommet {2}
+2230|Domaine et image
+2231|Donne le domaine et l'image de {1}
+2232|Sommet {1}, ouverte vers le haut
+2233|domaine {1}; image {2}
+2234|Lire à partir de la forme canonique
+2235|La forme canonique donne le sommet {1}; {2} → maximum
+2236|valeur maximale {1}, axe {2}, image {3}
+2237|Sommet de {1}
+2238|Zéros de {1}
+2239|{1}. <em>Réponse : {2} et {3}.</em>
+2240|Axe de symétrie de {1}
+2241|Image de {1}
+2242|Minimum quand {1}, ouverte vers le haut. <em>Réponse : {2}.</em>
+2243|Est-ce que {1} a un maximum ou un minimum, et que vaut {2} au sommet?
+2244|{1} → max; {2}. <em>Réponse : maximum quand {3}.</em>
+2245|Oublier le signe moins dans {1}
+2246|Donner « tous les réels » comme image — c'est le <em>domaine</em>
+2247|Mal associer le maximum ou le minimum au signe de {1}
+2248|Qu'est-ce que le sommet?
+2249|Le point où la parabole change de direction — son maximum ou son minimum
+2250|Qu'est-ce que l'axe de symétrie?
+2251|La droite verticale {1} qui passe par le sommet
+2252|Comment trouver le sommet à partir de la forme générale?
+2253|{1}, puis on substitue pour trouver {2}
+2254|Que sont les zéros?
+2255|Les abscisses à l'origine — là où {1}
+2256|Quel est le domaine de toute parabole?
+2257|Tous les nombres réels
+2258|Quelle est l'image?
+2259|{1} (ouverte vers le haut) ou {2} (ouverte vers le bas), où {3} est la valeur de {4} au sommet
+2260|Toutes les caractéristiques d'une parabole ouverte vers le haut
+2261|Pour {1}, trouve les zéros, l'axe de symétrie, le sommet, l'ordonnée à l'origine et l'image
+2262|Zéros : {1} ou {2}
+2263|Axe de symétrie : à mi-chemin entre les zéros, {1}
+2264|Sommet : {1}, donc {2}; c'est un minimum ({3})
+2265|Ordonnée à l'origine : {2}. Image : {3}
+2266|zéros {1}; {2}; sommet {3}; image {4}
+2267|Une parabole ouverte vers le bas
+2268|Pour {1}, trouve les zéros, le sommet et l'image
+2269|On met {1} en évidence : {2}. Zéros : {3}, {4}
+2270|Axe : {1}
+2271|Sommet : {1}, donc {2} — un maximum, car {3}
+2272|Image : {1}. Ordonnée à l'origine : {3}
+2273|zéros {1}; sommet {2}; {3}
+2274|Factorise pour trouver les zéros
+2275|axe
+2276|Trouve l'axe de symétrie de {1}. Donne la valeur de {2}
+2277|{1} : zéros {2}, {3}
+2278|Zéros −2 et 6, donc l'axe est x = 2
+2279|maximum
+2280|Quelle est la valeur maximale de {1}?
+2281|{1}; axe {2}
+2282|Des points à la même hauteur sont symétriques par rapport à l'axe
+2283|symétrie
+2284|Une parabole passe par {1} et {2}. Quel est son axe de symétrie?
+4087|Toute parabole a un \textbf{sommet}, un \textbf{axe de symétrie}, un \textbf{maximum ou un minimum}, parfois des \textbf{zéros}, et une \textbf{ordonnée à l'origine}
+4088|\textbf{Sommet :} le point où la courbe change de direction; l'\textbf{axe de symétrie} est la droite {1} qui passe par le sommet
+4089|\textbf{Zéros} (abscisses à l'origine) : là où {2}; l'\textbf{ordonnée à l'origine} est là où {4}
+4090|L'axe de symétrie passe par le milieu des deux zéros
+4091|{1} donne un minimum au sommet; {2} donne un maximum
+4092|Les points de repère
+4093|Une parabole a un \textbf{sommet} (son point le plus haut ou le plus bas), un \textbf{axe de symétrie}, une ordonnée à l'origine et souvent des abscisses à l'origine
+4094|Ouverture
+4095|Un coefficient dominant positif ouvre la parabole vers le haut; un coefficient négatif l'ouvre vers le bas
+4096|Symétrie
+4097|La courbe est son propre reflet par rapport à l'axe de symétrie, qui passe par le sommet
+4098|Lire une parabole simple
+4099|Donne les caractéristiques de {1}
+4100|Sommet {1}, axe {2}, minimum {3}, zéros {4}, ordonnée à l'origine {6}, ouverte vers le haut.⏎⟪1⟫
+4101|À partir de la forme canonique
+4102|Sommet {1}, axe {2}, maximum {3}, ouverte vers le bas
+4103|Trouver les zéros
+4104|Trouve les zéros de {1}
+4105|On pose {1} : {2}
+4106|L'axe à partir des zéros
+4107|Une parabole a des zéros en {1} et en {2}. Trouve son axe de symétrie
+4108|L'axe passe par le milieu : {1}
+4109|Le sommet à partir de l'axe
+4110|Axe {1}; {2}. Sommet {3}.⏎⟪1⟫
+4111|Valeur maximale
+4112|Trouve la valeur maximale de {1}
+4113|Maximum {1} quand {2} (car {3})
+4114|Toutes les caractéristiques (forme canonique)
+4115|Sommet {1}, axe {2}, ouverte vers le haut, minimum {3}
+4116|Analyse complète (plus difficile)
+4117|Pour {1}, trouve le sommet, les zéros et l'ordonnée à l'origine
+4118|Axe {1}, {2} : sommet {3}. On factorise : {4}, zéros {5}. Ordonnée à l'origine {7}.⏎⟪1⟫
+4119|Donne le sommet, l'axe et la direction de {1}
+4120|Donne le sommet et le maximum de {1}
+4121|Une parabole a pour zéros {1} et {2}. Trouve son axe de symétrie
+4122|Trouve la valeur minimale de {1}
+4123|Décris toutes les caractéristiques de {1}
+4124|Trouve le sommet et les zéros de {1}
+4125|Une parabole a pour axe {1} et un zéro en {2}. Trouve l'autre zéro
+4126|Est-ce que {1} a un maximum ou un minimum? Trouve-le
+4127|Trouve l'ordonnée à l'origine et les zéros de {2}
+4128|Pour {1}, trouve le sommet, les zéros et l'ordonnée à l'origine, puis esquisse la courbe
+4129|Sommet {1}, axe {2}, ouverte vers le haut
+4130|Sommet {1}, maximum {2}
+4131|Minimum {1} quand {2}
+4132|Sommet {1}, axe {2}, max {3}, ouverte vers le bas
+4133|Sommet {1}; zéros {2}
+4134|Milieu sur l'axe {1} autre zéro {2}
+4135|Max; axe {1}, {2} : maximum {3}
+4136|Ordonnée à l'origine {2}; zéros {3}
+4137|Sommet {1}, zéros {2}, ordonnée à l'origine {4}
+4138|Utiliser la symétrie quand il n'y a pas de zéros
+4139|Trouve l'axe de symétrie, le sommet et l'image de {1}. Explique pourquoi la parabole n'a pas de zéros
+4140|Deux points à la même hauteur : {1} quand {2}, donc {3} ou {4}
+4141|L'axe est à mi-chemin entre les deux : {1}
+4142|Elle s'ouvre vers le haut, donc l'image est {1}. La courbe n'atteint jamais {2}, donc il n'y a pas de zéros
+4143|Vérification avec la formule : {1}
+4144|{1}; sommet {2}; {3}; pas de zéros
+4145|Trouver une équation à partir des caractéristiques
+4146|Une parabole {1} a pour axe de symétrie {2} et une ordonnée à l'origine de {4}. Trouve {5}, {6}, le sommet et les zéros
+4147|L'ordonnée à l'origine est {2}, donc {3}
+4148|Axe : {1} donne {2}. La relation est {3}
+4149|Zéros : {1}, donc {2} et {3}
+4150|le milieu de {1} et {2} est {3}
+4151|{1}, {2}; {3}; {4} et {5}
+4152|Une parabole passe par {1} et {2}, et sa valeur minimale est {3}. Donne son axe, son sommet et son image
+4153|Trouve le sommet, les zéros et l'ordonnée à l'origine de {2}
+4154|{1}; {2} et {3}; {4}
+4155|Un zéro d'une parabole est {1}, et son axe est {2}. Trouve l'autre zéro
+4156|Le graphique montre une parabole {1}. Donne les signes de {2} et de {3}, et le nombre de zéros. Écris ensuite son image
+4157|{1}, {2}, deux zéros; {3}
+4158|Pour quelle valeur de {1} la parabole {2} touche-t-elle l'axe des {3} exactement une fois?
+4159|Sommet {1}, donc {2}
+4774|Trouve l'axe de symétrie de {1}
+4775|Pourquoi le sommet est-il un minimum quand {1}?
+4776|Quel est le lien entre les zéros et l'axe de symétrie?
+4777|Explique comment trouver le sommet à partir de la forme générale
+4778|Décris le domaine et l'image d'une parabole ouverte vers le haut
+4779|Donne l'image de {1}
+4780|Est-ce que {1} a un maximum ou un minimum? Trouve {2} au sommet
+4781|Décris toutes les caractéristiques importantes de {1}
+4782|Lis toutes les caractéristiques de la parabole sur le graphique : direction, sommet, axe, zéros, ordonnée à l'origine, maximum ou minimum, domaine et image. Montre ensuite que {2} a exactement ces caractéristiques
+4783|Lire les caractéristiques
+4784|On a tracé seulement la moitié gauche d'une parabole. Utilise l'axe de symétrie pour donner trois points de la moitié droite, et donne le sommet et les deux zéros. Trouve ensuite l'équation sous la forme {1}
+4785|La moitié d'une parabole
+7373|Quelle est la valeur minimale de {1}?
+7374|Axe : {1}. {2}
+7375|Une parabole passe par {1} et {2}. Quelle est la valeur de {3} sur son axe de symétrie?
+7376|L'axe d'une parabole est {1} et un zéro est {2}. Quel est l'autre zéro? Donne un nombre décimal
+7377|La distance de {1} à {2} est {3}, et {4}
+7378|Quelle est l'image de {1}?
+7379|Axe {1}, {2}, et elle s'ouvre vers le bas
+7380|Combien de zéros le graphique a-t-il?
+7381|Le sommet est au-dessus de l'axe des {1} et la parabole s'ouvre vers le haut, donc il y a {2} zéro
+7382|Le sommet de {1} est sur l'axe des {2}. Que vaut {3}?
+7383|Axe {1} : {2} donne {3}
+7384|Quel est le sommet de {1}?
+7385|Lesquels sont vrais pour la parabole du graphique?
+7386|Le sommet est {1}, donc l'axe est {2}
+7387|la valeur maximale est {1}
+7388|les zéros sont {1} et {2}
+7389|l'axe est {1}
+7390|Les zéros d'une parabole sont {1} et {2}, et l'axe est {3}. Que vaut {4}?
+7391|Une parabole de sommet {1} ouverte vers le bas a deux zéros
+7392|Son point le plus haut est au-dessous de l'axe des {1}, donc elle n'a pas de zéros
+7393|Quelle est la somme des zéros de {1}?
+7394|Le point {1} est sur une parabole d'axe {2}. Un autre point a aussi {3}. Quelle est sa valeur de {4}?
+7395|{1} est à {2} à droite de l'axe, donc l'autre point est en {3}
+7396|Quelle parabole a son sommet sur l'axe des {1}?
+7397|Il n'y a pas de terme en {1}, donc l'axe est {2}
+7398|Quelle est l'ordonnée à l'origine de la parabole de sommet {2} avec {3}?
+7399|{1}, et quand {2} : {3}
+7400|Quelle est la distance verticale entre les sommets des deux paraboles?
+7401|Les sommets sont {1} et {2} : {3}
+7402|Les zéros de {1} sont {2} et {3}. Quelle est la valeur maximale?
+7403|Axe {1} : {2}
+7404|Comment trouve-t-on l'image de {1}?
+7405|Le sommet est le point le plus bas ou le plus haut
+7406|À partir de la valeur de {1} au sommet et du signe de {2}
+7407|À partir des deux zéros
+7408|À partir de la valeur de {1} au sommet
+7409|À partir de l'ordonnée à l'origine
+7410|Une parabole a une valeur minimale de {1} quand {2}. Elle passe par {3}. Que vaut {4} quand {5}?
+7411|{1} et {2} sont tous deux à {3} de l'axe {4}, donc les valeurs de {5} sont égales
+7412|Quelle est la distance entre les zéros de la parabole du graphique?
+7413|Les zéros sont {1} et {2} : {3}
+7414|L'ordonnée à l'origine d'une parabole peut aussi être à son sommet
+7415|C'est le cas quand l'axe est {1}, comme dans {2}
+7416|Une parabole a pour zéros {1} et {2}; son axe de symétrie est {3} ___
+7417|La valeur minimale de {1} est ___
+7418|{1} a un maximum de {2}
+7419|Parmi les caractéristiques d'une parabole :
+7420|l'axe de symétrie
+7421|les zéros
+7422|Une parabole de zéros {1} a pour axe {2} ___
+7423|La coordonnée {1} du sommet de {2} est ___
+7424|Le sommet de {1} est {2}
+7425|Une parabole de zéros {1} et {2} a pour axe :
+7426|Le sommet de {1} est ___
+7427|Associe chaque caractéristique à sa signification
+7428|le point où la courbe change de direction
+7429|la droite qui passe par le sommet
+7430|une abscisse à l'origine
+7431|L'axe de symétrie de {1} est :
+7432|Le sommet de {1} est :
+7433|La valeur minimale de {1} est :
+7434|L'axe de symétrie passe par le sommet
+7435|la courbe touche l'axe des {1}
+7436|on pose {1}
+7437|Les zéros de {1} sont ___
+7438|4 et -4
+7440|Les zéros sont là où :
+7441|se trouvent les abscisses à l'origine
+7442|On trouve l'ordonnée à l'origine en posant {2}
+7443|Une parabole avec {1} a un maximum
+7444|maximum {1}
+7445|axe {1}
+7446|4 et -2
+7447|Associe chaque parabole à son sommet
+7448|Les zéros de {1} sont :
+7449|L'axe de symétrie passe par le milieu des deux zéros
+7450|Lesquels donnent l'axe de symétrie?
+7451|le milieu des zéros
+7452|{1} dans la forme canonique
+7453|zéros {1}
+7454|Le point où une parabole change de direction est :
+7455|une coordonnée à l'origine
+7456|L'axe de symétrie de {1} est {2} ___
+7457|Une parabole ouverte vers le haut a :
+7458|un minimum
+7459|une image {1}
+7460|son sommet en bas
+7461|un maximum
+7462|Le maximum de {1} est :
+7463|Si {1}, le sommet est un :
+7464|minimum
+2285|Transformations et forme canonique
+2286|🎚️ Transformations et forme canonique
+2287|<strong>Aperçu.</strong> La forme canonique {1} est la plus facile à lire : elle montre directement les transformations de la parabole de base {2}, et le sommet est simplement {3}
+2288|Ce que fait chaque lettre
+2289|<strong>{1}</strong> — étirement vertical ({2}) ou compression verticale ({3}); réflexion vers le bas si {4}
+2290|<strong>{1}</strong> — translation horizontale. Remarque {2} : {3} déplace vers la <em>droite</em>, {4} déplace vers la <em>gauche</em>
+2291|<strong>{1}</strong> — translation verticale vers le haut ou vers le bas
+2292|Le sommet est {1}; l'axe de symétrie est {2}; la valeur maximale ou minimale est {3}
+2293|{1} déplace le sommet vers la droite, {2} le déplace vers le haut, et {3} renverse le graphique et l'élargit
+2294|Change une lettre à la fois et dis ce qui bouge
+2295|Pars du sommet, déplace-toi de {1}, {2}, {3} sur le côté, et multiplie les pas verticaux par {4}
+2296|Sommet (3, 2) — 3 à droite, 2 en haut
+2297|Sommet (−1, −4)
+2298|Réflexion — max en (2, 5)
+2299|Étirement ×2, sommet (1, −3)
+2300|Compression ×½, 2 à gauche, 1 en haut
+2301|Lire le sommet
+2302|Trouve le sommet de {1} et décris la translation
+2303|sommet {1} — la parabole de base est déplacée de {2} vers la droite et de {3} vers le haut
+2304|Un h négatif
+2305|Trouve le sommet de {1}
+2306|sommet {1}
+2307|Une réflexion
+2308|{1} → réflexion (ouverte vers le bas); sommet {2}
+2309|maximum en {1}
+2310|Un étirement vertical
+2311|{1} → étirement (plus étroite); sommet {2}
+2312|parabole étroite, sommet {1}, ouverte vers le haut
+2313|Décrire toutes les transformations
+2314|Décris {1} à partir de {2}
+2315|{1} → compression verticale; {2} → {3} vers la gauche; {4} → {5} vers le haut
+2316|parabole plus large, sommet {1}
+2317|Est-ce que {1} s'ouvre vers le haut ou vers le bas? Maximum ou minimum?
+2318|vers le bas; maximum en {1}
+2319|Décris les transformations de {1}
+2320|étirement ×3, 2 vers la droite; sommet {1}
+2321|Écris la forme canonique d'une parabole de sommet {1}, ouverte vers le bas, avec {2}
+2322|Lire {1} avec le mauvais signe — {2} a {3}
+2323|Penser que {1} déplace le sommet (il change seulement la largeur et la direction)
+2324|Inverser les translations horizontale et verticale
+2325|Que donne tout de suite la forme canonique?
+2326|Le sommet {1}
+2327|Pourquoi {1} déplace-t-il vers la droite?
+2328|Parce que la forme est {1} — on soustrait {2}
+2329|Un étirement ou une compression verticale, et une réflexion si {1}
+2330|Il déplace la parabole vers le haut ou vers le bas
+2331|Axe de symétrie dans la forme canonique?
+2332|Quelle est la valeur maximale ou minimale?
+2333|{1} — un maximum si {2}, un minimum si {3}
+2334|Quatre transformations
+2335|Décris comment on obtient {1} à partir de {2}. Donne le sommet, la direction de l'ouverture et la valeur maximale ou minimale
+2336|{1} : étirement vertical de facteur {2} et réflexion par rapport à l'axe des {3} (ouverte vers le bas)
+2337|{1} : translation de {2} vers la gauche. {3} : translation de {4} vers le haut
+2338|Sommet {1}; valeur maximale {2}
+2339|Correspondance des points : {1}. P. ex. {2} et {3}
+2340|sommet {1}, ouverte vers le bas, max {2}
+2341|La forme canonique à partir du sommet et d'un point
+2342|Une parabole a pour sommet {1} et passe par {2}. Trouve son équation sous forme canonique et ses zéros
+2343|Forme canonique : {1}
+2344|Zéros : {1}, donc {2} ou {3}
+2345|{1}; zéros {2}
+2346|trouver a
+2347|Une parabole a pour sommet {1} et passe par {2}. Trouve {3}
+2348|Lis k dans la forme canonique
+2349|valeur optimale
+2350|Sommet {1}, ouverte vers le bas
+4160|La forme canonique {1} montre d'un coup d'œil toutes les transformations de {2}
+4161|{1} déplace \textbf{horizontalement} (vers la droite si {2}); {3} déplace \textbf{verticalement} (vers le haut si {4})
+4162|Le sommet est {1} et l'axe de symétrie est {2}
+4163|{1} étire ({2}, plus étroite) ou comprime ({3}, plus large); {4} donne une réflexion (ouverte vers le bas)
+4164|Pour trouver {1}, substitue un autre point connu et résous
+4165|Forme canonique
+4166|{1} place le sommet en {2} et montre directement les transformations
+4167|Les paramètres
+4168|{1} étire la parabole et peut la renverser, {2} la déplace vers la droite et {3}, vers le haut
+4169|Esquisser
+4170|Place le sommet, puis utilise {1} et la symétrie pour ajouter des points de chaque côté
+4171|Décrire une translation
+4172|Décris comment {1} transforme {2}
+4173|{1} vers la droite, {2} vers le haut (sommet {3})
+4174|Réflexion et translation
+4175|Réflexion par rapport à l'axe des {1} (ouverte vers le bas), {2} vers la gauche; sommet {3}
+4176|Étirement vertical
+4177|Étirement vertical de facteur {1} (plus étroite); sommet {2}
+4178|Compression verticale
+4179|Compression verticale de facteur {1} (plus large)
+4180|Deux translations
+4181|{1} vers la gauche, {2} vers le bas; sommet {3}
+4182|Construire à partir du sommet
+4183|Écris l'équation de sommet {1} avec {2}
+4184|Construire avec une réflexion
+4185|Écris l'équation de sommet {1}, ouverte vers le bas, avec {2}
+4186|Lire les caractéristiques
+4187|Pour {1}, donne le sommet, la direction et l'étirement
+4188|Sommet {1}, ouverte vers le bas, étirement vertical de facteur {2}
+4189|Trouver {1} (plus difficile)
+4190|Une parabole a pour sommet {1} et passe par {2}. Trouve son équation
+4191|Donne le sommet et l'axe de symétrie de {1}
+4192|Écris l'équation de sommet {1}, ouverte vers le haut, {2}
+4193|Pour {1}, donne le sommet, la direction et l'étirement ou la compression
+4194|Donne les transformations dans {1}
+4195|Une parabole a pour sommet {1} et passe par {2}. Trouve son équation et son ordonnée à l'origine
+4196|{1} vers la droite, {2} vers le haut
+4197|Réflexion (ouverte vers le bas), {1} vers la droite, {2} vers le haut
+4198|Étirement de facteur {1}, {2} vers le bas
+4199|Compression de facteur {1}, {2} vers la gauche
+4200|Sommet {1}, axe {2}
+4201|Sommet {1}, ouverte vers le bas, compression de facteur {2}
+4202|Réflexion, {1} vers la droite, {2} vers le haut, étirement de facteur {3}
+4203|{1} : {2}; ordonnée à l'origine {4}
+4204|Suivre un point dans les transformations
+4205|Le point {1} est sur {2}. Trouve le point correspondant sur {3}. Trouve ensuite où cette nouvelle parabole coupe l'axe des {4}
+4206|Transformations : on multiplie {1} par {2}, on déplace de {3} vers la gauche et de {4} vers le haut
+4207|Nouveau {1} : {2}. Nouveau {3} : {4}. Le point est {5}
+4208|Vérification dans l'équation : {1}
+4209|Axe des {1} : on pose {2}. {3}
+4210|{1}; ordonnée à l'origine {3}
+4211|La forme canonique à partir de trois données
+4212|Une parabole a la même forme que {1}, s'ouvre vers le bas, a pour axe {2} et une valeur maximale de {3}. Écris son équation et trouve ses zéros
+4213|Même forme et ouverture vers le bas : {1}
+4214|L'axe donne {1}, et le maximum donne {2} : {3}
+4215|Zéros : {1} donne {2}
+4216|{1} ou {2}, donc {3} ou {4}
+4217|{1}; {2} et {3}
+4218|Le graphique de {1} subit un étirement vertical de facteur {2}, une réflexion par rapport à l'axe des {3}, une translation de {4} vers la droite et de {5} vers le haut. Écris son équation et son ordonnée à l'origine
+4219|Écris l'équation de la parabole sous forme canonique
+4220|Transforme {1} sous la forme {2}
+4221|Une parabole de sommet {1} passe par {2}. Trouve {3} et la valeur de {4} quand {5}
+4222|On déplace la parabole {1} de {2} vers la gauche et de {3} vers le bas. Écris la nouvelle équation
+4786|Pourquoi {1} déplace-t-il le graphique vers la gauche?
+4787|Est-ce que le sommet se déplace quand on change {1}? Explique
+4788|Décris le rôle de {1}, de {2} et de {3} dans {4}
+4789|Explique comment lire le maximum ou le minimum dans la forme canonique
+4790|Décris les transformations qui donnent {1} à partir de {2}
+4791|Écris la forme canonique d'une parabole de sommet {1} avec {2}
+4792|Les quatre paraboles ont toutes la même forme que {1} ou {2}. Écris l'équation de chacune sous forme canonique. Décris ensuite une seule transformation qui change le graphique A en graphique B
+4793|Quatre paraboles
+4794|Le câble principal d'un petit pont pend en forme de parabole, comme le montre la figure. Son point le plus bas est à {1} m au-dessus de la route, à mi-chemin entre deux tours espacées de {2} m. Le câble est fixé à {3} m au-dessus de la route. Place l'origine sur la route, sous le point le plus bas, et trouve l'équation. À quelle hauteur est le câble à {4} m du milieu?
+4795|Un câble suspendu
+7465|Quelle équation a pour sommet {1} et la même forme que {2}, mais s'ouvre vers le bas?
+7466|{1} donne {2}, {3}, et l'ouverture vers le bas donne {4}
+7467|Une parabole a pour sommet {1} et passe par {2}. Que vaut {3}?
+7468|Quelle est l'équation du graphique?
+7469|Le sommet est {1}, elle s'ouvre vers le bas, et un pas sur le côté fait descendre de {2}
+7470|Écris {1} sans parenthèses. Donne le membre de droite
+7471|Le point {1} de {2} se déplace à quelle valeur de {3} sur {4}?
+7472|On multiplie par {1} et on soustrait {2} : {3}. Le point est {4}
+7473|Quels énoncés sont vrais pour {1}?
+7474|{1} est plus petit que {2}, donc le graphique est plus large
+7475|le sommet est {1}
+7476|elle s'ouvre vers le bas
+7477|elle est plus étroite que {1}
+7478|sa valeur maximale est {1}
+7479|On déplace le graphique de {1} jusqu'à ce que son sommet soit {2}. De combien d'unités se déplace-t-il vers la gauche?
+7480|Quel est le plus petit zéro de {1}?
+7481|{1} donne {2} ou {3}
+7482|Les deux graphiques ont le même sommet. Quelle équation correspond au plus large?
+7483|Les deux sommets sont {1} et les deux s'ouvrent vers le haut. Le graphique plus large a le plus petit {2}
+7484|{1} et {2} ont le même graphique
+7485|{1} et {2} sont opposés, et leurs carrés sont égaux
+7486|Une parabole a pour sommet {1} avec {2}, et elle passe par {3}. Que vaut {4}?
+7487|Combien de zéros {1} a-t-elle?
+7488|Elle s'ouvre vers le bas à partir du sommet {1}, qui est au-dessous de l'axe des {2} : {3} zéro
+7489|À partir du sommet de {1}, tu te déplaces de {2} unités vers la droite. De combien le graphique monte-t-il?
+7490|Le pas de base est {1}, multiplié par {2}
+7491|{1} unités
+7492|Le graphique montre {1}. Que vaut {2}? Donne un nombre décimal
+7493|Quand {1} : {2} donne {3}
+7494|Quelle transformation change {1} en {2}?
+7495|Le sommet se déplace de {1} à {2}
+7496|{1} unités vers la droite
+7497|{1} unités vers la gauche
+7498|Quelle est la valeur minimale de {1} si le graphique passe par {2}?
+7499|{1} donne {2}, la valeur minimale
+7500|Le sommet de {1} est sur la droite {2}. Que vaut {3}?
+7501|Le sommet est {1} et {2} donne {3}
+7502|Remplacer {1} par {2} dans la forme canonique ne déplace pas le sommet
+7503|Le sommet est {1}. Il ne dépend pas de {2}
+7504|Une parabole de sommet {1} a pour zéros {2} et {3}. Que vaut {4}?
+7505|Une parabole de sommet {1} qui passe par {2} a {3}
+7506|La translation verticale {1} dans {2} est ___
+7507|Décris {1} :
+7508|étirement de facteur 3, 4 vers le bas
+7509|compression, 4 vers le bas
+7510|étirement de facteur 3, 4 vers le haut
+7511|étirement de facteur 3, 4 vers la gauche
+7512|{1} déplace {2} vers la gauche de ___ et vers le bas de 5
+7513|{1} déplace {2} :
+7514|de 5 vers le haut
+7515|de 5 vers le bas
+7516|de 5 vers la droite
+7517|de 5 vers la gauche
+7518|L'équation de sommet {1}, {2} : {3} ___
+7519|Dans {1}, le sommet est :
+7520|Pour une parabole de sommet {1} qui passe par {2}, trouve {3}
+7521|Lesquels décrivent {1}?
+7522|4 vers la gauche
+7523|étirement
+7524|{1} est une compression verticale
+7525|{1} s'ouvre vers le bas
+7526|3 vers la droite, 2 vers le haut
+7527|3 vers la gauche, 2 vers le haut
+7528|3 vers la droite, 2 vers le bas
+7529|3 vers le haut, 2 vers la droite
+7530|une compression, 1 vers la gauche
+7531|un étirement, 1 vers la gauche
+7532|une compression, 1 vers la droite
+7533|un étirement, 1 vers la droite
+7534|Dans {1} qui passe par {2}, trouve {3}
+7535|{1} a pour sommet {2}
+7536|Le sommet de {1} :
+7537|réflexion, 2 vers la droite, 3 vers le haut
+7538|2 vers la droite, 3 vers le haut
+7539|réflexion, 2 vers la gauche, 3 vers le haut
+7540|réflexion, 2 vers la droite, 3 vers le bas
+7541|Pour trouver {1} à partir d'un point :
+7542|substituer le point
+7543|il faut aussi le sommet
+7544|ne pas tenir compte du sommet
+7545|Une parabole de sommet {1} qui passe par {2} a {3} ___
+7546|4 vers la droite
+7547|4 vers le haut
+7548|4 vers le bas
+7549|L'équation de sommet {1}, {2} est {3} ___
+7550|{1} est {2} :
+7551|avec une réflexion (ouverte vers le bas)
+7552|Associe chaque équation à son sommet
+7553|Équation de sommet {1}, {2} :
+7554|{1} déplace {2} de 3 vers la gauche
+7555|2 vers la droite
+7556|3 vers le haut
+7557|Associe chaque équation à sa transformation de {1}
+7558|5 vers la droite, 1 vers le haut
+7559|étirement 3, 4 vers le bas
+7560|{1} déplace la parabole vers le haut
+7561|{1} déplace horizontalement
+7562|{1} déplace verticalement
+7563|le sommet est {1}
+7564|{1} déplace vers le haut
+7565|{1} est plus large que {2}
+7566|étirement de facteur 3
+7567|L'équation de sommet {1}, ouverte vers le haut, {2} :

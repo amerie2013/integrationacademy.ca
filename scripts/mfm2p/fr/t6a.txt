@@ -1,0 +1,552 @@
+1903|Développer et multiplier des polynômes
+1905|✖️ Développer et multiplier des polynômes
+1906|<strong>Aperçu.</strong> Factoriser est l'inverse de développer, alors maîtrise d'abord le développement. Tu utiliseras la distributivité, la méthode PEID pour deux binômes et les régularités des produits remarquables. Chaque graphique montre le produit sous forme de parabole — ses abscisses à l'origine sont les valeurs de {1} qui l'annulent
+1907|Multiplie le ou les termes à l'extérieur par <em>chaque</em> terme à l'intérieur : {1}. Pour deux binômes, utilise <strong>PEID</strong> — Premiers, Extérieurs, Intérieurs, Derniers — puis regroupe les termes semblables
+1908|Quatre rectangles, quatre produits : {1}
+1909|Produits remarquables (à retenir)
+1910|<strong>Attention :</strong> {1} — le terme du milieu {2} existe vraiment
+1911|Les deux rectangles {1} forment le terme du milieu {2}
+1912|Change les parenthèses. Associe chaque rectangle à un terme du produit
+1913|−3 (double)
+1914|Monôme × binôme
+1915|Premiers {1}, Extérieurs {2}, Intérieurs {3}, Derniers {4}
+1916|{1} (zéros en {2})
+1917|Deux binômes avec un coefficient
+1918|Un carré parfait
+1919|Régularité {1} : {2}
+1920|{1} (le graphique touche tout juste l'axe des {2} en {3})
+1921|Différence de carrés
+1922|{1} — faux; il manque le terme du milieu {2}
+1923|Des erreurs de signe avec les termes négatifs dans PEID
+1924|Oublier de regrouper les termes semblables à la fin
+1925|Qu'est-ce que la distributivité?
+1926|On multiplie le terme extérieur par chaque terme à l'intérieur
+1927|Que veut dire PEID?
+1928|Premiers, Extérieurs, Intérieurs, Derniers — les quatre produits de deux binômes
+1929|{1} — et non {2}
+1930|{1}, la différence de carrés
+1931|Comment vérifier un développement?
+1932|On substitue un nombre dans l'expression de départ et dans la forme développée
+1933|Pourquoi développer?
+1934|Pour regrouper les termes semblables avant de résoudre ou de tracer un graphique
+1935|x sur x
+1936|Un rectangle avec un trou
+1937|Une feuille rectangulaire mesure {1} sur {2}. On y découpe un carré de {3} sur {4}. Écris une expression simplifiée de l'aire qui reste, et évalue-la quand {5}
+1938|Feuille : {1}
+1939|On enlève le carré : {1}
+1940|Quand {1} : {2}
+1941|la feuille mesure {1} sur {2} {3}; moins {4}, il reste {5} ✓
+1942|{1}; {2} unités carrées
+1943|Un carré, puis on soustrait un produit
+1944|Carré du binôme : {1} (carré du premier, double du produit, carré du dernier)
+1945|Différence de carrés : {1}
+1946|On soustrait tout le produit : {1}
+1947|{1}. Vérification avec {2} : {3} et {4} ✓
+1948|Multiplie chaque terme par chaque terme
+1949|Développe et simplifie {1}
+1950|Quatre produits, puis on regroupe
+1951|coefficients
+1952|Développe chaque partie au complet avant de soustraire
+1953|combiner
+3883|Expressions du second degré
+3884|\textbf{Développer}, c'est enlever les parenthèses par la distributivité, puis regrouper les termes semblables
+3885|On multiplie deux binômes par la méthode \textbf{PEID} (Premiers, Extérieurs, Intérieurs, Derniers)
+3886|On multiplie chaque terme d'une parenthèse par chaque terme de l'autre
+3887|On termine en \textbf{regroupant les termes semblables}
+3888|Tout distribuer
+3889|Pour développer, multiplie chaque terme d'un facteur par chaque terme de l'autre, puis regroupe les termes semblables
+3890|Deux binômes
+3891|PEID — Premiers, Extérieurs, Intérieurs, Derniers — est le raccourci pour deux binômes
+3892|Regroupe les termes semblables pour que le produit soit bien simplifié
+3893|Distribuer une constante
+3894|Distribuer un monôme
+3895|Signes différents
+3896|Deux coefficients dominants
+3897|Avec un facteur commun
+3898|Binôme fois trinôme (plus difficile)
+3899|Une allée autour d'un jardin
+3900|Un jardin mesure {1} m sur {2} m. Une allée de {3} m de large en fait tout le tour. Écris et simplifie une expression de l'aire de l'allée. Trouve cette aire quand {4}
+3901|L'allée ajoute {1} m de chaque côté : l'extérieur mesure {2} sur {3}
+3902|Aire extérieure : {1}
+3903|Jardin : {1}
+3904|Allée : {1}
+3905|Quand {1} : {2} m{3}
+3906|jardin : x sur x + 4
+3907|Trouver les coefficients manquants
+3908|Trouve les nombres {1} et {2} si {3} pour tout {4}
+3909|On compare les termes en {1} : {2}, donc {3}
+3910|On compare les constantes : {1}
+3912|Écris une expression simplifiée de l'aire du cadre bleu, et trouve cette aire quand {1}
+3913|Un cube a des arêtes de {1} cm. Écris son aire totale sous forme développée
+4724|Explique pourquoi {1} à l'aide d'un exemple numérique
+4725|Sans tout développer, quel est le terme constant de {1}? Explique
+4726|Décris la méthode PEID pour multiplier deux binômes
+4727|Explique la régularité de la différence de carrés et quand elle se présente
+4728|Un rectangle a une longueur de {1} et une largeur de {2}. Écris son aire sous forme de trinôme
+4729|La figure montre un carré de côté {1} cm coupé en quatre morceaux. Écris l'aire de chaque morceau, additionne-les et compare le résultat à {2}. Pour quelle valeur de {3} les deux rectangles égaux ont-ils ensemble la même aire que le grand et le petit carré ensemble? De quoi la figure a-t-elle l'air dans ce cas?
+4730|Un carré coupé en quatre morceaux
+4731|On fabrique une boîte ouverte à partir d'une feuille de {1} cm sur {2} cm : on découpe un carré de côté {3} à chaque coin et on replie les côtés. Écris des expressions de la longueur, de la largeur et de la hauteur de la boîte, et développe l'expression de son volume. Trouve le volume quand {4}
+4732|Développement d'une boîte ouverte
+4733|fond de la boîte
+7103|Écris l'aire du rectangle sous forme développée
+7104|Si {1}, que vaut {2}?
+7105|Les termes en {1} donnent {2}, donc {3}. Les constantes concordent : {4}
+7106|On met d'abord au carré : {1}
+7107|Quelle erreur a-t-on faite dans {1}?
+7108|{1}. Il manque le terme du milieu, et le dernier terme est positif
+7109|Le signe de {1} est la seule erreur
+7110|Il manque le terme du milieu {1}
+7111|Il n'y a pas d'erreur
+7112|Les deux parenthèses du modèle d'aire sont {1} et {2}. Quel est le produit sous sa forme la plus simple?
+7113|Quel est le coefficient de {1} dans {2}?
+7114|Une image carrée a des côtés de {1} cm. Son cadre a {2} cm de large de chaque côté. Écris l'aire du cadre seulement, en cm{3}
+7115|Pour tout nombre {1}, {2}
+7116|{1}, et on obtient {3} en ajoutant {2}
+7117|Quel est le terme constant de {1}?
+7118|On multiplie les trois constantes : {1}
+7119|Un triangle a une base de {1} et une hauteur de {2}. Écris son aire sous forme développée
+7120|Quel produit donne {1}?
+7121|Le terme du milieu est {1}. {2} donne {3}
+7122|Le grand rectangle mesure {1} sur {2} et le blanc mesure {3} sur {4}. Écris l'aire ombrée sous sa forme la plus simple
+7123|x sur 3
+7124|Un jardin a {1} m de large et il est deux fois plus long. Sa largeur augmente de {2} m et sa longueur, de {3} m. Écris la nouvelle aire sous forme développée
+7125|Si {1} et {2}, que vaut {3}?
+7126|Pour développer {1} :
+7127|on multiplie chaque terme par chaque terme
+7128|on obtient {1}
+7129|Développe {1} : ___
+7130|Associe chaque produit à son développement
+7131|Quelles étapes développent {1}?
+7132|Premiers : {1}
+7133|Extérieurs + Intérieurs : {1}
+7134|Derniers : {1}
+7135|Lesquels sont des développements corrects de {1}?
+7136|Le terme constant de {1} est ___
+7137|Développe et simplifie {1} : ___
+7138|La distributivité dit que {1}
+7139|ils se combinent en {1}
+7140|{1} et {2} ne sont pas semblables
+7141|{1} et {2} sont semblables
+7142|Le développement de {1} donne {2}
+7143|Le développement de {1} est égal à :
+7144|Associe chaque carré à son développement
+7145|Dans {1}, {2} ___
+1954|Mise en évidence et factorisation par groupement
+1955|🧱 Mise en évidence et factorisation par groupement
+1956|<strong>Aperçu.</strong> Factoriser, c'est écrire une somme sous forme de produit. La toute première étape de <em>chaque</em> factorisation est de mettre en évidence le <strong>plus grand facteur commun (PGFC)</strong>. Pour les expressions à quatre termes, le <strong>groupement</strong> termine le travail
+1957|Le plus grand facteur commun
+1958|Le PGFC est le plus grand facteur commun à tous les termes — le nombre et les variables (à la plus petite puissance). Écris-le devant et laisse le reste entre parenthèses : {1}. Vérifie toujours en développant
+1959|Le facteur commun est la hauteur que les deux rectangles partagent
+1960|Factorisation par groupement (quatre termes)
+1961|Groupe les termes par paires, mets en évidence le PGFC de chaque paire et, si les parenthèses obtenues sont identiques, mets cette parenthèse en évidence : {1}
+1962|Le groupement en une image : chaque rangée a son propre facteur commun, et les rangées partagent {1}
+1963|Choisis un facteur commun et observe ce qui reste dans la parenthèse. Arrête quand on ne peut plus rien mettre en évidence
+1964|Facteur commun
+1965|Factorise {1}
+1966|Le PGFC de {1} et de {2} est {3}
+1967|PGFC avec des variables
+1968|PGFC des nombres {1}; PGFC des variables {2}
+1969|PGFC, puis on factorise encore
+1970|Factorise {1} complètement
+1971|On factorise le trinôme : {1}
+1972|{1} (zéros {2})
+1973|Groupement (4 termes)
+1974|On factorise chaque paire : {1}
+1975|Parenthèse commune {1} : {2}
+1976|{1} (un seul zéro réel, en {2})
+1977|Groupement d'un trinôme
+1978|Factorise {1} par groupement
+1979|On sépare le terme du milieu {1} : {2}
+1980|Factorise complètement : {1}
+1981|Factorise par groupement : {1}
+1982|Factorise par groupement : {1} (on sépare {2})
+1983|Oublier le PGFC — mets-le toujours en évidence en premier
+1984|Factoriser seulement une partie de l'expression
+1985|Des erreurs de signe dans le groupement (parfois, on met un <em>négatif</em> en évidence pour que les parenthèses soient identiques)
+1986|Qu'est-ce que le PGFC?
+1987|Le plus grand facteur commun à tous les termes — nombre et variables
+1988|Quelle est la première étape de toute factorisation?
+1989|Toujours chercher d'abord un facteur commun
+1990|Quand utiliser le groupement?
+1991|Quand il y a quatre termes
+1992|Quelles sont les étapes du groupement?
+1993|On groupe les termes par paires, on factorise chaque paire, puis on met en évidence la parenthèse commune
+1994|Développe tes facteurs — tu dois retrouver l'expression de départ
+1995|Peut-on factoriser encore après le PGFC?
+1996|Souvent, oui — la parenthèse qui reste peut parfois se factoriser
+1997|Trouver la longueur à partir de l'aire
+1998|Un rectangle a une aire de {1} et une largeur de {2}. Trouve sa longueur et son périmètre
+1999|Facteur commun : {1}
+2000|Aire {1} largeur {2} longueur, donc la longueur est {3}
+2001|Vérification avec {1} : aire {2} et {3} ✓
+2002|longueur {1}; périmètre {2}
+2003|Factoriser par groupement
+2004|On groupe par paires : {1}
+2005|Facteur commun de chaque paire : {1}
+2006|On met en évidence le binôme commun {1} : {2}
+2007|{1} ✓. (On ne peut pas factoriser {2} davantage.)
+2008|Le PGFC a un nombre et les deux variables
+2009|Mets −1 en évidence dans la deuxième paire
+2010|groupement
+2011|(x − 3) est un facteur commun
+2012|facteur binôme
+3914|\textbf{Factoriser} est l'inverse de développer. Commence toujours par mettre en évidence le plus grand facteur commun (PGFC)
+3915|Trouve le \textbf{PGFC} des coefficients et la plus petite puissance de chaque variable
+3916|{1}; vérifie en développant
+3917|Quatre termes? Essaie le \textbf{groupement} par paires et factorise chaque paire
+3918|Premier terme négatif : mets aussi le signe négatif en évidence
+3919|\textbf{Factoriser} est l'inverse de développer, donc mets toujours d'abord en évidence le plus grand facteur commun
+3920|Groupement
+3921|Avec quatre termes, groupe-les par paires, factorise chaque paire, puis mets en évidence le binôme commun
+3922|Vérifier
+3923|Développe tes facteurs pour t'assurer de retrouver l'expression de départ
+3924|PGFC numérique
+3925|PGFC variable
+3926|Puissances plus grandes
+3929|PGFC négatif
+3930|Groupement I
+3931|Groupement II
+3932|Groupement avec deux variables
+3934|Groupement (plus difficile)
+3935|Deux façons de grouper
+3936|Factorise {1} complètement. Groupe ensuite les termes d'une autre façon et montre que la réponse est la même
+3937|Première façon : {1}
+3938|La parenthèse {1} est commune : {2}
+3939|Deuxième façon : {1}
+3940|La parenthèse {1} est commune : {2}, le même produit
+3942|Factoriser une vraie formule
+3943|L'aire totale d'un cylindre fermé est {1}. Factorise-la. Utilise ensuite la forme factorisée pour trouver {2} quand {3} cm et {4} cm
+3944|Les deux termes contiennent {1} : {2}
+3945|On substitue les valeurs : {1}
+3946|{1}; environ {2} cm{3}
+3947|L'aire du rectangle est {1}. Trouve la longueur, puis le périmètre quand {2}
+3948|{1}; {2} sur {3} donne {4} sur {5}; {6}
+3949|Factorise {1}. (Indice : {2}.)
+3950|Utilise la factorisation pour calculer {1} sans calculatrice
+4734|Factorise par groupement {1}
+4735|Pourquoi faut-il toujours mettre d'abord le PGFC en évidence?
+4736|Quand on groupe quatre termes, qu'est-ce qui doit être vrai pour que la méthode fonctionne?
+4737|Explique comment trouver le PGFC de plusieurs termes
+4738|Décris les étapes de la factorisation par groupement
+4739|Trois rectangles ont la même hauteur, {1}. Leurs aires sont {2}, {3} et {4}. On les place côte à côte pour former un long rectangle. Trouve la longueur de chaque partie, la longueur totale sous sa forme la plus simple et l'aire totale sous forme de produit. Pour quelle valeur de {5} l'aire totale est-elle {6}?
+4740|Trois rectangles de même hauteur
+4741|Copie le modèle d'aire et complète les dimensions extérieures. Écris le polynôme à quatre termes et sa forme factorisée. Fais ensuite ton propre modèle pour {1} et factorise cette expression
+4742|Trouve les dimensions extérieures
+7146|Le plus grand facteur commun de {1} et de {2} est {3}, et celui de {4} et de {5} est {6}
+7147|Quelles sont les deux dimensions extérieures du modèle d'aire?
+7148|Le plus grand facteur commun de {1} et de {2} est {3}. Que vaut {4}?
+7149|On prend les plus petites puissances : {1}. {2}
+7150|Un rectangle a une aire de {1} et une largeur de {2}. Quelle est sa longueur?
+7151|{1}, donc la somme est {2}
+7152|Quel nombre faut-il écrire dans l'espace : {1}?
+7153|{1} a un terme constant de {2}
+7154|Utilise {1} pour calculer rapidement le produit. Quelle est sa valeur?
+7155|Quel polynôme le modèle d'aire montre-t-il?
+7156|La hauteur d'une balle est {1}. Sous forme factorisée, c'est {2}. Que vaut {3}?
+7157|Une allée de {1} carrés demande {2} bâtonnets. Quelle expression est égale à celle-ci?
+7158|Quelles expressions sont factorisées complètement?
+7159|{1} a encore un facteur commun de {2} : {3}
+7160|La somme des aires des deux rectangles est {1}. Que vaut {2}?
+7161|{1}. Pour {2} : {3}
+7162|Quel est le plus grand facteur commun de {1}, {2} et {3}?
+7163|{1} divise tous les nombres, et chaque terme contient un {2} et un {3}
+7164|Écris le facteur qui manque : {1}
+7165|On divise chaque terme par {1}. N'oublie pas le {2}
+7166|{1} est un nombre pair pour tout nombre entier positif {2}
+7167|{1} est le produit de deux nombres consécutifs, et l'un d'eux est pair
+7168|Quelle est la factorisation COMPLÈTE de {1}?
+7169|le PGFC est {1}
+7170|{1} n'est pas complet
+7171|Le PGFC de {1} et de {2} est {3}
+7172|Dans {1}, le nombre manquant est ___
+7173|Factorise {1} : ___
+7174|Le PGFC de {1} et de {2} est {3} — écris l'exposant
+7175|Factorise par groupement {1} : ___
+7176|Le PGFC de {1} et de {2} est :
+7177|Le groupement fonctionne quand :
+7178|il y a 4 termes
+7179|les paires ont un facteur commun
+7180|un binôme commun apparaît
+7181|il y a seulement 2 termes
+7182|Le groupement de {1} donne :
+7183|commun {1}
+7184|Lesquels sont des facteurs communs de {1} et de {2}?
+7185|Associe chaque expression à sa factorisation par groupement
+7186|Le PGFC de {1} et de {2} est ___
+7187|Associe chaque expression à sa forme factorisée
+7189|Lesquelles ont un PGFC de {1}?
+7190|forme {1}
+7191|Dans le développement de {1}, le terme constant est ___
+7192|Pour mettre un PGFC en évidence, il faut :
+7193|trouver le PGFC
+7194|diviser chaque terme par ce facteur
+7195|écrire le PGFC fois le reste
+2013|Factoriser des trinômes simples (x² + bx + c)
+2014|produit
+2015|somme
+2016|exemple
+2017|+ et +
+2018|− et −
+2019|le plus grand +
+2020|le plus grand −
+2021|🧩 Factoriser des trinômes simples (x² + bx + c)
+2022|<strong>Aperçu.</strong> Quand le coefficient dominant est {1}, factoriser {2} revient à une question : quels sont les deux nombres dont le <strong>produit est {3}</strong> et la <strong>somme est {4}</strong>? Ces nombres sont les constantes des deux parenthèses, et ce sont exactement les abscisses à l'origine de la parabole (en {5}), de signe opposé
+2023|La méthode somme et produit
+2024|Pour factoriser {1}, trouve {2} et {3} tels que {4} et {5}
+2025|Pour {1} : les nombres {2} et {3} ont un produit de {4} et une somme de {5}. Ils séparent le terme du milieu
+2026|Règles des signes
+2027|{1} : les deux nombres ont le signe de {2} (tous deux {3} ou tous deux {4})
+2028|{1} : les nombres ont des signes <em>opposés</em>; le plus grand (sans son signe) prend le signe de {2}
+2029|Les signes de {1} et de {2} donnent les signes dans les parenthèses
+2030|Cherche deux nombres qui ont le bon produit, puis vérifie leur somme
+2031|Tous deux positifs
+2032|Il faut un produit de {1} et une somme de {2} : c'est {3} et {4}
+2033|Tous deux négatifs
+2034|Produit {1}, somme {2} : c'est {3} et {4}
+2035|Signes opposés
+2036|Encore des signes opposés
+2037|Nombres plus grands
+2038|Confondre la somme et le produit
+2039|Des erreurs de signe quand {1} (les nombres ont des signes opposés)
+2040|Oublier de mettre d'abord un PGFC en évidence
+2041|Quelle est la méthode pour {1}?
+2042|Deux nombres dont le produit est {1} et la somme est {2}
+2043|{1} — quels signes?
+2044|Les deux nombres ont le signe de {1}
+2045|Signes opposés; le plus grand nombre (sans son signe) prend le signe de {1}
+2046|Développe, ou revérifie la somme et le produit
+2047|Et si aucune paire d'entiers ne convient?
+2048|Le trinôme ne se factorise peut-être pas avec des entiers — tu utiliseras plus tard la formule quadratique
+2049|Le PGFC d'abord?
+2050|Toujours — mets tout facteur commun en évidence avant cette étape
+2051|Des dimensions à partir d'une aire
+2052|Un rectangle a une aire de {1}. Trouve des expressions de sa longueur et de sa largeur, puis ses dimensions et son périmètre quand {2}
+2053|On cherche deux nombres dont le produit est {1} et la somme est {2} : {3} et {4}
+2054|Quand {1} : {2} sur {3}. Vérification : {4} ✓
+2055|{1}; {2} sur {3}; périmètre {4}
+2056|Le facteur commun d'abord
+2057|Chaque terme est un multiple de {1} : {2}
+2058|Deux nombres dont le produit est {1} et la somme est {2} : {3} et {4}
+2059|Produit +56, somme −15
+2060|tous deux négatifs
+2061|Produit −54, somme +3
+2062|signes opposés
+2063|Mets d'abord 2 en évidence
+2064|PGFC d'abord
+3951|Factoriser des trinômes simples ({1})
+3952|Pour factoriser {1}, trouve deux nombres dont le \textbf{produit est {2}} et la \textbf{somme est {3}}
+3953|Fais la liste des paires de facteurs de {1}; choisis la paire dont la somme est {2}
+3954|{1} : les deux nombres ont le signe de {2}. {3} : les nombres ont des signes opposés
+3955|Résultat : {1}, où {2}, {3}
+3956|Mets toujours d'abord un facteur commun en évidence
+3957|La régularité
+3958|Pour factoriser {1}, trouve deux nombres dont le produit est {2} et la somme est {3}
+3959|Les signes te guident
+3960|Si {1}, les nombres ont le signe de {2}; si {3}, ils ont des signes opposés
+3961|Vérifier
+3962|Développe ta réponse pour t'assurer de retrouver le terme du milieu
+3963|{1} et {2} ont un produit de {3} et une somme de {4} : {5}. Les zéros sont {6}.⏎⟪1⟫
+3964|Produit plus grand
+3965|Signes opposés I
+3966|Signes opposés II
+3967|Encore tous deux négatifs
+3968|Constante négative
+3969|D'abord un facteur commun
+3970|Nombres plus grands (plus difficile)
+3971|Quelles valeurs de b conviennent?
+3972|Trouve tous les nombres entiers {1}, positifs ou négatifs, pour lesquels on peut factoriser {2} avec des entiers
+3973|Le produit des deux nombres doit être {1} : {2}, {3}, {4}
+3974|Leurs sommes sont {1}, {2} et {3}
+3975|Deux nombres négatifs ont aussi un produit de {1} : les sommes sont {2}, {3} et {4}
+3976|Donc {1} vaut {2}, {3} ou {4}
+3977|On en vérifie une : {1}
+3978|paire
+3979|Facteur commun, puis trinôme
+3980|Factorise {1} complètement, et utilise les facteurs pour trouver les valeurs de {2} qui donnent {3}
+3981|On met {1} en évidence pour que {2} soit positif : {3}
+3982|Deux nombres de produit {1} et de somme {2} : {3} et {4}
+3983|On obtient {1} quand une parenthèse vaut {2} : {3} ou {4}
+3984|Vérification quand {1} : {2}
+3985|{1}; {2} ou {3}
+3986|Un terrain rectangulaire a une aire de {1} m{2}. Trouve des expressions de ses côtés. Combien mesurent-ils si le périmètre est de {3} m?
+3987|{1}; {2}, {3} : {4} m et {5} m
+4743|Pour {1} avec {2}, que sais-tu des signes des deux nombres?
+4744|Pourquoi un trinôme pourrait-il ne pas se factoriser avec des entiers?
+4745|Explique la méthode somme et produit
+4746|Décris comment vérifier une factorisation en développant
+4747|L'aire d'un rectangle est {1}. Trouve des expressions de sa longueur et de sa largeur
+4748|Chaque diagramme montre un produit en haut et une somme en bas. Trouve les deux nombres manquants de chacun, et écris le trinôme et ses facteurs. Dessine ensuite un diagramme pour {1}
+4749|Produit en haut, somme en bas
+4750|La figure montre le graphique de {1}. Utilise ses zéros pour écrire la forme factorisée, trouve {2} et {3}, et explique pourquoi les signes dans les parenthèses sont opposés à ceux des zéros. Vérifie ta réponse avec l'ordonnée à l'origine
+4751|Une parabole qui a deux zéros
+7196|Un facteur de {1} est {2}. L'autre est {3}. Que vaut {4}?
+7197|Quel est le plus grand des deux nombres manquants?
+7198|{1}, puis {2} et {3}
+7199|Pour quelles valeurs de {1} peut-on factoriser {2} avec des entiers?
+7200|Les paires sont {1} et {2}, de sommes {3} et {4}
+7201|Quel trinôme a ce graphique?
+7202|Les zéros sont {1} et {2}, donc {3}
+7203|Quelle est la plus grande valeur de {1} pour laquelle {2} se factorise avec des entiers positifs?
+7204|Les paires de somme {1} sont {2}; {3}; {4}; {5}. Le plus grand produit est {6}
+7205|{1} et {2}, et chaque nombre va avec {3}
+7206|On peut factoriser {1} avec des entiers
+7207|Les paires pour {1} ont des sommes de {2} et de {3}, jamais de {4}
+7208|Un rectangle a une aire de {1}. Quand {2}, combien mesure son plus long côté?
+7209|{1}, donc les côtés sont {2} et {3}
+7210|On met d'abord {1} en évidence : {2}
+7211|Les nombres {1} et {2} ont un produit de {3} et une somme de {4}. Quel est le plus petit nombre?
+7212|Le modèle d'aire montre {1}. Que vaut {2}?
+7213|Le côté manquant est {1}, donc {2}
+7214|Quel trinôme a pour zéros {1} et {2}?
+7215|Pour combien de nombres entiers positifs {1} peut-on factoriser {2} avec des entiers?
+7216|Les paires {1}; {2}; {3}; {4} donnent {5}
+7217|Une personne écrit {1}. Quelle est l'erreur?
+7218|{1}. Le plus grand nombre prend le signe de {2}
+7219|La réponse devrait avoir un facteur commun
+7220|Les signes sont inversés : il faudrait {1}
+7221|Le produit des nombres est faux
+7222|Deux nombres positifs ont une différence de {1} et un produit de {2}. Quel est le plus grand nombre?
+7223|Pour {1} dans {2}, les deux nombres :
+7224|ont le signe de {1}
+7225|sont tous deux positifs si {1}
+7226|sont tous deux négatifs si {1}
+7227|ont des signes opposés
+7228|Lesquels sont des facteurs de {1}?
+7229|Quelles paires ont un produit de {1}?
+7230|Lesquelles sont bien factorisées?
+7231|Associe chaque trinôme à sa factorisation
+7232|Dans {1}, la somme des deux nombres est ___
+7233|Pour {1} ({2}), les deux nombres ont des signes opposés
+7234|Les facteurs de {1} sont :
+7235|La somme des deux nombres dans {1} est ___
+7236|Pour factoriser {1}, le produit des deux nombres est {2} et leur somme est :
+7237|nombres {1}
+7238|produit {1}
+7239|somme {1}
+7240|Les deux nombres pour {1} sont :
+7241|Lesquels demandent d'abord une mise en évidence?
+7242|Le produit des deux nombres pour {1} est ___
+7243|Le produit des deux nombres dans {1} est ___
+2065|Produits remarquables
+2066|⭐ Produits remarquables
+2067|<strong>Aperçu.</strong> Deux régularités se factorisent tout de suite quand on les reconnaît : la <strong>différence de carrés</strong> et le <strong>trinôme carré parfait</strong>. Les repérer évite tout le travail de la méthode somme et produit
+2068|Les régularités
+2069|Trinôme carré parfait : {1} et {2}
+2070|<strong>Remarque :</strong> une <em>somme</em> de carrés {1} <strong>ne se factorise pas</strong> dans les nombres réels
+2071|On enlève le coin : {1}. On peut réarranger la forme bleue en un rectangle de {2} sur {3}
+2072|Comment les repérer
+2073|Différence de carrés : deux carrés parfaits séparés par un moins. Trinôme carré parfait : le premier et le dernier terme sont des carrés parfaits et le terme du milieu est égal à {1} fois le produit de leurs racines
+2074|Un carré parfait forme un carré : les deux côtés sont égaux
+2075|Change {1} et {2}. Trouve où est le terme du milieu {3} dans l'image
+2076|Coupe et déplace le morceau. L'aire {1} ne change pas
+2077|−5 (double)
+2078|6 (double)
+2079|(double)
+2080|Différence de carrés avec des coefficients
+2081|Trinôme carré parfait (+)
+2082|{1} et {2} sont des carrés; milieu {3}
+2083|{1} (zéro double {2})
+2084|Trinôme carré parfait (−)
+2085|{1} et {2}; milieu {3}
+2086|Carré parfait avec un coefficient
+2087|{1}, {2}; milieu {3}
+2088|{1}, milieu {2}. <em>Réponse : {3}.</em>
+2089|Essayer de factoriser une <em>somme</em> de carrés {1} — elle ne se factorise pas dans les réels
+2090|Oublier de vérifier le terme du milieu d'un carré parfait
+2091|Oublier un PGFC (p. ex. {1})
+2092|Régularité de la différence de carrés?
+2093|Comment la reconnaître?
+2094|Deux carrés parfaits séparés par un signe moins
+2095|Trinôme carré parfait?
+2096|Comment confirmer un carré parfait?
+2097|Le premier et le dernier terme sont des carrés, et le milieu est égal à {1} fois le produit de leurs racines
+2098|Est-ce que {1} se factorise?
+2099|Non — pas dans les nombres réels
+2100|Toujours — on cherche ensuite un produit remarquable
+2101|La différence de carrés, de deux façons
+2102|Factorise {1}. Utilise ensuite la même régularité pour calculer {2} sans calculatrice
+2103|Un grand carré moins un petit carré
+2104|{1} et {2} : {3}
+2105|{1} a la forme {2}
+2106|Un carré à partir de son aire
+2107|Un carré a une aire de {1}. Trouve la longueur de son côté et son périmètre
+2108|Est-ce un carré parfait? {1}, {2} et {3} ✓
+2109|Donc {1} : le côté est {2}
+2110|côté {1}; périmètre {2}
+2111|différence de carrés
+2112|81 = 9² et 18 = 2(9)
+2113|carré parfait
+2114|Mets d'abord 3 en évidence
+3988|Deux régularités reviennent sans cesse : le \textbf{carré parfait} {1} et la \textbf{différence de carrés} {2}
+3989|{1} et {2} --- n'oublie pas le terme du milieu
+3990|{1} --- les termes du milieu s'annulent
+3991|Pour factoriser une différence de carrés, prends la racine carrée de chaque terme
+3992|Reconnais les trinômes carrés parfaits : le premier et le dernier terme sont des carrés et le milieu est {1}
+3993|Des régularités utiles
+3994|Deux produits reviennent souvent : le carré parfait {1} et la différence de carrés {2}
+3995|Pourquoi les retenir
+3996|Les reconnaître rend le développement et la factorisation plus rapides
+3997|Un piège courant
+3998|{1} : il ne faut pas oublier le terme du milieu {2}
+3999|Carré d'une somme
+4000|Carré d'une différence
+4001|Carré avec un coefficient
+4002|Différence de carrés (développer)
+4003|Avec un coefficient
+4004|Factoriser une différence de carrés
+4005|Factoriser avec un coefficient
+4006|Factoriser un carré parfait
+4007|Combiner les outils (plus difficile)
+4008|Factorise (a) {1} et (b) {2}
+4009|Factorise complètement {1}
+4010|En faire un carré parfait
+4011|Trouve tous les nombres {1} pour lesquels {2} est un carré parfait, et écris chaque carré
+4012|Les termes extérieurs sont des carrés : {1} et {2}
+4013|Le terme du milieu doit être {1}, avec un signe plus ou un signe moins
+4014|Donc {1} ou {2}
+4015|Aire d'un anneau
+4016|Une allée circulaire a un rayon extérieur de {1} m et un rayon intérieur de {2} m. Factorise {3} et utilise le résultat pour trouver l'aire de l'allée
+4017|On met {1} en évidence : {2}
+4018|Calcule {1} sans calculatrice
+4019|L'aire ombrée est {1}, un grand carré dont on a enlevé un petit carré. Factorise-la, et trouve sa valeur quand {2} et {3}
+4020|Factorise {1}. (Traite {2} comme un seul nombre.)
+4752|Pourquoi {1} ne se factorise-t-il pas dans les nombres réels?
+4753|Comment confirmer qu'un trinôme est un carré parfait?
+4754|Énonce les régularités de la différence de carrés et du carré parfait
+4755|Explique pourquoi mettre d'abord le PGFC en évidence peut révéler un produit remarquable
+4756|Coupe la forme bleue le long d'une ligne droite et réarrange les deux morceaux pour former un rectangle. Dessine le rectangle avec les longueurs de ses côtés. Utilise-le pour expliquer pourquoi {1}, puis calcule {2} sans calculatrice
+4757|Un carré dont on a enlevé un coin
+4758|La figure montre {1} : un carré et deux bandes. Quelle grandeur de carré remplit le coin manquant? Utilise ce résultat pour écrire {2} sous forme de carré parfait, puis fais la même chose pour {3} et {4}
+4759|Compléter le carré
+7244|Quelle valeur positive de {1} fait de {2} un carré parfait?
+7245|Quel nombre complète le carré?
+7246|La moitié de {1} est {2}, et {3}
+7247|Calcule {1} à l'aide d'une différence de carrés
+7248|{1}, avec un signe moins
+7249|Lesquels sont des trinômes carrés parfaits?
+7250|{1} et {2}. Pour {3}, il faudrait {4}, et un carré parfait ne se termine jamais par {5}
+7251|{1} se factorise en {2}
+7252|{1}. Une somme de carrés ne se factorise pas
+7253|Le côté du grand carré est {1} et celui du petit est {2}. Quelle est l'aire ombrée?
+7254|Un carré a une aire de {1}. Quelle est la longueur de son côté?
+7255|Quelle est la valeur de {1}?
+7256|En combien de points le graphique de {1} touche-t-il l'axe des {2}?
+7257|{1} a un seul zéro, {2}
+7258|La longueur d'un rectangle dépasse sa largeur de {1}, et son aire est {2}. À l'aide de {3}, trouve la longueur
+7259|{1} donne {2} et {3}. Les côtés sont {4} et {5}
+7260|Quelle est la plus petite valeur que {1} peut avoir?
+7261|{1}, et un carré n'est jamais négatif. On obtient {2} quand {3}
+7262|{1} ___ (pour factoriser {2})
+7263|Associe chaque élément à son résultat
+7264|Le coefficient du milieu de {1} est ___
+7265|{1} ___ (utile pour factoriser {2})
+7266|Trinômes carrés parfaits :
+7267|Pour factoriser {1} :
+7268|prendre {1} de chaque terme
+7269|il faut deux carrés parfaits
+7270|les additionner
+7271|Lesquelles sont des différences de carrés?
+7272|une différence de carrés
+7273|Le développement de {1} est :
+7274|Carrés parfaits à factoriser :
+7275|La constante dans {1} est ___

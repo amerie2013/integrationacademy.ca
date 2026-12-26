@@ -1,0 +1,702 @@
+1482|Rapports, proportions et échelles
+1483|2 parts
+1484|3 parts
+1485|4 parts
+1486|6 parts
+1487|<strong>Aperçu.</strong> Un <strong>rapport</strong> compare des quantités; une <strong>proportion</strong> pose l'égalité de deux rapports; une <strong>échelle</strong> réduit ou agrandit par un facteur constant. Ces idées sont à la base des triangles semblables
+1488|Rapports et proportions
+1489|On simplifie un rapport comme une fraction : {1}. On résout une proportion par le <strong>produit croisé</strong> : {2}
+1490|{1} et {2} sont le même rapport : chaque bande est deux fois plus longue
+1491|Échelle
+1492|Une échelle de {1} signifie que {2} unité sur le dessin vaut {3} dans la réalité. Réel {4} dessin {5} échelle
+1493|Un dessin à {1} et la pièce réelle : {2} cm représente {3} cm
+1494|Garde le même rapport et change la taille. Les deux nombres augmentent du même facteur
+1495|Choisis un facteur d'échelle et compare les longueurs et les aires
+1496|plan
+1497|réel
+1498|farine
+1499|sucre
+1500|carte
+1501|Simplifier un rapport
+1502|Des groupes de {1} : deux groupes pour trois groupes
+1503|On divise les deux par {1}
+1504|Résoudre une proportion
+1505|Quatre parts font {1}, donc une part vaut {2}
+1506|Produit croisé : {1}
+1507|Dessin à l'échelle
+1508|Sur un plan à {1}, un mur mesure {2} cm. Trouve la longueur réelle
+1509|Chaque centimètre du plan vaut {1} cm
+1510|Rapport dans une recette
+1511|Farine : sucre {1}. Avec {2} tasses de farine, combien de sucre faut-il?
+1512|Trois tasses de farine pour chaque tasse de sucre
+1513|{1} tasses
+1514|Échelle d'une carte
+1515|Une carte est à {1}. Deux villes sont à {2} cm l'une de l'autre. Distance réelle?
+1516|À {1}, un centimètre vaut un kilomètre
+1517|Sur un modèle réduit à {1}, une voiture mesure {2} cm. Longueur réelle?
+1518|Un mélange de peinture : bleu : blanc {1}. Avec {2} L de bleu, combien de blanc?
+1519|Sur une carte à {1}, deux points sont à {2} cm l'un de l'autre. Distance réelle en km?
+1520|{1} cm. <em>Réponse : {2} km.</em>
+1521|Faire le produit croisé avec les mauvaises paires
+1522|Confondre les unités du dessin et les unités réelles
+1523|Ne pas simplifier le rapport final
+1524|Qu'est-ce qu'une proportion?
+1525|Deux rapports égaux
+1526|Comment la résoudre?
+1527|On fait le produit croisé, puis on résout
+1528|1 unité du dessin = 50 unités réelles
+1529|Passer du dessin au réel?
+1530|On multiplie par l'échelle
+1531|Pourquoi les rapports sont-ils importants ici?
+1532|Les triangles semblables ont des côtés proportionnels
+1533|Lire un plan d'étage
+1534|Sur un plan d'étage à l'échelle de {1}, une chambre mesure {2} cm sur {3} cm. Trouve les dimensions réelles en mètres et l'aire réelle du plancher
+1535|Dessiné à 1 : 75
+1536|{1} signifie que chaque longueur réelle est {2} fois la longueur dessinée
+1537|Longueur : {1} cm {2} m. Largeur : {3} cm {4} m
+1538|Aire : {1}
+1539|Remarque : l'aire change selon {1}, et non {2} — les {3} du dessin deviennent {4} ✓
+1540|{1} m sur {2} m; {3}
+1541|Partager selon un rapport à trois termes
+1542|Trois amis se partagent {1} dans le rapport {2}. Combien chacun reçoit-il?
+1543|Chaque bloc est une part de 40 $
+1544|Nombre total de parts : {1}
+1545|Une part : {1}
+1546|Montants : {1}, {2}, {3}
+1547|{1} ✓, et {2} se simplifie en {3} ✓
+1548|proportion
+1549|Change d'abord les km en cm
+1550|Une carte a une échelle de {1}. Deux lacs sont à {2} km l'un de l'autre. Quelle est leur distance sur la carte, en cm?
+1551|Écris une proportion
+1552|Une voiture consomme {1} L d'essence par {2} km. Combien de litres pour {3} km?
+3555|Triangles semblables et trigonométrie
+3556|Un rapport compare des quantités; une proportion pose l'égalité de deux rapports; une échelle réduit ou agrandit par un facteur constant
+3557|On simplifie un rapport comme une fraction : {1}
+3558|On résout une proportion par le produit croisé
+3559|Une échelle de {1} signifie {2} unité du dessin {3} unités réelles; réel {4} dessin {5}
+3560|Les rapports sont à la base des triangles semblables (côtés proportionnels)
+3561|Rapports et proportions
+3562|Un \textbf{rapport} compare des quantités; une \textbf{proportion} dit que deux rapports sont égaux, et on la résout par le produit croisé
+3563|Une échelle est un rapport entre un dessin ou un modèle et l'objet réel; elle permet de calculer les dimensions réelles
+3564|Bien l'écrire
+3565|Place les parties correspondantes dans le bon ordre avant de faire le produit croisé
+3566|On divise les deux par {1} : {2}
+3567|Produit croisé : {1}, {2}
+3568|Sur une carte à {1}, deux villes sont à {2} cm l'une de l'autre. Distance réelle?
+3569|Simplifier
+3570|Échelle d'un modèle réduit
+3571|Un modèle réduit de voiture à {1} mesure {2} cm. Longueur réelle?
+3572|modèle
+3573|Échelle d'une carte (plus difficile)
+3574|Sur un plan à {1}, un mur mesure {2} cm; trouve la longueur réelle
+3575|Une carte à {1} : {2} cm entre deux points. Distance réelle en km?
+3576|Un modèle réduit à {1} mesure {2} cm; trouve la longueur réelle
+3577|Une recette : sucre : farine {1}; avec {2} tasses de sucre, combien de farine faut-il?
+3578|Une aire sur une carte
+3579|Sur une carte à {1}, un parc est un rectangle de {2} cm sur {3} cm. Trouve son aire réelle en kilomètres carrés
+3580|On convertit d'abord chaque longueur. Longueur : {1} cm {2} km
+3581|Largeur : {1} cm {2} km
+3582|Aire : {1} km{2}
+3583|{1} cm sur la carte vaut {2} km, donc {3} cm{4} vaut {5} km{6}, et {7}
+3584|Joindre deux rapports
+3585|Dans un club, juniors : seniors {1} et seniors : adultes {2}. Il y a {3} membres. Combien y en a-t-il dans chaque groupe?
+3586|Les seniors sont dans les deux rapports. On rend leurs nombres égaux : {1} et {2}
+3587|On joint : juniors : seniors : adultes {1}
+3588|Parts : {1}, donc une part vaut {2} personnes
+3589|Juniors {1}, seniors {2}, adultes {3}
+3590|{1}, et {2}
+3591|{1} juniors, {2} seniors, {3} adultes
+3592|club
+3593|93 membres
+3594|Le béton est un mélange ciment : sable : gravier {1}. Quelle quantité de chacun y a-t-il dans {2} kg?
+3595|Du jus coûte {1} dollars pour {2} L ou {3} dollars pour {4} L. Quel est le meilleur achat, et de combien par litre?
+3596|{1} L : {2} contre {3} dollars; {4} par litre
+3597|Sur une carte, {1} cm représente {2} km. Quelle est la distance réelle entre deux villes situées à {3} cm l'une de l'autre? Écris l'échelle sous la forme {4}
+3598|On construit un modèle réduit d'un réservoir d'eau à {1}. Le vrai réservoir contient {2} L. Combien le modèle contient-il?
+4642|Explique pourquoi le produit croisé permet de résoudre une proportion
+4643|Deux cartes ont des échelles de {1} et de {2} — laquelle montre plus de détails? Explique
+4644|Explique ce que signifie une échelle de {1}
+4645|Décris le lien entre les rapports et les triangles semblables
+4646|Rapport dans une recette, farine : sucre {1}; avec {2} tasses de farine, combien de sucre faut-il?
+4647|Un modèle réduit de voiture à {1} mesure {2} cm; trouve la longueur réelle
+4648|Sur une carte à {1}, deux villes sont à {2} cm l'une de l'autre; trouve la distance réelle en km
+4649|Ce plan d'étage est à l'échelle de {1}. Trouve la longueur et la largeur réelles du salon et de la cuisine en mètres, ainsi que l'aire réelle totale du plancher. Un divan mesure {2} m de long : quelle est sa longueur sur le plan?
+4650|Plan d'étage, échelle 1 : 80
+4651|On prépare deux boissons à l'orange, comme le montre la figure. Laquelle goûte le plus l'orange? Montre deux façons de le décider. Trouve ensuite le rapport du jus à l'eau quand on verse ensemble une cruche de chacune (de même grandeur)
+4652|Deux mélanges, représentés par des cruches égales
+4653|salon
+4654|cuisine
+4655|mélange A
+4656|2 jus
+4657|3 eau
+4658|mélange B
+4659|3 jus
+4660|5 eau
+6534|On partage {1} dollars dans le rapport {2}. Quelle est la plus grande part, en dollars?
+6535|Une part vaut {1}, et {2}
+6536|450 dollars
+6537|Sur une carte à {1}, un sentier mesure {2} cm. Quelle est sa longueur en kilomètres?
+6538|Si {1} et {2}, que vaut {3} quand {4}?
+6539|{1}. {2} double, donc {3}
+6540|Quel mélange de sirop et d'eau est le plus concentré?
+6541|Les fractions de sirop dans le tout sont {1}, {2}, {3} et {4}
+6542|Le plan a une échelle de {1}. Quelle est l'aire réelle de la pièce, en m{2}?
+6543|{1} cm {2} m et {3} cm {4} m. {5}
+6544|Un modèle réduit de voiture à {1} mesure {2} cm. Quelle est la longueur de la vraie voiture, en mètres?
+6545|Le rapport des garçons aux filles est {1} et il y a {2} filles de plus que de garçons. Combien y a-t-il d'élèves?
+6546|La différence est de {1} parts, donc une part vaut {2} et {3}
+6547|La même maison paraît plus petite sur un plan à {1} que sur un plan à {2}
+6548|À {1}, chaque longueur réelle est divisée par {2}, et non par {3}
+6549|On réduit une photo de {1} cm sur {2} cm pour que son long côté mesure {3} cm. Combien mesure son petit côté, en cm?
+6550|On mélange de la peinture bleue et de la peinture blanche dans le rapport indiqué pour obtenir {1} L. Combien de litres de bleu utilise-t-on?
+6551|Une part vaut {1} L et {2}
+6552|3 bleu
+6553|5 blanc
+6554|{1} dollars canadiens achètent {2} dollars américains. Combien de dollars canadiens achètent {3} dollars américains?
+6555|Quels rapports sont égaux à {1}?
+6556|{1}; seul {2} est différent
+6557|Sur un dessin, {1} cm représente {2} m. Quelle est la longueur d'un mur de {3} m sur le dessin, en cm?
+6558|Une voiture consomme {1} L par {2} km. Quelle distance peut-elle parcourir avec un plein de {3} L, en km?
+6559|Une boisson de {1} L contient du jus et de l'eau dans le rapport {2}. On ajoute ensuite {3} L d'eau. Combien de litres d'eau y a-t-il maintenant dans la boisson?
+6560|Une part vaut {1} L, donc il y avait {2} L d'eau. {3}. Le rapport est maintenant {4}
+6561|Sur une carte, {1} cm représente {2} m. Quelle est l'échelle?
+6562|{1} m {2} cm et {3}
+6563|Un drapeau sur un dessin à {1} a une aire de {2} cm{3}. Quelle est l'aire du vrai drapeau, en cm{4}?
+6564|Les aires augmentent de {1} : {2}
+6565|D'après les échelles correspondantes, combien de kilomètres représentent {1} cm sur la carte?
+6566|{1} cm vaut {2} km, et {3}
+6567|Si {1} kg coûtent {2} dollars, {3} kg coûtent (1 décimale) :
+6568|Sur une carte à {1}, {2} cm représentent {3} km
+6569|Si {1} stylos coûtent {2} dollars, un stylo coûte :
+6570|Pour résoudre {1} :
+6571|faire le produit croisé {1}
+6572|vérifier {1}
+6573|Pour résoudre une proportion :
+6574|faire le produit croisé
+6575|garder les rapports égaux
+6576|vérifier par substitution
+6577|additionner les termes
+6578|Une carte à {1} : {2} cm représentent quelle distance?
+6579|Associe chaque proportion à sa solution
+6580|Simplifie le rapport {1}
+6581|Une proportion, c'est :
+6582|deux rapports égaux
+6583|une somme
+6584|un produit
+6585|une différence
+6586|Si {1} stylos coûtent {2} dollars, {3} stylos coûtent ___ dollars
+6587|Recette {1} farine:sucre, {2} tasses de farine {3} sucre : ___ tasses
+6588|Lesquels sont égaux à {1}?
+6589|Une proportion pose l'égalité de deux rapports
+6590|Avec les proportions, on utilise :
+6591|le produit croisé
+6592|les taux unitaires
+6593|les facteurs d'échelle
+6594|des essais au hasard
+6595|Faits sur les échelles :
+6596|{1} signifie {2} unité {3} unités
+6597|on les utilise pour les cartes et les modèles réduits
+6598|c'est un rapport entre unités
+6599|toujours {1}
+6600|Une recette {1} avec {2} tasses de farine demande {3} tasses de sucre
+6601|Simplifie {1} (écris sous la forme {2})
+6602|Deux rectangles semblables ont un rapport de {1}. Si le petit côté mesure {2}, le grand mesure :
+6603|Si {1} kg coûtent {2} dollars, le coût unitaire est de ___ dollars/kg
+6604|{1} se simplifie en {2}
+6605|Associe chaque rapport à sa forme la plus simple
+6606|Si {1} kg coûtent {2} dollars, {3} kg coûtent ___ dollars
+6607|Une photo de {1} est agrandie à une largeur de {2}. Sa hauteur est :
+6608|Une recette est {1} farine:sucre. Avec {2} tasses de farine, sucre {3}
+6609|Lesquels sont des rapports égaux?
+6610|Sur un modèle réduit à {1}, un vrai mur de {2} cm mesure ___ cm
+6611|Une échelle de carte de {1} signifie que {2} cm représente :
+6612|Une carte à {1} :
+6613|facteur d'échelle {1}
+1553|Triangles isométriques et triangles semblables
+1557|🔺 Triangles isométriques et triangles semblables
+1558|<strong>Aperçu.</strong> Des triangles <strong>semblables</strong> ont la même forme : des angles correspondants égaux et des côtés correspondants <em>proportionnels</em>. Cette proportion est à la base de toute la trigonométrie et de la mesure indirecte
+1559|Conditions de similitude
+1560|<strong>AA</strong> — deux paires d'angles égaux
+1561|<strong>CCC</strong> — les trois rapports de côtés égaux
+1562|<strong>CAC</strong> — deux rapports de côtés égaux et l'angle compris entre eux égal
+1563|Quand des triangles sont semblables, leurs côtés correspondants sont dans un rapport constant (le <strong>facteur d'échelle</strong>) : {1}
+1564|Mêmes angles, et chaque côté est multiplié par le même facteur {1}
+1565|Change les angles et le facteur d'échelle. Les rapports des côtés correspondants restent égaux
+1566|Triangle 3-4-5 (le 6-8-10 est ×2)
+1567|Facteur d'échelle 1.5 → EF = 9
+1568|AA : deux angles égaux → semblables
+1569|Facteur d'échelle 2.5 → 3 devient 7.5
+1570|ombre 20
+1571|arbre 30
+1572|Hauteur de l'arbre = 30 pi
+1573|Reconnaître le rapport
+1574|Les triangles de côtés {1} et {2} sont-ils semblables?
+1575|oui — semblables, avec un facteur d'échelle de {1} (CCC)
+1576|Trouver un côté manquant
+1577|{1} avec {2}, {3} et {4}. Trouve {5}
+1578|Facteur d'échelle {1}
+1579|Similitude AA
+1580|Deux triangles ont chacun des angles de {1} et de {2}. Sont-ils semblables?
+1581|Deux paires d'angles égaux → la troisième paire est égale aussi (la somme des angles est {1})
+1582|oui — semblables par AA
+1583|Utiliser le facteur d'échelle dans les deux sens
+1584|Un petit triangle a des côtés de {1} et de {2}; dans un grand triangle semblable, le côté qui correspond à {3} mesure {4}. Trouve le côté qui correspond à {5}
+1585|le côté correspondant mesure {1}
+1586|Problème d'ombre
+1587|Une personne de {1} pi projette une ombre de {2} pi. Au même moment, un arbre projette une ombre de {3} pi. Quelle est la hauteur de l'arbre?
+1588|ombre
+1589|Les triangles sont semblables : {1} est constant
+1590|l'arbre mesure {1} pi de haut
+1591|Les triangles {1} et {2} sont-ils semblables?
+1592|Tous les rapports sont {1}. <em>Réponse : oui (facteur d'échelle 2).</em>
+1593|{1}, {2}, {3}. Quel est le facteur d'échelle?
+1594|Triangles semblables : un côté de {1} correspond à {2}. À quoi correspond un côté de {3}?
+1595|Facteur d'échelle {1}. <em>Réponse : {2}.</em>
+1596|Deux triangles qui ont des angles de {1} et de {2} sont-ils nécessairement semblables?
+1597|Deux angles égaux → AA. <em>Réponse : oui.</em>
+1598|Un bâton de {1} m projette une ombre de {2} m; un mât projette une ombre de {3} m. Trouve la hauteur du mât
+1599|{1}. <em>Réponse : {2} m.</em>
+1600|Associer des côtés qui ne se correspondent pas
+1601|Inverser le rapport (mets les côtés correspondants dans le même ordre en haut et en bas)
+1602|Croire que des <em>périmètres</em> égaux veulent dire semblables — ce sont les angles et les rapports qui comptent
+1603|Qu'est-ce qui rend des triangles semblables?
+1604|Des angles correspondants égaux et des côtés correspondants proportionnels
+1605|Qu'est-ce que la similitude AA?
+1606|Deux paires d'angles égaux suffisent pour prouver la similitude
+1607|Qu'est-ce que le facteur d'échelle?
+1608|Le rapport constant entre les côtés correspondants
+1609|Comment trouver un côté manquant?
+1610|On multiplie le côté correspondant par le facteur d'échelle
+1611|Quelle est la différence entre isométriques et semblables?
+1612|Isométriques = même forme et mêmes dimensions; semblables = même forme, dimensions parfois différentes
+1613|Pourquoi la similitude est-elle importante?
+1614|Elle permet de mesurer indirectement des hauteurs et des distances — et elle est à la base de la trigonométrie
+1615|Semblables, et par quel facteur?
+1616|{1} a des côtés de {2} et {3} a des côtés de {4}. Sont-ils semblables? Trouve le facteur d'échelle et le rapport de leurs périmètres
+1617|On associe le plus petit au plus petit : {1}, {2}, {3} — chacun est égal à {4}
+1618|Les trois rapports sont égaux, donc les triangles sont semblables (CCC), avec un facteur d'échelle de {1}
+1619|Périmètres : {1} et {2}
+1620|{1} : les périmètres augmentent du même facteur d'échelle
+1621|semblables; {1}; périmètres {2} et {3}
+1622|Une droite parallèle à la base
+1623|Dans {1}, {2} avec {3} sur {4} et {5} sur {6}. {7}, {8} et {9}. Trouve {10}
+1624|{1} entraîne {2} (ils ont {3} en commun, et les angles correspondants sont égaux)
+1625|Multiplie par le facteur d'échelle
+1626|facteur d'échelle
+1627|Deux triangles sont semblables avec un facteur d'échelle de {1} (du petit au grand). Un côté du petit triangle mesure {2} cm. Trouve le côté correspondant du grand
+1628|Des triangles semblables ont des angles égaux
+1629|angles
+1630|Deux triangles sont semblables. L'un a des angles de {1} et de {2}. Trouve le troisième angle de l'autre triangle
+1631|hauteur : ombre est le même pour les deux
+1632|Une personne de {1} m projette une ombre de {2} m. Au même moment, un mât projette une ombre de {3} m. Quelle est la hauteur du mât?
+3599|Des triangles \textbf{semblables} ({1}) ont des angles égaux et des côtés proportionnels; des triangles \textbf{isométriques} ({2}) sont identiques (facteur d'échelle {3})
+3600|Triangles semblables : angles correspondants égaux, côtés correspondants dans un rapport constant (le \textbf{facteur d'échelle})
+3601|On prouve la similitude par \textbf{AA} (deux angles égaux), \textbf{CCC} (côtés proportionnels) ou \textbf{CAC}
+3602|côté
+3603|côté correspondant
+3604|On écrit une proportion {1} pour trouver une longueur manquante
+3605|Le rapport des périmètres est égal au facteur d'échelle
+3606|Isométriques ou semblables
+3607|Des triangles \textbf{isométriques} sont identiques; des triangles \textbf{semblables} ont la même forme, mais leurs dimensions peuvent être différentes
+3608|Côtés proportionnels
+3609|Dans des triangles semblables, les angles correspondants sont égaux et les côtés correspondants ont le même facteur d'échelle
+3610|La similitude permet de trouver une longueur inconnue en comparant une petite et une grande copie
+3611|Deux triangles ont chacun des angles de {1}. Sont-ils semblables?
+3612|Oui --- tous les angles correspondants sont égaux (AA), donc les triangles sont semblables
+3613|Similitude CCC
+3614|{1} --- tous les rapports sont égaux, donc ils sont semblables (facteur d'échelle {2})
+3615|Trouver un côté
+3616|{1} avec {2}, {3}, {4}. Trouve {5}
+3617|Facteur d'échelle
+3618|Trouve le facteur d'échelle de {1} à {2}
+3619|Chaque côté double, donc le facteur d'échelle est {1}
+3620|Proportion
+3621|Dans des triangles semblables, {1}. Trouve {2}
+3622|Une personne de {1} m projette une ombre de {2} m; un arbre projette une ombre de {3} m. Trouve la hauteur de l'arbre
+3623|Triangles superposés
+3624|Deux triangles semblables emboîtés donnent {1}. Trouve {2}
+3625|Vérifier la similitude
+3626|{1} --- oui, semblables
+3627|Rapport des périmètres (plus difficile)
+3628|{1} avec un facteur d'échelle de {2}. Si le périmètre de {3} est {4}, trouve le périmètre de {5}
+3629|Les périmètres ont le même facteur d'échelle : {1}
+3630|Deux triangles ont chacun des angles de {1}. Sont-ils semblables? Pourquoi?
+3631|Les triangles de côtés {1} et {2} sont-ils semblables? Justifie ta réponse
+3632|Résous la proportion {1}
+3633|Une personne de {1} m projette une ombre de {2} m; un mât projette une ombre de {3} m. Trouve sa hauteur
+3634|Les triangles {1} et {2} sont-ils semblables? Justifie ta réponse
+3635|{1} avec un facteur d'échelle de {2}. Si {3}, trouve {4}
+3636|Deux triangles semblables ont des périmètres de {1} et de {2}. Trouve le facteur d'échelle
+3637|Un triangle modèle a des côtés de {1}; le plus long côté d'un triangle semblable mesure {2}. Trouve les autres côtés
+3638|{1} avec un rapport de {2}. Si le périmètre de {3} est {4}, trouve le périmètre de {5}
+3639|Oui --- angles correspondants égaux (AA)
+3640|Oui --- tous les rapports sont {1} (CCC)
+3641|Oui --- tous les rapports sont {1}
+3642|Facteur {1} : côtés {2} et {3}
+3643|Des droites qui se croisent
+3644|{1} est parallèle à {2}, et {3} et {4} se croisent en {5}. {6}, {7}, {8} et {9}. Trouve {10}, {11} et {12}
+3645|Angles : {1} et {2} (angles alternes-internes), donc {3}
+3646|Côtés correspondants, l'inconnue d'abord : {1}, donc {2}
+3647|{1} et {2} sont dans le rapport {3}. Il y a {4} parts dans {5}, donc une part vaut {6}
+3648|Aires de figures semblables
+3649|Deux triangles semblables ont des côtés correspondants de {1} cm et de {2} cm. Le petit a une aire de {3} cm{4}. Trouve l'aire du grand
+3650|La base et la hauteur sont toutes deux multipliées par {1}, donc l'aire est multipliée par {2}
+3651|Aire : {1} cm{2}
+3652|avec une base de {1}, la petite hauteur est {2}. La grande hauteur est {3}, et {4}
+3653|Les triangles de côtés {1} et {2} sont-ils semblables? Si oui, donne le facteur d'échelle
+3654|Oui; {1}
+3655|Dans la figure, {1} est parallèle à {2}. {3}, {4} et {5}. Trouve {6}
+3656|Deux triangles semblables ont des périmètres de {1} cm et de {2} cm. Un côté du petit mesure {3} cm. Trouve le côté correspondant du grand
+3657|Les côtés correspondants de deux triangles semblables sont {1} et {2}. Le facteur d'échelle du petit au grand est {3}. Trouve {4}
+3658|Deux triangles semblables ont des aires de {1} cm{2} et de {3} cm{4}. Un côté du petit mesure {5} cm. Trouve le côté correspondant du grand
+4661|{1} avec {2} et {3}. Trouve le facteur d'échelle
+4662|Un côté de {1} correspond à {2}; à quoi correspond un côté de {3}?
+4663|Pourquoi AA suffit-il pour prouver que deux triangles sont semblables?
+4664|Deux triangles de même périmètre sont-ils nécessairement semblables? Explique
+4665|Énonce les conditions de similitude (AA, CCC, CAC)
+4666|Explique la différence entre des triangles isométriques et des triangles semblables
+4667|Un bâton de {1} m projette une ombre de {2} m; un mât projette une ombre de {3} m. Trouve sa hauteur
+4668|Dans la figure, {1} est parallèle à {2}. {3}, {4}, {5} et {6}. Prouve que les deux triangles sont semblables, puis trouve {7} et {8}. Quelle fraction de l'aire du grand triangle le petit triangle représente-t-il?
+4669|DE est parallèle à BC
+4670|Dans le triangle rectangle {1}, la hauteur issue de l'angle droit coupe le long côté en deux morceaux. Nomme trois triangles semblables dans la figure et explique pourquoi ils le sont. Utilise ensuite {2}, {3} et {4} pour trouver {5}, {6} et {7}
+4671|La hauteur d'un triangle rectangle
+6614|{1}, {2}, {3} et {4}. Trouve {5}
+6615|Dans la figure, {1} est parallèle à {2}. Trouve {3}
+6616|{1}. {2}, donc {3}
+6617|Deux triangles semblables ont un facteur d'échelle de {1}. L'aire du petit est de {2} cm{3}. Quelle est l'aire du grand, en cm{4}?
+6618|Les côtés d'un triangle mesurent {1}, {2} et {3}. Un triangle semblable a un périmètre de {4}. Combien mesure son plus long côté?
+6619|Quel triangle est semblable à un triangle de côtés {1}, {2}, {3}?
+6620|Chaque côté est multiplié par {1}
+6621|Un triangle a des angles de {1}, {2} et {3}. Combien de degrés mesure le plus petit angle d'un triangle semblable?
+6622|{1} donne {2}. Des triangles semblables ont les mêmes angles
+6623|Les côtés correspondants de triangles semblables sont {1} et {2}, avec un facteur d'échelle de {3}. Trouve {4}
+6624|Deux triangles rectangles qui ont chacun un angle de {1} sont semblables
+6625|Les deux ont des angles de {1}, {2} et {3} (AA)
+6626|Les deux triangles sont semblables. Trouve {1}
+6627|Deux triangles semblables ont des aires de {1} et de {2}. Quel est le facteur d'échelle du petit au grand? Arrondis à deux décimales près
+6628|Deux triangles ont tous deux des côtés de {1} et de {2} et un angle de {3}. Sont-ils toujours semblables?
+6629|Pour la similitude CAC, l'angle égal doit être entre les côtés proportionnels
+6630|Seulement si ce sont des triangles rectangles
+6631|Seulement si l'angle est entre les deux côtés dans les deux triangles
+6632|Oui, toujours
+6633|Non, jamais
+6634|{1} est parallèle à {2}, et {3} et {4} se croisent en {5}. {6}, {7} et {8}. Trouve {9}
+6635|Dans la figure, {1} est parallèle à {2}, {3}, {4} et {5}. Trouve {6}
+6636|Quelles paires de triangles sont nécessairement semblables?
+6637|Les triangles de la dernière paire ont tous deux des angles de {1}. Des triangles isocèles peuvent avoir des angles différents
+6638|deux triangles équilatéraux
+6639|deux triangles isocèles
+6640|deux triangles rectangles isocèles
+6641|deux triangles avec des angles de {1} et de {2}
+6642|On agrandit un triangle par un facteur de {1}, puis on agrandit le résultat par {2}. Quel facteur unique donne le même effet?
+6643|Un drapeau est un triangle de {1} cm de base et de {2} cm de hauteur. Un drapeau semblable a une base de {3} m. Quelle est son aire, en cm{4}?
+6644|{1} : hauteur {2} cm et {3}
+6645|Les plus petits côtés de deux triangles semblables sont {1} et {2}. La différence de leurs périmètres est {3}. Quel est le plus grand périmètre?
+6646|{1} et {2} donnent {3} et {4}
+6647|Si on ajoute {1} cm à tous les côtés d'un triangle, le nouveau triangle est semblable à l'ancien
+6648|Additionner ne conserve pas les rapports. {1} devient {2} et {3}
+6649|Les deux triangles rectangles sont semblables. Combien mesure l'hypoténuse du grand?
+6650|Petite hypoténuse : {1}. {2} et {3}
+6651|Dans un triangle, une droite parallèle à la base coupe la hauteur en deux parties égales. Quelle fraction de l'aire le petit triangle du haut représente-t-il? Donne un nombre décimal
+6652|Associe chaque critère de similitude à sa signification
+6653|deux angles égaux
+6654|trois côtés proportionnels
+6655|deux côtés et l'angle compris
+6656|{1}, rapport {2}, périmètre {3}. Périmètre {4} :
+6657|On agrandit un triangle {1} pour que son plus long côté mesure {2}; le facteur d'échelle est ___
+6658|Facteur d'échelle de {1} à {2} :
+6659|Des triangles isométriques ont un facteur d'échelle de :
+6660|n'importe lequel
+6661|Pour {1}, {2}, {3} :
+6662|côtés correspondants proportionnels
+6663|angles correspondants égaux
+6664|aires égales
+6665|Deux triangles semblables ont des périmètres de {1} et de {2}; le facteur d'échelle (grand:petit) est ___
+6666|Des triangles dont tous les angles correspondants sont égaux sont ___
+6667|semblables
+6668|Des triangles semblables ont des côtés correspondants proportionnels
+6669|Des triangles isométriques sont semblables avec un facteur d'échelle de {1}
+6670|Résous {1} : {2} ___
+6671|Associe chaque paire à son facteur d'échelle
+6672|{1} à {2}
+6673|Deux angles égaux prouvent que des triangles sont semblables par :
+6674|la couleur
+6675|l'aire
+6676|Un facteur d'échelle de {1} signifie que les triangles ont des dimensions différentes
+6677|Quelles paires sont semblables?
+6678|Le facteur d'échelle de {1} à {2} est ___
+6679|Une personne de {1} m projette une ombre de {2} m; un arbre, une ombre de {3} m. Hauteur de l'arbre :
+6680|Une personne de {1} m projette une ombre de {2} m; un poteau, une ombre de {3} m. Hauteur du poteau = ___ m
+6681|Façons de prouver que des triangles sont semblables :
+6682|CCC (proportionnels)
+6683|Si les côtés sont {1} et {2} :
+6684|rapport {1}
+6685|tous les rapports sont égaux
+6686|ils sont semblables
+6687|ils sont isométriques
+6688|Tous les rapports des côtés correspondants de triangles semblables sont égaux
+6689|isoler l'inconnue
+6690|associer les parties correspondantes
+6691|additionner les fractions
+6692|Deux triangles qui ont chacun des angles de {1} sont :
+6693|seulement isométriques
+6694|non semblables
+6695|rectangles
+6696|Résous {1} :
+6697|Le symbole {1} signifie :
+6698|isométrique
+6699|Pour trouver un côté manquant dans des triangles semblables :
+6700|écrire une proportion
+6701|associer les côtés correspondants
+6702|additionner les côtés
+6703|Des triangles semblables doivent avoir la même aire
+6704|Des triangles semblables ont :
+6705|des angles égaux et des côtés proportionnels
+6706|seulement des côtés égaux
+6707|seulement des angles égaux
+6708|rien en commun
+6709|Le rapport des périmètres de triangles semblables est le facteur d'échelle
+6710|Un problème d'ombre utilise :
+6711|des hauteurs et des ombres proportionnelles
+6712|des triangles semblables
+6713|seulement le théorème de Pythagore
+6714|Si {1} avec {2}, {3}, le facteur d'échelle ({4}) est :
+6715|des angles correspondants égaux
+6716|des côtés proportionnels
+6717|un facteur d'échelle constant
+6718|des aires égales
+6719|{1}, {2}, {3}, {4}. Trouve {5}
+6720|Deux triangles semblables, rapport {1}, {2}. Trouve {3} :
+1633|Résoudre des problèmes à l'aide de triangles semblables
+1634|bâton
+1635|arbre
+1636|📐 Résoudre des problèmes à l'aide de triangles semblables
+1637|<strong>Aperçu.</strong> Les triangles semblables permettent de mesurer ce qu'on ne peut pas atteindre — la hauteur d'un immeuble, la largeur d'une rivière — à l'aide d'une <strong>proportion</strong> entre les côtés correspondants
+1638|La méthode
+1639|Dessine les deux triangles et inscris leurs mesures; repère les côtés correspondants
+1640|Écris une proportion avec les côtés correspondants aux mêmes positions
+1641|Fais le produit croisé et résous; interprète en contexte
+1642|Les rayons du soleil sont parallèles, donc les deux triangles ont les mêmes angles
+1643|Déplace le soleil en changeant l'ombre du bâton. Prédis la hauteur de l'arbre avant de regarder
+1644|ombre 18
+1645|arbre 12
+1646|Hauteur de l'arbre = 12 m
+1647|Largeur de la rivière = 30 m
+1648|sommet
+1649|échelle 2 cm : 5 km
+1650|Route = 17.5 km
+1651|Immeuble H = 9.6 m
+1652|Hauteur d'un arbre
+1653|Un bâton de {1} m projette une ombre de {2} m; un arbre projette une ombre de {3} m. Trouve la hauteur de l'arbre
+1654|{1} m de haut
+1655|Largeur d'une rivière
+1656|Des triangles semblables donnent {1} pour une rivière de largeur {2}. Trouve {3}
+1657|la rivière a {1} m de large
+1658|Triangles emboîtés
+1659|Un petit triangle à l'intérieur d'un grand a le même angle au sommet. Si {1}, trouve {2}
+1660|Sur une carte, {1} cm représentent {2} km. Une route mesure {3} cm. Quelle est sa longueur réelle?
+1661|Hauteur d'un immeuble avec un miroir
+1662|La méthode du miroir donne {1} pour un immeuble de hauteur {2}. Trouve {3}
+1663|Un bâton de {1} m projette une ombre de {2} m; un poteau projette une ombre de {3} m. Hauteur du poteau?
+1664|Carte : {1} cm = {2} km. Un sentier mesure {3} cm. Longueur réelle?
+1665|Une personne de {1} m se tient à {2} m d'un lampadaire et projette une ombre de {3} m. Quelle est la hauteur du lampadaire? (Utilise {4}.)
+1666|Placer les côtés correspondants dans un ordre différent des deux côtés de la proportion
+1667|Mal faire le produit croisé
+1668|Oublier les unités ou mélanger les cm et les km
+1669|Comment les triangles semblables aident-ils à mesurer des objets?
+1670|Ils donnent une proportion qui relie une longueur connue et une longueur inconnue
+1671|Comment écrire la proportion?
+1672|On place les côtés correspondants aux mêmes positions, en haut et en bas
+1673|Comment la résoudre?
+1674|On fait le produit croisé et on isole l'inconnue
+1675|À quoi cela sert-il dans la réalité?
+1676|Avec des ombres, des miroirs et des échelles de cartes, on trouve des hauteurs et des distances
+1677|Pourquoi les triangles d'un problème d'ombre sont-ils semblables?
+1678|Les rayons du soleil forment des angles égaux, ce qui donne la similitude AA
+1679|Les deux rapports doivent être égaux quand on substitue la réponse
+1680|miroir
+1681|De l'autre côté d'une rivière
+1682|Pour trouver la largeur {1} d'une rivière, une arpenteuse forme deux triangles rectangles semblables. Le petit triangle a des cathètes de {2} m (le long de la rive) et de {3} m. Le côté correspondant du grand triangle, le long de la rive, mesure {4} m. Trouve {5}
+1683|Pas à l'échelle
+1684|Les triangles sont semblables, donc les côtés correspondants sont dans le même rapport : {1}
+1685|Facteur d'échelle : {1}
+1686|La méthode du miroir
+1687|Les yeux de Lee sont à {1} m du sol. Lee se tient à {2} m d'un miroir posé au sol et y voit le haut d'un immeuble. Le miroir est à {3} m de l'immeuble. Quelle est la hauteur de l'immeuble?
+1688|La lumière se réfléchit avec des angles égaux, donc les deux triangles rectangles sont semblables
+1689|Même rapport de la hauteur à l'ombre
+1690|Un bâton de {1} m projette une ombre de {2} m. Un arbre projette une ombre de {3} m. Quelle est la hauteur de l'arbre?
+1691|Deux triangles rectangles semblables
+1692|Une rampe monte de façon régulière. Un poteau de soutien de {1} m se trouve à {2} m (à l'horizontale) du début. Quelle est la hauteur de la rampe à {3} m du début?
+1693|Facteur d'échelle 2.4
+1694|photo
+1695|On agrandit une photo de {1} cm sur {2} cm pour que le petit côté mesure {3} cm. Combien mesure le long côté?
+3659|Les triangles semblables permettent de mesurer indirectement --- des hauteurs, des distances et des échelles de cartes --- à l'aide d'une proportion
+3660|On associe les côtés correspondants et on écrit une proportion
+3661|Dans un problème d'ombre, on compare la hauteur à la longueur de l'ombre
+3662|Dans un problème de carte ou d'échelle, l'échelle est une des deux fractions
+3663|Donne toujours les unités et une phrase de conclusion
+3664|Associe les côtés correspondants des triangles semblables, écris une proportion, puis trouve l'inconnue
+3665|Mesure indirecte
+3666|Les ombres et les miroirs forment des triangles semblables qui permettent de mesurer des hauteurs inaccessibles
+3667|Bien nommer les côtés
+3668|Associe les côtés opposés aux angles égaux, sinon la proportion sera fausse
+3669|Un immeuble par les ombres
+3670|Une personne de {1} m projette une ombre de {2} m; un immeuble projette une ombre de {3} m. Trouve sa hauteur
+3671|Un poteau par les ombres
+3672|Un bâton de {1} m projette une ombre de {2} m; un poteau projette une ombre de {3} m. Trouve sa hauteur
+3673|Sur une carte à {1}, deux villes sont à {2} cm l'une de l'autre. Trouve la distance réelle
+3674|Méthode du miroir
+3675|Une personne dont les yeux sont à {1} m du sol se tient à {2} m d'un miroir et voit le haut d'un arbre situé {3} m plus loin que le miroir. Trouve la hauteur de l'arbre
+3676|Un panneau de {1} m et un poteau sont alignés; le panneau est à {2} m d'une lumière et le poteau, à {3} m. Trouve la hauteur du poteau
+3677|Largeur d'une rivière
+3678|Un modèle réduit est à l'échelle de {1}. Une voiture miniature mesure {2} cm. Trouve la longueur réelle
+3679|Rampe
+3680|Une rampe et un poteau de soutien forment des triangles semblables : {1}. Trouve {2}
+3681|Deux étapes (plus difficile)
+3682|Une personne de {1} m se tient de sorte que le bout de son ombre de {2} m touche le bout de l'ombre d'un arbre; la personne est à {3} m du pied de l'arbre. Trouve la hauteur de l'arbre
+3683|Ombre de l'arbre {1} m. {2} m
+3684|Une personne de {1} m projette une ombre de {2} m; un arbre projette une ombre de {3} m. Trouve sa hauteur
+3685|Un poteau de {1} m projette une ombre de {2} m; une tour projette une ombre de {3} m. Trouve sa hauteur
+3686|Sur une carte à {1}, deux points sont à {2} cm l'un de l'autre. Trouve la distance réelle (km)
+3687|La méthode du miroir donne {1}. Trouve la hauteur de l'arbre
+3688|Un panneau de {1} m est à {2} m d'une lumière; un poteau de {3} m est à {4} m de la lumière. Trouve {5} si {6}
+3689|Un modèle réduit à {1} mesure {2} cm de haut. Trouve la hauteur réelle (m)
+3690|Un bâton de {1} m projette une ombre de {2} m; un immeuble projette une ombre de {3} m. Trouve sa hauteur
+3691|L'échelle d'une carte est de {1}. Une route mesure {2} cm. Trouve la longueur réelle (km)
+3692|Triangles semblables : {1}. Trouve {2}
+3693|L'ombre d'un mât mesure {1} m quand l'ombre d'une personne de {2} m mesure {3} m. Trouve la hauteur du mât
+3694|On agrandit une photo par un facteur d'échelle de {1}. Si l'original mesure {2}, trouve les nouvelles dimensions
+3695|L'ombre de {2} m d'une personne de {1} m touche le bout de l'ombre d'un arbre; la personne est à {3} m de l'arbre. Trouve la hauteur de l'arbre
+3696|Ombre {1}; {2} m
+3697|Une ombre qui monte sur un mur
+3698|Un piquet de {1} m projette une ombre de {2} m. Au même moment, un poteau se trouve à {3} m d'un mur. Son ombre traverse le sol et monte de {4} m sur le mur. Quelle est la hauteur du poteau?
+3699|La partie du poteau au-dessus de {1} m projette une ombre de {2} m au niveau du haut de l'ombre
+3700|Triangles semblables, l'inconnue d'abord : {1}
+3701|Poteau : {1} m
+3702|sans le mur, l'ombre mesurerait {1} m, dont {2} m au-delà du mur : {3}
+3703|Mesurer d'un bord à l'autre d'un étang
+3704|À partir d'un point {1}, on place des piquets de sorte que {2} m, {3} m, {4} m et {5} m, avec {6} sur le prolongement de {7} et {8} sur le prolongement de {9}. {10} mesure {11} m. Trouve {12}, la largeur de l'étang
+3705|Rapports : {1} et {2}
+3706|Les angles en {1} sont égaux (angles opposés par le sommet), donc {2} (CAC)
+3707|L'inconnue d'abord : {1}, donc {2}
+3708|étang
+3709|Raj mesure {1} m et se tient à {2} m d'un lampadaire. Son ombre mesure {3} m. Quelle est la hauteur du lampadaire?
+3710|Des yeux à {1} m du sol, un miroir à {2} m, et le miroir est à {3} m d'un mur. Quelle est la hauteur du mur?
+3711|Une photo de {1} cm de haut montre une personne de {2} cm. La vraie personne mesure {3} m. Un chien sur la photo mesure {4} cm de haut. Quelle est la hauteur réelle du chien, s'il se tient à la même distance?
+3712|Un télésiège monte de {1} m pour chaque {2} m de câble. Quelle longueur de câble faut-il pour monter de {3} m?
+3713|À {1} h de l'après-midi, un bâton de {2} m a une ombre de {3} m. À {4} h, son ombre mesure {5} m. De combien l'ombre d'un arbre de {6} m est-elle plus longue à {7} h?
+4672|Un bâton de {1} m projette une ombre de {2} m; un arbre, une ombre de {3} m. Trouve la hauteur de l'arbre
+4673|Pourquoi les triangles d'un problème d'ombre sont-ils semblables?
+4674|Que peut-il arriver si on place les côtés correspondants dans un ordre différent?
+4675|Décris comment écrire une proportion à partir de triangles semblables
+4676|Explique comment vérifier la solution d'une proportion
+4677|Sur une carte, {1} cm représentent {2} km; un sentier mesure {3} cm. Trouve sa longueur réelle
+4678|Un bâton de {1} m projette une ombre de {2} m; un poteau, une ombre de {3} m. Trouve la hauteur du poteau
+4679|Une personne de {1} m, à {2} m d'un lampadaire, projette une ombre de {3} m. Trouve la hauteur du lampadaire (utilise {4})
+4680|Une arpenteuse cherche la largeur d'une rivière. Elle repère un arbre en {1} à partir de {2}, marche {3} m jusqu'à un piquet en {4}, marche encore {5} m jusqu'en {6}, puis s'éloigne de la rivière jusqu'à ce que le piquet et l'arbre soient alignés. Elle a marché {7} m de {8} à {9}. Explique pourquoi les triangles sont semblables et trouve la largeur {10}
+4681|Trouver la largeur d'une rivière
+4682|Deux immeubles et une lumière au sol sont alignés, comme le montre la figure. La lumière passe juste au-dessus du petit immeuble et atteint le haut du grand. Trouve la hauteur du grand immeuble. Trouve ensuite à quelle distance du petit immeuble placer la lumière pour que la ligne atteigne seulement {1} m sur le grand immeuble
+4683|Une lumière et deux immeubles (pas à l'échelle)
+6721|Un enfant de {1} m projette une ombre de {2} m. Un arbre projette une ombre de {3} m. Quelle est la hauteur de l'arbre, en mètres?
+6722|Quelle est la hauteur du poteau, en mètres?
+6723|Une personne de {1} m se tient à {2} m d'un lampadaire et a une ombre de {3} m. Quelle est la hauteur du lampadaire, en mètres?
+6724|Un arbre de {1} m projette une ombre de {2} m. Combien mesure l'ombre d'une personne de {3} m, en mètres?
+6725|On mesure une personne et un arbre. Quelle proportion est correcte?
+6726|Chaque fraction doit comparer les deux mêmes parties dans le même ordre
+6727|hauteur de l'arbre
+6728|ombre de l'arbre
+6729|ombre de la personne
+6730|taille de la personne
+6731|Une rampe doit monter de {1} m. La règle est un déplacement vertical de {2} m pour {3} m de déplacement horizontal. Quel est le déplacement horizontal, en mètres?
+6732|Sur un modèle réduit à {1}, une tour mesure {2} cm de haut et sa base est un carré de {3} cm de côté. Quelle est l'aire réelle de la base, en m{4}?
+6733|{1} cm {2} m et {3}
+6734|Quelle est la largeur {1} de la rivière, en mètres?
+6735|Un crayon de {1} cm tenu à {2} cm de ton œil cache tout juste une tour située à {3} m. Quelle est la hauteur de la tour, en mètres?
+6736|On peut utiliser dans une même proportion des ombres mesurées à deux moments différents de la journée
+6737|L'angle du soleil change, donc les triangles ne seraient pas semblables
+6738|Un poteau mesure {1} m et une clôture mesure {2} m de haut. L'ombre du poteau mesure {3} m de plus que celle de la clôture. Combien mesure l'ombre de la clôture, en mètres?
+6739|Un projecteur donne d'une image de {1} cm une image de {2} m de haut sur un écran à {3} m. Quelle est sa hauteur sur un écran à {4} m, en mètres?
+6740|Une échelle passe par-dessus une clôture de {1} m et s'appuie sur un mur. Le pied de l'échelle est à {2} m de la clôture, et la clôture est à {3} m du mur. À quelle hauteur l'échelle touche-t-elle le mur, en mètres?
+6741|La méthode du miroir fonctionne parce que
+6742|Des angles égaux au miroir et deux angles droits donnent la similitude AA
+6743|le miroir est à mi-chemin entre les deux objets
+6744|les rayons du soleil sont parallèles
+6745|la lumière quitte le miroir avec le même angle qu'à son arrivée
+6746|les deux hauteurs sont égales
+6747|Une carte a une échelle de {1}. Une piste cyclable mesure {2} cm sur la carte. À {3} km/h, combien de minutes faut-il pour la parcourir?
+6748|Un mât de {1} m projette une ombre de {2} m. Un immeuble voisin projette une ombre de {3} m. Si chaque étage a {4} m de haut, combien d'étages l'immeuble a-t-il?
+6749|{1} m et {2}
+6750|Un entonnoir en forme de cône a {1} cm de profondeur et {2} cm de large en haut. Quelle est la largeur de la surface de l'eau quand l'eau a {3} cm de profondeur, en cm?
+6751|Deux cerfs-volants semblables ont des traverses de {1} cm et de {2} cm. Le petit utilise {3} m{4} de tissu. Combien le grand en utilise-t-il, en m{5}?
+6752|Quelles données permettent de trouver la hauteur d'un arbre avec un miroir?
+6753|La proportion utilise la hauteur des yeux et les deux distances jusqu'au miroir. Il ne faut pas d'ombre
+6754|la hauteur de tes yeux
+6755|ta distance jusqu'au miroir
+6756|la distance du miroir à l'arbre
+6757|la longueur de l'ombre de l'arbre
+6758|Une personne de {1} m s'éloigne d'un lampadaire de {2} m. Quand son ombre mesure {3} m, à quelle distance du lampadaire se trouve-t-elle, en mètres?
+6759|Pour résoudre un problème d'ombre en mots :
+6760|définir la proportion
+6761|faire un schéma
+6762|Un modèle réduit à {1} mesure {2} cm; hauteur réelle :
+6763|Dans un problème d'ombre, on compare :
+6764|la hauteur à l'ombre
+6765|l'aire au volume
+6766|la pente à la longueur
+6767|l'angle au côté
+6768|Largeur d'une rivière {1} : {2} ___ m
+6769|Un bâton de {1} m, ombre de {2} m; un poteau, ombre de {3} m : poteau = ___ m
+6770|La longueur de l'ombre et la hauteur sont inversement proportionnelles
+6771|Carte à {1}, {2} cm = ___ km
+6772|Une personne de {1} m, ombre de {2} m; un mât, ombre de {3} m : hauteur = ___ m
+6773|Largeur d'une rivière {1} :
+6774|Une personne de {1} m, ombre de {2} m; un immeuble, ombre de {3} m : hauteur = ___ m
+6775|Un modèle réduit à {1} mesure {2} cm de haut; hauteur réelle = ___ cm
+6776|Sur une carte à {1}, {2} cm représentent {3} km
+6777|Problèmes d'échelle de carte :
+6778|multiplier la distance sur la carte par l'échelle
+6779|convertir les unités
+6780|{1} signifie réel {2} carte
+6781|la distance réelle est plus petite
+6782|Associe chaque situation à sa réponse
+6783|{1} m / ombre {2} m, ombre {3} m
+6784|carte {1}, {2} cm
+6785|modèle réduit {1}, {2} cm
+6786|Résoudre la proportion :
+6787|additionner les hauteurs
+6788|Une personne de {1} m, ombre de {2} m; un arbre, ombre de {3} m. Hauteur :
+6789|Pour mesurer indirectement, on utilise :
+6790|des ombres
+6791|des miroirs
+6792|des cartes / échelles
+6793|Une échelle de carte de {1} signifie :
+6794|{1} unité {2} unités
+6795|la distance réelle est plus grande
+6796|Les échelles de cartes utilisent des proportions (triangles semblables)
+6797|Une personne de {1} m, ombre de {2} m; un immeuble, ombre de {3} m. Hauteur :
+6798|Un poteau de {1} m, ombre de {2} m; une tour, ombre de {3} m. Hauteur :
+6799|Associe chaque problème à sa réponse
+6800|{1} m / {2} m, ombre {3} m
+6801|rivière {1}
+6802|Miroir : {1}. Hauteur de l'arbre :
+6803|Un modèle réduit à {1} est plus grand que l'objet réel
+6804|Un modèle réduit à {1} mesure {2} cm de haut; hauteur réelle = ___ m
+6805|La méthode du miroir suppose :
+6806|des angles d'incidence et de réflexion égaux
+6807|des hauteurs proportionnelles
+6808|des hauteurs au hasard
+6809|Un poteau de {1} m, ombre de {2} m; une tour, ombre de {3} m : hauteur = ___ m
+6810|Un modèle réduit à {1} mesure {2} cm de long. Longueur réelle :
+6811|Un bâton de {1} m, ombre de {2} m; un poteau, ombre de {3} m. Hauteur du poteau :
+6812|Lesquels donnent {1} m?
+6813|Carte à {1}, {2} cm =
+6814|La méthode du miroir repose sur des triangles semblables
+6815|Pour un problème d'ombre, il faut :
+6816|une hauteur connue
+6817|la longueur de son ombre
+6818|l'ombre de l'objet inconnu
+6819|la température
+6820|Une personne de {1} m, ombre de {2} m; un arbre, ombre de {3} m : hauteur = ___ m
+6821|Pour écrire une proportion d'ombres :
+6822|Au même moment, un objet plus grand projette une ombre plus longue
+6823|Sur une carte à {1}, {2} cm entre deux points; distance réelle :

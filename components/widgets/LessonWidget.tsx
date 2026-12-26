@@ -13,6 +13,7 @@ import { PatternRule, AlgebraTiles, DistributiveArea, BalanceSolver, EquationGra
 import { CodeTracer } from "./CodeTracer";
 import { SlopeExplorer, RelationTypes, LinePair, TwoPointLine, InequalityRegion, MotionStory } from "./Lines";
 import { PiPolygon, TriangleAngles, CircleAngles, UnitLadder, Pythagoras, ScaleShape, RectOptimizer, SolidVolume, NetExplorer, ParallelAngles } from "./Measure";
+import { CompositeSolid } from "./Composite";
 import { SamplingLab, MisleadingGraph, StatsExplorer, HistogramBins, ScatterFit, ModelFit } from "./Data";
 import { PlanCompare, InflationCalc, ValueTimeline, InterestGrowth, CreditPayoff, BudgetBuilder } from "./Finance";
 import { StandardForm, SystemGraph, SubstitutionStepper, EliminationLab, SystemStory } from "./Systems";
@@ -111,6 +112,7 @@ const REGISTRY: Record<string, ComponentType<any>> = {
   scaleShape: ScaleShape,
   rectOptimizer: RectOptimizer,
   solidVolume: SolidVolume,
+  compositeSolid: CompositeSolid,
   netExplorer: NetExplorer,
   samplingLab: SamplingLab,
   misleadingGraph: MisleadingGraph,

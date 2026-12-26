@@ -1,0 +1,6 @@
+A school trip costs ⟦1⟧ for the bus plus ⟦2⟧ per student. The budget is ⟦3⟧. How many students can go => Un voyage scolaire coûte ⟦1⟧ pour l'autobus plus ⟦2⟧ par élève. Le budget est de ⟦3⟧. Combien d'élèves peuvent y aller
+A school trip costs ⟦1⟧ for the bus plus ⟦2⟧ per student. The budget is ⟦3⟧. How many students can go? => Un voyage scolaire coûte ⟦1⟧ pour l'autobus plus ⟦2⟧ par élève. Le budget est de ⟦3⟧. Combien d'élèves peuvent y aller?
+⟦1⟧ is split between accounts paying ⟦2⟧ and ⟦3⟧ a year, earning ⟦4⟧ in total. How much is in the ⟦5⟧ account => On partage ⟦1⟧ entre des comptes qui rapportent ⟦2⟧ et ⟦3⟧ par an, pour un intérêt total de ⟦4⟧. Quel montant est dans le compte à ⟦5⟧
+⟦1⟧ is split between accounts paying ⟦2⟧ and ⟦3⟧ a year, earning ⟦4⟧ in total. How much is in the ⟦5⟧ account? => On partage ⟦1⟧ entre des comptes qui rapportent ⟦2⟧ et ⟦3⟧ par an, pour un intérêt total de ⟦4⟧. Quel montant est dans le compte à ⟦5⟧?
+A salesperson earns ⟦1⟧ dollars a week on sales ⟦2⟧. What sales give ⟦3⟧ => Une vendeuse gagne ⟦1⟧ dollars par semaine pour des ventes ⟦2⟧. Quelles ventes donnent ⟦3⟧
+A salesperson earns ⟦1⟧ dollars a week on sales ⟦2⟧. What sales give ⟦3⟧? => Une vendeuse gagne ⟦1⟧ dollars par semaine pour des ventes ⟦2⟧. Quelles ventes donnent ⟦3⟧?

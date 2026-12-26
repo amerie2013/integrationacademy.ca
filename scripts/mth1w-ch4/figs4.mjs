@@ -1,6 +1,6 @@
 // Coordinate-plane figures for chapter 4: one SVG builder used by lessons (HTML), bank and assignments (SVG docs).
 //   plane({ view, lines:[{m,b,color,dash,label}], vlines:[{x,color,label}], curves:[{f,a,b,color,label,lx,ly,anchor}],
-//           points:[{x,y,label,color}], shade:{m,b,above}, segs:[{pts:[[x,y]...],color}], tri:{x,y,run,rise},
+//           points:[{x,y,label,color,lp:[dx,dy,anchor]}], shade:{m,b,above}, segs:[{pts:[[x,y]...],color}], tri:{x,y,run,rise},
 //           xlabel, ylabel, step, bare (no grid or axes: 3-D sketches) }, caption)
 const COL = { blue: "#1e40af", red: "#be123c", green: "#15803d", violet: "#6d28d9", amber: "#b45309", gray: "#475569" };
 const fmt = (v) => { const r = Math.round(v * 100) / 100; return r < 0 ? `−${-r}` : String(r); };
@@ -49,7 +49,7 @@ export function planeSvg({ view = { xmin: -8, xmax: 8, ymin: -8, ymax: 8 }, line
     for (const g of segs) for (let k = 1; k < g.pts.length; k++) for (let i = 0; i <= 60; i++) { const [x1, y1] = g.pts[k - 1], [x2, y2] = g.pts[k]; sample(X(x1 + ((x2 - x1) * i) / 60), Y(y1 + ((y2 - y1) * i) / 60)); }
     if (!bare) { const ax = Math.max(xmin, Math.min(xmax, 0)), ay = Math.max(ymin, Math.min(ymax, 0)); for (let i = 0; i <= 120; i++) { sample(PL + (Wd * i) / 120, Y(ay)); sample(X(ax), PT + (Ht * i) / 120); } rects.push([PL, Y(ay) - 2, PL + Wd, Y(ay) + 17], [X(ax) - 34, PT, X(ax) + 2, PT + Ht]); }
     const tw = (t, size = 13) => String(t).length * size * 0.58;
-    for (const p of points) { rects.push([X(p.x) - 6, Y(p.y) - 6, X(p.x) + 6, Y(p.y) + 6]); if (p.label) rects.push([X(p.x) + 8, Y(p.y) - 20, X(p.x) + 8 + tw(p.label, 12.5), Y(p.y) - 5]); }
+    for (const p of points) { rects.push([X(p.x) - 6, Y(p.y) - 6, X(p.x) + 6, Y(p.y) + 6]); if (p.label) { const [dx, dy, an] = p.lp ?? [8, -8], x0 = X(p.x) + dx - (an === "end" ? tw(p.label, 12.5) : 0); rects.push([x0, Y(p.y) + dy - 12, x0 + tw(p.label, 12.5), Y(p.y) + dy + 3]); } }
     for (const l of [...lines, ...vlines]) if (l.label) { const lx = l.lx ?? (l.x ?? xmax - (xmax - xmin) * 0.18), ly = l.x !== undefined ? ymax - (ymax - ymin) * 0.08 : l.m * lx + l.b; rects.push([X(lx) + 6, Y(ly) - 20, X(lx) + 6 + tw(l.label), Y(ly) - 5]); }
     for (const c of curves) if (c.label) {
       const w = tw(c.label) + 4;
@@ -79,7 +79,7 @@ export function planeSvg({ view = { xmin: -8, xmax: 8, ymin: -8, ymax: 8 }, line
     }
   }
   for (const l of [...lines, ...vlines]) if (l.label) { const lx = l.lx ?? (l.x ?? xmax - (xmax - xmin) * 0.18), ly = l.x !== undefined ? ymax - (ymax - ymin) * 0.08 : l.m * lx + l.b; s += `<text x="${X(lx) + 6}" y="${Y(ly) - 8}" font-size="13" font-weight="700" fill="${COL[l.color ?? "violet"]}" stroke="#fff" stroke-width="3" paint-order="stroke">${esc(l.label)}</text>`; }
-  for (const p of points) s += (p.open ? `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="5.5" fill="#fff" stroke="${COL[p.color ?? "red"]}" stroke-width="2.5"/>` : `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="5" fill="${COL[p.color ?? "red"]}" stroke="#fff" stroke-width="1.5"/>`) + (p.label ? `<text x="${X(p.x) + 8}" y="${Y(p.y) - 8}" font-size="12.5" font-weight="700" fill="${COL[p.color ?? "red"]}" stroke="#fff" stroke-width="3" paint-order="stroke">${esc(p.label)}</text>` : "");
+  for (const p of points) s += (p.open ? `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="5.5" fill="#fff" stroke="${COL[p.color ?? "red"]}" stroke-width="2.5"/>` : `<circle cx="${X(p.x)}" cy="${Y(p.y)}" r="5" fill="${COL[p.color ?? "red"]}" stroke="#fff" stroke-width="1.5"/>`) + (p.label ? `<text x="${X(p.x) + (p.lp?.[0] ?? 8)}" y="${Y(p.y) + (p.lp?.[1] ?? -8)}"${p.lp?.[2] ? ` text-anchor="${p.lp[2]}"` : ""} font-size="12.5" font-weight="700" fill="${COL[p.color ?? "red"]}" stroke="#fff" stroke-width="3" paint-order="stroke">${esc(p.label)}</text>` : "");
   const TW = PL + Wd + PR, TH = PT + Ht + PB;
   return { svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${TW} ${TH}" width="${TW}" height="${TH}" font-family="Arial, sans-serif"><rect width="${TW}" height="${TH}" fill="#fff"/>${s}</svg>`, w: TW };
 }

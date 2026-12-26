@@ -1,0 +1,679 @@
+1696|Le théorème de Pythagore
+1697|📐 Le théorème de Pythagore
+1698|<strong>Aperçu.</strong> Dans un triangle rectangle, le carré de l'hypoténuse est égal à la somme des carrés des cathètes : {1}, où {2} est l'hypoténuse (opposée à l'angle droit)
+1699|Trouver un côté
+1700|<strong>Hypoténuse :</strong> {1}. <strong>Cathète :</strong> {2}. Le graphique ci-dessous montre un triangle rectangle 3-4-5
+1701|Le carré construit sur le plus long côté a la même aire que les deux autres ensemble : {1}
+1702|Change les cathètes. Les deux petits carrés remplissent toujours le grand
+1703|Triangle rectangle 3-4-5
+1704|Trouver l'hypoténuse
+1705|Cathètes {1} et {2}. Trouve {3}
+1706|Triangle plus grand
+1707|Le côté inconnu est en face de l'angle droit
+1708|Trouver une cathète
+1709|Hypoténuse {1}, une cathète {2}. Trouve l'autre
+1710|On connaît l'hypoténuse, donc on soustrait
+1711|Réponse décimale
+1712|Cathètes {1} et {2}. Trouve {3} (1 décimale)
+1713|Une réponse décimale : ces cathètes ne font pas partie d'un triplet d'entiers
+1714|Application (échelle)
+1715|Le pied d'une échelle de {1} m est à {2} m d'un mur. À quelle hauteur arrive-t-elle?
+1716|L'échelle est l'hypoténuse
+1717|Hypoténuse {1}, cathète {2}. Trouve l'autre cathète
+1718|Un téléviseur mesure {1} po de large et {2} po de haut. Trouve sa diagonale
+1719|{1}. <em>Réponse : {2} po.</em>
+1720|Utiliser {1} quand le triangle n'est pas rectangle
+1721|Prendre une cathète pour l'hypoténuse ({1} est le plus long côté)
+1722|Oublier de prendre la racine carrée à la fin
+1723|L'hypoténuse — le côté opposé à l'angle droit (le plus long)
+1724|Trouver une cathète?
+1725|Faut-il un angle droit?
+1726|Oui — seulement les triangles rectangles
+1727|Triplets courants?
+1728|Valeur exacte ou décimale?
+1729|On garde un radical pour la valeur exacte; on arrondit si on demande un nombre décimal
+1730|Un raccourci dans un parc
+1731|Un parc rectangulaire mesure {1} m sur {2} m. De combien la marche en diagonale est-elle plus courte que la marche le long de deux côtés?
+1732|La diagonale est l'hypoténuse d'un triangle rectangle de cathètes {1} et {2}
+1733|Par le bord : {1} m. Le raccourci fait gagner {2} m
+1734|{1} m de moins
+1735|Est-ce un triangle rectangle?
+1736|Lequel de ces triangles est rectangle : celui de côtés {1} ou celui de côtés {2}?
+1737|On teste {1}, où {2} est le plus long côté
+1738|{1} et {2} : égaux — c'est un triangle rectangle
+1739|{1} et {2} : pas égaux — ce n'est pas un triangle rectangle
+1740|Comme {1}, l'angle opposé à {2} est un peu plus grand que {3} (obtus)
+1741|{1} est rectangle; {2} ne l'est pas
+1742|La rampe est l'hypoténuse
+1743|Une rampe pour fauteuil roulant a {1} m de long et monte de {2} m. Quelle distance couvre-t-elle à l'horizontale? Arrondis au centième près
+1744|La diagonale d'un carré mesure {1} cm. Combien mesure chaque côté? Arrondis au centième près
+1745|Cathètes 6 et 8
+1746|quadrillage
+1747|Trouve la distance entre {1} et {2}
+3714|Dans un triangle rectangle, {1}, où {2} est l'hypoténuse (opposée à l'angle droit)
+3715|Hypoténuse : {1}
+3716|Cathète : {1}
+3717|Seulement les triangles rectangles; {1} est le plus long côté
+3718|Triplets courants : 3-4-5, 5-12-13, 8-15-17
+3719|La règle du triangle rectangle
+3720|Dans un triangle rectangle, {1}, où {2} est l'hypoténuse — le plus long côté, opposé à l'angle droit
+3721|Additionne les carrés des cathètes pour trouver l'hypoténuse, ou soustrais pour trouver une cathète
+3722|Seulement les triangles rectangles
+3723|Le théorème s'applique seulement quand il y a un angle de {1}
+3724|Échelle
+3725|Le pied d'une échelle de {1} m est à {2} m d'un mur. Quelle hauteur atteint-elle?
+3726|Triplet
+3727|Triplet agrandi
+3728|Diagonale d'un téléviseur (plus difficile)
+3729|Un téléviseur mesure {1} po de large et {2} po de haut. Trouve la diagonale
+3730|Cathètes {1} et {2}; trouve {3}
+3731|Hypoténuse {1}, cathète {2}; trouve l'autre cathète
+3732|Cathètes {1} et {2}; trouve {3} (1 décimale)
+3733|Le pied d'une échelle de {1} m est à {2} m d'un mur; quelle hauteur atteint-elle?
+3734|Un rectangle mesure {1} m sur {2} m; trouve la diagonale
+3735|Un téléviseur mesure {1} po sur {2} po; trouve la diagonale
+3736|La plus longue tige dans une boîte
+3737|Trouve la longueur de la plus longue tige qui entre dans une boîte de {1} cm de long, de {2} cm de large et de {3} cm de haut
+3738|La tige va d'un coin du bas au coin opposé du haut. Il faut deux triangles rectangles
+3739|Diagonale du fond : {1}
+3740|La tige {1} est l'hypoténuse d'un triangle de cathètes {2} et {3} : {4}
+3741|{1}. {2} Il n'est pas nécessaire d'arrondir {3}, car on utilise seulement {4}
+3742|Une échelle glisse
+3743|Le pied d'une échelle de {1} m est à {2} m d'un mur. Le pied glisse de {3} m vers l'extérieur. De combien le haut descend-il?
+3744|Avant : {1}, donc {2} m
+3745|Le pied est maintenant à {1} m du mur
+3746|Après : {1}, donc {2} m
+3747|Le haut descend de {1} m
+3748|{1}. {2} Le haut et le pied ne se déplacent pas de la même distance
+3749|Les diagonales d'un losange mesurent {1} cm et {2} cm. Trouve la longueur d'un côté
+3750|Demi-diagonales {1} et {2}; côté {3} cm
+3751|Un triangle de côtés {1}, {2} et {3} est-il un triangle rectangle? Sinon, quelle longueur remplacerait {4} pour qu'il le soit?
+3752|Non : {1}; on prend {2}
+3753|Une randonneuse marche {1} km vers l'est, {2} km vers le nord, puis {3} km vers l'est. À quelle distance du départ est-elle, en ligne droite?
+3754|L'hypoténuse d'un triangle rectangle mesure {1} cm de plus qu'une cathète. L'autre cathète mesure {2} cm. Trouve les trois côtés
+3755|{1}, {2} et {3} cm
+3756|Trouve le périmètre et l'aire d'un triangle isocèle de {1} cm de base et de {2} cm de hauteur
+3757|Côtés égaux {1} cm; {2} cm; {3} cm{4}
+4684|Cathètes {1} et {2}; trouve l'hypoténuse
+4685|Hypoténuse {1}, une cathète {2}; trouve l'autre cathète
+4686|Explique pourquoi le théorème s'applique seulement aux triangles rectangles
+4687|Un triangle de côtés {1} est-il rectangle? Justifie ta réponse
+4688|Énonce le théorème et indique quel côté est {1}
+4689|Décris comment trouver une cathète (et non l'hypoténuse)
+4690|Un téléviseur mesure {1} po sur {2} po; trouve sa diagonale
+4691|Un terrain rectangulaire mesure {1} m sur {2} m; trouve la distance à parcourir en diagonale
+4692|Une tyrolienne va du haut d'une tour au haut d'une autre, comme le montre la figure. Trouve la longueur de la ligne. Le câble doit être {1} plus long pour pouvoir fléchir. Quelle longueur de câble faut-il?
+4693|Une tyrolienne entre deux tours
+4694|La figure commence par un triangle rectangle dont les deux cathètes mesurent {1}. Chaque nouveau triangle utilise la dernière hypoténuse et une nouvelle cathète de {2}. Trouve la valeur exacte des quatre premières hypoténuses, décris la régularité et trouve quel triangle a une hypoténuse d'exactement {3}
+4695|Une chaîne de triangles rectangles
+6824|Un triangle rectangle a une hypoténuse de {1} et une cathète de {2}. Quelle est son aire?
+6825|L'autre cathète est {1} et {2}
+6826|Quelle est la longueur du côté {1}?
+6827|La hauteur est {1}, et {2}
+6828|La diagonale d'un carré mesure {1} cm. Combien mesure son côté, en cm?
+6829|Combien mesure la diagonale d'une boîte de {1} m sur {2} m sur {3} m, en mètres?
+6830|Quels nombres peuvent être les côtés d'un triangle rectangle?
+6831|{1}. Les autres ne vérifient pas {2}
+6832|Un navire parcourt {1} km vers l'ouest et {2} km vers le sud. À quelle distance du départ est-il, en km?
+6833|Un triangle équilatéral a des côtés de {1} cm. Quelle est sa hauteur, en cm, à une décimale près?
+6834|Une échelle de {1} m atteint une hauteur de {2} m sur un mur. À quelle distance du mur est son pied, en mètres?
+6835|Quelle est la distance entre {1} et {2}?
+6836|Si on double les cathètes d'un triangle rectangle, l'hypoténuse double
+6837|Un triangle rectangle a des cathètes {1} et {2} et une hypoténuse {3}. Trouve {4}
+6838|Un sentier traverse en diagonale un terrain rectangulaire de {1} m sur {2} m. De combien de mètres le sentier est-il plus court que la marche le long de deux côtés?
+6839|La diagonale est {1} et {2}
+6840|Le périmètre d'un carré est de {1} cm. Combien mesure sa diagonale, en cm, à une décimale près?
+6841|Le côté est {1} et {2}
+6842|Un triangle isocèle a des côtés égaux de {1} et une base de {2}. Quelle est sa hauteur?
+6843|Un triangle a des côtés de {1}, {2} et {3}. Quelle sorte de triangle est-ce?
+6844|{1} et {2}. Le plus grand angle dépasse {3}
+6845|Ce ne peut pas être un triangle
+6846|obtusangle, parce que {1}
+6847|acutangle, parce que {1}
+6848|rectangle, parce que {1}
+6849|Un câble va du haut d'une tour de {1} m à un point situé à {2} m de sa base. Il faut quatre câbles comme celui-ci. Combien de mètres de câble est-ce?
+6850|Chaque câble mesure {1} m et {2}
+6851|Un cercle a un rayon de {1} cm. Une corde est à {2} cm du centre. Quelle est la longueur de la corde, en cm?
+6852|La moitié de la corde est {1}, donc la corde mesure {2}
+6853|Un triangle rectangle a des cathètes de {1} et de {2}. Écris l'hypoténuse exacte sous la forme {3} avec {4} : que vaut {5}?
+6854|Une barrière a {1} m de large et {2} m de haut. Quelle est la longueur de la traverse diagonale, en mètres?
+6855|Lesquels sont vrais pour un triangle rectangle de cathètes {1}, {2} et d'hypoténuse {3}?
+6856|{1} est toujours plus petit que {2}
+6857|{1} est plus grand que chaque cathète
+6858|Hypoténuse si les cathètes sont {1} :
+6859|Une cathète, si l'hypoténuse est {1} et l'autre cathète {2}
+6860|Une échelle de {1} m atteint {2} m sur un mur. La distance à la base est :
+6861|Hypoténuse si les cathètes sont {1}
+6862|Une échelle de {1} m, {2} m de haut : la distance à la base (m)
+6863|Une cathète, si l'hypoténuse est {1} et l'autre cathète {2} :
+6864|Une cathète, si l'hypoténuse est {1} et que l'autre cathète est {2}
+6865|La diagonale d'un rectangle :
+6866|on prend les deux côtés comme cathètes
+6867|est égale à un côté
+6868|Hypoténuse si les cathètes sont {1} et {2} :
+6869|Lesquelles donnent une hypoténuse de {1}?
+6870|Si l'hypoténuse est {1} et une cathète {2}, l'autre cathète est {3}
+6871|Pour des cathètes {1} :
+6872|La diagonale d'un rectangle de {1} :
+6873|Le théorème de Pythagore est :
+6874|Pour trouver une cathète :
+6875|soustraire les carrés
+6876|puis prendre la racine carrée
+6877|additionner les carrés
+6878|Des cathètes {1} donnent une hypoténuse de {2}
+6879|Avec des cathètes {1} et {2}, l'hypoténuse est {3}
+6880|Associe chaque élément à son côté manquant
+6881|cathètes {1} hyp
+6882|hyp {1}, cathète {2} cathète
+6883|diagonale d'un rectangle de {1}
+6884|Lesquels sont des triangles rectangles?
+6885|Cathètes {1} et {2}; l'hypoténuse est :
+6886|Associe chaque paire de cathètes à son hypoténuse
+6887|L'hypoténuse est opposée à l'angle droit
+6888|Faits sur Pythagore :
+6889|seulement pour les triangles rectangles
+6890|{1} est l'hypoténuse
+6891|convient à tous les triangles
+6892|Pour une échelle de {1} m, {2} m de haut :
+6893|c'est un triangle rectangle
+6894|L'hypoténuse est :
+6895|opposée à l'angle droit
+6896|une cathète
+6897|le plus petit côté
+6898|toujours verticale
+6899|Un rectangle de {1} a une diagonale de {2}
+6900|Le théorème convient à tous les triangles
+6901|Triplets de Pythagore courants :
+6902|Pour trouver une cathète, il faut :
+6903|soustraire, puis prendre la racine carrée
+6904|additionner, puis mettre au carré
+6905|seulement additionner
+1748|Les rapports trigonométriques de base
+1749|adjacent
+1750|opposé
+1751|hypoténuse
+1752|📐 Les rapports trigonométriques de base
+1753|<strong>Aperçu.</strong> Dans un triangle rectangle, les trois rapports de base — le <strong>sinus</strong>, le <strong>cosinus</strong> et la <strong>tangente</strong> — relient un angle aigu aux côtés. Retiens <strong>SOH CAH TOA</strong>
+1754|Nommer les côtés (par rapport à l'angle θ)
+1755|<strong>Hypoténuse</strong> — le plus long côté, opposé à l'angle droit
+1756|<strong>Opposé</strong> — le côté en face de {1}
+1757|<strong>Adjacent</strong> — le côté à côté de {1} (et non l'hypoténuse)
+1758|Place-toi en {1}. Le côté opposé est en face de toi, et le côté adjacent est à côté de toi
+1762|Même angle, trois grandeurs : {1}. C'est pourquoi {2} dépend seulement de l'angle
+1763|Change la grandeur : les rapports restent les mêmes. Change l'angle : les rapports changent
+1767|Triangle rectangle 5-12-13
+1770|Mets la calculatrice en mode degré
+1771|Autre angle : opp 4, adj 3
+1772|Écrire les trois rapports
+1773|Dans un triangle rectangle, l'angle {1} en {2} a un côté opposé de {3}, un côté adjacent de {4} et une hypoténuse de {5}. Écris {6}
+1774|Repérer l'opposé et l'adjacent
+1775|Pour l'angle {1}, avec un opposé de {2} et un adjacent de {3}, trouve l'hypoténuse et {4}
+1776|Hypoténuse {1}
+1778|La tangente seulement
+1779|Un triangle rectangle a un opposé de {1} et un adjacent de {2} pour l'angle {3}. Trouve {4}
+1780|Évaluer avec une calculatrice
+1781|Trouve {1}, {2} et {3} (à 3 décimales près)
+1782|Assure-toi que la calculatrice est en mode <strong>degré</strong>
+1783|Un autre angle, le même triangle
+1784|Dans le triangle {1}-{2}-{3}, écris {4} pour l'<em>autre</em> angle aigu {5} (opposé {6}, adjacent {7})
+1785|l'opposé et l'adjacent s'échangent quand on change d'angle
+1786|opp {1}, hyp {2}. Trouve {3}
+1787|adj {1}, hyp {2}. Trouve {3}
+1788|opp {1}, adj {2}. Trouve {3}
+1789|opp {1}, adj {2}. Trouve l'hypoténuse et {3}
+1790|hyp {1}. <em>Réponse : hyp {2}, {3}.</em>
+1791|Confondre l'opposé et l'adjacent — ils dépendent de l'angle utilisé
+1792|Utiliser le mauvais rapport (vérifie avec SOH CAH TOA)
+1793|Laisser la calculatrice en mode radian au lieu du mode degré
+1794|Que veut dire SOH CAH TOA?
+1795|Quel côté est l'hypoténuse?
+1796|Le plus long côté, opposé à l'angle droit
+1797|Comment distinguer l'opposé de l'adjacent?
+1798|Par rapport à l'angle {1} : l'opposé est en face, l'adjacent est à côté
+1799|Les rapports dépendent-ils de la grandeur du triangle?
+1800|Non — seulement de l'angle (c'est pourquoi des triangles semblables ont les mêmes rapports)
+1801|Quel mode de calculatrice faut-il?
+1802|Le mode degré pour ces problèmes
+1803|Qu'arrive-t-il à opp et adj pour l'autre angle aigu?
+1804|Ils s'échangent
+1805|Les deux angles aigus
+1806|Un triangle rectangle a des cathètes de {1} et de {2} et une hypoténuse de {3}. L'angle {4} est opposé au côté {5}; l'angle {6} est opposé au côté {7}. Écris {8}, {9} et {10} pour les deux angles. Que remarques-tu?
+1807|Pour {1} : opposé {2}, adjacent {3} : {4}, {5}, {6}
+1808|{1} et {2} : le côté opposé à un angle est adjacent à l'autre
+1809|{1} et {2} sont inverses l'un de l'autre
+1810|Construire le triangle à partir d'un rapport
+1811|Dans un triangle rectangle, {1} et l'hypoténuse est {2}. Trouve les deux autres côtés et {3}
+1812|Adjacent (théorème de Pythagore) : {1}
+1813|{1} et {2}; {3}
+1814|Adjacent ÷ hypoténuse
+1815|cosinus
+1816|Un triangle rectangle a des cathètes de {1} et de {2} et une hypoténuse de {3}. Pour l'angle opposé au côté {4}, trouve {5}
+1817|Calculatrice en mode degré
+1818|calculatrice
+1819|Trouve {1} à {2} décimales près
+1820|Trouve d'abord l'hypoténuse
+1821|sinus
+1822|Un triangle rectangle a des cathètes de {1} et de {2}. Trouve le sinus de l'angle opposé au côté {3}, à {4} décimales près
+3758|Dans un triangle rectangle, l'angle {1} relie les côtés par \textbf{SOH CAH TOA} : {2}, {3}, {4}
+3759|On nomme les côtés par rapport à {1} : l'\textbf{opposé}, l'\textbf{adjacent} et l'\textbf{hypoténuse} (en face de l'angle droit)
+3760|SOH CAH TOA donne les trois rapports
+3761|Au besoin, trouve d'abord un côté manquant par le théorème de Pythagore
+3762|Les rapports dépendent seulement de l'angle, et non de la grandeur du triangle
+3763|Sinus, cosinus, tangente
+3764|Dans un triangle rectangle, les rapports des côtés dépendent d'un angle : {1}, {2}, {3}
+3765|Ce truc de mémoire associe chaque rapport aux deux côtés qu'il utilise
+3766|Nommer d'abord
+3767|Marque l'opposé, l'adjacent et l'hypoténuse par rapport à ton angle avant de choisir un rapport
+3768|Le triangle 3-4-5
+3769|Donne {1}, {2}, {3} pour ce triangle.⏎⟪1⟫
+3770|Le sinus à partir de deux côtés
+3771|Si l'opposé est {1} et l'hypoténuse est {2}, trouve {3}
+3772|Cosinus
+3773|Si l'adjacent est {1} et l'hypoténuse est {2}, trouve {3}
+3774|Tangente
+3775|Si l'opposé est {1} et l'adjacent est {2}, trouve {3}
+3776|Les trois rapports (6-8-10)
+3777|Pour un triangle rectangle {1}-{2}-{3} où {4} est opposé au côté {5}, trouve les trois rapports
+3778|Les cathètes sont {1} et {2}; trouve {3} pour {4} opposé au côté {5}
+3779|Hyp {1}, donc {2}
+3780|Reconnaître le rapport
+3781|Quel rapport utilise seulement l'opposé et l'adjacent?
+3782|Pour un triangle {1}-{2}-{3} où {4} est opposé au côté {5}, trouve les trois rapports
+3783|Les deux angles aigus (plus difficile)
+3784|Pour un triangle {1}-{2}-{3}, donne les trois rapports de chaque angle aigu, {4} (opp {5}) et {6} (opp {7})
+3785|Un triangle rectangle a un opposé de {1} et une hypoténuse de {2}. Trouve {3}
+3786|Trouve {1} si l'adjacent est {2} et l'hypoténuse est {3}
+3787|Trouve {1} si l'opposé est {2} et l'adjacent est {3}
+3788|Pour un triangle {1}-{2}-{3} où {4} est opposé au côté {5}, trouve tous les rapports
+3789|Trouve {1} si l'opposé est {2} et l'hypoténuse est {3} (trouve d'abord l'adjacent)
+3790|Quel rapport utilise l'adjacent et l'hypoténuse?
+3791|Si {1}, esquisse un triangle rectangle et trouve {2}
+3792|Trouve {1}, {2}, {3} pour un triangle {4}-{5}-{6} ({7} opp {8})
+3793|L'hypoténuse est {1} et une cathète est {2}. Trouve {3} pour {4} opposé au côté {5}
+3794|Si {1}, trouve {2} et {3}
+3795|Pour un triangle {1}-{2}-{3}, donne les trois rapports des deux angles aigus
+3801|Construire le triangle à partir d'un cosinus
+3802|Dans un triangle rectangle, {1} et l'hypoténuse mesure {2} cm. Trouve les deux autres côtés, puis {3} et {4}
+3803|Le cosinus utilise le côté adjacent : {1}
+3804|Côté opposé : {1} cm
+3805|les côtés sont {1} fois {2}, {3}, {4}
+3806|{1} cm et {2} cm; {3}, {4}
+3807|Un angle, deux triangles
+3808|Une rampe a un soutien de {1} m de haut à une distance de {2} m du début. Écris {3} et utilise ce rapport pour trouver la hauteur et la longueur de la rampe à {4} m du début
+3809|Petit triangle : {1}
+3810|Grand triangle, l'inconnue d'abord : {1}
+3811|Longueur de la rampe : {1} m
+3812|Vérification avec le sinus : la petite rampe mesure {1} m, et {2}
+3813|{1} m; la rampe mesure {2} m de long
+3814|Dans un triangle rectangle, {1}. Trouve {2} et {3} sous forme de fractions
+3815|Un triangle isocèle a des côtés égaux de {1} cm et une base de {2} cm. Écris les trois rapports pour un angle à la base
+3816|Pour quel angle est-ce que {1}? Explique à l'aide d'un triangle
+3817|{1} : les cathètes sont égales
+3818|Sans calculatrice, place en ordre croissant : {1}, {2}, {3}. Explique
+3819|Deux côtés d'un triangle mesurent {1} cm et {2} cm, et l'angle entre eux est de {3}. Trouve l'aire
+3820|Hauteur {1}; aire {2} cm{3}
+4696|opp {1}, hyp {2} : trouve {3}
+4697|adj {1}, hyp {2} : trouve {3}
+4698|opp {1}, adj {2} : trouve {3}
+4699|Pourquoi des triangles rectangles semblables ont-ils les mêmes rapports trigonométriques?
+4700|Qu'arrive-t-il à l'opposé et à l'adjacent pour l'autre angle aigu?
+4701|Énonce SOH CAH TOA
+4702|Explique comment repérer l'opposé, l'adjacent et l'hypoténuse
+4703|opp {1}, adj {2} : trouve l'hypoténuse et {3}
+4704|Dans un triangle {1}-{2}-{3}, trouve {4}, {5}, {6} de l'angle opposé au côté {7}
+4705|Utilise le triangle pour écrire {1}, {2}, {3}, {4}, {5} et {6}. Quels rapports sont égaux? Que vaut {7}? Montre que ces résultats sont vrais dans tout triangle rectangle de cathètes {8} et {9}
+4706|Un triangle 12-35-37
+4707|Dans la figure, toutes les longueurs sont en centimètres. Trouve {1}, utilise-le pour trouver la hauteur {2} du grand triangle, puis trouve {3}. Donne des fractions exactes
+4708|Le côté incliné mesure 5 cm plus 10 cm
+6906|Dans un triangle rectangle, {1} et l'hypoténuse est {2}. Combien mesure le côté opposé?
+6907|adj {1} et opp {2}
+6908|Si {1}, que vaut {2} sous forme de fraction?
+6909|L'hypoténuse est {1}, donc {2}
+6910|\frac{9}{41}
+6911|Écris {1} pour ce triangle sous forme de fraction irréductible
+6912|L'hypoténuse est {1} et {2}
+6913|\frac{12}{13}
+6914|Quel rapport est égal à {1}?
+6915|Le côté opposé à {1} est adjacent à {2}
+6916|Dans un triangle rectangle, {1} et le côté opposé est {2}. Combien mesure l'hypoténuse?
+6917|Quand un angle aigu augmente, son cosinus diminue
+6918|Le côté adjacent raccourcit par rapport à l'hypoténuse : {1}, mais {2}
+6919|Que vaut {1} pour l'angle à la base du triangle? Donne un nombre décimal
+6920|La moitié de la base est {1} et la hauteur est {2} : {3}
+6921|Quelle valeur est impossible?
+6922|Le côté opposé n'est jamais plus long que l'hypoténuse, donc {1} ne peut pas dépasser {2}
+6923|Les cathètes d'un triangle rectangle sont dans le rapport {1}. Quel est le sinus du plus petit angle aigu? Donne un nombre décimal
+6924|Les côtés sont {1}, {2}, {3}, et le plus petit angle est opposé à {4} : {5}
+6925|Si {1}, que vaut {2}? Donne un nombre décimal
+6926|Trouve {1}. Utilise {2}
+6927|Pour un triangle rectangle d'angles {1} et {2}, lesquels sont toujours vrais?
+6928|{1} et {2} sont égaux seulement quand les cathètes sont égales
+6929|L'aire d'un triangle rectangle est {1} et une cathète mesure {2}. Quel est le sinus de l'angle opposé à cette cathète? Donne un nombre décimal
+6930|L'autre cathète est {1} et l'hypoténuse est {2} : {3}
+6931|Que vaut {1} pour un triangle de cathètes {2} et {3}?
+6932|L'hypoténuse est {1} : {2}. C'est vrai pour tout angle
+6933|Dans la figure, quelle est la hauteur du segment intérieur {1}?
+6934|Un triangle rectangle a des côtés de {1}, {2} et {3}. Quel angle a un cosinus de {4}?
+6935|Le côté adjacent est {1} et l'hypoténuse est {2}
+6936|l'angle entre les côtés {1} et {2}
+6937|l'angle opposé au côté {1}
+6938|l'angle droit
+6939|La tangente d'un angle est {1} et le côté adjacent mesure {2} cm. Quelle est l'aire du triangle rectangle, en cm{3}?
+6940|opp {1} et {2}
+6941|Une droite a une pente de {1}. Elle forme un angle {2} avec l'axe des {3}. Que vaut {4}? Donne un nombre décimal
+6942|Déplacement vertical {1}, horizontal {2}, hypoténuse {3} : {4}
+6943|{1} et {2}, et non {3}
+6944|Un triangle rectangle a un périmètre de {1} et {2}. Combien mesure son plus petit côté?
+6945|Les côtés sont {1}, {2} et {3} : {4} donne {5} et {6}
+6946|opp {1}, hyp {2} : {3} (trouve d'abord adj)
+6947|Pour {1}-{2}-{3} ({4} opp {5}), {6}
+6948|Dans un triangle rectangle, si {1}, alors {2}
+6949|SOH signifie {1}
+6950|Si {1}, {2} ___
+6951|Les rapports trigonométriques dépendent :
+6952|de l'angle
+6953|pas de la grandeur du triangle
+6954|ils sont les mêmes dans des triangles semblables
+6955|de la position sur la page
+6956|Les rapports de base sont :
+6957|la tangente
+6958|la sécante
+6959|Si opp {1}, hyp {2}, {3} ___
+6960|Pour un triangle {1}-{2}-{3} ({4} opp {5}) :
+6961|Pour {1}-{2}-{3} ({4} opp {5}), {6} ___
+6962|adjacent à {1}
+6963|la base
+6964|TOA signifie {1}
+6965|CAH signifie {1}
+6966|Cathètes {1} : {2} ({3} opp {4}) =
+6967|Par rapport à {1}, on nomme :
+6968|diagonale
+6969|Pour des cathètes {1} et {2}, l'hypoténuse = ___
+6970|Si {1} :
+6972|Associe chaque rapport ({1}-{2}-{3}, {4} opp {5}) à sa valeur
+6973|Si adj {1} et opp {2}, l'hypoténuse = ___
+6974|Associe chaque rapport à sa définition
+6975|Si opp {1}, adj {2}, {3} ___
+6976|Dans un triangle {1}-{2}-{3} ({4} opp {5}), {6}
+6977|Les rapports trigonométriques changent avec la grandeur d'un triangle semblable
+6978|Pour un triangle {1}-{2}-{3} ({4} opp {5}), {6} sous forme décimale = ___
+6979|{1} utilise :
+6980|l'opposé
+6981|l'adjacent
+6982|pas l'hypoténuse
+6983|l'hypoténuse
+6984|Si adj {1}, hyp {2}, {3} ___
+6985|Pour {1}-{2}-{3} ({4} opp {5}), {6} (2 décimales) = ___
+6986|Si opp {1}, hyp {2}, alors {3}
+6987|Si {1}, alors {2}
+6988|Pour {1}-{2}-{3} ({4} opp {5}) :
+1823|Résoudre des triangles rectangles et applications
+1824|sol
+1825|ligne de visée
+1826|haut
+1827|bas
+1828|🏗️ Résoudre des triangles rectangles et applications
+1829|<strong>Aperçu.</strong> « Résoudre » un triangle rectangle, c'est trouver <em>tous</em> les côtés et les angles manquants. Les mêmes outils servent à des problèmes réels avec des <strong>angles d'élévation et de dépression</strong>
+1830|Élévation et dépression
+1831|Un <strong>angle d'élévation</strong> se mesure vers le haut à partir de l'horizontale; un <strong>angle de dépression</strong> se mesure vers le bas à partir de l'horizontale. Dessine le triangle rectangle, inscris l'angle et le côté connu, puis choisis un rapport
+1832|L'élévation se mesure vers le haut à partir de l'horizontale; la dépression, vers le bas. Les deux angles sont égaux
+1833|Choisis le rapport qui utilise le côté connu et le côté cherché
+1834|Approche-toi de l'immeuble. Qu'arrive-t-il à l'angle d'élévation?
+1835|Côtés 5, 8.66, 10; angles 30/60/90
+1836|hyp 10; angles 36.9° et 53.1°
+1837|Hauteur = 50 tan 35° ≈ 35 m
+1838|falaise 20 m
+1839|bateau
+1840|base
+1841|Distance = 20 ÷ tan 25° ≈ 42.9 m
+1842|Hauteur = 5 sin 70° ≈ 4.70 m
+1843|Résoudre un triangle au complet
+1844|Un triangle rectangle a un angle de {1} et une hypoténuse de {2}. Trouve tout le reste
+1846|Autre angle {1}
+1847|côtés {1}; angles {2}
+1848|À partir de deux cathètes
+1849|Un triangle rectangle a des cathètes de {1} et de {2}. Trouve l'hypoténuse et les deux angles aigus
+1851|{1}; l'autre {2}
+1853|Angle d'élévation
+1854|À {1} m d'un immeuble, l'angle d'élévation jusqu'au sommet est de {2}. Trouve la hauteur
+1855|Angle de dépression
+1856|Du haut d'une falaise de {1} m, on voit un bateau sous un angle de dépression de {2}. À quelle distance de la base est le bateau?
+1857|à {1} m
+1858|Une échelle
+1859|Une échelle de {1} m est appuyée à {2} par rapport au sol. À quelle hauteur sur le mur arrive-t-elle?
+1860|hauteur {1}
+1861|Résous : angle {1}, hyp {2}. Trouve les cathètes et l'autre angle
+1862|{1}. <em>Réponse : cathètes {2}; autre angle {3}.</em>
+1863|Cathètes {1} et {2}. Trouve l'hypoténuse et les angles aigus
+1864|hyp {1}. <em>Réponse : {2} et {3}.</em>
+1865|Élévation de {1} à {2} m de distance. Trouve la hauteur
+1866|Une échelle de {1} m à {2}. Quelle hauteur atteint-elle?
+1867|Du haut d'une tour de {1} m, on voit une voiture sous un angle de dépression de {2}. À quelle distance est la voiture?
+1868|Confondre l'angle d'élévation et l'angle de dépression (ils sont égaux dans ces situations, mais on ne les dessine pas au même endroit)
+1869|Mettre le côté connu au mauvais endroit (opp ou adj)
+1870|Ne pas faire d'abord un schéma
+1871|Que veut dire « résoudre un triangle »?
+1872|Trouver tous les côtés et les angles manquants
+1873|Angle d'élévation?
+1874|Il se mesure vers le haut à partir de l'horizontale
+1875|Angle de dépression?
+1876|Il se mesure vers le bas à partir de l'horizontale
+1877|Première étape d'un problème en mots?
+1878|Dessiner le triangle rectangle et inscrire ses mesures
+1879|Quel est le lien entre les deux angles aigus?
+1880|Leur somme est {1}
+1881|Quel outil donne un côté à partir de deux côtés?
+1882|Le théorème de Pythagore
+1883|mât
+1884|À quelle hauteur est le cerf-volant?
+1885|La corde d'un cerf-volant mesure {1} m et forme un angle de {2} avec l'horizontale. On tient la corde à {3} m du sol. À quelle hauteur est le cerf-volant?
+1886|La corde est l'hypoténuse; la hauteur au-dessus de la main est opposée à l'angle de {1}
+1887|On ajoute la hauteur de la main : {1} m
+1888|environ {1} m
+1889|Un mât sur un immeuble
+1890|D'un point situé à {1} m d'un immeuble, l'angle d'élévation jusqu'au haut de l'immeuble est de {2}, et jusqu'au haut d'un mât placé sur son toit, de {3}. Quelle est la hauteur du mât?
+1891|Immeuble : {1} m
+1892|Jusqu'au haut du mât : {1} m
+1893|Mât : {1} m
+1894|tan θ = vertical ÷ horizontal
+1895|angle d'une rampe
+1896|Une rampe monte de {1} m sur une distance horizontale de {2} m. Trouve son angle avec le sol, au centième de degré près
+1897|La hauteur est opposée à l'angle de 72°
+1898|échelle
+1899|Une échelle de {1} m est appuyée contre un mur à {2} par rapport au sol. À quelle hauteur sur le mur arrive-t-elle? Arrondis au centième près
+1900|L'angle de dépression est égal à l'angle d'élévation vu du bateau
+1901|dépression
+1902|Du haut d'une tour de {1} m, l'angle de dépression jusqu'à un bateau est de {2}. À quelle distance de la base de la tour est le bateau? Arrondis au centième près
+3821|\textbf{Résoudre} un triangle rectangle, c'est trouver tous les côtés et les angles inconnus. Les problèmes réels utilisent des angles d'élévation et de dépression
+3822|Avec un angle et un côté, on trouve le reste à l'aide de SOH CAH TOA et du théorème de Pythagore
+3823|La somme des deux angles aigus est {1}
+3824|L'\textbf{angle d'élévation} se mesure vers le haut à partir de l'horizontale; l'angle de \textbf{dépression}, vers le bas
+3825|Fais un schéma et inscris les mesures avant de choisir un rapport
+3826|Résoudre le triangle
+3827|Résoudre un triangle rectangle, c'est trouver tous les côtés et les angles manquants à l'aide des rapports trigonométriques
+3828|Élévation et dépression
+3829|Les angles d'élévation (vers le haut) et de dépression (vers le bas) à partir de l'horizontale donnent des triangles dans des situations réelles
+3830|Dessiner et décider
+3831|Fais d'abord une esquisse avec les mesures, puis choisis le rapport ou le théorème qu'il faut à chaque étape
+3832|Résoudre à partir d'un angle et de hyp
+3833|Résous le triangle rectangle où {1} et hyp {2}
+3834|Opp {1}; adj {2}; autre angle {3}
+3835|Résoudre à partir de deux cathètes
+3836|Résous le triangle rectangle de cathètes {1} et {2}
+3837|Hyp {1}; angles {2} et {3}
+3838|À {1} m d'une tour, l'angle d'élévation jusqu'au sommet est de {2}. Trouve sa hauteur
+3839|Du haut d'une falaise de {1} m, l'angle de dépression jusqu'à un bateau est de {2}. Trouve la distance du bateau à la base
+3840|Le pied d'une échelle de {1} m est à {2} m d'un mur. Trouve l'angle avec le sol et la hauteur atteinte
+3841|Angle {1}; hauteur {2} m
+3842|Angle d'une rampe
+3843|Une rampe monte de {1} m sur une distance horizontale de {2} m. Trouve son angle
+3844|Cerf-volant
+3845|La corde d'un cerf-volant mesure {1} m et forme un angle de {2} avec le sol. Trouve la hauteur du cerf-volant
+3846|Élévation jusqu'à un immeuble
+3847|À {1} m d'un immeuble, l'angle d'élévation jusqu'au sommet est de {2}. Trouve sa hauteur
+3848|Un mât de {1} m projette une ombre quand l'élévation du soleil est de {2}. Trouve la longueur de l'ombre, puis l'angle quand l'ombre mesure {3} m
+3849|Ombre {1} m. Quand l'ombre mesure {2} m : {3}
+3850|À {1} m d'un arbre, l'angle d'élévation jusqu'au sommet est de {2}. Trouve sa hauteur
+3851|Du haut d'une tour de {1} m, l'angle de dépression jusqu'à une voiture est de {2}. Trouve sa distance à la base
+3852|Le pied d'une échelle de {1} m est à {2} m d'un mur. Trouve l'angle avec le sol
+3853|Une rampe monte de {1} m sur {2} m à l'horizontale. Trouve son angle
+3854|La corde d'un cerf-volant mesure {1} m et forme un angle de {2}. Trouve la hauteur du cerf-volant
+3855|À {1} m d'un immeuble, l'élévation jusqu'au sommet est de {2}. Trouve sa hauteur
+3856|Résous le triangle rectangle où {1} et l'adjacent est {2}
+3857|Un câble de {1} m est fixé au sol à {2} m de la base d'un poteau. Trouve l'angle qu'il forme avec le sol
+3858|Du haut d'un phare de {1} m, la dépression jusqu'à un bateau est de {2}. Trouve la distance du bateau
+3859|Une glissoire mesure {1} m et rencontre le sol à un angle de {2}. Trouve sa hauteur
+3860|Un poteau de {1} m projette une ombre quand l'élévation du soleil est de {2}. Trouve l'ombre, puis l'élévation quand l'ombre mesure {3} m
+3861|Opp {1}; hyp {2}; autre angle {3}
+3862|Ombre {1} m; ensuite, {2}
+3863|Regarder en haut, regarder en bas
+3864|D'une fenêtre à {1} m du sol, l'angle de dépression jusqu'au pied d'un immeuble de l'autre côté de la rue est de {2}, et l'angle d'élévation jusqu'à son sommet est de {3}. Trouve la hauteur de l'immeuble
+3865|Rue, à partir du triangle du bas : {1}, donc {2} m
+3866|Triangle du haut, l'inconnue d'abord : {1}
+3867|Hauteur : {1} m
+3868|l'élévation est plus petite que la dépression, donc la partie du haut doit mesurer moins de {1} m
+3869|Couper les chevrons
+3870|Un toit a une portée de {1} m et ses deux côtés montent à {2}. Chaque chevron dépasse le mur de {3} m. Trouve la hauteur du toit et la longueur d'un chevron
+3871|La moitié de la portée est de {1} m. C'est le côté adjacent
+3872|Hauteur, l'inconnue d'abord : {1}, donc {2} m
+3873|Côté incliné : {1}, donc {2} m
+3874|Chevron : {1} m
+3875|hauteur {1} m; chevron {2} m
+3876|Un avion à une altitude de {1} m descend selon un angle de {2}. À quelle distance de la piste, au sol, doit-il commencer sa descente?
+3877|{1} m, environ {2} km
+3878|Un câble de {1} m est fixé à {2} m de haut sur un poteau. Trouve son angle avec le sol et la distance du poteau à son pied
+3879|Du haut d'un phare de {1} m, les angles de dépression jusqu'à deux bateaux alignés sont de {2} et de {3}. Quelle distance sépare les bateaux?
+3880|Un parallélogramme a des côtés de {1} cm et de {2} cm, avec un angle de {3} entre eux. Trouve son aire
+3881|Une route monte de {1} m pour {2} m mesurés à l'horizontale. Trouve son angle, ainsi que la montée après {3} km de route
+3882|{1}; environ {2} m
+4709|Angle {1}, hyp {2} : trouve les deux cathètes
+4710|Cathètes {1} et {2} : trouve l'hypoténuse et les deux angles aigus
+4711|Définis l'angle d'élévation et l'angle de dépression
+4712|Pourquoi l'angle d'élévation et l'angle de dépression correspondant sont-ils égaux?
+4713|Quelle est la première chose à faire dans un problème de trigonométrie en mots?
+4714|Décris comment résoudre complètement un triangle rectangle
+4715|Explique comment représenter un problème avec un angle d'élévation
+4716|À {1} m d'un immeuble, l'angle d'élévation jusqu'au sommet est de {2}. Trouve la hauteur de l'immeuble
+4717|Du haut d'une falaise de {1} m, on voit un bateau sous un angle de dépression de {2}. Trouve la distance du bateau
+4718|Une échelle de {1} m est appuyée à {2} par rapport au sol. Quelle hauteur atteint-elle?
+4719|Une arpenteuse se tient à {1} m d'une tour et mesure un angle d'élévation de {2} jusqu'au sommet. L'instrument est à {3} m du sol. Trouve la hauteur de la tour. Elle s'approche ensuite de la tour jusqu'à ce que l'angle soit de {4}. Quelle distance parcourt-elle?
+4720|Mesurer une tour
+4721|Une rampe pour fauteuil roulant doit former un angle d'au plus {1} avec le sol. Elle doit monter de {2} m jusqu'à une porte. Trouve la plus courte rampe permise. Il y a seulement {3} m entre la porte et le trottoir : trouve l'angle qu'aurait une rampe droite et propose un modèle qui respecte la règle
+4722|Une rampe vers une porte (pas à l'échelle)
+4723|7 m disponibles
+6989|À {1} m d'un arbre, l'angle d'élévation jusqu'au sommet est de {2}. Quelle est la hauteur de l'arbre, en mètres, à une décimale près?
+6990|Une échelle de {1} m forme un angle de {2} avec le sol. À quelle distance du mur est son pied, en mètres, à une décimale près?
+6991|Quel est l'angle {1}, au degré près?
+6992|Du haut d'une falaise de {1} m, l'angle de dépression jusqu'à un bateau est de {2}. À quelle distance du pied de la falaise est le bateau, au mètre près?
+6993|La corde d'un cerf-volant forme un angle de {1} avec le sol et le cerf-volant est à {2} m de haut. Quelle expression donne la longueur de la corde?
+6994|Un rectangle a {1} cm de long, et sa diagonale forme un angle de {2} avec le long côté. Quelle est sa largeur, en cm, à une décimale près?
+6995|Un arbre mesure {1} m. Quel est l'angle d'élévation du soleil quand son ombre mesure {2} m, au degré près?
+6996|Un triangle isocèle a une base de {1} cm et des angles à la base de {2}. Quelle est son aire, en cm{3}, à une décimale près?
+6997|Un avion monte à un angle de {1}. À quelle hauteur est-il après avoir parcouru {2} km le long de sa trajectoire, au mètre près?
+6998|Si tu t'approches d'un immeuble, l'angle d'élévation jusqu'au sommet augmente
+6999|La hauteur reste la même et la distance diminue, donc {1} augmente
+7000|Du haut d'un immeuble de {1} m, l'angle de dépression jusqu'au haut d'un immeuble de {2} m est de {3}. Quelle distance sépare les immeubles, en mètres, à une décimale près?
+7001|La différence de hauteur est de {1} m : {2}
+7002|Deux câbles tiennent un poteau. Chacun est fixé à {1} m de haut et forme un angle de {2} avec le sol. Combien de mètres de câble utilise-t-on, à une décimale près?
+7003|Une rampe doit avoir un angle d'au plus {1}. Quelle rampe respecte la règle?
+7004|{1}. Les autres sont d'environ {2}
+7005|vertical {1} m, horizontal {2} m
+7006|Un triangle rectangle a une hypoténuse de {1} et un angle de {2}. Quel est son périmètre, à une décimale près?
+7007|D'un point au sol, les angles d'élévation jusqu'au bas et jusqu'au haut d'une enseigne sur un toit sont de {1} et de {2}. Le point est à {3} m de l'immeuble. Quelle est la hauteur de l'enseigne, en mètres, à une décimale près?
+7008|Une glissoire mesure {1} m et son sommet est à {2} m de haut. Quel angle forme-t-elle avec le sol, au degré près?
+7009|{1}, donc {2}, qui s'arrondit à {3}
+7010|Dans un pentagone régulier, l'angle au centre entre deux sommets est de {1}. La distance du centre à un sommet est de {2} cm. Combien mesure un côté, en cm, à une décimale près?
+7011|La moitié du côté est {1}, donc le côté mesure environ {2}
+7012|Quelles données suffisent pour résoudre un triangle rectangle?
+7013|Les angles seuls donnent la forme, mais pas la grandeur
+7014|un angle aigu et un côté
+7015|deux côtés
+7016|deux angles aigus
+7017|l'hypoténuse et un angle aigu
+7018|Un drone est à {1} m du sol. La personne qui le pilote le voit à une élévation de {2} à partir d'une hauteur de {3} m. À quelle distance de cette personne est le point sous le drone, en mètres, à une décimale près?
+7019|Dans un triangle rectangle, {1} et l'hypoténuse est {2}. Combien mesure la plus petite cathète?
+7020|Cathètes {1} et {2} : {3} donne {4}
+7021|Une rampe monte de {1} m sur {2} m à l'horizontale; angle {3}
+7022|Une échelle contre un mur forme un triangle avec :
+7023|le sol et le mur
+7024|le toit
+7025|le plafond
+7026|la porte
+7027|Pour résoudre {1}, hyp {2} :
+7029|autre angle {1}
+7030|{1} ___ m (1 décimale)
+7031|L'angle de dépression se mesure :
+7032|vers le bas à partir de l'horizontale
+7033|vers le haut à partir de l'horizontale
+7034|à partir du sol
+7035|à la base
+7036|Pour une échelle :
+7037|le mur est vertical
+7038|le sol est horizontal
+7039|{1} base/échelle
+7040|l'échelle est le côté opposé
+7041|Pour résoudre un triangle rectangle, on trouve tous les côtés et tous les angles
+7042|Problèmes de dépression :
+7043|l'angle est au-dessous de l'horizontale
+7044|il est égal à l'élévation vue du bateau
+7045|on utilise tan
+7046|il se mesure vers le haut
+7047|« Résoudre » un triangle rectangle, c'est trouver :
+7048|tous les côtés et les angles inconnus
+7049|seulement l'hypoténuse
+7050|un seul angle
+7051|l'aire
+7052|Associe chaque situation à son calcul
+7053|hauteur à {1} m, élév. {2}
+7054|distance d'une falaise de {1} m, dépr. {2}
+7055|hauteur d'un cerf-volant, corde {1}, angle {2}
+7056|L'angle de dépression est égal à l'angle d'élévation vu de l'autre point
+7057|Associe chaque terme à sa signification
+7058|résoudre un triangle
+7059|angle d'élévation
+7060|angle de dépression
+7061|trouver tous les côtés et les angles
+7062|Les angles aigus :
+7063|leur somme est {1}
+7064|sont complémentaires
+7065|l'un détermine l'autre
+7066|À {1} m, élévation {2} : hauteur {3} ___ m (1 décimale)
+7067|La somme des deux angles aigus d'un triangle rectangle est :
+7068|La somme des deux angles aigus est de ___ (degrés)
+7069|L'angle d'élévation se mesure :
+7070|à partir de la verticale
+7071|en haut
+7072|Une corde de cerf-volant de {1} m à {2}; hauteur {3}
+7073|À {1} m, élévation {2} jusqu'au haut d'une tour; hauteur {3}
+7074|Une corde de cerf-volant de {1} m à {2} : hauteur {3} ___ m (1 décimale)
+7075|La somme des angles aigus d'un triangle rectangle est {1}
+7076|L'angle d'élévation se mesure vers le bas à partir de l'horizontale
+7077|À {1} m avec une élévation de {2}, la hauteur est {3}
+7078|Si un angle aigu est de {1}, l'autre est de ___ (degrés)
+7079|Une rampe, vertical {1}, horizontal {2} : angle {3} ___ (1 décimale, degrés)
+7080|À {1} m, élévation {2} jusqu'au haut d'un arbre; hauteur {3}
+7081|Problèmes d'angle d'élévation :
+7082|on utilise tan avec la distance horizontale et la hauteur
+7083|on dessine le triangle
+7084|hauteur {1} distance{2}
+7085|il faut le mode radian
+7086|L'angle d'élévation se mesure vers le haut à partir de l'horizontale
+7087|Une glissoire de {1} m à {2} atteint une hauteur {3} ___ m
+7088|À {1} m, élévation {2} : hauteur {3} ___ m (1 décimale)
+7089|D'une falaise de {1} m, dépression {2} jusqu'à un bateau; distance {3}
+7090|Une échelle de {1} m, pied à {2} m du mur; angle avec le sol {3}
+7091|Pour résoudre un triangle rectangle, on utilise :
+7092|le théorème de Pythagore
+7093|les fonctions trigonométriques inverses
+7094|la formule de la pente
+7095|Une échelle de {1} m, pied à {2} m du mur : angle avec le sol {3} ___ (1 décimale, degrés)
+7096|Avant de résoudre une application :
+7097|inscrire les données connues
+7098|marquer l'angle
+7099|ne pas tenir compte des unités
+7100|Parmi les applications réelles :
+7101|échelles / rampes
+7102|Résous {1}, hyp {2} : opp, adj, autre angle :
+3798|Opp {1}, adj {2}, hyp {3} : {4}
+3799|Adj {1} : {2}, {3}
+3800|{1} (opp {2}) : {3}; {4} : {5}

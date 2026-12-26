@@ -1,0 +1,493 @@
+246|Des parenthèses des deux côtés
+247|Résous {1} et vérifie
+248|On simplifie le côté gauche : {1}
+249|On amène les termes en {1} à droite et les nombres à gauche : {2}, donc {3}
+250|gauche {1}; droite {2} ✓
+251|Deux bougies
+252|La bougie A mesure {1} cm et brûle de {2} cm par heure. La bougie B mesure {3} cm et brûle de {4} cm par heure. Quand ont-elles la même hauteur, et quelle est alors cette hauteur?
+253|Hauteurs après {1} heures : A {2}, B {3}
+254|On pose l'égalité : {1}
+255|{1}, donc {2}
+256|Hauteur : {1} cm et {2} cm ✓
+257|après {1} h, les deux mesurent {2} cm
+258|Fais le produit croisé
+259|fractions
+260|Développe d'abord les deux côtés
+261|parenthèses
+262|Résous {1}. Donne un nombre décimal
+263|Développe : 0.3x + 6
+2602|On développe, on regroupe, on amène la variable d'un côté, puis on l'isole
+2603|On développe d'abord les parenthèses
+2604|On divise pour isoler la variable, puis on vérifie
+2605|Plus d'étapes, même idée
+2606|Dans une équation à plusieurs étapes, il faut parfois développer les parenthèses et regrouper les termes semblables avant d'isoler la variable
+2607|Amène tous les termes avec la variable d'un côté et tous les nombres de l'autre, puis résous comme d'habitude
+2608|Rester organisé
+2609|Fais une étape à la fois et surveille tes signes — la plupart des erreurs viennent d'un signe négatif oublié
+2610|Variables des deux côtés
+2611|On soustrait {1} : {2}, donc {3}
+2612|Regrouper d'abord
+2613|− 2x, puis + 3
+2614|Développer puis résoudre
+2615|Les deux côtés
+2616|− 4x, puis + 5
+2617|Parenthèses des deux côtés (plus difficile)
+2618|Un nombre est {1}, un autre est {2}; leur somme est {3}. Trouve {4}
+2619|Éliminer deux dénominateurs différents
+2620|On multiplie chaque terme par {1}, le plus petit dénominateur commun : {2}
+2621|On développe en surveillant le signe moins devant la deuxième parenthèse : {1}
+2622|On regroupe : {1}, donc {2}
+2623|Des périmètres égaux
+2624|Le carré et le rectangle ont le même périmètre. Trouve {1} et ce périmètre
+2625|Carré : {1}. Rectangle : {2}
+2626|On soustrait {1} : {2}. On soustrait {3} : {4}, donc {5}
+2627|le carré : {1}; le rectangle : {2}
+2628|{1}; le périmètre est de {2} unités
+2629|Le triangle est isocèle : les deux côtés marqués sont égaux. Trouve {1} et la longueur de chaque côté égal
+2630|{1}; chaque côté mesure {2}
+2631|L'âge de Dana est {1} fois celui de Kai. Dans {2} ans, Dana aura le double de l'âge de Kai. Quel est l'âge de chacun maintenant?
+2632|{1}; Kai a {2} ans, Dana a {3} ans
+2633|Résous {1}. Que t'apprend le résultat?
+2634|{1} est faux : aucune solution
+4386|Résous {1} et explique le résultat
+4387|Résous {1} et interprète la réponse
+4388|Décris les quatre étapes pour résoudre une équation à plusieurs étapes
+4389|Explique comment éliminer une fraction dans une équation
+4390|Dans une famille, un enfant a {1} dollars et l'autre a {2}; ensemble, ils ont 40 dollars. Trouve {3}
+4391|La longueur d'un rectangle est de 3 de plus que sa largeur et son périmètre est {1}. Trouve la largeur à l'aide d'une équation
+4392|Le graphique montre les deux côtés de {1}. Lis la solution sur le graphique, puis résous l'équation par l'algèbre pour la confirmer
+4393|Une droite pour chaque côté de l'équation
+4394|Résous {1}. Explique pourquoi on a le droit de multiplier chaque terme par {2} et pourquoi c'est utile
+4395|Le plan
+4396|départ
+4963|{1}, donc {2}, {3} et {4}
+4964|La balance est en équilibre. Trouve {1}
+4965|Les deux rectangles ont la même aire. Trouve {1}
+4966|{1} est toujours vrai
+4967|Tout nombre est une solution
+4968|Exactement une, {1}
+4969|La somme de trois nombres pairs consécutifs est {1}. Quel est le plus grand?
+4970|{1}, donc {2}, {3} et le plus grand est {4}
+4971|Les droites montrent les deux côtés d'une équation. Pour quel {1} les côtés sont-ils égaux?
+4972|Les droites se coupent en {1}, donc {2}
+4973|À l'intérieur : {1}. Ensuite, {2}, donc {3} et {4}
+4974|Quelle est la meilleure première étape pour {1}?
+4975|{1} est le plus petit multiple commun de {2} et {3}, donc il élimine les deux fractions
+4976|Multiplier chaque terme par {1}
+4977|Diviser chaque terme par {1}
+4978|Soustraire les dénominateurs
+4979|La somme des angles du triangle est {1}. Trouve {2}
+4980|Un gym demande {1} dollars par visite. Un autre demande {2} dollars par visite plus {3} dollars. Pour combien de visites les coûts sont-ils égaux?
+4981|{1} donne {2}, ce qui n'est jamais vrai
+4982|Si {1} est la solution de {2}, que vaut {3}?
+4983|On double un nombre, puis on soustrait {1}. Le résultat est égal au nombre plus {2}. Quel est ce nombre?
+4984|\frac{5}{3}
+4985|Quelles étapes sont correctes pour {1}?
+4986|Pour {1} :
+4987|Le plan pour une équation à plusieurs étapes :
+4988|développer les parenthèses
+4989|regrouper les termes semblables
+4990|amener la variable d'un côté
+4991|deviner
+4992|développer {1}
+4993|Lesquelles sont des équations à plusieurs étapes?
+4994|On développe les parenthèses avant de regrouper les termes semblables
+4995|Première étape pour {1} :
+4996|développer les parenthèses
+4997|Pour éliminer une fraction :
+4998|multiplier toute l'équation par le dénominateur
+4999|garder les deux côtés égaux
+5000|l'ignorer
+264|Transformer des formules
+265|🔄 Transformer des formules
+266|<strong>Aperçu.</strong> On peut résoudre une formule pour n'importe laquelle de ses variables avec les mêmes opérations inverses que pour une équation. C'est essentiel pour la mesure et la modélisation
+267|L'idée
+268|Traite la variable cherchée comme « l'inconnue » et isole-la en faisant la même opération des deux côtés. Pour {1}, si on cherche {2} : on divise les deux côtés par {3} → {4}
+269|Pour obtenir {1}, on multiplie {2} par {3}. Pour retrouver {4}, on divise {5} par {6}
+270|Choisis une formule et suis les étapes. La chaîne rouge défait la chaîne bleue dans l'ordre inverse
+271|Aire d'un triangle
+272|multiplier les deux côtés par 2
+273|diviser les deux côtés par {1}
+274|Périmètre d'un rectangle
+275|diviser les deux côtés par 2
+276|soustraire {1} des deux côtés
+277|Droite
+278|Mouvement
+279|Aire d'un rectangle
+280|Isole {2} dans {1}
+281|L'inconnue est la largeur
+282|Périmètre
+283|La moitié du périmètre est une longueur plus une largeur
+284|Conclusion
+285|Circonférence
+286|Une seule opération, donc une seule étape à défaire
+287|Distance, vitesse et temps
+288|La distance est la vitesse fois le temps; on divise par la vitesse pour retrouver le temps
+289|Équation d'une droite
+290|On défait d'abord {1}, puis {2}
+291|On multiplie par {1}, puis on divise par {2}. <em>Réponse : {3}.</em>
+292|Diviser seulement une partie de l'autre côté
+293|Oublier que, dans une formule comme {1}, il faut d'abord s'occuper de la parenthèse
+294|Confondre la variable à isoler
+295|Est-ce que transformer une formule ressemble à résoudre une équation?
+296|Oui — ce sont les mêmes opérations inverses, mais les « nombres » sont des lettres
+297|Pourquoi transformer une formule?
+298|Pour calculer une autre variable, ou pour tracer un graphique sous la forme {1}
+299|{1} pour trouver {2}?
+300|Dans quel ordre?
+301|On défait d'abord la dernière opération appliquée à la variable cherchée
+302|La réponse peut-elle être une fraction?
+303|Oui — une formule transformée contient souvent une fraction
+304|Le côté manquant d'un trapèze
+305|L'aire d'un trapèze est {1}. Isole {2}. Un trapèze a une aire de {3}, une hauteur de {4} cm et un côté parallèle de {5} cm. Trouve l'autre côté parallèle
+306|On substitue : {1}. Vérification : {2} ✓
+307|De Fahrenheit à Celsius
+308|La température en Fahrenheit est {1}. Isole {2}, puis convertis une température corporelle de {3}F
+309|On substitue : {1}
+310|Divise par lw
+311|volume
+312|Isole {2} dans {1}, puis trouve {3} quand {4}, {5} et {6}
+313|Soustrais 2w, puis divise par 2
+314|périmètre
+315|Isole {2} dans {1}, puis trouve {3} quand {4} et {5}
+316|Additionne 6, puis multiplie par 4/3
+317|une droite
+318|Isole {2} dans {1}, puis trouve {3} quand {4}
+2635|On peut isoler n'importe quelle variable d'une formule à l'aide d'opérations inverses
+2636|Traite la variable cherchée comme l'inconnue et isole-la
+2637|Fais la même opération des deux côtés
+2638|La réponse est souvent une fraction — c'est normal
+2639|Isoler une variable
+2640|Transformer une formule, c'est isoler une variable choisie avec les mêmes opérations inverses que pour résoudre une équation
+2641|Traiter les autres comme des nombres
+2642|Les lettres que tu ne cherches pas se comportent comme des constantes pendant la transformation
+2643|Pourquoi c'est utile
+2644|Une formule transformée permet de calculer directement la variable voulue, sans tout résoudre chaque fois
+2645|Distance
+2646|On multiplie par {1}, puis on divise par {2} : {3}
+2647|Périmètre d'un carré
+2648|Force
+2649|Mouvement (plus difficile)
+2650|at
+2651|Pour {1}, trouve {2} quand {3} et {4}
+2652|De Fahrenheit à Celsius
+2653|On multiplie {1} par {2}, on divise par {3}, puis on additionne {4}. On défait ces opérations dans l'ordre inverse
+2654|La hauteur d'un trapèze
+2655|On traite {1} comme un seul nombre et on divise par ce nombre : {2}
+2656|Isole {2} dans {1}, puis trouve {3} à {4} décimale près quand {5} et {6}
+2657|La moyenne de trois notes est {1}. Isole {2}. Quelle note faut-il au troisième test pour une moyenne de {3} après {4} et {5}?
+2658|Aiden isole {2} dans {1} et écrit {3}. Teste {4} pour montrer que c'est faux, puis trouve la bonne formule
+2659|{1} donne {2}, mais {3}. Bonne formule : {4}
+4397|Explique pourquoi on utilise les mêmes règles pour transformer une formule et pour résoudre une équation
+4398|Isole {2} dans {1} et énonce toute restriction sur {3}
+4399|Décris les étapes pour isoler {1} dans {2}
+4400|Explique pourquoi une formule reste vraie quand on divise les deux côtés
+4401|Dans {1}, isole {2}, puis trouve {3} quand {4}
+4402|Isole {2} dans {1}, puis trouve {3} quand {4} dollars
+4403|L'aire du cerf-volant est {1}, où {2} et {3} sont ses diagonales. Isole {4} dans la formule, puis trouve {5} quand {6} cm{7} et {8} cm
+4404|Cerf-volant de diagonales p et q
+4405|Une réparation coûte {1} dollars pour {2} heures. Transforme la formule pour donner {3} en fonction de {4}. Utilise-la pour remplir un tableau pour {5}, {6} et {7}, et explique pourquoi la formule transformée est plus rapide que de résoudre trois équations
+4406|Heures pour trois factures
+5001|{1}; on divise chaque terme par {2} : {3}
+5002|La formule {1} donne le volume d'une pyramide. Si {2}, {3} et {4}, trouve {5}
+5003|L'aire du triangle est de {1} cm{2}. Utilise {3} pour trouver sa hauteur, en cm
+5004|La chaîne montre comment on obtient {1} à partir de {2}. Quelle formule donne {3}?
+5005|On défait dans l'ordre inverse : on additionne {1}, puis on divise par {2}
+5006|Utilise {1} pour trouver {2} quand {3}
+5007|On multiplie par {1}, puis on divise par {2}
+5008|Un rectangle a un périmètre de {1} cm et une longueur de {2} cm. Utilise {3} pour trouver sa largeur, en cm
+5009|Quelle formule n'est pas une transformation de {1}?
+5010|La division par {1} donne {2}, et non {3}
+5011|La formule {1} donne l'intérêt simple. Combien d'années faut-il pour que {2} dollars à {3} rapportent {4} dollars?
+5012|On soustrait d'abord {1}, puis on divise tout le résultat par {2}
+5013|{1} et {2} sont la même formule
+5014|La division de chaque terme de {1} par {2} donne {3}
+5015|L'aire du trapèze est de {1} m{2}. Utilise {3} pour trouver sa hauteur, en m
+5016|On soustrait {1}, puis on multiplie {2} au complet par {3}
+5017|La formule {1} donne la distance. Trouve {2} quand {3}, {4} et {5}
+5018|Quelles étapes permettent d'isoler {2} dans {1}?
+5019|{1} a le mauvais signe
+5020|L'aire latérale du cylindre est {1}. Si {2} et {3}, trouve {4}
+5021|La moyenne de cinq nombres est {1}, où {2} est leur total. La somme de quatre de ces nombres est {3} et la moyenne est {4}. Quel est le cinquième nombre?
+5022|Isole {2} dans {1}, où {3}
+5023|On soustrait {1}, on divise par {2}, puis on prend la racine carrée de tout le résultat
+5024|A÷w
+5025|Associe chaque formule (avec la variable à isoler) à son résultat
+5026|{1}, isoler {2}
+5027|Transformations correctes :
+5028|Pour {1}, si on isole {2} :
+5029|Pour {1} avec {2}, trouve {3}
+5030|Isoler {2} dans {1} :
+5031|Quand on transforme une formule :
+5032|on isole la variable cherchée
+5033|la réponse peut être une fraction
+5034|on peut diviser un seul côté
+5035|Transformer une formule, c'est comme résoudre une équation, mais avec des lettres
+5036|Isoler {2} dans {1} donne {3}
+5037|Associe chaque formule (avec la variable à isoler) à son résultat
+5038|Si on isole {2} dans {1}, on obtient {3}
+5039|Quelles formules donnent {1}?
+5040|circonférence, isoler le rayon
+5041|Pour isoler {1} dans {2} :
+5042|2A/h
+5043|Pour isoler {2} dans {1} :
+5044|on traite {1} comme l'inconnue
+5045|Pour transformer une formule, on utilise :
+5046|les mêmes opérations inverses que pour résoudre
+5047|des essais au hasard
+5048|seulement l'addition
+5049|la factorisation
+319|Modéliser à l'aide d'équations
+320|mots
+321|définir
+322|soit x = …
+323|écrire
+324|équation
+325|défaire
+326|résoudre
+327|réponse
+328|vérifier
+329|heures
+330|frais fixes 50
+331|📝 Modéliser à l'aide d'équations
+332|<strong>Aperçu.</strong> La force de l'algèbre est de transformer une situation réelle en équation. Dans cette leçon, tu traduis des mots en équations, tu les résous et tu interprètes la réponse
+333|Stratégie
+334|Définir une variable (soit {1} l'inconnue)
+335|Écrire une équation à partir des mots
+336|La résoudre
+337|Répondre par une phrase et vérifier que la réponse convient
+338|Cinq arrêts, toujours dans le même ordre
+339|Modèles de coût
+340|taux
+341|frais fixes
+342|Beaucoup de coûts sont linéaires : {1}. Pour un plombier qui demande 50 $ plus 40 $/heure, c'est {2} — le graphique ci-dessous te permet de lire le coût pour n'importe quel nombre d'heures
+343|Les frais fixes sont le point de départ de la droite; le taux indique à quelle vitesse elle monte
+344|Fais glisser le coût visé et lis le nombre d'heures. L'équation sous le graphique répond à la même question
+345|temps (h)
+346|coût ($)
+347|1er
+348|2e
+349|3e
+350|C = 40x + 50  →  210 $ à x = 4 h
+351|Forfaits égaux à 2 visites (10 $)
+352|Un problème de nombre
+353|Cinq de plus que le double d'un nombre donne {1}. Trouve ce nombre
+354|Le double d'un nombre et cinq de plus font {1}
+355|le nombre est {1}
+356|La longueur d'un rectangle est de {1} m de plus que sa largeur et son périmètre est de {2} m. Trouve la largeur
+357|Deux longueurs et deux largeurs font {1} m en tout
+358|largeur {1} m
+359|Modèle de coût
+360|Un plombier demande 50 $ plus 40 $/heure. Combien de temps dure un travail qui coûte 210 $?
+361|{1} heures
+362|Nombres entiers consécutifs
+363|La somme de trois nombres entiers consécutifs est {1}. Trouve-les
+364|Trois {1} et {2} de plus font {3}
+365|Comparer deux forfaits
+366|Forfait A : 5 $/visite. Forfait B : 3 $/visite plus 4 $. Quand coûtent-ils le même prix?
+367|{1} visites
+368|{1} visites (10 $ chacun)
+369|Sept de moins que le triple d'un nombre donne {1}. Trouve ce nombre
+370|Un taxi demande 3 $ plus 2 $/km. Quelle distance coûte 15 $?
+371|{1}. <em>Réponse : {2} km.</em>
+372|La longueur d'un rectangle est le double de sa largeur; son périmètre est {1}. Trouve la largeur
+373|La somme de deux nombres entiers consécutifs est {1}. Trouve-les
+374|Gym A : 8 $/visite. Gym B : 5 $/visite plus 12 $. Quand les coûts sont-ils égaux?
+375|{1}. <em>Réponse : {2} visites.</em>
+376|Ne pas définir clairement la variable
+377|Mal traduire « de moins que » (l'ordre est important)
+378|Oublier de répondre en mots à la question posée
+379|Première étape?
+380|Définir une variable pour l'inconnue
+381|« Cinq de plus que le double d'un nombre »?
+382|À quoi ressemble un modèle de coût?
+383|{1} — une droite
+384|Comment savoir quand deux forfaits « coûtent le même prix »?
+385|On pose l'égalité des deux expressions et on résout
+386|Dernière étape?
+387|Donner la réponse dans une phrase et vérifier qu'elle a du sens
+388|mois
+389|Quel gym?
+390|Le gym A demande {1} de frais d'inscription plus {2} par mois. Le gym B demande {3} par mois, sans frais. Après combien de mois coûtent-ils le même prix? Lequel est le moins cher pour une année complète?
+391|Coûts après {1} mois : A {2}, B {3}
+392|Coûts égaux : {1} (les deux à {2})
+393|Pour {1} mois : A {2}; B {3}
+394|Le gym B est moins cher avant {1} mois; le gym A est moins cher après — donc A pour une année complète, avec une économie de {2}
+395|même prix à {1} mois; gym A pour un an
+396|Un rectangle à partir d'une phrase
+397|La longueur d'un rectangle est de {1} m de moins que le triple de sa largeur, et son périmètre est de {2} m. Trouve ses dimensions
+398|Soit {1} la largeur. La longueur est alors {2}
+399|Périmètre : {1}
+400|On simplifie : {1}
+401|Longueur {1}. Vérification : {2} ✓
+402|{1} m sur {2} m
+403|Appelle-les n, n + 2, n + 4, n + 6
+404|nombres pairs consécutifs
+405|La somme de quatre nombres pairs consécutifs est {1}. Quel est le plus grand?
+406|Le plus grand est {1}
+407|Mia = 4b; dans 6 ans : 4b + 6 = 2(b + 6)
+408|âges
+409|L'âge de Mia est {1} fois celui de son frère. Dans {2} ans, elle aura le double de l'âge de son frère. Quel âge a son frère maintenant?
+410|budget
+2660|Transforme une situation en équation, résous-la et réponds dans le contexte
+2661|Résous-la, puis réponds par une phrase et vérifie
+2662|Les modèles de coût sont linéaires : {1}
+2663|Des mots à l'équation
+2664|Traduis un problème en équation : choisis une variable pour l'inconnue et transforme chaque condition en symboles
+2665|Résoudre et interpréter
+2666|Résous l'équation, puis donne la réponse avec les mots du problème de départ
+2667|Vérifier le bon sens
+2668|Assure-toi que la réponse est réaliste — une longueur ou un prix doit être positif et raisonnable
+2669|Problème de nombre
+2670|Cinq de plus que le double d'un nombre donne {1}. Trouve-le
+2671|La longueur d'un rectangle est de {1} m de plus que sa largeur; périmètre de {2} m. Trouve la largeur
+2672|Un plombier demande {1} dollars plus {2} dollars/heure. Combien de temps dure un travail de {3} dollars?
+2673|La somme de trois nombres entiers consécutifs est {1}. Trouve-les
+2674|Comparer des forfaits
+2675|Forfait A : {1} dollars/visite. Forfait B : {2} dollars/visite plus {3} dollars. Quand sont-ils égaux?
+2676|De moins que
+2677|Sept de moins que le triple d'un nombre donne {1}. Trouve-le
+2678|Taxi
+2679|Un taxi demande {1} dollars plus {2} dollars/km. Quelle distance coûte {3} dollars?
+2680|Rectangle (longueur double de la largeur)
+2681|La longueur est le double de la largeur; périmètre {1}. Trouve les dimensions
+2682|{1}, longueur {2}
+2683|Deux gyms (plus difficile)
+2684|Gym A : {1} dollars/visite. Gym B : {2} dollars/visite plus {3} dollars. Quand sont-ils égaux?
+2685|Quatre de plus que le triple d'un nombre donne {1}. Trouve ce nombre
+2686|La longueur d'un rectangle est de {1} de plus que sa largeur; périmètre {2}. Trouve la largeur
+2687|Un imprimeur demande {1} dollars plus {2} dollars/page. Combien de pages coûtent {3} dollars?
+2688|On double un nombre, puis on l'augmente de {1}; on obtient {2}. Trouve-le
+2689|La longueur d'un rectangle est le triple de sa largeur; périmètre {1}. Trouve les dimensions
+2690|Sept de plus que la moitié d'un nombre donne {1}. Trouve ce nombre
+2691|Un forfait de téléphone coûte {1} dollars plus {2} dollars/min. Combien de minutes coûtent {3} dollars?
+2692|Deux nombres : l'un est {1}, l'autre {2}; leur somme est {3}. Trouve les deux
+2693|{1} : {2} et {3}
+2694|Mélanger deux prix de billets
+2695|Pour une pièce de théâtre, une école a vendu {1} billets pour {2} dollars. Les adultes ont payé {3} dollars et les élèves, {4} dollars. Combien de billets d'adulte a-t-on vendus?
+2696|Soit {1} le nombre de billets d'adulte. Les autres, {2}, sont des billets d'élève
+2697|Argent : {1}
+2698|On regroupe et on soustrait {1} : {2}
+2699|On divise par {1} : {2}, donc il y avait {3} billets d'élève
+2700|{1} billets d'adulte
+2701|billets
+2702|argent
+2703|Deux trains se croisent
+2704|Deux trains quittent des gares situées à {1} km l'une de l'autre et roulent l'un vers l'autre, l'un à {2} km/h et l'autre à {3} km/h. Après combien d'heures se croisent-ils?
+2705|Soit {1} le temps en heures. La distance est la vitesse fois le temps : {2} et {3}
+2706|Ensemble, ils parcourent toute la voie : {1}
+2707|voie
+2708|Un pot contient {1} pièces, toutes de {2} cents ou de {3} cents, d'une valeur de {4} dollars. Combien y a-t-il de pièces de {3} cents?
+2709|On coupe une planche de {1} cm en trois morceaux, comme le montre la figure. Trouve la longueur de chaque morceau
+2710|{1}; {2}, {3} et {4} cm
+2711|planche
+2712|La compagnie A loue un camion pour {1} dollars plus {2} dollars par km. La compagnie B demande {3} dollars plus {4} dollars par km. Pour quelle distance le prix est-il le même? Laquelle est la moins chère pour un trajet de {5} km?
+2713|{1} km; B ({2} contre {3} dollars)
+2714|Les notes de Noor à quatre tests sont {1}, {2}, {3} et {4}. Quelle note faut-il à Noor au cinquième test pour une moyenne de {5}?
+2715|Écris un problème en mots dont l'équation est {1}. Résous-la et explique ce que ta réponse veut dire
+2716|Les réponses varient; {1}
+4407|Traduis « sept de moins que le double d'un nombre donne 9 » en équation et résous-la
+4408|On double un nombre, puis on l'augmente de 4; on obtient {1}. Trouve-le
+4409|Explique comment utiliser des équations pour trouver quand deux forfaits coûtent le même prix
+4410|Crée un problème en mots dont l'équation est {1}
+4411|Décris les quatre étapes pour résoudre un problème en mots à l'aide d'une équation
+4412|Explique pourquoi il est important de définir d'abord la variable
+4413|Un plombier demande 50 dollars plus 40 dollars par heure. Combien de temps dure un travail de 210 dollars?
+4414|Le gym A demande 8 dollars par visite; le gym B demande 5 dollars par visite plus 12 dollars. Quand les coûts sont-ils égaux?
+4415|La longueur d'un rectangle est le double de sa largeur et son périmètre est {1}. Trouve les dimensions
+4416|On vide un réservoir d'eau et on en remplit un autre, comme le montre la figure. Écris une expression pour chaque réservoir après {1} minutes, écris une équation pour le moment où ils contiennent la même quantité, et résous-la
+4417|Volume dans chaque réservoir
+4418|Un triangle a un périmètre de {1} cm. Le deuxième côté mesure {2} cm de plus que le premier, et le troisième mesure le double du premier moins {3} cm. Dessine le triangle et inscris ses mesures, écris une équation et trouve les trois côtés. Explique comment tu sais que ta réponse est raisonnable
+4419|Les trois côtés placés bout à bout
+4420|Réservoir A
+4421|Réservoir B
+5050|Un billet coûte {1} dollars en ligne et {2} dollars à la porte. Un théâtre a vendu {3} billets pour {4} dollars. Combien en a-t-il vendu à la porte?
+5051|La bande montre une corde coupée en trois morceaux. Trouve {1}, en mètres
+5052|corde
+5053|Un parent a {1} ans de plus que son enfant. Dans {2} ans, le parent aura le double de l'âge de l'enfant. Quel âge a l'enfant maintenant?
+5054|La somme de trois nombres impairs consécutifs est {1}. Quel est le plus petit?
+5055|Deux cyclistes partent à {1} km l'un de l'autre et roulent l'un vers l'autre à {2} km/h et à {3} km/h. Après combien d'heures se rencontrent-ils?
+5056|On diminue un nombre de {1}, puis on triple le résultat; on obtient {2}. Quelle équation convient?
+5057|On triple le résultat {1} au complet, donc il faut des parenthèses
+5058|Un téléphone coûte {1} dollars par mois plus {2} dollars par texto. Une facture était de {3} dollars. Combien de textos ont été envoyés?
+5059|Le périmètre du rectangle est de {1} cm. Trouve son plus long côté, en cm
+5060|{1}, donc {2}, {3} et la longueur est {4}
+5061|Un pot contient {1} pièces, toutes de {2} cents ou de {3} cents, d'une valeur de {4} dollars. Combien y a-t-il de pièces de {3} cents?
+5062|Le graphique montre le coût de deux compagnies de taxi. Pour quelle distance, en km, demandent-elles le même prix?
+5063|{1}, donc {2} et {3}. Les deux demandent {4} dollars
+5064|Sam gagne {1} dollars l'heure, et {2} dollars l'heure pour le temps au-delà de {3} heures. Une semaine, Sam a gagné {4} dollars. Combien d'heures supplémentaires Sam a-t-il faites?
+5065|{1}; {2}, donc {3}
+5066|La moyenne de {1}, {2} et {3} est {4}. Trouve {5}
+5067|Un réservoir contient {1} L et se vide à {2} L/min. Un autre contient {3} L et se remplit à {4} L/min. Quelle équation indique quand ils contiennent la même quantité?
+5068|Vider, c'est soustraire; remplir, c'est additionner : {1} donne {2}
+5069|Un angle d'un triangle mesure {1} de plus que le plus petit. Le troisième est le double du plus petit. Quelle est la mesure du plus petit angle, en degrés?
+5070|Une veste coûte {1} dollars après un rabais de {2}. Quel était le prix de départ, en dollars?
+5071|Une imprimante imprime {1} pages par minute. Une deuxième en imprime {2} par minute, mais commence {3} minutes plus tard. Combien de minutes après le départ de la première ont-elles imprimé le même nombre de pages?
+5072|L'équation {1} pourrait représenter deux forfaits qui coûtent le même prix pour un certain nombre de visites
+5073|Les taux sont égaux et les frais sont différents, donc les coûts ne sont jamais les mêmes
+5074|Trois amis se partagent {1} dollars. Bo reçoit {2} dollars de plus qu'Al, et Cy reçoit le double de ce que reçoit Bo. Combien Cy reçoit-il, en dollars?
+5075|{1}, donc {2}, {3}, et Cy reçoit {4}
+5076|Un carré et un triangle équilatéral ont le même périmètre. Le côté du carré est {1} et celui du triangle est {2}. Trouve {3}
+5077|Un forfait coûte {1} dollars plus {2} dollars par cours. Quels énoncés sont vrais?
+5078|{1} cours coûtent {2} dollars
+5079|{1} dollars paient {2} cours
+5080|Cinq de plus que le double d'un nombre donne {1}. Ce nombre est :
+5081|Un problème à deux inconnues demande toujours une seule équation
+5082|Trois nombres entiers consécutifs peuvent s'écrire :
+5083|Quelles expressions signifient {1}?
+5084|de plus que
+5085|augmenté de
+5086|de moins que
+5087|La première étape d'un problème en mots est de :
+5088|définir une variable
+5089|tracer le graphique
+5090|additionner les nombres
+5091|On définit la variable avant d'écrire l'équation
+5092|Si la longueur est le double de la largeur et que le périmètre est {1}, la largeur est {2}
+5093|Pour « longueur de 3 de plus que la largeur, périmètre 26 » :
+5094|« Le double d'un nombre » s'écrit :
+5095|« Le double d'un nombre » est {1}
+5096|Pour un plombier {1} :
+5097|La somme de deux nombres entiers consécutifs est {1}. Le plus petit est ___
+5098|Gym A {1}/visite; gym B {2}/visite + {3}. Quand sont-ils égaux? (visites)
+5099|La somme de trois nombres entiers consécutifs est {1}; le plus petit est ___
+5100|La longueur d'un rectangle est le double de sa largeur; périmètre {1}. La largeur est :
+5101|Si la somme de trois nombres entiers consécutifs est {1}, celui du milieu est {2}
+5102|Forfait A : {1} dollars/visite. Forfait B : {2} dollars/visite + {3} dollars. Ils sont égaux à :
+5103|{1} visite
+5104|Un imprimeur : {1} dollars + {2} dollars/page. Combien de pages coûtent {3} dollars?
+5105|La somme de trois nombres entiers consécutifs est {1}. Celui du milieu est :
+5106|La longueur d'un rectangle est de {1} de plus que sa largeur; périmètre {2}. La largeur est :
+5107|Deux forfaits « coûtent le même prix » veut dire :
+5108|poser l'égalité des expressions
+5109|résoudre pour trouver la variable
+5110|trouver le point d'équilibre
+5111|ils ne se rencontrent jamais
+5112|Forfait A {1}, forfait B {2} : nombre de visites à l'égalité
+5113|Pour « cinq de plus que le double d'un nombre donne 17 » :
+5114|Un plombier demande {1} dollars plus {2} dollars/h. Un travail de {3} dollars dure :
+5115|Poser l'égalité de deux expressions de coût permet de trouver quand le prix est le même
+5116|Un taxi demande {1} dollars plus {2} dollars/km. Le coût de {3} km est de ___ dollars
+5117|Un rectangle a une longueur de {1} de plus que sa largeur et un périmètre de {2} : la largeur
+5118|Un taxi demande {1} dollars plus {2} dollars/km. Quelle distance coûte {3} dollars?
+5119|Lesquelles sont des situations réelles linéaires?
+5120|prix d'une course en taxi
+5121|abonnement au gym
+5122|forfait de téléphone
+5123|aire d'un carré
+5124|On double un nombre, puis on l'augmente de {1}; on obtient {2}. Ce nombre est :
+5125|Un modèle de coût a la forme :
+5126|Associe chaque phrase à son expression
+5127|le double d'un nombre
+5128|cinq de plus qu'un nombre
+5129|un nombre diminué de 3
+5130|Associe chaque situation à son équation
+5131|taxi : 3 + 2/km, coût 15
+5132|plombier : 50 + 40/h, coût 210
+5133|deux forfaits égaux
+5134|Un taxi {1} : trouve {2}
+5135|Les étapes pour modéliser un problème :
+5136|écrire une équation
+5137|répondre par une phrase
+5138|Un plombier {1} : heures
+5139|Lesquels sont des modèles de coût linéaires?

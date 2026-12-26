@@ -54,15 +54,16 @@ const cell: React.CSSProperties = { padding: "4px 10px", textAlign: "center", bo
 export function DiffTable({ init = [1, 0, 0] }: { init?: [number, number, number] }) {
   const [mode, setMode] = useState<"poly" | "exp">("poly");
   const [a, setA] = useState(init[0]), [b, setB] = useState(init[1]), [c, setC] = useState(init[2]);
+  const t = useT();
   const f = (x: number) => (mode === "exp" ? 2 ** x : a * x * x + b * x + c);
   const xs = [0, 1, 2, 3, 4, 5, 6], ys = xs.map(f);
   const d1 = ys.slice(1).map((y, i) => y - ys[i]), d2 = d1.slice(1).map((d, i) => d - d1[i]);
-  const verdict = mode === "exp" ? "exponential: the differences are not constant, but each y-value is 2 times the one before (constant ratio)."
-    : a === 0 ? (b === 0 ? "constant: every y-value is the same." : `linear: the first differences are all ${r2(d1[0])}.`)
-      : `quadratic: the second differences are all ${r2(d2[0])} = 2a.`;
+  const verdict = mode === "exp" ? t("exponential: the differences are not constant, but each y-value is 2 times the one before (constant ratio).", "exponentielle : les différences ne sont pas constantes, mais chaque valeur de y est 2 fois la précédente (rapport constant).")
+    : a === 0 ? (b === 0 ? t("constant: every y-value is the same.", "constante : toutes les valeurs de y sont égales.") : t(`linear: the first differences are all ${r2(d1[0])}.`, `linéaire : les premières différences sont toutes ${r2(d1[0])}.`))
+      : t(`quadratic: the second differences are all ${r2(d2[0])} = 2a.`, `du second degré : les deuxièmes différences sont toutes ${r2(d2[0])} = 2a.`);
   const lo = Math.min(...ys, 0), hi = Math.max(...ys, 1), pad = (hi - lo) * 0.1 + 1;
   return (
-    <WidgetCard title="Finite differences" subtitle="constant first differences → linear; constant second differences → quadratic">
+    <WidgetCard title={t("Finite differences", "Les différences finies")} subtitle={t("constant first differences → linear; constant second differences → quadratic", "premières différences constantes → linéaire; deuxièmes différences constantes → second degré")}>
       <Segmented options={[{ value: "poly", label: "y = ax² + bx + c" }, { value: "exp", label: "y = 2ˣ" }]} value={mode} onChange={setMode} />
       {mode === "poly" && (
         <Row gap={10}>
@@ -77,15 +78,15 @@ export function DiffTable({ init = [1, 0, 0] }: { init?: [number, number, number
           <tbody>
             <tr><th style={cell}>x</th>{xs.map((x) => <td key={x} style={cell}>{x}</td>)}</tr>
             <tr><th style={cell}>y</th>{ys.map((y, i) => <td key={i} style={{ ...cell, fontWeight: 700 }}>{r2(y)}</td>)}</tr>
-            <tr><th style={{ ...cell, color: C.red }}>1st diff</th><td style={cell} />{d1.map((d, i) => <td key={i} style={{ ...cell, color: C.red }}>{r2(d)}</td>)}</tr>
-            <tr><th style={{ ...cell, color: C.violet }}>2nd diff</th><td style={cell} /><td style={cell} />{d2.map((d, i) => <td key={i} style={{ ...cell, color: C.violet }}>{r2(d)}</td>)}</tr>
+            <tr><th style={{ ...cell, color: C.red }}>{t("1st diff", "1res diff.")}</th><td style={cell} />{d1.map((d, i) => <td key={i} style={{ ...cell, color: C.red }}>{r2(d)}</td>)}</tr>
+            <tr><th style={{ ...cell, color: C.violet }}>{t("2nd diff", "2es diff.")}</th><td style={cell} /><td style={cell} />{d2.map((d, i) => <td key={i} style={{ ...cell, color: C.violet }}>{r2(d)}</td>)}</tr>
           </tbody>
         </table>
       </div>
-      <Curves view={{ xmin: -1, xmax: 7, ymin: lo - pad, ymax: hi + pad }} label="Graph of the table" step={Math.max(1, Math.round((hi - lo) / 8))} fs={[{ f, color: C.violet }]}>
+      <Curves view={{ xmin: -1, xmax: 7, ymin: lo - pad, ymax: hi + pad }} label={t("Graph of the table", "Graphique de la table")} step={Math.max(1, Math.round((hi - lo) / 8))} fs={[{ f, color: C.violet }]}>
         {(X, Y) => xs.map((x, i) => dot(X, Y, x, ys[i], C.blue, undefined, i))}
       </Curves>
-      <Readout tone="green">The relation is <strong>{verdict}</strong></Readout>
+      <Readout tone="green">{t("The relation is", "La relation est")} <strong>{verdict}</strong></Readout>
     </WidgetCard>
   );
 }
@@ -191,24 +192,26 @@ export function StepGraph({ init = [2, -1, -6] }: { init?: [number, number, numb
   const [a, setA] = useState(init[0]), [h, setH] = useState(init[1]), [k, setK] = useState(init[2]);
   const [n, setN] = useState(4);
   const A = a === 0 ? 0.5 : a;
-  const pts: [number, number, string][] = [[h, k, "vertex"]];
+  const t = useT();
+  const pts: [number, number, string][] = [[h, k, t("vertex", "sommet")]];
   for (const s of [1, 2, 3]) { pts.push([h + s, k + A * s * s, ""]); pts.push([h - s, k + A * s * s, ""]); }
   const shown = pts.slice(0, n === 1 ? 1 : n === 2 ? 3 : n === 3 ? 5 : 7);
-  const steps = ["Plot the vertex \\((h,k)\\).", `From the vertex: over 1, ${A > 0 ? "up" : "down"} \\(${r2(Math.abs(A))}\\times1=${r2(Math.abs(A))}\\) (both sides).`, `Over 2, ${A > 0 ? "up" : "down"} \\(${r2(Math.abs(A))}\\times4=${r2(Math.abs(4 * A))}\\).`, `Over 3, ${A > 0 ? "up" : "down"} \\(${r2(Math.abs(A))}\\times9=${r2(Math.abs(9 * A))}\\); join with a smooth curve.`];
+  const dir = A > 0 ? t("up", "on monte de") : t("down", "on descend de");
+  const steps = [t("Plot the vertex \\((h,k)\\).", "Place le sommet \\((h,k)\\)."), `${t("From the vertex: over 1,", "À partir du sommet : de 1 sur le côté,")} ${dir} \\(${r2(Math.abs(A))}\\times1=${r2(Math.abs(A))}\\) ${t("(both sides).", "(des deux côtés).")}`, `${t("Over 2,", "De 2 sur le côté,")} ${dir} \\(${r2(Math.abs(A))}\\times4=${r2(Math.abs(4 * A))}\\).`, `${t("Over 3,", "De 3 sur le côté,")} ${dir} \\(${r2(Math.abs(A))}\\times9=${r2(Math.abs(9 * A))}\\); ${t("join with a smooth curve.", "relie les points par une courbe lisse.")}`];
   return (
-    <WidgetCard title="Graphing from vertex form" subtitle="vertex first, then the step pattern 1, 4, 9 times a">
+    <WidgetCard title={t("Graphing from vertex form", "Tracer à partir de la forme canonique")} subtitle={t("vertex first, then the step pattern 1, 4, 9 times a", "le sommet d'abord, puis les pas 1, 4, 9 multipliés par a")}>
       <Row gap={10}>
         <Slider label="a" value={a} min={-3} max={3} step={0.5} onChange={(v) => setA(v === 0 ? 0.5 : v)} color={C.blue} />
         <Slider label="h" value={h} min={-5} max={5} onChange={setH} color={C.red} />
         <Slider label="k" value={k} min={-8} max={8} onChange={setK} color={C.green} />
       </Row>
       <div style={{ textAlign: "center", fontSize: 18 }}><MathText html={`\\(y=${vertexForm(A, h, k)}\\)`} /></div>
-      <ol style={{ margin: "6px 0 6px 20px", lineHeight: 1.8 }}>{steps.slice(0, n).map((t, i) => <li key={i}><MathText html={t} /></li>)}</ol>
+      <ol style={{ margin: "6px 0 6px 20px", lineHeight: 1.8 }}>{steps.slice(0, n).map((x, i) => <li key={i}><MathText html={x} /></li>)}</ol>
       <Row>
-        <button type="button" style={btn()} onClick={() => setN(Math.max(1, n - 1))} disabled={n === 1}>Back</button>
-        <button type="button" style={btn(true)} onClick={() => setN(Math.min(4, n + 1))} disabled={n === 4}>Next step</button>
+        <button type="button" style={btn()} onClick={() => setN(Math.max(1, n - 1))} disabled={n === 1}>{t("Back", "Retour")}</button>
+        <button type="button" style={btn(true)} onClick={() => setN(Math.min(4, n + 1))} disabled={n === 4}>{t("Next step", "Étape suivante")}</button>
       </Row>
-      <Curves view={{ xmin: h - 7, xmax: h + 7, ymin: Math.min(k, k + 9 * A) - 3, ymax: Math.max(k, k + 9 * A) + 3 }} label="Step pattern" step={Math.abs(9 * A) > 20 ? 5 : 2} fs={n === 4 ? [{ f: (x) => A * (x - h) ** 2 + k, color: C.violet }] : []}>
+      <Curves view={{ xmin: h - 7, xmax: h + 7, ymin: Math.min(k, k + 9 * A) - 3, ymax: Math.max(k, k + 9 * A) + 3 }} label={t("Step pattern", "Suite de pas")} step={Math.abs(9 * A) > 20 ? 5 : 2} fs={n === 4 ? [{ f: (x) => A * (x - h) ** 2 + k, color: C.violet }] : []}>
         {(X, Y) => shown.map(([x, y, l], i) => dot(X, Y, x, y, i === 0 ? C.red : C.blue, l || `(${x}, ${r2(y)})`, i))}
       </Curves>
     </WidgetCard>
@@ -220,17 +223,18 @@ export function StepGraph({ init = [2, -1, -6] }: { init?: [number, number, numb
 export function FactoredForm({ init = [1, -2, 4] }: { init?: [number, number, number] }) {
   const [a, setA] = useState(init[0]), [r, setR] = useState(init[1]), [s, setS] = useState(init[2]);
   const A = a === 0 ? 0.5 : a, h = (r + s) / 2, k = A * (h - r) * (h - s), yint = A * r * s;
+  const t = useT();
   const br = (z: number) => (z === 0 ? "x" : `(x${z > 0 ? "-" : "+"}${Math.abs(z)})`);
   const lo = Math.min(k, yint, 0) - 3, hi = Math.max(k, yint, 0) + 3;
   return (
-    <WidgetCard title="Factored form and the zeros" subtitle="y = a(x − r)(x − s): zeros r and s, axis halfway between">
+    <WidgetCard title={t("Factored form and the zeros", "La forme factorisée et les zéros")} subtitle={t("y = a(x − r)(x − s): zeros r and s, axis halfway between", "y = a(x − r)(x − s) : les zéros r et s, et l'axe à mi-chemin")}>
       <Row gap={10}>
         <Slider label="a" value={a} min={-3} max={3} step={0.5} onChange={(v) => setA(v === 0 ? 0.5 : v)} color={C.blue} />
         <Slider label="r" value={r} min={-8} max={8} onChange={setR} color={C.red} />
         <Slider label="s" value={s} min={-8} max={8} onChange={setS} color={C.red} />
       </Row>
       <div style={{ textAlign: "center", fontSize: 18 }}><MathText html={`\\(y=${A === 1 ? "" : A === -1 ? "-" : r2(A)}${br(r)}${br(s)}\\)`} /></div>
-      <Curves view={{ xmin: Math.min(r, s) - 4, xmax: Math.max(r, s) + 4, ymin: Math.max(lo, -40), ymax: Math.min(hi, 40) }} label="Factored form" step={hi - lo > 30 ? 5 : 2} fs={[{ f: (x) => A * (x - r) * (x - s), color: C.violet }]}>
+      <Curves view={{ xmin: Math.min(r, s) - 4, xmax: Math.max(r, s) + 4, ymin: Math.max(lo, -40), ymax: Math.min(hi, 40) }} label={t("Factored form", "Forme factorisée")} step={hi - lo > 30 ? 5 : 2} fs={[{ f: (x) => A * (x - r) * (x - s), color: C.violet }]}>
         {(X, Y) => (
           <>
             {dot(X, Y, r, 0, C.red, `(${r}, 0)`, "r")}
@@ -241,8 +245,8 @@ export function FactoredForm({ init = [1, -2, 4] }: { init?: [number, number, nu
         )}
       </Curves>
       <Readout tone="green">
-        <MathText block html={`Zeros: \\(x=${r}\\) and \\(x=${s}\\) (each makes a bracket zero). Axis of symmetry halfway between: \\(x=\\dfrac{${r}+${s < 0 ? `(${s})` : s}}{2}=${r2(h)}\\).`} />
-        <MathText block html={`Vertex: substitute \\(x=${r2(h)}\\): \\(y=${r2(k)}\\). y-intercept: \\(a\\cdot r\\cdot s=${r2(yint)}\\). ${r === s ? "Equal zeros: the vertex is on the x-axis." : ""}`} />
+        <MathText block html={`${t("Zeros:", "Zéros :")} \\(x=${r}\\) ${t("and", "et")} \\(x=${s}\\) ${t("(each makes a bracket zero). Axis of symmetry halfway between:", "(chacun annule une parenthèse). L'axe de symétrie est à mi-chemin :")} \\(x=\\dfrac{${r}+${s < 0 ? `(${s})` : s}}{2}=${r2(h)}\\).`} />
+        <MathText block html={`${t("Vertex: substitute", "Sommet : on remplace")} \\(x=${r2(h)}\\): \\(y=${r2(k)}\\). ${t("y-intercept:", "Ordonnée à l'origine :")} \\(a\\cdot r\\cdot s=${r2(yint)}\\). ${r === s ? t("Equal zeros: the vertex is on the x-axis.", "Zéros égaux : le sommet est sur l'axe des x.") : ""}`} />
       </Readout>
     </WidgetCard>
   );

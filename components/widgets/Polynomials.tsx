@@ -224,7 +224,7 @@ export function SpecialPatterns({ init = "diff" }: { init?: "diff" | "square" })
         <Slider label={tr("coefficient of x", "coefficient de x")} value={p} min={1} max={5} onChange={setP} color={C.blue} />
         <Slider label={tr("number", "nombre")} value={q} min={1} max={9} onChange={setQ} color={C.red} />
       </Row>
-      <svg viewBox={`-10 -10 ${S + 120} ${S + 40}`} style={{ width: "100%", maxWidth: 420, display: "block", margin: "6px auto" }} role="img" aria-label={tr("Area diagram", "Schéma d'aires")}>
+      <svg viewBox={`-10 -20 ${S + 120} ${S + 50}`} style={{ width: "100%", maxWidth: 420, display: "block", margin: "6px auto" }} role="img" aria-label={tr("Area diagram", "Schéma d'aires")}>
         {mode === "diff" ? (
           <>
             <rect x={0} y={0} width={big} height={big} fill={C.blueSoft} stroke={C.blue} strokeWidth={2} />

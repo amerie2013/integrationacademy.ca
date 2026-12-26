@@ -1,0 +1,457 @@
+824|Résoudre des systèmes linéaires graphiquement
+825|solution (2, 4)
+826|📐 Résoudre des systèmes linéaires graphiquement
+827|<strong>Aperçu.</strong> Un <strong>système linéaire</strong> est formé de deux droites (ou plus) qui ont les mêmes variables. Sa <strong>solution</strong> est le couple {1} qui vérifie les <em>deux</em> équations — sur le graphique, c'est le point où les droites se coupent. Tu vas tracer les deux droites, lire le point d'intersection, le vérifier et reconnaître si un système a une seule solution, aucune ou une infinité
+828|Ce que signifie une solution
+829|La solution est sur les <strong>deux</strong> droites à la fois; c'est donc leur point d'intersection. Pour résoudre graphiquement : écris chaque équation sous la forme {1}, trace les deux dans le même quadrillage et lis l'endroit où elles se coupent. <strong>Vérifie</strong> toujours en substituant le point dans les deux équations
+830|La solution {1} est sur les deux droites à la fois
+831|Les trois possibilités
+832|<strong>Une solution</strong> — pentes différentes; les droites se coupent une fois
+833|<strong>Aucune solution</strong> — pentes égales, ordonnées à l'origine différentes (des droites parallèles ne se coupent jamais)
+834|<strong>Une infinité de solutions</strong> — pentes égales <em>et</em> ordonnées à l'origine égales (deux fois la même droite)
+835|Une solution, aucune solution (parallèles) et une infinité de solutions (la même droite)
+836|Avantages et limites
+837|La méthode graphique est la plus <em>visuelle</em> et montre clairement les trois cas. Sa faiblesse : il est difficile de lire des valeurs exactes quand l'intersection n'a pas des coordonnées entières — dans ce cas, utilise la substitution ou l'élimination (prochaines leçons)
+838|Change une droite jusqu'à ce que le système n'ait aucune solution. Fais ensuite coïncider les deux droites
+839|Solution : (1, 3)
+840|Solution : (2, 0)
+841|Solution : (3, 2)
+842|Aucune solution — parallèles (pentes égales)
+843|Une infinité — les deux équations donnent cette droite
+844|Un système à une seule solution
+845|Résous {1} graphiquement
+846|Les deux sont déjà sous la forme {1} — on trace chacune
+847|Elles se coupent en {1}
+848|<strong>Étape 3 (vérification) :</strong> {1} ✓ et {2} ✓
+849|la solution est {1}
+850|Lire une intersection à coordonnées entières
+851|On pose l'égalité pour trouver {1} : {2}
+852|Ensuite, {1}
+853|les droites se coupent en {1}
+854|Transformer d'abord la forme générale
+855|On réécrit chacune sous la forme {1} : {2} et {3}
+856|Aucune solution (parallèles)
+857|Pentes égales (toutes deux {1}), mais ordonnées à l'origine différentes
+858|Les droites sont parallèles et ne se coupent jamais
+859|<strong>aucune solution</strong>
+860|Une infinité de solutions (même droite)
+861|On simplifie la deuxième : {1}
+862|Les deux équations donnent la <em>même</em> droite
+863|une <strong>infinité</strong> de solutions
+864|Résous graphiquement : {1}
+865|Résous : {1}
+866|Combien de solutions {1} a-t-il?
+867|Pentes égales, ordonnées à l'origine différentes → parallèles. <em>Réponse : aucune.</em>
+868|{1} — même droite. <em>Réponse : une infinité.</em>
+869|Se tromper d'une unité en lisant l'intersection — vérifie toujours par substitution
+870|Dire que des droites parallèles ont « une solution » — des pentes égales et des ordonnées à l'origine différentes donnent <strong>aucune</strong> solution
+871|Tracer une équation sous forme générale sans d'abord isoler {1}
+872|Qu'est-ce que la solution d'un système?
+873|Le point qui est sur les deux droites — leur intersection
+874|Comment vérifier une solution?
+875|<em>On substitue le couple dans les <strong>deux</strong> équations; les deux doivent être vraies.</em>
+876|Quand n'y a-t-il aucune solution?
+877|Quand les pentes sont égales, mais les ordonnées à l'origine différentes (droites parallèles)
+878|Quand y en a-t-il une infinité?
+879|<em>Même pente <strong>et</strong> même ordonnée à l'origine — les deux équations décrivent une seule droite.</em>
+880|Pourquoi la méthode graphique peut-elle manquer de précision?
+881|Si les coordonnées de l'intersection ne sont pas entières, elles sont difficiles à lire exactement — passe à la substitution ou à l'élimination
+882|Faut-il que les deux équations soient sous la forme {1}?
+883|Ce n'est pas obligatoire, mais c'est la forme la plus facile à tracer — transforme d'abord la forme générale
+884|Une pente fractionnaire
+885|Résous graphiquement : {1} et {2}. Vérifie la réponse dans les deux équations
+886|Première droite : on part de {1}, on monte de {2} et on va de {3} vers la droite : {4}, {5}
+887|Deuxième droite : on part de {1}, on descend de {2} et on va de {3} vers la droite : {4}, {5}, {6}
+888|Les deux listes contiennent {1} : les droites se coupent là
+889|{1} ✓ et {2} ✓
+890|Deux offres d'entretien de pelouse
+891|La compagnie A demande {1} plus {2} par visite. La compagnie B demande {3} par visite, moins un crédit de bienvenue de {4}. Trace les deux et trouve quand le coût est le même
+892|Tableau : {1} : A {2}, B {3}; {4} : A {5}, B {6}; {7} : A {8}, B {9}
+893|Les droites se coupent en {1} : {2} visites coûtent {3} dans les deux cas
+894|Moins de {1} visites : B est moins chère. Plus de {2} : A est moins chère
+895|{1} visites, {2}
+896|Pose l'égalité pour trouver x
+897|intersection
+898|Où {1} et {2} se coupent-elles? Donne la coordonnée en {3}
+899|Écris la deuxième équation sous la forme y = mx + b
+900|combien?
+901|une infinité
+902|une
+903|aucune
+904|Combien de solutions a le système {1} et {2}?
+905|{1} : la même droite
+906|Substitue y = 2x
+3028|Systèmes linéaires
+3029|Un \textbf{système linéaire} est formé de deux droites considérées ensemble; sa \textbf{solution} est le point {1} qui est sur les \emph{deux} droites --- le point d'intersection
+3030|On écrit chaque droite sous la forme {1}, on trace les deux et on lit le point d'intersection
+3031|Le point d'intersection doit vérifier les \emph{deux} équations --- \textbf{vérifie} toujours en substituant
+3032|\textbf{Une solution :} les droites se coupent une fois (pentes différentes)
+3033|\textbf{Aucune solution :} droites parallèles (pentes égales, ordonnées à l'origine différentes)
+3034|\textbf{Une infinité :} la même droite (pentes \emph{et} ordonnées à l'origine égales)
+3035|Ce qu'est un système
+3036|Un \textbf{système} est formé de deux droites ensemble, et la \textbf{solution} est le point qui est sur les deux
+3037|Lire l'intersection
+3038|Trace les deux droites; l'endroit où elles se coupent est la solution, que tu vérifies dans les deux équations
+3039|Ses limites
+3040|La méthode graphique est claire, mais sa précision dépend de ta lecture — pour des solutions compliquées, il faut l'algèbre
+3041|Vérifier une solution
+3042|Vérifie que {1} est la solution du système {2} et {3}
+3043|On substitue : {1} et {2}. Le point vérifie les deux, donc {3} est la solution.⏎⟪1⟫
+3044|Tracer un système simple
+3045|Résous graphiquement : {1} et {2}
+3046|On trace les deux droites; elles se coupent en {1}. Vérification : {2} et {3}. Solution {4}.⏎⟪1⟫
+3047|Des droites plus raides
+3048|On pose l'égalité : {1}, donc {2}. Solution {3}.⏎⟪1⟫
+3049|Une équation sous forme générale
+3050|On réécrit {1} sous la forme {2}. Ensuite, {3}, {4}. Solution {5}.⏎⟪1⟫
+3051|Deux équations sous forme générale
+3052|On réécrit : {1} et {2}. Ensuite, {3}, {4}. Solution {5}.⏎⟪1⟫
+3053|Droites parallèles (aucune solution)
+3054|Les deux ont une pente de {1}, mais des ordonnées à l'origine différentes, donc les droites sont parallèles et ne se coupent jamais --- \textbf{aucune solution}.⏎⟪1⟫
+3055|Même droite (une infinité)
+3056|Résous : {1} et {2}
+3057|On transforme {1}. C'est la \emph{même} droite, donc il y a une \textbf{infinité de solutions}
+3058|les deux droites
+3059|Une application
+3060|Le gym A demande 5~\$ par visite : {1}. Le gym B demande 4~\$ plus 3~\$ par visite : {2}. Quand les coûts sont-ils égaux?
+3061|{1} visites, et {2}.⏎⟪1⟫
+3062|Résoudre et classer (plus difficile)
+3063|Résous et classe : {1} et {2}
+3064|On transforme la première : {1}. Elle est identique à la deuxième équation, donc le système a une \textbf{infinité de solutions} (droites confondues)
+3065|Vérifie si {1} est la solution de {2} et {3}
+3066|Réécris {1} et {2} sous la forme {3}, puis résous graphiquement
+3067|Combien de solutions a le système {1}, {2}? Explique
+3068|Combien de solutions a {1}, {2}? Explique
+3069|Un taxi demande 3~\$ plus 2~\$/km : {1}. Un autre demande 5~\$/km : {2}. Quand les coûts sont-ils égaux?
+3070|Sans tracer, décide si {1} est la solution de {2} et {3}
+3071|Deux droites ont une pente de {1}. L'une passe par {2}; décris le nombre de solutions si l'autre passe par (a)~{3} et (b)~{4}
+3072|{1}, {2} --- oui, {3} est la solution
+3073|Aucune --- pentes égales, ordonnées à l'origine différentes (parallèles)
+3074|Une infinité --- {1} se simplifie en {2} (même droite)
+3075|{1} km, coût {2}
+3076|{1}, {2} --- oui
+3077|(a)~même droite {1} une infinité; (b)~parallèles {2} aucune solution
+3078|Une intersection entre les lignes du quadrillage
+3079|Résous {1} et {2} graphiquement, puis trouve le point exact par l'algèbre
+3080|Formes pente-ordonnée à l'origine : {1} et {2}
+3081|Le graphique montre une intersection près de {1}. Pour être exact, on pose l'égalité des côtés droits : {2}
+3082|On multiplie par {1} : {2}, donc {3} et {4}
+3083|Faire en sorte qu'il n'y ait aucune solution
+3084|Pour quelle valeur de {1} le système {2} et {3} n'a-t-il aucune solution?
+3085|Aucune solution veut dire des pentes égales et des ordonnées à l'origine différentes
+3086|Première droite : {1}, donc {2}
+3087|Deuxième droite : {1}, donc {2}
+3088|On pose l'égalité des pentes : {1}, donc {2}
+3089|Les ordonnées à l'origine {1} et {2} sont différentes, donc les droites sont parallèles
+3090|Résous graphiquement : {1} et {2}. Vérifie ta réponse
+3091|Sans tracer, dis combien de solutions a chaque système : (a) {1}, {2}; (b) {3}, {4}; (c) {5}, {6}
+3092|(a) aucune (b) une infinité (c) une
+3093|Écris le système que montre le graphique, ainsi que sa solution
+3094|Les droites {1} et {2} se coupent en {3}. Trouve {4} et {5}
+3095|Les trois droites {1}, {2} et {3} forment un triangle. Trouve ses sommets et son aire
+3096|{1}, {2}, {3}; aire {4}
+4501|Vérifie que {1} est la solution de {2}, {3}
+4502|Deux droites ont la même ordonnée à l'origine, mais des pentes différentes. Combien de solutions a le système? Explique
+4503|Crée un système linéaire dont la seule solution est {1}
+4504|Explique pourquoi deux droites parallèles donnent un système sans solution
+4505|Décris une limite de la résolution graphique d'un système
+4506|Le gym A demande 20 dollars d'inscription plus 5 dollars par visite; le gym B demande 9 dollars par visite, sans inscription. Écris les équations des coûts et trouve quand ils sont égaux
+4507|Le graphique montre la distance entre un refuge et deux randonneurs. Écris une équation pour chaque droite, trouve quand et où ils se rencontrent, et explique ce que les pentes disent de chaque personne
+4508|Distance à partir du refuge
+4509|Voici quatre droites : {1}, {2}, {3} et {4}. Trouve les quatre sommets de la figure qu'elles délimitent, nomme cette figure et trouve son aire. Explique pourquoi deux des droites ne se coupent jamais
+4510|Quatre droites qui délimitent une figure
+4511|Ana
+4512|Ben
+5655|Résous le système {1} et {2}. Donne le point
+5656|{1} donne {2}, {3} et {4}
+5657|Quelle est la solution du système du graphique?
+5658|Les droites se coupent en {1}, qui vérifie à la fois {2} et {3}
+5659|{1} donne {2}. Des pentes égales veulent dire {3}, et les ordonnées à l'origine sont différentes
+5660|{1} donne {2}. Les droites sont les mêmes
+5661|exactement une
+5662|exactement deux
+5663|Deux droites se coupent en {1}. L'une d'elles est {2}. Trouve {3}
+5664|Quel système a pour solution {1}?
+5665|{1} et {2}. Chacun des autres systèmes échoue dans au moins une équation
+5666|Le graphique montre les coûts de deux gyms. Pour combien de visites le coût est-il le même?
+5667|Quelle est la valeur de {1} dans la solution de {2} et {3}?
+5668|Si deux droites ont des pentes différentes, elles peuvent avoir la même ordonnée à l'origine et quand même avoir exactement une solution
+5669|Elles se coupent à cette ordonnée à l'origine commune et nulle part ailleurs
+5670|Quels systèmes n'ont aucune solution?
+5671|Les droites du premier et du troisième système sont parallèles. Le deuxième donne une seule droite, et celles du dernier se coupent en {1}
+5672|Les droites {1}, {2} et l'axe des {3} délimitent un triangle. Quelle est son aire?
+5673|Les sommets sont {1}, {2} et {3} : {4}
+5674|Dans le graphique, on déplace la droite verte tout droit vers le haut jusqu'à ce qu'elle passe par {1}. Quelle est la coordonnée en {2} du nouveau point d'intersection?
+5675|Bleue : {1}. La droite déplacée est {2}. {3} donne {4}
+5676|Où {1} et {2} se coupent-elles? Donne le point
+5677|On additionne les équations : {1}, donc {2}. Ensuite, {3} donne {4}
+5678|Le système {1} et {2} a une infinité de solutions. Trouve {3}
+5679|Le graphique d'un système montre une intersection près de {1}. Quelle est la meilleure étape suivante?
+5680|Un graphique donne une estimation. L'algèbre donne le point exact
+5681|Dire qu'il n'y a aucune solution
+5682|Arrondir à {1} et arrêter
+5683|Utiliser une seule équation pour vérifier
+5684|Résoudre par l'algèbre et vérifier dans les deux équations
+5685|La droite 1 passe par {1} et {2}. La droite 2 passe par {3} et {4}. Quelle est la coordonnée en {5} de leur point d'intersection?
+5686|Droite 1 : {1}. Droite 2 : {2}. {3}, donc {4}
+5687|Une voiture bleue et une voiture verte roulent sur la même route. Après combien d'heures la voiture verte rattrape-t-elle l'autre?
+5688|Les droites {1} et {2} se coupent en {3}. Trouve {4}
+5689|Deux droites différentes passent toutes deux par {1} et {2}. Que peut-on conclure?
+5690|Une seule droite passe par deux points donnés, donc deux droites différentes ne peuvent pas avoir les deux en commun
+5691|C'est impossible
+5692|Elles sont parallèles
+5693|Leurs pentes sont opposées
+5694|Elles se coupent seulement en {1}
+5695|Résous {1}, {2} : la solution est ___
+5696|Deux droites peuvent avoir exactement deux solutions
+5697|La méthode graphique donne toujours des solutions non entières exactes
+5698|La méthode graphique est approximative pour les valeurs non entières
+5699|Pour quel {1} est-ce que {2} et {3} se coupent?
+5700|Quelles méthodes permettent de résoudre un système linéaire?
+5701|la méthode graphique
+5702|la substitution
+5703|l'élimination
+5704|seulement deviner
+5705|Pour {1}, {2} (solution {3}), lesquels sont vrais?
+5706|{1} est sur les deux
+5707|La solution d'un système est l'endroit où les graphiques se coupent
+5708|Associe chaque type de système à son nombre de solutions
+5709|droites sécantes
+5710|droites parallèles
+5711|la même droite
+5712|infinité
+5713|Si deux droites ont des pentes différentes, elles se coupent exactement une fois
+5714|Résous {1}, {2} : trouve {3}
+5715|Où {1} coupe-t-elle {2}?
+5716|{1} et {2} se coupent au point ___
+5717|Deux droites qui ne se coupent jamais sont :
+5718|perpendiculaires
+5719|sécantes
+5720|{1} et {2} sont la même droite
+5721|Quels systèmes ont une infinité de solutions?
+5722|Lesquels décrivent un système sans solution?
+5723|pentes égales, ordonnées à l'origine différentes
+5724|Où {1} et {2} se coupent-elles?
+5725|Pour {1} et {2}, lesquels sont vrais?
+5726|elles se coupent
+5727|solution {1}
+5728|les pentes sont différentes
+5729|elles sont parallèles
+5730|{1} et {2} se coupent en {3} ___
+5731|Si deux droites se coupent en un point, le système a :
+5732|une solution
+5733|aucune solution
+5734|deux solutions
+5735|{1} et {2} ont :
+5736|deux
+5737|Le point {1} est une solution s'il :
+5738|vérifie les deux équations
+5739|vérifie une seule équation
+5740|est sur l'axe des {1}
+5741|a {1}
+5742|Quels systèmes ont exactement une solution?
+5743|pentes différentes
+5744|Deux droites qui ont la même équation ont ___ solutions
+5745|Quels points sont des solutions de {1}?
+5746|Des droites parallèles donnent un système sans solution
+5747|Résous graphiquement : {1}, {2}
+5748|Associe chaque système à sa solution
+5749|La solution d'un système est le point qui :
+5750|est sur les deux droites
+5751|est sur une seule droite
+5752|est l'ordonnée à l'origine
+5753|est l'origine
+907|Résoudre par substitution
+908|remplacer y
+909|revenir
+910|🔁 Résoudre par substitution
+911|<strong>Aperçu.</strong> La substitution donne une réponse <em>exacte</em>, sans graphique. L'idée : isoler une variable dans une équation, puis substituer cette expression dans l'<strong>autre</strong> équation pour qu'il ne reste qu'une variable. C'est la meilleure méthode quand une variable est déjà seule ou a un coefficient de {1}
+912|La méthode, étape par étape
+913|Isole une variable dans une équation (choisis la plus facile)
+914|Substitue cette expression dans l'<strong>autre</strong> équation
+915|Résous l'équation à une variable obtenue
+916|Substitue de nouveau pour trouver la deuxième variable
+917|Vérifie le couple dans les deux équations de départ
+918|Les graphiques ci-dessous confirment chaque réponse — la substitution trouve le point d'intersection exact que montrent les droites
+919|On isole une variable dans une équation, on la remplace dans l'autre, on résout, puis on revient
+920|Aucune solution ou une infinité de solutions
+921|Si les variables s'annulent et qu'il reste un énoncé <strong>faux</strong> (comme {1}), il n'y a <strong>aucune solution</strong> (droites parallèles). S'il reste un énoncé <strong>vrai</strong> (comme {2}), il y a une <strong>infinité</strong> de solutions (la même droite)
+922|À gauche : des droites parallèles donnent une ligne fausse comme {1}. À droite : une seule droite donne une ligne vraie comme {2}
+923|Avance une étape à la fois. Dis ce qui vient ensuite avant d'appuyer sur le bouton
+924|Solution : (2, 5)
+925|Solution : (4, 1)
+926|Solution : (3, 4)
+927|−1 = 4 est faux → aucune solution (parallèles)
+928|Une variable déjà isolée
+929|{1} est seul — on substitue dans la deuxième : {2}
+930|On substitue de nouveau : {1}
+931|Substituer, puis développer avec soin
+932|On substitue {1} : {2}
+933|Isoler d'abord
+934|On isole {1} dans la deuxième : {2}
+935|On substitue dans la première : {1}
+936|Isoler x à la place
+937|{1} est isolé — on substitue : {2}
+938|Une contradiction → aucune solution
+939|{1} — faux
+940|l'énoncé est impossible → <strong>aucune solution</strong> (droites parallèles)
+941|{1} — toujours vrai. <em>Réponse : une infinité.</em>
+942|Substituer dans la <em>même</em> équation que celle où tu as isolé la variable — utilise toujours l'<strong>autre</strong>
+943|Faire des erreurs de signe en distribuant dans les parenthèses, p. ex. {1}
+944|Trouver une variable et oublier de trouver la deuxième
+945|Quand la substitution est-elle la meilleure méthode?
+946|Quand une variable est déjà isolée ou a un coefficient de 1
+947|Quelle est la première étape?
+948|Isoler une variable dans une équation
+949|Que faire après avoir trouvé une variable?
+950|On la substitue dans l'une des équations pour trouver l'autre
+951|Que veut dire {1}?
+952|Une égalité toujours vraie — une infinité de solutions (la même droite)
+953|Une contradiction — aucune solution (droites parallèles)
+954|Faut-il quand même vérifier la réponse?
+955|Oui — substitue le couple dans les deux équations de départ
+956|Isoler x, puis substituer
+957|Résous {1} et {2} par substitution
+958|Dans la deuxième équation, {1} a un coefficient de {2} : {3}
+959|{1}. On substitue de nouveau : {2}
+960|Des billets de cinéma
+961|Un cinéma a vendu {1} billets pour {2}. Un billet d'adulte coûte {3} et un billet d'élève, {4}. Combien de billets de chaque sorte a-t-il vendus?
+962|Soit {1} = adultes, {2} = élèves : {3} et {4}
+963|On isole : {1}
+964|{1} adultes, {2} élèves
+965|Remplace y dans la deuxième équation
+966|substituer
+967|Résous {1} et {2}. Donne {3}
+968|isoler
+969|a = 2b + 5 et a + b = 41
+970|Un nombre est de {1} de plus que le double d'un autre. Leur somme est {2}. Quel est le plus grand nombre?
+3097|La \textbf{substitution} permet de résoudre un système par l'algèbre : on isole une variable, puis on la remplace dans l'autre équation
+3098|\textbf{Isole} une variable (c'est plus facile quand un coefficient est {1})
+3099|\textbf{Substitue} cette expression dans l'\emph{autre} équation et trouve une variable
+3100|\textbf{Substitue de nouveau} pour trouver l'autre variable; écris la réponse sous la forme {1}
+3101|Un énoncé vrai comme {1} veut dire une \textbf{infinité} de solutions; un énoncé faux comme {2} veut dire \textbf{aucune}
+3102|L'idée
+3103|La \textbf{substitution} consiste à isoler une variable dans une équation, puis à la remplacer dans l'autre équation
+3104|Les étapes
+3105|Isole une variable, substitue dans la deuxième équation, résous, puis substitue de nouveau pour trouver l'autre
+3106|Quand elle convient
+3107|La substitution est plus facile quand une variable a déjà un coefficient de {1}
+3108|On substitue {1} : {2}, donc {3}. Solution {4}
+3109|Substituer et simplifier
+3110|{1}, {2}. Solution {3}
+3111|Isoler dans {1}
+3112|À partir de la première, {1}. Ensuite, {2}, {3}. Solution {4}
+3113|Des coefficients plus grands
+3114|{1}. Ensuite, {2}, {3}. Solution {4}
+3115|Une infinité de solutions
+3116|{1}. Toujours vrai {2} \textbf{une infinité de solutions}
+3117|Aucune solution
+3118|{1}. Faux {2} \textbf{aucune solution}
+3119|Problème en mots
+3120|La somme de deux nombres est {1} et leur différence est {2}. Trouve-les
+3121|{1}, {2}. À partir de la deuxième, {3}; ensuite, {4}, {5}. Les nombres sont {6} et {7}
+3122|4 de plus
+3123|Plusieurs étapes avec vérification (plus difficile)
+3124|{1}. Ensuite, {2}, {3}. Vérification : {4}, {5}. Solution {6}
+3125|Résous par substitution : {1} et {2}
+3126|Résous : {1} et {2}. Combien de solutions y a-t-il?
+3127|La somme de deux nombres est {1}, et l'un est le double de l'autre. Trouve-les
+3128|Un pot de {1} pièces de 10 cents et de 25 cents contient 2.10~\$. Combien y a-t-il de pièces de chaque sorte?
+3129|{1} : une infinité de solutions
+3130|{1} : aucune solution
+3131|Isoler, puis surveiller les fractions
+3132|On isole {1} dans la première équation : {2}, donc {3}
+3133|On substitue dans la deuxième : {1}
+3134|On multiplie chaque terme par {1} : {2}
+3135|On développe et on regroupe : {1}, donc {2} et {3}
+3136|On revient : {1}
+3137|Trouver les constantes manquantes
+3138|Le système {1} et {2} a pour solution {3}. Trouve {4} et {5}
+3139|On substitue {1}, {2} dans les deux : {3} et {4}
+3140|À partir de la première, {1}
+3141|On développe et on résout : {1}, donc {2} et {3}
+3142|Vérification dans {1} : {2}
+3143|substituer
+3144|isoler b
+3145|Pour quelle valeur de {1} est-ce que {2} et {3} ont une infinité de solutions? Que se passe-t-il pour toute autre valeur de {4}?
+3146|{1}; toute autre valeur ne donne aucune solution
+3147|Le périmètre du rectangle est de {1} cm, et sa longueur {2} est de {3} cm de plus que sa largeur {4}. Trouve {5} et {6}
+3148|Les angles d'un triangle mesurent {1}, {2} et {3} degrés, et {4} est de {5} de plus que le double de {6}. Trouve les trois angles
+3149|{1}, {2} et {3} degrés
+4513|Résous par substitution : {1}, {2}
+4514|Résous : {1}, {2}
+4515|Dans le système {1}, {2}, quelle variable est la plus facile à substituer, et pourquoi?
+4516|En résolvant un système, tu arrives à {1}. Qu'est-ce que cela t'apprend sur les droites? Et {2}?
+4517|Crée un système qu'il vaut mieux résoudre par substitution que par élimination, et explique ton choix
+4518|Décris dans l'ordre les étapes de la méthode de substitution
+4519|Explique pourquoi il faut substituer dans l'*autre* équation, et non dans celle où tu as isolé la variable
+4520|La somme de deux nombres est {1} et l'un est le double de l'autre. Utilise la substitution pour les trouver
+4521|La longueur d'un rectangle est de {1} de plus que sa largeur et son périmètre est {2}. Écris un système et résous-le par substitution
+4522|Deux angles forment un angle plat. L'un mesure {1} degrés de moins que le double de l'autre. Écris un système, résous-le par substitution et vérifie les deux conditions
+4523|Deux angles sur une droite
+4524|Le graphique montre {1} et {2}. Lis le point d'intersection, puis prouve-le par substitution. Change ensuite seulement le nombre {3} pour que les droites se coupent sur l'axe des {4}
+4525|Un système à résoudre
+5754|Résous {1} et {2}. Donne le point
+5755|Résous {1} et {2}. Que vaut {3}?
+5756|{1}, donc {2}, {3}, {4} et {5}
+5757|Le rectangle a un périmètre de {1}. Quelle est la valeur de {2}?
+5758|Après avoir substitué {1} dans {2}, quelle équation est correcte?
+5759|{1} donne {2}, donc {3} et {4}
+5760|Pour quelle valeur de {1} est-ce que {2} et {3} ont une infinité de solutions?
+5761|La substitution donne la ligne {1}. À quoi ressemble le graphique du système?
+5762|Une ligne vraie sans variable veut dire que chaque point de la droite est une solution
+5763|deux droites qui se coupent en {1}
+5764|une droite verticale et une droite horizontale
+5765|une seule droite tracée deux fois
+5766|deux droites parallèles
+5767|Les angles {1} et {2} forment un angle droit, et {3} mesure {4} de moins que le triple de {5}. Que vaut {6}, en degrés?
+5768|Si tu isoles {1} dans la première équation, tu dois le substituer dans la deuxième équation
+5769|Substituer dans la même équation donne seulement une ligne vraie comme {1}
+5770|Les droites {1} et {2} se coupent au point du graphique. Trouve {3}
+5771|Le point est {1} : {2} donne {3}
+5772|Quels systèmes ont pour solution {1}?
+5773|Dans le troisième système, {1}, et non {2}
+5774|Résous {1} et {2} quand {3}. Que vaut {4}?
+5775|Dans le schéma en bandes, {1} et {2} sont les longueurs de deux planches en cm. Quelle est la longueur de la plus longue planche?
+5776|{1} et {2} : {3}, {4} et {5}
+5777|Résous {1} et {2}. Donne le point sous forme de fractions
+5778|(\frac{1}{2},0)
+5779|Quelle première étape évite les fractions pour {1} et {2}?
+5780|Le coefficient de {1} dans la deuxième équation est {2} : {3}
+5781|Isoler {1} dans la première équation
+5782|Isoler {1} dans la deuxième équation
+5783|Après la substitution, un énoncé vrai comme {1} veut dire :
+5784|une infinité de solutions
+5785|une erreur
+5786|Dans quelles équations est-il le plus facile d'isoler une variable?
+5787|Si la substitution donne {1}, il y a exactement une solution
+5788|Résous {1}, {2}
+5789|La substitution remplace une variable par une expression
+5790|Résous {1}, {2} : solution ___
+5791|On peut résoudre un système par substitution ou par élimination
+5792|Il faut substituer dans la même équation que celle où on a isolé la variable
+5793|On substitue dans l'AUTRE équation
+5794|Deux nombres : somme {1}, différence {2}. Le plus grand est :
+5795|plus grand
+5796|plus petit
+5797|La résolution de {1}, {2} donne {3}
+5798|La substitution convient le mieux quand :
+5799|une variable est déjà isolée
+5800|un coefficient est {1}
+5801|les deux termes sont {1}
+5802|Lesquelles isolent correctement une variable?
+5803|un {1}
+5804|Deux nombres ont pour somme {1}, et l'un est le double de l'autre : les nombres sont ___
+5805|20 et 10
+5806|10 et 20
+5807|Première étape de la substitution pour {1}, {2} :
+5808|remplacer {1} par {2}
+5809|additionner les équations
+5810|les tracer
+5811|diviser par 2
+5812|Résous {1}, {2} : {3} ___
+5813|Isole {1} dans {2} :
+5814|Associe chaque système à son nombre de solutions
+5815|Résous {1}, {2}. Lesquels sont vrais?
+5816|Après la substitution, un énoncé faux comme {1} veut dire :
+5817|Lesquelles isolent correctement {1} comme première étape?
