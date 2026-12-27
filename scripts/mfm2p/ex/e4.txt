@@ -1,0 +1,371 @@
+#4.1
+@1
+>Write the conversion fact: $1$ m $=100$ cm.||Écris le facteur de conversion : $1$ m $=100$ cm.
+>A centimetre is smaller than a metre, so we need more of them: multiply.||Un centimètre est plus petit qu'un mètre, donc il en faut plus : multiplie.
+=3.5*100 &= 350
+?The number got bigger because the unit got smaller. Going back:||Le nombre a augmenté parce que l'unité est plus petite. Dans l'autre sens :
+=350\div100 &= 3.5\ok
+!$350$ cm
+@2
+>Write the conversion fact: $1$ L $=1000$ mL.||Écris le facteur de conversion : $1$ L $=1000$ mL.
+>A litre is larger than a millilitre, so we need fewer of them: divide.||Un litre est plus grand qu'un millilitre, donc il en faut moins : divise.
+=2500\div1000 &= 2.5
+?The number got smaller because the unit got bigger. Going back:||Le nombre a diminué parce que l'unité est plus grande. Dans l'autre sens :
+=2.5*1000 &= 2500\ok
+!$2.5$ L
+@3
+>Write the conversion fact: $1$ ft $=12$ in.||Écris le facteur de conversion : $1$ pi $=12$ po.
+>An inch is smaller than a foot, so we need more of them: multiply.||Un pouce est plus petit qu'un pied, donc il en faut plus : multiplie.
+=5*12 &= 60
+?The number got bigger because the unit got smaller. Going back:
+=60\div12 &= 5\ok
+!$60$ in||$60$ po
+@4
+>Write the conversion fact between the two systems: $1$ in $=2.54$ cm.||Écris le facteur de conversion entre les deux systèmes : $1$ po $=2.54$ cm.
+>A centimetre is smaller than an inch, so we need more of them: multiply.||Un centimètre est plus petit qu'un pouce, donc il en faut plus : multiplie.
+=10*2.54 &= 25.4
+?The number got bigger because the unit got smaller. Going back:
+=25.4\div2.54 &= 10\ok
+!$25.4$ cm
+@5
+>Write the conversion fact between the two systems: $1$ mile $\approx1.6$ km.||Écris le facteur de conversion entre les deux systèmes : $1$ mille $\approx1.6$ km.
+>A mile is larger than a kilometre, so we need fewer of them: divide.||Un mille est plus grand qu'un kilomètre, donc il en faut moins : divise.
+=8\div1.6 &= 5
+?The number got smaller because the unit got bigger. Going back:
+=5*1.6 &= 8\ok
+!About $5$ miles||Environ $5$ milles
+@6
+>Write the conversion fact: $1$ km $=1000$ m.||Écris le facteur de conversion : $1$ km $=1000$ m.
+>A metre is smaller than a kilometre, so we need more of them: multiply.||Un mètre est plus petit qu'un kilomètre, donc il en faut plus : multiplie.
+=4.2*1000 &= 4200
+?The number got bigger because the unit got smaller. Going back:
+=4200\div1000 &= 4.2\ok
+!$4200$ m
+@7
+>Write the conversion fact: $1$ yd $=3$ ft.||Écris le facteur de conversion : $1$ vg $=3$ pi.
+>A foot is smaller than a yard, so we need more of them: multiply.||Un pied est plus petit qu'une verge, donc il en faut plus : multiplie.
+=3*3 &= 9
+?The number got bigger because the unit got smaller. Going back:
+=9\div3 &= 3\ok
+!$9$ ft||$9$ pi
+@8
+>Write the conversion fact between the two systems: $1$ kg $\approx2.2$ lb.||Écris le facteur de conversion entre les deux systèmes : $1$ kg $\approx2.2$ lb.
+>A pound is smaller than a kilogram, so we need more of them: multiply.||Une livre est plus petite qu'un kilogramme, donc il en faut plus : multiplie.
+=5*2.2 &= 11
+?The number got bigger because the unit got smaller. Going back:
+=11\div2.2 &= 5\ok
+!About $11$ lb||Environ $11$ lb
+@9
+>Write the conversion fact between the two systems: $1$ mile $\approx1.6$ km.
+>A kilometre is smaller than a mile, so we need more of them: multiply.||Un kilomètre est plus petit qu'un mille, donc il en faut plus : multiplie.
+=12*1.6 &= 19.2
+?Estimate: $10$ miles is about $16$ km and $2$ miles is about $3.2$ km. Together:||Estime : $10$ milles font environ $16$ km et $2$ milles font environ $3.2$ km. Ensemble :
+=16+3.2 &= 19.2\ok
+!About $19.2$ km||Environ $19.2$ km
+#4.2
+@1
+>Define the dimensions: $l=4$, $w=3$, $h=2$.||Définis les dimensions : $l=4$, $w=3$, $h=2$.
+>A box has three pairs of equal faces. Write the whole formula and substitute all the values at once.||Une boîte a trois paires de faces égales. Écris la formule complète et substitue toutes les valeurs en même temps.
+=SA &= 2(lw+lh+wh) \\ &= 2(4*3+4*2+3*2) \\ &= 2(12+8+6) \\ &= 2(26) \\ &= 52
+?Add the six faces one by one.||Additionne les six faces une par une.
+=12+12+8+8+6+6 &= 52\ok
+!$SA=52\sq$
+@2
+>Define the dimension: every edge is $s=5$.||Définis la dimension : chaque arête mesure $s=5$.
+>A cube has $6$ equal square faces, each of area $s^2$.||Un cube a $6$ faces carrées égales, chacune d'aire $s^2$.
+=SA &= 6s^2 \\ &= 6(5)^2 \\ &= 6(25) \\ &= 150
+?Use the box formula with all three dimensions equal to $5$.||Utilise la formule de la boîte avec les trois dimensions égales à $5$.
+=2(5*5+5*5+5*5) &= 2(75) = 150\ok
+!$SA=150\sq$
+@3
+>Define the dimensions: $r=3$, $h=10$.||Définis les dimensions : $r=3$, $h=10$.
+>The net is two circles and one rectangle whose length is the circumference. Write the whole formula and substitute.||Le développement est formé de deux cercles et d'un rectangle dont la longueur est la circonférence. Écris la formule complète et substitue.
+=SA &= 2\pi r^2+2\pi rh \\ &= 2\pi(3)^2+2\pi(3)(10) \\ &= 18\pi+60\pi \\ &= 78\pi \\ &\approx 245.0
+?Estimate with $\pi\approx3$: $78*3=234$, which is close to $245.0$.||Estime avec $\pi\approx3$ : $78*3=234$, ce qui est proche de $245.0$.
+!$SA=78\pi\approx245.0\sq$
+@4
+>Define the dimensions: the triangle has sides $3$, $4$, $5$ and the prism has length $10$. The legs $3$ and $4$ are the base and height of the triangle.||Définis les dimensions : le triangle a des côtés de $3$, $4$, $5$ et le prisme a une longueur de $10$. Les cathètes $3$ et $4$ sont la base et la hauteur du triangle.
+>Two triangular ends plus three rectangles. The three rectangles together make one rectangle: perimeter times length.||Deux bouts triangulaires et trois rectangles. Les trois rectangles ensemble forment un seul rectangle : périmètre fois longueur.
+=SA &= 2*\tfrac12bh+(a+b+c)L \\ &= 2*\tfrac12(3)(4)+(3+4+5)(10) \\ &= 12+120 \\ &= 132
+?Add the five faces one by one.||Additionne les cinq faces une par une.
+=6+6+30+40+50 &= 132\ok
+!$SA=132\sq$
+@5
+>Define the dimensions: the base is $4$ by $4$ and the height is $3$. There is no top, so there are only five faces.||Définis les dimensions : la base mesure $4$ sur $4$ et la hauteur est $3$. Il n'y a pas de couvercle, donc il y a seulement cinq faces.
+>Add one base and four equal sides.||Additionne une base et quatre côtés égaux.
+=SA &= lw+4(wh) \\ &= 4*4+4(4*3) \\ &= 16+48 \\ &= 64
+?Take the closed box and remove the top.||Prends la boîte fermée et enlève le couvercle.
+=2(4*4+4*3+4*3)-16 &= 80-16 = 64\ok
+!$SA=64\sq$
+@6
+>Define the dimension: every edge is $s=4$.
+>A cube has $6$ equal square faces, each of area $s^2$.
+=SA &= 6s^2 \\ &= 6(4)^2 \\ &= 6(16) \\ &= 96
+?Use the box formula with all three dimensions equal to $4$.
+=2(4*4+4*4+4*4) &= 2(48) = 96\ok
+!$SA=96\sq$
+@7
+>Define the dimensions: $r=2$, $h=5$.
+>Write the whole formula, two circles plus the curved side, and substitute.||Écris la formule complète, deux cercles plus la surface courbe, et substitue.
+=SA &= 2\pi r^2+2\pi rh \\ &= 2\pi(2)^2+2\pi(2)(5) \\ &= 8\pi+20\pi \\ &= 28\pi \\ &\approx 88.0
+?The exact answer keeps $\pi$; the decimal is rounded. Factored form gives the same value.||La réponse exacte garde $\pi$; le nombre décimal est arrondi. La forme factorisée donne la même valeur.
+=2\pi(2)(2+5) &= 28\pi\ok
+!$SA=28\pi\approx88.0\sq$
+@8
+>Define the dimensions: $r=3$, $h=7$. "Lateral" means the curved side only, without the two circles.||Définis les dimensions : $r=3$, $h=7$. « Latérale » veut dire la surface courbe seulement, sans les deux cercles.
+>Unrolled, the curved side is a rectangle: circumference by height.||Déroulée, la surface courbe est un rectangle : circonférence sur hauteur.
+=A &= 2\pi rh \\ &= 2\pi(3)(7) \\ &= 42\pi \\ &\approx 131.9
+?The rectangle is about $18.85$ by $7$.||Le rectangle mesure environ $18.85$ sur $7$.
+=18.85*7 &\approx 131.9\ok
+!$A=42\pi\approx131.9\sq$
+@9
+>Define the dimensions: the triangle has base $6$, height $4$ and equal sides $5$; the prism has length $12$.||Définis les dimensions : le triangle a une base de $6$, une hauteur de $4$ et des côtés égaux de $5$; le prisme a une longueur de $12$.
+>Two triangular ends plus three rectangles. The three rectangles together make one rectangle: perimeter times length.
+=SA &= 2*\tfrac12bh+(a+b+c)L \\ &= 2*\tfrac12(6)(4)+(5+6+5)(12) \\ &= 24+192 \\ &= 216
+?Add the five faces one by one.
+=12+12+72+60+60 &= 216\ok
+!$SA=216\sq$
+#4.3
+@1
+>Define the dimensions: $l=4$, $w=3$, $h=2$.
+>Volume is the area of the base times the height. Write the whole formula and substitute.||Le volume est l'aire de la base fois la hauteur. Écris la formule complète et substitue.
+=V &= lwh \\ &= (4)(3)(2) \\ &= 24
+?One layer holds $4*3=12$ unit cubes, and there are $2$ layers.||Une couche contient $4*3=12$ cubes unitaires, et il y a $2$ couches.
+=12+12 &= 24\ok
+!$V=24\cu$
+@2
+>Define the dimension: every edge is $s=5$.
+>Length, width and height are all $s$.||La longueur, la largeur et la hauteur sont toutes égales à $s$.
+=V &= s^3 \\ &= 5^3 \\ &= 5*5*5 \\ &= 125
+?One layer holds $5*5=25$ unit cubes, and there are $5$ layers.
+=25*5 &= 125\ok
+!$V=125\cu$
+@3
+>Define the dimensions: $r=3$, $h=10$.
+>The base is a circle of area $\pi r^2$. Multiply it by the height.||La base est un cercle d'aire $\pi r^2$. Multiplie-la par la hauteur.
+=V &= \pi r^2h \\ &= \pi(3)^2(10) \\ &= \pi(9)(10) \\ &= 90\pi \\ &\approx 282.7
+?Estimate with $\pi\approx3$: $90*3=270$, which is close to $282.7$.
+!$V=90\pi\approx282.7\cu$
+@4
+>Define the values: the base is a triangle of area $B=6$, and the length of the prism is $h=10$.||Définis les valeurs : la base est un triangle d'aire $B=6$, et la longueur du prisme est $h=10$.
+>For any prism, volume is the area of the base times the length.||Pour tout prisme, le volume est l'aire de la base fois la longueur.
+=V &= Bh \\ &= (6)(10) \\ &= 60
+?Divide back: volume over length must give the area of the base.||Divise pour vérifier : le volume divisé par la longueur doit donner l'aire de la base.
+=\f{60}{10} &= 6\ok
+!$V=60\cu$
+@5
+>Define the dimensions: $r=2$ m, $h=5$ m.||Définis les dimensions : $r=2$ m, $h=5$ m.
+>The base is a circle of area $\pi r^2$. Multiply it by the height.
+=V &= \pi r^2h \\ &= \pi(2)^2(5) \\ &= \pi(4)(5) \\ &= 20\pi \\ &\approx 62.8
+?Estimate with $\pi\approx3$: $20*3=60$, which is close to $62.8$. Metres times metres times metres gives m³.||Estime avec $\pi\approx3$ : $20*3=60$, ce qui est proche de $62.8$. Des mètres fois des mètres fois des mètres donnent des m³.
+!$V=20\pi\approx62.8\u{m}^3$
+@6
+>Define the dimensions: $l=6$, $w=2$, $h=3$.
+>Volume is the area of the base times the height. Write the whole formula and substitute.
+=V &= lwh \\ &= (6)(2)(3) \\ &= 36
+?One layer holds $6*2=12$ unit cubes, and there are $3$ layers.
+=12*3 &= 36\ok
+!$V=36\cu$
+@7
+>Define the dimension: every edge is $s=4$.
+>Length, width and height are all $s$.
+=V &= s^3 \\ &= 4^3 \\ &= 4*4*4 \\ &= 64
+?One layer holds $4*4=16$ unit cubes, and there are $4$ layers.
+=16*4 &= 64\ok
+!$V=64\cu$
+@8
+>Define the dimensions: $r=5$, $h=4$.
+>The base is a circle of area $\pi r^2$. Multiply it by the height.
+=V &= \pi r^2h \\ &= \pi(5)^2(4) \\ &= \pi(25)(4) \\ &= 100\pi \\ &\approx 314.2
+?The exact answer keeps $\pi$; the decimal uses $\pi\approx3.1416$: $100*3.1416\approx314.2$.\ok||La réponse exacte garde $\pi$; le nombre décimal utilise $\pi\approx3.1416$ : $100*3.1416\approx314.2$.\ok
+!$V=100\pi\approx314.2\cu$
+@9
+>Define the values: $V=48\pi$, $r=4$, and $h$ is unknown.||Définis les valeurs : $V=48\pi$, $r=4$, et $h$ est inconnu.
+>Write the whole formula and substitute.
+=V &= \pi r^2h \\ 48\pi &= \pi(4)^2h \\ 48\pi &= 16\pi h
+>$h$ is multiplied by $16\pi$, so divide both sides by $16\pi$.||$h$ est multiplié par $16\pi$, donc divise les deux côtés par $16\pi$.
+=h &= \f{48\pi}{16\pi} \\ &= 3
+?Put $h=3$ back into the formula.||Remplace $h=3$ dans la formule.
+=\pi(4)^2(3) &= 48\pi\ok
+!$h=3$ cm
+#4.4
+@1
+>Define the dimensions: $r=3$, $h=4$.
+>A cone fills one third of the cylinder with the same base and height. Write the whole formula and substitute.||Un cône remplit le tiers du cylindre de même base et de même hauteur. Écris la formule complète et substitue.
+=V &= \tfrac13\pi r^2h \\ &= \tfrac13\pi(3)^2(4) \\ &= \tfrac13\pi(36) \\ &= 12\pi \\ &\approx 37.7
+?The cylinder holds $36\pi$, and three of these cones fill it: $3*12\pi=36\pi$.\ok||Le cylindre contient $36\pi$, et trois de ces cônes le remplissent : $3*12\pi=36\pi$.\ok
+!$V=12\pi\approx37.7\cu$
+@2
+>Define the dimensions: the base is a square of side $6$, and $h=10$.||Définis les dimensions : la base est un carré de côté $6$, et $h=10$.
+>A pyramid fills one third of the prism with the same base and height. Write the whole formula and substitute.||Une pyramide remplit le tiers du prisme de même base et de même hauteur. Écris la formule complète et substitue.
+=V &= \tfrac13s^2h \\ &= \tfrac13(6)^2(10) \\ &= \tfrac13(360) \\ &= 120
+?The prism holds $360$, and three of these pyramids fill it: $3*120=360$.\ok||Le prisme contient $360$, et trois de ces pyramides le remplissent : $3*120=360$.\ok
+!$V=120\cu$
+@3
+>Define the dimensions: $r=3$, $h=4$, and the slant height $s$ is unknown.||Définis les dimensions : $r=3$, $h=4$, et l'apothème $s$ est inconnu.
+>The height, the radius and the slant height form a right triangle, and $s$ is the hypotenuse. Use the Pythagorean theorem.||La hauteur, le rayon et l'apothème forment un triangle rectangle, et $s$ est l'hypoténuse. Utilise le théorème de Pythagore.
+=s^2 &= r^2+h^2 \\ &= 3^2+4^2 \\ &= 9+16 \\ &= 25 \\ s &= \sqrt{25} \\ &= 5
+?The hypotenuse must be longer than both legs: $5$ is more than $3$ and $4$.\ok||L'hypoténuse doit être plus longue que les deux cathètes : $5$ est plus grand que $3$ et $4$.\ok
+!$s=5$
+@4
+>Define the dimensions: $r=3$ and the slant height is $s=5$.||Définis les dimensions : $r=3$ et l'apothème est $s=5$.
+>The surface is one circle plus the curved side $\pi rs$. Write the whole formula and substitute.||La surface est un cercle plus la surface courbe $\pi rs$. Écris la formule complète et substitue.
+=SA &= \pi r^2+\pi rs \\ &= \pi(3)^2+\pi(3)(5) \\ &= 9\pi+15\pi \\ &= 24\pi \\ &\approx 75.4
+?The curved side ($15\pi$) must be larger than the base ($9\pi$), because it leans over the same circle.\ok||La surface courbe ($15\pi$) doit être plus grande que la base ($9\pi$), car elle recouvre le même cercle en pente.\ok
+!$SA=24\pi\approx75.4\sq$
+@5
+>Define the dimensions: the base is a square of side $b=6$ and the slant height is $s=5$.||Définis les dimensions : la base est un carré de côté $b=6$ et l'apothème est $s=5$.
+>The surface is one square plus four equal triangles, each with base $6$ and height $5$.||La surface est un carré plus quatre triangles égaux, chacun de base $6$ et de hauteur $5$.
+=SA &= b^2+4*\tfrac12bs \\ &= 6^2+4*\tfrac12(6)(5) \\ &= 36+60 \\ &= 96
+?Use the perimeter of the base, $24$: the four triangles have area $\tfrac12(24)(5)=60$.\ok||Utilise le périmètre de la base, $24$ : les quatre triangles ont une aire de $\tfrac12(24)(5)=60$.\ok
+!$SA=96\sq$
+@6
+>Define the dimensions: $r=6$, $h=10$.
+>A cone fills one third of the cylinder with the same base and height. Write the whole formula and substitute.
+=V &= \tfrac13\pi r^2h \\ &= \tfrac13\pi(6)^2(10) \\ &= \tfrac13\pi(360) \\ &= 120\pi \\ &\approx 377.0
+?The cylinder holds $360\pi$, and three of these cones fill it: $3*120\pi=360\pi$.\ok
+!$V=120\pi\approx377.0\cu$
+@7
+>Define the dimensions: the base is a square of side $4$, and $h=9$.
+>A pyramid fills one third of the prism with the same base and height. Write the whole formula and substitute.
+=V &= \tfrac13s^2h \\ &= \tfrac13(4)^2(9) \\ &= \tfrac13(144) \\ &= 48
+?The prism holds $144$, and three of these pyramids fill it: $3*48=144$.\ok
+!$V=48\cu$
+@8
+>Define the dimensions: $r=6$, $h=8$, and the slant height $s$ is unknown.
+>The height, the radius and the slant height form a right triangle, and $s$ is the hypotenuse. Use the Pythagorean theorem.
+=s^2 &= r^2+h^2 \\ &= 6^2+8^2 \\ &= 36+64 \\ &= 100 \\ s &= \sqrt{100} \\ &= 10
+?The hypotenuse must be longer than both legs: $10$ is more than $6$ and $8$.\ok
+!$s=10$
+@9
+>Define the dimensions: $r=3$, $h=4$. The surface area formula needs the slant height $s$, which is not given.||Définis les dimensions : $r=3$, $h=4$. La formule de l'aire totale demande l'apothème $s$, qui n'est pas donné.
+>Find $s$ with the Pythagorean theorem.||Trouve $s$ avec le théorème de Pythagore.
+=s^2 &= r^2+h^2 \\ &= 3^2+4^2 \\ &= 25 \\ s &= 5
+>Write the whole surface area formula and substitute.||Écris la formule complète de l'aire totale et substitue.
+=SA &= \pi r^2+\pi rs \\ &= \pi(3)^2+\pi(3)(5) \\ &= 9\pi+15\pi \\ &= 24\pi \\ &\approx 75.4
+?The slant height $5$ is longer than the height $4$, as it must be. A common error is to use $h$ in place of $s$.||L'apothème $5$ est plus long que la hauteur $4$, comme il se doit. Une erreur fréquente est d'utiliser $h$ à la place de $s$.
+!$SA=24\pi\approx75.4\sq$
+#4.5
+@1
+>Define the dimension: $r=3$.||Définis la dimension : $r=3$.
+>Write the whole volume formula and substitute. Cube the radius first.||Écris la formule complète du volume et substitue. Élève d'abord le rayon au cube.
+=V &= \tfrac43\pi r^3 \\ &= \tfrac43\pi(3)^3 \\ &= \tfrac43\pi(27) \\ &= 36\pi \\ &\approx 113.1
+?The sphere fits in a cube of side $6$, whose volume is $6^3=216$. The sphere must hold less than that.\ok||La sphère entre dans un cube de côté $6$, dont le volume est $6^3=216$. La sphère doit contenir moins que cela.\ok
+!$V=36\pi\approx113.1\cu$
+@2
+>Define the dimension: $r=3$.
+>The surface area is four circles of the same radius. Write the whole formula and substitute.||L'aire totale est celle de quatre cercles de même rayon. Écris la formule complète et substitue.
+=SA &= 4\pi r^2 \\ &= 4\pi(3)^2 \\ &= 4\pi(9) \\ &= 36\pi \\ &\approx 113.1
+?One circle has area $9\pi\approx28.3$, and four of them give $4*28.3\approx113.2$, the same after rounding.\ok||Un cercle a une aire de $9\pi\approx28.3$, et quatre cercles donnent $4*28.3\approx113.2$, soit la même valeur aux arrondis près.\ok
+!$SA=36\pi\approx113.1\sq$
+@3
+>Define the dimension: $r=6$.
+>Write the whole volume formula and substitute. Cube the radius first.
+=V &= \tfrac43\pi r^3 \\ &= \tfrac43\pi(6)^3 \\ &= \tfrac43\pi(216) \\ &= 288\pi \\ &\approx 904.8
+?This radius is double the radius $3$, whose volume is $36\pi$. Doubling the radius multiplies the volume by $2^3=8$.||Ce rayon est le double du rayon $3$, dont le volume est $36\pi$. Doubler le rayon multiplie le volume par $2^3=8$.
+=8*36\pi &= 288\pi\ok
+!$V=288\pi\approx904.8\cu$
+@4
+>The formula needs the radius, and we have the diameter $d=10$. The radius is half of it.||La formule demande le rayon, et on a le diamètre $d=10$. Le rayon en est la moitié.
+=r &= \f{10}{2} \\ &= 5
+>Write the whole formula and substitute.
+=SA &= 4\pi r^2 \\ &= 4\pi(5)^2 \\ &= 4\pi(25) \\ &= 100\pi \\ &\approx 314.2
+?The formula with the diameter, $\pi d^2$, gives the same value.||La formule avec le diamètre, $\pi d^2$, donne la même valeur.
+=\pi(10)^2 &= 100\pi\ok
+!$SA=100\pi\approx314.2\sq$
+@5
+>Define the dimension: $r=3$. A hemisphere is half of a sphere.||Définis la dimension : $r=3$. Une demi-sphère est la moitié d'une sphère.
+>Write the whole formula and substitute.
+=V &= \tfrac12*\tfrac43\pi r^3 \\ &= \tfrac12*\tfrac43\pi(3)^3 \\ &= \tfrac12(36\pi) \\ &= 18\pi \\ &\approx 56.5
+?Two hemispheres must make the full sphere: $18\pi+18\pi=36\pi$.\ok||Deux demi-sphères doivent former la sphère complète : $18\pi+18\pi=36\pi$.\ok
+!$V=18\pi\approx56.5\cu$
+@6
+>Define the dimension: $r=2$.
+>Write the whole volume formula and substitute. Cube the radius first.
+=V &= \tfrac43\pi r^3 \\ &= \tfrac43\pi(2)^3 \\ &= \tfrac43\pi(8) \\ &= \tfrac{32}{3}\pi \\ &\approx 33.5
+?The sphere fits in a cube of side $4$, whose volume is $4^3=64$. The sphere must hold less than that.\ok
+!$V=\tfrac{32}{3}\pi\approx33.5\cu$
+@7
+>Define the dimension: $r=5$.
+>The surface area is four circles of the same radius. Write the whole formula and substitute.
+=SA &= 4\pi r^2 \\ &= 4\pi(5)^2 \\ &= 4\pi(25) \\ &= 100\pi \\ &\approx 314.2
+?One circle has area $25\pi\approx78.5$, and four of them give $4*78.5\approx314.0$, the same after rounding.\ok
+!$SA=100\pi\approx314.2\sq$
+@8
+>The formula needs the radius, and we have the diameter $d=8$. The radius is half of it.
+=r &= \f{8}{2} \\ &= 4
+>Write the whole formula and substitute.
+=SA &= 4\pi r^2 \\ &= 4\pi(4)^2 \\ &= 4\pi(16) \\ &= 64\pi \\ &\approx 201.1
+?The formula with the diameter, $\pi d^2$, gives the same value.
+=\pi(8)^2 &= 64\pi\ok
+!$SA=64\pi\approx201.1\sq$
+@9
+>Define the values: $SA=36\pi$, and $r$ is unknown.||Définis les valeurs : $SA=36\pi$, et $r$ est inconnu.
+>Write the whole formula and substitute.
+=SA &= 4\pi r^2 \\ 36\pi &= 4\pi r^2
+>Isolate $r^2$: divide both sides by $4\pi$. Then take the square root; a length is positive.||Isole $r^2$ : divise les deux côtés par $4\pi$. Prends ensuite la racine carrée; une longueur est positive.
+=r^2 &= \f{36\pi}{4\pi} \\ &= 9 \\ r &= \sqrt9 \\ &= 3
+?Put $r=3$ back into the formula.
+=4\pi(3)^2 &= 36\pi\ok
+!$r=3$
+#4.6
+@1
+>Split the shape into simple solids: a cylinder ($r=3$, $h=10$) and a hemisphere ($r=3$). Nothing is removed, so add.||Décompose la forme en solides simples : un cylindre ($r=3$, $h=10$) et une demi-sphère ($r=3$). Rien n'est enlevé, donc additionne.
+>Write the whole formula and substitute.
+=V &= \pi r^2h+\tfrac12*\tfrac43\pi r^3 \\ &= \pi(3)^2(10)+\tfrac12*\tfrac43\pi(3)^3 \\ &= 90\pi+18\pi \\ &= 108\pi \\ &\approx 339.3
+?A full cylinder of height $13$ would hold $\pi(9)(13)=117\pi$. The rounded top takes away a little, so $108\pi$ makes sense.\ok||Un cylindre complet de hauteur $13$ contiendrait $\pi(9)(13)=117\pi$. Le dessus arrondi en enlève un peu, donc $108\pi$ est logique.\ok
+!$V=108\pi\approx339.3\cu$
+@2
+>Split the shape into simple solids: a box ($6$ by $4$ by $3$) and a triangular prism (base $6$, height $2$, length $4$). Add the volumes.||Décompose la forme en solides simples : une boîte ($6$ sur $4$ sur $3$) et un prisme triangulaire (base $6$, hauteur $2$, longueur $4$). Additionne les volumes.
+>Write the whole formula and substitute.
+=V &= lwh+\tfrac12bh_{r}L \\ &= (6)(4)(3)+\tfrac12(6)(2)(4) \\ &= 72+24 \\ &= 96
+?Look at the front: a rectangle ($18$) and a triangle ($6$) make an area of $24$. The house is $4$ long.||Regarde la façade : un rectangle ($18$) et un triangle ($6$) donnent une aire de $24$. La maison a une longueur de $4$.
+=24*4 &= 96\ok
+!$V=96\cu$
+@3
+>The pipe is a large cylinder ($R=5$) with a smaller cylinder ($r=3$) removed. Both have length $10$. Subtract.||Le tuyau est un grand cylindre ($R=5$) dont on enlève un plus petit cylindre ($r=3$). Les deux ont une longueur de $10$. Soustrais.
+>Write the whole formula and substitute.
+=V &= \pi R^2h-\pi r^2h \\ &= \pi(5)^2(10)-\pi(3)^2(10) \\ &= 250\pi-90\pi \\ &= 160\pi \\ &\approx 502.7
+?The ring at the end has area $25\pi-9\pi=16\pi$. Multiply it by the length.||L'anneau au bout a une aire de $25\pi-9\pi=16\pi$. Multiplie-la par la longueur.
+=16\pi*10 &= 160\pi\ok
+!$V=160\pi\approx502.7\cu$
+@4
+>Split the shape into simple solids: a cone ($r=3$, $h=8$) and a hemisphere ($r=3$). Nothing is removed, so add.||Décompose la forme en solides simples : un cône ($r=3$, $h=8$) et une demi-sphère ($r=3$). Rien n'est enlevé, donc additionne.
+>Write the whole formula and substitute.
+=V &= \tfrac13\pi r^2h+\tfrac12*\tfrac43\pi r^3 \\ &= \tfrac13\pi(3)^2(8)+\tfrac12*\tfrac43\pi(3)^3 \\ &= 24\pi+18\pi \\ &= 42\pi \\ &\approx 131.9
+?A cylinder around the whole shape has height $8+3=11$ and holds $99\pi$. The answer must be less.\ok||Un cylindre autour de toute la forme a une hauteur de $8+3=11$ et contient $99\pi$. La réponse doit être plus petite.\ok
+!$V=42\pi\approx131.9\cu$
+@5
+>Decide which faces are painted. The cube has $6$ faces, but the bottom touches the ground, so $5$ are painted.||Décide quelles faces sont peintes. Le cube a $6$ faces, mais le dessous touche le sol, donc $5$ faces sont peintes.
+>Each face is a square of side $4$. Write the whole formula and substitute.||Chaque face est un carré de côté $4$. Écris la formule complète et substitue.
+=A &= 5s^2 \\ &= 5(4)^2 \\ &= 5(16) \\ &= 80
+?Take the full surface area and remove the bottom.||Prends l'aire totale et enlève le dessous.
+=6(16)-16 &= 96-16 = 80\ok
+!$A=80\sq$
+@6
+>Split the shape into simple solids: a box ($5$ by $5$ by $2$) and a pyramid (base $5$ by $5$, height $6$). Add the volumes.||Décompose la forme en solides simples : une boîte ($5$ sur $5$ sur $2$) et une pyramide (base $5$ sur $5$, hauteur $6$). Additionne les volumes.
+>Write the whole formula and substitute.
+=V &= lwh+\tfrac13s^2h_{p} \\ &= (5)(5)(2)+\tfrac13(5)^2(6) \\ &= 50+50 \\ &= 100
+?A pyramid of height $6$ holds as much as a box of height $2$ on the same base, so the two parts must be equal.\ok||Une pyramide de hauteur $6$ contient autant qu'une boîte de hauteur $2$ sur la même base, donc les deux parties doivent être égales.\ok
+!$V=100\cu$
+@7
+>The washer is a flat cylinder ($R=4$) with a smaller cylinder ($r=2$) removed. The thickness is the height, $h=1$. Subtract.||La rondelle est un cylindre plat ($R=4$) dont on enlève un plus petit cylindre ($r=2$). L'épaisseur est la hauteur, $h=1$. Soustrais.
+>Write the whole formula and substitute.
+=V &= \pi R^2h-\pi r^2h \\ &= \pi(4)^2(1)-\pi(2)^2(1) \\ &= 16\pi-4\pi \\ &= 12\pi \\ &\approx 37.7
+?The hole takes $4\pi$ out of $16\pi$, one quarter, so three quarters must be left.||Le trou enlève $4\pi$ sur $16\pi$, soit un quart, donc il doit rester trois quarts.
+=\tfrac34(16\pi) &= 12\pi\ok
+!$V=12\pi\approx37.7\cu$
+@8
+>The shape is a cube of side $3$ with a square hole ($1$ by $1$ by $3$) removed. Subtract.||La forme est un cube de côté $3$ dont on enlève un trou carré ($1$ sur $1$ sur $3$). Soustrais.
+>Write the whole formula and substitute.
+=V &= s^3-lwh \\ &= 3^3-(1)(1)(3) \\ &= 27-3 \\ &= 24
+?Count unit cubes: each layer has $9-1=8$ cubes left, and there are $3$ layers.||Compte les cubes unitaires : il reste $9-1=8$ cubes par couche, et il y a $3$ couches.
+=8*3 &= 24\ok
+!$V=24\cu$
+@9
+>Split the shape into simple solids: a cylinder ($r=4$, $h=12$) and a cone ($r=4$, $h=3$). Nothing is removed, so add.||Décompose la forme en solides simples : un cylindre ($r=4$, $h=12$) et un cône ($r=4$, $h=3$). Rien n'est enlevé, donc additionne.
+>Write the whole formula and substitute.
+=V &= \pi r^2h_1+\tfrac13\pi r^2h_2 \\ &= \pi(4)^2(12)+\tfrac13\pi(4)^2(3) \\ &= 192\pi+16\pi \\ &= 208\pi \\ &\approx 653.5
+?A cone of height $3$ holds as much as a cylinder of height $1$, so the total equals a cylinder of height $13$.||Un cône de hauteur $3$ contient autant qu'un cylindre de hauteur $1$, donc le total est celui d'un cylindre de hauteur $13$.
+=\pi(16)(13) &= 208\pi\ok
+!$V=208\pi\approx653.5\cu$

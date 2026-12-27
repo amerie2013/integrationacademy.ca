@@ -1,0 +1,1651 @@
+#3.1 title
+1258|Trigonometric Ratios to 360°
+#3.1 lesson
+1259|📐 Trigonometric Ratios to 360°
+1260|<strong>Overview.</strong> Sine, cosine, and tangent are defined for <em>every</em> angle, not just those in a right triangle. Using the <strong>CAST rule</strong> and a <strong>reference angle</strong>, you can find any ratio in ⟦1⟧ and solve for all angles that produce a given ratio
+1261|CAST and Reference Angles
+1262|The <strong>reference angle</strong> is the acute angle to the ⟦1⟧-axis. <strong>CAST</strong> (starting in Q4, going counter-clockwise) tells which ratio is positive: <strong>A</strong>ll in Q1, <strong>S</strong>ine in Q2, <strong>T</strong>angent in Q3, <strong>C</strong>osine in Q4
+1263|The reference angle (red) is always measured to the ⟦1⟧-axis: ⟦2⟧ and ⟦3⟧
+1264|Special Angles
+1265|⟦1⟧, and so on — combine these with a reference angle for any multiple
+1266|The two special triangles hold every exact value you need
+1267|Turn the arm through all four quadrants. When does each ratio change its sign?
+1268|Read the exact values from the triangle, then attach the CAST sign
+1269|All three ratios of ⟦1⟧
+1270|Find ⟦1⟧ of ⟦2⟧
+1271|Quadrant II: only sine is positive
+1272|<strong>Quadrant II, reference ⟦1⟧:</strong> sine is positive; cosine and tangent negative
+1273|<strong>Values:</strong> ⟦1⟧
+1274|A Q3 cosine
+1275|Quadrant III: only tangent is positive, so the cosine is negative
+1276|<strong>Quadrant III, reference ⟦1⟧:</strong> cosine is negative
+1277|Solve for all angles (sine)
+1278|Solve ⟦1⟧ for ⟦2⟧
+1279|Two arms have the same height, so they have the same sine
+1280|<strong>Reference angle:</strong> ⟦1⟧
+1281|<strong>Sine positive:</strong> quadrants I and II
+1282|Solve for all angles (cosine)
+1283|Two arms reach equally far to the left, so they have the same cosine
+1284|<strong>Cosine negative:</strong> quadrants II and III
+1285|Solve for all angles (tangent)
+1286|Opposite arms lie on one line and have the same tangent
+1287|<strong>Tangent positive:</strong> quadrants I and III
+1288|Q3, ref ⟦1⟧, sine negative. <em>Answer: ⟦2⟧.</em>
+1289|Q2, ref ⟦1⟧, cosine negative. <em>Answer: ⟦2⟧.</em>
+1290|Solve ⟦1⟧ on ⟦2⟧
+1291|Ref ⟦1⟧; sine negative (Q3, Q4). <em>Answer: ⟦2⟧.</em>
+1292|Ref ⟦1⟧; cosine positive (Q1, Q4). <em>Answer: ⟦2⟧.</em>
+1293|Ref ⟦1⟧; tangent negative (Q2, Q4). <em>Answer: ⟦2⟧.</em>
+1294|Giving only one solution when two angles share a reference angle
+1295|Getting the sign wrong — check the quadrant with CAST
+1296|Confusing the reference angle with the actual angle
+1297|Forgetting that ⟦1⟧ is positive in Q1 and Q3
+1298|What is a reference angle?
+1299|The acute angle between the terminal arm and the ⟦1⟧-axis
+1300|How do I get the sign?
+1301|CAST: All/Sine/Tangent/Cosine positive in Q1/Q2/Q3/Q4
+1302|Why two answers?
+1303|Two quadrants share the same reference angle for a given ratio sign
+1304|An equation without special angles
+1305|Solve ⟦1⟧ for ⟦2⟧, to one decimal
+1306|Isolate the ratio: ⟦1⟧
+1307|Reference angle: use the positive value, ⟦1⟧
+1308|Sine is negative in quadrants III and IV
+1309|From a point to an angle
+1310|The point ⟦1⟧ is on the terminal arm of ⟦2⟧. Find the three ratios exactly and ⟦3⟧ to one decimal
+1311|Distance from the origin: ⟦1⟧
+1312|Both coordinates are negative, so the arm is in quadrant III
+1313|Reference angle: ⟦1⟧
+1314|⟦1⟧. Check: ⟦2⟧ and ⟦3⟧
+#3.1 practice
+1315|angle in QIII
+1316|⟦1⟧ and ⟦2⟧. What is ⟦3⟧, to one decimal?
+1317|Positive tangent and negative sine: which quadrant?
+1318|Quadrant III. Reference angle: ⟦1⟧
+1319|add the solutions
+1320|What is the sum of the two solutions of ⟦1⟧ for ⟦2⟧?
+1321|They are θ and 360° − θ
+1322|The solutions are ⟦1⟧ and ⟦2⟧
+1323|Their sum is ⟦1⟧, whatever ⟦2⟧ is
+1324|same value
+1325|Which is equal to ⟦1⟧?
+1326|Reference angle first, then the sign
+1327|Sine is negative in quadrant III
+#3.1 ws
+3001|Trigonometric Functions
+3002|Use \emph{CAST} for signs by quadrant and the \emph{reference angle} (the acute angle to the ⟦1⟧-axis) to reduce any angle to a special-angle value. Exact values come from the ⟦2⟧-⟦3⟧-⟦4⟧ and ⟦5⟧-⟦6⟧-⟦7⟧ triangles
+3003|CAST: which of ⟦1⟧ is positive in each quadrant
+3004|Reference angle to the ⟦1⟧-axis reduces to a special angle
+3005|Solve equations by combining reference angle with quadrants
+3006|Angles all the way round
+3007|Trig ratios extend past ⟦1⟧ using a \textbf{reference angle} to a special value, plus a sign set by the quadrant
+3008|The CAST rule
+3009|\textbf{CAST} shows which ratio is positive where: all in QI, sine in QII, tangent in QIII, cosine in QIV
+3010|Solving for angles
+3011|To solve ⟦1⟧, find the reference angle, then list every quadrant whose sign matches
+3012|Reference angles
+3013|Find the reference angle of ⟦1⟧, ⟦2⟧, ⟦3⟧
+#3.1 ws·svg
+3014|angle
+3015|quadrant
+3016|reference angle
+#3.1 ws
+3017|Signs by quadrant
+3018|In which quadrants is ⟦1⟧?
+3019|Exact value
+3020|Find ⟦1⟧, ⟦2⟧, ⟦3⟧ exactly
+3021|From a ratio
+3022|⟦1⟧ with ⟦2⟧ in QII. Find ⟦3⟧
+3023|More exact values
+3024|Find ⟦1⟧ and ⟦2⟧
+3025|Solve a sine equation
+3026|Solve a cosine equation
+3027|Solve a tangent equation
+3028|From a ratio, QIII
+3029|⟦1⟧ with ⟦2⟧ in QIII. Find ⟦3⟧
+3030|Reference angle of ⟦1⟧?
+3031|Find ⟦1⟧ exactly
+3032|If ⟦1⟧ in QIV, find ⟦2⟧
+3033|Sign of ⟦1⟧ in QII?
+3034|If ⟦1⟧ in QIII, find ⟦2⟧ and ⟦3⟧
+3035|QIII, QIV
+3036|negative
+3037|The tip of a robot arm
+3038|A robot arm ⟦1⟧ cm long turns about the origin to ⟦2⟧. Find the coordinates of its tip to one decimal. At which other angle is the tip at the same height?
+3039|The reference angle is ⟦1⟧. The same height means the same sine
+3040|Sine is also negative in quadrant IV: ⟦1⟧
+3041|⟦1⟧, close to ⟦2⟧
+3042|A quadratic in cosine
+3043|Let ⟦1⟧: ⟦2⟧
+3044|⟦1⟧: reference ⟦2⟧, quadrants II and III: ⟦3⟧ and ⟦4⟧
+3045|⟦1⟧ with ⟦2⟧ in QIV. Find ⟦3⟧ and ⟦4⟧ exactly
+3046|Evaluate ⟦1⟧ exactly
+3047|The point ⟦1⟧ is on the terminal arm of ⟦2⟧. Find ⟦3⟧ to one decimal
+#3.1 asg
+3948|Find the reference angle of ⟦1⟧
+3949|State ⟦1⟧ exactly
+3950|If ⟦1⟧ and ⟦2⟧ is in QII, find ⟦3⟧ and ⟦4⟧
+3951|Explain how the CAST rule determines the sign of each ratio
+3952|Explain why ⟦1⟧ has no solution
+3953|Explain how a reference angle reduces any angle to a special-angle value
+3954|A crank arm ⟦1⟧ cm long turns about an axle. The height of its end above the axle is ⟦2⟧. (a) Find ⟦3⟧ exactly at ⟦4⟧, ⟦5⟧, ⟦6⟧ and ⟦7⟧. (b) At which angles is ⟦8⟧ cm? (c) At which angles, to one decimal, is ⟦9⟧ cm? (d) Explain why there are two answers each time
+3955|A crank arm
+3956|Copy and complete the table without a calculator. Then give one more angle that has the same tangent as ⟦1⟧ and explain your choice
+3957|Exact values
+#3.1 bank
+5092|What is the reference angle of ⟦1⟧, in degrees?
+5093|Solve ⟦1⟧ for ⟦2⟧. What is the smaller solution, to one decimal?
+5094|What is ⟦1⟧ exactly?
+5095|Reference angle ⟦1⟧, and tangent is positive in quadrant III
+5096|The marked point is on the terminal arm. What is ⟦1⟧? Give a decimal
+5097|The reference angle is marked. What is ⟦1⟧, in degrees?
+5098|Quadrant III: ⟦1⟧
+5099|How many solutions does ⟦1⟧ have for ⟦2⟧?
+5100|Tangent is negative in quadrants II and IV, so there are ⟦1⟧ solutions
+5101|Which are negative?
+5102|⟦1⟧ is in quadrant IV, where cosine is positive
+5103|⟦1⟧ and ⟦2⟧. What is ⟦3⟧, in degrees?
+5104|Both are negative in quadrant III: ⟦1⟧
+5105|⟦1⟧ has the reference angle ⟦2⟧, and sine is positive in quadrant II
+5106|What is the larger solution of ⟦1⟧ for ⟦2⟧, to one decimal?
+5107|⟦1⟧ and ⟦2⟧. Where is the terminal arm?
+5108|In quadrant III only tangent is positive
+5109|Quadrant III
+5110|Quadrant II
+5111|Quadrant IV
+5112|Quadrant I
+5113|⟦1⟧ with ⟦2⟧ in quadrant II. What is ⟦3⟧? Give a decimal
+5114|Use ⟦1⟧, ⟦2⟧, ⟦3⟧: ⟦4⟧
+5115|⟦1⟧ gives ⟦2⟧: ⟦3⟧ solutions
+5116|The marked point is on the terminal arm. What is ⟦1⟧, in degrees?
+5117|The reference angle is ⟦1⟧ and the arm is in quadrant III: ⟦2⟧
+5118|Which angles between ⟦1⟧ and ⟦2⟧ satisfy ⟦3⟧?
+5119|The arm must point straight left
+5120|The solutions are ⟦1⟧ and ⟦2⟧, with sum ⟦3⟧
+5121|A crane arm is ⟦1⟧ m long. How high is its tip above the pivot, in metres to one decimal?
+5122|⟦1⟧ with ⟦2⟧ in quadrant IV. What is ⟦3⟧, to two decimals?
+5123|Which ratio (sin, cos or tan) has the same value for ⟦1⟧ and ⟦2⟧?
+5124|⟦1⟧ is in quadrant IV with the reference angle ⟦2⟧, and cosine is positive there. The answer is cos
+#3.1 bank·answer
+5125|cosinus
+#3.1 bank
+5126|Reference angle of ⟦1⟧
+5127|Solve ⟦1⟧ in ⟦2⟧: the smallest solution
+5128|Solve ⟦1⟧ for ⟦2⟧:
+5129|Solve ⟦1⟧ in ⟦2⟧:
+5130|⟦1⟧ as a decimal (3 dp)
+5131|Solve ⟦1⟧ in ⟦2⟧: the QI solution (degrees)
+5132|Which are positive in Quadrant I?
+5133|In which quadrant is ⟦1⟧?
+#3.1 bank·svg
+5134|angles
+5135|0° to 90°
+5136|90° to 180°
+5137|180° to 270°
+5138|270° to 360°
+#3.1 bank
+5139|In which quadrants is ⟦1⟧ positive?
+5140|I and II
+5141|III and IV
+5142|I and IV
+5143|II and III
+5144|⟦1⟧ as a value
+5145|⟦1⟧ ___ (like -1/2)
+5146|Reference angle of ⟦1⟧ (degrees)
+5147|CAST: in Quadrant II only ___ is positive (sin/cos/tan)
+5148|If ⟦1⟧ with ⟦2⟧ in QII, then ⟦3⟧
+5149|Sine is negative in Quadrants III and IV
+5150|Reference angle of ⟦1⟧ is ___⟦2⟧
+5151|The reference angle is always acute
+5152|If ⟦1⟧ in QIV, then ⟦2⟧ ___ (decimal)
+5153|Which are solutions of ⟦1⟧ in ⟦2⟧?
+5154|Which have reference angle ⟦1⟧?
+5155|Solve ⟦1⟧: solutions are ⟦2⟧ and ___⟦3⟧
+#3.2 title
+1328|The Sine Law & the Ambiguous Case
+#3.2 lesson
+1329|🔺 The Sine Law &amp; the Ambiguous Case
+1330|<strong>Overview.</strong> The <strong>sine law</strong> relates each side of any triangle to the sine of its opposite angle. It solves triangles when you know an angle and its opposite side — but the <strong>SSA</strong> situation can produce zero, one, or <em>two</em> triangles
+1331|The Sine Law
+1332|⟦1⟧. Use side/angle pairs to find a missing side or angle
+1333|Each side is paired with the angle across from it: ⟦1⟧ with ⟦2⟧, ⟦3⟧ with ⟦4⟧, ⟦5⟧ with ⟦6⟧
+1334|The Ambiguous (SSA) Case
+1335|Given two sides and a non-included angle, compare ⟦1⟧ to the height ⟦2⟧: if ⟦3⟧ no triangle; if ⟦4⟧ one (right) triangle; if ⟦5⟧ <strong>two</strong> triangles; if ⟦6⟧ one triangle
+1336|The side ⟦1⟧ hangs from the top corner. If it is longer than the height ⟦2⟧ but shorter than ⟦3⟧, it can meet the base in two places (solid and dashed)
+1337|Shorten and lengthen side ⟦1⟧. For which lengths are there two triangles, one triangle or none?
+1338|One height, written in two ways, proves the law
+#3.2 lesson·svg
+1339|tree
+#3.2 lesson
+1340|Find a side
+1341|In ⟦1⟧, ⟦2⟧. Find ⟦3⟧
+1342|The complete pair is ⟦1⟧ with ⟦2⟧
+1343|<strong>Sine law:</strong> ⟦1⟧
+1344|Find an angle (one triangle)
+1345|The side across from the known angle is the longer one, so only one triangle fits
+1346|<strong>Since ⟦1⟧, only the acute ⟦2⟧:</strong> ⟦3⟧
+1347|The ambiguous case — two triangles
+1348|⟦1⟧. How many triangles, and find ⟦2⟧
+1349|The height is ⟦1⟧. Since ⟦2⟧, the side of ⟦3⟧ reaches the base twice
+1350|<strong>Height:</strong> ⟦1⟧. Since ⟦2⟧ (⟦3⟧): <strong>two</strong> triangles
+1351|<strong>Both angles:</strong> ⟦1⟧ or ⟦2⟧
+1352|two triangles, ⟦1⟧ or ⟦2⟧
+1353|No triangle
+1354|⟦1⟧. How many triangles?
+1355|The side of ⟦1⟧ is shorter than the height ⟦2⟧ and never reaches the base
+1356|<strong>Height:</strong> ⟦1⟧. Since ⟦2⟧: the side is too short to reach
+1357|no triangle exists
+1358|Applied — surveying
+1359|From two points ⟦1⟧ m apart, a tree is sighted at angles ⟦2⟧ and ⟦3⟧ from the baseline. Find the tree's distance from the first point
+1360|The distance ⟦1⟧ lies across from the ⟦2⟧ angle
+1361|<strong>Third angle:</strong> ⟦1⟧
+1362|⟦1⟧. Find ⟦2⟧
+1363|⟦1⟧ — how many triangles? (⟦2⟧)
+1364|⟦1⟧; ⟦2⟧. <em>Answer: two triangles.</em>
+1365|⟦1⟧ — how many triangles?
+1366|⟦1⟧. <em>Answer: none.</em>
+1367|⟦1⟧. Find ⟦2⟧ and ⟦3⟧
+1368|⟦1⟧ (one triangle, ⟦2⟧); ⟦3⟧. <em>Answer: ⟦4⟧.</em>
+1369|Ignoring the second (obtuse) angle in the ambiguous case when it is valid
+1370|Reporting two triangles when ⟦1⟧ (only one exists)
+1371|Using the sine law when you have SAS or SSS (use the cosine law)
+1372|Calculator in radian mode instead of degrees
+1373|When does the sine law apply?
+1374|When you have a side and its opposite angle (AAS, ASA, or SSA)
+1375|When are there two triangles?
+1376|SSA with ⟦1⟧ (where ⟦2⟧)
+1377|How do I get the obtuse option?
+1378|Subtract the acute angle from ⟦1⟧
+1379|Solve both triangles
+1380|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. Find every possible value of ⟦5⟧, ⟦6⟧ and ⟦7⟧
+1381|Unknown first: ⟦1⟧, so ⟦2⟧
+1382|Case 1: ⟦1⟧ and ⟦2⟧
+1383|Case 2: ⟦1⟧ and ⟦2⟧
+1384|Both angle sums work, and ⟦1⟧ is less than ⟦2⟧, so there are two triangles
+1385|⟦1⟧, ⟦2⟧, ⟦3⟧ or ⟦4⟧, ⟦5⟧, ⟦6⟧
+1386|The width of a river
+1387|From two posts ⟦1⟧ and ⟦2⟧ on one bank, ⟦3⟧ m apart, a rock ⟦4⟧ on the other bank is seen at ⟦5⟧ and ⟦6⟧ to the bank. How wide is the river?
+1388|Third angle: ⟦1⟧
+1389|Side ⟦1⟧: ⟦2⟧, so ⟦3⟧ m
+1390|The width is the height from ⟦1⟧: ⟦2⟧ m
+1391|Check from the other side: ⟦1⟧ and ⟦2⟧
+1392|about ⟦1⟧ m
+#3.2 practice
+1393|perimeter
+1394|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. What is the perimeter, to one decimal?
+1395|Find C, then b and c
+1396|shortest side that works
+1397|⟦1⟧ and ⟦2⟧. What is the smallest length ⟦3⟧ for which a triangle exists?
+1398|Compare a with the height
+1399|Side ⟦1⟧ must be at least ⟦2⟧
+1400|count the triangles
+1401|How many triangles have ⟦1⟧, ⟦2⟧ and ⟦3⟧?
+1402|infinitely many
+1403|Find the height first
+1404|⟦1⟧, so there are two triangles
+#3.2 ws
+3048|⟦1⟧ works with any side–opposite-angle pair. Given two sides and a non-included angle (SSA), there may be \emph{two}, one, or no triangles
+3049|Use a matched side/opposite-angle pair
+3050|SSA: check for a second angle (⟦1⟧)
+3051|If ⟦1⟧, no triangle exists
+3052|A law for any triangle
+3053|The \textbf{sine law} ⟦1⟧ links each side to the sine of its opposite angle
+3054|When to use it
+3055|It applies when you know a side and its opposite angle, plus one more piece of information
+3056|The ambiguous case
+3057|With two sides and a non-included angle, there can be zero, one, or two triangles — always test for a second angle
+3058|Find the third side
+3059|Continue: ⟦1⟧, find ⟦2⟧
+3060|Find an angle
+3061|Ambiguous — two triangles
+3062|One triangle (⟦1⟧)
+3063|Third angle
+3064|From Example 3, find ⟦1⟧
+3065|Area follow-up
+3066|For Example 1's triangle, find its area (⟦1⟧)
+3067|Set up a pair
+3068|⟦1⟧. Find both possible values of ⟦2⟧
+3069|In ⟦1⟧, ⟦2⟧. One or two triangles?
+3070|⟦1⟧. Find ⟦2⟧ (find ⟦3⟧ first)
+3071|⟦1⟧. Find both possible ⟦2⟧
+3072|⟦1⟧: find ⟦2⟧, then ⟦3⟧, then ⟦4⟧
+3073|⟦1⟧: none
+3074|one (⟦1⟧)
+3075|A boom and its cable
+3076|A boom ⟦1⟧ m long makes a ⟦2⟧ angle with the ground. A cable ⟦3⟧ m long runs from its tip to an anchor on the ground. How far from the foot of the boom can the anchor be?
+3077|In the triangle, ⟦1⟧, ⟦2⟧ and ⟦3⟧. Height: ⟦4⟧. Since ⟦5⟧, there are two positions
+3078|Far anchor: ⟦1⟧, ⟦2⟧ m
+3079|Near anchor: ⟦1⟧, ⟦2⟧ m
+3080|the point below the tip is ⟦1⟧ m away, halfway between ⟦2⟧ and ⟦3⟧
+3081|about ⟦1⟧ m or ⟦2⟧ m
+3082|Two triangles with a common side
+3083|In the figure, ⟦1⟧ m. Use the marked angles to find ⟦2⟧ and then ⟦3⟧
+3084|In ⟦1⟧, ⟦2⟧ lies across from the ⟦3⟧ angle at ⟦4⟧, and ⟦5⟧ across from ⟦6⟧
+3085|Check the order: ⟦1⟧ and ⟦2⟧
+3086|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ cm. Find the longest side
+3087|⟦1⟧, ⟦2⟧, ⟦3⟧. Find all possible lengths of ⟦4⟧
+3088|⟦1⟧ and ⟦2⟧. For which lengths ⟦3⟧ are there exactly two triangles?
+3089|The two rafters of a roof are equal and meet at ⟦1⟧. Find the length of a rafter
+3090|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. Find ⟦5⟧, then the area
+3091|⟦1⟧, so ⟦2⟧; area ⟦3⟧
+#3.2 asg
+3958|State the sine law
+3959|In ⟦1⟧, ⟦2⟧; find ⟦3⟧
+3960|When does the SSA case give no triangle?
+3961|⟦1⟧ — find ⟦2⟧
+3962|⟦1⟧ — find both possible values of ⟦2⟧
+3963|Explain why the SSA case can yield 0, 1, or 2 triangles
+3964|Explain why ⟦1⟧ means no triangle exists
+3965|Explain why ⟦1⟧ guarantees a single triangle in the SSA case
+3966|Two fire towers ⟦1⟧ and ⟦2⟧ are ⟦3⟧ km apart. Smoke at ⟦4⟧ is seen at ⟦5⟧ from ⟦6⟧ and at ⟦7⟧ from ⟦8⟧. (a) Find the angle at ⟦9⟧. (b) Find both distances to the smoke. (c) How far is the smoke from the road ⟦10⟧? (d) A truck at ⟦11⟧ km/h drives from ⟦12⟧ straight to the smoke. How long does it take?
+3967|Two fire towers
+3968|In ⟦1⟧, ⟦2⟧ and ⟦3⟧ cm. (a) Calculate the height ⟦4⟧. (b) Complete the table. (c) For ⟦5⟧, find both values of ⟦6⟧ and of ⟦7⟧. (d) Describe in words how the number of triangles changes as ⟦8⟧ grows from ⟦9⟧ to ⟦10⟧
+3969|How many triangles?
+#3.2 asg·svg
+3970|triangles
+#3.2 bank
+5156|⟦1⟧, ⟦2⟧, ⟦3⟧. What is the obtuse value of ⟦4⟧, to one decimal?
+5157|⟦1⟧, which is longer than ⟦2⟧, so there are ⟦3⟧
+5158|The angle is obtuse and ⟦1⟧, so there is exactly ⟦2⟧
+5159|With which information can you not start with the sine law?
+5160|Two sides and the included angle give no complete pair
+5161|Two angles and any side
+5162|Two sides and the angle across from the longer one
+5163|Two sides and the angle across from the shorter one
+5164|Find the side marked ⟦1⟧, to one decimal
+5165|Third angle ⟦1⟧: ⟦2⟧
+5166|⟦1⟧, ⟦2⟧, ⟦3⟧. What is ⟦4⟧, in degrees?
+5167|In a triangle ⟦1⟧, ⟦2⟧ and ⟦3⟧. What is ⟦4⟧?
+5168|If ⟦1⟧ in a triangle, then ⟦2⟧
+5169|By the sine law ⟦1⟧
+5170|⟦1⟧ and ⟦2⟧. What is the smallest whole number ⟦3⟧ that gives a triangle?
+5171|⟦1⟧, so ⟦2⟧ is the first whole number that reaches
+5172|In a triangle every ratio ⟦1⟧ equals ⟦2⟧. What is ⟦3⟧ if ⟦4⟧?
+5173|How far is the tower ⟦1⟧ from ⟦2⟧, in metres to one decimal?
+5174|Angle at ⟦1⟧: ⟦2⟧. The distance lies across from ⟦3⟧: ⟦4⟧
+5175|From two points ⟦1⟧ m apart on a straight shore, a buoy is seen at ⟦2⟧ and ⟦3⟧ to the shore. How far is the buoy from the shore, in metres to one decimal?
+5176|⟦1⟧, ⟦2⟧, ⟦3⟧. In the triangle with obtuse ⟦4⟧, what is ⟦5⟧, to one decimal?
+5177|In ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Which are true?
+5178|⟦1⟧, not ⟦2⟧
+5179|There is only one triangle
+5180|For which length ⟦1⟧ does the hanging side just touch the base, so that there is exactly one triangle with a right angle?
+5181|The two equal sides of the triangle are ⟦1⟧ cm long. How long is the base, in cm to one decimal?
+5182|Top angle ⟦1⟧: ⟦2⟧
+5183|Which three-letter code names the ambiguous case?
+5184|Two sides and an angle that is not between them: SSA
+5185|⟦1⟧, so ⟦2⟧ (only one, since ⟦3⟧)
+5186|⟦1⟧: find ⟦2⟧
+5187|⟦1⟧: find ⟦2⟧ (1 dp)
+5188|The SSA case may give:
+5189|0, 1, or 2 triangles
+5190|exactly 1
+5191|always 2
+5192|In any triangle, the angles sum to:
+5193|⟦1⟧: ⟦2⟧ ___ (1 dp)
+5194|If ⟦1⟧, then there is:
+5195|no triangle
+5196|one triangle
+5197|two triangles
+5198|a right angle
+5199|True about triangles?
+5200|angles sum to ⟦1⟧
+5201|largest side ↔ largest angle
+5202|the sine law needs a matched pair
+5203|all angles equal
+5204|The sine law: ⟦1⟧ ___
+5205|The sine law is:
+5206|The largest side is opposite the:
+5207|smallest angle
+5208|right angle
+5209|first angle
+5210|Which are valid sine-law ratios?
+5211|Which give one triangle (SSA with ⟦1⟧)?
+5212|When can the ambiguous case occur?
+5213|2 sides + a non-included angle
+5214|given ⟦1⟧
+5215|given three angles
+5216|the SSA situation
+5217|To use the sine law you need:
+5218|a side and its opposite angle
+5219|3 sides
+5220|3 angles
+5221|2 sides only
+5222|⟦1⟧: find ⟦2⟧ first
+5223|If ⟦1⟧, find ⟦2⟧ (degrees)
+5224|SSA always gives exactly one triangle
+5225|It can give 0, 1, or 2
+5226|The sum of the angles in a triangle is ⟦1⟧
+5227|The sine law relates each side to the sine of its opposite angle
+5228|If ⟦1⟧, then ⟦2⟧ ___⟦3⟧
+#3.3 title
+1405|The Cosine Law
+#3.3 lesson
+1406|🔻 The Cosine Law
+1407|<strong>Overview.</strong> When the sine law can't start — you have two sides and the <em>included</em> angle (<strong>SAS</strong>) or all three sides (<strong>SSS</strong>) — the <strong>cosine law</strong> finds the missing side or angle
+1408|⟦1⟧. Rearranged for an angle: ⟦2⟧
+1409|Left: two sides and the angle between them (SAS) give the third side. Right: three sides (SSS) give any angle
+1410|Open the angle from ⟦1⟧ to ⟦2⟧. At which angle is the correction term ⟦3⟧?
+1411|See where the extra term comes from
+1412|SAS — find the third side
+1413|The unknown side lies across from the ⟦1⟧ angle
+1414|<strong>Cosine law:</strong> ⟦1⟧
+1415|SSS — find the largest angle
+1416|A triangle has sides ⟦1⟧. Find its largest angle
+1417|The largest angle is across from the longest side
+1418|<strong>Largest angle is opposite the ⟦1⟧:</strong> ⟦2⟧
+1419|SAS with an obtuse angle
+1420|The angle is obtuse, so ⟦1⟧ is longer than Pythagoras would give
+1421|SSS — a right triangle in disguise
+1422|Find the angle opposite the side ⟦1⟧ in a triangle with sides ⟦2⟧
+1423|The cosine comes out as ⟦1⟧, which means a right angle
+1424|⟦1⟧ (a right triangle)
+1425|Applied — distance across a lake
+1426|Two paths of ⟦1⟧ m and ⟦2⟧ m meet at a ⟦3⟧ angle. How far apart are their far ends?
+1427|Two sides and the angle between them
+1428|<strong>Compute:</strong> ⟦1⟧
+1429|Sides ⟦1⟧: find the angle opposite the ⟦2⟧
+1430|Using ⟦1⟧ instead of ⟦2⟧
+1431|Pairing the wrong angle with the wrong side — ⟦1⟧ is opposite ⟦2⟧
+1432|Forgetting to take the square root for the side
+1433|Sign errors when ⟦1⟧ is negative (obtuse angle)
+1434|When do I use the cosine law?
+1435|For SAS (find a side) or SSS (find an angle)
+1436|How do I find an angle?
+1437|How do I know an angle is obtuse?
+1438|Its cosine comes out negative
+1439|All three angles
+1440|A triangular plate has sides ⟦1⟧ cm, ⟦2⟧ cm and ⟦3⟧ cm. Find all three angles to one decimal
+1441|Largest angle first, across from ⟦1⟧: ⟦2⟧
+1442|⟦1⟧. The negative cosine means that it is obtuse
+1443|Across from ⟦1⟧: ⟦2⟧, so ⟦3⟧
+1444|Third angle, across from ⟦1⟧: ⟦2⟧
+1445|Check with the cosine law: ⟦1⟧, which gives about ⟦2⟧. The small difference is rounding
+1446|about ⟦1⟧, ⟦2⟧ and ⟦3⟧
+1447|The hands of a clock
+1448|The hands of a clock are ⟦1⟧ cm and ⟦2⟧ cm long. How far apart are their tips at 4:00? And at 4:30?
+1449|Each hour is ⟦1⟧. At 4:00 the angle is ⟦2⟧
+1450|⟦1⟧, so ⟦2⟧ cm
+1451|At 4:30 the minute hand is at ⟦1⟧ and the hour hand has moved on to ⟦2⟧. The angle is ⟦3⟧
+1452|a smaller angle gives a smaller distance, and both lie between ⟦1⟧ and ⟦2⟧
+1453|about ⟦1⟧ cm; about ⟦2⟧ cm
+#3.3 practice
+1454|find a side
+1455|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. What is ⟦5⟧?
+1456|Put the numbers into c² = a² + b² − 2ab cos C
+1457|⟦1⟧, and only ⟦2⟧ is a length
+1458|largest angle
+1459|Find the largest angle of a triangle with sides ⟦1⟧, ⟦2⟧ and ⟦3⟧, to one decimal
+1460|It lies across from 10
+1461|what went wrong?
+1462|For sides ⟦1⟧, ⟦2⟧ and ⟦3⟧ the formula gives ⟦4⟧. What does this mean?
+1463|The angle is obtuse
+1464|The angle is reflex
+1465|No such triangle exists
+1466|The triangle has a right angle
+1467|Which values can a cosine have?
+1468|A cosine is never less than ⟦1⟧
+1469|Indeed ⟦1⟧: the short sides cannot reach
+#3.3 ws
+3092|⟦1⟧ finds the third side from SAS, and rearranged, ⟦2⟧ finds an angle from SSS. Use it whenever the sine law's matched pair is unavailable
+3093|SAS ⟦1⟧ find the opposite side
+3094|SSS ⟦1⟧ find any angle
+3095|Find the largest angle (opposite the longest side) first
+3096|Pythagoras generalized
+3097|The \textbf{cosine law} ⟦1⟧ handles triangles the sine law cannot start, and collapses to Pythagoras at ⟦2⟧
+3098|Two situations
+3099|Use it with two sides and the included angle (SAS) to find the third side, or with all three sides (SSS) to find an angle
+3100|Largest angle first
+3101|When solving SSS, find the largest angle (opposite the longest side) first to keep the remaining work clean
+3102|SAS side
+3103|Another SAS
+3104|SSS right check
+3105|SSS angle
+3106|Largest angle
+3107|⟦1⟧. Find the largest angle
+3108|SAS with obtuse angle
+3109|Right triangle from SSS
+3110|Choose the law
+3111|Which law for ⟦1⟧?
+3112|Diagonal of a parallelogram
+3113|Sides ⟦1⟧ with a ⟦2⟧ angle between. Find the shorter diagonal
+3114|⟦1⟧. Find the smallest angle
+3115|Which law for SSS?
+3116|Sides ⟦1⟧, included angle ⟦2⟧ — shorter diagonal?
+3117|⟦1⟧: find the largest angle, then a second angle by the sine law
+3118|opp ⟦1⟧: ⟦2⟧
+3119|opp ⟦1⟧: ⟦2⟧; then ⟦3⟧
+3120|Both diagonals of a parallelogram
+3121|A parallelogram has sides ⟦1⟧ cm and ⟦2⟧ cm, and one diagonal is ⟦3⟧ cm. Find its angles and the other diagonal
+3122|The angle across from the ⟦1⟧ cm diagonal: ⟦2⟧
+3123|⟦1⟧, so the other angle is ⟦2⟧
+3124|Other diagonal: ⟦1⟧
+3125|Since ⟦1⟧, ⟦2⟧ and ⟦3⟧ cm
+3126|in a parallelogram the squares of the diagonals add to ⟦1⟧, and ⟦2⟧
+3127|⟦1⟧ and ⟦2⟧; about ⟦3⟧ cm
+3128|A brace to the midpoint
+3129|A triangular frame has sides ⟦1⟧ dm, ⟦2⟧ dm and ⟦3⟧ dm. A brace runs from ⟦4⟧ to the midpoint ⟦5⟧ of ⟦6⟧. How long is it?
+3130|Angle at ⟦1⟧ from the large triangle: ⟦2⟧, so ⟦3⟧
+3131|In ⟦1⟧: ⟦2⟧, ⟦3⟧ and ⟦4⟧ (SAS)
+3132|the brace is shorter than both ⟦1⟧ and ⟦2⟧
+3133|about ⟦1⟧ dm
+3134|⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ to one decimal
+3135|A triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. Find its largest angle
+3136|Find the largest angle, then the area, of a triangle with sides ⟦1⟧, ⟦2⟧ and ⟦3⟧ m
+3137|Three discs with radii ⟦1⟧, ⟦2⟧ and ⟦3⟧ cm touch each other. Their centres form the triangle shown. Find the angle at the centre of the smallest disc
+3138|⟦1⟧, ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ by solving a quadratic equation
+#3.3 asg
+3971|State the cosine law for side ⟦1⟧
+3972|For three sides, state the formula for ⟦1⟧
+3973|Why is the largest angle opposite the longest side?
+3974|⟦1⟧ — find the largest angle
+3975|Explain how the cosine law reduces to Pythagoras when ⟦1⟧
+3976|Explain why a negative cosine indicates an obtuse angle
+3977|Explain when to choose the cosine law over the sine law
+3978|A crane has a vertical mast ⟦1⟧ m and a boom ⟦2⟧ m. A cable joins ⟦3⟧ and ⟦4⟧. (a) Find the length of the cable when the angle between mast and boom is ⟦5⟧. (b) Complete the table. (c) The cable can be at most ⟦6⟧ m long. What is the largest possible angle? (d) For which angle would the cable be ⟦7⟧ m long?
+3979|Mast, boom and cable
+3980|A triangular metal plate has sides ⟦1⟧ cm, ⟦2⟧ cm and ⟦3⟧ cm. (a) Which angle is the largest, and why? (b) Find all three angles. (c) Find the area of the plate. (d) A second plate has sides ⟦4⟧ cm, ⟦5⟧ cm and ⟦6⟧ cm. Explain with a calculation why it cannot be made
+3981|A metal plate
+#3.3 asg·svg
+3982|cable (m)
+#3.3 bank
+5229|What is the largest angle of a triangle with sides ⟦1⟧, ⟦2⟧ and ⟦3⟧, to one decimal?
+5230|What is the angle marked ⟦1⟧, in degrees?
+5231|What kind of triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧?
+5232|⟦1⟧, so the largest angle has a negative cosine
+5233|Acute
+5234|Right
+5235|It does not exist
+5236|Obtuse
+5237|Two sides of ⟦1⟧ cm enclose an angle of ⟦2⟧. How long is the third side, in cm to one decimal?
+5238|⟦1⟧, ⟦2⟧, ⟦3⟧. What is ⟦4⟧?
+5239|What is the smallest angle of a triangle with sides ⟦1⟧, ⟦2⟧ and ⟦3⟧, to one decimal?
+5240|The cosine law also gives the correct hypotenuse of a right triangle
+5241|⟦1⟧, and what is left is Pythagoras
+5242|How far apart are the two drones, in metres to one decimal?
+5243|The formula gives ⟦1⟧. What follows?
+5244|A negative cosine between ⟦1⟧ and ⟦2⟧ belongs to an obtuse angle
+5245|No triangle exists
+5246|⟦1⟧, ⟦2⟧, ⟦3⟧. What is the perimeter, to one decimal?
+5247|For which data do you need the cosine law first?
+5248|The last two contain a side with its opposite angle or two angles, so the sine law works
+5249|Sides ⟦1⟧ and ⟦2⟧ with ⟦3⟧ between them
+5250|Sides ⟦1⟧, ⟦2⟧ and ⟦3⟧
+5251|Angles ⟦1⟧ and ⟦2⟧ and one side of ⟦3⟧
+5252|A side of ⟦1⟧ across from ⟦2⟧ and a side of ⟦3⟧
+5253|How long is the marked diagonal of the rhombus, in cm to one decimal?
+5254|A bracket has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧ mm. What is the angle across from the ⟦4⟧ mm side, to one decimal?
+5255|In a triangle ⟦1⟧. What is ⟦2⟧, in degrees?
+5256|The hands of a clock are ⟦1⟧ cm and ⟦2⟧ cm long. How far apart are the tips at 2:00, in cm to one decimal?
+5257|The angle is ⟦1⟧: ⟦2⟧, so ⟦3⟧
+5258|You need all angles of a triangle with sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. Which angle should you find first?
+5259|If an angle is obtuse, it is this one, and the cosine law shows it. The other two are then acute
+5260|The one across from ⟦1⟧
+5261|It never matters
+5262|An isosceles triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. What is the angle between the equal sides, to one decimal?
+5263|The sides of a triangle are in the ratio ⟦1⟧. What is the largest angle, to one decimal?
+5264|⟦1⟧, so the cosine law becomes Pythagoras
+5265|In ⟦1⟧ with ⟦2⟧, the last term is ___
+5266|The cosine law works for SAS
+5267|⟦1⟧: find the largest angle
+5268|To find the largest angle, which do you use?
+5269|the angle opposite the longest side
+5270|⟦1⟧ of that angle
+5271|⟦1⟧ in ⟦2⟧ if ⟦3⟧ largest
+5272|the shortest side
+5273|⟦1⟧: find ⟦2⟧ ___⟦3⟧ (1 dp)
+5274|When is the cosine law used?
+5275|two sides + included angle
+5276|⟦1⟧: the angle opposite 15 is ___⟦2⟧
+5277|⟦1⟧: the largest angle (1 dp)
+5278|The cosine law is:
+5279|right triangle
+5280|angle opposite 10 is ⟦1⟧
+5281|equilateral
+5282|The cosine law works for SSS
+5283|Use the cosine law when given:
+5284|SAS or SSS
+5285|a matched pair
+5286|⟦1⟧ as a decimal
+5287|Which forms are correct?
+5288|The cosine law needs a matched side–angle pair
+5289|That is the sine law
+5290|With ⟦1⟧, ⟦2⟧ becomes:
+5291|Which use the cosine law directly?
+5292|3 sides for the largest angle
+5293|⟦1⟧ is a right triangle
+5294|The cosine law for ⟦1⟧: ⟦2⟧ ___
+5295|The longest side is opposite the ___ angle
+#3.3 bank·answer
+5296|largest
+#3.3 bank
+5297|To find an angle from 3 sides, use:
+5298|the sine law
+5299|Pythagoras
+5300|For sides 3, 4, 5, the angle opposite 5 is ___⟦1⟧
+5301|The shorter diagonal of a parallelogram with sides 6, 10 and ⟦1⟧ between:
+5302|If ⟦1⟧, the triangle is:
+5303|right-angled
+5304|isosceles
+5305|obtuse
+5306|The largest angle is opposite:
+5307|the longest side
+5308|the first side
+5309|any side
+#3.4 title
+1470|Solving Oblique-Triangle Problems
+#3.4 lesson·svg
+1471|you know
+1472|code
+1473|start with
+1474|two angles and a side
+1475|sine law
+1476|two sides and an angle not between them
+1477|sine law (check two cases)
+1478|two sides and the angle between them
+1479|cosine law
+1480|three sides
+#3.4 lesson
+1481|🧭 Solving Oblique-Triangle Problems
+1482|<strong>Overview.</strong> Real problems in surveying, navigation, and construction come as triangles with no right angle. The skill is choosing the right tool: use the <strong>sine law</strong> when you have a side–angle pair, and the <strong>cosine law</strong> for SAS or SSS — sometimes both in one problem
+1483|Choosing a Law
+1484|<strong>Sine law:</strong> AAS, ASA, or SSA (a side and its opposite angle)
+1485|<strong>Cosine law:</strong> SAS (two sides + included angle) or SSS (three sides)
+1486|Sketch the triangle, mark what you know, then read the row that fits
+1487|Move the sight lines. Which law gives the distance?
+1488|Decide on the law before you see the answer
+#3.4 lesson·svg
+1489|given
+1490|law
+1491|sine
+1492|cosine
+#3.4 lesson
+1493|Pick the tool
+1494|Which law: (a) know ⟦1⟧; (b) know ⟦2⟧; (c) know ⟦3⟧?
+1495|The kind of information decides the law
+1496|<strong>(a)</strong> side + opposite angle → sine law
+1497|<strong>(b)</strong> SAS → cosine law
+1498|<strong>(c)</strong> SSS → cosine law
+1499|sine, cosine, cosine
+1500|Navigation
+1501|A ship sails ⟦1⟧ km on a bearing, turns ⟦2⟧, and sails ⟦3⟧ km. How far is it from the start?
+1502|The turn of ⟦1⟧ is outside the triangle. The angle inside is ⟦2⟧
+1503|<strong>Included angle:</strong> the interior angle is ⟦1⟧
+1504|Height of a tower
+1505|From two points ⟦1⟧ m apart in line with a tower, the angles of elevation to the top are ⟦2⟧ and ⟦3⟧. Find the tower's height. (Use the triangle formed by the two sightlines.)
+1506|The narrow triangle on the left gives the slanted side; the right triangle gives the height
+1507|<strong>Interior angles:</strong> the sightline angles give a triangle with angles ⟦1⟧
+1508|<strong>Sine law for the far slant ⟦1⟧:</strong> ⟦2⟧
+1509|<strong>Height:</strong> ⟦1⟧
+1510|Surveying a plot
+1511|A triangular lot has sides ⟦1⟧ m and ⟦2⟧ m meeting at ⟦3⟧. Find the third side
+1512|Two sides and the angle between them: cosine law
+1513|<strong>SAS → cosine law:</strong> ⟦1⟧
+1514|Two-step problem
+1515|In ⟦1⟧, ⟦2⟧. Find angle ⟦3⟧
+1516|Three sides: cosine law. The angle ⟦1⟧ lies across from ⟦2⟧
+1517|<strong>SSS → cosine law for ⟦1⟧:</strong> ⟦2⟧
+1518|Which law for known ⟦1⟧ and one side?
+1519|Two roads of ⟦1⟧ km and ⟦2⟧ km meet at ⟦3⟧. Find the direct distance
+1520|⟦1⟧. <em>Answer: ⟦2⟧ km.</em>
+1521|Sides ⟦1⟧: find the smallest angle
+1522|Opposite ⟦1⟧: ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+1523|Two observers ⟦1⟧ m apart see a balloon at elevations ⟦2⟧ and ⟦3⟧ (balloon between them, in a vertical plane). Find its height. (Triangle angles ⟦4⟧.)
+1524|⟦1⟧; ⟦2⟧. <em>Answer: ⟦3⟧ m.</em>
+1525|Reaching for the cosine law when the sine law is simpler (side–angle pair known)
+1526|Using the bearing angle directly instead of the interior triangle angle
+1527|Forgetting to convert a slant distance to a vertical height
+1528|Not sketching the triangle first
+1529|How do I choose a law?
+1530|Side–angle pair → sine law; SAS or SSS → cosine law
+1531|What is the first step?
+1532|Draw and label the triangle, marking what's known
+1533|How do bearings enter?
+1534|Convert them into the triangle's interior angles
+1535|Two legs of a voyage
+1536|A ship sails ⟦1⟧ km on a bearing of ⟦2⟧, then ⟦3⟧ km on a bearing of ⟦4⟧. How far is it from port, and on what bearing does it lie from port?
+1537|The course changes by ⟦1⟧, so the angle inside the triangle is ⟦2⟧
+1538|Cosine law: ⟦1⟧, so ⟦2⟧ km
+1539|Angle at port, across from ⟦1⟧ km: ⟦2⟧, so ⟦3⟧ and ⟦4⟧
+1540|The bearing from port is ⟦1⟧
+1541|the answer lies between the two courses ⟦1⟧ and ⟦2⟧, closer to the longer leg
+1542|about ⟦1⟧ km on a bearing of ⟦2⟧
+1543|A tower on a hillside
+1544|A tower stands on a hill that rises at ⟦1⟧. From a point ⟦2⟧ m down the slope, the top of the tower is seen at ⟦3⟧ above the horizontal. How tall is the tower?
+1545|Angle at the observer between the slope and the line of sight: ⟦1⟧
+1546|The tower is vertical. Between the tower and the downhill direction the angle is ⟦1⟧
+1547|Angle at the top: ⟦1⟧
+1548|Sine law: ⟦1⟧, so ⟦2⟧ m
+1549|Check with right triangles: ⟦1⟧ m away horizontally, and ⟦2⟧ m
+#3.4 practice
+1550|angle between bearings
+1551|From ⟦1⟧, point ⟦2⟧ lies on a bearing of ⟦3⟧ and point ⟦4⟧ on a bearing of ⟦5⟧. What is ⟦6⟧, in degrees?
+1552|Both bearings start from north
+1553|area from three sides
+1554|A lot has sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m. What is its area, to the nearest m⟦4⟧?
+1555|Find an angle with the cosine law first
+1556|interior angle
+1557|A plane flies on a bearing of ⟦1⟧ and then turns to ⟦2⟧. What is the interior angle of the triangle at the turn?
+1558|The change of course is outside the triangle
+1559|Change of course: ⟦1⟧
+1560|Inside: ⟦1⟧
+#3.4 ws
+3139|Real problems (surveying, navigation, structures) reduce to a triangle: sketch it, label the given parts, choose the sine or cosine law, then answer the question. Bearings are measured clockwise from north
+3140|Sketch and label before computing
+3141|SAS/SSS ⟦1⟧ cosine law; matched pair ⟦2⟧ sine law
+3142|Convert bearings/elevations into interior angles
+3143|From words to a triangle
+3144|Surveying and navigation problems become oblique triangles: sketch, label the known parts, then choose the sine or cosine law
+3145|Bearings and elevations
+3146|Convert a bearing (clockwise from north) or an angle of elevation into an interior angle of the triangle
+3147|Area from two sides
+3148|The area of any triangle from two sides and their included angle is ⟦1⟧
+3149|Two ships
+3150|Two ships leave port with a ⟦1⟧ angle between courses, sailing ⟦2⟧ km and ⟦3⟧ km. How far apart?
+#3.4 ws·svg
+3151|port
+#3.4 ws
+3152|Survey a distance
+3153|From two points ⟦1⟧ m apart, a rock is seen at ⟦2⟧ and ⟦3⟧. Find its distance from the first point
+#3.4 ws·svg
+3154|rock
+#3.4 ws
+3155|Leaning pole
+3156|A ⟦1⟧ m pole leans; a ⟦2⟧ m wire from its top meets the ground ⟦3⟧ m from the base. Find the angle the pole makes with the ground
+3157|Triangular lot
+3158|A lot has sides ⟦1⟧ m, ⟦2⟧ m with a ⟦3⟧ angle between. Find the third side
+3159|Height by angles
+3160|Two points ⟦1⟧ m apart on level ground sight a tower top at ⟦2⟧ and ⟦3⟧. Find the tower's slant distance from the nearer point
+3161|Bearing problem
+3162|A plane flies ⟦1⟧ km, turns through an interior angle of ⟦2⟧, flies ⟦3⟧ km. Distance from start?
+#3.4 ws·svg
+3163|start
+3164|end
+#3.4 ws
+3165|Area of a lot
+3166|Find the area of a triangular lot with sides ⟦1⟧ and included ⟦2⟧
+3167|Guy wires
+3168|Two guy wires reach a tower top from points ⟦1⟧ m apart, at ⟦2⟧ and ⟦3⟧. Find the longer wire
+3169|Distance across a lake
+3170|From one point, two landmarks are ⟦1⟧ m and ⟦2⟧ m away with a ⟦3⟧ angle between. Find the distance between landmarks
+3171|Two roads leave a town at ⟦1⟧; cars go ⟦2⟧ km and ⟦3⟧ km. How far apart?
+3172|A triangular field has sides ⟦1⟧ m, ⟦2⟧ m, included ⟦3⟧ — find the third side
+3173|From two points ⟦1⟧ m apart, a tower is seen at ⟦2⟧ and ⟦3⟧. Distance from the nearer point?
+3174|Find the area of a lot with sides ⟦1⟧ m, ⟦2⟧ m and a ⟦3⟧ angle between
+3175|Two ships leave port at a ⟦1⟧ angle, sailing ⟦2⟧ km and ⟦3⟧ km. Distance apart?
+3176|A ⟦1⟧ m ladder and an ⟦2⟧ m ladder reach the same point from ⟦3⟧ m apart. Find the angle between them at the top given the base triangle has sides ⟦4⟧
+3177|A plane flies ⟦1⟧ km, turns to an interior ⟦2⟧, flies ⟦3⟧ km. Distance from start?
+3178|A triangle has sides ⟦1⟧ — find its largest angle
+3179|Two observers ⟦1⟧ m apart sight a balloon between them at angles of ⟦2⟧ (first) and ⟦3⟧ (second) from the line joining them. Find the balloon's distance from the first observer
+3180|Find the area of a triangle with sides ⟦1⟧ and included ⟦2⟧
+3181|A parallelogram has sides ⟦1⟧ with a ⟦2⟧ angle — find the longer diagonal
+3182|Two trails diverge at ⟦1⟧; hikers go ⟦2⟧ km and ⟦3⟧ km. How far apart?
+3183|A surveyor at ⟦1⟧ sees ⟦2⟧ (250 m) and ⟦3⟧ (310 m) with ⟦4⟧. Find ⟦5⟧, then ⟦6⟧
+3184|angle ⟦1⟧: ⟦2⟧ m
+3185|third angle ⟦1⟧: ⟦2⟧ m
+3186|⟦1⟧ units⟦2⟧
+3187|The area of a four-sided lot
+3188|A lot ⟦1⟧ has ⟦2⟧ m, ⟦3⟧ m, ⟦4⟧ m, ⟦5⟧ m and ⟦6⟧. Find its area
+3189|Diagonal ⟦1⟧ from ⟦2⟧: ⟦3⟧, so ⟦4⟧ m
+3190|Angle ⟦1⟧ from the three sides of ⟦2⟧: ⟦3⟧, so ⟦4⟧
+3191|Area of ⟦1⟧: ⟦2⟧ m⟦3⟧
+3192|Total: ⟦1⟧ m⟦2⟧. Check: a ⟦3⟧ m by ⟦4⟧ m rectangle has ⟦5⟧ m⟦6⟧, a similar size
+3193|about ⟦1⟧ m⟦2⟧
+3194|The height of an aircraft
+3195|Two radar stations ⟦1⟧ km apart see an aircraft between them at elevations of ⟦2⟧ and ⟦3⟧. How far is it from the first station, and how high is it?
+3196|Angle at the aircraft: ⟦1⟧
+3197|Distance from the first station, across from ⟦1⟧: ⟦2⟧ km
+3198|Height in the right triangle below the aircraft: ⟦1⟧ km
+3199|Check from the second station: ⟦1⟧ and ⟦2⟧
+3200|about ⟦1⟧ km; about ⟦2⟧ km high
+3201|A hiker walks ⟦1⟧ km on a bearing of ⟦2⟧, then ⟦3⟧ km on a bearing of ⟦4⟧. How far is the hiker from the start?
+3202|angle ⟦1⟧; ⟦2⟧ km
+3203|From two points ⟦1⟧ m apart on the same side of a mast, its top is seen at ⟦2⟧ and ⟦3⟧. Find its height
+3204|Find the area of a triangular sail with sides ⟦1⟧ m, ⟦2⟧ m and ⟦3⟧ m
+3205|⟦1⟧; about ⟦2⟧ m⟦3⟧
+3206|Find the length of the cable, then the angle it makes with the mast
+3207|⟦1⟧ m; about ⟦2⟧
+#3.4 ws·svg
+3208|mast 5 m
+3209|boom 9 m
+3210|cable
+#3.4 ws
+3211|Lookout ⟦1⟧ is ⟦2⟧ km due east of lookout ⟦3⟧. A fire lies on a bearing of ⟦4⟧ from ⟦5⟧ and ⟦6⟧ from ⟦7⟧. How far is it from ⟦8⟧?
+3212|angles ⟦1⟧, ⟦2⟧, ⟦3⟧; ⟦4⟧ km
+#3.4 asg
+3983|How are bearings measured?
+3984|State the triangle-area formula ⟦1⟧
+3985|Which law solves an SAS problem?
+3986|If two angles are ⟦1⟧ and ⟦2⟧, find the third
+3987|Two ships leave port with ⟦1⟧ between courses, sailing 20 and 30 km — find the distance apart
+3988|From two points 100 m apart a rock is seen at ⟦1⟧ and ⟦2⟧ — find its distance from the first point
+3989|Find the area of a triangular lot with sides 40 m, 55 m and an ⟦1⟧ included angle
+3990|Explain how to decide between the sine and cosine law for a word problem
+3991|Explain how a bearing is converted into an interior triangle angle
+3992|Explain why a clear, labelled sketch prevents setup errors
+3993|A drone starts at ⟦1⟧, flies ⟦2⟧ km on a bearing of ⟦3⟧ to ⟦4⟧, then ⟦5⟧ km on a bearing of ⟦6⟧ to ⟦7⟧. (a) Explain why ⟦8⟧. (b) Find the distance ⟦9⟧. (c) Find the bearing on which it must fly home from ⟦10⟧. (d) Its battery lasts for ⟦11⟧ km. Is that enough for the whole trip?
+3994|A drone flight
+3995|Two students want the height of a building. From ⟦1⟧ they see the top at ⟦2⟧; ⟦3⟧ m closer, at ⟦4⟧, at ⟦5⟧. (a) Copy the sketch and mark all the angles you can calculate. (b) Find the slanted distance from ⟦6⟧ to the top. (c) Find the height of the building. (d) Their eyes are ⟦7⟧ m above the ground. How does this change the answer?
+3996|Height of a building
+#3.4 bank
+5310|A boat sails ⟦1⟧ km on a bearing of ⟦2⟧, then ⟦3⟧ km on a bearing of ⟦4⟧. How far is it from the start, in km?
+5311|The course changes by ⟦1⟧: ⟦2⟧
+5312|How far is the ship from port after both legs, in km to one decimal?
+5313|Interior angle ⟦1⟧: ⟦2⟧, so ⟦3⟧
+5314|Find the height ⟦1⟧ of the tower, in metres to one decimal
+5315|Slanted side ⟦1⟧, and ⟦2⟧
+5316|You know two angles and one side of a triangle. What comes first?
+5317|With all three angles, the known side has its partner
+5318|The third angle, then the sine law
+5319|The cosine law
+5320|The area formula
+5321|⟦1⟧, ⟦2⟧, ⟦3⟧. What is the area, to the nearest whole number?
+5322|A leaning pole ⟦1⟧ m long makes an ⟦2⟧ angle with the ground on the side of its shadow. The sun is ⟦3⟧ above the horizon. How long is the shadow, in metres to one decimal?
+5323|Angle at the top ⟦1⟧: ⟦2⟧
+#3.4 bank·svg
+5324|shadow = ?
+#3.4 bank
+5325|A lot has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧ m. What is its largest angle, to one decimal?
+5326|If the bearing from ⟦1⟧ to ⟦2⟧ is ⟦3⟧, then the bearing from ⟦4⟧ to ⟦5⟧ is ⟦6⟧
+5327|Going back means turning by ⟦1⟧: ⟦2⟧
+5328|A ship sails out on a bearing of ⟦1⟧. On what bearing must it return, in degrees?
+5329|A regular pentagon has sides of ⟦1⟧ cm and angles of ⟦2⟧. How long is a diagonal, in cm to one decimal?
+5330|How long is the pond, in metres to the nearest metre?
+#3.4 bank·svg
+5331|pond
+#3.4 bank
+5332|A ship sails due north and then turns to a bearing of ⟦1⟧. What is the interior angle at the turn?
+5333|A balloon floats above the line between two observers ⟦1⟧ m apart, who see it at ⟦2⟧ and ⟦3⟧. How high is it, in metres to one decimal?
+5334|A triangular bed has sides of ⟦1⟧ m and ⟦2⟧ m with ⟦3⟧ between them. Sod costs ⟦4⟧ dollars per m⟦5⟧. What does it cost, to the nearest dollar?
+5335|Area ⟦1⟧ m⟦2⟧, so about ⟦3⟧ dollars
+5336|Which problems start with the cosine law?
+5337|SAS and SSS need the cosine law. The other two have a side with its opposite angle available
+5338|Two roads leave a town at ⟦1⟧; the cars go ⟦2⟧ and ⟦3⟧ km
+5339|A lot has three known sides; find an angle
+5340|Two towers a known distance apart both see a fire at known angles
+5341|A side and its opposite angle are known, and a second angle
+5342|A shelf ⟦1⟧ cm deep makes an ⟦2⟧ angle with the wall. A brace joins its front edge to a point on the wall ⟦3⟧ cm away. How long is the brace, in cm to one decimal?
+5343|Two planes leave an airport on bearings of ⟦1⟧ and ⟦2⟧ and fly ⟦3⟧ km and ⟦4⟧ km. How far apart are they, to the nearest km?
+5344|Which bearing points southwest?
+5345|Halfway between south (⟦1⟧) and west (⟦2⟧)
+5346|A ship on a bearing of ⟦1⟧ turns ⟦2⟧ to the right. What is its new bearing, in degrees?
+5347|A parallelogram has sides ⟦1⟧ m and ⟦2⟧ m and an angle of ⟦3⟧. What is its area, in m⟦4⟧ to one decimal?
+5348|Two equal triangles: ⟦1⟧
+5349|Two roads at ⟦1⟧, 80 and 110 km: distance apart (1 dp)
+5350|Area of a lot with sides 30, 45 and ⟦1⟧ between:
+5351|SAS problems use:
+5352|the cosine law
+5353|Pythagoras only
+5354|no law
+5355|Area ⟦1⟧ ___ (whole)
+5356|The area of a lot with sides 40, 55 and ⟦1⟧ is ⟦2⟧ m²
+5357|Triangle area ⟦1⟧ ___
+5358|Two ships 20, 30 km at ⟦1⟧: distance apart (1 dp)
+5359|Two ships leave port at an angle — find the distance apart with:
+5360|Pythagoras always
+5361|Two roads at ⟦1⟧; cars go 80 and 110 km. Distance apart:
+5362|Which use the cosine law?
+5363|distance across a lake (SAS)
+5364|Bearings are measured:
+5365|clockwise from north
+5366|counterclockwise
+5367|from east
+5368|from south
+5369|The area ⟦1⟧ needs:
+5370|two sides
+5371|the included angle
+5372|all three angles
+5373|the height only
+5374|From two points 200 m apart, a tower is at ⟦1⟧ and ⟦2⟧. Distance from the nearer point:
+5375|Area of a triangle, sides 9, 12, included ⟦1⟧ (whole)
+5376|Two sides 20 and 30 with a ⟦1⟧ angle: ⟦2⟧ ___
+5377|Two ships at ⟦1⟧, sailing 15 and 22 km: distance apart
+5378|Which are good first steps?
+5379|sketch the triangle
+5380|label given parts
+5381|choose a law
+5382|compute randomly
+5383|An angle of elevation is measured from:
+5384|the horizontal, upward
+5385|the vertical
+5386|the ground, down
+5387|north
+5388|A matched side–angle pair suggests:
+5389|the area formula
+5390|Two ships leave port with ⟦1⟧ between, sailing 20 and 30 km. Distance apart:
+5391|A triangular lot has sides 40, 55 with ⟦1⟧ between. Third side:
+5392|SSS problems use the cosine law
+5393|For two ships 20 & 30 km at ⟦1⟧, which are true?
+5394|distance ⟦1⟧
+5395|use the cosine law
+5396|use the sine law
+5397|A triangle with legs 6 and 8 (right angle) has hypotenuse ___
+5398|A triangular field, sides 60, 80, angle ⟦1⟧: third side
+5399|If two angles are ⟦1⟧ and ⟦2⟧, the third is ___⟦3⟧
+5400|From two points 100 m apart, a rock is at ⟦1⟧ and ⟦2⟧. Distance from the first point:
+5401|Area of a triangle, sides 9, 12, included ⟦1⟧:
+5402|⟦1⟧ units²
+5403|Triangle area ⟦1⟧ ___ (the included-angle letter)
+5404|Triangular lot sides 40, 55, angle ⟦1⟧: third side (1 dp)
+5405|A field with sides 60, 80 and ⟦1⟧ between has third side ⟦2⟧ ___ m (1 dp)
+5406|Two ships 20, 30 km at ⟦1⟧ are ⟦2⟧ km apart
+5407|Bearings are measured from the east
+5408|From north, clockwise
+5409|To solve a real triangle problem, first:
+5410|sketch and label
+5411|guess
+5412|measure
+5413|skip it
+5414|The area of a triangle with sides ⟦1⟧ and included ⟦2⟧:
+5415|A sketch helps set up a triangle problem
+5416|Area of a lot with sides 40, 55 and ⟦1⟧:
+5417|Bearings are measured clockwise from ___ (direction)
+5418|Which need the cosine law?
+5419|sides 40, 55 + ⟦1⟧
+5420|two ships at ⟦1⟧
+5421|field 60, 80, ⟦1⟧
+5422|The area formula ⟦1⟧ needs two sides and the included angle
+#3.5 title
+1561|Graphs of Sinusoidal Functions
+#3.5 lesson·svg
+1562|one period
+#3.5 lesson
+1563|🌊 Graphs of Sinusoidal Functions
+1564|<strong>Overview.</strong> The graphs of ⟦1⟧ and ⟦2⟧ are smooth, repeating waves. Reading their <strong>amplitude</strong>, <strong>period</strong>, and <strong>midline</strong> is the foundation for every sinusoidal model
+1565|The Parent Waves
+1566|Over ⟦1⟧: ⟦2⟧ starts at ⟦3⟧, peaks at ⟦4⟧, returns to ⟦5⟧ at ⟦6⟧, bottoms at ⟦7⟧. ⟦8⟧ starts at its peak ⟦9⟧. Both have amplitude ⟦10⟧, period ⟦11⟧, midline ⟦12⟧
+1567|Same wave, different starting points: sine starts on the midline, cosine starts at the top
+1568|Amplitude, Period, Midline
+1569|<strong>Amplitude</strong> ⟦1⟧; <strong>midline</strong> ⟦2⟧; the <strong>period</strong> is the length of one full cycle
+1570|Midline ⟦1⟧, amplitude ⟦2⟧, period ⟦3⟧
+1571|Follow the point around the circle. Its height draws the sine wave
+1572|Features of the parent
+1573|State the amplitude, period, max, and min of ⟦1⟧
+1574|One full cycle of the parent wave
+1575|<strong>Amplitude:</strong> ⟦1⟧. <strong>Period:</strong> ⟦2⟧
+1576|Max ⟦1⟧ at ⟦2⟧; min ⟦3⟧ at ⟦4⟧
+1577|amp ⟦1⟧, period ⟦2⟧, range ⟦3⟧
+1578|A vertical stretch
+1579|Give the amplitude and range of ⟦1⟧
+1580|The same zeros, but three times the height
+1581|<strong>Coefficient ⟦1⟧:</strong> amplitude ⟦2⟧
+1582|amplitude ⟦1⟧, range ⟦2⟧
+1583|Key points of cosine
+1584|List the key points of ⟦1⟧ over one cycle
+1585|Five key points, each a quarter of a period apart
+1586|<strong>Points:</strong> ⟦1⟧
+1587|cosine starts high, dips to ⟦1⟧, returns
+1588|Amplitude and midline together
+1589|Find the amplitude, midline, and range of ⟦1⟧
+1590|The dashed midline is ⟦1⟧. The wave goes ⟦2⟧ above it and ⟦3⟧ below it
+1591|<strong>Amplitude:</strong> ⟦1⟧. <strong>Midline:</strong> ⟦2⟧
+1592|<strong>Range:</strong> ⟦1⟧, i.e. ⟦2⟧
+1593|amp ⟦1⟧, midline ⟦2⟧, range ⟦3⟧
+1594|Period from a horizontal factor
+1595|Find the period of ⟦1⟧
+1596|Two cycles fit where the parent wave has one
+1597|<strong>Period:</strong> ⟦1⟧
+1598|period ⟦1⟧ (the wave repeats twice as fast)
+1599|Amplitude of ⟦1⟧?
+1600|Range of ⟦1⟧?
+1601|Midline ⟦1⟧, amp ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+1602|Period of ⟦1⟧?
+1603|Midline and amplitude of ⟦1⟧?
+1604|midline ⟦1⟧, amplitude ⟦2⟧
+1605|Max and min of ⟦1⟧?
+1606|Midline ⟦1⟧. <em>Answer: max ⟦2⟧, min ⟦3⟧.</em>
+1607|Confusing amplitude (half the height) with the full range
+1608|Using ⟦1⟧ for the period instead of ⟦2⟧
+1609|Forgetting the vertical shift when finding max/min
+1610|Mixing up where sine vs. cosine starts
+1611|What is amplitude?
+1612|Half the distance between max and min: ⟦1⟧
+1613|What is the period of ⟦1⟧?
+1614|What is the midline?
+1615|The horizontal centre line, ⟦1⟧
+1616|Read the equation from the graph
+1617|The wave in the figure crosses its midline going up at ⟦1⟧. Its first maximum is ⟦2⟧ and its first minimum is ⟦3⟧. Find its equation
+1618|Midline: ⟦1⟧. Amplitude: ⟦2⟧
+1619|From maximum to minimum is half a period: ⟦1⟧, so the period is ⟦2⟧
+1620|The wave starts on the midline and rises, so use sine: ⟦1⟧
+1621|at ⟦1⟧, ⟦2⟧; at ⟦3⟧, ⟦4⟧
+1622|How often does the wave reach a height?
+1623|How many times does ⟦1⟧ reach the height ⟦2⟧ for ⟦3⟧? Find the first two values of ⟦4⟧ to one decimal
+1624|The period is ⟦1⟧, so there are ⟦2⟧ cycles in ⟦3⟧
+1625|Since ⟦1⟧ is between ⟦2⟧ and ⟦3⟧, each cycle reaches it twice: ⟦4⟧ times
+1626|⟦1⟧ gives ⟦2⟧, with the reference angle ⟦3⟧
+1627|Divide by ⟦1⟧: ⟦2⟧ or ⟦3⟧. Check: they lie the same distance from the maximum at ⟦4⟧
+1628|⟦1⟧ times; ⟦2⟧ and ⟦3⟧
+#3.5 practice
+1629|from peak to peak
+1630|A wave of the form ⟦1⟧ has maximums at ⟦2⟧ and next at ⟦3⟧. What is ⟦4⟧?
+1631|Peak to peak is one period
+1632|Period ⟦1⟧, so ⟦2⟧
+1633|a value on the wave
+1634|⟦1⟧ has maximum ⟦2⟧ and minimum ⟦3⟧, with ⟦4⟧. What is ⟦5⟧ at ⟦6⟧?
+1635|Find a and c first
+1636|compare waves
+1637|Which wave completes the most cycles between ⟦1⟧ and ⟦2⟧?
+1638|Only one number matters for this
+1639|The number of cycles in ⟦1⟧ is ⟦2⟧
+1640|The values are ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧
+#3.5 ws
+3213|For ⟦1⟧ (or ⟦2⟧): amplitude ⟦3⟧, period ⟦4⟧, midline ⟦5⟧, maximum ⟦6⟧, minimum ⟦7⟧. A coefficient ⟦8⟧ on ⟦9⟧ changes the period to ⟦10⟧
+3214|Max ⟦1⟧, min ⟦2⟧
+3215|The wave shape
+3216|Sine and cosine graphs are smooth repeating waves; describe each by its \textbf{amplitude}, \textbf{period}, and \textbf{midline}
+3217|Reading the numbers
+3218|In ⟦1⟧, the amplitude is ⟦2⟧, the midline is ⟦3⟧, and in degrees the base period is ⟦4⟧
+3219|Effect of a coefficient
+3220|A coefficient ⟦1⟧ on ⟦2⟧ changes the period to ⟦3⟧ — the larger ⟦4⟧, the shorter the waves
+3221|Basic sine
+3222|State the amplitude, period, max, min of ⟦1⟧
+3223|Vertical shift
+3224|For ⟦1⟧, give the midline, max, min
+3225|Changed period
+3226|Small ⟦1⟧
+3227|Reflection
+3228|Combined
+3229|For ⟦1⟧, give max and min
+3230|Period only
+3231|Read both
+3232|Amplitude and period of ⟦1⟧
+3233|Key point
+3234|For ⟦1⟧, where is the first maximum?
+3235|Amplitude and period of ⟦1⟧?
+3236|Midline, max, min of ⟦1⟧?
+3237|For ⟦1⟧, first maximum is at which ⟦2⟧?
+3238|Midline of ⟦1⟧?
+3239|Max of ⟦1⟧?
+3240|For ⟦1⟧: amplitude, period, midline, max, min
+3241|midline ⟦1⟧, max ⟦2⟧, min ⟦3⟧
+3242|amp ⟦1⟧, period ⟦2⟧, midline ⟦3⟧, max ⟦4⟧, min ⟦5⟧
+3243|A table of key points
+3244|Make a table of five key points for one cycle of ⟦1⟧, starting at ⟦2⟧, and state the range
+3245|Period: ⟦1⟧, so the key points are ⟦2⟧ apart
+3246|At ⟦1⟧: ⟦2⟧. At ⟦3⟧: ⟦4⟧
+3247|At ⟦1⟧: ⟦2⟧. At ⟦3⟧: ⟦4⟧. At ⟦5⟧: ⟦6⟧
+3248|Because ⟦1⟧ is negative, the wave goes down first
+3249|Range: from ⟦1⟧ to ⟦2⟧. Check: ⟦3⟧ gives ⟦4⟧ and ⟦5⟧
+3250|Household voltage
+3251|The voltage at an outlet is ⟦1⟧, with ⟦2⟧ in seconds and the angle in degrees. Find the period, the number of cycles per second, and the voltage at ⟦3⟧ s
+3252|Period: ⟦1⟧ s, about ⟦2⟧ milliseconds
+3253|Cycles per second: ⟦1⟧
+3254|At ⟦1⟧ the angle is ⟦2⟧
+3255|⟦1⟧ volts
+3256|⟦1⟧ s is ⟦2⟧ of a period, and ⟦3⟧ of ⟦4⟧ is ⟦5⟧
+3257|⟦1⟧ s; ⟦2⟧ cycles per second; ⟦3⟧ V
+#3.5 ws·svg
+3258|t (ms)
+#3.5 ws
+3259|State the amplitude, period, midline and range of ⟦1⟧
+3260|⟦1⟧ has the maximum ⟦2⟧ at ⟦3⟧ and its next minimum ⟦4⟧ at ⟦5⟧. Find ⟦6⟧, ⟦7⟧ and ⟦8⟧
+3261|⟦1⟧, ⟦2⟧, period ⟦3⟧, ⟦4⟧
+3262|How many times does ⟦1⟧ reach the height ⟦2⟧ for ⟦3⟧?
+3263|⟦1⟧ cycles, twice each: ⟦2⟧
+3264|Write the equation of the wave
+3265|Sketch one cycle of ⟦1⟧ and label five key points
+#3.5 asg
+3997|State the amplitude and period of ⟦1⟧
+3998|State the period of ⟦1⟧
+3999|State the max and min of ⟦1⟧
+4000|State the midline of ⟦1⟧
+4001|For ⟦1⟧, state the amplitude, period, midline, max, and min
+4002|A sinusoid has max 8 and min 2 — find its amplitude and midline
+4003|Explain how the coefficient ⟦1⟧ changes the period
+4004|Explain why amplitude is always positive
+4005|Explain how max and min follow from amplitude and midline
+4006|The screen of an oscilloscope shows this wave. (a) Read the maximum, the minimum and the length of one cycle. (b) Find the amplitude, midline and ⟦1⟧. (c) Write an equation. (d) Calculate the height at ⟦2⟧ and check it on the graph. (e) How many cycles fit into ⟦3⟧?
+4007|Oscilloscope screen
+4008|Complete the table. Then sketch the first two waves on the same grid for ⟦1⟧ and mark every point where they meet
+4009|Compare four waves
+#3.5 asg·svg
+4010|wave
+4011|amplitude
+4012|midline
+4013|range
+#3.5 bank
+5423|What is the period of ⟦1⟧, in degrees?
+5424|The wave has the form ⟦1⟧. What is ⟦2⟧?
+5425|One cycle takes ⟦1⟧, so ⟦2⟧
+5426|What is the maximum of ⟦1⟧?
+5427|Midline plus amplitude: ⟦1⟧
+5428|Which equation fits the wave?
+5429|The midline is ⟦1⟧ and the wave goes down first
+5430|How many full cycles does ⟦1⟧ make between ⟦2⟧ and ⟦3⟧?
+5431|The period is ⟦1⟧ and ⟦2⟧
+5432|⟦1⟧ has maximum ⟦2⟧ and minimum ⟦3⟧. What is ⟦4⟧?
+5433|⟦1⟧ and ⟦2⟧ have the same range
+5434|Both run from ⟦1⟧ to ⟦2⟧. The reflection only changes which comes first
+5435|What is the smallest positive ⟦1⟧, in degrees, at which ⟦2⟧ has a maximum?
+5436|What is the minimum of ⟦1⟧?
+5437|What is the period of the wave, in degrees?
+5438|From maximum to maximum is ⟦1⟧
+5439|What is the smallest positive ⟦1⟧, in degrees, at which ⟦2⟧ has a minimum?
+5440|A European outlet has ⟦1⟧ cycles per second. How long is one cycle, in milliseconds?
+5441|⟦1⟧ ms
+5442|How many ⟦1⟧-intercepts does ⟦2⟧ have for ⟦3⟧, both ends included?
+5443|They are ⟦1⟧, which makes ⟦2⟧
+5444|Which waves pass through the origin?
+5445|⟦1⟧, so ⟦2⟧ gives ⟦3⟧ but ⟦4⟧ gives ⟦5⟧
+5446|The graph shows ⟦1⟧ and the line ⟦2⟧. How many solutions does ⟦3⟧ have for ⟦4⟧?
+5447|The line meets each of the two cycles twice: ⟦1⟧ points
+5448|For which ⟦1⟧ does ⟦2⟧ just touch the ⟦3⟧-axis?
+5449|The maximum ⟦1⟧ must be ⟦2⟧, so ⟦3⟧
+5450|A wave has the period ⟦1⟧. How many degrees apart are a maximum and the next minimum?
+5451|Half a period: ⟦1⟧
+5452|Which wave has the range ⟦1⟧?
+5453|Midline ⟦1⟧ and amplitude ⟦2⟧ give ⟦3⟧ and ⟦4⟧
+5454|Period of ⟦1⟧ is ___⟦2⟧
+5455|Min of ⟦1⟧:
+5456|⟦1⟧ has minimum ⟦2⟧
+5457|Which have period ⟦1⟧?
+5458|Amplitude of ⟦1⟧:
+5459|Amplitude of ⟦1⟧
+5460|⟦1⟧ has period ⟦2⟧
+5461|Max of ⟦1⟧
+5462|Max of ⟦1⟧:
+5463|midline ⟦1⟧
+5464|amplitude 5
+5465|Which have amplitude 2?
+5466|The amplitude can be negative
+5467|Amplitude is ⟦1⟧
+5468|Min of ⟦1⟧
+5469|amplitude 3
+5470|period ⟦1⟧
+5471|Period of ⟦1⟧ (degrees)
+5472|The midline of ⟦1⟧ is ⟦2⟧ ___
+5473|Midline of ⟦1⟧:
+5474|Period of ⟦1⟧ (degrees):
+5475|Amplitude and period of ⟦1⟧:
+5476|The amplitude of ⟦1⟧ is 5
+5477|The midline of ⟦1⟧ is ⟦2⟧
+5478|Period of ⟦1⟧:
+5479|For ⟦1⟧, the first maximum is at ⟦2⟧
+5480|For ⟦1⟧, the max is:
+5481|Amplitude of ⟦1⟧ is ___
+#3.6 title
+1641|Transformations of Sinusoidal Functions
+#3.6 lesson
+1642|<strong>Overview.</strong> In ⟦1⟧, each constant reshapes the wave: ⟦2⟧ sets amplitude, ⟦3⟧ sets period, ⟦4⟧ shifts it horizontally (phase), and ⟦5⟧ raises the midline
+1643|The Four Constants
+1644|<strong>Amplitude:</strong> ⟦1⟧ (reflect if ⟦2⟧)
+1645|<strong>Phase shift:</strong> right by ⟦1⟧
+1646|<strong>Vertical shift / midline:</strong> ⟦1⟧
+1647|The green wave ⟦1⟧ becomes ⟦2⟧: twice as tall, ⟦3⟧ to the right and ⟦4⟧ up. The point ⟦5⟧ moves to ⟦6⟧
+1648|Change one letter at a time and name what happens to the wave
+1649|Match the target wave. Set the midline first, then the amplitude, the period and the shift
+1650|Read all four
+1651|For ⟦1⟧, state amplitude, period, phase shift, and midline
+1652|The cycle starts at ⟦1⟧ instead of at the origin
+1653|<strong>⟦1⟧:</strong> amplitude ⟦2⟧. <strong>⟦3⟧:</strong> period ⟦4⟧
+1654|<strong>⟦1⟧:</strong> right ⟦2⟧. <strong>⟦3⟧:</strong> midline ⟦4⟧
+1655|amp ⟦1⟧, period ⟦2⟧, phase right ⟦3⟧, midline ⟦4⟧
+1656|A period change
+1657|Find the amplitude and period of ⟦1⟧
+1658|The first cycle is finished at ⟦1⟧
+1659|<strong>⟦1⟧:</strong> amplitude ⟦2⟧
+1660|<strong>⟦1⟧:</strong> period ⟦2⟧
+1661|amp ⟦1⟧, period ⟦2⟧
+1662|A reflection
+1663|Describe ⟦1⟧
+1664|Every height changes its sign; the zeros stay
+1665|<strong>⟦1⟧:</strong> reflected in the ⟦2⟧-axis (starts by going down)
+1666|the parent sine flipped vertically
+1667|Period from ⟦1⟧
+1668|Find the period of ⟦1⟧ and the range of ⟦2⟧
+1669|Three cycles, all between ⟦1⟧ and ⟦2⟧
+1670|<strong>Range:</strong> midline ⟦1⟧, amplitude ⟦2⟧
+1671|period ⟦1⟧; range ⟦2⟧
+1672|Write a sine function with amplitude ⟦1⟧, period ⟦2⟧, and midline ⟦3⟧
+1673|The finished equation has the maximum ⟦1⟧ and the minimum ⟦2⟧
+1674|⟦1⟧; midline ⟦2⟧
+1675|Period ⟦1⟧
+1676|Amplitude and midline of ⟦1⟧?
+1677|amplitude ⟦1⟧, midline ⟦2⟧
+1678|Phase shift of ⟦1⟧?
+1679|⟦1⟧. <em>Answer: left ⟦2⟧.</em>
+1680|Midline ⟦1⟧. <em>Answer: ⟦2⟧.</em>
+1681|Write a cosine function, amplitude ⟦1⟧, period ⟦2⟧, midline ⟦3⟧
+1682|Computing period as ⟦1⟧ instead of ⟦2⟧
+1683|Reading ⟦1⟧ as a right shift (it shifts left)
+1684|Forgetting the vertical shift when stating the range
+1685|Missing the reflection when ⟦1⟧
+1686|How do I get ⟦1⟧ from a period?
+#3.6 lesson·math
+1687|period
+#3.6 lesson
+1688|Right by ⟦1⟧
+1689|What sets the midline?
+1690|The vertical shift ⟦1⟧
+1691|Factor first
+1692|Describe ⟦1⟧ and find five key points of one cycle
+1693|Take the ⟦1⟧ out of the bracket: ⟦2⟧, so ⟦3⟧
+1694|Amplitude ⟦1⟧, period ⟦2⟧, shift ⟦3⟧ right (not ⟦4⟧), midline ⟦5⟧
+1695|Key points are a quarter of a period, ⟦1⟧, apart, starting at ⟦2⟧
+1696|Check at ⟦1⟧: ⟦2⟧
+1697|amplitude ⟦1⟧, period ⟦2⟧, ⟦3⟧ right, ⟦4⟧ up
+1698|One wave, two equations
+1699|A wave has a maximum at ⟦1⟧ and its next minimum at ⟦2⟧. Write it as a cosine and as a sine
+1700|Midline ⟦1⟧, amplitude ⟦2⟧
+1701|Half a period is ⟦1⟧, so the period is ⟦2⟧ and ⟦3⟧
+1702|Cosine starts at a maximum: ⟦1⟧
+1703|Sine starts on the midline a quarter of a period, ⟦1⟧, earlier: ⟦2⟧
+1704|Check both at ⟦1⟧: ⟦2⟧ and ⟦3⟧
+#3.6 practice
+1705|phase shift
+1706|How many degrees to the right is ⟦1⟧ shifted from ⟦2⟧?
+1707|Factor out the 4
+1708|a value
+1709|What is ⟦1⟧ at ⟦2⟧?
+1710|Work inside the bracket first
+1711|same graph
+1712|Which is the same wave as ⟦1⟧?
+1713|Test x = 0°
+1714|At ⟦1⟧ it has the value ⟦2⟧, a maximum
+1715|A sine wave moved ⟦1⟧ to the left is the cosine wave
+#3.6 ws
+3266|In ⟦1⟧: ⟦2⟧ is the amplitude, ⟦3⟧ the period, ⟦4⟧ the horizontal (phase) shift, and ⟦5⟧ the vertical shift. Factor out ⟦6⟧ before reading ⟦7⟧
+3267|Amplitude ⟦1⟧, period ⟦2⟧
+3268|⟦1⟧: phase shift; ⟦2⟧: vertical shift
+3269|Build an equation from amplitude, period, and midline
+3270|The full form
+3271|⟦1⟧ carries every feature: amplitude ⟦2⟧, period ⟦3⟧, phase shift ⟦4⟧, and midline ⟦5⟧
+3272|Factor before reading
+3273|Factor out ⟦1⟧ so the inside reads ⟦2⟧; only then does ⟦3⟧ give the true horizontal shift
+3274|Max, min, range
+3275|The maximum is ⟦1⟧ and the minimum ⟦2⟧, so the range runs between them
+3276|Describe fully
+3277|Factor for phase
+3278|Phase shift and period of ⟦1⟧
+3279|Everything at once
+3280|Max/min
+3281|Max and min of ⟦1⟧
+3282|Read phase from factored form
+3283|Phase shift of ⟦1⟧
+3284|Build an equation
+3285|Write a sine function with amplitude ⟦1⟧, period ⟦2⟧, midline ⟦3⟧
+3286|Write a cosine function with amplitude ⟦1⟧, period ⟦2⟧, midline ⟦3⟧
+3287|Midline and period of ⟦1⟧?
+3288|Write a sine function: amplitude ⟦1⟧, period ⟦2⟧, midline ⟦3⟧
+3289|For ⟦1⟧: amplitude, period, phase shift, max, min
+3290|amp ⟦1⟧, right ⟦2⟧, up ⟦3⟧
+3291|left ⟦1⟧
+3292|midline ⟦1⟧, period ⟦2⟧
+3293|amp ⟦1⟧ (reflected), period ⟦2⟧, right ⟦3⟧, up ⟦4⟧
+3294|amp ⟦1⟧, period ⟦2⟧, right ⟦3⟧, max ⟦4⟧, min ⟦5⟧
+3295|Move the key points with a table
+3296|Use a mapping table to graph ⟦1⟧ from ⟦2⟧
+3297|Every ⟦1⟧-value is divided by ⟦2⟧, then moved right by ⟦3⟧: ⟦4⟧
+3298|Every ⟦1⟧-value is multiplied by ⟦2⟧, then moved up by ⟦3⟧: ⟦4⟧
+3299|the cycle is ⟦1⟧ long, and ⟦2⟧
+3300|key points ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧
+3301|From cosine to sine
+3302|Write ⟦1⟧ as a sine function with the smallest possible shift
+3303|The period is ⟦1⟧, so a quarter of a period is ⟦2⟧
+3304|The cosine has a maximum at ⟦1⟧. A sine wave crosses the midline a quarter of a period before its maximum: ⟦2⟧
+3305|Check at ⟦1⟧: ⟦2⟧ and ⟦3⟧
+3306|State the period, the phase shift and the range of ⟦1⟧
+3307|⟦1⟧; left ⟦2⟧; ⟦3⟧
+3308|Write a cosine function with range ⟦1⟧, period ⟦2⟧ and a maximum at ⟦3⟧
+3309|Write an equation for the wave
+3310|The point ⟦1⟧ lies on ⟦2⟧. To which point does it move on ⟦3⟧?
+3311|Find the smallest positive ⟦1⟧ for which ⟦2⟧ is the same as (a) ⟦3⟧, (b) ⟦4⟧
+#3.6 asg
+4014|Which parameter gives the phase shift in ⟦1⟧?
+4015|For ⟦1⟧, state the amplitude, period, phase shift, max, and min
+4016|Write a sine function with amplitude 3, period ⟦1⟧, and midline 2
+4017|Explain why ⟦1⟧ must be factored out before reading the phase shift
+4018|Explain the difference between a horizontal and a vertical shift
+4019|Explain how amplitude and midline determine the range
+4020|The graph shows one cycle and a bit more of a wave. (a) State the amplitude, midline, period and ⟦1⟧. (b) Write it as a cosine function. (c) Write it as a sine function. (d) Show that both equations give the same height at ⟦2⟧
+4021|Start with ⟦1⟧. (a) Complete the table for ⟦2⟧. (b) Sketch the new wave from the table. (c) State its domain for one cycle and its range. (d) Write a function that is the mirror image of it in the ⟦3⟧-axis
+4022|Mapping table
+#3.6 asg·svg
+4023|new x
+4024|new y
+#3.6 bank
+5482|How many degrees to the left is ⟦1⟧ shifted from ⟦2⟧?
+5483|At which ⟦1⟧ between ⟦2⟧ and ⟦3⟧ does ⟦4⟧ have its maximum?
+5484|The wave has the equation ⟦1⟧ with ⟦2⟧. What is ⟦3⟧, in degrees?
+5485|The maximum has moved from ⟦1⟧ to ⟦2⟧, so ⟦3⟧
+5486|It starts at its minimum ⟦1⟧ and the midline is ⟦2⟧
+5487|⟦1⟧ is the same wave as ⟦2⟧
+5488|A shift by a full period changes nothing
+5489|What is the phase shift of ⟦1⟧?
+5490|⟦1⟧ right
+5491|⟦1⟧ left
+5492|The point ⟦1⟧ is on ⟦2⟧. What is the ⟦3⟧-coordinate of its image on ⟦4⟧?
+5493|One cycle of ⟦1⟧ runs from ⟦2⟧ to ⟦3⟧. What is ⟦4⟧?
+5494|Which are the same wave as ⟦1⟧?
+5495|At ⟦1⟧ the first three give ⟦2⟧, but ⟦3⟧
+5496|A wave has the range ⟦1⟧. What is its amplitude?
+5497|Which steps turn ⟦1⟧ into ⟦2⟧?
+5498|Reflecting after the move would give ⟦1⟧
+5499|Move ⟦1⟧ up, then reflect in the ⟦2⟧-axis
+5500|Reflect in the ⟦1⟧-axis, then move ⟦2⟧ up
+5501|Move ⟦1⟧ to the left
+5502|Reflect in the ⟦1⟧-axis, then move ⟦2⟧ down
+5503|How many degrees to the right of the violet wave ⟦1⟧ is the green wave?
+5504|The maximum moves from ⟦1⟧ to ⟦2⟧
+5505|For which ⟦1⟧ between ⟦2⟧ and ⟦3⟧ is ⟦4⟧ the same as ⟦5⟧?
+5506|Sine has its maximum at ⟦1⟧, so ⟦2⟧
+5507|What is the smallest positive ⟦1⟧, in degrees, at which ⟦2⟧ has its maximum? Give a decimal
+5508|A wave has the midline ⟦1⟧ and amplitude ⟦2⟧. What is its range?
+5509|The wave is ⟦1⟧. What is ⟦2⟧?
+5510|Max and min of ⟦1⟧:
+5511|The ⟦1⟧ in ⟦2⟧ is a vertical shift
+5512|In ⟦1⟧, the horizontal shift (degrees, ⟦2⟧ for right)
+5513|The midline of ⟦1⟧
+5514|In ⟦1⟧, which are shifts?
+5515|⟦1⟧: horizontal
+5516|⟦1⟧: vertical
+5517|⟦1⟧: amplitude
+5518|⟦1⟧: period
+5519|Describe ⟦1⟧:
+5520|amp 2, left ⟦1⟧
+5521|amp 2, right ⟦1⟧
+5522|amp 60
+5523|up 60
+5524|In ⟦1⟧, the midline is ⟦2⟧ ___
+5525|In ⟦1⟧, the graph shifts:
+5526|The phase shift (right, degrees) of ⟦1⟧
+5527|⟦1⟧: amplitude, period, midline:
+5528|Phase shift of ⟦1⟧:
+5529|Range of ⟦1⟧:
+5530|The range of ⟦1⟧ is ⟦2⟧ ___⟦3⟧
+5531|⟦1⟧ has period ⟦2⟧ and shifts right ⟦3⟧
+5532|shifted up
+5533|In ⟦1⟧, the shift is:
+5534|up 2
+5535|down 2
+5536|right 2
+5537|left 2
+5538|Phase shift and period of ⟦1⟧:
+5539|right ⟦1⟧, period ⟦2⟧
+5540|left ⟦1⟧, ⟦2⟧
+5541|right ⟦1⟧, ⟦2⟧
+5542|In ⟦1⟧, the 2 is a:
+5543|period change
+5544|In ⟦1⟧, ⟦2⟧ is the ___ shift (vertical/horizontal)
+#3.6 bank·answer
+5545|vertical
+#3.6 bank
+5546|⟦1⟧ has midline ⟦2⟧
+5547|⟦1⟧ shifts right ⟦2⟧
+5548|⟦1⟧ shifts ___ ⟦2⟧ (left/right)
+#3.6 bank·answer
+5549|right
+#3.6 bank
+5550|Which shift ⟦1⟧ to the right?
+5551|⟦1⟧ has midline ⟦2⟧ ___
+5552|The vertical shift in ⟦1⟧
+5553|Which have midline ⟦1⟧?
+5554|Write a cosine function: amplitude 4, period ⟦1⟧, midline 0:
+5555|Write a sine function: amplitude 2, period ⟦1⟧, midline 1:
+5556|In ⟦1⟧, the midline moves to:
+5557|It shifts left ⟦1⟧
+5558|amp 2, right ⟦1⟧, up 1
+5559|amp 2, left ⟦1⟧, up 1
+5560|amp 1, right ⟦1⟧
+5561|amp 2, right ⟦1⟧, down 1
+5562|amplitude 2
+5563|up 1
+#3.7 title
+1716|Modelling with Sinusoidal Functions
+#3.7 lesson·svg
+1717|depth (m)
+1718|high 6
+1719|low 2
+#3.7 lesson
+1720|🎡 Modelling with Sinusoidal Functions
+1721|<strong>Overview.</strong> Ferris wheels, tides, and daily temperatures rise and fall in a wave. Building a model means finding the <strong>amplitude</strong>, <strong>midline</strong>, <strong>period</strong>, and starting point from the situation, then using the equation to answer questions
+1722|Building the Model
+1723|Amplitude ⟦1⟧; midline ⟦2⟧; ⟦3⟧. Use a <strong>cosine</strong> (starting at max or min) or <strong>sine</strong> (starting at the midline) to match the start
+1724|Highest ⟦1⟧ and lowest ⟦2⟧ give the midline ⟦3⟧ and the amplitude ⟦4⟧. One cycle of ⟦5⟧ h gives ⟦6⟧ per hour
+1725|Ride the wheel. How do the radius, the height of the centre and the time for one turn appear in the equation?
+1726|Fit a sinusoid to real data by changing ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧
+#3.7 lesson·svg
+1727|hour
+#3.7 lesson
+1728|Ferris wheel
+1729|A wheel of diameter ⟦1⟧ m has its centre ⟦2⟧ m up and turns once every ⟦3⟧ s. A rider boards at the bottom. Model the height ⟦4⟧
+1730|Start at the bottom, top after half a turn
+1731|<strong>Amplitude:</strong> radius ⟦1⟧. <strong>Midline:</strong> ⟦2⟧. <strong>Period ⟦3⟧.</strong>
+1732|<strong>Starts at the bottom (min):</strong> use ⟦1⟧
+1733|Tides
+1734|High tide is ⟦1⟧ m at ⟦2⟧; low tide is ⟦3⟧ m; the cycle is ⟦4⟧ h. Model the depth ⟦5⟧
+1735|Start at high tide, low tide after half a cycle
+1736|<strong>Amplitude:</strong> ⟦1⟧. <strong>Midline:</strong> ⟦2⟧. <strong>⟦3⟧.</strong>
+1737|<strong>Starts at max:</strong> use ⟦1⟧
+1738|Daily temperature
+1739|A city's temperature ranges from ⟦1⟧ to ⟦2⟧ over ⟦3⟧ h. Find the amplitude and midline of a model
+1740|One possible day: coldest at 4:00, warmest at 16:00
+1741|amplitude ⟦1⟧, midline ⟦2⟧, ⟦3⟧
+1742|Read a value from the model
+1743|Using ⟦1⟧, find the depth at ⟦2⟧ h
+1744|Three hours are a quarter of the cycle, so the water is at the midline
+1745|⟦1⟧ m (the midline — halfway between tides)
+1746|Ferris-wheel height
+1747|Using ⟦1⟧, find the rider's height after ⟦2⟧ s
+1748|After a quarter turn the rider is level with the centre
+1749|⟦1⟧ m (level with the centre, a quarter turn up)
+1750|A wheel: radius ⟦1⟧ m, centre ⟦2⟧ m up. What are the amplitude and midline?
+1751|A tide cycles every ⟦1⟧ h. Find ⟦2⟧ (deg/h)
+1752|Temperature ⟦1⟧ to ⟦2⟧: amplitude and midline?
+1753|⟦1⟧. <em>Answer: ⟦2⟧ m (low tide).</em>
+1754|A wheel with min ⟦1⟧ m, max ⟦2⟧ m, period ⟦3⟧ s, boarding at the bottom. Write ⟦4⟧
+1755|Amp ⟦1⟧, midline ⟦2⟧, ⟦3⟧, start at min. <em>Answer: ⟦4⟧.</em>
+1756|Using the diameter as the amplitude instead of the radius
+1757|Choosing sine when the motion starts at a max/min (use ⟦1⟧)
+1758|Forgetting the negative on ⟦1⟧ for a "start at the bottom"
+1759|Computing ⟦1⟧ as period⟦2⟧ instead of ⟦3⟧period
+1760|How do I get amplitude and midline?
+1761|Amplitude ⟦1⟧; midline ⟦2⟧
+1762|Sine or cosine?
+1763|Start at the midline → sine; start at a max/min → ⟦1⟧
+1764|When is the harbour deep enough?
+1765|The depth of a harbour is ⟦1⟧ metres, ⟦2⟧ hours after high tide (angle in degrees). A boat needs ⟦3⟧ m of water. During which part of the first ⟦4⟧ hours must it stay out?
+1766|Set the depth equal to ⟦1⟧: ⟦2⟧, so ⟦3⟧
+1767|⟦1⟧ gives ⟦2⟧ h. ⟦3⟧ gives ⟦4⟧ h
+1768|Between these times the depth is less than ⟦1⟧ m; for example ⟦2⟧ m
+1769|the times are the same distance from low tide at ⟦1⟧: ⟦2⟧ and ⟦3⟧
+1770|from about ⟦1⟧ h to ⟦2⟧ h after high tide
+1771|A temperature model with a shift
+1772|On one day the lowest temperature, ⟦1⟧C, is at 4:00 and the highest, ⟦2⟧C, at 16:00. Write a model ⟦3⟧ for ⟦4⟧ hours after midnight and find the temperature at 13:00
+1773|From lowest to highest takes ⟦1⟧ h, half a period. The period is ⟦2⟧ h and ⟦3⟧
+1774|Start at the minimum at ⟦1⟧: ⟦2⟧
+1775|At 13:00: ⟦1⟧
+1776|⟦1⟧; about ⟦2⟧C
+#3.7 practice
+1777|engine speed
+1778|An engine turns ⟦1⟧ times per minute. What is ⟦2⟧ in degrees per second?
+1779|How many turns per second?
+1780|⟦1⟧ turns per second
+1781|⟦1⟧ degrees per second
+1782|read the model
+1783|A rider's height is ⟦1⟧ metres after ⟦2⟧ seconds. How high is the rider after ⟦3⟧ s?
+1784|Work out the angle first
+1785|⟦1⟧, and ⟦2⟧
+1786|choose the shift
+1787|A quantity has its maximum at ⟦1⟧ s. Which form fits best?
+1788|Cosine starts at a maximum
+1789|At ⟦1⟧ the bracket must be ⟦2⟧: ⟦3⟧
+1790|⟦1⟧ gives the maximum when ⟦2⟧
+#3.7 ws
+3312|Turn repeating real data (tides, Ferris wheels, temperatures, daylight) into ⟦1⟧ or a cosine model: midline ⟦2⟧, amplitude ⟦3⟧, and ⟦4⟧
+3313|⟦1⟧ (time in the unit given)
+3314|Use ⟦1⟧ to start at a minimum, ⟦2⟧ to start at a maximum
+3315|Turning cycles into equations
+3316|Repeating data — tides, wheels, temperatures — fits ⟦1⟧ with ⟦2⟧ and ⟦3⟧
+3317|Setting the period
+3318|Read ⟦1⟧ from the cycle length: ⟦2⟧, keeping time in the stated units
+3319|Choosing the start
+3320|Use ⟦1⟧ to begin at a minimum and ⟦2⟧ to begin at a maximum, matching the model to the situation
+3321|Ferris wheel model
+3322|A wheel of radius ⟦1⟧ m has its centre ⟦2⟧ m up and one turn every ⟦3⟧ s, starting at the bottom. Write ⟦4⟧
+3323|Value from the model
+3324|Using the model, find the height at ⟦1⟧ s
+3325|Max and min heights
+3326|Give the max and min heights of that wheel
+3327|Tide amplitude/midline
+3328|High tide ⟦1⟧ m, low tide ⟦2⟧ m. Find the amplitude and midline
+3329|Tide period
+3330|A tide cycle takes ⟦1⟧ h. Find ⟦2⟧ (degrees per hour)
+#3.7 ws·svg
+3331|one cycle
+#3.7 ws
+3332|Temperature model
+3333|Daily high ⟦1⟧, low ⟦2⟧. Amplitude and midline?
+3334|Write a tide model
+3335|Tide: max ⟦1⟧ m, min ⟦2⟧ m, period ⟦3⟧ h, starting at high tide. Write ⟦4⟧
+3336|Start-at-minimum model
+3337|A quantity ranges ⟦1⟧ to ⟦2⟧, period ⟦3⟧ s, starting at the minimum. Write it
+3338|Interpret
+3339|For ⟦1⟧, when is the first low tide?
+3340|High tide ⟦1⟧ m, low ⟦2⟧ m — amplitude and midline?
+3341|A wheel turns once every ⟦1⟧ s — find ⟦2⟧ (degrees/s)
+3342|Ferris wheel radius ⟦1⟧ m, centre ⟦2⟧ m up — max and min heights?
+3343|Daily high ⟦1⟧, low ⟦2⟧ — amplitude and midline?
+3344|A tide cycle is ⟦1⟧ h — find ⟦2⟧ (degrees/h)
+3345|Write a Ferris-wheel model: radius ⟦1⟧, centre ⟦2⟧, period ⟦3⟧ s, starting at bottom
+3346|For ⟦1⟧, find ⟦2⟧ at ⟦3⟧ s
+3347|A quantity ranges ⟦1⟧ to ⟦2⟧ — amplitude and midline?
+3348|Write a tide model: max ⟦1⟧, min ⟦2⟧, period ⟦3⟧ h, starting at high tide
+3349|For ⟦1⟧, find ⟦2⟧ at ⟦3⟧
+3350|A temperature model has midline ⟦1⟧, amplitude ⟦2⟧ — max and min?
+3351|A wheel of radius ⟦1⟧, centre ⟦2⟧, starts at the bottom — lowest height?
+3352|A tide has high ⟦1⟧ m at ⟦2⟧ and low ⟦3⟧ m, period ⟦4⟧ h. Write ⟦5⟧ and find the height at ⟦6⟧ h
+3353|amp ⟦1⟧, midline ⟦2⟧
+3354|⟦1⟧; at ⟦2⟧: ⟦3⟧ m
+3355|How long is the view good?
+3356|A Ferris wheel has the model ⟦1⟧ metres, ⟦2⟧ in seconds. The view is good above ⟦3⟧ m. For how many seconds per turn does a rider have a good view?
+3357|Reference angle ⟦1⟧, cosine negative: ⟦2⟧ or ⟦3⟧
+3358|So ⟦1⟧ s and ⟦2⟧ s
+3359|Between them the rider is higher: ⟦1⟧ m
+3360|The good view lasts ⟦1⟧ s. Check: one turn takes ⟦2⟧ s, so this is one third of the ride
+3361|Hours of daylight
+3362|In a city the longest day of the year has ⟦1⟧ h of daylight (month ⟦2⟧) and the shortest ⟦3⟧ h (month ⟦4⟧). Write a model ⟦5⟧ for month ⟦6⟧ and find the daylight in months ⟦7⟧ and ⟦8⟧
+3363|The period is ⟦1⟧ months, so ⟦2⟧
+3364|The maximum is at ⟦1⟧: ⟦2⟧
+3365|⟦1⟧ h and ⟦2⟧ h
+3366|⟦1⟧; ⟦2⟧ h and ⟦3⟧ h
+#3.7 ws·svg
+3367|month
+#3.7 ws
+3368|An outlet has a peak of ⟦1⟧ V and ⟦2⟧ cycles per second. Write ⟦3⟧ with ⟦4⟧, ⟦5⟧ in seconds and the angle in degrees
+3369|A water wheel has radius ⟦1⟧ m, its axle is ⟦2⟧ m above the water, and it turns once in ⟦3⟧ s. Write the height of a paddle that starts at the bottom. For how long per turn is the paddle under water?
+3370|⟦1⟧; ⟦2⟧: about ⟦3⟧ s
+3371|Low tide is ⟦1⟧ m at ⟦2⟧ h and high tide ⟦3⟧ m at ⟦4⟧ h. Write a model
+3372|Write a model for the graph and use it to find the height at ⟦1⟧ s
+3373|A greenhouse has ⟦1⟧ degrees, ⟦2⟧ hours after midnight. At what times is it exactly ⟦3⟧C?
+3374|⟦1⟧: ⟦2⟧ and ⟦3⟧, 8:00 and 16:00
+#3.7 asg
+4025|State the midline formula from max and min
+4026|State the amplitude formula from max and min
+4027|For a 12-hour tide cycle, find ⟦1⟧ in degrees per hour
+4028|Which of ⟦1⟧ or ⟦2⟧ starts at a maximum?
+4029|A Ferris wheel of radius 10 m has its centre 12 m up and turns once per 60 s from the bottom — write ⟦1⟧
+4030|For ⟦1⟧, find the height at ⟦2⟧ s
+4031|A tide with high 9 m at ⟦1⟧, low 3 m, and period 12 h — write ⟦2⟧ and find the height at ⟦3⟧ h
+4032|Explain how to choose between a sine and a cosine model
+4033|Explain why ⟦1⟧ is used when the motion starts at a minimum
+4034|Explain how the period of a real cycle sets the value of ⟦1⟧
+4035|The table gives the height of a piston in an engine. (a) Explain why a sinusoid fits. (b) Find the amplitude, midline, period and ⟦1⟧. (c) Write a model ⟦2⟧. (d) Calculate the height at ⟦3⟧ s. (e) How many times per minute does the piston go up and down?
+4036|Height of a piston
+4037|The graph shows the depth of the water at a pier. (a) Write a model ⟦1⟧. (b) Find the depth at ⟦2⟧ h and at ⟦3⟧ h. (c) A ferry needs at least ⟦4⟧ m. Find the times in the first ⟦5⟧ hours when it cannot dock. (d) Tomorrow every tide comes ⟦6⟧ h later. Change your model
+4038|Water depth at a pier
+#3.7 bank
+5564|A model has maximum ⟦1⟧ and minimum ⟦2⟧. What is ⟦3⟧?
+5565|A motion repeats every ⟦1⟧ s. What is ⟦2⟧, in degrees per second?
+5566|⟦1⟧. What is ⟦2⟧ at ⟦3⟧? Give a decimal
+5567|What is the period of the motion, in seconds?
+5568|From one maximum to the next: ⟦1⟧
+5569|A swing passes its middle position at ⟦1⟧ and moves up first. Which model is simplest?
+5570|Sine starts on the midline and rises when ⟦1⟧
+5571|⟦1⟧. What is the first ⟦2⟧ with ⟦3⟧?
+5572|⟦1⟧ gives the temperature ⟦2⟧ hours after midnight. At which hour is it coldest?
+5573|If a wheel turns twice as fast, ⟦1⟧ is doubled
+5574|Half the period means ⟦1⟧ is twice as large
+5575|A wheel turns ⟦1⟧ times per minute. What is ⟦2⟧, in degrees per second?
+5576|One turn takes ⟦1⟧ s and ⟦2⟧
+5577|A Ferris wheel has a diameter of ⟦1⟧ m, and its lowest point is ⟦2⟧ m above the ground. How high is its centre, in metres?
+5578|The table shows a tide. What is the amplitude of a model, in metres?
+5579|Which is least suitable for a sinusoidal model?
+5580|The value of a car falls and does not repeat
+5581|The position of a pendulum
+5582|The hours of daylight through the year
+5583|The value of a car over ⟦1⟧ years
+5584|The height of a point on a turning wheel
+5585|⟦1⟧ with ⟦2⟧ in seconds. How many cycles are there per second?
+5586|⟦1⟧ metres. For how many seconds per turn is a rider above ⟦2⟧ m?
+5587|⟦1⟧ gives ⟦2⟧ and ⟦3⟧, so ⟦4⟧ s
+5588|The graph shows a depth that repeats every ⟦1⟧ h. What is the depth at ⟦2⟧ h, in metres?
+5589|Which are true for ⟦1⟧?
+5590|Sine starts on the midline, so ⟦1⟧
+5591|The period is ⟦1⟧
+5592|The maximum is ⟦1⟧
+5593|The midline is ⟦1⟧
+5594|It starts at its maximum
+5595|A spring is lowest at ⟦1⟧ s and first reaches its highest point at ⟦2⟧ s. What is ⟦3⟧, in degrees per second?
+5596|Half a period is ⟦1⟧ s, so the period is ⟦2⟧ s and ⟦3⟧
+5597|Daylight is ⟦1⟧ hours on day ⟦2⟧. How many hours is it on day ⟦3⟧?
+5598|High tides are ⟦1⟧ h apart. How many hours pass from a high tide to the next low tide?
+5599|Half a period: ⟦1⟧ h
+5600|The graph shows a rider on a wheel. What is the radius of the wheel, in metres?
+5601|The radius is the amplitude: ⟦1⟧
+5602|For a period of 24 h, ⟦1⟧ ___ ⟦2⟧/h
+5603|For a period of 12 h, ⟦1⟧ (degrees/h) ⟦2⟧
+5604|Daily high ⟦1⟧, low ⟦2⟧: amplitude and midline:
+5605|A tide max 6, min 2, period 12 h, from high tide: ⟦1⟧
+5606|High tide 8 m, low 2 m: the amplitude is:
+5607|High tide 10 m, low 4 m: the amplitude (m)
+5608|Ferris wheel radius 8, centre 9: max height (m)
+5609|For high 10, low 4, which are true?
+5610|midline 7
+5611|amplitude 6
+5612|Amplitude can be negative
+5613|It is ⟦1⟧
+5614|High tide 8 m, low 2 m: the midline is:
+5615|A tide max 8, min 2, period 12 h, from high tide: ⟦1⟧
+5616|For ⟦1⟧: height at ⟦2⟧ (m)
+5617|A wheel turning once per 40 s has ⟦1⟧ ___ ⟦2⟧/s
+5618|Ferris wheel radius 6, centre 8, period 30 s, from bottom: ⟦1⟧
+5619|A tide max 8, min 2, from high tide, is ⟦1⟧
+5620|A wheel radius 10, centre 12 m, one turn per 60 s, from bottom: ⟦1⟧
+5621|Ferris wheel radius 8, centre 9: max and min heights:
+5622|Ferris wheel radius 8, centre 9: min height (m)
+5623|For ⟦1⟧, the height at ⟦2⟧ s is 12 m
+5624|Amplitude formula:
+5625|High tide 10 m, low 4 m: the midline (m)
+5626|A wheel radius 6, centre 8, from bottom: ⟦1⟧; its minimum is ___ m
+5627|Midline formula:
+5628|Which repeat periodically (sinusoidal)?
+5629|tides
+5630|daily temperature
+5631|a dropped ball (once)
+5632|For a period of 10 h, ⟦1⟧ ___ ⟦2⟧/h
+5633|Amplitude of a tide from 8 m to 2 m is ___ m
+5634|⟦1⟧: height at ⟦2⟧ s (m)
+5635|A temperature model, midline 18, amplitude 7: max and min:
+5636|For ⟦1⟧, the first low tide is at ⟦2⟧
+5637|The period relates to ⟦1⟧ by:
+5638|larger period → smaller ⟦1⟧
+5639|Midline ⟦1⟧
+5640|starts at high tide
+5641|period 12 h
+5642|first low at ⟦1⟧
+5643|midline 5
+5644|A 12-hour tide cycle gives ⟦1⟧/h
+5645|To start at a minimum, use:
+5646|For a wheel radius 10, centre 12, which are true?
+5647|midline 12
+5648|amplitude 10
+5649|For ⟦1⟧, the height at ⟦2⟧ s:
+5650|Amplitude ⟦1⟧
+5651|For ⟦1⟧, the first low tide is at ⟦2⟧ ___ h
+5652|A quantity ranges 2 to 8, period 4 s, from the minimum: ⟦1⟧
+5653|A Ferris wheel's height is modelled by a:
+5654|sinusoid
+5655|line
+5656|parabola
+5657|exponential

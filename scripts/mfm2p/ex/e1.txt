@@ -1,0 +1,425 @@
+#1.1
+@1
+>Work from left to right on the number line. Start at $-3$ and add $7$: move $7$ to the right.||Travaille de gauche à droite sur la droite numérique. Pars de $-3$ et ajoute $7$ : avance de $7$ vers la droite.
+=-3+7 &= 4
+>Now subtract $5$: move $5$ to the left from $4$.||Soustrais ensuite $5$ : recule de $5$ vers la gauche à partir de $4$.
+=4-5 &= -1
+?Group the negatives first; the order of the terms does not change the sum.||Regroupe d'abord les négatifs; l'ordre des termes ne change pas la somme.
+=7-(3+5) &= 7-8 \\ &= -1
+!$-3+7-5=-1$
+@2
+>Use the rule $a-(-b)=a+b$: subtracting a number is the same as adding its opposite. The opposite of $-6$ is $6$.||Utilise la règle $a-(-b)=a+b$ : soustraire un nombre revient à ajouter son opposé. L'opposé de $-6$ est $6$.
+=4-(-6) &= 4+6 \\ &= 10
+?Undo the subtraction: the answer plus $-6$ must give $4$.||Fais l'opération inverse : la réponse plus $-6$ doit donner $4$.
+=10+(-6) &= 4
+!$4-(-6)=10$
+@3
+>Find the sign first. The signs are different (one negative, one positive), so the product is negative.||Trouve d'abord le signe. Les signes sont différents (un négatif, un positif), donc le produit est négatif.
+>Multiply the sizes, then put the sign in front.||Multiplie les nombres sans leur signe, puis place le signe devant.
+=(-4)(3) &= -(4*3) \\ &= -12
+?Multiplying by $3$ means adding $-4$ three times.||Multiplier par $3$, c'est ajouter $-4$ trois fois.
+=(-4)+(-4)+(-4) &= -12
+!$(-4)(3)=-12$
+@4
+>Find the sign first. Both numbers are negative: same signs give a positive answer.||Trouve d'abord le signe. Les deux nombres sont négatifs : des signes identiques donnent une réponse positive.
+>Divide the sizes.||Divise les nombres sans leur signe.
+=-20\div(-5) &= +(20\div5) \\ &= 4
+?Multiply back: the answer times $-5$ must give $-20$.||Multiplie pour vérifier : la réponse fois $-5$ doit donner $-20$.
+=4*(-5) &= -20
+!$-20\div(-5)=4$
+@5
+>Write the expression and replace every $x$ by $(-2)$. The brackets keep the sign with the number.||Écris l'expression et remplace chaque $x$ par $(-2)$. Les parenthèses gardent le signe avec le nombre.
+=2x^2-3x \\ 2(-2)^2-3(-2)
+>Follow BEDMAS: the exponent first, then the multiplications, then the addition.||Respecte la priorité des opérations : l'exposant d'abord, puis les multiplications, puis l'addition.
+=2(-2)^2-3(-2) &= 2(4)-3(-2) \\ &= 8-(-6) \\ &= 8+6 \\ &= 14
+?Factor the expression as $x(2x-3)$ and substitute again.||Écris l'expression sous la forme $x(2x-3)$ et substitue de nouveau.
+=-2(2(-2)-3) &= -2(-7) \\ &= 14
+!$2x^2-3x=14$ when $x=-2$||$2x^2-3x=14$ quand $x=-2$
+@6
+>Follow BEDMAS. There are no brackets, so the exponent comes first.||Respecte la priorité des opérations. Il n'y a pas de parenthèses, donc l'exposant vient en premier.
+=5+2*3^2-4 &= 5+2*9-4
+>Multiply before you add or subtract.||Multiplie avant d'additionner ou de soustraire.
+=5+2*9-4 &= 5+18-4
+>Add and subtract from left to right.||Additionne et soustrais de gauche à droite.
+=5+18-4 &= 23-4 \\ &= 19
+!$5+2*3^2-4=19$
+@7
+>List the values, then replace all the letters at once: $a=7$, $b=-3$, $c=2$. Put the negative value in brackets.||Note les valeurs, puis remplace toutes les lettres en même temps : $a=7$, $b=-3$, $c=2$. Mets la valeur négative entre parenthèses.
+=\f{a-b}{c} \\ \f{7-(-3)}{2}
+>The fraction bar works like brackets: finish the top first, then divide.||La barre de fraction agit comme des parenthèses : calcule d'abord le numérateur, puis divise.
+=\f{7-(-3)}{2} &= \f{7+3}{2} \\ &= \f{10}{2} \\ &= 5
+?Multiply back: $5*2=10$, and $10+(-3)=7$, which is $a$.||Multiplie pour vérifier : $5*2=10$, et $10+(-3)=7$, soit la valeur de $a$.
+!$\f{a-b}{c}=5$
+@8
+>Ask what the exponent touches. In $-3^2$ the exponent is on the $3$ only: square first, then apply the negative sign.||Demande-toi à quoi s'applique l'exposant. Dans $-3^2$, l'exposant est sur le $3$ seulement : élève au carré, puis applique le signe négatif.
+=-3^2 &= -(3*3) \\ &= -9
+>In $(-3)^2$ the brackets put the whole $-3$ under the exponent, so $-3$ is multiplied by itself.||Dans $(-3)^2$, les parenthèses placent tout le $-3$ sous l'exposant, donc $-3$ est multiplié par lui-même.
+=(-3)^2 &= (-3)(-3) \\ &= 9
+?Same signs give a positive product, so $(-3)^2$ must be positive. The two answers are opposites, not equal.||Des signes identiques donnent un produit positif, donc $(-3)^2$ doit être positif. Les deux réponses sont opposées, pas égales.
+!$-3^2=-9$ and $(-3)^2=9$||$-3^2=-9$ et $(-3)^2=9$
+@9
+>Replace all the letters at once: $a=4$ and $b=-2$.||Remplace toutes les lettres en même temps : $a=4$ et $b=-2$.
+=\f{2a+b}{a-b} \\ \f{2(4)+(-2)}{4-(-2)}
+>Work out the top and the bottom separately.||Calcule le numérateur et le dénominateur séparément.
+=2(4)+(-2) &= 8-2 = 6 \\ 4-(-2) &= 4+2 = 6
+>Divide last.||Divise en dernier.
+=\f{2a+b}{a-b} &= \f{6}{6} \\ &= 1
+!$\f{2a+b}{a-b}=1$
+#1.2
+@1
+>Like terms have the same variable part. Here $4x$ and $-2x$ are like terms, and $7$ and $3$ are constants. Keep each sign with its term.||Les termes semblables ont la même partie variable. Ici, $4x$ et $-2x$ sont semblables, et $7$ et $3$ sont des constantes. Garde chaque signe avec son terme.
+=4x+7-2x+3 &= (4x-2x)+(7+3)
+>Add the coefficients of $x$, then add the constants.||Additionne les coefficients de $x$, puis les constantes.
+=(4x-2x)+(7+3) &= (4-2)x+10 \\ &= 2x+10
+?Try $x=1$ in both forms.||Essaie $x=1$ dans les deux formes.
+=4(1)+7-2(1)+3 &= 12 \\ 2(1)+10 &= 12\ok
+!$2x+10$
+@2
+>Use the distributive property $a(b+c)=ab+ac$: the $3$ multiplies every term in the bracket.||Utilise la distributivité $a(b+c)=ab+ac$ : le $3$ multiplie chaque terme de la parenthèse.
+=3(x+4) &= 3(x)+3(4) \\ &= 3x+12
+?Try $x=1$ in both forms.
+=3(1+4) &= 15 \\ 3(1)+12 &= 15\ok
+!$3x+12$
+@3
+>The factor is $-2$, sign included. Multiply both terms by $-2$.||Le facteur est $-2$, signe compris. Multiplie les deux termes par $-2$.
+=-2(2x-5) &= (-2)(2x)+(-2)(-5)
+>Different signs give $-4x$; same signs give $+10$.||Des signes différents donnent $-4x$; des signes identiques donnent $+10$.
+=(-2)(2x)+(-2)(-5) &= -4x+10
+?Try $x=1$ in both forms.
+=-2(2(1)-5) &= -2(-3) = 6 \\ -4(1)+10 &= 6\ok
+!$-4x+10$
+@4
+>Remove the bracket first: multiply both terms by $2$.||Supprime d'abord les parenthèses : multiplie les deux termes par $2$.
+=2(x+3)+4x &= 2x+6+4x
+>Collect the $x$ terms. The $6$ has no like term, so it stays.||Regroupe les termes en $x$. Le $6$ n'a pas de terme semblable, donc il reste.
+=2x+6+4x &= (2x+4x)+6 \\ &= 6x+6
+?Try $x=1$ in both forms.
+=2(1+3)+4(1) &= 12 \\ 6(1)+6 &= 12\ok
+!$6x+6$
+@5
+>Expand each bracket. The second factor is $-2$, so both of its terms change sign.||Développe chaque parenthèse. Le deuxième facteur est $-2$, donc ses deux termes changent de signe.
+=3(x-1)-2(x+4) &= 3x-3-2x-8
+>Collect like terms.||Regroupe les termes semblables.
+=3x-3-2x-8 &= (3x-2x)+(-3-8) \\ &= x-11
+?Try $x=2$ in both forms.
+=3(2-1)-2(2+4) &= 3-12 = -9 \\ 2-11 &= -9\ok
+!$x-11$
+@6
+>The $x$ in front multiplies both terms in the bracket.||Le $x$ devant multiplie les deux termes de la parenthèse.
+=x(x+5) &= x(x)+x(5)
+>Use $x*x=x^2$. The terms $x^2$ and $5x$ are not like terms, so stop here.||Utilise $x*x=x^2$. Les termes $x^2$ et $5x$ ne sont pas semblables, donc arrête-toi ici.
+=x(x)+x(5) &= x^2+5x
+?Try $x=2$ in both forms.
+=2(2+5) &= 14 \\ 2^2+5(2) &= 14\ok
+!$x^2+5x$
+@7
+>Group the $a$ terms together and the $b$ terms together. Remember that $b$ means $1b$.||Regroupe les termes en $a$ ensemble et les termes en $b$ ensemble. Rappelle-toi que $b$ veut dire $1b$.
+=5a-3b+2a+b &= (5a+2a)+(-3b+1b)
+>Add the coefficients in each group.||Additionne les coefficients de chaque groupe.
+=(5a+2a)+(-3b+1b) &= 7a-2b
+?Try $a=1$ and $b=2$ in both forms.||Essaie $a=1$ et $b=2$ dans les deux formes.
+=5(1)-3(2)+2(1)+2 &= 3 \\ 7(1)-2(2) &= 3\ok
+!$7a-2b$
+@8
+>A minus sign in front of a bracket means multiply by $-1$.||Un signe moins devant une parenthèse veut dire multiplier par $-1$.
+=-(x-6) &= (-1)(x)+(-1)(-6)
+>Multiply. Every sign in the bracket changes.||Multiplie. Chaque signe de la parenthèse change.
+=(-1)(x)+(-1)(-6) &= -x+6
+?Try $x=1$ in both forms.
+=-(1-6) &= 5 \\ -1+6 &= 5\ok
+!$-x+6$
+@9
+>Expand both brackets. Watch the second one: $-4$ times $-2$ is $+8$.||Développe les deux parenthèses. Attention à la deuxième : $-4$ fois $-2$ donne $+8$.
+=2(3x-1)-4(x-2) &= 6x-2-4x+8
+>Collect like terms.
+=6x-2-4x+8 &= (6x-4x)+(-2+8) \\ &= 2x+6
+?Try $x=1$ in both forms.
+=2(3(1)-1)-4(1-2) &= 4+4 = 8 \\ 2(1)+6 &= 8\ok
+!$2x+6$
+#1.3
+@1
+>We want $x$ alone. The $5$ is added to $x$, so undo it: subtract $5$ from both sides to keep the balance.||On veut isoler $x$. Le $5$ est ajouté à $x$, donc fais l'opération inverse : soustrais $5$ des deux côtés pour garder l'équilibre.
+=x+5 &= 12 \\ x+5-5 &= 12-5 \\ x &= 7
+?Put $x=7$ back into the original equation.||Remplace $x=7$ dans l'équation de départ.
+=7+5 &= 12\ok
+!$x=7$
+@2
+>We want $x$ alone. $3x$ means $3*x$, so undo it: divide both sides by $3$.||On veut isoler $x$. $3x$ veut dire $3*x$, donc fais l'opération inverse : divise les deux côtés par $3$.
+=3x &= 21 \\ \f{3x}{3} &= \f{21}{3} \\ x &= 7
+?Put $x=7$ back into the original equation.
+=3(7) &= 21\ok
+!$x=7$
+@3
+>We want $x$ alone. The $4$ is subtracted from $x$, so undo it: add $4$ to both sides.||On veut isoler $x$. Le $4$ est soustrait de $x$, donc fais l'opération inverse : ajoute $4$ des deux côtés.
+=x-4 &= -2 \\ x-4+4 &= -2+4 \\ x &= 2
+?Put $x=2$ back into the original equation.
+=2-4 &= -2\ok
+!$x=2$
+@4
+>This has the form $ax+b=c$: $x$ was multiplied by $2$, then $1$ was added. Undo the last operation first: subtract $1$ from both sides.||Cette équation a la forme $ax+b=c$ : $x$ a été multiplié par $2$, puis on a ajouté $1$. Annule d'abord la dernière opération : soustrais $1$ des deux côtés.
+=2x+1 &= 9 \\ 2x+1-1 &= 9-1 \\ 2x &= 8
+>Now undo the multiplication: divide both sides by $2$.||Annule maintenant la multiplication : divise les deux côtés par $2$.
+=\f{2x}{2} &= \f{8}{2} \\ x &= 4
+?Put $x=4$ back into the original equation.
+=2(4)+1 &= 8+1 = 9\ok
+!$x=4$
+@5
+>We want $x$ alone. $x$ is divided by $4$, so undo it: multiply both sides by $4$.||On veut isoler $x$. $x$ est divisé par $4$, donc fais l'opération inverse : multiplie les deux côtés par $4$.
+=\f{x}{4} &= 3 \\ 4*\f{x}{4} &= 4*3 \\ x &= 12
+?Put $x=12$ back into the original equation.
+=\f{12}{4} &= 3\ok
+!$x=12$
+@6
+>The $5$ is positive, so remove it first: subtract $5$ from both sides. The minus sign stays with $x$.||Le $5$ est positif, donc enlève-le d'abord : soustrais $5$ des deux côtés. Le signe moins reste avec $x$.
+=5-x &= 2 \\ 5-x-5 &= 2-5 \\ -x &= -3
+>$-x$ means $-1x$. Divide both sides by $-1$.||$-x$ veut dire $-1x$. Divise les deux côtés par $-1$.
+=\f{-x}{-1} &= \f{-3}{-1} \\ x &= 3
+?Put $x=3$ back into the original equation.
+=5-3 &= 2\ok
+!$x=3$
+@7
+>This has the form $ax+b=c$ with $b=-2$. Undo the subtraction first: add $2$ to both sides.||Cette équation a la forme $ax+b=c$ avec $b=-2$. Annule d'abord la soustraction : ajoute $2$ des deux côtés.
+=3x-2 &= 10 \\ 3x-2+2 &= 10+2 \\ 3x &= 12
+>Now undo the multiplication: divide both sides by $3$.
+=\f{3x}{3} &= \f{12}{3} \\ x &= 4
+?Put $x=4$ back into the original equation.
+=3(4)-2 &= 12-2 = 10\ok
+!$x=4$
+@8
+>$x$ was divided by $2$, then $1$ was added. Undo the last operation first: subtract $1$ from both sides.||$x$ a été divisé par $2$, puis on a ajouté $1$. Annule d'abord la dernière opération : soustrais $1$ des deux côtés.
+=\f{x}{2}+1 &= 5 \\ \f{x}{2}+1-1 &= 5-1 \\ \f{x}{2} &= 4
+>Now undo the division: multiply both sides by $2$.||Annule maintenant la division : multiplie les deux côtés par $2$.
+=2*\f{x}{2} &= 2*4 \\ x &= 8
+?Put $x=8$ back into the original equation.
+=\f{8}{2}+1 &= 4+1 = 5\ok
+!$x=8$
+@9
+>Put it in the form $ax+b=c$: $-2x+7=1$. Remove the $7$ first: subtract $7$ from both sides.||Mets l'équation sous la forme $ax+b=c$ : $-2x+7=1$. Enlève d'abord le $7$ : soustrais $7$ des deux côtés.
+=7-2x &= 1 \\ 7-2x-7 &= 1-7 \\ -2x &= -6
+>Divide both sides by the whole coefficient $-2$. Same signs give a positive answer.||Divise les deux côtés par le coefficient complet, $-2$. Des signes identiques donnent une réponse positive.
+=\f{-2x}{-2} &= \f{-6}{-2} \\ x &= 3
+?Put $x=3$ back into the original equation.
+=7-2(3) &= 7-6 = 1\ok
+!$x=3$
+#1.4
+@1
+>The variable is on both sides. Plan: move the variables to the left and the numbers to the right. Subtract $x$ from both sides.||La variable est des deux côtés. Plan : amène les variables à gauche et les nombres à droite. Soustrais $x$ des deux côtés.
+=2x+3 &= x+8 \\ 2x-x+3 &= x-x+8 \\ x+3 &= 8
+>Subtract $3$ from both sides.||Soustrais $3$ des deux côtés.
+=x+3-3 &= 8-3 \\ x &= 5
+?Put $x=5$ into each side; the two sides must match.||Remplace $x=5$ dans chaque côté; les deux côtés doivent être égaux.
+=2(5)+3 &= 13 \\ 5+8 &= 13\ok
+!$x=5$
+@2
+>Expand the bracket first: multiply both terms by $3$.||Développe d'abord la parenthèse : multiplie les deux termes par $3$.
+=3(x-2) &= 12 \\ 3x-6 &= 12
+>Add $6$ to both sides, then divide both sides by $3$.||Ajoute $6$ des deux côtés, puis divise les deux côtés par $3$.
+=3x-6+6 &= 12+6 \\ 3x &= 18 \\ \f{3x}{3} &= \f{18}{3} \\ x &= 6
+?Put $x=6$ back into the original equation.
+=3(6-2) &= 3(4) = 12\ok
+!$x=6$
+@3
+>Move the variables to the left: subtract $2x$ from both sides.||Amène les variables à gauche : soustrais $2x$ des deux côtés.
+=4x-7 &= 2x+5 \\ 4x-2x-7 &= 2x-2x+5 \\ 2x-7 &= 5
+>Move the numbers to the right: add $7$ to both sides. Then divide both sides by $2$.||Amène les nombres à droite : ajoute $7$ des deux côtés. Divise ensuite les deux côtés par $2$.
+=2x-7+7 &= 5+7 \\ 2x &= 12 \\ \f{2x}{2} &= \f{12}{2} \\ x &= 6
+?Put $x=6$ into each side; the two sides must match.
+=4(6)-7 &= 17 \\ 2(6)+5 &= 17\ok
+!$x=6$
+@4
+>Isolate the fraction first: add $2$ to both sides.||Isole d'abord la fraction : ajoute $2$ des deux côtés.
+=\f{x}{3}-2 &= 4 \\ \f{x}{3}-2+2 &= 4+2 \\ \f{x}{3} &= 6
+>Now undo the division: multiply both sides by $3$.
+=3*\f{x}{3} &= 3*6 \\ x &= 18
+?Put $x=18$ back into the original equation.
+=\f{18}{3}-2 &= 6-2 = 4\ok
+!$x=18$
+@5
+>Expand both brackets.||Développe les deux parenthèses.
+=2(x+1) &= 3(x-2) \\ 2x+2 &= 3x-6
+>There are more $x$'s on the right, so gather them there: subtract $2x$ from both sides.||Il y a plus de $x$ à droite, donc regroupe-les là : soustrais $2x$ des deux côtés.
+=2x-2x+2 &= 3x-2x-6 \\ 2 &= x-6
+>Add $6$ to both sides.||Ajoute $6$ des deux côtés.
+=2+6 &= x-6+6 \\ 8 &= x
+?Put $x=8$ into each side; the two sides must match.
+=2(8+1) &= 18 \\ 3(8-2) &= 18\ok
+!$x=8$
+@6
+>Move the variables to the left: subtract $2x$ from both sides.
+=5x-3 &= 2x+9 \\ 5x-2x-3 &= 2x-2x+9 \\ 3x-3 &= 9
+>Move the numbers to the right: add $3$ to both sides. Then divide both sides by $3$.
+=3x-3+3 &= 9+3 \\ 3x &= 12 \\ \f{3x}{3} &= \f{12}{3} \\ x &= 4
+?Put $x=4$ into each side; the two sides must match.
+=5(4)-3 &= 17 \\ 2(4)+9 &= 17\ok
+!$x=4$
+@7
+>Expand the bracket first: multiply both terms by $2$.
+=2(x+4) &= 14 \\ 2x+8 &= 14
+>Subtract $8$ from both sides, then divide both sides by $2$.||Soustrais $8$ des deux côtés, puis divise les deux côtés par $2$.
+=2x+8-8 &= 14-8 \\ 2x &= 6 \\ \f{2x}{2} &= \f{6}{2} \\ x &= 3
+?Put $x=3$ back into the original equation.
+=2(3+4) &= 2(7) = 14\ok
+!$x=3$
+@8
+>Move the variables to the left: subtract $4x$ from both sides.
+=6x-5 &= 4x+7 \\ 6x-4x-5 &= 4x-4x+7 \\ 2x-5 &= 7
+>Move the numbers to the right: add $5$ to both sides. Then divide both sides by $2$.
+=2x-5+5 &= 7+5 \\ 2x &= 12 \\ \f{2x}{2} &= \f{12}{2} \\ x &= 6
+?Put $x=6$ into each side; the two sides must match.
+=6(6)-5 &= 31 \\ 4(6)+7 &= 31\ok
+!$x=6$
+@9
+>Expand both brackets.
+=3(x-1) &= 2(x+4) \\ 3x-3 &= 2x+8
+>Move the variables to the left: subtract $2x$ from both sides.
+=3x-2x-3 &= 2x-2x+8 \\ x-3 &= 8
+>Move the numbers to the right: add $3$ to both sides.||Amène les nombres à droite : ajoute $3$ des deux côtés.
+=x-3+3 &= 8+3 \\ x &= 11
+?Put $x=11$ into each side; the two sides must match.
+=3(11-1) &= 30 \\ 2(11+4) &= 30\ok
+!$x=11$
+#1.5
+@1
+>We want $w$ alone. Treat the other letters like numbers. $w$ is multiplied by $l$, so divide both sides by $l$.||On veut isoler $w$. Traite les autres lettres comme des nombres. $w$ est multiplié par $l$, donc divise les deux côtés par $l$.
+=A &= lw \\ \f{A}{l} &= \f{lw}{l} \\ \f{A}{l} &= w
+?Try real numbers: $l=5$ and $w=3$ give $A=15$.||Essaie avec des nombres : $l=5$ et $w=3$ donnent $A=15$.
+=\f{A}{l} &= \f{15}{5} \\ &= 3\ok
+!$w=\f{A}{l}$
+@2
+>The bracket $(l+w)$ is multiplied by $2$. Undo that first: divide both sides by $2$.||La parenthèse $(l+w)$ est multipliée par $2$. Annule cela d'abord : divise les deux côtés par $2$.
+=P &= 2(l+w) \\ \f{P}{2} &= l+w
+>Now $l$ is added to $w$. Subtract $l$ from both sides.||Maintenant, $l$ est ajouté à $w$. Soustrais $l$ des deux côtés.
+=\f{P}{2}-l &= l+w-l \\ \f{P}{2}-l &= w
+?Try real numbers: $l=5$ and $w=3$ give $P=16$.
+=\f{P}{2}-l &= \f{16}{2}-5 \\ &= 3\ok
+!$w=\f{P}{2}-l$
+@3
+>We want $r$ alone. $r$ is multiplied by $2\pi$, which is just a number, so divide both sides by $2\pi$.||On veut isoler $r$. $r$ est multiplié par $2\pi$, qui est simplement un nombre, donc divise les deux côtés par $2\pi$.
+=C &= 2\pi r \\ \f{C}{2\pi} &= \f{2\pi r}{2\pi} \\ \f{C}{2\pi} &= r
+?A circle with $r=3$ has $C=6\pi$.||Un cercle de rayon $r=3$ a $C=6\pi$.
+=\f{C}{2\pi} &= \f{6\pi}{2\pi} \\ &= 3\ok
+!$r=\f{C}{2\pi}$
+@4
+>We want $t$ alone. $t$ is multiplied by $v$, so divide both sides by $v$.||On veut isoler $t$. $t$ est multiplié par $v$, donc divise les deux côtés par $v$.
+=d &= vt \\ \f{d}{v} &= \f{vt}{v} \\ \f{d}{v} &= t
+?Try real numbers: $v=60$ km/h for $t=2$ h gives $d=120$ km.||Essaie avec des nombres : $v=60$ km/h pendant $t=2$ h donne $d=120$ km.
+=\f{d}{v} &= \f{120}{60} \\ &= 2\ok
+!$t=\f{d}{v}$
+@5
+>$x$ is multiplied by $m$, then $b$ is added. Undo the last operation first: subtract $b$ from both sides.||$x$ est multiplié par $m$, puis on ajoute $b$. Annule d'abord la dernière opération : soustrais $b$ des deux côtés.
+=y &= mx+b \\ y-b &= mx+b-b \\ y-b &= mx
+>Divide both sides by $m$. The whole left side, $y-b$, goes over $m$.||Divise les deux côtés par $m$. Tout le côté gauche, $y-b$, va au-dessus de $m$.
+=\f{y-b}{m} &= \f{mx}{m} \\ \f{y-b}{m} &= x
+?Try real numbers: $m=2$, $x=4$, $b=1$ give $y=9$.||Essaie avec des nombres : $m=2$, $x=4$, $b=1$ donnent $y=9$.
+=\f{y-b}{m} &= \f{9-1}{2} \\ &= 4\ok
+!$x=\f{y-b}{m}$
+@6
+>Clear the fraction first: multiply both sides by $2$.||Élimine d'abord la fraction : multiplie les deux côtés par $2$.
+=A &= \tfrac12bh \\ 2A &= 2*\tfrac12bh \\ 2A &= bh
+>Now $h$ is multiplied by $b$, so divide both sides by $b$.||Maintenant, $h$ est multiplié par $b$, donc divise les deux côtés par $b$.
+=\f{2A}{b} &= \f{bh}{b} \\ \f{2A}{b} &= h
+?Try real numbers: $b=6$ and $h=4$ give $A=12$.
+=\f{2A}{b} &= \f{2(12)}{6} \\ &= 4\ok
+!$h=\f{2A}{b}$
+@7
+>We want $s$ alone. $s$ is multiplied by $4$, so divide both sides by $4$.||On veut isoler $s$. $s$ est multiplié par $4$, donc divise les deux côtés par $4$.
+=P &= 4s \\ \f{P}{4} &= \f{4s}{4} \\ \f{P}{4} &= s
+?A square with $s=5$ has $P=20$.||Un carré de côté $s=5$ a $P=20$.
+=\f{P}{4} &= \f{20}{4} \\ &= 5\ok
+!$s=\f{P}{4}$
+@8
+>We want $a$ alone. $a$ is multiplied by $m$, so divide both sides by $m$.||On veut isoler $a$. $a$ est multiplié par $m$, donc divise les deux côtés par $m$.
+=F &= ma \\ \f{F}{m} &= \f{ma}{m} \\ \f{F}{m} &= a
+?Try real numbers: $m=10$ and $a=3$ give $F=30$.
+=\f{F}{m} &= \f{30}{10} \\ &= 3\ok
+!$a=\f{F}{m}$
+@9
+>$t$ is multiplied by $a$, then $u$ is added. Undo the last operation first: subtract $u$ from both sides.||$t$ est multiplié par $a$, puis on ajoute $u$. Annule d'abord la dernière opération : soustrais $u$ des deux côtés.
+=v &= u+at \\ v-u &= u+at-u \\ v-u &= at
+>Divide both sides by $a$. The whole left side, $v-u$, goes over $a$.
+=\f{v-u}{a} &= \f{at}{a} \\ \f{v-u}{a} &= t
+?Try real numbers: $u=5$, $a=2$, $t=3$ give $v=11$.
+=\f{v-u}{a} &= \f{11-5}{2} \\ &= 3\ok
+!$t=\f{v-u}{a}$
+#1.6
+@1
+>Define the unknown: let $x$ be the number.||Définis l'inconnue : soit $x$ le nombre.
+>Translate the sentence. "Twice a number" is $2x$, "five more than" adds $5$, and "is" means $=$.||Traduis la phrase. « Le double d'un nombre » est $2x$, « cinq de plus que » ajoute $5$, et « est » veut dire $=$.
+=2x+5 &= 17
+>Solve: subtract $5$ from both sides, then divide by $2$.||Résous : soustrais $5$ des deux côtés, puis divise par $2$.
+=2x &= 12 \\ x &= 6
+?Twice $6$ is $12$, and five more than $12$ is $17$.\ok||Le double de $6$ est $12$, et cinq de plus que $12$ donne $17$.\ok
+!The number is $6$.||Le nombre est $6$.
+@2
+>Define the unknown: let $w$ be the width in metres. The length is $3$ m more, so it is $w+3$.||Définis l'inconnue : soit $w$ la largeur en mètres. La longueur a $3$ m de plus, donc elle est $w+3$.
+>Write the whole formula and substitute.||Écris la formule complète et substitue.
+=2l+2w &= P \\ 2(w+3)+2w &= 26
+>Expand, collect like terms, then solve.||Développe, regroupe les termes semblables, puis résous.
+=2w+6+2w &= 26 \\ 4w+6 &= 26 \\ 4w &= 20 \\ w &= 5
+?Width $5$ m and length $8$ m.||Largeur de $5$ m et longueur de $8$ m.
+=2(8)+2(5) &= 26\ok
+!The width is $5$ m.||La largeur est de $5$ m.
+@3
+>Define the unknown: let $x$ be the number of hours.||Définis l'inconnue : soit $x$ le nombre d'heures.
+>Build the equation: hourly rate times hours, plus the fixed charge, equals the total.||Construis l'équation : taux horaire fois nombre d'heures, plus les frais fixes, égale le total.
+=40x+50 &= 210
+>Solve: subtract $50$ from both sides, then divide by $40$.
+=40x &= 160 \\ x &= 4
+?Four hours at $40$ dollars plus $50$ dollars.||Quatre heures à $40$ dollars plus $50$ dollars.
+=40(4)+50 &= 160+50 = 210\ok
+!The job takes $4$ hours.||Le travail dure $4$ heures.
+@4
+>Define the unknown: let $x$ be the smallest integer. Consecutive integers go up by $1$, so the others are $x+1$ and $x+2$.||Définis l'inconnue : soit $x$ le plus petit nombre entier. Des entiers consécutifs augmentent de $1$, donc les autres sont $x+1$ et $x+2$.
+>Their sum is $48$.||Leur somme est $48$.
+=x+(x+1)+(x+2) &= 48 \\ 3x+3 &= 48
+>Solve: subtract $3$ from both sides, then divide by $3$.
+=3x &= 45 \\ x &= 15
+?The integers are $15$, $16$ and $17$.||Les nombres entiers sont $15$, $16$ et $17$.
+=15+16+17 &= 48\ok
+!$15$, $16$ and $17$||$15$, $16$ et $17$
+@5
+>Define the unknown: let $x$ be the number of visits.||Définis l'inconnue : soit $x$ le nombre de visites.
+>Write the cost of each plan.||Écris le coût de chaque forfait.
+=A &= 5x \\ B &= 3x+4
+>The costs are equal when $A=B$. Subtract $3x$ from both sides, then divide by $2$.||Les coûts sont égaux quand $A=B$. Soustrais $3x$ des deux côtés, puis divise par $2$.
+=5x &= 3x+4 \\ 2x &= 4 \\ x &= 2
+?Both plans must cost the same at $2$ visits.||Les deux forfaits doivent coûter le même prix à $2$ visites.
+=5(2) &= 10 \\ 3(2)+4 &= 10\ok
+!The plans are equal at $2$ visits ($10$ dollars each).||Les forfaits sont égaux à $2$ visites ($10$ dollars chacun).
+@6
+>Define the unknown: let $x$ be the number.
+>Translate the sentence. "Three times a number" is $3x$. "Seven less than" means subtract $7$ from it, so the $7$ comes after.||Traduis la phrase. « Le triple d'un nombre » est $3x$. « Sept de moins que » veut dire qu'on en soustrait $7$, donc le $7$ vient après.
+=3x-7 &= 11
+>Solve: add $7$ to both sides, then divide by $3$.||Résous : ajoute $7$ des deux côtés, puis divise par $3$.
+=3x &= 18 \\ x &= 6
+?Three times $6$ is $18$, and seven less than $18$ is $11$.\ok||Le triple de $6$ est $18$, et sept de moins que $18$ donne $11$.\ok
+!The number is $6$.
+@7
+>Define the unknown: let $d$ be the distance in kilometres.||Définis l'inconnue : soit $d$ la distance en kilomètres.
+>Build the equation: rate times distance, plus the fixed charge, equals the total.||Construis l'équation : taux fois distance, plus les frais fixes, égale le total.
+=2d+3 &= 15
+>Solve: subtract $3$ from both sides, then divide by $2$.
+=2d &= 12 \\ d &= 6
+?Put $d=6$ back into the original equation.
+=2(6)+3 &= 12+3 = 15\ok
+!The distance is $6$ km.||La distance est de $6$ km.
+@8
+>Define the unknown: let $w$ be the width. The length is twice the width, so it is $2w$.||Définis l'inconnue : soit $w$ la largeur. La longueur est le double de la largeur, donc elle est $2w$.
+>Write the whole formula and substitute.
+=2l+2w &= P \\ 2(2w)+2w &= 36
+>Expand, collect like terms, then solve.
+=4w+2w &= 36 \\ 6w &= 36 \\ w &= 6
+>Find the length: $2w=2(6)=12$.||Trouve la longueur : $2w=2(6)=12$.
+?Width $6$ and length $12$.||Largeur de $6$ et longueur de $12$.
+=2(12)+2(6) &= 24+12 = 36\ok
+!The width is $6$ and the length is $12$.||La largeur est $6$ et la longueur est $12$.
+@9
+>Define the unknown: let $x$ be the number of visits.
+>Write the cost at each gym.||Écris le coût à chaque gym.
+=A &= 8x \\ B &= 5x+12
+>The costs are equal when $A=B$. Subtract $5x$ from both sides, then divide by $3$.
+=8x &= 5x+12 \\ 3x &= 12 \\ x &= 4
+?Both gyms must cost the same at $4$ visits.||Les deux gyms doivent coûter le même prix à $4$ visites.
+=8(4) &= 32 \\ 5(4)+12 &= 32\ok
+>For more than $4$ visits, Gym B is cheaper because its rate per visit is lower.||Pour plus de $4$ visites, le gym B coûte moins cher, car son tarif par visite est plus bas.
+!The gyms are equal at $4$ visits ($32$ dollars each).||Les gyms sont égaux à $4$ visites ($32$ dollars chacun).

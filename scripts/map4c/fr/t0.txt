@@ -1,0 +1,248 @@
+2|valeur
+4|carré
+19|Explore (1)
+21|Explore (2)
+28|résultat
+31|Exemples
+33|Simplifie {1}
+58|Questions d'entraînement
+59|Voir la réponse
+60|{1}. <em>Réponse : {2}.</em>
+62|Évalue {1}
+64|Erreurs fréquentes
+69|Résumé en questions et réponses
+76|haut
+77|bas
+79|nombre
+80|Niveau difficile
+81|Ces problèmes vont plus loin que les exemples : plusieurs étapes, un contexte nouveau ou une raison à expliquer. Essaie chacun avant d'ouvrir la solution
+84|Voir la solution
+97|Pratique : niveau difficile
+106|{1}, donc {2}
+108|Si {1}, quelle est la valeur de {2}?
+123|exposants
+125|Résous {1}
+154|heures
+159|On pose l'égalité : {1}
+170|{1} et {2}
+172|Résous {1}. Donne un nombre décimal
+242|personnes
+324|fraction
+328|On divise : {1}
+341|doubler
+350|temps
+353|constant
+459|horiz. 4
+500|{1}. <em>Réponse : {2} L/min.</em>
+536|Trouve d'abord le taux
+538|piscine
+547|linéaire
+548|du second degré
+562|mois
+624|À {1} : {2}, donc {3}
+625|Vérification quand {1} : {2}
+630|{1}, {2} et {3}
+643|cube
+649|Transformer des formules
+656|diviser les deux côtés par {1}
+675|Isole {2} dans {1}
+685|{1}. <em>Réponse : {2} cm.</em>
+700|On divise par {1} : {2}
+702|On substitue : {1}
+721|départ
+794|{1} dollars
+868|Ana
+869|Ben
+912|total
+1072|revenu
+1092|contre
+1166|point d'équilibre
+1282|mille
+1293|<strong>Multiplication :</strong> {1}
+1300|environ {1} m
+1308|{1}. <em>Réponse : {2} po.</em>
+1309|Convertis {1} milles en km
+1335|Aire : {1} m{2}
+1339|{1} boîtes
+1340|vitesse
+1352|additionner
+1353|soustraire
+1431|aire de la base
+1442|<strong>Volume :</strong> {1}
+1443|<strong>Aire totale :</strong> {1}
+1486|Volume : {1} cm{2}
+1502|longueur
+1503|aire
+1566|coût
+1571|Aire : {1}
+1597|rayon
+1678|adjacent
+1679|opposé
+1680|hypoténuse
+1688|deux côtés
+1705|Trouver l'hypoténuse
+1714|Angle d'élévation
+1744|Hauteur : {1} m
+1750|On développe : {1}
+1759|L'échelle est l'hypoténuse
+1809|fin
+1881|Étendue de {1}
+1913|Total : {1}
+2040|hauteur (cm)
+2041|masse (kg)
+2089|temps (min)
+2188|Pente : {1}
+2207|Déplacement vertical sur déplacement horizontal
+2344|Résous : {1} et {2}
+2347|{1}, mais {2}
+2431|Modèle : {1}
+2554|diminue
+2560|nulle
+2595|Taux de variation
+2686|semaines
+2709|semaine
+2746|Une sphère a {1}. Trouve {2}
+2752|On multiplie par {1} : {2}
+3153|km en m
+3155|Pouces en cm
+3156|Convertis {1} po en cm
+3158|km en milles
+3159|Convertis {1} km en milles
+3166|Convertis {1} kg en livres
+3167|Convertis {1} m en cm
+3168|Convertis {1} pi en pouces
+3208|Rectangle
+3255|Volume
+3257|Aire totale
+3267|Prisme à base triangulaire
+3291|Masse : {1} g {2} kg
+3293|environ {1} kg
+3324|périmètre
+3344|Revenu : {1}
+3347|{1} dollars; revenu de {2} dollars
+3412|sphère
+3561|minutes
+3692|négatif
+3695|positif
+3718|jours
+3765|non
+3772|Quand {1} : {2} m{3}
+3865|Connaissance et compréhension
+3868|Mise en application
+3870|Habiletés de la pensée
+3874|Niveau difficile
+3879|exposant
+3901|profondeur (m)
+3949|volume
+4093|Milles et kilomètres
+4149|Six conserves vues d'en haut
+4151|Quel côté est l'hypoténuse?
+4178|le toit
+4265|rien
+4268|Si {1}, que vaut {2}?
+4272|{1} donne {2}
+4274|Lesquels sont égaux à {1}?
+4281|Quelle est la valeur de {1}?
+4283|Si {1}, que vaut {2}? Donne un nombre décimal
+4288|Quelle erreur a-t-on faite dans {1}?
+4290|{1} devrait être {2}
+4291|Il n'y a pas d'erreur
+4298|Lesquels sont égaux à {1}?
+4300|non définie
+4302|Lesquels sont vrais?
+4303|{1}, isoler {2}
+4304|Lesquelles se simplifient en {1}?
+4306|{1}, donc {2} et {3}
+4314|{1} donne {2} et {3}
+4319|Si {1} et {2}, que vaut {3}?
+4323|Résous {1} : {2} ___
+4331|Si {1}, alors {2}
+4334|{1}, et {2}
+4339|Combien de solutions {1} a-t-il?
+4344|{1} : {2} et {3}
+4374|pente
+4391|aucune solution
+4394|l'ordonnée à l'origine
+4395|sommet
+4560|taux
+4561|maximum
+4566|point le plus haut
+4581|minimum
+4582|une coordonnée à l'origine
+4597|la factorisation
+4601|{1} unités
+4628|croissance
+4630|une
+4633|augmente
+4667|droites parallèles
+4668|la même droite
+4706|un cercle
+4720|unités carrées
+4746|base
+4751|Quelle règle convient à {1} et {2}?
+4782|Premières différences : {1}. Deuxièmes différences : {2}
+4802|{1} est :
+4804|rapport {1}
+4829|aucune
+4856|{1} donne {2} ou {3}
+4879|deviner
+4887|{1} et {2} : {3}
+4929|égaux
+4932|Dans {1}, {2} est :
+5154|plus grand
+5155|plus petit
+5176|maintenant
+5179|jamais
+5408|la couleur
+5425|ni l'une ni l'autre
+5506|l'ignorer
+5566|{1} po et {2} cm
+5578|{1} L et {2}
+5597|{1} m{2} et {3}
+5606|multiplier par {1}
+5607|diviser par {1}
+5608|additionner {1}
+5661|La hauteur est {1}, et {2}
+5714|des essais au hasard
+5754|un cône
+5783|apothème {1}
+5792|Formules de volume :
+5793|boîte {1}
+5794|cylindre {1}
+5795|sphère {1}
+5799|C'est {1}
+5803|du troisième degré
+5806|Le volume se mesure en :
+5807|unités cubes
+5808|unités de longueur
+5882|triangle
+5883|une droite
+5998|la même quantité
+6016|cylindre
+6053|sinus
+6054|cosinus
+6055|tangente
+6056|sécante
+6070|L'hypoténuse est opposée à l'angle droit
+6076|opposée à l'angle droit
+6098|L'hypoténuse est :
+6099|le plus petit côté
+6101|toujours verticale
+6113|Un triangle a des côtés de {1}, {2} et {3}. Quelle sorte de triangle est-ce?
+6115|rectangle
+6301|Pour {1} :
+6303|étendue {1}
+6541|axe
+6565|diagonale
+6584|deux variables
+6607|La pente est {1}, donc {2}
+6623|De {1} à {2} : {3}
+6689|{1} à {2}
+6704|l'ordonnée à l'origine
+6713|L'ordonnée à l'origine de {2} est :
+6718|La pente de {1} est ___
+6756|somme
+6759|leur somme est {1}
+6787|toujours additionner
+6794|multiplier
+6809|puis

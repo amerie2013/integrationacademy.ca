@@ -1,0 +1,456 @@
+#3.1
+@1
+>To solve this, put it in the form: new amount = old amount times a conversion fraction equal to $1$. The fact is $1\u{m}=100\u{cm}$.||Pour résoudre ce problème, mets-le sous la forme : nouvelle mesure = ancienne mesure multipliée par une fraction de conversion égale à $1$. Le fait utile est $1\u{m}=100\u{cm}$.
+>Write the fraction with the old unit in the denominator, so that it cancels.||Écris la fraction avec l'ancienne unité au dénominateur, pour qu'elle se simplifie.
+=250\u{cm} &= 250\u{cm}*\f{1\u{m}}{100\u{cm}} \\ &= \f{250}{100}\u{m} \\ &= 2.5\u{m}
+?A metre is longer than a centimetre, so the number must be smaller. Convert back: $2.5(100)=250$.||Un mètre est plus long qu'un centimètre, donc le nombre doit être plus petit. Reviens en arrière : $2.5(100)=250$.
+!$2.5\u{m}$
+@2
+>To solve this, put it in the form: new amount = old amount times a conversion fraction equal to $1$. The fact is $1\u{km}=1000\u{m}$.
+>Write the fraction with the old unit in the denominator, so that it cancels.
+=5\u{km} &= 5\u{km}*\f{1000\u{m}}{1\u{km}} \\ &= 5(1000)\u{m} \\ &= 5000\u{m}
+?A metre is shorter than a kilometre, so the number must be larger. Convert back: $\f{5000}{1000}=5$.||Un mètre est plus court qu'un kilomètre, donc le nombre doit être plus grand. Reviens en arrière : $\f{5000}{1000}=5$.
+!$5000\u{m}$
+@3
+>To solve this, put it in the form: new amount = old amount times a conversion fraction equal to $1$. The fact is $1\u{in}=2.54\u{cm}$.
+>Write the fraction with the old unit in the denominator, so that it cancels.
+=12\u{in} &= 12\u{in}*\f{2.54\u{cm}}{1\u{in}} \\ &= 12(2.54)\u{cm} \\ &= 30.48\u{cm}
+?A centimetre is shorter than an inch, so the number must be larger. Convert back: $\f{30.48}{2.54}=12$.||Un centimètre est plus court qu'un pouce, donc le nombre doit être plus grand. Reviens en arrière : $\f{30.48}{2.54}=12$.
+!$30.48\u{cm}$
+@4
+>To solve this, put it in the form: new amount = old amount times a conversion fraction equal to $1$. The fact is $1\u{ft}=0.3048\u{m}$.
+>Write the fraction with the old unit in the denominator, so that it cancels.
+=10\u{ft} &= 10\u{ft}*\f{0.3048\u{m}}{1\u{ft}} \\ &= 10(0.3048)\u{m} \\ &= 3.048\u{m} \\ &\approx 3.05\u{m}
+?A metre is a little more than $3$ feet, and $\f{10}{3}\approx3.33$, so about $3$ metres makes sense.||Un mètre est un peu plus long que $3$ pieds, et $\f{10}{3}\approx3.33$; environ $3$ mètres est donc logique.
+!about $3.05\u{m}$||environ $3.05\u{m}$
+@5
+>To solve this, put it in the form: new amount = old amount times a conversion fraction equal to $1$. The fact is $1\u{mi}=1.609\u{km}$.
+>Write the fraction with the old unit in the denominator, so that it cancels.
+=100\u{km} &= 100\u{km}*\f{1\u{mi}}{1.609\u{km}} \\ &= \f{100}{1.609}\u{mi} \\ &\approx 62.15\u{mi}
+?A mile is longer than a kilometre, so the number must be smaller. Convert back: $62.15(1.609)\approx100$.||Un mille est plus long qu'un kilomètre, donc le nombre doit être plus petit. Reviens en arrière : $62.15(1.609)\approx100$.
+!about $62.15$ miles||environ $62.15$ milles
+@6
+>To solve this, put it in the form: new amount = old amount times a conversion fraction equal to $1$. The fact is $1\u{mi}=1.609\u{km}$.
+>Write the fraction with the old unit in the denominator, so that it cancels.
+=3\u{mi} &= 3\u{mi}*\f{1.609\u{km}}{1\u{mi}} \\ &= 3(1.609)\u{km} \\ &= 4.827\u{km} \\ &\approx 4.83\u{km}
+?A kilometre is shorter than a mile, so the number must be larger, and $4.83$ is larger than $3$.||Un kilomètre est plus court qu'un mille, donc le nombre doit être plus grand, et $4.83$ est plus grand que $3$.
+!about $4.83\u{km}$
+@7
+>To solve this, put it in the form: new amount = old amount times a conversion fraction equal to $1$. The fact is $1\u{ft}=30.48\u{cm}$.
+>Write the fraction with the old unit in the denominator, so that it cancels.
+=6\u{ft} &= 6\u{ft}*\f{30.48\u{cm}}{1\u{ft}} \\ &= 6(30.48)\u{cm} \\ &= 182.88\u{cm}
+?Go through inches: $6(12)=72$ inches, and $72(2.54)=182.88$.||Passe par les pouces : $6(12)=72$ pouces, et $72(2.54)=182.88$.
+!$182.88\u{cm}$
+@8
+>To solve this, put it in the form: new amount = old amount times a conversion fraction equal to $1$. The fact is $1\u{gal}=3.785\u{L}$.
+>Write the fraction with the old unit in the denominator, so that it cancels.
+=10\u{gal} &= 10\u{gal}*\f{3.785\u{L}}{1\u{gal}} \\ &= 10(3.785)\u{L} \\ &= 37.85\u{L}
+?A litre is smaller than a gallon, so the number must be larger. Convert back: $\f{37.85}{3.785}=10$.||Un litre est plus petit qu'un gallon, donc le nombre doit être plus grand. Reviens en arrière : $\f{37.85}{3.785}=10$.
+!$37.85\u{L}$
+@9
+>To solve this, put it in the form: new amount = old amount times a conversion fraction equal to $1$. The fact is $1\u{kg}=2.205\u{lb}$.
+>Write the fraction with the old unit in the denominator, so that it cancels.
+=5\u{kg} &= 5\u{kg}*\f{2.205\u{lb}}{1\u{kg}} \\ &= 5(2.205)\u{lb} \\ &= 11.025\u{lb} \\ &\approx 11.03\u{lb}
+?A pound is lighter than a kilogram, so the number must be larger, and $11.03$ is a little more than twice $5$.||Une livre est plus légère qu'un kilogramme, donc le nombre doit être plus grand, et $11.03$ est un peu plus que le double de $5$.
+!about $11.03\u{lb}$
+#3.2
+@1
+>To solve this, use the rectangle form $A=lw$. Define the variables: $l=8$ is the length and $w=5$ is the width.||Pour résoudre ce problème, utilise la formule du rectangle $A=lw$. Définis les variables : $l=8$ est la longueur et $w=5$ est la largeur.
+>Substitute all the values at once.||Substitue toutes les valeurs en même temps.
+=A &= lw \\ A &= 8(5) \\ &= 40\sq
+?Count the unit squares: $5$ rows of $8$ squares.||Compte les carrés unités : $5$ rangées de $8$ carrés.
+!$40\sq$
+@2
+>To solve this, use the triangle form $A=\f12bh$. Define the variables: $b=10$ is the base and $h=6$ is the height, perpendicular to the base.||Pour résoudre ce problème, utilise la formule du triangle $A=\f12bh$. Définis les variables : $b=10$ est la base et $h=6$ est la hauteur, perpendiculaire à la base.
+>Substitute all the values at once.
+=A &= \f12bh \\ A &= \f12(10)(6) \\ &= \f12(60) \\ &= 30\sq
+?The triangle is half of the rectangle with the same base and height, and the rectangle has the area $10(6)=60$.||Le triangle est la moitié du rectangle de même base et de même hauteur, et l'aire du rectangle est $10(6)=60$.
+!$30\sq$
+@3
+>To solve this, use the circle form $A=\pi r^2$. Define the variable: $r=4$ is the radius.||Pour résoudre ce problème, utilise la formule du disque $A=\pi r^2$. Définis la variable : $r=4$ est le rayon.
+>Substitute the value. Square the radius first, then multiply by $\pi$.||Substitue la valeur. Mets d'abord le rayon au carré, puis multiplie par $\pi$.
+=A &= \pi r^2 \\ A &= \pi(4)^2 \\ &= 16\pi \\ &\approx 50.27\sq
+?The square around the circle has side $8$ and area $64$. The circle must be smaller, and $50.27$ is.||Le carré autour du disque a un côté de $8$ et une aire de $64$. Le disque doit être plus petit, et $50.27$ l'est.
+!$16\pi\approx50.27\sq$
+@4
+>To solve this, put it in the form: area = whole rectangle minus the missing corner. The whole rectangle is $10$ by $8$, and the corner is $4$ by $3$.||Pour résoudre ce problème, mets-le sous la forme : aire = rectangle entier moins le coin qui manque. Le rectangle entier mesure $10$ sur $8$ et le coin mesure $4$ sur $3$.
+>Substitute all the values at once.
+=A &= 10(8)-4(3) \\ &= 80-12 \\ &= 68\sq
+?Cut the shape into two rectangles instead: $6(8)+4(5)=48+20=68$.||Découpe plutôt la figure en deux rectangles : $6(8)+4(5)=48+20=68$.
+!$68\sq$
+@5
+>To solve this, put it in the form: area = rectangle plus half of a circle. Define the variables: $l=12$, $w=6$ and $r=3$.||Pour résoudre ce problème, mets-le sous la forme : aire = rectangle plus un demi-disque. Définis les variables : $l=12$, $w=6$ et $r=3$.
+>Substitute all the values at once.
+=A &= lw+\f12\pi r^2 \\ A &= 12(6)+\f12\pi(3)^2 \\ &= 72+4.5\pi \\ &\approx 72+14.14 \\ &= 86.14\sq
+?The diameter of the half circle, $2(3)=6$, equals the width of the rectangle, so the two pieces fit.||Le diamètre du demi-disque, $2(3)=6$, est égal à la largeur du rectangle; les deux morceaux s'ajustent donc.
+!about $86.14\sq$||environ $86.14\sq$
+@6
+>To solve this, use the triangle form $A=\f12bh$. Define the variables: $b=14$ is the base and $h=9$ is the height, perpendicular to the base.
+>Substitute all the values at once.
+=A &= \f12bh \\ A &= \f12(14)(9) \\ &= \f12(126) \\ &= 63\sq
+?The triangle is half of the rectangle with the same base and height, and the rectangle has the area $14(9)=126$.
+!$63\sq$
+@7
+>To solve this, put it in the form: area = large circle minus small circle. Define the variables: $R=8$ is the large radius and $r=5$ is the small radius.||Pour résoudre ce problème, mets-le sous la forme : aire = grand disque moins petit disque. Définis les variables : $R=8$ est le grand rayon et $r=5$ est le petit rayon.
+>Substitute all the values at once.
+=A &= \pi R^2-\pi r^2 \\ A &= \pi(8)^2-\pi(5)^2 \\ &= 64\pi-25\pi \\ &= 39\pi \\ &\approx 122.52\sq
+?Do not subtract the radii first: $\pi(8-5)^2=9\pi$ is far too small.||Ne soustrais pas d'abord les rayons : $\pi(8-5)^2=9\pi$ est beaucoup trop petit.
+!$39\pi\approx122.52\sq$
+@8
+>To solve this, use the circle form $A=\pi r^2$. Define the variable: $r=6$ is the radius.
+>Substitute the value. Square the radius first, then multiply by $\pi$.
+=A &= \pi r^2 \\ A &= \pi(6)^2 \\ &= 36\pi \\ &\approx 113.10\sq
+?The square around the circle has side $12$ and area $144$. The circle must be smaller, and $113.10$ is.
+!$36\pi\approx113.10\sq$
+@9
+>To solve this, put it in the form: area = rectangle plus half of a circle. Define the variables: $l=14$, $w=8$ and $r=4$.
+>Substitute all the values at once.
+=A &= lw+\f12\pi r^2 \\ A &= 14(8)+\f12\pi(4)^2 \\ &= 112+8\pi \\ &\approx 112+25.13 \\ &= 137.13\sq
+?The diameter of the half circle, $2(4)=8$, equals the width of the rectangle, so the two pieces fit.
+!about $137.13\sq$
+#3.3
+@1
+>To solve this, use the box forms $V=lwh$ and $S=2(lw+lh+wh)$. Define the variables: $l=4$, $w=5$ and $h=6$.||Pour résoudre ce problème, utilise les formules du prisme à base rectangulaire $V=lwh$ et $S=2(lw+lh+wh)$. Définis les variables : $l=4$, $w=5$ et $h=6$.
+>Volume: substitute all the values at once.||Volume : substitue toutes les valeurs en même temps.
+=V &= lwh \\ V &= 4(5)(6) \\ &= 120\cu
+>Surface area: the box has three pairs of equal faces.||Aire totale : la boîte a trois paires de faces égales.
+=S &= 2(lw+lh+wh) \\ S &= 2(4(5)+4(6)+5(6)) \\ &= 2(20+24+30) \\ &= 2(74) \\ &= 148\sq
+?Add the six faces one by one: $20+20+24+24+30+30=148$.||Additionne les six faces une par une : $20+20+24+24+30+30=148$.
+!$V=120\cu$ and $S=148\sq$||$V=120\cu$ et $S=148\sq$
+@2
+>To solve this, use the cylinder forms $V=\pi r^2h$ and $S=2\pi r^2+2\pi rh$. Define the variables: $r=3$ and $h=10$.||Pour résoudre ce problème, utilise les formules du cylindre $V=\pi r^2h$ et $S=2\pi r^2+2\pi rh$. Définis les variables : $r=3$ et $h=10$.
+>Volume: substitute all the values at once.
+=V &= \pi r^2h \\ V &= \pi(3)^2(10) \\ &= 90\pi \\ &\approx 282.74\cu
+>Surface area: two circles and one rolled rectangle.||Aire totale : deux disques et un rectangle enroulé.
+=S &= 2\pi r^2+2\pi rh \\ S &= 2\pi(3)^2+2\pi(3)(10) \\ &= 18\pi+60\pi \\ &= 78\pi \\ &\approx 245.04\sq
+?The box around the cylinder is $6$ by $6$ by $10$, with the volume $360$. The cylinder is smaller, as it should be.||La boîte autour du cylindre mesure $6$ sur $6$ sur $10$; son volume est $360$. Le cylindre est plus petit, comme prévu.
+!$V=90\pi\approx282.74\cu$ and $S=78\pi\approx245.04\sq$||$V=90\pi\approx282.74\cu$ et $S=78\pi\approx245.04\sq$
+@3
+>To solve this, use the cylinder form $V=\pi r^2h$. Define the variables: $r=5$ and $h=8$.||Pour résoudre ce problème, utilise la formule du cylindre $V=\pi r^2h$. Définis les variables : $r=5$ et $h=8$.
+>Substitute all the values at once.
+=V &= \pi r^2h \\ V &= \pi(5)^2(8) \\ &= \pi(25)(8) \\ &= 200\pi \\ &\approx 628.32\cu
+?The box around the tank has the volume $10(10)(8)=800$. The tank is smaller, as it should be.||La boîte autour du réservoir a un volume de $10(10)(8)=800$. Le réservoir est plus petit, comme prévu.
+!$200\pi\approx628.32\cu$
+@4
+>To solve this, put it in the form: volume = block minus hole. Define the variables: $l=10$, $w=8$, $h=6$ and the radius of the hole $r=2$.||Pour résoudre ce problème, mets-le sous la forme : volume = bloc moins trou. Définis les variables : $l=10$, $w=8$, $h=6$ et le rayon du trou $r=2$.
+>The hole goes through the height, so the cylinder has the same height as the block. Substitute all the values at once.||Le trou traverse la hauteur, donc le cylindre a la même hauteur que le bloc. Substitue toutes les valeurs en même temps.
+=V &= lwh-\pi r^2h \\ V &= 10(8)(6)-\pi(2)^2(6) \\ &= 480-24\pi \\ &\approx 480-75.40 \\ &= 404.60\cu
+?The hole removes $\f{75.40}{480}\approx0.157$ of the block, which is reasonable.||Le trou enlève $\f{75.40}{480}\approx0.157$ du bloc, ce qui est raisonnable.
+!about $404.60\cu$||environ $404.60\cu$
+@5
+>To solve this, use the prism form: volume = area of the cross-section times length. Define the variables: $b=6$, $h=4$ and $L=10$.||Pour résoudre ce problème, utilise la formule du prisme : volume = aire de la section transversale multipliée par la longueur. Définis les variables : $b=6$, $h=4$ et $L=10$.
+>Substitute all the values at once.
+=V &= \f12bhL \\ V &= \f12(6)(4)(10) \\ &= 12(10) \\ &= 120\cu
+?The prism is half of the box $6$ by $4$ by $10$, whose volume is $240$.||Le prisme est la moitié de la boîte de $6$ sur $4$ sur $10$, dont le volume est $240$.
+!$120\cu$
+@6
+>To solve this, use the cylinder forms $V=\pi r^2h$ and $S=2\pi r^2+2\pi rh$. Define the variables: $r=4$ and $h=10$.
+>Volume: substitute all the values at once.
+=V &= \pi r^2h \\ V &= \pi(4)^2(10) \\ &= 160\pi \\ &\approx 502.65\cu
+>Surface area: two circles and one rolled rectangle.
+=S &= 2\pi r^2+2\pi rh \\ S &= 2\pi(4)^2+2\pi(4)(10) \\ &= 32\pi+80\pi \\ &= 112\pi \\ &\approx 351.86\sq
+?The box around the cylinder is $8$ by $8$ by $10$, with the volume $640$. The cylinder is smaller, as it should be.
+!$V=160\pi\approx502.65\cu$ and $S=112\pi\approx351.86\sq$
+@7
+>To solve this, use the cylinder form $V=\pi r^2h$. Define the variables: $r=6$ and $h=12$.
+>Substitute all the values at once.
+=V &= \pi r^2h \\ V &= \pi(6)^2(12) \\ &= \pi(36)(12) \\ &= 432\pi \\ &\approx 1357.17\cu
+?The box around the tank has the volume $12(12)(12)=1728$. The tank is smaller, as it should be.
+!$432\pi\approx1357.17\cu$
+@8
+>To solve this, use the box form $S=2(lw+lh+wh)$. Define the variables: $l=5$, $w=6$ and $h=7$.||Pour résoudre ce problème, utilise la formule du prisme à base rectangulaire $S=2(lw+lh+wh)$. Définis les variables : $l=5$, $w=6$ et $h=7$.
+>Substitute all the values at once.
+=S &= 2(lw+lh+wh) \\ S &= 2(5(6)+5(7)+6(7)) \\ &= 2(30+35+42) \\ &= 2(107) \\ &= 214\sq
+?Add the six faces one by one: $30+30+35+35+42+42=214$.
+!$214\sq$
+@9
+>To solve this, put it in the form: volume = block minus hole. Define the variables: $l=12$, $w=8$, $h=5$ and the radius of the hole $r=2$.
+>The hole goes through the height, so the cylinder has the same height as the block. Substitute all the values at once.
+=V &= lwh-\pi r^2h \\ V &= 12(8)(5)-\pi(2)^2(5) \\ &= 480-20\pi \\ &\approx 480-62.83 \\ &= 417.17\cu
+?The hole removes $\f{62.83}{480}\approx0.131$ of the block, which is reasonable.
+!about $417.17\cu$
+#3.4
+@1
+>Define the variables: $l$ is the length and $w$ is the width. The perimeter $2l+2w=24$ gives $l+w=12$.||Définis les variables : $l$ est la longueur et $w$ est la largeur. Le périmètre $2l+2w=24$ donne $l+w=12$.
+>Make a table of pairs with the sum $12$, and find the area $A=lw$ of each.||Fais un tableau de paires dont la somme est $12$ et trouve l'aire $A=lw$ de chacune.
+=4(8) &= 32 \\ 5(7) &= 35 \\ 6(6) &= 36
+>The area grows as the two sides get closer to each other. It is largest for the square.||L'aire augmente quand les deux côtés se rapprochent l'un de l'autre. Elle est maximale pour le carré.
+?Go past the square: $7(5)=35$ is smaller again.||Dépasse le carré : $7(5)=35$ est de nouveau plus petit.
+!$6$ by $6$, with the area $36\sq$||$6$ sur $6$, avec une aire de $36\sq$
+@2
+>Define the variables: $l$ is the length and $w$ is the width, with $lw=36$. The perimeter is $P=2(l+w)$.||Définis les variables : $l$ est la longueur et $w$ est la largeur, avec $lw=36$. Le périmètre est $P=2(l+w)$.
+>Make a table of pairs with the product $36$, and find the perimeter of each.||Fais un tableau de paires dont le produit est $36$ et trouve le périmètre de chacune.
+=2(3+12) &= 30 \\ 2(4+9) &= 26 \\ 2(6+6) &= 24
+>The perimeter falls as the two sides get closer to each other. It is smallest for the square.||Le périmètre diminue quand les deux côtés se rapprochent l'un de l'autre. Il est minimal pour le carré.
+?For the square, $s=\sqrt{36}=6$ and $4(6)=24$.||Pour le carré, $s=\sqrt{36}=6$ et $4(6)=24$.
+!$6$ by $6$, with the perimeter $24$ units||$6$ sur $6$, avec un périmètre de $24$ unités
+@3
+>For a rectangle with four fenced sides, the largest area is a square. Define the variable: $s$ is the side, in metres, so $4s=48$.||Pour un rectangle clôturé sur ses quatre côtés, l'aire maximale est celle d'un carré. Définis la variable : $s$ est le côté, en mètres, donc $4s=48$.
+>Solve for the side, then find the area.||Isole le côté, puis trouve l'aire.
+=s &= \f{48}{4} \\ &= 12\u{m} \\ A &= s^2 \\ A &= (12)^2 \\ &= 144\u{m}^2
+?A rectangle that is not a square, such as $10$ by $14$, also uses $48\u{m}$, but its area is only $10(14)=140$.||Un rectangle qui n'est pas un carré, par exemple $10$ sur $14$, utilise aussi $48\u{m}$, mais son aire n'est que $10(14)=140$.
+!$144\u{m}^2$, with $12\u{m}$ by $12\u{m}$||$144\u{m}^2$, avec $12\u{m}$ sur $12\u{m}$
+@4
+>Define the variables: $x$ is each side that touches the wall and $y$ is the side opposite the wall. The fence gives $2x+y=30$.||Définis les variables : $x$ est chaque côté qui touche le mur et $y$ est le côté opposé au mur. La clôture donne $2x+y=30$.
+>Put the area in the form of one variable: $y=30-2x$, so $A=x(30-2x)$.||Écris l'aire avec une seule variable : $y=30-2x$, donc $A=x(30-2x)$.
+>The area is $0$ when $x=0$ and when $x=15$. The parabola has its maximum halfway between them.||L'aire est $0$ quand $x=0$ et quand $x=15$. La parabole a son maximum à mi-chemin.
+=x &= \f{0+15}{2} = 7.5\u{m} \\ y &= 30-2(7.5) = 15\u{m}
+>Find the area.||Trouve l'aire.
+=A &= 7.5(15) \\ &= 112.5\u{m}^2
+?Nearby values are smaller: $7(16)=112$ and $8(14)=112$.||Les valeurs voisines sont plus petites : $7(16)=112$ et $8(14)=112$.
+!$112.5\u{m}^2$, with $x=7.5\u{m}$ and $y=15\u{m}$||$112.5\u{m}^2$, avec $x=7.5\u{m}$ et $y=15\u{m}$
+@5
+>To solve this, use the perimeter form $P=2(l+w)$ for each garden.||Pour résoudre ce problème, utilise la formule du périmètre $P=2(l+w)$ pour chaque jardin.
+>Substitute the sides of each garden.||Substitue les côtés de chaque jardin.
+=2(6+6) &= 2(12) = 24\u{m} \\ 2(3+12) &= 2(15) = 30\u{m}
+>Subtract to compare.||Soustrais pour comparer.
+=30-24 &= 6\u{m}
+?The areas are equal: $6(6)=36$ and $3(12)=36$. For equal areas, the square needs the least fence.||Les aires sont égales : $6(6)=36$ et $3(12)=36$. À aire égale, c'est le carré qui demande le moins de clôture.
+!the square; it saves $6\u{m}$||le carré; il économise $6\u{m}$
+@6
+>For a fixed perimeter, the rectangle with the largest area is a square. Define the variable: $s$ is the side, so $4s=32$.||Pour un périmètre fixe, le rectangle d'aire maximale est un carré. Définis la variable : $s$ est le côté, donc $4s=32$.
+>Solve for the side, then find the area.
+=s &= \f{32}{4} \\ &= 8 \\ A &= s^2 \\ A &= (8)^2 \\ &= 64\sq
+?A rectangle $7$ by $9$ has the same perimeter, but its area is only $7(9)=63$.||Un rectangle de $7$ sur $9$ a le même périmètre, mais son aire n'est que $7(9)=63$.
+!$8$ by $8$, with the area $64\sq$
+@7
+>For a fixed area, the rectangle with the smallest perimeter is a square. Define the variable: $s$ is the side, so $s^2=64$.||Pour une aire fixe, le rectangle de périmètre minimal est un carré. Définis la variable : $s$ est le côté, donc $s^2=64$.
+>Solve for the side, then find the perimeter.||Isole le côté, puis trouve le périmètre.
+=s &= \sqrt{64} \\ &= 8 \\ P &= 4s \\ P &= 4(8) \\ &= 32
+?A rectangle $4$ by $16$ has the same area, but its perimeter is $2(4+16)=40$.||Un rectangle de $4$ sur $16$ a la même aire, mais son périmètre est $2(4+16)=40$.
+!$8$ by $8$, with the perimeter $32$ units
+@8
+>For a rectangle with four fenced sides, the largest area is a square. Define the variable: $s$ is the side, in metres, so $4s=20$.
+>Solve for the side, then find the area.
+=s &= \f{20}{4} \\ &= 5\u{m} \\ A &= s^2 \\ A &= (5)^2 \\ &= 25\u{m}^2
+?A rectangle that is not a square, such as $4$ by $6$, also uses $20\u{m}$, but its area is only $4(6)=24$.
+!$25\u{m}^2$, with $5\u{m}$ by $5\u{m}$
+@9
+>Define the variables: $x$ is each side that touches the wall and $y$ is the side opposite the wall. The fence gives $2x+y=40$.
+>Put the area in the form of one variable: $y=40-2x$, so $A=x(40-2x)$.
+>The area is $0$ when $x=0$ and when $x=20$. The parabola has its maximum halfway between them.
+=x &= \f{0+20}{2} = 10\u{m} \\ y &= 40-2(10) = 20\u{m}
+>Find the area.
+=A &= 10(20) \\ &= 200\u{m}^2
+?Nearby values are smaller: $9(22)=198$ and $11(18)=198$.
+!$200\u{m}^2$, with $x=10\u{m}$ and $y=20\u{m}$
+#3.5
+@1
+>To solve this, use the box form $S=2(lw+lh+wh)$ for each box. All three have the volume $64\u{cm}^3$.||Pour résoudre ce problème, utilise la formule $S=2(lw+lh+wh)$ pour chaque boîte. Les trois ont un volume de $64\u{cm}^3$.
+>Box $2*2*16$:||Boîte $2*2*16$ :
+=2(4+32+32) &= 2(68) \\ &= 136\u{cm}^2
+>Box $2*4*8$:
+=2(8+16+32) &= 2(56) \\ &= 112\u{cm}^2
+>Box $4*4*4$:
+=2(16+16+16) &= 2(48) \\ &= 96\u{cm}^2
+?The volumes agree: $2(2)(16)=64$, $2(4)(8)=64$ and $4(4)(4)=64$. The cube is the most compact box.||Les volumes concordent : $2(2)(16)=64$, $2(4)(8)=64$ et $4(4)(4)=64$. Le cube est la boîte la plus compacte.
+!the cube $4*4*4$, with $96\u{cm}^2$||le cube $4*4*4$, avec $96\u{cm}^2$
+@2
+>To solve this, use the cube form $S=6s^2$. Define the variable: $s=4\u{cm}$ is the side.||Pour résoudre ce problème, utilise la formule du cube $S=6s^2$. Définis la variable : $s=4\u{cm}$ est l'arête.
+>Substitute the value.||Substitue la valeur.
+=S &= 6s^2 \\ S &= 6(4)^2 \\ &= 6(16) \\ &= 96\u{cm}^2
+?The box form gives the same result: $2(16+16+16)=96$.||La formule de la boîte donne le même résultat : $2(16+16+16)=96$.
+!$96\u{cm}^2$
+@3
+>For a fixed volume, the box with the least surface area is a cube. Define the variable: $s$ is the side, so $s^3=27$.||Pour un volume fixe, la boîte d'aire totale minimale est un cube. Définis la variable : $s$ est l'arête, donc $s^3=27$.
+>Take the cube root, then use $S=6s^2$.||Prends la racine cubique, puis utilise $S=6s^2$.
+=s &= \sqrt[3]{27} \\ &= 3\u{cm} \\ S &= 6s^2 \\ S &= 6(3)^2 \\ &= 6(9) \\ &= 54\u{cm}^2
+?The volume is right: $3(3)(3)=27$. The box $1*3*9$ has the same volume but needs $2(3+9+27)=78\u{cm}^2$.||Le volume est exact : $3(3)(3)=27$. La boîte $1*3*9$ a le même volume, mais demande $2(3+9+27)=78\u{cm}^2$.
+!$3*3*3$, with $54\u{cm}^2$||$3*3*3$, avec $54\u{cm}^2$
+@4
+>To solve this, find the surface area of each box and subtract. For the first box use $S=2(lw+lh+wh)$, and for the cube use $S=6s^2$.||Pour résoudre ce problème, trouve l'aire totale de chaque boîte, puis soustrais. Pour la première boîte, utilise $S=2(lw+lh+wh)$; pour le cube, utilise $S=6s^2$.
+>First box, $2*4*8$:||Première boîte, $2*4*8$ :
+=2(2(4)+2(8)+4(8)) &= 2(8+16+32) \\ &= 112\u{cm}^2
+>Cube with side $4$:||Cube d'arête $4$ :
+=6(4)^2 &= 96\u{cm}^2
+>Subtract to compare.
+=112-96 &= 16\u{cm}^2
+?For $1000$ boxes the saving is $16(1000)=16000\u{cm}^2$, or $1.6\u{m}^2$ of cardboard.||Pour $1000$ boîtes, l'économie est de $16(1000)=16000\u{cm}^2$, soit $1.6\u{m}^2$ de carton.
+!$16\u{cm}^2$ for each box||$16\u{cm}^2$ par boîte
+@5
+>For a box, the best shape is the cube, because all of its dimensions are equal. For a cylinder, the same idea applies to the height and the diameter.||Pour une boîte, la meilleure forme est le cube, car toutes ses dimensions sont égales. Pour un cylindre, la même idée s'applique à la hauteur et au diamètre.
+>Define the variables: $r$ is the radius and $h$ is the height. The best cylinder has $h=2r$.||Définis les variables : $r$ est le rayon et $h$ est la hauteur. Le meilleur cylindre vérifie $h=2r$.
+>Compare three cans with the volume $16\pi$, using $S=2\pi r^2+2\pi rh$. First, $r=1$ and $h=16$:||Compare trois boîtes de conserve de volume $16\pi$ avec $S=2\pi r^2+2\pi rh$. D'abord, $r=1$ et $h=16$ :
+=2\pi(1)^2+2\pi(1)(16) &= 34\pi
+>Next, the can with $r=2$ and $h=4$, where the height equals the diameter:||Ensuite, la boîte avec $r=2$ et $h=4$, où la hauteur est égale au diamètre :
+=2\pi(2)^2+2\pi(2)(4) &= 24\pi
+>Last, the can with $r=4$ and $h=1$:||Enfin, la boîte avec $r=4$ et $h=1$ :
+=2\pi(4)^2+2\pi(4)(1) &= 40\pi
+?The tall can and the flat can both need more metal than the can with $h=2r$.||La boîte haute et la boîte plate demandent toutes deux plus de métal que celle où $h=2r$.
+!the height equals the diameter: $h=2r$||la hauteur est égale au diamètre : $h=2r$
+@6
+>For a fixed volume, the box with the least surface area is a cube. Define the variable: $s$ is the side, so $s^3=125$.
+>Take the cube root, then use $S=6s^2$.
+=s &= \sqrt[3]{125} \\ &= 5\u{cm} \\ S &= 6s^2 \\ S &= 6(5)^2 \\ &= 6(25) \\ &= 150\u{cm}^2
+?The volume is right: $5(5)(5)=125$. The box $1*5*25$ has the same volume but needs $2(5+25+125)=310\u{cm}^2$.
+!$5*5*5$, with $150\u{cm}^2$
+@7
+>For a fixed volume, the box with the least surface area is a cube. Define the variable: $s$ is the side, so $s^3=216$.
+>Take the cube root, then use $S=6s^2$.
+=s &= \sqrt[3]{216} \\ &= 6\u{cm} \\ S &= 6s^2 \\ S &= 6(6)^2 \\ &= 6(36) \\ &= 216\u{cm}^2
+?The volume is right: $6(6)(6)=216$. The box $4*6*9$ has the same volume but needs $2(24+36+54)=228\u{cm}^2$.
+!$6*6*6$, with $216\u{cm}^2$
+@8
+>To solve this, use the box form $S=2(lw+lh+wh)$. Define the variables: $l=2$, $w=2$ and $h=8$, in centimetres.||Pour résoudre ce problème, utilise la formule $S=2(lw+lh+wh)$. Définis les variables : $l=2$, $w=2$ et $h=8$, en centimètres.
+>Substitute all the values at once.
+=S &= 2(lw+lh+wh) \\ S &= 2(2(2)+2(8)+2(8)) \\ &= 2(4+16+16) \\ &= 2(36) \\ &= 72\u{cm}^2
+?Add the faces: two small squares, $2(4)=8$, and four sides, $4(16)=64$. Then $8+64=72$.||Additionne les faces : deux petits carrés, $2(4)=8$, et quatre côtés, $4(16)=64$. Ensuite, $8+64=72$.
+!$72\u{cm}^2$
+@9
+>To solve this, use the box form $S=2(lw+lh+wh)$ for each box.||Pour résoudre ce problème, utilise la formule $S=2(lw+lh+wh)$ pour chaque boîte.
+>Box $2*2*8$:
+=2(4+16+16) &= 2(36) \\ &= 72\u{cm}^2
+>Box $2*4*4$:
+=2(8+8+16) &= 2(32) \\ &= 64\u{cm}^2
+>Subtract to compare.
+=72-64 &= 8\u{cm}^2
+?Both volumes are equal: $2(2)(8)=32$ and $2(4)(4)=32$. The box closer to a cube uses less material.||Les deux volumes sont égaux : $2(2)(8)=32$ et $2(4)(4)=32$. La boîte la plus proche d'un cube demande moins de matériau.
+!$2*4*4$ is better: $64\u{cm}^2$ instead of $72\u{cm}^2$||$2*4*4$ est meilleure : $64\u{cm}^2$ au lieu de $72\u{cm}^2$
+#3.6
+@1
+>Define the variables: the angle is $30\d$, the hypotenuse is $10$ and $x$ is the opposite side. Opposite and hypotenuse go with sine.||Définis les variables : l'angle est $30\d$, l'hypoténuse est $10$ et $x$ est le côté opposé. Le côté opposé et l'hypoténuse vont avec le sinus.
+>Write the ratio with the unknown on top.||Écris le rapport avec l'inconnue au numérateur.
+=\f{x}{10} &= \sin30\d
+>Multiply both sides by $10$.||Multiplie les deux membres par $10$.
+=x &= 10\sin30\d \\ &= 10(0.5) \\ &= 5
+?The opposite side is shorter than the hypotenuse, as it must be.||Le côté opposé est plus court que l'hypoténuse, comme il se doit.
+!$x=5$
+@2
+>Define the variables: the angle is $40\d$, the opposite side is $8$ and $x$ is the hypotenuse. Opposite and hypotenuse go with sine.||Définis les variables : l'angle est $40\d$, le côté opposé est $8$ et $x$ est l'hypoténuse. Le côté opposé et l'hypoténuse vont avec le sinus.
+>Write the ratio. The unknown is at the bottom.||Écris le rapport. L'inconnue est au dénominateur.
+=\sin40\d &= \f{8}{x}
+>Multiply both sides by $x$, then divide by $\sin40\d$.||Multiplie les deux membres par $x$, puis divise par $\sin40\d$.
+=x &= \f{8}{\sin40\d} \\ &\approx \f{8}{0.6428} \\ &\approx 12.45
+?The hypotenuse is the longest side, and $12.45$ is larger than $8$.||L'hypoténuse est le côté le plus long, et $12.45$ est plus grand que $8$.
+!$x\approx12.45$
+@3
+>Define the variables: $A$ is the angle, the opposite side is $5$ and the adjacent side is $12$. Opposite and adjacent go with tangent.||Définis les variables : $A$ est l'angle, le côté opposé est $5$ et le côté adjacent est $12$. Le côté opposé et le côté adjacent vont avec la tangente.
+>Write the ratio.||Écris le rapport.
+=\tan A &= \f{5}{12}
+>Use the inverse tangent to find the angle.||Utilise la tangente inverse pour trouver l'angle.
+=A &= \tan^{-1}(\f{5}{12}) \\ &\approx 22.6\d
+?The opposite side is shorter than the adjacent side, so the angle must be less than $45\d$.||Le côté opposé est plus court que le côté adjacent, donc l'angle doit être inférieur à $45\d$.
+!$A\approx22.6\d$
+@4
+>Define the variables: the angle of elevation is $55\d$, the distance on the ground is $20\u{m}$ (adjacent) and $h$ is the height (opposite). Use tangent.||Définis les variables : l'angle d'élévation est $55\d$, la distance au sol est $20\u{m}$ (côté adjacent) et $h$ est la hauteur (côté opposé). Utilise la tangente.
+>Write the ratio with the unknown on top.
+=\f{h}{20} &= \tan55\d
+>Multiply both sides by $20$.
+=h &= 20\tan55\d \\ &\approx 20(1.4281) \\ &\approx 28.56\u{m}
+?The angle is more than $45\d$, so the height must be more than the distance of $20\u{m}$.||L'angle est supérieur à $45\d$, donc la hauteur doit être supérieure à la distance de $20\u{m}$.
+!about $28.56\u{m}$||environ $28.56\u{m}$
+@5
+>Define the variables: the angle is $25\d$, the ramp is the hypotenuse, $15\u{m}$, and $x$ is the distance on the ground (adjacent). Use cosine.||Définis les variables : l'angle est $25\d$, la rampe est l'hypoténuse, $15\u{m}$, et $x$ est la distance au sol (côté adjacent). Utilise le cosinus.
+>Write the ratio with the unknown on top.
+=\f{x}{15} &= \cos25\d
+>Multiply both sides by $15$.
+=x &= 15\cos25\d \\ &\approx 15(0.9063) \\ &\approx 13.59\u{m}
+?The distance on the ground is a little shorter than the ramp, which fits a small angle.||La distance au sol est un peu plus courte que la rampe, ce qui convient à un petit angle.
+!about $13.59\u{m}$
+@6
+>Define the variables: the angle is $30\d$, the hypotenuse is $15$ and $x$ is the opposite side. Opposite and hypotenuse go with sine.
+>Write the ratio with the unknown on top.
+=\f{x}{15} &= \sin30\d
+>Multiply both sides by $15$.
+=x &= 15\sin30\d \\ &= 15(0.5) \\ &= 7.5
+?The opposite side is shorter than the hypotenuse, as it must be.
+!$x=7.5$
+@7
+>Define the variables: $A$ is the angle, the opposite side is $9$ and the adjacent side is $12$. Opposite and adjacent go with tangent.
+>Write the ratio.
+=\tan A &= \f{9}{12} = 0.75
+>Use the inverse tangent to find the angle.
+=A &= \tan^{-1}(0.75) \\ &\approx 36.87\d
+?The opposite side is shorter than the adjacent side, so the angle must be less than $45\d$.
+!$A\approx36.87\d$
+@8
+>Define the variables: the angle of elevation is $50\d$, the distance on the ground is $30\u{m}$ (adjacent) and $h$ is the height (opposite). Use tangent.
+>Write the ratio with the unknown on top.
+=\f{h}{30} &= \tan50\d
+>Multiply both sides by $30$.
+=h &= 30\tan50\d \\ &\approx 30(1.1918) \\ &\approx 35.75\u{m}
+?The angle is more than $45\d$, so the height must be more than the distance of $30\u{m}$.
+!about $35.75\u{m}$
+@9
+>Define the variables: the angle is $40\d$, the hypotenuse is $12$ and $x$ is the adjacent side. Adjacent and hypotenuse go with cosine.||Définis les variables : l'angle est $40\d$, l'hypoténuse est $12$ et $x$ est le côté adjacent. Le côté adjacent et l'hypoténuse vont avec le cosinus.
+>Write the ratio with the unknown on top.
+=\f{x}{12} &= \cos40\d
+>Multiply both sides by $12$.
+=x &= 12\cos40\d \\ &\approx 12(0.7660) \\ &\approx 9.19
+?The adjacent side is shorter than the hypotenuse, as it must be.||Le côté adjacent est plus court que l'hypoténuse, comme il se doit.
+!$x\approx9.19$
+#3.7
+@1
+>Two angles and a side are known, so use the sine law. Write the pair with the unknown side first: $\f{b}{\sin B}=\f{a}{\sin A}$.||Deux angles et un côté sont connus, donc utilise la loi des sinus. Écris d'abord la paire qui contient le côté inconnu : $\f{b}{\sin B}=\f{a}{\sin A}$.
+>Substitute all the values at once.
+=\f{b}{\sin60\d} &= \f{10}{\sin40\d}
+>Multiply both sides by $\sin60\d$.||Multiplie les deux membres par $\sin60\d$.
+=b &= \f{10\sin60\d}{\sin40\d} \\ &\approx \f{8.6603}{0.6428} \\ &\approx 13.47
+?The larger angle, $60\d$, is opposite the longer side.||Le plus grand angle, $60\d$, est opposé au côté le plus long.
+!$b\approx13.47$
+@2
+>Two sides and the angle opposite one of them are known, so use the sine law. The unknown is an angle, so write its sine first: $\f{\sin B}{b}=\f{\sin A}{a}$.||Deux côtés et l'angle opposé à l'un d'eux sont connus, donc utilise la loi des sinus. L'inconnue est un angle, alors écris d'abord son sinus : $\f{\sin B}{b}=\f{\sin A}{a}$.
+>Substitute all the values at once.
+=\f{\sin B}{6} &= \f{\sin50\d}{8}
+>Multiply both sides by $6$.||Multiplie les deux membres par $6$.
+=\sin B &= \f{6\sin50\d}{8} \\ &\approx \f{4.5963}{8} \\ &\approx 0.5745
+>Use the inverse sine to find the angle.||Utilise le sinus inverse pour trouver l'angle.
+=B &\approx \sin^{-1}(0.5745) \\ &\approx 35.1\d
+?The side $6$ is shorter than the side $8$, so $B$ must be smaller than $50\d$.||Le côté $6$ est plus court que le côté $8$, donc $B$ doit être plus petit que $50\d$.
+!$B\approx35.1\d$
+@3
+>Two sides and the angle between them are known, so use the cosine law: $a^2=b^2+c^2-2bc\cos A$.||Deux côtés et l'angle compris entre eux sont connus, donc utilise la loi des cosinus : $a^2=b^2+c^2-2bc\cos A$.
+>Substitute all the values at once.
+=a^2 &= 7^2+9^2-2(7)(9)\cos60\d \\ &= 49+81-126(0.5) \\ &= 130-63 \\ &= 67
+>Take the square root.||Prends la racine carrée.
+=a &= \sqrt{67} \\ &\approx 8.19
+?The angle $60\d$ is between the other two angles, so its side should be between $7$ and $9$.||L'angle de $60\d$ se situe entre les deux autres angles, donc son côté devrait être entre $7$ et $9$.
+!$a\approx8.19$
+@4
+>Three sides are known, so use the cosine law in the form for an angle: $\cos C=\f{a^2+b^2-c^2}{2ab}$. The largest angle is opposite the longest side, so $c=10$.||Trois côtés sont connus, donc utilise la loi des cosinus sous la forme qui donne un angle : $\cos C=\f{a^2+b^2-c^2}{2ab}$. Le plus grand angle est opposé au côté le plus long, donc $c=10$.
+>Substitute all the values at once.
+=\cos C &= \f{6^2+8^2-10^2}{2(6)(8)} \\ &= \f{36+64-100}{96} \\ &= 0
+>Use the inverse cosine to find the angle.||Utilise le cosinus inverse pour trouver l'angle.
+=C &= \cos^{-1}(0) \\ &= 90\d
+?The sides satisfy the Pythagorean theorem: $6^2+8^2=10^2$, so the triangle has a right angle.||Les côtés vérifient le théorème de Pythagore : $6^2+8^2=10^2$, donc le triangle a un angle droit.
+!$C=90\d$
+@5
+>Two sides and the angle between them are known, so use the cosine law: $a^2=b^2+c^2-2bc\cos A$.
+>Substitute all the values at once.
+=a^2 &= 5^2+8^2-2(5)(8)\cos120\d \\ &= 25+64-80(-0.5) \\ &= 89+40 \\ &= 129
+>Take the square root.
+=a &= \sqrt{129} \\ &\approx 11.36
+?The cosine of $120\d$ is negative, so the last term adds. The side opposite the obtuse angle is the longest.||Le cosinus de $120\d$ est négatif, donc le dernier terme s'ajoute. Le côté opposé à l'angle obtus est le plus long.
+!$a\approx11.36$
+@6
+>Two angles and a side are known, so use the sine law. Write the pair with the unknown side first: $\f{b}{\sin B}=\f{a}{\sin A}$.
+>Substitute all the values at once.
+=\f{b}{\sin70\d} &= \f{10}{\sin40\d}
+>Multiply both sides by $\sin70\d$.
+=b &= \f{10\sin70\d}{\sin40\d} \\ &\approx \f{9.3969}{0.6428} \\ &\approx 14.62
+?The larger angle, $70\d$, is opposite the longer side.
+!$b\approx14.62$
+@7
+>Two sides and the angle between them are known, so use the cosine law: $a^2=b^2+c^2-2bc\cos A$.
+>Substitute all the values at once.
+=a^2 &= 8^2+10^2-2(8)(10)\cos50\d \\ &= 64+100-160\cos50\d \\ &\approx 164-102.846 \\ &\approx 61.154
+>Take the square root.
+=a &\approx \sqrt{61.154} \\ &\approx 7.82
+?The other two angles are near $65\d$, so they are larger than $50\d$, and $a$ should be the shortest side.||Les deux autres angles sont proches de $65\d$, donc plus grands que $50\d$; $a$ devrait être le côté le plus court.
+!$a\approx7.82$
+@8
+>Three sides are known, so use the cosine law in the form for an angle: $\cos C=\f{a^2+b^2-c^2}{2ab}$. The largest angle is opposite the longest side, so $c=12$.
+>Substitute all the values at once.
+=\cos C &= \f{7^2+9^2-12^2}{2(7)(9)} \\ &= \f{49+81-144}{126} \\ &= \f{-14}{126} \\ &\approx -0.1111
+>Use the inverse cosine to find the angle.
+=C &\approx \cos^{-1}(-0.1111) \\ &\approx 96.4\d
+?The cosine is negative, so the angle must be more than $90\d$.||Le cosinus est négatif, donc l'angle doit être supérieur à $90\d$.
+!$C\approx96.4\d$
+@9
+>Define the variables: $b=9$ and $c=6$ are the distances in kilometres, $A=75\d$ is the angle between the roads and $a$ is the distance between the cars. Use the cosine law: $a^2=b^2+c^2-2bc\cos A$.||Définis les variables : $b=9$ et $c=6$ sont les distances en kilomètres, $A=75\d$ est l'angle entre les routes et $a$ est la distance entre les voitures. Utilise la loi des cosinus : $a^2=b^2+c^2-2bc\cos A$.
+>Substitute all the values at once.
+=a^2 &= 9^2+6^2-2(9)(6)\cos75\d \\ &= 81+36-108\cos75\d \\ &\approx 117-27.9525 \\ &\approx 89.0475
+>Take the square root.
+=a &\approx \sqrt{89.0475} \\ &\approx 9.44
+?On a straight road in opposite directions the distance would be $9+6=15$ km. The angle of $75\d$ makes it shorter.||Sur une route droite, dans des directions opposées, la distance serait de $9+6=15$ km. L'angle de $75\d$ la rend plus courte.
+!$a\approx9.44\u{km}$

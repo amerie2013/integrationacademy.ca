@@ -1,0 +1,371 @@
+#7.1
+@1
+>A quadratic relation can be written $y=ax^2+bx+c$ with $a$ not $0$. So the highest power of $x$ must be $2$.||Une relation du second degré s'écrit $y=ax^2+bx+c$ avec $a$ différent de $0$. La plus grande puissance de $x$ doit donc être $2$.
+>Look at the highest power in each relation.||Regarde la plus grande puissance dans chaque relation.
+=\begin{array}{l|c|c} & x^{\max} & a \\ \hline y=x^2-3 & x^2 & 1 \\ y=2x+1 & x^1 & 0 \\ y=-4x^2 & x^2 & -4 \end{array}
+>The first and the third have an $x^2$ term, so they are quadratic. The second is linear.||La première et la troisième ont un terme en $x^2$, donc elles sont du second degré. La deuxième est linéaire.
+?The graphs agree: a quadratic gives a curve (parabola) and a linear relation gives a straight line.||Les graphiques le confirment : une relation du second degré donne une courbe (parabole) et une relation linéaire donne une droite.
+!$y=x^2-3$ and $y=-4x^2$ are quadratic.||$y=x^2-3$ et $y=-4x^2$ sont du second degré.
+@2
+>The $x$ values go up by $1$ each time, so differences can be used. Make a table.||Les valeurs de $x$ augmentent de $1$ chaque fois, donc on peut utiliser les différences. Fais une table.
+=\begin{array}{c|cccc} x & 0 & 1 & 2 & 3 \\ \hline y & 1 & 3 & 7 & 13 \end{array}
+>First differences: subtract each $y$ from the next one. They are not constant, so the relation is not linear.||Premières différences : soustrais chaque $y$ du suivant. Elles ne sont pas constantes, donc la relation n'est pas linéaire.
+=3-1 &= 2 \\ 7-3 &= 4 \\ 13-7 &= 6
+>Second differences: subtract again. They are constant.||Deuxièmes différences : soustrais encore. Elles sont constantes.
+=4-2 &= 2 \\ 6-4 &= 2
+?The relation is $y=x^2+x+1$. At $x=3$:||La relation est $y=x^2+x+1$. À $x=3$ :
+=3^2+3+1 &= 13\ok
+!The second differences are constant ($2$), so the relation is quadratic.||Les deuxièmes différences sont constantes ($2$), donc la relation est du second degré.
+@3
+>$f(4)$ means the value of $f$ when $x=4$. Replace every $x$ by $(4)$.||$f(4)$ veut dire la valeur de $f$ quand $x=4$. Remplace chaque $x$ par $(4)$.
+=f(4) &= (4)^2-2(4)-3
+>Exponent first, then multiply, then subtract from left to right.||L'exposant d'abord, puis la multiplication, puis les soustractions de gauche à droite.
+=(4)^2-2(4)-3 &= 16-8-3 \\ &= 8-3 \\ &= 5
+?Use the factored form $f(x)=(x-3)(x+1)$.||Utilise la forme factorisée $f(x)=(x-3)(x+1)$.
+=(4-3)(4+1) &= 5\ok
+!$f(4)=5$, so $(4,5)$ is on the graph.||$f(4)=5$, donc $(4,5)$ est sur le graphique.
+@4
+>Make a table of values with negative and positive $x$.||Fais une table de valeurs avec des $x$ négatifs et positifs.
+=\begin{array}{c|ccccccc} x & -3 & -2 & -1 & 0 & 1 & 2 & 3 \\ \hline y=x^2 & 9 & 4 & 1 & 0 & 1 & 4 & 9 \end{array}
+>Plot the points and join them with a smooth curve, not with straight segments.||Place les points et relie-les par une courbe lisse, et non par des segments de droite.
+>The lowest point is the vertex $(0,0)$. The curve opens up because $a=1$ is positive.||Le point le plus bas est le sommet $(0,0)$. La courbe est ouverte vers le haut, car $a=1$ est positif.
+?The table is symmetric: $(-2)^2=4$ and $2^2=4$. So the $y$-axis is the axis of symmetry.\ok||La table est symétrique : $(-2)^2=4$ et $2^2=4$. L'axe des $y$ est donc l'axe de symétrie.\ok
+!A parabola with vertex $(0,0)$, opening up, through $(1,1)$ and $(2,4)$||Une parabole de sommet $(0,0)$, ouverte vers le haut, qui passe par $(1,1)$ et $(2,4)$
+@5
+>Compare the two relations in one table.||Compare les deux relations dans une même table.
+=\begin{array}{c|ccccc} x & -2 & -1 & 0 & 1 & 2 \\ \hline y=x^2 & 4 & 1 & 0 & 1 & 4 \\ y=2x^2 & 8 & 2 & 0 & 2 & 8 \end{array}
+>Every $y$ value is doubled, so each point is twice as far from the $x$-axis. This is a vertical stretch by $2$.||Chaque valeur de $y$ est doublée, donc chaque point est deux fois plus loin de l'axe des $x$. C'est un étirement vertical de facteur $2$.
+>At $x=0$ both give $0$, so the vertex $(0,0)$ does not move.||À $x=0$, les deux donnent $0$, donc le sommet $(0,0)$ ne bouge pas.
+?The graph agrees: $y=2x^2$ climbs faster, so it looks narrower.||Le graphique le confirme : $y=2x^2$ monte plus vite, donc elle semble plus étroite.
+!$y=2x^2$ is narrower (vertical stretch by $2$) with the same vertex $(0,0)$.||$y=2x^2$ est plus étroite (étirement vertical de facteur $2$) et a le même sommet $(0,0)$.
+@6
+>The minus sign is outside the square: square first, then change the sign.||Le signe moins est à l'extérieur du carré : élève au carré, puis change le signe.
+=\begin{array}{c|ccccccc} x & -3 & -2 & -1 & 0 & 1 & 2 & 3 \\ \hline y=x^2 & 9 & 4 & 1 & 0 & 1 & 4 & 9 \\ y=-x^2 & -9 & -4 & -1 & 0 & -1 & -4 & -9 \end{array}
+>Every point goes to the other side of the $x$-axis. This is a reflection in the $x$-axis.||Chaque point passe de l'autre côté de l'axe des $x$. C'est une réflexion par rapport à l'axe des $x$.
+>Plot the points and join them with a smooth curve, not with straight segments.
+?Here $a=-1$ is negative, so the parabola must open down and the vertex is the highest point.\ok||Ici, $a=-1$ est négatif, donc la parabole doit être ouverte vers le bas et le sommet est le point le plus haut.\ok
+!A parabola with vertex $(0,0)$, opening down, through $(1,-1)$ and $(2,-4)$||Une parabole de sommet $(0,0)$, ouverte vers le bas, qui passe par $(1,-1)$ et $(2,-4)$
+@7
+>Replace every $x$ by $(-2)$. The brackets keep the sign with the number.||Remplace chaque $x$ par $(-2)$. Les parenthèses gardent le signe avec le nombre.
+=f(-2) &= 2(-2)^2-(-2)+1
+>Exponent first: $(-2)^2=4$. Then multiply, and change "minus a negative" to plus.||L'exposant d'abord : $(-2)^2=4$. Multiplie ensuite, et remplace « moins un négatif » par plus.
+=2(-2)^2-(-2)+1 &= 2(4)+2+1 \\ &= 8+2+1 \\ &= 11
+?Factor out $x$: $f(x)=x(2x-1)+1$.||Mets $x$ en évidence : $f(x)=x(2x-1)+1$.
+=-2(2(-2)-1)+1 &= -2(-5)+1 = 11\ok
+!$f(-2)=11$
+@8
+>The variable is $t$, the time in seconds. Substitute $t=1$ into the whole formula.||La variable est $t$, le temps en secondes. Substitue $t=1$ dans la formule complète.
+=h(1) &= -5(1)^2+20(1) \\ &= -5+20 \\ &= 15
+>Substitute $t=2$ into the whole formula. Square before multiplying by $-5$.||Substitue $t=2$ dans la formule complète. Élève au carré avant de multiplier par $-5$.
+=h(2) &= -5(2)^2+20(2) \\ &= -5(4)+40 \\ &= -20+40 \\ &= 20
+?At $t=3$ the height is $-5(9)+60=15$ m again, the same as at $t=1$. The top is halfway, at $t=2$.\ok||À $t=3$, la hauteur est de nouveau $-5(9)+60=15$ m, comme à $t=1$. Le point le plus haut est à mi-chemin, à $t=2$.\ok
+!$15$ m at $t=1$ and $20$ m at $t=2$||$15$ m à $t=1$ et $20$ m à $t=2$
+@9
+>The constant second difference of a quadratic relation equals $2a$. Set $2a$ equal to $6$ and divide by $2$.||La deuxième différence constante d'une relation du second degré est égale à $2a$. Pose $2a$ égal à $6$ et divise par $2$.
+=2a &= 6 \\ a &= 3
+>Write the relation with $a=3$ and substitute $x=3$.||Écris la relation avec $a=3$ et substitue $x=3$.
+=y &= 3x^2 \\ &= 3(3)^2 \\ &= 3(9) \\ &= 27
+?Build the table and find the differences: $3$, $9$, $15$, then $6$, $6$.\ok||Fais la table et trouve les différences : $3$, $9$, $15$, puis $6$, $6$.\ok
+=\begin{array}{c|cccc} x & 0 & 1 & 2 & 3 \\ \hline y=3x^2 & 0 & 3 & 12 & 27 \end{array}
+!$a=3$, and $y=27$ when $x=3$||$a=3$, et $y=27$ quand $x=3$
+#7.2
+@1
+>Compare with $y=a(x-h)^2+k$: here $a=1$, $h=0$ and $k=-4$. The vertex is $(0,-4)$ and the axis of symmetry is $x=0$.||Compare avec $y=a(x-h)^2+k$ : ici, $a=1$, $h=0$ et $k=-4$. Le sommet est $(0,-4)$ et l'axe de symétrie est $x=0$.
+>$a$ is positive, so the parabola opens up and the vertex is the lowest point: minimum $-4$.||$a$ est positif, donc la parabole est ouverte vers le haut et le sommet est le point le plus bas : minimum $-4$.
+>For the zeros, let $y=0$ and solve. A square root has two signs.||Pour les zéros, pose $y=0$ et résous. Il y a deux racines carrées, une positive et une négative.
+~=x^2-4 &= 0 \\ x^2 &= 4 \\ x &= \pm2
+>For the $y$-intercept, let $x=0$: $0^2-4=-4$.||Pour l'ordonnée à l'origine, pose $x=0$ : $0^2-4=-4$.
+?The zeros $-2$ and $2$ are the same distance from the axis $x=0$, and the graph shows them.\ok||Les zéros $-2$ et $2$ sont à la même distance de l'axe $x=0$, et le graphique les montre.\ok
+!Vertex $(0,-4)$, axis $x=0$, minimum $-4$, zeros $\pm2$, $y$-intercept $-4$, opens up||Sommet $(0,-4)$, axe $x=0$, minimum $-4$, zéros $\pm2$, ordonnée à l'origine $-4$, ouverte vers le haut
+@2
+>Compare with $y=a(x-h)^2+k$. The sign inside the bracket is opposite to $h$: $x-2$ means $h=2$.||Compare avec $y=a(x-h)^2+k$. Le signe dans la parenthèse est l'opposé de celui de $h$ : $x-2$ veut dire $h=2$.
+>Read the values: $a=-1$, $h=2$, $k=9$. The vertex is $(h,k)=(2,9)$ and the axis is $x=2$.||Lis les valeurs : $a=-1$, $h=2$, $k=9$. Le sommet est $(h,k)=(2,9)$ et l'axe est $x=2$.
+>$a$ is negative, so the parabola opens down and the vertex is the highest point: maximum $9$.||$a$ est négatif, donc la parabole est ouverte vers le bas et le sommet est le point le plus haut : maximum $9$.
+?Compare the vertex with its neighbours at $x=1$ and $x=3$. They must be equal and lower than $9$.||Compare le sommet avec ses voisins à $x=1$ et à $x=3$. Ils doivent être égaux et plus bas que $9$.
+=-(1-2)^2+9 &= 8 \\ -(3-2)^2+9 &= 8\ok
+!Vertex $(2,9)$, axis $x=2$, maximum $9$, opens down||Sommet $(2,9)$, axe $x=2$, maximum $9$, ouverte vers le bas
+@3
+>The zeros are the $x$ values where $y=0$. Let $y=0$.||Les zéros sont les valeurs de $x$ où $y=0$. Pose $y=0$.
+~=x^2-9 &= 0
+>Factor the difference of squares. A product is $0$ when one of its factors is $0$.||Factorise la différence de carrés. Un produit est $0$ quand l'un de ses facteurs est $0$.
+~=(x-3)(x+3) &= 0 \\ x-3 = 0 &\text{ , } x+3 = 0 \\ x = 3 &\text{ , } x = -3
+?Put both values back into the relation.||Remplace les deux valeurs dans la relation.
+=3^2-9 &= 0\ok \\ (-3)^2-9 &= 0\ok
+!The zeros are $-3$ and $3$.||Les zéros sont $-3$ et $3$.
+@4
+>The graph crosses the $y$-axis where $x=0$. Substitute $x=0$.||Le graphique coupe l'axe des $y$ là où $x=0$. Substitue $x=0$.
+=y &= (0)^2-2(0)-3 \\ &= 0-0-3 \\ &= -3
+>Notice that this is the constant $c$ in $y=ax^2+bx+c$. You can read it without calculating.||Remarque que c'est la constante $c$ dans $y=ax^2+bx+c$. Tu peux la lire sans calculer.
+?The factored form $y=(x-3)(x+1)$ gives the same value at $x=0$.||La forme factorisée $y=(x-3)(x+1)$ donne la même valeur à $x=0$.
+=(0-3)(0+1) &= -3\ok
+!The $y$-intercept is $-3$, at the point $(0,-3)$.||L'ordonnée à l'origine est $-3$, au point $(0,-3)$.
+@5
+>A parabola is symmetric, so its axis is exactly halfway between the two zeros.||Une parabole est symétrique, donc son axe est exactement au milieu des deux zéros.
+>The middle is the average of the zeros.||Le milieu est la moyenne des zéros.
+=x &= \f{1+5}{2} \\ &= \f62 \\ &= 3
+?The axis must be the same distance from both zeros.||L'axe doit être à la même distance des deux zéros.
+=3-1 &= 2 \\ 5-3 &= 2\ok
+!$x=3$
+@6
+>The zeros are not given, so factor to find them: two numbers that multiply to $5$ and add to $-6$ are $-1$ and $-5$.||Les zéros ne sont pas donnés, donc factorise pour les trouver : deux nombres dont le produit est $5$ et la somme est $-6$ sont $-1$ et $-5$.
+~=y &= x^2-6x+5 \\ &= (x-1)(x-5)
+>The zeros are $1$ and $5$. The axis is halfway between them.||Les zéros sont $1$ et $5$. L'axe est au milieu.
+=x &= \f{1+5}{2} \\ &= 3
+>The vertex is on the axis. Substitute $x=3$ to find its height.||Le sommet est sur l'axe. Substitue $x=3$ pour trouver sa hauteur.
+=y &= (3)^2-6(3)+5 \\ &= 9-18+5 \\ &= -4
+?The factored form must give the same height.||La forme factorisée doit donner la même hauteur.
+=(3-1)(3-5) &= 2(-2) = -4\ok
+!The vertex is $(3,-4)$.||Le sommet est $(3,-4)$.
+@7
+>Compare with $y=a(x-h)^2+k$. Read the values: $a=-2$, $h=1$, $k=8$.||Compare avec $y=a(x-h)^2+k$. Lis les valeurs : $a=-2$, $h=1$, $k=8$.
+>$a$ is negative, so the parabola opens down and the vertex $(1,8)$ is the highest point.||$a$ est négatif, donc la parabole est ouverte vers le bas et le sommet $(1,8)$ est le point le plus haut.
+>A square is never negative, so $-2(x-1)^2$ is at most $0$. The largest $y$ is therefore $8$, when $x=1$.||Un carré n'est jamais négatif, donc $-2(x-1)^2$ vaut au plus $0$. Le plus grand $y$ est donc $8$, quand $x=1$.
+?Compare with a neighbour, $x=2$: the value must be lower than $8$.||Compare avec un voisin, $x=2$ : la valeur doit être plus petite que $8$.
+=-2(2-1)^2+8 &= 6\ok
+!The maximum value is $8$ (at $x=1$).||La valeur maximale est $8$ (à $x=1$).
+@8
+>Compare with $y=a(x-h)^2+k$. Read the values: $a=1$, $h=3$, $k=-4$.
+>The vertex is $(h,k)=(3,-4)$ and the axis of symmetry is $x=3$.||Le sommet est $(h,k)=(3,-4)$ et l'axe de symétrie est $x=3$.
+>$a$ is positive, so the parabola opens up and the vertex is the lowest point: minimum $-4$.
+>For the zeros, let $y=0$ and solve. A square root has two signs.
+~=(x-3)^2 &= 4 \\ x-3 &= \pm2 \\ x &= 5 \text{ , } 1
+?The zeros must be the same distance from the axis.||Les zéros doivent être à la même distance de l'axe.
+=5-3 &= 2 \\ 3-1 &= 2\ok
+!Vertex $(3,-4)$, axis $x=3$, opens up, minimum $-4$, zeros $1$ and $5$||Sommet $(3,-4)$, axe $x=3$, ouverte vers le haut, minimum $-4$, zéros $1$ et $5$
+@9
+>Factor to find the zeros: two numbers that multiply to $-5$ and add to $-4$ are $-5$ and $1$.||Factorise pour trouver les zéros : deux nombres dont le produit est $-5$ et la somme est $-4$ sont $-5$ et $1$.
+~=y &= x^2-4x-5 \\ &= (x-5)(x+1)
+>Each factor is $0$ at $x=5$ and at $x=-1$. The axis is halfway between them.||Chaque facteur vaut $0$ à $x=5$ et à $x=-1$. L'axe est au milieu.
+~=x &= \f{5+(-1)}{2} \\ &= 2
+>Substitute $x=2$ to find the height of the vertex.||Substitue $x=2$ pour trouver la hauteur du sommet.
+=(2)^2-4(2)-5 &= 4-8-5 \\ &= -9
+>For the $y$-intercept, let $x=0$: $0^2-4(0)-5=-5$.
+?The factored form must give the same height.
+=(2-5)(2+1) &= (-3)(3) = -9\ok
+!Vertex $(2,-9)$, zeros $5$ and $-1$, $y$-intercept $-5$||Sommet $(2,-9)$, zéros $5$ et $-1$, ordonnée à l'origine $-5$
+#7.3
+@1
+>Compare with $y=a(x-h)^2+k$: $a=1$, $h=3$, $k=2$.||Compare avec $y=a(x-h)^2+k$ : $a=1$, $h=3$, $k=2$.
+>Why right? For the bracket to give the same value as before, $x$ must be $3$ larger. So every point moves $3$ right. The $+2$ then adds $2$ to every $y$, so it moves $2$ up.||Pourquoi vers la droite? Pour que la parenthèse donne la même valeur qu'avant, $x$ doit être $3$ plus grand. Chaque point se déplace donc de $3$ vers la droite. Le $+2$ ajoute ensuite $2$ à chaque $y$, donc le point monte de $2$.
+>Map the points of $y=x^2$ with a table.||Transforme les points de $y=x^2$ à l'aide d'une table.
+=\begin{array}{c|c||c|c} x & y=x^2 & x+3 & y+2 \\ \hline -1 & 1 & 2 & 3 \\ 0 & 0 & 3 & 2 \\ 1 & 1 & 4 & 3 \end{array}
+?Test the point $(4,3)$ in the equation.
+=(4-3)^2+2 &= 3\ok
+!Right $3$ and up $2$; vertex $(3,2)$||$3$ vers la droite et $2$ vers le haut; sommet $(3,2)$
+@2
+>Compare with $y=a(x-h)^2+k$: $a=-1$, $h=-1$, $k=0$, because $x+1=x-(-1)$.||Compare avec $y=a(x-h)^2+k$ : $a=-1$, $h=-1$, $k=0$, car $x+1=x-(-1)$.
+>The negative $a$ changes the sign of every $y$: a reflection in the $x$-axis, so it opens down. The $h=-1$ moves every point $1$ left.||Le $a$ négatif change le signe de chaque $y$ : c'est une réflexion par rapport à l'axe des $x$, donc elle est ouverte vers le bas. Le $h=-1$ déplace chaque point de $1$ vers la gauche.
+>Map the points of $y=x^2$ with a table.
+=\begin{array}{c|c||c|c} x & y=x^2 & x-1 & -y \\ \hline -1 & 1 & -2 & -1 \\ 0 & 0 & -1 & 0 \\ 1 & 1 & 0 & -1 \end{array}
+?Test the point $(0,-1)$ in the equation.
+=-(0+1)^2 &= -1\ok
+!Reflected in the $x$-axis and moved left $1$; vertex $(-1,0)$||Réflexion par rapport à l'axe des $x$ et translation de $1$ vers la gauche; sommet $(-1,0)$
+@3
+>Compare with $y=a(x-h)^2+k$: $a=2$, $h=0$, $k=0$.
+>The factor $2$ multiplies every $y$, so each point is twice as far from the $x$-axis: a vertical stretch by $2$.||Le facteur $2$ multiplie chaque $y$, donc chaque point est deux fois plus loin de l'axe des $x$ : un étirement vertical de facteur $2$.
+>Map the points of $y=x^2$ with a table.
+=\begin{array}{c|c||c|c} x & y=x^2 & x & 2y \\ \hline -1 & 1 & -1 & 2 \\ 0 & 0 & 0 & 0 \\ 2 & 4 & 2 & 8 \end{array}
+?Test the point $(2,8)$ in the equation.
+=2(2)^2 &= 8\ok
+!Vertical stretch by $2$ (narrower); vertex $(0,0)$||Étirement vertical de facteur $2$ (plus étroite); sommet $(0,0)$
+@4
+>Compare with $y=a(x-h)^2+k$: $a=\tfrac12$, $h=0$, $k=0$.
+>The factor $\tfrac12$ multiplies every $y$, so each point is half as far from the $x$-axis: a vertical compression by $\tfrac12$.||Le facteur $\tfrac12$ multiplie chaque $y$, donc chaque point est deux fois plus près de l'axe des $x$ : une compression verticale de facteur $\tfrac12$.
+>Map the points of $y=x^2$ with a table.
+=\begin{array}{c|c||c|c} x & y=x^2 & x & \tfrac12y \\ \hline -2 & 4 & -2 & 2 \\ 0 & 0 & 0 & 0 \\ 2 & 4 & 2 & 2 \end{array}
+?Test the point $(2,2)$ in the equation.
+=\tfrac12(2)^2 &= 2\ok
+!Vertical compression by $\tfrac12$ (wider); vertex $(0,0)$||Compression verticale de facteur $\tfrac12$ (plus large); sommet $(0,0)$
+@5
+>Compare with $y=a(x-h)^2+k$: $a=1$, $h=-4$, $k=-5$, because $x+4=x-(-4)$.
+>The $h=-4$ moves every point $4$ left, and the $k=-5$ moves every point $5$ down. The shape does not change because $a=1$.||Le $h=-4$ déplace chaque point de $4$ vers la gauche, et le $k=-5$ déplace chaque point de $5$ vers le bas. La forme ne change pas, car $a=1$.
+>Map the points of $y=x^2$ with a table.
+=\begin{array}{c|c||c|c} x & y=x^2 & x-4 & y-5 \\ \hline -1 & 1 & -5 & -4 \\ 0 & 0 & -4 & -5 \\ 2 & 4 & -2 & -1 \end{array}
+?Test the point $(-2,-1)$ in the equation.
+=(-2+4)^2-5 &= 4-5 = -1\ok
+!Left $4$ and down $5$; vertex $(-4,-5)$||$4$ vers la gauche et $5$ vers le bas; sommet $(-4,-5)$
+@6
+>The vertex is given, so use the vertex form $y=a(x-h)^2+k$.||Le sommet est donné, donc utilise la forme canonique $y=a(x-h)^2+k$.
+>Define the values: $a=1$, $h=2$, $k=-3$. Substitute them all at once.||Définis les valeurs : $a=1$, $h=2$, $k=-3$. Substitue-les toutes en même temps.
+~=y &= 1(x-2)^2+(-3) \\ y &= (x-2)^2-3
+?At $x=2$ the bracket is $0$, so $y$ must be the height of the vertex.||À $x=2$, la parenthèse vaut $0$, donc $y$ doit être la hauteur du sommet.
+=(2-2)^2-3 &= -3\ok
+!$y=(x-2)^2-3$
+@7
+>The vertex is given, so use the vertex form $y=a(x-h)^2+k$.
+>Define the values: $a=-2$, $h=-1$, $k=4$. Substitute them all at once. Subtracting $-1$ gives $x+1$.||Définis les valeurs : $a=-2$, $h=-1$, $k=4$. Substitue-les toutes en même temps. Soustraire $-1$ donne $x+1$.
+~=y &= -2(x-(-1))^2+4 \\ y &= -2(x+1)^2+4
+?At the vertex $y$ must be $4$, and at $x=0$ it must be lower because the parabola opens down.||Au sommet, $y$ doit être $4$, et à $x=0$ il doit être plus bas, car la parabole est ouverte vers le bas.
+=-2(-1+1)^2+4 &= 4\ok \\ -2(0+1)^2+4 &= 2\ok
+!$y=-2(x+1)^2+4$
+@8
+>Compare with $y=a(x-h)^2+k$: $a=-3$, $h=2$, $k=5$.
+>The vertex is $(h,k)=(2,5)$.||Le sommet est $(h,k)=(2,5)$.
+>The sign of $a$ is negative, so the parabola opens down. The size of $a$ is $3$, so every $y$ distance from the vertex is multiplied by $3$.||Le signe de $a$ est négatif, donc la parabole est ouverte vers le bas. La valeur de $a$ sans le signe est $3$, donc chaque distance en $y$ à partir du sommet est multipliée par $3$.
+?One step to the right of the vertex, the curve must be $3$ lower than $5$.||Un pas à droite du sommet, la courbe doit être $3$ plus bas que $5$.
+=-3(3-2)^2+5 &= 2 = 5-3\ok
+!Vertex $(2,5)$, opens down, vertical stretch by $3$||Sommet $(2,5)$, ouverte vers le bas, étirement vertical de facteur $3$
+@9
+>The vertex is given, so use the vertex form $y=a(x-h)^2+k$ with $h=1$ and $k=2$. Only $a$ is missing.||Le sommet est donné, donc utilise la forme canonique $y=a(x-h)^2+k$ avec $h=1$ et $k=2$. Il manque seulement $a$.
+>The point $(3,10)$ is on the curve, so substitute $x=3$ and $y=10$ and solve for $a$.||Le point $(3,10)$ est sur la courbe, donc substitue $x=3$ et $y=10$ et isole $a$.
+=10 &= a(3-1)^2+2 \\ 10 &= 4a+2 \\ 8 &= 4a \\ 2 &= a
+>Write the equation with $a=2$.||Écris l'équation avec $a=2$.
+~=y &= 2(x-1)^2+2
+?Test the point $(3,10)$ in the equation.
+=2(3-1)^2+2 &= 2(4)+2 = 10\ok
+!$y=2(x-1)^2+2$
+#7.4
+@1
+>The zeros are the $x$ values where $y=0$. A product is $0$ when one of its factors is $0$.||Les zéros sont les valeurs de $x$ où $y=0$. Un produit est $0$ quand l'un de ses facteurs est $0$.
+>Set each factor equal to $0$ and solve.||Pose chaque facteur égal à $0$ et résous.
+~=x-2 = 0 &\quad\Rightarrow\quad x = 2 \\ x+3 = 0 &\quad\Rightarrow\quad x = -3
+?Put both values back into the relation.
+=(2-2)(2+3) &= 0(5) = 0\ok \\ (-3-2)(-3+3) &= (-5)(0) = 0\ok
+!The zeros are $2$ and $-3$.
+@2
+>Set each factor equal to $0$ and solve.
+~=x-5 = 0 &\quad\Rightarrow\quad x = 5 \\ x-1 = 0 &\quad\Rightarrow\quad x = 1
+>The axis of symmetry is halfway between the zeros, so take their average.||L'axe de symétrie est au milieu des zéros, donc prends leur moyenne.
+~=x &= \f{5+1}{2} \\ &= 3
+?The axis must be the same distance from both zeros.
+=5-3 &= 2 \\ 3-1 &= 2\ok
+!Zeros $5$ and $1$; axis of symmetry $x=3$||Zéros $5$ et $1$; axe de symétrie $x=3$
+@3
+>Set each factor equal to $0$: the zeros are $-1$ and $3$. The number $2$ in front is never $0$.||Pose chaque facteur égal à $0$ : les zéros sont $-1$ et $3$. Le nombre $2$ devant n'est jamais $0$.
+>The vertex is on the axis of symmetry, halfway between the zeros.||Le sommet est sur l'axe de symétrie, au milieu des zéros.
+=x &= \f{-1+3}{2} \\ &= 1
+>Substitute $x=1$ to find the height of the vertex.
+=y &= 2(1+1)(1-3) \\ &= 2(2)(-2) \\ &= -8
+?$a=2$ is positive, so the parabola opens up and the vertex must be below the $x$-axis: $-8$ is negative.\ok||$a=2$ est positif, donc la parabole est ouverte vers le haut et le sommet doit être sous l'axe des $x$ : $-8$ est négatif.\ok
+!The vertex is $(1,-8)$.||Le sommet est $(1,-8)$.
+@4
+>The zeros are given, so use the factored form $y=a(x-r)(x-s)$.||Les zéros sont donnés, donc utilise la forme factorisée $y=a(x-r)(x-s)$.
+>Define the values: $a=1$, $r=-2$, $s=4$. Substitute them all at once. Subtracting $-2$ gives $x+2$.||Définis les valeurs : $a=1$, $r=-2$, $s=4$. Substitue-les toutes en même temps. Soustraire $-2$ donne $x+2$.
+~=y &= 1(x-(-2))(x-4) \\ y &= (x+2)(x-4)
+?Each given zero must make $y=0$.||Chaque zéro donné doit donner $y=0$.
+=(-2+2)(-2-4) &= 0\ok \\ (4+2)(4-4) &= 0\ok
+!$y=(x+2)(x-4)$
+@5
+>Factor first: two numbers that multiply to $-6$ and add to $-1$ are $-3$ and $2$.||Factorise d'abord : deux nombres dont le produit est $-6$ et la somme est $-1$ sont $-3$ et $2$.
+~=y &= x^2-x-6 \\ &= (x-3)(x+2)
+>Set each factor equal to $0$ and solve.
+~=x-3 = 0 &\quad\Rightarrow\quad x = 3 \\ x+2 = 0 &\quad\Rightarrow\quad x = -2
+?Put both values back into the relation.
+=3^2-3-6 &= 0\ok \\ (-2)^2-(-2)-6 &= 4+2-6 = 0\ok
+!The zeros are $3$ and $-2$.
+@6
+>Factor to find the zeros: two numbers that multiply to $8$ and add to $-6$ are $-2$ and $-4$.
+~=y &= x^2-6x+8 \\ &= (x-2)(x-4)
+>The zeros are $2$ and $4$. The axis is halfway between them.
+=x &= \f{2+4}{2} \\ &= 3
+>Substitute $x=3$ to find the height of the vertex.
+=y &= (3)^2-6(3)+8 \\ &= 9-18+8 \\ &= -1
+?The factored form must give the same height.
+=(3-2)(3-4) &= 1(-1) = -1\ok
+!The vertex is $(3,-1)$.
+@7
+>The zeros are given, so use the factored form $y=a(x-r)(x-s)$ with $r=1$ and $s=5$. Only $a$ is missing.||Les zéros sont donnés, donc utilise la forme factorisée $y=a(x-r)(x-s)$ avec $r=1$ et $s=5$. Il manque seulement $a$.
+>The point $(3,-4)$ is on the curve, so substitute $x=3$ and $y=-4$ and solve for $a$.
+=-4 &= a(3-1)(3-5) \\ -4 &= a(2)(-2) \\ -4 &= -4a \\ 1 &= a
+>Write the equation with $a=1$.
+~=y &= (x-1)(x-5)
+?Test the point $(3,-4)$ in the equation.
+=(3-1)(3-5) &= -4\ok
+!$y=(x-1)(x-5)$
+@8
+>Set each factor equal to $0$: the zeros are $-2$ and $4$. The axis is halfway between them.||Pose chaque facteur égal à $0$ : les zéros sont $-2$ et $4$. L'axe est au milieu.
+=x &= \f{-2+4}{2} \\ &= 1
+>Substitute $x=1$ to find the height of the vertex. The minus sign in front applies at the end.||Substitue $x=1$ pour trouver la hauteur du sommet. Le signe moins devant s'applique à la fin.
+=y &= -(1+2)(1-4) \\ &= -(3)(-3) \\ &= 9
+?$a=-1$ is negative, so the parabola opens down and the vertex must be above the $x$-axis: $9$ is positive.\ok||$a=-1$ est négatif, donc la parabole est ouverte vers le bas et le sommet doit être au-dessus de l'axe des $x$ : $9$ est positif.\ok
+!Vertex $(1,9)$, opens down||Sommet $(1,9)$, ouverte vers le bas
+@9
+>The $x$-intercepts are the zeros, so use the factored form with $r=-3$ and $s=5$. Only $a$ is missing.||Les abscisses à l'origine sont les zéros, donc utilise la forme factorisée avec $r=-3$ et $s=5$. Il manque seulement $a$.
+~=y &= a(x+3)(x-5)
+>The $y$-intercept is the point $(0,-30)$. Substitute $x=0$ and $y=-30$ and solve for $a$.||L'ordonnée à l'origine correspond au point $(0,-30)$. Substitue $x=0$ et $y=-30$ et isole $a$.
+=-30 &= a(0+3)(0-5) \\ -30 &= -15a \\ \f{-30}{-15} &= a \\ 2 &= a
+>Write the equation with $a=2$.
+~=y &= 2(x+3)(x-5)
+?Test the point $(0,-30)$ in the equation.
+=2(0+3)(0-5) &= 2(-15) = -30\ok
+!$y=2(x+3)(x-5)$
+#7.5
+@1
+>The ball is on the ground when $h=0$. Factor to find those times.||La balle est au sol quand $h=0$. Factorise pour trouver ces moments.
+~=-5t^2+20t &= 0 \\ -5t(t-4) &= 0 \\ t = 0 &\text{ , } t = 4
+>$t=0$ is the launch, so it lands at $t=4$. The highest point is halfway between the two times.||$t=0$ est le lancer, donc elle touche le sol à $t=4$. Le point le plus haut est à mi-chemin entre les deux moments.
+~=t &= \f{0+4}{2} \\ &= 2
+>Substitute $t=2$ into the whole formula.||Substitue $t=2$ dans la formule complète.
+~=h &= -5(2)^2+20(2) \\ &= -20+40 \\ &= 20
+?The heights at $t=1$ and $t=3$ must be equal and lower than $20$.||Les hauteurs à $t=1$ et à $t=3$ doivent être égales et plus petites que $20$.
+=-5(1)^2+20(1) &= 15 \\ -5(3)^2+20(3) &= 15\ok
+!Maximum height $20$ m at $2$ s; it lands at $4$ s.||Hauteur maximale de $20$ m à $2$ s; elle touche le sol à $4$ s.
+@2
+>Break-even means the profit is $0$. Let $P=0$ and divide every term by $-1$.||L'équilibre veut dire que le profit est $0$. Pose $P=0$ et divise chaque terme par $-1$.
+~=-x^2+10x-16 &= 0 \\ x^2-10x+16 &= 0
+>Factor: two numbers that multiply to $16$ and add to $-10$ are $-2$ and $-8$.||Factorise : deux nombres dont le produit est $16$ et la somme est $-10$ sont $-2$ et $-8$.
+~=(x-2)(x-8) &= 0 \\ x = 2 &\text{ , } x = 8
+>The maximum is at the vertex, halfway between the zeros. Then substitute into the whole formula.||Le maximum est au sommet, au milieu des zéros. Substitue ensuite dans la formule complète.
+=x &= \f{2+8}{2} = 5 \\ P &= -(5)^2+10(5)-16 \\ &= -25+50-16 \\ &= 9
+?Test one break-even point.||Vérifie un des points d'équilibre.
+=-(2)^2+10(2)-16 &= -4+20-16 = 0\ok
+!Break-even at $x=2$ and $x=8$; maximum profit $9$ at $x=5$||Équilibre à $x=2$ et à $x=8$; profit maximal de $9$ à $x=5$
+@3
+>The equation is in vertex form $y=a(x-h)^2+k$. Read $a=-1$, $h=3$, $k=9$, so the vertex is $(3,9)$.||L'équation est sous la forme canonique $y=a(x-h)^2+k$. Lis $a=-1$, $h=3$, $k=9$, donc le sommet est $(3,9)$.
+>$a$ is negative, so the path opens down and the vertex is the highest point.||$a$ est négatif, donc la trajectoire est ouverte vers le bas et le sommet est le point le plus haut.
+>In context, $k=9$ is the greatest height and $h=3$ is where it happens.||En contexte, $k=9$ est la plus grande hauteur et $h=3$ indique où elle se produit.
+?One step before and after the vertex the ball must be lower.||Un pas avant et un pas après le sommet, la balle doit être plus bas.
+=-(2-3)^2+9 &= 8 \\ -(4-3)^2+9 &= 8\ok
+!The greatest height is $9$, at $x=3$.||La plus grande hauteur est $9$, à $x=3$.
+@4
+>The object is released at the start, when $t=0$. Substitute $t=0$ into the whole formula.||L'objet est lancé au départ, quand $t=0$. Substitue $t=0$ dans la formule complète.
+=h &= -5(0)^2+10(0)+15 \\ &= 0+0+15 \\ &= 15
+>This is the constant term of the formula, the vertical intercept of the graph.||C'est le terme constant de la formule, le point où le graphique coupe l'axe vertical.
+?The graph starts at the point $(0,15)$, above the ground.\ok||Le graphique part du point $(0,15)$, au-dessus du sol.\ok
+!It was released from $15$ m.||Il a été lancé d'une hauteur de $15$ m.
+@5
+>Landing means $h=0$. Set the formula equal to $0$ and divide every term by $-5$.||Toucher le sol veut dire $h=0$. Pose la formule égale à $0$ et divise chaque terme par $-5$.
+~=-5t^2+10t+15 &= 0 \\ t^2-2t-3 &= 0
+>Factor: two numbers that multiply to $-3$ and add to $-2$ are $-3$ and $1$.
+~=(t-3)(t+1) &= 0 \\ t = 3 &\text{ , } t = -1
+>Time cannot be negative, so reject $t=-1$.||Le temps ne peut pas être négatif, donc rejette $t=-1$.
+?Put $t=3$ back into the formula.||Remplace $t=3$ dans la formule.
+=-5(3)^2+10(3)+15 &= -45+30+15 = 0\ok
+!It lands at $3$ s.||Il touche le sol à $3$ s.
+@6
+>Landing means $h=0$. Take out the common factor $-5t$.||Toucher le sol veut dire $h=0$. Mets le facteur commun $-5t$ en évidence.
+~=-5t^2+30t &= 0 \\ -5t(t-6) &= 0
+>Set each factor equal to $0$ and solve.
+~=-5t = 0 &\quad\Rightarrow\quad t = 0 \\ t-6 = 0 &\quad\Rightarrow\quad t = 6
+>$t=0$ is the launch, so the landing is at $t=6$.||$t=0$ est le lancer, donc l'arrivée au sol est à $t=6$.
+?Put $t=6$ back into the formula.
+=-5(6)^2+30(6) &= -180+180 = 0\ok
+!It lands at $6$ s.
+@7
+>The maximum is at the vertex. Its time is halfway between the zeros, $t=0$ and $t=6$ (from $-5t(t-6)=0$).||Le maximum est au sommet. Son moment est au milieu des zéros, $t=0$ et $t=6$ (tirés de $-5t(t-6)=0$).
+~=t &= \f{0+6}{2} \\ &= 3
+>Substitute $t=3$ into the whole formula. Square before multiplying by $-5$.
+=h &= -5(3)^2+30(3) \\ &= -5(9)+90 \\ &= -45+90 \\ &= 45
+?One second before and after, the height must be lower.||Une seconde avant et une seconde après, la hauteur doit être plus petite.
+=-5(2)^2+30(2) &= 40 \\ -5(4)^2+30(4) &= 40\ok
+!The maximum height is $45$ m, at $3$ s.||La hauteur maximale est de $45$ m, à $3$ s.
+@8
+>The zeros are where $y=0$. Let $y=0$ and add $9$ to both sides.||Les zéros sont là où $y=0$. Pose $y=0$ et ajoute $9$ des deux côtés.
+~=(x-4)^2-9 &= 0 \\ (x-4)^2 &= 9
+>Take the square root of both sides. There are two values, $3$ and $-3$.||Prends la racine carrée des deux côtés. Il y a deux valeurs, $3$ et $-3$.
+~=x-4 = 3 &\quad\Rightarrow\quad x = 7 \\ x-4 = -3 &\quad\Rightarrow\quad x = 1
+?Put both values back into the relation.
+=(7-4)^2-9 &= 0\ok \\ (1-4)^2-9 &= 0\ok
+!The zeros are $1$ and $7$.
+@9
+>Landing means $h=0$. Set the formula equal to $0$ and divide every term by $-5$.
+~=-5t^2+20t+25 &= 0 \\ t^2-4t-5 &= 0
+>Factor: two numbers that multiply to $-5$ and add to $-4$ are $-5$ and $1$.
+~=(t-5)(t+1) &= 0 \\ t = 5 &\text{ , } t = -1
+>Time cannot be negative, so it lands at $t=5$. The vertex is halfway between the two zeros.||Le temps ne peut pas être négatif, donc il touche le sol à $t=5$. Le sommet est au milieu des deux zéros.
+~=t &= \f{5+(-1)}{2} \\ &= 2
+>Substitute $t=2$ into the whole formula.
+=h &= -5(2)^2+20(2)+25 \\ &= -20+40+25 \\ &= 45
+?Put $t=5$ back into the formula.
+=-5(5)^2+20(5)+25 &= -125+100+25 = 0\ok
+!Maximum height $45$ m at $2$ s; it lands at $5$ s.||Hauteur maximale de $45$ m à $2$ s; il touche le sol à $5$ s.

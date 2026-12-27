@@ -1,0 +1,465 @@
+5002|Deux plans déposent le même total de {1} dollars en {2} ans au même taux annuel. Quels énoncés sont vrais?
+5003|L'argent qui arrive plus tôt gagne de l'intérêt plus longtemps
+5004|Le plan avec de plus grands dépôts au début finit avec plus d'argent
+5005|Les deux plans doivent finir avec la même valeur
+5006|Sans intérêt, les deux finiraient avec {1} dollars
+5007|Des dépôts mensuels avec une composition mensuelle battent des dépôts annuels
+5008|{1} dollars par mois à {2} par an composé mensuellement pendant {3} ans donnent environ {4} dollars. Si le versement est plutôt de {5} dollars, quelle est la valeur, au dollar près?
+5009|Après {1} ans, une annuité vaut {2} dollars. Les dépôts arrêtent et l'argent reste à {3} par an pendant {4} ans. Combien vaut-elle, au dollar près?
+5010|Pourquoi le dernier versement d'une annuité de fin de période ne gagne-t-il pas d'intérêt?
+5011|Les versements arrivent à la fin de chaque période, donc le dernier arrive le jour final
+5012|Il sert à payer des frais
+5013|Il est plus petit que les autres
+5014|L'intérêt est payé seulement sur le premier versement
+5015|Il est fait au moment où l'on mesure la valeur
+5016|Un plan de {1} dollars par semestre à {2} par semestre compte {3} versements. Quelle est sa valeur future, au dollar près?
+5017|Déplace les versements à l'année {1} à {2} par an. Les versements sont différents : {3} dollars à l'année {4} et {5} dollars à l'année {6}. Quelle est la valeur totale, en dollars?
+5018|\$500 par an à {1} par an, 8 ans (dollars, 2 décimales)
+5019|Pour \$100 par mois à {1} par an composé mensuellement, {2}
+5020|Lesquels sont des annuités?
+5021|des cotisations mensuelles à un REER
+5022|une épargne hebdomadaire
+5023|un seul gain à la loterie
+5024|un seul cadeau
+5025|\$50 par mois à {1} par an composé mensuellement pendant 1 an {2} \$___ (2 décimales)
+5026|Pour {1} par an composé mensuellement, le taux par période (décimale)
+5027|Formule de la valeur future d'une annuité :
+5028|\$200 par mois à {1} par an composé mensuellement pendant 3 ans :
+5029|\$1000 par an pendant 10 ans : nombre de versements
+5030|\$1000 par an à {1} par an pendant 10 ans :
+5031|Pour \$1000 par an à {1} pendant 10 ans, le total déposé est :
+5032|\$100 par mois à {1} par an composé mensuellement, 2 ans (dollars, 2 décimales)
+5033|\$200 par mois à {1} par an composé mensuellement, 3 ans (dollars, 2 décimales)
+5034|Dans {1}, {2} est le ___ régulier
+5035|versement
+5036|La VF d'une annuité augmente avec :
+5037|plus de versements
+5038|moins de versements
+5039|une durée plus courte
+5040|Une annuité est :
+5041|des versements égaux à intervalles réguliers
+5042|une somme unique
+5043|un seul versement d'intérêt
+5044|un dépôt au hasard
+5045|\$300 par mois à {1} par an composé mensuellement pendant 5 ans {2} \$___ (2 décimales)
+5046|Un seul dépôt d'une somme unique est une annuité
+5047|Une annuité est une suite de versements
+5048|Des versements égaux et réguliers forment une ___
+5049|annuité
+5050|\$500 par an à {1} par an pendant 8 ans :
+5051|La formule de la VF utilise :
+5052|le nom de l'emprunteur
+5053|\$50 par mois pendant 12 mois : nombre de versements {1}
+5054|La VF d'une annuité est sa valeur :
+5055|à la fin (accumulée)
+5056|au début
+5057|à mi-chemin
+5058|avant tout dépôt
+5059|Des versements plus fréquents et plus grands augmentent la valeur future
+5060|\$100 par mois à {1} par an composé mensuellement pendant 2 ans :
+5061|\$1000 par an à {1} pendant 10 ans valent environ \$12577.89
+5062|Lesquels augmentent la VF d'une annuité?
+5063|un versement plus grand
+5064|plus d'années
+5065|un taux plus élevé
+5066|Une VF plus grande vient :
+5067|d'un taux plus élevé
+5068|d'une durée plus longue
+5069|de moins de dépôts
+5070|\$1000 par an à {1} par an, 10 ans (dollars, 2 décimales)
+5071|\$50 par mois à {1} par an composé mensuellement pendant 1 an :
+5072|La valeur future mesure la valeur accumulée à la fin
+5073|Dans la formule de la VF, {1} est :
+5074|le versement régulier
+5075|le nombre de périodes
+5076|\$250 par mois à {1} par an composé mensuellement pendant 4 ans :
+5077|\$300 par mois à {1} par an composé mensuellement pendant 5 ans :
+5078|Une annuité est une suite de versements égaux et réguliers
+5079|Pour \$100 par mois à {1} par an composé mensuellement, 2 ans, lesquels sont vrais?
+5080|Un dépôt mensuel régulier dans un compte d'épargne est :
+5081|une somme unique
+5082|\$100 par mois pendant 2 ans, composition mensuelle : {1}
+5083|Intérêt gagné avec \$1000 par an à {1} pendant 10 ans :
+5084|10 000 de dépôts
+5085|\$100 par mois à {1} composé mensuellement donnent environ \$2543.20 en 2 ans
+5086|\$2000 par an à {1} par an pendant 20 ans :
+894|Annuités : valeur actuelle
+895|chaque versement est ramené à aujourd'hui
+896|payé
+897|10 000 empruntés
+898|🎯 Annuités : valeur actuelle
+899|<strong>Aperçu.</strong> La <strong>valeur actuelle</strong> d'une annuité est la somme unique qui, aujourd'hui, équivaut à toute une série de versements futurs. Elle répond aux questions « quel prêt ces versements peuvent-ils rembourser? » et « combien vaut maintenant une série de versements? »
+900|La formule de la valeur actuelle
+901|Pour une annuité simple de fin de période,⏎\[ PV=R\cdot\dfrac{1-(1+i)^{-n}}{i}, \]⏎avec un versement régulier {1}, un taux par période {2} et {3} versements. Pour un prêt, {4} est le montant emprunté et {5} est le remboursement régulier
+902|La valeur actuelle ramène chaque versement au temps {1}
+903|Trouver le versement
+904|En transformant la formule, on obtient le versement pour un prêt de {1} : {2}. En multipliant {3} par {4}, on obtient le total remboursé; en soustrayant {5}, on obtient l'intérêt total
+905|Un prêt de {1} dollars remboursé en {2} versements de {3} dollars : la partie en plus est l'intérêt
+906|Change le versement, le taux et le temps. Quand la valeur actuelle est-elle beaucoup plus petite que le total des versements?
+907|Vois comment une somme unique rétrécit quand on la ramène à aujourd'hui
+908|prêt de 12 055
+909|prêt
+910|versement
+911|valeur aujourd'hui
+913|Valeur d'une série de versements
+914|Quelle est la valeur actuelle de {1} par an pendant {2} ans à {3} par an?
+915|Dix versements ramenés à aujourd'hui
+916|<strong>Valeur actuelle :</strong> {1}
+917|{1} aujourd'hui équivalent à cette série
+918|Quel prêt?
+919|Tu peux rembourser {1} par mois pendant {2} ans à {3} par an composé mensuellement. Quel prêt cela rembourse-t-il?
+920|{1} versements de {2} dollars remboursent le prêt et l'intérêt
+921|Versement d'un prêt
+922|Trouve le versement mensuel pour un prêt de {1} à {2} par an composé mensuellement sur {3} ans, et l'intérêt total
+923|Total payé : {1} dollars
+924|<strong>Versement :</strong> {1}
+925|<strong>Intérêt total :</strong> {1}
+926|{1} par mois; environ {2} d'intérêt
+927|Valeur actuelle ou future
+928|Pour la même annuité, pourquoi la valeur actuelle est-elle plus petite que la valeur future?
+929|Vers le début, ou vers la fin
+930|<strong>La valeur actuelle</strong> ramène chaque versement à aujourd'hui, ce qui le réduit
+931|<strong>La valeur future</strong> fait grandir chaque versement jusqu'à la fin, ce qui l'augmente
+932|VA < dépôts < VF — le temps déplace la valeur dans des sens opposés
+933|Une valeur actuelle courte
+934|Valeur actuelle de {1} par an pendant {2} ans à {3} par an
+935|Les versements plus tardifs valent moins aujourd'hui
+936|Quel prêt {1} par mois peuvent-ils rembourser en {2} ans à {3} par an composé mensuellement?
+937|Versement mensuel pour un prêt de {1} à {2} par an composé mensuellement sur {3} an
+938|Intérêt total payé à la question 3
+939|Un prix paie {1} par an pendant {2} ans à {3} par an. Préfères-tu recevoir {4} maintenant? Justifie avec la valeur actuelle
+940|{1}. Comme {2}, prends la somme unique. <em>Réponse : prends {3} maintenant.</em>
+941|Utiliser la formule de la valeur future pour un prêt — un prêt est un problème de <strong>valeur actuelle</strong>
+942|Oublier l'exposant négatif {1} dans {2}
+943|Mal adapter {1} et {2} à la fréquence des versements
+944|Donner le versement comme coût total du prêt — multiplie par {1} pour le total remboursé
+945|Qu'est-ce que la valeur actuelle?
+946|La somme unique qui équivaut aujourd'hui à une série de versements futurs
+947|Comment trouver le versement d'un prêt?
+948|Transforme : {1}
+949|Comment trouver l'intérêt total?
+950|Le total remboursé moins le prêt : {1}
+951|48 mois
+952|60 mois
+953|intérêt (dollars)
+954|Deux façons de payer une voiture
+955|Un concessionnaire offre une voiture pour {1} dollars à {2} par an composé mensuellement, avec {3} ou {4} versements mensuels. Trouve les deux versements et l'intérêt total de chacun. Combien le prêt plus long te coûte-t-il?
+956|Valeurs : {1}. Utilise {2}
+957|{1} versements : {2} dollars, avec {3} dollars d'intérêt
+958|Le prêt plus long réduit le versement de {1} dollars par mois, mais coûte {2} dollars d'intérêt de plus
+959|{1} ou {2} dollars par mois; le prêt plus long coûte {3} dollars de plus
+960|De l'argent pour la retraite
+961|Ravi veut {1} dollars par mois pendant {2} ans à la retraite. Le compte paie {3} par an composé mensuellement. Combien doit-il y avoir dans le compte le jour de sa retraite? Quelle partie de l'argent reçu est de l'intérêt?
+962|Les retraits forment une annuité. Le compte doit contenir sa valeur actuelle
+963|{1} et {2} : {3} dollars
+964|Il reçoit {1} dollars
+965|Intérêt : {1} dollars. Le compte continue de rapporter pendant les retraits
+966|environ {1} dollars; environ {2} dollars sont de l'intérêt
+967|versement mensuel
+968|Trouve le versement mensuel, au cent près, pour un prêt de {1} dollars à {2} par an composé mensuellement sur {3} ans
+969|i = 0.005 et n = 48. Utilise la forme de la formule qui donne le versement
+970|comparer avec le prix comptant
+971|Un téléphone coûte {1} dollars maintenant ou {2} versements de {3} dollars à la fin de chaque mois. L'argent rapporte {4} par mois. Quelle est la valeur actuelle des versements, au dollar près?
+972|Utilise R = 80, i = 0.018 et n = 12
+973|{1}, moins que {2}, donc les versements sont plus avantageux
+974|effet du taux
+975|Des versements de {1} dollars par an pendant {2} ans valent {3} dollars à {4} et {5} dollars à {6}. De combien de dollars la valeur actuelle baisse-t-elle?
+976|Soustrais
+977|Un taux plus élevé réduit davantage la valeur des versements
+2872|La valeur actuelle d'une annuité est {1} — la somme unique qui équivaut aujourd'hui à une série de versements. Pour un prêt, {2} est le montant emprunté et {3} le remboursement
+2873|Versement d'un prêt {1}
+2874|Intérêt total {1}
+2875|Valeur actuelle
+2876|La valeur actuelle est {1} — la somme unique qui équivaut aujourd'hui à une série de versements; pour un prêt, c'est le montant emprunté
+2877|Transforme en {1}
+2878|Intérêt total
+2879|Valeur d'une série
+2880|{1} par mois pendant {2} ans à {3} par an composé mensuellement remboursent quel prêt?
+2881|Versement d'un prêt
+2882|Versement mensuel pour un prêt de {1} à {2} par an composé mensuellement sur {3} ans, et intérêt total
+2883|Actuelle ou future
+2884|Pourquoi la valeur actuelle est-elle plus petite que la valeur future?
+2885|Valeur actuelle courte
+2886|Valeur actuelle, versements annuels
+2887|Série de quatre ans
+2888|Du prêt au versement
+2889|Versement mensuel pour un prêt de {1} à {2} par an composé mensuellement sur {3} ans
+2890|prêt de 8000
+2891|Somme unique ou série
+2892|Un prix paie {1} par an pendant {2} ans à {3} par an, ou {4} maintenant. Lequel vaut le plus?
+2893|VA de la série
+2894|argent maintenant
+2895|Intérêt total payé à la question précédente
+2896|Versement mensuel pour un prêt de {1} à {2} par an composé mensuellement sur {3} ans
+2897|Valeur actuelle de {1} par mois pendant {2} ans à {3} par an composé mensuellement
+2898|Comment trouve-t-on l'intérêt total d'un prêt?
+2899|Pourquoi un prêt est-il un problème de valeur actuelle (et non de valeur future)?
+2900|Un prix paie {1} par an pendant {2} ans à {3} par an. Prendrais-tu {4} maintenant? Justifie avec la valeur actuelle
+2901|total remboursé moins le prêt : {1}
+2902|le montant emprunté aujourd'hui est la valeur actuelle des versements futurs
+2903|{1}; comme {2}, prends la somme unique
+2904|Trois prix
+2905|La personne gagnante d'un concours peut choisir : (A) {1} dollars par an pendant {2} ans, (B) {3} dollars maintenant ou (C) {4} dollars dans {5} ans. L'argent rapporte {6} par an. Quel prix vaut le plus aujourd'hui?
+2906|Compare les valeurs actuelles, car les versements arrivent à des moments différents
+2907|A est une annuité : {1} dollars
+2908|B est déjà en argent d'aujourd'hui : {1} dollars
+2909|C est une somme unique : {1} dollars
+2910|A vaut le plus aujourd'hui, même si C a le plus grand nombre
+2911|A paie {1} dollars au total, et sa valeur aujourd'hui doit être plus petite
+2912|le prix A, environ {1} dollars aujourd'hui
+2913|valeur aujourd'hui (dollars)
+2914|Au milieu d'un prêt
+2915|Zoé rembourse un prêt à {1} dollars par mois pendant {2} mois à {3} par an composé mensuellement. Après {4} versements, elle veut payer le reste d'un seul coup. Combien doit-elle? Combien économise-t-elle par rapport aux {5} derniers versements?
+2916|Ce qu'elle doit est la valeur actuelle des versements qui restent : {1} et {2}
+2917|Les {1} derniers versements totaliseraient {2} dollars
+2918|Intérêt économisé : {1} dollars
+2919|le montant dû est inférieur à {1} dollars, car l'intérêt futur n'est pas demandé
+2920|{1} dollars; elle économise {2} dollars
+2921|60 versements
+2922|36 payés
+2923|24 qui restent
+2924|Trouve la valeur actuelle de {1} dollars par mois pendant {2} ans à {3} par an composé mensuellement
+2925|{1}, {2} : {3} dollars
+2926|Trouve le versement mensuel pour {1} dollars à {2} par an composé mensuellement sur {3} ans, et l'intérêt total
+2927|Une bourse d'études paie {1} dollars à la fin de chaque année pendant {2} ans. Combien faut-il donner aujourd'hui à {3} par an?
+2928|Un magasin vend un canapé {1} dollars à {2} par an composé mensuellement sur {3} mois. Trouve le versement et le coût réel du canapé
+2929|{1} : {2} dollars; {3} dollars
+2930|Explique pourquoi la valeur actuelle de {1} dollars par an pendant {2} ans à {3} est seulement d'environ {4} dollars, alors que les versements totalisent {5} dollars
+2931|Les versements lointains ne valent presque rien aujourd'hui; {1} est la limite
+4014|Énonce la formule de la valeur actuelle d'une annuité
+4015|Que représente la valeur actuelle?
+4016|Donne l'exposant de {1} dans la formule de la VA
+4017|Le capital d'un prêt est égal à quelle valeur de ses versements?
+4018|\$500 par mois à {1} par an composé mensuellement pendant 3 ans — trouve la valeur actuelle
+4019|\$1000 par an à {1} par an pendant 10 ans — trouve la valeur actuelle
+4020|Une voiture est remboursée à \$300 par mois pendant 5 ans à {1} — trouve le montant emprunté et l'intérêt total
+4021|Explique pourquoi un taux d'intérêt plus bas augmente la valeur actuelle de versements fixes
+4022|Explique pourquoi l'intérêt total est égal au total payé moins la valeur actuelle
+4023|Explique pourquoi une loterie qui paie \$1000 par an pendant 10 ans vaut moins que \$10000 aujourd'hui
+4024|Une fourgonnette d'occasion coûte {1} dollars. La ligne du temps montre le plan : {2} dollars aujourd'hui, puis des versements égaux à la fin de chaque mois pendant {3} ans à {4} par an composé mensuellement. Trouve le montant financé, le versement et l'intérêt total. De combien l'intérêt total baisse-t-il si le plan dure seulement {5} ans?
+4025|Payer une fourgonnette
+4026|Le graphique montre le solde d'un prêt de {1} dollars. Explique pourquoi le graphique descend de plus en plus vite. Utilise le point à {2} mois pour trouver combien a été remboursé, et explique pourquoi c'est moins de la moitié du prêt à mi-chemin
+4027|Solde d'un prêt
+5087|Trouve la valeur actuelle de {1} dollars par an pendant {2} ans à {3} par an, au dollar près
+5088|Un prêt de {1} dollars à {2} par an est remboursé en {3} versements annuels égaux. De combien est chaque versement, au dollar près?
+5089|La ligne du temps montre deux versements. L'argent rapporte {1} par an. Quelle est leur valeur totale aujourd'hui, au dollar près?
+5090|Un prêt auto compte {1} versements de {2} dollars, et le montant emprunté était de {3} dollars. Combien d'intérêt paie-t-on, en dollars?
+5091|Si le taux monte et que les versements restent les mêmes, le montant que tu peux emprunter
+5092|Un taux plus élevé réduit davantage la valeur des versements futurs
+5093|reste le même
+5094|double
+5095|Quel prêt {1} dollars par mois peuvent-ils rembourser en {2} ans à {3} par an composé mensuellement, au dollar près?
+5096|La bande montre un prêt avec {1} versements égaux. De combien est chaque versement, en dollars?
+5097|prêt de 2000
+5098|La valeur actuelle d'une annuité plus son intérêt est égale au total des versements
+5099|L'intérêt est défini comme le total payé moins la valeur actuelle
+5100|Un facteur de valeur actuelle est {1}. Quelle est la valeur actuelle de {2} dollars par an, au dollar près?
+5101|Un loyer de {1} dollars est dû à la fin de chacun des {2} prochains mois. L'argent rapporte {3} par mois. Quel paiement unique aujourd'hui est équitable, au dollar près?
+5102|Quelle formule donne le versement d'un prêt {1}?
+5103|Le tableau montre la valeur aujourd'hui de chaque versement annuel. Quelle est la valeur actuelle totale des versements, en dollars?
+5104|Une machine fait économiser {1} dollars par mois à un atelier pendant {2} ans. L'argent coûte {3} par mois. Quel est le prix le plus élevé qui vaut la peine aujourd'hui, au dollar près?
+5105|Un prêt de {1} dollars à {2} par an composé mensuellement est remboursé en {3} mois. Quel est le versement, au cent près?
+5106|Quelles questions demandent une valeur actuelle?
+5107|La troisième question demande une valeur à la fin, donc une valeur future
+5108|Quel prêt puis-je rembourser?
+5109|Combien me faut-il pour me verser {1} dollars par mois?
+5110|Combien vaudront mes dépôts dans {1} ans?
+5111|Combien vaut maintenant un prix de loterie versé sur {1} ans?
+5112|Le graphique montre le solde d'un prêt. Quelle partie du prêt est remboursée dans les {1} premiers mois, en dollars?
+5113|Une annuité de {1} dollars par an a une valeur actuelle de {2} dollars. Quelle est la valeur actuelle de {3} dollars par an pour la même durée et le même taux?
+5114|La valeur actuelle est proportionnelle au versement : {1}
+5115|Un dépôt de {1} dollars est payé aujourd'hui, puis {2} dollars à la fin de chacune des {3} prochaines années. À {4} par an, quelle est la valeur totale aujourd'hui, au dollar près?
+5116|Pour les mêmes versements, le même taux et la même durée, quel ordre est correct?
+5117|Ramener à aujourd'hui réduit les versements, et l'intérêt les augmente (quand {1})
+5118|valeur future, total des versements, valeur actuelle
+5119|total des versements, valeur actuelle, valeur future
+5120|valeur actuelle, total des versements, valeur future
+5121|valeur actuelle, valeur future, total des versements
+5122|Pour rembourser {1} dollars à {2} par mois en {3} versements, il faut {4} dollars par mois. Quel est l'intérêt total, en dollars?
+5123|\$300 par mois à {1} par an composé mensuellement pendant 5 ans, VA :
+5124|La VA sert à évaluer :
+5125|des prêts et des pensions
+5126|des dépôts uniques seulement
+5127|Le capital d'un prêt est égal à la ___ de ses versements
+5128|valeur actuelle
+5129|Le capital d'un prêt est égal à la valeur ___ de ses versements
+5130|actuelle
+5131|Formule de la valeur actuelle d'une annuité :
+5132|\$500 par mois à {1} par an composé mensuellement, 3 ans : VA (dollars, 2 décimales)
+5133|Un prêt auto est remboursé à \$300 par mois pendant 5 ans à {1}. Le montant emprunté est :
+5134|\$200 par mois à {1} par an composé mensuellement pendant 2 ans, VA :
+5135|L'exposant dans la formule de la VA est {1}
+5136|Dans la formule de la VA, l'exposant de {1} est :
+5137|\$1000 par an à {1} pendant 10 ans ont une VA d'environ \$7721.73
+5138|\$2000 par an à {1} pendant 15 ans ont une VA de \$___ (2 décimales)
+5139|\$400 par mois à {1} par an composé mensuellement pendant 4 ans, VA :
+5140|\$300 par mois à {1} par an composé mensuellement, 5 ans : VA (dollars, 2 décimales)
+5141|La VA est utile pour :
+5142|évaluer un prêt
+5143|évaluer une pension
+5144|financer des retraits
+5145|compter des jours
+5146|\$500 par mois à {1} composé mensuellement pendant 3 ans ont une VA d'environ \$16435.51
+5147|Lesquels sont égaux au capital du prêt pour \$300 par mois, 5 ans à {1}?
+5148|le montant emprunté
+5149|\$200 par mois pendant 2 ans : nombre de versements
+5150|Pour \$500 par mois, 3 ans, VA de \$16435.51 : le total payé est :
+5151|La valeur de versements futurs exprimée aujourd'hui est la valeur ___
+5152|\$200 par mois à {1} par an composé mensuellement, 2 ans : VA (dollars, 2 décimales)
+5153|Avec un taux d'intérêt plus bas, la VA de versements fixes est :
+5156|inchangée
+5157|Un taux plus bas augmente la valeur actuelle de versements fixes
+5158|\$400 par mois à {1} par an composé mensuellement pendant 4 ans ont une VA de \$___ (2 décimales)
+5159|\$500 par mois à {1} par an composé mensuellement pendant 3 ans, VA :
+5160|Le capital d'un prêt est la valeur future des versements
+5161|C'est la valeur actuelle
+5162|\$1000 par an à {1} par an pendant 10 ans, VA :
+5163|Pour \$500 par mois à {1} composé mensuellement, 3 ans, lesquels sont vrais?
+5164|\$2000 par an à {1} par an pendant 15 ans, VA :
+5165|La formule de la VA utilise :
+5166|la valeur future
+5167|Coût en intérêt de ce prêt de 3 ans à \$500 par mois :
+5168|La valeur actuelle est la valeur :
+5169|aujourd'hui (une somme unique équivalente)
+5170|à la fin
+5171|après tous les versements
+5172|d'un seul versement
+5173|Une loterie paie \$1000 par an pendant 10 ans. Sa valeur au comptant aujourd'hui à {1} est :
+5174|\$1000 par an à {1} par an, 10 ans : VA (dollars, 2 décimales)
+5175|La VA dit combien placer ___ pour financer les versements
+5177|plus tard
+5178|annuellement
+5180|\$500 par mois pendant 3 ans, composition mensuelle : {1}
+5181|Pour {1} par an composé mensuellement, le taux par période (décimale)
+5182|La valeur actuelle est une somme unique aujourd'hui égale à une série de versements
+5183|Lesquels augmentent la VA d'une annuité?
+5184|des versements plus grands
+5185|VA à 3%
+5186|VA à 6%
+5187|VA à 9%
+978|Prêts hypothécaires et amortissement
+979|25 ans
+980|20 ans
+981|versement 1
+982|versement 150
+983|versement 299
+984|partie intérêt de 1288.60
+985|🏠 Prêts hypothécaires et amortissement
+986|<strong>Aperçu.</strong> Un <strong>prêt hypothécaire</strong> est un prêt pour acheter une maison — une annuité dont la <em>valeur actuelle</em> est le montant emprunté. Dans cette leçon, tu trouves le versement hypothécaire, tu lis et construis un <strong>tableau d'amortissement</strong>, et tu vois comment la durée et le taux changent l'intérêt total. (Remarque : au Canada, l'intérêt hypothécaire est composé semestriellement; ici, on utilise un taux par versement pour garder les calculs clairs.)
+987|Le versement hypothécaire
+988|Si on emprunte {1} au taux {2} par versement pour {3} versements, le versement régulier est⏎\[ R=\dfrac{PV\cdot i}{1-(1+i)^{-n}}. \]⏎La <strong>mise de fonds</strong> est payée au début, donc le prêt hypothécaire est (prix − mise de fonds)
+989|Le solde baisse lentement au début et rapidement à la fin
+990|Le tableau d'amortissement
+991|Chaque versement se partage en <strong>intérêt</strong> (= solde actuel {1}) et en <strong>capital</strong> (le reste, qui réduit le solde). Au début, la plus grande partie du versement est de l'intérêt; quand le solde diminue, une plus grande partie va au capital
+992|La partie intérêt du même versement diminue quand le solde diminue
+993|Change la durée, puis ajoute un versement supplémentaire. Qu'arrive-t-il à l'intérêt total?
+994|Un prêt hypothécaire est la valeur actuelle de ses versements. Change le taux et vois le prêt que le même versement peut rembourser
+995|intérêt 1000
+996|capital 288.60
+997|emprunté
+998|intérêt total
+999|prêt de 225 000
+1000|Le versement mensuel
+1001|Un prêt hypothécaire de {1} à {2} par an ({3} par mois) sur {4} ans ({5}). Trouve le versement
+1002|Le prêt est la valeur actuelle de {1} versements
+1003|environ {1} par mois
+1004|La première ligne du tableau
+1005|Pour ce prêt, partage le premier versement en intérêt et en capital, et trouve le nouveau solde
+1006|Le premier versement de {1} dollars
+1007|<strong>Capital :</strong> {1}
+1008|<strong>Nouveau solde :</strong> {1}
+1009|du premier versement, {1} sont de l'intérêt et seulement {2} réduisent la dette
+1010|Intérêt total du prêt
+1011|Trouve le total payé et l'intérêt total pour le prêt de {1} ans de l'exemple 1
+1012|Les deux parties des {1} dollars payés
+1013|<strong>Total payé :</strong> {1}
+1014|l'intérêt est presque égal au montant emprunté
+1015|Une durée plus courte
+1016|Compare avec une durée de {1} ans ({2}) au même taux
+1017|Cinq ans de moins économisent environ {1} dollars
+1018|un versement plus élevé, mais environ {1} d'intérêt de moins qu'avec {2} ans
+1019|Mise de fonds
+1020|Une maison de {1} avec une mise de fonds de {2}. Quel est le montant du prêt hypothécaire?
+1021|La mise de fonds est payée tout de suite; le reste est emprunté
+1022|<strong>Soustrais la mise de fonds :</strong> {1}
+1023|le prêt hypothécaire (valeur actuelle) est de {1}
+1024|Montant du prêt pour une maison de {1} avec une mise de fonds de {2}
+1025|Intérêt du premier versement pour un solde de {1} à {2} par mois
+1026|Versement pour un prêt hypothécaire de {1} à {2} par an ({3}) sur {4} ans
+1027|Intérêt total du prêt de {1} sur {2} ans de la question 3
+1028|Pour le prêt de l'exemple 1, le solde après le premier versement est de {1}. Trouve l'intérêt et le capital du DEUXIÈME versement
+1029|Intérêt {1}; capital {2}. <em>Réponse : {3} d'intérêt, {4} de capital.</em>
+1030|Oublier de soustraire la mise de fonds avant de calculer le versement
+1031|Calculer l'intérêt sur le capital initial chaque mois — utilise le solde <strong>actuel</strong>
+1032|Penser que tout le versement est du capital — les premiers versements sont surtout de l'intérêt
+1033|Comparer des durées seulement par le versement; un versement plus bas (durée plus longue) coûte en général beaucoup plus d'intérêt
+1034|Pourquoi un prêt hypothécaire est-il une annuité à valeur actuelle?
+1035|Le montant emprunté aujourd'hui est la valeur actuelle de tous les versements futurs
+1036|Comment partager un versement?
+1037|Intérêt = solde {1}; capital = versement − intérêt; soustrais le capital du solde
+1038|Une durée plus courte fait-elle économiser?
+1039|Oui — un versement plus élevé, mais beaucoup moins d'intérêt au total
+1040|À mi-chemin n'est pas la moitié
+1041|Un prêt hypothécaire de {1} dollars est à {2} par mois avec un amortissement de {3} ans. Trouve le versement et le solde après {4} ans. Quel pourcentage du prêt a été remboursé?
+1042|Versement : {1} dollars
+1043|Après {1} ans, il reste {2} versements. Le solde est leur valeur actuelle
+1044|Solde : {1} dollars
+1045|Remboursé : {1} dollars, soit {2} du prêt
+1046|Après un cinquième de la durée, seulement environ {1} est remboursé, car les premiers versements sont surtout de l'intérêt
+1047|{1} dollars par mois; il reste {2} dollars; environ {3} remboursé
+1048|Payer un peu plus
+1049|Pour le prêt de {1} dollars à {2} par mois, le versement est de {3} dollars pendant {4} mois. Avec {5} dollars de plus chaque mois, le prêt est remboursé en {6} mois. L'intérêt total est alors d'environ {7} dollars. Combien de temps et d'intérêt économise-t-on?
+1050|Temps : {1} mois, soit {2} ans et {3} mois
+1051|Intérêt sans le montant supplémentaire : {1} dollars
+1052|Intérêt économisé : environ {1} dollars
+1053|Argent payé en plus : {1} dollars. Chaque dollar de plus va au capital, donc il arrête tout l'intérêt futur sur ce dollar
+1054|{1} ans et {2} mois, et environ {3} dollars d'intérêt
+1055|Trouve le versement mensuel, au cent près, pour un prêt hypothécaire de {1} dollars à {2} par mois sur {3} ans
+1056|troisième versement
+1057|Après deux versements, un solde est de {1} dollars. Le versement est de {2} dollars et {3}. Quelle partie du troisième versement est du capital, en dollars?
+1058|Trouve d'abord l'intérêt
+1059|Intérêt : {1}
+1060|Capital : {1}
+1061|mise de fonds
+1062|Une maison coûte {1} dollars. L'acheteur verse une mise de fonds de {2}. Quel est le prêt hypothécaire, en dollars?
+1063|L'acheteur emprunte 85% du prix
+1064|Mise de fonds : {1}
+1065|Prêt hypothécaire : {1}
+2932|Un prêt hypothécaire est une annuité à valeur actuelle : {1}, où {2} est le montant emprunté (prix moins mise de fonds). L'intérêt de chaque versement est (solde {3}); le reste réduit le solde
+2933|Versement {1}
+2934|Intérêt {1} solde {2}; capital {3} intérêt
+2935|Durée plus courte {1} versement plus élevé, moins d'intérêt total
+2936|Versement hypothécaire
+2937|Un prêt hypothécaire est une annuité à valeur actuelle : {1}, où {2} est le montant emprunté (prix moins mise de fonds)
+2938|Partage du versement
+2939|L'intérêt de chaque versement est (solde {1}); le reste réduit le solde. Les premiers versements sont surtout de l'intérêt
+2940|La durée compte
+2941|Une durée plus courte signifie un versement plus élevé, mais beaucoup moins d'intérêt au total
+2942|Versement mensuel
+2943|Un prêt hypothécaire de {1} à {2} par an ({3}) sur {4} ans ({5})
+2944|Première ligne du tableau
+2945|Partage le premier versement de ce prêt
+2946|Total payé et intérêt pour le prêt de {1} ans
+2947|Même prêt sur {1} ans ({2})
+2948|Une maison de {1} avec une mise de fonds de {2} — montant du prêt?
+2949|Prêt plus grand
+2950|Un prêt hypothécaire de {1} à {2} par an ({3}) sur {4} ans
+2951|Taux plus bas
+2952|Premier intérêt
+2953|Intérêt du premier versement pour un solde de {1} à {2}
+2954|Deuxième versement
+2955|Après le premier versement, le solde est de {1}. Partage le deuxième versement ({2})
+2956|capital
+2957|Intérêt total de ce prêt de {1} sur {2} ans
+2958|Capital du premier versement pour le prêt de {1} (versement {2})
+2959|Pourquoi un des premiers versements hypothécaires est-il surtout de l'intérêt?
+2960|Un prêt hypothécaire de {1} à {2} par an ({3}) sur {4} ans — le versement
+2961|Total payé pour ce prêt de {1} sur {2} ans
+2962|Une durée plus courte augmente-t-elle ou réduit-elle l'intérêt total?
+2963|Pour le prêt de {1} sur {2} ans ({3}, premier solde {4}), trouve l'intérêt et le capital du DEUXIÈME versement
+2964|intérêt {1} solde {2}, et le solde est grand au début
+2965|elle le réduit (versement plus élevé, moins d'intérêt)
+2966|intérêt {1}; capital {2}
+2967|Ce que coûte un changement de taux
+2968|Compare un prêt hypothécaire de {1} dollars sur {2} ans à {3} et à {4} par an, tous deux composés mensuellement. Trouve les deux versements, la différence par mois et la différence d'intérêt total
+2969|À {1} : {2} et {3} dollars

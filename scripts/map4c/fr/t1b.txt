@@ -1,0 +1,429 @@
+2445|Une chanson est écoutée {1} fois plus souvent après {2} jours. Quel jour dépasse-t-elle pour la première fois {3} fois son nombre de départ?
+2446|{1}, {2}; jour {3}
+3888|Décris comment résoudre {1} à l'aide d'un graphique
+3889|Dis si une solution graphique est exacte ou une estimation
+3890|Quelle coordonnée du point d'intersection est la solution?
+3891|Estime la solution de {1} à une décimale près à l'aide d'un tableau de valeurs
+3892|Un dépôt de \$500 croît selon {1}. Estime, à l'année près, quand il atteint \$800
+3893|Estime quand {1}, à une décimale près
+3894|Explique pourquoi {1} doit être résolue graphiquement plutôt qu'avec une base commune
+3895|Explique comment le fait de resserrer un tableau de valeurs améliore la précision d'une solution graphique
+3896|Explique pourquoi une réponse graphique devrait toujours être donnée avec son niveau de précision
+3897|Le graphique montre deux plans d'épargne. Le plan A est {1} et le plan B est {2}, en dollars après {3} ans. Utilise le graphique pour estimer le croisement, puis un tableau pour le trouver au dixième d'année près. Quel plan choisirais-tu pour {4} ans, et lequel pour {5} ans?
+3898|Plans d'épargne A et B
+3899|La lumière perd {1} de son intensité pour chaque mètre d'eau d'un lac, donc la fraction restante est {2}. Les plantes ont besoin d'au moins {3} de la lumière de la surface. Utilise un tableau pour trouver la plus grande profondeur où elles peuvent pousser, à une décimale près, et indique le point sur une esquisse du graphique
+3900|La lumière sous l'eau
+4332|{1} et {2}; à {3}, la valeur est d'environ {4}
+4333|Utilise le graphique de {1}. Au nombre entier près, quand {2} atteint-il {3}?
+4335|Une somme croît de {1} par an. Après combien d'années entières a-t-elle plus que doublé pour la première fois?
+4336|Le tableau montre {1}. La solution de {2} est la plus proche de
+4337|{1} est à peu près au milieu entre {2} et {3} : {4}
+4338|Un médicament suit {1}, où {2} est en heures. Après combien d'heures, à une décimale près, en reste-t-il {3}?
+4340|La droite et la courbe se croisent une fois de chaque côté de l'axe des {1}
+4341|La solution de {1} est inférieure à la solution de {2}
+4342|Une croissance plus lente prend plus de temps : environ {1} pas contre environ {2}
+4343|Une facture de {1} dollars augmente de {2} par mois. Pendant quel mois entier dépasse-t-elle {3} dollars pour la première fois?
+4345|{1} et {2}. La solution de {3}, à une décimale près, est
+4346|{1} est plus proche de {2}. La valeur exacte est d'environ {3}
+4347|Résous {1} de façon exacte
+4348|Une ville de {1} habitants croît de {2} par an. À l'année entière près, quand atteint-elle {3}?
+4349|{1} et {2}; {3} est atteint à environ {4}
+4350|Quels énoncés sur la résolution de {1} sont vrais?
+4351|La solution est positive
+4352|La solution est entre {1} et {2}
+4353|La courbe est décroissante
+4354|La solution est négative
+4355|Les courbes se croisent au point indiqué. L'une est {1} et l'autre est une droite horizontale. Quelle est la hauteur de la droite, à deux décimales près?
+4356|{1} et {2}, {3}; la solution est d'environ {4}
+4357|Un ordinateur perd {1} de sa valeur chaque année. Quand vaut-il la moitié de son prix?
+4358|après environ {1} ans
+4359|La population A est {1} et la population B est {2}. À une décimale près, quand sont-elles égales?
+4360|{1} : {2}, {3} et {4}
+4361|Entre quels deux nombres entiers consécutifs se situe la solution de {1}? Donne le plus petit
+4362|Voici le graphique de {1}. Après combien de pas entiers {2} est-il pour la première fois sous {3}?
+4363|Additionne les exposants : {1}
+4364|Pourquoi est-il utile de zoomer de {1} à {2}?
+4365|Chaque zoom donne une décimale exacte de plus
+4366|La courbe devient une droite
+4367|Cela change la valeur cible
+4368|La solution est coincée dans un intervalle dix fois plus petit
+4369|Cela rend la solution exacte
+4370|Résous {1} (à l'année près)
+4371|{1} et {2} sont égales à {3}
+4372|La solution se lit comme la ___ de l'intersection
+4373|coordonnée {1}
+4375|Une solution graphique est une estimation, pas une valeur exacte
+4376|Quand a-t-on {1}, c'est-à-dire {2} (à l'année près)?
+4377|Si {1} et {2}, la solution de {3} est entre :
+4378|Qu'est-ce qui aide à résoudre {1}?
+4379|un graphique
+4380|un tableau de valeurs
+4381|la technologie
+4382|une base commune
+4383|La solution exacte de {1}
+4384|Estime quand {1} (pas)
+4385|Estime {1} pour {2} (1 décimale)
+4386|La solution de {1} est entre {2} et {3}
+4387|lire un graphique
+4388|{1} ans
+4389|Pour {1}, lesquels sont vrais?
+4390|exactement {1}
+4392|Pour résoudre {1} graphiquement, trouve :
+4393|l'intersection de {1} et {2}
+4396|{1} : la solution est entre {2} et ___
+4397|Estime la solution de {1} (1 décimale)
+4398|La solution est la coordonnée ___ de l'intersection
+4399|On peut résoudre {1} en lisant un graphique
+4400|Pour resserrer une solution, on peut :
+4401|encadrer entre deux valeurs de {1}
+4402|zoomer avec un tableau
+4403|lire l'intersection
+4404|additionner les exposants
+4405|Une solution graphique est :
+4406|une estimation
+4407|toujours exacte
+4408|un nombre entier
+4409|impossible
+4410|La solution est la coordonnée {1} de l'intersection
+4411|Quand reste-t-il la moitié d'un médicament, {1} (1 décimale)?
+4412|{1} peut être résolue avec une base commune
+4413|{1} n'est pas une puissance de {2}
+4414|Quelles équations demandent un graphique ou un tableau (pas de base commune)?
+268|Applications de la croissance et de la décroissance exponentielles
+269|🌱 Applications de la croissance et de la décroissance exponentielles
+270|<strong>Aperçu.</strong> Les relations exponentielles modélisent tout ce qui change d'un <strong>pourcentage</strong> constant à chaque période : populations, matières radioactives, café qui refroidit et argent. Cette leçon construit le modèle {1}, interprète la base comme un facteur de croissance ou de décroissance, et répond à de vraies questions avec un graphique ou un tableau
+271|Construire le modèle
+272|Commence avec la quantité initiale {1}. Chaque période multiplie par la <strong>base</strong> {2} : pour une croissance de {3} par période, {4}; pour une décroissance, {5}. Après {6} périodes, {7}
+273|Les deux commencent à {1}. Le facteur {2} fait croître de {3} à chaque pas; le facteur {4} fait diminuer de {5}
+274|Temps de doublement et demi-vie
+275|Une quantité qui <strong>double</strong> toutes les {1} unités est {2}; une quantité qui <strong>diminue de moitié</strong> toutes les {3} unités (sa <em>demi-vie</em>) est {4}. L'exposant compte combien de périodes de doublement ou de demi-vie se sont écoulées
+276|Une demi-vie de {1} h : après {2} h, il y a eu {3} divisions par deux
+277|Change la demi-vie et la quantité de départ. Laquelle change le temps nécessaire pour atteindre la moitié?
+278|Observe comment un petit pourcentage annuel change les prix sur plusieurs années
+279|mg
+280|11.9 ans
+281|Croissance d'une population
+282|Une ville de {1} habitants croît de {2} par an. Écris le modèle et trouve la population après {3} ans
+283|La ville après {1} ans
+284|<strong>Modèle :</strong> {1}
+285|<strong>Évalue :</strong> {1}
+286|environ {1} habitants
+287|Demi-vie
+288|Un échantillon de {1} a une demi-vie de {2} heures. Combien en reste-t-il après {3} heures?
+289|Toutes les {1} heures, la quantité est coupée en deux
+290|<strong>Évalue à {1} :</strong> exposant {2}, donc {3}
+291|Dépréciation
+292|Une voiture de {1} perd {2} de sa valeur chaque année. Combien vaut-elle après {3} ans?
+293|Chaque bande vaut {1} de la précédente
+294|<strong>Facteur de décroissance :</strong> {1}, donc {2}
+295|<strong>Évalue à {1} :</strong> {2}, donc {3}
+296|environ {1}
+297|Intérêt composé
+298|On place {1} à {2} par an, composé annuellement. Trouve la valeur après {3} ans
+299|Cinq multiplications par {1}
+300|Trouver le temps avec un tableau
+301|À {1} par an, quand un placement double-t-il? Résous {2}
+302|La courbe atteint {1} juste avant l'année {2}
+303|environ {1} ans pour doubler
+304|Écris un modèle pour un échantillon de {1} dont la demi-vie est de {2} heures, et trouve la quantité après {3} heures
+305|{1}; à {2} : {3}. <em>Réponse : {4}.</em>
+306|Un nombre de {1} bactéries double toutes les {2} heures. Trouve le nombre après {3} heures
+307|{1} à {2} par an, composé annuellement — valeur après {3} ans?
+308|{1}. <em>Réponse : environ {2}.</em>
+309|Une machine de {1} se déprécie de {2} par an. Valeur après {3} ans?
+310|Une substance diminue de {1} par an. Utilise un tableau pour estimer quand il en reste {2}, {3}
+311|{1}, {2}; {3}. <em>Réponse : environ {4} ans.</em>
+312|Utiliser {1} au lieu de {2} (croissance) ou de {3} (décroissance)
+313|Mettre directement le temps en exposant pour une demi-vie — divise d'abord par la demi-vie : {1}
+314|Additionner le pourcentage chaque année au lieu de multiplier (ce serait linéaire, pas exponentiel)
+315|Arrondir la base trop tôt; garde plusieurs chiffres jusqu'à la dernière étape
+316|Comment trouver la base à partir d'un pourcentage?
+317|Croissance : {1}; décroissance : {2}, où {3} est le taux sous forme décimale
+318|Pourquoi l'exposant de la demi-vie est-il {1}?
+319|Il compte les périodes de demi-vie : après un temps {1} avec une demi-vie {2}, le nombre de divisions par deux est {3}
+320|Comment trouver le temps sans logarithmes?
+321|Utilise un tableau ou un graphique pour coincer la valeur et zoomer, comme dans l'exemple 5
+322|milliers
+323|demi-vies
+325|Trouver le taux
+326|Une maison valait {1} dollars en {2} et {3} dollars en {4}. Quel taux de croissance annuel cela représente-t-il, au dixième de pour cent près? À ce taux, combien vaudra-t-elle en {5}?
+327|Soit {1} le facteur annuel. Sur {2} ans : {3}
+329|Prends la racine cinquième : {1}, donc le taux est d'environ {2} par an
+330|De {1} à {2}, il y a {3} ans de plus : {4} dollars
+331|environ {1} par an; environ {2} dollars
+332|Le carbone d'un vieil outil
+333|Le carbone 14 a une demi-vie de {1} ans. Un outil en bois contient {2} de son carbone 14 de départ. Écris un modèle et utilise un tableau pour estimer son âge à la centaine d'années près
+334|Modèle de la fraction restante : {1}
+335|Soit {1} le nombre de demi-vies. Il faut {2}
+336|Tableau : {1} et {2}. Donc {3}
+337|Âge : {1} ans
+338|quantité de départ
+339|Après {1} ans à perdre {2} par an, un camion vaut {3} dollars. Quel était son prix, en dollars?
+340|Divise par le facteur de décroissance au cube
+342|Une culture double toutes les {1} minutes. Elle commence avec {2} cellules. Combien y a-t-il de cellules après {3} heures?
+343|Combien y a-t-il de périodes de 40 minutes dans 4 heures?
+344|{1} doublements
+345|hausse, puis baisse
+346|Un prix augmente de {1}, puis diminue de {2}. De quel pourcentage a-t-il changé en tout?
+347|Multiplie les deux facteurs
+348|Le facteur est {1}, donc il n'y a aucun changement
+2447|Modélise un changement en pourcentage constant avec {1} : croissance {2}, décroissance {3}. La demi-vie utilise {4}; l'intérêt composé est {5}
+2448|Facteur de croissance ou de décroissance {1}
+2449|Modèles de demi-vie et de doublement
+2450|Intérêt composé {1}
+2451|Modèle de changement en pourcentage
+2452|Un changement en pourcentage constant est {1} : la croissance utilise {2}, la décroissance utilise {3}
+2453|Demi-vie et doublement
+2454|La division par deux utilise la base {1} avec l'exposant {2}; le doublement utilise la base {3} avec l'exposant {4}
+2455|Trouver le temps
+2456|Trouve le temps avec un tableau ou un graphique (MAP4C n'utilise pas les logarithmes)
+2457|Une ville de {1} habitants croît de {2} par an. Trouve la population après {3} ans
+2458|Un échantillon de {1} mg a une demi-vie de {2} heures. Trouve la quantité après {3} h
+2459|Une voiture de {1} perd {2} par an. Valeur après {3} ans?
+2460|{1} à {2} par an, composé annuellement, {3} ans
+2461|Temps de doublement (tableau)
+2462|À {1} par an, quand un placement double-t-il?
+2463|Valeur après croissance
+2464|{1}; trouve la quantité après {2} ans
+2465|Compter les demi-vies
+2466|{1} mg, demi-vie de {2} h; quantité après {3} h
+2467|Décroissance jusqu'à une fraction
+2468|{1}; quand en reste-t-il {2}?
+2469|Montant avec intérêt
+2470|{1} à {2} par an, {3} ans
+2471|{1} à {2} par an, composé annuellement pendant {3} ans — trouve le montant
+2472|Échantillon de {1} mg, demi-vie de {2} h — quantité après {3} h?
+2473|Une population {1} — trouve-la après {2} ans
+2474|Un nombre de {1} bactéries double toutes les {2} h — nombre après {3} h?
+2475|\$5000 à {1} par an pendant {2} ans — montant?
+2476|Une machine de \$20\,000 se déprécie de {1} par an — valeur après {2} ans?
+2477|Une colonie {1} — valeur après {2} h?
+2478|Dose de {1} mg, demi-vie de {2} h — quantité après {3} h?
+2479|\$3000 à {1} par an pendant {2} ans — montant?
+2480|À {1} par an, estime le temps de doublement (tableau)
+2481|Une substance diminue de {1} par an — estime quand il en reste {2}
+2482|Écris le modèle d'un placement de {1} à {2} par an, composé mensuellement, et trouve sa valeur après {3} ans
+2483|{1}; à {2} : {3}
+2484|Deux doses
+2485|Un patient prend {1} mg d'un médicament dont la demi-vie est de {2} heures, puis {3} mg de plus exactement {4} heures plus tard. Quelle quantité y a-t-il dans le corps juste après la deuxième dose, et {5} heures après?
+2486|Modèle pour une dose : {1}
+2487|Après {1} heures : il reste {2} mg de la première dose
+2488|Juste après la deuxième dose : {1} mg
+2489|Quatre heures de plus font une demi-vie : {1} mg
+2490|Vérifie chaque dose séparément à {1} : {2}
+2491|{1} mg, puis {2} mg
+2492|Inflation et salaires
+2493|Un emploi paie {1} dollars et le salaire augmente de {2} par an. Les prix augmentent de {3} par an. Après {4} ans, quel est le salaire, et quel salaire faudrait-il pour acheter ce que {5} dollars achètent aujourd'hui? De combien le travailleur est-il en retard?
+2494|Salaire : {1} dollars
+2495|Salaire nécessaire pour suivre les prix : {1} dollars
+2496|Différence : {1} dollars par an
+2497|En pourcentage : {1}, donc le salaire achète environ {2} de moins qu'aujourd'hui
+2498|environ {1} dollars; il faut {2} dollars; environ {3} dollars de retard
+2499|nécessaire
+2500|salaire
+2501|Un lac contient {1} truites. Le nombre diminue de {2} par an, mais on veut agir avant qu'il passe sous {3}. Combien d'années entières a-t-on pour agir?
+2502|{1} ({2}), {3} ({4}) : {5} ans
+2503|Un échantillon passe de {1} g à {2} g en {3} jours. Trouve sa demi-vie
+2504|{1}; {2} jours
+2505|Qu'est-ce qui vaut le plus après {1} ans : {2} dollars à {3} par an, ou {4} dollars à {5} par an? De combien?
+2506|{1} contre {2} dollars; le premier, de {3} dollars
+2507|Une vidéo avait {1} vues le jour {2} et {3} vues le jour {4}. Suppose que la croissance est exponentielle. Trouve le temps de doublement et le nombre de vues le jour {5}
+2508|{1} jours; {2}
+2509|Un vendeur dit que perdre {1} par an pendant {2} ans ne laisse rien. Trouve le pourcentage qui reste vraiment
+2510|{1} : environ {2}
+3902|Donne le facteur de croissance pour une augmentation annuelle de {1}
+3903|Écris un modèle de demi-vie pour 80 mg avec une demi-vie de 6 h
+3904|Énonce la formule de l'intérêt composé
+3905|\$1000 à {1} par an pendant 3 ans — trouve le montant
+3906|Un placement de \$2000 à {1} par an, composé annuellement — trouve sa valeur après 5 ans
+3907|Une dose de 40 mg a une demi-vie de 5 h — trouve la quantité qui reste après 15 h
+3908|Une voiture de \$30000 se déprécie de {1} par an — trouve sa valeur après 3 ans
+3909|Explique pourquoi la demi-vie ne dépend pas de la quantité de départ
+3910|Explique la différence entre l'intérêt simple et l'intérêt composé sur plusieurs années
+3911|Explique comment on peut estimer un temps de doublement à partir d'un tableau de valeurs
+3912|Chaque fois qu'une balle rebondit, elle atteint {1} de la hauteur précédente. On la laisse tomber de {2} m. Écris un modèle de la hauteur après {3} rebonds, trouve la hauteur après {4} rebonds et utilise un tableau pour trouver le premier rebond qui reste sous {5} cm
+3913|Hauteurs d'une balle qui rebondit
+3914|Le tableau montre le nombre d'abonnés d'une chaîne. Montre que la croissance est presque exponentielle, trouve le facteur mensuel moyen du mois {1} au mois {2} et prédis la valeur du mois {3}. Donne une raison pour laquelle le nombre réel pourrait être plus bas
+3915|Abonnés par mois
+3916|hauteur (m)
+3917|rebond
+3918|abonnés
+4415|Une machine perd {1} par an et vaut {2} dollars après {3} ans. Combien a-t-elle coûté, en dollars?
+4416|Le graphique montre une substance qui se désintègre. Quelle est sa demi-vie, en jours?
+4417|Elle passe de {1} à {2} en {3} jours, et à {4} en {5} jours
+4418|Une ville passe de {1} à {2} habitants en {3} ans. Quel est le taux de croissance annuel, en pourcentage?
+4419|Une culture triple toutes les {1} heures. Elle commence avec {2} cellules. Combien y a-t-il de cellules après {3} heures?
+4420|Un prix augmente de {1}, puis diminue de {2}. Le prix final est
+4421|{1} plus bas qu'au départ
+4422|{1} plus haut qu'au départ
+4423|le même qu'au départ
+4424|Une dose de {1} mg a une demi-vie de {2} h. Après combien d'heures reste-t-il {3} mg?
+4425|Quelle est la première année entière où {1} dépasse {2}?
+4426|{1} et {2}; la cible est {3}
+4427|Les bandes montrent la valeur d'un téléphone à la fin de chaque année. Quel pourcentage de sa valeur perd-il chaque année?
+4428|{1} et {2}, donc il perd {3}
+4429|Deux échantillons de la même matière ont des masses de {1} g et de {2} g. Le plus gros a une demi-vie plus longue
+4430|La demi-vie dépend seulement de la matière, pas de la quantité
+4431|Le modèle est {1}. Quelle est la croissance annuelle, en pourcentage?
+4432|Quel modèle décrit {1} mg avec une demi-vie de {2} minutes, si {3} est en heures?
+4433|{1} min font {2} h, et l'exposant compte les demi-vies
+4434|Une voiture coûte {1} dollars. Elle perd {2} la première année et {3} chaque année suivante. Combien vaut-elle après {4} ans, au dollar près?
+4435|Une rumeur double tous les {1} jours. Le jour {2}, {3} personnes la connaissent. Combien la connaissaient le jour {4}?
+4436|Il y a {1} doublements : {2}
+4437|Quelles situations sont exponentielles?
+4438|Un changement exponentiel multiplie par un facteur constant. Les deux autres ajoutent ou soustraient une quantité constante
+4439|Un arbre grandit de {1} cm par an
+4440|Un solde rapporte {1} par an
+4441|Un échantillon diminue de moitié tous les {1} jours
+4442|Un réservoir perd {1} L par minute
+4443|Les prix augmentent de {1} par an. Combien coûtera dans {3} ans une épicerie de {2} dollars aujourd'hui, au dollar près?
+4444|Le graphique montre un placement. Utilise les deux points pour trouver le facteur de croissance annuel
+4445|Un échantillon d'iode a une demi-vie de {1} jours. Quel pourcentage reste-t-il après {2} jours? Donne un nombre décimal
+4446|{1}, soit {2}
+4447|Qu'est-ce qui croît le plus en {1} ans : {2} par an, ou {3} tous les {4} ans?
+4448|Cela dépend de la quantité de départ
+4449|La croissance est la même
+4450|{1} tous les {2} ans
+4451|Un filtre enlève {1} de la saleté à chaque passage. Combien de passages faut-il pour en laisser moins de {2}?
+4452|% restant
+4453|passages
+4454|Une colonie de {1} abeilles diminue de {2} par mois. Combien d'abeilles sont perdues pendant les {3} premiers mois, à l'abeille près?
+4455|il en reste {1}, donc {2} sont perdues
+4456|Une colonie {1} après 5 h {2}
+4457|Lesquels modélisent une croissance ou une décroissance?
+4458|{1} mg, demi-vie de 3 h; après 9 h :
+4459|\$1000 à {1} par an pendant 1 an donnent :
+4460|\$3000 à {1} par an, 5 ans {2}
+4461|Le facteur de décroissance pour {1} est ___ (nombre décimal)
+4462|Une voiture de \$20000 à {1} par an : après 3 ans, {2} ___ (3 décimales)
+4463|{1} (à l'entier près)
+4464|\$500 à {1} par an pendant 1 an (dollars)
+4465|\$5000 à {1} par an, 2 ans (dollars)
+4466|Un facteur de croissance de {1} est ___ (nombre décimal)
+4467|Le facteur d'une décroissance annuelle de {1} est :
+4468|Le facteur d'une croissance annuelle de {1} est :
+4469|\$2000 à {1} par an, composé annuellement, 5 ans :
+4470|\$1000 à {1} par an, 3 ans (dollars, 2 décimales)
+4471|{1} mg, demi-vie de 8 h; après 24 h, il reste ___ mg
+4472|{1} atteint {2} à {3}
+4473|{1} ans
+4474|{1} mg, demi-vie de 6 h; quantité après 18 h :
+4475|\$1500 à {1} par an, 4 ans {2}
+4476|{1} mg, demi-vie de 4 h; après 12 h :
+4477|Un taux de croissance de {1} donne le facteur {2}
+4478|{1} mg, demi-vie de 5 h; quantité après 15 h (mg)
+4479|Dans {1}, une croissance signifie :
+4480|\$1000 à {1} par an pendant 3 ans donnent environ \$1157.63
+4481|Une voiture de \$30000 se déprécie de {1} par an; valeur après 1 an :
+4482|Lesquels sont des facteurs de croissance?
+4483|\$1000 à {1} par an pendant 1 an (dollars)
+4484|{1} après 10 ans {2}
+4485|Formule de l'intérêt composé :
+4486|Une quantité dont la demi-vie est de 5 h perd la moitié toutes les 5 h
+4487|La demi-vie utilise le facteur {1}
+4488|Lesquels sont des facteurs de décroissance?
+4489|Le facteur de croissance pour {1} est ___ (nombre décimal)
+4490|Un modèle de demi-vie a la base ___ (fraction, comme 1/2)
+4491|Un modèle de demi-vie utilise la base :
+4492|Quelles expressions de demi-vie sont correctes pour {1} mg, {2}?
+4493|L'intérêt composé est {1}
+4494|Un modèle de doublement utilise la base :
+4495|Une décroissance de {1} donne le facteur {2}
+4496|Cela donne {1}
+4497|Lesquels donnent \$1000{1}?
+349|Interpréter des graphiques et décrire des tendances
+351|quantité
+352|monte
+354|descend
+355|année
+356|ventes
+357|fin des données
+358|prédiction
+359|🔎 Interpréter des graphiques et décrire des tendances
+360|<strong>Aperçu.</strong> Un graphique communique une relation d'un coup d'œil. Cette leçon t'apprend à <strong>lire</strong> un graphique pour décrire le lien entre deux quantités, à <strong>reconnaître la tendance</strong> et à t'en servir pour faire des prédictions ou justifier une décision — toujours avec des mots et des unités adaptés au contexte, et en énonçant les hypothèses
+361|Décrire une relation
+362|Dis ce qui arrive à la sortie quand l'entrée augmente : monte-t-elle, descend-elle, se stabilise-t-elle ou change-t-elle de sens? Nomme les quantités et leurs unités (p. ex. « la distance en km augmente régulièrement quand le temps en heures augmente »). Note les points spéciaux : un maximum, un minimum ou l'endroit où le graphique coupe un axe
+363|Lis de gauche à droite et nomme chaque partie : ça monte, ça reste constant, puis ça descend
+364|Tendances et prédictions
+365|Une <strong>tendance</strong> est la direction générale, sans tenir compte des petites bosses. Prolonger une tendance au-delà des données (<em>extrapoler</em>) donne une prédiction — mais elle suppose que la tendance continue, alors énonce cette <strong>hypothèse</strong>. Les prédictions loin des données sont moins fiables
+366|À l'intérieur des données, on interpole. Après le dernier point, la ligne pointillée n'est qu'une hypothèse
+367|Suis le trajet sur le graphique. Associe chaque partie de la ligne à ce que fait la personne
+368|Compare quelque chose qui prend de la valeur avec quelque chose qui en perd
+369|pièce : 20°C
+370|milliers de dollars
+371|unités
+372|profit
+373|temps (s)
+374|aujourd'hui
+375|Décrire un graphique distance-temps
+376|Un graphique de la distance (km) selon le temps (h) monte en ligne droite de {1} à {2}. Décris la relation
+377|Une seule ligne droite : les mêmes {1} km chaque heure
+378|<strong>Forme :</strong> une ligne droite passant par l'origine signifie une vitesse constante
+379|<strong>Taux :</strong> {1}
+380|la distance augmente régulièrement de {1} km/h
+381|Une tendance qui se stabilise
+382|Le graphique d'un café qui refroidit commence haut et descend vite, puis s'aplatit vers la température de la pièce. Décris la tendance
+383|Pente raide au début, puis presque plate
+384|<strong>Au début :</strong> la température baisse rapidement (grand taux de variation négatif)
+385|<strong>Plus tard :</strong> la baisse ralentit et la courbe se stabilise vers une asymptote horizontale (la température de la pièce)
+386|une tendance décroissante qui s'aplatit — une décroissance exponentielle typique vers une limite
+387|Faire une prédiction
+388|Les ventes annuelles d'une entreprise (en {1}) sont {2} pour les années {3}. Prédis l'année {4} et énonce ton hypothèse
+389|Chaque bande est {1} plus haute que la précédente
+390|<strong>Tendance :</strong> les ventes augmentent de {1} chaque année — une tendance linéaire
+391|<strong>Extrapole :</strong> année {1}, année {2}
+392|environ {1} à l'année {2}, en supposant que l'augmentation régulière de {3} par an continue
+393|Lire un maximum
+394|Un graphique du profit monte, atteint un sommet à {1}, puis descend. Que signifie le sommet?
+395|Le profit monte jusqu'au sommet, puis descend
+396|<strong>Sommet :</strong> le point le plus haut est le profit maximal
+397|<strong>Interprète :</strong> vendre {1} unités donne le plus grand profit, {2}; au-delà, le profit diminue
+398|profit maximal de {1} à {2} unités
+399|Extrapoler avec prudence
+400|Un graphique du record du monde d'une course descend depuis {1} ans. Pourquoi est-il risqué de prédire le record de {2}?
+401|La ligne rouge montre une prédiction en ligne droite; les données s'aplatissaient déjà
+402|<strong>Tendance :</strong> les temps baissent, mais les progrès sont de plus en plus petits — la courbe s'aplatit
+403|<strong>Prudence :</strong> prolonger très loin une tendance qui s'aplatit peut prédire des temps impossibles; il y a des limites physiques
+404|une extrapolation lointaine n'est pas fiable, car la tendance ne continue pas forcément de la même façon
+405|Un graphique monte, puis reste plat. Décris la tendance en mots
+406|La quantité augmente, puis se stabilise à une valeur constante. <em>Réponse : croissante, puis constante.</em>
+407|Un graphique distance-temps va de {1} à {2} en ligne droite. Trouve la vitesse
+408|{1}. <em>Réponse : {2} km/h.</em>
+409|Les ventes sont {1} sur quatre ans. Prédis l'année {2} et nomme la régularité
+410|Elles doublent chaque année (exponentiel) : année {1}. <em>Réponse : {2}, exponentielle.</em>
+411|Un graphique de température descend et s'aplatit. Le taux de variation devient-il plus grand ou plus petit?
+412|La baisse ralentit, donc la grandeur du taux de variation diminue. <em>Réponse : plus petit.</em>
+413|Un graphique du nombre d'utilisateurs d'une application monte vite, puis se courbe vers un plafond de {1}. Que suggère ce plafond, et pourquoi faut-il être prudent avec les prédictions au-delà des données?
+414|Le plafond suggère une taille maximale du marché; la croissance ralentit près de la limite, donc une extrapolation linéaire du début donnerait trop. <em>Réponse : une limite de saturation; extrapole avec prudence.</em>
+415|Décrire des valeurs sans décrire la <strong>tendance</strong> (la direction générale)
+416|Oublier les unités : « augmente de 60 » est ambigu — 60 quoi, par quoi?
+417|Extrapoler une tendance courbe comme si c'était une ligne droite
+418|Donner une prédiction sans l'hypothèse que la tendance continue
+419|Que doit contenir une bonne description?
+420|La direction (monte, descend, reste stable), les quantités avec leurs unités et les points spéciaux, comme un maximum
+421|Qu'est-ce que l'extrapolation?
+422|Prolonger une tendance au-delà des données pour prédire; on suppose que la tendance continue
+423|Pourquoi les prédictions peuvent-elles être fausses?
+424|Parce que la tendance peut changer — des limites, de nouveaux facteurs ou une courbe qui plie
+425|mois
+426|L'histoire d'un trajet
+427|Un graphique de la distance à la maison passe par les points {1}, {2}, {3}, {4} et {5}, reliés par des segments (heures, km). Décris chaque partie avec une vitesse, et trouve la vitesse moyenne pendant tout le temps où la voiture roulait
+428|Première heure : {1} km en {2} h, donc {3} km/h en s'éloignant de la maison
+429|De {1} à {2} h : la distance ne change pas, donc la voiture est arrêtée pendant une demi-heure
+430|De {1} à {2} h : {3} km/h en s'éloignant de la maison
+431|De {1} à {2} h : {3}, donc {4} km/h vers la maison
+432|Distance totale de {1} km en {2} heures de route : {3} km/h
+433|{1}, {2}, {3} et {4} km/h; environ {5} km/h en roulant
+434|Deux prédictions, un ensemble de données
+435|Une nouvelle application a {1}, {2}, {3} et {4} mille utilisateurs à la fin des mois {5} à {6}. Son marché compte environ {7} mille personnes. Prédis le mois {8} avec une tendance linéaire passant par les deux derniers points et avec une tendance exponentielle. Quelle prédiction est crédible, et pourquoi?
+436|Linéaire : le dernier pas est de {1} mille par mois, donc le mois {2} donne {3} mille
+437|Exponentielle : les nombres doublent, donc le mois {1} donne {2} mille
+438|Le marché ne compte que {1} mille personnes, donc {2} mille est impossible
+439|Les données doublent pour l'instant, mais la courbe doit plier en approchant de {1} mille. La valeur linéaire est possible, même si elle ne suit pas la régularité observée
+440|{1} et {2} mille; la tendance exponentielle doit se briser avant le mois {3}
+441|vitesse moyenne
+442|Un cycliste roule {1} km en {2} h, se repose {3} min, puis roule {4} km en {5} h. Quelle est la vitesse moyenne du trajet entier, en km/h, repos compris?
+443|La distance totale divisée par le temps total
+444|Distance : {1} km. Temps : {2} h
+445|tendance régulière
+446|Une ville a utilisé {1} ML d'eau en {2} et {3} ML en {4}, avec une tendance régulière. Combien de ML la tendance prédit-elle pour {5}?

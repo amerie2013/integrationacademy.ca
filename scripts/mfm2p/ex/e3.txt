@@ -1,0 +1,335 @@
+#3.1
+@1
+>A solution of a system must satisfy both equations. Substitute $x=2$ and $y=1$ into each one.||La solution d'un système doit vérifier les deux équations. Substitue $x=2$ et $y=1$ dans chacune.
+>First equation, $y=x-1$:||Première équation, $y=x-1$ :
+=2-1 &= 1\ok
+>Second equation, $y=-x+3$:||Deuxième équation, $y=-x+3$ :
+=-2+3 &= 1\ok
+?On the graph the two lines cross exactly at $(2,1)$.||Sur le graphique, les deux droites se coupent exactement en $(2,1)$.
+!Yes, $(2,1)$ is the solution.||Oui, $(2,1)$ est la solution.
+@2
+>Read the slope and $y$-intercept of each line. For $y=x+1$: $b=1$, $m=1$. For $y=-x+5$: $b=5$, $m=-1$.||Lis la pente et l'ordonnée à l'origine de chaque droite. Pour $y=x+1$ : $b=1$, $m=1$. Pour $y=-x+5$ : $b=5$, $m=-1$.
+>Make a table of points for each line and draw both lines.||Fais une table de points pour chaque droite et trace les deux droites.
+=\begin{array}{c|cccc} x & 0 & 1 & 2 & 3 \\[2pt] \hline y=x+1 & 1 & 2 & 3 & 4 \\[2pt] y=-x+5 & 5 & 4 & 3 & 2 \end{array}
+>The lines cross where both have the same $y$. That happens at $x=2$, where $y=3$.||Les droites se coupent là où elles ont le même $y$. Cela arrive à $x=2$, où $y=3$.
+?Test $(2,3)$ in both equations.||Vérifie $(2,3)$ dans les deux équations.
+=2+1 &= 3\ok \\ -2+5 &= 3\ok
+!$(x,y)=(2,3)$
+@3
+>Graph $y=2x-3$ from $b=-3$ with slope $2$, and $y=-x+3$ from $b=3$ with slope $-1$.||Trace $y=2x-3$ à partir de $b=-3$ avec une pente de $2$, et $y=-x+3$ à partir de $b=3$ avec une pente de $-1$.
+>Read the crossing point on the graph: it looks like $(2,1)$.||Lis le point d'intersection sur le graphique : il semble être $(2,1)$.
+>Confirm it with algebra. At the crossing point both lines have the same $y$, so set them equal.||Confirme-le par l'algèbre. Au point d'intersection, les deux droites ont le même $y$, donc pose l'égalité.
+=2x-3 &= -x+3 \\ 3x-3 &= 3 \\ 3x &= 6 \\ x &= 2
+?Test $(2,1)$ in both equations.
+=2(2)-3 &= 1\ok \\ -2+3 &= 1\ok
+!$(x,y)=(2,1)$
+@4
+>To graph the first line, put it in the form $y=mx+b$: subtract $x$ from both sides.||Pour tracer la première droite, mets-la sous la forme $y=mx+b$ : soustrais $x$ des deux côtés.
+=x+y &= 4 \\ y &= -x+4
+>Graph $y=-x+4$ from $b=4$ with slope $-1$, and $y=2x-2$ from $b=-2$ with slope $2$. They cross near $(2,2)$.||Trace $y=-x+4$ à partir de $b=4$ avec une pente de $-1$, et $y=2x-2$ à partir de $b=-2$ avec une pente de $2$. Elles se coupent près de $(2,2)$.
+>Confirm it with algebra: set the two expressions for $y$ equal.||Confirme-le par l'algèbre : pose l'égalité des deux expressions de $y$.
+=-x+4 &= 2x-2 \\ 6 &= 3x \\ 2 &= x
+?Test $(2,2)$ in both equations.
+=2+2 &= 4\ok \\ 2(2)-2 &= 2\ok
+!$(x,y)=(2,2)$
+@5
+>Put both equations in the form $y=mx+b$.||Mets les deux équations sous la forme $y=mx+b$.
+=2x+y &= 5 \\ y &= -2x+5
+=x-y &= 1 \\ -y &= -x+1 \\ y &= x-1
+>Graph both lines. They cross near $(2,1)$.||Trace les deux droites. Elles se coupent près de $(2,1)$.
+>Confirm it with algebra: set the two expressions for $y$ equal.
+=-2x+5 &= x-1 \\ 6 &= 3x \\ 2 &= x
+?Test $(2,1)$ in both equations.
+=2(2)+1 &= 5\ok \\ 2-1 &= 1\ok
+!$(x,y)=(2,1)$
+@6
+>Read the slope and $y$-intercept of each line. For $y=2x+1$: $m=2$, $b=1$. For $y=2x-3$: $m=2$, $b=-3$.
+>The slopes are equal, so the lines point in the same direction. The $y$-intercepts are different, so they are not the same line. The lines are parallel.||Les pentes sont égales, donc les droites ont la même direction. Les ordonnées à l'origine sont différentes, donc ce n'est pas la même droite. Les droites sont parallèles.
+?Try to find a crossing point with algebra.||Essaie de trouver un point d'intersection par l'algèbre.
+~=2x+1 &= 2x-3 \\ 1 &= -3
+>This is never true, so no point is on both lines.||Ce n'est jamais vrai, donc aucun point n'est sur les deux droites.
+!No solution (parallel lines)||Aucune solution (droites parallèles)
+@7
+>Put the second equation in the form $y=mx+b$.||Mets la deuxième équation sous la forme $y=mx+b$.
+=2x-2y &= -4 \\ -2y &= -2x-4 \\ y &= \f{-2x}{-2}+\f{-4}{-2} \\ y &= x+2
+>Compare with the first equation, $y=x+2$. The slope and the $y$-intercept are the same, so it is the same line.||Compare avec la première équation, $y=x+2$. La pente et l'ordonnée à l'origine sont les mêmes, donc c'est la même droite.
+?Take any point of the first line, for example $(1,3)$. It also fits the second equation.||Prends n'importe quel point de la première droite, par exemple $(1,3)$. Il vérifie aussi la deuxième équation.
+=2(1)-2(3) &= 2-6 = -4\ok
+!Infinitely many solutions: every point of $y=x+2$||Une infinité de solutions : tous les points de $y=x+2$
+@8
+>The cost is equal where the two lines cross, so set the two expressions equal.||Les coûts sont égaux là où les deux droites se coupent, donc pose l'égalité des deux expressions.
+=5v &= 3v+4
+>Subtract $3v$ from both sides, then divide by $2$.||Soustrais $3v$ des deux côtés, puis divise par $2$.
+=2v &= 4 \\ v &= 2
+>Find the cost at $v=2$.||Trouve le coût à $v=2$.
+=C &= 5(2) \\ &= 10
+?The other gym must give the same cost.||L'autre gym doit donner le même coût.
+=3(2)+4 &= 10\ok
+!At $2$ visits both gyms cost $10$ dollars.||À $2$ visites, les deux gyms coûtent $10$ dollars.
+@9
+>Put the first equation in the form $y=mx+b$ so the lines can be compared.||Mets la première équation sous la forme $y=mx+b$ pour comparer les droites.
+=3x-2y &= 6 \\ -2y &= -3x+6 \\ y &= \f{-3x}{-2}+\f{6}{-2} \\ y &= \tfrac32x-3
+>Compare with the second equation, $y=\tfrac32x-3$. Same slope and same $y$-intercept: the two lines coincide.||Compare avec la deuxième équation, $y=\tfrac32x-3$. Même pente et même ordonnée à l'origine : les deux droites sont confondues.
+>Classify: different slopes give one solution, parallel lines give none, and coincident lines give infinitely many.||Classe le système : des pentes différentes donnent une solution, des droites parallèles n'en donnent aucune et des droites confondues en donnent une infinité.
+?Take the point $(2,0)$ on the second line. It also fits the first equation.||Prends le point $(2,0)$ sur la deuxième droite. Il vérifie aussi la première équation.
+=\tfrac32(2)-3 &= 0 \\ 3(2)-2(0) &= 6\ok
+!Infinitely many solutions (coincident lines)||Une infinité de solutions (droites confondues)
+#3.2
+@1
+>Number the equations. Equation 1 is $y=2x$, so $y$ is already isolated. Equation 2 is $x+y=9$.||Numérote les équations. L'équation 1 est $y=2x$, donc $y$ est déjà isolé. L'équation 2 est $x+y=9$.
+>Replace $y$ by $2x$ in equation 2. Only $x$ is left, so solve.||Remplace $y$ par $2x$ dans l'équation 2. Il reste seulement $x$, donc résous.
+=x+2x &= 9 \\ 3x &= 9 \\ x &= 3
+>Put $x=3$ into equation 1 to find $y$.||Remplace $x=3$ dans l'équation 1 pour trouver $y$.
+=y &= 2(3) \\ &= 6
+?Use equation 2.||Utilise l'équation 2.
+=3+6 &= 9\ok
+!$(x,y)=(3,6)$
+@2
+>Number the equations. Equation 1 is $y=x+1$, so $y$ is already isolated. Equation 2 is $2x+y=7$.
+>Replace $y$ by $(x+1)$ in equation 2. Only $x$ is left, so solve.
+=2x+(x+1) &= 7 \\ 3x+1 &= 7 \\ 3x &= 6 \\ x &= 2
+>Put $x=2$ into equation 1 to find $y$.
+=y &= 2+1 \\ &= 3
+?Use equation 2.
+=2(2)+3 &= 7\ok
+!$(x,y)=(2,3)$
+@3
+>Number the equations. Equation 1 is $x=y-2$, so $x$ is already isolated. Equation 2 is $3x+y=10$.
+>Replace $x$ by $(y-2)$ in equation 2. The brackets matter: the $3$ multiplies both terms.||Remplace $x$ par $(y-2)$ dans l'équation 2. Les parenthèses sont importantes : le $3$ multiplie les deux termes.
+=3(y-2)+y &= 10 \\ 3y-6+y &= 10 \\ 4y-6 &= 10 \\ 4y &= 16 \\ y &= 4
+>Put $y=4$ into equation 1 to find $x$.
+=x &= 4-2 \\ &= 2
+?Use equation 2.
+=3(2)+4 &= 10\ok
+!$(x,y)=(2,4)$
+@4
+>No variable is isolated yet. In equation 1, $x+y=5$, it is easy to isolate $y$.||Aucune variable n'est isolée. Dans l'équation 1, $x+y=5$, il est facile d'isoler $y$.
+=y &= 5-x
+>Replace $y$ by $(5-x)$ in equation 2, $2x-y=4$. The minus sign changes both terms.||Remplace $y$ par $(5-x)$ dans l'équation 2, $2x-y=4$. Le signe moins change les deux termes.
+=2x-(5-x) &= 4 \\ 2x-5+x &= 4 \\ 3x-5 &= 4 \\ 3x &= 9 \\ x &= 3
+>Put $x=3$ into $y=5-x$.||Remplace $x=3$ dans $y=5-x$.
+=y &= 5-3 \\ &= 2
+?Test $(3,2)$ in both equations.
+=3+2 &= 5\ok \\ 2(3)-2 &= 4\ok
+!$(x,y)=(3,2)$
+@5
+>In equation 1, $2x+y=7$, the $y$ has coefficient $1$, so isolate it.||Dans l'équation 1, $2x+y=7$, le $y$ a le coefficient $1$, donc isole-le.
+=y &= 7-2x
+>Replace $y$ by $(7-2x)$ in equation 2, $3x-2y=0$. Multiply both terms by $-2$.||Remplace $y$ par $(7-2x)$ dans l'équation 2, $3x-2y=0$. Multiplie les deux termes par $-2$.
+=3x-2(7-2x) &= 0 \\ 3x-14+4x &= 0 \\ 7x &= 14 \\ x &= 2
+>Put $x=2$ into $y=7-2x$.
+=y &= 7-2(2) \\ &= 3
+?Test $(2,3)$ in both equations.
+=2(2)+3 &= 7\ok \\ 3(2)-2(3) &= 0\ok
+!$(x,y)=(2,3)$
+@6
+>Equation 1 is $y=2x-1$, so replace $y$ by $(2x-1)$ in equation 2, $4x-2y=2$.||L'équation 1 est $y=2x-1$, donc remplace $y$ par $(2x-1)$ dans l'équation 2, $4x-2y=2$.
+=4x-2(2x-1) &= 2 \\ 4x-4x+2 &= 2 \\ 2 &= 2
+>The variable is gone and the statement left is true. It is true for every $x$, so every point of the line works.||La variable a disparu et l'énoncé qui reste est vrai. Il est vrai pour chaque $x$, donc tous les points de la droite conviennent.
+?Equation 2 in the form $y=mx+b$ is the same line as equation 1.||L'équation 2 sous la forme $y=mx+b$ est la même droite que l'équation 1.
+=-2y &= -4x+2 \\ y &= 2x-1\ok
+!Infinitely many solutions (the same line)||Une infinité de solutions (la même droite)
+@7
+>Equation 1 is $y=3x+2$, so replace $y$ by $(3x+2)$ in equation 2, $6x-2y=1$.
+~=6x-2(3x+2) &= 1 \\ 6x-6x-4 &= 1 \\ -4 &= 1
+>The variable is gone and the statement left is false. No value of $x$ can make it true.||La variable a disparu et l'énoncé qui reste est faux. Aucune valeur de $x$ ne peut le rendre vrai.
+?Equation 2 in the form $y=mx+b$ has the same slope, $3$, but a different $y$-intercept: the lines are parallel.||L'équation 2 sous la forme $y=mx+b$ a la même pente, $3$, mais une ordonnée à l'origine différente : les droites sont parallèles.
+=-2y &= -6x+1 \\ y &= 3x-\tfrac12
+!No solution (parallel lines)
+@8
+>Define the variables: let $x$ be the larger number and $y$ the smaller one.||Définis les variables : soit $x$ le plus grand nombre et $y$ le plus petit.
+>Write one equation for the sum and one for the difference.||Écris une équation pour la somme et une pour la différence.
+=x+y &= 20 \\ x-y &= 4
+>Isolate $x$ in the second equation: $x=y+4$. Substitute into the first.||Isole $x$ dans la deuxième équation : $x=y+4$. Substitue dans la première.
+=(y+4)+y &= 20 \\ 2y+4 &= 20 \\ 2y &= 16 \\ y &= 8
+>Find $x$: $x=8+4=12$.||Trouve $x$ : $x=8+4=12$.
+?Test the words of the problem.||Vérifie avec les mots du problème.
+=12+8 &= 20\ok \\ 12-8 &= 4\ok
+!The numbers are $12$ and $8$.||Les nombres sont $12$ et $8$.
+@9
+>In equation 1, $x-3y=1$, the $x$ has coefficient $1$, so isolate it.
+=x &= 1+3y
+>Replace $x$ by $(1+3y)$ in equation 2, $2x+y=9$. Multiply both terms by $2$.
+=2(1+3y)+y &= 9 \\ 2+6y+y &= 9 \\ 2+7y &= 9 \\ 7y &= 7 \\ y &= 1
+>Put $y=1$ into $x=1+3y$.
+=x &= 1+3(1) \\ &= 4
+?Test $(4,1)$ in both equations.
+=4-3(1) &= 1\ok \\ 2(4)+1 &= 9\ok
+!$(x,y)=(4,1)$
+#3.3
+@1
+>Line up the equations and look for opposite terms. $+y$ and $-y$ are opposites, so adding the equations removes $y$.||Aligne les équations et cherche des termes opposés. $+y$ et $-y$ sont opposés, donc additionner les équations élimine $y$.
+=x+y &= 10 \\ x-y &= 4
+=(x+x)+(y-y) &= 10+4 \\ 2x &= 14 \\ x &= 7
+>Put $x=7$ into the first equation to find $y$.||Remplace $x=7$ dans la première équation pour trouver $y$.
+=7+y &= 10 \\ y &= 3
+?Use the second equation.||Utilise la deuxième équation.
+=7-3 &= 4\ok
+!$(x,y)=(7,3)$
+@2
+>Line up the equations and look for opposite terms. $+y$ and $-y$ are opposites, so adding the equations removes $y$.
+=2x+y &= 7 \\ x-y &= 2
+=(2x+x)+(y-y) &= 7+2 \\ 3x &= 9 \\ x &= 3
+>Put $x=3$ into the second equation to find $y$.||Remplace $x=3$ dans la deuxième équation pour trouver $y$.
+=3-y &= 2 \\ -y &= -1 \\ y &= 1
+?Use the first equation.||Utilise la première équation.
+=2(3)+1 &= 7\ok
+!$(x,y)=(3,1)$
+@3
+>Line up the equations and look for opposite terms. $+2y$ and $-2y$ are opposites, so adding the equations removes $y$.
+=3x+2y &= 12 \\ 3x-2y &= 0
+=(3x+3x)+(2y-2y) &= 12+0 \\ 6x &= 12 \\ x &= 2
+>Put $x=2$ into the first equation to find $y$.
+=3(2)+2y &= 12 \\ 6+2y &= 12 \\ 2y &= 6 \\ y &= 3
+?Use the second equation.
+=3(2)-2(3) &= 0\ok
+!$(x,y)=(2,3)$
+@4
+>The equations are $2x+y=5$ and $x+3y=10$. Nothing cancels yet. Multiply every term of the first equation by $3$ so both have $3y$.||Les équations sont $2x+y=5$ et $x+3y=10$. Rien ne s'élimine encore. Multiplie chaque terme de la première équation par $3$ pour avoir $3y$ dans les deux.
+=6x+3y &= 15 \\ x+3y &= 10
+>The $y$ terms are equal (same sign), so subtract the equations.||Les termes en $y$ sont égaux (même signe), donc soustrais les équations.
+=(6x-x)+(3y-3y) &= 15-10 \\ 5x &= 5 \\ x &= 1
+>Put $x=1$ into the first equation to find $y$.
+=2(1)+y &= 5 \\ y &= 3
+?Use the second equation.
+=1+3(3) &= 10\ok
+!$(x,y)=(1,3)$
+@5
+>The equations are $2x+3y=7$ and $3x+2y=8$. To match the $x$ terms, multiply the first by $3$ and the second by $2$; both get $6x$.||Les équations sont $2x+3y=7$ et $3x+2y=8$. Pour obtenir les mêmes termes en $x$, multiplie la première par $3$ et la deuxième par $2$; les deux ont alors $6x$.
+=6x+9y &= 21 \\ 6x+4y &= 16
+>The $x$ terms are equal (same sign), so subtract the equations.
+=(6x-6x)+(9y-4y) &= 21-16 \\ 5y &= 5 \\ y &= 1
+>Put $y=1$ into the first equation to find $x$.
+=2x+3(1) &= 7 \\ 2x &= 4 \\ x &= 2
+?Use the second equation.
+=3(2)+2(1) &= 8\ok
+!$(x,y)=(2,1)$
+@6
+>The equations are $4x-2y=2$ and $2x-y=1$. To match the $x$ terms, multiply the second by $2$.||Les équations sont $4x-2y=2$ et $2x-y=1$. Pour obtenir les mêmes termes en $x$, multiplie la deuxième par $2$.
+=4x-2y &= 2 \\ 4x-2y &= 2
+>The two equations are now identical. Subtracting them gives a statement that is always true.||Les deux équations sont maintenant identiques. Les soustraire donne un énoncé toujours vrai.
+=0 &= 0
+?Any point on the line works. For example, $(1,1)$ fits both equations.||N'importe quel point de la droite convient. Par exemple, $(1,1)$ vérifie les deux équations.
+=4(1)-2(1) &= 2\ok \\ 2(1)-1 &= 1\ok
+!Infinitely many solutions (the same line)
+@7
+>The equations are $x+y=3$ and $2x+2y=8$. To match the $x$ terms, multiply the first by $2$.||Les équations sont $x+y=3$ et $2x+2y=8$. Pour obtenir les mêmes termes en $x$, multiplie la première par $2$.
+~=2x+2y &= 6 \\ 2x+2y &= 8
+>The left sides are the same but the right sides are not. Subtracting gives a false statement.||Les côtés gauches sont identiques, mais pas les côtés droits. La soustraction donne un énoncé faux.
+~=0 &= -2
+?In the form $y=mx+b$ the lines are $y=-x+3$ and $y=-x+4$: same slope, different intercepts, so they are parallel.||Sous la forme $y=mx+b$, les droites sont $y=-x+3$ et $y=-x+4$ : même pente, ordonnées à l'origine différentes, donc elles sont parallèles.
+!No solution (parallel lines)
+@8
+>Define the variables: let $a$ be the price of an adult ticket and $c$ the price of a child ticket, in dollars.||Définis les variables : soit $a$ le prix d'un billet d'adulte et $c$ le prix d'un billet d'enfant, en dollars.
+>Write one equation for each purchase.||Écris une équation pour chaque achat.
+=2a+3c &= 31 \\ a+2c &= 18
+>Multiply the second equation by $2$, then subtract the first to remove $a$.||Multiplie la deuxième équation par $2$, puis soustrais la première pour éliminer $a$.
+=2a+4c &= 36 \\ (2a-2a)+(4c-3c) &= 36-31 \\ c &= 5
+>Put $c=5$ into the second equation to find $a$.
+=a+2(5) &= 18 \\ a &= 8
+?Use the first purchase.||Utilise le premier achat.
+=2(8)+3(5) &= 16+15 = 31\ok
+!Adult $8$ dollars, child $5$ dollars||Adulte $8$ dollars, enfant $5$ dollars
+@9
+>The equations are $3x+2y=4$ and $2x+5y=-1$. To match the $y$ terms, multiply the first by $5$ and the second by $2$; both get $10y$.||Les équations sont $3x+2y=4$ et $2x+5y=-1$. Pour obtenir les mêmes termes en $y$, multiplie la première par $5$ et la deuxième par $2$; les deux ont alors $10y$.
+=15x+10y &= 20 \\ 4x+10y &= -2
+>The $y$ terms are equal (same sign), so subtract the equations. Watch $20-(-2)$.||Les termes en $y$ sont égaux (même signe), donc soustrais les équations. Attention à $20-(-2)$.
+=(15x-4x)+(10y-10y) &= 20-(-2) \\ 11x &= 22 \\ x &= 2
+>Put $x=2$ into the first equation to find $y$.
+=3(2)+2y &= 4 \\ 2y &= -2 \\ y &= -1
+?Use the second equation.
+=2(2)+5(-1) &= 4-5 = -1\ok
+!$(x,y)=(2,-1)$
+#3.4
+@1
+>Define the variables: let $x$ be the larger number and $y$ the smaller one.
+>Write one equation for the sum and one for the difference.
+=x+y &= 25 \\ x-y &= 7
+>Add the equations: $+y$ and $-y$ cancel.||Additionne les équations : $+y$ et $-y$ s'annulent.
+=2x &= 32 \\ x &= 16
+>Put $x=16$ into the first equation to find $y$.
+=16+y &= 25 \\ y &= 9
+?Test the words of the problem.
+=16+9 &= 25\ok \\ 16-9 &= 7\ok
+!The numbers are $16$ and $9$.
+@2
+>Define the variables: let $a$ be the number of adult tickets and $c$ the number of child tickets.||Définis les variables : soit $a$ le nombre de billets d'adulte et $c$ le nombre de billets d'enfant.
+>Write one equation for the number of tickets and one for the money.||Écris une équation pour le nombre de billets et une pour l'argent.
+=a+c &= 200 \\ 10a+6c &= 1640
+>Isolate $c$ in the first equation, $c=200-a$, and substitute into the second.||Isole $c$ dans la première équation, $c=200-a$, et substitue dans la deuxième.
+=10a+6(200-a) &= 1640 \\ 10a+1200-6a &= 1640 \\ 4a &= 440 \\ a &= 110
+>Find $c$: $c=200-110=90$.||Trouve $c$ : $c=200-110=90$.
+?Test the money.||Vérifie l'argent.
+=10(110)+6(90) &= 1100+540 = 1640\ok
+!$110$ adult tickets and $90$ child tickets||$110$ billets d'adulte et $90$ billets d'enfant
+@3
+>Define the variables: let $d$ be the number of dimes and $q$ the number of quarters.||Définis les variables : soit $d$ le nombre de pièces de dix cents et $q$ le nombre de pièces de vingt-cinq cents.
+>Write one equation for the number of coins and one for the value in dollars.||Écris une équation pour le nombre de pièces et une pour la valeur en dollars.
+=d+q &= 20 \\ 0.10d+0.25q &= 3.65
+>Isolate $d$ in the first equation, $d=20-q$, and substitute into the second.
+=0.10(20-q)+0.25q &= 3.65 \\ 2-0.10q+0.25q &= 3.65 \\ 0.15q &= 1.65 \\ q &= 11
+>Find $d$: $d=20-11=9$.
+?Test the value.||Vérifie la valeur.
+=0.10(9)+0.25(11) &= 0.90+2.75 = 3.65\ok
+!$9$ dimes and $11$ quarters||$9$ pièces de dix cents et $11$ pièces de vingt-cinq cents
+@4
+>Define the variables: let $w$ be the width and $l$ the length.||Définis les variables : soit $w$ la largeur et $l$ la longueur.
+>Write one equation for the length and one for the perimeter.||Écris une équation pour la longueur et une pour le périmètre.
+=l &= w+3 \\ 2l+2w &= 26
+>The length is already isolated, so substitute $(w+3)$ for $l$.||La longueur est déjà isolée, donc remplace $l$ par $(w+3)$.
+=2(w+3)+2w &= 26 \\ 4w+6 &= 26 \\ 4w &= 20 \\ w &= 5
+>Find $l$: $l=5+3=8$.
+?Test the perimeter.||Vérifie le périmètre.
+=2(8)+2(5) &= 16+10 = 26\ok
+!Width $5$, length $8$||Largeur $5$, longueur $8$
+@5
+>Define the variables: let $b$ be the price of a burger and $f$ the price of fries, in dollars.||Définis les variables : soit $b$ le prix d'un hamburger et $f$ le prix d'une portion de frites, en dollars.
+>Write one equation for each purchase.
+=2b+3f &= 12 \\ 3b+f &= 11
+>Isolate $f$ in the second equation, $f=11-3b$, and substitute into the first.||Isole $f$ dans la deuxième équation, $f=11-3b$, et substitue dans la première.
+=2b+3(11-3b) &= 12 \\ 2b+33-9b &= 12 \\ -7b &= -21 \\ b &= 3
+>Find $f$: $f=11-3(3)=2$.
+?Use the first purchase.
+=2(3)+3(2) &= 12\ok
+!A burger costs $3$ dollars and fries cost $2$ dollars.||Un hamburger coûte $3$ dollars et les frites coûtent $2$ dollars.
+@6
+>Define the variables: let $x$ be the litres of $40\%$ acid and $y$ the litres of $70\%$ acid.||Définis les variables : soit $x$ le nombre de litres d'acide à $40\%$ et $y$ le nombre de litres d'acide à $70\%$.
+>Write one equation for the total volume and one for the pure acid. The mixture holds $0.50(30)=15$ L of pure acid.||Écris une équation pour le volume total et une pour l'acide pur. Le mélange contient $0.50(30)=15$ L d'acide pur.
+=x+y &= 30 \\ 0.40x+0.70y &= 15
+>Isolate $x$ in the first equation, $x=30-y$, and substitute into the second.
+=0.40(30-y)+0.70y &= 15 \\ 12-0.40y+0.70y &= 15 \\ 0.30y &= 3 \\ y &= 10
+>Find $x$: $x=30-10=20$.
+?Test the pure acid. The mixture is closer to $40\%$ than to $70\%$, so more of the $40\%$ acid makes sense.||Vérifie l'acide pur. Le mélange est plus près de $40\%$ que de $70\%$, donc il est logique d'utiliser plus d'acide à $40\%$.
+=0.40(20)+0.70(10) &= 8+7 = 15\ok
+!$20$ L of $40\%$ acid and $10$ L of $70\%$ acid||$20$ L d'acide à $40\%$ et $10$ L d'acide à $70\%$
+@7
+>Define the variables: let $m$ be Maria's age now and $s$ her son's age now.||Définis les variables : soit $m$ l'âge actuel de Maria et $s$ l'âge actuel de son fils.
+>Write one equation for now and one for $5$ years from now, when both are $5$ years older.||Écris une équation pour maintenant et une pour dans $5$ ans, quand les deux auront $5$ ans de plus.
+=m &= 4s \\ m+5 &= 3(s+5)
+>Substitute $4s$ for $m$ in the second equation.||Remplace $m$ par $4s$ dans la deuxième équation.
+=4s+5 &= 3(s+5) \\ 4s+5 &= 3s+15 \\ s &= 10
+>Find $m$: $m=4(10)=40$.
+?In $5$ years they will be $45$ and $15$.||Dans $5$ ans, ils auront $45$ ans et $15$ ans.
+=45 &= 3(15)\ok
+!Maria is $40$ and her son is $10$.||Maria a $40$ ans et son fils a $10$ ans.
+@8
+>Define the variables: let $c$ be the canoe's speed in still water and $w$ the speed of the current, in km/h.||Définis les variables : soit $c$ la vitesse du canot en eau calme et $w$ la vitesse du courant, en km/h.
+>Speed is distance over time. The current helps downstream and slows the canoe upstream.||La vitesse est la distance divisée par le temps. Le courant aide vers l'aval et ralentit le canot vers l'amont.
+=c+w &= \f{12}{2} = 6 \\ c-w &= \f{12}{3} = 4
+>Add the equations: $+w$ and $-w$ cancel.
+=2c &= 10 \\ c &= 5
+>Put $c=5$ into the first equation to find $w$.
+=5+w &= 6 \\ w &= 1
+?Test the upstream trip.||Vérifie le trajet vers l'amont.
+=5-1 &= 4\ok
+!Canoe $5$ km/h, current $1$ km/h||Canot $5$ km/h, courant $1$ km/h
+@9
+>Define the variables: let $a$ be the number of adults and $s$ the number of students.||Définis les variables : soit $a$ le nombre d'adultes et $s$ le nombre d'élèves.
+>Write one equation for the number of people and one for the money.||Écris une équation pour le nombre de personnes et une pour l'argent.
+=a+s &= 500 \\ 12a+8s &= 5200
+>Isolate $s$ in the first equation, $s=500-a$, and substitute into the second.
+=12a+8(500-a) &= 5200 \\ 12a+4000-8a &= 5200 \\ 4a &= 1200 \\ a &= 300
+>Find $s$: $s=500-300=200$.
+?Test the money.
+=12(300)+8(200) &= 3600+1600 = 5200\ok
+!$300$ adults and $200$ students||$300$ adultes et $200$ élèves

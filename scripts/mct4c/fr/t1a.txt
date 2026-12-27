@@ -1,0 +1,567 @@
+0|Les lois des exposants
+5|🔢 Les lois des exposants
+6|<strong>Aperçu.</strong> Le travail avec les fonctions exponentielles et les polynômes, au cœur du cours MCT4C, repose sur une bonne maîtrise de l'algèbre des puissances. Cette leçon consolide les lois des exposants et les étend aux exposants <strong>nuls, négatifs et rationnels</strong>, pour que tu puisses réduire toute expression à une seule puissance et calculer à la main des puissances difficiles comme {1}. Une seule règle à la base de tout : une loi ne s'applique que si les puissances ont la <strong>même base</strong>
+8|Pour toute base {1} et des exposants entiers ou rationnels {2} :
+12|<strong>Puissance d'un produit ou d'un quotient :</strong> {1}, {2}
+13|Multiplier place tous les facteurs sur une même rangée : {1} a {2} facteurs, donc c'est {3}
+14|Exposants nuls et négatifs
+15|{1} (toute base non nulle), et {2}. Un exposant négatif signifie <strong>inverse</strong>, et non valeur négative : {3}, qui est positif. Pour éliminer un exposant négatif, fais passer le facteur de l'autre côté de la barre de fraction et change le signe de son exposant
+16|Chaque pas vers le bas divise par la base, donc {1} et les exposants négatifs donnent des inverses, jamais des nombres négatifs
+17|Exposants rationnels = racines
+18|{1} et {2}. Le dénominateur est la <strong>racine</strong>; le numérateur est la <strong>puissance</strong>. Prends la racine <em>d'abord</em> pour garder de petits nombres : {3}
+21|Choisis une loi et change les exposants. Compte les facteurs pour voir pourquoi la loi fonctionne
+29|exposant −2
+30|fois a⁵b⁻¹
+34|dedans
+35|exposant 6
+37|Simplification à plusieurs variables
+39|Travaille avec une sorte de facteur à la fois : les nombres, puis {1}, puis {2}
+40|<strong>Étape 1 — puissance d'un produit :</strong> {1} et {2}
+41|<strong>Étape 2 — multiplie au numérateur :</strong> {1}
+42|<strong>Étape 3 — loi du quotient :</strong> {1}
+43|Exposants négatifs et nuls
+44|Simplifie et écris avec des exposants positifs : {1}
+45|L'exposant extérieur {1} s'applique à chaque facteur de la parenthèse
+46|<strong>Étape 1 — distribue l'exposant extérieur {1} :</strong> {2}
+47|<strong>Étape 2 — multiplie par {1} :</strong> {2}
+48|<strong>Étape 3 — élimine l'exposant négatif :</strong> {1}
+49|{1}. ✓ (L'exposant négatif a donné un inverse, pas un nombre négatif.)
+50|Calculer des puissances rationnelles à la main
+52|La racine d'abord, puis la puissance. Un exposant négatif donne l'inverse du nombre
+55|<strong>(c)</strong> L'exposant négatif inverse la fraction : {1}
+56|Exposants rationnels avec des variables
+58|La partie en {1} de la question, une loi à la fois
+59|<strong>Étape 1 — puissance d'une puissance :</strong> {1} et {2}, donc le numérateur est {3}
+60|<strong>Étape 2 — loi du quotient :</strong> {1}
+61|<strong>Étape 3 — exposants positifs :</strong> {1}
+62|Simplifie, puis calcule
+63|Simplifie {1}, puis calcule la valeur en {2}
+64|Seuls les exposants changent : soustrais à l'intérieur de la parenthèse, puis multiplie par {1}
+65|<strong>Étape 1 — simplifie à l'intérieur (loi du quotient) :</strong> {1}
+66|<strong>Étape 2 — applique la puissance extérieure :</strong> {1}
+67|<strong>Étape 3 — calcule :</strong> {1}
+68|{1}, ce qui vaut {2} ici
+72|Numérateur : {1}; divise : {2}. <em>Réponse : {3}.</em>
+77|Additionner les exposants de bases <strong>différentes</strong> — les lois ne s'appliquent qu'avec une base commune
+78|Lire {1} comme un nombre négatif. C'est l'<strong>inverse</strong> {2}, qui reste positif pour {3}
+79|Écrire {1}. Une puissance ne se distribue <strong>pas</strong> sur une somme
+80|Pour {1}, mettre au carré avant de prendre la racine et se battre avec d'énormes nombres — prends d'abord la racine d'indice {2}
+83|Comment combiner {1}?
+84|Même base, donc additionne les exposants : {1}
+85|Que fait un exposant négatif?
+86|Il donne l'inverse : {1}. Fais passer le facteur de l'autre côté de la barre de fraction et change le signe
+87|Comment calculer {1} à la main?
+88|Prends la racine d'indice {1}, puis élève à la puissance {2} (la racine d'abord garde de petits nombres)
+92|Tuyaux d'égout pluvial
+93|Le débit dans un égout pluvial est de {1} litres par minute, où {2} est le diamètre intérieur en cm. Sans calculatrice pour les puissances, trouve le débit pour {3} et {4}. Combien de fois le deuxième débit est-il plus grand?
+95|Prends d'abord la racine cubique : {1}
+96|Débit dans le petit tuyau : {1} L/min
+97|Débit dans le grand tuyau : {1} L/min
+98|Compare : {1}. Le tuyau n'est que {2} fois plus large
+99|{1} L/min et {2} L/min, environ {3} fois plus grand
+100|Une racine dans une racine
+101|Écris {1} comme une seule puissance de {2}, puis calcule sa valeur en {3}
+102|La racine intérieure est {1}, donc {2}
+103|Une racine cubique est la puissance {1} : {2}
+104|Multiplie par {1} : l'exposant est {2}
+105|L'expression est {1}, donc en {2} sa valeur est {3}
+106|{1}, qui vaut {2} en {3}
+110|Inverse d'abord la fraction, puis prends la racine carrée
+111|Racine carrée : {1}
+112|Cube : {1}
+115|Écris le membre de gauche comme une seule puissance de y
+120|Écris les deux termes avec 2 à la puissance x
+2320|Fonctions exponentielles
+2321|Même base : multiplier {1} additionner les exposants; diviser {2} soustraire; puissance d'une puissance {3} multiplier. Un exposant négatif donne un inverse ({4}); un exposant rationnel donne une racine ({5})
+2322|Lois du produit, du quotient et de la puissance (même base seulement)
+2323|{1} — prends la racine d'abord
+2324|Les puissances, une écriture abrégée
+2325|Une puissance condense une multiplication répétée en un seul symbole : {1} signifie que {2} est utilisé comme facteur {3} fois. Les lois des exposants permettent de combiner ces puissances sans les développer
+2326|Les règles de base
+2327|Avec une base commune : multiplie en additionnant les exposants ({1}), divise en les soustrayant ({2}), et élève une puissance à une puissance en les multipliant ({3})
+2328|Nul, négatif, fractionnaire
+2329|Trois cas particuliers complètent la boîte à outils : {1}, {2} et {3} — une racine écrite sous forme d'exposant
+2330|Exposants négatifs
+2333|Calcule {1}, {2}, {3}
+2334|Exposants rationnels, variables
+2335|Quotient élevé à une puissance
+2337|Inverse d'un produit
+2339|Puissance, puis produit
+2341|De la surface au volume
+2342|Un réservoir fermé en forme de cube a une aire totale de {1} m{2}. Montre que son volume est {3}, puis trouve {4} pour {5} et pour {6}
+2343|Un cube a {1} faces égales, donc une face mesure {2} et l'arête {3}
+2344|Le volume est {1}, donc {2} d'après la loi de la puissance d'une puissance
+2345|Pour {1} : {2} m{3}
+2346|{1} fois la surface donne {2} fois le volume, et {3}
+2348|Deux exposants inconnus
+2349|Trouve {1} et {2} pour que {3} pour tous {4} et {5} positifs
+2350|Puissance d'un produit au numérateur : {1}
+2351|Regroupe chaque base : le membre de gauche est {1}
+2352|Compare les exposants de {1} : {2}, donc {3}
+2353|droite
+2355|Utilise le triangle pour montrer que {1} n'est pas égal à {2}. Quelle loi a mal utilisée l'élève qui a écrit {3}?
+2356|{1}, mais {2}; la loi de la puissance d'un produit ne fonctionne pas pour une somme
+2357|L'eau sort d'un déversoir à raison de {1} litres par seconde, où {2} est la profondeur en cm. Trouve {3} pour {4}, {5} et {6}
+2358|{1}, {2} et {3} L/s
+3766|Explique pourquoi {1} et non {2}
+3769|La vitesse du vent nécessaire à une petite éolienne pour produire {1} kilowatts est de {2} mètres par seconde. Remplis le tableau sans calculatrice. Par quel facteur la puissance doit-elle augmenter pour que la vitesse du vent double? Justifie avec une loi des exposants
+3770|Vitesse du vent et puissance
+3771|Chaque flèche du diagramme change l'expression comme il est indiqué. Remplis les deux cases vides, nomme la loi utilisée à chaque flèche et calcule la dernière case pour {1} et {2}
+3772|Une loi par flèche
+3773|P (kW)
+4135|{1} et {2}, donc la somme est {3}
+4137|racine 6e
+4138|puissance 5
+4142|{1}, {2} et {3}, mais {4}
+4143|Le volume du cube est de {1} cm{2}. Son aire totale est {3}. Trouve-la, en cm{4}
+4145|{1}. Une puissance impaire d'un nombre négatif est négative
+4147|La base est {1}, donc chaque pas vers le bas divise par {2} : {3}
+4150|La valeur d'une pièce de machine est multipliée par {1} chaque année. Par quelle puissance unique la valeur est-elle multipliée de l'année {2} à l'année {3}?
+4154|{1}, un inverse, pas un nombre négatif
+4158|L'exposant négatif a été lu comme un signe négatif
+4159|Réduis {1} à un seul terme
+4160|Le numérateur est {1} et {2}
+4163|exposant de 9
+4172|Quels énoncés sont vrais?
+121|Les fonctions exponentielles et leurs graphiques
+122|📈 Les fonctions exponentielles et leurs graphiques
+123|<strong>Aperçu.</strong> Une <strong>fonction exponentielle</strong> {1} est multipliée par le facteur constant {2} chaque fois que {3} augmente de {4} — la signature des populations, de la désintégration radioactive et de l'intérêt composé. Cette leçon porte sur la lecture du graphique : la base {5} décide entre croissance et décroissance, {6} donne l'ordonnée à l'origine {7}, et chaque courbe s'approche d'une <strong>asymptote horizontale</strong>
+124|La forme {1}
+125|La <strong>base</strong> {1} est le facteur multiplicatif par pas de un; le <strong>coefficient</strong> {2} est la valeur en {3} (l'ordonnée à l'origine {4}, soit {5}). Quand {6}, la courbe est <strong>croissante</strong>; quand {7}, elle est <strong>décroissante</strong>
+126|Une base supérieure à {1} monte et une base entre {2} et {3} descend. Chaque courbe part de son propre {4} sur l'axe des {5}
+127|Caractéristiques importantes
+128|<strong>Ordonnée à l'origine :</strong> {2}, puisque {3}
+129|<strong>Asymptote horizontale :</strong> {1} (la courbe s'en approche sans jamais l'atteindre)
+130|<strong>Domaine :</strong> tous les nombres réels; <strong>image :</strong> {1} quand {2}
+131|Des pas égaux en {1} multiplient {2} par la base. Vers la gauche, la courbe s'approche de {3} sans y toucher
+132|Compare l'ajout d'une même quantité et la multiplication par un même facteur. Où la fonction exponentielle dépasse-t-elle la droite?
+133|Change la valeur initiale et la base. Observe l'ordonnée à l'origine et l'asymptote
+135|y = 3·2ˣ — croissance, ordonnée à l'origine (0,3), asymptote y = 0
+136|Lire les caractéristiques
+137|Pour {1}, donne l'ordonnée à l'origine, l'asymptote, et dis si la fonction est croissante ou décroissante
+138|<strong>Ordonnée à l'origine :</strong> en {2}, {3}, donc {4}
+139|<strong>Asymptote :</strong> {1}
+140|<strong>Base {1} :</strong> la fonction est croissante (elle double à chaque pas)
+141|{1}, asymptote {2}, croissance exponentielle
+142|Croissance ou décroissance
+144|Les deux courbes sont symétriques par rapport à l'axe des {1}
+145|<strong>{1} :</strong> base {2} — croissante vers la droite
+146|<strong>{1} :</strong> base {2} — décroissante; c'est l'image de {3} par une réflexion par rapport à l'axe des {4}
+147|<strong>En commun :</strong> les deux passent par {1} et ont l'asymptote {2}
+148|même ordonnée à l'origine et même asymptote; sens contraires (courbes symétriques)
+149|Table de valeurs et forme
+150|Construis une table de valeurs de {1} en {2} et décris la tendance
+151|Chaque pas vers la droite divise la hauteur par deux
+152|<strong>Valeurs :</strong> {1} — chaque valeur est la <em>moitié</em> de la précédente
+153|<strong>Caractéristiques :</strong> ordonnée à l'origine {2}; asymptote {3}; décroissance
+154|une courbe décroissante qui se divise par deux, de {1} vers {2}
+155|Trouver l'équation
+156|Une fonction exponentielle a l'ordonnée à l'origine {2} et passe par {3}. Trouve {4}
+157|Deux pas de facteur {1} mènent de {2} à {3}, donc {4}
+158|<strong>Utilise l'ordonnée à l'origine :</strong> {1}
+159|<strong>Utilise le point :</strong> {1}
+160|Domaine, image, asymptote
+161|Donne le domaine, l'image et l'asymptote de {1}, et calcule {2} en {3}
+162|La courbe couvre toutes les hauteurs au-dessus de {1} et aucune à cette hauteur ou au-dessous
+163|<strong>Domaine :</strong> tous les {1} réels. <strong>Image :</strong> {2}. <strong>Asymptote :</strong> {3}
+164|<strong>En {1} :</strong> {2}
+165|domaine {1}, image {2}, asymptote {3}; {4}
+166|Donne l'ordonnée à l'origine et l'asymptote de {2}
+167|{1}; asymptote {2}. <em>Réponse : {3}.</em>
+168|Est-ce que {1} est croissante ou décroissante?
+169|Base {1}. <em>Réponse : décroissante.</em>
+170|Calcule {1} en {2} et en {3}
+171|{1}; {2}. <em>Réponse : {3} et {4}.</em>
+172|Une fonction exponentielle passe par {1} et {2}. Trouve son équation
+174|Une fonction passe par {1} et {2}. Trouve {3}
+175|Divise : {1}; puis {2}. <em>Réponse : {3}.</em>
+176|Confondre {1} et {2} — le coefficient {3} n'est <strong>pas</strong> à l'intérieur de la puissance
+177|Penser que la courbe atteint {1}. Elle s'approche seulement de l'asymptote
+178|Appeler {1} une « croissance négative » — c'est une <strong>décroissance</strong>; les valeurs restent positives
+179|Lire l'ordonnée à l'origine comme {2} au lieu de {3}
+180|Croissance ou décroissance?
+181|Une base {1} est croissante; {2} est décroissante
+182|Où est l'ordonnée à l'origine?
+183|En {1}, car {2}
+184|Quelle est l'asymptote de {1}?
+185|{1} (jusqu'à ce qu'un déplacement vertical la bouge)
+188|Deux compagnies de téléphone rivales
+189|La compagnie A a {1} mille clients et ce nombre triple chaque année. La compagnie B a {2} mille clients et ce nombre est multiplié par {3} chaque année. Écris les deux modèles, construis une table de {4} à {5} ans et trouve en quelle année A dépasse B
+190|A commence à {1} et triple : {2}. B commence à {3} : {4}, les deux en milliers
+191|Après {1} ans, A est encore derrière ({2} et {3}). Après {4} ans, A est devant ({5} et {6})
+192|Donc A dépasse B pendant la quatrième année. La plus grande base gagne à la fin, même avec une valeur initiale {1} fois plus petite
+193|pendant la quatrième année, entre {1} et {2}
+194|Une courbe par deux points hors de l'axe
+195|Une courbe exponentielle {1} passe par {2} et {3}. Trouve {4} et {5}, et dis si elle est croissante ou décroissante
+196|Écris les deux points dans la formule : {1} et {2}
+197|Divise la deuxième équation par la première : {1}
+199|Alors {1}, donc {2}
+200|La base est inférieure à {1}, donc la courbe est décroissante
+201|{1}, une courbe décroissante
+202|trouver la base
+203|Une fonction exponentielle a {1} et {2}. Quelle est sa base?
+204|Divise les deux valeurs et prends une racine cubique
+205|travailler à rebours
+206|Une courbe {1} a {2} et {3}. Que vaut {4}?
+207|Trouve le facteur pour un pas, puis recule
+208|De {1} à {2}, divise trois fois par {3} : {4}
+209|quel tableau?
+210|Quel tableau peut venir d'une fonction exponentielle? A : {1}. B : {2}. C : {3}
+211|seulement A
+212|seulement B
+213|B et C
+214|les trois
+215|Regarde le rapport des valeurs voisines
+216|A augmente de {1} chaque fois, donc c'est linéaire
+217|B est multiplié par {1} chaque fois
+218|C a les rapports {1}, qui ne sont pas égaux
+2360|Une fonction exponentielle {1} est multipliée par {2} à chaque pas de un. Elle a l'ordonnée à l'origine {4}, l'asymptote horizontale {5}, et elle est croissante si {6} ou décroissante si {7}
+2361|Forme {1}; ordonnée à l'origine {3}
+2362|Asymptote horizontale {1}; image {2} (pour {3})
+2363|Un facteur constant
+2364|Alors qu'une droite ajoute la même quantité à chaque pas, une \textbf{fonction exponentielle} {1} est \emph{multipliée} par {2} à chaque pas, d'où une croissance ou une décroissance rapide
+2366|Chaque courbe de ce type passe par {1} et longe l'asymptote horizontale {2} sans jamais la traverser
+2367|Croissance ou décroissance
+2368|Une base {1} fait monter la courbe; une base {2} la fait descendre. Plus {3} est loin de {4}, plus le changement est rapide
+2370|Pour {1}, donne l'ordonnée à l'origine, l'asymptote et le comportement
+2371|Table et tendance
+2372|Construis une table de valeurs de {1} en {2}
+2373|{1} a l'ordonnée à l'origine {3} et passe par {4}. Trouve la fonction
+2375|Donne le domaine, l'image et l'asymptote de {1} et trouve {2}
+2377|Une fonction passe par {1} et {2}. Trouve {3}
+2378|Calculer
+2379|Facteur de décroissance
+2380|Une quantité est divisée par deux à chaque pas à partir de {1}. Écris le modèle et donne la valeur après 3 pas
+2381|Comparer des bases
+2382|Laquelle croît le plus vite : {1} ou {2}? Compare en {3}
+2384|Une fonction exponentielle passe par {1} et {2}. Trouve-la
+2385|Est-ce que {1} est une croissance ou une décroissance?
+2386|Une quantité triple à chaque pas à partir de {1}. Écris le modèle
+2387|décroissance
+2389|À la surface d'un lac, le luxmètre indique {1} unités. Chaque mètre d'eau laisse passer {2} de la lumière. Écris le modèle, trouve la mesure à {3} m et explique ce que signifierait {4}
+2390|Valeur initiale {1} et facteur {2} par mètre : {3}
+2391|À {1} m : {2}, donc {3}
+2393|C'est un point situé à {1} m au-dessus de la surface. Il n'y a pas d'eau à cet endroit, donc le modèle ne s'applique pas
+2394|Vérifie pas à pas : {1}
+2395|{1}; environ {2} unités à {3} m
+2396|lumière
+2397|Lire l'équation sur un graphique
+2398|La courbe montre le nombre de bactéries {1} (en milliers) après {2} heures. Trouve l'équation {3} à partir des points marqués, puis trouve {4} après {5} heures
+2399|La courbe coupe l'axe vertical en {1}, donc {2}
+2400|En {1} : {2}, donc {3} et {4}
+2402|En {1} : {2} mille
+2403|deux autres doublements après {1} donnent {2} et {3}
+2404|{1}, et {2} mille après {3} heures
+2405|Une courbe {1} passe par {2} et {3}. Trouve {4} et {5}
+2406|Quel tableau est exponentiel, lequel est linéaire et lequel n'est ni l'un ni l'autre? Donne la règle du tableau exponentiel
+2407|P est linéaire ({1}), Q est exponentiel ({2}), R n'est ni l'un ni l'autre
+2408|Une photo est agrandie à {1} chaque fois qu'on appuie sur un bouton. Elle a au départ une largeur de {2} cm. Écris le modèle et trouve la largeur après avoir appuyé {3} fois
+2409|Explique pourquoi les courbes {1} et {2} se rencontrent en un seul point, et nomme ce point
+2410|en {1}, les deux valent {2}; pour {3}, la base {4} donne plus, et pour {5}, elle donne moins : {6}
+2411|Utilise le graphique pour trouver {1} et {2} dans {3}, puis trouve {4} en {5}
+2412|{1}, {2} et {3}
+3775|Donne l'image de {1} pour {2}
+3776|Trouve {1} qui passe par {2} et {3}
+3777|Une fonction passe par {1} et {2}; trouve son équation
+3778|Compare {1} et {2} en {3} et indique laquelle croît le plus vite
+3779|Explique pourquoi une fonction exponentielle {1} ({2}) n'a jamais d'abscisse à l'origine
+3780|Explique comment la base {1} détermine s'il y a croissance ou décroissance
+3781|Explique pourquoi {1} est constante pour {2}
+3782|Le graphique montre la valeur d'une découpeuse laser (en milliers de dollars) après {1} années. (a) Trouve l'équation {2}. (b) De quel pourcentage la valeur diminue-t-elle chaque année? (c) Combien vaut-elle après {3} ans? (d) Le modèle atteindra-t-il un jour {4}? Explique à l'aide de l'asymptote
+3783|Valeur d'une découpeuse laser
+3784|Un conseil municipal compare deux plans pour un parc de {1} arbres : le plan L ajoute {2} arbres par an, le plan E augmente le nombre d'arbres de {3} par an. Prolonge le tableau jusqu'à l'année {4}, écris les deux règles et trouve la première année où le plan E a plus d'arbres que le plan L
+3785|Deux plans de croissance
+3786|Plan L
+3787|Plan E
+4174|Une courbe exponentielle {1} passe par {2} et {3}. Que vaut {4}?
+4175|{1}, donc {2}. Alors {3} donne {4}
+4176|Le graphique montre {1}. Quelle est la base {2}?
+4177|{1} d'après l'ordonnée à l'origine, et {3} donne {4} et {5}
+4178|Quelle règle convient au tableau?
+4179|La valeur initiale est {1} et chaque pas multiplie par {2}
+4180|Pour {1}, {2} et {3}. Que vaut {4}?
+4181|Un pas multiplie par {1}, donc {2}
+4182|Pour toute fonction exponentielle {1} avec {2}, le rapport {3} est égal à {4}
+4183|Les deux rapports valent {1} : des pas égaux en {2} donnent des facteurs égaux
+4184|La règle {1} peut s'écrire {2}. Que vaut {3}?
+4185|La courbe A est {1} et la courbe B est {2}. Quel énoncé est vrai?
+4187|A est plus haute en {1} et B est plus haute en {2}
+4188|C'est la même courbe
+4189|B est plus haute aux deux endroits
+4190|A est plus haute aux deux endroits
+4191|Une balle rebondit à {1} de sa hauteur précédente. On la laisse tomber de {2} cm. Quelle est la hauteur du troisième rebond, en cm?
+4192|Quelles fonctions sont décroissantes?
+4193|{1} et {2} ont une base inférieure à {3}. Le petit {4} n'est que la valeur initiale
+4194|Pour quel nombre entier {1} la fonction {2} dépasse-t-elle {3} pour la première fois?
+4195|Les deux courbes se rencontrent au point marqué. Quelle est sa coordonnée en {1}?
+4196|En {1} : {2} et {3}, donc les courbes se rencontrent à la hauteur {4}
+4197|On plie en deux {2} fois une feuille de papier de {1} mm d'épaisseur. Quelle est son épaisseur, en cm?
+4198|{1} mm, soit {2} cm
+4199|Le nombre de membres est {1}, où {2} est en années. Qu'est-ce que {3} estime?
+4200|Un {1} négatif remonte dans le temps; la valeur reste positive
+4201|Le nombre de membres {1} ans plus tôt
+4202|Un nombre négatif de membres
+4203|Le nombre après une demi-année
+4204|Une perte de {1} membres
+4205|Quelle valeur de {1} complète la suite exponentielle?
+4206|{1}, donc {2} et la valeur manquante est {3}
+4207|L'image de {1} est {2}
+4208|{1} est toujours positif, donc {2} est toujours négatif et n'atteint jamais {3}
+4209|La quantité d'un médicament est de {1} mg après {2} demi-vies. Après combien de demi-vies entières est-elle pour la première fois inférieure à {3} mg?
+4210|{1} : la cinquième valeur après le départ est {2}
+4211|Une courbe {1} avec {2} passe par {3} et {4}. Quelle est son ordonnée à l'origine?
+4212|Les bandes montrent une valeur qui est multipliée par le même facteur chaque année. Quelle est la hauteur à l'année {1}?
+4213|Le facteur est {1}, donc les bandes suivantes sont {2} et {3}
+4214|Quel changement transforme le graphique de {1} en celui de {2}?
+4215|Remplacer {1} par {2} échange la gauche et la droite
+4216|Une réflexion par rapport à l'axe des {1}
+4217|Un déplacement vers le bas
+4218|Pour {1}, {2}. Que vaut {3}, si {4}?
+4219|Une quantité triple à chaque pas à partir de {1}. Le modèle est :
+4220|{1} et {2} ont la même ordonnée à l'origine
+4221|Ce sont {1} et {2}
+4222|Une fonction passe par {1} et {2}. C'est :
+4223|{1} en {2} (2 décimales)
+4225|{1} a l'ordonnée à l'origine {3} et passe par {4}. Alors {5}
+4226|{1} seulement si…
+4227|Si {1} passe par {2} et {3}, alors {4} ___
+4228|Quels énoncés sont vrais pour {1} avec {2}?
+4229|passe par {1}
+4230|asymptote {1}
+4232|a une abscisse à l'origine
+4233|Une fonction passe par {1} et {2}. Trouve sa base {3}
+4234|{1} en {2} vaut :
+4235|L'image de {1} est :
+4236|tous les réels
+4237|{1} en {2} vaut ___
+4238|{1} passe par :
+4239|Une fonction exponentielle {1} ({2}) a une abscisse à l'origine
+4240|Elle ne touche jamais l'axe des {1}
+4241|Laquelle est une croissance?
+4244|L'asymptote horizontale de {1} est :
+4246|Laquelle croît le plus vite pour un grand {1}?
+4250|Une fonction passe par {1} et {2}. Sa base est :
+4251|La base de {1} est {2}
+4252|La base est {1}; {2} est le coefficient
+4253|Lesquelles sont des fonctions de croissance exponentielle?
+4254|L'asymptote de {1} est {2} ___
+4255|Une fonction exponentielle passe par {1} et {2}. C'est :
+4256|{1} est une décroissance
+4257|Lesquelles ont l'ordonnée à l'origine {2}?
+4258|{1} est égal à {2} quand {3} ___
+4259|Si {1} passe par {2} et {3}, alors {4}
+4260|{1} a l'image {2}
+219|Les transformations des fonctions exponentielles
+220|lettre
+221|rôle
+222|étirement, réflexion si a &lt; 0
+223|largeur, réflexion si k &lt; 0
+224|d vers la droite
+225|c vers le haut, asymptote y = c
+226|🔧 Les transformations des fonctions exponentielles
+227|<strong>Aperçu.</strong> Chaque modèle exponentiel est la fonction de base {1} étirée, réfléchie et déplacée. Dans {2}, chaque constante joue un rôle fixe — et le déplacement vertical {3} est spécial, car il <strong>déplace l'asymptote</strong> à {4}
+228|Les rôles de {1}
+229|<strong>{1} :</strong> étirement vertical de facteur {2}; réflexion par rapport à l'axe des {3} si {4}
+230|<strong>{1} :</strong> étirement ou compression horizontal de facteur {2}; réflexion par rapport à l'axe des {3} si {4}
+231|<strong>{1} :</strong> déplacement horizontal de {2} vers la droite
+232|<strong>{1} :</strong> déplacement vertical de {2} vers le haut — l'<strong>asymptote devient {3}</strong>
+233|Un déplacement de {1} vers la droite et de {2} vers le haut amène le point {3} à {4} et l'asymptote {5} à {6}
+235|Bouge un curseur à la fois. Quelle lettre déplace l'asymptote en pointillé?
+236|étire 2
+237|réflexion
+239|y = 2^(x−3) + 1 — déplacée de 3 vers la droite et de 1 vers le haut; asymptote y = 1
+240|Décrire les transformations
+241|Décris comment on obtient {1} à partir de {2}, et donne son asymptote
+242|<strong>{1} :</strong> déplacement de {2} vers la droite
+243|<strong>{1} :</strong> déplacement de {2} vers le haut, donc l'asymptote passe à {3}
+244|{1} vers la droite, {2} vers le haut; asymptote {3}
+245|Réflexion et déplacement vertical
+246|Trouve l'ordonnée à l'origine et l'asymptote de {2}
+247|La courbe descend sous l'asymptote {1} et coupe l'axe des {2} en {3}
+248|<strong>Ordonnée à l'origine :</strong> {2}, donc {3}
+249|<strong>{1} :</strong> réflexion vers le bas et étirement de facteur {2}
+250|<strong>{1} :</strong> asymptote {2}; la courbe est <em>au-dessous</em> et descend
+251|ordonnée à l'origine {1}; asymptote {2}
+252|Tracer à l'aide des transformations
+253|Trace {1} en transformant {2}
+254|Le point {1} se déplace en {2} et l'asymptote descend à {3}
+255|<strong>{1} :</strong> déplacement de {2} vers la gauche
+256|<strong>{1} :</strong> déplacement de {2} vers le bas; asymptote {3}
+257|<strong>Point repère :</strong> {1} après les déplacements; l'ordonnée à l'origine est {3}
+258|{1} vers la gauche, {2} vers le bas; asymptote {3}, ordonnée à l'origine {5}
+259|Écrire l'équation
+260|{1} est étirée verticalement d'un facteur {2}, réfléchie par rapport à l'axe des {3} et déplacée de {4} vers le haut. Écris la nouvelle équation et son asymptote
+261|Applique d'abord l'étirement et la réflexion, puis le déplacement
+262|<strong>Étirement de facteur {1}, réflexion :</strong> {2}
+263|<strong>{1} vers le haut :</strong> {2}
+264|{1}; asymptote {2}
+265|L'image d'après la transformation
+267|Toute la courbe est sous la droite en pointillé {1}
+268|<strong>{1} :</strong> les valeurs sont sous l'asymptote et diminuent sans limite
+270|Décris les transformations dans {1}
+271|Déplacement de {1} vers la droite. <em>Réponse : 4 vers la droite.</em>
+272|Donne l'asymptote de {1}
+274|Écris l'équation de {1} déplacée de {2} vers la gauche et de {3} vers le bas
+275|Asymptote {1}, {2} est au-dessus. <em>Réponse : {3}.</em>
+276|Déplacer l'asymptote pour un mouvement horizontal — seul {1} (le déplacement vertical) déplace l'asymptote
+277|Lire {1} comme un déplacement vers la <em>gauche</em>; {2} déplace de {3} vers la <strong>droite</strong>
+278|Oublier une réflexion quand {1}
+279|Donner {1} comme image après un déplacement vertical — la limite est {2}
+280|Qu'est-ce qui déplace l'asymptote?
+281|Seulement le déplacement vertical {1}; l'asymptote devient {2}
+282|De quel côté {1} se déplace-t-elle?
+283|De {1} vers la droite (soustraire à l'intérieur déplace vers la droite)
+285|Il réfléchit la courbe par rapport à l'axe des {1} (elle descend à partir de l'asymptote)
+286|Un tableau de transformation avec quatre lettres
+287|Trace {1} à partir de {2}. Applique la transformation {3} aux points {4}, puis donne l'asymptote, l'image et l'ordonnée à l'origine
+288|Compare avec {1} : {2}, {3}, {4}
+290|L'asymptote {1} devient {2}
+291|Comme {1}, la courbe est au-dessous, donc l'image est {2}
+293|asymptote {1}, image {2}, ordonnée à l'origine {4}
+294|Un métal qui refroidit
+295|Une pièce sort d'un four à {1}C dans un atelier à {2}C. Sa température est {3}, où {4} est en minutes. Trouve {5} et {6}, puis trouve {7} après {8}, {9} et {10} minutes
+296|À la fin, la pièce atteint la température de la pièce, donc l'asymptote est {1}
+297|En {1}, la puissance vaut {2} : {3}, donc {4}
+298|Après {1} min : {2}
+299|Après {1} min : {2}. Après {3} min : {4}
+300|L'écart avec la température ambiante est divisé par deux toutes les {1} minutes : {2}
+301|{1}; {2}, {3} et {4}C
+303|La courbe {1} passe par {2}. Que vaut {3}?
+304|Remplace par les coordonnées du point et résous
+306|Où {1} coupe-t-elle l'axe des {2}?
+307|Pose y égal à 0 et utilise des puissances de 2
+308|même courbe?
+309|Quelle équation donne le même graphique que {1}?
+310|Écris 4 comme une puissance de 2
+311|Pour cette base, un étirement de facteur {1} revient à un déplacement de {2} vers la gauche
+2413|Dans {1} : {2} étire ou réfléchit, {3} étire horizontalement, {4} déplace vers la droite et {5} déplace vers le haut — l'asymptote passe à {6}
+2414|{1} : étirement vertical ({2} : réflexion)
+2415|{1} : déplacement vers la droite; {2} : déplacement vers le haut (asymptote {3})
+2416|Ordonnée à l'origine : remplace par {2}
+2417|Déplacer la courbe de base
+2418|La forme {1} montre comment la fonction exponentielle de base est déplacée et étirée; le {2} élève l'asymptote à {3}
+2419|Le rôle de chaque lettre
+2420|{1} change la hauteur (et réfléchit la courbe s'il est négatif), {2} change la largeur et {3} la fait glisser de côté — rappelle-toi que {4} la déplace vers la droite
+2421|Ordonnée à l'origine et image
+2422|Remplace par {1} pour trouver l'ordonnée à l'origine; l'image est {3} quand {4} et {5} quand {6}
+2423|Décrire les déplacements
+2424|Réflexion + déplacement
+2425|Caractéristiques du graphique
+2426|Pour {1}, donne l'asymptote et l'ordonnée à l'origine
+2427|{1} est étirée d'un facteur {2}, réfléchie par rapport à l'axe des {3} et déplacée de {4} vers le haut. Écris l'équation
+2428|Image
+2429|Déplacement vers la gauche
+2430|Image après un déplacement vers le bas
+2432|Ordonnée à l'origine après un déplacement
+2433|Tout combiner
+2434|Décris {1} au complet
+2435|Asymptote de {1}?
+2436|Ordonnée à l'origine de {2}?
+2437|Écris l'équation de {1} déplacée de {2} vers la gauche et de {3} vers le bas
+2438|Écris l'équation de {1} réfléchie par rapport à l'axe des {2} et déplacée de {3} vers le haut
+2439|{1} vers la droite
+2440|{1} vers la gauche, {2} vers le haut; asymptote {3}
+2441|La courbe a la forme {1}. La droite en pointillé est son asymptote. Utilise les deux points marqués pour trouver l'équation et l'image
+2442|L'asymptote est {1}, donc {2}
+2445|Comme {1}, la courbe est au-dessus de son asymptote : l'image est {2}
+2446|{1}, image {2}
+2447|Une pile qui se recharge
+2448|La pile d'une perceuse se recharge selon {1} pour cent, où {2} est en minutes. Trouve la charge au départ, après {3} min et après {4} min. Explique pourquoi le modèle n'indique jamais {5}
+2449|Sous la forme habituelle : {1}, donc {2} et {3}
+2450|Au départ : {1} pour cent
+2451|Après {1} min : {2} pour cent
+2452|La puissance ne vaut jamais {1}, donc {2} reste sous son asymptote {3}
+2453|Remplis un tableau de transformation pour {1} à partir de {2} en {3}. Donne l'asymptote
+2454|La courbe a la forme {1}. Trouve {2} et {3}
+2455|Montre que {1} est un déplacement horizontal de {2}. De combien et dans quelle direction?
+2456|{1} : {2} vers la gauche
+2457|Une soupe à {1}C refroidit dans une cuisine à {2}C : {3}. Trouve {4} et {5}, puis la température après {6} min
+2458|Trouve exactement l'abscisse à l'origine de {2}
+3788|Donne l'asymptote de {1}
+3789|Écris l'équation de {1} après un étirement vertical de facteur 2, une réflexion par rapport à l'axe des {2} et un déplacement de 6 vers le haut
+3790|Trouve où {1} coupe l'axe des {2}
+3791|Donne le domaine, l'image et l'asymptote de {1}
+3792|Explique comment l'ajout d'une constante {1} change l'asymptote horizontale
+3793|Explique la différence entre {1} et {2}
+3794|Explique pourquoi {1} a l'image {2} quand {3} et {4} quand {5}
+3795|Le graphique montre {1} avec son asymptote. (a) Trouve {2} et {3}. (b) Donne le domaine et l'image. (c) Trouve exactement l'abscisse à l'origine. (d) Décris les transformations de {5} dans le bon ordre
+3796|On verse une tasse de thé à {1}C dans une pièce à {2}C. L'écart avec la température de la pièce est divisé par deux toutes les {3} minutes. Écris {4} comme une fonction exponentielle transformée, remplis le tableau et utilise-le pour estimer quand le thé atteint {5}C
+3797|Du thé qui refroidit
+3798|écart
+4263|Le graphique montre {1} avec son asymptote. Que vaut {2}?
+4264|L'asymptote donne {1} et {2} donne {3}
+4265|La transformation {1} change {2} en quelle courbe?
+4266|{1} signifie {2} vers la gauche, soit {3} dans l'exposant. L'étirement est {4} et le déplacement est de {5} vers le bas
+4268|L'asymptote est {1} et {2} place la courbe au-dessous
+4269|Le point {1} est sur {2}. Après les changements dans {3}, quelle est sa nouvelle coordonnée en {4}?
+4270|{1}, en {2}
+4271|On peut aussi obtenir le graphique de {1} en déplaçant {2} horizontalement
+4272|Un déplacement horizontal garde l'asymptote {1}, mais cette courbe a l'asymptote {2}
+4273|Écris {1} sous la forme {2}. Que vaut {3}?
+4274|{1}, un déplacement de {2} vers la droite
+4275|Un roulement refroidit : {1}, en degrés Celsius. De quelle température s'approche-t-il à long terme?
+4276|La puissance s'approche de {1}, donc {2} s'approche de l'asymptote {3}
+4277|Le tableau correspond à {1}. Que vaut {2}?
+4278|Les différences {1} doublent, donc {2} et {3} donne {4}
+4279|Quelle courbe a une abscisse à l'origine?
+4280|Une courbe coupe l'axe seulement si elle part de l'autre côté de {1} par rapport à sa direction : {2} a une solution
+4281|Quelle est la valeur de l'abscisse à l'origine de {2}?
+4283|L'image dépend de l'asymptote et du signe de {1} : {2}
+4284|L'asymptote est {1}
+4285|La courbe est sous son asymptote
+4286|La courbe s'est déplacée de {1} vers la droite
+4287|L'image est {1}
+4288|La courbe {1} est comprimée horizontalement d'un facteur {2}. Quelle est la nouvelle valeur de {3} en {4}?
+4289|La règle devient {1} et {2}
+4291|La courbe descend sous l'asymptote {1}, donc {2} et {3}
+4292|Un réservoir se remplit : il contient {1} litres après {2} heures. Combien de litres contient-il après {3} heures?
+4293|La courbe {1} passe par l'origine. Que vaut {2}?
+4294|Deux élèves décrivent {1}. Ana dit : « {2} vers la gauche ». Ben dit : « étirement vertical de facteur {3} ». Qui a raison?
+4295|{1}, donc les deux changements donnent le même graphique
+4296|Les deux
+4297|Seulement Ana
+4298|Aucun des deux
+4299|Seulement Ben
+4300|Le point {1} sur {2} se déplace au point marqué {3} sur {4}. Quelle est la coordonnée en {5} de {6}?
+4301|Annule les changements : {1}, et {2} donne {3}
+4302|La valeur d'un camion, en milliers de dollars, est {1}, où {2} est la valeur de récupération. Combien valait le camion neuf, en milliers de dollars?
+4303|Lesquelles ont l'image {1}?
+4304|{1} étirée d'un facteur {2}, réfléchie par rapport à l'axe des {3}, {4} vers le haut :
+4305|L'asymptote de {1}
+4306|{1} a l'asymptote {2} ___
+4307|Lesquelles réfléchissent {1}?
+4308|{1} s'ouvre vers le bas (réflexion)
+4309|L'ajout d'une constante déplace l'asymptote horizontale
+4310|{1} a l'image {2} ___
+4311|Laquelle a l'ordonnée à l'origine {2}?
+4313|{1} est déplacée de :
+4315|{1} vers le bas
+4316|La valeur de l'ordonnée à l'origine de {2}
+4317|{1} est {2} déplacée de :
+4318|{1} a l'asymptote {2}
+4319|{1} se déplace de 5 vers la ___ (gauche/droite)
+4320|{1} se déplace de {2} vers la gauche
+4321|Elle se déplace de {1} vers la droite
+4323|réfléchie par rapport à l'axe des {1}
+4324|déplacée vers le bas
+4325|étirée
+4326|L'asymptote de {1} est :
+4327|L'ordonnée à l'origine de {2} (c'est-à-dire la valeur en {3})
+4328|réfléchie
+4329|{1} décrit :
+4330|2 vers la gauche, 3 vers le haut
+4332|2 vers la gauche, 3 vers le bas
+4333|2 vers le haut, 3 vers la gauche
+4334|{1} a l'ordonnée à l'origine :
+4335|L'asymptote de {1} est {2} ___ 
+4336|Dans {1}, le {2} est :
+4337|un étirement vertical
+4338|un déplacement vers le haut
+4339|un déplacement vers la droite
+4340|une réflexion
+4341|étirement 2, 1 vers la droite, 4 vers le haut
+4342|étirement 2, 1 vers la gauche, 4 vers le haut
+4343|étirement 3, 1 vers la droite
+4344|1 vers la droite, 4 vers le bas
+4346|Lesquelles déplacent {1} vers le haut?
+4347|Lesquelles ont l'asymptote {1}?

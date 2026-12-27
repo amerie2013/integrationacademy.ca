@@ -1,0 +1,530 @@
+1|puissance
+2|valeur
+3|racine cubique
+4|carré
+7|Les lois de base (même base)
+9|<strong>Produit :</strong> {1} — on multiplie les puissances, on <em>additionne</em> les exposants
+10|<strong>Quotient :</strong> {1} — on divise, on <em>soustrait</em> les exposants
+11|<strong>Puissance d'une puissance :</strong> {1} — on <em>multiplie</em> les exposants
+19|{1} : le dénominateur {2} est la racine et le numérateur {3} est la puissance
+20|Explore (1)
+22|Explore (2)
+23|Change la base, la puissance et la racine. Quels choix donnent un nombre entier?
+24|haut
+25|bas
+26|quotient
+27|nombre
+28|facteur
+31|racine
+32|résultat
+33|exposant 4
+36|Exemples
+38|Simplifie {1}
+51|Évalue sans calculatrice : (a) {1}; (b) {2}; (c) {3}
+53|<strong>(a)</strong> D'abord la racine : {1}
+54|<strong>(b)</strong> Négatif {1} inverse : {2}
+57|Simplifie avec des exposants positifs : {1}
+69|Questions d'entraînement
+70|Voir la réponse
+71|{1}. <em>Réponse : {2}.</em>
+73|Évalue {1} sans calculatrice
+74|Évalue {1}
+75|{1}; {2}; {3}. Produit {4}. <em>Réponse : {5}.</em>
+76|Erreurs fréquentes
+81|Oublier l'exposant du coefficient : {1}, pas {2}
+82|Résumé en questions et réponses
+89|additionner
+90|Niveau difficile
+91|Ces problèmes vont plus loin que les exemples : plusieurs étapes, un contexte nouveau ou une raison à expliquer. Essaie chacun avant d'ouvrir la solution
+94|Voir la solution
+107|Pratique : niveau difficile
+108|puissance fractionnaire négative
+109|Évalue {1} sous forme de fraction
+113|trouve l'exposant
+114|Pour quelle valeur de {1} a-t-on {2}?
+116|Le membre de gauche est {1}
+117|{1}, donc {2}
+118|avec une valeur
+119|Si {1}, quelle est la valeur de {2}?
+134|Graphique interactif
+143|Compare {1} et {2}
+173|{1}; {2}. <em>Réponse : {3}.</em>
+186|années
+187|milliers
+198|Racine cubique : {1}
+234|Explore
+238|de 5 vers le haut
+266|Donne l'image de {1}
+269|image {1}
+273|Trouve l'abscisse à l'origine de {2}
+284|Que fait {1}?
+289|{1}, {2} et {3}
+292|Abscisse à l'origine : {2}
+302|trouver a
+305|abscisse à l'origine
+312|Résoudre des équations exponentielles avec une base commune
+313|base 2
+314|base 3
+315|base 5
+318|La méthode
+322|exposants
+324|Résous {1}
+325|La courbe {1} atteint la hauteur {2} à {3}
+326|<strong>Base commune :</strong> {1}, donc {2}
+327|<strong>Égale les exposants :</strong> {1}
+329|Une seule base, puis une équation linéaire
+331|<strong>Égale :</strong> {1}
+333|La droite {1} rencontre {2} à {3}
+334|<strong>Base 2 :</strong> {1}
+335|Une base fractionnaire
+336|Une base inférieure à {1} donne une courbe décroissante, donc la solution est négative
+338|Les deux membres sont égaux à {1}
+339|<strong>Résous :</strong> {1}
+340|{1}. ✓ (Vérification : {2}.)
+353|On factorise : {1}, donc {2} ou {3}
+360|Écris chaque nombre en base {1} : {2}
+361|Additionne les exposants : {1}
+362|Résous : {1}, donc {2}
+399|<strong>Racine cubique :</strong> {1}
+430|{1} devient {2}
+431|résoudre
+435|{1} et {2}
+440|calculatrice
+441|diviser
+467|<strong>Évalue :</strong> {1}
+474|Développe {1}
+505|Si {1} et {2}, que vaut {3}?
+517|dollars
+522|<strong>Divise :</strong> {1}
+534|{1} ans
+549|On développe : {1}
+551|On divise : {1}
+558|après environ {1} ans
+567|heures
+568|mg
+574|Intérêt composé
+579|personnes
+580|année
+581|solde
+582|Croissance d'une population
+585|<strong>Substitue :</strong> {1}
+586|<strong>Évalue :</strong> {1}, donc {2}
+587|environ {1} habitants
+588|Demi-vie
+591|<strong>Modèle :</strong> {1}
+593|Intérêt composé
+596|Temps de doublement
+602|{1} à {2} par an, composé annuellement pendant {3} ans — trouve le montant
+605|Une population {1} — trouve-la après {2} ans
+609|Utiliser {1} au lieu de {2} (croissance) ou de {3} (décroissance)
+620|quantité
+622|trimestriel
+623|mensuelle
+626|Modèle : {1}
+646|valeur actuelle
+650|expression
+653|oui
+654|non
+667|exposant
+671|linéaire
+672|du second degré
+673|du troisième degré
+703|Pour {1}, trouve {2}
+716|On substitue {1} : {2}, donc {3}
+719|Ensuite, {1}
+732|{1} est de degré {2}
+823|zéro
+838|Lire les zéros
+839|Donne les zéros de {1}
+849|Construire à partir des zéros
+879|Comment trouver {1}?
+884|On utilise {1} : {2}
+894|Substitue le point
+898|Zéros : {1}
+952|On factorise : {1}
+981|substituer
+982|regrouper
+1003|{1} : {2}. <em>Réponse : {3}.</em>
+1015|{1} : {2}, donc {3}
+1023|On soustrait : {1}, donc {2}
+1056|Factorise {1}
+1082|Factorise {1} complètement
+1122|<strong>Facteur :</strong> {1}
+1130|Factoriser par groupement
+1134|Le facteur commun d'abord
+1148|la gauche
+1176|base
+1184|Boîte sans couvercle
+1190|Projectile
+1212|{1}. <em>Réponse : {2} s.</em>
+1228|longueur
+1229|largeur
+1250|La hauteur d'une balle est de {1} mètres. Après combien de secondes touche-t-elle le sol?
+1273|<strong>Valeurs :</strong> {1}
+1278|Isole {2} dans {1}
+1325|Quelle expression est égale à {1}?
+1339|arbre
+1343|<strong>Loi des sinus :</strong> {1}
+1362|{1}. Trouve {2}
+1381|L'inconnue d'abord : {1}, donc {2}
+1392|environ {1} m
+1393|périmètre
+1402|une infinité
+1414|<strong>Loi des cosinus :</strong> {1}
+1427|Deux côtés et l'angle entre eux
+1428|<strong>Calcule :</strong> {1}
+1436|Comment trouver un angle?
+1471|tu connais
+1475|loi des sinus
+1479|loi des cosinus
+1491|sinus
+1492|cosinus
+1520|{1}. <em>Réponse : {2} km.</em>
+1578|Un étirement vertical
+1662|Une réflexion
+1663|Décris {1}
+1696|Vérification quand {1} : {2}
+1717|profondeur (m)
+1722|Construire le modèle
+1785|{1}, et {2}
+1824|environ {1}
+1834|{1}. <em>Réponse : {2} m.</em>
+1848|Que représente {1}?
+1859|{1}, donc {2} et {3}
+1866|la direction
+1900|Soustraction
+1921|On additionne l'opposé : {1}
+1925|On additionne : {1} et {2}
+1947|sol
+1961|Bateau et courant
+1981|{1}. <em>Réponse : {2} km/h.</em>
+2034|<strong>Rectangle :</strong> {1}
+2035|<strong>Demi-cercle :</strong> {1}
+2036|{1} unités carrées
+2040|<strong>Le tout moins la partie enlevée :</strong> {1}
+2044|<strong>Formule :</strong> {1}
+2107|tangente
+2169|{1} donne {2}
+2179|aire de la base
+2187|Cylindre
+2190|<strong>Volume :</strong> {1}
+2191|<strong>Aire totale :</strong> {1}
+2195|Prisme à base rectangulaire
+2196|Trouve le volume et l'aire totale d'une boîte de {1}
+2198|Prisme à base triangulaire
+2215|Volume d'un cylindre?
+2218|Aire de la base fois hauteur
+2242|Elle reste la même
+2243|Il double
+2257|<strong>Cylindre :</strong> {1}
+2331|Simplifie {1} avec des exposants positifs
+2332|Des puissances rationnelles à la main
+2336|Évaluation mixte
+2338|exposant −1
+2340|Combiner des bases identiques
+2347|{1} m{2} et {3} m{4}
+2354|Sans calculatrice, place {1}, {2}, {3} et {4} en ordre croissant
+2359|Écris {1} sous forme d'un seul nombre
+2365|Lire le graphique
+2369|Lire les caractéristiques
+2374|Domaine et image
+2376|Deux points
+2383|Évalue {1} avec {2}
+2388|La lumière sous l'eau
+2392|Quand {1} : {2}
+2401|L'équation est {1}
+2431|Étendue de {1}
+2443|À {1} : {2}, donc {3}
+2444|Vérification avec {1} : {2}
+2461|Égaler les exposants et résoudre
+2470|Récrire un membre
+2471|Expression en exposant
+2472|Base fractionnaire
+2474|Base 5
+2475|Solution négative
+2476|Coefficient dans l'exposant
+2477|Puissances dans les deux membres
+2480|On pose l'égalité : {1}
+2508|racine 4e
+2524|Évalue {1} et {2}
+2556|On additionne : {1}
+2558|partie
+2559|total
+2577|Isoler d'abord
+2580|Quand a-t-on {1}?
+2589|On pose {1} : {2}
+2598|Modélise un changement en pourcentage constant avec {1} : croissance {2}, décroissance {3}. La demi-vie utilise {4}; l'intérêt composé est {5}
+2599|Facteur de croissance ou de décroissance {1}
+2600|Modèles de demi-vie et de doublement
+2601|Intérêt composé {1}
+2604|Demi-vie et doublement
+2611|Décroissance jusqu'à la moitié
+2612|{1}; quand en reste-t-il {2}?
+2613|Valeur après croissance
+2615|Compter les demi-vies
+2616|{1} mg, demi-vie de {2} h; quantité après {3} h
+2617|Dépréciation
+2619|Montant avec intérêt
+2622|Échantillon de {1} mg, demi-vie de {2} h — quantité après {3} h?
+2624|\$5000 à {1} par an pendant {2} ans — montant?
+2628|Dose de {1} mg, demi-vie de {2} h — quantité après {3} h?
+2629|\$3000 à {1} par an pendant {2} ans — montant?
+2631|{1} mg
+2632|{1} ans
+2655|{1} dollars
+2666|Évaluer
+2684|Premières différences : {1}
+2685|Deuxièmes différences : {1}
+2693|profit
+2731|pair
+2748|litres
+2770|Trouver {1}
+2778|Trouver {1} à partir d'un point
+2792|On substitue {1} : {2}
+2793|Donc {1} et {2}
+2825|On soustrait : {1}
+2859|Évalue {1} pour {2}
+2910|{1} et {2}; {3}
+2922|Groupement
+2923|Facteur commun
+2957|{1}. Quand touche-t-il le sol?
+2963|Arrivée au sol
+3014|angle
+3036|négatif
+3060|Trouver un angle
+3106|Plus grand angle
+3110|Choisir la loi
+3163|départ
+3164|fin
+3186|{1} unités{2}
+3193|environ {1} m{2}
+3246|À {1} : {2}. À {3} : {4}
+3349|Pour {1}, trouve {2} à {3}
+3367|mois
+3413|haut
+3545|Forme en L (soustraire)
+3547|Rectangle + demi-cercle
+3554|Triangle
+3651|Aire totale
+3653|Apothème
+3665|Petite sphère
+3702|Demi-sphère {1}
+3742|Volume : {1}
+3745|environ {1} kg
+3759|Connaissance et compréhension
+3760|Écris {1} avec un exposant positif
+3761|Énonce la loi pour {1}
+3762|Mise en application
+3763|Si {1}, trouve {2}
+3764|Habiletés de la pensée
+3765|Explique pourquoi {1} pour {2}
+3767|Un élève écrit {1}. Explique l'erreur et donne le développement correct
+3768|Niveau difficile
+3774|développer
+3799|Écris 8, 16 et 32 comme des puissances de 2
+3800|Explique la stratégie de la base commune pour résoudre {1}
+3807|mois
+3820|Explique pourquoi {1} plutôt que {2} pour tout {3} réel
+3838|multiplier
+3839|Donne le facteur de croissance pour une augmentation annuelle de {1}
+3840|Écris un modèle de demi-vie pour 80 mg avec une demi-vie de 6 h
+3841|Énonce la formule de l'intérêt composé
+3842|\$1000 à {1} par an pendant 3 ans — trouve le montant
+3843|Un placement de \$2000 à {1} par an, composé annuellement — trouve sa valeur après 5 ans
+3846|Explique pourquoi la demi-vie ne dépend pas de la quantité de départ
+3847|Explique la différence entre l'intérêt simple et l'intérêt composé sur plusieurs années
+3854|unités
+3855|simple
+3856|composé
+3857|Pour {1} avec {2}, trouve {3}
+3879|taille
+3933|racine carrée
+3958|Énonce la loi des sinus
+4013|image
+4132|Inverse pour obtenir {1}
+4133|Le haut est {1}. Divise : {2}
+4134|Si {1}, que vaut {2}?
+4136|La chaîne montre comment évaluer {1}. Quel nombre va dans la dernière case?
+4139|Isole {1} : {2}
+4140|{1} et {2}, donc {3}
+4141|Lesquels sont égaux à {1}?
+4144|Pour {1}, la valeur de {2} est négative
+4146|Le tableau donne des puissances de la même base. Quelle est la valeur manquante?
+4148|Quelle est la valeur de {1}?
+4149|{1}, donc le quotient est {2}
+4151|Le rectangle a une aire de {1} et une largeur de {2}. Quel est l'exposant de {3} dans sa longueur?
+4152|longueur = ?
+4153|Quelle erreur a-t-on faite dans {1}?
+4155|Il n'y a pas d'erreur
+4156|Il faut additionner les exposants
+4157|{1} devrait être {2}
+4161|Les bandes montrent {1}, {2} et {3}. Quelle est la hauteur de la bande suivante, {4}?
+4162|Chaque demi-pas multiplie par {1} : {2}
+4164|Lesquelles se simplifient en {1}?
+4165|Évalue {1} sous forme décimale
+4166|cube
+4167|non définie
+4168|racine 5e
+4169|On additionne les exposants seulement quand on multiplie des puissances
+4170|Lesquels sont égaux à {1}?
+4171|Dans {1}, le coefficient numérique est ___
+4173|{1}, isoler {2}
+4186|À {1} : {2} et {3}. À {4} : {5} et {6}
+4224|L'ordonnée à l'origine de {2} est :
+4231|augmente
+4242|Pour {1}, lesquels sont vrais?
+4243|ordonnée à l'origine {2}
+4245|Lesquelles passent par {1}?
+4247|{1} est :
+4248|croissance
+4249|constant
+4261|{1} à {2}
+4262|{1} donne {2} et {3}
+4267|Quelle est l'image de {1}?
+4282|Quels énoncés sont vrais pour {1}?
+4290|Quelle équation correspond au graphique?
+4312|L'ordonnée à l'origine de {2}
+4314|haut {1}
+4322|{1} est {2} :
+4331|2 vers la droite, 3 vers le haut
+4345|L'ordonnée à l'origine de {2} :
+4348|Résous {1}. Donne un nombre décimal
+4349|Quelle équation a pour solution {1}?
+4355|{1} n'est pas une puissance de {2}
+4359|L'équation {1} a la solution {2}
+4369|Combien de solutions {1} a-t-il?
+4374|Résous {1} (sous forme décimale)
+4375|Lesquels mènent à une solution de {1}?
+4376|Lesquels sont des puissances de {1}?
+4377|Résous {1} : {2} ___
+4378|aucune solution
+4379|Si {1}, alors {2}
+4380|Pour résoudre {1}, écris les deux comme des puissances de {2}
+4381|Résous {1} (2 décimales)
+4382|Lesquelles écrivent {1} sous forme de puissance?
+4383|Résous {1} : {2} ___ (nombre décimal)
+4398|premières
+4399|deuxièmes
+4416|Lesquels sont vrais?
+4439|somme
+4479|inverse
+4488|additionner {1}
+4495|jours
+4529|Le facteur de croissance pour {1} est ___ (nombre décimal)
+4530|Un modèle de demi-vie utilise la base :
+4531|\$1000 à {1} par an, 3 ans (dollars, 2 décimales)
+4532|Lesquels donnent \$1000{1}?
+4533|{1} mg, demi-vie de 3 h; après 9 h :
+4534|Le facteur d'une décroissance annuelle de {1} est :
+4535|La demi-vie utilise le facteur {1}
+4536|Lesquels sont des facteurs de décroissance?
+4537|Le facteur de décroissance pour {1} est ___ (nombre décimal)
+4538|\$1000 à {1} par an pendant 1 an donnent :
+4539|Une colonie {1} après 5 h {2}
+4540|Lesquels sont des facteurs de croissance?
+4541|Une voiture de \$30000 se déprécie de {1} par an; valeur après 1 an :
+4542|\$1000 à {1} par an pendant 3 ans donnent environ \$1157.63
+4543|Une quantité dont la demi-vie est de 5 h perd la moitié toutes les 5 h
+4544|Un modèle de demi-vie a la base ___ (fraction, comme 1/2)
+4546|{1} mg, demi-vie de 6 h; quantité après 18 h :
+4548|Une décroissance de {1} donne le facteur {2}
+4549|Cela donne {1}
+4550|Formule de l'intérêt composé :
+4551|Dans {1}, une croissance signifie :
+4552|{1} atteint {2} à {3}
+4553|\$2000 à {1} par an, composé annuellement, 5 ans :
+4554|Un facteur de croissance de {1} est ___ (nombre décimal)
+4555|\$5000 à {1} par an, 2 ans (dollars)
+4556|{1} (à l'entier près)
+4557|{1} mg, demi-vie de 4 h; après 12 h :
+4558|\$3000 à {1} par an, 5 ans {2}
+4560|Un modèle de doublement utilise la base :
+4561|\$1000 à {1} par an pendant 1 an (dollars)
+4562|Le facteur d'une croissance annuelle de {1} est :
+4563|{1} après 10 ans {2}
+4564|L'intérêt composé est {1}
+4565|\$500 à {1} par an pendant 1 an (dollars)
+4566|Un taux de croissance de {1} donne le facteur {2}
+4567|{1} mg, demi-vie de 5 h; quantité après 15 h (mg)
+4568|\$1500 à {1} par an, 4 ans {2}
+4569|{1} mg, demi-vie de 8 h; après 24 h, il reste ___ mg
+4622|constant {1}
+4633|Quelle est l'ordonnée à l'origine de {2}?
+4678|bas
+4692|opposé
+4704|les deux
+4705|ni l'une ni l'autre
+4763|Lesquelles ont un zéro en {1}?
+4848|Dans {1}, {2} est :
+4871|{1} et {2} donnent {3} et {4}
+4897|substituer {1}
+4899|{1} toujours
+4933|Quelle est la somme des zéros de {1}?
+4939|Lesquels sont des facteurs de {1}?
+4941|{1} seulement
+4942|aucune
+4949|on ne peut pas le savoir
+4965|{1} donne {2} ou {3}
+4976|Combien de solutions réelles {1} a-t-elle?
+4980|Quelle est la meilleure première étape pour {1}?
+4982|On regroupe : {1}
+4993|Résous {1} :
+4997|{1} donne {2} ___
+5013|jamais
+5055|{1} à {2} :
+5060|max en {1}
+5101|Lesquels sont négatifs?
+5134|angles
+5272|le plus petit côté
+5281|équilatéral
+5298|la loi des sinus
+5299|Pythagore
+5305|obtusangle
+5331|étang
+5353|Pythagore seulement
+5370|deux côtés
+5402|{1} unités²
+5411|deviner
+5519|Décris {1} :
+5529|Étendue de {1} :
+5532|déplacée vers le haut
+5536|2 vers la droite
+5545|verticale
+5549|rectangle
+5613|C'est {1}
+5655|une droite
+5656|une parabole
+5657|exponentiel
+5667|Pour tout nombre {1}, {2}
+5754|{1} (2 décimales)
+5780|somme {1}
+5849|rien
+5929|des essais au hasard
+5931|aire {1}
+5932|utiliser {1}
+5945|soustraire un coin
+5946|additionner des morceaux
+5949|Aire d'un rectangle de {1}
+5952|L'aire d'un triangle est {1}
+5962|rectangle {1}
+5963|triangle {1}
+5964|cercle {1}
+5965|périmètre {1}
+5972|Aire d'un rectangle de {1} :
+6013|Trois quarts d'un cercle : {1}
+6049|le double
+6092|boîte {1}
+6107|cylindre {1}
+6108|cône {1}
+6109|sphère {1}
+6114|volume d'un cylindre
+6115|volume d'une sphère
+6133|Volume d'un prisme de {1}
+6178|total {1}
+6184|la moitié d'une sphère
+6202|demi-sphère {1}
+6221|Lesquels sont des solides composés?
+6222|cylindre + demi-sphère
+6225|un simple cube
+6229|soustraire les trous
+6235|un cube

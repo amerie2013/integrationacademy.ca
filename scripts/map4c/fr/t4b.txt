@@ -1,0 +1,487 @@
+2004|Les ventes étaient de {1} en juin et de {2} en juillet. Dans le graphique 1, l'axe commence à {3}, et dans le graphique 2, il commence à {4}. Combien de fois la bande de juillet est-elle plus haute dans chaque graphique? Quelle est la vraie hausse en pourcentage?
+2005|Graphique 1 : les hauteurs au-dessus de {1} sont {2} et {3}. Le rapport est {4}
+2006|Graphique 2 : le rapport est {1}
+2007|Vraie hausse : {1}
+2008|Le graphique 1 fait passer une hausse d'environ {1} pour un triplement. Les nombres sont exacts, mais l'image trompe
+2009|{1} fois et environ {2} fois; la vraie hausse est d'environ {3}
+2010|échantillon systématique
+2011|Une liste compte {1} noms et il faut un échantillon de {2}. On doit choisir un nom tous les combien de noms?
+2012|Divise la population par l'échantillon
+2013|Commence par un nom au hasard de {1} à {2}, puis prends un nom sur {3}
+2014|estimer la population
+2015|Dans un échantillon aléatoire de {1} élèves, {2} vont à l'école à vélo. Estime combien des {3} élèves de l'école le font
+2016|Utilise le même pourcentage
+2017|taux de réponse
+2018|Un magasin envoie {1} sondages et {2} reviennent. Quel est le taux de réponse, en pourcentage?
+2019|Compare les réponses à tous les sondages
+2020|Les personnes qui ont répondu peuvent être différentes de celles qui n'ont pas répondu
+3572|La population est l'ensemble de tous les individus visés; un échantillon est la partie étudiée. Un bon échantillon est aléatoire, représentatif et assez grand. Un biais fait qu'un échantillon représente mal la population
+3573|Bon échantillon : aléatoire, représentatif, assez grand
+3574|Attention aux biais et aux graphiques trompeurs
+3575|La population est l'ensemble de tous les individus visés; un échantillon est la partie étudiée. Un bon échantillon est aléatoire, représentatif et assez grand
+3576|Biais
+3577|Un biais fait qu'un échantillon représente mal la population — mauvaise base, questions tendancieuses ou non-réponses
+3578|Mauvais usage
+3579|Attention aux très petits échantillons, aux données triées et aux axes tronqués qui exagèrent
+3580|Une école compte {1} élèves; on en interroge {2}. Nomme la population et l'échantillon
+3581|On interroge seulement la classe d'harmonie sur les goûts musicaux de toute l'école. Bon échantillon?
+3582|\emph{Tu es bien d'accord que notre excellente cafétéria devrait fermer plus tard?} Pourquoi est-ce biaisé?
+3583|Un très petit échantillon
+3584|Une annonce affirme \emph{{1} préfèrent la marque X} d'après {2} personnes. Le problème?
+3585|Comment choisirais-tu un échantillon juste pour connaître les préférences de dîner de l'école?
+3586|Nommer les deux
+3587|Une ville compte {1} électeurs; un sondage en interroge {2}. Nomme la population et l'échantillon
+3588|électeurs
+3589|tous les autres
+3590|Vérifier le biais
+3591|On interroge seulement les clients d'un magasin de luxe sur leurs dépenses. Biaisé?
+3592|magasin de luxe
+3593|ville entière
+3594|dollars par visite
+3595|Caractéristique d'un bon échantillon
+3596|Graphique trompeur
+3597|L'axe vertical d'un graphique commence à {1}, donc {2} paraît énorme. Qu'est-ce que c'est?
+3598|On interroge seulement les clients d'un magasin de luxe sur leurs dépenses — biaisé ou non?
+3599|Pourquoi \emph{9 dentistes sur 10} est-il faible si on en a interrogé seulement {1}?
+3600|Dans une école de {1} élèves, on en interroge {2}. Quelle est la taille de l'échantillon?
+3601|Interroger tes amis, est-ce un échantillon aléatoire de l'école?
+3602|Donne une raison de prendre un échantillon au lieu d'interroger tout le monde
+3603|Un sondage demande \emph{Notre nouveau parc n'est-il pas merveilleux?} De quel type de biais s'agit-il?
+3604|Un graphique commence son axe à {1} au lieu de {2}. Quel est le risque?
+3605|Population ou échantillon : tous les électeurs d'une ville?
+3606|Population ou échantillon : les {1} personnes interrogées?
+3607|Pourquoi un pourcentage tiré d'un très petit échantillon peut-il être peu fiable?
+3608|Un sondage auprès de {1} personnes à une partie de hockey montre que {2} appuient un nouvel aréna. Donne deux raisons pour lesquelles ce résultat peut ne pas représenter toute la ville
+3609|population {1}; échantillon {2}
+3610|biaisé (non représentatif)
+3611|aléatoire, représentatif ou assez grand
+3612|l'échantillon est trop petit pour généraliser
+3613|non — les amis ne sont pas choisis au hasard
+3614|le temps, le coût ou les contraintes pratiques
+3615|un biais de réponse (question tendancieuse)
+3616|il peut exagérer de petites différences
+3617|population
+3618|échantillon
+3619|il peut ne pas représenter toute la population
+3620|très petit échantillon ({1}); et les amateurs de hockey ne représentent pas tous les résidents
+3621|Pourquoi le sondage s'est trompé
+3622|Une station de radio invite ses auditeurs à téléphoner : « Faut-il sauver l'aréna? » {1} personnes appellent et {2} disent oui. Lors d'un vote de toute la ville, {3} des {4} électeurs disent oui. Combien de personnes ont dit oui dans chaque cas? Nomme deux sources de biais du sondage
+3623|Sondage : {1} personnes
+3624|Vote : {1} personnes
+3625|Réponse volontaire : seules les personnes qui ont une opinion forte appellent. Celles à qui cela est égal se taisent
+3626|L'échantillon vient d'une seule station : ses auditeurs sont peut-être des amateurs de sport, donc d'autres groupes manquent
+3627|Le mot « sauver » pousse aussi vers oui
+3628|{1} est un grand échantillon, donc la taille n'est pas le problème. Un grand échantillon biaisé reste biaisé
+3629|{1} et {2}; réponse volontaire et auditoire particulier
+3630|sondage
+3631|vote
+3632|pourcentage de oui
+3633|Des images qui trichent
+3634|Une entreprise a doublé ses ventes. Son annonce montre deux boîtes carrées, et la deuxième a un côté deux fois plus long que la première. Combien de fois la deuxième boîte paraît-elle plus grande? Quel côté devrait-elle avoir, si la première a un côté de {1} cm?
+3635|Le premier carré a un côté de {1} cm et une aire de {2} cm{3}
+3636|Le deuxième a un côté de {1} cm et une aire de {2} cm{3} : {4} fois plus grand, pas {5}
+3637|L'œil compare les aires, donc l'image montre quatre fois les ventes
+3638|Pour une aire double, le côté doit vérifier {1}, donc {2} cm
+3639|{1} fois plus grande; le côté devrait être d'environ {2} cm
+3640|l'an dernier
+3641|cette année
+3642|Une ville compte {1} adultes : {2} sont locataires et {3} sont propriétaires. Il faut un échantillon stratifié de {4} adultes. Combien de chaque groupe?
+3643|{1} locataires et {2} propriétaires
+3644|Chaque résultat vient d'un sondage sur un nouveau parc. Récris la question « Appuyez-vous le gaspillage d'argent pour un parc? » pour qu'elle soit juste
+3645|p. ex. « Êtes-vous pour ou contre la construction du nouveau parc? » (mots neutres, les deux côtés nommés)
+3646|Le graphique fait paraître grand un petit changement. Lis les deux valeurs, trouve la vraie hausse en pourcentage et dis comment corriger le graphique
+3647|de {1} à {2} : environ {3}; commencer l'axe à {4}
+3648|Dans un échantillon de {1} ampoules, {2} sont défectueuses. Estime le nombre d'ampoules défectueuses dans une livraison de {3}. Pourquoi le vrai nombre pourrait-il être différent?
+3649|{1}; un autre échantillon donnerait un pourcentage un peu différent
+3650|« La criminalité a augmenté de {1} dans notre village! » L'an dernier, il y a eu {2} vol, et cette année, il y en a eu {3}. Explique le problème
+3651|la base est très petite : un pourcentage de {1} cache que le changement est d'un seul événement
+4197|Distingue une population d'un échantillon
+4198|Définis le biais
+4199|Nomme trois méthodes d'échantillonnage
+4200|Qu'est-ce qui rend une question de sondage « tendancieuse »?
+4201|Explique pourquoi interroger seulement tes amis sur une question scolaire est biaisé
+4202|Un sondage auprès de 50 personnes donne {1} d'appui — énonce la principale faiblesse de la conclusion
+4203|Décris la meilleure méthode pour estimer la taille moyenne des élèves d'une école
+4204|Explique pourquoi la corrélation entre les ventes de crème glacée et les noyades n'implique pas une causalité
+4205|Explique comment un axe des {1} tronqué peut exagérer de petites différences dans un diagramme à bandes
+4206|Explique pourquoi un sondage téléphonique volontaire produit un échantillon biaisé
+4207|Une école compte {1} élèves en 9e année, {2} en 10e année, {3} en 11e année et {4} en 12e année. Conçois un échantillon stratifié de {5} élèves. Explique comment tu choisirais les élèves dans chaque année. Compare ensuite ton plan avec un sondage des {6} premiers élèves qui entrent dans la cafétéria
+4208|Élèves par année
+4209|Une annonce utilise ce graphique et dit « Notre téléphone dure beaucoup plus longtemps! » Lis les valeurs et trouve la vraie différence en pourcentage. Trace un graphique juste des mêmes données. Nomme une autre question que tu poserais sur la façon dont les données ont été recueillies
+4210|L'autonomie de la pile dans une annonce
+4211|année
+4212|le nôtre
+4213|le leur
+6312|On prend un échantillon stratifié de {1} parmi {2} élèves. Combien devraient venir d'une année de {3} élèves?
+6313|Une liste de {1} noms demande un échantillon systématique de {2}. On choisit un nom tous les combien de noms?
+6314|Dans un échantillon aléatoire de {1} électeurs, {2} appuient un plan. À combien des {3} électeurs cela correspond-il?
+6315|Dans le graphique, combien de fois la bande B est-elle plus haute que la bande A?
+6316|Au-dessus du début de l'axe, les hauteurs sont {1} et {2} : {3}
+6317|On remet un sondage sur une nouvelle piscine seulement aux membres d'un club de natation. C'est un exemple
+6318|Les nageurs sont beaucoup plus susceptibles que les autres de vouloir une piscine
+6319|d'échantillon qui ne représente pas la population
+6320|de recensement
+6321|d'échantillon aléatoire simple
+6322|d'échantillon stratifié
+6323|On envoie un sondage à {1} personnes, et {2} n'ont pas à être comptées parce que l'adresse était mauvaise. {3} répondent. Quel est le taux de réponse, en pourcentage?
+6324|Lesquels sont des problèmes de la question « À quelle fréquence fais-tu de l'exercice : chaque jour ou jamais? »?
+6325|Il manque des choix comme chaque semaine ou chaque mois
+6326|Il manque des choix importants
+6327|Elle force beaucoup de gens à donner une mauvaise réponse
+6328|Elle est trop longue
+6329|Les résultats ne peuvent pas montrer les gens qui font de l'exercice chaque semaine
+6330|Les bandes montrent l'échantillon de chaque région. Les régions ont la même population. Combien de personnes faut-il ajouter à la région C pour équilibrer l'échantillon?
+6331|Les régions A et B en ont {1} chacune, et {2}
+6332|Un échantillon de {1} volontaires est toujours meilleur qu'un échantillon aléatoire de {2} personnes
+6333|Une grande taille n'enlève pas le biais d'un échantillon volontaire
+6334|L'axe d'un graphique commence à {1}. Deux bandes montrent {2} et {3}. Le vrai rapport est d'environ {4}. Quel rapport les hauteurs des bandes montrent-elles?
+6335|Quelle méthode donne la même chance à chaque élève d'une école?
+6336|Seule la méthode du tirage utilise la liste complète et le hasard
+6337|Interroger tout le monde à l'arrêt d'autobus
+6338|Publier un sondage en ligne
+6339|Tirer des numéros d'élève au hasard dans la liste complète
+6340|Interroger la première classe qui arrive
+6341|Des biologistes marquent {1} poissons et les relâchent. Plus tard, ils attrapent {2} poissons, dont {3} sont marqués. Estime le nombre de poissons dans le lac
+6342|{1} personnes ont essayé un produit, et {2} l'ont aimé. Lors d'un deuxième test, {3} personnes l'ont essayé, et {4} l'ont aimé. Quel pourcentage de toutes ces personnes l'a aimé?
+6343|Qu'est-ce qui est trompeur dans ce graphique?
+6344|L'axe commence à {1}, donc {2} et {3} paraissent très différents
+6345|Il y a trop de bandes
+6346|Les étiquettes manquent
+6347|Les bandes ont des largeurs différentes
+6348|L'axe ne commence pas à {1}
+6349|Un échantillon aléatoire de {1} a une erreur d'environ {2}. Le résultat est {3}. Quel est le plus petit pourcentage de la population encore raisonnable?
+6350|On multiplie le côté d'une image carrée par {1} pour montrer un changement. Par quel facteur son aire est-elle multipliée?
+6351|Quels énoncés décrivent un recensement?
+6352|Interroger tout le monde coûte plus cher qu'interroger un échantillon
+6353|On interroge toute la population
+6354|Il n'a pas d'erreur d'échantillonnage
+6355|Il coûte en général moins cher qu'un échantillon
+6356|Il peut prendre beaucoup de temps
+6357|Les personnes qui ont abandonné un régime ne sont pas comptées dans le rapport « {1} de nos clients ont perdu du poids ». Quel est le principal problème?
+6358|Seules les personnes qui sont restées sont comptées, donc le résultat paraît meilleur qu'il ne l'est
+6359|L'échantillon est stratifié
+6360|Il manque les personnes pour qui cela a échoué
+6361|La question est tendancieuse
+6362|Le pourcentage est trop petit
+6363|Le diagramme circulaire montre un échantillon de {1} personnes. Combien ont {2} ans ou plus?
+6364|Une entreprise dit que {1} dentistes sur {2} préfèrent sa marque. Elle a interrogé {3} dentistes. Si un dentiste de plus dit non, quel pourcentage préfère la marque, au pour cent près?
+6365|{1} sur {2} font {3}
+6366|Un échantillon de {1} sur {2} : pourcentage échantillonné
+6367|Pour réduire le biais, un échantillon devrait être :
+6368|représentatif et aléatoire
+6369|petit
+6370|choisi par le chercheur
+6371|formé de volontaires
+6372|Un échantillon aléatoire ne donne à certaines personnes aucune chance d'être choisies
+6373|Tout le monde a une chance égale
+6374|Lesquels introduisent un biais?
+6375|des questions tendancieuses
+6376|la réponse volontaire
+6377|de très petits échantillons
+6378|la sélection aléatoire
+6379|Une erreur systématique qui favorise un résultat est un ___
+6380|biais
+6381|Sources de biais :
+6382|des échantillons non représentatifs
+6383|On interroge {1} personnes sur {2} : pourcentage échantillonné
+6384|Des graphiques trompeurs peuvent :
+6385|tronquer l'axe
+6386|utiliser des échelles inégales
+6387|déformer les aires
+6388|commencer l'axe à zéro
+6389|Choisir un élément sur {1} est un échantillonnage ___
+6390|systématique
+6391|Une question qui pousse vers une réponse est une question ___
+6392|tendancieuse
+6393|biaisée
+6394|Diviser une école par année, puis prendre un échantillon dans chacune, est :
+6395|un échantillonnage stratifié
+6396|un échantillonnage systématique
+6397|un échantillonnage de commodité
+6398|Le groupe entier à l'étude est la ___
+6399|Un sondage en ligne où les gens choisissent de participer est :
+6400|à réponse volontaire (biaisé)
+6401|aléatoire
+6402|stratifié
+6403|Stratifié : {1} élèves dans des années de {2}; échantillon de {3} au total, par année
+6404|Un recensement interroge :
+6405|toute la population
+6406|un échantillon
+6407|personne
+6408|des volontaires seulement
+6409|Un échantillon est :
+6410|un sous-ensemble de la population
+6411|le groupe entier
+6412|une moyenne
+6413|un biais
+6414|Un recensement interroge toute la population
+6415|Une personne sur {1} parmi {2} personnes : taille de l'échantillon
+6416|Les échantillons à réponse volontaire sont souvent biaisés
+6417|Un biais est une erreur systématique qui fausse les résultats
+6418|Interroger seulement tes amis sur une question scolaire est :
+6419|un échantillon biaisé (non représentatif)
+6420|« Tu es bien d'accord que la cafétéria est affreuse? » est :
+6421|un échantillon aléatoire
+6422|un recensement
+6423|Types d'échantillonnage :
+6424|aléatoire simple
+6425|biaisé exprès
+6426|Échantillon stratifié de {1} réparti également entre {2} strates : chaque strate
+6427|Un biais est :
+6428|une erreur systématique qui favorise un résultat
+6429|une erreur aléatoire
+6430|un grand échantillon
+6431|une méthode juste
+6432|Un axe tronqué rend toujours un graphique plus honnête
+6433|Il peut exagérer les différences
+6434|On utilise l'échantillonnage parce qu'un recensement est souvent :
+6435|coûteux ou peu pratique
+6436|toujours obligatoire
+6437|Un graphique avec un axe des {1} tronqué (qui ne commence pas à zéro) peut :
+6438|exagérer les différences
+6439|montrer exactement la vérité
+6440|réduire le biais
+6441|ajouter des données
+6442|Un échantillon est un sous-ensemble d'une population
+6443|Une question tendancieuse peut biaiser les résultats d'un sondage
+6444|Une bonne question de sondage est :
+6445|claire
+6446|neutre
+6447|non biaisée
+6448|Un échantillon biaisé mène à :
+6449|des conclusions trompeuses
+6450|des résultats parfaits
+6451|aucune donnée
+6452|L'échantillonnage stratifié divise d'abord la population en groupes
+6453|Une population de {1}, un échantillon de {2} : fraction d'échantillonnage en pourcentage
+6454|Interroger les clients d'un seul magasin au sujet de tous les citoyens est :
+6455|un échantillonnage de commodité (biaisé)
+6456|Choisir un nom sur {1} dans une liste est :
+6457|Une population est :
+6458|le groupe entier visé
+6459|un petit sous-ensemble
+6460|une seule personne
+6461|Une école de {1} élèves; un élève sur {2} : taille de l'échantillon
+6462|Un échantillon aléatoire donne à tout le monde :
+6463|une chance égale
+6464|aucune chance
+6465|un sondage
+6466|Une classe de {1}; un échantillon de {2} : la taille de l'échantillon
+2021|Données à deux variables et nuages de points
+2022|indépendante
+2023|dépendante
+2024|✴️ Données à deux variables et nuages de points
+2025|<strong>Aperçu.</strong> Quand chaque élément a <em>deux</em> mesures — taille et pointure, heures d'étude et note au test — un <strong>nuage de points</strong> montre si les deux sont liées. Dans cette leçon, tu représentes des paires de données, tu nommes les variables indépendante et dépendante, et tu décris la tendance
+2026|Représenter des paires de données
+2027|Chaque donnée est un couple {1}. La <strong>variable indépendante</strong> (la cause ou l'entrée) va sur l'axe horizontal; la <strong>variable dépendante</strong> (l'effet ou la sortie) va sur l'axe vertical
+2028|Avance jusqu'à la valeur indépendante, puis monte jusqu'à la valeur dépendante
+2029|Lire la tendance
+2030|Regarde le nuage de points : la tendance est-elle <strong>à la hausse</strong> (quand {1} augmente, {2} augmente), <strong>à la baisse</strong>, ou n'y a-t-il <strong>aucune tendance</strong>? Un nuage serré, presque en ligne, montre une relation forte; un nuage dispersé, une relation faible
+2031|Relation positive, négative et aucune relation
+2032|Déplace les points. Quand la tendance est-elle forte, et quand disparaît-elle?
+2033|Regarde une variable à la fois. Un nuage de points ajoute la deuxième variable
+2034|heures d'étude
+2035|influence
+2036|note au test
+2037|pile (%)
+2038|pointure
+2039|note
+2042|Choisir les axes
+2043|Tu étudies comment les <em>heures d'étude</em> influencent une <em>note au test</em>. Laquelle est indépendante et laquelle est dépendante?
+2044|L'entrée va sur l'axe horizontal
+2045|<strong>Indépendante (horizontal) :</strong> heures d'étude — l'entrée
+2046|<strong>Dépendante (vertical) :</strong> note au test — le résultat
+2047|les heures sur l'axe des {1}, la note sur l'axe des {2}
+2048|Une tendance à la hausse
+2049|Les points {1} représentent des données étude–note. Décris la tendance
+2050|Les points montent de gauche à droite
+2051|<strong>Tendance :</strong> quand les heures augmentent, la note augmente régulièrement
+2052|une tendance à la hausse (positive)
+2053|Une tendance à la baisse
+2054|Les points {1} montrent la pile d'un téléphone selon les heures d'utilisation. Décris la tendance
+2055|Les points descendent de gauche à droite
+2056|<strong>Tendance :</strong> quand les heures d'utilisation augmentent, le pourcentage de la pile diminue
+2057|une tendance à la baisse (négative)
+2058|Aucune tendance
+2059|La pointure et la note en maths donnent un nuage dispersé sans tendance. Qu'est-ce que cela signifie?
+2060|Aucune direction
+2061|<strong>Pas de tendance :</strong> les points ne montent pas et ne descendent pas ensemble
+2062|aucune relation entre la pointure et la note en maths
+2063|Lire un point
+2064|Dans un nuage de points taille–masse, un point est à {1}. Interprète-le
+2065|Le premier nombre à l'horizontale, le deuxième à la verticale
+2066|<strong>Lis le couple :</strong> une personne de {1} cm a une masse de {2} kg
+2067|ce point représente une personne de {1} cm et de {2} kg
+2068|La température influence les ventes de crème glacée. Quelle variable est indépendante?
+2069|La température (l'entrée). <em>Réponse : la température.</em>
+2070|Points {1} — décris la tendance
+2071|Hausse régulière. <em>Réponse : tendance positive (à la hausse).</em>
+2072|Baisse régulière. <em>Réponse : tendance négative (à la baisse).</em>
+2073|Sur quel axe va la variable dépendante?
+2074|L'axe vertical. <em>Réponse : vertical ({1}).</em>
+2075|Un nuage de points des heures d'étude et des notes est serré autour d'une droite qui monte pour une classe, mais très dispersé pour une autre. Qu'est-ce qui diffère dans la relation?
+2076|Le premier montre une forte relation positive; le deuxième est faible (plus de variabilité). <em>Réponse : la force de la relation.</em>
+2077|Placer la variable dépendante sur l'axe horizontal
+2078|Relier les points d'un nuage par une ligne — un nuage montre des points séparés
+2079|Affirmer une relation à partir d'un nuage sans forme
+2080|Lire les coordonnées d'un point dans le mauvais ordre
+2081|Que montre un nuage de points?
+2082|Si deux variables sont liées, d'après la forme du nuage
+2083|Où va chaque variable?
+2084|L'indépendante sur l'axe horizontal, la dépendante sur l'axe vertical
+2085|Que signifie un nuage sans forme?
+2086|Aucune relation entre les deux variables
+2087|âge
+2088|entraînement (h)
+2090|Un point est-il faux?
+2091|Une infirmière représente l'âge et la taille de huit enfants : {1}, {2}, {3}, {4}, {5}, {6}, {7}, {8}. Décris la tendance. Quel point est une valeur aberrante? Quelle taille conviendrait à la tendance? Que devrait faire l'infirmière?
+2092|Les points montent de gauche à droite et restent proches les uns des autres : une forte tendance positive
+2093|Le point {1} est loin au-dessous des autres. Un enfant de {2} ans serait plus petit qu'un enfant de {3} ans
+2094|Les points voisins sont {1} et {2}. Le milieu est {3} cm
+2095|La valeur est peut-être une erreur ({1} écrit {2}, par exemple), ou l'enfant est vraiment petit. L'infirmière devrait mesurer de nouveau avant d'enlever le point
+2096|forte et positive; {1} est une valeur aberrante; environ {2} cm conviendrait
+2097|Deux groupes dans un même graphique
+2098|Le graphique montre le temps d'entraînement et le temps de course de {1} juniors (bleu) et de {2} seniors (vert). Ensemble, les points ne montrent presque aucune tendance. Que se passe-t-il dans chaque groupe? Quelle est la leçon?
+2099|Regarde seulement les points bleus : quand l'entraînement augmente, le temps de course diminue. Négative
+2100|Regarde seulement les points verts : ils descendent aussi. Négative
+2101|Les seniors s'entraînent plus, mais courent aussi une course plus longue, donc leurs temps sont plus élevés. Cela cache la tendance quand on mélange les groupes
+2102|Leçon : avant de dire « aucune relation », vérifie si les données viennent de groupes différents
+2103|chaque groupe montre une tendance négative qui disparaît quand on les mélange
+2104|variation moyenne
+2105|Une plante mesure {1} cm le jour {2} et {3} cm le jour {4}. De combien de centimètres grandit-elle par jour en moyenne?
+2106|La variation de y divisée par la variation de x
+2107|lire entre des points
+2108|Deux points d'une tendance serrée sont {1} et {2}. Estime {3} pour {4}
+2109|La tendance monte de 12 unités sur 4
+2110|Par unité : {1}
+2111|type de tendance
+2112|On représente la vitesse d'une voiture et le temps qu'il lui faut pour {1} km. Quelle est la tendance?
+2113|négative et courbe
+2114|négative et en ligne droite
+2115|positive et courbe
+2116|aucune tendance
+2117|Compare 50 km/h, 100 km/h et 200 km/h
+2118|Temps : {1} h, {2} h et {3} h
+2119|Plus vite signifie moins de temps, mais la baisse n'est pas constante : les points suivent une courbe
+3652|Un nuage de points représente des paires de données {1} : la variable indépendante (entrée) sur l'axe horizontal, la variable dépendante (sortie) sur l'axe vertical. La forme du nuage montre si les deux sont liées
+3653|Indépendante sur {1}, dépendante sur {2}
+3654|À la hausse, à la baisse ou aucune tendance
+3655|Montrer des points séparés, pas une ligne
+3656|Paires de données
+3657|Un nuage de points représente des couples {1}; la variable indépendante va sur l'axe horizontal, la dépendante sur l'axe vertical
+3658|Lire le nuage
+3659|Un nuage qui monte est positif, un nuage qui descend est négatif, un nuage sans forme n'a aucune tendance
+3660|Des points, pas des lignes
+3661|Un nuage de points montre des points séparés — ne les relie pas
+3662|Les heures d'étude influencent la note au test. Laquelle est indépendante?
+3663|Tendance à la hausse
+3664|{1} (heures et note). Décris la tendance
+3665|Tendance à la baisse
+3666|{1} (heures d'utilisation et pile). Décris-la
+3667|La pointure et la note en maths donnent un nuage dispersé. Qu'est-ce que cela signifie?
+3668|Dans un graphique taille–masse, un point est {1}. Interprète-le
+3669|Cause et effet
+3670|La température influence les ventes de crème glacée. Quelle variable est dépendante?
+3671|Tendance positive
+3672|{1}. Décris la tendance
+3673|Tendance négative
+3674|Force
+3675|Deux nuages étude–note : l'un serré autour d'une droite, l'autre très dispersé. Qu'est-ce qui diffère?
+3676|{1} — décris la tendance
+3677|Où va la variable dépendante?
+3678|Quelle relation montre un nuage de points sans forme?
+3679|Faut-il relier les points d'un nuage par une ligne?
+3680|Les heures d'exercice et la fréquence cardiaque au repos ont une tendance à la baisse. Quel type de tendance est-ce?
+3681|Dans un graphique, un point est {1}. Si {2} est l'âge et {3} est la taille (po), interprète-le
+3682|Dans « la pluie influence le rendement des cultures », quelle est la variable dépendante?
+3683|{1} — tendance positive ou négative?
+3684|Un nuage serré, presque en ligne, montre-t-il une relation forte ou faible?
+3685|Sur quel axe est la variable indépendante?
+3686|Un nuage de points des heures d'étude et des notes est serré autour d'une droite qui monte pour une classe, mais dispersé pour une autre. Qu'est-ce qui diffère dans la relation?
+3687|positive (à la hausse)
+3688|négative (à la baisse)
+3689|l'axe vertical ({1})
+3690|aucune relation
+3691|non — on montre des points séparés
+3693|une personne de {1} ans qui mesure {2} po
+3694|le rendement des cultures
+3696|forte
+3697|l'axe horizontal ({1})
+3698|la force — l'une est forte, l'autre faible
+3699|Construire un nuage de points
+3700|Une ferme note la pluie (cm) et le rendement des cultures (tonnes) : {1}, {2}, {3}, {4}, {5}, {6}. Choisis les axes et les échelles, représente les données et décris la tendance. De combien environ le rendement augmente-t-il pour chaque centimètre de pluie?
+3701|La pluie influence les cultures, donc la pluie est indépendante (axe horizontal) et le rendement est dépendant (axe vertical)
+3702|Échelles : {1} de {2} à {3} par {4}. {5} de {6} à {7} par {8}, pour que tous les points entrent et utilisent l'espace
+3703|Les points montent de gauche à droite et restent proches d'une droite : une forte tendance positive
+3704|Du premier au dernier point : {1} tonne par centimètre
+3705|Vérification avec deux points du milieu : {1}, une valeur semblable
+3706|forte et positive; environ {1} tonne pour chaque centimètre
+3707|pluie (cm)
+3708|rendement (t)
+3709|Lire un graphique entier
+3710|Le nuage de points montre le nombre de travailleurs et les jours nécessaires pour peindre une école. Décris la tendance. Chaque travailleur de plus fait-il gagner le même temps? Utilise les points pour trouver le nombre de jours-personnes, et prédis le temps pour {1} travailleurs
+3711|Les points descendent de gauche à droite : une tendance négative. Plus de travailleurs demandent moins de jours
+3712|De {1} à {2} travailleurs, le temps baisse de {3} jours, mais de {4} à {5} travailleurs, il baisse de seulement {6} jours. Le gain diminue : la tendance est courbe
+3713|Multiplie les coordonnées : {1}, {2}, {3}, {4}, {5} jours-personnes
+3714|Pour {1} travailleurs : {2} jours
+3715|{1} est entre les valeurs pour {2} travailleurs ({3} jours) et {4} travailleurs ({5} jours)
+3716|négative et courbe; {1} jours-personnes; {2} jours
+3717|travailleurs
+3719|Pour chaque paire, nomme la variable indépendante et prédis la tendance : a) vitesse d'une voiture et carburant consommé par km à haute vitesse; b) altitude et température de l'air; c) numéro de maison et taille de la famille
+3720|a) vitesse, positive; b) altitude, négative; c) aucune relation
+3721|Regarde le graphique. Combien d'élèves ont étudié plus de {1} heures? Quel point ne convient pas, et qu'est-ce qui pourrait l'expliquer?
+3722|{1} élèves; {2} : une maladie, un manque de sommeil ou une erreur de saisie
+3723|Un élève relie les points d'un nuage de gauche à droite avec des segments. Pourquoi est-ce une erreur?
+3724|les segments suggèrent des valeurs entre les points; chaque point est une observation séparée
+3725|Change les deux échelles : {1} des mètres aux centimètres et {2} des heures aux minutes. Qu'arrive-t-il à la direction et à la force de la tendance?
+3726|rien ne change : seulement les nombres sur les axes
+3727|Invente cinq données qui montrent une faible tendance positive avec une valeur aberrante. Explique ton choix
+3728|p. ex. {1} : une montée peu serrée, et {2} est loin au-dessous
+4214|Sur quel axe va la variable indépendante?
+4215|Qu'indique une tendance à la hausse?
+4216|Définis une valeur aberrante dans un nuage de points
+4217|Une droite de tendance est {1} — prédis {2} quand {3}
+4218|Classe la relation (âge d'une voiture, valeur de la voiture) et justifie
+4219|Explique pourquoi il est risqué d'extrapoler loin des données
+4220|Explique la différence entre l'interpolation et l'extrapolation avec un exemple
+4221|Explique pourquoi une forte corrélation ne prouve pas qu'une variable cause l'autre
+4222|Le nuage de points montre l'âge de camions d'occasion et leur prix. Décris la direction et la force. Trouve la baisse moyenne de prix par an entre le premier et le dernier point. Un camion ne convient pas : nomme-le et donne deux raisons qui pourraient l'expliquer
+4223|Âge et prix de camions
+4224|Recueille au moins dix paires de données sur quelque chose que tu peux mesurer (par exemple la longueur de la main et la taille). Choisis les axes, fais le graphique et décris la tendance. Compare ton graphique aux deux de l'image : le tien ressemble-t-il plus à celui de gauche ou à celui de droite? Explique ce que signifie « forte »
+4225|Forte et faible
+4226|âge (années)
+6467|Des points sur une droite serrée comprennent {1} et {2}. Quelle est la variation moyenne de {3} pour chaque unité de {4}?
+6468|Quelle est la meilleure description de cette tendance?
+6469|Les points descendent et restent proches d'une droite
+6470|faible et négative
+6471|Combien de points du graphique ont {1}?
+6472|Les points {1}, {2} et {3} sont au-dessus de {4}
+6473|Quelle paire a le plus probablement une relation négative?
+6474|Quand le prix monte, on vend en général moins d'articles
+6475|la taille et la longueur du bras
+6476|la distance et la durée du trajet
+6477|la pointure et le mois de naissance
+6478|le prix d'un article et le nombre vendu
+6479|Une tendance monte régulièrement de {1} à {2}. Estime {3} pour {4}
+6480|Le milieu des deux points : {1}
+6481|Si tous les points sont sur une droite horizontale, les deux variables ont une forte relation positive
+6482|{1} ne change pas quand {2} change, donc il n'y a aucune relation
+6483|Cinq élèves ont (absences, note) : {1}, {2}, {3}, {4}, {5}. Combien de points perd-on en moyenne par absence, du premier au dernier point?
+6484|Quelle valeur de {1} correspond à la valeur aberrante?
+6485|Le point {1} est loin au-dessus des autres
+6486|Quels énoncés sur un nuage de points sont vrais?
+6487|Les deux axes montrent des nombres
+6488|Chaque point montre deux mesures
+6489|En général, on ne relie pas les points
+6490|Il peut montrer une valeur aberrante
+6491|Il a besoin de catégories sur les deux axes
+6492|La moyenne des valeurs de {1} de {2}, {3}, {4}, {5} est {6}. Quelle est la moyenne des valeurs de {7}?
+6493|Un graphique de la publicité et des ventes est serré et monte. Un graphique de la pluie et des ventes est un nuage sans forme. Quelle variable aide le plus à prédire les ventes?
+6494|Une tendance forte donne de meilleures prédictions
+6495|la pluie
+6496|les deux également
+6497|la publicité
+6498|Un graphique a {1} de {2} à {3} en {4} pas égaux. Quelle est la valeur d'un pas?
+6499|Les deux graphiques utilisent les mêmes échelles. Dans combien d'entre eux la relation est-elle positive?
+6500|Les deux montent de gauche à droite; le deuxième est seulement plus faible
+6501|Une bougie mesure {1} cm au départ et {2} cm après {3} h. Combien de centimètres perd-elle par heure?

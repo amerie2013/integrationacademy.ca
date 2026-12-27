@@ -1,0 +1,650 @@
+1791|Introduction aux vecteurs
+1792|5 N vers l'est
+1793|➡️ Introduction aux vecteurs
+1794|<strong>Aperçu.</strong> Un <strong>vecteur</strong> a à la fois une <strong>norme</strong> (grandeur) et une <strong>orientation</strong> — la vitesse vectorielle, la force et le déplacement sont des vecteurs, tandis que la vitesse scalaire, la masse et la distance sont des <strong>scalaires</strong> (grandeur seulement). Cette leçon présente le vocabulaire et les outils pour trouver la norme et l'orientation d'un vecteur
+1795|Vecteurs et scalaires
+1796|Un <strong>scalaire</strong> est un simple nombre (avec des unités). Un <strong>vecteur</strong> pointe aussi quelque part; on le dessine comme une flèche dont la longueur est la norme, noté {1}, de norme {2}
+1797|Une flèche montre les deux choses : sa longueur est la norme, et elle pointe selon l'orientation
+1798|Égaux, opposés, parallèles
+1799|Deux vecteurs sont <strong>égaux</strong> s'ils ont la même norme et la même orientation (la position n'a pas d'importance). {1} a la même norme, mais le sens contraire. Des vecteurs <strong>parallèles</strong> pointent dans le même sens ou en sens contraire
+1800|Des vecteurs égaux, un vecteur opposé et un vecteur parallèle
+1801|Tourne et étire le vecteur, puis déplace-le. Le déplacer ne change pas le vecteur
+1802|Observe les deux composantes quand l'angle augmente. Quand sont-elles égales?
+1803|60 km/h vers le nord
+1804|10 N vers le bas
+1805|Scalaire ou vecteur?
+1806|Classe : (a) une vitesse de {1} km/h; (b) une vitesse de {2} km/h vers le nord; (c) une masse de {3} kg; (d) une force de {4} N vers le bas
+1807|Une vitesse orientée et une force demandent une flèche. Une vitesse sans direction et une masse ne sont que des nombres
+1808|<strong>(a)</strong> scalaire (aucune orientation). <strong>(b)</strong> vecteur
+1809|<strong>(c)</strong> scalaire. <strong>(d)</strong> vecteur
+1810|scalaire, vecteur, scalaire, vecteur
+1811|Norme et orientation
+1812|Décris le vecteur « {1} unités à {2} au-dessus de l'horizontale »
+1813|Longueur {1}, tourné de {2} vers le haut à partir de l'horizontale
+1814|<strong>Norme :</strong> {1}. <strong>Orientation :</strong> {2} au-dessus de l'horizontale
+1815|{1}, orientation {2}
+1816|Norme d'un déplacement
+1817|Une randonneuse marche {1} km vers l'est, puis {2} km vers le nord. Trouve la norme de son déplacement
+1818|Le chemin direct est l'hypoténuse
+1819|<strong>Trajets perpendiculaires → Pythagore :</strong> {1}
+1820|L'orientation par un azimut
+1821|Pour ce déplacement ({1} km E, {2} km N), trouve l'orientation sous la forme d'un angle vers l'est à partir du nord
+1822|L'angle se mesure du nord vers l'est
+1823|<strong>Angle vers l'est à partir du nord :</strong> {1}
+1825|Égal et opposé
+1826|{1} mesure {2} unités vers l'est. Décris {3} et {4}
+1827|Même longueur chaque fois; seul {1} est retourné
+1828|<strong>{1} :</strong> {2} unités vers l'est (même norme et même orientation)
+1829|<strong>{1} :</strong> {2} unités vers l'ouest (même norme, sens contraire)
+1830|le vecteur égal pointe vers l'est; l'opposé pointe vers l'ouest
+1831|Une « température de {1} » est-elle un scalaire ou un vecteur?
+1832|scalaire
+1833|Norme d'un déplacement de {1} m vers l'est et de {2} m vers le nord?
+1835|Orientation (vers l'est à partir du nord) pour {1} m E, {2} m N?
+1836|Décris {1} si {2} mesure {3} unités vers le nord
+1837|{1} unités vers le sud
+1838|Un avion vole {1} km vers l'est et {2} km vers le sud. Trouve sa distance du départ et l'orientation (vers le sud à partir de l'est)
+1839|{1}; {2}. <em>Réponse : {3} km, {4}.</em>
+1840|Traiter une vitesse scalaire ou une distance comme un vecteur, ou oublier l'orientation dans une réponse vectorielle
+1841|Confondre la position d'un vecteur avec le vecteur lui-même — des vecteurs égaux peuvent partir de n'importe où
+1842|Se tromper de direction de référence (à partir du nord ou à partir de l'est)
+1843|Oublier que le signe négatif inverse le sens, pas seulement le signe
+1844|Scalaire ou vecteur?
+1845|Un scalaire a seulement une grandeur; un vecteur a une norme et une orientation
+1846|Comment trouver la norme d'un déplacement?
+1847|Avec Pythagore sur les composantes perpendiculaires
+1849|Même norme, sens contraire
+1850|D'un azimut aux composantes
+1851|Un drone vole {1} km selon un azimut de {2}. À quelle distance vers l'est et vers le nord de son départ est-il?
+1852|Un azimut se mesure dans le sens horaire à partir du nord, donc l'angle à partir de l'est est {1}
+1853|Est : {1} km
+1854|Nord : {1} km
+1855|Le signe négatif signifie {1} km vers le sud
+1856|{1} km vers l'est et {2} km vers le sud
+1857|Il manque une composante
+1858|Le vecteur {1} a la norme {2} et pointe dans le quadrant III. Trouve {3}, l'angle d'orientation et le vecteur unitaire de {4}
+1860|Dans le quadrant III, les deux composantes sont négatives : {1}
+1861|Orientation : {1}
+1862|Vecteur unitaire : {1}. Vérifie : {2}
+1863|l'autre composante
+1864|Un vecteur a la norme {1}, sa composante en {2} est {3}, et il pointe vers le haut. Quelle est sa composante en {4}?
+1865|Utilise le théorème de Pythagore
+1867|Quel est l'angle d'orientation de {1}, en degrés à partir de l'axe des {2} positif?
+1868|Quel quadrant?
+1869|Angle de référence {1}, quadrant III : {2}
+1870|vecteur unitaire, sens contraire
+1871|Quel est le vecteur unitaire de sens contraire à {1}?
+1872|Divise par la norme, puis change les deux signes
+1873|Vecteur unitaire {1}; l'opposé change les deux signes
+3375|Vecteurs et géométrie
+3376|Un vecteur a une \emph{norme} et une \emph{orientation}. À partir des composantes {1} : la norme est {2} et l'orientation est l'angle avec l'axe des {3} positif. À partir d'une norme {4} à un angle {5} : les composantes sont {6}
+3377|Norme {1}
+3378|Composantes {1}
+3379|Le vecteur opposé change le signe des deux composantes; un vecteur unitaire a la norme {1}
+3380|Grandeur et orientation
+3381|Un \textbf{vecteur} a à la fois une norme et une orientation, contrairement à un simple nombre (un scalaire). Le déplacement, la vitesse et la force sont tous des vecteurs
+3382|Norme et composantes
+3383|À partir des composantes {1}, la norme est {2}; à partir d'une norme {3} à un angle {4}, les composantes sont {5}
+3384|Orientation et vecteurs unitaires
+3385|L'orientation est l'angle avec l'axe des {1} positif, et diviser un vecteur par sa norme donne un \textbf{vecteur unitaire} qui ne garde que l'orientation
+3386|Trouve la norme et l'orientation de {1}
+3387|Un parent de 3-4-5
+3388|Décomposer en composantes
+3389|Un vecteur a la norme {1} à {2}. Trouve ses composantes
+3390|Une norme plus grande
+3391|Composantes de la norme {1} à {2}?
+3392|Vecteur opposé
+3393|Écris l'opposé de {1} et sa norme
+3394|Multiple scalaire
+3395|Trouve {1} et sa norme
+3396|Vecteur unitaire
+3397|Trouve le vecteur unitaire de même orientation que {1}
+3398|Une autre norme
+3399|Orientation dans QII
+3400|Trouve l'orientation de {1}
+3401|Orientation de {1}?
+3402|Écris l'opposé de {1}
+3403|Vecteur unitaire de {1}?
+3404|Décompose en composantes une force de {1} N à {2} au-dessus de l'horizontale
+3405|{1}, norme {2}
+3406|Tirer une caisse
+3407|Une personne tire une caisse qui pèse {1} N avec une corde. La corde fait un angle de {2} avec le plancher et la traction est de {3} N. Quelle est la traction vers l'avant, et avec quelle force la caisse appuie-t-elle encore sur le plancher?
+3408|Composante vers l'avant : {1} N
+3409|Composante vers le haut : {1} N
+3410|La composante vers le haut enlève une partie du poids au plancher : {1} N
+3411|{1} N vers l'avant; {2} N sur le plancher
+3412|avant
+3414|Entre deux points
+3415|Trouve le vecteur de {1} à {2}, sa norme et son orientation. Trouve ensuite le vecteur de norme {3} de même orientation
+3416|Arrivée moins départ : {1}
+3417|Norme : {1}
+3418|Angle de référence {1} dans le quadrant IV : {2}
+3419|Vecteur unitaire : {1}
+3420|Norme {1} : {2}. Vérifie : {3}
+3421|Trouve les composantes d'un vecteur de norme {1} et d'angle d'orientation {2}
+3422|Trouve la norme et l'angle d'orientation de {1}
+3423|{1} a la norme {2} et le sens contraire de {3}. Trouve {4} et le vecteur
+3424|Lis les composantes du vecteur de la figure. Trouve sa norme et son angle d'orientation
+3425|Un randonneur se retrouve à {1} km à l'ouest et {2} km au nord du camp. À quelle distance est-il, et selon quel azimut depuis le camp?
+4039|Trouve la norme de {1}
+4040|Énonce la formule de la norme {1}
+4041|Écris les composantes d'un vecteur de norme {1} à un angle {2}
+4042|Décompose une force de 25 N à {1} en composantes horizontale et verticale
+4043|Explique la différence entre un vecteur et un scalaire
+4044|Explique pourquoi l'orientation de {1} est dans le deuxième quadrant
+4045|Explique comment un vecteur unitaire n'indique que l'orientation
+4046|La figure montre trois vecteurs sur un quadrillage de carrés de {1} cm. (a) Écris les composantes de chaque vecteur. (b) Calcule chaque norme. (c) Calcule chaque angle d'orientation. (d) Quels deux vecteurs sont parallèles, et comment le prouver avec un facteur? (e) Écris le vecteur unitaire de {2}
+4047|Des vecteurs sur un quadrillage
+4048|Un chariot qui pèse {1} N est sur une rampe de {2}. (a) Recopie la figure et décompose le poids en une composante le long de la rampe et une composante à angle droit avec elle. (b) Explique pourquoi l'angle entre le poids et la deuxième composante est aussi {3}. (c) Calcule les deux composantes. (d) Pour quel angle de la rampe la composante le long de la rampe serait-elle la moitié du poids?
+4049|Un chariot sur une rampe
+5658|Quel est l'angle d'orientation de {1}, en degrés?
+5659|Angle de référence {1} dans le quadrant III : {2}
+5660|Quelle est la composante en {1} d'un vecteur de norme {2} et d'angle d'orientation {3}?
+5661|Quelle est la norme du vecteur {1}?
+5662|{1} et {2}. Que vaut {3}?
+5663|Une force de {1} N pointe à {2} au-dessous de l'horizontale. Quelle est sa composante verticale, en newtons? (Le haut est positif.)
+5664|Quel est l'angle d'orientation de {1}?
+5665|Quelle est la composante en {1} du vecteur unitaire de même orientation que {2}?
+5666|La norme est {1} et {2}
+5668|Pour un {1} négatif, cela donnerait une longueur négative. Le bon facteur est {2}
+5669|Un bateau parcourt {1} km selon un azimut de {2}. À quelle distance vers l'est de son départ est-il, en km?
+5670|{1} a la norme {2} et {3}. Que vaut {4}?
+5671|Sur une carte, {1} est vers l'est et {2} vers le nord. Quel est l'azimut de {3}?
+5672|Le sud-ouest est à {1} dans le sens horaire à partir du nord
+5673|Lesquels sont des vecteurs unitaires?
+5674|Quelle est la longueur du vecteur de {1} à {2}?
+5675|{1} a la norme {2}
+5676|La composante horizontale d'une force à {1} de l'horizontale est de {2} N. Quelle est la grandeur de la force, en newtons?
+5677|Quel est l'angle {1}, en degrés, à une décimale?
+5678|Quel est l'opposé d'une vitesse de {1} km/h selon un azimut de {2}?
+5679|La longueur reste; la direction tourne de {1}
+5680|{1} km/h selon un azimut de {2}
+5681|Un vecteur de norme {1} a la même orientation que {2}. Quelle est sa composante en {3}?
+5682|Le vecteur unitaire est {1} et {2}
+5683|Un avion monte comme dans la figure. À quelle vitesse son altitude augmente-t-elle, en km/h, à une décimale?
+5684|Quel vecteur a la même orientation que {1}?
+5685|{1} avec un facteur positif
+5686|Les composantes de la norme 16 à {1} sont {2} ___{3}
+5687|L'opposé de {1} est {2}
+5688|La composante en {1} de la norme 10 à {2} (1 décimale)
+5689|{1} (norme)
+5690|Norme de {1}?
+5691|Un vecteur a une norme et une orientation
+5692|Un vecteur a :
+5693|une norme et une orientation
+5694|seulement une grandeur
+5695|seulement une orientation
+5696|Orientation de {1} (au {2} le plus proche) :
+5697|Lesquels donnent la norme 13?
+5698|La norme {1}
+5699|Orientation de {1} :
+5700|Une force de 25 N à {1} a les composantes {2}
+5701|La composante en {1} de la norme 20 à {2} (1 décimale)
+5702|Lesquels ont la norme 5?
+5703|Le vecteur unitaire de {1} est {2}
+5704|norme 5
+5705|orientation {1}
+5706|vecteur unitaire {1}
+5707|norme 7
+5708|L'opposé de {1} est {2} ___{3}
+5709|Qu'est-ce qu'un vecteur possède?
+5710|une norme
+5711|une couleur
+5712|une position fixe
+5713|Composantes de la norme {1} à un angle {2} :
+5714|Composantes de la norme 10 à {1} :
+5715|L'opposé de {1} :
+5716|Vecteur unitaire de {1} :
+5717|Le vecteur unitaire de {1} est {2} ___{3}
+5718|Orientation de {1} (degrés)
+5719|Composantes de la norme 20 à {1} :
+5720|Elle vaut 5
+5721|opposé de {1}
+5722|L'orientation de {1} est d'environ {2}
+1874|Additionner et soustraire des vecteurs
+1875|🔗 Additionner et soustraire des vecteurs
+1876|<strong>Aperçu.</strong> Les vecteurs se combinent <strong>bout à bout</strong> : la <strong>résultante</strong> va du départ du premier à la pointe du dernier. Quand les vecteurs ne sont pas perpendiculaires, trouve la norme de la résultante avec la loi des cosinus et son orientation avec la loi des sinus
+1877|Méthodes
+1878|<strong>Triangle :</strong> place les vecteurs bout à bout; la résultante ferme le triangle. <strong>Parallélogramme :</strong> dessine les deux à partir d'un même point; la diagonale est la résultante. <strong>Soustraction :</strong> {1}
+1879|Bout à bout à gauche, parallélogramme à droite. Les deux donnent la même résultante
+1880|Norme de la résultante
+1881|Pour des vecteurs de normes {1} avec un angle {2} entre eux, {3} (règle du parallélogramme)
+1882|Dans le triangle, l'angle opposé à {1} est {2}. C'est pourquoi la loi des cosinus devient {3}
+1883|Fais glisser les deux vecteurs. Quand la résultante est-elle la plus longue, et quand est-elle la plus courte?
+1884|−b = 4 vers l'ouest
+1885|Vecteurs perpendiculaires
+1886|Additionne {1} (vers l'est) et {2} (vers le nord). Trouve la norme et l'orientation de la résultante
+1887|Va vers l'est, puis vers le nord. La résultante joint le départ et l'arrivée
+1888|<strong>Norme :</strong> {1}
+1889|<strong>Orientation :</strong> {1} vers l'est à partir du nord
+1890|{1} unités, {2}
+1891|Des vecteurs à {1}
+1892|Trouve la norme de la résultante de {1} et {2} avec {3} entre eux
+1893|La résultante est la diagonale du parallélogramme
+1894|<strong>Règle du parallélogramme :</strong> {1}
+1895|Orientation de la résultante
+1896|Dans l'exemple 2, trouve l'angle entre {1} et le vecteur {2}
+1897|{1} est opposé au côté {2}
+1898|<strong>Loi des sinus dans le triangle (angle {1} opposé à {2}) :</strong> {3}
+1899|{1} est à environ {2} du vecteur {3}
+1901|Si {1} mesure {2} vers l'est et {3} mesure {4} vers l'est, trouve {5}
+1902|Soustraire {1}, c'est additionner son opposé
+1903|<strong>Additionne l'opposé :</strong> {1} vers l'est {2} vers l'ouest
+1904|{1} unités vers l'est
+1905|Un angle obtus entre les vecteurs
+1906|Trouve la norme de la résultante de {1} et {2} avec {3} entre eux
+1907|Avec un angle obtus, les vecteurs s'opposent en partie, donc la résultante est plus courte que {1}
+1908|Résultante de {1} vers l'est et de {2} vers le nord (norme)?
+1909|Norme de la résultante de {1} et {2} à {3}?
+1910|{1} vers le nord, {2} vers le nord. Trouve {3}
+1911|{1} vers le nord
+1912|Additionner directement les normes ({1}) au lieu d'utiliser la règle de la résultante
+1913|Utiliser {1} (la loi des cosinus pour un côté) quand la règle du parallélogramme demande {2}
+1914|Oublier d'inverser un vecteur en soustrayant
+1915|Donner seulement une norme quand on demande aussi l'orientation
+1916|Comment additionne-t-on des vecteurs?
+1917|Bout à bout; la résultante ferme le triangle
+1918|Quelle est la norme de la résultante?
+1919|{1} pour un angle {2} entre eux
+1920|Comment soustraire?
+1922|Trois étapes
+1923|Un robot de livraison roule {1} km vers l'est, puis {2} km à {3} vers le nord à partir de l'est, puis {4} km vers le nord. Trouve son déplacement
+1924|Écris chaque étape en composantes : {1}, {2} et {3}
+1926|Norme : {1} km
+1927|Orientation : {1} vers le nord à partir de l'est
+1928|{1} km est plus court que les {2} km parcourus
+1929|{1} km, {2} vers le nord à partir de l'est
+1930|Trouver l'angle entre eux
+1931|Deux vecteurs ont les normes {1} et {2}. Leur résultante a la norme {3}. Trouve l'angle entre eux
+1932|à {1}, la résultante serait {2}. Un angle plus petit donne une résultante plus longue
+1933|la résultante la plus courte
+1934|{1} et {2}. Quelle est la plus petite valeur possible de {3}?
+1935|Fais-les agir en sens contraires
+1936|Sens contraires : {1}
+1937|une combinaison
+1938|Calcule d'abord les deux composantes
+1939|longueurs égales
+1940|Deux vecteurs de même longueur ont une résultante de cette même longueur. Quel est l'angle entre eux?
+1941|Le triangle bout à bout a trois côtés égaux
+1942|Le triangle est équilatéral, avec des angles de {1}
+1943|L'angle entre les vecteurs est {1}
+3426|Additionne ou soustrais les vecteurs composante par composante, puis calcule la norme. Pour deux vecteurs avec un angle {1} entre eux, la norme de la résultante est {2}
+3427|Additionne ou soustrais les composantes, puis trouve la norme
+3428|Résultante {1}
+3429|Des vecteurs perpendiculaires ({1}) se réduisent à {2}
+3430|Combiner par composantes
+3431|Additionne ou soustrais des vecteurs en combinant séparément leurs composantes en {1} et en {2}, puis calcule la norme du résultat
+3432|La résultante
+3433|Géométriquement, les vecteurs se placent bout à bout; le vecteur unique du départ à l'arrivée est la \textbf{résultante}
+3434|L'angle entre eux
+3435|Pour deux vecteurs à un angle {1}, la norme de la résultante est {2} — elle est maximale quand ils sont parallèles et de même sens
+3436|Additionner des composantes
+3437|Soustraire des composantes
+3438|Résultante à 60°
+3439|Deux vecteurs, de normes {1} et {2}, ont {3} entre eux. Trouve la résultante
+3440|Résultante à 120°
+3441|Les mêmes normes, mais à {1}
+3442|Perpendiculaires
+3443|Résultante des normes {1} et {2} à angle droit
+3444|Combinaison linéaire
+3445|Avec {1}, trouve {2} et sa norme
+3446|Vecteur différence
+3447|Somme dans des quadrants différents
+3448|Normes égales, angle droit
+3449|Résultante de deux vecteurs de norme {1} à {2}
+3450|Résultante des normes {1} et {2} à angle droit?
+3451|Résultante des normes {1} et {2} à {3}?
+3452|Trouve {1}, où {2}
+3453|Deux forces de {1} N et {2} N ont {3} entre elles — trouve la norme de la résultante
+3454|Retour au départ
+3455|Un bras robotisé se déplace de {1}, puis de {2}, puis de {3}, en centimètres. Quel déplacement unique le ramène au départ, et quelle est sa longueur?
+3456|Additionne les trois déplacements : {1} et {2}
+3457|Le bras est à {1} de son départ
+3458|Pour revenir, utilise le vecteur opposé : {1}
+3459|Longueur : {1} cm
+3460|Norme et orientation sans composantes
+3461|Des forces de {1} N et {2} N agissent avec {3} entre elles. Trouve la norme de la résultante et son angle avec la force de {4} N
+3462|Dans le triangle, l'angle opposé à {1} est {2}
+3463|Loi des sinus : {1}, donc {2}
+3464|Vérifie avec l'autre angle : {1} donne {2}, et {3}
+3465|{1} N à {2} de la force de {3} N
+3466|{1} et {2}. Trouve {3} et sa norme
+3467|{1} et {2}. Trouve {3} et {4}
+3468|Lis {1} et {2} sur le quadrillage. Dessine {3} et trouve sa norme
+3469|Des vecteurs de normes {1} et {2} ont une résultante de norme {3}. Trouve l'angle entre eux
+4050|Énonce la formule de la norme de la résultante de deux vecteurs à un angle {1}
+4051|Trouve la résultante des normes 6 et 8 à angle droit
+4052|Trouve la norme de la résultante de 8 et 5 à {1}
+4053|Trouve la résultante de 10 N et 14 N avec {1} entre elles
+4054|Avec {1}, trouve {2}
+4055|Explique pourquoi on additionne les composantes, et non les normes
+4056|Explique pourquoi la résultante est maximale quand les vecteurs sont parallèles et de même sens
+4057|Explique les méthodes du bout à bout et du parallélogramme pour l'addition
+4058|Un drone fait le vol de la figure. (a) Écris chaque étape comme un vecteur en composantes. (b) Additionne-les pour trouver son déplacement. (c) À quelle distance du départ atterrit-il, et dans quelle direction? (d) Compare avec la distance totale parcourue. (e) On change l'ordre des étapes. Montre par un schéma qu'il atterrit au même endroit
+4059|Un vol en trois étapes (km)
+4060|Deux vecteurs ont les normes {1} et {2}. (a) Remplis le tableau. (b) Place {3} en fonction de {4} et relie les points. (c) Décris comment la résultante change et explique pourquoi, à l'aide de flèches. (d) Pour quel angle a-t-on {5}?
+4061|Résultante et angle
+5723|{1} et {2}. Quelle est la composante en {3} de {4}?
+5724|Des vecteurs de normes {1} et {2} ont {3} entre eux. Quelle est la norme de la résultante?
+5725|Quelle est la norme de {1}, à une décimale?
+5726|{1} et {2}. Quel est le plus grand {3} possible?
+5727|De même sens : {1}
+5728|{1} et {2}. Quel est le plus petit {3} possible?
+5729|De même sens, la différence est {1}
+5730|Des vecteurs de normes {1} et {2} ont une résultante de norme {3}. Quel est l'angle entre eux, en degrés?
+5731|{1} n'est vrai que si {2} et {3}, non nuls, ont la même orientation
+5732|Dans tous les autres cas, le triangle bout à bout a un troisième côté plus court
+5733|{1} et {2} partent du même point. D'où à où va {3}?
+5734|{1}, donc il va de la pointe de {2} à la pointe de {3}
+5735|Du départ commun au milieu
+5736|De la pointe de {1} à la pointe de {2}
+5737|De la pointe de {1} au départ
+5738|Quelle est la composante en {1} de {2}?
+5739|L'addition des deux donne {1}
+5740|Une messagère va {1} km vers l'est, {2} km vers le sud et {3} km vers l'ouest. À quelle distance du départ est-elle, en km?
+5741|L'est et l'ouest s'annulent, il reste {1} km vers le sud
+5742|Quel vecteur ajouté à {1} donne {2}?
+5743|Le vecteur opposé change les deux signes
+5744|Quelles résultantes ont la norme {1}?
+5745|À {1}, les normes {2} et {3} ne donnent que {4}
+5746|normes {1} et {2} à {3}
+5747|normes {1} et {2} de sens contraires
+5748|Quelle est la norme de la résultante?
+5749|Deux vecteurs ont {1} entre eux. Quel est l'angle entre eux à l'intérieur du triangle bout à bout, en degrés?
+5750|La somme est {1}, directement vers le bas
+5751|{1}. Que vaut {2}, à deux décimales?
+5752|{1} et {2}. Quelle est la longueur de {3}?
+5753|{1}, de norme {2}
+5755|La norme de {1}
+5756|Lesquelles sont des sommes correctes?
+5757|{1} (2 décimales) :
+5758|Le vecteur nul est :
+5759|Pour additionner des vecteurs, tu peux :
+5760|additionner les composantes
+5761|utiliser la règle du parallélogramme
+5762|utiliser le bout à bout
+5763|multiplier les normes
+5764|La composante en {1} de {2}
+5765|{1} pour {2} est ___
+5766|Quelles résultantes utilisent {1} (perpendiculaires)?
+5767|5 et 5 à {1}
+5768|Pour additionner des vecteurs, additionne :
+5769|leurs composantes
+5770|leurs normes
+5771|leurs orientations
+5772|leurs angles
+5773|Résultante de 5 et 5 à {1} (2 décimales) :
+5774|Pour additionner des vecteurs, on additionne leurs composantes
+5775|Pour additionner des vecteurs, on additionne leurs normes
+5776|On additionne les composantes, pas les normes
+5777|Résultante des normes 5 et 5 à {1} (2 décimales)
+5778|La résultante de 6 et 8 à {1} est 10
+5779|Résultante de 7 et 24 à angle droit :
+5781|norme {1}
+5782|Résultante des normes 12 et 5 à angle droit
+5783|Résultante des normes 9 et 12 à {1} :
+5784|Résultante des normes 6 et 8 à angle droit :
+5785|{1} pour {2} (2 décimales) :
+5786|Avec {1}, {2}
+5787|La résultante de 3 et 4 à angle droit est ___
+5788|Résultante de 10 et 10 à {1} (1 décimale) :
+1944|Applications des vecteurs
+1945|avion
+1946|vent
+1948|🛩️ Applications des vecteurs
+1949|<strong>Aperçu.</strong> Un avion dans un vent de travers, un bateau dans un courant, des forces sur un support — chaque situation combine des vecteurs. Additionne les vecteurs pour trouver une vitesse ou une force <strong>résultante</strong>, et utilise l'opposé pour trouver le vecteur d'<strong>équilibre</strong>
+1950|Situations courantes
+1951|<strong>Navigation :</strong> vitesse au sol {1} cap {2} vent ou courant
+1952|<strong>Statique :</strong> à l'équilibre, la résultante de toutes les forces est nulle
+1953|À gauche : le cap plus le vent donne la trajectoire au sol. À droite : une équilibrante {1} équilibre la résultante {2}
+1954|Change le vent et observe la trajectoire au sol
+1955|Combine maintenant deux forces. Quelle force unique les équilibrerait?
+1956|Avion et vent
+1957|Un avion vole à {1} km/h vers le nord; un vent de {2} km/h souffle vers l'est. Trouve la vitesse au sol et l'orientation
+1958|Le vent fait dévier l'avion de son cap
+1959|<strong>Perpendiculaires → Pythagore :</strong> {1}
+1960|{1} km/h à {2}
+1962|Un bateau se dirige vers le nord à {1} m/s pour traverser une rivière; le courant va vers l'est à {2} m/s. Trouve la vitesse réelle et l'orientation
+1963|Le bateau pointe vers le nord, mais se déplace vers le nord-est
+1964|<strong>Norme :</strong> {1} m/s
+1965|{1} m/s à {2}
+1966|Deux forces
+1967|Des forces de {1} N et {2} N agissent à {3} l'une de l'autre. Trouve la force résultante
+1968|La résultante est la diagonale
+1969|Équilibre
+1970|Deux forces donnent une résultante de {1} N dans une certaine direction. Quelle force unique maintient l'objet en équilibre?
+1971|Deux flèches opposées de même longueur : l'objet reste au repos
+1972|<strong>Équilibrante :</strong> même norme que la résultante, sens contraire
+1973|{1} N en sens exactement contraire
+1974|Course d'orientation
+1975|Une coureuse parcourt {1} km vers l'est, puis {2} km vers le nord. Trouve la distance en ligne droite et l'azimut depuis le départ
+1976|L'azimut est l'angle entre le nord et la ligne pointillée
+1977|<strong>Distance :</strong> {1} km
+1978|<strong>Azimut :</strong> {1} vers l'est à partir du nord
+1979|{1} km à {2}
+1980|Un avion vole à {1} km/h vers le nord avec un vent de côté de {2} km/h. Vitesse au sol?
+1982|Une nageuse va à {1} m/s vers le nord, courant de {2} m/s vers l'est. Vitesse réelle?
+1983|{1}. <em>Réponse : {2} m/s.</em>
+1984|Forces de {1} N et {2} N à {3}. Résultante?
+1985|{1}. <em>Réponse : {2} N.</em>
+1986|Deux forces de {1} N à {2}. Résultante?
+1987|Un bateau va à {1} m/s à {2}… simplifions : il va vers le nord à {3} m/s, courant de {4} m/s vers l'ouest. Trouve la vitesse résultante
+1988|Perpendiculaires : {1}. <em>Réponse : {2} m/s.</em>
+1989|Additionner simplement les vitesses quand les mouvements sont perpendiculaires
+1990|Confondre l'équilibrante (l'opposée) et la résultante
+1991|Confondre les deux composantes en donnant un azimut
+1992|Oublier de donner l'orientation dans une réponse de navigation
+1993|Comment trouver la vitesse au sol?
+1994|Additionne le vecteur du cap et celui du vent ou du courant
+1995|Qu'est-ce que l'équilibrante?
+1996|Le vecteur de même norme que la résultante et de sens contraire (il produit l'équilibre)
+1997|Des vecteurs perpendiculaires?
+1998|Utilise Pythagore pour la norme et {1} pour l'orientation
+1999|Mettre le cap contre le vent
+2000|Une pilote veut voler plein nord. L'avion vole à {1} km/h en air calme, et un vent de {2} km/h souffle de l'ouest. Quel cap doit-elle choisir, et quelle est la vitesse au sol?
+2001|Le vent pousse l'avion vers l'est, donc il faut viser à l'ouest du nord
+2002|La composante de côté doit annuler le vent : {1}
+2003|Le reste pointe vers le nord : {1} km/h
+2004|{1} vers l'ouest à partir du nord; {2} km/h
+2005|Une enseigne sur deux câbles
+2006|Une enseigne pèse {1} N. Ses deux câbles font des angles de {2} et {3} avec le plafond. Trouve la tension dans chaque câble
+2007|Soit {1} et {2} les tensions, avec {3} à {4} et {5} à {6}
+2008|La gauche et la droite s'équilibrent : {1}, donc {2}
+2009|Le haut équilibre le bas : {1}
+2010|Remplace : {1}, donc {2} et {3} N
+2011|{1} N. Vérifie : {2}
+2012|{1} N et {2} N
+2013|traverser tout droit
+2014|Un bateau va à {1} km/h en eau calme. Il traverse une rivière dont le courant est de {2} km/h et arrive exactement en face. Quelle est sa vitesse de traversée, en km/h?
+2015|La vitesse propre du bateau est l'hypoténuse
+2016|soulever avec deux cordes
+2017|Deux cordes tirent chacune avec {1} N à {2} au-dessus de l'horizontale, une vers la gauche et une vers la droite. Quelle est la force totale vers le haut, à une décimale?
+2018|Seules les composantes verticales s'additionnent
+2019|trois forces
+2020|Des forces de {1} N, {2} N et {3} N maintiennent un anneau au repos. Quel est l'angle entre la force de {4} N et celle de {5} N?
+2021|La résultante de deux forces doit équilibrer la troisième
+2022|La résultante de {1} N et {2} N doit être {3} N
+2023|{1}, donc elles sont à angle droit
+3470|Applications des vecteurs
+3471|axe
+3472|Les forces et les vitesses s'additionnent comme des vecteurs. Décompose en composantes ou utilise la loi de la résultante; les cas perpendiculaires (vents de travers, courants) utilisent {1} avec l'orientation {2}
+3473|Les vitesses et les forces se combinent comme des vecteurs
+3474|Vent de travers ou courant : {1} et un angle de dérive
+3475|Deux forces égales à un angle {1} : résultante {2} sur la bissectrice
+3476|Forces et vitesses
+3477|Les problèmes réels combinent des vecteurs : la vitesse d'un avion plus le vent, ou plusieurs forces sur un objet, donnent une seule résultante
+3478|Composantes perpendiculaires
+3479|Un vent de travers ou un courant est à angle droit avec le mouvement principal, donc la vitesse résultante est {1} avec un angle de dérive {2}
+3480|Quand des forces s'équilibrent, leur résultante est nulle; l'\textbf{équilibrante} est la force unique qui produit cet équilibre
+3481|Vent de travers
+3482|Un avion vole à {1} km/h avec un vent de travers perpendiculaire de {2} km/h. Trouve la vitesse au sol et la dérive
+3483|Forces perpendiculaires
+3484|Deux forces de {1} N et {2} N agissent à angle droit. Trouve la résultante
+3485|Forces à 60°
+3486|Des forces de {1} N et {2} N ont {3} entre elles. Résultante?
+3487|Traversée d'une rivière
+3488|Une chaloupe avance à {1} km/h droit vers l'autre rive; le courant est de {2} km/h. Trouve la vitesse réelle et l'angle
+3489|Un vent de côté
+3490|Un avion vole à {1} km/h vers le nord dans un vent d'est de {2} km/h. Vitesse au sol?
+3491|Décomposer une force
+3492|Décompose une force de {1} N à {2} en composantes horizontale et verticale
+3493|Deux remorqueurs
+3494|Deux remorqueurs tirent chacun avec {1} N, à {2} de chaque côté de l'axe d'un chaland. Trouve la traction vers l'avant
+3495|Équilibrante
+3496|Si une résultante est de {1} N à {2}, quelle est l'équilibrante?
+3497|Deux forces égales
+3498|Deux forces de {1} N ont {2} entre elles. Résultante?
+3499|Un avion vole à {1} km/h avec un vent de travers perpendiculaire de {2} km/h — vitesse au sol?
+3500|Deux forces de {1} N et {2} N à angle droit — résultante?
+3501|Deux forces de {1} N et {2} N à {3} — résultante?
+3502|Un bateau traverse à {1} km/h dans un courant de {2} km/h — vitesse réelle et angle?
+3503|Un avion vole à {1} km/h vers le nord avec un vent d'est de {2} km/h — vitesse au sol?
+3504|Deux forces de {1} N à {2} l'une de l'autre — résultante?
+3505|Composante horizontale d'une force de {1} N à {2}?
+3506|Deux remorqueurs tirent chacun avec {1} N, à {2} l'un de l'autre — traction vers l'avant?
+3507|Un avion vole à {1} km/h avec un vent de travers de {2} km/h — vitesse au sol?
+3508|Composante verticale d'une force de {1} N à {2}?
+3509|Une nageuse traverse une rivière de {1} m à {2} m/s; le courant est de {3} m/s. Trouve la vitesse résultante et à quelle distance vers l'aval elle arrive
+3510|{1} m/s; temps de traversée {2} s, {3} m vers l'aval
+3511|La caisse va-t-elle glisser?
+3512|Une caisse qui pèse {1} N est sur une rampe de {2}. Le frottement peut retenir jusqu'à {3} de la force qui presse la caisse contre la rampe. La caisse glisse-t-elle?
+3513|Composante le long de la rampe : {1} N
+3514|Composante qui presse sur la rampe : {1} N
+3515|Frottement maximal : {1} N
+3516|{1}, donc la caisse glisse. La force qui reste est de {2} N
+3517|oui, avec {1} N de reste
+3518|le long
+3519|Cap et vent à un angle quelconque
+3520|Un avion a un cap d'azimut {1} à {2} km/h. Un vent de {3} km/h souffle du nord. Trouve la vitesse au sol et l'azimut réel
+3521|Avion : {1} et {2}
+3522|Un vent du nord pousse vers le sud : {1}
+3523|Vitesse au sol : {1} km/h
+3524|Azimut : {1}. Vérifie : le vent souffle vers le sud, donc la trajectoire doit s'éloigner du nord
+3525|environ {1} km/h selon un azimut de {2}
+3526|Une lampe qui pèse {1} N est suspendue à deux câbles égaux. Chacun fait un angle de {2} avec le plafond. Trouve la tension dans chaque câble
+3527|Une rivière a {1} m de large. Un bateau se dirige droit vers l'autre rive à {2} m/s, et le courant est de {3} m/s. À quelle distance vers l'aval arrive-t-il?
+3528|Des forces de {1} N vers l'est, {2} N vers le nord et {3} N vers l'ouest agissent sur un point. Trouve la résultante
+3529|{1} : {2} N, {3} vers le nord à partir de l'est
+3530|Trouve la force résultante et l'équilibrante
+3531|{1} N; équilibrante de {2} N en sens contraire
+3532|Un avion vole à {1} km/h en air calme. Un vent de {2} km/h souffle de l'est. Trouve le cap pour un vol plein sud et la vitesse au sol
+3533|{1} vers l'est à partir du sud; {2} km/h
+4062|Trouve la résultante de deux forces perpendiculaires de 3 et 4
+4063|Comment mesure-t-on un azimut?
+4064|Qu'est-ce que l'équilibrante d'une résultante?
+4065|Comment un vent de travers perpendiculaire change-t-il la vitesse au sol d'un avion?
+4066|Un avion vole à 400 km/h avec un vent de travers perpendiculaire de 60 km/h — trouve la vitesse au sol et l'angle de dérive
+4067|Deux remorqueurs tirent chacun avec 5000 N à {1} de chaque côté de l'axe d'un chaland — trouve la traction vers l'avant
+4068|Une nageuse traverse une rivière de 60 m à 2 m/s dans un courant de 1.5 m/s — trouve la vitesse résultante et la distance parcourue vers l'aval
+4069|Explique pourquoi la somme de forces en équilibre est nulle
+4070|Explique pourquoi deux forces égales à {1} l'une de l'autre donnent une résultante de {2}
+4071|Explique comment un vent de travers produit un angle de dérive
+4072|Un bateau traverse une rivière de {1} m de large. Il va à {2} m/s en eau calme, et le courant est de {3} m/s. (a) Le bateau pointe droit vers l'autre rive. Trouve sa vitesse réelle, la durée de la traversée et à quelle distance vers l'aval il arrive. (b) Il doit arriver exactement en face. Trouve l'angle vers l'amont selon lequel il doit pointer et la nouvelle durée de la traversée. (c) Dessine un diagramme de vecteurs pour chaque cas. (d) Quelle traversée est la plus rapide, et pourquoi?
+4073|Traverser une rivière
+4074|Trois cordes tirent sur un anneau. (a) Écris chaque force en composantes. (b) Trouve la résultante. (c) Quelle quatrième force maintient l'anneau au repos? Donne sa norme et son orientation. (d) Dessine les quatre forces bout à bout. Que remarques-tu?
+4075|Trois cordes sur un anneau
+5789|Un avion vole à {1} km/h en air calme et se dirige vers le nord. Un vent de {2} km/h souffle du nord. Quelle est sa vitesse au sol, en km/h?
+5790|Un vent de face se soustrait : {1}
+5791|Un bateau va à {1} km/h en eau calme. Le courant est de {2} km/h. À quelle vitesse peut-il traverser en ligne droite, en km/h?
+5792|Une rivière a {1} m de large. Un bateau se dirige droit vers l'autre rive à {2} m/s et le courant est de {3} m/s. À combien de mètres vers l'aval arrive-t-il?
+5793|{1} s et {2} m
+5794|Quelle est la norme de la force résultante, en newtons?
+5795|Une traction de {1} N agit à {2} au-dessus de l'horizontale. Quelle est sa composante horizontale, en newtons?
+5796|Une résultante pointe selon un azimut de {1}. Selon quel azimut l'équilibrante pointe-t-elle, en degrés?
+5797|Trois forces sont en équilibre. À quoi ressemblent-elles quand on les dessine bout à bout?
+5798|La somme est nulle, donc la dernière pointe rejoint le premier départ
+5799|À un chemin ouvert
+5800|À trois flèches parallèles
+5801|À un triangle fermé
+5802|À un angle droit dans tous les cas
+5803|Deux forces de {1} N agissent avec {2} entre elles. Quelle est la norme de la résultante, en newtons?
+5804|Quelle est la composante du poids le long de la rampe, en newtons?
+5805|Deux forces de {1} N chacune peuvent avoir une résultante de {2} N
+5806|La résultante peut avoir toute valeur de {1} à {2} N, selon l'angle
+5807|Une rivière a {1} m de large. Un nageur se dirige droit vers l'autre rive à {2} m/s; le courant est de {3} m/s. Combien de secondes dure la traversée?
+5808|Seule la composante de traversée compte : {1}
+5809|Où un bateau doit-il pointer pour arriver exactement en face de son départ?
+5810|La composante vers l'amont annule le courant
+5811|En partie vers l'amont
+5812|Droit vers l'autre rive
+5813|Directement vers l'amont
+5814|En partie vers l'aval
+5815|Des forces de {1} N vers l'est, {2} N vers l'ouest et {3} N vers le nord agissent sur un point. Quelle est la résultante, en newtons?
+5816|Lesquelles peuvent être la résultante d'une force de {1} N et d'une force de {2} N?
+5817|La résultante est entre {1} N et {2} N
+5818|Quelle est la tension dans chaque câble, en newtons, à une décimale?
+5819|Un avion vole à {1} km/h avec un vent de {2} km/h à angle droit avec son cap. Quel est l'angle de dérive, en degrés, à une décimale?
+5820|Un navire avance à {1} km/h, et un courant de {2} km/h coule à angle droit avec lui. Quelle est sa vitesse réelle, en km/h?
+5821|On pousse une tondeuse avec {1} N le long d'un manche à {2} du sol. Quelle composante la fait avancer?
+5822|La composante vers l'avant est adjacente à l'angle de {1}
+5823|Trois forces égales agissent sur un point avec {1} entre voisines. Quelle est la norme de la résultante?
+5824|Bout à bout, elles forment un triangle équilatéral, donc la somme est {1}
+5825|Un bateau va à {1} km/h en eau calme, avec un courant de {2} km/h dans le même sens. Combien d'heures lui faut-il pour {3} km vers l'aval?
+5826|L'angle de dérive de cet avion (1 décimale) :
+5827|Deux forces de 10 N et 15 N à angle droit : résultante (1 décimale) :
+5828|Deux forces de 20 N à {1} l'une de l'autre : résultante (1 décimale) :
+5829|Un avion va vers le nord et le vent souffle vers l'est. L'avion dérive vers :
+5830|l'est
+5831|l'ouest
+5832|le sud
+5833|L'angle du bateau vers l'aval (1 décimale) :
+5834|Un courant perpendiculaire à la trajectoire d'un bateau demande :
+5835|Un avion vole à 400 km/h avec un vent de travers perpendiculaire de 60 km/h : vitesse au sol (1 décimale) :
+5836|Un vent de travers perpendiculaire augmente la vitesse au sol
+5837|L'angle de dérive d'un avion à 400 km/h dans un vent de travers de 60 km/h {1} ___{2} (1 décimale)
+5838|Un avion à 400 km/h dans un vent de travers de 60 km/h a une vitesse au sol de {1} km/h
+5839|Vitesse au sol avec un vent perpendiculaire {1} ___{2}
+5840|Un azimut se mesure dans le sens horaire à partir du nord
+5841|La résultante de deux forces dépend de :
+5842|l'angle entre elles
+5843|leurs couleurs
+5844|Une chaloupe traverse à 8 km/h; courant de 3 km/h : vitesse réelle (1 décimale) :
+5845|Un avion à 300 km/h N avec un vent de 50 km/h E a une vitesse au sol de {1} ___ km/h (1 décimale)
+5846|Deux forces perpendiculaires de 6 et 8 donnent une résultante de ___
+5847|Un vent de travers perpendiculaire au cap d'un avion change :
+5848|la vitesse au sol et la direction
+5850|seulement l'altitude
+5851|seulement le carburant
+5852|La composante verticale d'une force de 60 N à {1} (1 décimale) :
+5853|Pour un avion à 400 km/h + un vent de travers de 60 km/h, lesquels sont vrais?
+5854|vitesse au sol {1}
+5855|dérive {1}
+5856|utiliser Pythagore
+5857|vitesse au sol 460
+5858|Un bateau qui traverse à 8 km/h dans un courant de 3 km/h se déplace à {1} km/h
+5859|Lesquels se combinent comme des vecteurs?
+5860|les forces
+5861|les vitesses
+5862|les déplacements
+5863|les températures
+5864|Un avion à 300 km/h vers le nord, vent d'est de 50 km/h : vitesse au sol (1 décimale) :
+5865|Deux forces perpendiculaires de 5 et 12 : résultante = ___
+5866|L'équilibrante est :
+5867|opposée à la résultante
+5868|égale à la résultante
+5869|la plus grande force
+5870|Avion à 400 km/h + vent de travers de 60 km/h : vitesse au sol (1 décimale)
+5871|Forces de 12 et 18 à {1} : résultante (1 décimale)
+5872|Un bateau traverse à 8 km/h, courant de 3 km/h : vitesse réelle (1 décimale)
+5873|Pour un vent de travers perpendiculaire, lesquels sont vrais?
+5874|Les vitesses s'additionnent comme des vecteurs
+5875|Lesquels sont des problèmes de résultante perpendiculaire?
+5876|10 et 15 à {1}
+5877|bateau qui traverse + courant
+5878|avion N + vent E
+5879|12 et 18 à {1}
+5880|Forces de 10 et 15 à angle droit : résultante (1 décimale)
+5881|L'équilibrante est ___ à la résultante (opposée/égale)
+5882|Les forces et les vitesses se combinent comme :
+5883|des vecteurs
+5884|des scalaires
+5885|des nombres seulement
+5886|L'équilibrante est égale à la résultante
+5887|Elle est opposée
+5888|Deux forces perpendiculaires de 9 et 40 donnent une résultante de ___
+5889|Un avion à 3 km/h dans un vent de travers de 4 km/h : vitesse au sol = ___ km/h
+5890|Deux forces perpendiculaires de 3 et 4 donnent une résultante de :
+5891|La composante horizontale d'une force de 50 N à {1} :
+5892|Un azimut se mesure :
+5893|à partir du bateau
+5894|Forces de 12 N et 18 N avec {1} entre elles : résultante (1 décimale) :

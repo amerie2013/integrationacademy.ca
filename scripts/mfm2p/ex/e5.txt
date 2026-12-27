@@ -1,0 +1,419 @@
+#5.1
+@1
+>Find the greatest number that divides both terms. The factors of $12$ and $18$ share $1$, $2$, $3$ and $6$, so the greatest is $6$.||Trouve le plus grand nombre qui divise les deux termes. Les facteurs communs de $12$ et de $18$ sont $1$, $2$, $3$ et $6$, donc le plus grand est $6$.
+>Divide both terms by it. This keeps the ratio equal.||Divise les deux termes par ce nombre. Le rapport reste égal.
+=12:18 &\to \f{12}{6}:\f{18}{6} \\ &\to 2:3
+?Compare as fractions.||Compare sous forme de fractions.
+=\f{12}{18} &= \f23\ok
+!$2:3$
+@2
+>A proportion says two ratios are equal. Put the unknown first.||Une proportion dit que deux rapports sont égaux. Place l'inconnue en premier.
+=\f{x}{12} &= \f34
+>$x$ is divided by $12$, so multiply both sides by $12$.||$x$ est divisé par $12$, donc multiplie les deux côtés par $12$.
+=x &= \f{3*12}{4} \\ &= \f{36}{4} \\ &= 9
+?Reduce the ratio with $x=9$.||Simplifie le rapport avec $x=9$.
+=\f{9}{12} &= \f34\ok
+!$x=9$
+@3
+>Read the scale: $1:50$ means $1$ cm on the plan is $50$ cm in real life.||Lis l'échelle : $1:50$ veut dire que $1$ cm sur le plan représente $50$ cm en réalité.
+>Set up equal ratios with the unknown real length $x$ first.||Écris des rapports égaux en plaçant d'abord la longueur réelle inconnue $x$.
+=\f{x}{4} &= \f{50}{1} \\ x &= 4*50 \\ &= 200
+>Change to metres: $200\div100=2$.||Convertis en mètres : $200\div100=2$.
+?The real wall must be much longer than the drawing, and $200\div4=50$ matches the scale.\ok||Le vrai mur doit être beaucoup plus long que le dessin, et $200\div4=50$ correspond à l'échelle.\ok
+!$200$ cm $=2$ m
+@4
+>Let $s$ be the cups of sugar. Write sugar over flour in both ratios, so $s$ is on top.||Soit $s$ le nombre de tasses de sucre. Écris le sucre sur la farine dans les deux rapports, pour avoir $s$ en haut.
+=\f{s}{9} &= \f13
+>$s$ is divided by $9$, so multiply both sides by $9$.
+=s &= \f{1*9}{3} \\ &= 3
+?Flour to sugar is $9:3$. Divide both by $3$ to get $3:1$, the ratio in the recipe.\ok||Farine et sucre sont dans le rapport $9:3$. Divise les deux par $3$ pour obtenir $3:1$, le rapport de la recette.\ok
+!$3$ cups of sugar||$3$ tasses de sucre
+@5
+>Read the scale: $1:100000$ means $1$ cm on the map is $100000$ cm in real life.||Lis l'échelle : $1:100000$ veut dire que $1$ cm sur la carte représente $100000$ cm en réalité.
+>Set up equal ratios with the unknown real distance $x$ first.||Écris des rapports égaux en plaçant d'abord la distance réelle inconnue $x$.
+=\f{x}{7.5} &= \f{100000}{1} \\ x &= 7.5*100000 \\ &= 750000
+>Change to kilometres. $1$ km $=100000$ cm.||Convertis en kilomètres. $1$ km $=100000$ cm.
+=750000\div100000 &= 7.5
+?On this scale $1$ cm is exactly $1$ km, so $7.5$ cm is $7.5$ km.\ok||À cette échelle, $1$ cm représente exactement $1$ km, donc $7.5$ cm représentent $7.5$ km.\ok
+!$7.5$ km
+@6
+>Find the greatest number that divides both terms. $20$ and $35$ share the factor $5$.||Trouve le plus grand nombre qui divise les deux termes. $20$ et $35$ ont le facteur commun $5$.
+>Divide both terms by it. This keeps the ratio equal.
+=20:35 &\to \f{20}{5}:\f{35}{5} \\ &\to 4:7
+?Compare as fractions. $4$ and $7$ share no factor, so the ratio is in lowest terms.||Compare sous forme de fractions. $4$ et $7$ n'ont aucun facteur commun, donc le rapport est simplifié.
+=\f{20}{35} &= \f47\ok
+!$4:7$
+@7
+>A proportion says two ratios are equal. Put the unknown first.
+=\f{x}{24} &= \f58
+>$x$ is divided by $24$, so multiply both sides by $24$.
+=x &= \f{5*24}{8} \\ &= \f{120}{8} \\ &= 15
+?Reduce the ratio with $x=15$.
+=\f{15}{24} &= \f58\ok
+!$x=15$
+@8
+>Read the scale: $1:25$ means $1$ cm on the model is $25$ cm in real life.||Lis l'échelle : $1:25$ veut dire que $1$ cm sur le modèle réduit représente $25$ cm en réalité.
+>Set up equal ratios with the unknown real length $x$ first.
+=\f{x}{18} &= \f{25}{1} \\ x &= 18*25 \\ &= 450
+?$450$ cm is $4.5$ m, a normal length for a car.\ok||$450$ cm font $4.5$ m, une longueur normale pour une voiture.\ok
+!$450$ cm $=4.5$ m
+@9
+>Read the scale: $1:50000$ means $1$ cm on the map is $50000$ cm in real life.
+>Set up equal ratios with the unknown real distance $x$ first.
+=\f{x}{6} &= \f{50000}{1} \\ x &= 6*50000 \\ &= 300000
+>Change to kilometres. $1$ km $=100000$ cm.
+=300000\div100000 &= 3
+?On this scale $2$ cm is $1$ km, so $6$ cm is $3$ km.\ok||À cette échelle, $2$ cm représentent $1$ km, donc $6$ cm représentent $3$ km.\ok
+!$3$ km
+#5.2
+@1
+>Triangles are similar when their corresponding angles are equal (same shape, maybe a different size).||Des triangles sont semblables quand leurs angles correspondants sont égaux (même forme, taille parfois différente).
+>Match the angles: $40^\circ$ with $40^\circ$, $60^\circ$ with $60^\circ$, $80^\circ$ with $80^\circ$. Two pairs are already enough (AA).||Associe les angles : $40^\circ$ avec $40^\circ$, $60^\circ$ avec $60^\circ$, $80^\circ$ avec $80^\circ$. Deux paires suffisent déjà (AA).
+?The angles of each triangle must add to $180^\circ$.||La somme des angles de chaque triangle doit être $180^\circ$.
+=40+60+80 &= 180\ok
+!Yes, the triangles are similar (AA).||Oui, les triangles sont semblables (AA).
+@2
+>Order the sides from shortest to longest and match them: $3$ with $6$, $4$ with $8$, $5$ with $10$.||Place les côtés du plus court au plus long et associe-les : $3$ avec $6$, $4$ avec $8$, $5$ avec $10$.
+>Compare the ratios of matching sides.||Compare les rapports des côtés correspondants.
+=\f{6}{3} &= 2 \\ \f{8}{4} &= 2 \\ \f{10}{5} &= 2
+>All three ratios are equal, so the triangles are similar (SSS).||Les trois rapports sont égaux, donc les triangles sont semblables (CCC).
+?Multiply every side of the small triangle by $2$: $3$, $4$, $5$ become $6$, $8$, $10$.\ok||Multiplie chaque côté du petit triangle par $2$ : $3$, $4$, $5$ deviennent $6$, $8$, $10$.\ok
+!Yes, similar, with scale factor $2$||Oui, semblables, avec un facteur d'échelle de $2$
+@3
+>Match the vertices from the statement: $A\to D$, $B\to E$, $C\to F$. So $AB$ matches $DE$ and $AC$ matches $DF$.||Associe les sommets selon l'énoncé : $A\to D$, $B\to E$, $C\to F$. Donc $AB$ correspond à $DE$ et $AC$ correspond à $DF$.
+>Write equal ratios with the unknown first, then substitute.||Écris des rapports égaux avec l'inconnue en premier, puis substitue.
+=\f{AC}{DF} &= \f{AB}{DE} \\ \f{AC}{9} &= \f46
+>Multiply both sides by $9$.||Multiplie les deux côtés par $9$.
+=AC &= \f{4*9}{6} \\ &= 6
+?Both ratios must reduce to the same fraction.||Les deux rapports doivent se simplifier en la même fraction.
+=\f69 &= \f46 = \f23\ok
+!$AC=6$
+@4
+>Match the sides in order: $5$ with $10$, $12$ with $24$, $13$ with $26$.||Associe les côtés dans l'ordre : $5$ avec $10$, $12$ avec $24$, $13$ avec $26$.
+>"From" the first triangle "to" the second means new side over old side.||« Du » premier triangle « au » deuxième veut dire nouveau côté sur ancien côté.
+=\f{10}{5} &= 2 \\ \f{24}{12} &= 2 \\ \f{26}{13} &= 2
+?A scale factor greater than $1$ means the triangle gets bigger, and it does.\ok||Un facteur d'échelle plus grand que $1$ veut dire que le triangle s'agrandit, et c'est le cas.\ok
+!The scale factor is $2$.||Le facteur d'échelle est $2$.
+@5
+>The unknown is at the bottom. Flip both ratios so $x$ is on top.||L'inconnue est en bas. Inverse les deux rapports pour avoir $x$ en haut.
+=\f25 &= \f8x \\ \f{x}{8} &= \f52
+>$x$ is divided by $8$, so multiply both sides by $8$.
+=x &= \f{5*8}{2} \\ &= 20
+?Reduce the ratio with $x=20$.
+=\f{8}{20} &= \f25\ok
+!$x=20$
+@6
+>The sun's rays are parallel, so the person with their shadow and the tree with its shadow form similar triangles.||Les rayons du soleil sont parallèles, donc la personne avec son ombre et l'arbre avec son ombre forment des triangles semblables.
+>Let $h$ be the height of the tree. Write height over shadow, unknown first.||Soit $h$ la hauteur de l'arbre. Écris la hauteur sur l'ombre, avec l'inconnue en premier.
+=\f{h}{16} &= \f{1.5}{2}
+>Multiply both sides by $16$.
+=h &= \f{1.5*16}{2} \\ &= \f{24}{2} \\ &= 12
+?The tree's shadow is $8$ times as long as the person's, so the tree must be $8$ times as tall.||L'ombre de l'arbre est $8$ fois plus longue que celle de la personne, donc l'arbre doit être $8$ fois plus haut.
+=8*1.5 &= 12\ok
+!The tree is $12$ m tall.||L'arbre mesure $12$ m.
+@7
+>The nested triangles share an angle and are similar, so matching sides give equal ratios. Flip them so $x$ is on top.||Les triangles emboîtés ont un angle commun et sont semblables, donc les côtés correspondants donnent des rapports égaux. Inverse-les pour avoir $x$ en haut.
+=\f69 &= \f8x \\ \f{x}{8} &= \f96
+>$x$ is divided by $8$, so multiply both sides by $8$.
+=x &= \f{9*8}{6} \\ &= 12
+?Reduce the ratio with $x=12$.
+=\f{8}{12} &= \f69 = \f23\ok
+!$x=12$
+@8
+>Order the sides from shortest to longest and match them: $3$ with $6$, $4$ with $8$, $6$ with $12$.
+>Compare the ratios of matching sides.
+=\f{6}{3} &= 2 \\ \f{8}{4} &= 2 \\ \f{12}{6} &= 2
+>All three ratios are equal, so the triangles are similar (SSS).
+?Compare two sides inside each triangle: the shape must be the same.||Compare deux côtés dans chaque triangle : la forme doit être la même.
+=\f34 &= \f68\ok
+!Yes, similar (SSS), with scale factor $2$||Oui, semblables (CCC), avec un facteur d'échelle de $2$
+@9
+>In similar triangles every length grows by the same factor, so the perimeters are in the same ratio, $3:5$.||Dans des triangles semblables, chaque longueur change du même facteur, donc les périmètres sont dans le même rapport, $3:5$.
+>Let $P$ be the perimeter of $\triangle DEF$. Write the unknown first.||Soit $P$ le périmètre de $\triangle DEF$. Écris l'inconnue en premier.
+=\f{P}{24} &= \f53
+>Multiply both sides by $24$.
+=P &= \f{5*24}{3} \\ &= \f{120}{3} \\ &= 40
+?Reduce $24:40$: divide both by $8$ to get $3:5$.\ok||Simplifie $24:40$ : divise les deux par $8$ pour obtenir $3:5$.\ok
+!The perimeter of $\triangle DEF$ is $40$.||Le périmètre de $\triangle DEF$ est $40$.
+#5.3
+@1
+>At the same time of day the sun's rays are parallel, so the two right triangles are similar (AA).||Au même moment de la journée, les rayons du soleil sont parallèles, donc les deux triangles rectangles sont semblables (AA).
+>Let $h$ be the height of the building. Write height over shadow, unknown first.||Soit $h$ la hauteur de l'immeuble. Écris la hauteur sur l'ombre, avec l'inconnue en premier.
+=\f{h}{30} &= \f{1.8}{3}
+>Multiply both sides by $30$.
+=h &= \f{1.8*30}{3} \\ &= \f{54}{3} \\ &= 18
+?The building's shadow is $10$ times as long as the person's, so the building must be $10$ times as tall.||L'ombre de l'immeuble est $10$ fois plus longue que celle de la personne, donc l'immeuble doit être $10$ fois plus haut.
+=10*1.8 &= 18\ok
+!The building is $18$ m tall.||L'immeuble mesure $18$ m.
+@2
+>At the same time of day the sun's rays are parallel, so the two right triangles are similar (AA).
+>Let $h$ be the height of the pole. Write height over shadow, unknown first.||Soit $h$ la hauteur du poteau. Écris la hauteur sur l'ombre, avec l'inconnue en premier.
+=\f{h}{9} &= \f{1}{1.5}
+>Multiply both sides by $9$.
+=h &= \f{1*9}{1.5} \\ &= 6
+?The pole's shadow is $6$ times as long as the stick's, so the pole must be $6$ times as tall.||L'ombre du poteau est $6$ fois plus longue que celle du bâton, donc le poteau doit être $6$ fois plus haut.
+=6*1 &= 6\ok
+!The pole is $6$ m tall.||Le poteau mesure $6$ m.
+@3
+>Read the scale: $1:50000$ means $1$ cm on the map is $50000$ cm in real life.
+>Set up equal ratios with the unknown real distance $x$ first.
+=\f{x}{4} &= \f{50000}{1} \\ x &= 4*50000 \\ &= 200000
+>Change to kilometres. $1$ km $=100000$ cm.
+=200000\div100000 &= 2
+?On this scale $2$ cm is $1$ km, so $4$ cm is $2$ km.\ok
+!$2$ km
+@4
+>Light leaves the mirror at the same angle as it arrives, and the person and the tree both stand at right angles to the ground. The two triangles are similar (AA).||La lumière repart du miroir avec le même angle qu'à l'arrivée, et la personne et l'arbre sont perpendiculaires au sol. Les deux triangles sont semblables (AA).
+>Let $h$ be the height of the tree. Write height over distance to the mirror, unknown first.||Soit $h$ la hauteur de l'arbre. Écris la hauteur sur la distance jusqu'au miroir, avec l'inconnue en premier.
+=\f{h}{6} &= \f{1.6}{2}
+>Multiply both sides by $6$.
+=h &= \f{1.6*6}{2} \\ &= \f{9.6}{2} \\ &= 4.8
+?The tree is $3$ times as far from the mirror as the person, so it must be $3$ times as tall as the eye height.||L'arbre est $3$ fois plus loin du miroir que la personne, donc il doit être $3$ fois plus haut que la hauteur des yeux.
+=3*1.6 &= 4.8\ok
+!The tree is $4.8$ m tall.
+@5
+>The sign and the post are both vertical and share the angle at the light, so the small triangle and the large triangle are similar (AA).||Le panneau et le poteau sont tous deux verticaux et partagent l'angle à la lumière, donc le petit triangle et le grand triangle sont semblables (AA).
+>Let $h$ be the height of the post. Write height over distance from the light, unknown first. Both distances start at the light.||Soit $h$ la hauteur du poteau. Écris la hauteur sur la distance à partir de la lumière, avec l'inconnue en premier. Les deux distances partent de la lumière.
+=\f{h}{10} &= \f{1.5}{4}
+>Multiply both sides by $10$.
+=h &= \f{1.5*10}{4} \\ &= \f{15}{4} \\ &= 3.75
+?The post is $2.5$ times as far from the light, so it must be $2.5$ times as tall.||Le poteau est $2.5$ fois plus loin de la lumière, donc il doit être $2.5$ fois plus haut.
+=2.5*1.5 &= 3.75\ok
+!The post is $3.75$ m tall.||Le poteau mesure $3.75$ m.
+@6
+>The two triangles are similar, so matching sides give equal ratios. The unknown is already on top.||Les deux triangles sont semblables, donc les côtés correspondants donnent des rapports égaux. L'inconnue est déjà en haut.
+=\f{w}{40} &= \f{15}{20}
+>$w$ is divided by $40$, so multiply both sides by $40$.
+=w &= \f{15*40}{20} \\ &= \f{600}{20} \\ &= 30
+?Both ratios must reduce to the same fraction.
+=\f{30}{40} &= \f{15}{20} = \f34\ok
+!The river is $30$ m wide.||La rivière mesure $30$ m de largeur.
+@7
+>Read the scale: $1:20$ means $1$ cm on the model is $20$ cm in real life.
+>Set up equal ratios with the unknown real length $x$ first.
+=\f{x}{22} &= \f{20}{1} \\ x &= 22*20 \\ &= 440
+>Change to metres: $440\div100=4.4$.
+?$4.4$ m is a normal length for a car.\ok||$4.4$ m est une longueur normale pour une voiture.\ok
+!$440$ cm $=4.4$ m
+@8
+>The two triangles are similar, so matching sides give equal ratios. Put the unknown first.||Les deux triangles sont semblables, donc les côtés correspondants donnent des rapports égaux. Place l'inconnue en premier.
+=\f{h}{5} &= \f{1.2}{3}
+>$h$ is divided by $5$, so multiply both sides by $5$.
+=h &= \f{1.2*5}{3} \\ &= \f{6}{3} \\ &= 2
+?Both ratios must have the same decimal value.||Les deux rapports doivent avoir la même valeur décimale.
+=\f25 &= 0.4 = \f{1.2}{3}\ok
+!$h=2$ m
+@9
+>Find the whole shadow of the tree first. It goes from the tree's base to the person ($12$ m), then to the end of the person's shadow ($2.5$ m).||Trouve d'abord l'ombre complète de l'arbre. Elle va du pied de l'arbre à la personne ($12$ m), puis jusqu'au bout de l'ombre de la personne ($2.5$ m).
+=12+2.5 &= 14.5
+>Both triangles share the angle at the end of the shadow, so they are similar (AA). Let $h$ be the tree's height; write height over shadow, unknown first.||Les deux triangles partagent l'angle au bout de l'ombre, donc ils sont semblables (AA). Soit $h$ la hauteur de l'arbre; écris la hauteur sur l'ombre, avec l'inconnue en premier.
+=\f{h}{14.5} &= \f{2}{2.5}
+>Multiply both sides by $14.5$.
+=h &= \f{2*14.5}{2.5} \\ &= \f{29}{2.5} \\ &= 11.6
+?Height over shadow must be the same for both.||La hauteur sur l'ombre doit être la même pour les deux.
+=\f{11.6}{14.5} &= 0.8 = \f{2}{2.5}\ok
+!The tree is $11.6$ m tall.
+#5.4
+@1
+>Name the sides: the legs are $a=3$ and $b=4$. The hypotenuse $c$ is across from the right angle and is unknown.||Nomme les côtés : les cathètes sont $a=3$ et $b=4$. L'hypoténuse $c$ est en face de l'angle droit et elle est inconnue.
+>Write the whole formula with the unknown first and substitute.||Écris la formule complète avec l'inconnue en premier et substitue.
+=c^2 &= a^2+b^2 \\ &= 3^2+4^2 \\ &= 9+16 \\ &= 25
+>Take the square root. A length is positive.||Prends la racine carrée. Une longueur est positive.
+=c &= \sqrt{25} \\ &= 5
+?The hypotenuse must be the longest side but shorter than $3+4=7$.\ok||L'hypoténuse doit être le côté le plus long, mais plus courte que $3+4=7$.\ok
+!$c=5$
+@2
+>Name the sides: the legs are $a=6$ and $b=8$. The hypotenuse $c$ is across from the right angle and is unknown.
+>Write the whole formula with the unknown first and substitute.
+=c^2 &= a^2+b^2 \\ &= 6^2+8^2 \\ &= 36+64 \\ &= 100
+>Take the square root. A length is positive.
+=c &= \sqrt{100} \\ &= 10
+?The hypotenuse must be the longest side but shorter than $6+8=14$.\ok
+!$c=10$
+@3
+>Name the sides: the hypotenuse is $c=13$ and one leg is $a=5$. The other leg $b$ is unknown.||Nomme les côtés : l'hypoténuse est $c=13$ et une cathète est $a=5$. L'autre cathète $b$ est inconnue.
+>Start from $a^2+b^2=c^2$ and isolate the unknown leg, so we subtract.||Pars de $a^2+b^2=c^2$ et isole la cathète inconnue, donc on soustrait.
+=b^2 &= c^2-a^2 \\ &= 13^2-5^2 \\ &= 169-25 \\ &= 144
+>Take the square root. A length is positive.
+=b &= \sqrt{144} \\ &= 12
+?Put the three sides into the theorem.||Remplace les trois côtés dans le théorème.
+=5^2+12^2 &= 25+144 = 13^2\ok
+!$b=12$
+@4
+>Name the sides: the legs are $a=5$ and $b=7$. The hypotenuse $c$ is across from the right angle and is unknown.
+>Write the whole formula with the unknown first and substitute.
+=c^2 &= a^2+b^2 \\ &= 5^2+7^2 \\ &= 25+49 \\ &= 74
+>Take the square root and round to one decimal place at the end.||Prends la racine carrée et arrondis à une décimale à la fin.
+=c &= \sqrt{74} \\ &\approx 8.6
+?$74$ is between $8^2=64$ and $9^2=81$, so $c$ is between $8$ and $9$.\ok||$74$ est entre $8^2=64$ et $9^2=81$, donc $c$ est entre $8$ et $9$.\ok
+!$c\approx8.6$
+@5
+>The wall and the ground meet at a right angle. The ladder is the hypotenuse, $c=5$, and the ground distance is a leg, $a=3$. The height $b$ is unknown.||Le mur et le sol forment un angle droit. L'échelle est l'hypoténuse, $c=5$, et la distance au sol est une cathète, $a=3$. La hauteur $b$ est inconnue.
+>Start from $a^2+b^2=c^2$ and isolate the unknown leg, so we subtract.
+=b^2 &= c^2-a^2 \\ &= 5^2-3^2 \\ &= 25-9 \\ &= 16
+>Take the square root. A length is positive.
+=b &= \sqrt{16} \\ &= 4
+?The height must be less than the ladder: $4$ is less than $5$.\ok||La hauteur doit être plus petite que l'échelle : $4$ est plus petit que $5$.\ok
+!The ladder reaches $4$ m up the wall.||L'échelle atteint une hauteur de $4$ m.
+@6
+>Name the sides: the legs are $a=8$ and $b=15$. The hypotenuse $c$ is across from the right angle and is unknown.
+>Write the whole formula with the unknown first and substitute.
+=c^2 &= a^2+b^2 \\ &= 8^2+15^2 \\ &= 64+225 \\ &= 289
+>Take the square root. A length is positive.
+=c &= \sqrt{289} \\ &= 17
+?The hypotenuse must be the longest side but shorter than $8+15=23$.\ok
+!$c=17$
+@7
+>Name the sides: the legs are $a=9$ and $b=12$. The hypotenuse $c$ is across from the right angle and is unknown.
+>Write the whole formula with the unknown first and substitute.
+=c^2 &= a^2+b^2 \\ &= 9^2+12^2 \\ &= 81+144 \\ &= 225
+>Take the square root. A length is positive.
+=c &= \sqrt{225} \\ &= 15
+?This is the $3$-$4$-$5$ triangle multiplied by $3$: $3*3=9$, $3*4=12$, $3*5=15$.\ok||C'est le triangle $3$-$4$-$5$ multiplié par $3$ : $3*3=9$, $3*4=12$, $3*5=15$.\ok
+!$c=15$
+@8
+>Name the sides: the hypotenuse is $c=25$ and one leg is $a=7$. The other leg $b$ is unknown.
+>Start from $a^2+b^2=c^2$ and isolate the unknown leg, so we subtract.
+=b^2 &= c^2-a^2 \\ &= 25^2-7^2 \\ &= 625-49 \\ &= 576
+>Take the square root. A length is positive.
+=b &= \sqrt{576} \\ &= 24
+?Put the three sides into the theorem.
+=7^2+24^2 &= 49+576 = 25^2\ok
+!$b=24$
+@9
+>The width and the height of the screen meet at a right angle, so the diagonal is the hypotenuse $c$. The legs are $a=40$ and $b=30$.||La largeur et la hauteur de l'écran forment un angle droit, donc la diagonale est l'hypoténuse $c$. Les cathètes sont $a=40$ et $b=30$.
+>Write the whole formula with the unknown first and substitute.
+=c^2 &= a^2+b^2 \\ &= 40^2+30^2 \\ &= 1600+900 \\ &= 2500
+>Take the square root. A length is positive.
+=c &= \sqrt{2500} \\ &= 50
+?This is the $3$-$4$-$5$ triangle multiplied by $10$: $3*10=30$, $4*10=40$, $5*10=50$.\ok
+!The diagonal is $50$ in.||La diagonale mesure $50$ po.
+#5.5
+@1
+>Name the sides as seen from $\theta$: opposite $3$ (across from $\theta$), adjacent $4$ (beside $\theta$), hypotenuse $5$ (across from the right angle).||Nomme les côtés vus de $\theta$ : côté opposé $3$ (en face de $\theta$), côté adjacent $4$ (à côté de $\theta$), hypoténuse $5$ (en face de l'angle droit).
+>Use SOH CAH TOA and substitute.||Utilise SOH CAH TOA et substitue.
+=\sin\theta &= \f{\text{opp}}{\text{hyp}} = \f35 \\ \cos\theta &= \f{\text{adj}}{\text{hyp}} = \f45 \\ \tan\theta &= \f{\text{opp}}{\text{adj}} = \f34
+?The tangent must equal sine divided by cosine.||La tangente doit être égale au sinus divisé par le cosinus.
+=\f35\div\f45 &= \f34\ok
+!$\sin\theta=\f35$, $\cos\theta=\f45$, $\tan\theta=\f34$
+@2
+>Name the sides as seen from $\theta$: opposite $5$, hypotenuse $13$.||Nomme les côtés vus de $\theta$ : côté opposé $5$, hypoténuse $13$.
+>Opposite and hypotenuse go together in sine (SOH). Write the ratio and substitute.||Le côté opposé et l'hypoténuse vont ensemble dans le sinus (SOH). Écris le rapport et substitue.
+=\sin\theta &= \f{\text{opp}}{\text{hyp}} \\ &= \f{5}{13} \\ &\approx 0.385
+?The hypotenuse is the longest side, so a sine is always between $0$ and $1$.\ok||L'hypoténuse est le côté le plus long, donc un sinus est toujours entre $0$ et $1$.\ok
+!$\sin\theta=\f{5}{13}$
+@3
+>Name the sides as seen from $\theta$: adjacent $8$, hypotenuse $17$.||Nomme les côtés vus de $\theta$ : côté adjacent $8$, hypoténuse $17$.
+>Adjacent and hypotenuse go together in cosine (CAH). Write the ratio and substitute.||Le côté adjacent et l'hypoténuse vont ensemble dans le cosinus (CAH). Écris le rapport et substitue.
+=\cos\theta &= \f{\text{adj}}{\text{hyp}} \\ &= \f{8}{17} \\ &\approx 0.471
+?The hypotenuse is the longest side, so a cosine is always between $0$ and $1$.\ok||L'hypoténuse est le côté le plus long, donc un cosinus est toujours entre $0$ et $1$.\ok
+!$\cos\theta=\f{8}{17}$
+@4
+>Name the sides as seen from $\theta$: opposite $7$, adjacent $24$.||Nomme les côtés vus de $\theta$ : côté opposé $7$, côté adjacent $24$.
+>Opposite and adjacent go together in tangent (TOA). Write the ratio and substitute.||Le côté opposé et le côté adjacent vont ensemble dans la tangente (TOA). Écris le rapport et substitue.
+=\tan\theta &= \f{\text{opp}}{\text{adj}} \\ &= \f{7}{24} \\ &\approx 0.292
+?The opposite side is much shorter than the adjacent side, so the angle is small and the tangent is less than $1$.\ok||Le côté opposé est beaucoup plus court que le côté adjacent, donc l'angle est petit et la tangente est plus petite que $1$.\ok
+!$\tan\theta=\f{7}{24}$
+@5
+>The longest side, $10$, is the hypotenuse. $\theta$ is across from $6$, so opposite $6$ and adjacent $8$.||Le côté le plus long, $10$, est l'hypoténuse. $\theta$ est en face de $6$, donc le côté opposé est $6$ et le côté adjacent est $8$.
+>Use SOH CAH TOA, substitute, then reduce.||Utilise SOH CAH TOA, substitue, puis simplifie.
+=\sin\theta &= \f{\text{opp}}{\text{hyp}} = \f{6}{10} = \f35 \\ \cos\theta &= \f{\text{adj}}{\text{hyp}} = \f{8}{10} = \f45 \\ \tan\theta &= \f{\text{opp}}{\text{adj}} = \f68 = \f34
+?This triangle is $3$-$4$-$5$ doubled. Similar triangles have the same angles, so the ratios must match those of the $3$-$4$-$5$ triangle.\ok||Ce triangle est le triangle $3$-$4$-$5$ doublé. Des triangles semblables ont les mêmes angles, donc les rapports doivent être ceux du triangle $3$-$4$-$5$.\ok
+!$\sin\theta=\f35$, $\cos\theta=\f45$, $\tan\theta=\f34$
+@6
+>Sine needs the hypotenuse, which is not given. Find it with the Pythagorean theorem.||Le sinus demande l'hypoténuse, qui n'est pas donnée. Trouve-la avec le théorème de Pythagore.
+=c^2 &= 3^2+4^2 \\ &= 9+16 \\ &= 25 \\ c &= \sqrt{25} \\ &= 5
+>Opposite is $3$ and hypotenuse is $5$. Write the ratio and substitute.||Le côté opposé est $3$ et l'hypoténuse est $5$. Écris le rapport et substitue.
+=\sin\theta &= \f{\text{opp}}{\text{hyp}} \\ &= \f35
+?The value $\f35=0.6$ is between $0$ and $1$, as a sine must be.\ok||La valeur $\f35=0.6$ est entre $0$ et $1$, comme doit l'être un sinus.\ok
+!$\sin\theta=\f35$
+@7
+>List the three ratios with SOH CAH TOA.||Écris les trois rapports avec SOH CAH TOA.
+=\sin\theta &= \f{\text{opp}}{\text{hyp}} \\ \cos\theta &= \f{\text{adj}}{\text{hyp}} \\ \tan\theta &= \f{\text{opp}}{\text{adj}}
+>Look for the one without the hypotenuse. Sine and cosine both use it; tangent does not.||Cherche celui qui n'utilise pas l'hypoténuse. Le sinus et le cosinus l'utilisent; la tangente, non.
+?The letters TOA say it: Tangent, Opposite, Adjacent.||Les lettres TOA le disent : Tangente, Opposé, Adjacent.
+!Tangent: $\tan\theta=\f{\text{opp}}{\text{adj}}$||La tangente : $\tan\theta=\f{\text{opp}}{\text{adj}}$
+@8
+>The longest side, $13$, is the hypotenuse. $\theta$ is across from $5$, so opposite $5$ and adjacent $12$.
+>Use SOH CAH TOA and substitute.
+=\sin\theta &= \f{\text{opp}}{\text{hyp}} = \f{5}{13} \\ \cos\theta &= \f{\text{adj}}{\text{hyp}} = \f{12}{13} \\ \tan\theta &= \f{\text{opp}}{\text{adj}} = \f{5}{12}
+?The sides must fit the Pythagorean theorem.||Les côtés doivent vérifier le théorème de Pythagore.
+=5^2+12^2 &= 169 = 13^2\ok
+!$\sin\theta=\f{5}{13}$, $\cos\theta=\f{12}{13}$, $\tan\theta=\f{5}{12}$
+@9
+>The hypotenuse is $17$ for both angles. The other two sides trade places: for $\alpha$, opposite $8$ and adjacent $15$; for $\beta$, opposite $15$ and adjacent $8$.||L'hypoténuse est $17$ pour les deux angles. Les deux autres côtés échangent leurs rôles : pour $\alpha$, côté opposé $8$ et côté adjacent $15$; pour $\beta$, côté opposé $15$ et côté adjacent $8$.
+>Write the ratios for $\alpha$.||Écris les rapports pour $\alpha$.
+=\sin\alpha &= \f{8}{17} \\ \cos\alpha &= \f{15}{17} \\ \tan\alpha &= \f{8}{15}
+>Write the ratios for $\beta$.
+=\sin\beta &= \f{15}{17} \\ \cos\beta &= \f{8}{17} \\ \tan\beta &= \f{15}{8}
+?The angles add to $90^\circ$, so the sine of one must equal the cosine of the other: both give $\f{8}{17}$.\ok||La somme des angles est $90^\circ$, donc le sinus de l'un doit être égal au cosinus de l'autre : les deux donnent $\f{8}{17}$.\ok
+!$\alpha$: $\f{8}{17}$, $\f{15}{17}$, $\f{8}{15}$; $\beta$: $\f{15}{17}$, $\f{8}{17}$, $\f{15}{8}$ (sin, cos, tan)||$\alpha$ : $\f{8}{17}$, $\f{15}{17}$, $\f{8}{15}$; $\beta$ : $\f{15}{17}$, $\f{8}{17}$, $\f{15}{8}$ (sin, cos, tan)
+#5.6
+@1
+>"Solve" means find every missing side and angle. Known: $\theta=30^\circ$ and hypotenuse $10$. Missing: opposite, adjacent and the other angle.||« Résoudre » veut dire trouver tous les côtés et les angles qui manquent. On connaît $\theta=30^\circ$ et l'hypoténuse $10$. Il manque le côté opposé, le côté adjacent et l'autre angle.
+>Opposite with hypotenuse is sine. Put the unknown first, then multiply both sides by $10$.||Le côté opposé avec l'hypoténuse, c'est le sinus. Place l'inconnue en premier, puis multiplie les deux côtés par $10$.
+=\f{\text{opp}}{10} &= \sin30\d \\ \text{opp} &= 10\sin30\d \\ &= 5
+>Adjacent with hypotenuse is cosine.||Le côté adjacent avec l'hypoténuse, c'est le cosinus.
+=\f{\text{adj}}{10} &= \cos30\d \\ \text{adj} &= 10\cos30\d \\ &\approx 8.7
+>The two acute angles add to $90^\circ$: $90^\circ-30^\circ=60^\circ$.||La somme des deux angles aigus est $90^\circ$ : $90^\circ-30^\circ=60^\circ$.
+?Use the Pythagorean theorem: $5^2+8.66^2\approx100$, which is $10^2$.\ok||Utilise le théorème de Pythagore : $5^2+8.66^2\approx100$, soit $10^2$.\ok
+!Opposite $5$, adjacent $\approx8.7$, other angle $60^\circ$||Côté opposé $5$, côté adjacent $\approx8.7$, autre angle $60^\circ$
+@2
+>Known: the two legs, $3$ and $4$. Missing: the hypotenuse and both acute angles.||On connaît les deux cathètes, $3$ et $4$. Il manque l'hypoténuse et les deux angles aigus.
+>Find the hypotenuse with the Pythagorean theorem.||Trouve l'hypoténuse avec le théorème de Pythagore.
+=c^2 &= 3^2+4^2 \\ &= 25 \\ c &= 5
+>Let $\theta$ be the angle across from $3$. Opposite and adjacent are known, so use tangent, then its inverse.||Soit $\theta$ l'angle en face de $3$. On connaît le côté opposé et le côté adjacent, donc utilise la tangente, puis son inverse.
+=\tan\theta &= \f34 \\ \theta &= \tan^{-1}(0.75) \\ &\approx 36.9\d
+>The two acute angles add to $90^\circ$: $90^\circ-36.9^\circ=53.1^\circ$.
+?The smaller angle must be across from the shorter leg: $36.9^\circ$ is across from $3$.\ok||Le plus petit angle doit être en face de la cathète la plus courte : $36.9^\circ$ est en face de $3$.\ok
+!Hypotenuse $5$, angles $\approx36.9^\circ$ and $53.1^\circ$||Hypoténuse $5$, angles $\approx36.9^\circ$ et $53.1^\circ$
+@3
+>Read the triangle: the angle at the ground is $40^\circ$, the distance $50$ m is adjacent, and the height $h$ is opposite.||Lis le triangle : l'angle au sol est $40^\circ$, la distance de $50$ m est le côté adjacent et la hauteur $h$ est le côté opposé.
+>Opposite with adjacent is tangent. Put the unknown first, then multiply both sides by $50$.||Le côté opposé avec le côté adjacent, c'est la tangente. Place l'inconnue en premier, puis multiplie les deux côtés par $50$.
+=\f{h}{50} &= \tan40\d \\ h &= 50\tan40\d \\ &\approx 42.0
+?At $45^\circ$ the height would equal the distance, $50$ m. The angle is a little smaller, so $42.0$ m makes sense.\ok||À $45^\circ$, la hauteur serait égale à la distance, $50$ m. L'angle est un peu plus petit, donc $42.0$ m est logique.\ok
+!$h\approx42.0$ m
+@4
+>The angle of depression is measured down from the horizontal. It equals the angle at the boat, $25^\circ$, because the horizontals are parallel.||L'angle de dépression se mesure vers le bas à partir de l'horizontale. Il est égal à l'angle au bateau, $25^\circ$, car les horizontales sont parallèles.
+>From the boat, the cliff ($80$ m) is opposite and the distance $d$ is adjacent, so use tangent.||Vu du bateau, la falaise ($80$ m) est le côté opposé et la distance $d$ est le côté adjacent, donc utilise la tangente.
+=\tan25\d &= \f{80}{d}
+>Multiply both sides by $d$, then divide by $\tan25^\circ$.||Multiplie les deux côtés par $d$, puis divise par $\tan25^\circ$.
+=d &= \f{80}{\tan25\d} \\ &\approx 171.6
+?The angle is less than $45^\circ$, so the distance must be longer than the height, $80$ m.\ok||L'angle est plus petit que $45^\circ$, donc la distance doit être plus longue que la hauteur, $80$ m.\ok
+!$d\approx171.6$ m
+@5
+>The ladder is the hypotenuse, $5$ m, and the ground distance, $1.5$ m, is adjacent to the angle $\theta$ at the ground.||L'échelle est l'hypoténuse, $5$ m, et la distance au sol, $1.5$ m, est adjacente à l'angle $\theta$ au sol.
+>Adjacent with hypotenuse is cosine. Use the inverse to find the angle.||Le côté adjacent avec l'hypoténuse, c'est le cosinus. Utilise l'inverse pour trouver l'angle.
+=\cos\theta &= \f{1.5}{5} = 0.3 \\ \theta &= \cos^{-1}(0.3) \\ &\approx 72.5\d
+>Find the height $h$ with the Pythagorean theorem. It is a leg, so subtract.||Trouve la hauteur $h$ avec le théorème de Pythagore. C'est une cathète, donc soustrais.
+=h^2 &= 5^2-1.5^2 \\ &= 25-2.25 \\ &= 22.75 \\ h &= \sqrt{22.75} \\ &\approx 4.8
+?Use sine to find the height again.||Utilise le sinus pour retrouver la hauteur.
+=5\sin72.5\d &\approx 4.8\ok
+!Angle $\approx72.5^\circ$, height $\approx4.8$ m||Angle $\approx72.5^\circ$, hauteur $\approx4.8$ m
+@6
+>From the angle $\theta$ at the bottom of the ramp, the rise ($2$ m) is opposite and the run ($10$ m) is adjacent.||Vu de l'angle $\theta$ au bas de la rampe, la montée ($2$ m) est le côté opposé et la distance horizontale ($10$ m) est le côté adjacent.
+>Opposite with adjacent is tangent. Use the inverse to find the angle.||Le côté opposé avec le côté adjacent, c'est la tangente. Utilise l'inverse pour trouver l'angle.
+=\tan\theta &= \f{2}{10} = 0.2 \\ \theta &= \tan^{-1}(0.2) \\ &\approx 11.3\d
+?Go back: $10\tan11.3^\circ\approx2.0$, which is the rise.\ok||Reviens en arrière : $10\tan11.3^\circ\approx2.0$, soit la montée.\ok
+!$\theta\approx11.3^\circ$
+@7
+>The string is the hypotenuse, $60$ m. The height $h$ is opposite the $50^\circ$ angle.||La corde est l'hypoténuse, $60$ m. La hauteur $h$ est en face de l'angle de $50^\circ$.
+>Opposite with hypotenuse is sine. Put the unknown first, then multiply both sides by $60$.
+=\f{h}{60} &= \sin50\d \\ h &= 60\sin50\d \\ &\approx 46.0
+?The height must be less than the length of the string: $46.0$ is less than $60$.\ok||La hauteur doit être plus petite que la longueur de la corde : $46.0$ est plus petit que $60$.\ok
+!$h\approx46.0$ m
+@8
+>Read the triangle: the angle at the ground is $35^\circ$, the distance $100$ m is adjacent, and the height $h$ is opposite.
+>Opposite with adjacent is tangent. Put the unknown first, then multiply both sides by $100$.
+=\f{h}{100} &= \tan35\d \\ h &= 100\tan35\d \\ &\approx 70.0
+?At $45^\circ$ the height would equal the distance, $100$ m. The angle is smaller, so $70.0$ m makes sense.\ok||À $45^\circ$, la hauteur serait égale à la distance, $100$ m. L'angle est plus petit, donc $70.0$ m est logique.\ok
+!$h\approx70.0$ m
+@9
+>First shadow: the pole ($12$ m) is opposite the sun's angle $58^\circ$ and the shadow $s$ is adjacent, so use tangent.||Première ombre : le mât ($12$ m) est en face de l'angle du soleil, $58^\circ$, et l'ombre $s$ est le côté adjacent, donc utilise la tangente.
+=\tan58\d &= \f{12}{s}
+>Multiply both sides by $s$, then divide by $\tan58^\circ$.
+=s &= \f{12}{\tan58\d} \\ &\approx 7.5
+>Second shadow: opposite is $12$ and adjacent is $20$. Use the inverse tangent to find the angle.||Deuxième ombre : le côté opposé est $12$ et le côté adjacent est $20$. Utilise la tangente inverse pour trouver l'angle.
+=\tan\theta &= \f{12}{20} = 0.6 \\ \theta &= \tan^{-1}(0.6) \\ &\approx 31.0\d
+?A lower sun makes a longer shadow: the angle went down from $58^\circ$ to $31.0^\circ$ and the shadow grew from $7.5$ m to $20$ m.\ok||Un soleil plus bas donne une ombre plus longue : l'angle a diminué de $58^\circ$ à $31.0^\circ$ et l'ombre a augmenté de $7.5$ m à $20$ m.\ok
+!Shadow $\approx7.5$ m; angle $\approx31.0^\circ$||Ombre $\approx7.5$ m; angle $\approx31.0^\circ$

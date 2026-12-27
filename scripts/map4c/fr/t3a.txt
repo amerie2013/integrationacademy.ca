@@ -1,0 +1,494 @@
+1275|Conversion d'unités (métrique et impérial)
+1276|📏 Conversion d'unités (métrique et impérial)
+1277|<strong>Aperçu.</strong> Les métiers et la vie quotidienne mélangent les systèmes de mesure — une recette en millilitres, du bois en pieds, un panneau routier en kilomètres. Dans cette leçon, tu convertis <strong>à l'intérieur</strong> du système métrique et <strong>entre</strong> les unités métriques et impériales à l'aide de rapports d'unités
+1278|Conversions métriques
+1279|Les unités métriques changent par puissances de dix : {1}, {2}, {3}, {4}. Pour passer à une unité <em>plus grande</em>, on divise; à une unité <em>plus petite</em>, on multiplie
+1280|Multiplie pour passer à une unité plus petite, divise pour passer à une plus grande
+1281|Métrique ↔ impérial
+1283|Ponts utiles : {1}, {2}, {3}, {4}, {5}. Multiplie par un rapport égal à {6} pour que l'ancienne unité se simplifie
+1284|Deux échelles pour les mêmes longueurs : {1} pouces et {2} cm sont la même longueur
+1285|Monte et descends dans l'échelle des unités. Quelles étapes multiplient et lesquelles divisent?
+1286|Change l'échelle. L'aire est multipliée par le carré du facteur de longueur, comme les unités carrées
+1287|À l'intérieur du système métrique
+1288|Convertis {1} en mètres
+1289|Une unité plus grande demande un nombre plus petit
+1290|<strong>Rapport :</strong> {1}
+1291|Des kilomètres aux mètres
+1292|Une unité plus petite demande un nombre plus grand
+1294|Des pouces aux centimètres
+1295|Convertis {1} en cm
+1296|Douze pouces, un pied
+1297|{1} cm (un pied)
+1298|Des pieds aux mètres
+1299|{1} pieds font un peu plus de {2} mètres
+1301|Des kilomètres aux milles
+1302|Un trajet est de {1}. Combien de milles?
+1303|Un mille est plus long qu'un kilomètre, donc il y a moins de milles
+1304|milles
+1305|<strong>Divise par le pont :</strong> {1}
+1306|environ {1} milles
+1307|Convertis {1} en pouces
+1310|{1}. <em>Réponse : environ {2} km.</em>
+1311|Une recette demande {1} gallons US de bouillon. Combien de litres, à une décimale près?
+1312|{1}. <em>Réponse : environ {2} L.</em>
+1313|Multiplier quand il faut diviser (passer à une unité plus grande, c'est diviser)
+1314|Laisser tomber les unités, ce qui empêche de vérifier que l'ancienne unité se simplifie
+1315|Confondre le gallon US et le gallon impérial — précise lequel tu utilises
+1316|Arrondir trop tôt un pont comme {1}
+1317|Comment convertir sans mémoriser « multiplier ou diviser »?
+1318|Multiplie par un rapport égal à {1}, placé pour que l'unité à enlever se simplifie
+1319|Quel est le pont entre le pouce et le centimètre?
+1320|Exactement {1}
+1321|Comment passer des km aux milles?
+1322|Divise par {1} (car {2})
+1323|La consommation d'essence dans deux systèmes
+1324|Une voiture consomme {1} L d'essence pour {2} km. Un site américain donne la consommation en milles par gallon US. Trouve ce nombre pour la voiture. Utilise {3} mi {4} km et {5} gal {6} L
+1325|gallons
+1326|Le but a la forme {1}, donc convertis chaque partie séparément
+1327|Milles : {1} mi
+1328|Gallons : {1} gal
+1329|Divise : {1} milles par gallon
+1330|Remarque qu'un petit nombre est bon en L aux {1} km, mais qu'un grand nombre est bon en milles par gallon
+1331|environ {1} milles par gallon
+1332|Des tuiles pour un plancher
+1333|Un plancher mesure {1} pi sur {2} pi. Les tuiles se vendent en boîtes qui couvrent {3} m{4}. Prévois {5} de plus pour les tuiles brisées. Combien de boîtes faut-il? Utilise {6} pi {7} m
+1334|Convertis d'abord les deux longueurs : {1} m et {2} m
+1336|Avec {1} de plus : {2} m{3}
+1337|Boîtes : {1}. On ne peut pas acheter une partie de boîte, donc arrondis à {2}
+1338|Erreur fréquente : {1} pi{2} fois {3} est faux. Les unités carrées demandent le facteur {4}
+1341|Change {1} km/h en mètres par seconde
+1342|Change les km en m et les heures en secondes
+1343|{1} km {2} m et {3} h {4} s
+1344|pieds carrés
+1345|Combien de pieds carrés y a-t-il dans {1} verges carrées? ({2} vg {3} pi)
+1346|Une verge carrée est un carré de 3 pieds sur 3 pieds
+1347|un médicament selon la masse
+1348|Une dose est de {1} mg pour chaque kilogramme de masse corporelle. Un patient pèse {2} lb. Trouve la dose en mg, au nombre entier près ({3} kg {4} lb)
+1349|Change d'abord les livres en kilogrammes
+1350|{1} mg
+3141|Géométrie et trigonométrie
+3142|Les unités métriques changent par dizaines ({1} m {2} cm, {3} km {4} m). Pont vers l'impérial : {5} po {6} cm, {7} pi {8} m, {9} mi {10} km. Multiplie par un rapport égal à {11} pour que l'ancienne unité se simplifie
+3143|Conversions métriques par puissances de dix
+3144|Ponts métrique {1} impérial
+3145|Simplifier l'unité à enlever
+3146|Échelle métrique
+3147|Les unités métriques changent par dizaines : {1}, {2}. Vers une unité plus grande, divise; vers une unité plus petite, multiplie
+3148|Métrique {1} impérial
+3149|Ponts importants : {1}, {2}, {3}
+3150|Simplifier l'unité
+3151|Multiplie par un rapport égal à {1}, placé pour que l'ancienne unité se simplifie
+3152|Convertis {1} cm en mètres
+3154|Convertis {1} km en mètres
+3157|Convertis {1} pi en mètres
+3160|Des milles aux km
+3161|Des pieds aux cm
+3162|Convertis {1} pi en cm
+3163|Des gallons aux litres
+3164|Convertis {1} gallons US en litres
+3165|Des kilogrammes aux livres
+3169|Convertis {1} kg en livres (2 décimales)
+3170|Convertis {1} pi en mètres (2 décimales)
+3171|Convertis {1} cm en pouces (2 décimales)
+3172|Une pièce mesure {1} pi de long. Combien de mètres cela fait-il, à 2 décimales près?
+3173|L'essence des deux côtés de la frontière
+3174|En Ontario, l'essence coûte {1} dollars canadiens le litre. À New York, elle coûte {2} dollars US le gallon. Un dollar US vaut {3} dollars canadiens, et {4} gal {5} L. Où l'essence est-elle moins chère? Combien économise-t-on sur {6} L?
+3175|Écris les deux prix en dollars canadiens par litre
+3176|Un gallon en dollars canadiens : {1} dollars
+3177|Un litre : {1} dollars
+3178|Différence par litre : {1} dollars
+3179|Économie sur {1} L : {2} dollars
+3180|un gallon fait presque {1} L, et {2}, proche de {3}
+3181|New York; environ {1} dollars d'économie
+3182|Une dalle de béton
+3183|Une dalle de béton mesure {1} pi de long, {2} pi de large et {3} po d'épaisseur. Le béton se vend {4} dollars le mètre cube. Trouve le volume en pieds cubes et en mètres cubes, et le coût
+3184|Toutes les longueurs doivent être dans la même unité : {1} po {2} pi
+3185|Volume : {1} pi{2}
+3186|Un pied cube fait {1} m{2}
+3187|Coût : {1} dollars
+3188|Vérification en mètres : {1}
+3189|{1} pi{2} m{3}; environ {4} dollars
+3190|Une personne mesure {1} pi {2} po. Trouve sa taille en centimètres, au centimètre près
+3191|Un panneau aux États-Unis indique {1} milles à l'heure. Une voiture qui roule à {2} m/s dépasse-t-elle la limite?
+3192|{1} m/s : oui
+3193|Le rectangle est dessiné en pouces. Trouve son aire en cm{1} de deux façons
+3194|Une pompe déplace {1} gallons par minute. En combien de temps vide-t-elle un réservoir de {2} m{3}? ({4} m{5} L)
+3195|{1} L/min; environ {2} min
+3196|Un élève change {1} m{2} en {3} cm{4}. Fais un dessin qui montre l'erreur et donne la bonne réponse
+3197|{1} m{2} fait {3} cm{4}; {5} cm{6}
+4081|Donne la conversion : {1} pouce {2} ? cm
+4082|Convertis {1} m en centimètres
+4083|Convertis {1} L en millilitres
+4084|Dis combien de centimètres carrés il y a dans {1} m{2}
+4085|Convertis {1} milles en kilomètres
+4086|Un réservoir de {1} gallons à \$1.50/L — trouve le coût du plein (1 gal {2} L)
+4087|Explique pourquoi on multiplie par {4}, et non par {5}, pour convertir {1} m{2} en cm{3}
+4088|Explique pourquoi une conversion d'unités peut s'écrire comme une multiplication par une fraction égale à 1
+4089|Explique comment convertir {1} km/h en m/s et pourquoi il faut deux conversions
+4090|Le dessin montre une plate-bande en pieds et en pouces. Trouve son volume en pieds cubes et en litres ({1} pi {2} m, {3} m{4} L). La terre se vend en sacs de {5} L. Combien de sacs faut-il, et pourquoi faut-il arrondir vers le haut?
+4091|Une plate-bande
+4092|Le graphique change les milles en kilomètres. Trouve sa pente et explique ce qu'elle signifie. Utilise-la pour écrire une formule qui donne les kilomètres à partir des milles, et une autre qui donne les milles à partir des kilomètres. Utilise ensuite l'une d'elles pour un marathon de {1} km
+5565|Un ruban mesure {1} pi {2} po de long. Combien de centimètres cela fait-il, à deux décimales près?
+5567|Utilise la double échelle. Combien de centimètres font {1} pouces, à deux décimales près?
+5568|Combien de centimètres carrés y a-t-il dans {1} mètres carrés?
+5569|{1} m{2} cm{3}, donc {4}
+5570|Un tapis mesure {1} pi sur {2} pi. Quelle est son aire en verges carrées?
+5571|{1} vg sur {2} vg font {3} vg{4}
+5572|Un fromage coûte {1} dollars pour {2} g. Quel est le prix par livre, à deux décimales près? ({3} lb {4} g)
+5573|Quelle vitesse est la plus grande?
+5574|En km/h : {1}, {2}, environ {3} et {4}
+5575|{1} mi/h
+5576|Une mèche de perceuse a {1} pouce de large. Quelle est sa largeur en millimètres, à une décimale près? ({2} po {3} mm)
+5577|Un réservoir contient {1} gallons US. L'essence coûte {2} dollars le litre. Combien coûte le plein, au dollar près? ({3} gal {4} L)
+5579|Pour changer des mètres cubes en centimètres cubes, multiplie par {1}
+5580|Le facteur est {1}, car les trois dimensions changent
+5581|Une recette demande {1} lb de farine pour {2} personnes. Combien de grammes faut-il pour {3} personnes? ({4} lb {5} g)
+5582|{1} lb et {2} g
+5583|Un escalier a {1} marches égales et monte de {2} pi. Quelle est la hauteur d'une marche en centimètres, à deux décimales près?
+5584|L'échelle d'une carte est de {1} po pour {2} mi. Deux villes sont à {3} po l'une de l'autre. Environ combien de kilomètres les séparent?
+5585|{1} mi et {2} km
+5586|Une boîte mesure {1} po sur {2} po sur {3} po. Quel est son volume en litres, à une décimale près? ({4} po{5} cm{6})
+5587|{1} po{2} cm{3}, soit {4} L
+5588|Une coureuse parcourt {1} m en {2} min {3} s. Quelle est sa vitesse en km/h, à une décimale près?
+5589|{1} m/s et {2} km/h
+5590|La limite pour un colis est de {1} lb. Un colis a une masse de {2} kg. Combien de livres reste-t-il, à une décimale près? ({3} kg {4} lb)
+5591|Lesquelles sont égales à {1} m{2}?
+5592|{1} L font {2} cm{3}, et {4} mL font {5} cm{6}
+5593|La droite change des dollars US en dollars canadiens. Combien de dollars canadiens valent {1} dollars US?
+5594|Le taux est {1} et {2}
+5595|dollars US
+5596|Une peinture couvre {1} pi{2} par gallon. Combien de mètres carrés un litre couvre-t-il, à une décimale près? ({3} pi {4} m, {5} gal {6} L)
+5598|Quel calcul change {1} mi/h en m/s?
+5599|Les milles deviennent des mètres avec {1}, et une heure a {2} secondes
+5600|{1} gallons US en litres :
+5601|{1} m en centimètres
+5602|{1} pouce {2} ___ cm
+5603|{1} kg en livres :
+5604|{1} milles en km :
+5605|Pour convertir des pouces en cm :
+5609|{1} km en milles :
+5610|{1} km est égal à {2} m
+5611|{1} pouces en cm :
+5612|{1} kg fait environ {2} lb
+5613|{1} pouce {2}
+5614|{1} pi en centimètres :
+5615|{1} pi en mètres (2 décimales)
+5616|Lesquels valent environ {1} km?
+5617|{1} gallons US {2} ___ L (2 décimales)
+5618|Lesquels valent {1} mètre?
+5619|{1} pouce est égal à {2} cm
+5620|{1} milles font environ {2} km
+5621|{1} milles en km (2 décimales)
+5622|{1} lb en kg :
+5623|{1} pouces en cm (2 décimales)
+5624|{1} pied est égal à {2} pouces
+5625|Unités métriques de longueur :
+5626|livre
+5627|{1} kg en livres (2 décimales)
+5628|{1} km/h en m/s (2 décimales) :
+5629|{1} km en mètres
+5630|{1} pied {2}
+5631|{1} pouces
+5632|{1} milles {2} ___ km (2 décimales)
+5633|{1} L est égal à {2} mL
+5634|{1} pouces en centimètres (2 décimales)
+5635|{1} L en millilitres
+5636|{1} pi en mètres :
+5637|Unités impériales :
+5638|pouce
+5639|pied
+5640|litre
+1351|Aires de figures composées
+1354|▱ Aires de figures composées
+1355|<strong>Aperçu.</strong> Les vraies régions — une pièce avec une alcôve, une fenêtre au sommet arrondi, une plate-bande — sont faites de figures plus simples. Dans cette leçon, tu trouves l'aire totale en <strong>décomposant</strong> une région en rectangles, triangles et cercles, puis en additionnant les morceaux ou en soustrayant une partie enlevée
+1356|Les formules de base
+1357|Rectangle {1}; triangle {2}; cercle {3}; un demi-cercle est {4}. Garde toutes les longueurs dans la même unité et donne l'aire en unités carrées
+1358|La hauteur rencontre toujours la base à angle droit
+1359|Additionner ou soustraire
+1360|Si une figure est ajoutée (un demi-cercle sur un rectangle), <strong>additionne</strong> son aire. Si un morceau est enlevé (un trou circulaire dans une plaque), <strong>soustrais</strong> son aire
+1361|Additionne les morceaux, ou soustrais le trou
+1362|Change le rectangle. L'aire change même si le périmètre reste le même
+1363|Vois d'où vient l'aire d'un cercle
+1364|Un rectangle
+1365|Trouve l'aire d'un rectangle de {1}
+1366|Longueur fois largeur
+1367|Un triangle
+1368|Trouve l'aire d'un triangle de base {1} et de hauteur {2}
+1369|Le triangle est la moitié d'un rectangle de {1}
+1370|<strong>La moitié de la base fois la hauteur :</strong> {1}
+1371|{1} unités carrées
+1372|Un cercle
+1373|Trouve l'aire d'un cercle de rayon {1}
+1374|Mets d'abord le rayon au carré, puis multiplie par {1}
+1375|<strong>Formule :</strong> {1}
+1376|environ {1} unités carrées
+1377|Une forme en L (soustraire)
+1378|On enlève un coin de {2} à un rectangle de {1}. Trouve l'aire
+1379|Le coin qui manque mesure {1}
+1380|<strong>Le tout moins la partie enlevée :</strong> {1}
+1381|Un rectangle surmonté d'un demi-cercle (additionner)
+1382|Une fenêtre est un rectangle de {1} surmonté d'un demi-cercle de diamètre {2} (rayon {3}). Trouve l'aire
+1383|Le diamètre du demi-cercle est la largeur du rectangle
+1384|<strong>Rectangle :</strong> {1}
+1385|<strong>Demi-cercle :</strong> {1}
+1386|<strong>Total :</strong> {1}
+1387|Aire d'un rectangle de {1}
+1388|Aire d'un triangle, base {1}, hauteur {2}
+1389|Aire d'un cercle de rayon {1} (2 décimales)
+1390|L'aire entre deux cercles de rayons {1} et {2} (un anneau)
+1391|On ajoute un demi-cercle de rayon {2} à un petit côté d'un rectangle de {1}. Aire totale?
+1392|Utiliser le diamètre comme rayon dans {1}
+1393|Oublier de prendre la moitié pour l'aire d'un demi-cercle
+1394|Mélanger les unités (cm et m) avant de calculer
+1395|Additionner une région enlevée au lieu de la soustraire
+1396|Comment traiter une région complexe?
+1397|Sépare-la en rectangles, triangles et cercles, puis additionne ou soustrais
+1398|Quand faut-il soustraire?
+1399|Quand un morceau est découpé ou vide
+1400|Quelle est l'aire d'un demi-cercle?
+1401|La moitié d'un cercle : {1}
+1402|Une piste de course
+1403|Une piste a deux côtés droits de {1} m et deux bouts en demi-cercle. La largeur du terrain est de {2} m. Trouve la longueur du bord intérieur. La piste a {3} m de large tout autour. Trouve l'aire de la surface de la piste
+1404|Bord intérieur : deux côtés et un cercle complet de rayon {1} m : {2} m
+1405|Forme extérieure : la largeur est de {1} m, donc le rayon est de {2} m
+1406|Aire extérieure : {1} m{2}
+1407|Aire intérieure : {1} m{2}
+1408|Piste : {1} m{2}
+1409|environ {1} m; environ {2} m{3}
+1410|La feuille dans le carré
+1411|Deux quarts de cercle de rayon {1} cm sont tracés dans un carré de côté {2} cm, à partir de coins opposés. Trouve l'aire de la feuille où ils se chevauchent
+1412|Chaque quart de cercle a une aire de {1} cm{2}
+1413|Ensemble, ils couvrent tout le carré, mais la feuille est comptée deux fois
+1414|Donc carré {1} quart {2} quart {3} feuille
+1415|feuille
+1416|{1}, et la feuille mesure {2} cm{3}
+1417|environ {1} cm{2}
+1418|demi-cercle enlevé
+1419|On découpe un demi-cercle de diamètre {3} cm dans un petit côté d'un rectangle de {1} cm sur {2} cm. Trouve l'aire qui reste, à deux décimales près
+1420|Le rayon est 5
+1421|travailler à rebours
+1422|Une forme en L a une aire de {1} m{2}. C'est un rectangle de {3} m sur {4} m dont on a enlevé un coin. Le coin a {5} m de large. Quelle est sa longueur, en mètres?
+1423|Trouve d'abord l'aire du coin
+1424|anneau
+1425|Une allée de {1} m de large fait le tour d'un étang rond de rayon {2} m. Trouve l'aire de l'allée, à deux décimales près
+1426|Le rayon extérieur est de 7 m
+3198|Décompose une région en rectangles ({1}), triangles ({2}) et cercles ({3}), puis additionne les morceaux ou soustrais une partie enlevée. Un demi-cercle est {4}
+3199|Rectangle {1}, triangle {2}, cercle {3}
+3200|Additionner les parties ajoutées; soustraire les trous
+3201|Utiliser le rayon (la moitié du diamètre)
+3202|Figures de base
+3203|Rectangle {1}, triangle {2}, cercle {3}, demi-cercle {4}
+3204|Décomposer
+3205|Sépare une région en figures simples, puis additionne les morceaux ou soustrais une partie enlevée
+3206|Attention au rayon
+3207|Utilise le rayon (la moitié du diamètre) dans {1} et garde toutes les longueurs dans la même unité
+3209|Aire d'un rectangle de {1}
+3210|Triangle
+3211|Cercle
+3212|Aire d'un cercle de rayon {1}
+3213|Forme en L (soustraire)
+3214|Un rectangle de {1} dont on enlève un coin de {2}
+3215|Rectangle + demi-cercle
+3216|Un rectangle de {1} surmonté d'un demi-cercle de rayon {2}
+3217|Triangle plus grand
+3218|Anneau
+3219|Aire entre des cercles de rayons {1} et {2}
+3220|Cercle, rayon 6
+3221|Rectangle + bout en demi-cercle
+3222|Un rectangle de {1} avec un demi-cercle de rayon {2} à un bout
+3223|Aire d'un cercle de rayon {1} (2 décimales)
+3224|Aire entre des cercles de rayons {1} et {2} (2 décimales)
+3225|Forme en L : {1} dont on enlève un coin de {2}
+3226|Un rectangle de {1} avec un demi-cercle de rayon {2} à un bout (2 décimales)
+3227|Aire d'un trapèze, côtés parallèles {1} et {2}, hauteur {3}
+3228|Aire d'un rectangle de {1} avec deux demi-cercles de rayon {2} aux petits côtés (2 décimales)
+3229|Aire d'un demi-cercle de rayon {1} (2 décimales)
+3230|Aire d'un carré de côté {1} dont on enlève un cercle inscrit (2 décimales)
+3231|Une terrasse est un rectangle de {1} avec un demi-cercle de rayon {2} à un bout. Trouve son aire à 2 décimales près
+3232|Une cour arrière
+3233|Une cour mesure {1} m sur {2} m. Elle a une terrasse en demi-cercle de rayon {3} m et une remise rectangulaire de {4} m sur {5} m. Le reste est du gazon. Le gazon en plaques coûte {6} dollars le mètre carré. Trouve l'aire du gazon et le coût
+3234|Cour entière : {1} m{2}
+3235|Terrasse : {1} m{2}. Remise : {3} m{4}
+3236|Gazon : {1} m{2}
+3237|la somme des parties donne la cour : {1}
+3238|environ {1} m{2}; environ {3} dollars
+3239|Un vitrail
+3240|Une fenêtre est un rectangle de {1} m de large et {2} m de haut, surmonté d'un demi-cercle. Trouve l'aire du verre et la longueur du cadre extérieur. Le verre coûte {3} dollars le mètre carré et le cadre coûte {4} dollars le mètre. Trouve le coût total
+3241|Le rayon du demi-cercle est de {1} m
+3242|Cadre : un bas, deux côtés et un demi-cercle : {1} m. La ligne pointillée ne fait pas partie du cadre
+3243|le rectangle complet de {1} a une aire de {2} m{3}, un peu plus que la fenêtre
+3244|{1} m{2}; {3} m; environ {4} dollars
+3245|Trouve l'aire ombrée entre le carré et les quatre quarts de cercle de rayon {1} cm
+3246|Un trapèze a des côtés parallèles de {1} m et {2} m et une hauteur de {3} m. Une fontaine ronde de rayon {4} m s'y trouve. Trouve l'aire qui reste
+3247|Une pizza de {1} cm de diamètre coûte {2} dollars, et une autre de {3} cm de diamètre coûte {4} dollars. Laquelle a le meilleur prix par centimètre carré?
+3248|{1}; {2} : la grande
+3249|Un hexagone régulier de côté {1} cm est fait de {2} triangles équilatéraux. Chacun a une hauteur d'environ {3} cm. Trouve l'aire de l'hexagone
+3250|Un mur mesure {1} m sur {2} m, avec une porte de {3} m sur {4} m et deux fenêtres de {5} m sur {6} m. Combien de litres de peinture faut-il pour deux couches si {7} L couvre {8} m{9}?
+4094|Trouve l'aire d'un cercle de rayon {1}
+4095|Énonce la stratégie pour trouver une aire composée
+4096|Trouve l'aire d'une forme en L : un rectangle de {1} dont on enlève un coin de {2}
+4097|Trouve l'aire d'un rectangle de {1} surmonté d'un demi-cercle de rayon {2}
+4098|Trouve le coût du gazon pour une pelouse de {1} dont on enlève une terrasse de {2}, à \$3/m{3}
+4099|Explique comment trouver une aire composée en soustrayant une région enlevée
+4100|Explique pourquoi un demi-cercle ajoute {1}, et non {2}
+4101|Trouve la formule de l'aire d'un anneau de rayon extérieur {1} et de rayon intérieur {2}
+4102|Trouve l'aire du plan d'étage de deux façons : une fois en additionnant des rectangles et une fois en soustrayant. Trouve ensuite le coût d'un plancher à {1} dollars le mètre carré avec {2} de matériel en plus
+4103|Un plan d'étage
+4104|Une cible de fléchettes a un cercle central de rayon {1} cm et deux anneaux autour, chacun de {2} cm de large. Trouve l'aire de chacune des trois parties. Une fléchette tombe au hasard sur la cible. Quelle partie est la plus probable, et quel pourcentage de la cible représente-t-elle?
+4105|Une cible de fléchettes
+5641|Trouve l'aire de la figure, en mètres carrés
+5642|On découpe le plus grand cercle possible dans un carré de côté {1} cm. Combien reste-t-il, à deux décimales près?
+5643|Une pelouse de {1} m sur {2} m a une allée de {3} m de large tout autour, à l'extérieur. Quelle est l'aire de l'allée, en m{4}?
+5644|Trouve l'aire de l'anneau ombré, à deux décimales près
+5645|Un demi-cercle a une aire de {1} cm{2}. Quel est son rayon, au nombre entier près?
+5646|On double le rayon d'un cercle. Son aire devient
+5647|{1} fois plus grande
+5648|Un triangle a la même aire qu'un rectangle de {1} sur {2} et une base de {3}. Quelle est sa hauteur?
+5649|Quelle est l'aire de la forme en T, en cm{1}?
+5650|On ajoute un demi-cercle de rayon {3} cm à chaque petit côté d'un rectangle de {1} cm sur {2} cm. Quelle est l'aire totale, à deux décimales près?
+5651|Quel est le périmètre d'un rectangle de {1} cm sur {2} cm avec un demi-cercle de rayon {3} cm à chaque petit côté, à deux décimales près?
+5652|Deux longs côtés et un cercle complet : {1}
+5653|Le périmètre d'une figure composée est toujours la somme des périmètres de ses parties
+5654|Les côtés où les parties se touchent sont à l'intérieur de la figure, donc on ne les compte pas
+5655|On découpe un quart de cercle de rayon {1} dans un rectangle de {2} sur {3}. Quelle aire reste-t-il, à deux décimales près?
+5656|Le gazon coûte {1} dollars le m{2}. Combien coûte-t-il pour un trapèze de côtés parallèles {3} m et {4} m et de hauteur {5} m, en dollars?
+5657|Quelle expression donne l'aire ombrée?
+5658|Le cercle a un diamètre de {1}, donc son aire est {2}
+5659|Un dessus de table est un carré de côté {1} cm avec un demi-cercle sur deux côtés opposés. Quelle est son aire en m{2}, à deux décimales près?
+5660|Un triangle isocèle a des côtés de {1}, {2} et {3}. Quelle est son aire?
+5662|Une feuille de {1} cm sur {2} cm a {3} trous ronds de rayon {4} cm. Quelle aire reste-t-il, au cm{5} près?
+5663|Quelles figures ont une aire de {1} unités carrées?
+5664|Le parallélogramme a une aire de {1}
+5665|un carré de côté {1}
+5666|un triangle de base {1} et de hauteur {2}
+5667|un trapèze de côtés {1} et {2} et de hauteur {3}
+5668|un parallélogramme de base {1} et de hauteur {2}
+5669|Une figure a une aire de {1} m{2}. C'est un rectangle de {3} m sur {4} m surmonté d'un triangle de base {5} m. Quelle est la hauteur du triangle, en mètres?
+5670|{1} et {2} donne {3}
+5671|Une chèvre est attachée au coin d'une grange carrée, à l'extérieur, avec une corde de {1} m. Les côtés de la grange mesurent plus de {2} m. Quelle aire la chèvre peut-elle atteindre, au m{3} près?
+5672|Trois quarts d'un cercle : {1}
+5673|grange
+5674|Un carré de côté {1} dont on découpe un cercle {2} (2 décimales) :
+5675|L'aire d'un triangle est {1}
+5676|On peut trouver une aire composée :
+5677|en additionnant des morceaux
+5678|en soustrayant une partie enlevée
+5679|en séparant en figures simples
+5680|en ignorant les unités
+5681|Une forme en L : rectangle de {1} dont on enlève un coin de {2}. Aire :
+5682|Un rectangle de {1} plus un demi-cercle {2} a une aire de ___ (2 décimales)
+5683|Deux triangles, chacun de base {1} et de hauteur {2}, ensemble :
+5684|Aire d'un cercle {1} (2 décimales)
+5685|Pour une forme en L, tu peux :
+5686|la séparer en deux rectangles
+5687|soustraire un coin
+5688|additionner des morceaux
+5689|utiliser {1} seulement
+5690|Formules d'aire :
+5691|rectangle {1}
+5692|triangle {1}
+5693|cercle {1}
+5694|Un carré de côté {1} moins un cercle {2} a une aire de ___ (2 décimales)
+5695|La forme en L ({1} moins {2}) a une aire de {3}
+5696|L'aire d'un cercle est {1}
+5697|C'est la circonférence; l'aire est {1}
+5698|Une rondelle : cercle {1} moins cercle {2} (2 décimales) :
+5699|Un rectangle de {1} surmonté d'un triangle (base {2}, hauteur {3}) :
+5700|Aire d'un parallélogramme de base {1}, hauteur {2} :
+5701|L'aire d'un trapèze est égale à :
+5702|moyenne des côtés parallèles {1}
+5703|Aire d'un carré de côté {1}
+5704|L'intérieur d'une piste de course : rectangle de {1} plus deux demi-cercles {2} (2 décimales) :
+5705|Aire d'un triangle de base {1}, hauteur {2}
+5706|Circonférence d'un cercle {1} (2 décimales)
+5707|Une aire composée peut être une somme d'aires plus simples
+5708|Un trapèze, côtés parallèles {1} et {2}, hauteur {3} :
+5709|Aire d'un quart de cercle {1} (2 décimales)
+5710|Circonférence d'un cercle {1} (2 décimales) :
+5711|Un rectangle de {1} a une aire de ___
+5712|On trouve l'aire d'une figure composée :
+5713|en additionnant ou en soustrayant des morceaux simples
+5715|en mesurant le périmètre
+5716|avec une seule formule
+5717|Un trapèze de côtés parallèles {1} et de hauteur {2} a une aire de {3}
+5718|Un rectangle de {1} surmonté d'un demi-cercle {2} (2 décimales) :
+5719|Unités d'aire :
+5720|Aire d'un demi-cercle, {1} (2 décimales) :
+5721|Aire d'un trapèze, côtés parallèles {1}, hauteur {2}
+5722|Aire d'un triangle de base {1}, hauteur {2} :
+5723|Aire de la forme en L : {1} moins {2}
+5724|Un quart de cercle, {1} (2 décimales) :
+5725|Aire d'un rectangle de {1} :
+5726|Un cercle de rayon {1} a une aire de ___ (2 décimales)
+5727|Aire d'un carré de côté {1} :
+5728|Aire d'un cercle, {1} (2 décimales) :
+5729|L'aire se mesure en unités carrées
+1427|Aire totale et volume de solides composés
+1428|📦 Aire totale et volume de solides composés
+1429|<strong>Aperçu.</strong> Les emballages, les réservoirs et les pièces de machine sont des solides que tu peux mesurer. Dans cette leçon, tu calcules l'<strong>aire totale</strong> et le <strong>volume</strong> de prismes et de cylindres, ainsi que de solides <strong>composés</strong> formés en les assemblant ou en y perçant un trou
+1430|Formules importantes
+1432|Prisme à base rectangulaire : {1}, {2}. Cylindre : {3}, {4}. Tout prisme : {5}
+1433|Un cône a le tiers du volume d'un cylindre de même base et de même hauteur
+1434|Solides composés
+1435|Additionne les volumes des morceaux assemblés; <strong>soustrais</strong> le volume d'un trou. Pour l'aire totale, ignore les faces intérieures cachées là où les solides se touchent
+1436|Additionne les morceaux d'un silo; soustrais le trou d'un bloc percé
+1437|Change le solide et ses mesures. Quelles faces sont à l'intérieur et ne font donc pas partie de l'aire totale?
+1438|Déplie le solide pour voir chaque face
+1439|Une boîte
+1440|Trouve le volume et l'aire totale d'une boîte de {1}
+1441|Trois paires de faces égales
+1444|Un cylindre
+1445|Trouve le volume et l'aire totale d'un cylindre de rayon {1} et de hauteur {2}
+1446|Deux cercles et un rectangle enroulé
+1447|Un réservoir cylindrique
+1448|Combien contient un réservoir de rayon {1} et de hauteur {2}?
+1449|Aire de la base fois hauteur
+1450|environ {1} unités cubes
+1451|Un bloc percé (soustraire)
+1452|Un bloc de {1} a un trou cylindrique de rayon {2} percé dans sa hauteur {3}. Trouve le volume qui reste
+1453|Le trou est un cylindre de hauteur {1}
+1454|<strong>Bloc :</strong> {1}
+1455|<strong>Trou :</strong> {1}
+1456|<strong>Reste :</strong> {1}
+1457|Un prisme triangulaire
+1458|Un prisme a une section triangulaire (base {1}, hauteur {2}) et une longueur de {3}. Trouve son volume
+1459|Le même triangle sur toute la longueur
+1460|<strong>Aire de la base :</strong> {1}
+1461|{1} unités cubes
+1462|Aire totale d'un cube d'arête {1}
+1463|Volume d'un prisme de {1}
+1464|Volume d'un cylindre, rayon {1}, hauteur {2} (2 décimales)
+1465|Aire totale d'un cylindre fermé, rayon {1}, hauteur {2} (2 décimales)
+1466|Une boîte de {1} a un trou cylindrique de rayon {2} percé dans sa hauteur {3}. Volume qui reste (2 décimales)?
+1467|Utiliser le diamètre comme rayon dans {1}
+1468|Additionner le volume d'un trou au lieu de le soustraire
+1469|Compter les faces intérieures cachées dans une aire totale composée
+1470|Donner un volume en unités carrées au lieu d'unités cubes
+1471|Quel est le volume d'un prisme?
+1472|Comment traiter un trou?
+1473|Calcule le solide, puis soustrais le volume du trou
+1474|Quelles unités?
+1475|Le volume en unités cubes; l'aire totale en unités carrées
+1476|Un silo à grains
+1477|Un silo est un cylindre de rayon {1} m et de hauteur {2} m, surmonté d'un cône de hauteur {3} m. Trouve le volume. Trouve ensuite l'aire de la surface extérieure à peindre (sans le plancher)
+1478|Cylindre : {1} m{2}
+1479|Cône : {1} m{2}. Total : {3} m{4}
+1480|Côté du cylindre : {1} m{2}
+1481|Apothème du cône : {1} m. Côté du cône : {2} m{3}
+1482|Aire à peindre : {1} m{2}. Le cercle entre le cylindre et le cône est à l'intérieur, donc on ne le peint pas
+1483|{1} m{2}; aire de {3} m{4}
+1484|Un trou ajoute de la surface
+1485|Un bloc mesure {1} cm sur {2} cm sur {3} cm. On perce un trou de rayon {4} cm dans sa hauteur de {5} cm. Trouve le volume qui reste. L'aire totale augmente-t-elle ou diminue-t-elle, et de combien?
+1487|Aire avant : {1} cm{2}
+1488|Le trou enlève deux cercles : {1} cm{2}
+1489|Il ajoute la paroi intérieure : {1} cm{2}
+1490|Aire après : {1} cm{2}, environ {3} cm{4} de plus
+1491|{1} cm{2}; l'aire totale augmente d'environ {3} cm{4}
+1492|cylindre avec dôme
+1493|Un réservoir est un cylindre de rayon {1} m et de hauteur {2} m surmonté d'une demi-sphère. Trouve son volume, à deux décimales près
+1494|Une demi-sphère vaut deux tiers de pi r au cube
+1495|trouver la hauteur
+1496|Un cylindre de rayon {1} cm contient {2} L ({3} cm{4}). Trouve sa hauteur, à une décimale près
+1497|Isole h dans V = πr²h
+1498|Une piscine mesure {1} m de long et {2} m de large. Sa profondeur passe régulièrement de {3} m à {4} m. Trouve son volume, en m{5}
+1499|La vue de côté est un trapèze
+1500|Aire de côté : {1} m{2}

@@ -1,0 +1,1860 @@
+#2.1 title
+720|Simple & Compound Interest
+#2.1 lesson·svg
+721|start
+722|1 year
+723|2 years
+724|3 years
+725|compound
+726|simple
+#2.1 lesson
+727|💰 Simple &amp; Compound Interest
+728|<strong>Overview.</strong> Interest is the price of money — what you pay to borrow or earn to save. This lesson computes <strong>simple interest</strong> (charged only on the original amount) and <strong>compound interest</strong> (charged on the growing balance), and shows why compounding pulls ahead over time
+729|Simple Interest
+730|Simple interest is ⟦1⟧: principal ⟦2⟧, annual rate ⟦3⟧ (a decimal), time ⟦4⟧ in years. The total amount is ⟦5⟧ — a <strong>linear</strong> growth
+731|Simple interest adds the same amount ⟦1⟧ every year, because it is always charged on ⟦2⟧
+732|Compound Interest
+733|Compound interest adds each period's interest to the balance, so future interest is earned on interest: ⟦1⟧, where ⟦2⟧ is the rate <em>per compounding period</em> and ⟦3⟧ is the number of periods. If a rate is compounded ⟦4⟧ times a year for ⟦5⟧ years, then ⟦6⟧ and ⟦7⟧
+734|At the same rate, ⟦1⟧, the compound curve pulls away from the simple-interest line
+735|Change the rate and the time. When does the gap between the two become large?
+736|Change how often the interest is compounded. How much does it change the final amount?
+#2.1 lesson·svg
+737|quarter
+738|balance
+#2.1 lesson
+739|Simple interest
+740|Find the interest and amount on ⟦1⟧ at ⟦2⟧/yr simple interest for ⟦3⟧ years
+741|Three equal interest payments of ⟦1⟧ dollars
+742|<strong>Interest:</strong> ⟦1⟧
+743|<strong>Amount:</strong> ⟦1⟧
+744|⟦1⟧ interest; ⟦2⟧ total
+745|Find the amount on ⟦1⟧ at ⟦2⟧/yr compounded annually for ⟦3⟧ years
+746|Each year the whole balance is multiplied by ⟦1⟧
+747|<strong>Evaluate:</strong> ⟦1⟧, so ⟦2⟧
+748|⟦1⟧ — ⟦2⟧ more than simple interest
+749|Simple vs compound over time
+750|Compare ⟦1⟧ at ⟦2⟧/yr for ⟦3⟧ years, simple vs compounded annually
+751|After ⟦1⟧ years the gap is about ⟦2⟧ dollars
+752|<strong>Simple:</strong> ⟦1⟧
+753|<strong>Compound:</strong> ⟦1⟧
+754|compounding earns about ⟦1⟧ more over ⟦2⟧ years
+755|Compounding more often
+756|Find the amount on ⟦1⟧ at ⟦2⟧/yr compounded quarterly for ⟦3⟧ years
+757|Eight quarters, each multiplied by ⟦1⟧
+758|<strong>Rate and periods:</strong> ⟦1⟧, ⟦2⟧
+759|⟦1⟧. ✓ (More frequent compounding earns slightly more.)
+760|Working backwards for the principal
+761|How much must be invested now at ⟦1⟧/yr compounded annually to have ⟦2⟧ in ⟦3⟧ years?
+762|Go forward with ⟦1⟧ and back with ⟦2⟧
+763|<strong>Rearrange:</strong> ⟦1⟧
+764|about ⟦1⟧ today
+765|Simple interest on ⟦1⟧ at ⟦2⟧/yr for ⟦3⟧ years
+766|Amount on ⟦1⟧ at ⟦2⟧/yr compounded annually for ⟦3⟧ years
+767|⟦1⟧ at ⟦2⟧/yr compounded semi-annually for ⟦3⟧ years — find the amount
+768|⟦1⟧: ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+769|How much invested now at ⟦1⟧/yr compounded annually gives ⟦2⟧ in ⟦3⟧ years?
+770|⟦1⟧ at ⟦2⟧/yr for ⟦3⟧ years: how much MORE does monthly compounding earn than simple interest?
+771|Simple: ⟦1⟧. Monthly: ⟦2⟧. Difference ⟦3⟧. <em>Answer: about ⟦4⟧ more.</em>
+772|Using the annual rate as ⟦1⟧ when compounding more often — divide by the number of periods: ⟦2⟧
+773|Forgetting to match ⟦1⟧ to the compounding: ⟦2⟧, not just ⟦3⟧
+774|Writing the rate as a percent instead of a decimal (⟦1⟧)
+775|Treating compound interest as linear — it multiplies, not adds
+776|What is the difference between simple and compound interest?
+777|Simple interest is on the principal only; compound interest is on the growing balance
+778|How do I handle quarterly or monthly compounding?
+779|Use ⟦1⟧ and ⟦2⟧, where ⟦3⟧ is the number of periods per year
+780|How do I find the principal from a future amount?
+781|Divide by the growth factor: ⟦1⟧
+#2.1 lesson·svg
+782|dollars (scale starts at 9500)
+#2.1 lesson
+783|Which account is best?
+784|You have ⟦1⟧ dollars for ⟦2⟧ years. Bank A pays ⟦3⟧ a year compounded monthly, bank B pays ⟦4⟧ compounded semi-annually, and bank C pays ⟦5⟧ compounded annually. Which is best, and by how much?
+785|Use ⟦1⟧ for each bank. A: ⟦2⟧ and ⟦3⟧
+786|A: ⟦1⟧ dollars
+787|B: ⟦1⟧ and ⟦2⟧: ⟦3⟧ dollars
+788|C: ⟦1⟧ and ⟦2⟧: ⟦3⟧ dollars
+789|C beats B by ⟦1⟧ dollars. Here the higher rate matters more than the number of compounding periods
+790|bank C, by ⟦1⟧ dollars over B
+791|The price of waiting
+792|A friend owes you ⟦1⟧ dollars, due in ⟦2⟧ years. Find what the debt is worth today at ⟦3⟧ a year compounded quarterly, and at ⟦4⟧ simple interest. Why are the answers different?
+793|Compound: ⟦1⟧ and ⟦2⟧
+794|⟦1⟧ dollars
+795|Simple: ⟦1⟧, so ⟦2⟧ dollars
+796|Compound interest grows faster, so a smaller amount today is enough to reach ⟦1⟧ dollars
+797|⟦1⟧ dollars with compound and ⟦2⟧ dollars with simple interest
+#2.1 practice
+798|simple, find the rate
+799|⟦1⟧ dollars earns ⟦2⟧ dollars of simple interest in ⟦3⟧ years. What is the yearly rate, in percent?
+800|Solve I = Prt for r
+801|As a percent, ⟦1⟧
+802|quarterly
+803|Find the amount, to the nearest cent, on ⟦1⟧ dollars at ⟦2⟧ a year compounded quarterly for ⟦3⟧ years
+804|Divide the rate by 4 and multiply the years by 4
+805|months, not years
+806|Find the simple interest on ⟦1⟧ dollars at ⟦2⟧ a year for ⟦3⟧ months, in dollars
+807|Write 8 months as a fraction of a year
+808|⟦1⟧ of a year
+#2.1 ws
+2767|Personal Finance
+2768|Simple interest is on the principal only (⟦1⟧); compound interest is on the growing balance (⟦2⟧). For compounding ⟦3⟧ times a year, use ⟦4⟧ and ⟦5⟧
+2769|Simple: ⟦1⟧, ⟦2⟧
+2770|Compound: ⟦1⟧
+2771|Simple vs compound
+2772|Simple interest ⟦1⟧ is on the principal only; compound interest ⟦2⟧ is on the growing balance
+2773|Match the period
+2774|For compounding ⟦1⟧ times a year, use ⟦2⟧ and ⟦3⟧
+2775|Find the principal
+2776|Rearrange to ⟦1⟧ to find how much to invest today
+2777|Find the interest and amount on ⟦1⟧ at ⟦2⟧/yr simple for ⟦3⟧ years
+2778|Compound annually
+2779|Amount on ⟦1⟧ at ⟦2⟧/yr compounded annually, ⟦3⟧ years
+2780|Quarterly compounding
+2781|⟦1⟧ at ⟦2⟧/yr compounded quarterly, ⟦3⟧ years
+2782|Semi-annual
+2783|⟦1⟧ at ⟦2⟧/yr compounded semi-annually, ⟦3⟧ years
+#2.1 ws·svg
+2784|half−years
+#2.1 ws
+2785|How much now at ⟦1⟧/yr compounded annually gives ⟦2⟧ in ⟦3⟧ years?
+2786|Simple interest, amount
+2787|Amount on ⟦1⟧ at ⟦2⟧/yr simple for ⟦3⟧ years
+2788|Monthly compounding
+2789|⟦1⟧ at ⟦2⟧/yr compounded monthly, ⟦3⟧ years
+2790|Compare frequency
+2791|⟦1⟧ at ⟦2⟧/yr compounded monthly, ⟦3⟧ year
+2792|Total amount on ⟦1⟧ at ⟦2⟧/yr simple for ⟦3⟧ years
+2793|How much interest does ⟦1⟧ earn at ⟦2⟧/yr compounded annually over ⟦3⟧ years?
+2794|simple ⟦1⟧; monthly ⟦2⟧; extra ⟦3⟧
+2795|Two offers for a car
+2796|You need ⟦1⟧ dollars for ⟦2⟧ years. Lender A charges ⟦3⟧ a year compounded semi-annually. Lender B charges ⟦4⟧ simple interest. You pay everything back at the end. Which costs less, and by how much?
+2797|Lender A: ⟦1⟧ and ⟦2⟧
+2798|Lender B: ⟦1⟧ dollars
+2799|Difference: ⟦1⟧ dollars. B costs less although its rate is higher
+2800|the interest is ⟦1⟧ dollars for A and ⟦2⟧ dollars for B
+2801|Lender B, by ⟦1⟧ dollars
+2802|A deposit in the middle
+2803|You invest ⟦1⟧ dollars at ⟦2⟧ a year. After ⟦3⟧ years you add ⟦4⟧ dollars, and the rate changes to ⟦5⟧ a year. Both rates are compounded annually. How much do you have ⟦6⟧ years after the start, and how much of it is interest?
+2804|First ⟦1⟧ years: ⟦2⟧ dollars
+2805|Add the deposit: ⟦1⟧ dollars
+2806|Last ⟦1⟧ years: ⟦2⟧ dollars
+2807|Check each part alone: ⟦1⟧
+2808|⟦1⟧ dollars, with ⟦2⟧ dollars of interest
+#2.1 ws·svg
+2809|4% for 2 years, then 5% for 3 years
+#2.1 ws
+2810|How much must you invest now at ⟦1⟧ a year compounded quarterly to have ⟦2⟧ dollars in ⟦3⟧ years?
+2811|A credit card charges ⟦1⟧ a year compounded monthly. How much is owed on ⟦2⟧ dollars after ⟦3⟧ months with no payment?
+2812|⟦1⟧ dollars grows for ⟦2⟧ years at ⟦3⟧ a year compounded annually. How much more is this than simple interest at the same rate?
+2813|Money doubles with simple interest in ⟦1⟧ years. Find the rate. How long does it take to triple at this rate?
+2814|⟦1⟧: ⟦2⟧; ⟦3⟧ years
+2815|The bars show an investment with interest added once a year. Find the yearly rate and the balance after ⟦1⟧ years
+2816|⟦1⟧: ⟦2⟧; ⟦3⟧ dollars
+#2.1 asg
+3977|State the simple-interest formula
+3978|State the compound-amount formula
+3979|\$500 at ⟦1⟧/yr simple for 3 years — find the interest
+3980|For ⟦1⟧/yr compounded monthly, state the rate per period
+3981|\$2000 at ⟦1⟧/yr compounded annually for 3 years — find the amount
+3982|\$3000 at ⟦1⟧/yr compounded quarterly for 2 years — find the amount
+3983|\$4000 grows to \$5000 in 4 years under simple interest — find the annual rate
+3984|Explain why compound interest exceeds simple interest over several years
+3985|Explain how more frequent compounding increases the total interest
+3986|Explain how a doubling-time question is answered from a table of ⟦1⟧ values
+3987|Read the graph of two investments of the same principal. Which line or curve shows simple interest, and which shows compound interest? Find the principal, find both yearly rates to one decimal place of a percent, and explain what happens at the point where they cross
+3988|Two investments
+3989|A student needs ⟦1⟧ dollars in ⟦2⟧ years. The table shows three accounts. For each one, find the amount that must be invested today. Order the accounts from best to worst for the student, and explain the order
+3990|Three accounts
+#2.1 asg·svg
+3991|account
+3992|rate per year
+3993|compounded
+3994|monthly
+3995|semi-annually
+3996|simple interest
+#2.1 bank
+4886|⟦1⟧ dollars earns ⟦2⟧ a year compounded semi-annually for ⟦3⟧ years. What is the amount, to the nearest dollar?
+4887|⟦1⟧ and ⟦2⟧: ⟦3⟧
+4888|A loan of ⟦1⟧ dollars at simple interest is repaid with ⟦2⟧ dollars after ⟦3⟧ months. What is the yearly rate, in percent?
+4889|What principal, to the nearest dollar, grows to ⟦1⟧ dollars in ⟦2⟧ years at ⟦3⟧ a year compounded monthly?
+4890|The chain shows a balance at the end of each year. What is the yearly rate, in percent?
+4891|Which gives the largest amount after one year?
+4892|⟦1⟧, more than ⟦2⟧ and ⟦3⟧
+4893|⟦1⟧ compounded semi-annually
+4894|⟦1⟧ compounded monthly
+4895|⟦1⟧ simple interest
+4896|⟦1⟧ compounded annually
+4897|An investment earns ⟦1⟧ every quarter. By what percent does it grow in one year, to two decimal places?
+4898|⟦1⟧, a growth of ⟦2⟧
+4899|Simple interest on ⟦1⟧ dollars at ⟦2⟧ a year for ⟦3⟧ years is ⟦4⟧ dollars. What is ⟦5⟧?
+4900|The line shows simple interest. What is the yearly rate, in percent?
+4901|The interest is ⟦1⟧ dollars in ⟦2⟧ years, or ⟦3⟧ a year, and ⟦4⟧
+4902|Which whole number of years is the first in which ⟦1⟧ dollars at ⟦2⟧ a year compounded annually passes ⟦3⟧ dollars?
+4903|⟦1⟧ and ⟦2⟧; the target factor is ⟦3⟧
+4904|At the same rate, two years of simple interest and two years of compound interest give the same amount
+4905|In the second year compound interest is also earned on the first year's interest
+4906|⟦1⟧ dollars is invested for ⟦2⟧ years at ⟦3⟧ and then ⟦4⟧ years at ⟦5⟧, both compounded annually. What is the final amount, to the nearest dollar?
+4907|How many compounding periods are there in ⟦1⟧ years with monthly compounding?
+4908|A rate is ⟦1⟧ a year compounded quarterly for ⟦2⟧ years. Which expression gives the amount on ⟦3⟧ dollars?
+4909|The two investments start with ⟦1⟧ dollars at ⟦2⟧. What is the gap between them after ⟦3⟧ years, in dollars?
+4910|Compound: ⟦1⟧. Simple: ⟦2⟧
+4911|How much interest, to the nearest cent, is charged in one month on ⟦1⟧ dollars at ⟦2⟧ a year?
+4912|Which changes raise the future amount ⟦1⟧ when ⟦2⟧?
+4913|Only a lower rate reduces the amount
+4914|a larger ⟦1⟧
+4915|a longer time
+4916|a lower rate
+4917|more frequent compounding at the same yearly rate
+4918|An investment triples from ⟦1⟧ to ⟦2⟧ dollars with simple interest at ⟦3⟧ a year. How many years does it take?
+4919|The interest is ⟦1⟧ dollars: ⟦2⟧
+4920|The effective yearly growth of ⟦1⟧ a year compounded monthly is what percent, to one decimal place?
+4921|After ⟦1⟧ years at a constant yearly rate, ⟦2⟧ dollars became ⟦3⟧ dollars. What is the rate, in percent?
+4922|You owe ⟦1⟧ dollars at ⟦2⟧ a month compounded monthly and pay nothing for a year. How much interest is added, to the nearest dollar?
+4923|⟦1⟧, so the interest is about ⟦2⟧ dollars
+4924|\$5000 at ⟦1⟧/yr compounded annually, 10 yr:
+4925|For ⟦1⟧/yr compounded quarterly, the rate per period is:
+4926|Compound interest earns interest only on the principal
+4927|It also earns on accumulated interest
+4928|Which grows faster over 20 yr: ⟦1⟧ simple or ⟦2⟧ compound?
+4929|equal
+4930|neither grows
+4931|For ⟦1⟧/yr compounded quarterly, ⟦2⟧ ___ (decimal)
+4932|In ⟦1⟧, ⟦2⟧ is the:
+4933|number of compounding periods
+4934|\$2000 at ⟦1⟧/yr compounded annually, 3 yr:
+4935|\$1500 at ⟦1⟧/yr compounded monthly, 3 yr ⟦2⟧ \$___ (2 dp)
+4936|Simple interest formula:
+4937|\$1000 at ⟦1⟧/yr simple, 2 yr: interest (dollars)
+4938|\$2500 at ⟦1⟧/yr simple, 6 yr: total amount:
+4939|\$1200 at ⟦1⟧/yr simple, 4 yr: interest:
+4940|The simple-interest formula is ⟦1⟧___
+4941|\$500 at ⟦1⟧/yr simple for 3 yr earns:
+4942|\$1000 at ⟦1⟧/yr compounded annually, 2 yr (dollars, 2 dp)
+4943|Compound amount formula:
+4944|rate per period
+4945|number of years
+4946|For ⟦1⟧/yr compounded semi-annually over 4 yr, ⟦2⟧
+4947|\$800 at ⟦1⟧/yr simple, 5 yr: interest (dollars)
+4948|\$500 at ⟦1⟧/yr simple, 3 yr: interest (dollars)
+4949|A ⟦1⟧ annual rate compounded monthly gives:
+4950|Compound interest grows exponentially
+4951|\$2000 at ⟦1⟧/yr compounded annually, 3 yr (dollars, 2 dp)
+4952|Which give more interest than simple interest?
+4953|annual compounding
+4954|monthly compounding
+4955|quarterly compounding
+4956|\$1000 at ⟦1⟧/yr compounded annually, 2 yr:
+4957|\$3000 at ⟦1⟧/yr compounded quarterly, 2 yr:
+4958|Simple interest grows linearly
+4959|Compound interest earns interest on:
+4960|principal and past interest
+4961|principal only
+4962|Which are true of simple interest?
+4963|interest is constant each year
+4964|interest compounds
+4965|linear growth
+4966|\$1500 at ⟦1⟧/yr compounded monthly, 3 yr:
+4967|For ⟦1⟧/yr compounded monthly, ⟦2⟧
+4968|For \$1000 at ⟦1⟧/yr compounded annually, 2 yr, which are true?
+4969|interest \$102.50
+4970|For ⟦1⟧/yr compounded monthly, ⟦2⟧ ___ (decimal)
+4971|\$1000 at ⟦1⟧/yr compounded annually for 2 yr gives \$1102.50
+4972|\$1200 at ⟦1⟧/yr simple, 4 yr: interest (dollars)
+4973|Which describe compound interest?
+4974|interest on interest
+4975|constant interest
+4976|\$500 at ⟦1⟧/yr simple, 3 yr: total amount (dollars)
+4977|More frequent compounding earns more interest
+4978|\$5000 at ⟦1⟧/yr compounded annually, 10 yr (dollars)
+4979|\$800 at ⟦1⟧/yr simple for 5 yr earns:
+#2.2 title
+809|Annuities: Future Value
+#2.2 lesson·svg
+810|add the four payments with their interest
+811|deposits
+812|interest
+813|future value
+#2.2 lesson
+814|🏦 Annuities: Future Value
+815|<strong>Overview.</strong> An <strong>annuity</strong> is a series of equal, regular payments — RRSP deposits, a savings plan, loan instalments. This lesson finds the <strong>future value</strong>: what a stream of deposits grows to by the end, once each deposit has earned compound interest
+816|The Future-Value Formula
+817|For an <em>ordinary simple annuity</em> (payments at the end of each period, compounding period equal to the payment period), the future value is⏎\[ FV=R\cdot\dfrac{(1+i)^{n}-1}{i}, \]⏎where ⟦1⟧ is the regular payment, ⟦2⟧ the interest rate per period, and ⟦3⟧ the number of payments
+818|Every payment is moved to the end of the last period. The last one earns no interest
+819|Reading the Conditions
+820|Match ⟦1⟧ and ⟦2⟧ to the payment schedule: monthly payments at an annual rate ⟦3⟧ use ⟦4⟧ and ⟦5⟧. Larger payments, higher rates, or more frequent deposits all raise the future value
+821|⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧: most of the final value is interest
+822|Change the payment, the rate and the number of payments. Which bars grow the most, the first or the last?
+823|See how much of a balance is interest after many years
+#2.2 lesson·svg
+824|30 years
+825|40 years
+#2.2 lesson
+826|Yearly deposits
+827|You deposit ⟦1⟧ at the end of each year into an account earning ⟦2⟧/yr. Find the value after ⟦3⟧ years
+828|Ten deposits, all moved to year ⟦1⟧
+829|<strong>Values:</strong> ⟦1⟧
+830|<strong>Factor:</strong> ⟦1⟧
+831|<strong>Future value:</strong> ⟦1⟧
+832|about ⟦1⟧ (you deposited ⟦2⟧; interest added ⟦3⟧)
+833|Monthly deposits
+834|You save ⟦1⟧ at the end of each month at ⟦2⟧/yr compounded monthly for ⟦3⟧ years
+835|The gap between the curve and the line is the interest
+836|Doubling the payment
+837|In Example 1, what happens to the future value if you deposit ⟦1⟧/year instead of ⟦2⟧?
+838|Twice the payment gives twice the value
+839|<strong>The factor is unchanged;</strong> only ⟦1⟧ doubles
+840|<strong>New future value:</strong> ⟦1⟧ — exactly double
+841|doubling the payment doubles the future value
+842|The power of starting early
+843|Compare depositing ⟦1⟧/month at ⟦2⟧/yr compounded monthly for ⟦3⟧ years vs ⟦4⟧ years
+844|Ten more years nearly doubles the value
+845|<strong>40 years (⟦1⟧):</strong> ⟦2⟧
+846|<strong>30 years (⟦1⟧):</strong> ⟦2⟧
+847|ten extra years nearly <strong>doubles</strong> the result — starting early matters enormously
+848|A short plan
+849|Deposit ⟦1⟧ at the end of each year at ⟦2⟧/yr for ⟦3⟧ years
+850|Each deposit with its interest
+851|⟦1⟧/year at ⟦2⟧/yr for ⟦3⟧ years — find the future value
+852|⟦1⟧/month at ⟦2⟧/yr compounded monthly for ⟦3⟧ years
+853|What total did you deposit in Question 2, and how much is interest?
+854|Deposits ⟦1⟧; interest ⟦2⟧. <em>Answer: ⟦3⟧ interest.</em>
+855|⟦1⟧/year at ⟦2⟧/yr for ⟦3⟧ years — future value?
+856|Explain, using the formula, why a ⟦1⟧ monthly deposit at ⟦2⟧/yr for ⟦3⟧ years grows to far more than ⟦4⟧
+857|⟦1⟧. The factor ⟦2⟧ is huge because early deposits compound for decades. <em>Answer: about ⟦3⟧ — compounding on early deposits.</em>
+858|Using the annual rate for ⟦1⟧ with monthly payments — use ⟦2⟧ and ⟦3⟧
+859|Confusing future value (what deposits grow to) with present value (a single equivalent amount today)
+860|Multiplying the payment by ⟦1⟧ — that ignores the interest earned
+861|Rounding ⟦1⟧ too early, which throws off the large factor
+862|What does future value mean?
+863|The total an annuity is worth at the end, after every deposit has earned compound interest
+864|What is an ordinary simple annuity?
+865|Payments at the end of each period, with the compounding period equal to the payment period
+866|Why start early?
+867|Early deposits compound for longer, so the earliest dollars contribute the most
+#2.2 lesson·svg
+868|Ana
+869|Ben
+#2.2 lesson
+870|Finding the deposit
+871|You want ⟦1⟧ dollars for a down payment in ⟦2⟧ years. An account pays ⟦3⟧ a year compounded monthly. What deposit is needed at the end of each month? How much of the ⟦4⟧ dollars is interest?
+872|Values: ⟦1⟧, ⟦2⟧, ⟦3⟧
+873|Solve ⟦1⟧ for ⟦2⟧: ⟦3⟧
+874|Deposits: ⟦1⟧ dollars
+875|Interest: ⟦1⟧ dollars
+876|about ⟦1⟧ dollars a month; ⟦2⟧ dollars of interest
+877|Stop early or start late
+878|Ana deposits ⟦1⟧ dollars at the end of each year for ⟦2⟧ years, then stops and leaves the money for ⟦3⟧ more years. Ben deposits ⟦4⟧ dollars a year only during those last ⟦5⟧ years. Both earn ⟦6⟧ a year. Who has more at the end?
+879|Ana after ⟦1⟧ years: ⟦2⟧ dollars
+880|Then ⟦1⟧ years of compound interest: ⟦2⟧ dollars
+881|Ben: ⟦1⟧ dollars
+882|Ana deposited ⟦1⟧ dollars and Ben deposited ⟦2⟧ dollars, but Ana has about ⟦3⟧ dollars more. Her money had more time
+883|Ana, by about ⟦1⟧ dollars, with half the deposits
+#2.2 practice
+884|quarterly deposits
+885|Find the future value, to the nearest dollar, of ⟦1⟧ dollars at the end of each quarter for ⟦2⟧ years at ⟦3⟧ a year compounded quarterly
+886|i = 0.015 and n = 20
+887|number of deposits
+888|At ⟦1⟧ interest, ⟦2⟧ dollars a month needs how many months to reach ⟦3⟧ dollars?
+889|With no interest the value is just R times n
+890|interest only
+891|⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ a year compounded monthly. How much interest is earned, to the nearest dollar?
+892|Find the future value, then subtract the deposits
+893|Deposits: ⟦1⟧. Interest: ⟦2⟧
+#2.2 ws
+2817|An annuity is a series of equal, regular payments. Its future value — what the deposits grow to — is ⟦1⟧, with payment ⟦2⟧, rate per period ⟦3⟧, and ⟦4⟧ payments
+2818|Monthly: ⟦1⟧, ⟦2⟧ years
+2819|Starting early raises the future value sharply
+2820|Future value
+2821|An annuity's future value is ⟦1⟧, where ⟦2⟧ is the payment, ⟦3⟧ the rate per period, ⟦4⟧ the number of payments
+2822|Read the schedule
+2823|Monthly payments at annual rate ⟦1⟧ use ⟦2⟧ and ⟦3⟧
+2824|Start early
+2825|Early deposits compound longest, so beginning sooner sharply raises the future value
+2826|⟦1⟧ at the end of each year at ⟦2⟧/yr for ⟦3⟧ years
+2827|How does the future value in Example 1 change at ⟦1⟧/year?
+2828|Starting early
+2829|⟦1⟧/month at ⟦2⟧/yr compounded monthly: ⟦3⟧ years vs ⟦4⟧ years
+2830|Short plan
+2831|⟦1⟧/year at ⟦2⟧/yr for ⟦3⟧ years
+2832|Eight-year plan
+2833|Deposits vs interest
+2834|For Example 2, how much did you deposit, and how much is interest?
+#2.2 ws·svg
+2835|12 000 deposits
+#2.2 ws
+2836|Monthly, long term
+2837|Yearly, larger rate
+2838|⟦1⟧/year at ⟦2⟧/yr for ⟦3⟧ years — future value
+2839|What total was deposited in the previous question, and how much is interest?
+2840|Does doubling the payment double the future value? Explain
+2841|⟦1⟧/month at ⟦2⟧/yr compounded monthly for ⟦3⟧ year
+2842|A ⟦1⟧/month deposit at ⟦2⟧/yr for ⟦3⟧ years — why is it far more than ⟦4⟧?
+2843|deposits ⟦1⟧; interest ⟦2⟧
+2844|yes — the factor is unchanged, so ⟦1⟧ scales with ⟦2⟧
+2845|⟦1⟧ — early deposits compound for decades
+2846|A gift and a savings plan
+2847|You receive ⟦1⟧ dollars and put it in an account at ⟦2⟧ a year compounded monthly. You also add ⟦3⟧ dollars at the end of each month. How much is in the account after ⟦4⟧ years? How much of it is interest?
+2848|Values: ⟦1⟧ and ⟦2⟧
+2849|The gift grows with compound interest: ⟦1⟧ dollars
+2850|The deposits form an annuity: ⟦1⟧ dollars
+2851|Total: ⟦1⟧ dollars
+2852|Money put in: ⟦1⟧ dollars. Interest: ⟦2⟧ dollars
+2853|with no interest there would be ⟦1⟧ dollars, so the total must be a little larger
+2854|The true cost of waiting
+2855|Mia wants ⟦1⟧ dollars at age ⟦2⟧. She can earn ⟦3⟧ a year compounded annually. Find the yearly deposit if she starts at age ⟦4⟧, and if she starts at age ⟦5⟧. How much more must she deposit in total if she waits?
+2856|From ⟦1⟧ to ⟦2⟧ there are ⟦3⟧ deposits: ⟦4⟧ dollars
+2857|Totals: ⟦1⟧ and ⟦2⟧ dollars
+2858|Waiting costs ⟦1⟧ dollars more
+2859|the shorter plan has less time for interest, so the deposits must cover more of the ⟦1⟧ dollars
+2860|⟦1⟧ or ⟦2⟧ dollars a year; ⟦3⟧ dollars more
+#2.2 ws·svg
+2861|start at 25
+2862|start at 33
+2863|total deposits
+#2.2 ws
+2864|Find the future value of ⟦1⟧ dollars at the end of each month for ⟦2⟧ years at ⟦3⟧ a year compounded monthly. How much is interest?
+2865|⟦1⟧ dollars; ⟦2⟧ dollars
+2866|You need ⟦1⟧ dollars in ⟦2⟧ years. An account pays ⟦3⟧ a year compounded monthly. What monthly deposit is needed?
+2867|Copy the timeline and write the value at year ⟦1⟧ above each payment, at ⟦2⟧ a year. Add them, then check with the formula
+2868|Sam deposits ⟦1⟧ dollars a year for ⟦2⟧ years at ⟦3⟧. Kim deposits ⟦4⟧ dollars every half-year for ⟦5⟧ years at ⟦6⟧ compounded semi-annually. Who has more? Explain without a calculator
+2869|Kim: the same total is deposited, but half of it arrives earlier (⟦1⟧ against ⟦2⟧ dollars)
+2870|A student uses ⟦1⟧ for monthly deposits over ⟦2⟧ years. What mistake is this, and by about what factor is the total of the deposits wrong?
+2871|⟦1⟧ counts payments: ⟦2⟧; the deposits are ⟦3⟧ times as large
+#2.2 asg
+3997|Define an annuity
+3998|State the future-value-of-an-annuity formula
+3999|For \$100/mo at ⟦1⟧/yr compounded monthly, state ⟦2⟧ and ⟦3⟧ for 2 years
+4000|Name the variable ⟦1⟧ in the formula
+4001|\$100/mo at ⟦1⟧/yr compounded monthly for 2 years — find the future value
+4002|\$1000/yr at ⟦1⟧/yr for 10 years — find the future value
+4003|\$300/mo at ⟦1⟧/yr compounded monthly for 5 years — find the total deposited and the interest earned
+4004|Explain why the future value is proportional to the regular payment ⟦1⟧
+4005|Explain why interest earned equals the future value minus the total deposits
+4006|Explain how doubling the payment (rate and term fixed) affects the future value
+4007|The timeline shows a savings plan at ⟦1⟧ a year compounded annually, with one missed payment. Find the value at year ⟦2⟧ by moving each payment forward. How much was lost at year ⟦3⟧ because of the missed payment? Show that this loss is one payment with its interest
+4008|A plan with a missed payment
+4009|A family wants ⟦1⟧ dollars for a trip in ⟦2⟧ years. The bars show the total of their deposits under two plans that both reach ⟦3⟧ dollars. Find the monthly deposit in each plan, find the interest earned in each, and decide which plan has the higher rate. Explain
+4010|Two savings plans
+#2.2 asg·svg
+4011|plan A
+4012|plan B
+4013|total of 36 deposits
+#2.2 bank
+4980|Find the future value of ⟦1⟧ dollars at the end of each year for ⟦2⟧ years at ⟦3⟧ a year, to the nearest dollar
+4981|What yearly deposit gives ⟦1⟧ dollars in ⟦2⟧ years at ⟦3⟧ a year? Round to the nearest dollar
+4982|The timeline shows three yearly payments at ⟦1⟧ a year. What is their value at year ⟦2⟧, in dollars?
+4983|⟦1⟧ dollars a year for ⟦2⟧ years at ⟦3⟧ a year. How much interest is earned, to the nearest dollar?
+4984|⟦1⟧ and the deposits are ⟦2⟧ dollars, so ⟦3⟧
+4985|Deposits of ⟦1⟧ dollars reach ⟦2⟧ dollars. With the same rate and time, deposits of ⟦3⟧ reach
+4986|The future value is proportional to ⟦1⟧: ⟦2⟧
+4987|more information is needed
+4988|How many payments are there in an annuity with a payment every two months for ⟦1⟧ years?
+4989|There are ⟦1⟧ payments a year: ⟦2⟧
+4990|The bar shows the future value of ⟦1⟧ equal monthly deposits. What is the monthly deposit, in dollars?
+4991|The deposits are ⟦1⟧ dollars: ⟦2⟧
+4992|An account has ⟦1⟧ dollars at the start, and ⟦2⟧ dollars is added at the end of each of ⟦3⟧ years at ⟦4⟧ a year. What is the value after ⟦5⟧ years, to the nearest dollar?
+4993|In an annuity with payments at the end of each year, the first payment earns interest for ⟦1⟧ years
+4994|The first payment is made after one year, so it earns interest for ⟦1⟧ years
+4995|Weekly deposits of ⟦1⟧ dollars for ⟦2⟧ years at ⟦3⟧ a year compounded weekly grow to about ⟦4⟧ dollars. How much is interest, to the nearest dollar?
+4996|The deposits are ⟦1⟧ dollars, and ⟦2⟧
+4997|Which expression gives the future value of ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ a year compounded monthly?
+4998|An annuity factor ⟦1⟧ is ⟦2⟧. What payment gives a future value of ⟦3⟧ dollars?
+4999|The curve shows the value of a savings plan and the line shows the deposits. About how much interest has been earned at ⟦1⟧ years, in dollars?
+5000|The curve is at about ⟦1⟧ and the line is at ⟦2⟧
+5001|Leo saves ⟦1⟧ dollars every quarter at ⟦2⟧ per quarter for ⟦3⟧ quarters. What is the value, to the nearest dollar?
+5002|Two plans deposit the same total of ⟦1⟧ dollars over ⟦2⟧ years at the same yearly rate. Which statements are true?
+5003|Money that arrives earlier earns interest for longer
+5004|The plan with larger early deposits ends with more
+5005|Both plans must end with the same value
+5006|Without interest both would end with ⟦1⟧ dollars
+5007|Monthly deposits with monthly compounding beat yearly deposits
+5008|⟦1⟧ dollars a month at ⟦2⟧ a year compounded monthly for ⟦3⟧ years gives about ⟦4⟧ dollars. If the payment is ⟦5⟧ dollars instead, what is the value, to the nearest dollar?
+5009|After ⟦1⟧ years an annuity is worth ⟦2⟧ dollars. The deposits stop, and the money stays at ⟦3⟧ a year for ⟦4⟧ years. What is it worth, to the nearest dollar?
+5010|Why does the last payment of an ordinary annuity earn no interest?
+5011|Payments come at the end of each period, so the last one arrives on the final day
+5012|It is used for fees
+5013|It is smaller than the others
+5014|Interest is paid only on the first payment
+5015|It is made at the moment the value is measured
+5016|A plan of ⟦1⟧ dollars every half-year at ⟦2⟧ per half-year has ⟦3⟧ payments. What is its future value, to the nearest dollar?
+5017|Move the payments to year ⟦1⟧ at ⟦2⟧ a year. The payments are different: ⟦3⟧ dollars at year ⟦4⟧ and ⟦5⟧ dollars at year ⟦6⟧. What is the total value, in dollars?
+5018|\$500/yr at ⟦1⟧/yr, 8 yr (dollars, 2 dp)
+5019|For \$100/mo at ⟦1⟧/yr compounded monthly, ⟦2⟧
+5020|Which are annuities?
+5021|monthly RRSP deposits
+5022|weekly savings
+5023|one lottery win
+5024|a single gift
+5025|\$50/mo at ⟦1⟧/yr monthly for 1 yr ⟦2⟧ \$___ (2 dp)
+5026|For ⟦1⟧/yr compounded monthly, the rate per period (decimal)
+5027|Future value of an annuity formula:
+5028|\$200/mo at ⟦1⟧/yr compounded monthly for 3 yr:
+5029|\$1000/yr for 10 yr: number of payments
+5030|\$1000/yr at ⟦1⟧/yr for 10 yr:
+5031|In \$1000/yr at ⟦1⟧ for 10 yr, total deposited is:
+5032|\$100/mo at ⟦1⟧/yr monthly, 2 yr (dollars, 2 dp)
+5033|\$200/mo at ⟦1⟧/yr monthly, 3 yr (dollars, 2 dp)
+5034|In ⟦1⟧, ⟦2⟧ is the regular ___
+#2.2 bank·answer
+5035|deposit
+#2.2 bank
+5036|The FV of an annuity grows with:
+5037|more payments
+5038|fewer payments
+5039|a shorter term
+5040|An annuity is:
+5041|equal payments at regular intervals
+5042|one lump sum
+5043|a single interest payment
+5044|a random deposit
+5045|\$300/mo at ⟦1⟧/yr monthly for 5 yr ⟦2⟧ \$___ (2 dp)
+5046|A single lump-sum deposit is an annuity
+5047|An annuity is a series of payments
+5048|Equal regular payments form an ___
+#2.2 bank·answer
+5049|annuity
+#2.2 bank
+5050|\$500/yr at ⟦1⟧/yr for 8 yr:
+5051|The FV formula uses:
+5052|the borrower's name
+5053|\$50/mo for 12 months: number of payments ⟦1⟧
+5054|FV of an annuity is its value:
+5055|at the end (accumulated)
+5056|at the start
+5057|halfway
+5058|before any deposits
+5059|More frequent, larger payments increase the future value
+5060|\$100/mo at ⟦1⟧/yr compounded monthly for 2 yr:
+5061|\$1000/yr at ⟦1⟧ for 10 yr is worth about \$12577.89
+5062|Which increase an annuity's FV?
+5063|higher payment
+5064|more years
+5065|higher rate
+5066|A larger FV results from:
+5067|a higher rate
+5068|a longer term
+5069|fewer deposits
+5070|\$1000/yr at ⟦1⟧/yr, 10 yr (dollars, 2 dp)
+5071|\$50/mo at ⟦1⟧/yr compounded monthly for 1 yr:
+5072|Future value measures accumulated worth at the end
+5073|In the FV formula, ⟦1⟧ is the:
+5074|regular payment
+5075|number of periods
+5076|\$250/mo at ⟦1⟧/yr compounded monthly for 4 yr:
+5077|\$300/mo at ⟦1⟧/yr compounded monthly for 5 yr:
+5078|An annuity is a series of equal, regular payments
+5079|For \$100/mo at ⟦1⟧/yr monthly, 2 yr, which are true?
+5080|A regular monthly deposit into savings is a(n):
+5081|lump sum
+5082|\$100/mo for 2 yr compounded monthly: ⟦1⟧
+5083|Interest earned in \$1000/yr at ⟦1⟧ for 10 yr:
+#2.2 bank·svg
+5084|10 000 deposits
+#2.2 bank
+5085|\$100/mo at ⟦1⟧ compounded monthly grows to about \$2543.20 in 2 yr
+5086|\$2000/yr at ⟦1⟧/yr for 20 yr:
+#2.3 title
+894|Annuities: Present Value
+#2.3 lesson·svg
+895|each payment is discounted back to today
+896|paid
+897|10 000 borrowed
+#2.3 lesson
+898|🎯 Annuities: Present Value
+899|<strong>Overview.</strong> The <strong>present value</strong> of an annuity is the single amount today that is equivalent to a whole stream of future payments. It answers "how big a loan can these payments repay?" and "what is a series of payments worth now?"
+900|The Present-Value Formula
+901|For an ordinary simple annuity,⏎\[ PV=R\cdot\dfrac{1-(1+i)^{-n}}{i}, \]⏎with regular payment ⟦1⟧, rate per period ⟦2⟧, and ⟦3⟧ payments. For a loan, ⟦4⟧ is the amount borrowed and ⟦5⟧ is the regular repayment
+902|The present value moves every payment back to time ⟦1⟧
+903|Finding the Payment
+904|Rearranging gives the payment on a loan of ⟦1⟧: ⟦2⟧. Multiplying ⟦3⟧ by ⟦4⟧ gives the total repaid; subtracting ⟦5⟧ gives the total interest
+905|A loan of ⟦1⟧ dollars repaid in ⟦2⟧ payments of ⟦3⟧ dollars: the extra part is the interest
+906|Change the payment, rate and time. When is the present value much smaller than the total of the payments?
+907|See how a single amount shrinks when it is moved back to today
+#2.3 lesson·svg
+908|12 055 loan
+909|loan
+910|payment
+911|value today
+912|total
+#2.3 lesson
+913|Value of a payment stream
+914|What is the present value of ⟦1⟧/year for ⟦2⟧ years at ⟦3⟧/yr?
+915|Ten payments moved back to today
+916|<strong>Present value:</strong> ⟦1⟧
+917|⟦1⟧ today is equivalent to that stream
+918|How big a loan?
+919|You can repay ⟦1⟧/month for ⟦2⟧ years at ⟦3⟧/yr compounded monthly. What loan does that repay?
+920|⟦1⟧ payments of ⟦2⟧ dollars pay back the loan and the interest
+921|Payment on a loan
+922|Find the monthly payment on a ⟦1⟧ loan at ⟦2⟧/yr compounded monthly over ⟦3⟧ years, and the total interest
+923|Total paid: ⟦1⟧ dollars
+924|<strong>Payment:</strong> ⟦1⟧
+925|<strong>Total interest:</strong> ⟦1⟧
+926|⟦1⟧/month; about ⟦2⟧ interest
+927|Present vs future value
+928|For the same annuity, why is the present value smaller than the future value?
+929|Back to the start, or forward to the end
+930|<strong>Present value</strong> discounts every payment back to today, shrinking it
+931|<strong>Future value</strong> grows every payment forward to the end, enlarging it
+932|PV < deposits < FV — time moves value in opposite directions
+933|A short present value
+934|Present value of ⟦1⟧/year for ⟦2⟧ years at ⟦3⟧/yr
+935|Later payments are worth less today
+936|What loan can ⟦1⟧/month repay over ⟦2⟧ years at ⟦3⟧/yr compounded monthly?
+937|Monthly payment on a ⟦1⟧ loan at ⟦2⟧/yr compounded monthly over ⟦3⟧ year
+938|Total interest paid in Question 3
+939|A prize pays ⟦1⟧/year for ⟦2⟧ years at ⟦3⟧/yr. Would you rather take ⟦4⟧ now? Justify with present value
+940|⟦1⟧. Since ⟦2⟧, take the lump sum. <em>Answer: take ⟦3⟧ now.</em>
+941|Using the future-value formula for a loan — a loan is a <strong>present-value</strong> problem
+942|Forgetting the negative exponent ⟦1⟧ in ⟦2⟧
+943|Mismatching ⟦1⟧ and ⟦2⟧ with the payment frequency
+944|Reporting the payment as the loan's total cost — multiply by ⟦1⟧ for the total repaid
+945|What is present value?
+946|The single amount today equivalent to a stream of future payments
+947|How do I get the loan payment?
+948|Rearrange: ⟦1⟧
+949|How do I find total interest?
+950|Total repaid minus the loan: ⟦1⟧
+#2.3 lesson·svg
+951|48 months
+952|60 months
+953|interest (dollars)
+#2.3 lesson
+954|Two ways to pay for a car
+955|A dealer offers a car for ⟦1⟧ dollars at ⟦2⟧ a year compounded monthly, with ⟦3⟧ or ⟦4⟧ monthly payments. Find both payments and the total interest for each. What does the longer loan cost you?
+956|Values: ⟦1⟧. Use ⟦2⟧
+957|⟦1⟧ payments: ⟦2⟧ dollars, with interest ⟦3⟧ dollars
+958|The longer loan lowers the payment by ⟦1⟧ dollars a month, but costs ⟦2⟧ dollars more in interest
+959|⟦1⟧ or ⟦2⟧ dollars a month; the longer loan costs ⟦3⟧ dollars more
+960|Money for retirement
+961|Ravi wants ⟦1⟧ dollars a month for ⟦2⟧ years after retiring. The account pays ⟦3⟧ a year compounded monthly. How much must be in the account on the day he retires? How much of the money he receives is interest?
+962|The withdrawals form an annuity. The account must hold its present value
+963|⟦1⟧ and ⟦2⟧: ⟦3⟧ dollars
+964|He receives ⟦1⟧ dollars
+965|Interest: ⟦1⟧ dollars. The account keeps earning while he withdraws
+966|about ⟦1⟧ dollars; about ⟦2⟧ dollars is interest
+#2.3 practice
+967|monthly payment
+968|Find the monthly payment, to the nearest cent, on a loan of ⟦1⟧ dollars at ⟦2⟧ a year compounded monthly over ⟦3⟧ years
+969|i = 0.005 and n = 48. Use the payment form of the formula
+970|compare with cash
+971|A phone costs ⟦1⟧ dollars now or ⟦2⟧ payments of ⟦3⟧ dollars at the end of each month. Money earns ⟦4⟧ a month. What is the present value of the payments, to the nearest dollar?
+972|Use R = 80, i = 0.018 and n = 12
+973|⟦1⟧, less than ⟦2⟧, so the payments are the better deal
+974|effect of the rate
+975|Payments of ⟦1⟧ dollars a year for ⟦2⟧ years are worth ⟦3⟧ dollars at ⟦4⟧ and ⟦5⟧ dollars at ⟦6⟧. By how many dollars does the present value fall?
+976|Subtract
+977|A higher rate discounts the payments more
+#2.3 ws
+2872|The present value of an annuity is ⟦1⟧ — the single amount today equal to a stream of payments. For a loan, ⟦2⟧ is the amount borrowed and ⟦3⟧ the repayment
+2873|Loan payment ⟦1⟧
+2874|Total interest ⟦1⟧
+2875|Present value
+2876|The present value is ⟦1⟧ — the single amount today equal to a stream of payments; for a loan it is the amount borrowed
+2877|Rearrange to ⟦1⟧
+2878|Total interest
+2879|Value of a stream
+2880|⟦1⟧/month for ⟦2⟧ years at ⟦3⟧/yr compounded monthly repays what loan?
+2881|Loan payment
+2882|Monthly payment on a ⟦1⟧ loan at ⟦2⟧/yr compounded monthly over ⟦3⟧ years, and total interest
+2883|Present vs future
+2884|Why is the present value less than the future value?
+2885|Short present value
+2886|Yearly present value
+2887|Four-year stream
+2888|Payment from a loan
+2889|Monthly payment on an ⟦1⟧ loan at ⟦2⟧/yr compounded monthly over ⟦3⟧ years
+#2.3 ws·svg
+2890|8000 loan
+#2.3 ws
+2891|Lump sum vs stream
+2892|A prize pays ⟦1⟧/year for ⟦2⟧ years at ⟦3⟧/yr, or ⟦4⟧ now. Which is worth more?
+#2.3 ws·svg
+2893|PV of stream
+2894|cash now
+#2.3 ws
+2895|Total interest paid in the previous question
+2896|Monthly payment on a ⟦1⟧ loan at ⟦2⟧/yr compounded monthly over ⟦3⟧ years
+2897|Present value of ⟦1⟧/month for ⟦2⟧ years at ⟦3⟧/yr compounded monthly
+2898|How do you find the total interest on a loan?
+2899|Why is a loan a present-value (not a future-value) problem?
+2900|A prize pays ⟦1⟧/year for ⟦2⟧ years at ⟦3⟧/yr. Would you take ⟦4⟧ now? Justify with present value
+2901|total repaid minus the loan: ⟦1⟧
+2902|the amount borrowed today is the present value of the future payments
+2903|⟦1⟧; since ⟦2⟧, take the lump sum
+2904|Three prizes
+2905|A contest winner can choose: (A) ⟦1⟧ dollars a year for ⟦2⟧ years, (B) ⟦3⟧ dollars now, or (C) ⟦4⟧ dollars in ⟦5⟧ years. Money earns ⟦6⟧ a year. Which prize is worth the most today?
+2906|Compare the present values, because the payments come at different times
+2907|A is an annuity: ⟦1⟧ dollars
+2908|B is already in today's money: ⟦1⟧ dollars
+2909|C is a single amount: ⟦1⟧ dollars
+2910|A is worth the most today, although C has the largest number
+2911|A pays ⟦1⟧ dollars in total, and its value today must be less than that
+2912|prize A, about ⟦1⟧ dollars today
+#2.3 ws·svg
+2913|value today (dollars)
+#2.3 ws
+2914|Part way through a loan
+2915|Zoe repays a loan with ⟦1⟧ dollars a month for ⟦2⟧ months at ⟦3⟧ a year compounded monthly. After ⟦4⟧ payments she wants to pay the rest at once. How much does she owe? How much does she save compared with making the last ⟦5⟧ payments?
+2916|What she owes is the present value of the payments that are left: ⟦1⟧ and ⟦2⟧
+2917|The last ⟦1⟧ payments would add up to ⟦2⟧ dollars
+2918|Saved interest: ⟦1⟧ dollars
+2919|the amount owed is less than ⟦1⟧ dollars because the future interest is not charged
+2920|⟦1⟧ dollars; she saves ⟦2⟧ dollars
+#2.3 ws·svg
+2921|60 payments
+2922|36 paid
+2923|24 left
+#2.3 ws
+2924|Find the present value of ⟦1⟧ dollars a month for ⟦2⟧ years at ⟦3⟧ a year compounded monthly
+2925|⟦1⟧, ⟦2⟧: ⟦3⟧ dollars
+2926|Find the monthly payment on ⟦1⟧ dollars at ⟦2⟧ a year compounded monthly over ⟦3⟧ years, and the total interest
+2927|A scholarship pays ⟦1⟧ dollars at the end of each year for ⟦2⟧ years. How much must be donated today at ⟦3⟧ a year?
+2928|A store sells a sofa for ⟦1⟧ dollars at ⟦2⟧ a year compounded monthly over ⟦3⟧ months. Find the payment and the real cost of the sofa
+2929|⟦1⟧: ⟦2⟧ dollars; ⟦3⟧ dollars
+2930|Explain why the present value of ⟦1⟧ dollars a year for ⟦2⟧ years at ⟦3⟧ is only about ⟦4⟧ dollars, although the payments total ⟦5⟧ dollars
+2931|Far payments are worth almost nothing today; ⟦1⟧ is the limit
+#2.3 asg
+4014|State the present-value-of-an-annuity formula
+4015|What does present value represent?
+4016|State the exponent on ⟦1⟧ in the PV formula
+4017|A loan principal equals which value of its payments?
+4018|\$500/mo at ⟦1⟧/yr compounded monthly for 3 years — find the present value
+4019|\$1000/yr at ⟦1⟧/yr for 10 years — find the present value
+4020|A car is repaid \$300/mo for 5 years at ⟦1⟧ — find the amount borrowed and the total interest
+4021|Explain why a lower interest rate raises the present value of fixed payments
+4022|Explain why total interest equals total paid minus the present value
+4023|Explain why a lottery paying \$1000/yr for 10 years is worth less than \$10000 today
+4024|A used van costs ⟦1⟧ dollars. The timeline shows the plan: ⟦2⟧ dollars today, then equal payments at the end of each month for ⟦3⟧ years at ⟦4⟧ a year compounded monthly. Find the amount financed, the payment, and the total interest. By how much does the total interest fall if the plan lasts only ⟦5⟧ years?
+4025|Paying for a van
+4026|The graph shows the balance of a loan of ⟦1⟧ dollars. Explain why the graph curves down more and more steeply. Use the point at ⟦2⟧ months to find how much has been repaid, and explain why this is less than half of the loan at the halfway point
+4027|Balance of a loan
+#2.3 bank
+5087|Find the present value of ⟦1⟧ dollars a year for ⟦2⟧ years at ⟦3⟧ a year, to the nearest dollar
+5088|A loan of ⟦1⟧ dollars at ⟦2⟧ a year is repaid in ⟦3⟧ equal yearly payments. What is each payment, to the nearest dollar?
+5089|The timeline shows two payments. Money earns ⟦1⟧ a year. What is their total value today, to the nearest dollar?
+5090|A car loan has ⟦1⟧ payments of ⟦2⟧ dollars, and the amount borrowed was ⟦3⟧ dollars. How much interest is paid, in dollars?
+5091|If the rate rises and the payments stay the same, the amount you can borrow
+5092|A higher rate discounts the future payments more
+5093|stays the same
+5094|doubles
+5095|How large a loan can ⟦1⟧ dollars a month repay in ⟦2⟧ years at ⟦3⟧ a year compounded monthly, to the nearest dollar?
+5096|The bar shows a loan of ⟦1⟧ equal payments. What is each payment, in dollars?
+#2.3 bank·svg
+5097|2000 loan
+#2.3 bank
+5098|The present value of an annuity plus its interest equals the total of the payments
+5099|Interest is defined as the total paid minus the present value
+5100|A present-value factor is ⟦1⟧. What is the present value of ⟦2⟧ dollars a year, to the nearest dollar?
+5101|Rent of ⟦1⟧ dollars is due at the end of each of the next ⟦2⟧ months. Money earns ⟦3⟧ a month. What single payment today is fair, to the nearest dollar?
+5102|Which formula gives the payment on a loan ⟦1⟧?
+5103|The table shows the value today of each yearly payment. What is the total present value of the payments, in dollars?
+5104|A machine saves a shop ⟦1⟧ dollars a month for ⟦2⟧ years. Money costs ⟦3⟧ a month. What is the highest price worth paying today, to the nearest dollar?
+5105|A loan of ⟦1⟧ dollars at ⟦2⟧ a year compounded monthly is repaid over ⟦3⟧ months. What is the payment, to the nearest cent?
+5106|Which questions need a present value?
+5107|The third question asks for a value at the end, so it needs a future value
+5108|How large a loan can I repay?
+5109|How much must I have to pay myself ⟦1⟧ dollars a month?
+5110|How much will my deposits be worth in ⟦1⟧ years?
+5111|What is a lottery prize paid over ⟦1⟧ years worth now?
+5112|The graph shows the balance of a loan. How much of the loan is repaid in the first ⟦1⟧ months, in dollars?
+5113|An annuity of ⟦1⟧ dollars a year has present value ⟦2⟧ dollars. What is the present value of ⟦3⟧ dollars a year for the same time and rate?
+5114|The present value is proportional to the payment: ⟦1⟧
+5115|A deposit of ⟦1⟧ dollars is paid today and ⟦2⟧ dollars at the end of each of the next ⟦3⟧ years. At ⟦4⟧ a year, what is the total value today, to the nearest dollar?
+5116|For the same payments, rate and time, which order is correct?
+5117|Discounting makes payments smaller, and interest makes them larger (when ⟦1⟧)
+5118|future value, total of the payments, present value
+5119|total of the payments, present value, future value
+5120|present value, total of the payments, future value
+5121|present value, future value, total of the payments
+5122|Repaying ⟦1⟧ dollars at ⟦2⟧ a month in ⟦3⟧ payments needs ⟦4⟧ dollars a month. What is the total interest, in dollars?
+5123|\$300/mo at ⟦1⟧/yr monthly for 5 yr, PV:
+5124|PV is used to price:
+5125|loans and pensions
+5126|single deposits only
+5127|A loan's principal equals the ___ of its payments
+5128|present value
+5129|A loan principal equals the ___ value of its payments
+#2.3 bank·answer
+5130|present
+#2.3 bank
+5131|Present value of an annuity formula:
+5132|\$500/mo at ⟦1⟧/yr monthly, 3 yr: PV (dollars, 2 dp)
+5133|A car loan is repaid \$300/mo for 5 yr at ⟦1⟧. The amount borrowed is the:
+5134|\$200/mo at ⟦1⟧/yr monthly for 2 yr, PV:
+5135|The exponent in the PV formula is ⟦1⟧
+5136|In the PV formula, the exponent on ⟦1⟧ is:
+5137|\$1000/yr at ⟦1⟧ for 10 yr has PV about \$7721.73
+5138|\$2000/yr at ⟦1⟧ for 15 yr has PV \$___ (2 dp)
+5139|\$400/mo at ⟦1⟧/yr monthly for 4 yr, PV:
+5140|\$300/mo at ⟦1⟧/yr monthly, 5 yr: PV (dollars, 2 dp)
+5141|PV is useful for:
+5142|pricing a loan
+5143|valuing a pension
+5144|funding withdrawals
+5145|counting days
+5146|\$500/mo at ⟦1⟧ monthly for 3 yr has PV about \$16435.51
+5147|Which equal the loan principal for \$300/mo, 5 yr at ⟦1⟧?
+5148|amount borrowed
+5149|\$200/mo for 2 yr: number of payments
+5150|For \$500/mo, 3 yr, PV \$16435.51: total paid over the term is:
+5151|The value of future payments expressed today is the ___ value
+5152|\$200/mo at ⟦1⟧/yr monthly, 2 yr: PV (dollars, 2 dp)
+5153|A lower interest rate makes the PV of fixed payments:
+5154|larger
+5155|smaller
+5156|unchanged
+5157|A lower rate increases the present value of fixed payments
+5158|\$400/mo at ⟦1⟧/yr monthly for 4 yr has PV \$___ (2 dp)
+5159|\$500/mo at ⟦1⟧/yr monthly for 3 yr, PV:
+5160|A loan principal is the future value of the payments
+5161|It is the present value
+5162|\$1000/yr at ⟦1⟧/yr for 10 yr, PV:
+5163|For \$500/mo at ⟦1⟧ monthly, 3 yr, which are true?
+5164|\$2000/yr at ⟦1⟧/yr for 15 yr, PV:
+5165|The PV formula uses:
+5166|the future value
+5167|Interest cost of that \$500/mo, 3-yr loan:
+5168|Present value is the value:
+5169|today (a single equivalent amount)
+5170|at the end
+5171|after all payments
+5172|of one payment
+5173|A lottery pays \$1000/yr for 10 yr. Its cash value today at ⟦1⟧ is the:
+5174|\$1000/yr at ⟦1⟧/yr, 10 yr: PV (dollars, 2 dp)
+5175|PV answers: how much to invest ___ to fund the payments
+5176|now
+5177|later
+5178|annually
+5179|never
+5180|\$500/mo for 3 yr compounded monthly: ⟦1⟧
+5181|For ⟦1⟧/yr compounded monthly, the periodic rate (decimal)
+5182|Present value is a single amount today equal to a stream of payments
+5183|Which raise the PV of an annuity?
+5184|larger payments
+#2.3 bank·svg
+5185|PV at 3%
+5186|PV at 6%
+5187|PV at 9%
+#2.4 title
+978|Mortgages & Amortization
+#2.4 lesson·svg
+979|25 years
+980|20 years
+981|payment 1
+982|payment 150
+983|payment 299
+984|interest part of 1288.60
+#2.4 lesson
+985|🏠 Mortgages &amp; Amortization
+986|<strong>Overview.</strong> A <strong>mortgage</strong> is a loan to buy a home — an annuity whose <em>present value</em> is the amount borrowed. This lesson finds the mortgage payment, reads and builds an <strong>amortization table</strong>, and shows how the term and rate change the total interest. (Note: in Canada mortgage interest is compounded semi-annually; we use a per-payment rate here to keep the arithmetic clear.)
+987|The Mortgage Payment
+988|Borrowing ⟦1⟧ at rate ⟦2⟧ per payment for ⟦3⟧ payments, the regular payment is⏎\[ R=\dfrac{PV\cdot i}{1-(1+i)^{-n}}. \]⏎The <strong>down payment</strong> is paid up front, so the mortgage is (price − down payment)
+989|The balance falls slowly at first and quickly at the end
+990|The Amortization Table
+991|Each payment splits into <strong>interest</strong> (= current balance ⟦1⟧) and <strong>principal</strong> (the rest, which reduces the balance). Early on, most of the payment is interest; as the balance shrinks, more goes to principal
+992|The interest part of the same payment shrinks as the balance shrinks
+993|Change the term, then add an extra payment. What happens to the total interest?
+994|A mortgage is the present value of its payments. Change the rate and see the loan that the same payment can carry
+#2.4 lesson·svg
+995|interest 1000
+996|principal 288.60
+997|borrowed
+998|total interest
+999|225 000 mortgage
+#2.4 lesson
+1000|The monthly payment
+1001|A ⟦1⟧ mortgage at ⟦2⟧/yr (⟦3⟧/month) over ⟦4⟧ years (⟦5⟧). Find the payment
+1002|The loan is the present value of ⟦1⟧ payments
+1003|about ⟦1⟧/month
+1004|The first row of the table
+1005|For that mortgage, split the first payment into interest and principal, and find the new balance
+1006|The first payment of ⟦1⟧ dollars
+1007|<strong>Principal:</strong> ⟦1⟧
+1008|<strong>New balance:</strong> ⟦1⟧
+1009|of the first payment, ⟦1⟧ is interest and only ⟦2⟧ reduces the debt
+1010|Total interest over the mortgage
+1011|Find the total paid and total interest for the ⟦1⟧-year mortgage in Example 1
+1012|The two parts of the ⟦1⟧ dollars paid
+1013|<strong>Total paid:</strong> ⟦1⟧
+1014|interest nearly equals the amount borrowed
+1015|A shorter term
+1016|Compare with a ⟦1⟧-year term (⟦2⟧) at the same rate
+1017|Five years less saves about ⟦1⟧ dollars
+1018|a higher payment but about ⟦1⟧ less interest than ⟦2⟧ years
+1019|Down payment
+1020|A ⟦1⟧ home with a ⟦2⟧ down payment. What is the mortgage amount?
+1021|The down payment is paid at once; the rest is borrowed
+1022|<strong>Subtract the down payment:</strong> ⟦1⟧
+1023|the mortgage (present value) is ⟦1⟧
+1024|Mortgage amount for a ⟦1⟧ home with a ⟦2⟧ down payment
+1025|First-payment interest on a ⟦1⟧ balance at ⟦2⟧/month
+1026|Payment on a ⟦1⟧ mortgage at ⟦2⟧/yr (⟦3⟧) over ⟦4⟧ years
+1027|Total interest on the ⟦1⟧, ⟦2⟧-year mortgage in Question 3
+1028|For the mortgage in Example 1, after the first payment the balance is ⟦1⟧. Find the interest and principal in the SECOND payment
+1029|Interest ⟦1⟧; principal ⟦2⟧. <em>Answer: ⟦3⟧ interest, ⟦4⟧ principal.</em>
+1030|Forgetting to subtract the down payment before computing the payment
+1031|Computing interest on the original principal every month — use the <strong>current</strong> balance
+1032|Thinking the payment is all principal — early payments are mostly interest
+1033|Comparing terms by payment alone; a lower payment (longer term) usually costs far more interest
+1034|Why is a mortgage a present-value annuity?
+1035|The amount borrowed today is the present value of all the future payments
+1036|How do I split a payment?
+1037|Interest = balance ⟦1⟧; principal = payment − interest; subtract principal from the balance
+1038|Does a shorter term save money?
+1039|Yes — a higher payment but much less total interest
+1040|Halfway is not half
+1041|A mortgage of ⟦1⟧ dollars has ⟦2⟧ a month and an amortization of ⟦3⟧ years. Find the payment and the balance after ⟦4⟧ years. What percent of the loan has been repaid?
+1042|Payment: ⟦1⟧ dollars
+1043|After ⟦1⟧ years there are ⟦2⟧ payments left. The balance is their present value
+1044|Balance: ⟦1⟧ dollars
+1045|Repaid: ⟦1⟧ dollars, which is ⟦2⟧ of the loan
+1046|After one fifth of the time, only about ⟦1⟧ is repaid, because early payments are mostly interest
+1047|⟦1⟧ dollars a month; ⟦2⟧ dollars left; about ⟦3⟧ repaid
+1048|Paying a little more
+1049|On the mortgage of ⟦1⟧ dollars at ⟦2⟧ a month, the payment is ⟦3⟧ dollars for ⟦4⟧ months. With ⟦5⟧ dollars more each month, the loan is repaid in ⟦6⟧ months. The total interest is then about ⟦7⟧ dollars. How much time and interest are saved?
+1050|Time: ⟦1⟧ months, which is ⟦2⟧ years and ⟦3⟧ months
+1051|Interest without the extra payment: ⟦1⟧ dollars
+1052|Interest saved: about ⟦1⟧ dollars
+1053|Extra money paid: ⟦1⟧ dollars. Every extra dollar goes to the principal, so it stops all the later interest on that dollar
+1054|⟦1⟧ years and ⟦2⟧ months, and about ⟦3⟧ dollars of interest
+#2.4 practice
+1055|Find the monthly payment, to the nearest cent, on a mortgage of ⟦1⟧ dollars with ⟦2⟧ a month over ⟦3⟧ years
+1056|third payment
+1057|After two payments a balance is ⟦1⟧ dollars. The payment is ⟦2⟧ dollars and ⟦3⟧. How much of the third payment is principal, in dollars?
+1058|Find the interest first
+1059|Interest: ⟦1⟧
+1060|Principal: ⟦1⟧
+1061|down payment
+1062|A home costs ⟦1⟧ dollars. The buyer pays ⟦2⟧ down. What is the mortgage, in dollars?
+1063|The buyer borrows 85% of the price
+1064|Down payment: ⟦1⟧
+1065|Mortgage: ⟦1⟧
+#2.4 ws
+2932|A mortgage is a present-value annuity: ⟦1⟧, where ⟦2⟧ is the amount borrowed (price minus down payment). Each payment's interest is (balance ⟦3⟧); the rest reduces the balance
+2933|Payment ⟦1⟧
+2934|Interest ⟦1⟧ balance ⟦2⟧; principal ⟦3⟧ interest
+2935|Shorter term ⟦1⟧ higher payment, less total interest
+2936|Mortgage payment
+2937|A mortgage is a present-value annuity: ⟦1⟧, where ⟦2⟧ is the amount borrowed (price minus down payment)
+2938|Amortization split
+2939|Each payment's interest is (balance ⟦1⟧); the rest reduces the balance. Early payments are mostly interest
+2940|Term matters
+2941|A shorter term means a higher payment but far less total interest
+2942|Monthly payment
+2943|A ⟦1⟧ mortgage at ⟦2⟧/yr (⟦3⟧) over ⟦4⟧ years (⟦5⟧)
+2944|First row of the table
+2945|Split the first payment on that mortgage
+2946|Total paid and interest on the ⟦1⟧-year mortgage
+2947|Same mortgage over ⟦1⟧ years (⟦2⟧)
+2948|A ⟦1⟧ home with a ⟦2⟧ down payment — mortgage amount?
+2949|Bigger mortgage
+2950|A ⟦1⟧ mortgage at ⟦2⟧/yr (⟦3⟧) over ⟦4⟧ years
+2951|Lower rate
+2952|First interest
+2953|First-payment interest on a ⟦1⟧ balance at ⟦2⟧
+2954|Second payment
+2955|After the first payment, the balance is ⟦1⟧. Split the second payment (⟦2⟧)
+#2.4 ws·svg
+2956|principal
+#2.4 ws
+2957|Total interest on that ⟦1⟧, ⟦2⟧-year mortgage
+2958|First-payment principal on the ⟦1⟧ mortgage (payment ⟦2⟧)
+2959|Why is most of an early mortgage payment interest?
+2960|A ⟦1⟧ mortgage at ⟦2⟧/yr (⟦3⟧) over ⟦4⟧ years — the payment
+2961|Total paid on that ⟦1⟧, ⟦2⟧-year mortgage
+2962|Does a shorter term raise or lower total interest?
+2963|For the ⟦1⟧, ⟦2⟧-year mortgage (⟦3⟧, first balance ⟦4⟧), find the interest and principal in the SECOND payment
+2964|interest ⟦1⟧ balance ⟦2⟧, and the balance is large early on
+2965|lowers it (higher payment, less interest)
+2966|interest ⟦1⟧; principal ⟦2⟧
+2967|What a rate change costs
+2968|Compare a mortgage of ⟦1⟧ dollars over ⟦2⟧ years at ⟦3⟧ and at ⟦4⟧ a year, both compounded monthly. Find both payments, the difference per month, and the difference in total interest
+2969|At ⟦1⟧: ⟦2⟧ and ⟦3⟧ dollars
+2970|Difference: ⟦1⟧ dollars a month
+2971|Over ⟦1⟧ payments: ⟦2⟧ dollars
+2972|Both loans repay the same ⟦1⟧ dollars, so all of the difference is interest
+2973|total interest is ⟦1⟧ and ⟦2⟧ dollars
+2974|⟦1⟧ and ⟦2⟧ dollars; ⟦3⟧ dollars a month; about ⟦4⟧ dollars of interest
+2975|An amortization table
+2976|A mortgage of ⟦1⟧ dollars at ⟦2⟧ a month has ⟦3⟧ years of payments of ⟦4⟧ dollars. Complete the first three rows of the table. By how much does the principal part grow each month?
+2977|Row ⟦1⟧: interest ⟦2⟧; principal ⟦3⟧; balance ⟦4⟧
+2978|The principal part grows from ⟦1⟧ to ⟦2⟧ to ⟦3⟧: it is multiplied by ⟦4⟧ each month
+2979|balances ⟦1⟧, ⟦2⟧ and ⟦3⟧; the principal part grows ⟦4⟧ a month
+#2.4 ws·svg
+2980|row
+#2.4 ws
+2981|Find the monthly payment and the total interest on ⟦1⟧ dollars at ⟦2⟧ a year compounded monthly over ⟦3⟧ years
+2982|A couple can pay ⟦1⟧ dollars a month. At ⟦2⟧ a year compounded monthly over ⟦3⟧ years, how large a mortgage can they carry?
+2983|⟦1⟧: about ⟦2⟧ dollars
+2984|The payment on a mortgage is ⟦1⟧ dollars with ⟦2⟧. How much is still owed when ⟦3⟧ years of payments are left?
+2985|The first payment on a mortgage is ⟦1⟧ dollars, and ⟦2⟧ dollars of it is principal. The rate is ⟦3⟧ a month. How large is the mortgage?
+2986|interest ⟦1⟧; ⟦2⟧ dollars
+2987|Explain why a payment of ⟦1⟧ dollars a month can never repay a mortgage of ⟦2⟧ dollars at ⟦3⟧ a month
+2988|The first interest is ⟦1⟧ dollars, more than the payment, so the balance grows
+#2.4 asg
+4028|Define amortization
+4029|State the mortgage-payment formula
+4030|For a 25-year monthly mortgage, state ⟦1⟧
+4031|A \$250000 home with \$50000 down — state the amount financed
+4032|\$200000 at ⟦1⟧/yr compounded monthly over 25 years — find the monthly payment
+4033|For that mortgage, find the total interest over the life of the loan
+4034|Find the interest and principal portions of the first \$1288.60 payment on \$200000 at ⟦1⟧/month
+4035|Explain why early payments are mostly interest
+4036|Explain why a longer amortization lowers the payment but raises the total interest
+4037|Explain how a larger down payment reduces both the payment and the total interest
+4038|The graph shows the balance of a mortgage under two plans, A and B, with the same rate. Read the balance of each plan after ⟦1⟧ years. Which plan has the higher payment and which has the higher total interest? Explain using the shapes of the curves
+4039|Two plans for the same mortgage
+4040|Part of an amortization table is shown. Find the monthly rate, the payment, and the missing entries. Then predict the principal part of payment ⟦1⟧ without calculating the balance
+4041|A mortgage of 120 000 dollars
+#2.4 bank
+5188|Find the monthly payment on ⟦1⟧ dollars at ⟦2⟧ a year compounded monthly over ⟦3⟧ years, to the nearest dollar
+5189|The curve shows a mortgage balance. How much principal is repaid in the first ⟦1⟧ years, in dollars?
+5190|A mortgage has payments of ⟦1⟧ dollars for ⟦2⟧ years. The amount borrowed was ⟦3⟧ dollars. What is the total interest, in dollars?
+5191|The first interest payment is ⟦1⟧ dollars on a balance of ⟦2⟧ dollars. What is the monthly rate, in percent?
+5192|Which change lowers the total interest the most for the same loan and rate?
+5193|The balance falls faster, so less interest is charged
+5194|the same payment for a longer time
+5195|skipping one payment each year
+5196|a longer amortization with a lower payment
+5197|a shorter amortization with a higher payment
+5198|A payment of ⟦1⟧ dollars has ⟦2⟧ dollars of interest. The balance before it was ⟦3⟧ dollars. What is the balance after it, in dollars?
+5199|The principal part is ⟦1⟧: ⟦2⟧
+#2.4 bank·svg
+5200|interest 660
+5201|principal 340
+#2.4 bank
+5202|How large a mortgage can a payment of ⟦1⟧ dollars carry at ⟦2⟧ a month over ⟦3⟧ years, to the nearest dollar?
+5203|A buyer pays ⟦1⟧ dollars down, which is ⟦2⟧ of the price. What is the price, in dollars?
+5204|Doubling the amortization period cuts the monthly payment in half
+5205|The payment falls by less than half, because interest is charged for a longer time
+5206|The table shows one row of a schedule. What is the interest in the next row, to the nearest cent?
+5207|The payment on ⟦1⟧ dollars is ⟦2⟧ dollars. For the same rate and time, what is the payment on ⟦3⟧ dollars?
+5208|The payment is proportional to the loan: ⟦1⟧
+5209|A mortgage of ⟦1⟧ dollars at ⟦2⟧ a year is paid with ⟦3⟧ dollars a month. What happens to the balance?
+5210|The interest is exactly ⟦1⟧ dollars, so nothing is left for the principal
+5211|It reaches ⟦1⟧ after ⟦2⟧ months
+5212|It grows every month
+5213|It never changes
+5214|It falls faster and faster
+5215|Which of these increase the total interest on a mortgage?
+5216|A larger down payment and extra payments both make the balance smaller
+5217|a longer amortization
+5218|a larger down payment
+5219|extra payments
+5220|The bars show the total interest for two terms. How much does the shorter term save, in dollars?
+5221|The principal parts of the payments grow by the factor ⟦1⟧ each month. The first is ⟦2⟧ dollars. What is the ⟦3⟧th, to the nearest dollar?
+5222|A home costs ⟦1⟧ dollars, with ⟦2⟧ down and ⟦3⟧ of the price in closing costs. How much cash is needed at the start, in dollars?
+5223|A lender requires the payment to be at most ⟦1⟧ of the gross monthly income. What yearly income is needed for a payment of ⟦2⟧ dollars, in dollars?
+5224|⟦1⟧ a month, which is ⟦2⟧ a year
+5225|After ⟦1⟧ of ⟦2⟧ payments, how do you find the balance?
+5226|The balance is always the present value of the payments that are left
+5227|the present value of the last ⟦1⟧ payments
+5228|one fifth of the loan
+5229|the future value of ⟦1⟧ payments
+5230|the loan minus ⟦1⟧ payments
+#2.4 bank·svg
+5231|300 payments
+5232|240 left
+#2.4 bank
+5233|Two payments a month of ⟦1⟧ dollars replace one payment of ⟦2⟧ dollars. If a year has ⟦3⟧ payments of ⟦4⟧ dollars, how much more is paid in a year than with ⟦5⟧ monthly payments of ⟦6⟧ dollars?
+5234|A longer amortization lowers the payment but raises total interest
+5235|A 20-year mortgage paid monthly: number of payments
+5236|A larger down payment increases the amount borrowed
+5237|It decreases it
+5238|A longer amortization means:
+5239|lower payments, more total interest
+5240|higher payments
+5241|no interest
+5242|faster payoff
+5243|\$200000 at ⟦1⟧/yr monthly over 25 yr. Monthly payment:
+5244|The amortization period is the:
+5245|time to fully repay
+5246|interest rate
+5247|monthly fee
+5248|That mortgage's total interest ⟦1⟧
+5249|Doubling the loan (same rate, term) changes the payment by:
+5250|no change
+5251|\$100000 at ⟦1⟧/yr monthly over 20 yr. Monthly payment:
+5252|Each payment covers:
+5253|some interest
+5254|some principal
+5255|the whole loan at once
+5256|part of the balance
+5257|For \$200000 at ⟦1⟧, 25 yr, which are true?
+5258|payment ⟦1⟧
+5259|\$300000 at ⟦1⟧/yr monthly, 30 yr ⟦2⟧ \$___ /mo (whole)
+5260|\$250000 at ⟦1⟧/yr monthly over 25 yr. Monthly payment:
+5261|Which are parts of a mortgage?
+5262|amortization period
+5263|the realtor's name
+5264|\$200000 at ⟦1⟧ over 25 yr costs about \$1288.60/mo
+5265|A shorter amortization (same loan/rate):
+5266|raises the payment
+5267|lowers total interest
+5268|speeds payoff
+5269|lowers the payment
+5270|A larger down payment:
+5271|lowers the loan
+5272|lowers payments
+5273|raises the loan
+5274|A \$300000 home with \$60000 down. Amount financed:
+5275|\$200000 at ⟦1⟧ over 25 yr: total of all 300 payments ⟦2⟧
+5276|\$100000 at ⟦1⟧/yr monthly, 20 yr: monthly payment (dollars, 2 dp)
+5277|A 30-year mortgage paid monthly: number of payments
+5278|A down payment is paid:
+5279|up front, reducing the loan
+5280|as interest
+5281|\$250000 at ⟦1⟧/yr monthly, 25 yr: monthly payment (dollars, 2 dp)
+5282|A \$300000 home with \$60000 down is financed as \$240000
+5283|\$200000 at ⟦1⟧/yr monthly, 25 yr: monthly payment (dollars, 2 dp)
+5284|A \$250000 home with \$50000 down: amount borrowed (dollars)
+5285|\$150000 at ⟦1⟧/yr monthly over 25 yr. Monthly payment:
+5286|Amortization is:
+5287|paying off a loan in regular payments
+5288|earning interest
+5289|a down payment
+5290|a tax
+5291|A 25-year mortgage paid monthly has how many payments?
+5292|\$300000 at ⟦1⟧/yr monthly over 30 yr. Monthly payment:
+5293|\$150000 at ⟦1⟧/yr monthly, 25 yr: monthly payment (dollars, 2 dp)
+5294|Early payments are mostly interest
+5295|Amortization spreads a loan over regular payments
+5296|For a 25-yr monthly mortgage at ⟦1⟧/yr, ⟦2⟧ and ⟦3⟧ are:
+5297|Early mortgage payments are mostly:
+5298|taxes
+5299|fees
+5300|A 25-year monthly mortgage has ___ payments
+5301|For a 30-yr monthly mortgage, ⟦1⟧ ___
+5302|The mortgage payment formula is:
+5303|A mortgage is a:
+5304|loan to buy property
+5305|type of savings
+5306|single payment
+5307|credit card
+5308|Repaying a loan through regular payments is called ___
+#2.4 bank·answer
+5309|amortization
+#2.5 title
+1066|Renting vs Owning Accommodation
+#2.5 lesson·svg
+1067|mortgage
+1068|tax
+1069|insurance
+1070|upkeep
+1071|dollars per month
+1072|income
+1073|30% housing
+1074|70% everything else
+#2.5 lesson
+1075|🔑 Renting vs Owning Accommodation
+1076|<strong>Overview.</strong> Housing is most people's biggest expense. This lesson compares the <strong>fixed</strong> and <strong>variable</strong> costs of renting and owning, tests <strong>affordability</strong>, and weighs the financial and non-financial trade-offs of each choice
+1077|Fixed vs Variable Costs
+1078|<strong>Fixed</strong> costs stay roughly constant each month (mortgage or rent, insurance, property tax); <strong>variable</strong> costs change with use (utilities, maintenance). Owning adds costs a renter avoids — property tax and repairs — but builds <em>equity</em>
+1079|Owning has several monthly costs, not only the mortgage
+1080|Affordability
+1081|A common guideline: total housing cost should be at most about ⟦1⟧ of gross (before-tax) income. Compare the full monthly cost of each option against this limit and your budget
+1082|The ⟦1⟧ guideline compares housing with the gross monthly income
+1083|How much of the mortgage has been repaid after ⟦1⟧ years? That part is equity
+1084|Choose growth and see how the value of a home could change
+#2.5 lesson·svg
+1085|owning
+1086|own
+1087|rent
+1088|limit
+1089|extra cost
+1090|choice
+1091|for
+1092|against
+1093|equity, freedom
+1094|repairs
+1095|low start cost
+1096|no equity
+#2.5 lesson
+1097|Monthly cost of owning
+1098|Mortgage ⟦1⟧, property tax ⟦2⟧, home insurance ⟦3⟧, maintenance ⟦4⟧. Find the monthly cost
+1099|The four costs side by side
+1100|<strong>Add:</strong> ⟦1⟧
+1101|about ⟦1⟧/month to own
+1102|Monthly cost of renting
+1103|Rent ⟦1⟧ plus tenant insurance ⟦2⟧. Find the monthly cost
+1104|Rent is ⟦1⟧ dollars less a month
+1105|⟦1⟧/month to rent — about ⟦2⟧ less than owning here
+1106|Affordability check
+1107|Gross income is ⟦1⟧/year. Is the ⟦2⟧ owning cost within the ⟦3⟧ guideline?
+1108|Only renting is under the limit
+1109|<strong>Monthly income:</strong> ⟦1⟧
+1110|<strong>Limit:</strong> ⟦1⟧
+1111|⟦1⟧, so owning exceeds the guideline; renting at ⟦2⟧ is within it
+1112|Cost over a year
+1113|How much more does owning cost than renting over one year here?
+1114|The extra cost of owning adds up at ⟦1⟧ dollars a month
+1115|<strong>Difference:</strong> ⟦1⟧/month
+1116|<strong>Yearly:</strong> ⟦1⟧
+1117|about ⟦1⟧ more per year to own — though part of the mortgage builds equity
+1118|Weighing the trade-offs
+1119|List one financial and one non-financial reason for each choice
+1120|Both choices have two sides
+1121|<strong>Owning:</strong> builds equity (financial); freedom to renovate (non-financial), but repairs are your responsibility
+1122|<strong>Renting:</strong> lower up-front cost and no repair bills (financial); flexibility to move (non-financial), but no equity
+1123|the "better" choice depends on finances, stability, and goals
+1124|Owning: mortgage ⟦1⟧, tax ⟦2⟧, insurance ⟦3⟧, maintenance ⟦4⟧. Monthly cost?
+1125|Which of these is a variable cost: property tax, rent, or utilities?
+1126|Utilities change with use. <em>Answer: utilities.</em>
+1127|Gross income ⟦1⟧/yr. What monthly housing cost is the ⟦2⟧ limit?
+1128|Rent ⟦1⟧ + insurance ⟦2⟧. Is it within the ⟦3⟧ limit from Question 3?
+1129|⟦1⟧ — over the limit. <em>Answer: no, it exceeds ⟦2⟧.</em>
+1130|Owning costs ⟦1⟧/month, of which ⟦2⟧ of the first payment reduces the mortgage (builds equity). Compared with renting at ⟦3⟧, what is the "true" extra cost after removing equity?
+1131|Non-equity owning cost ⟦1⟧; vs renting ⟦2⟧, extra ⟦3⟧/month (the equity portion is savings, not spending). <em>Answer: about ⟦4⟧/month.</em>
+1132|Comparing rent to the mortgage payment only — owning adds tax, insurance, and repairs
+1133|Ignoring that part of a mortgage payment builds equity (it is not all "spent")
+1134|Using net (after-tax) income for the ⟦1⟧ rule — it uses gross income
+1135|Forgetting one-time costs of owning (down payment, closing costs, moving)
+1136|What is a fixed vs a variable cost?
+1137|Fixed costs stay about the same each month; variable costs change with usage
+1138|What is the ⟦1⟧ guideline?
+1139|Keep total housing cost at or below about ⟦1⟧ of gross monthly income
+1140|Why can owning be "cheaper" than it looks?
+1141|The principal portion of the payment builds equity — it is savings, not an expense
+#2.5 lesson·svg
+1142|per month
+1143|year 9
+#2.5 lesson
+1144|Five years later
+1145|A home costs ⟦1⟧ dollars. A buyer pays ⟦2⟧ dollars down and ⟦3⟧ dollars a month. After ⟦4⟧ years the mortgage balance is ⟦5⟧ dollars. The home gains ⟦6⟧ in value a year. Find the owner's equity after ⟦7⟧ years
+1146|Equity is the value of the home minus what is still owed
+1147|Value: ⟦1⟧ dollars
+1148|Equity: ⟦1⟧ dollars
+1149|Money that went in: ⟦1⟧ dollars, plus tax and repairs
+1150|So most, but not all, of the money put in is still there as equity
+1151|about ⟦1⟧ dollars
+1152|Rent that keeps rising
+1153|Rent is ⟦1⟧ dollars a month and rises ⟦2⟧ each year. Owning costs ⟦3⟧ dollars a month and stays the same. In which year does the rent first pass the cost of owning? How much rent is paid in the first ⟦4⟧ years?
+1154|Monthly rent in year ⟦1⟧: ⟦2⟧
+1155|Year ⟦1⟧: ⟦2⟧. Year ⟦3⟧: ⟦4⟧ dollars
+1156|So the rent first passes ⟦1⟧ dollars in year ⟦2⟧
+1157|Rent for ⟦1⟧ years: ⟦2⟧ dollars
+1158|year ⟦1⟧; ⟦2⟧ dollars
+#2.5 practice
+1159|income needed
+1160|Housing costs ⟦1⟧ dollars a month. What yearly gross income puts this at exactly ⟦2⟧ of income, in dollars?
+1161|Divide by 0.30, then multiply by 12
+1162|⟦1⟧ a month
+1163|cost without equity
+1164|An owner pays ⟦1⟧ dollars a month. The mortgage part is ⟦2⟧ dollars, and ⟦3⟧ of it is principal. How much of the ⟦4⟧ dollars does not build equity?
+1165|Find the principal part first
+1166|break-even
+1167|Buying costs ⟦1⟧ dollars more at the start, but saves ⟦2⟧ dollars a month compared with renting. After how many months is the extra cost recovered?
+1168|Divide the extra cost by the monthly saving
+#2.5 ws
+2989|Compare the fixed and variable costs of renting and owning, test affordability against about ⟦1⟧ of gross income, and weigh the financial and non-financial trade-offs
+2990|Fixed vs variable housing costs
+2991|Affordability ⟦1⟧ about ⟦2⟧ of gross income
+2992|Owning builds equity; renting adds flexibility
+2993|Fixed costs (rent/mortgage, insurance, tax) stay steady; variable costs (utilities, repairs) change with use
+2994|A common guideline: total housing cost ⟦1⟧ about ⟦2⟧ of gross monthly income
+2995|Trade-offs
+2996|Owning builds equity but adds tax and repairs; renting costs less up front but builds none
+2997|Cost of owning
+2998|Mortgage ⟦1⟧, tax ⟦2⟧, insurance ⟦3⟧, maintenance ⟦4⟧. Monthly cost?
+2999|Cost of renting
+3000|Rent ⟦1⟧ plus tenant insurance ⟦2⟧. Monthly cost?
+#2.5 ws·svg
+3001|renting
+3002|1400 rent
+#2.5 ws
+3003|Gross income ⟦1⟧/yr. Is ⟦2⟧ within the ⟦3⟧ guideline?
+3004|How much more does owning (⟦1⟧) cost than renting (⟦2⟧) per year?
+3005|Give one financial and one non-financial reason to own
+3006|Variable cost
+3007|Which is variable: property tax or utilities?
+#2.5 ws·svg
+3008|Jan
+3009|Apr
+3010|Jul
+3011|Oct
+3012|utilities
+#2.5 ws
+3013|Affordability limit
+3014|Gross income ⟦1⟧/yr. What is the ⟦2⟧ monthly limit?
+3015|Within the limit?
+3016|Rent ⟦1⟧ + insurance ⟦2⟧ — within the ⟦3⟧ limit?
+#2.5 ws·svg
+3017|rent + insurance
+#2.5 ws
+3018|Equity adjustment
+3019|Owning is ⟦1⟧/month, of which ⟦2⟧ builds equity. What is the non-equity cost?
+#2.5 ws·svg
+3020|289 equity
+3021|1500 cost
+#2.5 ws
+3022|Which is a variable cost: rent, property tax, or utilities?
+3023|Gross income ⟦1⟧/yr. What monthly cost is the ⟦2⟧ limit?
+3024|Rent ⟦1⟧ + insurance ⟦2⟧ — within a ⟦3⟧ limit?
+3025|Owning ⟦1⟧/month vs renting ⟦2⟧/month — yearly difference?
+3026|Name one financial advantage of owning
+3027|Name one advantage of renting
+3028|Gross income ⟦1⟧/yr — the ⟦2⟧ monthly housing limit?
+3029|Is a down payment a fixed monthly cost?
+3030|Rent ⟦1⟧ + insurance ⟦2⟧ per month — yearly total?
+3031|Why can owning be "cheaper" than the sticker cost suggests?
+3032|Owning costs ⟦1⟧/month (⟦2⟧ builds equity); renting is ⟦3⟧. Compare the "true" extra cost after removing equity
+3033|⟦1⟧ — yes
+3034|builds equity
+3035|flexibility to move (no repairs, lower up-front cost)
+3036|no — it is a one-time up-front cost
+3037|part of the mortgage payment builds equity (savings, not spending)
+3038|non-equity owning ⟦1⟧; vs rent ⟦2⟧, about ⟦3⟧/month less
+3039|Rent and invest
+3040|Dana can rent for ⟦1⟧ dollars a month or own for ⟦2⟧ dollars a month. If she rents, she invests the difference at the end of each month at ⟦3⟧ a year compounded monthly. How much does she have after ⟦4⟧ years? The owner would gain ⟦5⟧ dollars of equity in that time. Compare
+3041|This is an annuity with ⟦1⟧ and ⟦2⟧
+3042|The owner is ahead by ⟦1⟧ dollars
+3043|But the owner also needed a down payment at the start. If Dana invested that money as well, her total would be larger, so a fair comparison must include it
+3044|about ⟦1⟧ dollars; owning is ahead by ⟦2⟧ dollars before the down payment is counted
+#2.5 ws·svg
+3045|rent + invest
+3046|own: equity
+#2.5 ws
+3047|What can they afford?
+3048|A couple earns ⟦1⟧ dollars a year before tax. They follow the ⟦2⟧ guideline. Property tax, insurance and upkeep are ⟦3⟧ dollars a month. Mortgages are at ⟦4⟧ a year compounded monthly over ⟦5⟧ years. How large a mortgage can they carry?
+3049|Monthly income: ⟦1⟧ dollars
+3050|Limit for housing: ⟦1⟧ dollars
+3051|Left for the mortgage payment: ⟦1⟧ dollars
+3052|Present value with ⟦1⟧ and ⟦2⟧: ⟦3⟧ dollars
+3053|the payment on ⟦1⟧ dollars is ⟦2⟧ dollars
+#2.5 ws·svg
+3054|1620 mortgage
+3055|480 other
+#2.5 ws
+3056|Rent is ⟦1⟧ dollars a month and rises ⟦2⟧ at the start of each new year. Find the total rent for ⟦3⟧ years
+3057|A condo costs ⟦1⟧ dollars a month, of which ⟦2⟧ dollars is principal. A similar condo rents for ⟦3⟧ dollars. Which one has the lower cost after equity is removed, and by how much a year?
+3058|owning: ⟦1⟧ dollars; ⟦2⟧ dollars a year lower
+3059|The graph shows the total cost of renting and of buying. When are they equal, and what does the starting height of the buying line mean?
+3060|after ⟦1⟧ years; the money paid at the start (down payment and fees)
+#2.5 ws·svg
+3061|buy
+#2.5 ws
+3062|A home of ⟦1⟧ dollars gains ⟦2⟧ a year. After ⟦3⟧ years the owner owes ⟦4⟧ dollars and pays ⟦5⟧ of the selling price in fees. How much money is left after a sale?
+3063|Give one situation in which renting is the better choice although owning costs less each month. Use numbers
+3064|e.g. a stay of ⟦1⟧ year: saving ⟦2⟧ dollars a month gives ⟦3⟧, but buying and selling fees are far more
+#2.5 asg
+4042|Name two costs of owning that a renter does not pay directly
+4043|Name two costs of renting
+4044|Define equity
+4045|State the cash needed as a ⟦1⟧ down payment on a \$350000 home
+4046|Compare renting at \$1400/mo with owning at \$1900/mo (of which \$400 builds equity) over 5 years — find the extra cash paid to own
+4047|A \$400000 home needs ⟦1⟧ down plus \$8000 closing — find the up-front cash
+4048|A \$300000 home appreciates ⟦1⟧/yr — find its value after 3 years
+4049|Explain why owning can build wealth that renting does not
+4050|Explain why a fair rent-vs-own comparison must use the same time period
+4051|Explain how length of stay and price growth determine the break-even point
+4052|The table compares two homes for one year. Find the total yearly cost of each. Then find the cost of owning without the part that builds equity. Which option is cheaper by each measure, and which measure would you use for a stay of one year? Explain
+4053|Costs per month in dollars
+4054|The graph shows the value of a home and the mortgage balance, in thousands of dollars. Read the equity at the start and after ⟦1⟧ years. What two things make the equity grow? What would happen to the equity if the value stayed at its starting level?
+4055|Value and balance of a home
+#2.5 asg·svg
+4056|property tax
+4057|principal part
+#2.5 bank
+5310|Rent of ⟦1⟧ dollars a month rises ⟦2⟧ each year. What is the monthly rent after ⟦3⟧ increases, to the nearest dollar?
+5311|An owner pays ⟦1⟧ dollars a month, and ⟦2⟧ dollars of it is principal. What does owning cost in one year without the equity part, in dollars?
+#2.5 bank·svg
+5312|465 equity
+#2.5 bank
+5313|A home worth ⟦1⟧ dollars has a mortgage balance of ⟦2⟧ dollars. What is the equity, in dollars?
+5314|Gross income is ⟦1⟧ dollars a year. What is the ⟦2⟧ monthly housing limit, in dollars?
+5315|The lines show the total cost of renting and buying. After how many years does buying become cheaper?
+5316|The lines cross at ⟦1⟧ years
+5317|A person expects to move in one year. The strongest reason to rent is
+5318|Fees of thousands of dollars cannot be recovered in one year
+5319|renters build equity
+5320|rent never rises
+5321|buying and selling fees are spread over a very short time
+5322|owners pay no tax
+5323|Buying costs ⟦1⟧ dollars at the start and ⟦2⟧ dollars a month. Renting costs ⟦3⟧ dollars a month. After how many months are the totals equal?
+5324|A renter pays ⟦1⟧ dollars a month plus ⟦2⟧ dollars for insurance and ⟦3⟧ dollars for utilities. What percent of a gross monthly income of ⟦4⟧ dollars is this, to one decimal place?
+5325|If home prices fall, the equity of an owner can become negative
+5326|Equity is the value minus the balance, so it is negative when the balance is larger
+5327|A home bought for ⟦1⟧ dollars grows ⟦2⟧ a year for ⟦3⟧ years. How much value does it gain, to the nearest dollar?
+5328|The bars show the yearly rent. By what percent does the rent rise each year?
+5329|A tenant saves ⟦1⟧ dollars a month compared with an owner and invests it at ⟦2⟧ a year compounded monthly. What is it worth after ⟦3⟧ years, to the nearest dollar?
+5330|Which costs are paid by an owner but usually not directly by a tenant?
+5331|A tenant pays rent, and the landlord pays the other three
+5332|roof repairs
+5333|mortgage interest
+5334|Property tax is ⟦1⟧ of the assessed value per year. What is the monthly tax on ⟦2⟧ dollars, in dollars?
+5335|Two options cost ⟦1⟧ dollars a month. Option A builds ⟦2⟧ dollars of equity a month. After ⟦3⟧ years, option A is ahead by about
+5336|The down payment of ⟦1⟧ dollars would have earned ⟦2⟧ a year in an investment. What income is lost in the first year, in dollars?
+5337|What is the owner's equity at year ⟦1⟧ in the graph, in thousands of dollars?
+#2.5 bank·svg
+5338|value 410
+5339|balance 220
+#2.5 bank
+5340|Rent of ⟦1⟧ dollars a month rises ⟦2⟧ each year. What is the total rent for ⟦3⟧ years, to the nearest dollar?
+5341|A roof costs ⟦1⟧ dollars and lasts ⟦2⟧ years. How much should an owner set aside each month for it, in dollars?
+5342|Which comparison of renting and owning is fair?
+5343|The time must be the same, and every cost and gain must be counted
+5344|the first year of owning against ⟦1⟧ years of rent
+5345|one month of rent against the price of the home
+5346|both over the same number of years, with all costs and the equity
+5347|rent against the mortgage payment only
+5348|Rent \$1400/mo vs own at \$1600/mo mortgage + \$300/mo tax/upkeep. Monthly owning cost:
+5349|When comparing rent vs own, include:
+5350|mortgage payment
+5351|maintenance
+5352|the seller's name
+5353|Owning can build equity over time
+5354|Building equity means:
+5355|gaining ownership value
+5356|paying rent
+5357|losing money
+5358|paying tax
+5359|A lease is an agreement to:
+5360|rent for a fixed term
+5361|buy a home
+5362|get a mortgage
+5363|pay tax
+5364|Home ownership can build wealth through:
+5365|equity and appreciation
+5366|A 5\% down payment on a \$300000 home (dollars)
+5367|Mortgage principal after 20\% down on \$350000 (dollars)
+5368|A condo has \$1500 mortgage + \$350 fees + \$250 tax monthly. Total:
+#2.5 bank·svg
+5369|condo
+#2.5 bank
+5370|Owning cost \$1900/mo, of which \$400 builds equity. 'Lost' cost/mo:
+#2.5 bank·svg
+5371|400 equity
+#2.5 bank
+5372|20\% down on a \$350000 home (dollars)
+5373|Costs of renting include:
+5374|monthly rent
+5375|renter's insurance
+5376|a damage deposit
+5377|Renting \$1500/mo for 2 yr totals \$___
+5378|A 20\% down payment on \$350000 is \$70000
+5379|Rent rises 3\% from \$1200/mo. New monthly rent:
+5380|A down payment is needed to buy, not to rent
+5381|Advantages of owning:
+5382|build equity
+5383|possible appreciation
+5384|freedom to renovate
+5385|no repair costs
+5386|In that purchase, the mortgage principal is:
+5387|Rent \$1200/mo rising 3\%: new monthly rent (dollars)
+5388|A cost of owning (not renting) is:
+5389|a co-signer
+5390|A 10\% down payment on a \$400000 home (dollars)
+5391|Owning cost \$1900/mo minus \$400 equity = \$___ 'lost' per month
+5392|Gaining ownership value in a home is called ___
+#2.5 bank·answer
+5393|equity
+#2.5 bank
+5394|A down payment is required to:
+5395|rent an apartment
+5396|sign a lease
+5397|pay utilities
+5398|Rent \$1500/mo: yearly rent (dollars)
+5399|Which is usually cheaper short-term (1–2 yr)?
+5400|always equal
+5401|always owning
+5402|Renters usually do NOT pay for:
+5403|major repairs
+5404|their own groceries
+5405|Total rent over 3 yr at \$1400/mo is \$50400
+5406|Comparing options fairly requires the same:
+5407|time period
+5408|colour
+5409|realtor
+5410|font
+5411|Costs of owning include:
+5412|mortgage payments
+5413|a landlord's profit
+5414|Renting \$1400/mo for 3 yr total:
+5415|Reasons renting may suit someone:
+5416|flexibility to move
+5417|lower up-front cost
+5418|Rent \$1400/mo for 3 yr: total (dollars)
+5419|Owners pay property tax; renters usually do not directly
+5420|A \$350000 home, 20\% down. Down payment:
+5421|Rent \$1000/mo for a year totals \$___
+5422|Renters are responsible for major structural repairs
+5423|Landlords are
+5424|Which can be better long-term if prices rise?
+5425|neither
+5426|always renting
+5427|A cost of renting is:
+5428|a mortgage
+5429|home insurance on the building
+5430|Rent \$1200/mo: yearly rent (dollars)
+#2.6 title
+1169|Designing Budgets
+#2.6 lesson·svg
+1170|expenses
+1171|550 left
+1172|needs
+1173|wants
+1174|savings
+#2.6 lesson
+1175|📋 Designing Budgets
+1176|<strong>Overview.</strong> A <strong>budget</strong> plans income against expenses so you can live within your means and reach goals. This lesson designs and justifies a monthly budget, builds a <strong>savings plan</strong> toward a target, and <strong>adjusts</strong> a budget when circumstances change
+1177|Income vs Expenses
+1178|List all <strong>income</strong>, then all <strong>expenses</strong>, split into <strong>fixed</strong> (rent, insurance, phone) and <strong>variable</strong> (food, transport, entertainment). A budget <em>balances</em> when expenses plus savings do not exceed income; the leftover is a <strong>surplus</strong>
+1179|A surplus is the part of the income that is left after all expenses
+1180|Savings Plans &amp; Adjusting
+#2.6 lesson·math
+1181|goal
+#2.6 lesson
+1182|To reach a goal, divide the target by the number of months: monthly saving ⟦1⟧. When income or costs change, cut discretionary (variable) spending first to keep the budget balanced
+1183|The ⟦1⟧ guideline for net income
+1184|Set an income and move the expenses until the budget balances
+1185|Regular savings form an annuity. Read ⟦1⟧ as the amount saved in each period
+#2.6 lesson·svg
+1186|rent 1100
+1187|food 450
+1188|transport 300
+1189|savings 300
+1190|entertainment 200
+1191|other 300
+1192|fixed
+1193|variable
+1194|before
+1195|after cuts
+1196|surplus
+1197|rent 34.4%
+1198|everything else 65.6%
+#2.6 lesson
+1199|A balanced budget
+1200|Monthly income ⟦1⟧. Expenses: rent ⟦2⟧, food ⟦3⟧, transport ⟦4⟧, utilities ⟦5⟧, phone ⟦6⟧, insurance ⟦7⟧, entertainment ⟦8⟧, savings ⟦9⟧. Is it balanced?
+1201|Where the ⟦1⟧ dollars go
+1202|<strong>Total out:</strong> ⟦1⟧
+1203|<strong>Surplus:</strong> ⟦1⟧
+1204|balanced with a ⟦1⟧ surplus
+1205|Fixed vs variable
+1206|From Example 1, total the fixed and the variable expenses (excluding savings)
+1207|The same budget in three groups
+1208|<strong>Fixed:</strong> rent ⟦1⟧ + phone ⟦2⟧ + insurance ⟦3⟧
+1209|<strong>Variable:</strong> food ⟦1⟧ + transport ⟦2⟧ + utilities ⟦3⟧ + entertainment ⟦4⟧
+1210|⟦1⟧ fixed, ⟦2⟧ variable
+1211|A savings plan
+1212|You want ⟦1⟧ for a car down payment in ⟦2⟧ years. How much per month?
+1213|⟦1⟧ dollars a month reaches the goal in ⟦2⟧ months
+1214|<strong>Months:</strong> ⟦1⟧
+1215|<strong>Monthly:</strong> ⟦1⟧
+1216|save ⟦1⟧/month (well within the ⟦2⟧ surplus)
+1217|Adjusting to a pay cut
+1218|Income drops by ⟦1⟧ to ⟦2⟧. Rebalance the Example 1 budget
+1219|Cutting ⟦1⟧ dollars doubles the surplus
+1220|<strong>New surplus before cuts:</strong> ⟦1⟧ — still positive but tight
+1221|<strong>Protect savings:</strong> trim variable spending, e.g. entertainment ⟦1⟧ and food ⟦2⟧, freeing ⟦3⟧
+1222|cutting ⟦1⟧ of variable costs restores a comfortable surplus
+1223|A percentage of income
+1224|What fraction of the ⟦1⟧ income goes to rent in Example 1?
+1225|Rent takes a little more than one third
+1226|<strong>Divide:</strong> ⟦1⟧
+1227|rent is about ⟦1⟧ of income — slightly above the ⟦2⟧ housing guideline
+1228|Income ⟦1⟧; expenses total ⟦2⟧. Find the surplus
+1229|Classify as fixed or variable: groceries
+1230|Changes with use. <em>Answer: variable.</em>
+1231|Save ⟦1⟧ in ⟦2⟧ months — how much per month?
+1232|⟦1⟧. <em>Answer: ⟦2⟧/month.</em>
+1233|Rent ⟦1⟧ on income ⟦2⟧. What percent of income is rent?
+1234|A budget has income ⟦1⟧, fixed ⟦2⟧, variable ⟦3⟧, and a ⟦4⟧ savings goal. Is it feasible, and if not, what is the smallest variable cut needed?
+1235|Out ⟦1⟧, short by ⟦2⟧. Cut ⟦3⟧ of variable spending. <em>Answer: not feasible; cut ⟦4⟧ from variable costs.</em>
+1236|Leaving savings out of the budget — treat it as a planned "expense"
+1237|Underestimating variable costs (they add up), leaving no surplus
+1238|Cutting fixed costs first — variable costs are easier to adjust
+1239|Forgetting occasional expenses (gifts, car repairs) that break a tight budget
+1240|What makes a budget balanced?
+1241|Expenses plus planned savings do not exceed income
+1242|How do I plan for a goal?
+1243|Divide the target amount by the number of months available
+1244|What do I cut when money is tight?
+1245|Variable, discretionary spending first — it is the easiest to adjust
+#2.6 lesson·svg
+1246|dollars now
+1247|pay card
+1248|save
+1249|gain per month (dollars)
+#2.6 lesson
+1250|Rebuilding a budget
+1251|Net income is ⟦1⟧ dollars. Needs take ⟦2⟧, wants take ⟦3⟧ and savings take ⟦4⟧ dollars. Compare this with the ⟦5⟧ guideline. How many dollars must move from needs and wants to reach the ⟦6⟧ savings goal?
+1252|Percents now: needs ⟦1⟧, wants ⟦2⟧, savings ⟦3⟧
+1253|Goals: needs ⟦1⟧, wants ⟦2⟧, savings ⟦3⟧ dollars
+1254|Savings must rise by ⟦1⟧ dollars
+1255|Needs are ⟦1⟧ dollars over, and wants are ⟦2⟧ dollars over. Together that is exactly ⟦3⟧ dollars
+1256|move ⟦1⟧ dollars: ⟦2⟧ from needs and ⟦3⟧ from wants
+1257|Debt or savings first?
+1258|A student has ⟦1⟧ dollars a month left. A credit card balance of ⟦2⟧ dollars is charged ⟦3⟧ a month. A savings account pays ⟦4⟧ a month. Compare the first month if the ⟦5⟧ dollars goes to the card and if it goes to savings
+1259|Interest on the card this month: ⟦1⟧ dollars
+1260|If the student pays ⟦1⟧ dollars on the card, the next interest is ⟦2⟧ dollars
+1261|If the student pays nothing, the next interest is ⟦1⟧ dollars. The payment saves about ⟦2⟧ dollars every month
+1262|The same ⟦1⟧ dollars in savings earns ⟦2⟧ dollar a month
+1263|Paying the card first is about ⟦1⟧ times as good
+1264|pay the card first: it saves ⟦1⟧ dollars a month, and savings earn ⟦2⟧ dollar
+#2.6 practice
+1265|find the income
+1266|Rent of ⟦1⟧ dollars is ⟦2⟧ of a net income. What is the net income, in dollars?
+1267|Divide by the percent as a decimal
+1268|yearly costs
+1269|Car insurance is ⟦1⟧ dollars a year, and winter tires cost ⟦2⟧ dollars every ⟦3⟧ years. How much must be saved each month for both, in dollars?
+1270|Change each cost to a monthly amount
+1271|percent cut
+1272|Expenses are ⟦1⟧ dollars and income falls to ⟦2⟧ dollars. Variable expenses are ⟦3⟧ dollars. By what percent must they be cut to balance the budget?
+1273|Find the deficit first
+1274|Deficit: ⟦1⟧
+#2.6 ws
+3065|A budget plans income against expenses (fixed and variable) plus savings; it balances when the total does not exceed income. Reach a goal by saving ⟦1⟧; cut variable spending first when money is tight
+3066|Income vs expenses (fixed + variable) + savings
+3067|Monthly saving ⟦1⟧
+3068|Cut variable spending first
+3069|Income vs expenses
+3070|A budget balances when expenses plus planned savings do not exceed income; the leftover is a surplus
+3071|Savings plan
+3072|To reach a goal, save ⟦1⟧ each month
+3073|Adjusting
+3074|When money is tight, cut variable (discretionary) spending first
+3075|Income ⟦1⟧. Expenses: rent ⟦2⟧, food ⟦3⟧, transport ⟦4⟧, utilities ⟦5⟧, phone ⟦6⟧, insurance ⟦7⟧, entertainment ⟦8⟧, savings ⟦9⟧. Balanced?
+3076|Total the fixed and variable expenses above (excluding savings)
+3077|Save ⟦1⟧ for a car in ⟦2⟧ years. How much per month?
+3078|Income drops ⟦1⟧ to ⟦2⟧. Rebalance the Example 1 budget
+3079|Percent of income
+3080|What fraction of the ⟦1⟧ income is rent?
+3081|Simple surplus
+3082|Income ⟦1⟧; expenses ⟦2⟧. Surplus?
+#2.6 ws·svg
+3083|2150 expenses
+#2.6 ws
+3084|Classify a cost
+3085|Is groceries a fixed or variable cost?
+#2.6 ws·svg
+3086|Feb
+3087|Mar
+3088|groceries
+#2.6 ws
+3089|Savings target
+3090|Save ⟦1⟧ in ⟦2⟧ months. How much per month?
+3091|Rent percentage
+3092|Rent ⟦1⟧ on income ⟦2⟧ — what percent?
+#2.6 ws·svg
+3093|rent 900
+3094|other 2100
+#2.6 ws
+3095|Income ⟦1⟧; expenses total ⟦2⟧. Surplus?
+3096|Classify: entertainment — fixed or variable?
+3097|Rent ⟦1⟧ on income ⟦2⟧ — what percent of income?
+3098|Income ⟦1⟧; fixed ⟦2⟧, variable ⟦3⟧, savings ⟦4⟧. Feasible?
+3099|Save ⟦1⟧ in ⟦2⟧ years — how much per month?
+3100|Classify: rent — fixed or variable?
+3101|When money is tight, which expenses do you cut first?
+3102|Save ⟦1⟧ in ⟦2⟧ months — monthly amount?
+3103|Why should savings be included as a budget item?
+3104|A budget has income ⟦1⟧, fixed ⟦2⟧, variable ⟦3⟧, savings goal ⟦4⟧. Is it feasible, and if not, what is the smallest variable cut needed?
+3105|out ⟦1⟧: yes, surplus ⟦2⟧
+3106|variable (discretionary) spending
+3107|it is a planned "expense" toward your goals
+3108|out ⟦1⟧; cut ⟦2⟧ of variable spending
+3109|A year with uneven months
+3110|A gardener earns ⟦1⟧ dollars a month from April to October and ⟦2⟧ dollars a month from November to March. Expenses are ⟦3⟧ dollars every month. Is the year balanced? How much must be saved each summer month to cover the winter?
+3111|Summer: ⟦1⟧ months, ⟦2⟧ dollars. Winter: ⟦3⟧ months, ⟦4⟧ dollars
+3112|Income for the year: ⟦1⟧ dollars. Expenses: ⟦2⟧ dollars
+3113|Surplus for the year: ⟦1⟧ dollars, so the year is balanced
+3114|Winter deficit: ⟦1⟧ dollars
+3115|Save ⟦1⟧ dollars in each summer month
+3116|the summer surplus is ⟦1⟧ dollars a month, which is enough
+3117|yes, with ⟦1⟧ dollars left; save about ⟦2⟧ dollars a month in summer
+#2.6 ws·svg
+3118|summer
+3119|winter
+3120|income per month (expenses 2700)
+#2.6 ws
+3121|A budget with a goal
+3122|Nadia's net income is ⟦1⟧ dollars. Fixed expenses are ⟦2⟧ dollars and variable expenses are ⟦3⟧ dollars. She wants ⟦4⟧ dollars in ⟦5⟧ years in an account that pays ⟦6⟧ a year compounded monthly. Is her surplus large enough? If not, by what percent must she cut the variable expenses?
+3123|Surplus: ⟦1⟧ dollars
+3124|Monthly deposit needed, with ⟦1⟧ and ⟦2⟧: ⟦3⟧ dollars
+3125|⟦1⟧, so the surplus is large enough, and no cut is needed
+3126|Left over: ⟦1⟧ dollars a month for emergencies
+3127|Check without interest: ⟦1⟧ dollars, a little below ⟦2⟧
+3128|yes; she needs ⟦1⟧ dollars and has ⟦2⟧ dollars
+#2.6 ws·svg
+3129|1480 fixed
+3130|1010 variable
+#2.6 ws
+3131|Gross pay is ⟦1⟧ dollars. Deductions are ⟦2⟧ for tax, ⟦3⟧ for pension and ⟦4⟧ dollars for insurance. Find the net pay
+3132|The circle graph shows a net income of ⟦1⟧ dollars. Find the amount in each part. Then find the new percents if rent rises by ⟦2⟧ dollars and entertainment pays for it
+3133|⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧; rent ⟦5⟧, entertainment ⟦6⟧
+#2.6 ws·svg
+3134|food
+3135|entertainment
+#2.6 ws
+3136|An emergency fund should cover ⟦1⟧ months of expenses. Expenses are ⟦2⟧ dollars a month. How long does it take to build the fund with ⟦3⟧ dollars a month?
+3137|⟦1⟧ months
+3138|Prices rise ⟦1⟧ and pay rises ⟦2⟧. Income was ⟦3⟧ dollars and expenses were ⟦4⟧ dollars. Is there still a surplus?
+3139|⟦1⟧ dollars; yes, but smaller
+3140|Weekly pay is ⟦1⟧ dollars. A budget uses ⟦2⟧ weeks as one month. How much income does this budget miss in a year of ⟦3⟧ weeks?
+#2.6 asg
+4058|Define a balanced budget
+4059|Distinguish a fixed expense from a variable expense
+4060|Distinguish gross income from net income
+4061|Define a budget surplus
+4062|Net income is \$3200 with rent \$1100, food \$500, transit \$200, other \$600 — find the surplus
+4063|On \$3000 net income, find the amounts for a 50/30/20 budget
+4064|A budget shows a \$150/month deficit; cutting \$40 dining, \$30 subscriptions, and \$25 transit — find the new balance
+4065|Explain two ways to turn a deficit into a surplus
+4066|Explain why a percentage-based budget should total ⟦1⟧ of net income
+4067|Explain how saving a monthly surplus can be modelled as an annuity
+4068|The circle graph shows how a net income of ⟦1⟧ dollars is used. Find the amount for each part and compare it with the ⟦2⟧ guideline (rent, food and transport are needs). Write a new budget that saves ⟦3⟧ without changing the rent, and explain each cut
+4069|A budget as percents of net income
+4070|The bars show income and expenses for four months. Find the surplus or deficit for each month and the total for the four months. The family has ⟦1⟧ dollars at the start. Do they ever run out of money? Suggest one change and show its effect
+4071|Income and expenses by month
+#2.6 asg·svg
+4072|transport
+4073|Jan in
+4074|Jan out
+4075|Feb in
+4076|Feb out
+4077|Mar in
+4078|Mar out
+4079|Apr in
+4080|Apr out
+#2.6 bank
+5431|Net income is ⟦1⟧ dollars. Fixed costs are ⟦2⟧ dollars and variable costs are ⟦3⟧ dollars. The savings goal is ⟦4⟧ dollars. How much must be cut, in dollars?
+5432|The circle graph shows a net income of ⟦1⟧ dollars. How much is spent on food, in dollars?
+#2.6 bank·svg
+5433|other
+#2.6 bank
+5434|Food cost ⟦1⟧ dollars and is cut by ⟦2⟧. How much is saved in a year, in dollars?
+5435|Deductions are ⟦1⟧ of the gross pay, and the net pay is ⟦2⟧ dollars. What is the gross pay, in dollars?
+5436|A budget is balanced, but the savings line is ⟦1⟧ dollars. The main risk is
+5437|Without savings, a repair or a lost shift must be paid with borrowed money
+5438|there is no risk
+5439|the income is too high
+5440|the fixed costs will fall
+5441|an unexpected cost creates debt
+5442|Biweekly pay is ⟦1⟧ dollars, ⟦2⟧ times a year. What is the average monthly income, to the nearest dollar?
+5443|The bars show a budget. What percent of the total goes to savings?
+5444|The total is ⟦1⟧, and ⟦2⟧
+5445|A deficit of ⟦1⟧ dollars a month is paid with a credit card. How much debt is there after ⟦2⟧ years, without interest, in dollars?
+5446|Raising both income and expenses by ⟦1⟧ dollars changes the surplus
+5447|The surplus is income minus expenses, and both change by the same amount
+5448|Savings of ⟦1⟧ dollars a month earn ⟦2⟧ a year compounded monthly. What are they worth after ⟦3⟧ years, to the nearest dollar?
+5449|Rent rises from ⟦1⟧ to ⟦2⟧ dollars, and the net income is ⟦3⟧ dollars. By how many percentage points does the share of rent rise?
+5450|A phone plan of ⟦1⟧ dollars is replaced by one of ⟦2⟧ dollars, with a cancellation fee of ⟦3⟧ dollars. After how many months does the change pay for itself?
+5451|Which are good ways to test a budget before using it?
+5452|Small daily costs add up, so they must be included
+5453|Compare it with last month's spending
+5454|Include costs that come once a year
+5455|Leave out small daily costs
+5456|Check that all parts add up to the income
+5457|The line shows the balance of an account. How much does the person overspend each month, in dollars?
+5458|The balance falls from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ months: ⟦4⟧
+5459|Wants are ⟦1⟧ of the net income and amount to ⟦2⟧ dollars. How much is the ⟦3⟧ savings goal, in dollars?
+5460|Income falls by ⟦1⟧, and all expenses are fixed. What happens to a budget that was exactly balanced?
+5461|Expenses do not change, so the whole loss of income becomes the deficit
+5462|It stays balanced
+5463|It has a deficit of ⟦1⟧ of the old income
+5464|It has a deficit of ⟦1⟧ dollars
+5465|It has a surplus
+5466|A laptop costs ⟦1⟧ dollars. Someone saves ⟦2⟧ dollars a month and already has ⟦3⟧ dollars. In how many months can they buy it?
+5467|Expenses are ⟦1⟧ dollars and grow ⟦2⟧ a year. Income is ⟦3⟧ dollars and does not change. In how many whole years will there first be a deficit?
+5468|The bar shows an income of ⟦1⟧ dollars. What is the amount for wants, in dollars?
+5469|The parts add to ⟦1⟧ units, so one unit is ⟦2⟧ and wants are ⟦3⟧
+#2.6 bank·svg
+5470|needs: 7
+5471|wants: 3
+#2.6 bank
+5472|Two roommates share a rent of ⟦1⟧ dollars in the ratio of their incomes, ⟦2⟧ and ⟦3⟧ dollars. How much does the one with the lower income pay, in dollars?
+5473|Income \$2800 minus expenses \$3050 is a deficit of \$___
+5474|On \$3000 net, 50\% for needs is:
+5475|Spending \$1100 rent on \$3200 income is what percent?
+5476|30\% of \$3000 net for 'wants' is:
+5477|A variable expense:
+5478|changes month to month
+5479|is always fixed
+5480|is income
+5481|is a tax
+5482|Net income is pay:
+5483|after deductions (take-home)
+5484|before deductions
+5485|before tax
+5486|plus bonuses
+5487|On \$3000 net, a 20\% savings target is \$600
+5488|Ways to create a surplus:
+5489|reduce spending
+5490|increase income
+5491|cut wants
+5492|spend more
+5493|A '50/30/20' budget puts 20\% toward:
+5494|savings/debt
+5495|For income \$3200, expenses \$2400, which are true?
+5496|surplus \$800
+5497|balanced or better
+5498|can save \$800
+5499|deficit
+5500|Rent \$1100 on income \$3200 is ___\% (1 dp)
+5501|Annual income \$48000: monthly gross (dollars)
+5502|Income minus expenses, when positive, is a ___
+5503|To fix a \$250 monthly deficit you could:
+5504|cut variable expenses
+5505|reduce wants
+5506|ignore it
+5507|A fixed expense is one that:
+5508|stays the same each month
+5509|changes each month
+5510|never occurs
+5511|is optional
+5512|Variable expenses include:
+5513|gas
+5514|Annual income \$48000. Monthly gross:
+5515|A balanced budget keeps expenses at or below income
+5516|50\% of \$3000 net income (dollars)
+5517|A balanced budget has:
+5518|expenses ⟦1⟧ income
+5519|no income
+5520|no expenses
+5521|A good budget:
+5522|tracks income
+5523|tracks expenses
+5524|plans savings
+5525|ignores spending
+5526|Income \$3200; expenses \$1100+\$500+\$200+\$600: surplus (dollars)
+5527|Net income is your take-home pay
+5528|20\% of \$3000 net income (dollars)
+5529|A surplus means income exceeds expenses
+5530|Income \$3000, expenses \$3200: shortfall (dollars)
+5531|Income \$2500, expenses \$2200: surplus (dollars)
+5532|A surplus means:
+5533|income exceeds expenses
+5534|expenses exceed income
+5535|no savings
+5536|a loan
+5537|Fixed expenses include:
+5538|a phone plan
+5539|a car loan payment
+5540|Income \$2800, expenses \$3050. The budget is:
+5541|in deficit by \$250
+5542|balanced
+5543|in surplus
+5544|empty
+5545|A budget with expenses \$3050 on income \$2800 is in deficit
+5546|Save \$150/mo: yearly savings (dollars)
+5547|Rent is a variable expense
+5548|Rent is usually fixed
+5549|Take-home pay after deductions is your ___ income
+#2.6 bank·answer
+5550|net
+#2.6 bank
+5551|Saving \$200/mo at ⟦1⟧/yr compounded monthly is modelled as a(n):
+5552|annuity (future value)
+5553|single deposit
+5554|Income \$3200; rent \$1100, food \$500, transit \$200, other \$600. Surplus:
+5555|A budget is a plan for:
+5556|income and expenses
+5557|taxes only
+5558|savings only
+5559|Gross income is pay:
+5560|after deductions
+5561|after rent
+5562|after tax only
+5563|On \$3000 net, 20\% for savings is:
+5564|Monthly rent \$1200: yearly total (dollars)

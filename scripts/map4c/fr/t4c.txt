@@ -1,0 +1,649 @@
+6502|Deux variables ont une forte tendance positive pour de petites valeurs de {1} et se stabilisent pour de grandes valeurs de {2}. Le meilleur modèle est
+6503|La montée n'est pas constante, donc une droite ne convient pas
+6504|une droite qui descend
+6505|aucun modèle
+6506|Un tableau a {1} lignes, mais il manque la valeur de {3} dans {2} lignes. Combien de points peut-on représenter?
+6507|Un point a besoin des deux valeurs : {1}
+6508|Échanger les deux axes change une tendance positive en tendance négative
+6509|Si les deux augmentent ensemble, elles augmentent encore ensemble après l'échange
+6510|Dans une tendance serrée, {1} diminue de {2} pour chaque unité de {3}. Si {4} à {5}, que vaut {6} à {7}?
+6511|Quelle est la différence entre la plus grande et la plus petite valeur de {1} du graphique?
+6512|On représente la taille et le niveau de lecture d'enfants de {1} à {2} ans. La tendance est positive. La meilleure explication est que
+6513|L'âge influence les deux variables
+6514|les deux augmentent avec l'âge
+6515|la lecture fait grandir les enfants
+6516|le graphique est faux
+6517|les grands enfants lisent mieux parce qu'ils sont grands
+6518|L'âge et la valeur d'une voiture ont en général une relation négative
+6519|Une droite de tendance {1} prédit {2} à {3}
+6520|Prédire au-delà des données s'appelle l'___
+6521|Un nuage de points de {1} élèves utilise combien de points?
+6522|Dans (température, ventes de crème glacée), la variable indépendante est :
+6523|la date
+6524|le prix
+6525|Une tendance à la hausse indique une relation négative
+6526|À la hausse, elle est positive
+6527|La variable dépendante va sur :
+6528|l'axe des {1}
+6529|la légende
+6530|le titre
+6531|Quelles paires montrent probablement une relation positive?
+6532|taille et masse
+6533|temps d'étude et note
+6534|température et ventes
+6535|âge et valeur d'une voiture
+6536|Combien d'axes un nuage de points utilise-t-il?
+6537|Chaque point d'un nuage est une paire d'observations
+6538|Un point loin de la tendance est :
+6539|une valeur aberrante
+6540|une tendance
+6542|Quand le temps d'étude augmente, les notes augmentent. C'est une :
+6543|relation positive
+6544|relation négative
+6545|relation seulement courbe
+6546|Combien de variables les données à deux variables ont-elles?
+6547|Une tendance à la baisse montre une relation ___
+6548|parfaite
+6549|Un nuage de points peut montrer :
+6550|une tendance positive
+6551|une tendance négative
+6552|aucune tendance
+6553|un diagramme circulaire
+6554|Dans (heures d'étude, note au test) :
+6555|les heures sont indépendantes
+6556|la note est dépendante
+6557|heures sur l'axe des {1}
+6558|note sur l'axe des {1}
+6559|La pointure et la note au test montrent probablement :
+6560|Un nuage de points serré, presque en ligne, indique :
+6561|une relation forte
+6562|une relation faible
+6563|une valeur aberrante
+6564|La variable indépendante va sur :
+6566|Interpolation avec une droite {1} à {2}
+6567|Des données à deux variables sont aussi dites :
+6568|bivariées
+6569|univariées
+6570|catégoriques
+6571|Quand l'âge d'une voiture augmente, sa valeur diminue. C'est une :
+6572|relation parfaite
+6573|Un point loin de la tendance générale est une valeur ___
+6574|La force et la direction d'un nuage de points décrivent :
+6575|à quel point les points sont serrés
+6576|une pente positive ou négative
+6577|la tendance
+6578|le titre
+6579|Pour prédire {1} à l'intérieur des données, on utilise :
+6580|un mode
+6581|La variable indépendante est placée sur l'axe des {1}
+6582|L'interpolation prédit à l'intérieur des données observées
+6583|Un nuage de points montre la relation entre :
+6585|une variable
+6586|trois variables
+6587|aucune variable
+6588|Une tendance à la hausse montre une relation ___
+6589|courbe
+6590|La pointure et la note au test ne montrent en général aucune relation
+6591|Les données à deux variables ont :
+6592|des paires de valeurs
+6593|des points {1}
+6594|La variable dépendante est placée sur l'axe des ___
+6595|Chaque point d'un nuage représente :
+6596|un couple {1}
+6597|tout un ensemble de données
+6598|un axe
+6599|Un tableau de {1} paires de données donne combien de points?
+6600|Une valeur aberrante est proche de la tendance principale
+6601|Une valeur aberrante en est loin
+6602|Pour prédire {1} au-delà des données, on utilise :
+6603|une médiane
+6604|Un nuage de points représente des données à deux variables
+6605|Des données à deux variables sont dites ___
+2120|Corrélation, tendances et droite la mieux ajustée
+2121|mieux ajustée
+2122|📉 Corrélation, tendances et droite la mieux ajustée
+2123|<strong>Aperçu.</strong> Une <strong>droite la mieux ajustée</strong> résume la tendance d'un nuage de points et permet de faire des prédictions. Dans cette leçon, tu décris la <strong>corrélation</strong> (direction et force), tu ajustes une droite de tendance et tu fais des prédictions — en distinguant la corrélation de la causalité
+2124|Décrire la corrélation
+2125|Des points à la hausse montrent une corrélation <strong>positive</strong>; à la baisse, <strong>négative</strong>; sans tendance, <strong>aucune</strong> corrélation. Un nuage serré, presque en ligne, montre une corrélation <strong>forte</strong>; un nuage dispersé, une corrélation <strong>faible</strong>
+2126|Forte positive, faible positive, forte négative, faible négative
+2127|Droite la mieux ajustée et prédictions
+2128|La droite la mieux ajustée {1} (trouvée avec la technologie) passe au milieu de la tendance. Substitue un {2} pour prédire un {3}. L'<strong>interpolation</strong> à l'intérieur des données est fiable; l'<strong>extrapolation</strong> loin au-delà est risquée
+2129|La droite suit la tendance, avec à peu près autant de points au-dessus qu'au-dessous
+2130|Déplace la droite jusqu'à ce qu'elle convienne aux points, puis utilise-la pour prédire
+2131|Une tendance trouvée dans un petit échantillon peut changer dans un autre. Prends plusieurs échantillons et compare
+2132|température
+2133|heures de télé
+2134|crème glacée
+2135|temps chaud
+2136|baignade
+2137|Nommer la corrélation
+2138|Un nuage de points de la température et des ventes de crème glacée est clairement à la hausse. Décris la corrélation
+2139|Serré et à la hausse
+2140|<strong>Direction :</strong> à la hausse — positive
+2141|<strong>Force :</strong> une tendance nette, presque en ligne — forte
+2142|une forte corrélation positive
+2143|Une corrélation négative
+2144|Les heures de télé et la note au test sont à la baisse, mais dispersées. Décris la corrélation
+2145|À la baisse, mais dispersé
+2146|<strong>Direction :</strong> à la baisse — négative
+2147|<strong>Force :</strong> nuage dispersé — faible
+2148|une faible corrélation négative
+2149|Prédire avec la droite
+2150|Une droite la mieux ajustée est {1} (note selon les heures). Prédis la note pour {2} heures
+2151|Monte de {1} jusqu'à la droite, puis va vers l'axe vertical
+2152|<strong>Substitue :</strong> {1}
+2153|une note prédite de {1}
+2154|Interpoler ou extrapoler
+2155|Les données vont de {1} à {2} heures. Quelle prédiction est la plus sûre : à {3} heures ou à {4} heures?
+2156|Les données s'arrêtent à {1} heures. Tout ce qui est à droite est une supposition
+2157|<strong>À {1} :</strong> à l'intérieur des données — interpolation, fiable
+2158|<strong>À {1} :</strong> loin des données — extrapolation, risquée (et une note pourrait dépasser {2})
+2159|la prédiction à {1} heures est la plus sûre
+2160|Corrélation n'est pas causalité
+2161|Les ventes de crème glacée et les noyades augmentent toutes les deux en été, donc elles sont corrélées. La crème glacée cause-t-elle des noyades?
+2162|La météo agit sur les deux variables
+2163|<strong>Variable cachée :</strong> le temps chaud fait augmenter les deux
+2164|une corrélation, pas une cause — un troisième facteur explique les deux
+2165|Des points sont à la baisse, serrés autour d'une droite. Décris la corrélation
+2166|Forte négative. <em>Réponse : forte négative.</em>
+2167|Droite la mieux ajustée {1}. Prédis {2} à {3}
+2168|Prédire à l'intérieur des données, est-ce une interpolation ou une extrapolation?
+2169|À l'intérieur des données. <em>Réponse : interpolation.</em>
+2170|Quelle est la corrélation d'un nuage dispersé sans tendance?
+2171|Aucune. <em>Réponse : aucune corrélation.</em>
+2172|Des données de {1} heures donnent {2} (note). La prédiction à {3} heures est {4}. Pourquoi cette prédiction n'est-elle pas fiable?
+2173|{1} heures est loin des données (extrapolation), et une note de {2} dépasse {3} — impossible. <em>Réponse : extrapolation hors d'un domaine réaliste.</em>
+2174|Confondre corrélation et causalité
+2175|Se fier à des prédictions loin des données (extrapolation)
+2176|Décrire seulement la direction et oublier la force
+2177|Forcer une droite la mieux ajustée sur des données sans vraie tendance
+2178|À quoi sert la droite la mieux ajustée?
+2179|Elle résume la tendance et permet de prédire un {1} à partir d'un {2}
+2180|Interpolation ou extrapolation — laquelle est la plus sûre?
+2181|L'interpolation (à l'intérieur des données); l'extrapolation est risquée
+2182|La corrélation prouve-t-elle une cause?
+2183|Non — une troisième variable cachée peut agir sur les deux quantités
+2184|4 points
+2185|5 points
+2186|Trouver la droite
+2187|La droite la mieux ajustée pour une machine d'occasion passe par {1} et {2}, où {3} est l'âge en années et {4} est la valeur en milliers de dollars. Trouve son équation. Explique la pente et l'ordonnée à l'origine. Quand la droite prédit-elle une valeur de {6} mille dollars?
+2189|Utilise {1} dans {2} : {3}, donc {4}. La droite est {5}
+2190|La pente signifie que la machine perd environ {1} dollars chaque année. L'ordonnée à l'origine signifie qu'elle coûtait environ {2} dollars neuve
+2191|Pour {1} : {2}, donc {3} et {4} ans
+2192|Si les données s'arrêtent à {1} ans, c'est une extrapolation, donc il faut l'utiliser avec prudence
+2193|{1}; après environ {2} ans
+2194|Un point change la droite
+2195|Quatre points {1}, {2}, {3}, {4} sont sur une droite. Trouve la droite. On ajoute un cinquième point {5}, et la technologie donne maintenant {6}. Compare les deux prédictions pour {7}. Que faut-il faire?
+2196|Les quatre premiers montent de {1} chaque fois : {2}
+2197|Prédiction pour {1} : {2}
+2198|Avec le cinquième point : {1}
+2199|Une seule valeur aberrante a changé la pente de {1} à {2} et la prédiction de {3} à {4}
+2200|Vérifie d'abord le point. Si c'est une erreur, corrige-le ou enlève-le. S'il est réel, recueille plus de données avant de prédire
+2201|{1} et {2}; vérifie la valeur aberrante avant d'utiliser la droite
+2202|utiliser la droite
+2203|Une droite la mieux ajustée est {1}. Pour quel {2} prédit-elle {3}?
+2204|Isole x dans l'équation
+2205|la pente à partir de deux points
+2206|Une droite la mieux ajustée passe par {1} et {2}. Quelle est sa pente?
+2208|l'erreur d'une prédiction
+2209|La droite {1} prédit {2} pour {3}. La vraie valeur était {4}. De combien le vrai point est-il au-dessus de la droite?
+2210|Trouve d'abord la prédiction
+3729|La corrélation a une direction (positive, négative, aucune) et une force (droite serrée {1} forte). La droite la mieux ajustée {2} (trouvée avec la technologie) prédit un {3} à partir d'un {4}; interpole à l'intérieur des données, n'extrapole pas loin au-delà
+3730|Direction et force
+3731|Droite la mieux ajustée {1}
+3732|Interpoler (sûr) ou extrapoler (risqué)
+3733|Corrélation
+3734|Direction (positive, négative, aucune) et force (droite serrée = forte, nuage dispersé = faible)
+3735|Droite la mieux ajustée
+3736|La droite de tendance {1} (trouvée avec la technologie) prédit un {2} à partir d'un {3}
+3737|Prédire à l'intérieur des données est fiable; loin au-delà, c'est risqué — et corrélation n'est pas causalité
+3738|Nommer une corrélation
+3739|La température et les ventes de crème glacée sont clairement à la hausse. Décris la corrélation
+3740|Une faible corrélation négative
+3741|Les heures de télé et la note au test sont à la baisse, mais dispersées. Décris la corrélation
+3742|Prédire avec la droite
+3743|Droite {1} (note selon les heures). Prédis à {2} heures
+3744|Les données vont de {1} à {2} heures. Prédiction la plus sûre : à {3} ou à {4} heures?
+3745|Corrélation, pas cause
+3746|Les ventes de crème glacée et les noyades augmentent ensemble. La crème glacée cause-t-elle des noyades?
+3747|Prédire encore
+3748|Droite {1}. Prédis à {2}
+3749|Forte négative
+3750|Aucune corrélation
+3751|Un nuage dispersé sans tendance. Corrélation?
+3752|Prédiction irréaliste
+3753|Droite {1} (note). Prédis à {2} heures; commente
+3754|Droite {1}. Prédis {2} à {3}
+3755|Des points montent, mais dispersés. Décris la corrélation
+3756|La corrélation prouve-t-elle la causalité?
+3757|Laquelle est la plus risquée : l'interpolation ou l'extrapolation?
+3758|Les ventes de crème glacée et les noyades augmentent toutes les deux en été. Nomme la variable cachée
+3759|Quelle corrélation un nuage serré à la hausse montre-t-il?
+3760|Des données de {1} à {2} heures donnent {3} (note). La prédiction à {4} heures est {5}. Pourquoi n'est-elle pas fiable?
+3761|forte négative
+3762|l'interpolation
+3763|aucune corrélation
+3764|faible positive
+3766|l'extrapolation
+3767|le temps chaud (la température)
+3768|forte positive
+3769|{1} heures est loin des données (extrapolation) et {2} est impossible
+3770|Chauffer une maison
+3771|Le graphique montre la température extérieure et le gaz utilisé par jour. La droite la mieux ajustée est environ {1}. Prédis le gaz pour {2} et pour {3} degrés. Quelle prédiction a du sens?
+3773|C'est entre {1} et {2}, donc c'est une interpolation. Elle est fiable
+3774|Une quantité de gaz négative est impossible. {1} degrés est loin des données, là où la maison n'a pas besoin de chauffage
+3775|Vérifie avec les données : à {1}, la droite donne {2}, proche de la valeur mesurée {3}
+3776|environ {1} m{2}; la valeur {3} n'a pas de sens
+3777|Est-ce la cause?
+3778|Dans {1} villes, le nombre de pompiers à un incendie et les dommages en dollars ont une forte corrélation positive. Un politicien dit : « Envoyons moins de pompiers, et il y aura moins de dommages. » Explique l'erreur. Décris ensuite les flèches de l'image
+3779|La corrélation est réelle : de gros dommages et beaucoup de pompiers apparaissent ensemble
+3780|Mais une troisième variable agit sur les deux : la taille de l'incendie
+3781|Un plus gros incendie cause plus de dommages. Un plus gros incendie demande aussi plus de pompiers
+3782|Moins de pompiers ne rendrait pas les incendies plus petits. Les dommages augmenteraient
+3783|Pour tester une cause, compare des incendies de même taille avec des nombres de pompiers différents
+3784|la taille de l'incendie est une variable cachée qui cause les deux
+3785|pompiers
+3786|taille du feu
+3787|dommages
+3788|Une droite la mieux ajustée passe par {1} et {2}. Trouve son équation et prédis {3} pour {4}
+3789|Associe les quatre graphiques aux expressions forte positive, faible négative, aucune corrélation et forte négative
+3790|aucune corrélation; forte positive; faible négative; forte négative
+3791|La droite {1} donne le rendement des cultures (t) selon la pluie (cm), pour des données de {2} à {3} cm. Explique le {4} et le {5}. Ferais-tu confiance à la droite pour {6} cm de pluie?
+3792|{1} t de plus pour chaque cm; {2} t sans pluie; non : loin des données, et une inondation ruine la récolte
+3793|Deux élèves tracent des droites les mieux ajustées pour les mêmes données : {1} et {2}. Pour quel {3} donnent-elles la même prédiction?
+3794|Les enfants qui ont de plus grands souliers lisent mieux. Nomme la variable cachée et décris une comparaison qui enlèverait son effet
+3795|l'âge; comparer des enfants du même âge
+4227|Énonce l'intervalle des valeurs du coefficient de corrélation {1}
+4228|Que signifie {1}? Que signifie {2}?
+4229|Qu'indique {1}?
+4230|À quoi sert une droite la mieux ajustée?
+4231|Interprète {1} et {2} en mots
+4232|Une droite la mieux ajustée est {1} (masse en kg selon l'âge en mois) — prédis la masse à 10 mois et interprète la pente
+4233|Résous {1} pour trouver quand la droite la mieux ajustée prédit {2}
+4234|Explique pourquoi la corrélation n'implique pas la causalité, à l'aide d'un exemple de variable cachée
+4235|Explique comment une seule valeur aberrante peut déformer la droite la mieux ajustée
+4236|Explique pourquoi {1} ne peut jamais dépasser {2} en valeur absolue
+4237|Le graphique montre l'argent dépensé en publicité (en centaines de dollars) et les ventes (en milliers). La droite la mieux ajustée passe par {1} et {2}. Trouve son équation, explique la pente en mots et prédis les ventes pour {3} dollars et pour {4} dollars. À quelle prédiction fais-tu confiance, et pourquoi?
+4238|Publicité et ventes
+4239|On représente la longueur du bras {1} et la taille {2} (en cm) de six personnes. Trace ta propre droite la mieux ajustée en passant par deux endroits bien choisis. Écris son équation, utilise-la pour prédire la taille pour un bras de {3} cm et compare avec la droite d'un camarade. Pourquoi deux bonnes droites peuvent-elles avoir des équations différentes?
+4240|Longueur du bras et taille
+4241|pub (centaines)
+4242|bras (cm)
+6606|La droite du graphique passe par les deux points marqués. Que prédit-elle pour {1}?
+6608|Une droite la mieux ajustée est {1}. Pour quel {2} la valeur prédite est-elle {3}?
+6609|Les données vont de {1} à {2}. Quelle prédiction est la plus fiable?
+6610|Seul {1} est à l'intérieur des données
+6611|Une droite passe par {1} avec une pente de {2}. Quelle est son ordonnée à l'origine?
+6612|Quelle valeur de {1} convient le mieux à ce graphique?
+6613|Les points descendent et sont proches d'une droite
+6614|La droite {1} prédit une valeur pour {2}. La valeur mesurée est {3}. De combien le point est-il au-dessous de la droite?
+6615|La corrélation entre les ventes de café et le stress des examens est {1}. Quels énoncés sont corrects?
+6616|La corrélation seule ne prouve jamais une cause
+6617|Les deux ont tendance à augmenter ensemble
+6618|Il est prouvé que le café cause le stress
+6619|Une variable cachée est possible
+6620|La corrélation est assez forte
+6621|La droite la mieux ajustée pour un taxi est {1} (dollars, km). Quel est le coût prédit d'une course de {2} km, en dollars?
+6622|La droite montre l'eau dans un réservoir. Combien de litres perd-il par minute?
+6624|litres
+6625|Quelle corrélation est la plus forte?
+6626|La force est la distance à {1} : {2} est la plus grande
+6627|Si {1}, alors {2} des points sont sur la droite
+6628|{1} mesure à quel point les points sont proches d'une droite, pas combien sont dessus
+6629|Les prédictions de deux droites sont {1} et {2}. Pour quel {3} sont-elles égales?
+6630|La droite la mieux ajustée pour une plante est {1} (cm, jours). Après combien de jours la hauteur prédite est-elle de {2} cm?
+6631|La pente d'une droite la mieux ajustée pour (heures de travail, paie en dollars) est {1}. Cela signifie que
+6632|La pente est la variation de {1} pour une unité de {2}
+6633|on a travaillé {1} heures
+6634|la corrélation est {1}
+6635|la paie sans travail est de {1} dollars
+6636|chaque heure de plus ajoute environ {1} dollars
+6637|Trois des points du graphique sont au-dessus de la droite, et les autres sont au-dessous. Combien sont au-dessous?
+6638|Il y a {1} points : {2}
+6639|Un modèle pour des données de 2015 à 2025 est {1}, où {2} est le nombre d'années après 2015. Que prédit-il pour 2023?
+6640|On enlève la valeur aberrante de données avec {1}, et les autres points sont proches d'une droite qui monte. Qu'arrive-t-il à {2}?
+6641|Les points qui restent conviennent mieux à une droite
+6642|La valeur se rapproche de {1}
+6643|La valeur devient négative
+6644|Une droite la mieux ajustée est {1} et passe par {2}. Que vaut {3}?
+6645|La note prédite est {1} pour {2} heures d'étude. Pour combien d'heures la prédiction atteint-elle la note maximale de {3}?
+6646|{1} donne {2}; au-delà, le modèle ne convient plus
+6647|Un {1} positif montre des points :
+6648|à la hausse
+6649|à la baisse
+6650|à plat
+6651|en cercle
+6652|Lesquels indiquent une forte corrélation?
+6653|{1} indique :
+6654|une forte corrélation positive
+6655|La plus petite valeur possible de {1}
+6656|Les fortes corrélations ont un {1} proche de :
+6657|Prédis {1} à {2}
+6658|{1} est une corrélation négative parfaite
+6659|{1} indique une absence de corrélation linéaire
+6660|L'ordonnée à l'origine de {2}
+6661|La droite la mieux ajustée :
+6662|modélise la tendance des données
+6663|relie tous les points
+6664|est toujours horizontale
+6665|ne passe par aucun point
+6666|Une droite la mieux ajustée {1} a une pente de :
+6667|La droite la mieux ajustée passe exactement par chaque point
+6668|Elle modélise la tendance générale
+6669|minimise la distance totale aux points
+6670|modélise la tendance
+6671|permet de prédire
+6672|touche chaque point
+6673|une forte corrélation négative
+6674|Prédis avec {1} à {2}
+6675|{1} est une forte corrélation positive
+6676|La plus grande valeur possible de {1}
+6677|La droite la mieux ajustée sert à :
+6678|faire des prédictions
+6679|dresser la liste des données
+6680|compter des points
+6681|mélanger des données
+6682|Quel {1} ne montre presque aucune relation linéaire?
+6683|Une droite la mieux ajustée est {1}. {2} prédit à {3} :
+6684|une corrélation positive parfaite
+6685|négative parfaite
+6686|faible
+6687|Quel {1} montre la relation la plus forte?
+6688|Le coefficient de corrélation {1} va de :
+6690|Le coefficient de corrélation mesure :
+6691|la force
+6692|la direction d'une tendance linéaire
+6693|Un {1} de {2} décrit une forte corrélation ___
+6694|{1} est une forte corrélation négative
+6695|une corrélation négative parfaite
+6696|positive parfaite
+6697|La pente de {1}
+6698|La pente de la droite la mieux ajustée t'apprend :
+6699|la direction de la tendance
+6700|le nombre d'unités de {1} par unité de {2}
+6701|la corrélation exacte
+6702|La pente d'une droite la mieux ajustée représente :
+6703|le taux de variation
+6705|la corrélation
+6706|Une droite qui modélise la tendance d'un nuage de points est la droite la mieux ___
+6707|ajustée
+6708|Le coefficient de corrélation {1} est entre {2} et {3}
+6709|Le coefficient de corrélation est désigné par la lettre ___
+6710|La valeur de {1} quand il n'y a aucune corrélation linéaire
+6711|aucune corrélation linéaire
+6712|une corrélation parfaite
+6714|Une droite la mieux ajustée prédit le mieux :
+6715|à l'intérieur des données
+6716|loin au-delà des données
+6717|pour des points au hasard
+6719|une faible corrélation positive
+2211|Probabilité et prise de décision
+2212|dé 2
+2213|dé 1
+2214|lancers
+2215|part de faces
+2216|🎲 Probabilité et prise de décision
+2217|<strong>Aperçu.</strong> La probabilité mesure à quel point un événement est probable. Dans cette leçon, tu calcules une probabilité <strong>théorique</strong> comme un rapport, tu la compares à une probabilité <strong>expérimentale</strong> tirée d'essais et tu utilises la probabilité pour prendre des décisions éclairées
+2218|Probabilité théorique
+2219|événement
+2220|nombre de résultats favorables
+2221|nombre total de résultats
+2222|Quand les résultats sont équiprobables, {1}, une valeur de {2} (impossible) à {3} (certain). On peut l'écrire sous forme de fraction, de décimale ou de pourcentage
+2223|Les {1} résultats de deux dés, avec leurs sommes. Six d'entre eux ont une somme de {2}
+2224|Probabilité expérimentale
+2225|nombre de fois que l'événement est arrivé
+2226|nombre d'essais
+2227|La probabilité expérimentale vient d'essais réels : {1}. Quand le nombre d'essais augmente, elle a tendance à se rapprocher de la valeur théorique
+2228|Avec plus de lancers, la probabilité expérimentale se stabilise près de {1}
+2229|Choisis un événement et compte les résultats en couleur. Comment la probabilité change-t-elle?
+2230|Fais {1} essais, puis {2}. Quel résultat est le plus proche de la valeur théorique?
+2231|face
+2232|pile
+2233|gagner 10 dollars
+2234|ne rien gagner
+2235|Un seul dé
+2236|Trouve la probabilité d'obtenir un nombre pair avec un dé équilibré
+2237|Trois des six faces sont paires
+2238|<strong>Favorables :</strong> {1} — trois résultats
+2239|{1} (ou {2})
+2240|Deux dés
+2241|Trouve la probabilité que la somme de deux dés soit {1}
+2242|Les six résultats sont sur une diagonale
+2243|<strong>Total des résultats :</strong> {1}
+2244|<strong>Résultats de somme 7 :</strong> {1} — six
+2245|Un jeu de cartes
+2246|Trouve la probabilité de tirer un cœur d'un jeu standard de {1} cartes
+2247|{1} cœurs sur {2} cartes
+2248|Expérimentale ou théorique
+2249|On lance une pièce {1} fois et on obtient face {2} fois. Compare les probabilités expérimentale et théorique
+2250|{1} faces et {2} piles en {3} lancers
+2251|<strong>Expérimentale :</strong> {1}
+2252|<strong>Théorique :</strong> {1}; plus de lancers rapprocheraient la valeur expérimentale de {2}
+2253|{1} contre {2} — proches, et plus proches avec plus d'essais
+2254|Prendre une décision
+2255|Un jeu coûte {1} par partie; tu gagnes {2} avec une probabilité de {3}. Vaut-il la peine d'y jouer en moyenne?
+2256|En moyenne, cinq parties sur six ne rapportent rien
+2257|<strong>Gain espéré :</strong> {1} par partie
+2258|<strong>Compare au coût :</strong> {1}, donc en moyenne tu perds environ {2} à chaque partie
+2259|cela n'en vaut pas la peine à long terme
+2260|Probabilité d'obtenir un {1} avec un dé équilibré
+2261|Probabilité de tirer une carte rouge d'un jeu de {1} cartes
+2262|Probabilité de NE PAS obtenir un {1} avec un dé
+2263|Deux dés : probabilité que la somme soit {1}
+2264|{1} façons : {2}. <em>Réponse : {3}.</em>
+2265|Une roulette tombe sur le rouge {1} fois en {2} tours. Quelle est la probabilité expérimentale? Si la roulette a {3} couleurs égales, comment se compare-t-elle à la probabilité théorique?
+2266|Expérimentale {1}; théorique {2}. Proches, et elle devrait se rapprocher de {3} avec plus de tours. <em>Réponse : {4} contre {5}.</em>
+2267|Compter des résultats qui ne sont pas équiprobables
+2268|S'attendre à ce que les résultats expérimentaux soient exactement égaux à la théorie en quelques essais
+2269|Oublier que le total est {1} pour deux dés (pas {2})
+2270|Donner une probabilité supérieure à {1} ou inférieure à {2}
+2271|Qu'est-ce que la probabilité théorique?
+2272|Le nombre de résultats favorables divisé par le nombre total de résultats équiprobables
+2273|Quel est le lien avec la probabilité expérimentale?
+2274|Elle vient d'essais et se rapproche de la valeur théorique quand le nombre d'essais augmente
+2275|Comment la probabilité aide-t-elle à décider?
+2276|Compare la valeur espérée au coût pour juger si un choix en vaut la peine
+2277|rouge
+2278|bleu
+2279|Un jeu avec deux dés
+2280|Tu lances deux dés. Si la somme est {1} ou {2}, tu gagnes {3} dollars. Si les nombres sont égaux, tu gagnes {4} dollars. Sinon, tu ne gagnes rien. Il en coûte {5} dollars pour jouer. Quel est le gain moyen par partie?
+2281|Somme {1} : {2} résultats. Somme {3} : {4} résultats. Ensemble, {5} sur {6}
+2282|Nombres égaux : {1} sur {2}. Aucun n'a une somme de {3} ou de {4}, donc rien n'est compté deux fois
+2283|Montant moyen gagné : {1} dollars
+2284|Gain moyen : {1} dollar
+2285|À long terme, un joueur perd environ {1} cents par partie
+2286|une perte d'environ {1} dollar par partie
+2287|Deux tirages sans remise
+2288|Un sac contient {1} billes rouges et {2} billes bleues. On en tire deux, l'une après l'autre, sans remettre la première. Trouve la probabilité d'obtenir deux couleurs différentes
+2289|La première bille est rouge avec une probabilité de {1} et bleue avec {2}
+2290|Après le premier tirage, il reste seulement {1} billes, donc les deuxièmes probabilités ont le dénominateur {2}
+2291|Rouge, puis bleue : {1}. Bleue, puis rouge : {2}
+2292|Additionne les deux chemins : {1}
+2293|au moins une fois
+2294|On lance une pièce équilibrée {1} fois. Trouve la probabilité d'obtenir au moins une fois face
+2295|Utilise le complément : aucune face
+2296|aucune face
+2297|nombre espéré
+2298|Une machine fait une pièce défectueuse avec une probabilité de {1}. Combien de pièces défectueuses attend-on sur {2} pièces?
+2299|Multiplie la probabilité par le nombre de pièces
+2300|deux dés
+2301|On lance deux dés. Trouve la probabilité que la somme soit d'au plus {1}
+2302|Fais la liste des résultats de sommes 2, 3 et 4
+2303|Sommes {1} : {2} résultats
+3796|favorables
+3797|Pour des résultats équiprobables, {1}, de {2} à {3}. La probabilité expérimentale vient d'essais et se rapproche de la valeur théorique après beaucoup d'essais
+3798|Expérimentale {1} théorique après beaucoup d'essais
+3799|Deux dés : {1} résultats
+3800|Probabilité théorique
+3801|{1}, un nombre de {2} à {3}, quand les résultats sont équiprobables
+3802|Probabilité expérimentale
+3803|succès
+3804|essais
+3805|À partir d'essais : {1}; elle se rapproche de la valeur théorique après beaucoup d'essais
+3806|Il y a {1} résultats équiprobables — compte les paires favorables (six ont une somme de {2})
+3807|Probabilité d'obtenir un nombre pair
+3808|Probabilité que la somme soit {1}
+3809|Une carte
+3810|Probabilité de tirer un cœur parmi {1} cartes
+3811|Une pièce tombe sur face {1} fois en {2} lancers. Compare
+3812|Une décision
+3813|Un jeu coûte {1}; tu gagnes {2} avec une probabilité de {3}. Cela vaut-il la peine de jouer?
+3814|Obtenir un nombre précis
+3815|Probabilité d'obtenir un {1}
+3816|Une carte rouge
+3817|Probabilité de tirer une carte rouge
+3818|Complément
+3819|Probabilité de NE PAS obtenir un {1}
+3820|Deux dés, somme 8
+3821|Probabilité de tirer une carte rouge parmi {1} cartes
+3822|Probabilité d'obtenir un nombre impair avec un dé
+3823|Probabilité de tirer un pique parmi {1} cartes
+3824|Une pièce tombe sur face {1} fois en {2} lancers. Probabilité expérimentale?
+3825|Probabilité de tirer une figure (V, D, R) parmi {1} cartes
+3826|Deux dés : probabilité que la somme soit d'au moins {1}
+3827|Quand le nombre d'essais augmente, de quoi la probabilité expérimentale se rapproche-t-elle?
+3828|Une roulette a {1} couleurs égales. Elle tombe sur le rouge {2} fois en {3} tours. Trouve la probabilité expérimentale et compare-la à la valeur théorique
+3829|{1} (sommes {2})
+3830|de la probabilité théorique
+3831|expérimentale {1}; théorique {2} — proches, se rapproche de {3}
+3832|La garantie en vaut-elle la peine?
+3833|Une laveuse coûte {1} dollars. Pendant les cinq premières années, il y a {2} de chances d'avoir une réparation de {3} dollars et {4} de chances de devoir la remplacer. Une garantie prolongée de cinq ans coûte {5} dollars. Compare le coût moyen au prix de la garantie
+3834|Coût moyen de réparation : {1} dollars
+3835|Coût moyen de remplacement : {1} dollars
+3836|Coût moyen total : {1} dollars
+3837|La garantie coûte {1} dollars, soit {2} dollars de plus que le coût moyen
+3838|En moyenne, la garantie n'en vaut pas la peine. Mais une personne qui ne pourrait pas payer {1} dollars d'un coup peut quand même la choisir, pour éviter le risque
+3839|{1} des acheteurs n'ont aucun problème et ne reçoivent rien de la garantie
+3840|coût moyen de {1} dollars; la garantie coûte {2} dollars de plus
+3841|coût moyen
+3842|garantie
+3843|Un test qui n'est pas parfait
+3844|Dans un groupe de {1} personnes, {2} ont une maladie. Un test repère {3} des personnes malades, mais donne aussi un faux résultat positif à {4} des personnes en santé. Combien de personnes ont un test positif? Quelle partie d'entre elles est vraiment malade?
+3845|Malades : {1}. En santé : {2}
+3846|Malades avec un test positif : {1}
+3847|En santé avec un test positif : {1}
+3848|Tests positifs : {1}
+3849|Vraiment malades : {1}, soit environ {2}
+3850|le groupe en santé est si grand que {1} de ce groupe dépasse le nombre total de malades
+3851|{1} personnes; environ {2} d'entre elles sont malades
+3852|malades
+3853|en santé
+3854|rouge ou bleu
+3855|On fait tourner la roulette une fois. Trouve {1}. Trouve ensuite le nombre espéré de résultats verts en {2} tours
+3856|{1}; {2}, environ {3}
+3857|jaune
+3858|vert
+3859|On tire deux cartes parmi {1}, sans remise. Trouve la probabilité que les deux soient des cœurs
+3860|Une loterie vend {1} billets à {2} dollars. Il y a un prix de {3} dollars et dix prix de {4} dollars. Trouve le gain moyen par billet
+3861|Un dé donne {1} dans {2} lancers sur {3}. Compare avec le nombre théorique. Penses-tu que le dé est équilibré?
+3862|attendu : {1}; {2} contre {3} : suspect, teste avec plus de lancers
+3863|Un élève dit : « Une somme de {1} et une somme de {2} sont également probables, car les deux sont des sommes de {3} à {4}. » Corrige l'erreur
+3864|les sommes ne sont pas également probables : {1} et {2}
+4243|Donne l'intervalle des valeurs possibles d'une probabilité
+4244|Donne {1} d'un événement certain et d'un événement impossible
+4245|pair
+4246|Trouve {1} avec un dé équilibré
+4247|non
+4248|Énonce la règle {1}
+4249|deux rouges
+4250|Un sac contient 5 billes rouges et 3 bleues — trouve {1} et {2} pour des tirages sans remise
+4251|au moins un 6
+4252|Trouve {1} en deux lancers d'un dé
+4253|Un jeu rapporte \$10 avec une probabilité de {1} et fait perdre \$5 avec une probabilité de {2} — trouve la valeur espérée
+4254|Explique la différence entre des événements indépendants et dépendants avec un exemple
+4255|Explique comment la valeur espérée aide à décider s'il faut jouer à un jeu
+4256|Explique pourquoi un tirage sans remise rend deux tirages dépendants
+4257|Le diagramme en arbre montre deux lancers francs d'une joueuse de basketball qui réussit {1} du temps. Copie-le et complète les probabilités. Trouve la probabilité d'exactement un panier et d'au moins un panier. La joueuse fait {2} paires de lancers francs dans une saison : combien de paires sans panier attends-tu?
+4258|Deux lancers francs
+4259|Un jeu coûte {1} dollars. Tu fais tourner la roue une fois et tu gagnes le montant indiqué. Trouve le montant moyen gagné et le gain moyen par partie. Change ensuite un prix pour que le jeu soit équitable, et explique pourquoi une fête d'école n'utiliserait pas la version équitable
+4260|Une roue pour une fête d'école
+4261|raté
+4262|10 dollars
+4263|5 dollars
+4264|1 dollar
+6720|On lance deux dés. Combien des {1} résultats ont une somme d'au moins {2}?
+6721|Sommes {1} : {2}
+6722|Un sac contient {1} billes vertes et {2} billes blanches. On en tire deux sans remise. Quelle est la probabilité que les deux soient vertes, à trois décimales près?
+6723|La probabilité de pluie est de {1} le samedi et de {2} le dimanche, et les jours sont indépendants. Quelle est la probabilité qu'il ne pleuve aucun des deux jours?
+6724|Un jeu paie {1} dollars avec une probabilité de {2} et {3} dollars avec une probabilité de {4}. Quel est le montant moyen gagné, en dollars?
+6725|Quelle est la probabilité du chemin rouge, puis rouge, en décimale?
+6726|Une pièce donne face {1} fois de suite. Quelle est la probabilité d'obtenir face au lancer suivant?
+6727|La pièce n'a pas de mémoire : les lancers sont indépendants
+6728|moins de {1}
+6729|plus de {1}
+6730|On lance un dé {1} fois. Combien de fois attend-on un nombre supérieur à {2}?
+6731|Quelle est la probabilité d'obtenir au moins un {1} en trois lancers d'un dé, à trois décimales près?
+6732|On tire une carte. Quelle est la probabilité d'obtenir un cœur ou un roi, sous forme de fraction sur {1}? Donne le numérateur
+6733|{1} cœurs et {2} autres rois : {3}
+6734|Un billet de loterie coûte {1} dollars et rapporte en moyenne {2} dollars. Sur {3} billets, la perte moyenne est d'environ
+6735|{1} par billet
+6736|Dans une classe, {1} élèves sur {2} ont un emploi, et {3} d'entre eux pratiquent aussi un sport. On choisit au hasard un élève qui a un emploi. Quelle est la probabilité qu'il pratique un sport, à trois décimales près?
+6737|Si la probabilité théorique d'obtenir face est {1}, alors {2} lancers doivent donner exactement {3} faces
+6738|Le nombre est en général proche de {1}, mais il change d'une expérience à l'autre
+6739|Une roulette donne le rouge avec une probabilité de {1} et le bleu avec {2}. Le reste est vert. Combien de résultats verts attend-on en {3} tours?
+6740|Les bandes montrent {1} tours d'une roue. Quelle est la probabilité expérimentale de B, en décimale?
+6741|Une compagnie d'assurance paie {1} dollars avec une probabilité de {2}. Quel prix donne un gain moyen de {3} dollars par police?
+6742|Quelles paires d'événements sont indépendantes?
+6743|Sans remise, le premier tirage change la deuxième probabilité
+6744|face avec une pièce, puis {1} avec un dé
+6745|deux tirages d'un sac avec remise
+6746|deux tirages d'un sac sans remise
+6747|obtenir {1}, puis obtenir encore {2}
+6748|Une famille a {1} enfants. Les garçons et les filles sont également probables. Quelle est la probabilité d'avoir exactement deux filles, en décimale?
+6749|Trois des huit ordres : {1}
+6750|Un jeu coûte {1} dollars et paie {2} dollars avec une probabilité de {3}. Quel {4} le rend équitable?
+6751|On lance deux dés. Quelle somme est aussi probable qu'une somme de {1}?
+6752|Les deux ont {1} résultats : le tableau est symétrique autour de {2}
+6753|Un élève répond au hasard à {1} questions de {2} choix chacune. Quelle est la probabilité que les deux réponses soient fausses, en décimale?
+6754|tirer un cœur
+6755|{1} avec un jeu de cartes, en décimale
+6757|{1} avec deux dés :
+6758|Des événements complémentaires :
+6760|sont des contraires
+6761|et
+6762|Événements indépendants {1} : {2}
+6763|événement impossible
+6764|pas rouge
+6765|{1} avec ce sac :
+6766|figure
+6767|{1} avec un jeu de cartes :
+6768|{1} avec {2} rouges et {3} bleues, en décimale (3 décimales)
+6769|Avec un dé équilibré, {1} parce que :
+6770|{1} nombres pairs
+6771|{1} résultats
+6772|seulement {1} nombre pair
+6773|Une probabilité peut être supérieure à {1}
+6774|Elle est entre {1} et {2}
+6775|{1} avec une pièce équilibrée :
+6776|au moins une fois face
+6777|Deux pièces : {1} :
+6778|Un sac de {1} billes rouges et {2} bleues. {3} :
+6779|La somme de probabilités complémentaires est {1}
+6780|{1} avec deux dés, en décimale (2 décimales)
+6781|Probabilité {1}
+6782|nombre total de résultats
+6783|Des événements indépendants :
+6784|on multiplie les probabilités
+6785|l'un n'influence pas l'autre
+6786|p. ex. deux lancers d'une pièce
+6788|Lesquelles sont des probabilités valides?
+6789|La probabilité d'un événement certain est ___
+6790|{1} avec un jeu de cartes est {2}
+6791|{1} avec deux pièces, en décimale
+6792|{1} avec un dé équilibré :
+6793|Pour des événements indépendants, on ___ les probabilités
+6795|deux fois face
+6796|Pour un sac de {1} billes rouges et {2} bleues :
+6797|obtenir un
+6798|{1} avec un dé :
+6799|{1} avec un dé équilibré, en décimale
+6800|{1} avec une pièce équilibrée
+6801|{1}, {2}, indépendants. {3} :
+6802|{1} avec une pièce équilibrée, en décimale
+6803|{1} avec un dé, en décimale (2 décimales)
+6804|Pour des événements indépendants, {1}
+6805|événement certain
+6806|{1} avec deux dés est {2}
+6807|Une probabilité est toujours entre :
+6808|Des cotes de {1} en faveur correspondent à une probabilité de :
+6810|{1} avec deux lancers :

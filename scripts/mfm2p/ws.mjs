@@ -1,7 +1,7 @@
 // MFM2P worksheets: same look as scripts/mfm2p-worksheets, plus figures and the hard part. Reads out/en.json (or fr.json).
 //   node scripts/mfm2p/ws.mjs 1.1 1.2 [--fr]   compile only -> out/ws/<code>.pdf (out/ws-fr/…); no codes = all 37, six at a time
-// publish.mjs uploads the PDFs. The existing 9 examples and 13 questions are kept.
-import fs from "fs"; import path from "path"; import { fileURLToPath } from "url"; import { execFile } from "child_process"; import sharp from "sharp";
+// publish.mjs uploads the PDFs. Examples 1–9 get their solutions from ex/.
+import fs from "fs"; import path from "path"; import { fileURLToPath } from "url"; import { execFile } from "child_process"; import sharp from "sharp"; import { createHash } from "crypto";
 const D = path.dirname(fileURLToPath(import.meta.url)), FR = process.argv.includes("--fr"), OUT = path.join(D, "out", FR ? "ws-fr" : "ws");
 const BIN = "C:\\Users\\am778\\tools\\tectonic\\tectonic.exe", src = JSON.parse(fs.readFileSync(path.join(D, "out", FR ? "fr.json" : "en.json"), "utf8"));
 const codes = process.argv.slice(2).filter((a) => !a.startsWith("--")), list = src.worksheets.filter((w) => !codes.length || codes.includes(w.code));
@@ -15,9 +15,9 @@ pre += String.raw`\definecolor{hardred}{HTML}{9F1239}
 \newtcolorbox{seebox}{colframe=titleblue,colback=white,coltitle=white,colbacktitle=titleblue,fonttitle=\bfseries,title={${L.see}},arc=3pt,breakable,boxrule=1.2pt}
 \newtcolorbox{hbox}[1]{colframe=hardred,colback=hardred!4,coltitle=white,colbacktitle=hardred,fonttitle=\bfseries,title={#1},arc=3pt,boxrule=1.1pt}
 `.replaceAll("{hbox}", "{hardbox}");
-const UNI = { "−": "$-$", "×": "$\\times$", "÷": "$\\div$", "≈": "$\\approx$", "°": "\\ensuremath{^\\circ}", "≤": "$\\le$", "≥": "$\\ge$", "π": "$\\pi$", "θ": "$\\theta$", "²": "\\textsuperscript{2}", "³": "\\textsuperscript{3}", "½": "$\\tfrac12$", "→": "$\\to$", "✓": "$\\checkmark$", "…": "\\ldots{}", "œ": "\\oe{}", "—": "---", "–": "--", "“": "\\textquotedblleft{}", "”": "\\textquotedblright{}", "’": "'", "·": "$\\cdot$", "≠": "$\\ne$", "∠": "$\\angle$", "△": "$\\triangle$", "\u00a0": "~", "\u202f": "\\," };
+const UNI = { "−": "$-$", "×": "$\\times$", "÷": "$\\div$", "≈": "$\\approx$", "°": "\\ensuremath{^\\circ}", "≤": "$\\le$", "≥": "$\\ge$", "π": "$\\pi$", "θ": "$\\theta$", "²": "\\textsuperscript{2}", "³": "\\textsuperscript{3}", "½": "$\\tfrac12$", "→": "$\\to$", "✓": "$\\checkmark$", "…": "\\ldots{}", "œ": "\\oe{}", "—": "---", "–": "--", "“": "\\textquotedblleft{}", "”": "\\textquotedblright{}", "’": "'", "·": "$\\cdot$", "≠": "$\\ne$", "∠": "$\\angle$", "△": "$\\triangle$", "«": "\\guillemotleft{}", "»": "\\guillemotright{}", "\u00a0": "~", "\u202f": "\\," };
 // outside math only: math uses commands already
-const tx = (s) => String(s).split(/(\$[^$]*\$)/).map((p, i) => i % 2 ? p.replace(/%/g, (m, k) => p[k - 1] === "\\" ? "%" : "\\%").replace(/°/g, "^\\circ ").replace(/−/g, "-").replace(/\u00a0/g, "~") : p.replace(/(?<!\\)%/g, "\\%").replace(/(?<!\\)&(?!\w*;)/g, "\\&").replace(/[−×÷≈°≤≥πθ²³½→✓…œ—–“”’·≠∠△\u00a0\u202f]/g, (c) => UNI[c])).join("");
+const tx = (s) => String(s).split(/(\$[^$]*\$)/).map((p, i) => i % 2 ? p.replace(/%/g, (m, k) => p[k - 1] === "\\" ? "%" : "\\%").replace(/°/g, "^\\circ ").replace(/−/g, "-").replace(/\u00a0/g, "~") : p.replace(/(?<!\\)%/g, "\\%").replace(/(?<!\\)&(?!\w*;)/g, "\\&").replace(/[«»−×÷≈°≤≥πθ²³½→✓…œ—–“”’·≠∠△\u00a0\u202f]/g, (c) => UNI[c])).join("");
 const parts = (s) => tx(s).replace(/\s(?=\([b-e]\)\s)/g, "\\par\\smallskip ");
 let files = [];
 async function png(code, id, svg) { const name = `${code.replace(".", "_")}_${id}.png`; await sharp(Buffer.from(svg), { density: 260 }).png({ compressionLevel: 9 }).toFile(path.join(OUT, name)); return name; }
@@ -30,8 +30,8 @@ async function doc(w) {
   const c = w.content, code = w.code;
   const see = []; for (const [i, f] of c.figs.entries()) see.push(`\\begin{center}${inc(await png(code, "n" + i, f.svg), size(f.svg, 15.5))}\\\\[2pt]{\\small ${tx(f.cap)}}\\end{center}`);
   const ex = []; for (const [i, e] of c.examples.entries()) {
-    const body = tx(e.body), fig = e.fig ? await png(code, "e" + i, e.fig) : null; let b = body;
-    if (fig) { const cm = size(e.fig, 9.5); b = +cm <= 7 ? side(body, inc(fig, cm), cm) : `${body.replace("\\soln", `\\begin{center}${inc(fig, size(e.fig, 14))}\\end{center}\\soln`)}`; }
+    let body = tx(e.body); if (e.plot && !e.fig) body = side(tx(e.body.slice(0, e.body.length - e.plot.length)), `\\resizebox{6.4cm}{!}{\\begin{minipage}{8.7cm}${tx(e.plot)}\\end{minipage}}`, 6.4); const fig = e.fig ? await png(code, "e" + i, e.fig) : null; let b = body;
+    if (fig) { const tall = hOf(e.fig) / wOf(e.fig) > 0.45, cm = size(e.fig, tall ? 6.8 : 9.5); b = +cm <= 7 ? side(body, inc(fig, cm), cm) : `${body.replace("\\soln", `\\begin{center}${inc(fig, size(e.fig, 14))}\\end{center}\\soln`)}`; }
     ex.push(`\\begin{example}{ex${i % 9}}{${L.ex} ${i + 1} --- ${tx(e.t)}}\n${b}\n\\end{example}`); }
   const hx = []; for (const [i, e] of c.hardExamples.entries()) {
     const steps = `\\textbf{\\textit{${L.sol}}}` + e.steps.map((s, k) => `\\par\\smallskip\\textbf{${L.step} ${k + 1}.}\\ ${tx(s)}`).join("\n"), fig = e.fig ? await png(code, "h" + i, e.fig) : null, cm = fig && size(e.fig, 9.5);
@@ -61,8 +61,9 @@ ${c.learn?.length ? `\\begin{learnbox}\n${c.learn.map(([h, b]) => `\\lh{${tx(h)}
 fs.mkdirSync(OUT, { recursive: true });
 let bad = 0; const queue = [...list], t0 = Date.now();
 await Promise.all(Array.from({ length: 6 }, async () => { for (let w; (w = queue.shift());) {
-  const tex = await doc(w); fs.writeFileSync(path.join(OUT, w.code + ".tex"), tex);
-  await new Promise((res) => execFile(BIN, ["-X", "compile", w.code + ".tex", "--outdir", ".", "--keep-logs"], { cwd: OUT, maxBuffer: 1e8 }, (e, so, se) => {
+  const tex = (await doc(w)) + "% figures " + createHash("sha1").update(JSON.stringify([w.content.figs, ...["examples", "hardExamples", "hardQuestions"].map((k) => w.content[k].map((e) => e.fig))])).digest("hex") + "\n", T = path.join(OUT, w.code + ".tex"), LG = path.join(OUT, w.code + ".log");
+  const fresh = fs.existsSync(T) && fs.readFileSync(T, "utf8") === tex && fs.existsSync(LG) && /Output written/.test(fs.readFileSync(LG, "latin1")); fs.writeFileSync(T, tex);
+  await new Promise((res) => (fresh ? (a, b, c, f) => f(null) : execFile)(BIN, ["-X", "compile", w.code + ".tex", "--outdir", ".", "--keep-logs", "--reruns", "0"], { cwd: OUT, maxBuffer: 1e8 }, (e, so, se) => {
     const log = fs.existsSync(path.join(OUT, w.code + ".log")) ? fs.readFileSync(path.join(OUT, w.code + ".log"), "latin1") : "";
     if (e) { bad++; console.log(`FAIL ${w.code}: ` + (se || e.message).split("\n").filter((l) => /error/i.test(l)).slice(0, 5).join(" | ")); return res(); }
     const pages = log.match(/Output written on .*?\((\d+) page/)?.[1], miss = [...new Set(log.match(/Missing character: [^\n]*/g) ?? [])], over = [...log.matchAll(/Overfull \\hbox \(([\d.]+)pt too wide\)[^\n]*/g)].filter((m) => +m[1] > 12);

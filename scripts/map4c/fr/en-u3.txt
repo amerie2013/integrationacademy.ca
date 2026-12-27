@@ -1,0 +1,1762 @@
+#3.1 title
+1275|Unit Conversion (Metric & Imperial)
+#3.1 lesson
+1276|📏 Unit Conversion (Metric &amp; Imperial)
+1277|<strong>Overview.</strong> Trades and daily life mix measurement systems — a recipe in millilitres, lumber in feet, a road sign in kilometres. This lesson converts <strong>within</strong> the metric system and <strong>between</strong> metric and imperial units using unit ratios
+1278|Metric Conversions
+1279|Metric units scale by powers of ten: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. Moving to a <em>bigger</em> unit divides; to a <em>smaller</em> unit multiplies
+1280|Multiply to go to a smaller unit, divide to go to a larger one
+1281|Metric ↔ Imperial
+#3.1 lesson·math
+1282|mile
+#3.1 lesson
+1283|Useful bridges: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧. Multiply by a ratio equal to ⟦6⟧ so the old unit cancels
+1284|Two scales for the same lengths: ⟦1⟧ inches and ⟦2⟧ cm are the same length
+1285|Move up and down the ladder. Which steps multiply and which divide?
+1286|Change the scale. The area grows by the square of the length factor, just as square units do
+1287|Within metric
+1288|Convert ⟦1⟧ to metres
+1289|A larger unit needs a smaller number
+1290|<strong>Ratio:</strong> ⟦1⟧
+1291|Kilometres to metres
+1292|A smaller unit needs a larger number
+1293|<strong>Multiply:</strong> ⟦1⟧
+1294|Inches to centimetres
+1295|Convert ⟦1⟧ to cm
+1296|Twelve inches, one foot
+1297|⟦1⟧ cm (one foot)
+1298|Feet to metres
+1299|⟦1⟧ feet is a little more than ⟦2⟧ metres
+1300|about ⟦1⟧ m
+1301|Kilometres to miles
+1302|A trip is ⟦1⟧. How many miles?
+1303|A mile is longer than a kilometre, so there are fewer miles
+#3.1 lesson·math
+1304|miles
+#3.1 lesson
+1305|<strong>Divide by the bridge:</strong> ⟦1⟧
+1306|about ⟦1⟧ miles
+1307|Convert ⟦1⟧ to inches
+1308|⟦1⟧. <em>Answer: ⟦2⟧ in.</em>
+1309|Convert ⟦1⟧ miles to km
+1310|⟦1⟧. <em>Answer: about ⟦2⟧ km.</em>
+1311|A recipe needs ⟦1⟧ US gallons of stock. How many litres, to one decimal?
+1312|⟦1⟧. <em>Answer: about ⟦2⟧ L.</em>
+1313|Multiplying when you should divide (going to a bigger unit divides)
+1314|Dropping the units, so you cannot check that the old unit cancels
+1315|Confusing US and imperial gallons — state which you use
+1316|Rounding a bridge like ⟦1⟧ too early
+1317|How do I convert without memorizing "multiply or divide"?
+1318|Multiply by a ratio equal to ⟦1⟧ arranged so the unwanted unit cancels
+1319|What is the inch–centimetre bridge?
+1320|Exactly ⟦1⟧
+1321|How do I go from km to miles?
+1322|Divide by ⟦1⟧ (since ⟦2⟧)
+1323|Fuel use in two systems
+1324|A car uses ⟦1⟧ L of gas for ⟦2⟧ km. An American site gives fuel use in miles per US gallon. Find this number for the car. Use ⟦3⟧ mi ⟦4⟧ km and ⟦5⟧ gal ⟦6⟧ L
+#3.1 lesson·math
+1325|gallons
+#3.1 lesson
+1326|The goal has the form ⟦1⟧, so change each part on its own
+1327|Miles: ⟦1⟧ mi
+1328|Gallons: ⟦1⟧ gal
+1329|Divide: ⟦1⟧ miles per gallon
+1330|Notice that a small number is good in L per ⟦1⟧ km, but a large number is good in miles per gallon
+1331|about ⟦1⟧ miles per gallon
+1332|Tiles for a floor
+1333|A floor measures ⟦1⟧ ft by ⟦2⟧ ft. Tiles come in boxes that cover ⟦3⟧ m⟦4⟧. Allow ⟦5⟧ extra for broken tiles. How many boxes are needed? Use ⟦6⟧ ft ⟦7⟧ m
+1334|Change both lengths first: ⟦1⟧ m and ⟦2⟧ m
+1335|Area: ⟦1⟧ m⟦2⟧
+1336|With ⟦1⟧ extra: ⟦2⟧ m⟦3⟧
+1337|Boxes: ⟦1⟧. You cannot buy part of a box, so round up to ⟦2⟧
+1338|Common mistake: ⟦1⟧ ft⟦2⟧ times ⟦3⟧ is wrong. Square units need the factor ⟦4⟧
+1339|⟦1⟧ boxes
+#3.1 practice
+1340|speed
+1341|Change ⟦1⟧ km/h to metres per second
+1342|Change km to m and hours to seconds
+1343|⟦1⟧ km ⟦2⟧ m and ⟦3⟧ h ⟦4⟧ s
+1344|square feet
+1345|How many square feet are in ⟦1⟧ square yards? (⟦2⟧ yd ⟦3⟧ ft)
+1346|One square yard is a 3 by 3 square of square feet
+1347|medicine by mass
+1348|A dose is ⟦1⟧ mg for each kilogram of body mass. A patient weighs ⟦2⟧ lb. Find the dose in mg, to the nearest whole number (⟦3⟧ kg ⟦4⟧ lb)
+1349|Change pounds to kilograms first
+1350|⟦1⟧ mg
+#3.1 ws
+3141|Geometry & Trigonometry
+3142|Metric units scale by tens (⟦1⟧ m ⟦2⟧ cm, ⟦3⟧ km ⟦4⟧ m). Bridge to imperial with ⟦5⟧ in ⟦6⟧ cm, ⟦7⟧ ft ⟦8⟧ m, ⟦9⟧ mi ⟦10⟧ km. Multiply by a ratio equal to ⟦11⟧ so the old unit cancels
+3143|Metric conversions by powers of ten
+3144|Metric ⟦1⟧ imperial bridges
+3145|Cancel the unwanted unit
+3146|Metric scaling
+3147|Metric units scale by tens: ⟦1⟧, ⟦2⟧. To a bigger unit divides; to a smaller unit multiplies
+3148|Metric ⟦1⟧ imperial
+3149|Key bridges: ⟦1⟧, ⟦2⟧, ⟦3⟧
+3150|Cancel the unit
+3151|Multiply by a ratio equal to ⟦1⟧ arranged so the old unit cancels
+3152|Convert ⟦1⟧ cm to metres
+3153|km to m
+3154|Convert ⟦1⟧ km to metres
+3155|Inches to cm
+3156|Convert ⟦1⟧ in to cm
+3157|Convert ⟦1⟧ ft to metres
+3158|km to miles
+3159|Convert ⟦1⟧ km to miles
+3160|Miles to km
+3161|Feet to cm
+3162|Convert ⟦1⟧ ft to cm
+3163|Gallons to litres
+3164|Convert ⟦1⟧ US gallons to litres
+3165|Kilograms to pounds
+3166|Convert ⟦1⟧ kg to pounds
+3167|Convert ⟦1⟧ m to cm
+3168|Convert ⟦1⟧ ft to inches
+3169|Convert ⟦1⟧ kg to pounds (to 2 decimals)
+3170|Convert ⟦1⟧ ft to metres (to 2 decimals)
+3171|Convert ⟦1⟧ cm to inches (to 2 decimals)
+3172|A room is ⟦1⟧ ft long. How many metres is that, to 2 decimals?
+3173|Gas on both sides of the border
+3174|In Ontario, gas costs ⟦1⟧ Canadian dollars per litre. In New York it costs ⟦2⟧ US dollars per gallon. One US dollar is worth ⟦3⟧ Canadian dollars, and ⟦4⟧ gal ⟦5⟧ L. Where is gas cheaper? How much is saved on ⟦6⟧ L?
+3175|Put both prices in Canadian dollars per litre
+3176|One gallon in Canadian dollars: ⟦1⟧ dollars
+3177|One litre: ⟦1⟧ dollars
+3178|Difference per litre: ⟦1⟧ dollars
+3179|Saved on ⟦1⟧ L: ⟦2⟧ dollars
+3180|a gallon is almost ⟦1⟧ L, and ⟦2⟧, close to ⟦3⟧
+3181|New York; about ⟦1⟧ dollars saved
+3182|A concrete pad
+3183|A concrete pad is ⟦1⟧ ft long, ⟦2⟧ ft wide and ⟦3⟧ in thick. Concrete is sold by the cubic metre for ⟦4⟧ dollars. Find the volume in cubic feet and in cubic metres, and the cost
+3184|All lengths must be in the same unit: ⟦1⟧ in ⟦2⟧ ft
+3185|Volume: ⟦1⟧ ft⟦2⟧
+3186|One cubic foot is ⟦1⟧ m⟦2⟧
+3187|Cost: ⟦1⟧ dollars
+3188|Check in metres: ⟦1⟧
+3189|⟦1⟧ ft⟦2⟧ m⟦3⟧; about ⟦4⟧ dollars
+3190|A person is ⟦1⟧ ft ⟦2⟧ in tall. Find the height in centimetres, to the nearest centimetre
+3191|A sign in the United States says ⟦1⟧ miles per hour. Is a car at ⟦2⟧ m/s over the limit?
+3192|⟦1⟧ m/s: yes
+3193|The rectangle is drawn in inches. Find its area in cm⟦1⟧ in two ways
+3194|A pump moves ⟦1⟧ gallons a minute. How long does it take to empty a ⟦2⟧ m⟦3⟧ tank? (⟦4⟧ m⟦5⟧ L)
+3195|⟦1⟧ L/min; about ⟦2⟧ min
+3196|A student changes ⟦1⟧ m⟦2⟧ to ⟦3⟧ cm⟦4⟧. Draw a picture that shows the mistake, and give the right answer
+3197|⟦1⟧ m⟦2⟧ is ⟦3⟧ cm⟦4⟧; ⟦5⟧ cm⟦6⟧
+#3.1 asg
+4081|State the conversion ⟦1⟧ inch ⟦2⟧ ? cm
+4082|Convert ⟦1⟧ m to centimetres
+4083|Convert ⟦1⟧ L to millilitres
+4084|State how many square centimetres are in ⟦1⟧ m⟦2⟧
+4085|Convert ⟦1⟧ miles to kilometres
+4086|A ⟦1⟧-gallon tank at \$1.50/L — find the fill cost (1 gal ⟦2⟧ L)
+4087|Explain why converting ⟦1⟧ m⟦2⟧ to cm⟦3⟧ multiplies by ⟦4⟧, not ⟦5⟧
+4088|Explain why unit conversions can be written as multiplying by a fraction equal to 1
+4089|Explain how to convert ⟦1⟧ km/h to m/s and why two conversions are needed
+4090|The drawing shows a garden bed in feet and inches. Find its volume in cubic feet and in litres (⟦1⟧ ft ⟦2⟧ m, ⟦3⟧ m⟦4⟧ L). Soil is sold in ⟦5⟧ L bags. How many bags are needed, and why must you round up?
+4091|A garden bed
+4092|The graph changes miles to kilometres. Find its slope and explain its meaning. Use it to write a formula for kilometres from miles, and another for miles from kilometres. Then use one of them for a marathon of ⟦1⟧ km
+4093|Miles and kilometres
+#3.1 bank
+5565|A ribbon is ⟦1⟧ ft ⟦2⟧ in long. How many centimetres is this, to two decimals?
+5566|⟦1⟧ in and ⟦2⟧ cm
+5567|Use the double scale. How many centimetres is ⟦1⟧ inches, to two decimals?
+5568|How many square centimetres are in ⟦1⟧ square metres?
+5569|⟦1⟧ m⟦2⟧ cm⟦3⟧, so ⟦4⟧
+5570|A rug measures ⟦1⟧ ft by ⟦2⟧ ft. What is its area in square yards?
+5571|⟦1⟧ yd by ⟦2⟧ yd is ⟦3⟧ yd⟦4⟧
+5572|Cheese costs ⟦1⟧ dollars for ⟦2⟧ g. What is the price per pound, to two decimals? (⟦3⟧ lb ⟦4⟧ g)
+5573|Which speed is the fastest?
+5574|In km/h: ⟦1⟧, ⟦2⟧, about ⟦3⟧ and ⟦4⟧
+5575|⟦1⟧ mi/h
+5576|A drill bit is ⟦1⟧ inch wide. What is its width in millimetres, to one decimal? (⟦2⟧ in ⟦3⟧ mm)
+5577|A tank holds ⟦1⟧ US gallons. Gas costs ⟦2⟧ dollars per litre. What does it cost to fill the tank, to the nearest dollar? (⟦3⟧ gal ⟦4⟧ L)
+5578|⟦1⟧ L and ⟦2⟧
+5579|To change cubic metres to cubic centimetres, multiply by ⟦1⟧
+5580|The factor is ⟦1⟧, because all three dimensions change
+5581|A recipe needs ⟦1⟧ lb of flour for ⟦2⟧ people. How many grams are needed for ⟦3⟧ people? (⟦4⟧ lb ⟦5⟧ g)
+5582|⟦1⟧ lb and ⟦2⟧ g
+5583|A stair has ⟦1⟧ equal steps and climbs ⟦2⟧ ft. How high is one step in centimetres, to two decimals?
+5584|A map scale is ⟦1⟧ in ⟦2⟧ mi. Two towns are ⟦3⟧ in apart. About how many kilometres apart are they?
+5585|⟦1⟧ mi and ⟦2⟧ km
+5586|A box is ⟦1⟧ in by ⟦2⟧ in by ⟦3⟧ in. What is its volume in litres, to one decimal? (⟦4⟧ in⟦5⟧ cm⟦6⟧)
+5587|⟦1⟧ in⟦2⟧ cm⟦3⟧, or ⟦4⟧ L
+5588|A runner covers ⟦1⟧ m in ⟦2⟧ min ⟦3⟧ s. What is the speed in km/h, to one decimal?
+5589|⟦1⟧ m/s and ⟦2⟧ km/h
+5590|A parcel limit is ⟦1⟧ lb. A parcel has a mass of ⟦2⟧ kg. How many pounds are left, to one decimal? (⟦3⟧ kg ⟦4⟧ lb)
+5591|Which are equal to ⟦1⟧ m⟦2⟧?
+5592|⟦1⟧ L is ⟦2⟧ cm⟦3⟧, and ⟦4⟧ mL is ⟦5⟧ cm⟦6⟧
+5593|The line changes US dollars to Canadian dollars. How many Canadian dollars are ⟦1⟧ US dollars?
+5594|The rate is ⟦1⟧ and ⟦2⟧
+#3.1 bank·svg
+5595|US dollars
+#3.1 bank
+5596|Paint covers ⟦1⟧ ft⟦2⟧ per gallon. How many square metres does one litre cover, to one decimal? (⟦3⟧ ft ⟦4⟧ m, ⟦5⟧ gal ⟦6⟧ L)
+5597|⟦1⟧ m⟦2⟧ and ⟦3⟧
+5598|Which calculation changes ⟦1⟧ mi/h to m/s?
+5599|Miles become metres with ⟦1⟧, and one hour has ⟦2⟧ seconds
+5600|⟦1⟧ US gallons to litres:
+5601|⟦1⟧ m to centimetres
+5602|⟦1⟧ inch ⟦2⟧ ___ cm
+5603|⟦1⟧ kg to pounds:
+5604|⟦1⟧ miles to km:
+5605|To convert inches to cm you:
+5606|multiply by ⟦1⟧
+5607|divide by ⟦1⟧
+5608|add ⟦1⟧
+5609|⟦1⟧ km to miles:
+5610|⟦1⟧ km equals ⟦2⟧ m
+5611|⟦1⟧ inches to cm:
+5612|⟦1⟧ kg is about ⟦2⟧ lb
+5613|⟦1⟧ inch ⟦2⟧
+5614|⟦1⟧ ft to centimetres:
+5615|⟦1⟧ ft to metres (2 dp)
+5616|Which equal about ⟦1⟧ km?
+5617|⟦1⟧ US gallons ⟦2⟧ ___ L (2 dp)
+5618|Which equal ⟦1⟧ metre?
+5619|⟦1⟧ inch equals ⟦2⟧ cm
+5620|⟦1⟧ miles is about ⟦2⟧ km
+5621|⟦1⟧ miles to km (2 dp)
+5622|⟦1⟧ lb to kg:
+5623|⟦1⟧ inches to cm (2 dp)
+5624|⟦1⟧ foot equals ⟦2⟧ inches
+5625|Metric length units:
+5626|pound
+5627|⟦1⟧ kg to pounds (2 dp)
+5628|⟦1⟧ km/h to m/s (2 dp):
+5629|⟦1⟧ km to metres
+5630|⟦1⟧ foot ⟦2⟧
+5631|⟦1⟧ inches
+5632|⟦1⟧ miles ⟦2⟧ ___ km (2 dp)
+5633|⟦1⟧ L equals ⟦2⟧ mL
+5634|⟦1⟧ inches to centimetres (2 dp)
+5635|⟦1⟧ L to millilitres
+5636|⟦1⟧ ft to metres:
+5637|Imperial units:
+5638|inch
+5639|foot
+5640|litre
+#3.2 title
+1351|Areas of Composite Shapes
+#3.2 lesson·svg
+1352|add
+1353|subtract
+#3.2 lesson
+1354|▱ Areas of Composite Shapes
+1355|<strong>Overview.</strong> Real regions — a room with an alcove, a window with a rounded top, a garden bed — are made of simpler shapes. This lesson finds total area by <strong>decomposing</strong> a region into rectangles, triangles, and circles, then adding the pieces or subtracting a cut-out
+1356|The Building-Block Formulas
+1357|Rectangle ⟦1⟧; triangle ⟦2⟧; circle ⟦3⟧; a semicircle is ⟦4⟧. Keep every length in the same unit and report area in square units
+1358|The height always meets the base at a right angle
+1359|Add or Subtract
+1360|If a shape is attached (a semicircle on a rectangle), <strong>add</strong> its area. If a piece is removed (a circular hole in a plate), <strong>subtract</strong> it
+1361|Add the pieces, or subtract the hole
+1362|Change the rectangle. The area changes although the perimeter stays the same
+1363|See where the area of a circle comes from
+1364|A rectangle
+1365|Find the area of an ⟦1⟧ rectangle
+1366|Length times width
+1367|A triangle
+1368|Find the area of a triangle with base ⟦1⟧ and height ⟦2⟧
+1369|The triangle is half of a ⟦1⟧ rectangle
+1370|<strong>Half base times height:</strong> ⟦1⟧
+1371|⟦1⟧ square units
+1372|A circle
+1373|Find the area of a circle of radius ⟦1⟧
+1374|Square the radius first, then multiply by ⟦1⟧
+1375|<strong>Formula:</strong> ⟦1⟧
+1376|about ⟦1⟧ square units
+1377|An L-shape (subtract)
+1378|A ⟦1⟧ rectangle has a ⟦2⟧ corner removed. Find the area
+1379|The missing corner is ⟦1⟧
+1380|<strong>Whole minus cut-out:</strong> ⟦1⟧
+1381|A rectangle capped by a semicircle (add)
+1382|A window is a ⟦1⟧ rectangle with a semicircle of diameter ⟦2⟧ (radius ⟦3⟧) on top. Find the area
+1383|The diameter of the semicircle is the width of the rectangle
+1384|<strong>Rectangle:</strong> ⟦1⟧
+1385|<strong>Semicircle:</strong> ⟦1⟧
+1386|<strong>Total:</strong> ⟦1⟧
+1387|Area of a ⟦1⟧ rectangle
+1388|Area of a triangle, base ⟦1⟧, height ⟦2⟧
+1389|Area of a circle of radius ⟦1⟧ (to 2 decimals)
+1390|The area between two circles of radius ⟦1⟧ and ⟦2⟧ (a ring)
+1391|A ⟦1⟧ rectangle has a semicircle of radius ⟦2⟧ added on one short end. Total area?
+1392|Using the diameter as the radius in ⟦1⟧
+1393|Forgetting to halve a semicircle's area
+1394|Mixing units (cm with m) before computing
+1395|Adding a removed region instead of subtracting it
+1396|How do I handle a complex region?
+1397|Break it into rectangles, triangles, and circles, then add or subtract
+1398|When do I subtract?
+1399|When a piece is cut out or hollow
+1400|What is a semicircle's area?
+1401|Half a circle: ⟦1⟧
+1402|A running track
+1403|A track has two straight sides of ⟦1⟧ m and two semicircular ends. The width of the field is ⟦2⟧ m. Find the length around the inside edge. The track is ⟦3⟧ m wide all around. Find the area of the track surface
+1404|Inside edge: two sides and one full circle of radius ⟦1⟧ m: ⟦2⟧ m
+1405|Outside shape: the width is ⟦1⟧ m, so the radius is ⟦2⟧ m
+1406|Outside area: ⟦1⟧ m⟦2⟧
+1407|Inside area: ⟦1⟧ m⟦2⟧
+1408|Track: ⟦1⟧ m⟦2⟧
+1409|about ⟦1⟧ m; about ⟦2⟧ m⟦3⟧
+1410|The leaf in the square
+1411|Two quarter circles of radius ⟦1⟧ cm are drawn inside a square with side ⟦2⟧ cm, from opposite corners. Find the area of the leaf where they overlap
+1412|Each quarter circle has area ⟦1⟧ cm⟦2⟧
+1413|Together they cover the whole square, but the leaf is counted twice
+1414|So square ⟦1⟧ quarter ⟦2⟧ quarter ⟦3⟧ leaf
+#3.2 lesson·math
+1415|leaf
+#3.2 lesson
+1416|⟦1⟧, and the leaf is ⟦2⟧ cm⟦3⟧
+1417|about ⟦1⟧ cm⟦2⟧
+#3.2 practice
+1418|semicircle removed
+1419|A ⟦1⟧ cm by ⟦2⟧ cm rectangle has a semicircle of diameter ⟦3⟧ cm cut from one short side. Find the area left, to two decimals
+1420|The radius is 5
+1421|work backwards
+1422|An L-shape has area ⟦1⟧ m⟦2⟧. It is a ⟦3⟧ m by ⟦4⟧ m rectangle with a corner removed. The corner is ⟦5⟧ m wide. How long is it, in metres?
+1423|Find the area of the corner first
+1424|ring
+1425|A path ⟦1⟧ m wide goes around a round pond of radius ⟦2⟧ m. Find the area of the path, to two decimals
+1426|The outer radius is 7 m
+#3.2 ws
+3198|Decompose a region into rectangles (⟦1⟧), triangles (⟦2⟧), and circles (⟦3⟧), then add the pieces or subtract a cut-out. A semicircle is ⟦4⟧
+3199|Rectangle ⟦1⟧, triangle ⟦2⟧, circle ⟦3⟧
+3200|Add attached parts; subtract holes
+3201|Use the radius (half the diameter)
+3202|Building blocks
+3203|Rectangle ⟦1⟧, triangle ⟦2⟧, circle ⟦3⟧, semicircle ⟦4⟧
+3204|Decompose
+3205|Split a region into simple shapes, then add the pieces or subtract a cut-out
+3206|Watch the radius
+3207|Use the radius (half the diameter) in ⟦1⟧, and keep every length in one unit
+3208|Rectangle
+3209|Area of an ⟦1⟧ rectangle
+3210|Triangle
+3211|Circle
+3212|Area of a circle of radius ⟦1⟧
+3213|L-shape (subtract)
+3214|A ⟦1⟧ rectangle with a ⟦2⟧ corner removed
+3215|Rectangle + semicircle
+3216|A ⟦1⟧ rectangle capped by a semicircle of radius ⟦2⟧
+3217|Larger triangle
+3218|Ring (annulus)
+3219|Area between circles of radius ⟦1⟧ and ⟦2⟧
+3220|Circle, radius 6
+3221|Rectangle + semicircle end
+3222|A ⟦1⟧ rectangle with a semicircle of radius ⟦2⟧ on one end
+3223|Area of a circle of radius ⟦1⟧ (2 decimals)
+3224|Area between circles of radius ⟦1⟧ and ⟦2⟧ (2 decimals)
+3225|L-shape: ⟦1⟧ with a ⟦2⟧ corner removed
+3226|A ⟦1⟧ rectangle with a semicircle of radius ⟦2⟧ on one end (2 decimals)
+3227|Area of a trapezoid, parallel sides ⟦1⟧ and ⟦2⟧, height ⟦3⟧
+3228|Area of a ⟦1⟧ rectangle with two semicircles of radius ⟦2⟧ on the short ends (2 decimals)
+3229|Area of a semicircle of radius ⟦1⟧ (2 decimals)
+3230|Area of a square of side ⟦1⟧ with an inscribed circle removed (2 decimals)
+3231|A patio is a ⟦1⟧ rectangle with a semicircle of radius ⟦2⟧ on one end. Find its area to 2 decimals
+3232|A back yard
+3233|A yard is ⟦1⟧ m by ⟦2⟧ m. It has a semicircular patio of radius ⟦3⟧ m and a rectangular shed of ⟦4⟧ m by ⟦5⟧ m. The rest is grass. Sod costs ⟦6⟧ dollars per square metre. Find the area of the grass and the cost
+3234|Whole yard: ⟦1⟧ m⟦2⟧
+3235|Patio: ⟦1⟧ m⟦2⟧. Shed: ⟦3⟧ m⟦4⟧
+3236|Grass: ⟦1⟧ m⟦2⟧
+3237|the parts add up to the yard: ⟦1⟧
+3238|about ⟦1⟧ m⟦2⟧; about ⟦3⟧ dollars
+3239|A stained glass window
+3240|A window is a rectangle ⟦1⟧ m wide and ⟦2⟧ m high with a semicircle on top. Find the area of the glass and the length of the frame around the outside. Glass costs ⟦3⟧ dollars per square metre and the frame costs ⟦4⟧ dollars per metre. Find the total cost
+3241|The radius of the semicircle is ⟦1⟧ m
+3242|Frame: one bottom, two sides and half a circle: ⟦1⟧ m. The dashed line is not part of the frame
+3243|the full ⟦1⟧ rectangle has area ⟦2⟧ m⟦3⟧, a little more than the window
+3244|⟦1⟧ m⟦2⟧; ⟦3⟧ m; about ⟦4⟧ dollars
+3245|Find the shaded area between the square and the four quarter circles of radius ⟦1⟧ cm
+3246|A trapezoid has parallel sides ⟦1⟧ m and ⟦2⟧ m and height ⟦3⟧ m. A round fountain of radius ⟦4⟧ m stands in it. Find the area that is left
+3247|A pizza of diameter ⟦1⟧ cm costs ⟦2⟧ dollars, and one of diameter ⟦3⟧ cm costs ⟦4⟧ dollars. Which is the better price per square centimetre?
+3248|⟦1⟧; ⟦2⟧: the large one
+3249|A regular hexagon with side ⟦1⟧ cm is made of ⟦2⟧ equilateral triangles. Each has a height of about ⟦3⟧ cm. Find the area of the hexagon
+3250|A wall is ⟦1⟧ m by ⟦2⟧ m, with a door of ⟦3⟧ m by ⟦4⟧ m and two windows of ⟦5⟧ m by ⟦6⟧ m. How many litres of paint are needed for two coats if ⟦7⟧ L covers ⟦8⟧ m⟦9⟧?
+#3.2 asg
+4094|Find the area of a circle with radius ⟦1⟧
+4095|State the strategy for finding a composite area
+4096|Find the area of an L-shape: a ⟦1⟧ rectangle with a ⟦2⟧ corner removed
+4097|Find the area of a ⟦1⟧ rectangle topped by a semicircle of radius ⟦2⟧
+4098|Find the cost to sod a ⟦1⟧ lawn with a ⟦2⟧ patio removed at \$3/m⟦3⟧
+4099|Explain how a composite area can be found by subtracting a cut-out region
+4100|Explain why a semicircle contributes ⟦1⟧, not ⟦2⟧
+4101|Derive the area of an annulus (ring) with outer radius ⟦1⟧ and inner radius ⟦2⟧
+4102|Find the area of the floor plan in two different ways: once by adding rectangles and once by subtracting. Then find the cost of a floor at ⟦1⟧ dollars per square metre with ⟦2⟧ extra material
+4103|A floor plan
+4104|A dartboard has a centre circle of radius ⟦1⟧ cm and two rings around it, each ⟦2⟧ cm wide. Find the area of each of the three parts. A dart lands at a random place on the board. Which part is the most likely, and what percent of the board is it?
+4105|A dartboard
+#3.2 bank
+5641|Find the area of the shape, in square metres
+5642|A square of side ⟦1⟧ cm has the largest possible circle cut from it. How much is left, to two decimals?
+5643|A ⟦1⟧ m by ⟦2⟧ m lawn has a path ⟦3⟧ m wide all around the outside. What is the area of the path, in m⟦4⟧?
+5644|Find the area of the shaded ring, to two decimals
+5645|A semicircle has area ⟦1⟧ cm⟦2⟧. What is its radius, to the nearest whole number?
+5646|A circle's radius is doubled. Its area becomes
+5647|⟦1⟧ times as large
+5648|A triangle has the same area as a ⟦1⟧ by ⟦2⟧ rectangle and a base of ⟦3⟧. What is its height?
+5649|What is the area of the T-shape, in cm⟦1⟧?
+5650|A rectangle of ⟦1⟧ cm by ⟦2⟧ cm has a semicircle of radius ⟦3⟧ cm added to each short end. What is the total area, to two decimals?
+5651|What is the perimeter of a ⟦1⟧ cm by ⟦2⟧ cm rectangle with a semicircle of radius ⟦3⟧ cm on each short end, to two decimals?
+5652|Two long sides and one full circle: ⟦1⟧
+5653|The perimeter of a composite shape is always the sum of the perimeters of its parts
+5654|The sides where the parts meet are inside the shape, so they are not counted
+5655|A quarter circle of radius ⟦1⟧ is cut from a ⟦2⟧ by ⟦3⟧ rectangle. What area is left, to two decimals?
+5656|Sod costs ⟦1⟧ dollars per m⟦2⟧. What does it cost for a trapezoid with parallel sides ⟦3⟧ m and ⟦4⟧ m and height ⟦5⟧ m, in dollars?
+5657|Which expression gives the shaded area?
+5658|The circle has diameter ⟦1⟧, so its area is ⟦2⟧
+5659|A tabletop is a square of side ⟦1⟧ cm with a semicircle on two opposite sides. What is its area in m⟦2⟧, to two decimals?
+5660|An isosceles triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. What is its area?
+5661|The height is ⟦1⟧, and ⟦2⟧
+5662|A ⟦1⟧ cm by ⟦2⟧ cm sheet has ⟦3⟧ round holes of radius ⟦4⟧ cm. What area is left, to the nearest cm⟦5⟧?
+5663|Which shapes have an area of ⟦1⟧ square units?
+5664|The parallelogram has area ⟦1⟧
+5665|a square with side ⟦1⟧
+5666|a triangle with base ⟦1⟧ and height ⟦2⟧
+5667|a trapezoid with sides ⟦1⟧ and ⟦2⟧ and height ⟦3⟧
+5668|a parallelogram with base ⟦1⟧ and height ⟦2⟧
+5669|A shape has area ⟦1⟧ m⟦2⟧. It is a ⟦3⟧ m by ⟦4⟧ m rectangle with a triangle of base ⟦5⟧ m on top. What is the height of the triangle, in metres?
+5670|⟦1⟧ and ⟦2⟧ gives ⟦3⟧
+5671|A goat is tied to the corner of a square barn, outside, with a ⟦1⟧ m rope. The barn's sides are longer than ⟦2⟧ m. What area can the goat reach, to the nearest m⟦3⟧?
+5672|Three quarters of a circle: ⟦1⟧
+#3.2 bank·svg
+5673|barn
+#3.2 bank
+5674|A square side ⟦1⟧ with a circle ⟦2⟧ cut out (2 dp):
+5675|A triangle's area is ⟦1⟧
+5676|Composite areas can be found by:
+5677|adding pieces
+5678|subtracting a cut-out
+5679|splitting into shapes
+5680|ignoring units
+5681|An L-shape: ⟦1⟧ rectangle with a ⟦2⟧ corner removed. Area:
+5682|A ⟦1⟧ rectangle plus a semicircle ⟦2⟧ has area ___ (2 dp)
+5683|Two triangles each base ⟦1⟧, height ⟦2⟧, together:
+5684|Area of a circle ⟦1⟧ (2 dp)
+5685|For an L-shape you can:
+5686|split into two rectangles
+5687|subtract a corner
+5688|add pieces
+5689|use ⟦1⟧ only
+5690|Area formulas:
+5691|rectangle ⟦1⟧
+5692|triangle ⟦1⟧
+5693|circle ⟦1⟧
+5694|A square side ⟦1⟧ minus a circle ⟦2⟧ has area ___ (2 dp)
+5695|The L-shape (⟦1⟧ minus ⟦2⟧) has area ⟦3⟧
+5696|A circle's area is ⟦1⟧
+5697|That is the circumference; area is ⟦1⟧
+5698|A washer: circle ⟦1⟧ minus circle ⟦2⟧ (2 dp):
+5699|A rectangle ⟦1⟧ with a triangle (base ⟦2⟧, height ⟦3⟧) on top:
+5700|Area of a parallelogram base ⟦1⟧, height ⟦2⟧:
+5701|A trapezoid area equals:
+5702|average of parallel sides ⟦1⟧
+5703|Area of a square, side ⟦1⟧
+5704|A running-track infield: rectangle ⟦1⟧ plus two semicircles ⟦2⟧ (2 dp):
+5705|Area of a triangle base ⟦1⟧, height ⟦2⟧
+5706|Circumference of a circle ⟦1⟧ (2 dp)
+5707|A composite area can be a sum of simpler areas
+5708|A trapezoid, parallel sides ⟦1⟧ and ⟦2⟧, height ⟦3⟧:
+5709|Quarter-circle area ⟦1⟧ (2 dp)
+5710|Circumference of a circle ⟦1⟧ (2 dp):
+5711|A rectangle ⟦1⟧ has area ___
+5712|A composite shape's area is found by:
+5713|adding/subtracting simple pieces
+5714|guessing
+5715|measuring the perimeter
+5716|one formula only
+5717|A trapezoid with parallel sides ⟦1⟧ and height ⟦2⟧ has area ⟦3⟧
+5718|A ⟦1⟧ rectangle topped by a semicircle ⟦2⟧ (2 dp):
+5719|Units of area:
+5720|Area of a semicircle, ⟦1⟧ (2 dp):
+5721|Trapezoid area, parallel sides ⟦1⟧, height ⟦2⟧
+5722|Area of a triangle base ⟦1⟧, height ⟦2⟧:
+5723|L-shape area: ⟦1⟧ minus ⟦2⟧
+5724|A quarter-circle, ⟦1⟧ (2 dp):
+5725|Area of a rectangle ⟦1⟧:
+5726|A circle of radius ⟦1⟧ has area ___ (2 dp)
+5727|Area of a square, side ⟦1⟧:
+5728|Area of a circle, ⟦1⟧ (2 dp):
+5729|Area is measured in square units
+#3.3 title
+1427|Surface Area & Volume of Composite Figures
+#3.3 lesson
+1428|📦 Surface Area &amp; Volume of Composite Figures
+1429|<strong>Overview.</strong> Packaging, tanks, and machine parts are solids you can measure. This lesson computes the <strong>surface area</strong> and <strong>volume</strong> of prisms and cylinders, and of <strong>composite</strong> solids formed by joining them or drilling a hole
+1430|Key Formulas
+#3.3 lesson·math
+1431|base area
+#3.3 lesson
+1432|Rectangular prism: ⟦1⟧, ⟦2⟧. Cylinder: ⟦3⟧, ⟦4⟧. Any prism: ⟦5⟧
+1433|A cone has one third of the volume of a cylinder with the same base and height
+1434|Composite Solids
+1435|Add the volumes of joined pieces; <strong>subtract</strong> the volume of a hole. For surface area, ignore the internal faces hidden where solids meet
+1436|Add the pieces of a silo; subtract the hole of a drilled block
+1437|Change the solid and its measurements. Which faces are inside, and so not part of the surface area?
+1438|Unroll the solid to see every face
+1439|A box
+1440|Find the volume and surface area of a ⟦1⟧ box
+1441|Three pairs of equal faces
+1442|<strong>Volume:</strong> ⟦1⟧
+1443|<strong>Surface area:</strong> ⟦1⟧
+1444|A cylinder
+1445|Find the volume and surface area of a cylinder with radius ⟦1⟧, height ⟦2⟧
+1446|Two circles and one rolled-up rectangle
+1447|A cylindrical tank
+1448|How much does a tank of radius ⟦1⟧ and height ⟦2⟧ hold?
+1449|Base area times height
+1450|about ⟦1⟧ cubic units
+1451|A drilled block (subtract)
+1452|A ⟦1⟧ block has a cylindrical hole of radius ⟦2⟧ drilled through its height ⟦3⟧. Find the remaining volume
+1453|The hole is a cylinder with height ⟦1⟧
+1454|<strong>Block:</strong> ⟦1⟧
+1455|<strong>Hole:</strong> ⟦1⟧
+1456|<strong>Remaining:</strong> ⟦1⟧
+1457|A triangular prism
+1458|A prism has a triangular cross-section (base ⟦1⟧, height ⟦2⟧) and length ⟦3⟧. Find its volume
+1459|The same triangle all along the length
+1460|<strong>Base area:</strong> ⟦1⟧
+1461|⟦1⟧ cubic units
+1462|Surface area of a cube of side ⟦1⟧
+1463|Volume of a ⟦1⟧ prism
+1464|Volume of a cylinder, radius ⟦1⟧, height ⟦2⟧ (2 decimals)
+1465|Surface area of a closed cylinder, radius ⟦1⟧, height ⟦2⟧ (2 decimals)
+1466|A ⟦1⟧ box has a cylindrical hole of radius ⟦2⟧ through its height ⟦3⟧. Remaining volume (2 decimals)?
+1467|Using diameter for radius in ⟦1⟧
+1468|Adding a drilled hole's volume instead of subtracting it
+1469|Counting hidden internal faces in a composite surface area
+1470|Reporting volume in square units instead of cubic units
+1471|What is a prism's volume?
+1472|How do I handle a hole?
+1473|Compute the solid, then subtract the hole's volume
+1474|Which units?
+1475|Volume in cubic units; surface area in square units
+1476|A grain silo
+1477|A silo is a cylinder of radius ⟦1⟧ m and height ⟦2⟧ m with a cone of height ⟦3⟧ m on top. Find the volume. Then find the area of the outside surface that must be painted (not the floor)
+1478|Cylinder: ⟦1⟧ m⟦2⟧
+1479|Cone: ⟦1⟧ m⟦2⟧. Total: ⟦3⟧ m⟦4⟧
+1480|Side of the cylinder: ⟦1⟧ m⟦2⟧
+1481|Slant height of the cone: ⟦1⟧ m. Side of the cone: ⟦2⟧ m⟦3⟧
+1482|Painted area: ⟦1⟧ m⟦2⟧. The circle between the cylinder and the cone is inside, so it is not painted
+1483|⟦1⟧ m⟦2⟧; area ⟦3⟧ m⟦4⟧
+1484|A hole adds surface
+1485|A block measures ⟦1⟧ cm by ⟦2⟧ cm by ⟦3⟧ cm. A hole of radius ⟦4⟧ cm is drilled through its height of ⟦5⟧ cm. Find the volume left. Does the surface area go up or down, and by how much?
+1486|Volume: ⟦1⟧ cm⟦2⟧
+1487|Surface before: ⟦1⟧ cm⟦2⟧
+1488|The hole removes two circles: ⟦1⟧ cm⟦2⟧
+1489|It adds the inside wall: ⟦1⟧ cm⟦2⟧
+1490|Surface after: ⟦1⟧ cm⟦2⟧, about ⟦3⟧ cm⟦4⟧ more
+1491|⟦1⟧ cm⟦2⟧; the surface goes up by about ⟦3⟧ cm⟦4⟧
+#3.3 practice
+1492|cylinder with dome
+1493|A tank is a cylinder of radius ⟦1⟧ m and height ⟦2⟧ m with a half sphere on top. Find its volume, to two decimals
+1494|Half a sphere is two thirds of pi r cubed
+1495|find the height
+1496|A cylinder of radius ⟦1⟧ cm holds ⟦2⟧ L (⟦3⟧ cm⟦4⟧). Find its height, to one decimal
+1497|Solve V = πr²h for h
+1498|A pool is ⟦1⟧ m long and ⟦2⟧ m wide. Its depth goes evenly from ⟦3⟧ m to ⟦4⟧ m. Find its volume, in m⟦5⟧
+1499|The side view is a trapezoid
+1500|Side area: ⟦1⟧ m⟦2⟧
+#3.3 ws
+3251|Prism/cylinder volume ⟦1⟧; box ⟦2⟧, cylinder ⟦3⟧. Surface area: box ⟦4⟧, closed cylinder ⟦5⟧. Add joined solids; subtract a drilled hole
+3252|Box ⟦1⟧, cylinder ⟦2⟧
+3253|Box ⟦1⟧; cylinder ⟦2⟧
+3254|Add parts; subtract a hole
+3255|Volume
+3256|Prism or cylinder: (base area) ⟦1⟧ height — box ⟦2⟧, cylinder ⟦3⟧
+3257|Surface area
+3258|Box ⟦1⟧; closed cylinder ⟦2⟧
+3259|Composite solids
+3260|Add joined volumes, subtract a drilled hole, and ignore hidden internal faces for surface area
+3261|Volume and surface area of a ⟦1⟧ box
+3262|Cylinder radius ⟦1⟧, height ⟦2⟧
+3263|A tank
+3264|Volume of a tank, radius ⟦1⟧, height ⟦2⟧
+3265|Drilled block (subtract)
+3266|A ⟦1⟧ block with a cylindrical hole of radius ⟦2⟧ through the height ⟦3⟧
+3267|Triangular prism
+3268|Prism with triangular cross-section (base ⟦1⟧, height ⟦2⟧), length ⟦3⟧
+3269|Larger cylinder
+3270|A large tank
+3271|A box (SA)
+3272|Surface area of a ⟦1⟧ box
+3273|Drilled block 2
+3274|Volume of a ⟦1⟧ box
+3275|Volume of a ⟦1⟧ block minus a cylindrical hole (radius ⟦2⟧, through height ⟦3⟧) (2 decimals)
+3276|Volume of a triangular prism: cross-section base ⟦1⟧, height ⟦2⟧, length ⟦3⟧
+3277|A ⟦1⟧ box has a cylindrical hole (radius ⟦2⟧) through its height ⟦3⟧. Find the remaining volume to 2 decimals
+3278|Three balls in a tube
+3279|Three balls of radius ⟦1⟧ cm fit exactly in a cylinder. Find the volume of the tube, the volume of the balls, and the percent of the tube that is empty
+3280|The tube has radius ⟦1⟧ cm and height ⟦2⟧ cm
+3281|Tube: ⟦1⟧ cm⟦2⟧
+3282|One ball: ⟦1⟧. Three balls: ⟦2⟧ cm⟦3⟧
+3283|Empty: ⟦1⟧ cm⟦2⟧
+3284|Percent: ⟦1⟧
+3285|a sphere is always ⟦1⟧ of the cylinder that just holds it
+3286|⟦1⟧ and ⟦2⟧ cm⟦3⟧; one third is empty
+3287|A steel pipe
+3288|A steel pipe is ⟦1⟧ m long. Its outer radius is ⟦2⟧ cm and its inner radius is ⟦3⟧ cm. Steel has a mass of ⟦4⟧ g per cm⟦5⟧. Find the mass of the pipe in kilograms
+3289|Use centimetres everywhere: the length is ⟦1⟧ cm
+3290|The end is a ring: ⟦1⟧ cm⟦2⟧
+3291|Mass: ⟦1⟧ g ⟦2⟧ kg
+3292|a solid bar would be ⟦1⟧ g. The pipe has ⟦2⟧ of that
+3293|about ⟦1⟧ kg
+3294|An ice cream cone has radius ⟦1⟧ cm and height ⟦2⟧ cm, with a half sphere on top. Find the total volume
+3295|A closed box has a surface area of ⟦1⟧ cm⟦2⟧. Its base is ⟦3⟧ cm by ⟦4⟧ cm. Find its height
+3296|A tent is a triangular prism: the triangle has base ⟦1⟧ m and height ⟦2⟧ m, and the tent is ⟦3⟧ m long. Find the volume and the area of cloth, with a floor
+3297|Rain falls to a depth of ⟦1⟧ mm on a flat roof of ⟦2⟧ m by ⟦3⟧ m. How many barrels of ⟦4⟧ L does it fill?
+3298|⟦1⟧ m⟦2⟧ L; ⟦3⟧ barrels
+3299|A cylinder's radius is doubled and its height is halved. What happens to the volume? What happens to the area of its curved side?
+3300|the volume doubles; the side area does not change
+#3.3 asg
+4106|Find the volume of a ⟦1⟧ box
+4107|Find the volume of a cube with side ⟦1⟧
+4108|State the volume formula for a cone
+4109|State the volume formula for a sphere
+4110|Find the volume of a silo: a cylinder (⟦1⟧, ⟦2⟧) topped by a hemisphere (⟦3⟧)
+4111|Find the volume of a ⟦1⟧ block with a cylindrical hole (⟦2⟧) drilled through it
+4112|Find the cost to paint a closed cylinder (⟦1⟧, ⟦2⟧) at \$0.02/cm⟦3⟧
+4113|Explain how three cones fill a cylinder of the same radius and height
+4114|Explain why drilling a hole decreases the volume but can increase the surface area
+4115|Explain how to split a composite solid into pieces whose formulas you know
+4116|A garage has a box shape with a roof that is a triangular prism. Find its total volume. Then find the area of the two sloping parts of the roof. (Find the slope length with the Pythagorean theorem.)
+4117|A garage
+4118|A metal part is a cylinder of radius ⟦1⟧ cm and height ⟦2⟧ cm with a cone-shaped hole of the same radius and height cut out of it. Find the volume of metal. Show that it is two thirds of the cylinder for every radius and height, by using the formulas with ⟦3⟧ and ⟦4⟧
+4119|The part cut through its centre
+#3.3 bank
+5730|A cylinder of radius ⟦1⟧ and height ⟦2⟧ has a cone of the same radius and height cut out of it. What volume is left, to the nearest whole number?
+5731|What is the volume of the solid, in cubic units?
+5732|A box ⟦1⟧ cm by ⟦2⟧ cm by ⟦3⟧ cm is filled with water to ⟦4⟧ cm from the top. How many litres is this?
+5733|A half sphere bowl has radius ⟦1⟧ cm. How many litres does it hold, to two decimals?
+5734|⟦1⟧ cm⟦2⟧, about ⟦3⟧ L
+5735|A cube has its side tripled. What happens to its surface area and volume?
+5736|Area uses the factor squared, volume the factor cubed
+5737|⟦1⟧ times both
+5738|⟦1⟧ times the area, ⟦2⟧ times the volume
+5739|The silo has a cone on top. What is its volume, to two decimals?
+5740|A label covers the curved side of a can of radius ⟦1⟧ cm and height ⟦2⟧ cm. What is its area, to the nearest cm⟦3⟧?
+5741|A trough is a triangular prism. The triangle has base ⟦1⟧ cm and height ⟦2⟧ cm, and the trough is ⟦3⟧ m long. How many litres does it hold?
+5742|A cone has volume ⟦1⟧ and radius ⟦2⟧. What is its height?
+5743|Two cubes with side ⟦1⟧ are glued together face to face. What is the surface area of the new solid?
+5744|When two solids are glued together, the surface area is the sum of the two surface areas
+5745|The two faces that touch are hidden, so twice the contact area is lost
+5746|Water is poured from a full cone into a cylinder with the same radius and height. The cylinder is ⟦1⟧ cm high. How deep is the water, in cm?
+5747|The cone fills one third of the cylinder: ⟦1⟧
+5748|A concrete pipe has outer radius ⟦1⟧ cm, inner radius ⟦2⟧ cm and length ⟦3⟧ m. What is the volume of concrete in m⟦4⟧, to two decimals?
+5749|Paint covers ⟦1⟧ m⟦2⟧ per litre. How many litres are needed for the four walls of a room ⟦3⟧ m by ⟦4⟧ m by ⟦5⟧ m, to one decimal?
+5750|Which solids have the volume ⟦1⟧?
+5751|A cone has one third of that volume
+5752|a box
+5753|a cylinder
+5754|a cone
+5755|a triangular prism
+5756|A ball just fits in a cube-shaped box with side ⟦1⟧ cm. What percent of the box does it fill, to the nearest percent?
+5757|A swimming pool holds ⟦1⟧ m⟦2⟧ and is filled at ⟦3⟧ L per minute. How many hours does it take?
+5758|⟦1⟧ min, or ⟦2⟧ h
+5759|A cone has radius ⟦1⟧ and slant height ⟦2⟧. What is its volume, to the nearest whole number?
+5760|Which change adds the most volume to a cylinder with ⟦1⟧ and ⟦2⟧?
+5761|both add the same
+5762|neither adds volume
+5763|raise ⟦1⟧ by ⟦2⟧
+5764|A capsule is a cylinder of height ⟦1⟧ cm with a half sphere of radius ⟦2⟧ cm on each end. What is its volume, to two decimals?
+5765|Slant height of a cone ⟦1⟧, ⟦2⟧:
+5766|Volume of a cube, side ⟦1⟧:
+5767|Volume of a cylinder ⟦1⟧, ⟦2⟧ (2 dp)
+5768|A hemisphere ⟦1⟧ has volume (2 dp):
+5769|Volume uses cubic units
+5770|Volume of a cone formula:
+5771|Volume of a sphere ⟦1⟧ (2 dp)
+5772|A cube side ⟦1⟧ has surface area ___
+5773|Surface area of a ⟦1⟧ box:
+5774|A sphere ⟦1⟧ has volume about ⟦2⟧
+5775|A composite solid can be:
+5776|a cylinder plus a hemisphere
+5777|a box plus a pyramid
+5778|split into simple solids
+5779|Surface area of a cylinder ⟦1⟧, ⟦2⟧ (2 dp):
+5780|Volume of a cone ⟦1⟧, ⟦2⟧ (2 dp):
+5781|Surface area of a sphere ⟦1⟧ (2 dp)
+5782|A cone ⟦1⟧, ⟦2⟧ has:
+5783|slant ⟦1⟧
+5784|Volume of a cube, side ⟦1⟧
+5785|A cone ⟦1⟧, ⟦2⟧ has slant height ___
+5786|Volume of a box ⟦1⟧:
+5787|Surface area of a cube, side ⟦1⟧
+5788|Volume of a cylinder ⟦1⟧, ⟦2⟧ (2 dp):
+5789|Surface area of a cube, side ⟦1⟧:
+5790|A cube of side ⟦1⟧ has volume ⟦2⟧
+5791|Volume of a sphere formula:
+5792|Volume formulas:
+5793|box ⟦1⟧
+5794|cylinder ⟦1⟧
+5795|sphere ⟦1⟧
+5796|For a cylinder ⟦1⟧, ⟦2⟧, which are true?
+5797|Surface area of a sphere ⟦1⟧ (2 dp):
+5798|A cube of side ⟦1⟧ has surface area ⟦2⟧
+5799|It is ⟦1⟧
+5800|A cylinder ⟦1⟧, ⟦2⟧ has surface area ___ (2 dp)
+5801|Volume of a cone ⟦1⟧, ⟦2⟧ (2 dp)
+5802|Volume is measured in ___ units (cubic/square)
+#3.3 bank·answer
+5803|cubic
+#3.3 bank
+5804|Volume of a sphere ⟦1⟧ (2 dp):
+5805|A ⟦1⟧ box has surface area ⟦2⟧
+5806|Volume is measured in:
+5807|cubic units
+5808|linear units
+5809|degrees
+5810|A sphere's volume is ⟦1⟧
+5811|Surface area is:
+5812|total outside area
+5813|in square units
+5814|sum of all faces
+5815|in cubic units
+#3.4 title
+1501|Optimizing Perimeter & Area (2-D)
+#3.4 lesson·svg
+1502|length
+1503|area
+#3.4 lesson
+1504|🎯 Optimizing Perimeter &amp; Area (2-D)
+1505|<strong>Overview.</strong> For a fixed amount of fencing or a fixed area, one shape is best — the most enclosed space, or the least material. This lesson investigates <strong>optimal dimensions</strong> for rectangles using a table of values, and explains why the answer matters (least cost, most space)
+1506|The Two Big Results
+1507|For a <strong>fixed perimeter</strong>, the rectangle with the <strong>maximum area</strong> is a <strong>square</strong>
+1508|For a <strong>fixed area</strong>, the rectangle with the <strong>minimum perimeter</strong> is a <strong>square</strong>
+1509|All three have perimeter ⟦1⟧. Their areas are ⟦2⟧, ⟦3⟧ and ⟦4⟧
+1510|How to Find It
+1511|Write the quantity to optimize in terms of one variable (using the constraint), then make a table of values or graph it and read the maximum or minimum
+1512|Plot area against length: the highest point is the square
+1513|Keep the perimeter fixed and look for the greatest area
+1514|Now keep the area fixed and look for the least perimeter
+#3.4 lesson·svg
+1515|wall
+#3.4 lesson
+1516|Max area for a fixed perimeter
+1517|A rectangle has perimeter ⟦1⟧ m (so ⟦2⟧). Which dimensions give the greatest area?
+1518|The area rises to ⟦1⟧, then falls
+1519|<strong>Area in one variable:</strong> ⟦1⟧
+1520|<strong>Table:</strong> ⟦1⟧
+1521|the ⟦1⟧ square gives the maximum area, ⟦2⟧
+1522|Min perimeter for a fixed area
+1523|A rectangle must have area ⟦1⟧. Which dimensions minimize the perimeter?
+1524|Equal areas, but perimeters of ⟦1⟧, ⟦2⟧ and ⟦3⟧
+1525|<strong>Table of perimeters:</strong> ⟦1⟧
+1526|the ⟦1⟧ square has the least perimeter, ⟦2⟧
+1527|A garden with fixed fencing
+1528|You have ⟦1⟧ m of fence for a rectangular garden. What dimensions maximize the area?
+1529|The top of the curve is at length ⟦1⟧
+1530|<strong>Constraint:</strong> ⟦1⟧
+1531|<strong>Square is best:</strong> ⟦1⟧ gives ⟦2⟧
+1532|a ⟦1⟧ square, area ⟦2⟧
+1533|A pen against a wall
+1534|A rectangular pen uses a wall as one side and ⟦1⟧ m of fence for the other three sides. Maximize the area
+1535|Only three sides need fence
+1536|<strong>Constraint:</strong> two widths and one length: ⟦1⟧, so ⟦2⟧
+1537|<strong>Area:</strong> ⟦1⟧; table peaks at ⟦2⟧
+1538|<strong>Value:</strong> ⟦1⟧
+1539|⟦1⟧, area ⟦2⟧. ✓ (With a free wall side, the best is not a square.)
+1540|Why optimal dimensions matter
+1541|Two ⟦1⟧ gardens: a ⟦2⟧ and a ⟦3⟧. Which needs less fencing, and by how much?
+1542|The same area with ⟦1⟧ m and ⟦2⟧ m of fence
+1543|<strong>Perimeters:</strong> ⟦1⟧; ⟦2⟧
+1544|the square saves ⟦1⟧ m of fence for the same area
+1545|Perimeter ⟦1⟧ m — which rectangle has the greatest area?
+1546|Square ⟦1⟧, area ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+1547|Area ⟦1⟧ — which rectangle has the least perimeter?
+1548|Square ⟦1⟧, perimeter ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+1549|With ⟦1⟧ m of fence, greatest rectangular area?
+1550|⟦1⟧, square ⟦2⟧, area ⟦3⟧. <em>Answer: ⟦4⟧.</em>
+1551|A pen against a wall uses ⟦1⟧ m for three sides. Best area?
+1552|⟦1⟧, peak at ⟦2⟧, area ⟦3⟧. <em>Answer: ⟦4⟧, ⟦5⟧.</em>
+1553|Explain why a square is best for a full rectangle but a ⟦1⟧ rectangle is best against a wall
+1554|A free wall replaces one fenced side, so the optimum shifts: the width uses two fence lengths and the length one, giving ⟦1⟧ at the maximum. <em>Answer: the free side changes the constraint.</em>
+1555|Assuming a square is always optimal — with a free wall side it is a ⟦1⟧ rectangle
+1556|Optimizing perimeter when the question asks for area (or vice versa)
+1557|Forgetting to use the constraint to reduce to one variable
+1558|Reading the wrong end of the table (a maximum vs a minimum)
+1559|What shape maximizes area for a fixed perimeter?
+1560|A square
+1561|What about a pen against a wall?
+1562|The best is a ⟦1⟧ rectangle (length twice each width)
+1563|How do I find the optimum?
+1564|Reduce to one variable with the constraint, then use a table or graph
+#3.4 lesson·svg
+1565|front (m)
+1566|cost
+#3.4 lesson
+1567|Two pens side by side
+1568|A farmer has ⟦1⟧ m of fence for a rectangle that is divided into two pens by a fence parallel to the width. What dimensions give the greatest total area?
+1569|Let ⟦1⟧ be the width and ⟦2⟧ the total length. There are three widths and two lengths: ⟦3⟧
+1570|Solve for ⟦1⟧: ⟦2⟧
+1571|Area: ⟦1⟧
+1572|Table: ⟦1⟧ gives ⟦2⟧, ⟦3⟧ gives ⟦4⟧, ⟦5⟧ gives ⟦6⟧, ⟦7⟧ gives ⟦8⟧
+1573|The greatest area is at ⟦1⟧ m and ⟦2⟧ m. The whole is not a square, because the middle fence uses extra width
+1574|⟦1⟧ m by ⟦2⟧ m; ⟦3⟧ m⟦4⟧
+1575|Two prices of fence
+1576|A rectangular shop yard must have an area of ⟦1⟧ m⟦2⟧. The front fence costs ⟦3⟧ dollars per metre, and the other three sides cost ⟦4⟧ dollars per metre. Find the cheapest dimensions
+1577|Let ⟦1⟧ be the length of the front. The depth is ⟦2⟧
+1578|Front and back: ⟦1⟧ dollars. Two sides: ⟦2⟧ dollars
+1579|Table of ⟦1⟧: ⟦2⟧ gives ⟦3⟧, ⟦4⟧ gives ⟦5⟧, ⟦6⟧ gives ⟦7⟧, ⟦8⟧ gives ⟦9⟧
+1580|The least cost is ⟦1⟧ dollars, with a front of ⟦2⟧ m and a depth of ⟦3⟧ m
+1581|The expensive side is shorter, so the best shape is not a square
+1582|⟦1⟧ m front, ⟦2⟧ m deep; ⟦3⟧ dollars
+#3.4 practice
+1583|pen by a river
+1584|A pen uses a river as one side and ⟦1⟧ m of fence for the other three sides. Find the greatest area, in m⟦2⟧
+1585|The side along the river is half of the fence
+1586|⟦1⟧ with ⟦2⟧ and ⟦3⟧
+1587|whole-metre panels
+1588|Fence panels are ⟦1⟧ m long and cannot be cut. With ⟦2⟧ panels, what is the greatest rectangular area, in m⟦3⟧? (Not every panel has to be used.)
+1589|Count panels for each side: l + w is at most 7 panels
+1590|⟦1⟧, so ⟦2⟧ panels: ⟦3⟧ and ⟦4⟧
+1591|least fence
+1592|A garden against a wall must have an area of ⟦1⟧ m⟦2⟧. What is the least fence for the other three sides, in metres?
+1593|Try depths of 8, 10 and 12.5 m
+1594|Fence: ⟦1⟧
+1595|⟦1⟧ gives ⟦2⟧; ⟦3⟧ and ⟦4⟧ give ⟦5⟧
+#3.4 ws
+3301|For a fixed perimeter, the maximum-area rectangle is a square; for a fixed area, the minimum-perimeter rectangle is a square. With one side a free wall, the best pen is a ⟦1⟧ rectangle. Reduce to one variable, then use a table
+3302|Fixed perimeter ⟦1⟧ max area is a square
+3303|Fixed area ⟦1⟧ min perimeter is a square
+3304|Against a wall ⟦1⟧ best is ⟦2⟧
+3305|The square rule
+3306|For a fixed perimeter the maximum area is a square; for a fixed area the minimum perimeter is a square
+3307|Reduce to one variable
+3308|Use the constraint to write area (or perimeter) in one variable, then read the optimum from a table or graph
+3309|Against a wall
+3310|With one side a free wall, the best pen is a ⟦1⟧ rectangle, not a square
+3311|Max area, fixed perimeter
+3312|Perimeter ⟦1⟧ (⟦2⟧). Which dimensions maximize area?
+3313|Min perimeter, fixed area
+3314|Area ⟦1⟧. Which dimensions minimize the perimeter?
+3315|A garden
+3316|⟦1⟧ m of fence for a rectangle. Max area?
+3317|Pen against a wall
+3318|⟦1⟧ m of fence for three sides (⟦2⟧). Max area?
+3319|Two ⟦1⟧ m⟦2⟧ gardens: ⟦3⟧ and ⟦4⟧. Which needs less fence?
+3320|Fixed perimeter 32
+3321|Perimeter ⟦1⟧. Max-area rectangle?
+3322|Fixed area 64
+3323|Area ⟦1⟧. Min-perimeter rectangle?
+#3.4 ws·svg
+3324|perimeter
+#3.4 ws
+3325|Fence 20
+3326|Pen against a wall 2
+3327|⟦1⟧ m of fence for three sides. Max area?
+3328|Perimeter ⟦1⟧ — which rectangle has the greatest area?
+3329|With ⟦1⟧ m of fence, the greatest rectangular area?
+3330|Perimeter ⟦1⟧ — max-area rectangle?
+3331|Area ⟦1⟧ — min-perimeter rectangle?
+3332|Which shape maximizes area for a fixed perimeter?
+3333|Why is a pen against a wall best as a ⟦1⟧ rectangle?
+3334|A pen against a wall uses ⟦1⟧ m of fence for three sides. Find the dimensions and maximum area
+3335|square ⟦1⟧, area ⟦2⟧
+3336|square ⟦1⟧, perimeter ⟦2⟧
+3337|⟦1⟧, area ⟦2⟧ m⟦3⟧
+3338|a square
+3339|the free wall replaces one fenced side, shifting the optimum to ⟦1⟧
+3340|⟦1⟧: ⟦2⟧, area ⟦3⟧ m⟦4⟧
+3341|The best ticket price
+3342|A bus tour sells ⟦1⟧ tickets at ⟦2⟧ dollars. For every dollar taken off the price, one more ticket is sold. Which price gives the greatest income? Find the greatest income
+3343|Let ⟦1⟧ be the number of dollars taken off. The price is ⟦2⟧ and the number of tickets is ⟦3⟧
+3344|Income: ⟦1⟧
+3345|The table is symmetric around ⟦1⟧, so the best price is ⟦2⟧ dollars, with ⟦3⟧ tickets
+3346|This is the same idea as a fixed perimeter: the two factors always add to ⟦1⟧, and the product is greatest when they are equal
+3347|⟦1⟧ dollars; income ⟦2⟧ dollars
+#3.4 ws·svg
+3348|dollars off
+#3.4 ws
+3349|A corner garden
+3350|A garden fits in the corner of two walls. Only two sides need a fence, and there are ⟦1⟧ m of it. Compare the greatest area with the greatest area of a garden with a fence on all four sides. How many times as large is it?
+3351|Two walls: ⟦1⟧, so ⟦2⟧
+3352|The sides are best when they are equal: ⟦1⟧ m, and ⟦2⟧ m⟦3⟧
+3353|Four sides: ⟦1⟧, so ⟦2⟧ and the square has side ⟦3⟧ m: ⟦4⟧ m⟦5⟧
+3354|Ratio: ⟦1⟧
+3355|Check with other values: ⟦1⟧ and ⟦2⟧, both less than ⟦3⟧
+3356|⟦1⟧ m⟦2⟧ against ⟦3⟧ m⟦4⟧: ⟦5⟧ times as large
+3357|A rectangle is divided into three pens by two fences parallel to the width. There are ⟦1⟧ m of fence. Find the best dimensions and the area
+3358|A rectangle has area ⟦1⟧ m⟦2⟧. Find the least perimeter, to one decimal. Then find it if the sides must be whole metres
+3359|Compare the area of a square and of a circle that both have a perimeter of ⟦1⟧ m
+3360|⟦1⟧ m⟦2⟧ and ⟦3⟧ m⟦4⟧
+3361|A garden of ⟦1⟧ m⟦2⟧ is in the shape of a ⟦3⟧ m by ⟦4⟧ m strip. How much fence would be saved by the best rectangle?
+3362|Explain why there is no greatest perimeter for a rectangle with an area of ⟦1⟧ m⟦2⟧
+3363|it can be as long and thin as you like: ⟦1⟧ has perimeter ⟦2⟧ m
+#3.4 asg
+4120|For a fixed perimeter, which rectangle has the greatest area?
+4121|For a fixed area, which rectangle has the least perimeter?
+4122|A square with perimeter ⟦1⟧ — find its side
+4123|A square with area ⟦1⟧ — find its side
+4124|A rectangle has perimeter ⟦1⟧ — find the dimensions and maximum area
+4125|A rectangle has area ⟦1⟧ — find the dimensions and minimum perimeter
+4126|A farmer fences three sides of a rectangle (a river forms the fourth) with ⟦1⟧ m — find the maximum area
+4127|Explain why the maximum area for a fixed perimeter ⟦1⟧ is ⟦2⟧
+4128|Explain why the minimum perimeter for a fixed area ⟦1⟧ is ⟦2⟧
+4129|Explain why the optimal three-sided fence is not a square but has the open side twice the depth
+4130|The graph shows the area of a rectangular field against its width. All of the fence is used, on four sides. Find the length of the fence, the greatest area, and the two widths that give an area of ⟦1⟧ m⟦2⟧. Why does each area below the greatest have two widths?
+4131|Area of a field
+4132|A swimming area at a beach is marked with ⟦1⟧ m of rope on three sides. The shore is the fourth side. Make a table with at least five widths. Find the greatest area. Safety rules say that the swimming area may go only ⟦2⟧ m from the shore. What are the best dimensions now, and how much area is lost?
+4133|A swimming area
+#3.4 asg·svg
+4134|width (m)
+4135|shore
+#3.4 bank
+5816|A pen has a wall on one side and ⟦1⟧ m of fence on the other three sides. What is its greatest area, in m⟦2⟧?
+5817|A rectangle has a perimeter of ⟦1⟧ m and whole-metre sides. What is its greatest area, in m⟦2⟧?
+5818|The curve shows area against width for a fixed perimeter. What is the perimeter?
+5819|The best rectangle is a ⟦1⟧ square, so the perimeter is ⟦2⟧
+#3.4 bank·svg
+5820|width
+#3.4 bank
+5821|Fence costs ⟦1⟧ dollars per metre. A rectangular garden must have ⟦2⟧ m⟦3⟧. What is the lowest cost?
+5822|The square has side ⟦1⟧ and perimeter ⟦2⟧: ⟦3⟧
+5823|Two equal pens share one inside fence, and ⟦1⟧ m of fence is used. Three sides have length ⟦2⟧ and two have length ⟦3⟧. Which ⟦4⟧ gives the greatest total area?
+5824|⟦1⟧ uses half of the fence: ⟦2⟧
+5825|The rectangle with the least perimeter for an area of ⟦1⟧ m⟦2⟧ and whole-metre sides has what perimeter, in metres?
+5826|⟦1⟧ gives ⟦2⟧, less than ⟦3⟧ with ⟦4⟧
+5827|A square field has an area of ⟦1⟧ km⟦2⟧. How many kilometres of fence does it need?
+5828|The side is ⟦1⟧ km and ⟦2⟧
+5829|If the perimeter of the best rectangle doubles, its area becomes four times as large
+5830|The side of the square doubles, and the area grows by ⟦1⟧
+5831|The income from a sale is ⟦1⟧ dollars. Which ⟦2⟧ gives the greatest income?
+5832|The factors are equal when ⟦1⟧
+5833|A picture frame has an inside area of ⟦1⟧ cm⟦2⟧. What is the least length around the inside, in cm?
+5834|A ⟦1⟧ square: ⟦2⟧
+5835|The table gives the area for each width. What is the missing area?
+5836|⟦1⟧ gives ⟦2⟧ for ⟦3⟧ and ⟦4⟧
+#3.4 bank·svg
+5837|width x
+5838|length 20 − 2x
+#3.4 bank
+5839|A rectangle uses a wall for one long side. Its best shape has the side along the wall equal to
+5840|The wall side takes half of the fence, and the two short sides share the other half
+5841|four times the other side
+5842|twice the other side
+5843|the other side
+5844|half of the other side
+5845|A fence of ⟦1⟧ m goes around a square, or around a circle. How much larger is the area of the circle, to the nearest m⟦2⟧?
+5846|A rectangle has ⟦1⟧. How much larger is the greatest area than the area when ⟦2⟧?
+5847|A rectangle has a fixed perimeter of ⟦1⟧. Which statements are true?
+5848|⟦1⟧, and no area is above ⟦2⟧
+5849|The greatest area is ⟦1⟧
+5850|An area of ⟦1⟧ is possible
+5851|Widths of ⟦1⟧ and ⟦2⟧ give the same area
+5852|A gardener has ⟦1⟧ square stones of ⟦2⟧ m⟦3⟧ and wants a full rectangle with the least edge. What is the edge length, in metres?
+5853|The curve shows the cost of a fence against the front length. What is the lowest cost, in dollars?
+5854|The lowest point is ⟦1⟧
+5855|A play area against a wall must have an area of ⟦1⟧ m⟦2⟧. What is the least fence for three sides, in metres?
+5856|The best shape is ⟦1⟧: ⟦2⟧
+5857|Which rectangle with area ⟦1⟧ has the least perimeter?
+5858|The sides ⟦1⟧ and ⟦2⟧ are the closest to each other: the perimeter is ⟦3⟧
+5859|A rectangle with a perimeter of ⟦1⟧ m has an area of ⟦2⟧ m⟦3⟧. How many square metres below the greatest area is this?
+5860|A square with side ⟦1⟧: area
+5861|For a fixed area, the min-perimeter rectangle is a ___
+5862|A long thin rectangle maximizes area for a fixed perimeter
+5863|A square does
+5864|A rectangle of perimeter ⟦1⟧ has max area ___
+5865|A square gives the least perimeter for a fixed area
+5866|A rectangle with area ⟦1⟧ has minimum perimeter:
+5867|Side of the optimal square for perimeter ⟦1⟧
+5868|Minimum perimeter of a rectangle with area ⟦1⟧
+5869|A square with side ⟦1⟧ has area:
+5870|A square gives the greatest area for a fixed perimeter
+5871|A square is optimal for:
+5872|max area, fixed perimeter
+5873|min perimeter, fixed area
+5874|min fencing for a plot
+5875|max perimeter
+5876|A rectangle perimeter ⟦1⟧: max area is:
+5877|A square with area ⟦1⟧ has side:
+5878|A rectangle with perimeter ⟦1⟧ has maximum area:
+5879|A square with perimeter ⟦1⟧ has side length ___
+5880|For a fixed area, the rectangle of least perimeter is a:
+5881|long thin rectangle
+5882|triangle
+5883|line
+5884|A square with area ⟦1⟧ has side length ___
+5885|Maximum area with a ⟦1⟧-m perimeter
+5886|For area ⟦1⟧, which minimize perimeter?
+5887|perimeter ⟦1⟧
+5888|Optimization finds a maximum or minimum
+5889|For maximum area with fixed perimeter:
+5890|use a square
+5891|equal sides
+5892|avoid long/thin
+5893|make it a line
+5894|A square with side ⟦1⟧ has perimeter:
+5895|Maximum area of a rectangle with perimeter ⟦1⟧
+5896|As a rectangle of fixed perimeter gets closer to a square, its area:
+5897|increases
+5898|decreases
+5899|stays constant
+5900|becomes zero
+5901|A rectangle area ⟦1⟧: min perimeter is:
+5902|For a fixed perimeter, the max-area rectangle is a ___
+5903|A square with side ⟦1⟧: perimeter
+5904|For perimeter ⟦1⟧, which give max area?
+5905|area ⟦1⟧
+5906|Optimization can find:
+5907|a maximum area
+5908|a minimum perimeter
+5909|a best shape
+5910|a random shape
+5911|A square with perimeter ⟦1⟧ has side:
+5912|A rectangle with perimeter ⟦1⟧ has max area ⟦2⟧
+5913|For a fixed perimeter, the rectangle of greatest area is a:
+5914|Optimization means finding the:
+5915|maximum or minimum
+5916|average
+5917|perimeter only
+5918|midpoint
+5919|The dimensions giving that maximum area:
+5920|A rectangle perimeter ⟦1⟧, dimensions for max area:
+5921|A ⟦1⟧-m fence, max rectangular area:
+5922|A garden of area ⟦1⟧ m⟦2⟧ uses least fencing when it is:
+5923|A rectangle with area ⟦1⟧ has minimum perimeter ⟦2⟧
+5924|A rectangle of area ⟦1⟧ has minimum perimeter ___
+#3.5 title
+1596|Optimizing Surface Area & Volume (3-D)
+#3.5 lesson·svg
+1597|radius
+1598|surface
+1599|least
+#3.5 lesson
+1600|🧊 Optimizing Surface Area &amp; Volume (3-D)
+1601|<strong>Overview.</strong> A package should hold the most with the least material. This lesson finds the <strong>optimal dimensions</strong> of a rectangular prism (and, conceptually, a cylinder) for a given constraint — the shape that <strong>minimizes surface area</strong> for a fixed volume
+1602|The Big Result
+1603|For a fixed <strong>volume</strong>, the rectangular prism with the <strong>least surface area</strong> is a <strong>cube</strong>. (For a cylinder, the least surface area occurs when the height equals the diameter, ⟦1⟧.)
+1604|All three hold ⟦1⟧ cm⟦2⟧, but the cube needs the least material
+1605|Use the volume constraint to write surface area in terms of the dimensions, then build a table of possible sizes and read the minimum surface area
+1606|The surface area of a can that holds ⟦1⟧ mL. It is least near ⟦2⟧ cm, where the height is twice the radius
+1607|Change the three dimensions and watch the volume and the surface area
+1608|Open the box. Which faces become very large when the box is long and thin?
+#3.5 lesson·svg
+1609|surface area
+#3.5 lesson
+1610|Least material for a fixed volume
+1611|A box must hold ⟦1⟧. Among ⟦2⟧, ⟦3⟧, and ⟦4⟧, which uses the least material?
+1612|The closer to a cube, the less material
+1613|<strong>Surface areas:</strong> ⟦1⟧; ⟦2⟧; ⟦3⟧
+1614|the cube ⟦1⟧ has the least surface area, ⟦2⟧
+1615|Confirming the cube
+1616|Verify the cube's surface area in Example 1
+1617|Six equal faces of ⟦1⟧ cm⟦2⟧
+1618|<strong>Six equal faces:</strong> ⟦1⟧
+1619|A different volume
+1620|What are the dimensions of the least-material box holding ⟦1⟧, and its surface area?
+1621|The side is the cube root of the volume
+1622|<strong>Cube:</strong> ⟦1⟧, so ⟦2⟧
+1623|a ⟦1⟧ cube, ⟦2⟧
+1624|Why it matters
+1625|A ⟦1⟧ product ships as a ⟦2⟧ box or a cube. How much cardboard does the cube save?
+1626|The same volume in two shapes
+1627|<strong>Difference:</strong> ⟦1⟧ per box
+1628|the cube saves ⟦1⟧ of material each — real money over thousands of boxes
+1629|The cylinder rule
+1630|For a fixed volume, what shape of cylinder uses the least material?
+1631|As tall as it is wide
+1632|<strong>Rule:</strong> the surface area is least when the height equals the diameter, ⟦1⟧
+1633|<strong>Meaning:</strong> a "square" cylinder (as tall as it is wide) — like a well-designed soup can
+1634|minimize material with ⟦1⟧
+1635|Least-material box for ⟦1⟧ — dimensions and surface area?
+1636|Cube ⟦1⟧, ⟦2⟧. <em>Answer: ⟦3⟧-cm cube, ⟦4⟧.</em>
+1637|Surface area of a ⟦1⟧ cube
+1638|Least-material box for ⟦1⟧ — dimensions?
+1639|Cube ⟦1⟧, so ⟦2⟧. <em>Answer: ⟦3⟧-cm cube.</em>
+1640|Surface area of that ⟦1⟧-cm cube
+1641|Compare the surface area of a ⟦1⟧ box with the cube for the same ⟦2⟧
+1642|⟦1⟧; cube ⟦2⟧. The long box uses ⟦3⟧ more. <em>Answer: cube ⟦4⟧ vs ⟦5⟧.</em>
+1643|Assuming the tallest or flattest box is efficient — the cube is best
+1644|Confusing "maximize volume for fixed surface area" with "minimize surface area for fixed volume" (both give the cube)
+1645|Reporting volume units for a surface area
+1646|Forgetting the cylinder rule ⟦1⟧
+1647|What box uses the least material?
+1648|A cube, for a fixed volume
+1649|What about a cylinder?
+1650|Least material when ⟦1⟧ (height equals diameter)
+1651|How do I find it?
+1652|Use the volume constraint and a table of surface areas
+1653|Designing a can
+1654|A can must hold ⟦1⟧ cm⟦2⟧. Its height is ⟦3⟧. Show that the surface area is ⟦4⟧. Use a table to find the best radius to the nearest half centimetre, and compare it with the exact rule ⟦5⟧
+1655|Start with ⟦1⟧ and replace ⟦2⟧: ⟦3⟧
+1656|Table: ⟦1⟧ gives ⟦2⟧, ⟦3⟧ gives ⟦4⟧, ⟦5⟧ gives ⟦6⟧, ⟦7⟧ gives ⟦8⟧ cm⟦9⟧
+1657|To the nearest half centimetre, ⟦1⟧ cm is best, with ⟦2⟧ cm
+1658|Exact rule: if ⟦1⟧, then ⟦2⟧, so ⟦3⟧ cm and ⟦4⟧ cm
+1659|The two answers agree: the curve is almost flat near its lowest point
+1660|⟦1⟧ cm and ⟦2⟧ cm; about ⟦3⟧ cm⟦4⟧
+1661|A box with no lid
+1662|An open box has a square base with side ⟦1⟧ and must hold ⟦2⟧ cm⟦3⟧. Find the dimensions that use the least cardboard. Is it a cube?
+1663|Height: ⟦1⟧
+1664|Cardboard: one base and four sides: ⟦1⟧
+1665|The least is ⟦1⟧ cm⟦2⟧ with ⟦3⟧ cm and ⟦4⟧ cm
+1666|It is not a cube. With no lid, a wide base costs only once, so the best box is half as high as it is wide
+#3.5 practice
+1667|least can
+1668|A can holds ⟦1⟧ cm⟦2⟧. Find the radius that uses the least material, to one decimal, in cm
+1669|Use h = 2r, so V = 2πr³
+1670|greatest volume
+1671|A closed box uses ⟦1⟧ cm⟦2⟧ of cardboard. What is its greatest volume, in cm⟦3⟧?
+1672|The best box is a cube: 6s² = 384
+1673|wasted material
+1674|A ⟦1⟧ cm box is replaced by a cube with the same volume, ⟦2⟧ cm⟦3⟧. How much cardboard is saved, to the nearest cm⟦4⟧? (The side of the cube is ⟦5⟧ cm.)
+1675|Find both surface areas
+1676|Box: ⟦1⟧. Cube: ⟦2⟧
+#3.5 ws
+3364|For a fixed volume, the least-surface-area rectangular prism is a cube; a cylinder is best when ⟦1⟧. Use a table of dimensions with the right volume and read the minimum surface area
+3365|Fixed volume ⟦1⟧ least surface area is a cube
+3366|Cylinder best when ⟦1⟧
+3367|Least surface area ⟦1⟧ least material
+3368|The cube rule
+3369|For a fixed volume, the least surface area is a cube; for a cylinder it is when ⟦1⟧ (height equals diameter)
+3370|Use a table
+3371|List candidate dimensions with the right volume and read off the least surface area
+3372|Least surface area means least material — real savings in packaging
+3373|Least material for a volume
+3374|A box holds ⟦1⟧ cm⟦2⟧. Among ⟦3⟧, ⟦4⟧, ⟦5⟧, which uses the least material?
+3375|Confirm the cube
+3376|Verify the cube's surface area above
+3377|Least-material box for ⟦1⟧ cm⟦2⟧, and its surface area?
+3378|A ⟦1⟧ cm⟦2⟧ product ships as ⟦3⟧ or a cube. Cardboard saved by the cube?
+3379|Cube for 125
+3380|Least-material box for ⟦1⟧ cm⟦2⟧
+3381|Cube for 216
+3382|A long box
+3383|Surface area of a ⟦1⟧ box (volume ⟦2⟧)
+3384|Compare shapes
+3385|For ⟦1⟧ cm⟦2⟧: compare ⟦3⟧ with ⟦4⟧
+3386|Least-material box for ⟦1⟧ cm⟦2⟧ — dimensions and surface area?
+3387|Least-material box for ⟦1⟧ cm⟦2⟧ — dimensions?
+3388|Least-material box for ⟦1⟧ cm⟦2⟧ — surface area?
+3389|Which uses less material for ⟦1⟧ cm⟦2⟧: ⟦3⟧ or ⟦4⟧?
+3390|What shape of cylinder uses the least material for a fixed volume?
+3391|Why does a cube minimize material?
+3392|Compare the surface area of a ⟦1⟧ box with the cube for the same ⟦2⟧ cm⟦3⟧
+3393|cube ⟦1⟧, ⟦2⟧
+3394|cube ⟦1⟧
+3395|the cube ⟦1⟧ (⟦2⟧ vs ⟦3⟧)
+3396|one with ⟦1⟧
+3397|it is the most balanced shape, so faces are smallest for the volume
+3398|⟦1⟧; cube ⟦2⟧ — the long box uses ⟦3⟧ more
+3399|Cutting the corners
+3400|Squares of side ⟦1⟧ are cut from the corners of a sheet of ⟦2⟧ cm by ⟦3⟧ cm, and the sides are folded up to make an open box. Which whole number ⟦4⟧ gives the greatest volume?
+3401|The base is ⟦1⟧ on each side and the height is ⟦2⟧: ⟦3⟧
+3402|The greatest volume is ⟦1⟧ cm⟦2⟧ with ⟦3⟧ cm
+3403|the box is ⟦1⟧, and ⟦2⟧
+3404|Box or can?
+3405|A company needs a container for ⟦1⟧ cm⟦2⟧ of soup. Compare the best closed box with the best can. How much material does the can save, as a percent?
+3406|Best box: a cube with ⟦1⟧ cm and ⟦2⟧ cm⟦3⟧
+3407|Best can: ⟦1⟧, so ⟦2⟧ and ⟦3⟧ cm
+3408|Saved: ⟦1⟧, or about ⟦2⟧
+3409|a sphere would need only about ⟦1⟧ cm⟦2⟧. Rounder shapes need less, but they are hard to stack
+3410|⟦1⟧ against about ⟦2⟧ cm⟦3⟧; about ⟦4⟧ less
+#3.5 ws·svg
+3411|can
+3412|sphere
+3413|surface area (cm²)
+#3.5 ws
+3414|A closed box with a square base of side ⟦1⟧ holds ⟦2⟧ cm⟦3⟧. Complete a table of the surface area for ⟦4⟧ and ⟦5⟧. Which is the least?
+3415|⟦1⟧; ⟦2⟧ cm (a cube)
+3416|Find the best radius and height for a paint can of ⟦1⟧ cm⟦2⟧, to one decimal
+3417|Twelve cubes of side ⟦1⟧ are arranged as a box. List the four possible boxes and find the one with the least surface area
+3418|Squares of side ⟦1⟧ are cut from the corners of an ⟦2⟧ cm square sheet to make an open box. Which whole number ⟦3⟧ is best?
+3419|Heat leaves a building through its surface. Two buildings have a volume of ⟦1⟧ m⟦2⟧: one is a cube, and the other is ⟦3⟧ m. Which loses less heat, and by what percent (count all six faces)?
+3420|cube: ⟦1⟧ against ⟦2⟧ m⟦3⟧; about ⟦4⟧ less
+#3.5 asg
+4136|For a fixed volume, which box has the least surface area?
+4137|For a fixed surface area, which box has the greatest volume?
+4138|A cube of volume ⟦1⟧ — find its side
+4139|A cube of side ⟦1⟧ — find its surface area
+4140|Find the minimum surface area of a closed box with volume ⟦1⟧
+4141|A cylindrical can must hold ⟦1⟧ cm⟦2⟧ — find the radius that uses the least material
+4142|A cube of surface area ⟦1⟧ — find its volume
+4143|Explain why a cube minimizes surface area for a fixed volume among rectangular boxes
+4144|Explain how the height of a least-material can compares with its diameter
+4145|Explain how scaling a cube by a factor ⟦1⟧ affects its volume and surface area
+4146|The graph shows the surface area of a closed box with a square base of side ⟦1⟧ that holds ⟦2⟧ cm⟦3⟧. Find the best side and the least surface area. Then find the height of the box, and explain what shape it is. What happens to the box when ⟦4⟧ is very small, and when it is very large?
+4147|Surface area of a box
+4148|Six cans of radius ⟦1⟧ cm and height ⟦2⟧ cm are packed in one closed box. Compare the packing in the picture (⟦3⟧ by ⟦4⟧) with one row of six. Find the cardboard for each. Then find a third packing, in two layers, and decide which is the best
+4149|Six cans from above
+#3.5 bank
+5925|What is the least surface area of a closed box with volume ⟦1⟧ cm⟦2⟧, in cm⟦3⟧?
+5926|Which radius gives the least material for a can of ⟦1⟧ cm⟦2⟧, to one decimal?
+5927|The curve shows the surface area of a box with a square base. What base side ⟦1⟧ is best?
+5928|A can has radius ⟦1⟧ cm. What height makes it the most economical for its volume, in cm?
+5929|The best height is the diameter: ⟦1⟧
+5930|Which box holding ⟦1⟧ cm⟦2⟧ uses the least material?
+5931|⟦1⟧ is the closest to a cube: ⟦2⟧ against ⟦3⟧, ⟦4⟧ and ⟦5⟧ cm⟦6⟧
+5932|An open box is made from the sheet by cutting corners of side ⟦1⟧ cm. What is its volume, in cm⟦2⟧?
+5933|The base is ⟦1⟧ cm: ⟦2⟧
+5934|A ⟦1⟧ box and a cube have the same volume. How much more surface does the long box have?
+5935|If the volume of a cube is multiplied by ⟦1⟧, its surface area is also multiplied by ⟦2⟧
+5936|The side doubles, so the area is multiplied by ⟦1⟧
+5937|Cardboard costs ⟦1⟧ dollars per ⟦2⟧ cm⟦3⟧. A box needs ⟦4⟧ cm⟦5⟧, and a better one needs ⟦6⟧ cm⟦7⟧. How much is saved on ⟦8⟧ boxes, in dollars?
+5938|⟦1⟧ cm⟦2⟧ saves ⟦3⟧ dollars, and ⟦4⟧
+5939|An open box has a square base of side ⟦1⟧ cm and a volume of ⟦2⟧ cm⟦3⟧. How much cardboard does it use, in cm⟦4⟧?
+5940|Why are most food cans not made with ⟦1⟧ exactly?
+5941|The least material is only one of the goals of a design
+5942|Cans have no surface area
+5943|A tall can always uses less metal
+5944|The rule ⟦1⟧ is false
+5945|Other reasons matter too, such as easy holding and stacking
+5946|The table gives surface areas for boxes of volume ⟦1⟧. What is the missing value?
+#3.5 bank·svg
+5947|box
+#3.5 bank
+5948|Twenty-four unit cubes are arranged as a box. What is the least possible surface area?
+5949|The surface area of a can with ⟦1⟧ is ⟦2⟧. What is it for ⟦3⟧, to the nearest cm⟦4⟧?
+5950|Two closed boxes have the same volume of ⟦1⟧ cm⟦2⟧. Which statements are true?
+5951|A long, thin box uses more material
+5952|The least surface area is ⟦1⟧ cm⟦2⟧
+5953|Their surface areas can be different
+5954|A longer and thinner box uses less material
+5955|A cube is the best shape
+5956|A cube-shaped tank must hold ⟦1⟧ L. What is its side, in metres? (⟦2⟧ m⟦3⟧ L)
+5957|A box with a square base of side ⟦1⟧ cm has a surface area of ⟦2⟧ cm⟦3⟧. What is its height, in cm?
+5958|A closed box is ⟦1⟧ cm by ⟦2⟧ cm by ⟦3⟧ cm. A cube has the same surface area. What is the side of the cube, to one decimal?
+5959|The surface area of a can of fixed volume is plotted against its radius. What does the curve look like?
+5960|A very thin can has a long side, and a very wide can has large ends
+5961|It is a straight line
+5962|It falls, reaches a lowest point, then rises
+5963|It always falls
+5964|It always rises
+5965|A cube of side ⟦1⟧ has surface area:
+5966|Surface area of a cube of volume ⟦1⟧
+5967|A cube of volume ⟦1⟧ has side ___
+5968|Side of a cube with volume ⟦1⟧
+5969|Reasons to minimize surface area:
+5970|save material
+5971|reduce cost
+5972|less heat loss
+5973|waste material
+5974|For a can (cylinder) of fixed volume, least material has height about:
+5975|equal to the diameter
+5976|twice the diameter
+5977|half the radius
+5978|A closed box of volume ⟦1⟧ has minimum SA ⟦2⟧ (a ⟦3⟧ cube)
+5979|A cube of volume ⟦1⟧ has surface area:
+5980|A cube of surface area ⟦1⟧ has volume:
+5981|Least packaging for a fixed volume points to a shape close to a:
+5982|pancake
+5983|rod
+5984|star
+5985|For a fixed volume, the min-SA box is a ___
+5986|Which cubes are correctly paired (side, SA)?
+5987|A closed box of volume ⟦1⟧ minimizing SA has:
+5988|side ⟦1⟧
+5989|cube shape
+5990|A cube minimizes surface area for a fixed volume (among boxes)
+5991|A cube of volume ⟦1⟧ has side:
+5992|For a fixed volume, the box (rectangular prism) of least surface area is a:
+5993|tall thin box
+5994|flat box
+5995|A box ⟦1⟧ (V ⟦2⟧) vs a cube of V ⟦3⟧ uses:
+5996|more material than the cube
+5997|less material
+5998|the same
+5999|no material
+6000|A tall thin box uses less material than a cube of equal volume
+6001|A cube uses the least
+6002|A cube is optimal for:
+6003|min SA, fixed volume
+6004|max volume, fixed SA
+6005|efficient packaging
+6006|A closed box of volume ⟦1⟧ has minimum surface area ___
+6007|For minimum surface area at a fixed volume:
+6008|use a cube
+6009|equal dimensions
+6010|avoid long/flat
+6011|make it a rod
+6012|A cube of side ⟦1⟧ has volume:
+6013|A cube of volume ⟦1⟧ has side ⟦2⟧
+6014|For a fixed surface area, the box of greatest volume is a:
+6015|long box
+6016|cylinder
+6017|Minimum surface area of a closed box with volume ⟦1⟧
+6018|Volume of a cube of side ⟦1⟧
+6019|A cube maximizes volume for a fixed surface area
+6020|That minimum surface area is:
+6021|A closed box of volume ⟦1⟧ has minimum surface area when it is:
+6022|Volume of a cube with surface area ⟦1⟧
+6023|A cube of surface area ⟦1⟧ has volume ⟦2⟧
+6024|A cube of side ⟦1⟧ has surface area ⟦2⟧; for ⟦3⟧ that is ___
+#3.6 title
+1677|Right-Triangle Trigonometry
+#3.6 lesson·svg
+1678|adjacent
+1679|opposite
+1680|hypotenuse
+1681|you know
+1682|you need
+1683|use
+1684|angle, hyp
+1685|opp
+1686|adj
+1687|angle, adj
+1688|two sides
+1689|angle
+#3.6 lesson
+1690|📐 Right-Triangle Trigonometry
+1691|<strong>Overview.</strong> The primary trig ratios connect a right triangle's sides and angles, letting you find heights and distances you cannot measure directly. This lesson uses <strong>sine, cosine, and tangent</strong> (SOH-CAH-TOA) to find unknown sides and angles
+1692|The Three Ratios
+#3.6 lesson·math
+1693|hyp
+#3.6 lesson
+1694|Relative to an acute angle: ⟦1⟧, ⟦2⟧, ⟦3⟧. Label the sides first, then pick the ratio that uses what you know and what you want
+1695|The names of the two legs depend on the angle ⟦1⟧. The hypotenuse is always opposite the right angle
+1696|Finding Sides vs Angles
+1697|To find a <strong>side</strong>, set up a ratio and solve. To find an <strong>angle</strong>, use the inverse ratio (⟦1⟧). Angles of <strong>elevation</strong> (up) and <strong>depression</strong> (down) from the horizontal build these triangles
+1698|Name the known side and the unknown side; the ratio that contains both is the one to use
+1699|Change the distance and the angle. How does the height change?
+1700|Choose the ratio first, then compare your answer
+1701|Find the opposite side
+1702|A right triangle has hypotenuse ⟦1⟧ and an angle of ⟦2⟧. Find the opposite side
+1703|Opposite and hypotenuse: sine
+1704|<strong>Choose sine:</strong> ⟦1⟧
+1705|Find the hypotenuse
+1706|The side opposite a ⟦1⟧ angle is ⟦2⟧. Find the hypotenuse
+1707|The unknown is in the denominator
+1708|<strong>Sine:</strong> ⟦1⟧
+1709|Find an angle
+1710|A right triangle has opposite ⟦1⟧ and adjacent ⟦2⟧. Find the angle
+1711|Opposite and adjacent: tangent
+1712|<strong>Tangent:</strong> ⟦1⟧
+1713|<strong>Inverse:</strong> ⟦1⟧
+1714|Angle of elevation
+1715|From ⟦1⟧ m away, the angle of elevation to the top of a building is ⟦2⟧. Find the building's height
+1716|The height is opposite the angle of elevation
+1717|about ⟦1⟧ m tall
+1718|Find the adjacent side
+1719|A ⟦1⟧-m ramp makes a ⟦2⟧ angle with the ground. How far does it reach horizontally?
+1720|Adjacent and hypotenuse: cosine
+1721|<strong>Cosine:</strong> ⟦1⟧
+1722|about ⟦1⟧ m horizontally
+1723|Hypotenuse ⟦1⟧, angle ⟦2⟧ — find the opposite side
+1724|Hypotenuse ⟦1⟧, angle ⟦2⟧ — find the adjacent side
+1725|Opposite ⟦1⟧, adjacent ⟦2⟧ — find the angle
+1726|Opposite ⟦1⟧ to a ⟦2⟧ angle — find the hypotenuse
+1727|From the top of a ⟦1⟧-m cliff, the angle of depression to a boat is ⟦2⟧. How far is the boat from the base?
+1728|⟦1⟧. <em>Answer: about ⟦2⟧ m.</em>
+1729|Mislabelling opposite and adjacent — they are relative to the angle you use
+1730|Forgetting to switch the calculator to degree mode
+1731|Using the inverse ratio to find a side, or a direct ratio to find an angle
+1732|Treating an angle of depression as measured from the vertical — it is from the horizontal
+1733|How do I pick the ratio?
+1734|Choose the one that uses the known side and the side you want, via SOH-CAH-TOA
+1735|How do I find an angle?
+1736|Form the ratio from two sides, then apply the inverse function
+1737|What is an angle of elevation?
+1738|The angle up from the horizontal to a line of sight
+1739|Two angles from a window
+1740|From a window, the angle of elevation to the top of a tower ⟦1⟧ m away is ⟦2⟧. The angle of depression to its foot is ⟦3⟧. Find the height of the tower
+1741|The horizontal line from the window cuts the tower into two parts. Each part is a leg of a right triangle with adjacent side ⟦1⟧ m
+1742|Upper part: ⟦1⟧, so ⟦2⟧ m
+1743|Lower part: ⟦1⟧, so ⟦2⟧ m
+1744|Height: ⟦1⟧ m
+1745|Walking toward a tower
+1746|From point ⟦1⟧ the angle of elevation to the top of a tower is ⟦2⟧. From point ⟦3⟧, ⟦4⟧ m closer, it is ⟦5⟧. Find the height of the tower
+1747|Let ⟦1⟧ be the height and ⟦2⟧ the distance from ⟦3⟧ to the tower
+1748|From ⟦1⟧: ⟦2⟧, and ⟦3⟧, so ⟦4⟧
+1749|From ⟦1⟧: ⟦2⟧, so ⟦3⟧
+1750|Expand: ⟦1⟧
+1751|⟦1⟧, so ⟦2⟧ m
+#3.6 practice
+1752|isosceles triangle
+1753|An isosceles triangle has two sides of ⟦1⟧ cm and base angles of ⟦2⟧. Find the length of the base, to one decimal
+1754|The height cuts the base in half
+1755|Half of the base: ⟦1⟧
+1756|Base: ⟦1⟧
+1757|safe ladder
+1758|A ⟦1⟧ m ladder is safest at ⟦2⟧ with the ground. How far from the wall should its foot be, to two decimals?
+1759|The ladder is the hypotenuse
+1760|steepest ramp
+1761|A wheelchair ramp may rise at most ⟦1⟧ m for every ⟦2⟧ m along the ground. What is the greatest angle, to one decimal?
+1762|Use the inverse tangent
+#3.6 ws
+3421|In a right triangle: ⟦1⟧, ⟦2⟧, ⟦3⟧ (SOH-CAH-TOA). Find a side with a ratio; find an angle with an inverse ratio
+3422|Side: set up a ratio and solve
+3423|Angle: use ⟦1⟧
+3424|The three ratios
+3425|Sides and angles
+3426|For a side, set up a ratio and solve; for an angle, use an inverse ratio (⟦1⟧, etc.)
+3427|Elevation/depression
+3428|Angles up or down from the horizontal build the triangle in real problems
+3429|Find the opposite
+3430|Hypotenuse ⟦1⟧, angle ⟦2⟧. Find the opposite side
+3431|Opposite ⟦1⟧ to a ⟦2⟧ angle. Find the hypotenuse
+3432|Opposite ⟦1⟧, adjacent ⟦2⟧. Find the angle
+3433|From ⟦1⟧ m away, the elevation to a building top is ⟦2⟧. Find the height
+3434|Find the adjacent
+3435|A ⟦1⟧-m ramp makes ⟦2⟧ with the ground. Horizontal reach?
+3436|Opposite side
+3437|Find angle 2
+3438|Height 2
+3439|From ⟦1⟧ m, elevation ⟦2⟧ to a tower top. Height?
+3440|Adjacent 2
+3441|Hypotenuse ⟦1⟧, angle ⟦2⟧. Find the adjacent side
+3442|From ⟦1⟧ m, elevation ⟦2⟧ to a roof — find its height
+3443|A ⟦1⟧-m ramp at ⟦2⟧ — find the horizontal reach
+3444|Two boats
+3445|From the top of an ⟦1⟧ m lighthouse, the angles of depression to two boats in the same direction are ⟦2⟧ and ⟦3⟧. How far apart are the boats?
+3446|Each angle of depression equals the angle of elevation at the boat, because the two horizontal lines are parallel
+3447|Near boat: ⟦1⟧, so ⟦2⟧ m
+3448|Far boat: ⟦1⟧, so ⟦2⟧ m
+3449|Distance: ⟦1⟧ m
+3450|the smaller angle belongs to the boat that is farther away
+3451|A roof
+3452|A roof is symmetric. The house is ⟦1⟧ m wide, and each side of the roof makes an angle of ⟦2⟧ with the horizontal. Find the height of the roof and the length of each sloping side. The house is ⟦3⟧ m long. Find the area of the whole roof
+3453|The height cuts the width in half: ⟦1⟧ m
+3454|Height: ⟦1⟧, so ⟦2⟧ m
+3455|Slope: ⟦1⟧, so ⟦2⟧ m
+3456|Area: two rectangles of ⟦1⟧ m by ⟦2⟧ m: ⟦3⟧ m⟦4⟧
+3457|⟦1⟧ m; ⟦2⟧ m; about ⟦3⟧ m⟦4⟧
+3458|A kite string is ⟦1⟧ m long and makes an angle of ⟦2⟧ with the ground. The hand is ⟦3⟧ m above the ground. How high is the kite?
+3459|The base of a rectangle is ⟦1⟧ cm. A diagonal makes an angle of ⟦2⟧ with the base. Find the diagonal and the area
+3460|A road sign says ⟦1⟧. How much does a car rise when it drives ⟦2⟧ m up the hill? What is the slope as a percent?
+3461|From ⟦1⟧ m away, the angles of elevation to the bottom and the top of a sign on a building are ⟦2⟧ and ⟦3⟧. How tall is the sign?
+3462|A student finds ⟦1⟧ for a leg of a right triangle with hypotenuse ⟦2⟧. How do you know at once that this is wrong?
+3463|a leg is always shorter than the hypotenuse; the ⟦1⟧ angle must not be used as ⟦2⟧
+#3.6 asg
+4150|State the three primary trigonometric ratios (SOH-CAH-TOA)
+4151|Which side is the hypotenuse?
+4152|Find the hypotenuse of a right triangle with legs ⟦1⟧ and ⟦2⟧
+4153|State how to find an unknown angle from two known sides
+4154|Find the opposite side using ⟦1⟧
+4155|A ⟦1⟧-ft ladder rests with its base ⟦2⟧ ft from a wall — find the angle it makes with the ground
+4156|A tree casts a ⟦1⟧-m shadow at a ⟦2⟧ angle of elevation — find the tree's height
+4157|Explain the difference between an angle of elevation and an angle of depression
+4158|Explain why the sine of an angle equals the cosine of its complement
+4159|Explain how to decide which trigonometric ratio to use for a given problem
+4160|A drone flies above a point ⟦1⟧ on level ground. From two points on opposite sides of ⟦2⟧, the angles of elevation are ⟦3⟧ and ⟦4⟧. The nearer point is ⟦5⟧ m from ⟦6⟧. Find the height of the drone and the distance between the two points
+4161|A drone above level ground
+4162|A wheelchair ramp must climb ⟦1⟧ m and may rise at most ⟦2⟧ m for every ⟦3⟧ m along the ground. Find the shortest ground length, the ramp length and the angle. The space in front of the building is only ⟦4⟧ m long. Draw a design with a turn that fits, and give all of its lengths
+4163|A ramp (not to scale)
+#3.6 bank
+6025|A tree casts a shadow of ⟦1⟧ m when the sun is ⟦2⟧ above the horizon. How tall is the tree, to the nearest metre?
+6026|Find ⟦1⟧ in the triangle, to one decimal
+6027|A right triangle has legs ⟦1⟧ and ⟦2⟧. What is its smallest angle, to one decimal?
+6028|A plane climbs at ⟦1⟧. How high is it after ⟦2⟧ m measured along the ground, to the nearest metre?
+6029|Find the angle ⟦1⟧, to one decimal
+6030|Which equation finds the distance ⟦1⟧ from a boat to a ⟦2⟧ m cliff with an angle of depression of ⟦3⟧?
+6031|A person whose eyes are ⟦1⟧ m above the ground sees the top of a tree ⟦2⟧ m away at an angle of ⟦3⟧. How tall is the tree, to one decimal?
+6032|The sides of an isosceles triangle are ⟦1⟧, ⟦2⟧ and ⟦3⟧. What is each base angle, to one decimal?
+6033|If an angle doubles, its sine doubles
+6034|A guy wire of ⟦1⟧ m makes an angle of ⟦2⟧ with the ground. How far from the pole is it fixed, to one decimal?
+6035|In a right triangle ⟦1⟧. What is ⟦2⟧, to three decimals?
+6036|The adjacent side is ⟦1⟧, so ⟦2⟧
+6037|A box is ⟦1⟧ cm long and ⟦2⟧ cm wide, with a height of ⟦3⟧ cm. What angle does its longest inside diagonal make with the base, to the nearest degree?
+6038|The base diagonal is ⟦1⟧, and ⟦2⟧
+6039|A slide is ⟦1⟧ m high and ⟦2⟧ m long. Which calculation gives its angle with the ground?
+6040|The height is opposite the angle, and the slide is the hypotenuse
+6041|Two buildings are ⟦1⟧ m apart. From the roof of the lower one, the top of the other is at an elevation of ⟦2⟧. The lower one is ⟦3⟧ m high. How high is the other, to the nearest metre?
+6042|A right triangle has a hypotenuse of ⟦1⟧ and an angle of ⟦2⟧. What is its area, to one decimal?
+6043|The legs are ⟦1⟧ and ⟦2⟧: ⟦3⟧
+6044|A ramp rises ⟦1⟧ m at ⟦2⟧. How long is the ramp, to one decimal?
+6045|Triangle ⟦1⟧ has a right angle at ⟦2⟧. Which statements are true?
+6046|The side opposite ⟦1⟧ is adjacent to ⟦2⟧. ⟦3⟧ only when both angles are ⟦4⟧
+6047|⟦1⟧ always
+6048|A regular pentagon has side ⟦1⟧ cm. The distance from its centre to a side is ⟦2⟧. What is its area, to the nearest cm⟦3⟧?
+6049|A ⟦1⟧ ft ladder is moved from ⟦2⟧ to ⟦3⟧ with the ground. How many feet lower does the top reach, to one decimal?
+6050|A tower is seen at ⟦1⟧ from one point and at ⟦2⟧ from a point ⟦3⟧ m farther away. How far from the tower is the nearer point, to the nearest metre?
+6051|The distance equals the height ⟦1⟧, and ⟦2⟧ gives ⟦3⟧
+6052|The primary trig ratios are:
+6053|sine
+6054|cosine
+6055|tangent
+6056|secant
+6057|To find an unknown angle from two sides use:
+6058|a protractor only
+6059|Opposite side: ⟦1⟧ (2 dp):
+6060|In SOH-CAH-TOA, ⟦1⟧
+6061|opp/hyp
+6062|adj/hyp
+6063|opp/adj
+6064|hyp/opp
+6065|To find a side you multiply by:
+6066|a sine
+6067|a cosine
+6068|a tangent
+6069|an inverse ratio
+6070|The hypotenuse is opposite the right angle
+6071|⟦1⟧ (2 dp)
+6072|A ⟦1⟧-⟦2⟧-⟦3⟧ triangle has hypotenuse:
+6073|⟦1⟧ ___ degrees (2 dp)
+6074|In a right triangle:
+6075|the hypotenuse is longest
+6076|opposite the right angle
+6077|all sides equal
+6078|The angle of elevation with opposite ⟦1⟧, using ⟦2⟧, adjacent ⟦3⟧... simpler: ⟦4⟧ (2 dp):
+6079|Hypotenuse of a ⟦1⟧-⟦2⟧-⟦3⟧ right triangle
+6080|A ⟦1⟧-⟦2⟧-⟦3⟧ triangle's shortest side is opposite the:
+6081|⟦1⟧ angle
+6082|A ⟦1⟧-⟦2⟧-⟦3⟧ triangle is a right triangle
+6083|A ramp rises with ⟦1⟧ over ⟦2⟧ m: height (2 dp):
+6084|A ⟦1⟧-⟦2⟧-⟦3⟧ triangle: the hypotenuse is:
+6085|Angle: ⟦1⟧ (2 dp):
+6086|In a ⟦1⟧-⟦2⟧-⟦3⟧ triangle, the hypotenuse is ___
+6087|adj/opp
+6088|hyp/adj
+6089|Missing leg if hypotenuse ⟦1⟧, one leg ⟦2⟧
+6090|⟦1⟧ ___ (2 dp)
+6091|⟦1⟧ opposite over hypotenuse
+6092|⟦1⟧ ___/hyp (opp/adj)
+6093|Adjacent side: ⟦1⟧ (2 dp):
+6094|⟦1⟧ in degrees (2 dp)
+6095|Hypotenuse of a right triangle with legs ⟦1⟧ and ⟦2⟧
+6096|Hypotenuse: ⟦1⟧ (2 dp):
+6097|A ladder ⟦1⟧ ft, base ⟦2⟧ ft from wall. Angle with ground ⟦3⟧ (2 dp):
+6098|The hypotenuse is:
+6099|the shortest side
+6100|next to the right angle
+6101|always vertical
+6102|By Pythagoras, ⟦1⟧
+6103|⟦1⟧ means:
+6104|opp ⟦1⟧, adj ⟦2⟧
+6105|angle ⟦1⟧
+6106|use inverse tangent
+6107|hyp ⟦1⟧
+6108|⟦1⟧ adjacent over opposite
+6109|It is opposite over adjacent
+#3.7 title
+1763|The Sine Law & the Cosine Law
+#3.7 lesson
+1764|🔺 The Sine Law &amp; the Cosine Law
+1765|<strong>Overview.</strong> Not every triangle has a right angle. The <strong>sine law</strong> and <strong>cosine law</strong> solve <em>oblique</em> triangles that arise in surveying and navigation, and they work with obtuse angles too
+1766|The Two Laws
+1767|<strong>Sine law:</strong> ⟦1⟧ — use it with a matched side–angle pair. <strong>Cosine law:</strong> ⟦2⟧ — use it with two sides and the included angle (SAS) or all three sides (SSS)
+1768|Side ⟦1⟧ is opposite angle ⟦2⟧, side ⟦3⟧ is opposite ⟦4⟧ and side ⟦5⟧ is opposite ⟦6⟧
+1769|Obtuse Angles
+1770|For an obtuse angle, the cosine is <strong>negative</strong> (e.g. ⟦1⟧) while the sine stays positive (⟦2⟧). The cosine law handles obtuse triangles directly
+1771|The same two sides: with an obtuse angle between them, the third side is longer
+1772|Choose what is known. Which law fits, and why?
+1773|Move the angle past ⟦1⟧. What happens to the correction term ⟦2⟧?
+1774|Sine law, find a side
+1775|In a triangle, ⟦1⟧, ⟦2⟧, and ⟦3⟧. Find ⟦4⟧
+1776|The pair ⟦1⟧ and ⟦2⟧ is complete
+1777|<strong>Sine law:</strong> ⟦1⟧
+1778|Sine law, find an angle
+1779|⟦1⟧, ⟦2⟧, and ⟦3⟧. Find ⟦4⟧
+1780|Two sides and an angle opposite one of them
+1781|<strong>Sine law:</strong> ⟦1⟧, so ⟦2⟧
+1782|Cosine law, find a side
+1783|⟦1⟧, ⟦2⟧, and the included angle ⟦3⟧. Find ⟦4⟧
+1784|Two sides and the angle between them
+1785|<strong>Cosine law:</strong> ⟦1⟧
+1786|<strong>Root:</strong> ⟦1⟧
+1787|Cosine law, find an angle
+1788|A triangle has sides ⟦1⟧. Find the largest angle (opposite the side ⟦2⟧)
+1789|Three sides are known
+1790|a right angle — the ⟦1⟧ triangle is right-angled
+1791|An obtuse triangle
+1792|The obtuse angle is between the two known sides
+1793|about ⟦1⟧ (the negative cosine made the side longer)
+1794|⟦1⟧, ⟦2⟧, ⟦3⟧ — find ⟦4⟧
+1795|⟦1⟧, ⟦2⟧, included ⟦3⟧ — find ⟦4⟧
+1796|Sides ⟦1⟧ — find the largest angle (opposite ⟦2⟧)
+1797|Two roads leave a town at a ⟦1⟧ angle. After driving ⟦2⟧ km and ⟦3⟧ km, how far apart are the cars?
+1798|Using the sine law without a matched side–angle pair
+1799|Dropping the negative sign of an obtuse angle's cosine
+1800|Forgetting the ⟦1⟧ term in the cosine law
+1801|Leaving the calculator in radian mode
+1802|When do I use each law?
+1803|Sine law for a matched side–angle pair; cosine law for SAS or SSS
+1804|What is special about an obtuse angle?
+1805|Its cosine is negative, which lengthens the opposite side in the cosine law
+1806|How do I find an angle from three sides?
+1807|Rearrange the cosine law and take the inverse cosine
+#3.7 lesson·svg
+1808|turn
+1809|end
+#3.7 lesson
+1810|A river you cannot cross
+1811|Two points ⟦1⟧ and ⟦2⟧ are ⟦3⟧ m apart on one bank of a river. A tree ⟦4⟧ is on the other bank. ⟦5⟧ and ⟦6⟧. Find ⟦7⟧ and then the width of the river
+1812|Third angle: ⟦1⟧. The pair ⟦2⟧ and ⟦3⟧ is complete
+1813|Unknown first: ⟦1⟧
+1814|⟦1⟧ m, which is ⟦2⟧
+1815|The width is the height from ⟦1⟧ to the line ⟦2⟧, in a right triangle with hypotenuse ⟦3⟧
+1816|⟦1⟧ m; width ⟦2⟧ m
+1817|A ship changes course
+1818|A ship sails ⟦1⟧ km, turns, and sails ⟦2⟧ km. The angle between the two paths is ⟦3⟧. How far is it from its start? At what angle to its first path would it have had to sail to go straight there?
+1819|Two sides and the angle between them: use the cosine law
+1820|Now use the sine law for the angle ⟦1⟧ at the start, opposite ⟦2⟧ km: ⟦3⟧
+1821|about ⟦1⟧ km, at ⟦2⟧ to the first path
+#3.7 practice
+1822|side by the sine law
+1823|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. Find ⟦5⟧, to one decimal
+1824|Find angle C first
+1825|obtuse angle
+1826|A triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. Find its largest angle, to the nearest degree
+1827|The largest angle is opposite 16
+1828|hands of a clock
+1829|The hands of a clock are ⟦1⟧ cm and ⟦2⟧ cm long. How far apart are their tips at ⟦3⟧ o'clock, to one decimal?
+1830|At 5 o'clock the angle is 5 × 30°
+1831|Angle: ⟦1⟧
+#3.7 ws
+3464|Sine law ⟦1⟧ (matched side–angle pair); cosine law ⟦2⟧ (SAS or SSS). An obtuse angle has a negative cosine
+3465|Sine law: matched pair
+3466|Cosine law: SAS or SSS
+3467|Obtuse angle ⟦1⟧ negative cosine
+3468|Two laws
+3469|Sine law ⟦1⟧ (matched pair); cosine law ⟦2⟧ (SAS or SSS)
+3470|Obtuse angles
+3471|An obtuse angle has a negative cosine, which lengthens the opposite side in the cosine law
+3472|Choose the law
+3473|Use the sine law with a side and its opposite angle; otherwise start with the cosine law
+3474|Sine law, side
+3475|⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧
+3476|Sine law, angle
+3477|Cosine law, side
+3478|⟦1⟧, ⟦2⟧, included ⟦3⟧. Find ⟦4⟧
+3479|Cosine law, angle
+3480|Sides ⟦1⟧. Find the largest angle (opposite ⟦2⟧)
+3481|Obtuse triangle
+3482|Sine law, side 2
+3483|Cosine law, side 2
+3484|Largest angle
+3485|Two roads
+3486|Two roads leave a town at ⟦1⟧; cars go ⟦2⟧ km and ⟦3⟧ km. Distance apart?
+#3.7 ws·svg
+3487|town
+#3.7 ws
+3488|Sides ⟦1⟧ — find the smallest angle (opposite ⟦2⟧)
+3489|When do you use the cosine law?
+3490|What is special about an obtuse angle's cosine?
+3491|Sides ⟦1⟧ — find the largest angle
+3492|A surveyor sees points ⟦1⟧ (⟦2⟧ m) and ⟦3⟧ (⟦4⟧ m) with ⟦5⟧. Find ⟦6⟧
+3493|with SAS (two sides + included angle) or SSS (three sides)
+3494|it is negative
+3495|⟦1⟧ (opposite ⟦2⟧)
+3496|A tower on a hill
+3497|From point ⟦1⟧ the angle of elevation to the top ⟦2⟧ of a mountain is ⟦3⟧. From ⟦4⟧, ⟦5⟧ m closer on level ground, it is ⟦6⟧. Use the sine law to find ⟦7⟧, then find the height of the mountain above the ground
+3498|In ⟦1⟧ the angle at ⟦2⟧ is ⟦3⟧, and the angle at ⟦4⟧ is ⟦5⟧
+3499|In the right triangle at ⟦1⟧: ⟦2⟧ m
+3500|from ⟦1⟧ the distance is ⟦2⟧ m, and ⟦3⟧
+3501|⟦1⟧ m; height ⟦2⟧ m
+3502|A triangular lot
+3503|Two sides of a lot are ⟦1⟧ m and ⟦2⟧ m, and the angle between them is ⟦3⟧. Find the length of the third side, the fence needed for the whole lot, and its area
+3504|Fence: ⟦1⟧ m
+3505|Height on the ⟦1⟧ m side: ⟦2⟧ m. Area: ⟦3⟧ m⟦4⟧
+3506|the angle is less than ⟦1⟧, so ⟦2⟧ must be less than ⟦3⟧ m
+3507|⟦1⟧ m; ⟦2⟧ m of fence; about ⟦3⟧ m⟦4⟧
+3508|Solve the triangle: find all of its angles, to one decimal
+3509|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. Find ⟦5⟧ and ⟦6⟧, to the nearest degree
+3510|Two planes leave an airport at the same time. The angle between their paths is ⟦1⟧. After a while they are ⟦2⟧ km and ⟦3⟧ km away. How far apart are they?
+3511|From two stations ⟦1⟧ m apart, the angles to a fire are ⟦2⟧ and ⟦3⟧. How far is the fire from the station with the ⟦4⟧ angle?
+3512|third angle ⟦1⟧; ⟦2⟧ m
+3513|A student uses the sine law on a triangle with sides ⟦1⟧, ⟦2⟧ and ⟦3⟧ and no angle. Explain why it fails, and name the right first step
+3514|no complete pair; use the cosine law to find one angle first
+#3.7 asg
+4164|State the sine law
+4165|State the cosine law
+4166|Which law is used given two sides and the included angle?
+4167|State the sum of the interior angles of a triangle
+4168|In a triangle, ⟦1⟧, ⟦2⟧, ⟦3⟧ — find side ⟦4⟧
+4169|In a triangle, ⟦1⟧, ⟦2⟧, and the included angle ⟦3⟧ — find side ⟦4⟧
+4170|A triangular lot has sides ⟦1⟧, ⟦2⟧, and ⟦3⟧ — find its largest angle
+4171|Explain how the cosine law generalizes the Pythagorean theorem
+4172|Explain how to choose between the sine law and the cosine law for a given triangle
+4173|Explain why the sine law can sometimes give two possible angles (the ambiguous case)
+4174|A hiker walks ⟦1⟧ m from ⟦2⟧ to ⟦3⟧, turns, and walks ⟦4⟧ m to ⟦5⟧. The angle at ⟦6⟧ is ⟦7⟧. Find the straight distance ⟦8⟧ and the angle at ⟦9⟧. Then explain how you would find the angle at ⟦10⟧ in two ways
+4175|A hike
+4176|A solar panel is held up by a brace. The panel makes an angle of ⟦1⟧ with the roof and the brace makes an angle of ⟦2⟧. The brace is ⟦3⟧ dm long. Find the length of the panel from the hinge to the brace, and the distance between the two feet on the roof. Which law did you use, and why does the other law not work first?
+4177|A solar panel seen from the side
+#3.7 asg·svg
+4178|roof
+4179|panel
+#3.7 bank
+6110|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. What is ⟦5⟧, to one decimal?
+6111|Find ⟦1⟧, to one decimal
+6112|A triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. What is its largest angle, to the nearest degree?
+6113|A triangle has sides ⟦1⟧, ⟦2⟧ and ⟦3⟧. What kind of triangle is it?
+6114|equilateral
+6115|right
+6116|obtuse
+6117|acute
+6118|Find angle ⟦1⟧, to the nearest degree
+6119|A triangle has two sides of ⟦1⟧ cm with an angle of ⟦2⟧ between them. What is the third side, to one decimal?
+6120|Two ropes from the top of a pole reach the ground on opposite sides, ⟦1⟧ m apart. Their angles with the ground are ⟦2⟧ and ⟦3⟧. How long is the rope with the ⟦4⟧ angle, to one decimal?
+6121|The third angle is ⟦1⟧, and this rope is opposite ⟦2⟧: ⟦3⟧
+6122|The cosine law gives a shorter third side when the angle between the two sides is made larger
+6123|A larger angle has a smaller cosine, so less is subtracted and the side is longer
+6124|What is the area of the triangle, to one decimal?
+6125|The height on the ⟦1⟧ side is ⟦2⟧: ⟦3⟧
+6126|You know ⟦1⟧, ⟦2⟧ and ⟦3⟧. What is the first step?
+6127|The angle is between the known sides, so no pair is complete yet
+6128|Find ⟦1⟧ with ⟦2⟧
+6129|Find ⟦1⟧ with the cosine law
+6130|Find ⟦1⟧ with the Pythagorean theorem
+6131|Find ⟦1⟧ with the sine law
+6132|Two boats leave a dock at an angle of ⟦1⟧ to each other. One goes ⟦2⟧ m and the other ⟦3⟧ m. How far apart are they, to the nearest metre?
+6133|The sides of a triangle are ⟦1⟧, ⟦2⟧ and ⟦3⟧. What is the angle opposite ⟦4⟧, to the nearest degree?
+6134|A triangle has angles ⟦1⟧ and ⟦2⟧. The side opposite ⟦3⟧ is ⟦4⟧. What is the side opposite ⟦5⟧, to one decimal?
+6135|For which triangles must the cosine law be used first?
+6136|The last two have a complete pair ⟦1⟧ and ⟦2⟧, so the sine law works
+6137|In ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. The sine law gives ⟦5⟧. What is the other possible value of ⟦6⟧, to one decimal?
+6138|⟦1⟧, because both angles have the same sine
+6139|A parallelogram has sides ⟦1⟧ cm and ⟦2⟧ cm and an angle of ⟦3⟧. What is its shorter diagonal, in cm?
+6140|In a triangle ⟦1⟧, ⟦2⟧ and ⟦3⟧. What is ⟦4⟧, to one decimal?
+6141|The cosine law gives ⟦1⟧. What does this tell you?
+6142|The cosine of an angle between ⟦1⟧ and ⟦2⟧ is negative
+6143|There is a mistake
+6144|⟦1⟧ is a right angle
+6145|⟦1⟧ is obtuse
+6146|⟦1⟧ is acute
+6147|An equilateral triangle and a triangle with sides ⟦1⟧, ⟦2⟧ and an angle of ⟦3⟧ between them both start with sides of ⟦4⟧. How much longer is the third side of the second triangle, to one decimal?
+6148|Cosine law (angles): ⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ (2 dp):
+6149|The cosine law can find:
+6150|a third side (SAS)
+6151|an angle (SSS)
+6152|⟦1⟧ from ⟦2⟧
+6153|an area directly
+6154|Which law finds a side from two sides and the included angle?
+6155|cosine law
+6156|sine law
+6157|Pythagoras only
+6158|The cosine law: ⟦1⟧ ___
+6159|Which law finds a side from an angle and its opposite side plus another angle?
+6160|Pythagoras
+6161|The cosine law is used when you know:
+6162|two sides and the angle between
+6163|three angles
+6164|one side only
+6165|Sine law: ⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ (2 dp):
+6166|The sine law relates sides to the sines of opposite angles
+6167|The sine law only works in right triangles
+6168|It works in any triangle
+6169|The sine law says:
+6170|Triangle angles sum to ⟦1⟧
+6171|Sine law: ⟦1⟧ for ⟦2⟧, ⟦3⟧, ⟦4⟧ is ___ (2 dp)
+6172|The angles of any triangle sum to:
+6173|If two angles are ⟦1⟧ and ⟦2⟧, the third is ___ degrees
+6174|Triangle area ⟦1⟧: ⟦2⟧, ⟦3⟧, ⟦4⟧ (2 dp):
+6175|For ⟦1⟧, ⟦2⟧, ⟦3⟧, angle ⟦4⟧
+6176|The sine law is used with:
+6177|an angle and its opposite side
+6178|the right angle only
+6179|no angles
+6180|two right angles
+6181|Use the sine law when you know:
+6182|a side & its opposite angle
+6183|For ⟦1⟧, ⟦2⟧, ⟦3⟧, side ⟦4⟧
+6184|Cosine law: ⟦1⟧ for ⟦2⟧, ⟦3⟧, ⟦4⟧ is ___ (2 dp)
+6185|If a triangle has a right angle, the cosine law reduces to:
+6186|the sine law
+6187|Cosine law: ⟦1⟧ for ⟦2⟧, ⟦3⟧, ⟦4⟧ (2 dp)
+6188|These laws work in:
+6189|any triangle
+6190|right triangles only
+6191|circles
+6192|Cosine law: ⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ (2 dp):
+6193|Sine law: ⟦1⟧ (2 dp)
+6194|For ⟦1⟧, ⟦2⟧, ⟦3⟧ (sine law):
+6195|third angle ⟦1⟧
+6196|Triangle angles add to ___ degrees
+6197|Use the cosine law when you know:
+6198|two sides & included angle
+6199|Cosine law: angle ⟦1⟧ for ⟦2⟧, ⟦3⟧, ⟦4⟧ in degrees (2 dp)
+6200|Cosine law (angle): ⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ (2 dp):
+6201|Triangle area ⟦1⟧ (2 dp)
+6202|These laws apply to:
+6203|acute triangles
+6204|obtuse triangles
+6205|only right triangles
+6206|Sine law (angle): ⟦1⟧, ⟦2⟧, ⟦3⟧. Find ⟦4⟧ (2 dp):
+6207|The cosine law says:
+6208|The cosine law generalizes the Pythagorean theorem

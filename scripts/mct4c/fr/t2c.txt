@@ -1,0 +1,531 @@
+1032|Le théorème du facteur
+1033|étape
+1034|quoi faire
+1035|écris les facteurs ± de la constante
+1036|essaie-les jusqu'à P(a) = 0
+1037|divise par x − a
+1038|factorise le second degré qui reste
+1039|🔑 Le théorème du facteur
+1040|<strong>Aperçu.</strong> Le <strong>théorème du facteur</strong> est le cas particulier du théorème du reste où le reste est nul : {1} est un facteur de {2} exactement quand {3}. Essaie les diviseurs du terme constant pour trouver un premier facteur, puis divise pour factoriser complètement
+1041|Le théorème et la recherche
+1042|{1} est un facteur {2}. Les zéros entiers possibles sont les facteurs du terme constant ({3}). Trouves-en un, divise, puis factorise le polynôme du second degré qui reste
+1043|Trois abscisses à l'origine, trois facteurs : {2} signifie que {3}, {4} et {5} sont des facteurs
+1044|Les quatre étapes pour factoriser un polynôme cubique
+1045|Essaie des candidats jusqu'à ce que l'un donne {1}. Observe ensuite le polynôme du second degré qui reste
+1046|Vérifier un facteur
+1047|Est-ce que {1} est un facteur de {2}?
+1048|Le graphique rencontre l'axe en {1}, donc {2} est un facteur
+1049|oui, {1} est un facteur
+1050|Factoriser complètement
+1051|Factorise complètement {1}
+1052|Le facteur {1} apparaît deux fois, et le graphique touche l'axe à cet endroit
+1053|<strong>Divise par {1} :</strong> quotient {2}
+1054|<strong>Factorise le second degré :</strong> {1}
+1055|Trouver le premier zéro, puis factoriser
+1057|Les trois zéros de la réponse finale
+1058|<strong>Essaie {1} :</strong> {2} — facteur {3}
+1059|<strong>Divise :</strong> quotient {1}
+1060|Dresser la liste des candidats et les essayer
+1061|Parmi les huit candidats, seuls {1}, {2} et {3} sont des zéros
+1062|<strong>Candidats :</strong> {1}. Essaie {2} : {3} — facteur {4}
+1063|Un polynôme du 4e degré
+1064|Seulement deux zéros : {1} ne vaut jamais {2}
+1065|<strong>Différence de carrés :</strong> {1}
+1066|<strong>Factorise encore :</strong> {1} (le dernier est irréductible dans les réels)
+1067|{1}. <em>Réponse : oui.</em>
+1068|{1} fonctionne; quotient {2}. <em>Réponse : {3}.</em>
+1069|Factorise {1} sachant que {2} est un zéro
+1070|Divise par {1} : quotient {2}. <em>Réponse : {3}.</em>
+1071|Conclure que {1} est un facteur quand {2}
+1072|N'essayer que les candidats positifs — essaie aussi les négatifs
+1073|S'arrêter après un facteur au lieu de factoriser complètement
+1074|Essayer de factoriser {1} dans les réels (c'est impossible)
+1075|Quand {1} est-il un facteur?
+1076|Quand {1}
+1077|D'où viennent les zéros candidats?
+1078|Des facteurs du terme constant
+1079|Que faire après avoir trouvé un facteur?
+1080|Divise par ce facteur et factorise le polynôme du second degré qui reste
+1081|Un polynôme du 4e degré avec quatre facteurs
+1083|Candidats : {1} Essaie {2} : {3}, donc {4} est un facteur
+1084|Divise : la ligne du bas est {1}, il reste {2}
+1085|Essaie {1} dans le polynôme cubique : {2}, donc {3} est un facteur
+1086|Divise encore : {1}, il reste {2}
+1087|Vérifie la constante : {1}
+1088|Trouver le coefficient, puis la boîte
+1089|Une boîte a le volume {1}, et un de ses côtés est {2}. Trouve {3}, les deux autres côtés et le volume en {4}
+1090|{1} est un facteur, donc {2} : {3}
+1091|Alors {1} et {2}
+1092|Divise {1} par {2} : la ligne est {3}, donc le quotient est {4}
+1093|En {1}, les côtés sont {2}, {3} et {4}, donc {5}. Vérifie : {6}
+1094|{1}; côtés {2} et {3}; {4}
+1095|{1} est un facteur de {2}. Que vaut {3}?
+1096|Pose P(4) égal à 0
+1097|compter les zéros
+1098|Combien des candidats {1} sont des zéros de {2}?
+1099|Trouve un zéro, divise, puis factorise
+1100|{1} et le quotient est {2}
+1101|Zéros : {1}, {2} et {3}
+1102|un facteur avec un coefficient
+1103|Lequel est un facteur de {1}?
+1104|Essaie le zéro de chaque facteur
+1105|Donc {1} est un facteur. Les autres ne donnent pas {2}
+2880|{1} est un facteur de {2} exactement quand {3}. Essaie les facteurs du terme constant pour trouver un premier zéro, divise, puis factorise le polynôme du second degré qui reste
+2881|{1} est un facteur {2}
+2882|Les zéros candidats sont les facteurs du terme constant
+2883|Divise, puis factorise complètement
+2884|Un reste nul signifie un facteur
+2885|{1} est un facteur de {2} exactement quand {3} — le théorème du facteur est le théorème du reste avec un reste nul
+2886|Trouver un premier facteur
+2887|Essaie les facteurs du terme constant comme zéros candidats; une valeur qui donne {1} fournit un facteur par lequel diviser
+2888|Factoriser complètement
+2889|Après avoir divisé par un facteur, factorise le quotient qui reste — souvent du second degré — pour terminer
+2890|Trouver un zéro, factoriser
+2891|Candidats
+2892|4e degré
+2893|Un autre polynôme cubique
+2894|Facteur répété
+2895|Coefficient dominant autre que 1
+2896|Factorise {1} (sachant que {2} est un zéro)
+2897|Un coefficient dominant de 3
+2898|Divise avec {1} : la ligne est {2}, donc le quotient est {3}
+2899|Factorise le second degré : {1}
+2900|Donc les facteurs sont {1}
+2901|Deux facteurs connus
+2902|{1} et {2} sont des facteurs de {3}. Trouve {4} et {5}, ainsi que le troisième facteur
+2903|Additionne : {1}, donc {2} et {3}
+2904|Le produit des constantes est {1} : {2}, donc {3} et le troisième facteur est {4}
+2905|{1}, {2}; troisième facteur {3}
+2906|Est-ce que {1} est un facteur de {2}? De {3}? Explique sans diviser
+2907|oui, {1}; non, {2}
+2908|Utilise le graphique pour factoriser {1}, puis vérifie ta réponse en développant
+2909|Une boîte a le volume {1} et la hauteur {2}. Trouve les deux autres côtés et le volume en {3}
+3915|Énonce le théorème du facteur
+3916|Donne la liste des zéros entiers candidats d'un polynôme dont le terme constant est 6
+3917|Trouve {1} pour que {2} soit un facteur de {3}
+3918|Explique comment le théorème du facteur découle du théorème du reste
+3919|Explique pourquoi les zéros rationnels candidats viennent des facteurs du terme constant
+3920|Explique pourquoi certains polynômes du 4e degré gardent un facteur du second degré irréductible dans les réels
+3921|Un bac de rangement a le volume {1} et un de ses côtés est {2}. (a) Prouve à l'aide du théorème du facteur que {3} est un facteur. (b) Trouve les deux autres côtés. (c) Pour quelles valeurs de {4} les trois côtés ont-ils un sens? (d) Trouve les côtés et le volume en {5} et vérifie avec le polynôme de départ
+3922|Un bac de rangement
+3923|Le graphique montre {1}. (a) Lis les zéros et écris la forme factorisée. (b) Confirme un facteur par la division synthétique. (c) Trouve {2} pour que {3} soit un facteur de {4}. (d) Explique l'effet de l'ajout d'une constante sur le graphique et sur les facteurs
+3924|Zéros et facteurs
+4908|{1}, et le quotient est {2}
+4909|Le graphique montre {1} avec deux zéros marqués. Le troisième facteur est {2}. Que vaut {3}?
+4910|Le troisième zéro est {1} : {2} a la constante {3}
+4911|Quels nombres sont des zéros entiers possibles de {1} d'après le terme constant?
+4912|Un zéro entier doit diviser {1}, et {2} ne le divise pas
+4913|Si la somme des coefficients d'un polynôme est {1}, alors {2} est un facteur
+4914|Lequel factorise {1}?
+4915|{1}, et la multiplication redonne {2}
+4916|Quel est le plus petit zéro positif de {1}?
+4917|{1} et le quotient est {2}, donc les zéros sont {3}, {4} et {5}
+4918|{1} est un facteur de {2}. Quel est l'autre facteur (du second degré)?
+4919|La division montre que {1} est un zéro. Quelle est la somme des deux autres zéros?
+4920|{1} a les zéros {2} et {3}, de somme {4}
+4921|Combien de facteurs linéaires différents {1} a-t-il?
+4922|Lequel n'est pas un facteur de {1}?
+4923|La boîte a le volume {1}. Le troisième côté est {2}. Que vaut {3}?
+4924|Le produit des constantes est {1} : {2}
+4925|{1} est un facteur de {2} et {3}. Que vaut {4}?
+4926|Un polynôme cubique de coefficient dominant {1} a {2}, {3} et {4}. Quel est son troisième zéro?
+4927|{1} donne {2} et {3}, un zéro double
+4928|{1} a un facteur de la forme {2}, où {3} est un nombre réel
+4929|{1} vaut au moins {2}, donc jamais {3}
+4930|Le graphique montre {1}. Combien de fois le facteur {2} apparaît-il?
+4931|Le graphique touche l'axe en {1} : {2}
+4932|La division d'un polynôme cubique par {1} donne {2} avec le reste {3}. Quelle est la factorisation complète?
+4934|{1} a les zéros {2}, {3} et {4}
+4935|Est-ce que {1} est un facteur de {2}? (1/0)
+4936|Factorise {1} :
+4937|{1} est un facteur de {2}
+4938|Lesquels factorisent {1}?
+4940|Pour un polynôme dont le terme constant est 6, les zéros entiers candidats comprennent :
+4943|{1} ___{2} : le nombre manquant
+4944|Les zéros rationnels candidats viennent des facteurs du terme constant
+4945|Si {1}, un facteur est {2} ___{3}
+4946|Si {1}, alors {2} est un facteur
+4947|{1} est un facteur de {2} si et seulement si :
+4948|seulement si {1}
+4950|Vrai au sujet du théorème du facteur?
+4951|essayer les facteurs de la constante
+4952|{1} facteur
+4953|diviser, puis factoriser le reste
+4954|Si {1} est un facteur et {2}, alors {3}
+4955|La somme des trois zéros de {1} (1,2,3) est :
+4956|aucune information
+4957|Le zéro qui fait de {1} un facteur
+4958|Est-ce que {1} est un facteur de {2}? (1 = oui, 0 = non)
+4959|Si {1}, un facteur est :
+4960|{1} est-il un facteur de {2}? (oui/non)
+4961|Produit des zéros de {1} (0,1,{2})
+4962|seulement parfois
+4963|Lesquels ont {1} comme facteur?
+1106|Résoudre des équations polynomiales
+1107|mets tout d'un seul côté
+1108|mets en évidence les facteurs communs
+1109|factorise complètement
+1110|pose chaque facteur égal à 0
+1111|vérifie dans l'équation de départ
+1112|🎯 Résoudre des équations polynomiales
+1113|<strong>Aperçu.</strong> Pour résoudre une équation polynomiale, pose-la égale à zéro, factorise complètement (degré quatre ou moins) et applique la <strong>propriété du produit nul</strong> : un produit est nul seulement quand un de ses facteurs est nul. Chaque facteur donne une solution réelle, et un facteur répété donne une solution répétée
+1114|La stratégie
+1115|Mets tout d'un seul côté; mets en évidence un facteur commun; utilise le théorème du facteur pour trouver un premier zéro; factorise ce qui reste; puis lis les solutions. Cherche une équation du « second degré en {1} » cachée
+1116|Résoudre {1}, c'est trouver où le graphique rencontre l'axe des {2}
+1117|La démarche pour chaque équation de cette leçon
+1118|Change l'équation et compare les facteurs avec les points sur l'axe
+1119|2 (deux fois)
+1120|Solution répétée
+1121|La solution double est le point où le graphique ne fait que toucher l'axe
+1123|<strong>Produit nul :</strong> {1} (double) ou {2}
+1124|Trois solutions distinctes
+1125|Trois traversées, trois solutions
+1126|Second degré en {1}
+1127|Il n'y a que des puissances paires, donc les solutions viennent par paires {1}
+1128|<strong>Factorise comme un second degré :</strong> {1}
+1129|<strong>Résous chaque équation :</strong> {1} ou {2}
+1131|Une des solutions est une fraction, car un facteur est {1}
+1132|<strong>Regroupe :</strong> {1}
+1133|<strong>Factorise et résous :</strong> {1}
+1135|La solution {1} vient du facteur commun {2}
+1136|<strong>Facteur commun :</strong> {1}
+1137|Résous {1} par regroupement
+1138|Résoudre sans d'abord mettre tout d'un seul côté
+1139|Simplifier un facteur variable et perdre la solution {1}
+1140|Oublier le {1} en résolvant {2}
+1141|S'arrêter à un facteur du second degré au lieu de trouver toutes les solutions réelles
+1142|Qu'est-ce que la propriété du produit nul?
+1143|Un produit est nul seulement quand un de ses facteurs est nul
+1144|Comment voit-on un facteur répété?
+1145|Par une solution répétée (double, triple)
+1146|Qu'est-ce qu'une équation du « second degré en {1} »?
+1147|Une équation comme {1} qui se factorise comme une équation du second degré en {2}
+1149|Des termes dans les deux membres
+1150|Mets tout d'un seul côté : {1}
+1151|Essaie {1} : {2}, donc {3} est un facteur
+1152|Divise : la ligne est {1}, donc le quotient est {2}
+1153|Chaque facteur égal à {1} : {2}, {3} ou {4}
+1154|Vérifie {1} : à gauche {2}, à droite {3}
+1155|{1}, {2} ou {3}
+1156|Des solutions qui ne sont pas des entiers
+1157|Résous {1} exactement, puis à deux décimales
+1158|Candidats : {1}. {2}, donc {3} est un facteur
+1159|Ce polynôme du second degré ne se factorise pas avec des entiers. Utilise la formule : {1}
+1160|Valeurs décimales : {1} et {2}
+1161|Le graphique confirme une solution près de {1} et une autre près de {2}
+1162|second degré en x²
+1163|Pose u = x²
+1164|{1} n'a pas de solution réelle, et {2} donne {3}
+1165|compter les solutions
+1166|Combien de solutions réelles différentes {1} a-t-elle?
+1167|Regarde chaque facteur séparément
+1168|{1} ne vaut jamais {2}
+1169|{1} (deux fois) et {2} : deux solutions différentes
+1170|ne perds pas de solution
+1171|Quelles sont les solutions de {1}?
+1172|seulement {1}
+1173|Mets d'abord tout d'un seul côté
+1174|{1} (double) ou {2}
+2911|Pose l'équation égale à zéro, factorise complètement et utilise la propriété du produit nul : un produit est nul seulement quand un de ses facteurs l'est. Un facteur répété donne une solution répétée; cherche une équation du second degré en {1}
+2912|Mets tout d'un côté, puis factorise
+2913|La propriété du produit nul donne les solutions
+2914|Second degré en {1} et regroupement
+2915|Égaler à zéro, puis factoriser
+2916|Mets tout d'un seul côté, factorise complètement et applique la propriété du produit nul : un produit est {1} seulement quand un de ses facteurs l'est
+2917|Solutions répétées et cachées
+2918|Un facteur répété donne une solution répétée, tandis qu'une équation du second degré en {1} se résout par substitution
+2919|Solutions réelles seulement
+2920|Certains facteurs sont irréductibles dans les réels, donc une équation de degré {1} peut avoir moins de {2} solutions réelles
+2921|Trois solutions
+2924|Produit simple
+2925|Facteur au cube
+2926|Équation bicarrée
+2927|Regrouper et factoriser
+2928|double
+2929|Une équation du 4e degré
+2930|Essaie {1} : {2}, donc {3} est un facteur. La ligne est {4}
+2931|Le quotient est {1}. Essaie {2} : {3}. La ligne est {4}
+2932|Solutions : {1}, {2}, {3} et {4}
+2933|Où deux courbes se rencontrent-elles?
+2934|Trouve tous les points où {1} rencontre {2}
+2935|Pose l'égalité des hauteurs : {1}
+2936|Un membre égal à {1} : {2}
+2937|Le facteur commun, puis le second degré : {1}
+2938|Donc {1}, {2} ou {3}. Remplace chaque valeur dans {4} : {5}, {6} et {7}
+2939|Vérifie dans le polynôme cubique : {1} et {2}
+2940|Résous {1}. Combien y a-t-il de solutions réelles, et pourquoi?
+2941|{1}; seulement {2}, car le polynôme du second degré a le discriminant {3}
+2942|Trois nombres entiers consécutifs {1}, {2}, {3} ont pour produit {4}. Écris une équation sous forme standard et résous-la
+2943|Le graphique montre {1} et la droite {2}. Lis les solutions de {3}, puis confirme-les en factorisant
+2944|{1} : {2}, {3} (double)
+3925|Énonce la propriété du produit nul
+3926|Explique pourquoi poser l'équation égale à 0 est la première étape
+3927|Explique comment un facteur répété produit une solution répétée
+3928|Explique comment on résout par substitution une équation du 4e degré qui est du second degré en {1}
+3929|On voit les graphiques de {1} et de {2}. (a) Estime les coordonnées en {3} des points où ils se rencontrent. (b) Écris une seule équation avec {4} à droite et résous-la par regroupement. (c) Trouve les coordonnées exactes des points. (d) Pour quels {5} la courbe cubique est-elle au-dessus de la droite?
+3930|Une courbe cubique et une droite
+3931|Un élève résout {1} comme ci-dessous. (a) Quelle solution manque, et quelle étape l'a perdue? (b) Résous correctement l'équation. (c) Résous {2} et dis combien de solutions réelles elle a
+3932|Une solution perdue
+4964|Quelle est la plus grande solution de {1}?
+4966|Quelle est la plus petite solution positive de {1}?
+4967|L'équation dit que {1}, et la droite rencontre la courbe {2} fois
+4968|Quelle équation a les solutions {1}, {2} et {3}?
+4969|Quelle est la solution de {1} qui n'est pas un nombre entier?
+4970|Quelle est la plus petite solution de {1}?
+4971|Diviser les deux membres de {1} par {2} donne toutes les solutions
+4972|On perd {1}. Factorise plutôt : {2}
+4973|Deux solutions de {1} sont {2} et {3}. Quelle est la troisième?
+4974|{1} a la constante {2}
+4975|Quelle est la solution positive de {1}, à deux décimales?
+4977|{1}, et seul {2} est possible : {3}
+4978|Lesquels sont des solutions de {1}?
+4979|Le produit de trois nombres entiers consécutifs est {1}. Quel est le plus petit?
+4981|Les deux groupes contiennent {1}, donc le membre de gauche est {2}
+4983|Diviser par {1}
+4984|Prendre la racine cubique
+4985|Utiliser la formule quadratique
+4986|On voit les courbes {1} et {2}. Quel est le plus grand {3} où elles se rencontrent?
+4987|Quelle est la plus grande solution réelle de {1}?
+4988|{1} est une solution de {2}. Que vaut {3}?
+4989|Le tableau montre un polynôme. Combien de solutions de {1}, au moins, se trouvent entre {2} et {3}?
+4990|Le signe change entre {1} et {2}, puis encore entre {3} et {4}
+4991|La droite {1} rencontre la courbe du graphique exactement deux fois. Quel {2} est possible?
+4992|La droite doit toucher la courbe à un point tournant : {1} ou {2}
+4994|Somme des solutions de {1} (solutions 1,2,{2})
+4995|La plus grande solution de {1} (solutions {2})
+4996|{1} a les solutions {2} et {3} ___
+4998|Nombre de solutions réelles de {1}
+4999|Étapes pour résoudre une équation polynomiale :
+5000|mettre tout d'un côté
+5001|produit nul
+5002|deviner au hasard
+5003|Un produit est 0 quand au moins un facteur est 0
+5004|La solution double de {1}
+5005|{1} a les solutions {2}
+5006|{1} donne seulement {2}
+5007|Aussi {1}
+5008|Pour résoudre, pose d'abord l'équation égale à 0
+5009|La propriété du produit nul : un produit est 0 quand :
+5010|un facteur est 0
+5011|tous les facteurs sont 0
+5012|la somme est 0
+5014|{1} est du second degré en {2}
+5015|Solution positive de {1}
+5016|Nombre de solutions de {1}
+5017|{1} : les solutions positives sont {2} et ___
+1175|Applications des fonctions polynomiales
+1177|🏗️ Applications des fonctions polynomiales
+1178|<strong>Aperçu.</strong> Les boîtes, les projectiles, le profit et les poutres mènent tous à des équations polynomiales. La démarche : construis un modèle à partir de la situation, pose l'équation, résous en factorisant et ne garde que les solutions qui ont un sens
+1179|Le cycle de modélisation
+1180|Traduis les mots en un polynôme (souvent un volume ou une hauteur), pose-le égal à une cible, résous et vérifie chaque solution dans le domaine (p. ex. une longueur doit être positive)
+1181|Découpe un carré de côté {1} dans chaque coin et plie. Chaque découpe enlève {2} aux deux bouts d'un côté, donc la base mesure {3}
+1182|Le modèle n'a de sens que pour {1}. Dans ce domaine, le graphique montre toutes les boîtes possibles
+1183|Place la ligne de hauteur et lis entre quels moments le ballon est au-dessus
+1185|On découpe des carrés de côté {1} dans les coins d'une feuille {2} et on plie les côtés. Pour quel {3} le volume est-il {4}?
+1186|Découper des carrés de {1} cm donne une base de {2} sur {3} et une hauteur de {4}
+1187|<strong>Modèle :</strong> {1}, avec {2}
+1188|<strong>Essaie {1} :</strong> {2}
+1189|{1} cm donne une boîte {2} de volume {3}
+1191|La hauteur d'un ballon est de {1} mètres. Quand touche-t-il le sol?
+1192|Le ballon quitte le sol à {1} et revient à {2}
+1193|<strong>Résous :</strong> {1} (départ) ou {2}
+1194|il atterrit à {1} s
+1195|Le volume d'après la forme factorisée
+1196|Une boîte a un volume de {1} cm³. Factorise-le et trouve {2} en {3}
+1197|Les trois facteurs sont les trois côtés. En {1}, ils valent {2}, {3} et {4}
+1198|<strong>Factorise :</strong> {1} — les trois dimensions
+1199|dimensions {1}; {2} cm³ en {3}
+1200|Seuil de rentabilité (modèle cubique)
+1201|Un modèle de profit donne {1} (en milliers d'unités). Trouve le seuil de rentabilité positif
+1202|Seule la traversée du côté positif convient à la situation
+1203|<strong>Factorise :</strong> essaie {1} : {2}; {3}
+1204|<strong>Solutions :</strong> {1}; seul {2} est positif
+1205|seuil de rentabilité à {1} (milliers d'unités)
+1206|Fléchissement d'une poutre
+1207|Le fléchissement d'une poutre est {1}. Où est-il nul?
+1208|La poutre est de niveau à l'appui {1} et encore près de {2}
+1209|<strong>Résous :</strong> {1} ou {2}
+1210|{1} et {2} (longueur positive)
+1211|La hauteur d'un ballon est {1}. Quand atterrit-il?
+1213|Une boîte a le volume {1}. Trouve {2} en {3}
+1214|Résous l'équation de conception {1} (longueur positive)
+1215|Découpe {1} dans une feuille {2} : est-ce que {3} est vérifié par {4}?
+1216|{1}. Essaie {2} — la vérification de {3} échoue. <em>Réponse : non ({4} en {5}).</em>
+1217|Trouve les solutions positives du modèle {1} (de la leçon 2.4)
+1218|{1}. <em>Réponse : solutions positives {2}.</em>
+1219|Garder des solutions négatives ou hors du domaine qui n'ont aucun sens dans la situation
+1220|Oublier la restriction du domaine (p. ex. {1} pour la boîte)
+1221|Éliminer la solution {1} ou {2} quand elle a un sens dans la situation (ou la garder quand elle n'en a pas)
+1222|Construire le modèle de volume ou de hauteur avec les mauvaises dimensions
+1223|Comment commencer une application?
+1224|Traduis la situation en un modèle polynomial, puis pose une équation
+1225|Quelles solutions dois-je garder?
+1226|Seulement celles qui respectent le domaine de la situation (p. ex. des longueurs positives)
+1227|Quel est un modèle de boîte courant?
+1230|{1} pour les boîtes découpées et pliées
+1231|Deux boîtes de même volume
+1232|On découpe des carrés de côté {1} dans les coins d'une feuille de {2} cm sur {3} cm, qu'on plie en une boîte ouverte. Pour quelles valeurs de {4} le volume est-il de {5} cm{6}?
+1233|Modèle : {1} avec {2}
+1234|Pose {1} et développe : {2}. Divise par {3} : {4}
+1235|Essaie {1} : {2}. Le quotient est {3}
+1236|Formule quadratique : {1}, donc {2} ou {3}
+1237|{1} est hors du domaine. Vérifie {2} : {3}
+1238|{1} cm ou {2} cm
+1239|Des parois épaisses
+1240|Un coffre-fort fermé en forme de cube a une arête extérieure de {1} dm et des parois d'acier de {2} dm d'épaisseur de tous les côtés. Il contient {3} dm{4} d'acier. Trouve l'arête extérieure et le volume intérieur
+1241|L'arête intérieure est {1}, car on perd une paroi à chaque bout
+1242|Acier : {1}
+1243|Donc {1}, ou {2}
+1244|Seul {1} a un sens. À l'intérieur : {2} dm{3}. Vérifie : {4}
+1245|arête extérieure {1} dm; volume intérieur {2} dm{3}
+1246|trouver la dimension
+1247|Une boîte mesure {1} sur {2} sur {3} dm et contient {4} dm{5}. Que vaut {6}?
+1248|Écris l'équation, puis essaie des nombres entiers
+1249|lancement depuis un toit
+1251|Pose h = 0 et divise par −5
+1252|{1}, et seul {2} a un sens
+1253|le domaine
+1254|On plie une boîte ouverte à partir d'une feuille de {1} sur {2} avec des carrés de côté {3} aux coins. Quelles valeurs de {4} sont possibles?
+1255|Les deux côtés de la base doivent rester positifs
+1256|{1} donne {2}; {3} donne {4}
+1257|Les deux doivent être vrais, donc {1}
+2945|Modélise une situation par un polynôme (d'habitude un volume ou une hauteur), pose l'équation, résous en factorisant et ne garde que les solutions qui ont un sens (longueurs positives)
+2946|Traduis la situation en un polynôme
+2947|Résous en factorisant
+2948|Rejette les solutions hors du domaine
+2949|Modéliser avec des polynômes
+2950|Un volume, la hauteur d'un projectile ou une quantité de conception forment souvent un polynôme; définis la variable et écris la relation
+2951|Résoudre en contexte
+2952|Factorise et résous, puis ne garde que les solutions qui ont un sens — une longueur ou un temps doit être positif
+2953|Interpréter la réponse
+2954|Associe la question à la bonne caractéristique : un maximum correspond à un point tournant, un atterrissage ou un seuil de rentabilité à un zéro
+2955|Boîte ouverte
+2956|On découpe des carrés de côté {1} dans une feuille {2}. Pour quel {3} le volume est-il {4}?
+2958|Le volume d'après les facteurs
+2959|{1}; factorise et trouve {2} en {3}
+2960|Seuil de rentabilité
+2961|Trouve la solution positive de {1}
+2962|{1}. Où a-t-on {2}?
+2964|Dimensions d'une boîte
+2965|Une boîte a le volume {1}; trouve {2} en {3}
+2966|Équation de conception
+2967|Résous {1} pour la longueur positive
+2968|Solutions pour un profit
+2969|Résous {1}; donne les solutions positives
+2970|Une boîte {1}; trouve {2} en {3}
+2971|Résous {1} (longueur positive)
+2972|{1}; a-t-on {2} en {3}?
+2973|Résous {1}; solutions positives?
+2974|{1}; trouve {2} en {3}
+2975|Une boîte {1}; vérifie {2}
+2976|{1}; où a-t-on {2} (positif)?
+2977|Une feuille {1}, découpe {2} : a-t-on {3} en {4}?
+2978|{1} : non
+2979|Une boîte d'expédition
+2980|Une boîte de carton a une longueur de {1} dm de plus que sa largeur, et sa hauteur est de {2} dm de moins que sa largeur. Son volume est de {3} dm{4}. Trouve les dimensions
+2981|Soit {1} la largeur. Alors la longueur est {2} et la hauteur est {3}
+2982|Volume : {1}, donc {2}
+2983|Essaie {1} : {2}. La ligne est {3}
+2984|{1} a le discriminant {2}, donc il n'y a pas d'autre solution réelle
+2985|{1} dm de large, {2} dm de long et {3} dm de haut
+2986|Des seuils de rentabilité
+2987|Le profit sur {1} centaines de capteurs est de {2} milliers de dollars. Pour quels niveaux de production l'entreprise atteint-elle le seuil de rentabilité, et quel est le profit pour {3} capteurs?
+2988|Seuil de rentabilité : {1}, ou {2}
+2989|Solutions : {1}, {2} et {3}. Un nombre négatif de capteurs n'a pas de sens
+2990|Profit en {1} : {2} milliers de dollars
+2991|Vérifie avec les facteurs : {1}
+2992|{1} et {2} capteurs; {3} dollars
+2993|On plie une boîte ouverte à partir d'une feuille de {1} cm sur {2} cm. Montre que son volume est de {3} cm{4} pour une seule découpe {5}
+2994|{1}; {2} ({3} est hors de {4})
+2995|La hauteur d'une fusée est de {1} mètres. Quand atterrit-elle, et quelle est sa plus grande hauteur?
+2996|{1} s; {2} m à {3} s
+2997|Trois nombres pairs consécutifs ont pour produit {1}. Trouve-les à l'aide d'une équation
+2998|Un cylindre a une hauteur de {1} cm de plus que son rayon et contient {2} cm{3}. Trouve le rayon
+2999|Lis sur le graphique le plus grand volume de la boîte et la découpe {1} qui le donne. Trouve ensuite les deux valeurs de {2} (une décimale) qui donnent le volume {3}
+3000|environ {1} cm{2} en {3}; environ {4} et {5} cm
+3934|Une boîte a {1}; écris son volume
+3935|{1} — trouve quand il atterrit
+3936|Écris le volume d'un cube de côté {1}
+3937|Pourquoi une solution qui représente une longueur doit-elle être positive?
+3938|On découpe des carrés de côté {1} dans une feuille {2}; écris {3} et trouve {4} qui donne {5}
+3939|{1} — trouve {2} en {3}
+3940|{1} — trouve le temps d'atterrissage et la hauteur maximale
+3941|Explique la restriction du domaine {1} pour le modèle de boîte ouverte {2}
+3942|Explique pourquoi la hauteur maximale de {1} se trouve au sommet
+3943|Explique pourquoi {1} n'a pas de solution avec {2}
+3944|On plie un plateau ouvert à partir d'une feuille de métal de {1} cm sur {2} cm avec des carrés de côté {3} aux coins. (a) Écris {4} et son domaine. (b) Construis un tableau pour {5}. (c) Résous {6} exactement pour une valeur et à deux décimales pour l'autre. (d) Quelle découpe recommandes-tu pour obtenir le plus grand plateau? Justifie
+3945|La feuille du plateau
+3946|Un drone laisse tomber un colis. La hauteur du drone était de {1} mètres jusqu'au largage à {2} s, et le colis tombe ensuite de {3} mètres sous sa hauteur au largage. (a) À quelle hauteur était le drone au largage? (b) Utilise le graphique pour trouver sa plus grande hauteur. (c) Quand le colis touche-t-il le sol, à une décimale?
+3947|Hauteur du drone
+5018|On plie une boîte ouverte à partir d'une feuille de {1} sur {2} avec des carrés de côté {3} aux coins. Quel est son volume?
+5019|Une boîte mesure {1} sur {2} sur {3} et a le volume {4}. Que vaut {5}?
+5020|Quel est le domaine de {1} pour une boîte ouverte?
+5021|{1} donne {2}, ce qui est plus strict que {3}
+5022|Le graphique montre le volume d'une boîte ouverte faite avec une feuille de {1} sur {2}. Quelle découpe {3} donne la plus grande boîte?
+5023|Le point le plus haut dans le domaine {1} est en {2}
+5024|On lance un ballon depuis un toit : {1}. Après combien de secondes atterrit-il?
+5025|Quelle est la plus grande hauteur, en mètres, de {1}?
+5026|Le sommet est en {1} : {2}
+5027|Quand l'arête d'un cube augmente de {1} cm, son volume augmente de {2} cm{3}. Quelle était l'arête?
+5028|La boîte de conserve a un volume de {1} cm{2}. Quel est son rayon {3}, en cm?
+5029|L'équation d'une boîte ouverte faite avec une feuille de {1} sur {2} a les solutions {3}, {4} et {5}. Laquelle faut-il rejeter?
+5030|Le domaine est {1}
+5031|Aucune
+5032|Une équation pour le volume d'une boîte ouverte peut avoir deux solutions acceptables
+5033|Le volume monte jusqu'à un maximum puis redescend, donc la plupart des valeurs sous le maximum sont atteintes deux fois
+5034|Le profit sur {1} milliers de filtres est de {2} milliers de dollars. Quel est le profit pour {3} milliers de filtres, en milliers de dollars?
+5035|Le revenu est {1} et le coût est {2}, où {3} est en centaines. Pour quel {4} positif sont-ils égaux?
+5036|Une caisse est deux fois plus longue que large, et sa hauteur est de {1} de moins que sa largeur {2}. Quel modèle donne son volume?
+5037|Une caisse a un volume de {1} m{2}. Que vaut {3}, en mètres?
+5038|Une tablette fléchit de {1} cm à {2} dm du mur. De combien fléchit-elle en {3}?
+5039|Pendant combien de secondes le ballon est-il au-dessus de {1} m?
+5040|{1} donne {2} et {3}, donc il est au-dessus de {4} m pendant {5} s
+5041|Le tableau correspond à {1}. Quelle est la valeur manquante?
+5042|Le produit de trois nombres entiers consécutifs est {1}. Quel est celui du milieu?
+5043|Lesquelles sont de bonnes vérifications pour la solution d'un problème de volume?
+5044|Une longueur correcte n'a pas besoin d'être un nombre entier
+5045|Toutes les longueurs sont positives
+5046|La valeur est dans le domaine
+5047|Le volume est le bon quand on remplace
+5048|La solution est un nombre entier
+5049|Pour quelle arête {1}, en cm, un cube a-t-il autant de cm{2} de volume que de cm{3} de surface?
+5050|{1} donne {2}, et {3} ne donne pas de cube
+5051|Une longueur doit être positive
+5052|Une boîte {1} en {2} :
+5053|{1} est nul en {2}
+5054|Volume d'un cube de côté {1} :
+5056|Trouve la solution positive de {1} :
+5057|atterrit à 6 s
+5058|sommet à 3 s
+5059|commence à 0
+5061|{1}; temps d'atterrissage (s)
+5062|Aire {1} en {2}
+5063|Un projectile {1} atterrit à {2}
+5064|{1} exige {2}
+5065|Le volume d'un cube de côté {1} est {2}
+5066|{1} en {2} vaut 30
+5067|{1} atterrit à {2}
+5068|Lesquels modélisent un volume?
+5069|{1} atterrit à {2} ___
+5070|{1} atterrit à {2} ___ s
+5071|Lesquelles sont des longueurs de côté raisonnables (positives)?
+5072|Une aire rectangulaire {1} en {2} :
+5073|Les solutions négatives sont toujours des dimensions valides
+5074|Une longueur doit être positive
+5075|Solution positive de {1}
+5076|{1} en {2} vaut ___
+5077|Pour {1}, en {2} :
+5078|On découpe des carrés de côté {1} dans une feuille {2}. Le volume de la boîte est :
+5079|La solution positive de {1} :
+5080|atterrit à {1}
+5081|atteint un maximum entre les deux
+5082|ne revient jamais
+5083|Une boîte {1} a un volume de {2} élevé à la puissance ___
+5084|Le temps au sommet de {1} :
+5085|Un cube de côté 3 a un volume de
+5086|{1} atterrit à :
+5087|Si {1}, alors en {2}, {3}
+5088|Lesquels donnent {1} pour {2}?
+5089|{1} pour un {2} positif :
+5090|Une boîte a le volume {1}. Si {2}, alors {3}
+5091|{1}; le temps à la hauteur maximale (sommet) :

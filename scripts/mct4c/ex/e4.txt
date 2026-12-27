@@ -1,0 +1,493 @@
+#4.1
+@1
+>The components are $x=3$ and $y=4$. The magnitude is the length of the arrow, so use $|\vec v|=\sqrt{x^2+y^2}$.||Les composantes sont $x=3$ et $y=4$. La norme est la longueur de la flèche, donc utilise $|\vec v|=\sqrt{x^2+y^2}$.
+=|\vec v| &= \sqrt{3^2+4^2} \\ &= \sqrt{9+16} \\ &= \sqrt{25} = 5
+>The direction is the angle with the positive $x$-axis: opposite $y$, adjacent $x$.||L'orientation est l'angle avec l'axe des $x$ positif : côté opposé $y$, côté adjacent $x$.
+=\tan\theta &= \f{4}{3} \\ \theta &= \tan^{-1}\left(\f43\right) \\ \theta &\approx 53.1\d
+>Both components are positive, so the arrow lies in quadrant I and the angle needs no change.||Les deux composantes sont positives, donc la flèche est dans le quadrant I et l'angle ne change pas.
+?Go back from magnitude and direction to the components.||Retrouve les composantes à partir de la norme et de l'orientation.
+=5\cos53.1\d &\approx 3.0 \\ 5\sin53.1\d &\approx 4.0\ok
+!magnitude $5$, direction $53.1^\circ$||norme $5$, orientation $53.1^\circ$
+@2
+>The components are $x=5$ and $y=-12$. Use $|\vec v|=\sqrt{x^2+y^2}$.||Les composantes sont $x=5$ et $y=-12$. Utilise $|\vec v|=\sqrt{x^2+y^2}$.
+>Substitute with brackets. The square of a negative number is positive.||Remplace avec des parenthèses. Le carré d'un nombre négatif est positif.
+=|\vec v| &= \sqrt{(5)^2+(-12)^2} \\ &= \sqrt{25+144} \\ &= \sqrt{169} \\ &= 13
+?The magnitude must be longer than each component but shorter than their sum: $12<13<17$.||La norme doit être plus grande que chaque composante, mais plus petite que leur somme : $12<13<17$.
+!$13$
+@3
+>The magnitude is $m=10$ and the angle is $\theta=30^\circ$. Use $(m\cos\theta,\ m\sin\theta)$.||La norme est $m=10$ et l'angle est $\theta=30^\circ$. Utilise $(m\cos\theta,\ m\sin\theta)$.
+>Substitute into both components.||Remplace dans les deux composantes.
+=x &= 10\cos30\d \approx 8.7 \\ y &= 10\sin30\d = 5
+?The magnitude of the answer must be $10$ again.||La norme de la réponse doit redonner $10$.
+=\sqrt{8.66^2+5^2} &\approx 10.0\ok
+!$(8.7,\ 5)$
+@4
+>The magnitude is $m=20$ and the angle is $\theta=60^\circ$. Use $(m\cos\theta,\ m\sin\theta)$.
+>Substitute into both components.
+=x &= 20\cos60\d = 10 \\ y &= 20\sin60\d \approx 17.3
+?The magnitude of the answer must be $20$ again.
+=\sqrt{10^2+17.32^2} &\approx 20.0\ok
+!$(10,\ 17.3)$
+@5
+>The opposite vector has the same length and points the other way. Change the sign of both components.||Le vecteur opposé a la même longueur et le sens contraire. Change le signe des deux composantes.
+=-(2,3) &= (-2,-3)
+>Find the magnitude with $|\vec v|=\sqrt{x^2+y^2}$.||Trouve la norme avec $|\vec v|=\sqrt{x^2+y^2}$.
+=\sqrt{(-2)^2+(-3)^2} &= \sqrt{4+9} \\ &= \sqrt{13} \\ &\approx 3.6
+?The vector $(2,3)$ must have the same magnitude.||Le vecteur $(2,3)$ doit avoir la même norme.
+=\sqrt{2^2+3^2} &= \sqrt{13}\ok
+!$(-2,-3)$, magnitude $\sqrt{13}\approx3.6$||$(-2,-3)$, norme $\sqrt{13}\approx3.6$
+@6
+>Multiply each component by the number in front.||Multiplie chaque composante par le nombre placé devant.
+=3(2,-1) &= (3*2,\ 3*(-1)) \\ &= (6,-3)
+>Find the magnitude with $|\vec v|=\sqrt{x^2+y^2}$.
+=\sqrt{(6)^2+(-3)^2} &= \sqrt{36+9} \\ &= \sqrt{45} \\ &\approx 6.7
+?The magnitude must be $3$ times the magnitude of $(2,-1)$.||La norme doit être $3$ fois celle de $(2,-1)$.
+=3\sqrt{4+1} &= 3\sqrt5 \approx 6.7\ok
+!$(6,-3)$, magnitude $3\sqrt5\approx6.7$||$(6,-3)$, norme $3\sqrt5\approx6.7$
+@7
+>A unit vector has the length $1$. Find the length of the given vector first.||Un vecteur unitaire a la longueur $1$. Trouve d'abord la longueur du vecteur donné.
+=\sqrt{3^2+4^2} &= \sqrt{25} \\ &= 5
+>Divide each component by this length. The direction does not change.||Divise chaque composante par cette longueur. L'orientation ne change pas.
+=\f15(3,4) &= \left(\f35,\ \f45\right) \\ &= (0.6,\ 0.8)
+?The length of the answer must be $1$.||La longueur de la réponse doit être $1$.
+=\sqrt{0.6^2+0.8^2} &= \sqrt{0.36+0.64} = 1\ok
+!$(0.6,\ 0.8)$
+@8
+>The components are $x=6$ and $y=8$. Use $|\vec v|=\sqrt{x^2+y^2}$.
+>Substitute and calculate.||Remplace et calcule.
+=|\vec v| &= \sqrt{6^2+8^2} \\ &= \sqrt{36+64} \\ &= \sqrt{100} \\ &= 10
+?$(6,8)$ is $2$ times $(3,4)$, whose magnitude is $5$.||$(6,8)$ est $2$ fois $(3,4)$, dont la norme est $5$.
+=2*5 &= 10\ok
+!$10$
+@9
+>Find the reference angle from the sizes of the components, without their signs.||Trouve l'angle de référence à partir de la grandeur des composantes, sans leurs signes.
+=\tan^{-1}\left(\f11\right) &= 45\d
+>Here $x$ is negative and $y$ is positive, so the arrow lies in quadrant II. Subtract the reference angle from $180^\circ$.||Ici, $x$ est négatif et $y$ est positif, donc la flèche est dans le quadrant II. Soustrais l'angle de référence de $180^\circ$.
+=\theta &= 180\d-45\d \\ \theta &= 135\d
+?Go back to the components with the magnitude $\sqrt2$.||Retrouve les composantes avec la norme $\sqrt2$.
+=\sqrt2\cos135\d &= -1 \\ \sqrt2\sin135\d &= 1\ok
+!$135^\circ$
+#4.2
+@1
+>Add the $x$-components together and the $y$-components together.||Additionne les composantes en $x$ ensemble et les composantes en $y$ ensemble.
+=(3,4)+(1,2) &= (3+1,\ 4+2) \\ &= (4,6)
+>Find the magnitude with $|\vec v|=\sqrt{x^2+y^2}$.
+=\sqrt{4^2+6^2} &= \sqrt{16+36} \\ &= \sqrt{52} \\ &\approx 7.21
+?The magnitudes are $5$ and $\sqrt5\approx2.24$. The resultant cannot be longer than their sum, $7.24$.||Les normes sont $5$ et $\sqrt5\approx2.24$. La résultante ne peut pas être plus longue que leur somme, $7.24$.
+!$(4,6)$, magnitude $\sqrt{52}\approx7.21$||$(4,6)$, norme $\sqrt{52}\approx7.21$
+@2
+>Subtract the $x$-components and the $y$-components, always first minus second.||Soustrais les composantes en $x$ et les composantes en $y$, toujours la première moins la deuxième.
+=(5,2)-(1,6) &= (5-1,\ 2-6) \\ &= (4,-4)
+>Find the magnitude with $|\vec v|=\sqrt{x^2+y^2}$.
+=\sqrt{(4)^2+(-4)^2} &= \sqrt{16+16} \\ &= \sqrt{32} \\ &\approx 5.66
+?Add the second vector to the answer. This must give the first vector.||Additionne le deuxième vecteur à la réponse. On doit obtenir le premier vecteur.
+=(4,-4)+(1,6) &= (5,2)\ok
+!$(4,-4)$, magnitude $\sqrt{32}\approx5.66$||$(4,-4)$, norme $\sqrt{32}\approx5.66$
+@3
+>The vectors start at the same point with the angle $\theta=60^\circ$ between them, so use $R^2=a^2+b^2+2ab\cos\theta$.||Les vecteurs partent du même point avec l'angle $\theta=60^\circ$ entre eux, donc utilise $R^2=a^2+b^2+2ab\cos\theta$.
+>Substitute $a=8$, $b=5$ and $\theta=60^\circ$ all at once.||Remplace par $a=8$, $b=5$ et $\theta=60^\circ$ en une seule fois.
+=R^2 &= 8^2+5^2+2(8)(5)\cos60\d \\ R^2 &= 64+25+80(0.5) \\ R^2 &= 129
+>Take the square root.||Prends la racine carrée.
+=R &= \sqrt{129} \\ R &\approx 11.4
+?The resultant must lie between the difference $8-5=3$ and the sum $8+5=13$.||La résultante doit être entre la différence $8-5=3$ et la somme $8+5=13$.
+!$R\approx11.4$
+@4
+>The vectors start at the same point with the angle $\theta=120^\circ$ between them, so use $R^2=a^2+b^2+2ab\cos\theta$.
+>Substitute $a=8$, $b=5$ and $\theta=120^\circ$ all at once. The cosine of an obtuse angle is negative.||Remplace par $a=8$, $b=5$ et $\theta=120^\circ$ en une seule fois. Le cosinus d'un angle obtus est négatif.
+=R^2 &= 8^2+5^2+2(8)(5)\cos120\d \\ R^2 &= 64+25+80(-0.5) \\ R^2 &= 49
+>Take the square root.
+=R &= \sqrt{49} \\ R &= 7
+?The vectors now pull more against each other, so the result must be smaller than the $11.4$ of Example 3.||Les vecteurs s'opposent maintenant davantage, donc le résultat doit être plus petit que les $11.4$ de l'exemple 3.
+!$R=7$
+@5
+>At a right angle $\cos90^\circ=0$, so the resultant law becomes the Pythagorean theorem: $R^2=a^2+b^2$.||À angle droit, $\cos90^\circ=0$, donc la loi de la résultante devient le théorème de Pythagore : $R^2=a^2+b^2$.
+>Substitute $a=6$ and $b=8$.||Remplace par $a=6$ et $b=8$.
+=R^2 &= 6^2+8^2 \\ R^2 &= 36+64 \\ R^2 &= 100 \\ R &= 10
+?The resultant must be longer than $8$ and shorter than the sum $6+8=14$.||La résultante doit être plus longue que $8$ et plus courte que la somme $6+8=14$.
+!$R=10$
+@6
+>Multiply first, then add.||Multiplie d'abord, puis additionne.
+=2\vec u &= 2(1,2) = (2,4) \\ 2\vec u+\vec v &= (2,4)+(3,-1) \\ &= (5,3)
+>Find the magnitude with $|\vec v|=\sqrt{x^2+y^2}$.
+=\sqrt{5^2+3^2} &= \sqrt{25+9} \\ &= \sqrt{34} \\ &\approx 5.83
+?Go tip to tail on a grid: right $1$, $1$ and $3$, then up $2$, up $2$ and down $1$.||Avance bout à bout sur un quadrillage : $1$, $1$ et $3$ vers la droite, puis $2$ et $2$ vers le haut et $1$ vers le bas.
+=1+1+3 &= 5 \\ 2+2-1 &= 3\ok
+!$(5,3)$, magnitude $\sqrt{34}\approx5.83$||$(5,3)$, norme $\sqrt{34}\approx5.83$
+@7
+>Subtract the $x$-components and the $y$-components, always first minus second.
+=\vec u-\vec v &= (2,5)-(4,1) \\ &= (2-4,\ 5-1) \\ &= (-2,4)
+>Find the magnitude with $|\vec v|=\sqrt{x^2+y^2}$.
+=\sqrt{(-2)^2+(4)^2} &= \sqrt{4+16} \\ &= \sqrt{20} \\ &\approx 4.47
+?Add the second vector to the answer. This must give the first vector.
+=(-2,4)+(4,1) &= (2,5)\ok
+!$(-2,4)$, magnitude $\sqrt{20}\approx4.47$||$(-2,4)$, norme $\sqrt{20}\approx4.47$
+@8
+>Add the $x$-components together and the $y$-components together.
+=(-2,3)+(5,-1) &= (-2+5,\ 3+(-1)) \\ &= (3,2)
+>Find the magnitude with $|\vec v|=\sqrt{x^2+y^2}$.
+=\sqrt{3^2+2^2} &= \sqrt{9+4} \\ &= \sqrt{13} \\ &\approx 3.61
+?Subtract the second vector from the answer. This must give the first vector.||Soustrais le deuxième vecteur de la réponse. On doit obtenir le premier vecteur.
+=(3,2)-(5,-1) &= (-2,3)\ok
+!$(3,2)$, magnitude $\sqrt{13}\approx3.61$||$(3,2)$, norme $\sqrt{13}\approx3.61$
+@9
+>At a right angle $\cos90^\circ=0$, so the resultant law becomes the Pythagorean theorem: $R^2=a^2+b^2$.
+>Substitute $a=10$ and $b=10$.||Remplace par $a=10$ et $b=10$.
+=R^2 &= 10^2+10^2 \\ R^2 &= 200 \\ R &= \sqrt{200} \\ R &\approx 14.1
+?The resultant is the diagonal of a square with the side $10$, and a diagonal is $\sqrt2$ times the side.||La résultante est la diagonale d'un carré de côté $10$, et une diagonale vaut $\sqrt2$ fois le côté.
+=10\sqrt2 &\approx 14.1\ok
+!$R\approx14.1$
+#4.3
+@1
+>Draw the two velocities at right angles: $400$ km/h forward and $60$ km/h sideways. The ground speed $R$ is the hypotenuse.||Dessine les deux vitesses à angle droit : $400$ km/h vers l'avant et $60$ km/h de côté. La vitesse au sol $R$ est l'hypoténuse.
+=R &= \sqrt{400^2+60^2} \\ &= \sqrt{163600} \\ &\approx 404.5
+>The drift angle $\theta$ is measured from the heading: opposite the crosswind, adjacent the plane's own speed.||L'angle de dérive $\theta$ est mesuré à partir du cap : côté opposé le vent de travers, côté adjacent la vitesse propre de l'avion.
+=\tan\theta &= \f{60}{400} \\ \theta &= \tan^{-1}(0.15) \\ \theta &\approx 8.5\d
+?Go back from the ground speed to the two parts.||Retrouve les deux composantes à partir de la vitesse au sol.
+=404.5\cos8.5\d &\approx 400 \\ 404.5\sin8.5\d &\approx 60\ok
+!about $404.5$ km/h; drift about $8.5^\circ$||environ $404.5$ km/h; dérive d'environ $8.5^\circ$
+@2
+>The forces are perpendicular, so use the Pythagorean theorem: $R^2=a^2+b^2$.||Les forces sont perpendiculaires, donc utilise le théorème de Pythagore : $R^2=a^2+b^2$.
+>Substitute $a=10$ and $b=15$.||Remplace par $a=10$ et $b=15$.
+=R^2 &= 10^2+15^2 \\ R^2 &= 325 \\ R &= \sqrt{325} \\ R &\approx 18.0
+?The resultant must be more than $15$ N and less than the sum $10+15=25$ N.||La résultante doit être supérieure à $15$ N et inférieure à la somme $10+15=25$ N.
+!about $18.0$ N||environ $18.0$ N
+@3
+>The forces act at the same point with the angle $\theta=60^\circ$ between them, so use $R^2=a^2+b^2+2ab\cos\theta$.||Les forces agissent au même point avec l'angle $\theta=60^\circ$ entre elles, donc utilise $R^2=a^2+b^2+2ab\cos\theta$.
+>Substitute $a=12$, $b=18$ and $\theta=60^\circ$ all at once.||Remplace par $a=12$, $b=18$ et $\theta=60^\circ$ en une seule fois.
+=R^2 &= 12^2+18^2+2(12)(18)\cos60\d \\ R^2 &= 144+324+432(0.5) \\ R^2 &= 684 \\ R &\approx 26.2
+?The resultant must lie between the difference $18-12=6$ N and the sum $18+12=30$ N.||La résultante doit être entre la différence $18-12=6$ N et la somme $18+12=30$ N.
+!about $26.2$ N||environ $26.2$ N
+@4
+>Draw the two velocities at right angles: $8$ km/h across and $3$ km/h downstream. The actual speed $R$ is the hypotenuse.||Dessine les deux vitesses à angle droit : $8$ km/h vers l'autre rive et $3$ km/h vers l'aval. La vitesse réelle $R$ est l'hypoténuse.
+=R &= \sqrt{8^2+3^2} \\ &= \sqrt{73} \\ &\approx 8.5
+>The angle $\theta$ is measured from straight across: opposite the current, adjacent the rowing speed.||L'angle $\theta$ est mesuré à partir de la traversée directe : côté opposé le courant, côté adjacent la vitesse de la chaloupe.
+=\tan\theta &= \f38 \\ \theta &= \tan^{-1}\left(\f38\right) \\ \theta &\approx 20.6\d
+?Go back from the actual speed to the two parts.||Retrouve les deux composantes à partir de la vitesse réelle.
+=8.544\cos20.6\d &\approx 8.0 \\ 8.544\sin20.6\d &\approx 3.0\ok
+!about $8.5$ km/h, $20.6^\circ$ downstream||environ $8.5$ km/h, $20.6^\circ$ vers l'aval
+@5
+>North and east are at right angles, so the ground speed $R$ is the hypotenuse.||Le nord et l'est sont à angle droit, donc la vitesse au sol $R$ est l'hypoténuse.
+>Substitute both speeds.||Remplace par les deux vitesses.
+=R &= \sqrt{300^2+50^2} \\ &= \sqrt{92500} \\ &\approx 304.1
+?A wind from the side adds only a little: $R$ must be just above $300$ km/h, far below $350$ km/h.||Un vent de côté ajoute peu : $R$ doit être un peu supérieur à $300$ km/h, et bien inférieur à $350$ km/h.
+!about $304.1$ km/h||environ $304.1$ km/h
+@6
+>The magnitude is $25$ N and the angle with the horizontal is $40^\circ$. The horizontal part is adjacent to the angle, the vertical part is opposite.||La norme est $25$ N et l'angle avec l'horizontale est $40^\circ$. La composante horizontale est adjacente à l'angle, la composante verticale lui est opposée.
+>Use the cosine for the adjacent part and the sine for the opposite part.||Utilise le cosinus pour la composante adjacente et le sinus pour la composante opposée.
+=25\cos40\d &\approx 25(0.7660) \approx 19.2 \\ 25\sin40\d &\approx 25(0.6428) \approx 16.1
+?Combine the two parts again. This must give $25$ N.||Recompose les deux composantes. On doit obtenir $25$ N.
+=\sqrt{19.15^2+16.07^2} &\approx 25.0\ok
+!about $(19.2,\ 16.1)$ N||environ $(19.2,\ 16.1)$ N
+@7
+>Resolve each pull along the axis of the barge. The angle with the axis is $30^\circ$, so the forward part is adjacent to it.||Décompose chaque force suivant l'axe du chaland. L'angle avec l'axe est $30^\circ$, donc la composante vers l'avant lui est adjacente.
+=5000\cos30\d &\approx 4330
+>The sideways parts are equal and opposite, so they cancel. The two forward parts add up.||Les composantes latérales sont égales et opposées, donc elles s'annulent. Les deux composantes vers l'avant s'additionnent.
+=2(5000)\cos30\d &\approx 8660
+?The total must be less than $2(5000)=10000$ N, because part of each pull goes sideways.||Le total doit être inférieur à $2(5000)=10000$ N, car une partie de chaque force agit de côté.
+!about $8660$ N||environ $8660$ N
+@8
+>The equilibrant balances the resultant. It has the same magnitude, $18$ N, and the opposite direction.||L'équilibrante annule la résultante. Elle a la même norme, $18$ N, et le sens contraire.
+>The opposite direction is half a turn away, so add $180^\circ$.||Le sens contraire est à un demi-tour, donc additionne $180^\circ$.
+=40\d+180\d &= 220\d
+?The two forces must add to zero in the horizontal direction.||La somme des deux forces doit être nulle dans la direction horizontale.
+=18\cos40\d+18\cos220\d &= 0\ok
+!$18$ N at $220^\circ$||$18$ N à $220^\circ$
+@9
+>Equal forces have their resultant along the bisector, so each force makes $60^\circ\div2=30^\circ$ with it.||La résultante de forces égales suit la bissectrice, donc chaque force fait avec elle un angle de $60^\circ\div2=30^\circ$.
+>Add the two parts along the bisector.||Additionne les deux composantes suivant la bissectrice.
+=R &= 2(20)\cos30\d \\ &\approx 40(0.8660) \\ &\approx 34.6
+?Use the resultant law with $60^\circ$.||Utilise la loi de la résultante avec $60^\circ$.
+=\sqrt{20^2+20^2+2(20)(20)\cos60\d} &= \sqrt{1200} \approx 34.6\ok
+!about $34.6$ N||environ $34.6$ N
+#4.4
+@1
+>Think of the shape as the full rectangle with a smaller rectangle cut out of the corner. Find both areas with $lw$.||Vois la figure comme le rectangle complet dont on a enlevé un petit rectangle dans le coin. Trouve les deux aires avec $lw$.
+=10*8 &= 80 \\ 4*3 &= 12
+>Subtract the part that is missing.||Soustrais la partie qui manque.
+=80-12 &= 68
+?Cut the shape into two rectangles instead: $10$ by $5$ and $6$ by $3$.||Découpe plutôt la figure en deux rectangles : $10$ sur $5$ et $6$ sur $3$.
+=10*5+6*3 &= 50+18 = 68\ok
+!$68$ square units||$68$ unités carrées
+@2
+>Split the shape into a rectangle and a semicircle. The rectangle has the area $lw$.||Décompose la figure en un rectangle et un demi-cercle. L'aire du rectangle est $lw$.
+=12*7 &= 84
+>The diameter of the semicircle is $7$, so its radius is $r=3.5$. Its area is $\f12\pi r^2$.||Le diamètre du demi-cercle est $7$, donc son rayon est $r=3.5$. Son aire est $\f12\pi r^2$.
+=\f12\pi(3.5)^2 &= 6.125\pi \\ &\approx 19.2
+>Add the two areas.||Additionne les deux aires.
+=84+19.2 &= 103.2
+?The semicircle fits into a rectangle of $7$ by $3.5$, which has the area $24.5$. So $19.2$ is reasonable.||Le demi-cercle entre dans un rectangle de $7$ sur $3.5$, dont l'aire est $24.5$. Donc $19.2$ est raisonnable.
+!about $103.2$ square units||environ $103.2$ unités carrées
+@3
+>Use the trapezoid formula $\f12(a+b)h$, where $a$ and $b$ are the parallel sides.||Utilise la formule du trapèze $\f12(a+b)h$, où $a$ et $b$ sont les côtés parallèles.
+>Substitute $a=8$, $b=14$ and $h=6$.||Remplace par $a=8$, $b=14$ et $h=6$.
+=\f12(8+14)(6) &= \f12(22)(6) \\ &= 66
+?Split it into a rectangle $8$ by $6$ and triangles with the total base $14-8=6$.||Décompose-le en un rectangle de $8$ sur $6$ et en triangles dont la base totale est $14-8=6$.
+=8*6+\f12(6)(6) &= 48+18 = 66\ok
+!$66$ square units||$66$ unités carrées
+@4
+>A ring is a large circle without a small one, so use $\pi R^2-\pi r^2$ with $R=6$ and $r=4$.||Un anneau est un grand cercle privé d'un petit, donc utilise $\pi R^2-\pi r^2$ avec $R=6$ et $r=4$.
+=\pi(6)^2-\pi(4)^2 &= 36\pi-16\pi \\ &= 20\pi
+>Calculate the decimal value.||Calcule la valeur décimale.
+=20\pi &\approx 62.8
+?Straighten the ring: its width is $2$ and its middle circle has the length $2\pi(5)$.||Déroule l'anneau : sa largeur est $2$ et son cercle moyen a la longueur $2\pi(5)$.
+=2*2\pi(5) &= 20\pi\ok
+!$20\pi\approx62.8$ square units||$20\pi\approx62.8$ unités carrées
+@5
+>Split the shape into a rectangle and two semicircles. The rectangle has the area $lw$.||Décompose la figure en un rectangle et deux demi-cercles. L'aire du rectangle est $lw$.
+=20*12 &= 240
+>The two semicircles together make one full circle with $r=6$.||Les deux demi-cercles forment ensemble un cercle complet de rayon $r=6$.
+=\pi(6)^2 &= 36\pi \\ &\approx 113.1
+>Add the two areas.
+=240+113.1 &= 353.1
+?The shape fits into a rectangle of $32$ by $12$, so its area must be less than $384$.||La figure entre dans un rectangle de $32$ sur $12$, donc son aire doit être inférieure à $384$.
+!about $353.1$ square units||environ $353.1$ unités carrées
+@6
+>Use the triangle formula $\f12bh$, where $h$ is perpendicular to the base $b$.||Utilise la formule du triangle $\f12bh$, où $h$ est perpendiculaire à la base $b$.
+>Substitute $b=10$ and $h=8$.||Remplace par $b=10$ et $h=8$.
+=\f12(10)(8) &= \f12(80) \\ &= 40
+?Two copies of the triangle make a parallelogram with the area $10*8=80$. Half of it is $40$.||Deux copies du triangle forment un parallélogramme d'aire $10*8=80$. La moitié est $40$.
+!$40$ square units||$40$ unités carrées
+@7
+>Find the area of each rectangle with $lw$.||Trouve l'aire de chaque rectangle avec $lw$.
+=6*4 &= 24 \\ 3*2 &= 6
+>The rectangles touch but do not overlap, so add the areas.||Les rectangles se touchent sans se chevaucher, donc additionne les aires.
+=24+6 &= 30
+?The small rectangle must be a quarter of the large one.||Le petit rectangle doit être le quart du grand.
+=\f{24}{4} &= 6\ok
+!$30$ square units||$30$ unités carrées
+@8
+>The area of a parallelogram is $bh$, where $h$ is the perpendicular height and not the slanted side.||L'aire d'un parallélogramme est $bh$, où $h$ est la hauteur perpendiculaire et non le côté oblique.
+>Substitute $b=9$ and $h=5$.||Remplace par $b=9$ et $h=5$.
+=9*5 &= 45
+?A diagonal cuts it into two equal triangles.||Une diagonale le partage en deux triangles égaux.
+=2*\f12(9)(5) &= 45\ok
+!$45$ square units||$45$ unités carrées
+@9
+>Find the area of the square and the area of the circle.||Trouve l'aire du carré et l'aire du cercle.
+=10*10 &= 100 \\ \pi(5)^2 &= 25\pi \approx 78.5
+>Subtract the circle that is removed.||Soustrais le cercle enlevé.
+=100-78.5 &= 21.5
+?Four equal corners are left. Each must be smaller than its $5$ by $5$ square of area $25$.||Il reste quatre coins égaux. Chacun doit être plus petit que son carré de $5$ sur $5$, d'aire $25$.
+=\f{21.5}{4} &\approx 5.4\ok
+!$100-25\pi\approx21.5$ square units||$100-25\pi\approx21.5$ unités carrées
+#4.5
+@1
+>An arc is a fraction of the circumference: $s=\f{\theta}{360}*2\pi r$, where $s$ is the arc length.||Un arc est une fraction de la circonférence : $s=\f{\theta}{360}*2\pi r$, où $s$ est la longueur de l'arc.
+>Substitute $\theta=72$ and $r=10$.||Remplace par $\theta=72$ et $r=10$.
+=s &= \f{72}{360}*2\pi(10) \\ &= \f15*20\pi \\ &= 4\pi \\ &\approx 12.57
+?Five such arcs must make the whole circumference, $20\pi$.||Cinq arcs semblables doivent former la circonférence entière, $20\pi$.
+=5*4\pi &= 20\pi\ok
+!$4\pi\approx12.57$
+@2
+>A sector is a fraction of the area of the circle: $K=\f{\theta}{360}*\pi r^2$, where $K$ is the area.||Un secteur est une fraction de l'aire du cercle : $K=\f{\theta}{360}*\pi r^2$, où $K$ est l'aire.
+>Substitute $\theta=72$ and $r=10$.
+=K &= \f{72}{360}*\pi(10)^2 \\ &= \f15*100\pi \\ &= 20\pi \\ &\approx 62.83
+?Use half of the arc length times the radius, with the arc $4\pi$.||Utilise la moitié de la longueur de l'arc fois le rayon, avec l'arc $4\pi$.
+=\f12(4\pi)(10) &= 20\pi\ok
+!$20\pi\approx62.83$ square units||$20\pi\approx62.83$ unités carrées
+@3
+>An arc is a fraction of the circumference: $s=\f{\theta}{360}*2\pi r$, where $s$ is the arc length.
+>Substitute $\theta=120$ and $r=6$.||Remplace par $\theta=120$ et $r=6$.
+=s &= \f{120}{360}*2\pi(6) \\ &= \f13*12\pi \\ &= 4\pi \\ &\approx 12.57
+?Three such arcs must make the whole circumference, $12\pi$.||Trois arcs semblables doivent former la circonférence entière, $12\pi$.
+=3*4\pi &= 12\pi\ok
+!$4\pi\approx12.57$
+@4
+>A sector is a fraction of the area of the circle: $K=\f{\theta}{360}*\pi r^2$, where $K$ is the area.
+>Substitute $\theta=45$ and $r=8$.||Remplace par $\theta=45$ et $r=8$.
+=K &= \f{45}{360}*\pi(8)^2 \\ &= \f18*64\pi \\ &= 8\pi \\ &\approx 25.13
+?Eight such sectors must make the whole circle, $64\pi$.||Huit secteurs semblables doivent former le cercle entier, $64\pi$.
+=8*8\pi &= 64\pi\ok
+!$8\pi\approx25.13$ square units||$8\pi\approx25.13$ unités carrées
+@5
+>The circumference is the distance around: $C=2\pi r$. Substitute $r=7$.||La circonférence est la distance autour du cercle : $C=2\pi r$. Remplace par $r=7$.
+=C &= 2\pi(7) \\ &= 14\pi \\ &\approx 43.98
+>The area is the surface inside: $K=\pi r^2$. Only the radius is squared.||L'aire est la surface à l'intérieur : $K=\pi r^2$. Seul le rayon est au carré.
+=K &= \pi(7)^2 \\ &= 49\pi \\ &\approx 153.94
+?The area must be the circumference times half the radius.||L'aire doit être la circonférence fois la moitié du rayon.
+=14\pi*3.5 &= 49\pi\ok
+!circumference $14\pi\approx43.98$; area $49\pi\approx153.94$||circonférence $14\pi\approx43.98$; aire $49\pi\approx153.94$
+@6
+>An arc is a fraction of the circumference: $s=\f{\theta}{360}*2\pi r$, where $s$ is the arc length.
+>Substitute $\theta=90$ and $r=12$.||Remplace par $\theta=90$ et $r=12$.
+=s &= \f{90}{360}*2\pi(12) \\ &= \f14*24\pi \\ &= 6\pi \\ &\approx 18.85
+?The straight line between the ends of the arc must be a little shorter than the arc.||La droite entre les extrémités de l'arc doit être un peu plus courte que l'arc.
+=\sqrt{12^2+12^2} &\approx 16.97\ok
+!$6\pi\approx18.85$
+@7
+>A sector is a fraction of the area of the circle: $K=\f{\theta}{360}*\pi r^2$, where $K$ is the area.
+>Substitute $\theta=216$ and $r=5$.||Remplace par $\theta=216$ et $r=5$.
+=K &= \f{216}{360}*\pi(5)^2 \\ &= \f35*25\pi \\ &= 15\pi \\ &\approx 47.12
+?The angle is larger than $180^\circ$, so the sector must be more than half of the circle, $12.5\pi$.||L'angle est supérieur à $180^\circ$, donc le secteur doit dépasser la moitié du cercle, $12.5\pi$.
+!$15\pi\approx47.12$ square units||$15\pi\approx47.12$ unités carrées
+@8
+>Both angles stand on the same arc. The inscribed angle has its vertex on the circle, and it is half of the central angle.||Les deux angles interceptent le même arc. L'angle inscrit a son sommet sur le cercle, et il est la moitié de l'angle au centre.
+>Substitute the central angle $80^\circ$.||Remplace par l'angle au centre de $80^\circ$.
+=\f12*80\d &= 40\d
+?Double the answer. This must give the central angle.||Double la réponse. On doit obtenir l'angle au centre.
+=2*40\d &= 80\d\ok
+!$40^\circ$
+@9
+>Both angles stand on the same arc. The central angle is twice the inscribed angle.||Les deux angles interceptent le même arc. L'angle au centre est le double de l'angle inscrit.
+>Substitute the inscribed angle $35^\circ$.||Remplace par l'angle inscrit de $35^\circ$.
+=2*35\d &= 70\d
+?Take half of the answer. This must give the inscribed angle.||Prends la moitié de la réponse. On doit obtenir l'angle inscrit.
+=\f12*70\d &= 35\d\ok
+!$70^\circ$
+#4.6
+@1
+>The volume of a cylinder is $V=\pi r^2h$. Substitute $r=5$ and $h=10$.||Le volume d'un cylindre est $V=\pi r^2h$. Remplace par $r=5$ et $h=10$.
+=V &= \pi(5)^2(10) \\ &= \pi(25)(10) \\ &= 250\pi \\ &\approx 785.4
+>The surface area is two circles and the unrolled side: $S=2\pi r^2+2\pi rh$.||L'aire totale comprend deux cercles et la surface latérale déroulée : $S=2\pi r^2+2\pi rh$.
+=S &= 2\pi(5)^2+2\pi(5)(10) \\ &= 50\pi+100\pi \\ &= 150\pi \\ &\approx 471.2
+?Use the factored form $2\pi r(r+h)$.||Utilise la forme factorisée $2\pi r(r+h)$.
+=2\pi(5)(5+10) &= 150\pi\ok
+!volume $250\pi\approx785.4$; surface area $150\pi\approx471.2$||volume $250\pi\approx785.4$; aire totale $150\pi\approx471.2$
+@2
+>The volume of a cone is a third of the cylinder around it: $V=\f13\pi r^2h$. Substitute $r=3$ and $h=4$.||Le volume d'un cône est le tiers de celui du cylindre qui l'entoure : $V=\f13\pi r^2h$. Remplace par $r=3$ et $h=4$.
+=V &= \f13\pi(3)^2(4) \\ &= \f13\pi(36) \\ &= 12\pi \\ &\approx 37.7
+>The surface area is the base circle and the side: $S=\pi r^2+\pi r\ell$. Use the slant height $\ell=5$, not the height.||L'aire totale comprend le cercle de base et la surface latérale : $S=\pi r^2+\pi r\ell$. Utilise l'apothème $\ell=5$, et non la hauteur.
+=S &= \pi(3)^2+\pi(3)(5) \\ &= 9\pi+15\pi \\ &= 24\pi \\ &\approx 75.4
+?The slant height must fit the radius and the height.||L'apothème doit correspondre au rayon et à la hauteur.
+=\sqrt{3^2+4^2} &= 5\ok
+!volume $12\pi\approx37.7$; surface area $24\pi\approx75.4$||volume $12\pi\approx37.7$; aire totale $24\pi\approx75.4$
+@3
+>The volume of a sphere is $V=\f43\pi r^3$. Substitute $r=6$.||Le volume d'une sphère est $V=\f43\pi r^3$. Remplace par $r=6$.
+=V &= \f43\pi(6)^3 \\ &= \f43\pi(216) \\ &= 288\pi \\ &\approx 904.8
+>The surface area of a sphere is $S=4\pi r^2$.||L'aire d'une sphère est $S=4\pi r^2$.
+=S &= 4\pi(6)^2 \\ &= 4\pi(36) \\ &= 144\pi \\ &\approx 452.4
+?The volume must be the surface area times a third of the radius, $\f63=2$.||Le volume doit être l'aire fois le tiers du rayon, $\f63=2$.
+=144\pi*2 &= 288\pi\ok
+!volume $288\pi\approx904.8$; surface area $144\pi\approx452.4$||volume $288\pi\approx904.8$; aire $144\pi\approx452.4$
+@4
+>The volume of a rectangular prism is length times width times height.||Le volume d'un prisme rectangulaire est la longueur fois la largeur fois la hauteur.
+=4*5*6 &= 120
+>The surface has three different faces, and each appears twice.||La surface a trois faces différentes, et chacune apparaît deux fois.
+=2(4*5+4*6+5*6) &= 2(20+24+30) \\ &= 2(74) \\ &= 148
+?Use the sides around the base, $2(4+5)=18$, times the height, plus the top and the bottom.||Utilise le périmètre de la base, $2(4+5)=18$, fois la hauteur, plus le dessus et le dessous.
+=18*6+2(20) &= 108+40 = 148\ok
+!volume $120$; surface area $148$||volume $120$; aire totale $148$
+@5
+>The volume of a pyramid is a third of base area times height: $V=\f13Bh$. The base is a square with the side $6$.||Le volume d'une pyramide est le tiers de l'aire de la base fois la hauteur : $V=\f13Bh$. La base est un carré de côté $6$.
+=V &= \f13(6^2)(4) \\ &= \f13(36)(4) \\ &= 48
+>The surface area is the base and four equal triangles. The height of each triangle is the slant height $5$.||L'aire totale comprend la base et quatre triangles égaux. La hauteur de chaque triangle est l'apothème $5$.
+=S &= 6^2+4\left(\f12*6*5\right) \\ &= 36+4(15) \\ &= 96
+?The slant height must fit half the base, $3$, and the height, $4$.||L'apothème doit correspondre à la moitié de la base, $3$, et à la hauteur, $4$.
+=\sqrt{3^2+4^2} &= 5\ok
+!volume $48$; surface area $96$||volume $48$; aire totale $96$
+@6
+>The volume of a cylinder is $V=\pi r^2h$, base area times height.||Le volume d'un cylindre est $V=\pi r^2h$, l'aire de la base fois la hauteur.
+>Substitute $r=4$ and $h=9$. Square the radius first.||Remplace par $r=4$ et $h=9$. Mets d'abord le rayon au carré.
+=V &= \pi(4)^2(9) \\ &= \pi(16)(9) \\ &= 144\pi \\ &\approx 452.4
+?The square box around it, $8$ by $8$ by $9$, has the volume $576$. The cylinder must fill about $79\%$ of it.||La boîte carrée qui l'entoure, de $8$ sur $8$ sur $9$, a un volume de $576$. Le cylindre doit en remplir environ $79\%$.
+=\f{452.4}{576} &\approx 0.785\ok
+!$144\pi\approx452.4$ cubic units||$144\pi\approx452.4$ unités cubes
+@7
+>The volume of a cone is a third of the cylinder around it: $V=\f13\pi r^2h$. Substitute $r=6$ and $h=8$.
+=V &= \f13\pi(6)^2(8) \\ &= \f13\pi(288) \\ &= 96\pi \\ &\approx 301.6
+>The surface area is the base circle and the side: $S=\pi r^2+\pi r\ell$. Use the slant height $\ell=10$, not the height.
+=S &= \pi(6)^2+\pi(6)(10) \\ &= 36\pi+60\pi \\ &= 96\pi \\ &\approx 301.6
+?The slant height must fit the radius and the height.
+=\sqrt{6^2+8^2} &= 10\ok
+!volume $96\pi\approx301.6$; surface area $96\pi\approx301.6$||volume $96\pi\approx301.6$; aire totale $96\pi\approx301.6$
+@8
+>The volume of a sphere is $V=\f43\pi r^3$. Substitute $r=3$.||Le volume d'une sphère est $V=\f43\pi r^3$. Remplace par $r=3$.
+=V &= \f43\pi(3)^3 \\ &= \f43\pi(27) \\ &= 36\pi \\ &\approx 113.1
+>The surface area of a sphere is $S=4\pi r^2$.
+=S &= 4\pi(3)^2 \\ &= 36\pi \\ &\approx 113.1
+?The volume must be the surface area times a third of the radius, $\f33=1$. So for $r=3$ the two numbers agree, but the units differ.||Le volume doit être l'aire fois le tiers du rayon, $\f33=1$. Donc, pour $r=3$, les deux nombres sont égaux, mais les unités sont différentes.
+!volume $36\pi\approx113.1$; surface area $36\pi\approx113.1$||volume $36\pi\approx113.1$; aire $36\pi\approx113.1$
+@9
+>The radius, the height and the slant height $\ell$ form a right triangle, and $\ell$ is the hypotenuse.||Le rayon, la hauteur et l'apothème $\ell$ forment un triangle rectangle, et $\ell$ est l'hypoténuse.
+>Substitute the radius $9$ and the height $12$.||Remplace par le rayon $9$ et la hauteur $12$.
+=\ell &= \sqrt{9^2+12^2} \\ &= \sqrt{81+144} \\ &= \sqrt{225} \\ &= 15
+?The triangle must be $3$ times the triangle $3$, $4$, $5$.||Le triangle doit être $3$ fois le triangle $3$, $4$, $5$.
+=3*3 &= 9 \\ 3*4 &= 12 \\ 3*5 &= 15\ok
+!$\ell=15$
+#4.7
+@1
+>Split the solid into a cylinder and a hemisphere. The cylinder has $V=\pi r^2h$.||Décompose le solide en un cylindre et une demi-sphère. Pour le cylindre, $V=\pi r^2h$.
+=\pi(3)^2(10) &= 90\pi
+>The hemisphere is half of a sphere: $V=\f23\pi r^3$.||La demi-sphère est la moitié d'une sphère : $V=\f23\pi r^3$.
+=\f23\pi(3)^3 &= \f23\pi(27) \\ &= 18\pi
+>Add the two volumes.||Additionne les deux volumes.
+=90\pi+18\pi &= 108\pi \\ &\approx 339.3
+?A cylinder of the full height $13$ would hold more.||Un cylindre de la hauteur totale $13$ contiendrait davantage.
+=\pi(3)^2(13) &= 117\pi\ok
+!$108\pi\approx339.3$ cubic units||$108\pi\approx339.3$ unités cubes
+@2
+>Split the solid into a cone and a cylinder. The cone has $V=\f13\pi r^2h$.||Décompose le solide en un cône et un cylindre. Pour le cône, $V=\f13\pi r^2h$.
+=\f13\pi(3)^2(4) &= 12\pi
+>The cylinder has $V=\pi r^2h$.||Pour le cylindre, $V=\pi r^2h$.
+=\pi(3)^2(6) &= 54\pi
+>Add the two volumes.
+=12\pi+54\pi &= 66\pi \\ &\approx 207.3
+?A cylinder of the full height $10$ would hold more.||Un cylindre de la hauteur totale $10$ contiendrait davantage.
+=\pi(3)^2(10) &= 90\pi\ok
+!$66\pi\approx207.3$ cubic units||$66\pi\approx207.3$ unités cubes
+@3
+>Find the volume of the full box first.||Trouve d'abord le volume de la boîte pleine.
+=10*8*6 &= 480
+>The hole is a cylinder with $r=2$ and the height $6$ of the box.||Le trou est un cylindre de rayon $r=2$ et de même hauteur, $6$, que la boîte.
+=\pi(2)^2(6) &= 24\pi \\ &\approx 75.4
+>Subtract the hole.||Soustrais le trou.
+=480-24\pi &\approx 404.6
+?The hole must be smaller than a square one of $4$ by $4$ by $6$, which is $96$.||Le trou doit être plus petit qu'un trou carré de $4$ sur $4$ sur $6$, soit $96$.
+!$480-24\pi\approx404.6$ cubic units||$480-24\pi\approx404.6$ unités cubes
+@4
+>Split the solid into a cylinder and a hemisphere. The cylinder has $V=\pi r^2h$.
+=\pi(6)^2(10) &= 360\pi
+>The hemisphere is half of a sphere: $V=\f23\pi r^3$.
+=\f23\pi(6)^3 &= \f23\pi(216) \\ &= 144\pi
+>Add the two volumes.
+=360\pi+144\pi &= 504\pi \\ &\approx 1583.4
+?A cylinder of the full height $16$ would hold more.||Un cylindre de la hauteur totale $16$ contiendrait davantage.
+=\pi(6)^2(16) &= 576\pi\ok
+!$504\pi\approx1583.4$ cubic units||$504\pi\approx1583.4$ unités cubes
+@5
+>Split the solid into a cylinder and two hemispheres. The cylinder has $V=\pi r^2h$.||Décompose le solide en un cylindre et deux demi-sphères. Pour le cylindre, $V=\pi r^2h$.
+=\pi(2)^2(10) &= 40\pi
+>The two hemispheres together make one full sphere: $V=\f43\pi r^3$.||Les deux demi-sphères forment ensemble une sphère complète : $V=\f43\pi r^3$.
+=\f43\pi(2)^3 &= \f{32}{3}\pi
+>Add the two volumes.
+=40\pi+\f{32}{3}\pi &= \f{152}{3}\pi \\ &\approx 159.2
+?A cylinder of the full length $14$ would hold more.||Un cylindre de la longueur totale $14$ contiendrait davantage.
+=\pi(2)^2(14) &= 56\pi \approx 175.9\ok
+!$40\pi+\f{32}{3}\pi\approx159.2$ cubic units||$40\pi+\f{32}{3}\pi\approx159.2$ unités cubes
+@6
+>Find the volume of each box: length times width times height.||Trouve le volume de chaque boîte : longueur fois largeur fois hauteur.
+=5*4*3 &= 60 \\ 5*4*2 &= 40
+>Add the two volumes.
+=60+40 &= 100
+?Both boxes have the same base, $5$ by $4$, so together they are one box with the height $3+2=5$.||Les deux boîtes ont la même base, $5$ sur $4$, donc ensemble elles forment une seule boîte de hauteur $3+2=5$.
+=5*4*5 &= 100\ok
+!$100$ cubic units||$100$ unités cubes
+@7
+>Split the solid into a cone and a hemisphere. The cone has $V=\f13\pi r^2h$.||Décompose le solide en un cône et une demi-sphère. Pour le cône, $V=\f13\pi r^2h$.
+=\f13\pi(3)^2(8) &= 24\pi
+>The hemisphere is half of a sphere: $V=\f23\pi r^3$.
+=\f23\pi(3)^3 &= \f23\pi(27) \\ &= 18\pi
+>Add the two volumes.
+=24\pi+18\pi &= 42\pi \\ &\approx 131.9
+?A cylinder of the full height $11$ would hold more.||Un cylindre de la hauteur totale $11$ contiendrait davantage.
+=\pi(3)^2(11) &= 99\pi\ok
+!$42\pi\approx131.9$ cubic units||$42\pi\approx131.9$ unités cubes
+@8
+>Find the volume of the full box first.
+=12*10*8 &= 960
+>The hole is a cylinder with $r=3$ and the height $8$ of the box.||Le trou est un cylindre de rayon $r=3$ et de même hauteur, $8$, que la boîte.
+=\pi(3)^2(8) &= 72\pi \\ &\approx 226.2
+>Subtract the hole.
+=960-72\pi &\approx 733.8
+?The hole must be smaller than a square one of $6$ by $6$ by $8$, which is $288$.||Le trou doit être plus petit qu'un trou carré de $6$ sur $6$ sur $8$, soit $288$.
+!$960-72\pi\approx733.8$ cubic units||$960-72\pi\approx733.8$ unités cubes
+@9
+>Split the solid into a cylinder and a hemisphere. The cylinder has $V=\pi r^2h$.
+=\pi(4)^2(15) &= 240\pi
+>The hemisphere is half of a sphere: $V=\f23\pi r^3$.
+=\f23\pi(4)^3 &= \f23\pi(64) \\ &= \f{128}{3}\pi
+>Add the two volumes.
+=240\pi+\f{128}{3}\pi &= \f{848}{3}\pi \\ &\approx 888.0
+?A cylinder of the full height $19$ would hold more.||Un cylindre de la hauteur totale $19$ contiendrait davantage.
+=\pi(4)^2(19) &= 304\pi \approx 955.0\ok
+!$\f{848}{3}\pi\approx888.0$ cubic units||$\f{848}{3}\pi\approx888.0$ unités cubes

@@ -1,0 +1,8 @@
+// node dump.mjs <unit> [lesson|ws|asg|bank] — the live course as plain text, to write from
+import {readFileSync} from "fs"; const b=JSON.parse(readFileSync(new URL("base.json",import.meta.url),"utf8")); const [,,u,k]=process.argv;
+const st=h=>h.replace(/<iframe[^>]*>/g,m=>"[IFRAME "+(()=>{try{return decodeURIComponent(Buffer.from(decodeURIComponent(m.match(/data=([^"&]+)/)[1]),"base64").toString("latin1")).slice(0,160)}catch{return m.slice(0,80)}})()+"]").replace(/<h2[^>]*>/g,"\n## ").replace(/<h3[^>]*>/g,"\n### ").replace(/<(p|li|tr|div)[^>]*>/g,"\n").replace(/<\/t[dh]>/g," | ").replace(/<[^>]+>/g,"").replace(/\n\s*\n+/g,"\n").replace(/[ \t]+/g," ");
+for(const l of b.lessons.sort((a,b)=>a.position-b.position)){const c=l.title.split(" ")[0]; if(!c.startsWith(u))continue; console.log("\n=== "+l.title);
+if(!k||k=="lesson")for(const x of l.blocks)console.log(x.html?st(x.html):JSON.stringify(x).slice(0,300));
+if(!k||k=="ws"){const w=b.worksheets.find(w=>w.code===c).content;console.log("--- WS",w.intro??"","\n"+w.ideas.join("\n"),"\n"+(w.learn??[]).map(x=>x.join(": ")).join("\n"));w.examples.forEach((e,i)=>console.log(`E${i+1} ${e.t}: ${e.body}`));w.questions.forEach((q,i)=>console.log(`Q${i+1} ${q.ask} => ${w.answers[i]}`));}
+if(!k||k=="asg")console.log("--- ASG\n"+b.assignments.find(a=>a.title.startsWith(`Assignment ${c} `)).description);
+if(k=="bank"||k=="hard")for(const q of b.bank.filter(q=>q.topic===l.title&&(k=="bank"||q.difficulty=="hard")))console.log(q.difficulty[0],q.kind[0]+q.kind[1],q.prompt,"=>",JSON.stringify(q.answer),Array.isArray(q.choices)?q.choices.map(c=>c.text).join(" / "):"");}

@@ -1,0 +1,433 @@
+649|Expressions et fonctions polynomiales
+651|en puissance
+652|polynôme?
+655|x est l'exposant
+656|Expressions et fonctions polynomiales
+657|<strong>Aperçu.</strong> Un <strong>polynôme</strong> est une somme de termes, chacun formé d'un coefficient réel multiplié par une puissance de {1} dont l'exposant est un <strong>entier naturel</strong> — comme {2}. Cette leçon nomme ses parties : le degré, le coefficient dominant et la forme standard, et traite les droites et les paraboles comme des polynômes de petit degré
+658|Qu'est-ce qu'un polynôme?
+659|Les exposants doivent être des entiers non négatifs. Donc {1} (exposant variable), {2} (fractionnaire) et {3} (négatif) ne sont <strong>pas</strong> des polynômes
+660|Regarde seulement les exposants de {1} : ils doivent être {2}
+661|Degré, coefficient dominant, forme standard
+662|Le <strong>degré</strong> est l'exposant le plus élevé; le <strong>coefficient dominant</strong> multiplie ce terme. La <strong>forme standard</strong> place les termes du plus haut degré au plus bas. Les droites sont de degré 1; les paraboles sont de degré 2
+663|Forme standard : le premier terme {1} donne le degré {2} et le coefficient dominant {3}. Le dernier terme est la constante
+664|Change la puissance et le coefficient. Compare les puissances paires et impaires avant de voir des polynômes plus longs
+665|exposants de x
+666|terme
+668|coefficient
+669|degré
+670|nom
+674|4e degré
+675|5e degré
+676|Reconnaître des polynômes
+677|Lesquels sont des polynômes? (a) {1}; (b) {2}; (c) {3}; (d) {4}
+678|Un seul exposant qui n'est pas un entier naturel suffit pour écarter une expression
+679|<strong>(a)</strong> exposants entiers naturels — oui
+680|<strong>(b)</strong> exposant variable — non. <strong>(c)</strong> {1} — non. <strong>(d)</strong> {2} — non
+681|seul (a) est un polynôme
+682|Degré et coefficient dominant
+683|Donne le degré et le coefficient dominant de {1}
+684|La ligne avec l'exposant le plus élevé donne les deux réponses
+685|<strong>Puissance la plus élevée :</strong> {1}, donc le degré est {2}
+686|<strong>Son coefficient :</strong> {1}
+687|degré {1}, coefficient dominant {2}
+688|Calculer avec la notation fonctionnelle
+689|Pour {1}, trouve {2} et {3}
+690|{1} est la hauteur du graphique en {2}
+691|Forme standard
+692|Écris {1} sous forme standard
+693|Une place pour chaque puissance de {1}. Une puissance absente a le coefficient {2}
+694|<strong>Ordonne selon le degré :</strong> {1}
+695|Classer
+696|Classe {1} selon son degré et son nombre de termes
+697|Le degré donne le nom de la famille
+698|<strong>Degré 3 :</strong> cubique. <strong>Trois termes :</strong> trinôme
+699|un trinôme cubique
+700|Est-ce que {1} est un polynôme?
+701|{1}. <em>Réponse : non.</em>
+702|Degré et coefficient dominant de {1}?
+704|Appeler {1} ou {2} des termes polynomiaux — les exposants ne sont pas des entiers naturels
+705|Confondre le degré (l'exposant le plus élevé) et le nombre de termes
+706|Se tromper de signe en élevant un nombre négatif à une puissance impaire
+707|Laisser la forme standard en désordre
+708|Qu'est-ce qui fait d'une expression un polynôme?
+709|Des exposants entiers naturels et des coefficients réels seulement
+710|Qu'est-ce que le degré?
+711|L'exposant le plus élevé de la variable
+712|Qu'est-ce que la forme standard?
+713|Les termes écrits du plus haut degré au plus bas
+714|Deux coefficients manquants
+715|Pour {1}, tu sais que {2} et {3}. Trouve {4} et {5}
+717|Remplace par {1} : {2}, donc {3}, ou {4}
+718|Soustrais la première équation de la deuxième : {1}
+720|Un bloc traversé par un canal carré
+721|Un bloc d'acier mesure {1} cm de long, {2} cm de large et {3} cm de haut. Un canal carré de {4} cm sur {5} cm le traverse sur toute sa hauteur. Écris le volume d'acier sous la forme d'un polynôme standard et calcule-le en {6}
+722|Aire du dessus sans le canal : {1}
+723|Multiplie par la hauteur : {1}
+724|Regroupe les termes semblables : {1}, un polynôme cubique de coefficient dominant {2}
+725|En {1} : {2} cm{3}. Vérifie : {4}
+726|une inconnue
+727|Pour {1}, {2}. Que vaut {3}?
+728|Remplace x par −2 avec soin
+729|degré d'un produit
+730|{1} est de degré {2} et {3} est de degré {4}. Quel est le degré de {5}?
+731|Additionne les degrés de tous les facteurs
+733|degré d'une somme
+734|Quel est le degré de {1}?
+735|Simplifie d'abord
+736|{1} et {2} s'annulent
+2658|Fonctions polynomiales
+2659|Un polynôme a des coefficients réels et des exposants entiers naturels. Le \emph{degré} est l'exposant le plus élevé, le \emph{coefficient dominant} multiplie cette puissance, et la \emph{forme standard} place les termes du plus haut degré au plus bas
+2660|Exposants entiers naturels seulement (pas de {1}, pas de {2})
+2661|Degré {1} exposant le plus élevé; le coefficient dominant le multiplie
+2662|Calcule avec la notation fonctionnelle {1}
+2663|Ce qui est un polynôme
+2664|Un \textbf{polynôme} n'utilise que des exposants entiers naturels et des coefficients réels — aucune variable sous une racine ou au dénominateur
+2665|Le \textbf{degré} est l'exposant le plus élevé et le \textbf{coefficient dominant} multiplie cette puissance; ensemble, ils déterminent une grande partie du comportement de la fonction
+2667|La notation fonctionnelle {1} signifie qu'on remplace par {2} — la base du théorème du reste et du théorème du facteur, plus loin dans ce module
+2668|Lesquels sont des polynômes : {1}, {2}, {3}, {4}?
+2669|Classe {1}
+2670|Calculer avec un polynôme du 4e degré
+2671|Pas un polynôme
+2672|Est-ce que {1} est un polynôme? Pourquoi?
+2673|Degré d'un produit
+2674|Constante et coefficient
+2675|Pour {1}, donne le degré, le coefficient dominant et le terme constant
+2676|Degré de {1}?
+2677|Coefficient dominant de {1}?
+2678|non ({1})
+2679|degré {1}, coefficient dominant {2}
+2680|binôme du second degré
+2681|4e degré (4 termes)
+2682|Quel degré convient au tableau?
+2683|Un capteur donne les valeurs {1} en {2}. Utilise les différences pour trouver le degré du polynôme et son coefficient dominant
+2686|Troisièmes différences : {1}. Elles sont constantes, donc le degré est {2}
+2687|Pour un polynôme cubique, la troisième différence constante est {1} : {2}, donc {3}
+2688|Un profit sous forme de polynôme
+2689|Fabriquer {1} centaines de pièces coûte {2} dollars et rapporte {3} dollars. Écris le profit sous forme standard et trouve-le pour {4}, {5} et {6}
+2690|Profit {1}
+2691|Change chaque signe : {1}
+2692|{1}, une perte. Plus n'est pas toujours mieux
+2694|Simplifie {1} et donne son degré
+2695|{1}, degré {2}
+2696|Pour {1}, {2} et {3}. Trouve {4} et {5}
+2697|Pour {1}, développe {2}
+2698|Utilise le graphique de {1} pour trouver {2}, {3} et {4}. Pour quels {5} a-t-on {6}?
+2699|{1}, {2}, {3}; {4} et {5}
+3858|Trouve le degré de {1}
+3859|Pour {1}, simplifie {2}
+3860|Explique pourquoi un exposant variable (comme dans {1}) empêche une expression d'être un polynôme
+3861|Explique pourquoi {1} peut être inférieur à {2}
+3862|Explique pourquoi {1} est égal à la somme des coefficients
+3863|Une caisse mesure {1} dm de long, {2} dm de large et {3} dm de haut. (a) Écris son volume sous la forme d'un polynôme standard. (b) Donne le degré et le coefficient dominant. (c) Trouve le volume en {4} de deux façons. (d) Écris un polynôme pour l'aire de carton nécessaire aux {5} faces et donne son degré
+3864|Une caisse d'expédition
+3865|Le tableau montre un polynôme {1}. (a) Utilise les différences pour trouver son degré et son coefficient dominant. (b) Son équation est {2}. Trouve {3} et {4}. (c) Prédis {5} et vérifie en prolongeant le tableau des différences
+3866|Trouve le polynôme
+4570|Simplifie {1}. De quelle sorte de polynôme s'agit-il?
+4571|Les termes en {1} s'annulent et il reste {2}
+4572|Utilise le graphique de {1}. Que vaut {2}?
+4573|{1} et {2}, donc la différence est {3}
+4574|Un polynôme cubique a des troisièmes différences constantes de {1} quand {2} augmente de {3}. Quel est son coefficient dominant?
+4575|La troisième différence d'un polynôme cubique est {1}, donc {2}
+4576|Quelle expression n'est pas un polynôme?
+4577|{1} a un exposant négatif. Les coefficients irrationnels ou fractionnaires sont permis
+4578|Quel est le terme constant de {1} après le développement?
+4579|Multiplie les constantes : {1}
+4580|Quel est le coefficient dominant de {1}?
+4581|Multiplie les coefficients de {1} : {2}
+4582|La somme de deux polynômes cubiques est toujours un polynôme cubique
+4583|Les termes en {1} peuvent s'annuler, par exemple {2}
+4584|On écrit le volume de la boîte sous la forme d'un polynôme standard. Quel est le coefficient de {1}?
+4585|Quelle est la somme des coefficients de {1} après le développement?
+4586|La somme des coefficients est {1}
+4587|Le profit de {1} milliers d'interrupteurs est de {2} milliers de dollars. Quel est-il pour {3}?
+4588|Lesquels sont de degré {1}?
+4589|Le tableau montre un polynôme du second degré. Quelle est la valeur manquante?
+4590|Les premières différences {1} augmentent de {2}, donc la suivante est {3} et {4}
+4591|Comment classe-t-on {1}?
+4592|L'exposant le plus élevé est {1} et il y a deux termes
+4593|trinôme cubique
+4594|binôme cubique
+4595|binôme du 5e degré
+4596|Pour {1}, que vaut {2}?
+4597|La courbe est {1} avec {2}. Que vaut {3}?
+4598|{1}, l'ordonnée à l'origine, qui vaut {3}
+4599|{1} donne {2} et {3}. Alors {4}
+4600|Lesquels sont des polynômes?
+4601|Le degré de {1} est 5
+4602|{1}; trouve {2}
+4603|la somme des coefficients
+4604|Le coefficient dominant de {1} est ___
+4605|Lesquels ne sont PAS des polynômes?
+4606|{1} est égal à la somme des coefficients de {2}
+4607|Degré de {1}
+4608|Lesquels sont de degré 3?
+4609|Nombre de termes dans la forme standard de {1}?
+4610|Forme standard de {1}?
+4611|{1} est de degré 3
+4612|Le degré d'une constante non nulle est 0
+4613|{1} est un polynôme
+4614|Il y a un exposant fractionnaire
+4615|Pour {1}, {2}
+4616|Terme constant de {1}?
+4617|Il y a un exposant variable
+4618|Nombre de termes dans {1}?
+4619|Vrai au sujet de {1}?
+4620|degré 3
+4621|coefficient dominant {1}
+4623|4 termes
+4624|Lequel est de degré 4?
+4625|Lequel est un polynôme?
+4626|Terme constant de {1}
+4627|Le premier terme de la forme standard de {1} est ___
+737|Les graphiques des fonctions polynomiales
+738|impair, +
+739|impair, −
+740|pair, +
+741|pair, −
+742|📉 Les graphiques des fonctions polynomiales
+743|<strong>Aperçu.</strong> Avant de placer un seul point, tu peux prédire le <strong>comportement aux extrémités</strong> d'un polynôme d'après son degré (pair ou impair) et le signe de son coefficient dominant — et limiter le nombre de fois qu'il peut couper l'axe des {1} ou changer de direction
+744|Comportement aux extrémités
+745|<strong>Degré pair :</strong> les deux extrémités vont du <em>même</em> côté — vers le haut si le coefficient dominant est {1}, vers le bas s'il est {2}
+746|<strong>Degré impair :</strong> les extrémités vont de côtés <em>opposés</em> — en haut à droite et en bas à gauche si {1}; l'inverse si {2}
+747|Degré impair : les extrémités vont de côtés opposés. Un coefficient dominant négatif renverse l'image
+748|Degré pair : les deux extrémités vont du même côté, vers le haut pour un coefficient dominant positif et vers le bas pour un coefficient négatif
+749|Coordonnées à l'origine et points tournants
+750|Un polynôme de degré {1} a au plus {2} abscisses à l'origine réelles et au plus {4} points tournants
+751|Un polynôme du 4e degré avec le plus de caractéristiques possible : {1} abscisses à l'origine (rouge) et {3} points tournants (vert)
+752|Change un coefficient à la fois. Quels changements déplacent les extrémités, et lesquels ne changent que le milieu du graphique?
+753|Un polynôme cubique (degré impair, coefficient dominant +) : en bas à gauche, en haut à droite
+754|Degré impair, coefficient dominant positif
+755|Décris le comportement aux extrémités de {1}
+756|<strong>Degré impair, coefficient dominant {1} :</strong> descend vers la gauche, monte vers la droite
+757|en bas à gauche, en haut à droite
+758|Degré pair, coefficient dominant négatif
+759|Les deux extrémités pointent vers le bas, peu importe ce qui se passe au milieu
+760|<strong>Degré pair, coefficient dominant {1} :</strong> les deux extrémités pointent vers le bas
+761|vers le bas aux deux extrémités
+762|Compter les abscisses à l'origine et les points tournants
+763|Quel est le nombre maximal d'abscisses à l'origine et de points tournants d'un polynôme du 4e degré?
+764|Quatre traversées et trois points tournants : les plus grands nombres possibles pour le degré {1}
+765|<strong>Degré 4 :</strong> jusqu'à {1} abscisses à l'origine et jusqu'à {3} points tournants
+766|au plus {1} abscisses à l'origine, {2} points tournants
+767|Raisonner d'après le graphique
+768|Un polynôme monte aux <em>deux</em> extrémités. Que peux-tu conclure au sujet de son degré et de son coefficient dominant?
+769|Deux extrémités vers le haut signifient un degré pair et un coefficient dominant positif
+770|<strong>Extrémités du même côté (haut) :</strong> degré pair, coefficient dominant positif
+771|degré pair, coefficient dominant {1}
+772|Degré 5, coefficient dominant négatif
+773|Haut à gauche, bas à droite
+774|<strong>Degré impair, coefficient dominant {1} :</strong> monte vers la gauche, descend vers la droite
+775|en haut à gauche, en bas à droite
+776|Comportement aux extrémités de {1}?
+777|vers le haut aux deux extrémités
+778|Nombre maximal d'abscisses à l'origine d'un polynôme cubique?
+779|Un graphique descend aux deux extrémités. Degré et signe du coefficient dominant?
+780|degré pair, coefficient dominant négatif
+781|Nombre maximal de points tournants d'un polynôme de degré 6?
+782|Confondre les comportements des degrés pair et impair — un degré pair donne des extrémités du même côté, un degré impair des côtés opposés
+783|Oublier le signe du coefficient dominant
+784|Affirmer qu'un graphique de degré {1} doit avoir {2} abscisses à l'origine — c'est le maximum, pas une obligation
+785|Confondre points tournants et abscisses à l'origine
+786|Qu'est-ce qui détermine le comportement aux extrémités?
+787|La parité du degré et le signe du coefficient dominant
+788|Combien peut-il y avoir d'abscisses à l'origine?
+789|Au plus le degré
+790|Combien de points tournants?
+791|Au plus un de moins que le degré
+792|Esquisser sans table de valeurs
+793|Esquisse {1} à partir de ses caractéristiques : comportement aux extrémités, coordonnées à l'origine et points tournants
+794|Degré {1} et coefficient dominant {2} : les deux extrémités pointent vers le bas
+795|Abscisses à l'origine : {2}, donc {3} et {4}
+796|Quatre traversées avec les deux extrémités vers le bas imposent une colline entre {1} et {2}, un creux en {3} et une colline entre {4} et {5}
+797|Il n'y a que des puissances paires, donc le graphique est symétrique par rapport à l'axe des {1}. En {2}, la hauteur est {3}
+798|un W renversé qui passe par {1}, {2} et {3}
+799|La fenêtre cache la vérité
+800|Sur un écran de calculatrice de {1} à {2}, le graphique de {3} ressemble à une parabole ouverte vers le bas. Explique ce qui manque et combien il y a vraiment d'abscisses à l'origine
+801|Le degré est {1} et le coefficient dominant est positif, donc l'extrémité droite finit par monter
+802|Essaie de plus grandes valeurs : {1} et {2}
+803|Plus loin, le graphique remonte : {1}
+804|Signes : {1}, {2}, {3}, {4}, donc il y a trois changements de signe
+805|Un polynôme cubique a au plus {1} abscisses à l'origine, donc il y en a exactement {3}
+806|le deuxième point tournant et la troisième abscisse à l'origine; il y en a {2}
+807|plus petit degré
+808|Un graphique a {1} points tournants, descend vers la gauche et monte vers la droite. Quel est le plus petit degré possible?
+809|Le nombre de points tournants est au plus le degré moins 1
+810|Des extrémités opposées demandent un degré impair, et {1} est impair
+811|compter les points tournants
+812|Quel est le plus grand nombre possible de points tournants de {1}?
+813|Trouve d'abord le degré
+814|Le degré est {1}
+815|associer
+816|Un graphique est haut à gauche, bas à droite et coupe l'axe des {1} en {2}. Quelle équation convient?
+817|Vérifie le degré, le signe et la constante
+818|Des extrémités opposées avec la gauche vers le haut : degré impair, coefficient dominant négatif
+819|La constante doit être {1} : {2}
+2700|La parité du degré et le signe du coefficient dominant déterminent le \emph{comportement aux extrémités}; un polynôme de degré {1} a au plus {2} abscisses à l'origine et {4} points tournants
+2701|Degré pair : extrémités du même côté; degré impair : côtés opposés
+2702|Coefficient dominant {1} : monte à droite; {2} : descend à droite
+2703|Au plus {1} abscisses à l'origine, {2} points tournants
+2704|Comportement aux extrémités
+2705|La parité du degré et le signe du coefficient dominant fixent les extrémités : un degré pair envoie les deux extrémités du même côté, un degré impair les envoie de côtés opposés
+2706|Abscisses à l'origine et points tournants
+2707|Un polynôme de degré {1} a au plus {2} abscisses à l'origine et {4} points tournants, donc le degré limite la complexité du graphique
+2708|Zéros et multiplicité
+2709|À un zéro de multiplicité impaire, le graphique traverse l'axe; à un zéro de multiplicité paire, il touche l'axe et repart
+2710|Impair, positif
+2711|Pair, négatif
+2712|Compter les caractéristiques
+2713|Nombre maximal d'abscisses à l'origine et de points tournants d'un polynôme du 4e degré?
+2714|Raisonner d'après un graphique
+2715|Un graphique monte aux deux extrémités. Degré et signe du coefficient dominant?
+2716|Impair, négatif
+2717|Extrémités d'un polynôme cubique
+2718|Extrémités d'un polynôme du 4e degré
+2719|Points tournants
+2720|Descend aux deux extrémités
+2721|Un graphique descend aux deux extrémités. Degré et signe?
+2722|Nombre maximal d'abscisses à l'origine d'un polynôme cubique?
+2723|Un graphique descend aux deux extrémités — degré et signe du coefficient dominant?
+2724|Nombre maximal d'abscisses à l'origine d'un polynôme du 4e degré?
+2725|Un graphique monte aux deux extrémités — parité du degré?
+2726|Nombre maximal de points tournants d'un polynôme cubique?
+2727|Un graphique de degré 5 dont le coefficient dominant est négatif — décris ses extrémités
+2728|vers le haut aux deux extrémités
+2729|degré pair, coefficient dominant négatif
+2730|vers le bas aux deux extrémités
+2732|Quel graphique va avec quelle équation?
+2733|Les graphiques sont ceux de {1} et {2}. Associe-les, et donne le nombre d'abscisses à l'origine et de points tournants de chacun
+2734|{1} est de degré pair et son coefficient dominant est positif, donc les deux extrémités montent : graphique B
+2735|{1} est de degré impair et son coefficient dominant est négatif, donc il est haut à gauche et bas à droite : graphique A
+2736|Le graphique A coupe l'axe des {1} {2} fois et a {3} points tournants, le maximum pour un polynôme cubique
+2737|Le graphique B coupe l'axe des {1} {2} fois et a {3} points tournants, le maximum pour un polynôme du 4e degré
+2738|les deux équations donnent {1} en {2}, et les deux graphiques coupent l'axe des {3} en {4}
+2739|A est {1}, B est {2}
+2740|Le point le plus haut peut être à la fin
+2741|L'eau dans un réservoir est de {1} litres pendant {2} heures. Construis une table de valeurs, nomme les points tournants et trouve la plus grande et la plus petite quantité pendant ce temps
+2742|Table : {1}, {2}, {3}, {4}, {5}, {6}, {7}
+2743|Le graphique redescend près de {1} (hauteur {2}) et remonte près de {3} (hauteur {4})
+2744|Un polynôme cubique a au plus {1} points tournants, donc ils sont tous là
+2745|La plus grande quantité est à la fin : {1} L en {2}, et non au point tournant
+2746|La plus petite quantité est au début : {1} L
+2747|maximum {1} L en {2}, minimum {3} L en {4}
+2749|Pour {1}, donne le degré, le comportement aux extrémités, le plus grand nombre possible de points tournants et l'ordonnée à l'origine
+2750|{1}; vers le bas aux deux extrémités; {2}; {3}
+2751|Donne le plus petit degré possible et le signe du coefficient dominant de ce graphique. Explique
+2752|degré {1} (quatre points tournants, extrémités opposées), positif
+2753|Explique pourquoi un polynôme cubique ne peut pas avoir exactement un point tournant
+2754|ses extrémités vont de côtés opposés, donc après avoir tourné une fois, il doit tourner encore (ou ne jamais tourner)
+2755|Donne l'équation d'un polynôme du 4e degré qui a exactement {1} abscisses à l'origine et {3} points tournants, et esquisse-le
+2756|par exemple {1}
+2757|Un élève dit que changer {1} en {2} dans {3} change le comportement aux extrémités. A-t-il raison?
+2758|non; pour un très grand {1}, le terme {2} décide encore des extrémités
+3867|Donne le comportement aux extrémités de {1}
+3868|Donne le nombre maximal d'abscisses à l'origine d'un polynôme du 4e degré
+3869|Donne le nombre maximal de points tournants d'un polynôme de degré {1}
+3870|Un graphique monte aux deux extrémités et a 4 abscisses à l'origine distinctes — donne le plus petit degré possible et le signe du coefficient dominant
+3871|Décris la forme de {1} près de chaque zéro
+3872|Explique pourquoi un polynôme de degré impair doit couper l'axe des {1} au moins une fois
+3873|Explique pourquoi une multiplicité paire fait que le graphique touche l'axe au lieu de le traverser
+3874|Explique le lien entre le degré et le nombre maximal de points tournants
+3875|Le graphique montre la hauteur d'un rail de montagnes russes pour {1} (en dizaines de mètres). (a) Donne le plus petit degré possible et le signe du coefficient dominant. (b) Combien de points tournants voit-on? (c) Où le rail est-il le plus haut et le plus bas sur cet intervalle? (d) Explique pourquoi un polynôme est un mauvais modèle pour {2}
+3876|Un rail de montagnes russes
+3877|Remplis le tableau sans tracer de graphique. Trace ensuite la dernière fonction avec la technologie et vérifie tes prédictions. Un graphique peut-il avoir moins de points tournants que ton tableau ne l'indique? Donne un exemple
+3878|Prédire d'après l'équation
+3880|fonction
+3881|extrémités
+3882|max. de points tournants
+4628|Le degré est {1}, donc il y en a au plus {2}
+4629|Que peux-tu dire du polynôme du graphique?
+4630|Les deux extrémités pointent vers le bas
+4631|Degré impair, coefficient dominant négatif
+4632|Degré pair, coefficient dominant positif
+4634|Quels graphiques sont hauts à gauche et bas à droite?
+4635|Ils sont de degré impair et ont un coefficient dominant négatif. Le grand {1} ne décide pas des extrémités
+4636|Quel est le plus petit degré possible du polynôme du graphique?
+4637|Il y a {1} points tournants, donc le degré est au moins {2}, et les extrémités sont opposées
+4638|Que devient {1} quand {2} devient un très grand nombre négatif?
+4639|{1} décide : un nombre négatif à la puissance 5 est négatif, et multiplié par {2} il devient positif
+4640|{1} devient très grand et positif
+4641|{1} s'approche de {2}
+4642|{1} devient très grand et négatif
+4643|Combien d'abscisses à l'origine {2} a-t-elle?
+4644|Un carré plus {1} vaut au moins {2}, donc le graphique n'atteint jamais l'axe
+4645|Un polynôme de degré {1} peut n'avoir aucune abscisse à l'origine
+4646|Par exemple, {1} reste au-dessus de l'axe
+4647|Quelle équation convient au graphique?
+4648|Haut à gauche et bas à droite demande un terme négatif de degré impair, et l'ordonnée à l'origine est {2}
+4649|Combien de zéros réels {1} a-t-elle?
+4650|{1}, et {2} ne vaut jamais {3}
+4651|Le graphique montre un volume en litres pour {1}. Quel est le plus grand volume pendant ce temps?
+4652|L'extrémité {1} est plus haute que le point tournant {2}
+4653|Quel graphique est symétrique par rapport à l'axe des {1}?
+4654|Seules les puissances paires de {1} (et une constante) donnent la même valeur en {2} et en {3}
+4655|Quel est le plus petit nombre d'abscisses à l'origine qu'un polynôme de degré {2} peut avoir?
+4656|Ses extrémités sont de part et d'autre de l'axe, donc il le coupe au moins une fois
+4657|Le graphique de {1} a des points tournants en {2} et en {3}. Combien d'abscisses à l'origine {5} a-t-elle?
+4658|Un déplacement de {1} vers le haut place les points tournants aux hauteurs {2} et {3}, toutes deux au-dessus de l'axe, donc il n'y a qu'une traversée
+4659|Le graphique de {1} a des points tournants en {2} et en {3}. Pour quel {4} positif {5} touche-t-elle tout juste l'axe des {6}?
+4660|Le point tournant le plus bas doit passer de {1} à {2}
+4661|La constante est {1}, donc le graphique passe par l'origine
+4662|Il a au plus {1} points tournants
+4663|Il a au moins une abscisse à l'origine
+4664|Son ordonnée à l'origine est {2}
+4665|Le graphique d'un polynôme monte aux deux extrémités et a exactement un point tournant. Quel peut être son degré?
+4666|{1}, {2}, {3} et ainsi de suite ont tous un seul point tournant
+4667|N'importe quel nombre pair
+4668|Seulement {1}
+4669|Seulement {1} ou {2}
+4670|N'importe quel nombre impair
+4671|{1}, donc les deux extrémités pointent vers le bas
+4672|Le graphique montre {1} et la droite {2}. Combien de solutions {3} a-t-elle?
+4673|La droite rencontre la courbe en {1} points
+4674|Pour {1} et {2}, que vaut {3} au nombre entier le plus proche?
+4675|Pour un grand {1}, le terme dominant {2} l'emporte : le rapport est d'environ {3}
+4676|Nombre maximal de points tournants pour le degré 7
+4677|Les extrémités de {1} pointent vers le ___ (haut/bas) des deux côtés
+4679|Nombre maximal de zéros réels pour le degré 5
+4680|Les polynômes de degré impair ont des comportements opposés aux extrémités
+4681|Nombre maximal d'abscisses à l'origine de {2}
+4682|{1} va en haut à gauche et en bas à droite
+4683|Un polynôme cubique a toujours au moins un zéro réel
+4684|Un polynôme cubique dont le coefficient dominant est positif va :
+4685|en haut des deux côtés
+4686|en bas des deux côtés
+4687|Polynôme de degré impair — extrémités :
+4688|côtés opposés
+4689|même côté
+4690|les deux vers le haut
+4691|les deux vers le bas
+4693|Un polynôme de degré {1} a au plus ___ points tournants (en fonction de {2})
+4694|Degré pair, coefficient dominant positif — extrémités :
+4695|une vers le haut, une vers le bas
+4696|Vrai pour les polynômes?
+4697|un polynôme de degré {1} a {2} zéros
+4698|{1} points tournants
+4699|continus et lisses
+4700|toujours symétriques
+4701|Plus petit degré avec 4 points tournants
+4702|Nombre maximal de points tournants d'un polynôme de degré 5
+4703|{1} touche l'axe en :
+4706|Un polynôme du 4e degré peut avoir 4 points tournants
+4707|Au plus 3
+4708|Lesquels ont des extrémités de côtés opposés?
+4709|Un graphique monte aux deux extrémités. Alors c'est un polynôme de :
+4710|degré pair, coefficient dominant {1}
+4711|degré impair
+4712|degré pair, coeff. dominant {1}
+4713|degré impair, coeff. dominant {1}
+4714|Nombre maximal de points tournants d'un polynôme cubique
+4715|Le degré d'un polynôme qui a 3 points tournants est au moins :
+4716|Lesquels sont de degré pair?
+4717|Un graphique descend aux deux extrémités. Alors c'est un polynôme de :
+4718|Combien de zéros réels un polynôme de degré 5 a-t-il au plus?
+4719|Lesquels montent aux deux extrémités?
+4720|Nombre maximal de points tournants d'un polynôme du 4e degré?
+4721|{1} descend aux deux extrémités
+4722|Nombre maximal de zéros réels d'un polynôme du 4e degré
+4723|Nombre maximal d'abscisses à l'origine d'un polynôme de degré 6
+4724|Un graphique dont les extrémités sont en haut à gauche et en bas à droite est de degré ___ (pair/impair)
+4725|impair
+4726|Lesquels descendent à gauche et montent à droite?
+4727|À combien d'extrémités {1} monte-t-elle? ___ (une/deux)
+4728|Un graphique de degré 4 doit avoir un nombre pair de points tournants
+4729|Il peut en avoir 1 ou 3

@@ -1,0 +1,442 @@
+1641|Les transformations des fonctions sinusoïdales
+1642|<strong>Aperçu.</strong> Dans {1}, chaque constante transforme l'onde : {2} fixe l'amplitude, {3} fixe la période, {4} la déplace horizontalement (déphasage) et {5} élève l'axe médian
+1643|Les quatre constantes
+1644|<strong>Amplitude :</strong> {1} (réflexion si {2})
+1645|<strong>Déphasage :</strong> de {1} vers la droite
+1646|<strong>Déplacement vertical / axe médian :</strong> {1}
+1647|L'onde verte {1} devient {2} : deux fois plus haute, {3} vers la droite et {4} vers le haut. Le point {5} se déplace en {6}
+1648|Change une lettre à la fois et nomme ce qui arrive à l'onde
+1649|Reproduis l'onde cible. Règle d'abord l'axe médian, puis l'amplitude, la période et le déplacement
+1650|Lire les quatre
+1651|Pour {1}, donne l'amplitude, la période, le déphasage et l'axe médian
+1652|Le cycle commence en {1} et non à l'origine
+1653|<strong>{1} :</strong> amplitude {2}. <strong>{3} :</strong> période {4}
+1654|<strong>{1} :</strong> {2} vers la droite. <strong>{3} :</strong> axe médian {4}
+1655|amplitude {1}, période {2}, déphasage de {3} vers la droite, axe médian {4}
+1656|Un changement de période
+1657|Trouve l'amplitude et la période de {1}
+1658|Le premier cycle se termine en {1}
+1659|<strong>{1} :</strong> amplitude {2}
+1660|<strong>{1} :</strong> période {2}
+1661|amplitude {1}, période {2}
+1664|Chaque hauteur change de signe; les zéros restent
+1665|<strong>{1} :</strong> réflexion par rapport à l'axe des {2} (l'onde descend d'abord)
+1666|le sinus de base renversé verticalement
+1667|La période d'après {1}
+1668|Trouve la période de {1} et l'image de {2}
+1669|Trois cycles, tous entre {1} et {2}
+1670|<strong>Image :</strong> axe médian {1}, amplitude {2}
+1671|période {1}; image {2}
+1672|Écris une fonction sinus d'amplitude {1}, de période {2} et d'axe médian {3}
+1673|L'équation finale a le maximum {1} et le minimum {2}
+1674|{1}; axe médian {2}
+1675|Période {1}
+1676|Amplitude et axe médian de {1}?
+1677|amplitude {1}, axe médian {2}
+1678|Déphasage de {1}?
+1679|{1}. <em>Réponse : {2} vers la gauche.</em>
+1680|Axe médian {1}. <em>Réponse : {2}.</em>
+1681|Écris une fonction cosinus d'amplitude {1}, de période {2} et d'axe médian {3}
+1682|Calculer la période avec {1} au lieu de {2}
+1683|Lire {1} comme un déplacement vers la droite (il est vers la gauche)
+1684|Oublier le déplacement vertical en donnant l'image
+1685|Oublier la réflexion quand {1}
+1686|Comment trouver {1} à partir d'une période?
+1687|période
+1688|De {1} vers la droite
+1689|Qu'est-ce qui fixe l'axe médian?
+1690|Le déplacement vertical {1}
+1691|Factoriser d'abord
+1692|Décris {1} et trouve cinq points clés d'un cycle
+1693|Mets {1} en évidence dans la parenthèse : {2}, donc {3}
+1694|Amplitude {1}, période {2}, déplacement de {3} vers la droite (et non {4}), axe médian {5}
+1695|Les points clés sont distants d'un quart de période, {1}, à partir de {2}
+1697|amplitude {1}, période {2}, {3} vers la droite, {4} vers le haut
+1698|Une onde, deux équations
+1699|Une onde a un maximum en {1} et son minimum suivant en {2}. Écris-la avec un cosinus et avec un sinus
+1700|Axe médian {1}, amplitude {2}
+1701|Une demi-période vaut {1}, donc la période est {2} et {3}
+1702|Le cosinus commence à un maximum : {1}
+1703|Le sinus commence sur l'axe médian un quart de période, {1}, plus tôt : {2}
+1704|Vérifie les deux en {1} : {2} et {3}
+1705|déphasage
+1706|De combien de degrés vers la droite {1} est-elle déplacée par rapport à {2}?
+1707|Mets 4 en évidence
+1708|une valeur
+1709|Que vaut {1} en {2}?
+1710|Calcule d'abord dans la parenthèse
+1711|même graphique
+1712|Laquelle est la même onde que {1}?
+1713|Essaie x = 0°
+1714|En {1}, elle vaut {2}, un maximum
+1715|Une onde sinus déplacée de {1} vers la gauche est l'onde cosinus
+3266|Dans {1} : {2} est l'amplitude, {3} la période, {4} le déplacement horizontal (déphasage) et {5} le déplacement vertical. Mets {6} en évidence avant de lire {7}
+3267|Amplitude {1}, période {2}
+3268|{1} : déphasage; {2} : déplacement vertical
+3269|Construis une équation à partir de l'amplitude, de la période et de l'axe médian
+3270|La forme complète
+3271|{1} contient toutes les caractéristiques : amplitude {2}, période {3}, déphasage {4} et axe médian {5}
+3272|Factoriser avant de lire
+3273|Mets {1} en évidence pour que la parenthèse devienne {2}; alors seulement {3} donne le vrai déplacement horizontal
+3274|Maximum, minimum, image
+3275|Le maximum est {1} et le minimum {2}, donc l'image va de l'un à l'autre
+3276|Décrire complètement
+3277|Factoriser pour le déphasage
+3278|Déphasage et période de {1}
+3279|Tout à la fois
+3280|Max./min
+3281|Maximum et minimum de {1}
+3282|Lire le déphasage dans la forme factorisée
+3283|Déphasage de {1}
+3284|Construire une équation
+3285|Écris une fonction sinus d'amplitude {1}, de période {2} et d'axe médian {3}
+3286|Écris une fonction cosinus d'amplitude {1}, de période {2} et d'axe médian {3}
+3287|Axe médian et période de {1}?
+3288|Écris une fonction sinus : amplitude {1}, période {2}, axe médian {3}
+3289|Pour {1} : amplitude, période, déphasage, max., min
+3290|amplitude {1}, {2} vers la droite, {3} vers le haut
+3291|{1} vers la gauche
+3292|axe médian {1}, période {2}
+3293|amplitude {1} (réflexion), période {2}, {3} vers la droite, {4} vers le haut
+3294|amplitude {1}, période {2}, {3} vers la droite, max. {4}, min. {5}
+3295|Déplacer les points clés à l'aide d'un tableau
+3296|Utilise un tableau de transformation pour tracer {1} à partir de {2}
+3297|Chaque valeur de {1} est divisée par {2}, puis déplacée de {3} vers la droite : {4}
+3298|Chaque valeur de {1} est multipliée par {2}, puis déplacée de {3} vers le haut : {4}
+3299|le cycle a une longueur de {1}, et {2}
+3300|points clés {1}, {2}, {3}, {4}, {5}
+3301|Du cosinus au sinus
+3302|Écris {1} comme une fonction sinus avec le plus petit déplacement possible
+3303|La période est {1}, donc un quart de période vaut {2}
+3304|Le cosinus a un maximum en {1}. Une onde sinus traverse l'axe médian un quart de période avant son maximum : {2}
+3305|Vérifie en {1} : {2} et {3}
+3306|Donne la période, le déphasage et l'image de {1}
+3307|{1}; {2} vers la gauche; {3}
+3308|Écris une fonction cosinus d'image {1}, de période {2} et avec un maximum en {3}
+3309|Écris une équation de l'onde
+3310|Le point {1} est sur {2}. En quel point se déplace-t-il sur {3}?
+3311|Trouve le plus petit {1} positif pour lequel {2} est la même onde que (a) {3}, (b) {4}
+4014|Quel paramètre donne le déphasage dans {1}?
+4015|Pour {1}, donne l'amplitude, la période, le déphasage, le maximum et le minimum
+4016|Écris une fonction sinus d'amplitude 3, de période {1} et d'axe médian 2
+4017|Explique pourquoi il faut mettre {1} en évidence avant de lire le déphasage
+4018|Explique la différence entre un déplacement horizontal et un déplacement vertical
+4019|Explique comment l'amplitude et l'axe médian déterminent l'image
+4020|Le graphique montre un peu plus d'un cycle d'une onde. (a) Donne l'amplitude, l'axe médian, la période et {1}. (b) Écris-la comme une fonction cosinus. (c) Écris-la comme une fonction sinus. (d) Montre que les deux équations donnent la même hauteur en {2}
+4021|Pars de {1}. (a) Remplis le tableau pour {2}. (b) Esquisse la nouvelle onde à partir du tableau. (c) Donne son domaine pour un cycle et son image. (d) Écris une fonction dont le graphique est son symétrique par rapport à l'axe des {3}
+4022|Tableau de transformation
+4023|nouveau x
+4024|nouveau y
+5482|De combien de degrés vers la gauche {1} est-elle déplacée par rapport à {2}?
+5483|À quel {1} entre {2} et {3} la fonction {4} a-t-elle son maximum?
+5484|L'onde a l'équation {1} avec {2}. Que vaut {3}, en degrés?
+5485|Le maximum est passé de {1} à {2}, donc {3}
+5486|Elle commence à son minimum {1} et l'axe médian est {2}
+5487|{1} est la même onde que {2}
+5488|Un déplacement d'une période complète ne change rien
+5489|Quel est le déphasage de {1}?
+5490|{1} vers la droite
+5491|{1} vers la gauche
+5492|Le point {1} est sur {2}. Quelle est la coordonnée en {3} de son image sur {4}?
+5493|Un cycle de {1} va de {2} à {3}. Que vaut {4}?
+5494|Lesquelles sont la même onde que {1}?
+5495|En {1}, les trois premières donnent {2}, mais {3}
+5496|Une onde a l'image {1}. Quelle est son amplitude?
+5497|Quelles étapes transforment {1} en {2}?
+5498|Une réflexion après le déplacement donnerait {1}
+5499|Déplacer de {1} vers le haut, puis réfléchir par rapport à l'axe des {2}
+5500|Réfléchir par rapport à l'axe des {1}, puis déplacer de {2} vers le haut
+5501|Déplacer de {1} vers la gauche
+5502|Réfléchir par rapport à l'axe des {1}, puis déplacer de {2} vers le bas
+5503|De combien de degrés vers la droite l'onde verte est-elle déplacée par rapport à l'onde violette {1}?
+5504|Le maximum passe de {1} à {2}
+5505|Pour quel {1} entre {2} et {3} la fonction {4} est-elle la même que {5}?
+5506|Le sinus a son maximum en {1}, donc {2}
+5507|Quel est le plus petit {1} positif, en degrés, où {2} a son maximum? Donne un nombre décimal
+5508|Une onde a l'axe médian {1} et l'amplitude {2}. Quelle est son image?
+5509|L'onde est {1}. Que vaut {2}?
+5510|Maximum et minimum de {1} :
+5511|Le {1} dans {2} est un déplacement vertical
+5512|Dans {1}, le déplacement horizontal (degrés, {2} vers la droite)
+5513|L'axe médian de {1}
+5514|Dans {1}, lesquels sont des déplacements?
+5515|{1} : horizontal
+5516|{1} : vertical
+5517|{1} : amplitude
+5518|{1} : période
+5520|amplitude 2, {1} vers la gauche
+5521|amplitude 2, {1} vers la droite
+5522|amplitude 60
+5523|60 vers le haut
+5524|Dans {1}, l'axe médian est {2} ___
+5525|Dans {1}, le graphique se déplace :
+5526|Le déphasage (vers la droite, en degrés) de {1}
+5527|{1} : amplitude, période, axe médian :
+5528|Déphasage de {1} :
+5530|L'image de {1} est {2} ___{3}
+5531|{1} a la période {2} et se déplace de {3} vers la droite
+5533|Dans {1}, le déplacement est :
+5534|2 vers le haut
+5535|2 vers le bas
+5537|2 vers la gauche
+5538|Déphasage et période de {1} :
+5539|{1} vers la droite, période {2}
+5540|{1} vers la gauche, {2}
+5541|{1} vers la droite, {2}
+5542|Dans {1}, le 2 est :
+5543|un changement de période
+5544|Dans {1}, {2} est le déplacement ___ (vertical/horizontal)
+5546|{1} a l'axe médian {2}
+5547|{1} se déplace de {2} vers la droite
+5548|{1} se déplace de {2} vers la ___ (gauche/droite)
+5550|Lesquelles déplacent {1} vers la droite?
+5551|{1} a l'axe médian {2} ___
+5552|Le déplacement vertical dans {1}
+5553|Lesquelles ont l'axe médian {1}?
+5554|Écris une fonction cosinus : amplitude 4, période {1}, axe médian 0 :
+5555|Écris une fonction sinus : amplitude 2, période {1}, axe médian 1 :
+5556|Dans {1}, l'axe médian se déplace à :
+5557|Elle se déplace de {1} vers la gauche
+5558|amplitude 2, {1} vers la droite, 1 vers le haut
+5559|amplitude 2, {1} vers la gauche, 1 vers le haut
+5560|amplitude 1, {1} vers la droite
+5561|amplitude 2, {1} vers la droite, 1 vers le bas
+5562|amplitude 2
+5563|1 vers le haut
+1716|La modélisation avec des fonctions sinusoïdales
+1718|haut 6
+1719|bas 2
+1720|🎡 La modélisation avec des fonctions sinusoïdales
+1721|<strong>Aperçu.</strong> Les grandes roues, les marées et les températures quotidiennes montent et descendent en ondes. Construire un modèle, c'est trouver l'<strong>amplitude</strong>, l'<strong>axe médian</strong>, la <strong>période</strong> et le point de départ d'après la situation, puis utiliser l'équation pour répondre à des questions
+1723|Amplitude {1}; axe médian {2}; {3}. Utilise un <strong>cosinus</strong> (départ au maximum ou au minimum) ou un <strong>sinus</strong> (départ sur l'axe médian) selon le départ
+1724|Le plus haut {1} et le plus bas {2} donnent l'axe médian {3} et l'amplitude {4}. Un cycle de {5} h donne {6} par heure
+1725|Monte dans la roue. Comment le rayon, la hauteur du centre et la durée d'un tour apparaissent-ils dans l'équation?
+1726|Ajuste une fonction sinusoïdale à des données réelles en changeant {1}, {2}, {3} et {4}
+1727|heure
+1728|Grande roue
+1729|Une roue de {1} m de diamètre a son centre à {2} m du sol et fait un tour toutes les {3} s. Une personne monte en bas. Modélise la hauteur {4}
+1730|Départ en bas, en haut après un demi-tour
+1731|<strong>Amplitude :</strong> rayon {1}. <strong>Axe médian :</strong> {2}. <strong>Période {3}.</strong>
+1732|<strong>Départ en bas (minimum) :</strong> utilise {1}
+1733|Marées
+1734|La marée haute est de {1} m en {2}; la marée basse est de {3} m; le cycle dure {4} h. Modélise la profondeur {5}
+1735|Départ à marée haute, marée basse après un demi-cycle
+1736|<strong>Amplitude :</strong> {1}. <strong>Axe médian :</strong> {2}. <strong>{3}.</strong>
+1737|<strong>Départ au maximum :</strong> utilise {1}
+1738|Température quotidienne
+1739|La température d'une ville varie de {1} à {2} en {3} h. Trouve l'amplitude et l'axe médian d'un modèle
+1740|Une journée possible : la plus froide à 4:00, la plus chaude à 16:00
+1741|amplitude {1}, axe médian {2}, {3}
+1742|Lire une valeur du modèle
+1743|À l'aide de {1}, trouve la profondeur à {2} h
+1744|Trois heures font un quart du cycle, donc l'eau est à l'axe médian
+1745|{1} m (l'axe médian — à mi-chemin entre les marées)
+1746|Hauteur dans la grande roue
+1747|À l'aide de {1}, trouve la hauteur de la personne après {2} s
+1748|Après un quart de tour, la personne est au niveau du centre
+1749|{1} m (au niveau du centre, après un quart de tour)
+1750|Une roue : rayon {1} m, centre à {2} m du sol. Quels sont l'amplitude et l'axe médian?
+1751|Une marée a un cycle de {1} h. Trouve {2} (degrés/h)
+1752|Température de {1} à {2} : amplitude et axe médian?
+1753|{1}. <em>Réponse : {2} m (marée basse).</em>
+1754|Une roue avec un minimum de {1} m, un maximum de {2} m, une période de {3} s et un départ en bas. Écris {4}
+1755|Amplitude {1}, axe médian {2}, {3}, départ au minimum. <em>Réponse : {4}.</em>
+1756|Utiliser le diamètre comme amplitude au lieu du rayon
+1757|Choisir le sinus quand le mouvement commence à un maximum ou à un minimum (utilise {1})
+1758|Oublier le signe négatif devant {1} pour un « départ en bas »
+1759|Calculer {1} comme période{2} au lieu de {3}période
+1760|Comment trouver l'amplitude et l'axe médian?
+1761|Amplitude {1}; axe médian {2}
+1762|Sinus ou cosinus?
+1763|Départ sur l'axe médian → sinus; départ à un maximum ou à un minimum → {1}
+1764|Quand le port est-il assez profond?
+1765|La profondeur d'un port est de {1} mètres, {2} heures après la marée haute (angle en degrés). Un bateau a besoin de {3} m d'eau. Pendant quelle partie des {4} premières heures doit-il rester dehors?
+1766|Pose la profondeur égale à {1} : {2}, donc {3}
+1767|{1} donne {2} h. {3} donne {4} h
+1768|Entre ces moments, la profondeur est inférieure à {1} m; par exemple, {2} m
+1769|les deux moments sont à la même distance de la marée basse à {1} : {2} et {3}
+1770|d'environ {1} h à {2} h après la marée haute
+1771|Un modèle de température avec un déplacement
+1772|Un jour, la température la plus basse, {1}C, est à 4:00 et la plus haute, {2}C, à 16:00. Écris un modèle {3} pour {4} heures après minuit et trouve la température à 13:00
+1773|De la plus basse à la plus haute, il faut {1} h, une demi-période. La période est de {2} h et {3}
+1774|Commence au minimum en {1} : {2}
+1775|À 13:00 : {1}
+1776|{1}; environ {2}C
+1777|vitesse d'un moteur
+1778|Un moteur fait {1} tours par minute. Que vaut {2} en degrés par seconde?
+1779|Combien de tours par seconde?
+1780|{1} tours par seconde
+1781|{1} degrés par seconde
+1782|lire le modèle
+1783|La hauteur d'une personne est de {1} mètres après {2} secondes. À quelle hauteur est-elle après {3} s?
+1784|Calcule d'abord l'angle
+1786|choisir le déplacement
+1787|Une quantité a son maximum à {1} s. Quelle forme convient le mieux?
+1788|Le cosinus commence à un maximum
+1789|En {1}, la parenthèse doit valoir {2} : {3}
+1790|{1} donne le maximum quand {2}
+3312|Transforme des données réelles qui se répètent (marées, grandes roues, températures, lumière du jour) en {1} ou en un modèle cosinus : axe médian {2}, amplitude {3} et {4}
+3313|{1} (temps dans l'unité donnée)
+3314|Utilise {1} pour partir d'un minimum, {2} pour partir d'un maximum
+3315|Transformer des cycles en équations
+3316|Des données qui se répètent — marées, roues, températures — suivent {1} avec {2} et {3}
+3317|Fixer la période
+3318|Trouve {1} d'après la durée du cycle : {2}, en gardant le temps dans les unités données
+3319|Choisir le départ
+3320|Utilise {1} pour commencer à un minimum et {2} pour commencer à un maximum, selon la situation
+3321|Modèle d'une grande roue
+3322|Une roue de {1} m de rayon a son centre à {2} m du sol et fait un tour toutes les {3} s, à partir du bas. Écris {4}
+3323|Une valeur du modèle
+3324|À l'aide du modèle, trouve la hauteur à {1} s
+3325|Hauteurs maximale et minimale
+3326|Donne les hauteurs maximale et minimale de cette roue
+3327|Amplitude et axe médian d'une marée
+3328|Marée haute {1} m, marée basse {2} m. Trouve l'amplitude et l'axe médian
+3329|Période d'une marée
+3330|Un cycle de marée dure {1} h. Trouve {2} (degrés par heure)
+3331|un cycle
+3332|Modèle de température
+3333|Maximum du jour {1}, minimum {2}. Amplitude et axe médian?
+3334|Écrire un modèle de marée
+3335|Marée : maximum {1} m, minimum {2} m, période {3} h, à partir de la marée haute. Écris {4}
+3336|Modèle qui commence au minimum
+3337|Une quantité varie de {1} à {2}, période {3} s, à partir du minimum. Écris le modèle
+3338|Interpréter
+3339|Pour {1}, quand est la première marée basse?
+3340|Marée haute {1} m, marée basse {2} m — amplitude et axe médian?
+3341|Une roue fait un tour toutes les {1} s — trouve {2} (degrés/s)
+3342|Grande roue de rayon {1} m, centre à {2} m du sol — hauteurs maximale et minimale?
+3343|Maximum du jour {1}, minimum {2} — amplitude et axe médian?
+3344|Un cycle de marée dure {1} h — trouve {2} (degrés/h)
+3345|Écris un modèle de grande roue : rayon {1}, centre {2}, période {3} s, départ en bas
+3346|Pour {1}, trouve {2} à {3} s
+3347|Une quantité varie de {1} à {2} — amplitude et axe médian?
+3348|Écris un modèle de marée : maximum {1}, minimum {2}, période {3} h, à partir de la marée haute
+3350|Un modèle de température a l'axe médian {1} et l'amplitude {2} — maximum et minimum?
+3351|Une roue de rayon {1} et de centre {2} commence en bas — hauteur la plus basse?
+3352|Une marée a un maximum de {1} m en {2} et un minimum de {3} m, avec une période de {4} h. Écris {5} et trouve la hauteur à {6} h
+3353|amplitude {1}, axe médian {2}
+3354|{1}; en {2} : {3} m
+3355|Combien de temps la vue est-elle belle?
+3356|Une grande roue a le modèle {1} mètres, où {2} est en secondes. La vue est belle au-dessus de {3} m. Pendant combien de secondes par tour a-t-on une belle vue?
+3357|Angle de référence {1}, cosinus négatif : {2} ou {3}
+3358|Donc {1} s et {2} s
+3359|Entre les deux, la personne est plus haut : {1} m
+3360|La belle vue dure {1} s. Vérifie : un tour prend {2} s, donc c'est un tiers du tour
+3361|Les heures de clarté
+3362|Dans une ville, le jour le plus long de l'année a {1} h de clarté (mois {2}) et le plus court {3} h (mois {4}). Écris un modèle {5} pour le mois {6} et trouve la durée de la clarté aux mois {7} et {8}
+3363|La période est de {1} mois, donc {2}
+3364|Le maximum est en {1} : {2}
+3365|{1} h et {2} h
+3366|{1}; {2} h et {3} h
+3368|Une prise a une tension maximale de {1} V et {2} cycles par seconde. Écris {3} avec {4}, où {5} est en secondes et l'angle en degrés
+3369|Une roue à eau a un rayon de {1} m, son axe est à {2} m au-dessus de l'eau et elle fait un tour en {3} s. Écris la hauteur d'une pale qui commence en bas. Combien de temps par tour la pale est-elle sous l'eau?
+3370|{1}; {2} : environ {3} s
+3371|La marée basse est de {1} m à {2} h et la marée haute de {3} m à {4} h. Écris un modèle
+3372|Écris un modèle pour le graphique et utilise-le pour trouver la hauteur à {1} s
+3373|Il fait {1} degrés dans une serre, {2} heures après minuit. À quels moments y fait-il exactement {3}C?
+3374|{1} : {2} et {3}, soit 8:00 et 16:00
+4025|Énonce la formule de l'axe médian à partir du maximum et du minimum
+4026|Énonce la formule de l'amplitude à partir du maximum et du minimum
+4027|Pour un cycle de marée de 12 heures, trouve {1} en degrés par heure
+4028|Laquelle, {1} ou {2}, commence à un maximum?
+4029|Une grande roue de 10 m de rayon a son centre à 12 m du sol et fait un tour en 60 s à partir du bas — écris {1}
+4030|Pour {1}, trouve la hauteur à {2} s
+4031|Une marée a un maximum de 9 m en {1}, un minimum de 3 m et une période de 12 h — écris {2} et trouve la hauteur à {3} h
+4032|Explique comment choisir entre un modèle sinus et un modèle cosinus
+4033|Explique pourquoi on utilise {1} quand le mouvement commence à un minimum
+4034|Explique comment la période d'un cycle réel fixe la valeur de {1}
+4035|Le tableau donne la hauteur d'un piston dans un moteur. (a) Explique pourquoi une fonction sinusoïdale convient. (b) Trouve l'amplitude, l'axe médian, la période et {1}. (c) Écris un modèle {2}. (d) Calcule la hauteur à {3} s. (e) Combien de fois par minute le piston monte-t-il et descend-il?
+4036|Hauteur d'un piston
+4037|Le graphique montre la profondeur de l'eau à un quai. (a) Écris un modèle {1}. (b) Trouve la profondeur à {2} h et à {3} h. (c) Un traversier a besoin d'au moins {4} m. Trouve les moments des {5} premières heures où il ne peut pas accoster. (d) Demain, chaque marée arrive {6} h plus tard. Change ton modèle
+4038|Profondeur de l'eau à un quai
+5564|Un modèle a le maximum {1} et le minimum {2}. Que vaut {3}?
+5565|Un mouvement se répète toutes les {1} s. Que vaut {2}, en degrés par seconde?
+5566|{1}. Que vaut {2} en {3}? Donne un nombre décimal
+5567|Quelle est la période du mouvement, en secondes?
+5568|D'un maximum au suivant : {1}
+5569|Une balançoire passe par sa position du milieu en {1} et monte d'abord. Quel modèle est le plus simple?
+5570|Le sinus commence sur l'axe médian et monte quand {1}
+5571|{1}. Quel est le premier {2} avec {3}?
+5572|{1} donne la température {2} heures après minuit. À quelle heure fait-il le plus froid?
+5573|Si une roue tourne deux fois plus vite, {1} est doublé
+5574|Une période deux fois plus courte signifie que {1} est deux fois plus grand
+5575|Une roue fait {1} tours par minute. Que vaut {2}, en degrés par seconde?
+5576|Un tour prend {1} s et {2}
+5577|Une grande roue a un diamètre de {1} m, et son point le plus bas est à {2} m du sol. À quelle hauteur est son centre, en mètres?
+5578|Le tableau montre une marée. Quelle est l'amplitude d'un modèle, en mètres?
+5579|Quelle situation convient le moins à un modèle sinusoïdal?
+5580|La valeur d'une voiture diminue et ne se répète pas
+5581|La position d'un pendule
+5582|Les heures de clarté pendant l'année
+5583|La valeur d'une voiture sur {1} ans
+5584|La hauteur d'un point sur une roue qui tourne
+5585|{1} avec {2} en secondes. Combien y a-t-il de cycles par seconde?
+5586|{1} mètres. Pendant combien de secondes par tour une personne est-elle au-dessus de {2} m?
+5587|{1} donne {2} et {3}, donc {4} s
+5588|Le graphique montre une profondeur qui se répète toutes les {1} h. Quelle est la profondeur à {2} h, en mètres?
+5589|Lesquels sont vrais pour {1}?
+5590|Le sinus commence sur l'axe médian, donc {1}
+5591|La période est {1}
+5592|Le maximum est {1}
+5593|L'axe médian est {1}
+5594|Elle commence à son maximum
+5595|Un ressort est à son plus bas à {1} s et atteint son point le plus haut pour la première fois à {2} s. Que vaut {3}, en degrés par seconde?
+5596|Une demi-période vaut {1} s, donc la période est de {2} s et {3}
+5597|La clarté dure {1} heures le jour {2}. Combien d'heures dure-t-elle le jour {3}?
+5598|Les marées hautes sont espacées de {1} h. Combien d'heures s'écoulent d'une marée haute à la marée basse suivante?
+5599|Une demi-période : {1} h
+5600|Le graphique montre une personne dans une roue. Quel est le rayon de la roue, en mètres?
+5601|Le rayon est l'amplitude : {1}
+5602|Pour une période de 24 h, {1} ___ {2}/h
+5603|Pour une période de 12 h, {1} (degrés/h) {2}
+5604|Maximum du jour {1}, minimum {2} : amplitude et axe médian :
+5605|Une marée, max. 6, min. 2, période 12 h, à partir de la marée haute : {1}
+5606|Marée haute 8 m, basse 2 m : l'amplitude est :
+5607|Marée haute 10 m, basse 4 m : l'amplitude (m)
+5608|Grande roue, rayon 8, centre 9 : hauteur maximale (m)
+5609|Pour un maximum de 10 et un minimum de 4, lesquels sont vrais?
+5610|axe médian 7
+5611|amplitude 6
+5612|L'amplitude peut être négative
+5614|Marée haute 8 m, basse 2 m : l'axe médian est :
+5615|Une marée, max. 8, min. 2, période 12 h, à partir de la marée haute : {1}
+5616|Pour {1} : hauteur en {2} (m)
+5617|Une roue qui fait un tour en 40 s a {1} ___ {2}/s
+5618|Grande roue, rayon 6, centre 8, période 30 s, à partir du bas : {1}
+5619|Une marée, max. 8, min. 2, à partir de la marée haute, est {1}
+5620|Une roue de rayon 10, centre à 12 m, un tour en 60 s, à partir du bas : {1}
+5621|Grande roue, rayon 8, centre 9 : hauteurs maximale et minimale :
+5622|Grande roue, rayon 8, centre 9 : hauteur minimale (m)
+5623|Pour {1}, la hauteur à {2} s est de 12 m
+5624|Formule de l'amplitude :
+5625|Marée haute 10 m, basse 4 m : l'axe médian (m)
+5626|Une roue de rayon 6, centre 8, à partir du bas : {1}; son minimum est ___ m
+5627|Formule de l'axe médian :
+5628|Lesquels se répètent périodiquement (de façon sinusoïdale)?
+5629|les marées
+5630|la température quotidienne
+5631|une balle qu'on laisse tomber (une fois)
+5632|Pour une période de 10 h, {1} ___ {2}/h
+5633|L'amplitude d'une marée de 8 m à 2 m est de ___ m
+5634|{1} : hauteur à {2} s (m)
+5635|Un modèle de température, axe médian 18, amplitude 7 : maximum et minimum :
+5636|Pour {1}, la première marée basse est à {2}
+5637|La période est liée à {1} par :
+5638|plus grande période → plus petit {1}
+5639|Axe médian {1}
+5640|commence à marée haute
+5641|période 12 h
+5642|premier minimum à {1}
+5643|axe médian 5
+5644|Un cycle de marée de 12 heures donne {1}/h
+5645|Pour commencer à un minimum, utilise :
+5646|Pour une roue de rayon 10 et de centre 12, lesquels sont vrais?
+5647|axe médian 12
+5648|amplitude 10
+5649|Pour {1}, la hauteur à {2} s :
+5650|Amplitude {1}
+5651|Pour {1}, la première marée basse est à {2} ___ h
+5652|Une quantité varie de 2 à 8, période 4 s, à partir du minimum : {1}
+5653|La hauteur dans une grande roue se modélise par :
+5654|une fonction sinusoïdale

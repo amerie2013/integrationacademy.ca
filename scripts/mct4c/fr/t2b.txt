@@ -1,0 +1,518 @@
+820|Forme factorisée et zéros
+821|traverse
+822|touche
+824|multiplicité
+825|graphique
+826|traverse
+827|touche
+828|traverse, plat
+829|✖️ Forme factorisée et zéros
+830|<strong>Aperçu.</strong> La forme factorisée est la façon la plus pratique d'écrire un polynôme pour le tracer : chaque facteur {1} donne un <strong>zéro</strong> (une abscisse à l'origine), et l'exposant de ce facteur — sa <strong>multiplicité</strong> — te dit si le graphique traverse l'axe ou le touche seulement
+831|Facteurs, zéros, multiplicité
+832|{1} est un facteur {2} {3} est un zéro. Multiplicité <strong>impaire</strong> {4} le graphique <em>traverse</em> l'axe; multiplicité <strong>paire</strong> {5} il le <em>touche</em> et repart. Une multiplicité impaire plus élevée aplatit la courbe à la traversée
+833|Le graphique de {1}. En {2}, le facteur apparaît une fois et le graphique traverse l'axe. En {3}, il apparaît deux fois et le graphique touche l'axe et repart
+834|Lis le zéro dans le facteur et la forme dans l'exposant
+835|Déplace les zéros et change les multiplicités. Que change {1}, et que laisse-t-il intact?
+836|plat
+837|y = (x−1)²(x+2) : touche l'axe en x = 1 (pair), le traverse en x = −2 (impair)
+840|Trois facteurs, trois traversées
+841|<strong>Pose chaque facteur égal à 0 :</strong> {1}
+842|zéros en {1}
+843|Multiplicité
+844|Décris le comportement de {1} à chaque zéro
+845|Un exposant impair traverse, un exposant pair touche
+846|<strong>{1}, multiplicité 2 (paire) :</strong> le graphique touche l'axe et repart
+847|<strong>{1}, multiplicité 1 (impaire) :</strong> le graphique traverse l'axe
+848|touche en {1}, traverse en {2}
+850|Écris un polynôme cubique dont les zéros sont {1}
+851|Chaque valeur de {1} donne une courbe qui passe par les trois mêmes zéros
+852|<strong>Un facteur par zéro :</strong> {1}
+853|{1} pour tout {2}
+854|Trouver le coefficient dominant
+855|Le polynôme cubique ci-dessus passe par {1}. Trouve {2}
+856|Le point supplémentaire {1} choisit une seule courbe : {2}
+857|<strong>Remplace par {1} :</strong> {2}
+858|Un zéro triple
+859|Décris {1} à chaque zéro
+860|Au zéro triple, le graphique traverse l'axe, mais il y est presque couché
+861|<strong>{1}, multiplicité 1 :</strong> traverse normalement
+862|<strong>{1}, multiplicité 3 (impaire) :</strong> traverse l'axe en s'<em>aplatissant</em>
+863|traverse en {1}; s'aplatit et traverse en {2}
+864|Zéros de {1}?
+865|En {1}, est-ce que {2} traverse ou touche l'axe?
+866|Multiplicité paire. <em>Réponse : touche.</em>
+867|Écris un polynôme du second degré dont les zéros sont {1} et {2}
+868|Un polynôme cubique a les zéros {1} et passe par {2}. Trouve {3}
+869|Comment {1} se comporte-t-elle en {2}?
+870|Multiplicité paire de 4. <em>Réponse : touche l'axe (en s'aplatissant) — ne le traverse pas.</em>
+871|Lire le zéro de {1} comme {2} au lieu de {3}
+872|Supposer que le graphique traverse l'axe à chaque zéro — une multiplicité paire signifie qu'il le touche
+873|Oublier le coefficient dominant {1} en construisant une équation
+874|Mal compter la multiplicité à partir de l'exposant d'un facteur
+875|Quel est le lien entre les facteurs et les zéros?
+876|{1} signifie que {2} est un zéro (une abscisse à l'origine)
+877|Traverser ou toucher?
+878|Une multiplicité impaire traverse; une multiplicité paire touche
+880|Remplace par les coordonnées d'un point connu dans la forme factorisée et résous
+881|Du graphique à l'équation
+882|Le graphique du polynôme cubique touche l'axe des {1} en {2}, le traverse en {3} et a l'ordonnée à l'origine {5}. Trouve son équation sous forme factorisée
+883|Toucher en {1} donne le facteur {2}. Traverser en {3} donne le facteur {4}
+885|Vérifie les extrémités : le coefficient dominant est négatif, donc le graphique descend à droite, comme on le voit
+886|Où le graphique est-il sous l'axe?
+887|Pour quelles valeurs de {1} est-ce que {2} est négatif?
+888|Les zéros {1}, {2} et {3} partagent l'axe des {4} en quatre intervalles
+889|{1} : {2}, négatif
+890|{1} : {2}, positif
+891|{1} : {2}, négatif. {3} : {4}, positif
+892|Tous les zéros sont simples, donc le signe change à chacun
+893|Le polynôme du 4e degré {1} passe par {2}. Que vaut {3}?
+895|additionner les zéros
+896|Compte chaque zéro autant de fois que sa multiplicité. Quelle est la somme des zéros de {1}?
+897|Le facteur 2x + 3 donne x = −1.5
+899|Somme : {1}
+900|Le graphique d'un polynôme cubique touche l'axe en {1}, le traverse en {2}, descend à gauche et monte à droite. Quelle équation convient?
+901|Le facteur au carré correspond au point où le graphique touche l'axe
+902|Touche en {1} : {2}. Traverse en {3} : {4}
+903|Pour monter à droite, il faut {1}
+2759|Chaque facteur {1} donne un zéro en {2}. Une multiplicité impaire traverse l'axe; une multiplicité paire le touche. Construis une équation avec un facteur par zéro et un coefficient dominant {3}
+2760|{1} {2} zéro en {3}
+2761|Une multiplicité impaire traverse; une paire touche
+2762|Trouve {1} en remplaçant par les coordonnées d'un point connu
+2763|Les facteurs révèlent les zéros
+2764|Dans {1}, chaque facteur {2} marque un zéro en {3} — les valeurs qui donnent {4} au polynôme
+2765|Multiplicité et forme
+2766|Un facteur répété donne un zéro répété : une multiplicité impaire traverse l'axe, une multiplicité paire ne fait que le toucher
+2767|Fixer le coefficient dominant
+2768|Un point connu de plus détermine {1} et fixe le polynôme exact qui a ces zéros
+2769|Comportement de {1} à chaque zéro
+2771|Le polynôme cubique ci-dessus passe par {1}. Trouve {2}
+2772|Zéro triple
+2773|Comportement de {1} en {2}
+2774|Zéros avec un facteur du second degré
+2775|Zéros d'un polynôme du 4e degré
+2776|Écrire avec un zéro double
+2777|Écris un polynôme cubique avec un zéro double en {1} et un zéro en {2}
+2779|Un polynôme cubique dont les zéros sont {1} passe par {2}. Trouve {3}
+2780|Comportement de {1} en {2}?
+2781|Un polynôme du second degré dont les zéros sont {1} passe par {2}. Trouve {3}
+2782|touche (s'aplatit)
+2783|traverse (s'aplatit)
+2784|{1} (double), {2}
+2785|Un polynôme du 4e degré d'après son graphique
+2786|Le graphique traverse l'axe des {1} en {2} et en {3}, le touche en {4} et passe par {5}. Trouve l'équation sous forme factorisée et calcule la hauteur en {6}
+2787|Facteurs : {1}, {2} et {3}, donc {4}
+2788|degré {1} avec un coefficient dominant négatif, donc les deux extrémités pointent vers le bas, comme sur le graphique
+2789|{1}; hauteur {2}
+2790|Une glissade d'eau
+2791|Vue de côté, une glissade d'eau a une hauteur de {1} mètres, où {2} est la distance en mètres depuis le début de la rampe. Elle a {3} m de haut en {4}. Trouve {5}, puis la hauteur en {6}, et explique pourquoi on quitte la glissade en douceur en {7}
+2794|En {1} : {2} m
+2795|{1} est un zéro double, donc la courbe touche le niveau du sol et y est plate
+2796|{1}; {2} m; un zéro double
+2797|Écris un polynôme cubique à coefficients entiers dont les zéros sont {1}, {2} et {3}, et dont l'ordonnée à l'origine est {5}
+2798|Trouve l'équation du polynôme cubique du graphique
+2799|Pour {1}, donne le degré, le comportement aux extrémités et le comportement à chaque zéro
+2800|degré {1}, vers le bas aux deux extrémités; traverse en s'aplatissant en {2}, touche en {3}, traverse en {4}
+2801|Pour quels {1} a-t-on {2}?
+2802|{1} (le facteur au carré n'est jamais négatif)
+2803|Un polynôme du 4e degré a un zéro double en {1} et les zéros {2}. Il passe par {3}. Trouve son équation et développe-la
+3883|Décris le comportement du graphique à un zéro double
+3884|Donne le zéro de {1}
+3885|Un polynôme cubique dont les zéros sont {1} passe par {2}; trouve {3}
+3886|Un polynôme du 4e degré {1} — donne tous les zéros réels
+3887|Explique comment la multiplicité d'un facteur détermine si le graphique traverse ou touche l'axe
+3888|Explique comment un point connu détermine le coefficient dominant {1}
+3889|Explique pourquoi le produit des zéros de {1} est {2}
+3890|Le graphique est celui d'un polynôme de plus petit degré possible. (a) Donne chaque zéro et sa multiplicité. (b) Trouve l'équation sous forme factorisée à l'aide du point marqué. (c) Pour quels {1} le graphique est-il sous l'axe? (d) Développe l'équation et vérifie l'ordonnée à l'origine
+3891|Des zéros et un point
+3892|Une section de rail doit toucher le sol en {1} et en {2} et avoir {3} m de haut en {4}. (a) Explique pourquoi {5} est une bonne forme et trouve {6}. (b) Trouve la hauteur en {7} et en {8} et explique les réponses. (c) Change l'équation pour que le sommet soit à {9} m de haut
+3893|Une section de rail
+4730|Le polynôme cubique {1} passe par {2}. Que vaut {3}?
+4731|Le graphique traverse en {1}, touche en {2} et monte à droite
+4732|Quel est le plus grand zéro de {1}?
+4733|Les zéros sont {1}, {2} et {3}
+4734|Le graphique montre {1}. Que vaut {2}?
+4735|Un polynôme a les facteurs {1}, {2} et {3}, et aucun autre avec {4}. Quel est son degré?
+4736|Comment {1} se comporte-t-elle à ses zéros?
+4737|Une multiplicité impaire traverse, une multiplicité paire touche
+4738|Elle touche aux deux
+4739|Elle traverse aux deux
+4740|Elle touche en {1} et traverse en {2}
+4741|Elle traverse en {1} et touche en {2}
+4742|Pour combien de nombres entiers {1} est-ce que {2} est négatif avec {3}?
+4743|Le graphique est sous l'axe pour {1} : {2} et {3}
+4744|Les graphiques de {1} et de {2} ont les mêmes abscisses à l'origine
+4745|Le facteur {1} étire le graphique verticalement et laisse les zéros à leur place
+4746|Un polynôme cubique a les zéros {1}, {2} et {3} et passe par {4}. Quel est son coefficient dominant?
+4747|Quel polynôme a un zéro double en {1}?
+4748|{1} donne {2}, et le facteur est au carré
+4749|Le graphique est celui d'un polynôme du 4e degré de la forme {1}. Que vaut {2}?
+4750|Lesquels sont des zéros de {1}?
+4751|Le tableau de signes est celui de {1} avec {2}. Que vaut {3}?
+4752|Le signe ne change pas à un zéro double, et cela arrive en {1}
+4753|signe de y
+4754|Une boîte a le volume {1}. Quelle est la plus grande valeur de {2} qui a encore un sens (le volume y devient {3})?
+4755|Tous les côtés doivent être positifs : {1} arrive avant {2}
+4756|Développe {1} sous forme standard
+4757|Le graphique d'un polynôme du 4e degré traverse l'axe des {1} en {2} et en {3}, et nulle part ailleurs. Quelle peut être son équation?
+4758|{1} ne vaut jamais {2}, et les facteurs simples font traverser le graphique
+4759|Quelle distance sépare les zéros extrêmes de {1}?
+4760|De {1} à {2}, il y a {3}
+4761|Une rampe de planche à roulettes a {1} mètres de haut. Quelle est sa hauteur en {2}, en mètres?
+4762|Le point {1} est sur {2}. Que vaut {3}?
+4764|Le zéro de {1} est :
+4765|{1} donne un zéro en {2} ___
+4766|Un polynôme cubique dont les zéros sont {1} :
+4767|{1} en {2} : le graphique ___ (touche/traverse)
+4768|{1} donne un zéro en {2}
+4769|Lesquels ont les zéros {1}?
+4770|Un polynôme cubique dont les zéros sont {1} et qui passe par {2} a {3}
+4771|Le zéro positif de {1}
+4772|Nombre de zéros, avec leur multiplicité, de {1}
+4773|Combien de zéros (avec leur multiplicité) {1} a-t-elle?
+4774|{1} donne un zéro en :
+4775|Multiplicité du zéro en {1} dans {2}
+4776|En {1}
+4777|Construis un polynôme cubique dont les zéros sont {1} :
+4778|Zéro de {1}?
+4779|Lesquels ont un zéro double?
+4780|{1} traverse l'axe en {2}
+4781|Il le touche
+4782|Un polynôme du second degré dont les zéros sont {1} passe par {2}. Alors {3}
+4783|Un polynôme cubique avec un zéro double en {1} et un zéro en 4 : {2} ___{3}
+4784|Comportement de {1} en {2} :
+4785|traverse en s'aplatissant
+4786|saute
+4787|est vertical
+4788|{1} (double)
+4789|Un polynôme du second degré dont les zéros sont 2 et {1} :
+4790|Un polynôme cubique avec un zéro double en 2 et un zéro en {1} :
+4791|Nombre de zéros distincts de {1}
+4792|Une multiplicité paire signifie que le graphique touche l'axe
+4793|touche en 2
+4794|traverse en {1}
+4795|zéro en 5
+4796|Un facteur double {1} signifie que le graphique :
+4797|touche l'axe en 3
+4798|traverse l'axe en 3
+4799|évite l'axe en 3
+4800|est vertical en 3
+4801|En {1}, {2} :
+4802|a une asymptote
+4803|n'est pas définie
+4804|{1} a un zéro de multiplicité ___ en {2}
+4805|Un polynôme cubique peut avoir 3 zéros réels
+4806|Zéro de {1}
+904|Diviser des polynômes
+905|➗ Diviser des polynômes
+906|<strong>Aperçu.</strong> La division récrit un polynôme sous la forme {1} : diviseur fois quotient, plus reste. La <strong>division longue</strong> fonctionne avec tout diviseur; la <strong>division synthétique</strong> est un raccourci rapide quand le diviseur est {2}
+907|Division synthétique (diviseur {1})
+908|Écris les coefficients (avec des zéros pour les termes manquants), abaisse le premier, puis multiplie par {1} et additionne, encore et encore. Le dernier nombre est le reste; les autres sont les coefficients du quotient
+909|Division synthétique de {1} par {2}. Le {3} garde la place du {4} manquant. Le nombre encadré est le reste {5}; les autres donnent le quotient {6}
+910|La même division sous forme d'aire : {1}, et le reste {2} est ce qui est en trop
+911|Fais la division une étape à la fois. Change ensuite le diviseur et observe le dernier nombre
+912|Division longue
+913|Divise {1}
+914|Le modèle d'aire fait la division à l'envers : le diviseur sur un côté, le quotient sur l'autre, et la somme des produits est {1}
+915|<strong>Divise terme à terme :</strong> {1}; soustrais pour obtenir {2}; puis {3}; puis {4}
+916|<strong>Résultat :</strong> quotient {1}, reste {2}
+917|{1}, reste {2} (donc {3} est un facteur)
+918|Division synthétique (même problème)
+919|Refais {1} par la division synthétique
+920|Abaisse, multiplie par {1}, additionne, répète
+921|<strong>Utilise {1} avec {2} :</strong> abaisse {3}; {4}; dernière somme {5}
+922|<strong>Lis le résultat :</strong> quotient {1}, reste {2}
+923|comme avec la division longue
+924|Un reste non nul
+925|Le diviseur {1} signifie {2}. Le {3} remplace le terme en {4} manquant
+926|<strong>Coefficients (ajoute le {1} manquant) :</strong> {2}, avec {3}
+927|<strong>Division synthétique :</strong> {1} — quotient {2}, reste {3}
+928|Diviser pour trouver un facteur
+929|Le reste est {1}, donc {2} est un facteur
+930|<strong>Coefficients :</strong> {1}, {2}
+931|Écrire l'identité
+932|À partir de l'exemple 3, écris {1} sous la forme {2}
+933|Diviseur fois quotient, plus le reste
+934|<strong>Assemble :</strong> {1}
+935|identité vérifiée
+936|Coefficients {1}, {2}. <em>Réponse : {3}, reste {4}.</em>
+937|{1}. <em>Réponse : {2}, reste {3}.</em>
+938|{1}, {2} : {3}. <em>Réponse : {4}, reste {5}.</em>
+939|Oublier d'inscrire des coefficients {1} pour les termes manquants
+940|Utiliser {1} avec le mauvais signe — pour {2}, utilise {3}
+941|Prendre le dernier nombre de la division synthétique pour un coefficient du quotient au lieu du reste
+942|Se tromper sur le degré du quotient — il est d'un de moins que celui de {1}
+943|Que donne la division?
+944|Quand puis-je utiliser la division synthétique?
+945|Quand le diviseur est {1} (linéaire, coefficient dominant 1)
+946|Où est le reste?
+947|C'est le dernier nombre de la ligne synthétique
+948|Le côté manquant d'un réservoir
+949|Un réservoir a le volume {1} et la hauteur {2}. Trouve l'aire de sa base sous la forme d'un produit de deux facteurs, puis les dimensions en {3}
+950|Aire de la base : {1}. Utilise {2} avec {3}
+951|La ligne du bas est {1}, donc l'aire de la base est {2}
+953|En {1} : hauteur {2}, côtés {3} et {4}
+954|{1}; {2} sur {3} sur {4}
+955|Deux coefficients inconnus
+956|Quand on divise {1} par {2}, le quotient est {3}. Trouve {4}, {5} et le reste
+957|Utilise l'identité {1}
+958|Développe le produit : {1}
+959|Compare les termes en {1} : {2}. Compare les termes en {3} : {4}
+960|Compare les constantes : {1}, donc {2}
+961|{1}, {2}, reste {3}
+962|reste
+963|Quel est le reste de {1}?
+964|Mets 0 pour le x³ manquant et utilise a = −2
+965|Ligne : {1}
+966|Le dernier nombre est le reste
+967|constante du quotient
+968|Quel est le terme constant du quotient {1}?
+969|Utilise 1, 0, 0, −27
+970|Le quotient est {1}
+971|diviseur de coefficient dominant autre que 1
+972|{1} donne quel quotient?
+973|Vérifie en multipliant
+2804|La division donne {1}. Division synthétique (pour un diviseur {2}) : écris les coefficients (des zéros pour les termes manquants), abaisse le premier, puis multiplie par {3} et additionne
+2805|Division synthétique pour {1}
+2806|Mets {1} pour les termes manquants
+2807|L'énoncé de la division
+2808|La division donne {1}, où le reste {2} est de degré inférieur à celui du diviseur {3}
+2809|Division synthétique
+2810|Pour un diviseur {1}, la division synthétique est un raccourci rapide : abaisse, multiplie par {2}, additionne et répète
+2811|Attention aux trous
+2812|Mets un coefficient {1} pour chaque puissance manquante, pour que les colonnes restent alignées pendant toute la division
+2813|Diviser par un facteur
+2814|Reste non nul
+2815|Trouver un facteur
+2816|Différence de cubes
+2817|Degré plus élevé
+2818|Dividende du second degré
+2819|Terme manquant
+2820|Écris {1} à partir de sa division par {2}
+2821|Facteur simple
+2822|Diviser par un polynôme du second degré
+2823|Divise {1} par {2} par la division longue et écris l'identité
+2824|{1}. Multiplie : {2}
+2826|Soustrais : {1}. Son degré est inférieur à {2}, donc arrête
+2827|Vérifie en {1} : à gauche {2}; à droite {3}
+2828|Reconstituer une division tachée
+2829|Des nombres de cette division synthétique sont tachés. Trouve le diviseur, tous les nombres manquants, le quotient et le reste
+2830|La première colonne abaisse {1}. Dans la deuxième colonne, {2}, donc {3} et le diviseur est {4}
+2831|Troisième colonne : {1}
+2832|Dernière colonne : {1}
+2833|La ligne du bas est {1} : quotient {2}, reste {3}
+2834|Vérifie par substitution : {1}
+2835|diviseur {1}; quotient {2}; reste {3}
+2836|Divise {1} par {2} par la division synthétique et écris l'identité
+2837|ligne {1}; {2}
+2838|Divise {1} par {2} par la division longue
+2839|{1}, reste {2}
+2840|L'aire d'un panneau est {1} et sa largeur est {2}. Trouve sa longueur, puis le périmètre en {3}
+2841|La division de {1} par {2} donne le quotient {3} et le reste {4}. Trouve {5} et {6}
+2842|Trouve {1} pour que {2} divise {3} exactement
+3894|Énonce l'identité de la division {1}
+3895|Donne le degré du reste par rapport à celui du diviseur
+3896|Un polynôme divisé par {1} donne le quotient {2} et le reste 3; reconstitue le polynôme
+3897|Explique comment fonctionne la division synthétique pour un diviseur {1}
+3898|Explique pourquoi le reste doit être de degré inférieur à celui du diviseur
+3899|Explique pourquoi mettre 0 pour les termes manquants garde les colonnes alignées
+3900|Une boîte a le volume {1} et la longueur {2}. (a) Utilise la division synthétique pour trouver un polynôme de l'aire du bout ombré. (b) Factorise-le pour trouver la largeur et la hauteur. (c) Trouve les trois dimensions quand le volume est {3} (essaie des nombres entiers pour {4})
+3901|Le volume et la longueur sont connus
+3902|Un élève a divisé {1} par {2} comme ci-dessous et a obtenu un reste de {3}. Trouve l'erreur, refais la division et écris la bonne identité. Explique ce que le bon reste t'apprend
+3903|Il manque une colonne
+4807|Quel nombre remplace le point d'interrogation?
+4808|Quelle ligne correspond à {1}?
+4809|Les coefficients sont {1} avec {2}
+4810|{1}. Que vaut {2}?
+4811|Le premier produit vaut {1} en {2}, donc il ne reste que le reste
+4812|Quel est le coefficient de {1} dans le quotient {2}?
+4813|Ligne : {1}. Le quotient est {2}
+4814|Le rectangle a l'aire {1} et la largeur {2}. Quelle est la longueur de l'autre côté quand {3}?
+4815|Le quotient est {1}, et {2}
+4816|La division d'un polynôme de degré {1} par un polynôme de degré {2} donne un quotient de quel degré?
+4817|Si le reste de {1} est {2}, alors {3}
+4818|Pour quel {1} la division {2} est-elle exacte?
+4819|Quel est le quotient de {1}?
+4820|Quelle division le tableau montre-t-il?
+4821|Le nombre à gauche est {1}, donc le diviseur est {2}
+4822|La division synthétique donne la ligne du bas {1} pour le diviseur {2}. Que vaut {3}?
+4823|Quelles divisions ont le reste {1}?
+4824|{1}, donc la troisième laisse un reste
+4825|Que vaut le reste de la division de {1} par {2}, calculé en {3}?
+4826|{1}, et le reste en {2} vaut {3}
+4827|Quel nombre manque dans le modèle d'aire?
+4828|{1}, et la somme des termes en diagonale donne les coefficients du produit
+4829|Pourquoi écrit-on un {1} pour une puissance manquante dans la division synthétique?
+4830|Sans le {1}, on additionnerait des nombres de puissances différentes
+4831|Cela change le diviseur
+4832|C'est seulement une décoration
+4833|Chaque colonne représente une puissance de {1}
+4834|Cela rend le reste {1}
+4835|Une boîte de volume {1} a la hauteur {2}. Quelle est l'aire de la base en {3}?
+4836|Quand on divise {1} par {2}, le quotient est {3}. Que vaut {4}?
+4837|Dans la deuxième colonne, {1}, donc {2}
+4838|Degré du quotient quand on divise un degré 4 par un degré 1 :
+4839|Reste de {1}
+4840|{1} : son coefficient
+4841|Terme constant du quotient {1}
+4842|Vrai au sujet de la division de polynômes?
+4843|la division synthétique fonctionne pour {1}
+4844|{1} peut dépasser {2}
+4845|{1} a le reste 3
+4846|{1} : constante du quotient
+4847|Le diviseur dans {1} est :
+4849|dividende
+4850|{1} : terme constant du quotient
+4851|Lesquels se divisent exactement par {1}?
+4852|Quels quotients sont corrects pour {1}?
+4853|Dans {1}, la lettre du quotient est ___
+4854|Reste de {1} :
+4855|La division synthétique fonctionne pour un diviseur {1}
+4856|Le reste peut être de degré supérieur à celui du diviseur
+4857|Il doit être inférieur
+4858|Pour {1}, lesquels sont des facteurs?
+4859|Lesquels ont un reste de 0 avec {1}?
+974|Le théorème du reste
+975|🧾 Le théorème du reste
+976|<strong>Aperçu.</strong> Le <strong>théorème du reste</strong> dit que le reste de la division de {1} par {2} est simplement {3}. La division devient une seule substitution — idéal pour vérifier des facteurs et trouver des coefficients inconnus
+977|Le théorème
+978|Le reste de {1} est égal à {2}. (Pour un diviseur {3}, calcule en {4}.)
+979|La division de {1} par {2} laisse {3}, et le graphique de {4} a la hauteur {5} en {6}. C'est le même nombre
+980|Choisis un diviseur {1} et fais la division. Compare le dernier nombre avec {2}
+983|Le reste par substitution
+984|Trouve le reste de {1}
+985|Le reste est la hauteur du graphique en {1}
+986|<strong>Calcule {1} :</strong> {2}
+987|reste {1}
+988|Une valeur négative
+989|Le diviseur {1} est {2}, donc regarde en {3}
+990|Trouver un coefficient inconnu
+991|Quand on divise {1} par {2}, le reste est {3}. Trouve {4}
+992|Le reste donne une équation en {1}
+993|<strong>Pose {1} :</strong> {2}
+994|Un diviseur linéaire {1}
+995|{1} en {2}, donc le reste est la hauteur à cet endroit
+996|<strong>Calcule en {1} :</strong> {2}
+997|Un calcul rapide
+998|Utilise le théorème pour calculer {1} pour {2}
+999|La division donne le même {1} que la substitution
+1000|{1} (le reste de la division par {2})
+1001|Reste de {1}?
+1002|{1} laisse le reste {2} avec {3}. Trouve {4}
+1004|Utiliser {1} avec le mauvais signe — pour {2}, calcule en {3}
+1005|Oublier de diviser par le coefficient dominant avec un diviseur comme {1} (utilise {2})
+1006|Confondre le reste et le quotient
+1007|Se tromper dans les grandes puissances de nombres négatifs
+1008|Quel est le reste avec {1}?
+1009|Comment trouver un coefficient inconnu?
+1010|Pose {1} égal au reste donné et résous
+1011|Et pour {1}?
+1012|Calcule en {1}
+1013|Deux restes, deux inconnues
+1014|Quand on divise {1} par {2}, le reste est {3}, et quand on le divise par {4}, le reste est {5}. Trouve {6} et {7}
+1016|{1} : {2}, donc {3}, ou {4}
+1017|Additionne les deux équations : {1}, donc {2}
+1018|Le reste avec un diviseur du second degré
+1019|{1} laisse le reste {2} quand on le divise par {3} et {4} quand on le divise par {5}. Quel est le reste de {6}?
+1020|Le diviseur est de degré {1}, donc le reste a la forme {2} : {3}
+1021|En {1}, la première partie vaut {2} : {3}
+1022|En {1}, elle vaut encore {2} : {3}
+1024|Le reste est la droite qui passe par {1} et {2} sur le graphique
+1025|une grande puissance
+1026|Remplace x par −1. Une puissance paire donne 1, une impaire donne −1
+1027|diviseur 2x − 1
+1028|Remplace x par 1/2
+1029|trouver k
+1030|{1} laisse le reste {2} quand on le divise par {3}. Que vaut {4}?
+1031|Pose P(−2) égal à 9
+2843|Le reste de {1} est {2} — une substitution au lieu d'une division complète. Pour un diviseur {3}, calcule en {4}
+2844|Reste {1}
+2845|Pose {1} égal à un reste donné pour trouver une inconnue
+2846|Pour {1}, utilise {2}
+2847|Un raccourci pour les restes
+2848|Le \textbf{théorème du reste} dit que le reste de {1} est simplement {2} — une substitution au lieu d'une division complète
+2849|Trouver des inconnues
+2850|Poser {1} égal à un reste donné produit une équation qui permet de trouver un coefficient inconnu
+2851|Des diviseurs comme {1}
+2852|Pour un diviseur {1}, calcule en {2} pour obtenir le reste
+2853|Par substitution
+2854|Reste de {1}
+2855|Valeur négative
+2856|Trouver un coefficient
+2857|{1} a le reste {2} avec {3}. Trouve {4}
+2858|Diviseur {1}
+2860|Reste nul
+2861|Un petit cas
+2862|Un autre coefficient
+2863|Reste d'un polynôme du 4e degré
+2864|Deux fois le même reste
+2865|Pour quel {1} est-ce que {2} laisse le même reste quand on le divise par {3} et par {4}? Quel est ce reste?
+2866|Pose l'égalité : {1}, donc {2} et {3}
+2867|Le reste est {1}
+2868|Un diviseur avec un coefficient
+2869|{1} laisse le reste {2} quand on le divise par {3} et {4} quand on le divise par {5}. Trouve {6} et {7}
+2870|{1}, donc {2}, ou {3}
+2871|Soustrais : {1}, donc {2} et {3}
+2872|diviseur
+2873|x utilisé
+2874|Trouve le reste de {1}. Que t'apprend-il?
+2875|{1}; {2} est un facteur
+2876|en {1} : {2}
+2877|Utilise le graphique de {1} pour donner les restes de {2}, {3} et {4}. Quel diviseur est un facteur?
+2878|{1} a le reste {2}. Trouve le reste de {3} et explique
+2879|{1} : calcule en {2}
+3904|Énonce le théorème du reste
+3905|Pour un diviseur {1}, en quelle valeur calcules-tu {2}?
+3906|{1} a le reste 4 avec {2}; trouve {3}
+3907|{1} a le reste 13 avec {2}; trouve {3}
+3908|Explique pourquoi le reste de {1} est égal à {2}
+3909|Explique le lien entre un reste nul et un facteur
+3910|Explique pourquoi {1} a le reste 0
+3911|Le graphique montre un polynôme cubique {1}. (a) Lis les restes de la division de {2} par {3}, {4} et {5}. (b) Quels diviseurs linéaires laissent le reste {6}? (c) Écris {7} sous la forme {8}, si {9}. (d) Explique le lien entre la partie (c) et le graphique
+3912|Des restes sur un graphique
+3913|Le niveau d'un réservoir est de {1} litres. La division de {2} par {3} laisse {4}, et la division par {5} laisse {6}. (a) Que disent ces deux restes au sujet du réservoir? (b) Trouve {7} et {8}. (c) Remplis le tableau et décris ce qui se passe pendant les {9} premières heures
+3914|Niveau d'un réservoir
+4860|Quel est le reste de {1}? Donne un nombre décimal
+4861|{1} laisse le reste {2} quand on le divise par {3}. Que vaut {4}? Donne un nombre décimal
+4862|Utilise le graphique de {1}. Quel est le reste de {2}?
+4863|Le reste est {1}, la hauteur du graphique en {2}, soit {3}
+4864|Quelle valeur de {1} donne le reste pour le diviseur {2}?
+4865|Pour quel {1} est-ce que {2} laisse le même reste quand on le divise par {3} et par {4}?
+4866|Si {1}, alors {2} a le reste {3}
+4867|Le diviseur {1} est {2}, donc son reste est {3}
+4868|{1} laisse le reste {2} quand on le divise par {3} et {4} quand on le divise par {5}. Que vaut {6}?
+4869|{1} et {2}, donc {3} et {4}
+4870|{1} et {2}. Le reste de {3} est {4}. Que vaut {5}?
+4872|Le dernier nombre de cette division est caché. Que vaut {1}?
+4873|{1}, et le reste est {2}
+4874|Quel diviseur laisse le reste {1} pour {2}?
+4875|{1}. Les autres donnent {2}, {3} et {4}
+4876|Le reste de {1} est {2}. Quel est le reste de {3}?
+4877|Calcule en {1} : {2}
+4878|Le tableau montre des valeurs de {1}. Quel diviseur est un facteur de {2}?
+4879|{1}, donc le reste pour {2} est {3}
+4880|Quelles divisions laissent le reste {1}?
+4881|Une hauteur est modélisée par {1} mètres. Quel reste {2} laisse-t-elle?
+4882|C'est la hauteur en {1} : {2}
+4883|Le point marqué est sur {1}. Quel est le reste de {2}?
+4884|{1} en {2}, donc le reste est {3}
+4885|Le reste de {1} est égal à {2}
+4886|Reste de {1} :
+4887|Pour le reste de {1}, lesquels sont corrects?
+4888|calculer {1}
+4889|division synthétique avec {1}
+4890|Si {1} a le reste 0 avec {2}, alors {3}
+4891|Lesquels donnent le reste 0 avec {1}?
+4892|Le reste de {1} est :
+4893|Pour trouver le reste avec {1}, calcule :
+4894|Le reste de {1} est 0
+4895|Lesquels donnent un reste de 0?
+4896|Le théorème du reste dit :
+4898|un seul calcul, pas de division longue
+4900|Le reste de {1} est 1
+4901|Le théorème du reste évite la division longue complète
+4902|Pour {1}, calcule {2} ___{3}
+4903|reste de {1}
+4904|Le reste de {1} est ___
+4905|Le reste de {1} est 2
+4906|Si {1} a le reste 8 avec {2}, alors {3}
+4907|Pour diviser par {1}, calcule {2}

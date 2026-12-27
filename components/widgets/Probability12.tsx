@@ -6,6 +6,7 @@
 // probabilities found by counting (cards and committees).
 
 import { useState } from "react";
+import { useT } from "@/lib/lang";
 import { C, MathText, Readout, Row, Segmented, Slider, WidgetCard, btn, gcd } from "./kit";
 
 const svgBox: React.CSSProperties = { width: "100%", maxWidth: 560, display: "block", margin: "8px auto" };
@@ -32,18 +33,19 @@ function Scale({ p, color = C.violet, label }: { p: number; color?: string; labe
 
 type Ev = "sum" | "atleast" | "doubles" | "six" | "diff";
 export function DiceSpace({ init = 7 }: { init?: number }) {
+  const t = useT();
   const [ev, setEv] = useState<Ev>("sum"), [k, setK] = useState(init);
   const test = (a: number, b: number) => (ev === "sum" ? a + b === k : ev === "atleast" ? a + b >= k : ev === "doubles" ? a === b : ev === "six" ? a === 6 || b === 6 : Math.abs(a - b) === Math.min(k, 5));
   let n = 0; for (let a = 1; a <= 6; a++) for (let b = 1; b <= 6; b++) if (test(a, b)) n++;
-  const desc = ev === "sum" ? `the sum is ${k}` : ev === "atleast" ? `the sum is at least ${k}` : ev === "doubles" ? "doubles" : ev === "six" ? "at least one 6" : `the difference is ${Math.min(k, 5)}`;
+  const desc = ev === "sum" ? t(`the sum is ${k}`, `la somme est ${k}`) : ev === "atleast" ? t(`the sum is at least ${k}`, `la somme est d'au moins ${k}`) : ev === "doubles" ? t("doubles", "doubles") : ev === "six" ? t("at least one 6", "au moins un 6") : t(`the difference is ${Math.min(k, 5)}`, `la différence est ${Math.min(k, 5)}`);
   const u = 40, L = 50, T = 30;
   return (
-    <WidgetCard title="The sample space of two dice" subtitle="36 equally likely outcomes: count the ones in the event">
-      <Segmented value={ev} onChange={setEv} options={[{ value: "sum", label: "sum = k" }, { value: "atleast", label: "sum ≥ k" }, { value: "doubles", label: "doubles" }, { value: "six", label: "at least one 6" }, { value: "diff", label: "difference = k" }]} />
+    <WidgetCard title={t("The sample space of two dice", "L'espace échantillonnal de deux dés")} subtitle={t("36 equally likely outcomes: count the ones in the event", "36 résultats également probables : compte ceux de l'événement")}>
+      <Segmented value={ev} onChange={setEv} options={[{ value: "sum", label: t("sum = k", "somme = k") }, { value: "atleast", label: t("sum ≥ k", "somme ≥ k") }, { value: "doubles", label: "doubles" }, { value: "six", label: t("at least one 6", "au moins un 6") }, { value: "diff", label: t("difference = k", "différence = k") }]} />
       {(ev === "sum" || ev === "atleast" || ev === "diff") && <div style={{ marginTop: 8 }}><Slider label="k" value={k} min={ev === "diff" ? 0 : 2} max={ev === "diff" ? 5 : 12} onChange={setK} color={C.violet} /></div>}
-      <svg viewBox={`0 0 ${L + 6 * u + 20} ${T + 6 * u + 14}`} style={{ ...svgBox, maxWidth: 340 }} role="img" aria-label="Grid of 36 outcomes">
-        <text x={L + 3 * u} y={14} fontSize={12} fontWeight={700} textAnchor="middle" fill={C.red}>second die</text>
-        <text x={14} y={T + 3 * u} fontSize={12} fontWeight={700} textAnchor="middle" fill={C.blue} transform={`rotate(-90 14 ${T + 3 * u})`}>first die</text>
+      <svg viewBox={`0 0 ${L + 6 * u + 20} ${T + 6 * u + 14}`} style={{ ...svgBox, maxWidth: 340 }} role="img" aria-label={t("Grid of 36 outcomes", "Grille des 36 résultats")}>
+        <text x={L + 3 * u} y={14} fontSize={12} fontWeight={700} textAnchor="middle" fill={C.red}>{t("second die", "deuxième dé")}</text>
+        <text x={14} y={T + 3 * u} fontSize={12} fontWeight={700} textAnchor="middle" fill={C.blue} transform={`rotate(-90 14 ${T + 3 * u})`}>{t("first die", "premier dé")}</text>
         {[1, 2, 3, 4, 5, 6].map((b) => <text key={`c${b}`} x={L + (b - 0.5) * u} y={T - 4} fontSize={12} textAnchor="middle" fill={C.red}>{b}</text>)}
         {[1, 2, 3, 4, 5, 6].map((a) => <text key={`r${a}`} x={L - 8} y={T + (a - 0.5) * u + 4} fontSize={12} textAnchor="end" fill={C.blue}>{a}</text>)}
         {[1, 2, 3, 4, 5, 6].flatMap((a) => [1, 2, 3, 4, 5, 6].map((b) => {
@@ -53,7 +55,7 @@ export function DiceSpace({ init = 7 }: { init?: number }) {
       </svg>
       <Scale p={n / 36} color={C.green} label={`P = ${d3(n / 36)}`} />
       <Readout tone="green">
-        <MathText html={`Event: ${desc}. Favourable outcomes \\(n(A)=${n}\\) out of \\(n(S)=36\\), so \\(P(A)=\\dfrac{n(A)}{n(S)}=\\dfrac{${n}}{36}=${fr(n, 36)}\\approx${d3(n / 36)}\\). The complement has \\(${36 - n}\\) outcomes: \\(P(A')=${fr(36 - n, 36)}\\), and \\(P(A)+P(A')=1\\).`} />
+        <MathText html={t(`Event: ${desc}. Favourable outcomes \\(n(A)=${n}\\) out of \\(n(S)=36\\), so \\(P(A)=\\dfrac{n(A)}{n(S)}=\\dfrac{${n}}{36}=${fr(n, 36)}\\approx${d3(n / 36)}\\). The complement has \\(${36 - n}\\) outcomes: \\(P(A')=${fr(36 - n, 36)}\\), and \\(P(A)+P(A')=1\\).`, `Événement : ${desc}. Résultats favorables : \\(n(A)=${n}\\) sur \\(n(S)=36\\), donc \\(P(A)=\\dfrac{n(A)}{n(S)}=\\dfrac{${n}}{36}=${fr(n, 36)}\\approx${d3(n / 36)}\\). Le complément a \\(${36 - n}\\) résultats : \\(P(A')=${fr(36 - n, 36)}\\), et \\(P(A)+P(A')=1\\).`)} />
       </Readout>
     </WidgetCard>
   );
@@ -62,13 +64,14 @@ export function DiceSpace({ init = 7 }: { init?: number }) {
 /* ---------------------------------------------------------------- 2.2 experimental vs theoretical (simulation) */
 
 type Exp = "coin" | "die" | "twoTails" | "sum7";
-const EXPS: Record<Exp, { label: string; p: number; tex: string; trial: () => boolean }> = {
-  coin: { label: "coin: heads", p: 0.5, tex: "\\tfrac12", trial: () => Math.random() < 0.5 },
-  die: { label: "die: roll a 2", p: 1 / 6, tex: "\\tfrac16", trial: () => Math.floor(Math.random() * 6) === 1 },
-  twoTails: { label: "two coins: TT", p: 0.25, tex: "\\tfrac14", trial: () => Math.random() < 0.5 && Math.random() < 0.5 },
-  sum7: { label: "two dice: sum 7", p: 1 / 6, tex: "\\tfrac16", trial: () => Math.floor(Math.random() * 6) + Math.floor(Math.random() * 6) + 2 === 7 },
+const EXPS: Record<Exp, { label: string; labelFr: string; p: number; tex: string; trial: () => boolean }> = {
+  coin: { label: "coin: heads", labelFr: "pièce : face", p: 0.5, tex: "\\tfrac12", trial: () => Math.random() < 0.5 },
+  die: { label: "die: roll a 2", labelFr: "dé : obtenir 2", p: 1 / 6, tex: "\\tfrac16", trial: () => Math.floor(Math.random() * 6) === 1 },
+  twoTails: { label: "two coins: TT", labelFr: "deux pièces : PP", p: 0.25, tex: "\\tfrac14", trial: () => Math.random() < 0.5 && Math.random() < 0.5 },
+  sum7: { label: "two dice: sum 7", labelFr: "deux dés : somme 7", p: 1 / 6, tex: "\\tfrac16", trial: () => Math.floor(Math.random() * 6) + Math.floor(Math.random() * 6) + 2 === 7 },
 };
 export function SimLab({ init = "die" as Exp }: { init?: Exp }) {
+  const t = useT();
   const [e, setE] = useState<Exp>(init);
   const [hist, setHist] = useState<number[]>([]); // running successes after each trial
   const run = (k: number) => { const h = [...hist]; let s = h.length ? h[h.length - 1] : 0; for (let i = 0; i < k && h.length < 5000; i++) { if (EXPS[e].trial()) s++; h.push(s); } setHist(h); };
@@ -78,22 +81,22 @@ export function SimLab({ init = "die" as Exp }: { init?: Exp }) {
   const step = Math.max(1, Math.floor(N / 400));
   const pts = hist.map((s, i) => (i % step === 0 || i === N - 1 ? `${X(i + 1).toFixed(1)},${Y(s / (i + 1)).toFixed(1)}` : "")).filter(Boolean).join(" ");
   return (
-    <WidgetCard title="Experimental vs theoretical probability" subtitle="run more trials and watch the relative frequency settle down">
-      <Segmented value={e} onChange={(v) => { setE(v); setHist([]); }} options={(Object.keys(EXPS) as Exp[]).map((k) => ({ value: k, label: EXPS[k].label }))} />
+    <WidgetCard title={t("Experimental vs theoretical probability", "Probabilité expérimentale et théorique")} subtitle={t("run more trials and watch the relative frequency settle down", "fais plus d'essais et observe la fréquence relative se stabiliser")}>
+      <Segmented value={e} onChange={(v) => { setE(v); setHist([]); }} options={(Object.keys(EXPS) as Exp[]).map((k) => ({ value: k, label: t(EXPS[k].label, EXPS[k].labelFr) }))} />
       <Row style={{ marginTop: 10 }}>
-        {[1, 10, 100, 1000].map((k) => <button key={k} type="button" style={btn(k === 100)} onClick={() => run(k)}>+{k} trial{k > 1 ? "s" : ""}</button>)}
-        <button type="button" style={btn()} onClick={() => setHist([])}>reset</button>
+        {[1, 10, 100, 1000].map((k) => <button key={k} type="button" style={btn(k === 100)} onClick={() => run(k)}>+{k} {k > 1 ? t("trials", "essais") : t("trial", "essai")}</button>)}
+        <button type="button" style={btn()} onClick={() => setHist([])}>{t("reset", "réinitialiser")}</button>
       </Row>
-      <svg viewBox={`0 0 ${W} ${H}`} style={svgBox} role="img" aria-label="Running experimental probability">
+      <svg viewBox={`0 0 ${W} ${H}`} style={svgBox} role="img" aria-label={t("Running experimental probability", "Probabilité expérimentale au fil des essais")}>
         <rect x={L} y={T} width={w} height={h} fill="#fff" stroke={C.line} />
         {[0, 0.25, 0.5, 0.75, 1].map((v) => <g key={v}><line x1={L} y1={Y(v)} x2={L + w} y2={Y(v)} stroke="#eef2f7" /><text x={L - 6} y={Y(v) + 4} fontSize={11} textAnchor="end" fill={C.muted}>{v}</text></g>)}
         <line x1={L} y1={Y(p)} x2={L + w} y2={Y(p)} stroke={C.red} strokeWidth={2} strokeDasharray="7 5" />
-        <text x={L + w - 4} y={Y(p) - 6} fontSize={11.5} fontWeight={700} textAnchor="end" fill={C.red}>theoretical {d3(p)}</text>
+        <text x={L + w - 4} y={Y(p) - 6} fontSize={11.5} fontWeight={700} textAnchor="end" fill={C.red}>{t("theoretical", "théorique")} {d3(p)}</text>
         {N > 0 && <polyline points={pts} fill="none" stroke={C.violet} strokeWidth={2} />}
-        <text x={L + w / 2} y={H - 6} fontSize={11.5} textAnchor="middle" fill={C.muted}>number of trials (log scale){N ? ` — ${N} so far` : ""}</text>
+        <text x={L + w / 2} y={H - 6} fontSize={11.5} textAnchor="middle" fill={C.muted}>{t("number of trials (log scale)", "nombre d'essais (échelle logarithmique)")}{N ? t(` — ${N} so far`, ` — ${N} jusqu'ici`) : ""}</text>
       </svg>
       <Readout tone="green">
-        <MathText html={N ? `${succ} successes in ${N} trials: experimental probability \\(\\dfrac{${succ}}{${N}}\\approx${d3(succ / N)}\\); theoretical probability \\(${EXPS[e].tex}\\approx${d3(p)}\\); difference \\(${d3(Math.abs(succ / N - p))}\\). With few trials the relative frequency jumps around; as the number of trials grows it tends to get closer to the theoretical value (the law of large numbers).` : "Press a button to run trials. The red dashed line is the theoretical probability."} />
+        <MathText html={N ? t(`${succ} successes in ${N} trials: experimental probability \\(\\dfrac{${succ}}{${N}}\\approx${d3(succ / N)}\\); theoretical probability \\(${EXPS[e].tex}\\approx${d3(p)}\\); difference \\(${d3(Math.abs(succ / N - p))}\\). With few trials the relative frequency jumps around; as the number of trials grows it tends to get closer to the theoretical value (the law of large numbers).`, `${succ} succès en ${N} essais : probabilité expérimentale \\(\\dfrac{${succ}}{${N}}\\approx${d3(succ / N)}\\); probabilité théorique \\(${EXPS[e].tex}\\approx${d3(p)}\\); différence \\(${d3(Math.abs(succ / N - p))}\\). Avec peu d'essais, la fréquence relative varie beaucoup; plus il y a d'essais, plus elle tend à se rapprocher de la valeur théorique (la loi des grands nombres).`) : t("Press a button to run trials. The red dashed line is the theoretical probability.", "Appuie sur un bouton pour faire des essais. La ligne rouge pointillée est la probabilité théorique.")} />
       </Readout>
     </WidgetCard>
   );

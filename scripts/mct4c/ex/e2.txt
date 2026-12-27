@@ -1,0 +1,531 @@
+#2.1
+@1
+>A polynomial is a sum of terms $ax^n$ in which every exponent $n$ is a whole number: $0,1,2,\dots$. Write each expression with exponents.||Un polynôme est une somme de termes $ax^n$ où chaque exposant $n$ est un nombre entier non négatif : $0,1,2,\dots$. Écris chaque expression avec des exposants.
+=\sqrt{x}+3 &= x^{1/2}+3
+>Check the exponents. In $x^3-5x^2+1$ they are $3$, $2$ and $0$, which is allowed. In $2^x$ the variable itself is the exponent. In $x^{1/2}+3$ the exponent is a fraction, and in $4x^{-2}$ it is negative.||Vérifie les exposants. Dans $x^3-5x^2+1$, ce sont $3$, $2$ et $0$, ce qui est permis. Dans $2^x$, la variable elle-même est l'exposant. Dans $x^{1/2}+3$, l'exposant est une fraction, et dans $4x^{-2}$, il est négatif.
+?A polynomial has a value for every number. At $x=0$ the term $4x^{-2}$ would mean dividing by $0$, so it cannot be one.||Un polynôme a une valeur pour chaque nombre. En $x=0$, le terme $4x^{-2}$ demanderait une division par $0$, donc ce n'en est pas un.
+!only $x^3-5x^2+1$||seulement $x^3-5x^2+1$
+@2
+>The degree is the largest exponent. The exponents are $5$, $3$ and $0$, so the degree is $5$.||Le degré est le plus grand exposant. Les exposants sont $5$, $3$ et $0$, donc le degré est $5$.
+>The leading coefficient is the number in front of the term with the largest exponent. That term is $-4x^5$, and its sign belongs to it.||Le coefficient dominant est le nombre devant le terme qui a le plus grand exposant. Ce terme est $-4x^5$, et le signe en fait partie.
+?For a large $x$ this term must outweigh the others. Try $x=10$: $-4x^5=-400000$ but $2x^3=2000$.||Pour un grand $x$, ce terme doit l'emporter sur les autres. Essaie $x=10$ : $-4x^5=-400000$, mais $2x^3=2000$.
+!degree $5$, leading coefficient $-4$||degré $5$, coefficient dominant $-4$
+@3
+>Replace every $x$ by $2$, in brackets. Do the powers first.||Remplace chaque $x$ par $2$, entre parenthèses. Calcule d'abord les puissances.
+=P(2) &= 2(2)^3-(2)+5 \\ &= 2(8)-2+5 \\ &= 16-2+5 \\ &= 19
+>Replace every $x$ by $-1$, in brackets. An odd power of a negative number is negative.||Remplace chaque $x$ par $-1$, entre parenthèses. Une puissance impaire d'un nombre négatif est négative.
+=P(-1) &= 2(-1)^3-(-1)+5 \\ &= -2+1+5 \\ &= 4
+?Use the nested form $(2x^2-1)x+5$.||Utilise la forme imbriquée $(2x^2-1)x+5$.
+=(2*4-1)*2+5 &= 19 \\ (2*1-1)(-1)+5 &= 4\ok
+!$P(2)=19$ and $P(-1)=4$||$P(2)=19$ et $P(-1)=4$
+@4
+>Standard form lists the terms from the largest exponent to the smallest. Find each exponent: $3x$ has $1$, $-5x^4$ has $4$, $2$ has $0$ and $-x^2$ has $2$.||La forme standard range les termes du plus grand exposant au plus petit. Trouve chaque exposant : $3x$ a $1$, $-5x^4$ a $4$, $2$ a $0$ et $-x^2$ a $2$.
+>Write the terms in the order $4,2,1,0$. Each term takes its sign with it.||Écris les termes dans l'ordre $4,2,1,0$. Chaque terme garde son signe.
+=3x-5x^4+2-x^2 &= -5x^4-x^2+3x+2
+?Try $x=1$ in both forms.||Essaie $x=1$ dans les deux formes.
+=3-5+2-1 &= -1 \\ -5-1+3+2 &= -1\ok
+!$-5x^4-x^2+3x+2$
+@5
+>The name by degree comes from the largest exponent. It is $3$, so the polynomial is cubic.||Le nom selon le degré vient du plus grand exposant. C'est $3$, donc le polynôme est cubique.
+>The name by terms comes from counting them: $4x^3$, $-2x$ and $7$ are $3$ terms, so it is a trinomial.||Le nom selon le nombre de termes s'obtient en les comptant : $4x^3$, $-2x$ et $7$ font $3$ termes, donc c'est un trinôme.
+?No two terms have the same exponent, so none of them can be combined.||Aucun terme n'a le même exposant qu'un autre, donc on ne peut pas en regrouper.
+!a cubic trinomial||un trinôme cubique
+@6
+>Replace every $x$ by $-2$, in brackets.||Remplace chaque $x$ par $-2$, entre parenthèses.
+=P(-2) &= (-2)^4-3(-2)^2+2(-2)
+>An even power of a negative number is positive.||Une puissance paire d'un nombre négatif est positive.
+=(-2)^4-3(-2)^2+2(-2) &= 16-3(4)-4 \\ &= 16-12-4 \\ &= 0
+?Use the nested form $\left((x^2-3)x+2\right)x$.||Utilise la forme imbriquée $\left((x^2-3)x+2\right)x$.
+=\left((4-3)(-2)+2\right)(-2) &= 0(-2) = 0\ok
+!$P(-2)=0$
+@7
+>Write the fraction as a power of $x$.||Écris la fraction comme une puissance de $x$.
+=3x^2-\f1x &= 3x^2-x^{-1}
+>A polynomial allows only the exponents $0,1,2,\dots$. The exponent $-1$ is negative.||Un polynôme n'admet que les exposants $0,1,2,\dots$. L'exposant $-1$ est négatif.
+?At $x=0$ the expression has no value, because $\f10$ does not exist. A polynomial has a value everywhere.||En $x=0$, l'expression n'a pas de valeur, car $\f10$ n'existe pas. Un polynôme a une valeur partout.
+!No, because $\f1x=x^{-1}$ has a negative exponent.||Non, car $\f1x=x^{-1}$ a un exposant négatif.
+@8
+>The leading term of a product comes from the leading terms of the factors: $x^2$ and $x^3$.||Le terme dominant d'un produit vient des termes dominants des facteurs : $x^2$ et $x^3$.
+=x^2*x^3 &= x^{2+3} \\ &= x^5
+>So the degrees are added: $2+3=5$.||Donc les degrés s'additionnent : $2+3=5$.
+?Expand completely.||Développe complètement.
+=(x^2+1)(x^3-x) &= x^5-x^3+x^3-x \\ &= x^5-x\ok
+!degree $5$||degré $5$
+@9
+>Write the polynomial in standard form.||Écris le polynôme sous forme standard.
+=6-2x^3+x^7 &= x^7-2x^3+6
+>Read the first term. Its exponent $7$ is the degree. No number is written in front, so the leading coefficient is $1$.||Lis le premier terme. Son exposant $7$ est le degré. Aucun nombre n'est écrit devant, donc le coefficient dominant est $1$.
+>The constant term has no $x$. It is $6$.||Le terme constant n'a pas de $x$. C'est $6$.
+?The constant term is the value at $x=0$.||Le terme constant est la valeur en $x=0$.
+=6-2(0)^3+(0)^7 &= 6\ok
+!degree $7$, leading coefficient $1$, constant term $6$||degré $7$, coefficient dominant $1$, terme constant $6$
+#2.2
+@1
+>Far to the left and right only the leading term matters. Here it is $2x^3$.||Loin à gauche et à droite, seul le terme dominant compte. Ici, c'est $2x^3$.
+>The degree $3$ is odd, so the two ends go in opposite directions. The coefficient $2$ is positive, so the right end goes up.||Le degré $3$ est impair, donc les deux extrémités vont dans des directions opposées. Le coefficient $2$ est positif, donc l'extrémité droite monte.
+?Try $x=10$ and $x=-10$.||Essaie $x=10$ et $x=-10$.
+=2(10)^3-5(10)+1 &= 1951 \\ 2(-10)^3-5(-10)+1 &= -1949\ok
+!down on the left, up on the right||vers le bas à gauche, vers le haut à droite
+@2
+>Far to the left and right only the leading term matters. Here it is $-x^4$.
+>The degree $4$ is even, so both ends go in the same direction. The coefficient $-1$ is negative, so they go down.||Le degré $4$ est pair, donc les deux extrémités vont dans la même direction. Le coefficient $-1$ est négatif, donc elles descendent.
+?Try $x=10$ and $x=-10$.
+=-(10)^4+3(10)^2 &= -9700 \\ -(-10)^4+3(-10)^2 &= -9700\ok
+!down on both ends||vers le bas aux deux extrémités
+@3
+>A polynomial of degree $n$ has at most $n$ zeros. A quartic has degree $4$, so it has at most $4$ $x$-intercepts.||Un polynôme de degré $n$ a au plus $n$ zéros. Un polynôme du quatrième degré a donc $4$ comme degré et au plus $4$ abscisses à l'origine.
+>Between two neighbouring zeros the curve must turn once. The number of turning points is at most $n-1$.||Entre deux zéros voisins, la courbe doit changer de direction une fois. Le nombre de points tournants est au plus $n-1$.
+=4-1 &= 3
+?The quartic $y=(x+2)(x+1)(x-1)(x-2)$ reaches both limits: the zeros $-2,-1,1,2$ and a turn between each pair.||Le polynôme $y=(x+2)(x+1)(x-1)(x-2)$ atteint les deux limites : les zéros $-2,-1,1,2$ et un changement de direction entre chaque paire.
+!$4$ $x$-intercepts and $3$ turning points||$4$ abscisses à l'origine et $3$ points tournants
+@4
+>Both ends go in the same direction. That happens only when the degree is even.||Les deux extrémités vont dans la même direction. Cela arrive seulement quand le degré est pair.
+>Both ends go up, so the leading coefficient is positive.||Les deux extrémités montent, donc le coefficient dominant est positif.
+?The simplest example is $y=x^2$: degree $2$, coefficient $1$, and both ends rise.||L'exemple le plus simple est $y=x^2$ : degré $2$, coefficient $1$, et les deux extrémités montent.
+!even degree, positive leading coefficient||degré pair, coefficient dominant positif
+@5
+>Far to the left and right only the leading term matters. Here it is $-x^5$.
+>The degree $5$ is odd, so the two ends go in opposite directions. The coefficient $-1$ is negative, so the right end goes down.||Le degré $5$ est impair, donc les deux extrémités vont dans des directions opposées. Le coefficient $-1$ est négatif, donc l'extrémité droite descend.
+?Try $x=10$ and $x=-10$.
+=-(10)^5+2(10)^2 &= -99800 \\ -(-10)^5+2(-10)^2 &= 100200\ok
+!up on the left, down on the right||vers le haut à gauche, vers le bas à droite
+@6
+>The only term is $x^3$. The degree $3$ is odd, so the two ends go in opposite directions.||Le seul terme est $x^3$. Le degré $3$ est impair, donc les deux extrémités vont dans des directions opposées.
+>The coefficient $1$ is positive, so the right end goes up and the left end goes down.||Le coefficient $1$ est positif, donc l'extrémité droite monte et l'extrémité gauche descend.
+?Try $x=10$ and $x=-10$.
+=(10)^3 &= 1000 \\ (-10)^3 &= -1000\ok
+!down on the left, up on the right||vers le bas à gauche, vers le haut à droite
+@7
+>The only term is $x^4$. The degree $4$ is even, so both ends go in the same direction.||Le seul terme est $x^4$. Le degré $4$ est pair, donc les deux extrémités vont dans la même direction.
+>The coefficient $1$ is positive, so both ends go up.||Le coefficient $1$ est positif, donc les deux extrémités montent.
+?Try $x=10$ and $x=-10$.
+=(10)^4 &= 10000 \\ (-10)^4 &= 10000\ok
+!up on both ends||vers le haut aux deux extrémités
+@8
+>A polynomial of degree $n$ has at most $n-1$ turning points.||Un polynôme de degré $n$ a au plus $n-1$ points tournants.
+>Substitute $n=6$.||Remplace par $n=6$.
+=6-1 &= 5
+?With an even degree both ends go the same way, so the number of turns must be odd. $5$ is odd.||Avec un degré pair, les deux extrémités vont dans la même direction, donc le nombre de points tournants doit être impair. $5$ est impair.
+!at most $5$||au plus $5$
+@9
+>Both ends go in the same direction. That happens only when the degree is even.
+>Both ends go down, so the leading coefficient is negative.||Les deux extrémités descendent, donc le coefficient dominant est négatif.
+?The simplest example is $y=-x^2$: degree $2$, coefficient $-1$, and both ends fall.||L'exemple le plus simple est $y=-x^2$ : degré $2$, coefficient $-1$, et les deux extrémités descendent.
+!even degree, negative leading coefficient||degré pair, coefficient dominant négatif
+#2.3
+@1
+>A product is $0$ when one of its factors is $0$. Set each factor equal to $0$.||Un produit est égal à $0$ quand un de ses facteurs est égal à $0$. Pose chaque facteur égal à $0$.
+>The factor $x-2$ gives $x=2$, the factor $x+3$ gives $x=-3$, and the factor $x-1$ gives $x=1$. The sign changes each time.||Le facteur $x-2$ donne $x=2$, le facteur $x+3$ donne $x=-3$, et le facteur $x-1$ donne $x=1$. Le signe change chaque fois.
+?Substitute one of them, $-3$.||Remplace par l'un d'eux, $-3$.
+=(-3-2)(-3+3)(-3-1) &= (-5)(0)(-4) = 0\ok
+!$2$, $-3$ and $1$||$2$, $-3$ et $1$
+@2
+>Find the zeros and count how often each factor appears. The factor $x-1$ appears $2$ times, and the factor $x+2$ appears $1$ time.||Trouve les zéros et compte combien de fois chaque facteur apparaît. Le facteur $x-1$ apparaît $2$ fois, et le facteur $x+2$ apparaît $1$ fois.
+>An even multiplicity keeps the sign of $y$ the same on both sides, so the curve touches the axis at $1$. An odd multiplicity changes the sign, so the curve crosses at $-2$.||Une multiplicité paire garde le même signe de $y$ des deux côtés, donc la courbe touche l'axe en $1$. Une multiplicité impaire change le signe, donc la courbe traverse l'axe en $-2$.
+?Calculate values just beside each zero. At $0.9$ and $1.1$ the signs agree; at $-2.1$ and $-1.9$ they differ.||Calcule des valeurs tout près de chaque zéro. En $0.9$ et $1.1$, les signes sont pareils; en $-2.1$ et $-1.9$, ils sont différents.
+=(0.9-1)^2(0.9+2) &= 0.029 \\ (1.1-1)^2(1.1+2) &= 0.031 \\ (-2.1-1)^2(-2.1+2) &= -0.961 \\ (-1.9-1)^2(-1.9+2) &= 0.841
+!touches at $x=1$, crosses at $x=-2$||touche l'axe en $x=1$, le traverse en $x=-2$
+@3
+>Use the factored form $y=a(x-r)(x-s)(x-t)$. Each zero is subtracted from $x$.||Utilise la forme factorisée $y=a(x-r)(x-s)(x-t)$. Chaque zéro est soustrait de $x$.
+>Substitute $-1$, $2$ and $3$. Subtracting $-1$ gives $x+1$.||Remplace par $-1$, $2$ et $3$. Soustraire $-1$ donne $x+1$.
+=x-(-1) &= x+1
+?Each zero must make one factor $0$: $-1+1=0$, $2-2=0$ and $3-3=0$. Any $a\ne0$ is possible.||Chaque zéro doit rendre un facteur égal à $0$ : $-1+1=0$, $2-2=0$ et $3-3=0$. Tout $a\ne0$ est possible.
+!$y=a(x+1)(x-2)(x-3)$
+@4
+>Start with the factored form $y=a(x+1)(x-2)(x-3)$. Only $a$ is unknown.||Pars de la forme factorisée $y=a(x+1)(x-2)(x-3)$. Seul $a$ est inconnu.
+>Substitute the point $(0,12)$.||Remplace par le point $(0,12)$.
+=12 &= a(0+1)(0-2)(0-3) \\ 12 &= a(1)(-2)(-3) \\ 12 &= 6a
+>Divide both sides by $6$.||Divise les deux membres par $6$.
+=a &= 2
+?Substitute $a$ and the point again.||Remplace de nouveau par $a$ et par le point.
+=2(1)(-2)(-3) &= 12\ok
+!$a=2$
+@5
+>At $x=2$ the factor $x-2$ is $0$. It appears $3$ times, so the multiplicity is $3$.||En $x=2$, le facteur $x-2$ est égal à $0$. Il apparaît $3$ fois, donc la multiplicité est $3$.
+>An odd multiplicity means that the sign changes, so the curve crosses. A multiplicity above $1$ makes the curve flat at the axis.||Une multiplicité impaire signifie que le signe change, donc la courbe traverse l'axe. Une multiplicité supérieure à $1$ aplatit la courbe près de l'axe.
+?Values beside the zero are tiny and have different signs.||Les valeurs à côté du zéro sont minuscules et de signes différents.
+=1.9(1.9-2)^3 &= -0.0019 \\ 2.1(2.1-2)^3 &= 0.0021\ok
+!it crosses and flattens||elle traverse l'axe en s'aplatissant
+@6
+>A product is $0$ when one of its factors is $0$. Set each factor equal to $0$.
+>The factor $x-4$ gives $x=4$. The factor $x+1$ gives $x=-1$, and it appears $2$ times.||Le facteur $x-4$ donne $x=4$. Le facteur $x+1$ donne $x=-1$, et il apparaît $2$ fois.
+?Count the zeros with their multiplicities: $1+2=3$, the degree of the cubic.||Compte les zéros avec leurs multiplicités : $1+2=3$, le degré du polynôme.
+!$4$ and $-1$ (double)||$4$ et $-1$ (double)
+@7
+>A product is $0$ when one of its factors is $0$. Set each factor equal to $0$.
+>The factor $x^2$ gives $x=0$ twice. The factor $x-3$ gives $x=3$, and the factor $x+2$ gives $x=-2$.||Le facteur $x^2$ donne $x=0$ deux fois. Le facteur $x-3$ donne $x=3$, et le facteur $x+2$ donne $x=-2$.
+?Count the zeros with their multiplicities: $2+1+1=4$, the degree of the quartic.||Compte les zéros avec leurs multiplicités : $2+1+1=4$, le degré du polynôme.
+!$0$ (double), $3$ and $-2$||$0$ (double), $3$ et $-2$
+@8
+>A double zero at $2$ needs the factor $x-2$ two times: $(x-2)^2$.||Un zéro double en $2$ demande deux fois le facteur $x-2$ : $(x-2)^2$.
+>A zero at $-1$ needs the factor $x+1$ once. Multiply both and put $a$ in front.||Un zéro en $-1$ demande une fois le facteur $x+1$. Multiplie les deux et place $a$ devant.
+?Count the degree: $2+1=3$, so it is a cubic.||Compte le degré : $2+1=3$, donc c'est un polynôme cubique.
+!$y=a(x-2)^2(x+1)$
+@9
+>Use the factored form with the zeros $0$, $1$ and $-2$.||Utilise la forme factorisée avec les zéros $0$, $1$ et $-2$.
+=y &= ax(x-1)(x+2)
+>Substitute the point $(2,8)$.
+=8 &= a(2)(2-1)(2+2) \\ 8 &= a(2)(1)(4) \\ 8 &= 8a
+>Divide both sides by $8$.
+=a &= 1
+?Substitute $a$ and the point again.
+=1(2)(1)(4) &= 8\ok
+!$a=1$
+#2.4
+@1
+>Use synthetic division with $a=1$, because $x-1=0$ at $x=1$. The coefficients are $1,-2,-5,6$.||Utilise la division synthétique avec $a=1$, car $x-1=0$ en $x=1$. Les coefficients sont $1,-2,-5,6$.
+>Bring down the $1$. Then multiply by $1$ and add, column by column.||Abaisse le $1$. Ensuite, multiplie par $1$ et additionne, colonne par colonne.
+=-2+1(1) &= -1 \\ -5+1(-1) &= -6 \\ 6+1(-6) &= 0
+>The last number, $0$, is the remainder. The others, $1,-1,-6$, are the coefficients of the quotient, which is one degree lower.||Le dernier nombre, $0$, est le reste. Les autres, $1,-1,-6$, sont les coefficients du quotient, dont le degré est plus petit de un.
+?Multiply back.||Multiplie pour vérifier.
+=(x-1)(x^2-x-6) &= x^3-2x^2-5x+6\ok
+!quotient $x^2-x-6$, remainder $0$||quotient $x^2-x-6$, reste $0$
+@2
+>Use synthetic division with $a=-2$, because $x+2=0$ at $x=-2$. There is no $x$-term, so write a $0$: the coefficients are $2,3,0,-1$.||Utilise la division synthétique avec $a=-2$, car $x+2=0$ en $x=-2$. Il n'y a pas de terme en $x$, donc écris un $0$ : les coefficients sont $2,3,0,-1$.
+>Bring down the $2$. Then multiply by $-2$ and add, column by column.||Abaisse le $2$. Ensuite, multiplie par $-2$ et additionne, colonne par colonne.
+=3+(-2)(2) &= -1 \\ 0+(-2)(-1) &= 2 \\ -1+(-2)(2) &= -5
+>The last number, $-5$, is the remainder. The others, $2,-1,2$, are the coefficients of the quotient, which is one degree lower.
+?Multiply back and add the remainder.||Multiplie et ajoute le reste pour vérifier.
+=(x+2)(2x^2-x+2)-5 &= 2x^3+3x^2-1\ok
+!quotient $2x^2-x+2$, remainder $-5$||quotient $2x^2-x+2$, reste $-5$
+@3
+>Use synthetic division with $a=-1$, because $x+1=0$ at $x=-1$. There is no $x^2$-term, so write a $0$: the coefficients are $1,0,-7,-6$.||Utilise la division synthétique avec $a=-1$, car $x+1=0$ en $x=-1$. Il n'y a pas de terme en $x^2$, donc écris un $0$ : les coefficients sont $1,0,-7,-6$.
+>Bring down the $1$. Then multiply by $-1$ and add, column by column.
+=0+(-1)(1) &= -1 \\ -7+(-1)(-1) &= -6 \\ -6+(-1)(-6) &= 0
+>The last number, $0$, is the remainder. The others, $1,-1,-6$, are the coefficients of the quotient, which is one degree lower.
+?Multiply back.
+=(x+1)(x^2-x-6) &= x^3-7x-6\ok
+!quotient $x^2-x-6$, remainder $0$; so $x+1$ is a factor||quotient $x^2-x-6$, reste $0$; donc $x+1$ est un facteur
+@4
+>Use synthetic division with $a=1$, because $x-1=0$ at $x=1$. The $x^2$-term and the $x$-term are missing, so the coefficients are $1,0,0,-1$.||Utilise la division synthétique avec $a=1$, car $x-1=0$ en $x=1$. Il manque les termes en $x^2$ et en $x$, donc les coefficients sont $1,0,0,-1$.
+>Bring down the $1$. Then multiply by $1$ and add, column by column.
+=0+1(1) &= 1 \\ 0+1(1) &= 1 \\ -1+1(1) &= 0
+>The last number, $0$, is the remainder. The others, $1,1,1$, are the coefficients of the quotient, which is one degree lower.
+?Multiply back.
+=(x-1)(x^2+x+1) &= x^3-1\ok
+!quotient $x^2+x+1$, remainder $0$||quotient $x^2+x+1$, reste $0$
+@5
+>Use synthetic division with $a=2$, because $x-2=0$ at $x=2$. Three terms are missing, so the coefficients are $1,0,0,0,-16$.||Utilise la division synthétique avec $a=2$, car $x-2=0$ en $x=2$. Il manque trois termes, donc les coefficients sont $1,0,0,0,-16$.
+>Bring down the $1$. Then multiply by $2$ and add, column by column.
+=0+2(1) &= 2 \\ 0+2(2) &= 4 \\ 0+2(4) &= 8 \\ -16+2(8) &= 0
+>The last number, $0$, is the remainder. The others, $1,2,4,8$, are the coefficients of the quotient, which is one degree lower.
+?Multiply back.
+=(x-2)(x^3+2x^2+4x+8) &= x^4-16\ok
+!quotient $x^3+2x^2+4x+8$, remainder $0$||quotient $x^3+2x^2+4x+8$, reste $0$
+@6
+>Use synthetic division with $a=2$, because $x-2=0$ at $x=2$. The coefficients are $2,-3,1$.
+>Bring down the $2$. Then multiply by $2$ and add, column by column.
+=-3+2(2) &= 1 \\ 1+2(1) &= 3
+>The last number, $3$, is the remainder. The others, $2,1$, are the coefficients of the quotient, which is one degree lower.
+?Multiply back and add the remainder.
+=(x-2)(2x+1)+3 &= 2x^2-3x+1\ok
+!quotient $2x+1$, remainder $3$||quotient $2x+1$, reste $3$
+@7
+>Use synthetic division with $a=1$, because $x-1=0$ at $x=1$. There is no $x$-term, so write a $0$: the coefficients are $1,2,0,-3$.
+>Bring down the $1$. Then multiply by $1$ and add, column by column.
+=2+1(1) &= 3 \\ 0+1(3) &= 3 \\ -3+1(3) &= 0
+>The last number, $0$, is the remainder. The others, $1,3,3$, are the coefficients of the quotient, which is one degree lower.
+?Multiply back.
+=(x-1)(x^2+3x+3) &= x^3+2x^2-3\ok
+!quotient $x^2+3x+3$, remainder $0$||quotient $x^2+3x+3$, reste $0$
+@8
+>To solve this, put it in the form: polynomial = divisor times quotient plus remainder.||Pour répondre, mets le polynôme sous la forme : polynôme = diviseur fois quotient plus reste.
+>From Example 2 the divisor is $x+2$, the quotient is $2x^2-x+2$ and the remainder is $-5$.||D'après l'exemple 2, le diviseur est $x+2$, le quotient est $2x^2-x+2$ et le reste est $-5$.
+=2x^3+3x^2-1 &= (x+2)(2x^2-x+2)-5
+?Expand the product and collect like terms.||Développe le produit et regroupe les termes semblables.
+=(x+2)(2x^2-x+2)-5 &= 2x^3-x^2+2x+4x^2-2x+4-5 \\ &= 2x^3+3x^2-1\ok
+!$2x^3+3x^2-1=(x+2)(2x^2-x+2)-5$
+@9
+>Use synthetic division with $a=-2$, because $x+2=0$ at $x=-2$. The coefficients are $1,5,6$.
+>Bring down the $1$. Then multiply by $-2$ and add, column by column.
+=5+(-2)(1) &= 3 \\ 6+(-2)(3) &= 0
+>The last number, $0$, is the remainder. The others, $1,3$, are the coefficients of the quotient, which is one degree lower.
+?Multiply back.
+=(x+2)(x+3) &= x^2+5x+6\ok
+!quotient $x+3$, remainder $0$||quotient $x+3$, reste $0$
+#2.5
+@1
+>The remainder theorem says: dividing $P(x)$ by $x-a$ leaves the remainder $P(a)$. Here $x-2$ gives $a=2$.||Le théorème du reste dit : en divisant $P(x)$ par $x-a$, on obtient le reste $P(a)$. Ici, $x-2$ donne $a=2$.
+>Replace every $x$ by $2$, in brackets.||Remplace chaque $x$ par $2$, entre parenthèses.
+=P(2) &= (2)^3-4(2)+1 \\ &= 8-8+1 \\ &= 1
+?Divide: the quotient is $x^2+2x$. Multiply back and add the remainder.||Divise : le quotient est $x^2+2x$. Multiplie et ajoute le reste.
+=(x-2)(x^2+2x)+1 &= x^3-4x+1\ok
+!$1$
+@2
+>The remainder theorem says: dividing $P(x)$ by $x-a$ leaves the remainder $P(a)$. Here $x+3$ gives $a=-3$.
+>Replace every $x$ by $-3$, in brackets.
+=P(-3) &= (-3)^3-4(-3)+1 \\ &= -27+12+1 \\ &= -14
+?Divide: the quotient is $x^2-3x+5$. Multiply back and add the remainder.
+=(x+3)(x^2-3x+5)-14 &= x^3-4x+1\ok
+!$-14$
+@3
+>The remainder on division by $x-2$ is $P(2)$, and it must be $4$.||Le reste de la division par $x-2$ est $P(2)$, et il doit être égal à $4$.
+=P(2) &= 4 \\ (2)^3+k(2)-6 &= 4
+>Simplify and solve for $k$.||Simplifie et isole $k$.
+=8+2k-6 &= 4 \\ 2k+2 &= 4 \\ 2k &= 2 \\ k &= 1
+?Substitute $k$ and calculate the remainder.||Remplace $k$ par sa valeur et calcule le reste.
+=(2)^3+1(2)-6 &= 4\ok
+!$k=1$
+@4
+>The divisor is $0$ when $2x-1=0$, so at $x=\f12$. The remainder is $P\left(\f12\right)$.||Le diviseur est égal à $0$ quand $2x-1=0$, donc en $x=\f12$. Le reste est $P\left(\f12\right)$.
+>Replace every $x$ by $\f12$, in brackets.
+=P\left(\f12\right) &= 2\left(\f12\right)^3-3\left(\f12\right)^2+1 \\ &= 2*\f18-3*\f14+1 \\ &= \f14-\f34+1 \\ &= \f12
+?Use decimals.||Utilise des nombres décimaux.
+=2(0.125)-3(0.25)+1 &= 0.5\ok
+!$\f12$
+@5
+>Replace every $x$ by $-1$, in brackets.
+=P(-1) &= (-1)^3+2(-1)^2-(-1)+5
+>Do the powers first. Subtracting $-1$ means adding $1$.||Calcule d'abord les puissances. Soustraire $-1$ revient à additionner $1$.
+=(-1)^3+2(-1)^2-(-1)+5 &= -1+2+1+5 \\ &= 7
+?Synthetic division with $-1$ and the coefficients $1,2,-1,5$ must end in the same number.||La division synthétique avec $-1$ et les coefficients $1,2,-1,5$ doit se terminer par le même nombre.
+=2+(-1)(1) &= 1 \\ -1+(-1)(1) &= -2 \\ 5+(-1)(-2) &= 7\ok
+!$P(-1)=7$
+@6
+>The remainder theorem says: dividing $P(x)$ by $x-a$ leaves the remainder $P(a)$. Here $x+2$ gives $a=-2$.
+>Replace every $x$ by $-2$, in brackets.
+=P(-2) &= (-2)^3-2(-2)+4 \\ &= -8+4+4 \\ &= 0
+?The remainder is $0$, so $x+2$ divides the polynomial exactly.||Le reste est $0$, donc $x+2$ divise exactement le polynôme.
+=(x+2)(x^2-2x+2) &= x^3-2x+4\ok
+!$0$, so $x+2$ is a factor||$0$, donc $x+2$ est un facteur
+@7
+>The remainder theorem says: dividing $P(x)$ by $x-a$ leaves the remainder $P(a)$. Here $x-1$ gives $a=1$.
+>Replace every $x$ by $1$, in brackets.
+=P(1) &= (1)^2+3(1)-2 \\ &= 1+3-2 \\ &= 2
+?Divide: the quotient is $x+4$. Multiply back and add the remainder.
+=(x-1)(x+4)+2 &= x^2+3x-2\ok
+!$2$
+@8
+>The remainder on division by $x-1$ is $P(1)$, and it must be $8$.
+=P(1) &= 8 \\ (1)^3+a(1)+2 &= 8
+>Simplify and solve for $a$.
+=1+a+2 &= 8 \\ a+3 &= 8 \\ a &= 5
+?Substitute $a$ and calculate the remainder.
+=(1)^3+5(1)+2 &= 8\ok
+!$a=5$
+@9
+>The remainder theorem says: dividing $P(x)$ by $x-a$ leaves the remainder $P(a)$. Here $x-1$ gives $a=1$.
+>Replace every $x$ by $1$, in brackets.
+=P(1) &= (1)^4-1 \\ &= 1-1 \\ &= 0
+?The remainder is $0$, so $x-1$ divides the polynomial exactly.
+=(x-1)(x^3+x^2+x+1) &= x^4-1\ok
+!$0$, so $x-1$ is a factor
+#2.6
+@1
+>The factor theorem says: $x-a$ is a factor of $P(x)$ exactly when $P(a)=0$. Here $x-2$ gives $a=2$.||Le théorème du facteur dit : $x-a$ est un facteur de $P(x)$ exactement quand $P(a)=0$. Ici, $x-2$ donne $a=2$.
+>Replace every $x$ by $2$, in brackets.
+=P(2) &= (2)^3-3(2)^2+4 \\ &= 8-12+4 \\ &= 0
+?The division must come out exactly.||La division doit être exacte.
+=(x-2)(x^2-x-2) &= x^3-3x^2+4\ok
+!Yes, because $P(2)=0$.||Oui, car $P(2)=0$.
+@2
+>From Example 1, $x-2$ is a factor. Divide with $2$ and the coefficients $1,-3,0,4$.||D'après l'exemple 1, $x-2$ est un facteur. Divise avec $2$ et les coefficients $1,-3,0,4$.
+=-3+2(1) &= -1 \\ 0+2(-1) &= -2 \\ 4+2(-2) &= 0
+>The quotient is $x^2-x-2$. Factor it: two numbers with the product $-2$ and the sum $-1$ are $-2$ and $1$.||Le quotient est $x^2-x-2$. Factorise-le : les deux nombres dont le produit est $-2$ et la somme $-1$ sont $-2$ et $1$.
+=x^2-x-2 &= (x-2)(x+1)
+>Write all factors together. The factor $x-2$ appears twice.||Écris tous les facteurs ensemble. Le facteur $x-2$ apparaît deux fois.
+=(x-2)(x-2)(x+1) &= (x-2)^2(x+1)
+?The constant term must be $4$.||Le terme constant doit être $4$.
+=(-2)^2(1) &= 4\ok
+!$(x-2)^2(x+1)$
+@3
+>Find a zero by testing divisors of the constant term $-6$. Try $x=-1$.||Trouve un zéro en essayant les diviseurs du terme constant $-6$. Essaie $x=-1$.
+=(-1)^3+2(-1)^2-5(-1)-6 &= -1+2+5-6 = 0
+>So $x+1$ is a factor. Divide with $-1$ and the coefficients $1,2,-5,-6$.||Donc $x+1$ est un facteur. Divise avec $-1$ et les coefficients $1,2,-5,-6$.
+=2+(-1)(1) &= 1 \\ -5+(-1)(1) &= -6 \\ -6+(-1)(-6) &= 0
+>The quotient is $x^2+x-6$. Factor it: two numbers with the product $-6$ and the sum $1$ are $3$ and $-2$.
+=x^2+x-6 &= (x+3)(x-2)
+?Multiply the constants of the factors. The result must be the constant term $-6$.||Multiplie les constantes des facteurs. Le résultat doit être le terme constant $-6$.
+=(1)(3)(-2) &= -6\ok
+!$(x+1)(x+3)(x-2)$
+@4
+>Find a zero by testing divisors of the constant term $6$. Try $x=-1$.
+=(-1)^3-4(-1)^2+(-1)+6 &= -1-4-1+6 = 0
+>So $x+1$ is a factor. Divide with $-1$ and the coefficients $1,-4,1,6$.
+=-4+(-1)(1) &= -5 \\ 1+(-1)(-5) &= 6 \\ 6+(-1)(6) &= 0
+>The quotient is $x^2-5x+6$. Factor it: two numbers with the product $6$ and the sum $-5$ are $-2$ and $-3$.
+=x^2-5x+6 &= (x-2)(x-3)
+?Multiply the constants of the factors. The result must be the constant term $6$.
+=(1)(-2)(-3) &= 6\ok
+!$(x+1)(x-2)(x-3)$
+@5
+>Put it in the difference-of-squares form $A^2-B^2=(A-B)(A+B)$, with $A=x^2$ and $B=1$.||Mets l'expression sous la forme d'une différence de carrés $A^2-B^2=(A-B)(A+B)$, avec $A=x^2$ et $B=1$.
+=x^4-1 &= (x^2-1)(x^2+1)
+>The first bracket is again a difference of squares. The second, $x^2+1$, is never $0$, so it cannot be factored.||La première parenthèse est encore une différence de carrés. La deuxième, $x^2+1$, n'est jamais égale à $0$, donc on ne peut pas la factoriser.
+=x^2-1 &= (x-1)(x+1)
+?Try $x=2$ in both forms.||Essaie $x=2$ dans les deux formes.
+=2^4-1 &= 15 \\ (1)(3)(5) &= 15\ok
+!$(x-1)(x+1)(x^2+1)$
+@6
+>Always look for a common factor first. Both terms contain $x$.||Cherche toujours d'abord un facteur commun. Les deux termes contiennent $x$.
+=x^3-x &= x(x^2-1)
+>The bracket is a difference of squares.||La parenthèse est une différence de carrés.
+=x(x^2-1) &= x(x-1)(x+1)
+?Try $x=2$ in both forms.
+=2^3-2 &= 6 \\ 2(1)(3) &= 6\ok
+!$x(x-1)(x+1)$
+@7
+>Find a zero by testing divisors of the constant term $2$. Try $x=1$.
+=(1)^3-2(1)^2-(1)+2 &= 1-2-1+2 = 0
+>So $x-1$ is a factor. Divide with $1$ and the coefficients $1,-2,-1,2$.
+=-2+1(1) &= -1 \\ -1+1(-1) &= -2 \\ 2+1(-2) &= 0
+>The quotient is $x^2-x-2$. Factor it: two numbers with the product $-2$ and the sum $-1$ are $-2$ and $1$.
+=x^2-x-2 &= (x-2)(x+1)
+?Multiply the constants of the factors. The result must be the constant term $2$.
+=(-1)(-2)(1) &= 2\ok
+!$(x-1)(x-2)(x+1)$
+@8
+>Find a zero by testing divisors of the constant term $-4$. Try $x=1$.
+=(1)^3+3(1)^2-4 &= 1+3-4 = 0
+>So $x-1$ is a factor. Divide with $1$ and the coefficients $1,3,0,-4$.
+=3+1(1) &= 4 \\ 0+1(4) &= 4 \\ -4+1(4) &= 0
+>The quotient is $x^2+4x+4$. Factor it: two numbers with the product $4$ and the sum $4$ are $2$ and $2$.
+=x^2+4x+4 &= (x+2)^2
+?Multiply the constants of the factors. The result must be the constant term $-4$.
+=(-1)(2)(2) &= -4\ok
+!$(x-1)(x+2)^2$
+@9
+>The zero $x=3$ means that $x-3$ is a factor. Divide with $3$ and the coefficients $2,-3,-11,6$.||Le zéro $x=3$ signifie que $x-3$ est un facteur. Divise avec $3$ et les coefficients $2,-3,-11,6$.
+=-3+3(2) &= 3 \\ -11+3(3) &= -2 \\ 6+3(-2) &= 0
+>The quotient is $2x^2+3x-2$. For $ax^2+bx+c$ find two numbers with the product $ac=-4$ and the sum $b=3$: they are $4$ and $-1$. Split the middle term.||Le quotient est $2x^2+3x-2$. Pour $ax^2+bx+c$, trouve deux nombres dont le produit est $ac=-4$ et la somme $b=3$ : ce sont $4$ et $-1$. Décompose le terme du milieu.
+=2x^2+3x-2 &= 2x^2+4x-x-2 \\ &= 2x(x+2)-1(x+2) \\ &= (2x-1)(x+2)
+?Multiply the constants of the factors. The result must be the constant term $6$.
+=(-3)(-1)(2) &= 6\ok
+!$(x-3)(2x-1)(x+2)$
+#2.7
+@1
+>One side is already $0$. Factor the other side. The value at $x=2$ is $8-12+4=0$, so $x-2$ is a factor.||Un membre est déjà égal à $0$. Factorise l'autre membre. La valeur en $x=2$ est $8-12+4=0$, donc $x-2$ est un facteur.
+=x^3-3x^2+4 &= (x-2)(x^2-x-2) \\ &= (x-2)(x-2)(x+1)
+>A product is $0$ when one of its factors is $0$. The factor $x-2$ gives the solution $2$, twice, and the factor $x+1$ gives $-1$.||Un produit est égal à $0$ quand un de ses facteurs est égal à $0$. Le facteur $x-2$ donne la solution $2$, deux fois, et le facteur $x+1$ donne $-1$.
+?Substitute both solutions.||Remplace par les deux solutions.
+=(2)^3-3(2)^2+4 &= 0 \\ (-1)^3-3(-1)^2+4 &= 0\ok
+!$2$ (double) and $-1$||$2$ (double) et $-1$
+@2
+>One side is already $0$. Factor the other side. The value at $x=-1$ is $-1+2+5-6=0$, so $x+1$ is a factor.
+=x^3+2x^2-5x-6 &= (x+1)(x^2+x-6) \\ &= (x+1)(x+3)(x-2)
+>Set each factor equal to $0$: $x+1=0$, $x+3=0$ or $x-2=0$.||Pose chaque facteur égal à $0$ : $x+1=0$, $x+3=0$ ou $x-2=0$.
+?Substitute the two other solutions, $-3$ and $2$.||Remplace par les deux autres solutions, $-3$ et $2$.
+=(-3)^3+2(-3)^2-5(-3)-6 &= -27+18+15-6 = 0 \\ (2)^3+2(2)^2-5(2)-6 &= 8+8-10-6 = 0\ok
+!$-1$, $-3$ and $2$||$-1$, $-3$ et $2$
+@3
+>Only the powers $x^4$ and $x^2$ appear, so treat it as a quadratic in $u=x^2$.||Seules les puissances $x^4$ et $x^2$ apparaissent, donc traite l'équation comme une équation du second degré en $u=x^2$.
+=u^2-5u+4 &= (u-1)(u-4)
+>So $u=1$ or $u=4$. Go back to $x$: $x^2=1$ or $x^2=4$. Each gives two solutions.||Donc $u=1$ ou $u=4$. Reviens à $x$ : $x^2=1$ ou $x^2=4$. Chacune donne deux solutions.
+?Substitute. The powers are even, so the signs do not matter.||Remplace. Les puissances sont paires, donc les signes n'ont pas d'importance.
+=(1)^4-5(1)^2+4 &= 0 \\ (2)^4-5(2)^2+4 &= 0\ok
+!$1$, $-1$, $2$ and $-2$||$1$, $-1$, $2$ et $-2$
+@4
+>There are four terms, so try grouping. Take the common factor out of each pair.||Il y a quatre termes, donc essaie le regroupement. Mets en évidence le facteur commun de chaque paire.
+=2x^3-x^2-8x+4 &= x^2(2x-1)-4(2x-1) \\ &= (2x-1)(x^2-4)
+>The second bracket is a difference of squares.||La deuxième parenthèse est une différence de carrés.
+=(2x-1)(x^2-4) &= (2x-1)(x-2)(x+2)
+>Set each factor equal to $0$: $2x-1=0$, $x-2=0$ or $x+2=0$.
+?Substitute the first solution, $\f12$.||Remplace par la première solution, $\f12$.
+=2\left(\f12\right)^3-\left(\f12\right)^2-8\left(\f12\right)+4 &= \f14-\f14-4+4 = 0\ok
+!$\f12$, $2$ and $-2$||$\f12$, $2$ et $-2$
+@5
+>Both terms contain $x$. Take it out; never divide by $x$, because the solution $0$ would be lost.||Les deux termes contiennent $x$. Mets-le en évidence; ne divise jamais par $x$, car on perdrait la solution $0$.
+=x^3-4x &= x(x^2-4) \\ &= x(x-2)(x+2)
+>Set each factor equal to $0$: $x=0$, $x-2=0$ or $x+2=0$.
+?Substitute the two other solutions, $2$ and $-2$.
+=(2)^3-4(2) &= 8-8 = 0 \\ (-2)^3-4(-2) &= -8+8 = 0\ok
+!$0$, $2$ and $-2$||$0$, $2$ et $-2$
+@6
+>The left side is already a product, and the right side is $0$. So one of the factors must be $0$.||Le membre de gauche est déjà un produit, et le membre de droite est $0$. Donc un des facteurs doit être égal à $0$.
+>The factor $x-3$ gives $3$, and the factor $x+4$ gives $-4$.||Le facteur $x-3$ donne $3$, et le facteur $x+4$ donne $-4$.
+?Substitute both solutions.
+=(3-3)(3+4) &= 0(7) = 0 \\ (-4-3)(-4+4) &= (-7)0 = 0\ok
+!$3$ and $-4$||$3$ et $-4$
+@7
+>Both terms contain $x$. Take it out; never divide by $x$, because the solution $0$ would be lost.
+=x^3-9x &= x(x^2-9) \\ &= x(x-3)(x+3)
+>Set each factor equal to $0$: $x=0$, $x-3=0$ or $x+3=0$.
+?Substitute the two other solutions, $3$ and $-3$.
+=(3)^3-9(3) &= 27-27 = 0 \\ (-3)^3-9(-3) &= -27+27 = 0\ok
+!$0$, $3$ and $-3$
+@8
+>Only the powers $x^4$ and $x^2$ appear, so treat it as a quadratic in $u=x^2$.
+=u^2-13u+36 &= (u-4)(u-9)
+>So $u=4$ or $u=9$. Go back to $x$: $x^2=4$ or $x^2=9$. Each gives two solutions.
+?Substitute. The powers are even, so the signs do not matter.
+=(2)^4-13(2)^2+36 &= 16-52+36 = 0 \\ (3)^4-13(3)^2+36 &= 81-117+36 = 0\ok
+!$2$, $-2$, $3$ and $-3$||$2$, $-2$, $3$ et $-3$
+@9
+>There are four terms, so try grouping. Take the common factor out of each pair.
+=x^3-x^2-4x+4 &= x^2(x-1)-4(x-1) \\ &= (x-1)(x^2-4)
+>The second bracket is a difference of squares.
+=(x-1)(x^2-4) &= (x-1)(x-2)(x+2)
+>Set each factor equal to $0$: $x-1=0$, $x-2=0$ or $x+2=0$.
+?Substitute the two other solutions, $2$ and $-2$.
+=(2)^3-(2)^2-4(2)+4 &= 8-4-8+4 = 0 \\ (-2)^3-(-2)^2-4(-2)+4 &= -8-4+8+4 = 0\ok
+!$1$, $2$ and $-2$||$1$, $2$ et $-2$
+#2.8
+@1
+>Define the variable: $x$ is the side of each square, which becomes the height of the box. Two squares are cut from each side, so the base is $12-2x$ by $12-2x$.||Définis la variable : $x$ est le côté de chaque carré, qui devient la hauteur de la boîte. On découpe deux carrés sur chaque côté, donc la base mesure $12-2x$ sur $12-2x$.
+=V &= x(12-2x)^2
+>The base must be positive, so $x$ lies between $0$ and $6$. Test whole numbers for the volume $128$, starting with $1$ and $2$.||La base doit être positive, donc $x$ est entre $0$ et $6$. Essaie des nombres entiers pour obtenir le volume $128$, en commençant par $1$ et $2$.
+=1(12-2)^2 &= 100 \\ 2(12-4)^2 &= 2(64) = 128
+?The box is $8$ by $8$ by $2$, and $8*8*2=128$.||La boîte mesure $8$ sur $8$ sur $2$, et $8*8*2=128$.
+!$x=2$
+@2
+>Landing means height $0$. Set $h(t)=0$.||Toucher le sol signifie une hauteur de $0$. Pose $h(t)=0$.
+=-5t^2+30t &= -5t(t-6)
+>A product is $0$ when one of its factors is $0$: $t=0$ is the start, and $t-6=0$ gives the landing time $6$ s.||Un produit est égal à $0$ quand un de ses facteurs est égal à $0$ : $t=0$ est le départ, et $t-6=0$ donne le moment de l'arrivée au sol, $6$ s.
+?Substitute the landing time.||Remplace par le moment de l'arrivée au sol.
+=-5(6)^2+30(6) &= -180+180 = 0\ok
+!after $6$ s||après $6$ s
+@3
+>Take out the common factor $x$, then factor the quadratic. Two numbers with the product $3$ and the sum $4$ are $1$ and $3$.||Mets en évidence le facteur commun $x$, puis factorise le trinôme. Les deux nombres dont le produit est $3$ et la somme $4$ sont $1$ et $3$.
+=x^3+4x^2+3x &= x(x^2+4x+3) \\ &= x(x+1)(x+3)
+>Substitute $x=2$ into the factors. They are the three side lengths.||Remplace par $x=2$ dans les facteurs. Ce sont les longueurs des trois côtés.
+=2(2+1)(2+3) &= 2*3*5 \\ &= 30
+?Use the original form.||Utilise la forme de départ.
+=(2)^3+4(2)^2+3(2) &= 8+16+6 = 30\ok
+!$V=x(x+1)(x+3)$; $30$ cubic units||$V=x(x+1)(x+3)$; $30$ unités cubes
+@4
+>Find a zero by testing divisors of the constant term $-6$. Try $x=3$.
+=(3)^3-7(3)-6 &= 27-21-6 = 0
+>So $x-3$ is a factor. Divide with $3$ and the coefficients $1,0,-7,-6$.
+=0+3(1) &= 3 \\ -7+3(3) &= 2 \\ -6+3(2) &= 0
+>The quotient is $x^2+3x+2$. Factor it: two numbers with the product $2$ and the sum $3$ are $1$ and $2$.
+=x^2+3x+2 &= (x+1)(x+2)
+>The factors $x+1$ and $x+2$ give the negative solutions $-1$ and $-2$, which have no meaning here. Only $3$ is positive.||Les facteurs $x+1$ et $x+2$ donnent les solutions négatives $-1$ et $-2$, qui n'ont pas de sens ici. Seul $3$ est positif.
+?Beside $3$ the values must change sign: at $2$ and $4$.||De part et d'autre de $3$, les valeurs doivent changer de signe : en $2$ et en $4$.
+=(2)^3-7(2)-6 &= -12 \\ (4)^3-7(4)-6 &= 30\ok
+!$3$
+@5
+>Set the deflection equal to $0$ and take out the common factor $x$.||Pose la déflexion égale à $0$ et mets en évidence le facteur commun $x$.
+=x^3-12x &= x(x^2-12)
+>The first factor gives $0$. The second gives $x^2=12$. A position on the beam cannot be negative, so take the positive root.||Le premier facteur donne $0$. Le deuxième donne $x^2=12$. Une position sur la poutre ne peut pas être négative, donc prends la racine positive.
+=\sqrt{12} &= \sqrt{4*3} \\ &= 2\sqrt3 \\ &\approx 3.46
+?Substitute the exact value. Its square is $12$, so the bracket is $12-12=0$.||Remplace par la valeur exacte. Son carré est $12$, donc la parenthèse vaut $12-12=0$.
+!at $0$ and at $2\sqrt3\approx3.46$||en $0$ et en $2\sqrt3\approx3.46$
+@6
+>Landing means height $0$. Set $h(t)=0$.
+=-5t^2+20t &= -5t(t-4)
+>A product is $0$ when one of its factors is $0$: $t=0$ is the start, and $t-4=0$ gives the landing time $4$ s.
+?Substitute the landing time.
+=-5(4)^2+20(4) &= -80+80 = 0\ok
+!after $4$ s
+@7
+>Substitute $x=3$ into each factor. The factors are the three dimensions.||Remplace par $x=3$ dans chaque facteur. Les facteurs sont les trois dimensions.
+=3(3-1)(3+2) &= 3*2*5
+>Multiply.||Multiplie.
+=3*2*5 &= 30
+?Expand the volume first and substitute into $x^3+x^2-2x$.||Développe d'abord le volume et remplace dans $x^3+x^2-2x$.
+=(3)^3+(3)^2-2(3) &= 27+9-6 = 30\ok
+!$30$ cubic units||$30$ unités cubes
+@8
+>Both terms contain $x$. Take it out; never divide by $x$, because the solution $0$ would be lost.
+=x^3-9x &= x(x-3)(x+3)
+>The solutions are $0$, $3$ and $-3$. A length must be positive, so only $3$ is possible.||Les solutions sont $0$, $3$ et $-3$. Une longueur doit être positive, donc seul $3$ est possible.
+?Substitute the solution.||Remplace par la solution.
+=(3)^3-9(3) &= 27-27 = 0\ok
+!$3$
+@9
+>There are four terms, so try grouping. Take the common factor out of each pair.
+=x^3-x^2-4x+4 &= x^2(x-1)-4(x-1) \\ &= (x-1)(x-2)(x+2)
+>The solutions are $1$, $2$ and $-2$. A number of products sold cannot be negative, so keep $1$ and $2$.||Les solutions sont $1$, $2$ et $-2$. Un nombre de produits vendus ne peut pas être négatif, donc garde $1$ et $2$.
+?Substitute both solutions.
+=(1)^3-(1)^2-4(1)+4 &= 0 \\ (2)^3-(2)^2-4(2)+4 &= 0\ok
+!$1$ and $2$||$1$ et $2$

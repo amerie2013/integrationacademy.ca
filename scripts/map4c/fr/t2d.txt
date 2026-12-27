@@ -1,0 +1,322 @@
+1185|Une épargne régulière forme une annuité. Lis {1} comme le montant épargné à chaque période
+1186|loyer 1100
+1187|nourriture 450
+1188|transport 300
+1189|épargne 300
+1190|loisirs 200
+1191|autre 300
+1192|fixes
+1193|variables
+1194|avant
+1195|après coupes
+1196|surplus
+1197|loyer 34.4%
+1198|tout le reste 65.6%
+1199|Un budget équilibré
+1200|Revenu mensuel {1}. Dépenses : loyer {2}, nourriture {3}, transport {4}, services publics {5}, téléphone {6}, assurance {7}, loisirs {8}, épargne {9}. Est-il équilibré?
+1201|Où vont les {1} dollars
+1202|<strong>Total des sorties :</strong> {1}
+1203|<strong>Surplus :</strong> {1}
+1204|équilibré, avec un surplus de {1}
+1205|Fixes ou variables
+1206|Dans l'exemple 1, trouve le total des dépenses fixes et celui des dépenses variables (sans l'épargne)
+1207|Le même budget en trois groupes
+1208|<strong>Fixes :</strong> loyer {1} + téléphone {2} + assurance {3}
+1209|<strong>Variables :</strong> nourriture {1} + transport {2} + services publics {3} + loisirs {4}
+1210|{1} fixes, {2} variables
+1211|Un plan d'épargne
+1212|Tu veux {1} pour la mise de fonds d'une voiture dans {2} ans. Combien par mois?
+1213|{1} dollars par mois atteignent le but en {2} mois
+1214|<strong>Mois :</strong> {1}
+1215|<strong>Par mois :</strong> {1}
+1216|épargne {1} par mois (bien en dessous du surplus de {2})
+1217|S'ajuster à une baisse de salaire
+1218|Le revenu baisse de {1}, à {2}. Rééquilibre le budget de l'exemple 1
+1219|Couper {1} dollars double le surplus
+1220|<strong>Nouveau surplus avant les coupes :</strong> {1} — encore positif, mais serré
+1221|<strong>Protège l'épargne :</strong> réduis les dépenses variables, p. ex. les loisirs de {1} et la nourriture de {2}, ce qui libère {3}
+1222|couper {1} de coûts variables redonne un surplus confortable
+1223|Un pourcentage du revenu
+1224|Quelle fraction du revenu de {1} va au loyer dans l'exemple 1?
+1225|Le loyer prend un peu plus d'un tiers
+1226|<strong>Divise :</strong> {1}
+1227|le loyer représente environ {1} du revenu — un peu plus que la règle de {2} pour le logement
+1228|Revenu {1}; total des dépenses {2}. Trouve le surplus
+1229|Fixe ou variable : l'épicerie
+1230|Elle change avec l'utilisation. <em>Réponse : variable.</em>
+1231|Épargner {1} en {2} mois — combien par mois?
+1232|{1}. <em>Réponse : {2} par mois.</em>
+1233|Loyer de {1} pour un revenu de {2}. Quel pourcentage du revenu va au loyer?
+1234|Un budget a un revenu de {1}, {2} de coûts fixes, {3} de coûts variables et un but d'épargne de {4}. Est-il réalisable? Sinon, quelle est la plus petite coupe nécessaire dans les coûts variables?
+1235|Sorties {1}, il manque {2}. Coupe {3} de dépenses variables. <em>Réponse : pas réalisable; coupe {4} dans les coûts variables.</em>
+1236|Oublier l'épargne dans le budget — traite-la comme une « dépense » prévue
+1237|Sous-estimer les coûts variables (ils s'accumulent), ce qui ne laisse aucun surplus
+1238|Couper d'abord les coûts fixes — les coûts variables sont plus faciles à ajuster
+1239|Oublier les dépenses occasionnelles (cadeaux, réparations de voiture) qui font éclater un budget serré
+1240|Qu'est-ce qu'un budget équilibré?
+1241|Les dépenses plus l'épargne prévue ne dépassent pas les revenus
+1242|Comment planifier pour atteindre un but?
+1243|Divise la somme visée par le nombre de mois disponibles
+1244|Que couper quand l'argent manque?
+1245|D'abord les dépenses variables non essentielles — ce sont les plus faciles à ajuster
+1246|dollars maintenant
+1247|payer la carte
+1248|épargner
+1249|gain par mois (dollars)
+1250|Refaire un budget
+1251|Le revenu net est de {1} dollars. Les besoins prennent {2}, les envies {3} et l'épargne {4} dollars. Compare avec la règle {5}. Combien de dollars faut-il déplacer des besoins et des envies pour atteindre le but d'épargne de {6}?
+1252|Pourcentages actuels : besoins {1}, envies {2}, épargne {3}
+1253|Buts : besoins {1}, envies {2}, épargne {3} dollars
+1254|L'épargne doit augmenter de {1} dollars
+1255|Les besoins dépassent de {1} dollars et les envies de {2} dollars. Ensemble, cela fait exactement {3} dollars
+1256|déplacer {1} dollars : {2} des besoins et {3} des envies
+1257|La dette ou l'épargne d'abord?
+1258|Il reste {1} dollars par mois à un étudiant. Un solde de carte de crédit de {2} dollars coûte {3} par mois. Un compte d'épargne paie {4} par mois. Compare le premier mois si les {5} dollars vont à la carte et s'ils vont à l'épargne
+1259|Intérêt sur la carte ce mois-ci : {1} dollars
+1260|S'il paie {1} dollars sur la carte, l'intérêt suivant est de {2} dollars
+1261|S'il ne paie rien, l'intérêt suivant est de {1} dollars. Le paiement économise environ {2} dollars chaque mois
+1262|Les mêmes {1} dollars en épargne rapportent {2} dollar par mois
+1263|Payer d'abord la carte est environ {1} fois plus avantageux
+1264|payer d'abord la carte : cela économise {1} dollars par mois, et l'épargne rapporte {2} dollar
+1265|trouver le revenu
+1266|Un loyer de {1} dollars représente {2} d'un revenu net. Quel est le revenu net, en dollars?
+1267|Divise par le pourcentage écrit en décimale
+1268|coûts annuels
+1269|L'assurance auto coûte {1} dollars par an, et des pneus d'hiver coûtent {2} dollars tous les {3} ans. Combien faut-il épargner chaque mois pour les deux, en dollars?
+1270|Change chaque coût en montant mensuel
+1271|coupe en pourcentage
+1272|Les dépenses sont de {1} dollars et le revenu baisse à {2} dollars. Les dépenses variables sont de {3} dollars. De quel pourcentage faut-il les couper pour équilibrer le budget?
+1273|Trouve d'abord le déficit
+1274|Déficit : {1}
+3065|Un budget compare les revenus et les dépenses (fixes et variables) plus l'épargne; il est équilibré quand le total ne dépasse pas les revenus. Atteins un but en épargnant {1}; coupe d'abord les dépenses variables quand l'argent manque
+3066|Revenus et dépenses (fixes + variables) + épargne
+3067|Épargne mensuelle {1}
+3068|Couper d'abord les dépenses variables
+3069|Revenus et dépenses
+3070|Un budget est équilibré quand les dépenses plus l'épargne prévue ne dépassent pas les revenus; ce qui reste est un surplus
+3071|Plan d'épargne
+3072|Pour atteindre un but, épargne {1} chaque mois
+3073|Ajuster
+3074|Quand l'argent manque, coupe d'abord les dépenses variables (non essentielles)
+3075|Revenu {1}. Dépenses : loyer {2}, nourriture {3}, transport {4}, services publics {5}, téléphone {6}, assurance {7}, loisirs {8}, épargne {9}. Équilibré?
+3076|Trouve le total des dépenses fixes et celui des dépenses variables ci-dessus (sans l'épargne)
+3077|Épargner {1} pour une voiture en {2} ans. Combien par mois?
+3078|Le revenu baisse de {1}, à {2}. Rééquilibre le budget de l'exemple 1
+3079|Pourcentage du revenu
+3080|Quelle fraction du revenu de {1} va au loyer?
+3081|Surplus simple
+3082|Revenu {1}; dépenses {2}. Surplus?
+3083|dépenses 2150
+3084|Classer un coût
+3085|L'épicerie est-elle un coût fixe ou variable?
+3086|févr.
+3087|mars
+3088|épicerie
+3089|But d'épargne
+3090|Épargner {1} en {2} mois. Combien par mois?
+3091|Pourcentage du loyer
+3092|Loyer de {1} pour un revenu de {2} — quel pourcentage?
+3093|loyer 900
+3094|autre 2100
+3095|Revenu {1}; total des dépenses {2}. Surplus?
+3096|Classe : les loisirs — fixe ou variable?
+3097|Loyer de {1} pour un revenu de {2} — quel pourcentage du revenu?
+3098|Revenu {1}; fixes {2}, variables {3}, épargne {4}. Réalisable?
+3099|Épargner {1} en {2} ans — combien par mois?
+3100|Classe : le loyer — fixe ou variable?
+3101|Quand l'argent manque, quelles dépenses coupes-tu d'abord?
+3102|Épargner {1} en {2} mois — montant par mois?
+3103|Pourquoi l'épargne devrait-elle faire partie du budget?
+3104|Un budget a un revenu de {1}, {2} de coûts fixes, {3} de coûts variables et un but d'épargne de {4}. Est-il réalisable? Sinon, quelle est la plus petite coupe nécessaire dans les coûts variables?
+3105|sorties {1} : oui, surplus {2}
+3106|les dépenses variables (non essentielles)
+3107|c'est une « dépense » prévue pour atteindre tes buts
+3108|sorties {1}; coupe {2} de dépenses variables
+3109|Une année aux mois inégaux
+3110|Une jardinière gagne {1} dollars par mois d'avril à octobre et {2} dollars par mois de novembre à mars. Les dépenses sont de {3} dollars chaque mois. L'année est-elle équilibrée? Combien faut-il épargner chaque mois d'été pour couvrir l'hiver?
+3111|Été : {1} mois, {2} dollars. Hiver : {3} mois, {4} dollars
+3112|Revenu de l'année : {1} dollars. Dépenses : {2} dollars
+3113|Surplus de l'année : {1} dollars, donc l'année est équilibrée
+3114|Déficit de l'hiver : {1} dollars
+3115|Épargne {1} dollars chaque mois d'été
+3116|le surplus d'été est de {1} dollars par mois, ce qui suffit
+3117|oui, il reste {1} dollars; épargne environ {2} dollars par mois en été
+3118|été
+3119|hiver
+3120|revenu par mois (dépenses 2700)
+3121|Un budget avec un but
+3122|Le revenu net de Nadia est de {1} dollars. Ses dépenses fixes sont de {2} dollars et ses dépenses variables de {3} dollars. Elle veut {4} dollars dans {5} ans, dans un compte qui paie {6} par an composé mensuellement. Son surplus est-il assez grand? Sinon, de quel pourcentage doit-elle couper les dépenses variables?
+3123|Surplus : {1} dollars
+3124|Dépôt mensuel nécessaire, avec {1} et {2} : {3} dollars
+3125|{1}, donc le surplus est assez grand et aucune coupe n'est nécessaire
+3126|Il reste {1} dollars par mois pour les urgences
+3127|Vérification sans intérêt : {1} dollars, un peu en dessous de {2}
+3128|oui; elle a besoin de {1} dollars et elle a {2} dollars
+3129|1480 fixes
+3130|1010 variables
+3131|Le salaire brut est de {1} dollars. Les retenues sont de {2} pour l'impôt, {3} pour la pension et {4} dollars pour l'assurance. Trouve le salaire net
+3132|Le diagramme circulaire montre un revenu net de {1} dollars. Trouve le montant de chaque partie. Trouve ensuite les nouveaux pourcentages si le loyer augmente de {2} dollars et que les loisirs paient la différence
+3133|{1}, {2}, {3}, {4}; loyer {5}, loisirs {6}
+3134|nourriture
+3135|loisirs
+3136|Un fonds d'urgence devrait couvrir {1} mois de dépenses. Les dépenses sont de {2} dollars par mois. Combien de temps faut-il pour bâtir ce fonds avec {3} dollars par mois?
+3137|{1} mois
+3138|Les prix augmentent de {1} et le salaire de {2}. Le revenu était de {3} dollars et les dépenses de {4} dollars. Y a-t-il encore un surplus?
+3139|{1} dollars; oui, mais plus petit
+3140|Le salaire hebdomadaire est de {1} dollars. Un budget compte {2} semaines pour un mois. Combien de revenu ce budget oublie-t-il dans une année de {3} semaines?
+4058|Définis un budget équilibré
+4059|Distingue une dépense fixe d'une dépense variable
+4060|Distingue le revenu brut du revenu net
+4061|Définis le surplus d'un budget
+4062|Le revenu net est de \$3200, avec \$1100 de loyer, \$500 de nourriture, \$200 de transport et \$600 d'autres dépenses — trouve le surplus
+4063|Pour un revenu net de \$3000, trouve les montants d'un budget 50/30/20
+4064|Un budget montre un déficit de \$150 par mois; on coupe \$40 de restaurants, \$30 d'abonnements et \$25 de transport — trouve le nouveau solde
+4065|Explique deux façons de transformer un déficit en surplus
+4066|Explique pourquoi un budget en pourcentages devrait totaliser {1} du revenu net
+4067|Explique comment l'épargne d'un surplus mensuel peut être modélisée par une annuité
+4068|Le diagramme circulaire montre l'utilisation d'un revenu net de {1} dollars. Trouve le montant de chaque partie et compare-le à la règle {2} (le loyer, la nourriture et le transport sont des besoins). Écris un nouveau budget qui épargne {3} sans changer le loyer, et explique chaque coupe
+4069|Un budget en pourcentages du revenu net
+4070|Les bandes montrent les revenus et les dépenses de quatre mois. Trouve le surplus ou le déficit de chaque mois et le total des quatre mois. La famille a {1} dollars au départ. Manque-t-elle d'argent à un moment donné? Propose un changement et montre son effet
+4071|Revenus et dépenses par mois
+4072|transport
+4073|janv. rev.
+4074|janv. dép.
+4075|févr. rev.
+4076|févr. dép.
+4077|mars rev.
+4078|mars dép.
+4079|avr. rev.
+4080|avr. dép.
+5431|Le revenu net est de {1} dollars. Les coûts fixes sont de {2} dollars et les coûts variables de {3} dollars. Le but d'épargne est de {4} dollars. Combien faut-il couper, en dollars?
+5432|Le diagramme circulaire montre un revenu net de {1} dollars. Combien dépense-t-on pour la nourriture, en dollars?
+5433|autre
+5434|La nourriture coûte {1} dollars par mois et on coupe ce montant de {2}. Combien économise-t-on en un an, en dollars?
+5435|Les retenues sont de {1} du salaire brut, et le salaire net est de {2} dollars. Quel est le salaire brut, en dollars?
+5436|Un budget est équilibré, mais la ligne d'épargne est de {1} dollar. Le principal risque est que
+5437|Sans épargne, une réparation ou un quart de travail perdu doit être payé avec de l'argent emprunté
+5438|il n'y a aucun risque
+5439|le revenu soit trop élevé
+5440|les coûts fixes baissent
+5441|un coût imprévu crée une dette
+5442|La paie aux deux semaines est de {1} dollars, {2} fois par an. Quel est le revenu mensuel moyen, au dollar près?
+5443|Les bandes montrent un budget. Quel pourcentage du total va à l'épargne?
+5444|Le total est {1}, et {2}
+5445|Un déficit de {1} dollars par mois est payé par carte de crédit. Quelle est la dette après {2} ans, sans intérêt, en dollars?
+5446|Augmenter le revenu et les dépenses de {1} dollars change le surplus
+5447|Le surplus est le revenu moins les dépenses, et les deux changent de la même quantité
+5448|Une épargne de {1} dollars par mois rapporte {2} par an composé mensuellement. Combien vaut-elle après {3} ans, au dollar près?
+5449|Le loyer passe de {1} à {2} dollars, et le revenu net est de {3} dollars. De combien de points de pourcentage la part du loyer augmente-t-elle?
+5450|Un forfait de téléphone de {1} dollars est remplacé par un autre de {2} dollars, avec des frais d'annulation de {3} dollars. Après combien de mois le changement est-il rentable?
+5451|Quelles sont de bonnes façons de tester un budget avant de l'utiliser?
+5452|Les petits coûts quotidiens s'accumulent, donc il faut les inclure
+5453|Le comparer aux dépenses du mois dernier
+5454|Inclure les coûts qui arrivent une fois par an
+5455|Oublier les petits coûts quotidiens
+5456|Vérifier que toutes les parties totalisent le revenu
+5457|La droite montre le solde d'un compte. Combien la personne dépense-t-elle en trop chaque mois, en dollars?
+5458|Le solde baisse de {1} à {2} en {3} mois : {4}
+5459|Les envies représentent {1} du revenu net, soit {2} dollars. De combien est le but d'épargne de {3}, en dollars?
+5460|Le revenu baisse de {1} et toutes les dépenses sont fixes. Qu'arrive-t-il à un budget qui était exactement équilibré?
+5461|Les dépenses ne changent pas, donc toute la perte de revenu devient le déficit
+5462|Il reste équilibré
+5463|Il a un déficit de {1} de l'ancien revenu
+5464|Il a un déficit de {1} dollars
+5465|Il a un surplus
+5466|Un portable coûte {1} dollars. Quelqu'un épargne {2} dollars par mois et a déjà {3} dollars. Dans combien de mois peut-il l'acheter?
+5467|Les dépenses sont de {1} dollars et augmentent de {2} par an. Le revenu est de {3} dollars et ne change pas. Après combien d'années entières y aura-t-il un déficit pour la première fois?
+5468|La bande montre un revenu de {1} dollars. Quel est le montant des envies, en dollars?
+5469|Les parties totalisent {1} unités, donc une unité vaut {2} et les envies valent {3}
+5470|besoins : 7
+5471|envies : 3
+5472|Deux colocataires partagent un loyer de {1} dollars selon le rapport de leurs revenus, {2} et {3} dollars. Combien paie la personne au revenu le plus bas, en dollars?
+5473|Un revenu de \$2800 moins \$3050 de dépenses donne un déficit de \$___
+5474|Sur \$3000 nets, 50\% pour les besoins font :
+5475|Un loyer de \$1100 pour un revenu de \$3200, c'est quel pourcentage?
+5476|30\% de \$3000 nets pour les « envies » font :
+5477|Une dépense variable :
+5478|change d'un mois à l'autre
+5479|est toujours fixe
+5480|est un revenu
+5481|est un impôt
+5482|Le revenu net est le salaire :
+5483|après les retenues (la paie reçue)
+5484|avant les retenues
+5485|avant l'impôt
+5486|plus les primes
+5487|Sur \$3000 nets, un but d'épargne de 20\% est de \$600
+5488|Façons de créer un surplus :
+5489|réduire les dépenses
+5490|augmenter le revenu
+5491|couper les envies
+5492|dépenser plus
+5493|Un budget « 50/30/20 » place 20\% dans :
+5494|l'épargne et la dette
+5495|Pour un revenu de \$3200 et des dépenses de \$2400, lesquels sont vrais?
+5496|surplus de \$800
+5497|équilibré ou mieux
+5498|on peut épargner \$800
+5499|déficit
+5500|Un loyer de \$1100 pour un revenu de \$3200, c'est ___\% (1 décimale)
+5501|Revenu annuel de \$48000 : revenu brut mensuel (dollars)
+5502|Le revenu moins les dépenses, quand il est positif, est un ___
+5503|Pour corriger un déficit mensuel de \$250, tu pourrais :
+5504|couper des dépenses variables
+5505|réduire les envies
+5507|Une dépense fixe est une dépense qui :
+5508|reste la même chaque mois
+5509|change chaque mois
+5510|n'arrive jamais
+5511|est facultative
+5512|Les dépenses variables comprennent :
+5513|l'essence
+5514|Revenu annuel de \$48000. Revenu brut mensuel :
+5515|Un budget équilibré garde les dépenses égales ou inférieures au revenu
+5516|50\% d'un revenu net de \$3000 (dollars)
+5517|Un budget équilibré a :
+5518|dépenses {1} revenu
+5519|aucun revenu
+5520|aucune dépense
+5521|Un bon budget :
+5522|suit les revenus
+5523|suit les dépenses
+5524|prévoit l'épargne
+5525|ignore les dépenses
+5526|Revenu de \$3200; dépenses de \$1100+\$500+\$200+\$600 : surplus (dollars)
+5527|Le revenu net est la paie que tu reçois
+5528|20\% d'un revenu net de \$3000 (dollars)
+5529|Un surplus signifie que le revenu dépasse les dépenses
+5530|Revenu de \$3000, dépenses de \$3200 : montant qui manque (dollars)
+5531|Revenu de \$2500, dépenses de \$2200 : surplus (dollars)
+5532|Un surplus signifie :
+5533|le revenu dépasse les dépenses
+5534|les dépenses dépassent le revenu
+5535|aucune épargne
+5536|un prêt
+5537|Les dépenses fixes comprennent :
+5538|un forfait de téléphone
+5539|le versement d'un prêt auto
+5540|Revenu de \$2800, dépenses de \$3050. Le budget est :
+5541|en déficit de \$250
+5542|équilibré
+5543|en surplus
+5544|vide
+5545|Un budget avec \$3050 de dépenses pour un revenu de \$2800 est en déficit
+5546|Épargner \$150 par mois : épargne annuelle (dollars)
+5547|Le loyer est une dépense variable
+5548|Le loyer est en général fixe
+5549|La paie reçue après les retenues est ton revenu ___
+5550|net
+5551|Épargner \$200 par mois à {1} par an composé mensuellement est modélisé par :
+5552|une annuité (valeur future)
+5553|un dépôt unique
+5554|Revenu de \$3200; loyer \$1100, nourriture \$500, transport \$200, autre \$600. Surplus :
+5555|Un budget est un plan pour :
+5556|les revenus et les dépenses
+5557|les impôts seulement
+5558|l'épargne seulement
+5559|Le revenu brut est le salaire :
+5560|après les retenues
+5561|après le loyer
+5562|après l'impôt seulement
+5563|Sur \$3000 nets, 20\% pour l'épargne font :
+5564|Loyer mensuel de \$1200 : total annuel (dollars)

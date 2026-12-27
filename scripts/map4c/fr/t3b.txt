@@ -1,0 +1,467 @@
+3251|Volume d'un prisme ou d'un cylindre {1}; boîte {2}, cylindre {3}. Aire totale : boîte {4}, cylindre fermé {5}. Additionne les solides assemblés; soustrais un trou percé
+3252|Boîte {1}, cylindre {2}
+3253|Boîte {1}; cylindre {2}
+3254|Additionner les parties; soustraire un trou
+3256|Prisme ou cylindre : (aire de la base) {1} hauteur — boîte {2}, cylindre {3}
+3258|Boîte {1}; cylindre fermé {2}
+3259|Solides composés
+3260|Additionne les volumes assemblés, soustrais un trou percé et ignore les faces intérieures cachées pour l'aire totale
+3261|Volume et aire totale d'une boîte de {1}
+3262|Cylindre de rayon {1}, hauteur {2}
+3263|Un réservoir
+3264|Volume d'un réservoir, rayon {1}, hauteur {2}
+3265|Bloc percé (soustraire)
+3266|Un bloc de {1} avec un trou cylindrique de rayon {2} percé dans la hauteur {3}
+3268|Prisme à section triangulaire (base {1}, hauteur {2}), longueur {3}
+3269|Cylindre plus grand
+3270|Un grand réservoir
+3271|Une boîte (aire totale)
+3272|Aire totale d'une boîte de {1}
+3273|Bloc percé 2
+3274|Volume d'une boîte de {1}
+3275|Volume d'un bloc de {1} moins un trou cylindrique (rayon {2}, percé dans la hauteur {3}) (2 décimales)
+3276|Volume d'un prisme triangulaire : section de base {1}, hauteur {2}, longueur {3}
+3277|Une boîte de {1} a un trou cylindrique (rayon {2}) percé dans sa hauteur {3}. Trouve le volume qui reste à 2 décimales près
+3278|Trois balles dans un tube
+3279|Trois balles de rayon {1} cm entrent exactement dans un cylindre. Trouve le volume du tube, le volume des balles et le pourcentage du tube qui est vide
+3280|Le tube a un rayon de {1} cm et une hauteur de {2} cm
+3281|Tube : {1} cm{2}
+3282|Une balle : {1}. Trois balles : {2} cm{3}
+3283|Vide : {1} cm{2}
+3284|Pourcentage : {1}
+3285|une sphère représente toujours {1} du cylindre qui la contient tout juste
+3286|{1} et {2} cm{3}; un tiers est vide
+3287|Un tuyau d'acier
+3288|Un tuyau d'acier mesure {1} m de long. Son rayon extérieur est de {2} cm et son rayon intérieur est de {3} cm. L'acier a une masse de {4} g par cm{5}. Trouve la masse du tuyau en kilogrammes
+3289|Utilise des centimètres partout : la longueur est de {1} cm
+3290|Le bout est un anneau : {1} cm{2}
+3292|une barre pleine aurait une masse de {1} g. Le tuyau en a {2}
+3294|Un cornet de crème glacée a un rayon de {1} cm et une hauteur de {2} cm, avec une demi-sphère dessus. Trouve le volume total
+3295|Une boîte fermée a une aire totale de {1} cm{2}. Sa base mesure {3} cm sur {4} cm. Trouve sa hauteur
+3296|Une tente est un prisme triangulaire : le triangle a une base de {1} m et une hauteur de {2} m, et la tente mesure {3} m de long. Trouve le volume et l'aire de la toile, avec un plancher
+3297|Il tombe {1} mm de pluie sur un toit plat de {2} m sur {3} m. Combien de barils de {4} L cela remplit-il?
+3298|{1} m{2} L; {3} barils
+3299|On double le rayon d'un cylindre et on réduit sa hauteur de moitié. Qu'arrive-t-il au volume? Qu'arrive-t-il à l'aire de son côté courbe?
+3300|le volume double; l'aire du côté ne change pas
+4106|Trouve le volume d'une boîte de {1}
+4107|Trouve le volume d'un cube d'arête {1}
+4108|Énonce la formule du volume d'un cône
+4109|Énonce la formule du volume d'une sphère
+4110|Trouve le volume d'un silo : un cylindre ({1}, {2}) surmonté d'une demi-sphère ({3})
+4111|Trouve le volume d'un bloc de {1} percé d'un trou cylindrique ({2})
+4112|Trouve le coût pour peindre un cylindre fermé ({1}, {2}) à \$0.02/cm{3}
+4113|Explique comment trois cônes remplissent un cylindre de même rayon et de même hauteur
+4114|Explique pourquoi percer un trou réduit le volume, mais peut augmenter l'aire totale
+4115|Explique comment séparer un solide composé en morceaux dont tu connais les formules
+4116|Un garage a la forme d'une boîte surmontée d'un toit en prisme triangulaire. Trouve son volume total. Trouve ensuite l'aire des deux parties inclinées du toit. (Trouve la longueur de la pente avec le théorème de Pythagore.)
+4117|Un garage
+4118|Une pièce de métal est un cylindre de rayon {1} cm et de hauteur {2} cm dans lequel on a découpé un trou en forme de cône de même rayon et de même hauteur. Trouve le volume de métal. Montre que c'est les deux tiers du cylindre pour tout rayon et toute hauteur, à l'aide des formules avec {3} et {4}
+4119|La pièce coupée par son centre
+5730|Dans un cylindre de rayon {1} et de hauteur {2}, on découpe un cône de même rayon et de même hauteur. Quel volume reste-t-il, au nombre entier près?
+5731|Quel est le volume du solide, en unités cubes?
+5732|Une boîte de {1} cm sur {2} cm sur {3} cm est remplie d'eau jusqu'à {4} cm du bord. Combien de litres cela fait-il?
+5733|Un bol en demi-sphère a un rayon de {1} cm. Combien de litres contient-il, à deux décimales près?
+5734|{1} cm{2}, environ {3} L
+5735|On triple l'arête d'un cube. Qu'arrive-t-il à son aire totale et à son volume?
+5736|L'aire utilise le facteur au carré, le volume le facteur au cube
+5737|{1} fois les deux
+5738|{1} fois l'aire, {2} fois le volume
+5739|Le silo est surmonté d'un cône. Quel est son volume, à deux décimales près?
+5740|Une étiquette couvre le côté courbe d'une boîte de conserve de rayon {1} cm et de hauteur {2} cm. Quelle est son aire, au cm{3} près?
+5741|Une auge est un prisme triangulaire. Le triangle a une base de {1} cm et une hauteur de {2} cm, et l'auge mesure {3} m de long. Combien de litres contient-elle?
+5742|Un cône a un volume de {1} et un rayon de {2}. Quelle est sa hauteur?
+5743|On colle deux cubes d'arête {1} face contre face. Quelle est l'aire totale du nouveau solide?
+5744|Quand on colle deux solides, l'aire totale est la somme des deux aires totales
+5745|Les deux faces qui se touchent sont cachées, donc on perd deux fois l'aire de contact
+5746|On verse l'eau d'un cône plein dans un cylindre de même rayon et de même hauteur. Le cylindre a {1} cm de haut. Quelle est la profondeur de l'eau, en cm?
+5747|Le cône remplit un tiers du cylindre : {1}
+5748|Un tuyau de béton a un rayon extérieur de {1} cm, un rayon intérieur de {2} cm et une longueur de {3} m. Quel est le volume de béton en m{4}, à deux décimales près?
+5749|Une peinture couvre {1} m{2} par litre. Combien de litres faut-il pour les quatre murs d'une pièce de {3} m sur {4} m sur {5} m, à une décimale près?
+5750|Quels solides ont le volume {1}?
+5751|Un cône a le tiers de ce volume
+5752|une boîte
+5753|un cylindre
+5755|un prisme triangulaire
+5756|Une balle entre tout juste dans une boîte cubique d'arête {1} cm. Quel pourcentage de la boîte remplit-elle, au pour cent près?
+5757|Une piscine contient {1} m{2} et se remplit à {3} L par minute. Combien d'heures faut-il?
+5758|{1} min, soit {2} h
+5759|Un cône a un rayon de {1} et une apothème de {2}. Quel est son volume, au nombre entier près?
+5760|Quel changement ajoute le plus de volume à un cylindre avec {1} et {2}?
+5761|les deux ajoutent autant
+5762|aucun n'ajoute de volume
+5763|augmenter {1} de {2}
+5764|Une capsule est un cylindre de hauteur {1} cm avec une demi-sphère de rayon {2} cm à chaque bout. Quel est son volume, à deux décimales près?
+5765|Apothème d'un cône {1}, {2} :
+5766|Volume d'un cube d'arête {1} :
+5767|Volume d'un cylindre {1}, {2} (2 décimales)
+5768|Une demi-sphère {1} a un volume de (2 décimales) :
+5769|Le volume utilise des unités cubes
+5770|Formule du volume d'un cône :
+5771|Volume d'une sphère {1} (2 décimales)
+5772|Un cube d'arête {1} a une aire totale de ___
+5773|Aire totale d'une boîte de {1} :
+5774|Une sphère {1} a un volume d'environ {2}
+5775|Un solide composé peut être :
+5776|un cylindre plus une demi-sphère
+5777|une boîte plus une pyramide
+5778|séparé en solides simples
+5779|Aire totale d'un cylindre {1}, {2} (2 décimales) :
+5780|Volume d'un cône {1}, {2} (2 décimales) :
+5781|Aire d'une sphère {1} (2 décimales)
+5782|Un cône {1}, {2} a :
+5784|Volume d'un cube d'arête {1}
+5785|Un cône {1}, {2} a une apothème de ___
+5786|Volume d'une boîte de {1} :
+5787|Aire totale d'un cube d'arête {1}
+5788|Volume d'un cylindre {1}, {2} (2 décimales) :
+5789|Aire totale d'un cube d'arête {1} :
+5790|Un cube d'arête {1} a un volume de {2}
+5791|Formule du volume d'une sphère :
+5796|Pour un cylindre {1}, {2}, lesquels sont vrais?
+5797|Aire d'une sphère {1} (2 décimales) :
+5798|Un cube d'arête {1} a une aire totale de {2}
+5800|Un cylindre {1}, {2} a une aire totale de ___ (2 décimales)
+5801|Volume d'un cône {1}, {2} (2 décimales)
+5802|Le volume se mesure en unités ___ (cubes/carrées)
+5804|Volume d'une sphère {1} (2 décimales) :
+5805|Une boîte de {1} a une aire totale de {2}
+5809|degrés
+5810|Le volume d'une sphère est {1}
+5811|L'aire totale est :
+5812|l'aire extérieure totale
+5813|en unités carrées
+5814|la somme de toutes les faces
+5815|en unités cubes
+1501|Optimiser le périmètre et l'aire (2D)
+1504|🎯 Optimiser le périmètre et l'aire (2D)
+1505|<strong>Aperçu.</strong> Pour une quantité fixe de clôture ou une aire fixe, une forme est la meilleure — le plus d'espace enfermé, ou le moins de matériel. Dans cette leçon, tu cherches les <strong>dimensions optimales</strong> de rectangles à l'aide d'un tableau de valeurs, et tu expliques pourquoi la réponse compte (coût minimal, espace maximal)
+1506|Les deux grands résultats
+1507|Pour un <strong>périmètre fixe</strong>, le rectangle d'<strong>aire maximale</strong> est un <strong>carré</strong>
+1508|Pour une <strong>aire fixe</strong>, le rectangle de <strong>périmètre minimal</strong> est un <strong>carré</strong>
+1509|Les trois ont un périmètre de {1}. Leurs aires sont {2}, {3} et {4}
+1510|Comment le trouver
+1511|Écris la quantité à optimiser avec une seule variable (à l'aide de la contrainte), puis fais un tableau de valeurs ou un graphique et lis le maximum ou le minimum
+1512|Trace l'aire selon la longueur : le point le plus haut est le carré
+1513|Garde le périmètre fixe et cherche la plus grande aire
+1514|Garde maintenant l'aire fixe et cherche le plus petit périmètre
+1515|mur
+1516|Aire maximale, périmètre fixe
+1517|Un rectangle a un périmètre de {1} m (donc {2}). Quelles dimensions donnent la plus grande aire?
+1518|L'aire monte jusqu'à {1}, puis descend
+1519|<strong>L'aire avec une seule variable :</strong> {1}
+1520|<strong>Tableau :</strong> {1}
+1521|le carré de {1} donne l'aire maximale, {2}
+1522|Périmètre minimal, aire fixe
+1523|Un rectangle doit avoir une aire de {1}. Quelles dimensions donnent le plus petit périmètre?
+1524|Des aires égales, mais des périmètres de {1}, {2} et {3}
+1525|<strong>Tableau des périmètres :</strong> {1}
+1526|le carré de {1} a le plus petit périmètre, {2}
+1527|Un jardin avec une clôture fixe
+1528|Tu as {1} m de clôture pour un jardin rectangulaire. Quelles dimensions donnent l'aire maximale?
+1529|Le haut de la courbe est à la longueur {1}
+1530|<strong>Contrainte :</strong> {1}
+1531|<strong>Le carré est le meilleur :</strong> {1} donne {2}
+1532|un carré de {1}, aire {2}
+1533|Un enclos contre un mur
+1534|Un enclos rectangulaire utilise un mur pour un côté et {1} m de clôture pour les trois autres côtés. Trouve l'aire maximale
+1535|Seulement trois côtés ont besoin de clôture
+1536|<strong>Contrainte :</strong> deux largeurs et une longueur : {1}, donc {2}
+1537|<strong>Aire :</strong> {1}; le tableau atteint son maximum à {2}
+1538|<strong>Valeur :</strong> {1}
+1539|{1}, aire {2}. ✓ (Avec un mur gratuit, la meilleure forme n'est pas un carré.)
+1540|Pourquoi les dimensions optimales comptent
+1541|Deux jardins de {1} : un de {2} et un de {3}. Lequel demande moins de clôture, et de combien?
+1542|La même aire avec {1} m et {2} m de clôture
+1543|<strong>Périmètres :</strong> {1}; {2}
+1544|le carré économise {1} m de clôture pour la même aire
+1545|Périmètre de {1} m — quel rectangle a la plus grande aire?
+1546|Carré de {1}, aire {2}. <em>Réponse : {3}.</em>
+1547|Aire de {1} — quel rectangle a le plus petit périmètre?
+1548|Carré de {1}, périmètre {2}. <em>Réponse : {3}.</em>
+1549|Avec {1} m de clôture, quelle est la plus grande aire rectangulaire?
+1550|{1}, carré de {2}, aire {3}. <em>Réponse : {4}.</em>
+1551|Un enclos contre un mur utilise {1} m pour trois côtés. Meilleure aire?
+1552|{1}, maximum à {2}, aire {3}. <em>Réponse : {4}, {5}.</em>
+1553|Explique pourquoi un carré est le meilleur pour un rectangle complet, mais un rectangle {1} est le meilleur contre un mur
+1554|Un mur gratuit remplace un côté clôturé, donc l'optimum se déplace : la largeur utilise deux longueurs de clôture et la longueur une seule, ce qui donne {1} au maximum. <em>Réponse : le côté gratuit change la contrainte.</em>
+1555|Supposer qu'un carré est toujours optimal — avec un mur gratuit, c'est un rectangle {1}
+1556|Optimiser le périmètre quand la question demande l'aire (ou l'inverse)
+1557|Oublier d'utiliser la contrainte pour garder une seule variable
+1558|Lire le mauvais bout du tableau (un maximum au lieu d'un minimum)
+1559|Quelle forme donne l'aire maximale pour un périmètre fixe?
+1560|Un carré
+1561|Et pour un enclos contre un mur?
+1562|Le meilleur est un rectangle {1} (longueur égale à deux fois chaque largeur)
+1563|Comment trouver l'optimum?
+1564|Garde une seule variable grâce à la contrainte, puis utilise un tableau ou un graphique
+1565|façade (m)
+1567|Deux enclos côte à côte
+1568|Un fermier a {1} m de clôture pour un rectangle divisé en deux enclos par une clôture parallèle à la largeur. Quelles dimensions donnent la plus grande aire totale?
+1569|Soit {1} la largeur et {2} la longueur totale. Il y a trois largeurs et deux longueurs : {3}
+1570|Isole {1} : {2}
+1572|Tableau : {1} donne {2}, {3} donne {4}, {5} donne {6}, {7} donne {8}
+1573|La plus grande aire est à {1} m et {2} m. L'ensemble n'est pas un carré, car la clôture du milieu utilise une largeur de plus
+1574|{1} m sur {2} m; {3} m{4}
+1575|Deux prix de clôture
+1576|La cour rectangulaire d'un atelier doit avoir une aire de {1} m{2}. La clôture de façade coûte {3} dollars le mètre et les trois autres côtés coûtent {4} dollars le mètre. Trouve les dimensions les moins chères
+1577|Soit {1} la longueur de la façade. La profondeur est {2}
+1578|Façade et arrière : {1} dollars. Deux côtés : {2} dollars
+1579|Tableau de {1} : {2} donne {3}, {4} donne {5}, {6} donne {7}, {8} donne {9}
+1580|Le coût minimal est de {1} dollars, avec une façade de {2} m et une profondeur de {3} m
+1581|Le côté cher est plus court, donc la meilleure forme n'est pas un carré
+1582|façade de {1} m, profondeur de {2} m; {3} dollars
+1583|enclos près d'une rivière
+1584|Un enclos utilise une rivière pour un côté et {1} m de clôture pour les trois autres côtés. Trouve la plus grande aire, en m{2}
+1585|Le côté le long de la rivière est la moitié de la clôture
+1586|{1} avec {2} et {3}
+1587|panneaux entiers
+1588|Des panneaux de clôture mesurent {1} m de long et ne peuvent pas être coupés. Avec {2} panneaux, quelle est la plus grande aire rectangulaire, en m{3}? (On n'est pas obligé d'utiliser tous les panneaux.)
+1589|Compte les panneaux de chaque côté : l + w est d'au plus 7 panneaux
+1590|{1}, donc {2} panneaux : {3} et {4}
+1591|le moins de clôture
+1592|Un jardin contre un mur doit avoir une aire de {1} m{2}. Quelle est la plus petite longueur de clôture pour les trois autres côtés, en mètres?
+1593|Essaie des profondeurs de 8, 10 et 12.5 m
+1594|Clôture : {1}
+1595|{1} donne {2}; {3} et {4} donnent {5}
+3301|Pour un périmètre fixe, le rectangle d'aire maximale est un carré; pour une aire fixe, le rectangle de périmètre minimal est un carré. Avec un mur gratuit pour un côté, le meilleur enclos est un rectangle {1}. Garde une seule variable, puis utilise un tableau
+3302|Périmètre fixe {1} l'aire maximale est un carré
+3303|Aire fixe {1} le périmètre minimal est un carré
+3304|Contre un mur {1} le meilleur est {2}
+3305|La règle du carré
+3306|Pour un périmètre fixe, l'aire maximale est un carré; pour une aire fixe, le périmètre minimal est un carré
+3307|Garder une seule variable
+3308|Utilise la contrainte pour écrire l'aire (ou le périmètre) avec une seule variable, puis lis l'optimum dans un tableau ou sur un graphique
+3309|Contre un mur
+3310|Avec un mur gratuit pour un côté, le meilleur enclos est un rectangle {1}, pas un carré
+3311|Aire maximale, périmètre fixe
+3312|Périmètre {1} ({2}). Quelles dimensions donnent l'aire maximale?
+3313|Périmètre minimal, aire fixe
+3314|Aire {1}. Quelles dimensions donnent le périmètre minimal?
+3315|Un jardin
+3316|{1} m de clôture pour un rectangle. Aire maximale?
+3317|Enclos contre un mur
+3318|{1} m de clôture pour trois côtés ({2}). Aire maximale?
+3319|Deux jardins de {1} m{2} : {3} et {4}. Lequel demande moins de clôture?
+3320|Périmètre fixe 32
+3321|Périmètre {1}. Rectangle d'aire maximale?
+3322|Aire fixe 64
+3323|Aire {1}. Rectangle de périmètre minimal?
+3325|Clôture 20
+3326|Enclos contre un mur 2
+3327|{1} m de clôture pour trois côtés. Aire maximale?
+3328|Périmètre {1} — quel rectangle a la plus grande aire?
+3329|Avec {1} m de clôture, la plus grande aire rectangulaire?
+3330|Périmètre {1} — rectangle d'aire maximale?
+3331|Aire {1} — rectangle de périmètre minimal?
+3332|Quelle forme donne l'aire maximale pour un périmètre fixe?
+3333|Pourquoi le meilleur enclos contre un mur est-il un rectangle {1}?
+3334|Un enclos contre un mur utilise {1} m de clôture pour trois côtés. Trouve les dimensions et l'aire maximale
+3335|carré de {1}, aire {2}
+3336|carré de {1}, périmètre {2}
+3337|{1}, aire {2} m{3}
+3338|un carré
+3339|le mur gratuit remplace un côté clôturé, ce qui déplace l'optimum à {1}
+3340|{1} : {2}, aire {3} m{4}
+3341|Le meilleur prix de billet
+3342|Une excursion en autobus vend {1} billets à {2} dollars. Pour chaque dollar de moins, on vend un billet de plus. Quel prix donne le plus grand revenu? Trouve ce revenu
+3343|Soit {1} le nombre de dollars enlevés. Le prix est {2} et le nombre de billets est {3}
+3345|Le tableau est symétrique autour de {1}, donc le meilleur prix est de {2} dollars, avec {3} billets
+3346|C'est la même idée qu'un périmètre fixe : la somme des deux facteurs est toujours {1}, et le produit est le plus grand quand ils sont égaux
+3348|dollars en moins
+3349|Un jardin dans un coin
+3350|Un jardin est placé dans le coin de deux murs. Seulement deux côtés ont besoin d'une clôture, et on en a {1} m. Compare la plus grande aire avec celle d'un jardin clôturé sur les quatre côtés. Combien de fois est-elle plus grande?
+3351|Deux murs : {1}, donc {2}
+3352|Les côtés sont les meilleurs quand ils sont égaux : {1} m, et {2} m{3}
+3353|Quatre côtés : {1}, donc {2} et le carré a un côté de {3} m : {4} m{5}
+3354|Rapport : {1}
+3355|Vérifie avec d'autres valeurs : {1} et {2}, toutes deux inférieures à {3}
+3356|{1} m{2} contre {3} m{4} : {5} fois plus grande
+3357|Un rectangle est divisé en trois enclos par deux clôtures parallèles à la largeur. Il y a {1} m de clôture. Trouve les meilleures dimensions et l'aire
+3358|Un rectangle a une aire de {1} m{2}. Trouve le plus petit périmètre, à une décimale près. Trouve-le ensuite si les côtés doivent être des mètres entiers
+3359|Compare l'aire d'un carré et celle d'un cercle qui ont tous les deux un périmètre de {1} m
+3360|{1} m{2} et {3} m{4}
+3361|Un jardin de {1} m{2} a la forme d'une bande de {3} m sur {4} m. Combien de clôture le meilleur rectangle ferait-il économiser?
+3362|Explique pourquoi il n'y a pas de plus grand périmètre pour un rectangle d'aire {1} m{2}
+3363|il peut être aussi long et mince que tu veux : {1} a un périmètre de {2} m
+4120|Pour un périmètre fixe, quel rectangle a la plus grande aire?
+4121|Pour une aire fixe, quel rectangle a le plus petit périmètre?
+4122|Un carré de périmètre {1} — trouve son côté
+4123|Un carré d'aire {1} — trouve son côté
+4124|Un rectangle a un périmètre de {1} — trouve les dimensions et l'aire maximale
+4125|Un rectangle a une aire de {1} — trouve les dimensions et le périmètre minimal
+4126|Un fermier clôture trois côtés d'un rectangle (une rivière forme le quatrième) avec {1} m — trouve l'aire maximale
+4127|Explique pourquoi l'aire maximale pour un périmètre fixe {1} est {2}
+4128|Explique pourquoi le périmètre minimal pour une aire fixe {1} est {2}
+4129|Explique pourquoi la meilleure clôture à trois côtés n'est pas un carré, mais a un côté ouvert égal à deux fois la profondeur
+4130|Le graphique montre l'aire d'un champ rectangulaire selon sa largeur. On utilise toute la clôture, sur quatre côtés. Trouve la longueur de la clôture, la plus grande aire et les deux largeurs qui donnent une aire de {1} m{2}. Pourquoi chaque aire sous le maximum a-t-elle deux largeurs?
+4131|Aire d'un champ
+4132|Une zone de baignade sur une plage est marquée avec {1} m de corde sur trois côtés. Le rivage est le quatrième côté. Fais un tableau avec au moins cinq largeurs. Trouve la plus grande aire. Les règles de sécurité disent que la zone ne peut pas dépasser {2} m à partir du rivage. Quelles sont maintenant les meilleures dimensions, et combien d'aire perd-on?
+4133|Une zone de baignade
+4134|largeur (m)
+4135|rivage
+5816|Un enclos a un mur d'un côté et {1} m de clôture sur les trois autres côtés. Quelle est sa plus grande aire, en m{2}?
+5817|Un rectangle a un périmètre de {1} m et des côtés en mètres entiers. Quelle est sa plus grande aire, en m{2}?
+5818|La courbe montre l'aire selon la largeur pour un périmètre fixe. Quel est le périmètre?
+5819|Le meilleur rectangle est un carré de {1}, donc le périmètre est {2}
+5820|largeur
+5821|La clôture coûte {1} dollars le mètre. Un jardin rectangulaire doit avoir {2} m{3}. Quel est le coût minimal?
+5822|Le carré a un côté de {1} et un périmètre de {2} : {3}
+5823|Deux enclos égaux partagent une clôture intérieure, et on utilise {1} m de clôture. Trois côtés ont une longueur {2} et deux ont une longueur {3}. Quel {4} donne la plus grande aire totale?
+5824|{1} utilise la moitié de la clôture : {2}
+5825|Quel est le périmètre, en mètres, du rectangle de plus petit périmètre pour une aire de {1} m{2} et des côtés en mètres entiers?
+5826|{1} donne {2}, moins que {3} avec {4}
+5827|Un champ carré a une aire de {1} km{2}. De combien de kilomètres de clôture a-t-il besoin?
+5828|Le côté est de {1} km et {2}
+5829|Si le périmètre du meilleur rectangle double, son aire devient quatre fois plus grande
+5830|Le côté du carré double, et l'aire est multipliée par {1}
+5831|Le revenu d'une vente est de {1} dollars. Quel {2} donne le plus grand revenu?
+5832|Les facteurs sont égaux quand {1}
+5833|Un cadre a une aire intérieure de {1} cm{2}. Quelle est la plus petite longueur du bord intérieur, en cm?
+5834|Un carré de {1} : {2}
+5835|Le tableau donne l'aire pour chaque largeur. Quelle est l'aire manquante?
+5836|{1} donne {2} pour {3} et {4}
+5837|largeur x
+5838|longueur 20 − 2x
+5839|Un rectangle utilise un mur pour un long côté. Dans sa meilleure forme, le côté le long du mur est égal à
+5840|Le côté du mur prend la moitié de la clôture, et les deux petits côtés partagent l'autre moitié
+5841|quatre fois l'autre côté
+5842|deux fois l'autre côté
+5843|l'autre côté
+5844|la moitié de l'autre côté
+5845|Une clôture de {1} m entoure un carré, ou un cercle. De combien l'aire du cercle est-elle plus grande, au m{2} près?
+5846|Un rectangle a {1}. De combien la plus grande aire dépasse-t-elle l'aire quand {2}?
+5847|Un rectangle a un périmètre fixe de {1}. Quels énoncés sont vrais?
+5848|{1}, et aucune aire ne dépasse {2}
+5849|La plus grande aire est {1}
+5850|Une aire de {1} est possible
+5851|Des largeurs de {1} et de {2} donnent la même aire
+5852|Une jardinière a {1} pierres carrées de {2} m{3} et veut un rectangle plein avec le plus petit bord. Quelle est la longueur du bord, en mètres?
+5853|La courbe montre le coût d'une clôture selon la longueur de la façade. Quel est le coût minimal, en dollars?
+5854|Le point le plus bas est {1}
+5855|Une aire de jeu contre un mur doit avoir une aire de {1} m{2}. Quelle est la plus petite longueur de clôture pour trois côtés, en mètres?
+5856|La meilleure forme est {1} : {2}
+5857|Quel rectangle d'aire {1} a le plus petit périmètre?
+5858|Les côtés {1} et {2} sont les plus proches l'un de l'autre : le périmètre est {3}
+5859|Un rectangle de périmètre {1} m a une aire de {2} m{3}. Combien de mètres carrés cela fait-il de moins que la plus grande aire?
+5860|Un carré de côté {1} : aire
+5861|Pour une aire fixe, le rectangle de périmètre minimal est un ___
+5862|Un rectangle long et mince donne l'aire maximale pour un périmètre fixe
+5863|C'est un carré
+5864|Un rectangle de périmètre {1} a une aire maximale de ___
+5865|Un carré donne le plus petit périmètre pour une aire fixe
+5866|Un rectangle d'aire {1} a un périmètre minimal de :
+5867|Côté du carré optimal pour un périmètre de {1}
+5868|Périmètre minimal d'un rectangle d'aire {1}
+5869|Un carré de côté {1} a une aire de :
+5870|Un carré donne la plus grande aire pour un périmètre fixe
+5871|Un carré est optimal pour :
+5872|une aire maximale, un périmètre fixe
+5873|un périmètre minimal, une aire fixe
+5874|le moins de clôture pour un terrain
+5875|un périmètre maximal
+5876|Rectangle de périmètre {1} : l'aire maximale est :
+5877|Un carré d'aire {1} a un côté de :
+5878|Un rectangle de périmètre {1} a une aire maximale de :
+5879|Un carré de périmètre {1} a un côté de longueur ___
+5880|Pour une aire fixe, le rectangle de plus petit périmètre est :
+5881|un rectangle long et mince
+5884|Un carré d'aire {1} a un côté de longueur ___
+5885|Aire maximale avec un périmètre de {1} m
+5886|Pour une aire de {1}, lesquels donnent le périmètre minimal?
+5887|périmètre {1}
+5888|L'optimisation trouve un maximum ou un minimum
+5889|Pour une aire maximale avec un périmètre fixe :
+5890|utilise un carré
+5891|côtés égaux
+5892|évite long et mince
+5893|fais-en une ligne
+5894|Un carré de côté {1} a un périmètre de :
+5895|Aire maximale d'un rectangle de périmètre {1}
+5896|Quand un rectangle de périmètre fixe se rapproche d'un carré, son aire :
+5897|augmente
+5898|diminue
+5899|reste constante
+5900|devient nulle
+5901|Rectangle d'aire {1} : le périmètre minimal est :
+5902|Pour un périmètre fixe, le rectangle d'aire maximale est un ___
+5903|Un carré de côté {1} : périmètre
+5904|Pour un périmètre de {1}, lesquels donnent l'aire maximale?
+5905|aire {1}
+5906|L'optimisation peut trouver :
+5907|une aire maximale
+5908|un périmètre minimal
+5909|une meilleure forme
+5910|une forme au hasard
+5911|Un carré de périmètre {1} a un côté de :
+5912|Un rectangle de périmètre {1} a une aire maximale de {2}
+5913|Pour un périmètre fixe, le rectangle de plus grande aire est :
+5914|Optimiser signifie trouver :
+5915|le maximum ou le minimum
+5916|la moyenne
+5917|le périmètre seulement
+5918|le milieu
+5919|Les dimensions qui donnent cette aire maximale :
+5920|Rectangle de périmètre {1}, dimensions pour l'aire maximale :
+5921|Une clôture de {1} m, aire rectangulaire maximale :
+5922|Un jardin d'aire {1} m{2} utilise le moins de clôture quand il est :
+5923|Un rectangle d'aire {1} a un périmètre minimal de {2}
+5924|Un rectangle d'aire {1} a un périmètre minimal de ___
+1596|Optimiser l'aire totale et le volume (3D)
+1598|aire
+1599|minimum
+1600|🧊 Optimiser l'aire totale et le volume (3D)
+1601|<strong>Aperçu.</strong> Un emballage devrait contenir le plus possible avec le moins de matériel. Dans cette leçon, tu trouves les <strong>dimensions optimales</strong> d'un prisme à base rectangulaire (et, de façon intuitive, d'un cylindre) pour une contrainte donnée — la forme qui donne l'<strong>aire totale minimale</strong> pour un volume fixe
+1602|Le grand résultat
+1603|Pour un <strong>volume</strong> fixe, le prisme à base rectangulaire de <strong>plus petite aire totale</strong> est un <strong>cube</strong>. (Pour un cylindre, l'aire totale est la plus petite quand la hauteur est égale au diamètre, {1}.)
+1604|Les trois contiennent {1} cm{2}, mais le cube demande le moins de matériel
+1605|Utilise la contrainte du volume pour écrire l'aire totale selon les dimensions, puis fais un tableau des tailles possibles et lis l'aire totale minimale
+1606|L'aire totale d'une boîte de conserve de {1} mL. Elle est la plus petite près de {2} cm, là où la hauteur est deux fois le rayon
+1607|Change les trois dimensions et observe le volume et l'aire totale
+1608|Ouvre la boîte. Quelles faces deviennent très grandes quand la boîte est longue et mince?
+1609|aire totale
+1610|Le moins de matériel pour un volume fixe
+1611|Une boîte doit contenir {1}. Parmi {2}, {3} et {4}, laquelle utilise le moins de matériel?
+1612|Plus on se rapproche d'un cube, moins il faut de matériel
+1613|<strong>Aires totales :</strong> {1}; {2}; {3}
+1614|le cube de {1} a la plus petite aire totale, {2}
+1615|Vérifier le cube
+1616|Vérifie l'aire totale du cube de l'exemple 1
+1617|Six faces égales de {1} cm{2}
+1618|<strong>Six faces égales :</strong> {1}
+1619|Un autre volume
+1620|Quelles sont les dimensions de la boîte de {1} qui utilise le moins de matériel, et quelle est son aire totale?
+1621|L'arête est la racine cubique du volume
+1622|<strong>Cube :</strong> {1}, donc {2}
+1623|un cube de {1}, {2}
+1624|Pourquoi c'est important
+1625|Un produit de {1} est expédié dans une boîte de {2} ou dans un cube. Combien de carton le cube économise-t-il?
+1626|Le même volume dans deux formes
+1627|<strong>Différence :</strong> {1} par boîte
+1628|le cube économise {1} de matériel par boîte — beaucoup d'argent pour des milliers de boîtes
+1629|La règle du cylindre
+1630|Pour un volume fixe, quelle forme de cylindre utilise le moins de matériel?
+1631|Aussi haut que large
+1632|<strong>Règle :</strong> l'aire totale est la plus petite quand la hauteur est égale au diamètre, {1}
+1633|<strong>Sens :</strong> un cylindre « carré » (aussi haut que large) — comme une boîte de soupe bien conçue
+1634|le moins de matériel avec {1}
+1635|Boîte de {1} avec le moins de matériel — dimensions et aire totale?
+1636|Cube {1}, {2}. <em>Réponse : cube de {3} cm, {4}.</em>
+1637|Aire totale d'un cube de {1}
+1638|Boîte de {1} avec le moins de matériel — dimensions?
+1639|Cube {1}, donc {2}. <em>Réponse : cube de {3} cm.</em>
+1640|Aire totale de ce cube de {1} cm
+1641|Compare l'aire totale d'une boîte de {1} avec celle du cube pour les mêmes {2}
+1642|{1}; cube {2}. La boîte longue en utilise {3} de plus. <em>Réponse : cube {4} contre {5}.</em>
+1643|Supposer que la boîte la plus haute ou la plus plate est efficace — le cube est le meilleur
+1644|Confondre « volume maximal pour une aire totale fixe » et « aire totale minimale pour un volume fixe » (les deux donnent le cube)
+1645|Donner des unités de volume pour une aire totale
+1646|Oublier la règle du cylindre {1}
+1647|Quelle boîte utilise le moins de matériel?
+1648|Un cube, pour un volume fixe
+1649|Et pour un cylindre?
+1650|Le moins de matériel quand {1} (hauteur égale au diamètre)
+1651|Comment le trouver?
+1652|Utilise la contrainte du volume et un tableau d'aires totales
+1653|Concevoir une boîte de conserve
+1654|Une boîte de conserve doit contenir {1} cm{2}. Sa hauteur est {3}. Montre que l'aire totale est {4}. Utilise un tableau pour trouver le meilleur rayon au demi-centimètre près, et compare-le à la règle exacte {5}
+1655|Commence par {1} et remplace {2} : {3}

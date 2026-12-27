@@ -1,0 +1,344 @@
+1832|Statistiques à une variable et représentation des données
+1833|médiane, mode
+1834|élèves
+1835|note
+1836|📊 Statistiques à une variable et représentation des données
+1837|<strong>Aperçu.</strong> Une liste de nombres prend un sens quand tu résumes son <strong>centre</strong> et sa <strong>dispersion</strong> et que tu la représentes bien. Dans cette leçon, tu calcules la moyenne, la médiane, le mode et l'étendue, et tu choisis un graphique approprié pour un ensemble de données
+1838|Mesures de tendance centrale
+1839|La <strong>moyenne</strong> est la somme ÷ le nombre de valeurs. La <strong>médiane</strong> est la valeur du milieu quand les données sont en ordre (prends la moyenne des deux valeurs du milieu si leur nombre est pair). Le <strong>mode</strong> est la valeur la plus fréquente
+1840|La médiane et le mode sont {1}. Une grande valeur tire la moyenne vers {2} (le deuxième repère)
+1841|Dispersion et choix d'un graphique
+1842|L'<strong>étendue</strong> (plus grande − plus petite) montre à quel point les données sont dispersées. Les <strong>diagrammes à bandes</strong> et les <strong>diagrammes circulaires</strong> conviennent aux catégories; les <strong>histogrammes</strong> conviennent aux données numériques groupées en intervalles
+1843|Un histogramme : les bandes se touchent parce que les notes sont dans des intervalles qui se suivent
+1844|Éloigne beaucoup une valeur. Quelle mesure change le plus : la moyenne, la médiane ou le mode?
+1845|Change la largeur des intervalles. Comment la forme du graphique change-t-elle?
+1846|moyenne 16
+1847|soccer
+1848|hockey
+1849|tennis
+1850|La moyenne
+1851|Trouve la moyenne de {1}
+1852|La moyenne est le point d'équilibre des valeurs
+1853|<strong>Somme ÷ nombre de valeurs :</strong> {1}
+1854|moyenne {1}
+1855|La médiane (nombre impair de valeurs)
+1856|Trouve la médiane de {1}
+1857|Deux valeurs de chaque côté de {1}
+1858|<strong>En ordre :</strong> {1}
+1859|<strong>Valeur du milieu :</strong> {1}
+1860|médiane {1}
+1861|La médiane (nombre pair de valeurs)
+1862|Il y a deux valeurs du milieu
+1863|<strong>Deux valeurs du milieu :</strong> {1} et {2}
+1864|<strong>Prends leur moyenne :</strong> {1}
+1865|Mode et étendue
+1866|Pour {1}, trouve le mode et l'étendue
+1867|La plus haute pile est le mode
+1868|<strong>Mode :</strong> {1} apparaît le plus souvent
+1869|<strong>Étendue :</strong> {1}
+1870|mode {1}, étendue {2}
+1871|Choisir un graphique
+1872|Quel graphique convient (a) au sport préféré d'une classe et (b) à la distribution de notes d'un test?
+1873|Des espaces entre les catégories, aucun espace entre les intervalles
+1874|<strong>(a) Catégories :</strong> un diagramme à bandes ou un diagramme circulaire
+1875|<strong>(b) Intervalles numériques :</strong> un histogramme (notes groupées en intervalles)
+1876|diagramme à bandes ou circulaire pour des catégories, histogramme pour des intervalles numériques
+1877|Moyenne de {1}
+1878|Médiane de {1}
+1879|Mode de {1}
+1880|{1} apparaît trois fois. <em>Réponse : {2}.</em>
+1882|Un ensemble de données est {1}. Trouve la moyenne et la médiane, et dis laquelle représente mieux une valeur « typique »
+1883|Moyenne {1}; médiane {2}. La valeur aberrante {3} gonfle la moyenne, donc la médiane ({4}) est plus typique. <em>Réponse : la médiane est meilleure ici.</em>
+1884|Trouver la médiane sans d'abord mettre les données en ordre
+1885|Oublier de prendre la moyenne des deux valeurs du milieu quand leur nombre est pair
+1886|Laisser une valeur aberrante fausser la moyenne comme valeur « typique »
+1887|Utiliser un histogramme pour des catégories ou un diagramme à bandes pour des intervalles continus
+1888|Comment trouver la médiane d'une liste paire?
+1889|Mets-la en ordre, puis prends la moyenne des deux valeurs du milieu
+1890|Quand la médiane est-elle meilleure que la moyenne?
+1891|Quand des valeurs aberrantes fausseraient la moyenne
+1892|Quel graphique pour des catégories?
+1893|Un diagramme à bandes ou un diagramme circulaire; un histogramme sert aux intervalles numériques
+1894|arrêts
+1895|colis
+1896|La moyenne à partir d'un tableau
+1897|Un livreur compte les colis laissés à chacun de {1} arrêts : {2} colis à {3} arrêts, {4} à {5} arrêts, {6} à {7} arrêts, {8} à {9} arrêt et {10} à {11} arrêts. Trouve la moyenne, la médiane et le mode
+1898|La moyenne est le nombre total de colis divisé par le nombre d'arrêts
+1899|Total : {1} colis
+1900|Moyenne : {1} colis par arrêt
+1901|Médiane : les valeurs de rang {1} et {2} en ordre. Il y a {3} zéros et {4} uns, donc la valeur de rang {5} est {6} et celle de rang {7} est {8}
+1902|Médiane : {1}. Le mode est {2}, la plus haute bande
+1903|moyenne {1}; médiane {2}; mode {3}
+1904|Même moyenne, données différentes
+1905|Deux machines remplissent des sacs de {1} g. La machine A donne {2} g. La machine B donne {3} g. Trouve la moyenne et l'étendue de chacune. Quelle machine est la meilleure? Pourquoi la moyenne ne suffit-elle pas?
+1906|Moyenne A : {1} g
+1907|Moyenne B : {1} g
+1908|Étendue A : {1} g. Étendue B : {2} g
+1909|La machine A est meilleure : ses sacs sont tous proches de {1} g. La moyenne montre seulement le centre; l'étendue montre la dispersion des données
+1910|les deux moyennes sont de {1} g; étendues de {2} g et {3} g; la machine A
+1911|La moyenne de cinq nombres est {1}. Quatre d'entre eux sont {2} et {3}. Quel est le cinquième?
+1912|Trouve d'abord le total
+1914|groupes combinés
+1915|Une classe de {1} élèves a une moyenne de {2}. Une classe de {3} élèves a une moyenne de {4}. Quelle est la moyenne des {5} élèves?
+1916|Pondère chaque moyenne par le nombre d'élèves
+1917|note pondérée
+1918|Les travaux comptent pour {1}, les tests pour {2} et l'examen pour {3}. Les notes sont {4}, {5} et {6}. Quelle est la note finale?
+1919|Multiplie chaque note par son poids
+3515|Gestion de données
+3516|Résume des données avec la moyenne, la médiane (valeur du milieu en ordre), le mode (la plus fréquente) et l'étendue (plus grande {1} plus petite). Les diagrammes à bandes ou circulaires conviennent aux catégories; les histogrammes conviennent aux intervalles numériques
+3517|Moyenne, médiane, mode
+3518|Étendue {1} plus grande {2} plus petite
+3519|Choisir le graphique selon le type de données
+3520|Centre
+3521|Moyenne, médiane (valeur du milieu en ordre), mode (la plus fréquente). Pour un nombre pair de valeurs, prends la moyenne des deux valeurs du milieu
+3522|Dispersion et graphiques
+3523|Étendue {1} plus grande {2} plus petite. Les diagrammes à bandes ou circulaires conviennent aux catégories; les histogrammes conviennent aux intervalles numériques
+3524|Valeurs aberrantes
+3525|Une valeur aberrante tire la moyenne, donc la médiane représente souvent mieux une valeur typique
+3526|Médiane (nombre impair)
+3527|Médiane (nombre pair)
+3528|Pour {1}, trouve le mode et l'étendue
+3529|Quel graphique convient (a) aux sports préférés, (b) à la distribution de notes d'un test?
+3530|Moyenne de cinq valeurs
+3531|moyenne 9
+3532|Médiane de six valeurs
+3533|Mode
+3534|Trouve le mode de {1}
+3535|Effet d'une valeur aberrante
+3536|Pour {1}, trouve la moyenne et la médiane
+3537|moyenne
+3538|Quel graphique convient à des catégories : un histogramme ou un diagramme à bandes?
+3539|Pour {1}, laquelle représente mieux une valeur typique — la moyenne ou la médiane?
+3540|Un ensemble de données est {1}. Trouve la moyenne et la médiane, et dis laquelle représente mieux une valeur typique
+3541|un diagramme à bandes
+3542|la médiane ({1})
+3543|moyenne {1}; médiane {2}; la médiane (le {3} est une valeur aberrante)
+3544|Quelle moyenne l'annonce utilise-t-elle?
+3545|Huit employés gagnent (en milliers de dollars) {1} et {2}. Une annonce dit : « Notre salaire moyen est de {3} dollars ». Trouve la moyenne, la médiane et le mode. L'annonce est-elle vraie? Est-elle honnête?
+3546|Moyenne : {1}
+3547|Médiane : les deux valeurs du milieu sont {1} et {2} : {3}
+3548|Mode : {1}
+3549|L'annonce est vraie, car la moyenne est de {1} mille. Elle n'est pas honnête : sept des huit personnes gagnent moins de {2} mille
+3550|La médiane, {1} mille, décrit mieux un employé typique, car la valeur {2} ne la change pas
+3551|Vérification sans {1} : la moyenne est {2}, proche de la médiane
+3552|moyenne {1}, médiane {2}, mode {3} (milliers); vraie mais trompeuse
+3553|La moyenne à partir d'un histogramme
+3554|L'histogramme montre le temps d'attente de {1} personnes. Estime l'attente moyenne. Dans quel intervalle se trouve la médiane?
+3555|On ne connaît pas les temps exacts, donc on utilise le milieu de chaque intervalle : {1} et {2} minutes
+3556|Moyenne : {1} minutes
+3557|Médiane : les valeurs de rang {1} et {2}. Les deux premières bandes contiennent {3} personnes, et la troisième contient les rangs {4} à {5}
+3558|La médiane est donc entre {1} et {2} minutes
+3559|la moyenne est dans le même intervalle que la médiane, ce qui convient à un graphique presque symétrique
+3560|environ {1} min; la médiane est dans l'intervalle de {2} à {3}
+3562|Cinq nombres ont une médiane de {1}, un mode de {2}, une moyenne de {3} et une étendue de {4}. Trouve ces nombres
+3563|Compare les deux équipes à l'aide des diagrammes de quartiles. Quelle équipe a la plus grande médiane, et laquelle est la plus régulière?
+3564|B a la plus grande médiane ({1} contre {2}); A est plus régulière : écart interquartile de {3} contre {4}
+3565|Après {1} tests, la moyenne d'un élève est {2}. Quelle note doit-il avoir au test numéro {3} pour amener sa moyenne à {4}?
+3566|Chaque valeur d'un ensemble de données est multipliée par {1}, puis augmentée de {2}. Qu'arrive-t-il à la moyenne? Qu'arrive-t-il à l'étendue?
+3567|moyenne : {1}, puis {2}; étendue : seulement {3}
+3568|Un diagramme circulaire montre {1} pour la marche, {2} pour l'autobus et le reste pour la voiture. Il y a {3} élèves. Combien y en a-t-il dans chaque groupe?
+3569|marche
+3570|autobus
+3571|voiture
+4180|Définis la moyenne, la médiane et le mode
+4181|Définis l'étendue
+4182|Trouve la moyenne, la médiane, le mode et l'étendue de {1}
+4183|Trouve l'écart interquartile de {1}
+4184|Calcule la moyenne pondérée d'un test ({1}, {2}), d'un test ({3}, {4}) et d'un examen final ({5}, {6})
+4185|Explique pourquoi la médiane résiste mieux que la moyenne aux valeurs aberrantes
+4186|Explique comment l'ajout d'une grande valeur aberrante change la moyenne de {1}
+4187|Explique quelle mesure de tendance centrale résume le mieux des données très asymétriques, et pourquoi
+4188|Les diagrammes de quartiles montrent les températures maximales quotidiennes dans deux villes pendant un mois. Compare les médianes, les étendues et les écarts interquartiles. Une entreprise a besoin de jours où la température dépasse {1} degrés pendant au moins la moitié du mois. Quelle ville convient? Quelle ville choisirais-tu pour un travail qui demande une météo stable?
+4189|Deux villes
+4190|Le graphique montre le nombre de buts dans {1} parties de hockey. Trouve la moyenne, la médiane et le mode. On ajoute ensuite une partie avec {2} buts. Trouve la nouvelle moyenne et la nouvelle médiane, et explique laquelle a changé le plus
+4191|Buts par partie
+4192|Ville P
+4193|Ville Q
+4194|degrés Celsius
+4195|parties
+4196|buts
+6209|La moyenne de {1} nombres est {2}. Quand on ajoute un septième nombre, la moyenne est {3}. Quel est le septième nombre?
+6210|Les bandes montrent combien d'enfants ont {1} familles. Quel est le nombre moyen d'enfants?
+6211|familles
+6212|enfants
+6213|La médiane est {1}, {2} et {3} : {4}
+6214|Un cours a des tests ({1}) et un examen ({2}). La moyenne des tests est {3}. Quelle note à l'examen donne une note finale de {4}?
+6215|Quel est l'écart interquartile des données du diagramme de quartiles?
+6216|La plupart des maisons d'une rue coûtent environ {1} dollars, et une maison coûte {2} dollars. Quelle mesure décrit le mieux un prix typique?
+6217|Une très grande valeur tire la moyenne vers le haut, mais change à peine la médiane
+6218|l'étendue
+6219|la médiane
+6220|le prix le plus élevé
+6221|la moyenne
+6222|Dans un ensemble de {1} valeurs, on augmente la plus petite de {2} et elle reste la plus petite. De combien la moyenne augmente-t-elle?
+6223|Le total augmente de {1}, et {2}
+6224|L'histogramme montre l'âge des membres d'un club. Quel pourcentage a moins de {1} ans?
+6225|membres
+6226|Deux groupes ont des moyennes de {1} ({2} personnes) et de {3} ({4} personnes). Quelle est la moyenne des {5} personnes?
+6227|Si on double la plus grande valeur d'un ensemble de {1} nombres différents, la médiane change
+6228|La valeur du milieu reste la même, car l'ordre des huit premières valeurs ne change pas
+6229|Les nombres {1} sont en ordre, et leur moyenne est égale à leur médiane. Que vaut {2}?
+6230|Un ensemble de données a {1} valeurs en ordre. Quel rang occupe la médiane?
+6231|Un élève quitte un groupe et la taille moyenne baisse. Quels énoncés sont forcément vrais?
+6232|L'étendue change seulement si l'élève était le seul plus grand ou le seul plus petit
+6233|L'élève était plus grand que l'ancienne moyenne
+6234|La somme des tailles est plus petite
+6235|L'étendue est plus petite
+6236|Le nombre de valeurs est plus petit
+6237|Quelle est la médiane des valeurs du diagramme à points?
+6238|Il y a {1} valeurs, et celle de rang {2} est {3}
+6239|L'angle d'un groupe dans un diagramme circulaire est de {1}. Il y a {2} personnes. Combien y en a-t-il dans ce groupe?
+6240|Les temps d'une coureuse pour quatre courses ont une moyenne de {1} s. Les trois premiers sont {2}, {3} et {4} s. Quel est le quatrième, en secondes?
+6241|Quel graphique montre le mieux comment la population d'une ville a changé en {1} ans?
+6242|Un diagramme à ligne brisée montre un changement avec le temps
+6243|un diagramme à bandes avec une seule bande
+6244|un diagramme à ligne brisée
+6245|un diagramme circulaire
+6246|un diagramme de quartiles
+6247|Les notes sont {1}, {2}, {3}, {4}, {5}. L'enseignante ajoute {6} à chaque note. Quelle est la nouvelle étendue?
+6248|Ajouter le même nombre ne change pas l'étendue : {1}
+6249|Le mode de {1} est seulement {2}. Quelle est la moyenne des six nombres?
+6250|Utilise le milieu de chaque intervalle. Quelle est la moyenne estimée?
+6251|Moyenne de {1} (2 décimales)
+6252|Le mode est la valeur la plus fréquente
+6253|L'étendue est la valeur la plus courante
+6254|L'étendue est max {1} min
+6255|Façons de représenter des données à une variable :
+6256|diagramme à bandes
+6257|histogramme
+6258|diagramme de quartiles
+6259|nuage de points
+6260|La médiane est :
+6261|la valeur du milieu (en ordre)
+6262|la valeur la plus courante
+6263|la plus grande valeur
+6264|Mode de {1} :
+6265|Un graphique qui groupe des données en intervalles est un ___
+6266|Le résumé à cinq nombres comprend :
+6267|médiane
+6268|Mesures de tendance centrale :
+6269|mode
+6270|étendue
+6271|Le mode de {1} est {2}
+6272|L'étendue est :
+6273|la moyenne
+6274|le milieu
+6275|le mode
+6276|Médiane de {1} :
+6277|Moyenne de {1} :
+6278|Étendue de {1} :
+6279|La valeur du milieu de données en ordre est la ___
+6280|Un histogramme groupe les données en :
+6281|intervalles (classes)
+6282|points isolés
+6283|pointes de tarte
+6284|droites
+6285|La somme des valeurs divisée par leur nombre s'appelle la ___
+6286|Le mode est :
+6287|la valeur la plus fréquente
+6288|la valeur du milieu
+6289|Moyenne de {1} (2 décimales) :
+6290|Médiane de {1} (en ordre) :
+6291|La médiane de {1} est {2}
+6292|Un diagramme de quartiles montre :
+6293|le résumé à cinq nombres
+6294|la moyenne seulement
+6295|le mode seulement
+6296|les données brutes
+6297|Pour {1} : médiane et mode :
+6298|La moyenne est la somme divisée par le nombre de valeurs
+6299|Pour {1}, la médiane est ___
+6300|Pour {1}, la moyenne (2 décimales) :
+6302|mode {1}
+6304|La moyenne est :
+6305|la somme {1} le nombre de valeurs
+6306|la dispersion
+6307|La moyenne de {1} :
+6308|Le mode de {1} :
+6309|la plus fréquente
+6310|apparaît 3 fois
+6311|La médiane est la valeur du milieu quand les données sont en ordre
+1920|Échantillonnage, biais et mauvais usage des statistiques
+1921|🎯 Échantillonnage, biais et mauvais usage des statistiques
+1922|<strong>Aperçu.</strong> Une conclusion est seulement aussi fiable que les données qui la soutiennent. Dans cette leçon, tu distingues une <strong>population</strong> d'un <strong>échantillon</strong>, tu décris ce qui fait un bon échantillon, tu repères les <strong>biais</strong> et tu reconnais comment des statistiques peuvent être mal utilisées pour tromper
+1923|Population et échantillon
+1924|La <strong>population</strong> est l'ensemble de tous les individus visés; un <strong>échantillon</strong> est la partie qu'on étudie vraiment. On prend un échantillon parce qu'étudier tout le monde est souvent trop cher ou trop long. Un <strong>bon échantillon</strong> est <em>aléatoire</em>, <em>représentatif</em> et assez grand
+1925|Le groupe entier est la population. Les personnes en couleur, choisies au hasard, sont l'échantillon
+1926|Biais et mauvais usage
+1927|Un <strong>biais</strong> fait qu'un échantillon représente mal la population de façon systématique — à cause d'une mauvaise base d'échantillonnage, de questions tendancieuses ou de non-réponses. Les médias peuvent tromper avec de très petits échantillons, des données triées ou des échelles de graphique trompeuses
+1928|Les deux mêmes nombres. À gauche, l'axe commence à {1}, donc la différence paraît énorme
+1929|Prends plusieurs échantillons. Comment les résultats changent-ils quand l'échantillon est plus grand?
+1930|Déplace le début de l'axe. Les données ne changent pas, mais l'image change
+1931|école
+1932|les 1100 autres
+1933|ton échantillon
+1934|école entière
+1935|pourcentage dans l'harmonie
+1936|question tendancieuse
+1937|question neutre
+1938|pourcentage de oui
+1939|9e an.
+1940|10e an.
+1941|11e an.
+1942|12e an.
+1943|élèves choisis
+1944|Population et échantillon
+1945|Une école compte {1} élèves. Un sondage interroge {2} d'entre eux au sujet du dîner. Nomme la population et l'échantillon
+1946|L'échantillon est une petite partie de la population
+1947|<strong>Population :</strong> les {1} élèves
+1948|<strong>Échantillon :</strong> les {1} élèves interrogés
+1949|population {1}, échantillon {2}
+1950|Un échantillon biaisé
+1951|Pour connaître les goûts musicaux de toute l'école, tu interroges seulement la classe d'harmonie. L'échantillon est-il bon?
+1952|Tous les membres de l'échantillon font partie de l'harmonie, mais seulement quelques élèves de l'école en font partie
+1953|<strong>Problème :</strong> les membres de l'harmonie ne représentent pas tous les élèves
+1954|biaisé — l'échantillon favorise un sous-groupe musical
+1955|Une question tendancieuse
+1956|« Tu es bien d'accord que notre excellente cafétéria devrait fermer plus tard? » Pourquoi est-ce biaisé?
+1957|Un exemple de l'effet que peut avoir la formulation d'une question
+1958|<strong>Formulation :</strong> « excellente » et « tu es bien d'accord » poussent les répondants vers « oui »
+1959|biais de réponse causé par une question tendancieuse
+1960|Un pourcentage trompeur
+1961|Une annonce dit « {1} préfèrent la marque X » — d'après un sondage de {2} personnes. Quel est le problème?
+1962|{1}, c'est seulement {2} personnes sur {3}
+1963|<strong>Très petit échantillon :</strong> {1}, c'est juste {2} sur {3} — beaucoup trop peu pour généraliser
+1964|l'échantillon est trop petit pour être fiable
+1965|Un meilleur plan
+1966|Comment choisirais-tu un échantillon juste pour connaître les préférences de dîner de toute l'école?
+1967|Chaque niveau est inclus, en proportion de sa taille
+1968|<strong>Aléatoire et représentatif :</strong> choisis au hasard des élèves de tous les niveaux (p. ex. par numéro d'élève)
+1969|<strong>Assez grand :</strong> interroge un groupe grand et varié, avec des questions neutres
+1970|un échantillon aléatoire, représentatif et de taille suffisante
+1971|Une ville compte {1} électeurs; un sondage en interroge {2}. Nomme la population et l'échantillon
+1972|Population {1}; échantillon {2}. <em>Réponse : comme indiqué.</em>
+1973|On interroge seulement les clients d'un magasin de luxe sur leurs dépenses — biaisé ou non?
+1974|Ils ne représentent pas tous les consommateurs. <em>Réponse : biaisé.</em>
+1975|Nomme une caractéristique d'un bon échantillon
+1976|Aléatoire, représentatif ou assez grand. <em>Réponse : l'une de ces trois.</em>
+1977|Pourquoi « {1} dentistes sur {2} » est-il faible si on en a interrogé seulement {3}?
+1978|L'échantillon est très petit, donc le résultat peut ne pas valoir pour tous les dentistes. <em>Réponse : échantillon trop petit.</em>
+1979|L'axe vertical d'un graphique commence à {1} (et non à {2}), ce qui fait paraître énorme une hausse de {3} à {4}. De quoi est-ce un exemple?
+1980|Une échelle trompeuse qui exagère un petit changement. <em>Réponse : mauvais usage de l'échelle d'un graphique.</em>
+1981|Confondre la population (tout le monde) et l'échantillon (la partie étudiée)
+1982|Se fier à un pourcentage sans vérifier la taille de l'échantillon
+1983|Ignorer l'effet de la formulation d'une question sur les réponses
+1984|Ne pas remarquer un axe tronqué qui exagère les différences
+1985|Pourquoi prendre un échantillon au lieu d'interroger tout le monde?
+1986|À cause du temps, du coût ou des contraintes pratiques — un bon échantillon représente l'ensemble
+1987|Qu'est-ce qui rend un échantillon biaisé?
+1988|Tout ce qui le rend systématiquement non représentatif — une mauvaise base, des questions tendancieuses, des non-réponses
+1989|Comment un graphique peut-il tromper?
+1990|Un axe tronqué ou étiré peut exagérer ou cacher des changements
+1991|480 métiers
+1992|360 affaires
+1993|juin
+1994|juillet
+1995|Une part juste de chaque groupe
+1996|Un collège compte {1} étudiants en métiers, {2} en affaires et {3} en santé. On choisit un échantillon de {4} étudiants où chaque programme est représenté en proportion de sa taille. Combien viennent de chaque programme?
+1997|Total : {1} étudiants
+1998|La fraction d'échantillonnage est {1}
+1999|Métiers : {1}. Affaires : {2}. Santé : {3}
+2000|Additionne pour vérifier : {1}
+2001|C'est un échantillon stratifié. Choisir {1} étudiants de chaque programme donnerait trop d'influence au petit programme
+2002|{1}, {2} et {3} étudiants
+2003|Mêmes données, deux graphiques

@@ -1,0 +1,1649 @@
+#4.1 title
+1832|One-Variable Statistics & Displaying Data
+#4.1 lesson·svg
+1833|median, mode
+1834|students
+1835|score
+#4.1 lesson
+1836|📊 One-Variable Statistics &amp; Displaying Data
+1837|<strong>Overview.</strong> A list of numbers becomes meaningful once you summarize its <strong>centre</strong> and <strong>spread</strong> and display it well. This lesson computes the mean, median, mode, and range, and chooses an appropriate graph for a data set
+1838|Measures of Centre
+1839|The <strong>mean</strong> is the average (sum ÷ count). The <strong>median</strong> is the middle value in order (average the two middle values if there is an even count). The <strong>mode</strong> is the most frequent value
+1840|The median and mode are ⟦1⟧. One large value pulls the mean up to ⟦2⟧ (the second marker)
+1841|Spread &amp; Choosing a Graph
+1842|The <strong>range</strong> (highest − lowest) shows how spread out the data is. <strong>Bar graphs</strong> and <strong>circle graphs</strong> suit categories; <strong>histograms</strong> suit numeric data grouped into intervals
+1843|A histogram: the bars touch because the scores are in intervals that follow each other
+1844|Move one value far away. Which measure changes the most: the mean, the median or the mode?
+1845|Change the width of the intervals. How does the shape of the graph change?
+#4.1 lesson·svg
+1846|mean 16
+1847|soccer
+1848|hockey
+1849|tennis
+#4.1 lesson
+1850|The mean
+1851|Find the mean of ⟦1⟧
+1852|The mean is the balance point of the values
+1853|<strong>Sum ÷ count:</strong> ⟦1⟧
+1854|mean ⟦1⟧
+1855|The median (odd count)
+1856|Find the median of ⟦1⟧
+1857|Two values on each side of ⟦1⟧
+1858|<strong>Order:</strong> ⟦1⟧
+1859|<strong>Middle value:</strong> ⟦1⟧
+1860|median ⟦1⟧
+1861|The median (even count)
+1862|There are two middle values
+1863|<strong>Two middle values:</strong> ⟦1⟧ and ⟦2⟧
+1864|<strong>Average them:</strong> ⟦1⟧
+1865|Mode and range
+1866|For ⟦1⟧, find the mode and the range
+1867|The tallest stack is the mode
+1868|<strong>Mode:</strong> ⟦1⟧ appears most often
+1869|<strong>Range:</strong> ⟦1⟧
+1870|mode ⟦1⟧, range ⟦2⟧
+1871|Choosing a graph
+1872|Which graph suits (a) favourite sport of a class, and (b) the distribution of test scores?
+1873|Gaps between categories, no gaps between intervals
+1874|<strong>(a) Categories:</strong> a bar graph or circle graph
+1875|<strong>(b) Numeric ranges:</strong> a histogram (scores grouped into intervals)
+1876|bar/circle for categories, histogram for numeric intervals
+1877|Mean of ⟦1⟧
+1878|Median of ⟦1⟧
+1879|Mode of ⟦1⟧
+1880|⟦1⟧ appears three times. <em>Answer: ⟦2⟧.</em>
+1881|Range of ⟦1⟧
+1882|A data set is ⟦1⟧. Find the mean and median, and say which better represents a "typical" value
+1883|Mean ⟦1⟧; median ⟦2⟧. The outlier ⟦3⟧ inflates the mean, so the median (⟦4⟧) is more typical. <em>Answer: median is better here.</em>
+1884|Finding the median without ordering the data first
+1885|Forgetting to average the two middle values for an even count
+1886|Letting an outlier make the mean misrepresent a "typical" value
+1887|Using a histogram for categories or a bar graph for continuous intervals
+1888|How do I find the median of an even list?
+1889|Order it, then average the two middle values
+1890|When is the median better than the mean?
+1891|When outliers would distort the mean
+1892|Which graph for categories?
+1893|A bar graph or circle graph; a histogram is for numeric intervals
+#4.1 lesson·svg
+1894|stops
+1895|packages
+#4.1 lesson
+1896|Mean from a table
+1897|A driver counts the packages left at each of ⟦1⟧ stops: ⟦2⟧ package at ⟦3⟧ stops, ⟦4⟧ at ⟦5⟧ stops, ⟦6⟧ at ⟦7⟧ stops, ⟦8⟧ at ⟦9⟧ stop and ⟦10⟧ at ⟦11⟧ stops. Find the mean, the median and the mode
+1898|The mean is the total number of packages divided by the number of stops
+1899|Total: ⟦1⟧ packages
+1900|Mean: ⟦1⟧ packages per stop
+1901|Median: the ⟦1⟧th and ⟦2⟧th values in order. There are ⟦3⟧ zeros and ⟦4⟧ ones, so the ⟦5⟧th value is ⟦6⟧ and the ⟦7⟧th is ⟦8⟧
+1902|Median: ⟦1⟧. The mode is ⟦2⟧, the tallest bar
+1903|mean ⟦1⟧; median ⟦2⟧; mode ⟦3⟧
+1904|Same mean, different data
+1905|Two machines fill ⟦1⟧ g bags. Machine A gives ⟦2⟧ g. Machine B gives ⟦3⟧ g. Find the mean and the range for each. Which machine is better? Why is the mean not enough?
+1906|Mean A: ⟦1⟧ g
+1907|Mean B: ⟦1⟧ g
+1908|Range A: ⟦1⟧ g. Range B: ⟦2⟧ g
+1909|Machine A is better: its bags are all close to ⟦1⟧ g. The mean shows only the centre; the range shows how far the data spread
+1910|both means are ⟦1⟧ g; ranges ⟦2⟧ g and ⟦3⟧ g; machine A
+#4.1 practice
+1911|The mean of five numbers is ⟦1⟧. Four of them are ⟦2⟧ and ⟦3⟧. What is the fifth?
+1912|Find the total first
+1913|Total: ⟦1⟧
+1914|combined groups
+1915|A class of ⟦1⟧ has a mean of ⟦2⟧. A class of ⟦3⟧ has a mean of ⟦4⟧. What is the mean of all ⟦5⟧ students?
+1916|Weight each mean by the number of students
+1917|weighted mark
+1918|Assignments count for ⟦1⟧, tests for ⟦2⟧ and the exam for ⟦3⟧. The marks are ⟦4⟧, ⟦5⟧ and ⟦6⟧. What is the final mark?
+1919|Multiply each mark by its weight
+#4.1 ws
+3515|Data Management
+3516|Summarize data with the mean (average), median (middle value in order), mode (most frequent), and range (highest ⟦1⟧ lowest). Bar/circle graphs suit categories; histograms suit numeric intervals
+3517|Mean, median, mode
+3518|Range ⟦1⟧ highest ⟦2⟧ lowest
+3519|Choose the graph to match the data type
+3520|Centre
+3521|Mean (average), median (middle value in order), mode (most frequent). For an even count, average the two middle values
+3522|Spread and graphs
+3523|Range ⟦1⟧ highest ⟦2⟧ lowest. Bar/circle graphs suit categories; histograms suit numeric intervals
+3524|Outliers
+3525|An outlier pulls the mean, so the median often better represents a typical value
+3526|Median (odd)
+3527|Median (even)
+3528|For ⟦1⟧, find the mode and range
+3529|Which graph suits (a) favourite sports, (b) test-score distribution?
+3530|Mean of five
+#4.1 ws·svg
+3531|mean 9
+#4.1 ws
+3532|Median of six
+3533|Mode
+3534|Find the mode of ⟦1⟧
+3535|Outlier effect
+3536|For ⟦1⟧, find the mean and median
+#4.1 ws·svg
+3537|mean
+#4.1 ws
+3538|Which graph suits categories: a histogram or a bar graph?
+3539|For ⟦1⟧, which better represents a typical value — mean or median?
+3540|A data set is ⟦1⟧. Find the mean and median, and say which better represents a typical value
+3541|a bar graph
+3542|the median (⟦1⟧)
+3543|mean ⟦1⟧; median ⟦2⟧; the median (the ⟦3⟧ is an outlier)
+3544|Which average does the ad use?
+3545|Eight employees earn (in thousands of dollars) ⟦1⟧ and ⟦2⟧. An ad says "Our average pay is ⟦3⟧ dollars". Find the mean, the median and the mode. Is the ad true? Is it fair?
+3546|Mean: ⟦1⟧
+3547|Median: the two middle values are ⟦1⟧ and ⟦2⟧: ⟦3⟧
+3548|Mode: ⟦1⟧
+3549|The ad is true, because the mean is ⟦1⟧ thousand. It is not fair: seven of the eight people earn less than ⟦2⟧ thousand
+3550|The median, ⟦1⟧ thousand, describes a typical employee better, because the value ⟦2⟧ does not change it
+3551|Check without ⟦1⟧: the mean is ⟦2⟧, close to the median
+3552|mean ⟦1⟧, median ⟦2⟧, mode ⟦3⟧ (thousands); true but misleading
+3553|Mean from a histogram
+3554|The histogram shows the time that ⟦1⟧ people waited. Estimate the mean wait. In which interval is the median?
+3555|The exact times are not known, so use the middle of each interval: ⟦1⟧ and ⟦2⟧ minutes
+3556|Mean: ⟦1⟧ minutes
+3557|Median: the ⟦1⟧th and ⟦2⟧th values. The first two bars hold ⟦3⟧ people, and the third holds the ⟦4⟧th to the ⟦5⟧th
+3558|So the median is between ⟦1⟧ and ⟦2⟧ minutes
+3559|the mean is in the same interval as the median, which fits a graph that is almost symmetric
+3560|about ⟦1⟧ min; the median is in the ⟦2⟧ to ⟦3⟧ interval
+#4.1 ws·svg
+3561|minutes
+#4.1 ws
+3562|Five numbers have a median of ⟦1⟧, a mode of ⟦2⟧, a mean of ⟦3⟧ and a range of ⟦4⟧. Find the numbers
+3563|Compare the two teams with the box plots. Which team has the higher median, and which is more consistent?
+3564|B has the higher median (⟦1⟧ against ⟦2⟧); A is more consistent: IQR ⟦3⟧ against ⟦4⟧
+3565|After ⟦1⟧ tests a student's mean is ⟦2⟧. What must the mark on the ⟦3⟧th test be to raise the mean to ⟦4⟧?
+3566|Every value in a data set is multiplied by ⟦1⟧ and then increased by ⟦2⟧. What happens to the mean? What happens to the range?
+3567|mean: ⟦1⟧, then ⟦2⟧; range: only ⟦3⟧
+3568|A circle graph shows ⟦1⟧ for walking, ⟦2⟧ for the bus and the rest for cars. There are ⟦3⟧ students. How many are in each group?
+#4.1 ws·svg
+3569|walk
+3570|bus
+3571|car
+#4.1 asg
+4180|Define the mean, median, and mode
+4181|Define the range
+4182|Find the mean, median, mode, and range of ⟦1⟧
+4183|Find the interquartile range of ⟦1⟧
+4184|Compute the weighted mean of a test (⟦1⟧, ⟦2⟧), a test (⟦3⟧, ⟦4⟧), and a final (⟦5⟧, ⟦6⟧)
+4185|Explain why the median resists outliers better than the mean
+4186|Explain how adding a large outlier changes the mean of ⟦1⟧
+4187|Explain which measure of central tendency best summarizes strongly skewed data and why
+4188|The box plots show the daily high temperatures in two cities in one month. Compare the medians, the ranges and the interquartile ranges. A company needs days with a temperature above ⟦1⟧ degrees for at least half of the month. Which city fits? Which city would you choose for work that needs steady weather?
+4189|Two cities
+4190|The graph shows the number of goals in ⟦1⟧ hockey games. Find the mean, the median and the mode. Then a game with ⟦2⟧ goals is added. Find the new mean and median, and explain which one changed more
+4191|Goals per game
+#4.1 asg·svg
+4192|City P
+4193|City Q
+4194|degrees Celsius
+4195|games
+4196|goals
+#4.1 bank
+6209|The mean of ⟦1⟧ numbers is ⟦2⟧. When a seventh number is added, the mean is ⟦3⟧. What is the seventh number?
+6210|The bars show how many children ⟦1⟧ families have. What is the mean number of children?
+#4.1 bank·svg
+6211|families
+6212|children
+#4.1 bank
+6213|The median is ⟦1⟧, ⟦2⟧ and ⟦3⟧: ⟦4⟧
+6214|A course has tests (⟦1⟧) and an exam (⟦2⟧). The test mean is ⟦3⟧. What exam mark gives a final mark of ⟦4⟧?
+6215|What is the interquartile range of the data in the box plot?
+6216|Most homes on a street cost about ⟦1⟧ dollars, and one costs ⟦2⟧ dollars. Which measure describes a typical price best?
+6217|One very large value pulls the mean up but barely changes the median
+6218|the range
+6219|the median
+6220|the highest price
+6221|the mean
+6222|In a set of ⟦1⟧ values, the smallest is increased by ⟦2⟧ and stays the smallest. By how much does the mean increase?
+6223|The total rises by ⟦1⟧, and ⟦2⟧
+6224|The histogram shows the ages of members of a club. What percent are under ⟦1⟧?
+#4.1 bank·svg
+6225|members
+#4.1 bank
+6226|Two groups have means of ⟦1⟧ (⟦2⟧ people) and ⟦3⟧ (⟦4⟧ people). What is the mean of all ⟦5⟧ people?
+6227|If the largest value of a data set of ⟦1⟧ different numbers is doubled, the median changes
+6228|The middle value stays the same, because the order of the first eight values does not change
+6229|The numbers ⟦1⟧ are in order, and their mean equals their median. What is ⟦2⟧?
+6230|A data set has ⟦1⟧ values in order. Which position holds the median?
+6231|One student leaves a group, and the mean height goes down. Which statements must be true?
+6232|The range changes only if the student was the tallest or the shortest and alone
+6233|The student was taller than the old mean
+6234|The total height is smaller
+6235|The range is smaller
+6236|The number of values is smaller
+6237|What is the median of the values in the dot plot?
+6238|There are ⟦1⟧ values, and the ⟦2⟧th is ⟦3⟧
+6239|The angle for one group in a circle graph is ⟦1⟧. There are ⟦2⟧ people. How many are in the group?
+6240|A runner's times for four races have a mean of ⟦1⟧ s. The first three are ⟦2⟧, ⟦3⟧ and ⟦4⟧ s. What is the fourth, in seconds?
+6241|Which graph is best for showing how a town's population changed over ⟦1⟧ years?
+6242|A line graph shows change over time
+6243|a bar graph with one bar
+6244|a line graph
+6245|a circle graph
+6246|a box plot
+6247|Marks are ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧. The teacher adds ⟦6⟧ to every mark. What is the new range?
+6248|Adding the same number does not change the range: ⟦1⟧
+6249|The mode of ⟦1⟧ is ⟦2⟧ only. What is the mean of the six numbers?
+6250|Use the middle of each interval. What is the estimated mean?
+6251|Mean of ⟦1⟧ (2 dp)
+6252|The mode is the most frequent value
+6253|The range is the most common value
+6254|The range is max ⟦1⟧ min
+6255|Ways to display one-variable data:
+6256|bar graph
+6257|histogram
+6258|box plot
+6259|scatter plot
+6260|The median is the:
+6261|middle value (sorted)
+6262|most common value
+6263|largest value
+6264|Mode of ⟦1⟧:
+6265|A graph grouping data into intervals is a ___
+6266|The five-number summary includes:
+6267|median
+6268|Measures of central tendency:
+6269|mode
+6270|range
+6271|The mode of ⟦1⟧ is ⟦2⟧
+6272|The range is:
+6273|the average
+6274|the middle
+6275|the mode
+6276|Median of ⟦1⟧:
+6277|Mean of ⟦1⟧:
+6278|Range of ⟦1⟧:
+6279|The middle value of ordered data is the ___
+6280|A histogram groups data into:
+6281|intervals (bins)
+6282|single points
+6283|pie slices
+6284|lines
+6285|The average of a data set is called the ___
+6286|The mode is the:
+6287|most frequent value
+6288|middle value
+6289|Mean of ⟦1⟧ (2 dp):
+6290|Median of ⟦1⟧ (ordered):
+6291|The median of ⟦1⟧ is ⟦2⟧
+6292|A box plot shows the:
+6293|five-number summary
+6294|mean only
+6295|mode only
+6296|raw data
+6297|For ⟦1⟧: median and mode:
+6298|The mean is the sum divided by the count
+6299|For ⟦1⟧, the median is ___
+6300|For ⟦1⟧, the mean (2 dp):
+6301|For ⟦1⟧:
+6302|mode ⟦1⟧
+6303|range ⟦1⟧
+6304|The mean is the:
+6305|average (sum ⟦1⟧ count)
+6306|spread
+6307|The mean of ⟦1⟧:
+6308|The mode of ⟦1⟧:
+6309|most frequent
+6310|occurs 3 times
+6311|The median is the middle value when data are ordered
+#4.2 title
+1920|Sampling, Bias & the Misuse of Statistics
+#4.2 lesson
+1921|🎯 Sampling, Bias &amp; the Misuse of Statistics
+1922|<strong>Overview.</strong> A conclusion is only as trustworthy as the data behind it. This lesson distinguishes a <strong>population</strong> from a <strong>sample</strong>, describes what makes a sample good, identifies <strong>bias</strong>, and recognizes how statistics can be misused to mislead
+1923|Population vs Sample
+1924|The <strong>population</strong> is everyone of interest; a <strong>sample</strong> is the part you actually study. We sample because studying everyone is often too costly or slow. A <strong>good sample</strong> is <em>random</em>, <em>representative</em>, and large enough
+1925|The whole group is the population. The coloured people, chosen at random, are the sample
+1926|Bias &amp; Misuse
+1927|<strong>Bias</strong> makes a sample systematically misrepresent the population — from a poor sampling frame, leading questions, or non-response. Media can mislead with tiny samples, cherry-picked data, or misleading graph scales
+1928|The same two numbers. On the left the axis starts at ⟦1⟧, so the difference looks huge
+1929|Take several samples. How do the results change when the sample is larger?
+1930|Move the start of the axis. The data do not change, but the picture does
+#4.2 lesson·svg
+1931|school
+1932|the other 1100
+1933|your sample
+1934|whole school
+1935|percent in the band
+1936|leading question
+1937|neutral question
+1938|percent who say yes
+1939|Gr. 9
+1940|Gr. 10
+1941|Gr. 11
+1942|Gr. 12
+1943|students chosen
+#4.2 lesson
+1944|Population vs sample
+1945|A school has ⟦1⟧ students. A survey asks ⟦2⟧ of them about lunch. Identify the population and the sample
+1946|The sample is a small part of the population
+1947|<strong>Population:</strong> all ⟦1⟧ students
+1948|<strong>Sample:</strong> the ⟦1⟧ surveyed
+1949|population ⟦1⟧, sample ⟦2⟧
+1950|A biased sample
+1951|To gauge the whole school's music taste, you survey only the band class. Is the sample good?
+1952|Everyone in the sample is in the band, but only a few students in the school are
+1953|<strong>Problem:</strong> band members are not representative of all students
+1954|biased — the sample favours a musical subgroup
+1955|A leading question
+1956|"Don't you agree our great cafeteria should stay open later?" Why is this biased?
+1957|An example of what the wording of a question can do
+1958|<strong>Wording:</strong> "great" and "Don't you agree" push respondents toward "yes"
+1959|response bias from a leading question
+1960|A misleading percentage
+1961|An ad says "⟦1⟧ preferred Brand X" — from a survey of ⟦2⟧ people. What is the concern?
+1962|⟦1⟧ is only ⟦2⟧ people out of ⟦3⟧
+1963|<strong>Tiny sample:</strong> ⟦1⟧ is just ⟦2⟧ of ⟦3⟧ — far too few to generalize
+1964|the sample is too small to be reliable
+1965|A better design
+1966|How would you fairly sample the whole school's lunch preference?
+1967|Every grade is included, in proportion to its size
+1968|<strong>Random &amp; representative:</strong> randomly select students across all grades (e.g. by student number)
+1969|<strong>Large enough:</strong> survey a sizeable, varied group and neutral questions
+1970|a random, representative, adequately sized sample
+1971|A city has ⟦1⟧ voters; a poll asks ⟦2⟧. Name the population and sample
+1972|Population ⟦1⟧; sample ⟦2⟧. <em>Answer: as stated.</em>
+1973|Surveying shoppers only at a luxury store about spending — biased or not?
+1974|Not representative of all shoppers. <em>Answer: biased.</em>
+1975|Name one feature of a good sample
+1976|Random, representative, or large enough. <em>Answer: any one of these.</em>
+1977|Why is "⟦1⟧ out of ⟦2⟧ dentists" weak if only ⟦3⟧ were asked?
+1978|The sample is tiny, so the result may not hold for all dentists. <em>Answer: sample too small.</em>
+1979|A graph's vertical axis starts at ⟦1⟧ (not ⟦2⟧), making a rise from ⟦3⟧ to ⟦4⟧ look huge. What is this an example of?
+1980|A misleading scale that exaggerates a small change. <em>Answer: misuse of a graph scale.</em>
+1981|Confusing the population (everyone) with the sample (the part studied)
+1982|Trusting a percentage without checking the sample size
+1983|Ignoring how question wording steers answers
+1984|Overlooking a truncated axis that exaggerates differences
+1985|Why sample instead of surveying everyone?
+1986|Time, cost, or practicality — a good sample represents the whole
+1987|What makes a sample biased?
+1988|Anything that makes it systematically unrepresentative — a skewed frame, leading questions, non-response
+1989|How can a graph mislead?
+1990|A truncated or stretched axis can exaggerate or hide changes
+#4.2 lesson·svg
+1991|480 trades
+1992|360 business
+1993|June
+1994|July
+#4.2 lesson
+1995|A fair share of each group
+1996|A college has ⟦1⟧ students in trades, ⟦2⟧ in business and ⟦3⟧ in health. A sample of ⟦4⟧ students is chosen, with each program represented in proportion to its size. How many come from each program?
+1997|Total: ⟦1⟧ students
+1998|The sampling fraction is ⟦1⟧
+1999|Trades: ⟦1⟧. Business: ⟦2⟧. Health: ⟦3⟧
+2000|Add to verify: ⟦1⟧
+2001|This is a stratified sample. Choosing ⟦1⟧ from each program would give the small program too much influence
+2002|⟦1⟧, ⟦2⟧ and ⟦3⟧ students
+2003|Same data, two graphs
+2004|Sales were ⟦1⟧ in June and ⟦2⟧ in July. In graph 1 the axis starts at ⟦3⟧, and in graph 2 it starts at ⟦4⟧. How many times as tall is the July bar in each graph? What is the real percent increase?
+2005|Graph 1: the heights above ⟦1⟧ are ⟦2⟧ and ⟦3⟧. The ratio is ⟦4⟧
+2006|Graph 2: the ratio is ⟦1⟧
+2007|Real increase: ⟦1⟧
+2008|Graph 1 makes an increase of about ⟦1⟧ look like a triple. The numbers are right, but the picture misleads
+2009|⟦1⟧ times and about ⟦2⟧ times; the real increase is about ⟦3⟧
+#4.2 practice
+2010|systematic sample
+2011|A list has ⟦1⟧ names, and a sample of ⟦2⟧ is needed. Every how many names should one be chosen?
+2012|Divide the population by the sample
+2013|Start at a random name from ⟦1⟧ to ⟦2⟧, then take every ⟦3⟧th
+2014|estimate the population
+2015|In a random sample of ⟦1⟧ students, ⟦2⟧ ride a bicycle to school. Estimate how many of the ⟦3⟧ students in the school do
+2016|Use the same percent
+2017|response rate
+2018|A store sends ⟦1⟧ surveys, and ⟦2⟧ come back. What is the response rate, in percent?
+2019|Compare the answers with all the surveys
+2020|Those who answered may be different from those who did not
+#4.2 ws
+3572|The population is everyone of interest; a sample is the part studied. A good sample is random, representative, and large enough. Bias makes a sample misrepresent the population
+3573|Good sample: random, representative, large enough
+3574|Watch for bias and misleading graphs
+3575|The population is everyone of interest; a sample is the part studied. A good sample is random, representative, and large enough
+3576|Bias
+3577|Bias makes a sample misrepresent the population — a skewed frame, leading questions, or non-response
+3578|Misuse
+3579|Watch for tiny samples, cherry-picked data, and truncated graph axes that exaggerate
+3580|A school has ⟦1⟧ students; ⟦2⟧ are surveyed. Identify each
+3581|Surveying only the band class about the whole school's music taste. Good sample?
+3582|\emph{Don't you agree our great cafeteria should stay open later?} Why biased?
+3583|A tiny sample
+3584|An ad claims \emph{⟦1⟧ preferred Brand X} from ⟦2⟧ people. The concern?
+3585|How would you fairly sample the school's lunch preference?
+3586|Naming both
+3587|A city has ⟦1⟧ voters; a poll asks ⟦2⟧. Name each
+#4.2 ws·svg
+3588|voters
+3589|all the others
+#4.2 ws
+3590|Bias check
+3591|Surveying shoppers only at a luxury store about spending. Biased?
+#4.2 ws·svg
+3592|luxury store
+3593|whole city
+3594|dollars per visit
+#4.2 ws
+3595|Good-sample feature
+3596|Misleading graph
+3597|A graph's vertical axis starts at ⟦1⟧, so ⟦2⟧ looks huge. What is this?
+3598|Surveying only shoppers at a luxury store about spending — biased or not?
+3599|Why is \emph{9 out of 10 dentists} weak if only ⟦1⟧ were asked?
+3600|In a school of ⟦1⟧, ⟦2⟧ are surveyed. What is the sample size?
+3601|Is surveying your friends a random sample of the school?
+3602|Give one reason we sample instead of surveying everyone
+3603|A survey asks \emph{Isn't our new park wonderful?} What kind of bias is this?
+3604|A graph starts its axis at ⟦1⟧ instead of ⟦2⟧. What is the risk?
+3605|Population or sample: all voters in a city?
+3606|Population or sample: the ⟦1⟧ people polled?
+3607|Why can a percentage from a tiny sample be unreliable?
+3608|A poll of ⟦1⟧ people at a hockey game finds ⟦2⟧ support a new arena. Give two reasons this may not represent the whole city
+3609|population ⟦1⟧; sample ⟦2⟧
+3610|biased (not representative)
+3611|random, representative, or large enough
+3612|the sample is too small to generalize
+3613|no — friends are not random
+3614|time, cost, or practicality
+3615|response bias (a leading question)
+3616|it can exaggerate small differences
+3617|population
+3618|sample
+3619|it may not represent the whole population
+3620|tiny sample (⟦1⟧); and hockey fans are not representative of all residents
+3621|Why the poll was wrong
+3622|A radio station asks listeners to call in: "Should the arena be saved?" ⟦1⟧ people call and ⟦2⟧ say yes. In a vote of the whole city, ⟦3⟧ of ⟦4⟧ voters say yes. How many people said yes in each? Name two sources of bias in the poll
+3623|Poll: ⟦1⟧ people
+3624|Vote: ⟦1⟧ people
+3625|Voluntary response: only people with a strong opinion call. People who do not care stay silent
+3626|The sample comes from one station: its listeners may be sports fans, so other groups are missing
+3627|The word "saved" also pushes toward yes
+3628|⟦1⟧ is a large sample, so size is not the problem. A large biased sample is still biased
+3629|⟦1⟧ and ⟦2⟧; voluntary response and one-sided audience
+#4.2 ws·svg
+3630|poll
+3631|vote
+3632|percent yes
+#4.2 ws
+3633|Pictures that cheat
+3634|A company doubled its sales. Its ad shows two square boxes, and the second has twice the side of the first. How many times as large does the second box look? What side should it have, if the first has side ⟦1⟧ cm?
+3635|The first square has side ⟦1⟧ cm and area ⟦2⟧ cm⟦3⟧
+3636|The second has side ⟦1⟧ cm and area ⟦2⟧ cm⟦3⟧: ⟦4⟧ times as large, not ⟦5⟧
+3637|The eye compares areas, so the picture shows four times the sales
+3638|For twice the area, the side must satisfy ⟦1⟧, so ⟦2⟧ cm
+3639|⟦1⟧ times as large; the side should be about ⟦2⟧ cm
+#4.2 ws·svg
+3640|last year
+3641|this year
+#4.2 ws
+3642|A town has ⟦1⟧ adults: ⟦2⟧ rent and ⟦3⟧ own. A stratified sample of ⟦4⟧ adults is needed. How many of each?
+3643|⟦1⟧ renters and ⟦2⟧ owners
+3644|Each result is from a survey about a new park. Rewrite the question "Do you support wasting money on a park?" so that it is fair
+3645|e.g. "Do you support or oppose building the new park?" (neutral words, both sides named)
+3646|The graph makes a small change look large. Read both values, find the real percent increase, and say how to correct the graph
+3647|⟦1⟧ to ⟦2⟧: about ⟦3⟧; start the axis at ⟦4⟧
+3648|In a sample of ⟦1⟧ light bulbs, ⟦2⟧ are bad. Estimate the number of bad bulbs in a shipment of ⟦3⟧. Why could the real number be different?
+3649|⟦1⟧; another sample would give a slightly different percent
+3650|"Crime went up by ⟦1⟧ in our village!" Last year there was ⟦2⟧ theft, and this year there were ⟦3⟧. Explain the problem
+3651|the base is tiny: a percent of ⟦1⟧ hides that the change is only one event
+#4.2 asg
+4197|Distinguish a population from a sample
+4198|Define bias
+4199|Name three sampling methods
+4200|What makes a survey question 'leading'?
+4201|Explain why surveying only your friends about a school issue is biased
+4202|A poll of 50 people finds ⟦1⟧ support — state the main weakness of the conclusion
+4203|Describe the best method to estimate the average height of students in a school
+4204|Explain why correlation between ice-cream sales and drownings does not imply causation
+4205|Explain how a truncated ⟦1⟧-axis can exaggerate small differences in a bar graph
+4206|Explain why a voluntary call-in poll produces a biased sample
+4207|A school has ⟦1⟧ students in Grade 9, ⟦2⟧ in Grade 10, ⟦3⟧ in Grade 11 and ⟦4⟧ in Grade 12. Design a stratified sample of ⟦5⟧ students. Explain how you would choose the students inside each grade. Then compare your plan with a survey of the first ⟦6⟧ students who enter the cafeteria
+4208|Students in each grade
+4209|An ad uses this graph and says "Our phone lasts far longer!" Read the values and find the real difference as a percent. Draw a fair graph of the same data. Name one more question you would ask about how the data were collected
+4210|Battery life in an ad
+#4.2 asg·svg
+4211|grade
+4212|ours
+4213|theirs
+#4.2 bank
+6312|A stratified sample of ⟦1⟧ is taken from ⟦2⟧ students. How many should come from a grade with ⟦3⟧ students?
+6313|A list of ⟦1⟧ names needs a systematic sample of ⟦2⟧. One name is chosen every how many names?
+6314|In a random sample of ⟦1⟧ voters, ⟦2⟧ support a plan. How many of ⟦3⟧ voters does this suggest?
+6315|In the graph, how many times as tall as bar A is bar B?
+6316|Above the start of the axis the heights are ⟦1⟧ and ⟦2⟧: ⟦3⟧
+6317|A survey about a new pool is given only to members of a swim club. This is an example of
+6318|Swimmers are much more likely than others to want a pool
+6319|a sample that does not represent the population
+6320|a census
+6321|a simple random sample
+6322|a stratified sample
+6323|A survey is sent to ⟦1⟧ people, and ⟦2⟧ do not have to be counted because the address was wrong. ⟦3⟧ answer. What is the response rate, in percent?
+6324|Which of these are problems with the question "How often do you exercise: daily, or never?"?
+6325|Choices such as weekly or monthly are missing
+6326|Important choices are missing
+6327|It forces a wrong answer from many people
+6328|It is too long
+6329|The results cannot show people who exercise weekly
+6330|The bars show the sample from each region. The regions have the same population. How many more people should be added to region C to make the sample balanced?
+6331|Regions A and B have ⟦1⟧ each, and ⟦2⟧
+6332|A sample of ⟦1⟧ volunteers is always better than a random sample of ⟦2⟧ people
+6333|A large size does not remove the bias of a voluntary sample
+6334|A graph axis starts at ⟦1⟧. Two bars show ⟦2⟧ and ⟦3⟧. The real ratio is about ⟦4⟧. What ratio do the bar heights show?
+6335|Which method gives every student in a school the same chance?
+6336|Only the first method uses the full list and chance
+6337|Ask everyone at the bus stop
+6338|Post an online poll
+6339|Draw student numbers at random from the full list
+6340|Ask the first class that arrives
+6341|Biologists mark ⟦1⟧ fish and release them. Later they catch ⟦2⟧ fish, and ⟦3⟧ are marked. Estimate the number of fish in the lake
+6342|A product was tried by ⟦1⟧ people, and ⟦2⟧ liked it. In a second test ⟦3⟧ people tried it, and ⟦4⟧ liked it. What percent of all the people liked it?
+6343|What is misleading in this graph?
+6344|The axis starts at ⟦1⟧, so ⟦2⟧ and ⟦3⟧ look very different
+6345|There are too many bars
+6346|The labels are missing
+6347|The bars have different widths
+6348|The axis does not start at ⟦1⟧
+6349|A random sample of ⟦1⟧ has about ⟦2⟧ error. The result is ⟦3⟧. What is the lowest percent of the population that is still reasonable?
+6350|The side of a square picture is multiplied by ⟦1⟧ to show a change. By what factor does its area grow?
+6351|Which statements describe a census?
+6352|Asking everyone costs more than asking a sample
+6353|Everyone in the population is asked
+6354|It has no sampling error
+6355|It is usually cheaper than a sample
+6356|It can take a long time
+6357|People who quit a diet are not counted in the report "⟦1⟧ of our clients lost weight". What is the main problem?
+6358|Only those who stayed are counted, so the result looks better than it is
+6359|The sample is stratified
+6360|The people for whom it failed are missing
+6361|The question is leading
+6362|The percent is too small
+6363|The circle graph shows a sample of ⟦1⟧ people. How many are ⟦2⟧ or older?
+6364|A company says that ⟦1⟧ out of ⟦2⟧ dentists prefer its brand. It asked ⟦3⟧ dentists. If one more dentist says no, what percent prefer the brand, to the nearest percent?
+6365|⟦1⟧ of ⟦2⟧ is ⟦3⟧
+6366|A sample of ⟦1⟧ from ⟦2⟧: sampling percent
+6367|To reduce bias, a sample should be:
+6368|representative and random
+6369|small
+6370|chosen by the researcher
+6371|volunteers
+6372|A random sample gives some people no chance of selection
+6373|Everyone has an equal chance
+6374|Which introduce bias?
+6375|leading questions
+6376|voluntary response
+6377|tiny samples
+6378|random selection
+6379|A systematic error favouring an outcome is ___
+#4.2 bank·answer
+6380|bias
+#4.2 bank
+6381|Sources of bias:
+6382|unrepresentative samples
+6383|Survey ⟦1⟧ of ⟦2⟧ people: percent sampled
+6384|Misleading graphs can:
+6385|truncate the axis
+6386|use unequal scales
+6387|distort areas
+6388|start the axis at zero
+6389|Selecting every ⟦1⟧th item is ___ sampling
+#4.2 bank·answer
+6390|systematic
+#4.2 bank
+6391|A question that pushes an answer is a ___ question
+#4.2 bank·answer
+6392|leading
+6393|biased
+#4.2 bank
+6394|Dividing a school by grade, then sampling each, is:
+6395|stratified sampling
+6396|systematic sampling
+6397|convenience sampling
+6398|The entire group under study is the ___
+6399|An online poll where people opt in is:
+6400|voluntary-response (biased)
+6401|random
+6402|stratified
+6403|Stratified: ⟦1⟧ students in grades of ⟦2⟧; sample ⟦3⟧ total, per grade
+6404|A census surveys:
+6405|the entire population
+6406|a sample
+6407|no one
+6408|volunteers only
+6409|A sample is:
+6410|a subset of the population
+6411|the whole group
+6412|a mean
+6413|a bias
+6414|A census surveys the entire population
+6415|Every ⟦1⟧th of ⟦2⟧ people: sample size
+6416|Voluntary-response samples are often biased
+6417|Bias is a systematic error that skews results
+6418|Surveying only your friends about a school issue is:
+6419|a biased (unrepresentative) sample
+6420|'Don't you agree the cafeteria is terrible?' is a:
+6421|random sample
+6422|census
+6423|Types of sampling:
+6424|simple random
+6425|biased-on-purpose
+6426|Stratified sample of ⟦1⟧ split evenly over ⟦2⟧ strata: each stratum
+6427|Bias is:
+6428|a systematic error favouring an outcome
+6429|random error
+6430|a large sample
+6431|a fair method
+6432|A truncated axis always makes a graph more honest
+6433|It can exaggerate differences
+6434|Sampling is used because a census is often:
+6435|costly or impractical
+6436|always required
+6437|A graph with a truncated (non-zero) ⟦1⟧-axis can:
+6438|exaggerate differences
+6439|show truth exactly
+6440|reduce bias
+6441|add data
+6442|A sample is a subset of a population
+6443|A leading question can bias survey results
+6444|A good survey question is:
+6445|clear
+6446|neutral
+6447|unbiased
+6448|A biased sample leads to:
+6449|misleading conclusions
+6450|perfect results
+6451|no data
+6452|Stratified sampling divides the population into groups first
+6453|A population of ⟦1⟧, sample ⟦2⟧: sampling fraction as a percent
+6454|Surveying shoppers at one store about all citizens is:
+6455|convenience sampling (biased)
+6456|Selecting every ⟦1⟧th name on a list is:
+6457|A population is:
+6458|the whole group of interest
+6459|a small subset
+6460|one person
+6461|A school of ⟦1⟧; every ⟦2⟧th student: sample size
+6462|A random sample gives everyone:
+6463|an equal chance
+6464|no chance
+6465|a survey
+6466|A class of ⟦1⟧; a sample of ⟦2⟧: the sample size
+#4.3 title
+2021|Two-Variable Data & Scatter Plots
+#4.3 lesson·svg
+2022|independent
+2023|dependent
+#4.3 lesson
+2024|✴️ Two-Variable Data &amp; Scatter Plots
+2025|<strong>Overview.</strong> When each item has <em>two</em> measurements — height and shoe size, hours studied and test score — a <strong>scatter plot</strong> reveals whether the two are related. This lesson plots paired data, names the independent and dependent variables, and describes the pattern
+2026|Plotting Paired Data
+2027|Each data point is an ordered pair ⟦1⟧. The <strong>independent variable</strong> (the cause or input) goes on the horizontal axis; the <strong>dependent variable</strong> (the effect or output) goes on the vertical axis
+2028|Go across to the independent value, then up to the dependent value
+2029|Reading the Pattern
+2030|Look at the cloud of points: do they trend <strong>upward</strong> (as ⟦1⟧ rises, ⟦2⟧ rises), <strong>downward</strong>, or show <strong>no pattern</strong>? A tight, line-like cloud is a strong relationship; a scattered cloud is weak
+2031|Positive, negative and no relationship
+2032|Move the points. When is the pattern strong, and when does it disappear?
+2033|Look at one variable at a time. A scatter plot adds the second variable
+#4.3 lesson·svg
+2034|hours studied
+2035|affects
+2036|test score
+2037|battery (%)
+2038|shoe size
+2039|mark
+2040|height (cm)
+2041|mass (kg)
+#4.3 lesson
+2042|Choosing the axes
+2043|You study how <em>hours studied</em> affects a <em>test score</em>. Which is independent and which is dependent?
+2044|The input goes on the horizontal axis
+2045|<strong>Independent (horizontal):</strong> hours studied — the input
+2046|<strong>Dependent (vertical):</strong> test score — the outcome
+2047|hours on the ⟦1⟧-axis, score on the ⟦2⟧-axis
+2048|An upward trend
+2049|Points ⟦1⟧ plot a study–score data set. Describe the pattern
+2050|The points rise from left to right
+2051|<strong>Trend:</strong> as hours increase, score increases steadily
+2052|an upward (positive) pattern
+2053|A downward trend
+2054|Points ⟦1⟧ show phone battery vs hours used. Describe the pattern
+2055|The points fall from left to right
+2056|<strong>Trend:</strong> as hours of use increase, battery percentage decreases
+2057|a downward (negative) pattern
+2058|No pattern
+2059|Shoe size vs math mark gives a scattered cloud with no trend. What does this mean?
+2060|No direction at all
+2061|<strong>No trend:</strong> the points do not rise or fall together
+2062|no relationship between shoe size and math mark
+2063|Reading a point
+2064|On a height–weight scatter plot, a point sits at ⟦1⟧. Interpret it
+2065|First number across, second number up
+2066|<strong>Read the pair:</strong> a person ⟦1⟧ cm tall weighs ⟦2⟧ kg
+2067|that data point represents one ⟦1⟧-cm, ⟦2⟧-kg person
+2068|Temperature affects ice-cream sales. Which variable is independent?
+2069|Temperature (the input). <em>Answer: temperature.</em>
+2070|Points ⟦1⟧ — describe the trend
+2071|Steady rise. <em>Answer: positive (upward) pattern.</em>
+2072|Steady fall. <em>Answer: negative (downward) pattern.</em>
+2073|On an axis pair, where does the dependent variable go?
+2074|The vertical axis. <em>Answer: vertical (⟦1⟧).</em>
+2075|A scatter plot of study hours vs score is tightly clustered along a rising line for one class, but widely scattered for another. What differs about the relationship?
+2076|The first shows a strong positive relationship; the second is weak (more variability). <em>Answer: strength of the relationship.</em>
+2077|Putting the dependent variable on the horizontal axis
+2078|Joining scatter points with a line — a scatter plot shows separate points
+2079|Claiming a relationship from a shapeless cloud
+2080|Reading a point's coordinates in the wrong order
+2081|What does a scatter plot show?
+2082|Whether two variables are related, from the shape of the point cloud
+2083|Which variable goes where?
+2084|Independent on the horizontal axis, dependent on the vertical
+2085|What does a shapeless cloud mean?
+2086|No relationship between the two variables
+#4.3 lesson·svg
+2087|age
+2088|practice (h)
+2089|time (min)
+#4.3 lesson
+2090|Is one point wrong?
+2091|A nurse plots age and height for eight children: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧, ⟦8⟧. Describe the pattern. Which point is an outlier? What height would fit the pattern? What should the nurse do?
+2092|The points rise from left to right and stay close together: a strong positive pattern
+2093|The point ⟦1⟧ is far below the others. A child of ⟦2⟧ would be shorter than one of ⟦3⟧
+2094|The points next to it are ⟦1⟧ and ⟦2⟧. The middle is ⟦3⟧ cm
+2095|The value may be a mistake (perhaps ⟦1⟧ was written as ⟦2⟧), or the child may really be small. The nurse should measure again before removing the point
+2096|strong positive; ⟦1⟧ is an outlier; about ⟦2⟧ cm would fit
+2097|Two groups in one graph
+2098|The graph shows practice time and running time for ⟦1⟧ juniors (blue) and ⟦2⟧ seniors (green). All together the points show almost no pattern. What happens in each group? What is the lesson?
+2099|Look at the blue points only: as practice goes up, the running time goes down. Negative
+2100|Look at the green points only: they also go down. Negative
+2101|The seniors practise more but also run a longer race, so their times are higher. This hides the pattern when the groups are mixed
+2102|Lesson: before you say "no relationship", check whether the data come from different groups
+2103|each group shows a negative pattern that disappears when they are mixed
+#4.3 practice
+2104|average change
+2105|A plant is ⟦1⟧ cm tall on day ⟦2⟧ and ⟦3⟧ cm tall on day ⟦4⟧. How many centimetres does it grow per day on average?
+2106|Change in y divided by change in x
+2107|read between points
+2108|Two points on a tight pattern are ⟦1⟧ and ⟦2⟧. Estimate ⟦3⟧ for ⟦4⟧
+2109|The pattern rises 12 units over 4
+2110|Per unit: ⟦1⟧
+2111|kind of pattern
+2112|A car's speed and the time it needs for ⟦1⟧ km are plotted. What is the pattern?
+2113|negative, and curved
+2114|negative, and a straight line
+2115|positive, and curved
+2116|no pattern
+2117|Compare 50 km/h, 100 km/h and 200 km/h
+2118|Times: ⟦1⟧ h, ⟦2⟧ h and ⟦3⟧ h
+2119|Faster means less time, but the drop is not constant: the points follow a curve
+#4.3 ws
+3652|A scatter plot graphs paired data ⟦1⟧: the independent variable (input) on the horizontal axis, the dependent variable (output) on the vertical. The shape of the cloud shows whether the two are related
+3653|Independent on ⟦1⟧, dependent on ⟦2⟧
+3654|Upward, downward, or no pattern
+3655|Show separate points, not a line
+3656|Paired data
+3657|A scatter plot graphs ⟦1⟧ pairs; the independent variable goes on the horizontal axis, the dependent on the vertical
+3658|Read the cloud
+3659|An upward cloud is positive, downward is negative, shapeless is none
+3660|Points, not lines
+3661|A scatter plot shows separate points — do not join them
+3662|Hours studied affects test score. Which is independent?
+3663|Upward trend
+3664|⟦1⟧ (hours vs score). Describe the pattern
+3665|Downward trend
+3666|⟦1⟧ (hours used vs battery). Describe it
+3667|Shoe size vs math mark gives a scattered cloud. What does it mean?
+3668|On a height–weight plot, a point is ⟦1⟧. Interpret it
+3669|Cause vs effect
+3670|Temperature affects ice-cream sales. Which variable is dependent?
+3671|Positive pattern
+3672|⟦1⟧. Describe the trend
+3673|Negative pattern
+3674|Strength
+3675|Two study–score plots: one tight along a line, one widely scattered. What differs?
+3676|⟦1⟧ — describe the trend
+3677|Where does the dependent variable go?
+3678|A shapeless cloud of points shows what relationship?
+3679|Should scatter-plot points be joined with a line?
+3680|Hours of exercise vs resting heart rate trends downward. What kind of pattern?
+3681|On a plot, a point is ⟦1⟧. If ⟦2⟧ is age and ⟦3⟧ is height (in), interpret it
+3682|In "rainfall affects crop yield," which is the dependent variable?
+3683|⟦1⟧ — positive or negative pattern?
+3684|A tight, line-like cloud shows a strong or weak relationship?
+3685|Which axis is the independent variable on?
+3686|A scatter plot of study hours vs score is tight along a rising line for one class but scattered for another. What differs about the relationship?
+3687|positive (upward)
+3688|negative (downward)
+3689|the vertical (⟦1⟧) axis
+3690|no relationship
+3691|no — show separate points
+3692|negative
+3693|a ⟦1⟧-year-old who is ⟦2⟧ in tall
+3694|crop yield
+3695|positive
+3696|strong
+3697|the horizontal (⟦1⟧) axis
+3698|the strength — one is strong, the other weak
+3699|Building a scatter plot
+3700|A farm records rainfall (cm) and crop yield (tonnes): ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧. Choose the axes and scales, plot the data, and describe the pattern. About how much does the yield rise for each centimetre of rain?
+3701|Rain affects the crop, so rainfall is independent (horizontal axis) and yield is dependent (vertical axis)
+3702|Scales: ⟦1⟧ from ⟦2⟧ to ⟦3⟧ by ⟦4⟧. ⟦5⟧ from ⟦6⟧ to ⟦7⟧ by ⟦8⟧, so that all points fit and use the space
+3703|The points rise from left to right and stay close to a line: a strong positive pattern
+3704|From the first to the last point: ⟦1⟧ tonnes per centimetre
+3705|Check with two middle points: ⟦1⟧, a similar value
+3706|strong positive; about ⟦1⟧ tonnes for each centimetre
+#4.3 ws·svg
+3707|rain (cm)
+3708|yield (t)
+#4.3 ws
+3709|Reading a whole graph
+3710|The scatter plot shows the number of workers and the days needed to paint a school. Describe the pattern. Does each extra worker save the same time? Use the points to find the number of worker-days, and predict the time for ⟦1⟧ workers
+3711|The points fall from left to right: a negative pattern. More workers need fewer days
+3712|From ⟦1⟧ to ⟦2⟧ workers the time falls by ⟦3⟧ days, but from ⟦4⟧ to ⟦5⟧ workers it falls by only ⟦6⟧ days. The savings get smaller: the pattern is curved
+3713|Multiply the coordinates: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ worker-days
+3714|For ⟦1⟧ workers: ⟦2⟧ days
+3715|⟦1⟧ is between the values for ⟦2⟧ workers (⟦3⟧ days) and ⟦4⟧ workers (⟦5⟧ days)
+3716|negative and curved; ⟦1⟧ worker-days; ⟦2⟧ days
+#4.3 ws·svg
+3717|workers
+3718|days
+#4.3 ws
+3719|For each pair, name the independent variable and predict the pattern: a) speed of a car and fuel used per km at high speed; b) altitude and air temperature; c) house number and family size
+3720|a) speed, positive; b) altitude, negative; c) no relationship
+3721|Look at the graph. How many students studied more than ⟦1⟧ hours? Which point does not fit, and what could explain it?
+3722|⟦1⟧ students; ⟦2⟧: illness, no sleep or a wrong record
+3723|A student joins the points of a scatter plot from left to right with straight segments. Why is this wrong?
+3724|the segments suggest values between the points; each point is one separate observation
+3725|Change both scales: ⟦1⟧ from metres to centimetres and ⟦2⟧ from hours to minutes. What happens to the direction and the strength of the pattern?
+3726|nothing changes: only the numbers on the axes
+3727|Make up five data points that show a weak positive pattern with one outlier. Explain your choice
+3728|e.g. ⟦1⟧: a loose rise, and ⟦2⟧ is far below
+#4.3 asg
+4214|On which axis does the independent variable go?
+4215|What does an upward trend indicate?
+4216|Define an outlier on a scatter plot
+4217|A trend line is ⟦1⟧ — predict ⟦2⟧ when ⟦3⟧
+4218|Classify the relationship in (car age, car value) and justify
+4219|Explain why extrapolating far beyond the data range is risky
+4220|Explain the difference between interpolation and extrapolation with an example
+4221|Explain why a strong correlation does not prove that one variable causes the other
+4222|The scatter plot shows the age of a used truck and its price. Describe the direction and the strength. Find the average loss in price per year between the first and the last point. One truck does not fit: name it, and give two reasons that could explain it
+4223|Age and price of trucks
+4224|Collect at least ten pairs of data about something you can measure (for example hand length and height). Choose the axes, make the plot and describe the pattern. Compare your plot with the two in the picture: is yours closer to the left one or to the right one? Explain what "strong" means
+4225|Strong and weak
+#4.3 asg·svg
+4226|age (years)
+#4.3 bank
+6467|Points on a tight line include ⟦1⟧ and ⟦2⟧. What is the average change in ⟦3⟧ for each unit of ⟦4⟧?
+6468|What is the best description of this pattern?
+6469|The points fall and stay close to a line
+6470|weak negative
+6471|How many points in the plot have ⟦1⟧?
+6472|The points ⟦1⟧, ⟦2⟧ and ⟦3⟧ are above ⟦4⟧
+6473|Which pair most likely has a negative relationship?
+6474|When the price rises, fewer items are usually sold
+6475|height and arm length
+6476|distance and travel time
+6477|shoe size and birth month
+6478|price of an item and number sold
+6479|A pattern rises steadily from ⟦1⟧ to ⟦2⟧. Estimate ⟦3⟧ for ⟦4⟧
+6480|The middle of the two points: ⟦1⟧
+6481|If all points lie on a horizontal line, the two variables have a strong positive relationship
+6482|⟦1⟧ does not change when ⟦2⟧ changes, so there is no relationship
+6483|Five students have (absences, mark): ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧. How many marks are lost per absence on average from the first to the last point?
+6484|Which ⟦1⟧-value belongs to the outlier?
+6485|The point ⟦1⟧ is far above the others
+6486|Which statements about a scatter plot are true?
+6487|Both axes show numbers
+6488|Each point shows two measurements
+6489|The points are usually not joined
+6490|It can show an outlier
+6491|It needs categories on both axes
+6492|The mean of the ⟦1⟧-values of ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧ is ⟦6⟧. What is the mean of the ⟦7⟧-values?
+6493|A plot of advertising and sales is tight and rising. A plot of rainfall and sales is a shapeless cloud. Which variable helps more to predict sales?
+6494|A strong pattern gives better predictions
+6495|rainfall
+6496|both equally
+6497|advertising
+6498|A graph has ⟦1⟧ from ⟦2⟧ to ⟦3⟧ in ⟦4⟧ equal steps. What is the value of one step?
+6499|The two plots use the same scales. In how many of them is the relationship positive?
+6500|Both rise from left to right; the second is only weaker
+6501|A candle is ⟦1⟧ cm tall at the start and ⟦2⟧ cm tall after ⟦3⟧ h. How many centimetres does it lose per hour?
+6502|Two variables have a strong positive pattern for small ⟦1⟧ and level off for large ⟦2⟧. The best model is
+6503|The rise is not constant, so a line does not fit
+6504|a falling line
+6505|no model
+6506|A table has ⟦1⟧ rows, but ⟦2⟧ rows have no ⟦3⟧-value. How many points can be plotted?
+6507|A point needs both values: ⟦1⟧
+6508|Swapping the two axes changes a positive pattern into a negative one
+6509|If both rise together, they still rise together after the swap
+6510|In a tight pattern, ⟦1⟧ falls by ⟦2⟧ for each unit of ⟦3⟧. If ⟦4⟧ at ⟦5⟧, what is ⟦6⟧ at ⟦7⟧?
+6511|What is the difference between the highest and the lowest ⟦1⟧-value in the plot?
+6512|Height and reading level are plotted for children from ⟦1⟧ to ⟦2⟧ years. The pattern is positive. The best explanation is that
+6513|Age affects both variables
+6514|both increase with age
+6515|reading makes children grow
+6516|the plot is wrong
+6517|tall children read better because they are tall
+6518|Car age vs value is typically a negative relationship
+6519|A trend line ⟦1⟧ predicts ⟦2⟧ at ⟦3⟧
+6520|Predicting beyond the data range is called ___
+6521|A scatter plot of ⟦1⟧ students uses how many points?
+6522|In (temperature, ice-cream sales), the independent variable is:
+6523|the date
+6524|the price
+6525|An upward trend indicates a negative relationship
+6526|Upward is positive
+6527|The dependent variable goes on the:
+6528|⟦1⟧-axis
+6529|legend
+6530|title
+6531|Which pairs likely show a positive relationship?
+6532|height & weight
+6533|study time & grade
+6534|temperature & sales
+6535|age & car value
+6536|How many axes does a scatter plot use?
+6537|Each scatter-plot point is one paired observation
+6538|A point far from the pattern is a(n):
+6539|outlier
+6540|trend
+6541|axis
+6542|As study time rises, test scores rise. This is a:
+6543|positive relationship
+6544|negative relationship
+6545|curved-only relationship
+6546|How many variables does bivariate data have?
+6547|A downward trend shows a ___ relationship
+6548|perfect
+6549|A scatter plot can show:
+6550|positive trend
+6551|negative trend
+6552|no trend
+6553|a pie chart
+6554|In (study hours, test score):
+6555|hours is independent
+6556|score is dependent
+6557|hours on ⟦1⟧-axis
+6558|score on ⟦1⟧-axis
+6559|Shoe size vs test score likely shows:
+6560|A tight, near-linear cloud of points indicates:
+6561|a strong relationship
+6562|a weak relationship
+6563|an outlier
+6564|The independent variable goes on the:
+6565|diagonal
+6566|Interpolating a line ⟦1⟧ at ⟦2⟧
+6567|Two-variable data is also called:
+6568|bivariate
+6569|univariate
+6570|categorical
+6571|As a car's age rises, its value falls. This is a:
+6572|perfect relationship
+6573|A point far from the overall pattern is an ___
+6574|A scatter plot's strength and direction describe:
+6575|how tight the points are
+6576|positive or negative slope
+6577|the trend
+6578|the title
+6579|To predict ⟦1⟧ within the data range you use:
+6580|a mode
+6581|The independent variable is plotted on the ⟦1⟧-axis
+6582|Interpolation predicts within the observed data range
+6583|A scatter plot shows the relationship between:
+6584|two variables
+6585|one variable
+6586|three variables
+6587|no variables
+6588|An upward trend shows a ___ relationship
+6589|curved
+6590|Shoe size vs test score usually shows no relationship
+6591|Bivariate data has:
+6592|paired values
+6593|⟦1⟧ points
+6594|The dependent variable is plotted on the ___-axis
+6595|Each point on a scatter plot represents:
+6596|one ⟦1⟧ pair
+6597|a whole data set
+6598|an axis
+6599|A data table with ⟦1⟧ paired rows plots how many points?
+6600|An outlier lies close to the main pattern
+6601|An outlier lies far from it
+6602|To predict ⟦1⟧ beyond the data range you use:
+6603|a median
+6604|A scatter plot displays two-variable data
+6605|Two-variable data is called ___ data
+#4.4 title
+2120|Correlation, Trends & the Line of Best Fit
+#4.4 lesson·svg
+2121|best fit
+#4.4 lesson
+2122|📉 Correlation, Trends &amp; the Line of Best Fit
+2123|<strong>Overview.</strong> A <strong>line of best fit</strong> summarizes the trend in a scatter plot and lets you make predictions. This lesson describes <strong>correlation</strong> (direction and strength), fits a trend line, and predicts — while distinguishing correlation from causation
+2124|Describing Correlation
+2125|Points trending upward show <strong>positive</strong> correlation; downward, <strong>negative</strong>; no trend, <strong>none</strong>. A tight, line-like cloud is a <strong>strong</strong> correlation; a loose cloud is <strong>weak</strong>
+2126|Strong positive, weak positive, strong negative, weak negative
+2127|Line of Best Fit &amp; Predictions
+2128|The line of best fit ⟦1⟧ (found with technology) runs through the middle of the trend. Substitute an ⟦2⟧ to predict a ⟦3⟧. <strong>Interpolating</strong> within the data is reliable; <strong>extrapolating</strong> far beyond it is risky
+2129|The line follows the trend, with about as many points above it as below it
+2130|Move the line until it fits the points, then use it to predict
+2131|A trend found in a small sample may change in another sample. Take several samples and compare
+#4.4 lesson·svg
+2132|temperature
+2133|hours of TV
+2134|ice cream
+2135|hot weather
+2136|swimming
+#4.4 lesson
+2137|Naming the correlation
+2138|A scatter plot of temperature vs ice-cream sales trends clearly upward. Describe the correlation
+2139|Tight and rising
+2140|<strong>Direction:</strong> upward — positive
+2141|<strong>Strength:</strong> a clear line-like trend — strong
+2142|a strong positive correlation
+2143|A negative correlation
+2144|Hours of TV vs test score trends downward but loosely. Describe it
+2145|Falling, but loose
+2146|<strong>Direction:</strong> downward — negative
+2147|<strong>Strength:</strong> loose cloud — weak
+2148|a weak negative correlation
+2149|Predicting from the line
+2150|A line of best fit is ⟦1⟧ (score vs hours). Predict the score for ⟦2⟧ hours
+2151|Go up from ⟦1⟧ to the line, then across
+2152|<strong>Substitute:</strong> ⟦1⟧
+2153|a predicted score of ⟦1⟧
+2154|Interpolate vs extrapolate
+2155|The data covers ⟦1⟧ to ⟦2⟧ hours. Which prediction is safer: at ⟦3⟧ hours or at ⟦4⟧ hours?
+2156|The data end at ⟦1⟧ hours. Everything to the right is a guess
+2157|<strong>At ⟦1⟧:</strong> inside the data — interpolation, reliable
+2158|<strong>At ⟦1⟧:</strong> far outside — extrapolation, risky (and a score may exceed ⟦2⟧)
+2159|the ⟦1⟧-hour prediction is safer
+2160|Correlation is not causation
+2161|Ice-cream sales and drownings both rise in summer, so they are correlated. Does ice cream cause drownings?
+2162|The weather acts on both variables
+2163|<strong>Hidden variable:</strong> hot weather increases both
+2164|a correlation, not a cause — a third factor explains both
+2165|Points trend downward in a tight line. Describe the correlation
+2166|Strong negative. <em>Answer: strong negative.</em>
+2167|Line of best fit ⟦1⟧. Predict ⟦2⟧ at ⟦3⟧
+2168|Is predicting inside the data range interpolation or extrapolation?
+2169|Inside the data. <em>Answer: interpolation.</em>
+2170|A scattered cloud with no trend has what correlation?
+2171|None. <em>Answer: no correlation.</em>
+2172|Data on ⟦1⟧ hours gives ⟦2⟧ (score). The prediction at ⟦3⟧ hours is ⟦4⟧. Why is this prediction unreliable?
+2173|⟦1⟧ hours is far outside the data (extrapolation), and a score of ⟦2⟧ exceeds ⟦3⟧ — impossible. <em>Answer: extrapolation beyond a realistic range.</em>
+2174|Confusing correlation with causation
+2175|Trusting predictions far outside the data (extrapolation)
+2176|Describing only the direction and forgetting the strength
+2177|Forcing a line of best fit onto data with no real trend
+2178|What does the line of best fit do?
+2179|Summarizes the trend and lets you predict a ⟦1⟧ from an ⟦2⟧
+2180|Interpolation or extrapolation — which is safer?
+2181|Interpolation (within the data); extrapolation is risky
+2182|Does correlation prove cause?
+2183|No — a hidden third variable may drive both quantities
+#4.4 lesson·svg
+2184|4 points
+2185|5 points
+#4.4 lesson
+2186|Finding the line
+2187|The line of best fit for a used machine passes through ⟦1⟧ and ⟦2⟧, where ⟦3⟧ is the age in years and ⟦4⟧ is the value in thousands of dollars. Find its equation. Explain the slope and the ⟦5⟧-intercept. When does the line predict a value of ⟦6⟧ thousand dollars?
+2188|Slope: ⟦1⟧
+2189|Use ⟦1⟧ in ⟦2⟧: ⟦3⟧, so ⟦4⟧. The line is ⟦5⟧
+2190|The slope means that the machine loses about ⟦1⟧ dollars each year. The intercept means that it cost about ⟦2⟧ dollars when new
+2191|For ⟦1⟧: ⟦2⟧, so ⟦3⟧ and ⟦4⟧ years
+2192|If the data stop at ⟦1⟧ years, this is an extrapolation, so it should be used with care
+2193|⟦1⟧; after about ⟦2⟧ years
+2194|One point changes the line
+2195|Four points ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ lie on a line. Find the line. A fifth point ⟦5⟧ is added, and technology now gives ⟦6⟧. Compare the two predictions for ⟦7⟧. What should be done?
+2196|The first four rise by ⟦1⟧ each time: ⟦2⟧
+2197|Prediction for ⟦1⟧: ⟦2⟧
+2198|With the fifth point: ⟦1⟧
+2199|One outlier changed the slope from ⟦1⟧ to ⟦2⟧ and the prediction from ⟦3⟧ to ⟦4⟧
+2200|Check the point first. If it is a mistake, correct or remove it. If it is real, collect more data before you predict
+2201|⟦1⟧ and ⟦2⟧; check the outlier before using the line
+#4.4 practice
+2202|use the line
+2203|A line of best fit is ⟦1⟧. For which ⟦2⟧ does it predict ⟦3⟧?
+2204|Solve the equation for x
+2205|slope from two points
+2206|A line of best fit passes through ⟦1⟧ and ⟦2⟧. What is its slope?
+2207|Rise over run
+2208|error of a prediction
+2209|The line ⟦1⟧ predicts ⟦2⟧ for ⟦3⟧. The real value was ⟦4⟧. How far above the line is the real point?
+2210|Find the prediction first
+#4.4 ws
+3729|Correlation has a direction (positive/negative/none) and strength (tight line ⟦1⟧ strong). The line of best fit ⟦2⟧ (from technology) predicts a ⟦3⟧ from an ⟦4⟧; interpolate within the data, not far beyond it
+3730|Direction and strength
+3731|Line of best fit ⟦1⟧
+3732|Interpolate (safe) vs extrapolate (risky)
+3733|Correlation
+3734|Direction (positive/negative/none) and strength (tight line = strong, loose cloud = weak)
+3735|Line of best fit
+3736|The trend line ⟦1⟧ (from technology) predicts a ⟦2⟧ from an ⟦3⟧
+3737|Predicting within the data is reliable; far beyond it is risky — and correlation is not causation
+3738|Naming a correlation
+3739|Temperature vs ice-cream sales trends clearly upward. Describe the correlation
+3740|A weak negative
+3741|Hours of TV vs test score trends down but loosely. Describe it
+3742|Predict from the line
+3743|Line ⟦1⟧ (score vs hours). Predict at ⟦2⟧ hours
+3744|Data covers ⟦1⟧–⟦2⟧ hours. Safer prediction: at ⟦3⟧ or at ⟦4⟧ hours?
+3745|Correlation not cause
+3746|Ice-cream sales and drownings rise together. Does ice cream cause drownings?
+3747|Predict again
+3748|Line ⟦1⟧. Predict at ⟦2⟧
+3749|Strong negative
+3750|No correlation
+3751|A scattered cloud with no trend. Correlation?
+3752|Unrealistic prediction
+3753|Line ⟦1⟧ (score). Predict at ⟦2⟧ hours; comment
+3754|Line ⟦1⟧. Predict ⟦2⟧ at ⟦3⟧
+3755|Points rise loosely. Describe the correlation
+3756|Does correlation prove causation?
+3757|Which is riskier: interpolation or extrapolation?
+3758|Ice-cream sales and drownings both rise in summer. Name the hidden variable
+3759|A tight upward cloud shows what correlation?
+3760|Data on ⟦1⟧–⟦2⟧ hours gives ⟦3⟧ (score). The prediction at ⟦4⟧ hours is ⟦5⟧. Why is it unreliable?
+3761|strong negative
+3762|interpolation
+3763|no correlation
+3764|weak positive
+3765|no
+3766|extrapolation
+3767|hot weather (temperature)
+3768|strong positive
+3769|⟦1⟧ hours is far outside the data (extrapolation) and ⟦2⟧ is impossible
+3770|Heating a house
+3771|The graph shows the outside temperature and the gas used per day. The line of best fit is about ⟦1⟧. Predict the gas for ⟦2⟧ and for ⟦3⟧ degrees. Which prediction makes sense?
+3772|At ⟦1⟧: ⟦2⟧ m⟦3⟧
+3773|This is between ⟦1⟧ and ⟦2⟧, so it is an interpolation. It is reliable
+3774|A negative amount of gas is impossible. ⟦1⟧ degrees is far outside the data, where the house needs no heat
+3775|Check with the data: at ⟦1⟧ the line gives ⟦2⟧, close to the measured ⟦3⟧
+3776|about ⟦1⟧ m⟦2⟧; the value ⟦3⟧ makes no sense
+3777|Does it cause it?
+3778|In ⟦1⟧ towns, the number of firefighters at a fire and the damage in dollars have a strong positive correlation. A politician says: "Send fewer firefighters, and there will be less damage." Explain the mistake. Then describe the arrows in the picture
+3779|The correlation is real: big damage and many firefighters appear together
+3780|But a third variable acts on both: the size of the fire
+3781|A larger fire causes more damage. A larger fire also needs more firefighters
+3782|Fewer firefighters would not make the fires smaller. The damage would grow
+3783|To test a cause, compare fires of the same size with different numbers of firefighters
+3784|the size of the fire is a hidden variable that causes both
+#4.4 ws·svg
+3785|firefighters
+3786|size of the fire
+3787|damage
+#4.4 ws
+3788|A line of best fit passes through ⟦1⟧ and ⟦2⟧. Find its equation and predict ⟦3⟧ for ⟦4⟧
+3789|Match the four plots with the words strong positive, weak negative, no correlation and strong negative
+3790|no correlation; strong positive; weak negative; strong negative
+3791|The line ⟦1⟧ gives crop yield (t) from rainfall (cm), for data from ⟦2⟧ to ⟦3⟧ cm. Explain the ⟦4⟧ and the ⟦5⟧. Would you trust the line for ⟦6⟧ cm of rain?
+3792|⟦1⟧ t more for each cm; ⟦2⟧ t with no rain; no: far outside the data, and a flood ruins the crop
+3793|Two students draw lines of best fit for the same data: ⟦1⟧ and ⟦2⟧. For which ⟦3⟧ do they give the same prediction?
+3794|Children with larger shoes read better. Name the hidden variable, and describe a comparison that would remove its effect
+3795|age; compare children of the same age
+#4.4 asg
+4227|State the range of the correlation coefficient ⟦1⟧
+4228|What does ⟦1⟧ mean? What does ⟦2⟧ mean?
+4229|What does ⟦1⟧ indicate?
+4230|What is the purpose of a line of best fit?
+4231|Interpret ⟦1⟧ and ⟦2⟧ in words
+4232|A best-fit line is ⟦1⟧ (weight in kg vs age in months) — predict the weight at 10 months and interpret the slope
+4233|Solve ⟦1⟧ to find when the best-fit line predicts ⟦2⟧
+4234|Explain why correlation does not imply causation, using a lurking-variable example
+4235|Explain how a single outlier can distort the line of best fit
+4236|Explain why ⟦1⟧ can never exceed ⟦2⟧ in absolute value
+4237|The graph shows money spent on ads (in hundreds of dollars) and sales (in thousands). The line of best fit passes through ⟦1⟧ and ⟦2⟧. Find its equation, explain the slope in words, and predict the sales for ⟦3⟧ dollars and for ⟦4⟧ dollars. Which prediction do you trust, and why?
+4238|Ads and sales
+4239|Arm length ⟦1⟧ and height ⟦2⟧ (in cm) of six people are plotted. Draw your own line of best fit through two well-chosen places. Write its equation, use it to predict the height for an arm length of ⟦3⟧ cm, and compare with a classmate's line. Why can two good lines have different equations?
+4240|Arm length and height
+#4.4 asg·svg
+4241|ads (hundreds)
+4242|arm (cm)
+#4.4 bank
+6606|The line in the graph passes through the two marked points. What does it predict for ⟦1⟧?
+6607|The slope is ⟦1⟧, so ⟦2⟧
+6608|A line of best fit is ⟦1⟧. For which ⟦2⟧ is the predicted value ⟦3⟧?
+6609|The data go from ⟦1⟧ to ⟦2⟧. Which prediction is the most reliable?
+6610|Only ⟦1⟧ is inside the data
+6611|A line passes through ⟦1⟧ with slope ⟦2⟧. What is its ⟦3⟧-intercept?
+6612|Which value of ⟦1⟧ fits this plot best?
+6613|The points fall and lie close to a line
+6614|The line ⟦1⟧ predicts a value for ⟦2⟧. The measured value is ⟦3⟧. How far is the point below the line?
+6615|The correlation between coffee sales and exam stress is ⟦1⟧. Which statements are correct?
+6616|Correlation alone never proves a cause
+6617|The two tend to rise together
+6618|Coffee is proven to cause stress
+6619|A hidden variable is possible
+6620|The correlation is fairly strong
+6621|A taxi line of best fit is ⟦1⟧ (dollars, km). What is the predicted cost of a ⟦2⟧ km trip, in dollars?
+6622|The line shows the water in a tank. How many litres does it lose per minute?
+6623|From ⟦1⟧ to ⟦2⟧: ⟦3⟧
+#4.4 bank·svg
+6624|litres
+#4.4 bank
+6625|Which correlation is the strongest?
+6626|The strength is the distance from ⟦1⟧: ⟦2⟧ is the largest
+6627|If ⟦1⟧, then ⟦2⟧ of the points are on the line
+6628|⟦1⟧ measures how close the points are to a line, not how many are on it
+6629|Predictions from two lines are ⟦1⟧ and ⟦2⟧. For which ⟦3⟧ are they equal?
+6630|A line of best fit for a plant is ⟦1⟧ (cm, days). After how many days is the predicted height ⟦2⟧ cm?
+6631|The slope of a line of best fit for (hours of work, pay in dollars) is ⟦1⟧. This means that
+6632|The slope is the change in ⟦1⟧ for one unit of ⟦2⟧
+6633|⟦1⟧ hours were worked
+6634|the correlation is ⟦1⟧
+6635|the pay for no work is ⟦1⟧ dollars
+6636|each extra hour adds about ⟦1⟧ dollars
+6637|Three of the points on the plot are above the line, and the others are below. How many are below?
+6638|There are ⟦1⟧ points: ⟦2⟧
+6639|A model for data from 2015 to 2025 is ⟦1⟧, where ⟦2⟧ is the number of years after 2015. What does it predict for 2023?
+6640|The outlier is removed from data with ⟦1⟧, and the other points are close to a rising line. What happens to ⟦2⟧?
+6641|The remaining points fit a line better
+6642|It moves closer to ⟦1⟧
+6643|It becomes negative
+6644|A line of best fit is ⟦1⟧ and passes through ⟦2⟧. What is ⟦3⟧?
+6645|The predicted mark is ⟦1⟧ for ⟦2⟧ hours of study. For how many hours does the prediction reach the maximum mark of ⟦3⟧?
+6646|⟦1⟧ gives ⟦2⟧; beyond that the model fails
+6647|A positive ⟦1⟧ shows points trending:
+6648|upward
+6649|downward
+6650|flat
+6651|in a circle
+6652|Which indicate strong correlation?
+6653|⟦1⟧ indicates:
+6654|strong positive correlation
+6655|The minimum possible value of ⟦1⟧
+6656|Strong correlations have ⟦1⟧ near:
+6657|Predict ⟦1⟧ at ⟦2⟧
+6658|⟦1⟧ is a perfect negative correlation
+6659|⟦1⟧ indicates no linear correlation
+6660|The ⟦1⟧-intercept of ⟦2⟧
+6661|The line of best fit:
+6662|models the trend of the data
+6663|connects all points
+6664|is always horizontal
+6665|passes through no points
+6666|A best-fit line ⟦1⟧ has slope:
+6667|The line of best fit passes exactly through every data point
+6668|It models the overall trend
+6669|minimizes overall distance to points
+6670|models the trend
+6671|enables prediction
+6672|hits every point
+6673|strong negative correlation
+6674|Predict from ⟦1⟧ at ⟦2⟧
+6675|⟦1⟧ is a strong positive correlation
+6676|The maximum possible value of ⟦1⟧
+6677|The line of best fit is used to:
+6678|make predictions
+6679|list the data
+6680|count points
+6681|shuffle data
+6682|Which ⟦1⟧ shows almost no linear relationship?
+6683|A line of best fit is ⟦1⟧. Predicted ⟦2⟧ at ⟦3⟧:
+6684|perfect positive correlation
+6685|perfect negative
+6686|weak
+6687|Which ⟦1⟧ is the strongest relationship?
+6688|The correlation coefficient ⟦1⟧ ranges from:
+6689|⟦1⟧ to ⟦2⟧
+6690|The correlation coefficient measures:
+6691|strength
+6692|direction of a linear trend
+6693|An ⟦1⟧ of ⟦2⟧ describes a strong ___ correlation
+6694|⟦1⟧ is a strong negative correlation
+6695|perfect negative correlation
+6696|perfect positive
+6697|The slope of ⟦1⟧
+6698|The best-fit line's slope tells you:
+6699|direction of trend
+6700|units of ⟦1⟧ per unit ⟦2⟧
+6701|the correlation exactly
+6702|The slope of a best-fit line represents:
+6703|the rate of change
+6704|the intercept
+6705|the correlation
+6706|A line that models a scatter plot's trend is the line of best ___
+#4.4 bank·answer
+6707|fit
+#4.4 bank
+6708|The correlation coefficient ⟦1⟧ lies between ⟦2⟧ and ⟦3⟧
+6709|The correlation coefficient is denoted by the letter ___
+6710|The value of ⟦1⟧ for no linear correlation
+6711|no linear correlation
+6712|perfect correlation
+6713|The ⟦1⟧-intercept of ⟦2⟧ is:
+6714|A best-fit line predicts best:
+6715|within the data range
+6716|far beyond the data
+6717|for random points
+6718|The slope of ⟦1⟧ is ___
+6719|weak positive correlation
+#4.5 title
+2211|Probability & Making Decisions
+#4.5 lesson·svg
+2212|die 2
+2213|die 1
+2214|flips
+2215|part heads
+#4.5 lesson
+2216|🎲 Probability &amp; Making Decisions
+2217|<strong>Overview.</strong> Probability measures how likely an event is. This lesson computes <strong>theoretical</strong> probability as a ratio, compares it with <strong>experimental</strong> probability from trials, and uses probability to make informed decisions
+2218|Theoretical Probability
+#4.5 lesson·math
+2219|event
+2220|number of favourable outcomes
+2221|total number of outcomes
+#4.5 lesson
+2222|When outcomes are equally likely, ⟦1⟧, a value from ⟦2⟧ (impossible) to ⟦3⟧ (certain). It can be written as a fraction, decimal, or percent
+2223|The ⟦1⟧ results of two dice, with their sums. Six of them have the sum ⟦2⟧
+2224|Experimental Probability
+#4.5 lesson·math
+2225|times the event happened
+2226|number of trials
+#4.5 lesson
+2227|Experimental probability comes from actually running trials: ⟦1⟧. As the number of trials grows, it tends to approach the theoretical value
+2228|With more flips, the experimental probability settles near ⟦1⟧
+2229|Choose an event and count the coloured results. How does the probability change?
+2230|Run ⟦1⟧ trials, then ⟦2⟧. Which result is closer to the theoretical value?
+#4.5 lesson·svg
+2231|heads
+2232|tails
+2233|win 10 dollars
+2234|win nothing
+#4.5 lesson
+2235|A single die
+2236|Find the probability of rolling an even number on a fair die
+2237|Three of the six faces are even
+2238|<strong>Favourable:</strong> ⟦1⟧ — three outcomes
+2239|⟦1⟧ (or ⟦2⟧)
+2240|Two dice
+2241|Find the probability that two dice sum to ⟦1⟧
+2242|The six results lie on a diagonal
+2243|<strong>Total outcomes:</strong> ⟦1⟧
+2244|<strong>Favourable sums to 7:</strong> ⟦1⟧ — six
+2245|A deck of cards
+2246|Find the probability of drawing a heart from a standard ⟦1⟧-card deck
+2247|⟦1⟧ hearts out of ⟦2⟧ cards
+2248|Experimental vs theoretical
+2249|A coin is flipped ⟦1⟧ times and lands heads ⟦2⟧ times. Compare the experimental and theoretical probabilities
+2250|⟦1⟧ heads and ⟦2⟧ tails in ⟦3⟧ flips
+2251|<strong>Experimental:</strong> ⟦1⟧
+2252|<strong>Theoretical:</strong> ⟦1⟧; more flips would bring the experimental value closer to ⟦2⟧
+2253|⟦1⟧ vs ⟦2⟧ — close, and closer with more trials
+2254|Making a decision
+2255|A game costs ⟦1⟧ to play; you win ⟦2⟧ with probability ⟦3⟧. Is it worth playing on average?
+2256|On average, five of six plays win nothing
+2257|<strong>Expected win:</strong> ⟦1⟧ per play
+2258|<strong>Compare to cost:</strong> ⟦1⟧, so on average you lose about ⟦2⟧ each play
+2259|not worth it in the long run
+2260|Probability of rolling a ⟦1⟧ on a fair die
+2261|Probability of drawing a red card from a ⟦1⟧-card deck
+2262|Probability of NOT rolling a ⟦1⟧ on a die
+2263|Two dice: probability the sum is ⟦1⟧
+2264|⟦1⟧ ways: ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+2265|A spinner lands on red ⟦1⟧ times in ⟦2⟧ spins. What is the experimental probability, and if the spinner has ⟦3⟧ equal colours, how does it compare to theoretical?
+2266|Experimental ⟦1⟧; theoretical ⟦2⟧. Close, and it should approach ⟦3⟧ over more spins. <em>Answer: ⟦4⟧ vs ⟦5⟧.</em>
+2267|Counting outcomes that are not equally likely
+2268|Expecting experimental results to match theory exactly in a few trials
+2269|Forgetting the total is ⟦1⟧ for two dice (not ⟦2⟧)
+2270|Giving a probability greater than ⟦1⟧ or less than ⟦2⟧
+2271|What is theoretical probability?
+2272|Favourable outcomes divided by total equally-likely outcomes
+2273|How does experimental probability relate to it?
+2274|It comes from trials and approaches the theoretical value as trials increase
+2275|How does probability help decisions?
+2276|Compare expected value to cost to judge whether a choice is worthwhile
+#4.5 lesson·svg
+2277|red
+2278|blue
+#4.5 lesson
+2279|A game with two dice
+2280|You roll two dice. If the sum is ⟦1⟧ or ⟦2⟧, you win ⟦3⟧ dollars. If the numbers are equal, you win ⟦4⟧ dollars. Otherwise you win nothing. It costs ⟦5⟧ dollars to play. What is the average gain per game?
+2281|Sum ⟦1⟧: ⟦2⟧ results. Sum ⟦3⟧: ⟦4⟧ results. Together ⟦5⟧ of ⟦6⟧
+2282|Equal numbers: ⟦1⟧ of ⟦2⟧. None of them has the sum ⟦3⟧ or ⟦4⟧, so nothing is counted twice
+2283|Average win: ⟦1⟧ dollars
+2284|Average gain: ⟦1⟧ dollars
+2285|In the long run a player loses about ⟦1⟧ cents per game
+2286|a loss of about ⟦1⟧ dollars per game
+2287|Two draws without putting back
+2288|A bag has ⟦1⟧ red and ⟦2⟧ blue marbles. Two are drawn, one after the other, without putting the first back. Find the probability of two different colours
+2289|The first marble is red with probability ⟦1⟧ and blue with ⟦2⟧
+2290|After the first draw only ⟦1⟧ marbles are left, so the second probabilities have the denominator ⟦2⟧
+2291|Red, then blue: ⟦1⟧. Blue, then red: ⟦2⟧
+2292|Add the two paths: ⟦1⟧
+#4.5 practice
+2293|at least one
+2294|A fair coin is flipped ⟦1⟧ times. Find the probability of at least one head
+2295|Use the complement: no heads
+#4.5 practice·math
+2296|no heads
+#4.5 practice
+2297|expected number
+2298|A machine makes a bad part with probability ⟦1⟧. How many bad parts are expected in ⟦2⟧ parts?
+2299|Multiply the probability by the number of parts
+2300|two dice
+2301|Two dice are rolled. Find the probability that the sum is at most ⟦1⟧
+2302|List the results with sums 2, 3 and 4
+2303|Sums ⟦1⟧: ⟦2⟧ results
+#4.5 ws·math
+3796|favourable
+#4.5 ws
+3797|For equally likely outcomes, ⟦1⟧, from ⟦2⟧ to ⟦3⟧. Experimental probability comes from trials and approaches the theoretical value over many trials
+3798|Experimental ⟦1⟧ theoretical over many trials
+3799|Two dice: ⟦1⟧ outcomes
+3800|Theoretical probability
+3801|⟦1⟧, a number from ⟦2⟧ to ⟦3⟧, when outcomes are equally likely
+3802|Experimental probability
+#4.5 ws·math
+3803|successes
+3804|trials
+#4.5 ws
+3805|From trials: ⟦1⟧; it approaches the theoretical value over many trials
+3806|There are ⟦1⟧ equally likely outcomes — count the favourable pairs (six make a sum of ⟦2⟧)
+3807|Probability of rolling an even number
+3808|Probability the sum is ⟦1⟧
+3809|A card
+3810|Probability of drawing a heart from ⟦1⟧ cards
+3811|A coin lands heads ⟦1⟧ times in ⟦2⟧ flips. Compare
+3812|A decision
+3813|A game costs ⟦1⟧; you win ⟦2⟧ with probability ⟦3⟧. Worth playing?
+3814|Rolling a specific number
+3815|Probability of rolling a ⟦1⟧
+3816|A red card
+3817|Probability of drawing a red card
+3818|Complement
+3819|Probability of NOT rolling a ⟦1⟧
+3820|Two dice sum 8
+3821|Probability of drawing a red card from ⟦1⟧ cards
+3822|Probability of rolling an odd number on a die
+3823|Probability of drawing a spade from ⟦1⟧ cards
+3824|A coin lands heads ⟦1⟧ times in ⟦2⟧ flips. Experimental probability?
+3825|Probability of drawing a face card (J, Q, K) from ⟦1⟧ cards
+3826|Two dice: probability the sum is at least ⟦1⟧
+3827|As trials increase, experimental probability approaches what?
+3828|A spinner has ⟦1⟧ equal colours. It lands on red ⟦2⟧ times in ⟦3⟧ spins. Find the experimental probability and compare it to the theoretical value
+3829|⟦1⟧ (sums ⟦2⟧)
+3830|the theoretical probability
+3831|experimental ⟦1⟧; theoretical ⟦2⟧ — close, approaching ⟦3⟧
+3832|Is the warranty worth it?
+3833|A washing machine costs ⟦1⟧ dollars. In the first five years there is a ⟦2⟧ chance of a repair of ⟦3⟧ dollars and a ⟦4⟧ chance that it must be replaced. An extra warranty for five years costs ⟦5⟧ dollars. Compare the average cost with the price of the warranty
+3834|Average repair cost: ⟦1⟧ dollars
+3835|Average replacement cost: ⟦1⟧ dollars
+3836|Total average cost: ⟦1⟧ dollars
+3837|The warranty costs ⟦1⟧ dollars, which is ⟦2⟧ dollars more than the average cost
+3838|On average the warranty is not worth it. But someone who could not pay ⟦1⟧ dollars at once may still choose it, to avoid the risk
+3839|⟦1⟧ of buyers have no problem and get nothing from the warranty
+3840|average cost ⟦1⟧ dollars; the warranty costs ⟦2⟧ dollars more
+#4.5 ws·svg
+3841|average cost
+3842|warranty
+#4.5 ws
+3843|A test that is not perfect
+3844|In a group of ⟦1⟧ people, ⟦2⟧ have an illness. A test finds ⟦3⟧ of the ill people, but also gives a wrong positive result for ⟦4⟧ of the healthy people. How many people test positive? What part of them is really ill?
+3845|Ill: ⟦1⟧. Healthy: ⟦2⟧
+3846|Ill with a positive test: ⟦1⟧
+3847|Healthy with a positive test: ⟦1⟧
+3848|Positive tests: ⟦1⟧
+3849|Really ill: ⟦1⟧, or about ⟦2⟧
+3850|the healthy group is so large that ⟦1⟧ of it is more than all of the ill people
+3851|⟦1⟧ people; about ⟦2⟧ of them are ill
+#4.5 ws·svg
+3852|ill
+3853|healthy
+#4.5 ws·math
+3854|red or blue
+#4.5 ws
+3855|The spinner is spun once. Find ⟦1⟧. Then find the expected number of green results in ⟦2⟧ spins
+3856|⟦1⟧; ⟦2⟧, about ⟦3⟧
+#4.5 ws·svg
+3857|yellow
+3858|green
+#4.5 ws
+3859|Two cards are drawn from ⟦1⟧ without replacement. Find the probability that both are hearts
+3860|A raffle sells ⟦1⟧ tickets at ⟦2⟧ dollars. There is one prize of ⟦3⟧ dollars and there are ten prizes of ⟦4⟧ dollars. Find the average gain per ticket
+3861|A die shows ⟦1⟧ on ⟦2⟧ of ⟦3⟧ rolls. Compare with the theoretical number. Do you think the die is fair?
+3862|expected ⟦1⟧; ⟦2⟧ against ⟦3⟧: suspicious, test with more rolls
+3863|A student says: "A sum of ⟦1⟧ and a sum of ⟦2⟧ are equally likely, because both are sums from ⟦3⟧ to ⟦4⟧." Correct the mistake
+3864|the sums are not equally likely: ⟦1⟧ and ⟦2⟧
+#4.5 asg
+4243|State the range of possible probability values
+4244|State ⟦1⟧ of a certain event and of an impossible event
+#4.5 asg·math
+4245|even
+#4.5 asg
+4246|Find ⟦1⟧ on a fair die
+#4.5 asg·math
+4247|not
+#4.5 asg
+4248|State the rule ⟦1⟧
+#4.5 asg·math
+4249|two red
+#4.5 asg
+4250|A bag has 5 red and 3 blue marbles — find ⟦1⟧ and ⟦2⟧ drawn without replacement
+#4.5 asg·math
+4251|at least one 6
+#4.5 asg
+4252|Find ⟦1⟧ in two rolls of a die
+4253|A game pays \$10 with probability ⟦1⟧ and loses \$5 with probability ⟦2⟧ — find the expected value
+4254|Explain the difference between independent and dependent events with an example
+4255|Explain how expected value guides a decision about whether to play a game
+4256|Explain why drawing without replacement makes two draws dependent
+4257|The tree shows two free throws of a basketball player who scores ⟦1⟧ of the time. Copy it and complete the probabilities. Find the probability of exactly one basket and of at least one basket. The player takes ⟦2⟧ pairs of free throws in a season: how many pairs with no basket do you expect?
+4258|Two free throws
+4259|A game costs ⟦1⟧ dollars. You spin the wheel once and win the amount shown. Find the average win and the average gain per game. Then change one prize so that the game is fair, and explain why a school fair would not use the fair version
+4260|A wheel for a school fair
+#4.5 asg·svg
+4261|out
+4262|10 dollars
+4263|5 dollars
+4264|1 dollar
+4265|nothing
+#4.5 bank
+6720|Two dice are rolled. How many of the ⟦1⟧ results have a sum of at least ⟦2⟧?
+6721|Sums ⟦1⟧: ⟦2⟧
+6722|A bag has ⟦1⟧ green and ⟦2⟧ white marbles. Two are drawn without replacement. What is the probability that both are green, to three decimals?
+6723|The probability of rain is ⟦1⟧ on Saturday and ⟦2⟧ on Sunday, and the days are independent. What is the probability of no rain on both days?
+6724|A game pays ⟦1⟧ dollars with probability ⟦2⟧ and ⟦3⟧ dollars with probability ⟦4⟧. What is the average win, in dollars?
+6725|What is the probability of the path red, then red, as a decimal?
+6726|A coin shows heads ⟦1⟧ times in a row. What is the probability of heads on the next flip?
+6727|The coin has no memory: the flips are independent
+6728|less than ⟦1⟧
+6729|more than ⟦1⟧
+6730|A die is rolled ⟦1⟧ times. How many times is a number greater than ⟦2⟧ expected?
+6731|The probability of at least one ⟦1⟧ in three rolls of a die is what, to three decimals?
+6732|One card is drawn. What is the probability of a heart or a king, as a fraction of ⟦1⟧? Give the numerator
+6733|⟦1⟧ hearts and ⟦2⟧ other kings: ⟦3⟧
+6734|A lottery ticket costs ⟦1⟧ dollars and has an average win of ⟦2⟧ dollars. In ⟦3⟧ tickets the average loss is about
+6735|⟦1⟧ per ticket
+6736|In a class, ⟦1⟧ of ⟦2⟧ students have a job, and ⟦3⟧ of these also play a sport. A student with a job is chosen at random. What is the probability that this student plays a sport, to three decimals?
+6737|If the theoretical probability of heads is ⟦1⟧, then ⟦2⟧ flips must give exactly ⟦3⟧ heads
+6738|The number is usually near ⟦1⟧, but it changes from one experiment to the next
+6739|A spinner has red with probability ⟦1⟧ and blue with ⟦2⟧. The rest is green. How many green results are expected in ⟦3⟧ spins?
+6740|The bars show ⟦1⟧ spins of a wheel. What is the experimental probability of B, as a decimal?
+6741|An insurance company pays ⟦1⟧ dollars with probability ⟦2⟧. What price makes the average gain ⟦3⟧ dollars per policy?
+6742|Which pairs of events are independent?
+6743|Without replacement, the first draw changes the second probability
+6744|heads on a coin, then ⟦1⟧ on a die
+6745|two draws from a bag with replacement
+6746|two draws from a bag without replacement
+6747|rolling ⟦1⟧, then rolling ⟦2⟧ again
+6748|A family has ⟦1⟧ children. Boys and girls are equally likely. What is the probability of exactly two girls, as a decimal?
+6749|Three of the eight orders: ⟦1⟧
+6750|A game costs ⟦1⟧ dollars and pays ⟦2⟧ dollars with probability ⟦3⟧. Which ⟦4⟧ makes it fair?
+6751|Two dice are rolled. Which sum is as likely as a sum of ⟦1⟧?
+6752|Both have ⟦1⟧ results: the table is symmetric around ⟦2⟧
+6753|A student guesses ⟦1⟧ questions with ⟦2⟧ choices each. What is the probability that both are wrong, as a decimal?
+#4.5 bank·math
+6754|drawing a heart
+#4.5 bank
+6755|⟦1⟧ from a deck as a decimal
+#4.5 bank·math
+6756|sum
+#4.5 bank
+6757|⟦1⟧ with two dice:
+6758|Complementary events:
+6759|sum to ⟦1⟧
+6760|are opposites
+#4.5 bank·math
+6761|and
+#4.5 bank
+6762|Independent events ⟦1⟧: ⟦2⟧
+#4.5 bank·math
+6763|impossible event
+6764|not red
+#4.5 bank
+6765|⟦1⟧ from that bag:
+#4.5 bank·math
+6766|face card
+#4.5 bank
+6767|⟦1⟧ from a deck:
+6768|⟦1⟧ from ⟦2⟧R, ⟦3⟧B as a decimal (3 dp)
+6769|On a fair die, ⟦1⟧ because:
+6770|⟦1⟧ evens
+6771|⟦1⟧ outcomes
+6772|only ⟦1⟧ even
+6773|A probability can be greater than ⟦1⟧
+6774|It is between ⟦1⟧ and ⟦2⟧
+6775|⟦1⟧ on a fair coin:
+#4.5 bank·math
+6776|at least one head
+#4.5 bank
+6777|Two coins: ⟦1⟧:
+6778|A bag of ⟦1⟧ red, ⟦2⟧ blue. ⟦3⟧:
+6779|Complementary probabilities sum to ⟦1⟧
+6780|⟦1⟧ with two dice as a decimal (2 dp)
+6781|Probability ⟦1⟧
+6782|total outcomes
+6783|Independent events:
+6784|multiply probabilities
+6785|one doesn't affect the other
+6786|e.g. two coin flips
+6787|always add
+6788|Which are valid probabilities?
+6789|The probability of a certain event is ___
+6790|⟦1⟧ from a deck is ⟦2⟧
+6791|⟦1⟧ on two coins as a decimal
+6792|⟦1⟧ on a fair die:
+6793|For independent events you ___ the probabilities
+#4.5 bank·answer
+6794|multiply
+#4.5 bank·math
+6795|both heads
+#4.5 bank
+6796|For a bag of ⟦1⟧R, ⟦2⟧B:
+#4.5 bank·math
+6797|rolling a
+#4.5 bank
+6798|⟦1⟧ on a die:
+6799|⟦1⟧ on a fair die as a decimal
+6800|⟦1⟧ on a fair coin
+6801|⟦1⟧, ⟦2⟧, independent. ⟦3⟧:
+6802|⟦1⟧ on a fair coin as a decimal
+6803|⟦1⟧ on a die as a decimal (2 dp)
+6804|For independent events, ⟦1⟧
+#4.5 bank·math
+6805|certain event
+#4.5 bank
+6806|⟦1⟧ with two dice is ⟦2⟧
+6807|A probability is always between:
+6808|Odds of ⟦1⟧ in favour correspond to probability:
+#4.5 bank·math
+6809|then
+#4.5 bank
+6810|⟦1⟧ on two rolls:

@@ -1,0 +1,645 @@
+316|🟰 Résoudre des équations exponentielles avec une base commune
+317|<strong>Aperçu.</strong> Si les deux membres d'une équation exponentielle peuvent s'écrire comme des puissances de la <strong>même base</strong>, alors les exposants doivent être égaux. L'équation exponentielle devient ainsi une simple équation linéaire — sans logarithmes
+319|Pour résoudre {1} : récris chaque membre avec une base commune, puis pose {2} et résous. Cherche toujours les petits nombres premiers {3} cachés dans {4}
+320|Une courbe exponentielle ne repasse jamais par la même hauteur, donc des puissances égales d'une même base ont des exposants égaux. Le tableau donne des puissances cachées à connaître
+321|Monte et descends l'échelle et choisis d'autres bases. Cherche des nombres comme {1} qui se trouvent sur plus d'une échelle
+323|Déjà la même base
+328|Récrire les deux membres
+330|<strong>Base 3 :</strong> {1}
+332|Expressions en exposant
+337|Une variable dans les deux membres
+341|Égaler les exposants quand les bases sont <strong>différentes</strong> — récris d'abord avec une base commune
+342|Oublier de distribuer la puissance sur une expression en exposant : {1}, et non {2}
+343|Oublier le signe négatif avec une base inverse : {1}
+344|Ne pas vérifier la solution par substitution
+345|Quand puis-je égaler les exposants?
+346|Seulement quand les deux membres ont la même base
+347|Comment traiter {1}?
+348|Écris-les comme des puissances d'un nombre premier : {1}
+349|Et s'il n'y a pas de base commune?
+350|Utilise les logarithmes (leçon 1.7)
+351|Une équation du second degré cachée
+352|Comme {1}, pose {2}. L'équation devient {3}
+354|Reviens à {1} : {2} donne {3}, et {4} donne {5}
+355|Vérifie {1} : {2}. Vérifie {3} : {4}
+356|{1} ou {2}
+357|Deux filtres à la suite
+358|Le filtre A laisse passer {1} des particules par couche, le filtre B en laisse passer {2} par couche. Un empilement de {3} couches de A et de {4} couches de B laisse passer {5} des particules. Combien y a-t-il de couches en tout?
+359|Multiplie les fractions : {1}
+363|Couches : {1} de A et {2} de B, {3} en tout. Vérifie : {4}
+364|{1} couches : {2} de A et {3} de B
+365|des racines en puissances
+366|Écris la racine comme une puissance de 3
+367|un produit à gauche
+368|Réunis le membre de gauche en une seule puissance de 2
+369|exposant du second degré
+370|Trouve la solution positive de {1}
+371|Égale les exposants, puis factorise
+372|{1}, donc {2} ou {3}
+2459|Si les deux membres peuvent s'écrire comme des puissances de la même base, égale les exposants. Cherche les puissances cachées : {1}
+2460|Récris chaque membre avec une base commune
+2462|Distribue les puissances sur les expressions en exposant
+2463|Obtenir la même base
+2464|Si les deux membres peuvent s'écrire comme des puissances de la \emph{même} base, leurs exposants doivent être égaux — l'équation exponentielle devient une équation linéaire
+2465|Repérer les puissances cachées
+2466|Récris d'abord les nombres comme des puissances : {1}, {2}, {3}. Ensuite, égale les exposants et résous
+2467|Quand cela s'applique
+2468|Cela fonctionne seulement s'il existe une base commune; sinon, il faut des logarithmes, qui viennent ensuite
+2469|Même base
+2473|Variable dans les deux membres
+2478|Deux imprimantes
+2479|La file d'attente de l'imprimante A contient {1} pages après {2} heures. Celle de l'imprimante B contient {3} pages. Quand les files sont-elles égales, et combien de pages contiennent-elles alors?
+2481|Base {1} : {2}
+2482|Bases égales, exposants égaux : {1}, donc {2}
+2483|Pages : {1}
+2484|après {1} heures, avec {2} pages chacune
+2485|Substituer et factoriser
+2486|{1}, donc avec {2} l'équation est {3}
+2487|Vérifie {1} : {2}
+2488|{1} ou {2} : {3} ou {4}
+2489|Lis sur le graphique où {1}, puis résous l'équation pour le confirmer
+2490|{1}, {2} (les deux membres valent {3})
+3801|Explique pourquoi {1} pour tout {2}
+3802|Explique pourquoi la substitution {1} transforme {2} en équation du second degré, et pourquoi {3}
+3803|Deux centres de données archivent des fichiers. Le centre A stocke {1} téraoctets et le centre B stocke {2} téraoctets après {3} mois. (a) Utilise le graphique pour estimer quand ils contiennent la même quantité. (b) Résous l'équation exactement avec une base commune. (c) Combien chacun contient-il alors? (d) Lequel est le plus grand après {4} mois, et par quel facteur?
+3804|Deux centres de données
+3805|Un élève a résolu {1} comme ci-dessous. Trouve l'erreur, corrige-la et vérifie ta solution par substitution
+3806|Une étape est fausse
+4350|Les courbes {1} et {2} se rencontrent en un point. Quelle est sa coordonnée en {3}?
+4351|{1} donne {2}, où les deux valent {3}
+4352|Trouve la plus grande solution de {1}
+4353|Avec {1} : {2}, donc {3} ou {4}
+4354|Quelle équation ne peut pas être résolue avec une base commune?
+4356|Trouve la solution positive de {1}
+4357|{1} donne {2}, donc {3} ou {4}
+4358|Une culture compte {1} cellules après {2} heures. Après combien d'heures y a-t-il {3} cellules? Donne un nombre décimal
+4360|Une puissance de {1} est toujours positive; {2}
+4361|Les cases montrent les étapes d'une solution. Que vaut {1}?
+4362|{1}. Les autres ont toutes l'exposant {2} en base {3}
+4363|Un signal garde {1} de sa force à chaque répéteur. Après combien de répéteurs en reste-t-il {2}?
+4364|Quelle est la bonne première étape pour {1}?
+4365|La puissance doit être isolée avant d'écrire les deux membres en base {1} : {2}
+4366|Écrire {1}
+4367|Prendre la racine carrée
+4368|Diviser par {1} pour obtenir {2}
+4370|{1}. Seul {2} est une puissance de {3}, donc {4} est la seule solution
+4371|Le tableau compare deux puissances. Pour quel {1} sont-elles égales?
+4372|{1} et {2} sont égaux quand {3}, donc {4}
+4373|pareil
+373|Introduction aux logarithmes
+374|🔁 Introduction aux logarithmes
+375|<strong>Aperçu.</strong> Un <strong>logarithme répond à la question « quel exposant? »</strong> C'est la réciproque d'une fonction exponentielle : {1} signifie exactement {2}. Passer facilement d'une forme à l'autre, voilà toute l'habileté
+376|La définition
+377|{1}, pour une base {2} et {3}. Le logarithme de base 10 s'écrit {4}, et le logarithme naturel (de base {5}) s'écrit {6}
+378|Le logarithme annule la puissance : {1} sur {2} devient {3} sur {4}. Les courbes sont symétriques par rapport à {5}
+379|Lire un logarithme
+380|{1} car {2}. {3} car {4}. Et {5} toujours, puisque {6}
+381|Lis le tableau ainsi : « quelle puissance de {1} donne {2}? » Les nombres entre {3} et {4} ont des logarithmes négatifs
+382|Change la base et déplace la courbe. Où est l'asymptote verticale, et quel {1} donne toujours {2}?
+383|même fait
+384|question
+385|Changer de forme
+386|Récris {1} sous forme logarithmique, et {2} sous forme exponentielle
+387|La base reste la base. L'exposant devient la valeur du logarithme
+388|<strong>Exponentielle {1} logarithme :</strong> {2}
+389|<strong>Logarithme {1} exponentielle :</strong> {2}
+390|Calculer des logarithmes
+391|Calcule (a) {1}; (b) {2}; (c) {3}; (d) {4}
+392|Chaque valeur est l'exposant de la colonne du milieu
+393|<strong>(c)</strong> base 10 : {1}
+394|Trouver l'argument
+395|La courbe atteint la hauteur {1} en {2}
+396|<strong>Forme exponentielle :</strong> {1}
+397|Trouver la base
+398|{1} demande l'arête d'un cube de volume {2}
+400|Une valeur fractionnaire
+401|{1} est entre {2} et {3}, donc le logarithme est entre {4} et {5}
+402|<strong>Pose l'équation :</strong> {1}
+403|Récris {1} sous forme logarithmique
+404|Prendre le logarithme d'un nombre négatif ou de zéro — l'argument doit être positif
+405|Confondre {1} et {2}; un logarithme est un <strong>exposant</strong>
+406|Oublier que {1} signifie base {2} et que {3} signifie base {4}
+407|Se tromper de base en changeant de forme
+408|Qu'est-ce qu'un logarithme?
+409|L'exposant : {1} signifie {2}
+410|Pourquoi faut-il {1}?
+411|Une base positive élevée à n'importe quelle puissance est positive, donc seuls les arguments positifs ont un logarithme
+412|Que sont {1} et {2}?
+413|{1} est de base {2}; {3} est de base {4}
+414|Des tremblements de terre sur une échelle logarithmique
+415|La magnitude d'un tremblement de terre est {1}, où {2} est la secousse comparée à celle d'un minuscule séisme de référence. Un séisme en Ontario a {3} et un autre en Colombie-Britannique a {4}. Trouve {5} pour chacun et compare les secousses
+416|La forme exponentielle de {1} est {2}
+417|Ontario : {1}
+418|Colombie-Britannique : {1}
+419|Compare en divisant : {1}
+420|Les magnitudes ne diffèrent que de {1}, mais la secousse est environ {2} fois plus forte
+421|{1} et environ {2}; environ {3} fois plus forte
+422|Un logarithme dans un logarithme
+423|Résous {1} et vérifie la solution
+424|Enlève le logarithme extérieur : {1}
+425|Enlève le logarithme intérieur : {1}
+426|Donc {1}
+427|Vérifie à partir de l'intérieur : {1} et {2}
+428|argument fractionnaire
+429|Écris 4 et 32 comme des puissances de 2
+432|Écris-le sous forme exponentielle
+433|entre quels entiers
+434|Entre quels nombres entiers consécutifs se trouve {1}?
+436|Fais la liste des puissances de 3
+437|{1} est entre les deux, donc le logarithme est entre {2} et {3}
+2491|Un logarithme est un exposant : {1} signifie {2} (avec {3}). {4} est de base {5}; {6} est de base {7}
+2492|Calcule en demandant « quel exposant? »
+2493|Un logarithme est un exposant
+2494|{1} répond à la question : \emph{à quelle puissance faut-il élever {2} pour obtenir {3}?} Donc {4} car {5}
+2495|Les énoncés {1} et {2} disent la même chose; passer facilement de l'un à l'autre est l'habileté essentielle
+2496|Logarithmes décimaux et naturels
+2497|{1} signifie base {2} et {3} signifie base {4} — les deux logarithmes que la calculatrice donne directement
+2498|Changer de forme
+2499|Récris {1} sous forme logarithmique; {2} sous forme exponentielle
+2500|Plusieurs calculs
+2501|Trouver l'argument
+2502|Trouver la base
+2503|Valeur fractionnaire
+2504|Base 10
+2505|Logarithme négatif
+2506|Encore trouver la base
+2507|en puissance
+2509|Une valeur avec racine
+2510|L'intensité sonore en décibels
+2511|Le niveau d'un son est de {1} décibels, où {2} compare son intensité à celle du son le plus faible qu'on puisse entendre. Trouve {3} pour un atelier où {4}, et trouve {5} pour une scie à {6} dB. Combien de fois la scie est-elle plus intense?
+2512|Atelier : {1}, donc {2} dB
+2513|Scie : {1}, donc {2}
+2514|Compare : {1}
+2515|{1} dB; {2}, environ {3} fois plus intense
+2516|atelier
+2517|scie
+2518|Où la fonction est-elle définie?
+2519|Pour {1}, trouve les valeurs permises de {2}, l'abscisse à l'origine et le {4} qui donne {5}
+2520|L'argument doit être positif : {1}, donc {2}
+2521|Abscisse à l'origine : {2}, donc {3}
+2522|Pour {1} : {2}, donc {3}
+2523|{1}; abscisse à l'origine {3}; {4}
+2525|Le pH d'un liquide est {1}. Trouve le pH pour {2} (vinaigre) et pour {3} (eau de mer). Combien de fois {4} est-il plus grand pour le vinaigre?
+2526|{1} et {2}; {3} fois
+2527|Place {1}, {2}, {3} et {4} en ordre croissant sans calculatrice
+2528|Le graphique montre {1}. Trouve {2} et la valeur de {3} en {4}
+3808|Récris {1} sous forme logarithmique
+3809|Explique ce que signifie {1}
+3810|Explique pourquoi {1} n'est pas défini pour {2}
+3811|Explique pourquoi {1} pour toute base valide
+3812|Explique en quoi un logarithme est la réciproque d'une fonction exponentielle
+3813|Remplis la table de valeurs de {1} et utilise-la pour écrire une table de {2}. Trace les deux courbes sur un même quadrillage. Donne le domaine, l'image et l'asymptote de chacune, et explique le lien entre les deux graphiques
+3814|Pars des puissances
+3815|Éclat des étoiles : une différence de {1} magnitude correspond à un facteur de {2} en éclat. (a) Écris l'équation exponentielle {3} sous forme logarithmique et isole {4}. (b) Une étoile est {5} fois plus brillante qu'une autre. Quelle est la différence de magnitude? (c) Quel facteur correspond à une différence de {6} magnitudes?
+3816|Magnitude et éclat
+4384|Calcule {1}. Donne un nombre décimal
+4385|Trouve la base dans {1}
+4386|La courbe est {1}. Que vaut {2}?
+4387|Quelles valeurs de {1} sont permises dans {2}?
+4388|L'argument doit être positif : {1} donne {2}
+4389|La puissance et le logarithme de même base s'annulent
+4390|Le point {1} est sur le graphique de {2}
+4391|Un son a l'intensité {1} sur l'échelle {2}. Quel est son niveau en décibels?
+4392|Le tableau montre {1}. Quelle est la valeur manquante? Donne un nombre décimal
+4393|{1}, donc la valeur est {2}
+4394|Quelles expressions ne sont pas définies?
+4395|L'argument doit être positif et la base ne peut pas être {1}. {2} est permis
+4396|Deux liquides ont un pH de {1} et un pH de {2}, où le pH est {3}. Combien de fois {4} est-il plus grand pour le premier liquide?
+4397|liquide
+4400|Lequel est le plus grand?
+4401|Plus la base est petite, plus l'exposant nécessaire pour atteindre {1} est grand
+4402|Les deux courbes sont réciproques. Le point {1} est sur {2}. Quelle est la coordonnée en {3} de son point correspondant sur {4}?
+4403|Les coordonnées s'échangent : {1} devient {2}
+4404|Trouve la solution positive de {1}
+4405|L'asymptote est {1} et la courbe coupe l'axe des {2} en {3}, où l'argument vaut {4}
+4406|La magnitude est {1}. Après un séisme de magnitude {2}, un autre produit une secousse {3} fois plus forte. Quelle est la deuxième magnitude?
+4407|Une secousse dix fois plus forte ajoute {1} à la magnitude
+4408|Lesquels sont égaux à un nombre négatif?
+4409|{1} signifie {2}
+4410|Calcule {1} (nombre décimal)
+4411|{1} ___ (nombre décimal)
+4412|Calcule {1} (base 10)
+4413|Récris {1} : {2} ___
+4414|{1} (base 10)
+4415|{1} sous forme logarithmique est :
+4417|Lesquels convertissent {1} correctement?
+4418|{1} pour toute base valide
+438|Les lois des logarithmes
+439|changer de base
+442|📜 Les lois des logarithmes
+443|<strong>Aperçu.</strong> Comme les logarithmes sont des exposants, les lois des exposants deviennent les <strong>lois des logarithmes</strong> : les produits deviennent des sommes, les quotients des différences et les puissances des facteurs. Elles te permettent de développer, de réduire et de calculer des expressions logarithmiques — et la formule de changement de base permet à ta calculatrice de traiter n'importe quelle base
+444|Les trois lois
+445|<strong>Produit :</strong> {1}
+446|<strong>Quotient :</strong> {1}
+447|<strong>Puissance :</strong> {1}
+448|Multiplier les nombres additionne leurs logarithmes : {1}
+449|Changement de base
+450|{1}. Utilise cette formule pour calculer {2} ou toute base que ta calculatrice n'a pas
+451|La nouvelle base peut être {1} ou {2}, pourvu que le numérateur et le dénominateur utilisent la même
+452|Choisis une loi et deux nombres. Les deux membres sont toujours égaux. Essaie ensuite toi-même la fausse règle {1} avec une calculatrice
+453|produit, puissance
+454|produit, quotient
+455|Développer
+456|Développe {1} en logarithmes séparés
+457|Le quotient d'abord, puis le produit, puis la puissance
+458|<strong>Produit, puis puissance :</strong> {1}
+459|Réduire
+460|Écris {1} sous la forme d'un seul logarithme
+461|Pour réduire, on applique les lois à l'envers
+462|<strong>Loi de la puissance :</strong> {1}
+463|<strong>Produit et quotient :</strong> {1}
+464|Calculer avec la loi du produit
+465|Les deux longueurs font ensemble exactement {1}
+466|<strong>Combine :</strong> {1}
+468|Un raccourci avec la loi de la puissance
+469|Quatre copies de {1}
+470|Changement de base
+471|Calcule {1} à trois décimales
+472|{1} et {2}, donc {3} doit être entre {4} et {5}
+473|<strong>Change de base :</strong> {1}
+475|Réduis {1}
+476|Écrire {1}. La loi du produit s'applique à {2}, pas à une somme
+477|Appliquer la loi de la puissance à un coefficient : {1}, et non {2}
+478|Oublier le dénominateur dans le changement de base : {1}
+479|Décomposer {1} en {2} — c'est {3}
+480|Que devient un produit?
+481|Que devient une puissance?
+482|L'exposant passe devant : {1}
+483|Comment calculer avec une base inhabituelle?
+484|Changement de base : {1}
+485|gauche
+486|1 scie
+487|2 scies
+488|10 scies
+489|décibels
+490|Une équation avec deux logarithmes
+491|Résous {1}. Rejette toute valeur qui n'est pas permise
+492|Loi du produit : {1}
+493|Forme exponentielle : {1}
+494|Mets l'équation sous forme standard : {1}
+495|{1} rend {2} non défini, donc rejette cette valeur. Vérifie {3} : {4}
+496|Deux machines à la fois
+497|Une scie produit {1} dB, où {2}. Utilise les lois des logarithmes pour trouver le niveau de deux scies identiques en marche ensemble, puis de dix
+498|Une scie : {1}
+499|Deux scies doublent l'intensité : {1}
+500|Loi du produit : {1} dB
+501|Dix scies : {1} dB
+502|Doubler le son n'ajoute qu'environ {1} dB. Le niveau en décibels ne double pas
+503|environ {1} dB pour deux scies, {2} dB pour dix
+504|utiliser des valeurs données
+506|Écris 50 avec les facteurs 2 et 5
+507|coefficients fractionnaires
+508|Fais passer chaque coefficient à l'intérieur sous forme de puissance
+509|Utilise la loi du quotient, puis la forme exponentielle
+510|Les deux arguments sont positifs en {1}
+2529|Les produits deviennent des sommes, les quotients des différences et les puissances des facteurs : {1}, {2}, {3}. Change de base avec {4}
+2530|Lois du produit, du quotient et de la puissance
+2531|Développe ou réduis des expressions
+2532|Changement de base pour toute calculatrice
+2533|Produits, quotients, puissances
+2534|Les logarithmes transforment la multiplication en addition : {1}, {2} et {3}
+2535|Développer et réduire
+2536|Lis les lois de gauche à droite pour \emph{développer} un logarithme en plusieurs, ou de droite à gauche pour en \emph{réduire} plusieurs en un seul
+2537|Tout logarithme se calcule avec une calculatrice grâce à {1}
+2538|Écris {1} sous la forme d'un seul logarithme
+2539|Calculer une somme
+2540|Loi de la puissance
+2541|Calcule {1} à 3 décimales
+2542|Calculer une différence
+2543|Développer une racine
+2544|racine = puissance
+2545|loi de puissance
+2546|Réduire avec un coefficient
+2547|Changement de base 2
+2548|Quelle solution est permise?
+2549|Développe et regroupe : {1}
+2550|En {1}, les deux arguments sont négatifs, donc rejette cette valeur. Vérifie {2} : {3}
+2551|Développer, puis calculer
+2552|Si {1}, {2} et {3}, calcule {4}
+2553|Développe complètement : {1}
+2554|Remplace toutes les valeurs : {1}
+2555|Calcule chaque produit : {1}
+2557|Vérifie le signe du troisième terme : {1} est au dénominateur, et {2} est négatif, donc il s'additionne
+2560|Développe {1} complètement
+2561|Écris {1} sous la forme d'un seul logarithme
+2562|{1}; {2} ({3} est rejeté)
+2563|Utilise le changement de base pour calculer {1} exactement
+2564|Un élève écrit {1}. Utilise le tableau pour montrer l'erreur et donne la bonne valeur à {2} décimales
+2565|la loi du quotient s'applique à {1}; le quotient est {2}
+3817|Énonce la formule de changement de base
+3818|Si {1} et {2}, exprime {3} en fonction de {4} et de {5}
+3819|Explique pourquoi {1}
+3821|Les niveaux sonores suivent {1}. Le tableau donne le niveau d'une machine de chaque type. (a) Montre à l'aide d'une loi des logarithmes que doubler {2} ajoute environ {3} dB. (b) Trouve le niveau de {4} meuleuses et de {5} meuleuses. (c) Combien de meuleuses donnent {6} dB?
+3822|Niveau sonore d'une machine
+3823|Le diagramme montre les étapes de la résolution de {1}. Nomme la loi ou l'idée utilisée à chaque flèche, termine la dernière case et explique pourquoi une des deux valeurs doit être rejetée
+3824|Nomme chaque étape
+3825|machine
+3826|ventilateur
+3827|meuleuse
+3828|presse
+4419|La racine est la puissance {1} et le dénominateur est soustrait
+4420|{1} donne {2}. Seul {3} est permis
+4421|Le produit est {1}
+4422|Pour tous {1} positifs, {2}
+4423|{1}. Un coefficient devant vient d'une puissance, {2}
+4424|Une pompe produit {1} dB, avec {2}. Quel est le niveau de {3} pompes semblables ensemble, en dB?
+4425|La bande montre {1} partagé en deux parties. Quelle est la longueur de la première partie?
+4426|{1}, donc les parties sont {2} et {3}
+4427|{1}, et additionner des logarithmes multiplie les nombres
+4428|{1}. Les autres donnent l'argument {2}
+4429|{1} donne {2} et {3}, et {4} n'est pas permis
+4430|Le graphique montre le membre de gauche de {1} et la droite {2}. Quelle est la solution?
+4431|{1} donne {2}, et seul {3} est permis
+4432|Utilise {1} et {2}. Que vaut {3}?
+4433|Le tableau montre des niveaux sonores. Combien de décibels ajoute-t-on en multipliant l'intensité par {1}? Arrondis au nombre entier le plus proche
+4434|{1}, et {2} dans le tableau
+4435|intensité
+4436|dB
+4437|Il n'existe pas de règle pour une somme à l'intérieur
+4438|Lesquelles développent {1} correctement?
+4440|{1} est :
+4441|la formule de changement de base
+4442|la loi du produit
+4443|la loi de la puissance
+4444|la loi du quotient
+4445|Lesquelles sont de vraies lois des logarithmes?
+4446|Calcule {1} (3 décimales)
+4447|{1} (un produit)
+4448|ab
+4449|Lesquelles développent {1}?
+4450|la bonne loi du produit
+511|Résoudre des équations exponentielles avec des logarithmes
+512|logarithmes
+513|<strong>Aperçu.</strong> Quand les deux membres ne peuvent pas s'écrire avec une base commune, prends le <strong>logarithme des deux membres</strong>. La loi de la puissance fait alors descendre la variable de l'exposant, et il reste une équation linéaire à résoudre
+514|Pour résoudre {1} : isole la puissance, prends {2} (ou {3}) des deux membres, applique {4}, puis divise. Donc {5}
+515|{1} n'est pas une puissance de {2}, donc il n'y a pas de base commune. Prendre les logarithmes fait descendre l'exposant
+516|Choisis une base et une cible. Estime d'abord la solution d'après le graphique, puis compare-la à {1}
+518|Résolution de base
+519|Résous {1} à trois décimales
+520|{1} et {2}, donc {3} est entre {4} et {5}
+521|<strong>Prends les logarithmes :</strong> {1}
+523|Exposant avec déplacement
+524|La courbe {1} atteint {2} avant {3}
+525|<strong>Isole :</strong> {1}
+526|Isoler d'abord la puissance
+527|Isole la puissance avant de prendre les logarithmes
+528|Base 10 et base {1}
+529|Le logarithme naturel annule la puissance de {1}
+530|<strong>Prends {1} :</strong> {2}
+531|Une équation appliquée
+532|Un placement croît selon {1}. Quand atteint-il {2}?
+533|Le solde double un peu après {1} ans
+535|Une colonie {1} atteint {2}. Trouve {3}
+536|Prendre les logarithmes avant d'isoler la puissance — élimine d'abord les coefficients
+537|Écrire {1}. Une division de logarithmes n'est <strong>pas</strong> la loi du quotient
+538|Oublier d'annuler un déplacement après avoir trouvé l'expression en exposant
+539|Arrondir trop tôt — garde les décimales jusqu'à la dernière étape
+540|Pourquoi prendre les logarithmes?
+541|La loi de la puissance fait descendre la variable de l'exposant
+542|Base 10 ou base {1}?
+543|Les deux fonctionnent; utilise {1} quand la base est {2}
+544|Est-ce que {1} est la loi du quotient?
+545|Non — c'est le résultat d'une division, et non {1}
+546|L'inconnue dans les deux exposants
+547|Résous {1} à {2} décimales
+548|Prends le logarithme des deux membres : {1}
+550|Regroupe les termes en {1} : {2}
+552|{1} et {2}, égaux à l'arrondi près
+553|Quand deux plans d'épargne se rejoignent-ils?
+554|Le plan A commence à {1} dollars et augmente de {2} par an. Le plan B commence à {3} dollars et augmente de {4} par an. Après combien d'années sont-ils égaux?
+555|Pose l'égalité des modèles : {1}
+556|Regroupe les puissances : {1}
+557|Prends les logarithmes : {1}
+559|isoler en deux temps
+560|Additionne 15, puis divise par 6
+561|exponentielle naturelle
+562|Isole la puissance et prends ln
+563|second degré déguisé
+564|Pose u = 2 à la puissance x
+565|Seul {1} est possible, donc {2}
+2566|Quand aucune base commune ne convient, prends {1} des deux membres et utilise {2} : donc {3}. Isole d'abord la puissance
+2567|Prends {1} (ou {2}) des deux membres
+2568|Fais descendre l'exposant avec la loi de la puissance
+2569|Isole les coefficients avant de prendre les logarithmes
+2570|Quand les bases ne concordent pas
+2571|Sans base commune, prends le logarithme des deux membres; la loi de la puissance fait alors descendre l'exposant, qui devient un facteur
+2572|L'étape clé
+2573|De {1}, tu obtiens {2}, donc {3}. Isole la puissance avant de prendre les logarithmes
+2574|Équations appliquées
+2575|Les équations d'intérêt et de croissance comme {1} se résolvent de cette façon une fois que le terme exponentiel est isolé
+2576|Résous {1} (3 décimales)
+2578|Base {1}
+2579|Application
+2581|Deux déplacements
+2582|Logarithme naturel
+2583|Croissance jusqu'à une cible
+2584|Des bases différentes dans les deux membres
+2585|Résous {1} à {2} décimales et vérifie
+2586|Calcule : {1}
+2587|Une pièce moulée qui refroidit
+2588|Une pièce moulée refroidit selon {1} degrés Celsius après {2} minutes. Quand peut-on la manipuler, à {3}C?
+2590|Isole la puissance : {1}
+2591|Prends les logarithmes naturels : {1}
+2592|Divise : {1} minutes
+2593|après environ {1} minutes
+2594|Résous {1} à {2} décimale
+2595|Explique pourquoi {1} n'a pas de solution. Utilise le graphique
+2596|{1} est impossible; la courbe reste au-dessus de son asymptote {2}
+2597|Un photocopieur réduit une feuille à {1} chaque fois. Après combien de réductions a-t-elle moins de la moitié de sa taille?
+3829|Explique comment faire descendre un exposant à l'aide des logarithmes
+3830|Explique pourquoi {1} ne peut pas être résolue avec une base commune
+3831|Explique comment le logarithme des deux membres rend linéaire une équation exponentielle
+3832|Explique pourquoi {1} n'a qu'une seule solution réelle
+3833|Deux parcs solaires ouvrent la même année. Le parc A produit {1} MWh et augmente de {2} par an. Le parc B produit {3} MWh et augmente de {4} par an. (a) Écris les deux modèles. (b) Estime d'après le graphique quand ils sont égaux. (c) Trouve ce moment par l'algèbre, à une décimale. (d) Combien chacun produit-il alors?
+3834|Deux parcs solaires
+3835|Un élève résout {1} comme ci-dessous. Trouve l'erreur, corrige-la et vérifie ta réponse par substitution
+3836|Trouve l'étape fausse
+3837|MWh
+4451|Résous {1} à deux décimales
+4452|Quelle est la solution exacte de {1}?
+4453|{1}, puis divise par {2}
+4454|La courbe et la droite se rencontrent au point marqué. Trouve {1} à deux décimales
+4455|Trouve la solution positive de {1}, à deux décimales
+4456|{1} ou {2}. La deuxième donne {3}
+4457|Une somme augmente de {1} chaque année. Après combien d'années entières a-t-elle plus que triplé pour la première fois?
+4458|{1}, donc {2} années entières
+4459|Résous {1} à une décimale
+4460|L'équation {1} n'a pas de solution réelle
+4461|Une puissance de base {1} est toujours positive
+4462|Lesquelles sont de bonnes façons d'écrire la solution de {1}?
+4463|Le quotient de deux logarithmes n'est pas le logarithme d'un quotient
+4464|Une tige de métal refroidit selon {1}. Après combien de minutes est-elle à {2}C? Arrondis à une décimale
+4465|Quelle première étape est la meilleure pour {1}?
+4466|La puissance doit être isolée avant d'utiliser la loi de la puissance
+4467|Diviser les deux membres par {1}
+4468|Soustraire {1}
+4469|Prendre {1} de {2}
+4470|Entre quels nombres entiers se trouve la solution de {1}? Donne le plus petit
+4471|Deux populations sont {1} et {2}. Après combien d'années sont-elles égales? Arrondis à une décimale
+4472|Si {1}, que vaut {2}, à deux décimales?
+4473|Le tableau encadre la solution de {1}. Entre quels dixièmes se trouve-t-elle? Donne le plus petit
+4474|Combien de temps faut-il pour qu'une valeur tombe à {1} si elle perd {2} par an? Arrondis à une décimale
+4475|Lesquelles sont des solutions exactes? {1}
+4476|Résous {1} (3 décimales)
+4477|Pour résoudre {1}, prends :
+4478|{1} des deux membres
+4480|la dérivée
+4481|{1} a {2}
+4482|Lesquelles sont exactes pour {1}?
+4483|On peut résoudre {1} avec une base commune
+4484|{1} n'est pas une puissance de {2}; utilise les logarithmes
+4485|Lesquelles sont de bonnes premières étapes pour {1}?
+4486|prendre {1} des deux membres
+4487|diviser par 5
+4489|{1} demande d'isoler d'abord {2}
+4490|Lesquels sont égaux à {1} pour {2}?
+566|Croissance, décroissance et intérêt composé
+569|💹 Croissance, décroissance et intérêt composé
+570|<strong>Aperçu.</strong> Les fonctions exponentielles décrivent tout ce qui change d'un <em>pourcentage</em> fixe par période — les populations, les échantillons radioactifs et l'argent. Construis un modèle {1}, trouve le temps de doublement et la demi-vie, et calcule l'intérêt composé
+571|Modèles de croissance et de décroissance
+572|{1}, où {2} est la quantité initiale et {3} est le facteur par période : {4} pour une croissance au taux {5}, et {6} pour une décroissance. La <strong>demi-vie</strong> utilise {7}; le <strong>doublement</strong> utilise {8}
+573|Une demi-vie de {1} heures : des pas égaux de {2} heures divisent toujours la quantité par deux, peu importe où tu commences
+575|{1}, où {2} est le capital, {3} le taux d'intérêt par période de composition et {4} le nombre de périodes
+576|Intérêt composé à {1} : chaque année, l'intérêt est calculé sur le nouveau montant, plus grand
+577|Passe de la croissance à la décroissance, au doublement et à la demi-vie. Lis l'équation sous chaque graphique
+578|Change le taux et le temps. Quel est l'écart entre l'intérêt simple et l'intérêt composé?
+583|Une ville de {1} habitants croît de {2} par an : {3}. Trouve la population après {4} ans
+584|Au début, une croissance lente semble presque droite
+589|Un échantillon de {1} mg a une demi-vie de {2} heures. Écris le modèle et trouve la quantité après {3} heures
+590|Il y a trois demi-vies dans {1} heures
+592|il reste {1} mg
+594|On place {1} à {2} par an, composé annuellement, pendant {3} ans. Trouve le montant
+595|Le solde après chaque année, multiplié par {1} chaque fois
+597|Une somme croît de {1} par an. Combien de temps faut-il pour la doubler?
+598|Le facteur de croissance atteint {1} juste avant l'année {2}
+599|Décroissance jusqu'à une cible
+600|Une substance diminue de {1} par an : {2}. Quand en reste-t-il {3}?
+601|Il en reste la moitié après environ {1} ans
+603|Un échantillon de {1} mg, demi-vie de {2} h — quelle quantité après {3} h?
+604|{1}. <em>Réponse : {2} mg.</em>
+606|De l'argent à {1}/an — combien de temps pour doubler?
+607|{1}. <em>Réponse : {2} ans.</em>
+608|Une voiture de {1} se déprécie de {2}/an. Quand vaut-elle {3}?
+610|Confondre le nombre de périodes et le nombre d'années quand la composition n'est pas annuelle
+611|Pour la demi-vie, oublier que l'exposant est {1}, et non {2}
+612|Lire une <em>baisse</em> de {1} comme {2} au lieu de {3}
+613|Facteur de croissance ou de décroissance?
+614|{1} : croissance; {2} : décroissance
+615|Comment trouver le temps de doublement ou la demi-vie?
+616|Pose le modèle égal à {1} ou à {2} et résous avec des logarithmes
+617|Qu'est-ce que l'intérêt composé?
+618|{1}, avec {2} par période et {3} périodes
+619|intérêt ajouté
+621|par an
+624|Dater un vieux canot
+625|Le carbone 14 a une demi-vie de {1} ans. Un morceau de canot contient {2} du carbone 14 du bois vivant. Quel âge a-t-il? Si la mesure du laboratoire peut être fausse de {3} point de pourcentage, quels âges sont possibles?
+627|Donc {1} ans
+628|Avec {1} : {2}. Avec {3} : {4}
+629|Une petite erreur de mesure change l'âge de plus de {1} ans
+630|environ {1} ans, entre environ {2} et {3}
+631|Combien de fois ajoute-t-on l'intérêt?
+632|On place {1} dollars pendant {2} ans à {3} par an. Compare les montants finaux quand l'intérêt est ajouté une fois par an, {4} fois par an et {5} fois par an
+633|Utilise {1}, où {2} est le taux par période et {3} le nombre de périodes
+634|Une fois par an : {1}, {2} : {3}
+635|Chaque trimestre : {1}, {2} : {3}
+636|Chaque mois : {1}, {2} : {3}
+637|Ajouter l'intérêt plus souvent aide, mais chaque changement apporte moins que le précédent : environ {1} dollars, puis environ {2}
+638|{1}, {2} et {3} dollars
+639|trouver le taux
+640|La population d'une ville est passée de {1} à {2} personnes en {3} ans. Quel a été le taux de croissance moyen par an, en pourcentage, à {4} décimales?
+641|Prends la racine 8e du facteur de croissance
+642|Le taux est d'environ {1}
+643|trouver la demi-vie
+644|Un échantillon de {1} mg tombe à {2} mg en {3} heures. Quelle est sa demi-vie, en heures, à {4} décimales?
+645|Trouve d'abord l'exposant 10/h
+647|Combien de dollars faut-il placer maintenant à {1} par an, composé annuellement, pour avoir {2} dollars dans {3} ans? Arrondis au dollar le plus proche
+648|Isole P dans la formule de l'intérêt composé
+2602|Changement en pourcentage avec le temps
+2603|Un changement répété en pourcentage suit {1} : utilise {2} pour une croissance et {3} pour une décroissance
+2605|Un modèle de demi-vie utilise {1} et un modèle de doublement utilise {2} — chacun suit le changement sur un intervalle fixe
+2606|Un placement à intérêt composé croît selon {1}; pour trouver le nombre de périodes {2}, il faut des logarithmes
+2607|{1}; trouve {2} après 10 ans
+2608|{1} mg, demi-vie de {2} h. Écris le modèle; trouve la quantité après {3} h
+2609|\$2000 à {1}/an, composé annuellement, {2} ans
+2610|À {1}/an, combien de temps pour doubler?
+2614|{1}; trouve la valeur après {2} ans
+2618|Une voiture de \$30\,000 se déprécie de {1}/an. Quand vaut-elle \$15\,000?
+2620|\$1500 à {1}/an, {2} ans
+2621|\$1000 à {1}/an, composé annuellement pendant {2} ans — trouve le montant
+2623|{1} — quand en reste-t-il {2}?
+2625|Une voiture de \$20\,000 se déprécie de {1}/an — valeur après {2} ans?
+2626|Une colonie {1} — quelle taille après {2} h?
+2627|De l'argent à {1}/an — combien de temps pour atteindre {2}?
+2630|Une substance diminue de {1}/an. Quand en reste-t-il {2}?
+2633|De la caféine toute la journée
+2634|Une tasse de café contient {1} mg de caféine, dont la demi-vie dans le corps est de {2} heures. Tu bois une tasse à 8:00 et une autre à 13:00. Combien de caféine y a-t-il dans ton corps à 18:00, et quand la quantité tombe-t-elle à {3} mg?
+2635|Juste avant 13:00, une demi-vie s'est écoulée : {1} mg. La deuxième tasse porte la quantité à {2} mg
+2636|À 18:00, une autre demi-vie plus tard : {1} mg
+2637|À partir de 13:00, le modèle est {1}. Pose {2} : {3}
+2638|Prends les logarithmes : {1}, donc {2} h
+2639|C'est environ 01:55 la nuit suivante. Vérifie : {1}
+2640|{1} mg à 18:00; {2} mg environ {3} h après 13:00
+2641|heures après 8:00
+2642|Quelle offre est la meilleure?
+2643|La banque A verse {1} par an, composé mensuellement. La banque B verse {2} par an, composé annuellement. Compare la croissance de {3} dollar en un an, et trouve combien de temps il faut pour que {4} dollars deviennent {5} dans le meilleur compte
+2644|A : {1}, donc le facteur annuel est {2}
+2645|B : le facteur annuel est {1}. La banque A est un peu meilleure
+2646|Dans A : {1}, donc {2}
+2647|Prends les logarithmes : {1} mois
+2648|Donc {1} mois, soit {2} ans. Vérifie : {3}
+2649|La banque A; {1} mois
+2650|banque
+2651|facteur en 1 an
+2652|Une dose de {1} mg tombe à {2} mg en {3} heures. Trouve la demi-vie à une décimale
+2653|Une machine achetée {1} dollars vaut {2} dollars après {3} ans. Trouve le taux annuel de dépréciation à une décimale
+2654|Combien faut-il placer maintenant à {1}, composé mensuellement, pour avoir {2} dollars dans {3} ans?
+2656|Le graphique montre une décroissance. Trouve la demi-vie et écris le modèle, puis trouve la quantité en {1}
+2657|Des bactéries doublent toutes les {1} minutes. Combien de temps leur faut-il pour atteindre {2} fois le nombre initial?
+3844|À {1}/an, combien de temps faut-il pour qu'un placement double?
+3845|Une substance diminue de {1}/an — quand en reste-t-il {2}?
+3848|Explique comment résoudre un problème de temps de doublement à l'aide des logarithmes
+3849|Un hôpital utilise un traceur dont la demi-vie est de {1} minutes. On prépare une dose de {2} unités à 9:00. (a) Écris le modèle. (b) Utilise le graphique pour estimer, puis calcule, la quantité à 12:00. (c) L'examen demande au moins {3} unités. À quelle heure peut-il commencer au plus tard?
+3850|Un traceur médical
+3851|Le tableau compare l'intérêt simple et l'intérêt composé sur {1} dollars à {2} par an. Remplis-le, écris les deux formules, trouve combien de temps il faut dans chaque cas pour doubler l'argent et explique pourquoi l'écart continue de grandir
+3852|Deux sortes d'intérêt
+3853|minutes après 9:00
+4491|Un échantillon tombe de {1} mg à {2} mg en {3} heures. Quelle est sa demi-vie, en heures?
+4492|{1} représente {2} demi-vies, et {3}
+4493|Le graphique montre une décroissance. Quelle est la demi-vie, en jours?
+4494|La quantité passe de {1} à {2} en {3} jours
+4496|On place {1} dollars à {2} par an, composé mensuellement, pendant {3} ans. Quel est le montant, au cent près?
+4497|Une population est passée de {1} à {2} en {3} ans à un taux constant. Quel était le taux annuel, en pourcentage?
+4498|Quel modèle décrit une quantité qui triple tous les {1} jours?
+4499|L'exposant compte combien de blocs de {1} jours se sont écoulés
+4500|En combien d'années une somme double-t-elle à {1} par an, composé annuellement? Arrondis à une décimale
+4501|Un ordinateur de {1} dollars perd {2} de sa valeur chaque année. Combien vaut-il après {3} ans, en dollars?
+4502|Combien de dollars faut-il placer maintenant à {1} par an, composé annuellement, pour avoir {2} dans {3} ans? Arrondis au dollar le plus proche
+4503|Une augmentation de {1} suivie d'une diminution de {2} ramène une valeur à son point de départ
+4504|{1}, une perte de {2}
+4505|Des bactéries doublent toutes les {1} minutes. Il y en a {2} après {3} heures. Combien y en avait-il au départ?
+4506|{1} heures font {2} doublements : {3}
+4507|Lis le tableau. De quel pourcentage la quantité diminue-t-elle chaque année?
+4508|{1} et {2}, une diminution de {3}
+4509|On place {1} dollars à {2} par an, composé trimestriellement, pendant {3} ans. Quelle expression donne le montant?
+4510|{1} par trimestre et {2} trimestres
+4511|Un lac perd {1} d'un polluant chaque mois. Après combien de mois entiers en reste-t-il moins de {2}?
+4512|{1}, donc après {2} mois
+4513|Un médicament a une demi-vie de {1} heures. Quel pourcentage en reste-t-il après {2} heures? Arrondis à une décimale
+4514|{1}, environ {2}
+4515|Quelles quantités valent plus après {1} ans qu'après {2} ans?
+4516|Une base supérieure à {1} donne une croissance, même lente
+4517|Une ville de {1} habitants croît de {2} par an. En combien d'années atteint-elle {3} habitants? Arrondis à une décimale
+4518|Les bandes montrent un solde à la fin de chaque année. Combien de dollars d'intérêt sont gagnés pendant l'année {1}?
+4519|Le facteur est {1} : l'année {2} se termine à {3}, et {4}
+4520|L'échantillon A a une demi-vie de {1} h, l'échantillon B une demi-vie de {2} h. Les deux commencent à {3} mg. Comment se comparent-ils après {4} h?
+4521|A : {1} demi-vies, {2}. B : {3} demi-vies, {4}
+4522|A a {1} mg et B a {2} mg
+4523|Les deux ont {1} mg
+4524|Une somme passe de {1} à {2} dollars en {3} ans. Quel est le taux annuel, en pourcentage?
+4525|On donne deux médicaments ensemble, {1} mg de chacun. Les courbes montrent les quantités restantes. Combien d'heures après le début le plus lent atteint-il le niveau que le plus rapide a à {2} heures?
+4526|Le plus rapide est à {1} mg après {2} h (demi-vie de {3} h). Le plus lent, dont la demi-vie est de {4} h, atteint {5} mg après {6} h
+4527|rapide
+4528|lent
+4545|Lesquels modélisent une croissance ou une décroissance?
+4547|Une voiture de \$20000 à {1}/an de dépréciation : après 3 ans, le facteur est {2} ___ (3 décimales)
+4559|Quelles expressions de demi-vie sont correctes pour {1} mg, {2}?

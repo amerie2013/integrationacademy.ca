@@ -1,0 +1,2047 @@
+#1.1 title
+0|Exponent Laws & Rational Exponents
+#1.1 lesson·svg
+1|power
+2|value
+3|cube root
+4|square
+#1.1 lesson
+5|🔢 Exponent Laws &amp; Rational Exponents
+6|<strong>Overview.</strong> Every exponential model in this course — interest, populations, decay — is built on powers, so the exponent laws must be automatic. This lesson reviews the laws for a <strong>common base</strong>, extends them to <strong>zero, negative, and rational</strong> exponents, and shows how to evaluate awkward powers like ⟦1⟧ by hand. The one rule behind everything: a law only applies when the powers share the <strong>same base</strong>
+7|The Core Laws (same base)
+8|<strong>Product:</strong> ⟦1⟧ — multiply powers, <em>add</em> exponents
+9|<strong>Quotient:</strong> ⟦1⟧ — divide, <em>subtract</em> exponents
+10|<strong>Power of a power:</strong> ⟦1⟧ — <em>multiply</em> exponents
+11|<strong>Power of a product:</strong> ⟦1⟧, and ⟦2⟧
+12|Multiplying powers puts the factors in one row: ⟦1⟧ has ⟦2⟧ factors, so it is ⟦3⟧
+13|Zero &amp; Negative Exponents
+14|⟦1⟧ for any non-zero base, and ⟦2⟧. A negative exponent means a <strong>reciprocal</strong>, not a negative value: ⟦3⟧, which is positive. To clear a negative exponent, move the factor across the fraction bar and flip the sign of its exponent
+15|Each step down divides by the base. The pattern gives ⟦1⟧ and then the reciprocals
+16|Rational Exponents Are Roots
+17|⟦1⟧ and ⟦2⟧. The <strong>denominator is the root</strong> and the <strong>numerator is the power</strong>. Take the root first to keep the numbers small: ⟦3⟧
+18|⟦1⟧: the denominator ⟦2⟧ is the root and the numerator ⟦3⟧ is the power
+19|Explore it (1)
+20|Walk down the ladder and choose other bases. What happens at exponent ⟦1⟧ and below it?
+21|Explore it (2)
+22|Change the base, the power and the root. Which choices give a whole number?
+#1.1 lesson·svg
+23|add 5 + 2
+24|subtract 3
+25|part
+26|to the 4th
+27|root
+28|result
+29|factor
+30|to the −1
+#1.1 lesson
+31|Examples
+32|Combining powers
+33|Simplify ⟦1⟧
+34|Product law on top, then the quotient law
+35|<strong>Product law (top):</strong> ⟦1⟧
+36|<strong>Quotient law:</strong> ⟦1⟧
+37|A power of a product
+38|The outer exponent reaches the coefficient and the variable
+39|<strong>Power of a product:</strong> ⟦1⟧
+40|<strong>Product law:</strong> ⟦1⟧
+41|⟦1⟧. ✓ (Do not forget the coefficient's exponent: ⟦2⟧.)
+42|Rational powers by hand
+43|Evaluate without a calculator: (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧
+44|Root first, then the power
+45|<strong>(a)</strong> Root first: ⟦1⟧
+46|<strong>(b)</strong> Negative ⟦1⟧ reciprocal: ⟦2⟧
+47|Negative exponents with variables
+48|Simplify with positive exponents: ⟦1⟧
+49|Each exponent is multiplied by ⟦1⟧
+50|<strong>Apply the outer power:</strong> ⟦1⟧
+51|<strong>Clear negatives:</strong> ⟦1⟧
+52|An interest formula in disguise
+53|A rate written as a growth factor is ⟦1⟧. Show that three years of growth, ⟦2⟧, is a single power, and estimate it
+54|Three years of growth: three multiplications by ⟦1⟧
+55|<strong>Meaning:</strong> ⟦1⟧ — the balance is multiplied by ⟦2⟧ three times
+56|<strong>Estimate:</strong> ⟦1⟧, then ⟦2⟧
+57|⟦1⟧, a ⟦2⟧ total increase over three years
+58|Practice Questions
+59|View answer
+60|⟦1⟧. <em>Answer: ⟦2⟧.</em>
+61|Evaluate ⟦1⟧ without a calculator
+62|Evaluate ⟦1⟧
+63|⟦1⟧; ⟦2⟧; ⟦3⟧. Product ⟦4⟧. <em>Answer: ⟦5⟧.</em>
+64|Common Mistakes
+65|Combining powers of <strong>different</strong> bases — the laws need a common base
+66|Reading ⟦1⟧ as a negative number; it is the <strong>reciprocal</strong> ⟦2⟧
+67|Forgetting the coefficient's exponent: ⟦1⟧, not ⟦2⟧
+68|For ⟦1⟧, squaring before rooting and fighting huge numbers — take the root first
+69|Q&amp;A Summary
+70|When can I add exponents?
+71|Only when the bases are the same and the powers are multiplied: ⟦1⟧
+72|What does a fractional exponent mean?
+73|A root: ⟦1⟧. The bottom is the root, the top is the power
+74|Is ⟦1⟧ really ⟦2⟧?
+75|Yes, for any non-zero base — it keeps the quotient law consistent, since ⟦1⟧
+#1.1 lesson·svg
+76|top
+77|bottom
+78|quotient
+79|number
+#1.1 lesson
+80|Hard level
+81|These go beyond the examples: several steps, an unfamiliar setting, or a reason you have to explain. Try each one before you open the solution
+82|The growth of a cube
+83|A cube-shaped block has volume ⟦1⟧ cm⟦2⟧. Show that its surface area is ⟦3⟧, then find the surface area when ⟦4⟧ and when ⟦5⟧
+84|Show solution
+85|The edge is the cube root of the volume: ⟦1⟧
+86|One face has area ⟦1⟧, and there are ⟦2⟧ faces, so ⟦3⟧
+87|For ⟦1⟧: ⟦2⟧ cm⟦3⟧
+88|The volume is ⟦1⟧ times as large, but the surface is only ⟦2⟧ times as large
+89|⟦1⟧ cm⟦2⟧ and ⟦3⟧ cm⟦4⟧
+90|Several laws in one expression
+91|Simplify ⟦1⟧ and write the answer with positive exponents
+92|Top: ⟦1⟧, ⟦2⟧ and ⟦3⟧, so the top is ⟦4⟧
+93|Bottom: ⟦1⟧, ⟦2⟧, so the bottom is ⟦3⟧
+94|Divide the numbers: ⟦1⟧
+95|Subtract exponents: ⟦1⟧ and ⟦2⟧
+96|Move ⟦1⟧ to the bottom
+#1.1 practice
+97|Hard-level practice
+98|negative fraction power
+99|Evaluate ⟦1⟧ as a fraction
+100|Flip the fraction first, then take the fourth root
+101|Fourth roots: ⟦1⟧
+102|find the exponent
+103|For which value of ⟦1⟧ is ⟦2⟧?
+104|Write the left side as one power of x
+105|The left side is ⟦1⟧
+106|⟦1⟧, so ⟦2⟧
+107|with a value
+108|If ⟦1⟧, what is the value of ⟦2⟧?
+109|Write both terms with 3 to the x
+#1.1 ws
+2304|Mathematical Models
+2305|Same-base powers combine by adding, subtracting, or multiplying exponents. A negative exponent is a reciprocal (⟦1⟧); a rational exponent is a root (⟦2⟧)
+2306|Product/quotient/power laws (same base)
+2307|⟦1⟧ — root first
+2308|Powers and the laws
+2309|Same-base powers combine: ⟦1⟧, ⟦2⟧, ⟦3⟧; also ⟦4⟧ and ⟦5⟧
+2310|Rational exponents
+2311|A fraction exponent is a root: ⟦1⟧. Take the root first — ⟦2⟧
+2312|Work in steps
+2313|Apply one law at a time and clear negative exponents last by moving the factor across the fraction bar
+2314|Combine like bases
+2315|Power of a product
+2316|Evaluate a rational power
+2317|Negative rational power
+#1.1 ws·svg
+2318|4th root
+2319|reciprocal
+#1.1 ws
+2320|Negative exponents, variables
+2321|Fifth root power
+#1.1 ws·svg
+2322|5th root
+#1.1 ws
+2323|Quotient with variables
+2324|A growth factor
+2325|Write ⟦1⟧ as one power and state what it models
+2326|Mixed evaluation
+2327|Simplify ⟦1⟧ with positive exponents
+2328|A mouse and an elephant
+2329|An animal of mass ⟦1⟧ kg uses about ⟦2⟧ Calories a day at rest. Compare a ⟦3⟧ kg dog with a ⟦4⟧ kg pony. How many times as heavy is the pony, and how many times as much energy does it use?
+2330|Dog: ⟦1⟧, so it uses ⟦2⟧ Calories
+2331|Pony: ⟦1⟧, so it uses ⟦2⟧ Calories
+2332|Mass: ⟦1⟧ times as heavy
+2333|Energy: ⟦1⟧ times as much
+2334|Check with the laws: ⟦1⟧
+2335|⟦1⟧ times as heavy, but only ⟦2⟧ times the energy
+#1.1 ws·svg
+2336|dog
+2337|pony
+2338|Calories per day
+#1.1 ws
+2339|An unknown exponent
+2340|Find ⟦1⟧ so that ⟦2⟧ for every positive ⟦3⟧
+2341|Power of a power on top: ⟦1⟧
+2342|Product law, then quotient law: ⟦1⟧
+2343|The bases match, so the exponents are equal: ⟦1⟧
+2344|Solve: ⟦1⟧ and ⟦2⟧
+2345|Without a calculator, order ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ from least to greatest
+2346|A student writes ⟦1⟧. Test ⟦2⟧ to show the mistake, then add the two terms correctly for ⟦3⟧
+2347|⟦1⟧, but ⟦2⟧
+2348|The planet formula ⟦1⟧ gives the length of a year in Earth years, where ⟦2⟧ is the distance to the Sun compared with Earth. Find ⟦3⟧ for ⟦4⟧, ⟦5⟧ and ⟦6⟧
+2349|⟦1⟧, ⟦2⟧ and ⟦3⟧ years
+2350|Write ⟦1⟧ as a single number
+#1.1 asg
+3865|Knowledge & Understanding
+3866|Write ⟦1⟧ with a positive exponent
+3867|State the law for ⟦1⟧
+3868|Application
+3869|If ⟦1⟧, find the value of ⟦2⟧
+3870|Thinking
+3871|Explain why ⟦1⟧ for ⟦2⟧
+3872|Explain why ⟦1⟧ rather than ⟦2⟧ for all real ⟦3⟧
+3873|A student writes ⟦1⟧. Explain the error and give the correct expansion
+3874|Hard Level
+3875|The area of one face of a cube is ⟦1⟧, where ⟦2⟧ is its volume. Find ⟦3⟧ for ⟦4⟧, ⟦5⟧ and ⟦6⟧ without a calculator. A shipping company charges by face area. If the volume of a box is multiplied by ⟦7⟧, by what factor does the charge grow? Justify with an exponent law
+3876|A cube with edge s
+3877|The table shows powers of an unknown base ⟦1⟧. Find ⟦2⟧, then complete the missing values and explain how the pattern shows that ⟦3⟧
+3878|Powers of b
+#1.1 asg·svg
+3879|exponent
+#1.1 bank
+4266|Flip to ⟦1⟧
+4267|The top is ⟦1⟧. Divide: ⟦2⟧
+4268|If ⟦1⟧, what is ⟦2⟧?
+4269|The chain shows how to evaluate ⟦1⟧. What number goes in the last box?
+#1.1 bank·svg
+4270|4th power
+#1.1 bank
+4271|Which is equal to ⟦1⟧?
+4272|⟦1⟧ gives ⟦2⟧
+4273|⟦1⟧ and ⟦2⟧, so ⟦3⟧
+4274|Which are equal to ⟦1⟧?
+4275|⟦1⟧ and ⟦2⟧, but ⟦3⟧
+4276|The volume of the cube is ⟦1⟧ cm⟦2⟧. The area of one face is ⟦3⟧. Find it, in cm⟦4⟧
+4277|For ⟦1⟧, the value of ⟦2⟧ is negative
+4278|⟦1⟧, which is positive
+4279|The table lists powers of the same base. What is the missing value?
+4280|The base is ⟦1⟧, so each step divides by ⟦2⟧: ⟦3⟧
+4281|What is the value of ⟦1⟧?
+4282|⟦1⟧, so the quotient is ⟦2⟧
+4283|If ⟦1⟧, what is ⟦2⟧? Give a decimal
+4284|A car's value is multiplied by ⟦1⟧ each year. By what single power is it multiplied from year ⟦2⟧ to year ⟦3⟧?
+4285|Evaluate ⟦1⟧ to two decimal places
+4286|The rectangle has area ⟦1⟧ and width ⟦2⟧. What is the exponent of ⟦3⟧ in its length?
+#1.1 bank·svg
+4287|length = ?
+#1.1 bank
+4288|Which mistake was made in ⟦1⟧?
+4289|The coefficient ⟦1⟧ was not cubed
+4290|⟦1⟧ should be ⟦2⟧
+4291|There is no mistake
+4292|The exponents should be added
+4293|A savings plan multiplies money by ⟦1⟧ every quarter. After ⟦2⟧ quarters the factor is ⟦3⟧. What is ⟦4⟧ after ⟦5⟧ years?
+4294|There are ⟦1⟧ quarters a year: ⟦2⟧
+4295|The bars show ⟦1⟧, ⟦2⟧ and ⟦3⟧. What is the height of the next bar, ⟦4⟧?
+4296|Each half step multiplies by ⟦1⟧: ⟦2⟧
+#1.1 bank·svg
+4297|exponent of 4
+#1.1 bank
+4298|Which equal ⟦1⟧?
+4299|In ⟦1⟧, the numerical coefficient is ___
+4300|undefined
+4301|You add exponents only when multiplying powers
+4302|Which are true?
+4303|⟦1⟧ for ⟦2⟧
+4304|Which simplify to ⟦1⟧?
+4305|Evaluate ⟦1⟧ as a decimal
+#1.2 title
+110|Solving Exponential Equations by Common Bases
+#1.2 lesson·svg
+111|base 2
+112|base 3
+113|base 5
+#1.2 lesson
+114|<strong>Overview.</strong> If both sides of an exponential equation can be written as powers of the <strong>same base</strong>, then the exponents must be equal — turning the exponential equation into a simple linear one. This lesson shows how to spot hidden powers (⟦1⟧, ⟦2⟧, ⟦3⟧) and use them to solve exactly
+115|The Key Idea
+116|If ⟦1⟧ (same base ⟦2⟧), then ⟦3⟧. So the plan is: rewrite each side as a power of one common base, set the exponents equal, and solve
+117|The curve ⟦1⟧ never repeats a height, so equal powers must have equal exponents
+118|Spotting Hidden Powers
+119|Rewrite every number as a power of the smallest base you can: ⟦1⟧; ⟦2⟧; ⟦3⟧. Fractions use negative exponents: ⟦4⟧, ⟦5⟧
+120|A list of hidden powers worth knowing
+121|Build powers of one base and look for numbers that belong to more than one base, such as ⟦1⟧
+122|Practise the laws you need to turn both sides into one power
+#1.2 lesson·svg
+123|exponents
+#1.2 lesson
+124|A single power
+125|Solve ⟦1⟧
+126|The curve ⟦1⟧ meets the height ⟦2⟧ at ⟦3⟧
+127|<strong>Common base:</strong> ⟦1⟧, so ⟦2⟧
+128|<strong>Equate exponents:</strong> ⟦1⟧
+129|⟦1⟧. ✓ (Check: ⟦2⟧.)
+130|Rewrite one side
+131|One base, then a linear equation
+132|<strong>Base 3:</strong> ⟦1⟧ and ⟦2⟧, so ⟦3⟧
+133|<strong>Equate:</strong> ⟦1⟧
+134|An exponent expression
+135|The line ⟦1⟧ meets ⟦2⟧ at ⟦3⟧
+136|<strong>Base 2:</strong> ⟦1⟧
+137|<strong>Equate and solve:</strong> ⟦1⟧
+138|A fractional base
+139|A base below ⟦1⟧ gives a falling curve, so the solution is negative
+140|<strong>Base 2:</strong> ⟦1⟧ and ⟦2⟧, so ⟦3⟧
+141|Powers on both sides
+142|The two sides are equal at ⟦1⟧
+143|<strong>Solve:</strong> ⟦1⟧
+144|Equating exponents before the bases match — rewrite to a common base first
+145|Forgetting to distribute a power over an exponent expression: ⟦1⟧, not ⟦2⟧
+146|Mishandling a fractional base — ⟦1⟧, so the exponent picks up a negative sign
+147|Using this method when no common base exists (e.g. ⟦1⟧) — that case needs a graph or table
+148|Why can I set the exponents equal?
+149|Because an exponential function is one-to-one: ⟦1⟧ forces ⟦2⟧ for a fixed base ⟦3⟧
+150|How do I pick the common base?
+151|Use the smallest base that expresses every number as a power — often ⟦1⟧, ⟦2⟧, or ⟦3⟧
+152|What if there is no common base?
+153|Then solve graphically or with a table of values (next lesson)
+#1.2 lesson·svg
+154|hours
+155|count
+156|equals
+#1.2 lesson
+157|Bacteria in two dishes
+158|Dish A starts with ⟦1⟧ bacteria and quadruples every hour: ⟦2⟧. Dish B starts with ⟦3⟧ and doubles every hour: ⟦4⟧. When are the two counts equal, and what is the count then?
+159|Set them equal: ⟦1⟧
+160|Write every number in base ⟦1⟧: ⟦2⟧
+161|Product law on each side: ⟦1⟧
+162|Equal bases, so ⟦1⟧ and ⟦2⟧
+163|Count: ⟦1⟧. Check: ⟦2⟧
+164|after ⟦1⟧ hours, with ⟦2⟧ bacteria each
+165|A quotient of powers
+166|Write each part in base ⟦1⟧: ⟦2⟧ and ⟦3⟧
+167|Quotient law: ⟦1⟧
+168|Equate exponents: ⟦1⟧
+169|Solve: ⟦1⟧, so ⟦2⟧
+170|⟦1⟧ and ⟦2⟧
+#1.2 practice
+171|root on one side
+172|Solve ⟦1⟧. Give a decimal
+173|Write 4 and the root of 32 with base 2
+174|two powers multiplied
+175|Put everything in base 5 and add exponents
+176|a hidden factor
+177|Divide by 3 before you look for a common base
+#1.2 ws
+2351|If both sides can be written as powers of the same base, the exponents must be equal. Watch for hidden powers: ⟦1⟧, ⟦2⟧, ⟦3⟧
+2352|Rewrite each side to a common base
+2353|Equate exponents and solve
+2354|Distribute a power over an exponent expression
+2355|Match the base
+2356|If both sides can be written as powers of one base, the exponents must be equal: ⟦1⟧
+2357|Hidden powers
+2358|Rewrite numbers as powers first — ⟦1⟧, ⟦2⟧, ⟦3⟧ — then equate exponents and solve
+2359|Distribute carefully
+2360|Spread a power over an exponent expression: ⟦1⟧, not ⟦2⟧
+2361|Single power
+2362|Exponent expression
+2363|Fractional base
+2364|Powers both sides
+2365|Base 5
+2366|Negative solution
+2367|Coefficient in exponent
+2368|Both sides powers
+2369|A folded sheet
+2370|A sheet of paper is ⟦1⟧ mm thick. Each fold doubles the thickness: ⟦2⟧. After how many folds is it ⟦3⟧ mm thick? A second stack starts at ⟦4⟧ mm and also doubles. How many folds behind is the first sheet?
+2371|Set the model equal to the target: ⟦1⟧
+2372|Common base: ⟦1⟧, so ⟦2⟧ folds
+2373|The second stack is ⟦1⟧ times as thick at the start
+2374|So the first sheet needs ⟦1⟧ more folds to match it
+2375|⟦1⟧ folds; it is ⟦2⟧ folds behind
+#1.2 ws·svg
+2376|folds
+#1.2 ws
+2377|Two bases and a fraction
+2378|Base ⟦1⟧ for every part: ⟦2⟧, ⟦3⟧, ⟦4⟧
+2379|Left side: ⟦1⟧. Right side: ⟦2⟧
+2380|Collect terms: ⟦1⟧, so ⟦2⟧
+2381|Check the exponents: ⟦1⟧ and ⟦2⟧
+2382|A cell culture is modelled by ⟦1⟧, with ⟦2⟧ in hours. When does it reach ⟦3⟧ cells?
+2383|Kayla solves ⟦1⟧ by writing ⟦2⟧. Explain the mistake and solve the equation
+2384|The bases differ. ⟦1⟧ gives ⟦2⟧
+#1.2 asg
+3880|Rewrite 8, 16, and 32 as powers of 2
+3881|Explain the common-base strategy for solving ⟦1⟧
+3882|Explain why ⟦1⟧ for every value of ⟦2⟧
+3883|Explain why ⟦1⟧ cannot be solved exactly using common bases
+3884|Two chain messages spread. Message A reaches ⟦1⟧ people after ⟦2⟧ days, and message B reaches ⟦3⟧ people. Use a common base to find the day on which they have reached the same number of people, and how many people that is. Which message is ahead on day ⟦4⟧? Show how you know
+3885|Messages A and B
+3886|The table shows values of ⟦1⟧. Find ⟦2⟧ from the table. Then solve ⟦3⟧ exactly, and check the answer by substitution
+3887|Values of y = b to the x
+#1.2 bank
+4306|⟦1⟧, so ⟦2⟧ and ⟦3⟧
+4307|The curves ⟦1⟧ and ⟦2⟧ cross once. What is the ⟦3⟧-coordinate of the crossing?
+4308|Which equation has the same solution as ⟦1⟧?
+4309|Which equations can be solved with a common base?
+4310|⟦1⟧ and ⟦2⟧ are powers of ⟦3⟧; ⟦4⟧ and ⟦5⟧ of ⟦6⟧; ⟦7⟧ and ⟦8⟧ of ⟦9⟧. ⟦10⟧ is not a power of ⟦11⟧
+4311|A number of teams ⟦1⟧ is left after ⟦2⟧ rounds. After how many rounds is one team left?
+#1.2 bank·svg
+4312|round
+4313|teams
+#1.2 bank
+4314|⟦1⟧ gives ⟦2⟧ and ⟦3⟧
+4315|The equation ⟦1⟧ has the solution ⟦2⟧
+4316|⟦1⟧. A power of ⟦2⟧ is never negative, so there is no solution
+4317|The graph shows ⟦1⟧. Use it to find ⟦2⟧, then solve ⟦3⟧. What is ⟦4⟧?
+4318|The point ⟦1⟧ gives ⟦2⟧, and ⟦3⟧
+4319|If ⟦1⟧ and ⟦2⟧, what is ⟦3⟧?
+4320|A population of ⟦1⟧ doubles every ⟦2⟧ years: ⟦3⟧. After how many years is it ⟦4⟧?
+4321|A student rewrites ⟦1⟧ in base ⟦2⟧. Which is correct?
+4322|Which are powers of ⟦1⟧?
+4323|Solve ⟦1⟧: ⟦2⟧ ___
+4324|Solve ⟦1⟧: ⟦2⟧ ___ (decimal)
+4325|no sol
+4326|Which solve ⟦1⟧?
+4327|Solve ⟦1⟧ (as a decimal)
+4328|Which rewrite ⟦1⟧ as a power?
+4329|To solve ⟦1⟧, write both as powers of ⟦2⟧
+4330|Solve ⟦1⟧ (2 dp)
+4331|If ⟦1⟧, then ⟦2⟧
+#1.3 title
+178|Solving Exponential Equations Graphically
+#1.3 lesson
+179|📈 Solving Exponential Equations Graphically
+180|<strong>Overview.</strong> Many real exponential equations — like ⟦1⟧ — have no common base, so you cannot solve them by matching powers. Instead, solve them <strong>graphically</strong> or with a <strong>table of values</strong>: the solution is where the curve reaches the target value, or where two curves cross
+181|The Intersection Idea
+182|To solve ⟦1⟧, graph ⟦2⟧ and the horizontal line ⟦3⟧. The ⟦4⟧-coordinate of their intersection is the solution. Equivalently, read across a table of values to the row whose output is ⟦5⟧
+183|Go across at the height ⟦1⟧ until you reach the curve, then read straight down
+184|Narrowing With a Table
+185|A table lets you trap the answer between two ⟦1⟧-values, then zoom in. If ⟦2⟧ and ⟦3⟧, the solution of ⟦4⟧ lies between ⟦5⟧ and ⟦6⟧; testing ⟦7⟧ and ⟦8⟧ narrows it further
+186|Between ⟦1⟧ and ⟦2⟧ the value passes ⟦3⟧, so ⟦4⟧ or ⟦5⟧
+187|Set a target and watch where the curve reaches it. Then change the growth rate
+188|Compare a line, a parabola and an exponential curve. Where do they cross?
+#1.3 lesson·svg
+189|years
+190|dollars
+191|5 years
+#1.3 lesson
+192|Reading a solution from a graph
+193|Use the graph of ⟦1⟧ to solve ⟦2⟧
+194|Across at ⟦1⟧, then down to ⟦2⟧
+195|<strong>Draw the line:</strong> add ⟦1⟧ to the graph of ⟦2⟧
+196|<strong>Read the intersection:</strong> the curve reaches ⟦1⟧ at ⟦2⟧ (since ⟦3⟧)
+197|⟦1⟧. ✓ (Here a common base also works — a useful check.)
+198|Trapping a non-integer solution
+199|Estimate the solution of ⟦1⟧ from a table of values
+200|The crossing is a little to the left of ⟦1⟧
+201|<strong>Bracket it:</strong> ⟦1⟧ (too small), ⟦2⟧ (too big), so ⟦3⟧
+202|<strong>Zoom in:</strong> ⟦1⟧, ⟦2⟧, so ⟦3⟧
+203|<strong>Refine:</strong> ⟦1⟧
+204|An interest question
+205|⟦1⟧ grows by ⟦2⟧ times after ⟦3⟧ years. When does it reach ⟦4⟧? Solve ⟦5⟧
+206|The balance reaches the target at about ⟦1⟧ years
+207|<strong>Table:</strong> ⟦1⟧, ⟦2⟧
+208|<strong>Match:</strong> the output equals ⟦1⟧ at ⟦2⟧
+209|about ⟦1⟧ years
+210|A decay model
+211|A drug in the blood follows ⟦1⟧ (fraction remaining after ⟦2⟧ hours). Estimate when half remains, ⟦3⟧
+212|Half of the drug is left where the curve meets ⟦1⟧
+213|<strong>Bracket:</strong> ⟦1⟧, ⟦2⟧, so ⟦3⟧
+214|<strong>Zoom:</strong> ⟦1⟧
+215|about ⟦1⟧ hours (the half-life)
+216|Two curves crossing
+217|Two colonies grow as ⟦1⟧ and ⟦2⟧. Estimate where the exponential overtakes the line for ⟦3⟧
+218|After ⟦1⟧ the curve stays above the line
+219|<strong>Table:</strong> at ⟦1⟧, ⟦2⟧ vs ⟦3⟧ (line ahead); at ⟦4⟧, ⟦5⟧ vs ⟦6⟧ (equal)
+220|<strong>Read the crossing:</strong> they are equal at ⟦1⟧, and the exponential is larger after that
+221|the curves cross at ⟦1⟧; ⟦2⟧ overtakes the line beyond ⟦3⟧
+222|Use ⟦1⟧ to solve ⟦2⟧
+223|Curve reaches ⟦1⟧ at ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+224|Between which two integers does the solution of ⟦1⟧ lie?
+225|⟦1⟧, ⟦2⟧, so ⟦3⟧. <em>Answer: between ⟦4⟧ and ⟦5⟧.</em>
+226|Estimate the solution of ⟦1⟧ to one decimal place
+227|⟦1⟧, ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+228|⟦1⟧ models doubling at ⟦2⟧yr. Estimate ⟦3⟧ to the nearest year
+229|⟦1⟧. <em>Answer: about ⟦2⟧ years.</em>
+230|Estimate when ⟦1⟧ (a ⟦2⟧/step decay reaching half)
+231|⟦1⟧, ⟦2⟧; ⟦3⟧. <em>Answer: about ⟦4⟧ steps.</em>
+232|Reading the ⟦1⟧-coordinate of the intersection instead of the ⟦2⟧-coordinate — the solution is ⟦3⟧
+233|Stopping at a bracket like ⟦1⟧ when the question wants a decimal estimate — zoom in
+234|Assuming a graphical solution is exact; it is an estimate, so state the accuracy
+235|Trying common bases on an equation like ⟦1⟧ — no clean base exists, so graph or tabulate
+236|When do I graph instead of using common bases?
+237|When the numbers are not clean powers of one base — most real interest and decay problems
+238|How do I get more decimal places?
+239|Trap the solution between two ⟦1⟧-values, then test values between them until the output is close enough
+240|What does the intersection represent?
+241|The input ⟦1⟧ at which the exponential expression equals the target value
+#1.3 lesson·svg
+242|people
+#1.3 lesson
+243|Which town is larger?
+244|Town A has ⟦1⟧ people and grows ⟦2⟧ a year. Town B has ⟦3⟧ people and grows ⟦4⟧ a year. Use a table to estimate, to the nearest tenth of a year, when the towns are the same size
+245|Models: ⟦1⟧ and ⟦2⟧
+246|At ⟦1⟧: ⟦2⟧ and ⟦3⟧, so B is still larger
+247|At ⟦1⟧: ⟦2⟧ and ⟦3⟧, so A is larger. The solution is between ⟦4⟧ and ⟦5⟧
+248|At ⟦1⟧: ⟦2⟧ and ⟦3⟧. At ⟦4⟧: ⟦5⟧ and ⟦6⟧
+249|The crossing is between ⟦1⟧ and ⟦2⟧, closer to ⟦3⟧
+250|Two answers from one graph
+251|Use a table to find all solutions of ⟦1⟧, to one decimal place
+252|Graph both sides: a rising curve and a line can meet twice
+253|Right side of the graph: at ⟦1⟧, ⟦2⟧; at ⟦3⟧, ⟦4⟧. So one solution is between ⟦5⟧ and ⟦6⟧
+254|Zoom in: ⟦1⟧ and ⟦2⟧; ⟦3⟧ and ⟦4⟧. At ⟦5⟧: ⟦6⟧ against ⟦7⟧, so ⟦8⟧
+255|Left side: at ⟦1⟧, ⟦2⟧; at ⟦3⟧, ⟦4⟧. So ⟦5⟧
+#1.3 practice
+256|one decimal place
+257|4 squared is 16 and 4 cubed is 64. Try 2.4 and 2.5
+258|⟦1⟧, a little under ⟦2⟧, so the solution is just above ⟦3⟧
+259|tripling time
+260|An investment grows ⟦1⟧ a year. After how many whole years has it first more than tripled?
+261|Find where 1.09 to the power t passes 3
+262|⟦1⟧, so ⟦2⟧ years
+263|a crossing
+264|The curve ⟦1⟧ and the line ⟦2⟧ meet twice. How many of these crossings are at a whole-number value of ⟦3⟧?
+265|Make a table from x = 0 to x = 5
+266|⟦1⟧: ⟦2⟧ and ⟦3⟧; ⟦4⟧: ⟦5⟧ and ⟦6⟧, so a crossing lies between ⟦7⟧ and ⟦8⟧
+267|⟦1⟧: ⟦2⟧ and ⟦3⟧. Only this crossing is a whole number
+#1.3 ws
+2385|When no common base works, solve ⟦1⟧ with a graph or table: the solution is where ⟦2⟧ reaches ⟦3⟧. Bracket it between two ⟦4⟧-values, then zoom in
+2386|Graph ⟦1⟧ and ⟦2⟧; read the intersection
+2387|Trap the solution, then refine with a table
+2388|Report an estimate to the required decimals
+2389|No common base
+2390|When numbers are not clean powers of one base, solve ⟦1⟧ by graphing ⟦2⟧ and ⟦3⟧ and reading the intersection's ⟦4⟧-value
+2391|Trap with a table
+2392|Bracket the solution between two ⟦1⟧-values whose outputs straddle ⟦2⟧, then zoom in for more decimals
+2393|State the accuracy
+2394|A graphical solution is an estimate, so report it to the required number of decimals
+2395|Read a clean solution
+2396|Bracket a solution
+2397|Between which integers is the solution of ⟦1⟧?
+2398|Zoom in
+2399|Estimate the solution of ⟦1⟧ to one decimal
+2400|Interest question
+2401|When does ⟦1⟧?
+2402|Decay to half
+2403|A drug follows ⟦1⟧. Estimate when half remains, ⟦2⟧
+2404|Two curves
+2405|⟦1⟧ and ⟦2⟧. Where are they equal for ⟦3⟧?
+2406|Doubling time
+#1.3 ws·svg
+2407|9 years
+#1.3 ws
+2408|Estimate to a decimal
+2409|Estimate the solution of ⟦1⟧
+2410|Growth target
+2411|When does ⟦1⟧? (So ⟦2⟧.)
+#1.3 ws·svg
+2412|27.6 years
+#1.3 ws
+2413|Between which two integers is the solution of ⟦1⟧?
+2414|When does ⟦1⟧ (nearest year)?
+2415|Estimate when ⟦1⟧ (a ⟦2⟧/step decay)
+2416|A ⟦1⟧ deposit grows by ⟦2⟧. When does it reach ⟦3⟧? (⟦4⟧.)
+2417|Solve ⟦1⟧ (a clean case)
+2418|Estimate when a ⟦1⟧ investment at ⟦2⟧/yr triples: ⟦3⟧
+2419|between ⟦1⟧ and ⟦2⟧
+2420|about ⟦1⟧ steps
+2421|about ⟦1⟧ years (⟦2⟧)
+2422|Cooling a freezer
+2423|Food at ⟦1⟧C is put in a freezer at ⟦2⟧C. Its temperature is ⟦3⟧ after ⟦4⟧ minutes. Estimate, to the nearest minute, when it reaches ⟦5⟧C and when it reaches ⟦6⟧C
+2424|For ⟦1⟧C: ⟦2⟧, so ⟦3⟧
+2425|Table: ⟦1⟧ and ⟦2⟧; ⟦3⟧, so about ⟦4⟧ minutes
+2426|Table: ⟦1⟧ and ⟦2⟧; so about ⟦3⟧ minutes
+2427|⟦1⟧, so the time should be three times ⟦2⟧, which is ⟦3⟧
+2428|about ⟦1⟧ min and about ⟦2⟧ min
+2429|Debt that grows
+2430|An unpaid bill of ⟦1⟧ dollars grows ⟦2⟧ each month. After how many whole months is more than ⟦3⟧ dollars owed? How much is owed then?
+2431|Model: ⟦1⟧
+2432|Target: ⟦1⟧
+2433|Table: ⟦1⟧ and ⟦2⟧
+2434|So ⟦1⟧ is the first whole month above the target
+2435|Amount: ⟦1⟧ dollars
+2436|at ⟦1⟧ months it is ⟦2⟧, still below ⟦3⟧
+2437|⟦1⟧ months; about ⟦2⟧ dollars
+2438|Estimate the solution of ⟦1⟧ to one decimal place. Show the table you use
+2439|A town of ⟦1⟧ shrinks ⟦2⟧ a year. When does it fall below ⟦3⟧? Give the first whole year
+2440|⟦1⟧, ⟦2⟧; ⟦3⟧ years
+2441|Use a table to find where ⟦1⟧ meets ⟦2⟧, to one decimal place
+2442|⟦1⟧ is below ⟦2⟧; ⟦3⟧ is just above ⟦4⟧; ⟦5⟧
+2443|Explain, without a table, why ⟦1⟧ has no solution and why ⟦2⟧ has a negative solution
+2444|⟦1⟧ is always positive; ⟦2⟧, so a value below ⟦3⟧ needs ⟦4⟧
+2445|A song is streamed ⟦1⟧ times as often after ⟦2⟧ days. On which day does it first pass ⟦3⟧ times its starting number?
+2446|⟦1⟧, ⟦2⟧; day ⟦3⟧
+#1.3 asg
+3888|Describe how to solve ⟦1⟧ using a graph
+3889|State whether a graphical solution is exact or an estimate
+3890|Which coordinate of the intersection point is the solution?
+3891|Estimate the solution of ⟦1⟧ to one decimal place using a table of values
+3892|A \$500 deposit grows by ⟦1⟧. Estimate when it reaches \$800 to the nearest year
+3893|Estimate when ⟦1⟧ to one decimal place
+3894|Explain why ⟦1⟧ must be solved graphically rather than by common bases
+3895|Explain how narrowing a table of values improves the accuracy of a graphical solution
+3896|Explain why a graphical answer should always be reported with its level of accuracy
+3897|The graph shows two savings plans. Plan A is ⟦1⟧ and plan B is ⟦2⟧, in dollars after ⟦3⟧ years. Use the graph to estimate the crossing, then use a table to find it to the nearest tenth of a year. Which plan would you choose for ⟦4⟧ years, and which for ⟦5⟧ years?
+3898|Savings plans A and B
+3899|Light loses ⟦1⟧ of its brightness for each metre of lake water, so the fraction left is ⟦2⟧. Plants need at least ⟦3⟧ of the surface light. Use a table to find the greatest depth at which they can grow, to one decimal place, and mark the point on a sketch of the graph
+3900|Light under water
+#1.3 asg·svg
+3901|depth (m)
+#1.3 bank
+4332|⟦1⟧ and ⟦2⟧; at ⟦3⟧ the value is about ⟦4⟧
+4333|Use the graph of ⟦1⟧. To the nearest whole number, when does ⟦2⟧ reach ⟦3⟧?
+4334|⟦1⟧, and ⟦2⟧
+4335|Money grows ⟦1⟧ a year. After how many whole years has it first more than doubled?
+4336|The table shows ⟦1⟧. The solution of ⟦2⟧ is closest to
+4337|⟦1⟧ lies about midway between ⟦2⟧ and ⟦3⟧: ⟦4⟧
+4338|A drug follows ⟦1⟧ with ⟦2⟧ in hours. After how many hours, to one decimal place, is ⟦3⟧ left?
+4339|How many solutions does ⟦1⟧ have?
+4340|The line and the curve cross once on each side of the ⟦1⟧-axis
+4341|The solution of ⟦1⟧ is less than the solution of ⟦2⟧
+4342|Slower growth takes longer: about ⟦1⟧ steps against about ⟦2⟧
+4343|A bill of ⟦1⟧ dollars grows ⟦2⟧ a month. In which whole month does it first pass ⟦3⟧ dollars?
+4344|⟦1⟧: ⟦2⟧ and ⟦3⟧
+4345|⟦1⟧ and ⟦2⟧. The solution of ⟦3⟧, to one decimal place, is
+4346|⟦1⟧ is closer to ⟦2⟧. The exact value is about ⟦3⟧
+4347|Solve ⟦1⟧ exactly
+4348|A city of ⟦1⟧ grows ⟦2⟧ a year. To the nearest whole year, when does it reach ⟦3⟧?
+4349|⟦1⟧ and ⟦2⟧; ⟦3⟧ is reached at about ⟦4⟧
+4350|Which statements about solving ⟦1⟧ are true?
+4351|The solution is positive
+4352|The solution is between ⟦1⟧ and ⟦2⟧
+4353|The curve is falling
+4354|The solution is negative
+4355|The curves cross at the marked point. ⟦1⟧ is one of them and the other is a horizontal line. What is the height of the line, to two decimal places?
+4356|⟦1⟧ and ⟦2⟧, ⟦3⟧; the solution is about ⟦4⟧
+4357|A computer loses ⟦1⟧ of its value each year. When is it worth half its price?
+4358|after about ⟦1⟧ years
+4359|Population A is ⟦1⟧ and population B is ⟦2⟧. To one decimal place, when are they equal?
+4360|⟦1⟧: ⟦2⟧, ⟦3⟧, and ⟦4⟧
+4361|Between which two consecutive whole numbers is the solution of ⟦1⟧? Give the smaller one
+4362|The graph of ⟦1⟧ is shown. After how many whole steps is ⟦2⟧ first below ⟦3⟧?
+4363|Add the exponents: ⟦1⟧
+4364|Why does zooming in from ⟦1⟧ to ⟦2⟧ help?
+4365|Each zoom gives one more correct decimal place
+4366|The curve becomes a line
+4367|It changes the target value
+4368|The solution is trapped in an interval ten times as small
+4369|It makes the solution exact
+4370|Solve ⟦1⟧ (nearest year)
+4371|⟦1⟧ and ⟦2⟧ are equal at ⟦3⟧
+4372|The solution is read as the ___ of the intersection
+4373|⟦1⟧-coordinate
+4374|slope
+4375|A graphical solution is an estimate, not exact
+4376|When does ⟦1⟧, i.e. ⟦2⟧ (nearest year)?
+4377|If ⟦1⟧ and ⟦2⟧, the solution of ⟦3⟧ is between:
+4378|Which help solve ⟦1⟧?
+4379|a graph
+4380|a table of values
+4381|technology
+4382|a common base
+4383|The clean solution of ⟦1⟧
+4384|Estimate when ⟦1⟧ (steps)
+4385|Estimate ⟦1⟧ for ⟦2⟧ (1 dp)
+4386|The solution of ⟦1⟧ is between ⟦2⟧ and ⟦3⟧
+4387|read a graph
+4388|⟦1⟧ years
+4389|For ⟦1⟧, which are true?
+4390|exactly ⟦1⟧
+4391|no solution
+4392|To solve ⟦1⟧ graphically, find the:
+4393|intersection of ⟦1⟧ and ⟦2⟧
+4394|⟦1⟧-intercept
+4395|vertex
+4396|⟦1⟧: the solution is between ⟦2⟧ and ___
+4397|Estimate the solution of ⟦1⟧ (1 dp)
+4398|The solution is the ___-coordinate of the intersection
+4399|You can solve ⟦1⟧ by reading a graph
+4400|To narrow a solution, you can:
+4401|bracket between two ⟦1⟧-values
+4402|zoom in with a table
+4403|read the intersection
+4404|add the exponents
+4405|A graphical solution is:
+4406|an estimate
+4407|always exact
+4408|an integer
+4409|impossible
+4410|The solution is the ⟦1⟧-coordinate of the intersection
+4411|When is half a drug left, ⟦1⟧ (1 dp)?
+4412|⟦1⟧ can be solved by a common base
+4413|⟦1⟧ is not a power of ⟦2⟧
+4414|Which equations need a graph or table (no common base)?
+#1.4 title
+268|Exponential Growth & Decay Applications
+#1.4 lesson
+269|🌱 Exponential Growth &amp; Decay Applications
+270|<strong>Overview.</strong> Exponential relations model anything that changes by a constant <strong>percentage</strong> each period: populations, radioactive material, cooling coffee, and money. This lesson builds the model ⟦1⟧, interprets the base as a growth or decay factor, and answers real questions with a graph or table
+271|Building the Model
+272|Start with the initial amount ⟦1⟧. Each period multiplies by the <strong>base</strong> ⟦2⟧: for growth of ⟦3⟧ per period, ⟦4⟧; for decay, ⟦5⟧. After ⟦6⟧ periods, ⟦7⟧
+273|Both start at ⟦1⟧. The factor ⟦2⟧ grows ⟦3⟧ each step; the factor ⟦4⟧ shrinks ⟦5⟧
+274|Doubling &amp; Half-Life
+275|A quantity that <strong>doubles</strong> every ⟦1⟧ units is ⟦2⟧; one that <strong>halves</strong> every ⟦3⟧ units (its <em>half-life</em>) is ⟦4⟧. The exponent counts how many doubling or halving periods have passed
+276|A half-life of ⟦1⟧ h: after ⟦2⟧ h there have been ⟦3⟧ halvings
+277|Change the half-life and the starting amount. Which one changes the time to reach half?
+278|Watch how a small yearly percent changes prices over many years
+#1.4 lesson·svg
+279|mg
+280|11.9 years
+#1.4 lesson
+281|Population growth
+282|A town of ⟦1⟧ grows ⟦2⟧ per year. Write the model and find the population after ⟦3⟧ years
+283|The town after ⟦1⟧ years
+284|<strong>Model:</strong> ⟦1⟧
+285|<strong>Evaluate:</strong> ⟦1⟧
+286|about ⟦1⟧ people
+287|Half-life
+288|A ⟦1⟧ sample has a half-life of ⟦2⟧ hours. How much remains after ⟦3⟧ hours?
+289|Every ⟦1⟧ hours the amount is cut in half
+290|<strong>Evaluate at ⟦1⟧:</strong> exponent ⟦2⟧, so ⟦3⟧
+291|Depreciation
+292|A ⟦1⟧ car loses ⟦2⟧ of its value each year. What is it worth after ⟦3⟧ years?
+293|Each bar is ⟦1⟧ of the one before it
+294|<strong>Decay factor:</strong> ⟦1⟧, so ⟦2⟧
+295|<strong>Evaluate at ⟦1⟧:</strong> ⟦2⟧, so ⟦3⟧
+296|about ⟦1⟧
+297|Compound interest
+298|⟦1⟧ is invested at ⟦2⟧ per year, compounded annually. Find its value after ⟦3⟧ years
+299|Five multiplications by ⟦1⟧
+300|Solving for time with a table
+301|At ⟦1⟧yr, when does an investment double? Solve ⟦2⟧
+302|The curve reaches ⟦1⟧ just before year ⟦2⟧
+303|about ⟦1⟧ years to double
+304|Write a model for a ⟦1⟧ sample with a ⟦2⟧-hour half-life, and find the amount after ⟦3⟧ hours
+305|⟦1⟧; at ⟦2⟧: ⟦3⟧. <em>Answer: ⟦4⟧.</em>
+306|A bacteria count of ⟦1⟧ doubles every ⟦2⟧ hours. Find the count after ⟦3⟧ hours
+307|⟦1⟧ at ⟦2⟧/yr compounded annually — value after ⟦3⟧ years?
+308|⟦1⟧. <em>Answer: about ⟦2⟧.</em>
+309|A ⟦1⟧ machine depreciates ⟦2⟧/yr. Value after ⟦3⟧ years?
+310|A substance decays ⟦1⟧/yr. Use a table to estimate when ⟦2⟧ remains, ⟦3⟧
+311|⟦1⟧, ⟦2⟧; ⟦3⟧. <em>Answer: about ⟦4⟧ years.</em>
+312|Using ⟦1⟧ instead of ⟦2⟧ (growth) or ⟦3⟧ (decay)
+313|Putting the time straight into the exponent for half-life — divide by the half-life first: ⟦1⟧
+314|Adding the percentage each year instead of multiplying (that would be linear, not exponential)
+315|Rounding the base too early; keep several digits until the final step
+316|How do I find the base from a percentage?
+317|Growth: ⟦1⟧; decay: ⟦2⟧, where ⟦3⟧ is the rate as a decimal
+318|Why is the half-life exponent ⟦1⟧?
+319|It counts halving periods: after ⟦1⟧ time with half-life ⟦2⟧, the number of halvings is ⟦3⟧
+320|How do I find the time without logarithms?
+321|Use a table or graph to trap and zoom in on the value, as in Example 5
+#1.4 lesson·svg
+322|thousands
+323|half−lives
+324|fraction
+#1.4 lesson
+325|Finding the rate
+326|A house was worth ⟦1⟧ dollars in ⟦2⟧ and ⟦3⟧ dollars in ⟦4⟧. What yearly growth rate, to one decimal place of a percent, does this represent? At that rate, what will it be worth in ⟦5⟧?
+327|Let ⟦1⟧ be the yearly factor. Over ⟦2⟧ years: ⟦3⟧
+328|Divide: ⟦1⟧
+329|Take the fifth root: ⟦1⟧, so the rate is about ⟦2⟧ a year
+330|From ⟦1⟧ to ⟦2⟧ there are ⟦3⟧ more years: ⟦4⟧ dollars
+331|about ⟦1⟧ a year; about ⟦2⟧ dollars
+332|Carbon in an old tool
+333|Carbon-14 has a half-life of ⟦1⟧ years. A wooden tool has ⟦2⟧ of its original carbon-14. Write a model and use a table to estimate its age to the nearest hundred years
+334|Model for the fraction left: ⟦1⟧
+335|Let ⟦1⟧ be the number of half-lives. We need ⟦2⟧
+336|Table: ⟦1⟧ and ⟦2⟧. So ⟦3⟧
+337|Age: ⟦1⟧ years
+#1.4 practice
+338|starting amount
+339|After ⟦1⟧ years of losing ⟦2⟧ a year, a truck is worth ⟦3⟧ dollars. What was its price, in dollars?
+340|Divide by the decay factor cubed
+341|doubling
+342|A culture doubles every ⟦1⟧ minutes. It starts with ⟦2⟧ cells. How many cells are there after ⟦3⟧ hours?
+343|How many 40-minute periods are in 4 hours?
+344|⟦1⟧ doublings
+345|up then down
+346|A price rises ⟦1⟧ and then falls ⟦2⟧. By what percent has it changed in total?
+347|Multiply the two factors
+348|The factor is ⟦1⟧, so there is no change
+#1.4 ws
+2447|Model constant-percentage change with ⟦1⟧: growth ⟦2⟧, decay ⟦3⟧. Half-life uses ⟦4⟧; compound interest is ⟦5⟧
+2448|Growth/decay factor ⟦1⟧
+2449|Half-life / doubling models
+2450|Compound interest ⟦1⟧
+2451|Percentage-change model
+2452|Constant-percentage change is ⟦1⟧: growth uses ⟦2⟧, decay uses ⟦3⟧
+2453|Half-life and doubling
+2454|Halving uses base ⟦1⟧ with exponent ⟦2⟧; doubling uses base ⟦3⟧ with exponent ⟦4⟧
+2455|Find the time
+2456|Solve for the time with a table or graph (MAP4C is log-free)
+2457|A town of ⟦1⟧ grows ⟦2⟧/yr. Find the population after ⟦3⟧ years
+2458|An ⟦1⟧ mg sample has a ⟦2⟧-hour half-life. Find the amount after ⟦3⟧ h
+2459|A ⟦1⟧ car loses ⟦2⟧/yr. Value after ⟦3⟧ years?
+2460|⟦1⟧ at ⟦2⟧/yr compounded annually, ⟦3⟧ years
+2461|Doubling time (table)
+2462|At ⟦1⟧/yr, when does an investment double?
+2463|Growth value
+2464|⟦1⟧; find the amount after ⟦2⟧ years
+2465|Half-life count
+2466|⟦1⟧ mg, half-life ⟦2⟧ h; amount after ⟦3⟧ h
+2467|Decay to a fraction
+2468|⟦1⟧; when is ⟦2⟧ left?
+2469|Interest amount
+2470|⟦1⟧ at ⟦2⟧/yr, ⟦3⟧ years
+2471|⟦1⟧ at ⟦2⟧/yr compounded annually for ⟦3⟧ years — find the amount
+2472|A ⟦1⟧ mg sample, half-life ⟦2⟧ h — amount after ⟦3⟧ h?
+2473|A population ⟦1⟧ — find it after ⟦2⟧ years
+2474|A bacteria count of ⟦1⟧ doubles every ⟦2⟧ h — count after ⟦3⟧ h?
+2475|\$5000 at ⟦1⟧/yr for ⟦2⟧ years — amount?
+2476|A \$20\,000 machine depreciates ⟦1⟧/yr — value after ⟦2⟧ years?
+2477|A colony ⟦1⟧ — value after ⟦2⟧ h?
+2478|A ⟦1⟧ mg dose, half-life ⟦2⟧ h — amount after ⟦3⟧ h?
+2479|\$3000 at ⟦1⟧/yr for ⟦2⟧ years — amount?
+2480|At ⟦1⟧/yr, estimate the doubling time (table)
+2481|A substance decays ⟦1⟧/yr — estimate when ⟦2⟧ is left
+2482|Write the model for a ⟦1⟧ investment at ⟦2⟧/yr compounded monthly, and find its value after ⟦3⟧ years
+2483|⟦1⟧; at ⟦2⟧: ⟦3⟧
+2484|Two doses
+2485|A patient takes ⟦1⟧ mg of a drug that has a half-life of ⟦2⟧ hours, and another ⟦3⟧ mg exactly ⟦4⟧ hours later. How much is in the body right after the second dose, and ⟦5⟧ hours after that?
+2486|Model for one dose: ⟦1⟧
+2487|After ⟦1⟧ hours: ⟦2⟧ mg is left from the first dose
+2488|Right after the second dose: ⟦1⟧ mg
+2489|Four more hours is one half-life: ⟦1⟧ mg
+2490|Check each dose separately at ⟦1⟧: ⟦2⟧
+2491|⟦1⟧ mg, then ⟦2⟧ mg
+2492|Inflation and wages
+2493|A job pays ⟦1⟧ dollars and the pay rises ⟦2⟧ a year. Prices rise ⟦3⟧ a year. After ⟦4⟧ years, what is the pay, and what pay would be needed to buy what ⟦5⟧ dollars buys today? How far behind is the worker?
+2494|Pay: ⟦1⟧ dollars
+2495|Pay needed to keep up with prices: ⟦1⟧ dollars
+2496|Difference: ⟦1⟧ dollars a year
+2497|In percent: ⟦1⟧, so the pay buys about ⟦2⟧ less than today
+2498|about ⟦1⟧ dollars; ⟦2⟧ dollars is needed; about ⟦3⟧ dollars behind
+#1.4 ws·svg
+2499|needed
+2500|pay
+#1.4 ws
+2501|A lake has ⟦1⟧ trout. The number falls ⟦2⟧ a year, but the goal is to act before it drops below ⟦3⟧. How many whole years are there to act?
+2502|⟦1⟧ (⟦2⟧), ⟦3⟧ (⟦4⟧): ⟦5⟧ years
+2503|A sample goes from ⟦1⟧ g to ⟦2⟧ g in ⟦3⟧ days. Find its half-life
+2504|⟦1⟧; ⟦2⟧ days
+2505|Which is worth more after ⟦1⟧ years: ⟦2⟧ dollars at ⟦3⟧ a year, or ⟦4⟧ dollars at ⟦5⟧ a year? By how much?
+2506|⟦1⟧ against ⟦2⟧ dollars; the first, by ⟦3⟧ dollars
+2507|A video had ⟦1⟧ views on day ⟦2⟧ and ⟦3⟧ views on day ⟦4⟧. Assume exponential growth. Find the doubling time and the number of views on day ⟦5⟧
+2508|⟦1⟧ days; ⟦2⟧
+2509|A salesperson says that losing ⟦1⟧ a year for ⟦2⟧ years leaves nothing. Find the percent that is really left
+2510|⟦1⟧: about ⟦2⟧
+#1.4 asg
+3902|State the growth factor for a ⟦1⟧ annual increase
+3903|Write a half-life model for 80 mg with a half-life of 6 h
+3904|State the compound-interest formula
+3905|\$1000 at ⟦1⟧/yr for 3 years — find the amount
+3906|A \$2000 investment at ⟦1⟧/yr compounded annually — find its value after 5 years
+3907|A 40 mg dose has a half-life of 5 h — find the amount left after 15 h
+3908|A car worth \$30000 depreciates ⟦1⟧/yr — find its value after 3 years
+3909|Explain why the half-life is independent of the starting amount
+3910|Explain the difference between simple and compound interest over several years
+3911|Explain how a doubling-time problem can be estimated from a table of values
+3912|Each time a ball bounces it reaches ⟦1⟧ of the height before. It is dropped from ⟦2⟧ m. Write a model for the height after ⟦3⟧ bounces, find the height after ⟦4⟧ bounces, and use a table to find the first bounce that stays below ⟦5⟧ cm
+3913|Heights of a bouncing ball
+3914|The table shows the number of subscribers to a channel. Show that the growth is close to exponential, find the average monthly factor from month ⟦1⟧ to month ⟦2⟧, and predict month ⟦3⟧. State one reason why the real number could be lower
+3915|Subscribers by month
+#1.4 asg·svg
+3916|height (m)
+3917|bounce
+3918|subscribers
+#1.4 bank
+4415|A machine loses ⟦1⟧ a year and is worth ⟦2⟧ dollars after ⟦3⟧ years. What did it cost, in dollars?
+4416|The graph shows a substance decaying. What is its half-life, in days?
+4417|It falls from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ days, and to ⟦4⟧ in ⟦5⟧ days
+4418|A town grows from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ years. What is the yearly growth rate, in percent?
+4419|A culture triples every ⟦1⟧ hours. It starts with ⟦2⟧ cells. How many cells are there after ⟦3⟧ hours?
+4420|A price rises ⟦1⟧ and then falls ⟦2⟧. The final price is
+4421|⟦1⟧ lower than at the start
+4422|⟦1⟧ higher than at the start
+4423|the same as at the start
+4424|A ⟦1⟧ mg dose has a half-life of ⟦2⟧ h. After how many hours are ⟦3⟧ mg left?
+4425|Which whole year is the first in which ⟦1⟧ passes ⟦2⟧?
+4426|⟦1⟧ and ⟦2⟧; the target is ⟦3⟧
+4427|The bars show the value of a phone at the end of each year. What percent of its value does it lose each year?
+4428|⟦1⟧ and ⟦2⟧, so it loses ⟦3⟧
+4429|Two samples of the same material have masses ⟦1⟧ g and ⟦2⟧ g. The larger one has a longer half-life
+4430|The half-life depends only on the material, not on the amount
+4431|The model is ⟦1⟧. What is the yearly growth, in percent?
+4432|Which model describes ⟦1⟧ mg with a half-life of ⟦2⟧ minutes, if ⟦3⟧ is in hours?
+4433|⟦1⟧ min is ⟦2⟧ h, and the exponent counts half-lives
+4434|A car costs ⟦1⟧ dollars. It loses ⟦2⟧ in the first year and ⟦3⟧ in each later year. What is it worth after ⟦4⟧ years, to the nearest dollar?
+4435|A rumour doubles every ⟦1⟧ days. On day ⟦2⟧, ⟦3⟧ people know it. How many knew it on day ⟦4⟧?
+4436|There are ⟦1⟧ doublings: ⟦2⟧
+4437|Which situations are exponential?
+4438|Exponential change multiplies by a constant factor. The other two add or subtract a constant amount
+4439|A tree gains ⟦1⟧ cm a year
+4440|A balance earns ⟦1⟧ a year
+4441|A sample halves every ⟦1⟧ days
+4442|A tank loses ⟦1⟧ L a minute
+4443|Prices rise ⟦1⟧ a year. What will groceries that cost ⟦2⟧ dollars today cost in ⟦3⟧ years, to the nearest dollar?
+4444|The graph shows an investment. Use the two points to find the yearly growth factor
+4445|An iodine sample has a half-life of ⟦1⟧ days. What percent is left after ⟦2⟧ days? Give a decimal
+4446|⟦1⟧, which is ⟦2⟧
+4447|Which grows more in ⟦1⟧ years: ⟦2⟧ a year, or ⟦3⟧ every ⟦4⟧ years?
+4448|It depends on the starting amount
+4449|They grow the same
+4450|⟦1⟧ every ⟦2⟧ years
+4451|A filter removes ⟦1⟧ of the dirt on each pass. How many passes are needed to leave less than ⟦2⟧?
+#1.4 bank·svg
+4452|% left
+4453|passes
+#1.4 bank
+4454|A colony of ⟦1⟧ bees shrinks ⟦2⟧ a month. How many bees are lost in the first ⟦3⟧ months, to the nearest bee?
+4455|⟦1⟧ are left, so ⟦2⟧ are lost
+4456|A colony ⟦1⟧ after 5 h ⟦2⟧
+4457|Which model growth or decay?
+4458|⟦1⟧ mg, half-life 3 h; after 9 h:
+4459|\$1000 at ⟦1⟧/yr for 1 year gives:
+4460|\$3000 at ⟦1⟧/yr, 5 yr ⟦2⟧
+4461|The decay factor for ⟦1⟧ is ___ (decimal)
+4462|A \$20000 car at ⟦1⟧/yr: after 3 yr, ⟦2⟧ ___ (3 dp)
+4463|⟦1⟧ (nearest whole)
+4464|\$500 at ⟦1⟧/yr for 1 year (dollars)
+4465|\$5000 at ⟦1⟧/yr, 2 yr (dollars)
+4466|A ⟦1⟧ growth factor is ___ (decimal)
+4467|A ⟦1⟧ annual decay factor is:
+4468|A ⟦1⟧ annual growth factor is:
+4469|\$2000 at ⟦1⟧/yr compounded annually, 5 yr:
+4470|\$1000 at ⟦1⟧/yr, 3 yr (dollars, 2 dp)
+4471|⟦1⟧ mg, half-life 8 h; after 24 h is ___ mg
+4472|⟦1⟧ reaches ⟦2⟧ at ⟦3⟧
+4473|⟦1⟧ yr
+4474|⟦1⟧ mg, half-life 6 h; amount after 18 h:
+4475|\$1500 at ⟦1⟧/yr, 4 yr ⟦2⟧
+4476|⟦1⟧ mg, half-life 4 h; after 12 h:
+4477|A ⟦1⟧ growth rate gives factor ⟦2⟧
+4478|⟦1⟧ mg, half-life 5 h; amount after 15 h (mg)
+4479|In ⟦1⟧, growth means:
+4480|\$1000 at ⟦1⟧/yr for 3 yr is about \$1157.63
+4481|A \$30000 car depreciates ⟦1⟧/yr; value after 1 yr:
+4482|Which are growth factors?
+4483|\$1000 at ⟦1⟧/yr for 1 year (dollars)
+4484|⟦1⟧ after 10 yr ⟦2⟧
+4485|Compound interest formula:
+4486|A quantity with half-life 5 h loses half every 5 h
+4487|Half-life uses factor ⟦1⟧
+4488|Which are decay factors?
+4489|The growth factor for ⟦1⟧ is ___ (decimal)
+4490|A half-life model has base ___ (fraction, like 1/2)
+4491|A half-life model uses base:
+4492|Correct half-life expressions for ⟦1⟧ mg, ⟦2⟧?
+4493|Compound interest is ⟦1⟧
+4494|Doubling model uses base:
+4495|A ⟦1⟧ decay gives factor ⟦2⟧
+4496|It gives ⟦1⟧
+4497|Which give \$1000⟦1⟧?
+#1.5 title
+349|Interpreting Graphs & Describing Trends
+#1.5 lesson·svg
+350|time
+351|amount
+352|rises
+353|constant
+354|falls
+355|year
+356|sales
+357|data ends
+358|prediction
+#1.5 lesson
+359|🔎 Interpreting Graphs &amp; Describing Trends
+360|<strong>Overview.</strong> A graph communicates a relationship at a glance. This lesson builds the skill of <strong>reading</strong> a graph to describe how two quantities are related, <strong>identifying the trend</strong>, and using it to make predictions or justify a decision — always with language and units suited to the context, and with stated assumptions
+361|Describing a Relationship
+362|Say what happens to the output as the input increases: does it rise, fall, level off, or reverse? Name the quantities and their units (e.g. "distance in km rises steadily as time in hours increases"). Note any special points: a maximum, a minimum, or where the graph crosses an axis
+363|Read from left to right and name each part: it rises, stays constant, then falls
+364|Trends &amp; Predictions
+365|A <strong>trend</strong> is the overall direction ignoring small bumps. Extending a trend beyond the data (<em>extrapolating</em>) makes a prediction — but it relies on the trend continuing, so state that <strong>assumption</strong>. Predictions far outside the data are less reliable
+366|Inside the data we interpolate. Beyond the last point the dashed line is only an assumption
+367|Follow the trip on the graph. Match each part of the line with what the person is doing
+368|Compare something that gains value with something that loses it
+#1.5 lesson·svg
+369|room: 20°C
+370|thousands of dollars
+371|units
+372|profit
+373|time (s)
+374|today
+#1.5 lesson
+375|Describing a distance–time graph
+376|A graph of distance (km) versus time (h) rises as a straight line from ⟦1⟧ to ⟦2⟧. Describe the relationship
+377|One straight line: the same ⟦1⟧ km every hour
+378|<strong>Shape:</strong> a straight line through the origin means constant speed
+379|<strong>Rate:</strong> ⟦1⟧
+380|distance increases steadily at ⟦1⟧ km/h
+381|A levelling-off trend
+382|A cooling-coffee graph starts high and falls quickly, then flattens toward room temperature. Describe the trend
+383|Steep at first, then almost flat
+384|<strong>Early:</strong> temperature drops rapidly (large negative rate of change)
+385|<strong>Later:</strong> the drop slows and the curve levels off toward a horizontal asymptote (room temperature)
+386|a decreasing trend that flattens — typical exponential decay toward a limit
+387|Making a prediction
+388|A company's yearly sales (in ⟦1⟧) are ⟦2⟧ for years ⟦3⟧. Predict year ⟦4⟧ and state your assumption
+389|Each bar is ⟦1⟧ higher than the last
+390|<strong>Trend:</strong> sales rise by ⟦1⟧ each year — a linear trend
+391|<strong>Extrapolate:</strong> year ⟦1⟧, year ⟦2⟧
+392|about ⟦1⟧ in year ⟦2⟧, assuming the steady ⟦3⟧/yr increase continues
+393|Reading a maximum
+394|A profit graph rises, peaks at ⟦1⟧, then falls. What does the peak mean?
+395|The profit rises to the peak, then falls
+396|<strong>Peak:</strong> the highest point is the maximum profit
+397|<strong>Interpret:</strong> selling ⟦1⟧ units gives the greatest profit, ⟦2⟧; beyond that, profit declines
+398|maximum profit of ⟦1⟧ at ⟦2⟧ units
+399|Cautious extrapolation
+400|A graph of a runner's world-record time trends downward over ⟦1⟧ years. Why is predicting the record in ⟦2⟧ risky?
+401|The red line shows a straight-line guess; the data was already flattening
+402|<strong>Trend:</strong> times fall, but the improvements get smaller — the curve is flattening
+403|<strong>Caution:</strong> extending a flattening trend far ahead may predict impossible times; physical limits apply
+404|far extrapolation is unreliable because the trend need not continue unchanged
+405|A graph rises then stays flat. Describe the trend in words
+406|The quantity increases, then levels off to a constant value. <em>Answer: increasing, then constant.</em>
+407|Distance–time graph goes from ⟦1⟧ to ⟦2⟧ as a straight line. Find the speed
+408|⟦1⟧. <em>Answer: ⟦2⟧ km/h.</em>
+409|Sales are ⟦1⟧ over four years. Predict year ⟦2⟧ and name the pattern
+410|Doubling each year (exponential): year ⟦1⟧. <em>Answer: ⟦2⟧, exponential.</em>
+411|A temperature graph falls and flattens. Is the rate of change increasing or decreasing in size?
+412|The drop slows, so the size of the rate of change decreases. <em>Answer: decreasing.</em>
+413|A graph of app users climbs steeply then bends toward a ceiling of ⟦1⟧. What does the ceiling suggest, and why predict cautiously beyond the data?
+414|The ceiling suggests a maximum market size; growth slows as it nears the limit, so linear extrapolation of the early steep part would overpredict. <em>Answer: a saturation limit; extrapolate cautiously.</em>
+415|Describing values without describing the <strong>trend</strong> (the overall direction)
+416|Omitting units, so "increases by 60" is ambiguous — 60 what, per what?
+417|Extrapolating a curved trend as if it were a straight line
+418|Stating a prediction without the assumption that the trend continues
+419|What should a good description include?
+420|The direction (rise/fall/level), the quantities with units, and any special points like a maximum
+421|What is extrapolation?
+422|Extending a trend beyond the data to predict; it assumes the trend keeps going
+423|Why can predictions be wrong?
+424|Because the underlying trend can change — limits, new factors, or a bending curve
+#1.5 lesson·svg
+425|month
+#1.5 lesson
+426|The story of a trip
+427|A graph of distance from home shows the points ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ and ⟦5⟧, joined by straight lines (hours, km). Describe each part with a speed, and find the average speed for the whole time the car was moving
+428|First hour: ⟦1⟧ km in ⟦2⟧ h, so ⟦3⟧ km/h away from home
+429|From ⟦1⟧ to ⟦2⟧ h: the distance does not change, so the car is stopped for half an hour
+430|From ⟦1⟧ to ⟦2⟧ h: ⟦3⟧ km/h away from home
+431|From ⟦1⟧ to ⟦2⟧ h: ⟦3⟧, so ⟦4⟧ km/h toward home
+432|Total distance ⟦1⟧ km in ⟦2⟧ moving hours: ⟦3⟧ km/h
+433|⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ km/h; about ⟦5⟧ km/h while moving
+434|Two predictions, one data set
+435|A new app has ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ thousand users at the end of months ⟦5⟧ to ⟦6⟧. Its market has about ⟦7⟧ thousand people. Predict month ⟦8⟧ with a linear trend through the last two points and with an exponential trend. Which prediction is believable, and why?
+436|Linear: the last step is ⟦1⟧ thousand a month, so month ⟦2⟧ gives ⟦3⟧ thousand
+437|Exponential: the numbers double, so month ⟦1⟧ gives ⟦2⟧ thousand
+438|The market has only ⟦1⟧ thousand people, so ⟦2⟧ thousand is impossible
+439|The data doubles now, but the curve must bend as it gets near ⟦1⟧ thousand. The linear value is possible, though it does not follow the pattern so far
+440|⟦1⟧ and ⟦2⟧ thousand; the exponential trend must break before month ⟦3⟧
+#1.5 practice
+441|average speed
+442|A cyclist rides ⟦1⟧ km in ⟦2⟧ h, rests for ⟦3⟧ min, then rides ⟦4⟧ km in ⟦5⟧ h. What is the average speed for the whole trip, in km/h, including the rest?
+443|Total distance divided by total time
+444|Distance: ⟦1⟧ km. Time: ⟦2⟧ h
+445|steady trend
+446|A town used ⟦1⟧ ML of water in ⟦2⟧ and ⟦3⟧ ML in ⟦4⟧, with a steady trend. How many ML does the trend predict for ⟦5⟧?
+447|Find the change in 6 years
+448|The change in ⟦1⟧ years is ⟦2⟧ ML
+449|Six more years: ⟦1⟧ ML
+450|reading a claim
+451|Sales rose from ⟦1⟧ to ⟦2⟧ to ⟦3⟧ in three years. Which statement is true?
+452|The sales are growing faster and faster
+453|The sales are growing, but more slowly
+454|The sales are falling
+455|Compare the two increases
+456|The increases are ⟦1⟧ and then ⟦2⟧
+457|Both are positive, but the second is smaller
+#1.5 ws
+2511|Read a graph to describe how two quantities relate, identify the trend, and make predictions — always with correct units and stated assumptions
+2512|Describe direction: rise, fall, level, reverse
+2513|Trend ⟦1⟧ overall direction; extrapolate to predict
+2514|Note maxima, minima, and intercepts
+2515|Describe the relationship
+2516|Say how the output changes as the input rises — increasing, decreasing, or levelling off — with the correct quantities and units
+2517|Trends and predictions
+2518|Extend a trend to predict, and always state the assumption that it continues
+2519|Special points
+2520|Note maxima, minima, and intercepts, and be cautious extrapolating a curved trend far ahead
+2521|Distance–time
+2522|A distance–time graph is a straight line from ⟦1⟧ to ⟦2⟧ (km, h). Describe it
+2523|Levelling off
+2524|A cooling graph falls fast then flattens. Describe the trend
+2525|Linear prediction
+2526|Sales (\$000) are ⟦1⟧ for years ⟦2⟧–⟦3⟧. Predict year ⟦4⟧
+2527|A profit graph peaks at ⟦1⟧. Interpret the peak
+2528|Exponential trend
+2529|Users are ⟦1⟧ over four months. Predict month ⟦2⟧
+#1.5 ws·svg
+2530|months later
+2531|users
+#1.5 ws
+2532|Rate direction
+2533|A temperature graph falls and flattens. Is the size of the rate increasing or decreasing?
+2534|A world-record-time graph trends down but flattens. Why is a ⟦1⟧ prediction risky?
+2535|Intercept meaning
+2536|A cost graph crosses the vertical axis at \$20. What does that represent?
+#1.5 ws·svg
+2537|usage
+#1.5 ws
+2538|Compare two graphs
+2539|Graph A is a straight line; graph B curves upward. Compare their trends
+2540|A graph rises then stays flat. Describe the trend
+2541|A distance–time line goes ⟦1⟧ to ⟦2⟧. Find the speed with units
+2542|A graph falls and flattens. Is the size of the rate of change increasing or decreasing?
+2543|A profit graph peaks at ⟦1⟧. What does the peak mean?
+2544|Sales rise by \$5000 each year from \$25\,000. Predict after ⟦1⟧ more years
+2545|Why should a prediction far beyond the data be treated with caution?
+2546|A cost graph crosses the vertical axis at \$15. Interpret it
+2547|A population graph bends toward a ceiling. What does the ceiling suggest?
+2548|Data ⟦1⟧. Linear or exponential trend?
+2549|A graph is horizontal at ⟦1⟧. What is its rate of change?
+2550|Name two things a good graph description should include
+2551|App users climb steeply, then bend toward ⟦1⟧. Predict cautiously and explain why linear extrapolation of the steep part fails
+2552|increases, then constant
+2553|⟦1⟧, exponential (doubling)
+2554|decreasing
+2555|maximum value ⟦1⟧ at ⟦2⟧
+2556|the trend may not continue (limits, new factors)
+2557|a fixed starting cost of \$15
+2558|a saturation limit (maximum size)
+2559|exponential (constant ratio ⟦1⟧)
+2560|zero
+2561|direction/trend, quantities with units, special points
+2562|growth slows near the ceiling, so linear extrapolation over-predicts; approaches the ⟦1⟧ limit
+2563|A bathtub story
+2564|The volume of water in a bathtub goes through ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ and ⟦5⟧, in minutes and litres. Give the rate for each part, and tell the story in one sentence per part
+2565|From ⟦1⟧ to ⟦2⟧ min: ⟦3⟧ L/min. The tap is on
+2566|From ⟦1⟧ to ⟦2⟧ min: ⟦3⟧ L/min. The tap is off and someone is in the bath
+2567|From ⟦1⟧ to ⟦2⟧ min: ⟦3⟧ L/min. The tap is on again at the same speed
+2568|From ⟦1⟧ to ⟦2⟧ min: ⟦3⟧ L/min. The plug is out and the tub drains
+2569|the tub gains ⟦1⟧ L and loses ⟦2⟧ L, so it ends empty
+2570|⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ L/min
+2571|When will the lake be gone?
+2572|A lake covered ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ km⟦5⟧ in ⟦6⟧, ⟦7⟧, ⟦8⟧ and ⟦9⟧. A reporter says: "It loses about ⟦10⟧ km⟦11⟧ every ⟦12⟧ years, so it will be gone in ⟦13⟧." Find the real pattern, predict ⟦14⟧, and judge the claim
+2573|Differences: ⟦1⟧. They are not equal, so the trend is not linear
+2574|Ratios: ⟦1⟧, so the trend is exponential
+2575|Predict ⟦1⟧: ⟦2⟧ km⟦3⟧
+2576|With this pattern the lake keeps shrinking, but more and more slowly. The straight-line claim does not fit the data. Both predictions assume that nothing else changes
+2577|about ⟦1⟧ km⟦2⟧ in ⟦3⟧; the claim does not fit the pattern
+#1.5 ws·svg
+2578|decades
+#1.5 ws
+2579|The graph shows a runner's distance from the start. Find the speed in each part and the average speed for the ⟦1⟧ minutes, in km/h
+2580|⟦1⟧ km/h, ⟦2⟧, ⟦3⟧ km/h; ⟦4⟧ km in ⟦5⟧ h is ⟦6⟧ km/h
+2581|Sketch a graph of temperature against time for soup that is heated quickly, kept at ⟦1⟧C for ⟦2⟧ minutes, then left to cool in a ⟦3⟧C room. Label the special points
+2582|steep rise, flat at ⟦1⟧, then a curve that falls and levels off at ⟦2⟧
+2583|Sales were ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ thousand dollars in years ⟦5⟧ to ⟦6⟧. Find the pattern and predict year ⟦7⟧
+2584|ratio ⟦1⟧; ⟦2⟧ thousand dollars
+2585|Give one graph for which interpolation is safe but extrapolation is not. Explain with an example
+2586|e.g. the height of a child: values between ages are safe, but the growth stops
+2587|A battery is at ⟦1⟧ at 8:00, ⟦2⟧ at 10:00 and ⟦3⟧ at 12:00. When does the trend predict ⟦4⟧? What assumption is needed?
+2588|⟦1⟧ an hour; ⟦2⟧ h, so at 18:00, if the use stays the same
+#1.5 asg
+3919|State what a straight distance–time graph through the origin represents
+3920|Define the term 'trend' for a graph
+3921|Distinguish interpolation from extrapolation
+3922|Identify ⟦1⟧ as a linear or exponential pattern
+3923|Sales are ⟦1⟧ over four years; predict year 6 and state your assumption
+3924|Users grow ⟦1⟧; predict the next value and describe the pattern
+3925|A cooling graph falls quickly then flattens — describe the trend in words
+3926|Explain why extrapolating a flattening curve as a straight line over-predicts
+3927|Explain what a saturation limit means for a growth graph
+3928|Explain why a prediction must state the assumption that the trend continues
+3929|The graph shows the cost of a school trip by bus. Explain what the height of the graph at ⟦1⟧ students means, find the cost per student, and predict the cost for ⟦2⟧ students. The bus has ⟦3⟧ seats: explain why the prediction for ⟦4⟧ is not reliable
+3930|Cost of a trip
+3931|The bars show the number of visitors to a park. A manager says that the park will have no visitors in ten years. Describe the trend, predict month ⟦1⟧ with a reason, and explain what is wrong with the manager's claim
+3932|Visitors by month
+#1.5 asg·svg
+3933|visitors
+#1.5 bank
+4498|The graph shows a trip. What is the speed in the first part, in km/h?
+4499|A car drives ⟦1⟧ km in ⟦2⟧ h, stops for ⟦3⟧ min, and drives ⟦4⟧ km in ⟦5⟧ h. What is its average speed for the whole trip, in km/h? Round to one decimal place
+4500|A graph rises, and each step up is smaller than the one before. Which fits best?
+4501|The amount grows, but the rate of change gets smaller
+4502|A car at constant speed
+4503|Money at compound interest
+4504|A cup filling from a tap that is slowly closed
+4505|A ball that is dropped
+4506|Sales are ⟦1⟧, ⟦2⟧ and ⟦3⟧ units in weeks ⟦4⟧ to ⟦5⟧. If the trend continues, in which week do sales reach ⟦6⟧ units?
+4507|They rise ⟦1⟧ a week: ⟦2⟧ gives ⟦3⟧
+4508|The values are ⟦1⟧, ⟦2⟧, ⟦3⟧. If the trend continues, what is the fifth value? Round to the nearest whole number
+4509|The ratio is ⟦1⟧: ⟦2⟧
+4510|The graph shows the profit of a stand. What price gives the greatest profit, in dollars?
+4511|The zeros are ⟦1⟧ and ⟦2⟧, so the peak is halfway, at ⟦3⟧
+#1.5 bank·svg
+4512|price
+#1.5 bank
+4513|If a graph of distance from home slopes down, the person is slowing down
+4514|It slopes down because the person is coming back. A constant slope means a constant speed
+4515|A trend line fits data for the years ⟦1⟧ to ⟦2⟧. Which prediction is most reliable?
+4516|The closest year outside the data depends least on the trend continuing
+4517|for ⟦1⟧
+4518|A line passes through ⟦1⟧ and ⟦2⟧. What value does it predict at ⟦3⟧?
+4519|The rate is ⟦1⟧, and ⟦2⟧
+4520|The bars show the number of members of a club. If the pattern continues, how many members does year ⟦1⟧ have?
+4521|Each bar is ⟦1⟧ times the last: ⟦2⟧
+4522|Which facts can you read from a distance–time graph?
+4523|Flat parts, slopes and the highest point show the first three
+4524|where the object is stopped
+4525|the average speed
+4526|the farthest distance
+4527|the mass of the object
+4528|A tank holds ⟦1⟧ L. It empties at ⟦2⟧ L/min for ⟦3⟧ min, then at ⟦4⟧ L/min. After how many minutes in total is it empty?
+4529|⟦1⟧ and ⟦2⟧, so ⟦3⟧ min
+4530|A curve levels off at ⟦1⟧ and never passes it. The ⟦2⟧ is a
+4531|The graph gets closer to the line ⟦1⟧, like a population near its maximum size
+4532|minimum value
+4533|starting value
+4534|limiting value
+4535|rate of change
+4536|Two hikers start ⟦1⟧ km apart and walk toward each other at ⟦2⟧ km/h and ⟦3⟧ km/h. After how many hours do they meet?
+4537|The gap closes at ⟦1⟧ km/h: ⟦2⟧
+4538|The graph shows two friends. How many minutes after the start does B catch A?
+4539|The lines cross at ⟦1⟧ min
+4540|A plant is ⟦1⟧ cm tall and grows ⟦2⟧ cm a week. Another is ⟦3⟧ cm tall and grows ⟦4⟧ cm a week. After how many weeks are they the same height?
+4541|Users: ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ hundred. A blog predicts ⟦5⟧ hundred users after four more months in a town of ⟦6⟧ people. The best comment is
+4542|⟦1⟧ hundred is ⟦2⟧ people, far more than the town
+4543|The prediction is safe
+4544|The pattern is right, but the town is too small
+4545|The prediction is an interpolation
+4546|The pattern should be linear
+4547|A phone battery falls from ⟦1⟧ to ⟦2⟧ in ⟦3⟧ h at a steady rate. How many hours after the first reading does it reach ⟦4⟧?
+4548|It loses ⟦1⟧ an hour, and ⟦2⟧
+4549|In a cooling graph, the temperature above the room goes ⟦1⟧, ⟦2⟧, ⟦3⟧ degrees at ⟦4⟧, ⟦5⟧ and ⟦6⟧ min. The room is at ⟦7⟧C. What is the temperature at ⟦8⟧ min, in ⟦9⟧C?
+4550|The ratio is ⟦1⟧: ⟦2⟧ degrees above the room, so ⟦3⟧
+#1.5 bank·svg
+4551|above room
+#1.5 bank
+4552|Which change makes a line graph look steeper without changing the data?
+4553|The slope on paper depends on the scales, so always read the numbers on the axes
+4554|Stretching the vertical scale
+4555|Adding more points on the line
+4556|Starting the time axis later
+4557|Adding a title
+4558|A cost graph crosses the ⟦1⟧-axis at \$20. This is the:
+4559|base fee
+4560|rate
+4561|maximum
+4562|Distance–time line to ⟦1⟧: speed (km/h)
+4563|⟦1⟧ is an exponential (doubling) pattern
+4564|A trend is the graph's:
+4565|overall direction
+4566|highest point
+4567|slope at one point
+4568|A graph rising with a decreasing slope is:
+4569|increasing but slowing
+4570|Sales ⟦1⟧: predict the next value
+4571|A flat, horizontal graph has a rate of change of ___
+4572|A graph that rises then flattens is:
+4573|increasing, then constant
+4574|always decreasing
+4575|Distance ⟦1⟧ km in ⟦2⟧ h at steady speed is:
+4576|A trend is the overall direction of a graph
+4577|Users ⟦1⟧: the next value
+4578|The peak of a graph can be a maximum
+4579|The peak of a profit graph is the:
+4580|maximum profit
+4581|minimum
+4582|intercept
+4583|A pattern with a constant ratio is called ___
+4584|A straight-line distance–time graph through the origin means:
+4585|constant speed
+4586|acceleration
+4587|stopping
+4588|no motion
+4589|Data ⟦1⟧: predict the next value
+4590|A line to ⟦1⟧: speed (km/h)
+4591|A good description includes:
+4592|direction
+4593|special points
+4594|the paper colour
+4595|Extending a trend beyond the data is:
+4596|rounding
+4597|factoring
+4598|Users ⟦1⟧. Predict the next value
+4599|Extrapolation assumes the trend continues
+4600|A profit graph peaks at ⟦1⟧. Best sales level:
+4601|⟦1⟧ units
+4602|Data ⟦1⟧ is:
+4603|\$25000 rising \$5000/yr, after 3 years
+4604|For sales ⟦1⟧, which are true?
+4605|linear trend
+4606|rises \$4/yr
+4607|year 6 is \$40
+4608|Sales ⟦1⟧: predict year 5
+4609|Sales ⟦1⟧ each year. Predict year 6
+4610|A description does not need units
+4611|Units are essential
+4612|A horizontal graph's rate of change
+4613|⟦1⟧: the next value is ___
+4614|Extending a trend beyond the data is called ___
+4615|Which are trends?
+4616|rising
+4617|falling
+4618|levelling off
+4619|the axis labels
+4620|A maximum on a graph is its highest point
+4621|A prediction should state:
+4622|the assumption the trend continues
+4623|the value
+4624|nothing extra
+4625|Sales rise \$5000/yr from \$25000. After 3 years:
+4626|A cooling graph falls fast then flattens. This is:
+4627|exponential decay to a limit
+4628|growth
+4629|A horizontal graph shows a rate of change of:
+4630|one
+4631|infinity
+4632|A graph falls and flattens. The size of the rate is:
+4633|increasing
+4634|Which repeat/curve rather than stay straight?
+4635|exponential growth
+4636|a quadratic
+4637|a linear cost
+4638|a parabola
+#1.6 title
+458|Rate of Change from Graphs & Tables
+#1.6 lesson·svg
+459|run 4
+460|rise 8
+#1.6 lesson
+461|📊 Rate of Change from Graphs &amp; Tables
+462|<strong>Overview.</strong> The <strong>rate of change</strong> measures how fast one quantity changes with another — kilometres per hour, dollars per year, litres per minute. This lesson reads rate of change from graphs and tables, attaches the right units, and classifies a relation by whether its rate is <strong>zero, constant, or changing</strong>
+463|Computing a Rate of Change
+#1.6 lesson·math
+464|change in output
+465|change in input
+#1.6 lesson
+466|Between two points, the rate of change is ⟦1⟧ — the same as slope. Its units are the output's unit "per" the input's unit (e.g. ⟦2⟧)
+467|Change in output ⟦1⟧ over change in input ⟦2⟧: the rate is ⟦3⟧
+468|Zero, Constant, or Changing
+469|A <strong>constant</strong> rate gives a straight line (equal first differences in a table) — a linear relation. A <strong>zero</strong> rate is a flat, horizontal graph. A <strong>changing</strong> rate curves the graph (unequal first differences) — quadratic or exponential relations
+470|Zero rate, constant rate, changing rate
+471|Change the rise and the run. Read the slope as a rate: output per input
+472|Slide along the trip. The speed is the rate of change of the distance
+473|Rate from two points
+474|A car travels ⟦1⟧ km in ⟦2⟧ h at steady speed. Find the rate of change of distance with time
+475|Rise ⟦1⟧ km over a run of ⟦2⟧ h
+476|<strong>Compute:</strong> ⟦1⟧
+477|⟦1⟧ km/h — a constant rate
+478|Units of rate
+479|A part-time job pays such that earnings go from ⟦1⟧ to ⟦2⟧ over ⟦3⟧ hours. State the rate and its units
+480|The slope is the hourly pay
+481|⟦1⟧ per hour
+482|Constant vs changing (a table)
+483|For ⟦1⟧, outputs are ⟦2⟧. Is the rate constant?
+484|Equal steps
+485|<strong>First differences:</strong> ⟦1⟧ — all equal
+486|constant rate of ⟦1⟧ per step — a linear relation
+487|A changing rate
+488|For ⟦1⟧, outputs are ⟦2⟧. Describe the rate of change
+489|The steps get larger
+490|<strong>First differences:</strong> ⟦1⟧ — not equal, so the rate is changing
+491|<strong>Look closer:</strong> each output is ⟦1⟧ the last (a constant ratio), so it is exponential, not linear
+492|an increasing, changing rate — exponential growth
+493|Comparing two graphs
+494|Car A's distance–time graph is a straight line; car B's curves upward. Compare their rates of change
+495|Car B gets steeper and steeper
+496|<strong>Car A:</strong> straight line ⟦1⟧ constant speed
+497|<strong>Car B:</strong> curve steepening ⟦1⟧ increasing speed (accelerating)
+498|A moves at a constant rate; B's rate increases over time
+499|A tank fills ⟦1⟧ L in ⟦2⟧ min. Find the rate with units
+500|⟦1⟧. <em>Answer: ⟦2⟧ L/min.</em>
+501|Outputs ⟦1⟧ at ⟦2⟧. Constant or changing?
+502|Differences all ⟦1⟧. <em>Answer: constant (linear).</em>
+503|Outputs ⟦1⟧. Constant or changing rate?
+504|Differences ⟦1⟧ — changing (quadratic). <em>Answer: changing.</em>
+505|A horizontal graph at ⟦1⟧. What is the rate of change?
+506|No change in output. <em>Answer: zero.</em>
+507|A phone plan charges a ⟦1⟧ base plus ⟦2⟧/min. What is the rate of change of cost with minutes, and what does the ⟦3⟧ represent?
+508|Rate ⟦1⟧/min (the slope); ⟦2⟧ is the fixed starting cost (the intercept). <em>Answer: ⟦3⟧/min; ⟦4⟧ is the base fee.</em>
+509|Dropping the units — a rate is meaningless without "output per input"
+510|Confusing a constant <em>value</em> (flat graph, zero rate) with a constant <em>rate</em> (straight sloped line)
+511|Calling a changing relation linear because it increases — check that first differences are equal
+512|Mixing up which quantity is the input (denominator) and which is the output
+513|How do I compute rate of change?
+514|Change in output divided by change in input, between two points
+515|What does a constant rate look like?
+516|A straight line, with equal first differences in a table
+517|What does a changing rate mean?
+518|The graph curves; the relation is quadratic or exponential, not linear
+519|Average rate on a curve
+520|The height of a drone is ⟦1⟧ metres after ⟦2⟧ seconds. Find the average rate of climb from ⟦3⟧ to ⟦4⟧ and from ⟦5⟧ to ⟦6⟧. What do the two answers say about the motion?
+521|Heights: ⟦1⟧ and ⟦2⟧
+522|First rate: ⟦1⟧ m/s
+523|Second rate: ⟦1⟧ m/s
+524|The second rate is three times the first, so the drone is speeding up
+525|⟦1⟧ m/s, then ⟦2⟧ m/s: the drone climbs faster and faster
+526|A tariff with two rates
+527|Electricity costs ⟦1⟧ cents per kWh for the first ⟦2⟧ kWh in a month and ⟦3⟧ cents per kWh after that. Find the bill for ⟦4⟧ kWh and the average rate per kWh. Describe the graph of cost against use
+528|First ⟦1⟧ kWh: ⟦2⟧ dollars
+529|Next ⟦1⟧ kWh: ⟦2⟧ dollars
+530|Bill: ⟦1⟧ dollars
+531|Average: ⟦1⟧ dollars, or ⟦2⟧ cents per kWh
+532|The graph is two straight pieces. It gets steeper at ⟦1⟧ kWh, where the rate changes
+533|⟦1⟧ dollars; ⟦2⟧ cents per kWh on average
+#1.6 practice
+534|missing value
+535|A table has a constant rate of change. At ⟦1⟧ the value is ⟦2⟧ and at ⟦3⟧ it is ⟦4⟧. What is the value at ⟦5⟧?
+536|Find the rate first
+537|⟦1⟧ per step
+538|pool
+539|A pool is drained at ⟦1⟧ L/min and filled at the same time by a hose at ⟦2⟧ L/min. It starts with ⟦3⟧ L. After how many minutes is it empty?
+540|Combine the two rates
+541|The net rate is ⟦1⟧ L/min
+542|percent rate
+543|A price goes from ⟦1⟧ dollars to ⟦2⟧ dollars in ⟦3⟧ months. What is the average change in dollars per month?
+544|Change divided by the number of months
+545|⟦1⟧ dollars per month
+#1.6 ws
+2589|Rate of change ⟦1⟧ — the slope, with units \emph{output per input}. Equal first differences mean a constant rate; a curve means a changing rate
+#1.6 ws·math
+2590|output
+2591|input
+#1.6 ws
+2592|Rate ⟦1⟧, with units
+2593|Constant (line) vs changing (curve)
+2594|Zero rate ⟦1⟧ horizontal graph
+2595|Rate of change
+2596|Between two points, rate of change ⟦1⟧ — the slope, with units "output per input"
+2597|Constant vs changing
+2598|Equal first differences (straight line) mean a constant rate; unequal differences (a curve) mean a changing rate
+2599|Zero rate
+2600|A flat, horizontal graph has a rate of change of zero
+2601|A car travels ⟦1⟧ km in ⟦2⟧ h at steady speed. Find the rate
+2602|Units of a rate
+2603|Earnings go \$0 to \$180 over ⟦1⟧ h. State the rate
+2604|Constant (table)
+2605|Outputs ⟦1⟧ at ⟦2⟧. Constant rate?
+2606|Changing (table)
+2607|Outputs ⟦1⟧. Describe the rate
+2608|Compare graphs
+2609|Car A's graph is a line; car B's curves up. Compare rates
+2610|Fill rate
+2611|A tank fills ⟦1⟧ L in ⟦2⟧ min. Find the rate
+2612|Quadratic differences
+2613|Outputs ⟦1⟧. Constant rate?
+2614|A graph sits at ⟦1⟧ for all ⟦2⟧. Rate of change?
+2615|Interpret intercept
+2616|A plan costs \$20 plus \$0.10/min. Rate and meaning of \$20?
+2617|A tank fills ⟦1⟧ L in ⟦2⟧ min. Rate with units?
+2618|A horizontal graph at ⟦1⟧. Rate of change?
+2619|A car goes ⟦1⟧ km in ⟦2⟧ h. Speed with units?
+2620|Outputs ⟦1⟧. Constant, changing (quadratic), or exponential?
+2621|Earnings \$0 to \$225 over ⟦1⟧ h. Rate?
+2622|Outputs ⟦1⟧. Rate of change?
+2623|A curve steepens as ⟦1⟧ increases. Constant or changing rate?
+2624|A phone plan: \$30 base plus \$0.05/min. What is the rate of change of cost?
+2625|In that plan, what does the \$30 represent?
+2626|Outputs ⟦1⟧. Constant, quadratic, or exponential rate?
+2627|A pool drains from ⟦1⟧ L to ⟦2⟧ L in ⟦3⟧ min. Find the rate of change (with sign and units)
+2628|constant (linear)
+2629|changing (quadratic)
+2630|exponential (ratio ⟦1⟧)
+2631|constant, ⟦1⟧ per step
+2632|changing
+2633|a fixed base fee
+2634|changing (quadratic; second differences ⟦1⟧)
+2635|Rent a van
+2636|Company P charges ⟦1⟧ dollars plus ⟦2⟧ dollars per km. Company Q charges ⟦3⟧ dollars plus ⟦4⟧ dollars per km. Give the rate of change and the starting cost of each. For which distance do they cost the same, and which is cheaper for ⟦5⟧ km?
+2637|P: rate ⟦1⟧ dollars per km, start ⟦2⟧ dollars. Q: rate ⟦3⟧ dollars per km, start ⟦4⟧ dollars
+2638|P starts ⟦1⟧ dollars lower, but gains on Q at ⟦2⟧ dollars per km
+2639|Same cost when ⟦1⟧ km
+2640|At ⟦1⟧ km: P costs ⟦2⟧ and Q costs ⟦3⟧ dollars
+2641|Check at ⟦1⟧ km: ⟦2⟧ and ⟦3⟧
+2642|⟦1⟧ km; Q is cheaper at ⟦2⟧ km, by ⟦3⟧ dollars
+2643|Reading a changing rate
+2644|The table shows the depth of water in a cone-shaped cup that is filled at a steady ⟦1⟧ mL per second. Find the rate of change of the depth for each interval and explain why it gets smaller
+2645|From ⟦1⟧ to ⟦2⟧ s: ⟦3⟧ cm/s
+2646|The cup gets wider toward the top. The same amount of water spreads over a larger circle, so the depth rises more slowly
+2647|⟦1⟧, the final depth
+2648|⟦1⟧, ⟦2⟧ and ⟦3⟧ cm/s: the cup widens
+#1.6 ws·svg
+2649|depth (cm)
+#1.6 ws
+2650|The points ⟦1⟧ and ⟦2⟧ are on a line with rate of change ⟦3⟧. Find ⟦4⟧
+2651|Use the graph to find the rate of change from A to B, from B to C, and from A to C. Explain why the last one is not the average of the first two
+2652|⟦1⟧, ⟦2⟧ and ⟦3⟧; the intervals have different lengths
+2653|A worker earns ⟦1⟧ dollars an hour for the first ⟦2⟧ hours a week and ⟦3⟧ times as much for each extra hour. Find the pay for ⟦4⟧ hours and the average hourly rate
+2654|⟦1⟧ dollars; about ⟦2⟧ dollars an hour
+2655|The outputs at ⟦1⟧ are ⟦2⟧. Is the rate constant? Describe the trend and predict the value at ⟦3⟧
+2656|Differences ⟦1⟧: it falls faster and faster; next ⟦2⟧, so ⟦3⟧
+2657|Leo says, "The graph is flat, so my speed is constant and I am moving." The graph shows distance from home. Correct him
+2658|a flat graph has rate ⟦1⟧: he is not moving away or back, so he is stopped
+#1.6 asg
+3934|State the formula for rate of change between two points
+3935|What does a horizontal graph tell you about the rate of change?
+3936|For outputs ⟦1⟧, state the rate of change
+3937|State the units of a rate for distance vs time
+3938|A pool drains from 200 L to 50 L in 30 min — find the rate of change with its sign
+3939|A phone plan is \$30 plus \$0.05/min — state the rate of change of cost and interpret it
+3940|For the table ⟦1⟧, decide whether the model is linear or quadratic and justify using differences
+3941|Explain how equal first differences signal a constant rate of change
+3942|Explain why a draining tank has a negative rate of change
+3943|Explain how the steepness of a curve shows whether the rate of change is increasing or decreasing
+3944|The graph shows the amount of fuel in a truck. Find the rate of change for each part, with units. Explain what happened at ⟦1⟧ hours, and find how long the truck can drive after hour ⟦2⟧ at the last rate
+3945|Fuel in a truck
+3946|A cube of ice is melting. Its edge is measured every ⟦1⟧ minutes. Complete the table with the volume, find the rate of change of the edge and of the volume for each interval, and decide which of the two rates is constant
+3947|A melting ice cube
+#1.6 asg·svg
+3948|edge (cm)
+3949|volume
+#1.6 bank
+4639|A line passes through ⟦1⟧ and ⟦2⟧. What is the rate of change?
+4640|What is the average rate of change of ⟦1⟧ from ⟦2⟧ to ⟦3⟧?
+4641|What is the average rate of change of ⟦1⟧ from ⟦2⟧ to ⟦3⟧? Round to two decimal places
+4642|The graph shows the water in a barrel. What is the rate in the last part, in L/min?
+4643|Water is poured at a steady rate into a vase that gets narrower toward the top. The graph of depth against time
+4644|Less room near the top makes the same water rise faster
+4645|gets flatter
+4646|is a straight line
+4647|gets steeper
+4648|is horizontal
+4649|Parking costs ⟦1⟧ dollars for the first hour and ⟦2⟧ dollars for each extra half hour. What do ⟦3⟧ hours cost, in dollars?
+4650|Three extra hours are ⟦1⟧ half hours: ⟦2⟧
+4651|The rate of change is constant. What is the missing value?
+4652|From ⟦1⟧ to ⟦2⟧ the value rises ⟦3⟧, or ⟦4⟧ per step, and ⟦5⟧
+4653|A car uses ⟦1⟧ L per ⟦2⟧ km. How far can it drive on ⟦3⟧ L, in km?
+4654|If the first differences are ⟦1⟧, the rate of change is constant
+4655|All first differences must be equal
+4656|Snow falls at ⟦1⟧ cm/h and melts at ⟦2⟧ cm/h at the same time. How deep is it after ⟦3⟧ h if it starts at ⟦4⟧ cm?
+4657|A bill is ⟦1⟧ dollars for ⟦2⟧ min and ⟦3⟧ dollars for ⟦4⟧ min. What is the fixed cost, in dollars?
+4658|The rate is ⟦1⟧ per min, and ⟦2⟧
+4659|Which tables have a negative rate of change in every step?
+4660|In the second table one step is ⟦1⟧, and in the last one step is ⟦2⟧
+4661|The bars show weekly savings. What is the average change per week from week ⟦1⟧ to week ⟦2⟧, in dollars?
+4662|A plane descends from ⟦1⟧ m to ⟦2⟧ m in ⟦3⟧ min. What is the rate, in m/min?
+4663|Which part of the graph has the greatest speed? Give that speed, in m/s
+4664|The rates are ⟦1⟧, ⟦2⟧ and ⟦3⟧
+4665|Two plans have the same rate of change but different starting costs. Their graphs are
+4666|Equal slopes give parallel lines
+4667|parallel lines
+4668|the same line
+4669|curves
+4670|lines that cross once
+4671|The distance to a storm is ⟦1⟧ km at 14:00 and ⟦2⟧ km at 14:40. In how many more minutes will it arrive, at this rate?
+4672|It covers ⟦1⟧ km in ⟦2⟧ min, so ⟦3⟧ km takes ⟦4⟧ min
+4673|A tax is ⟦1⟧ on the first ⟦2⟧ dollars and ⟦3⟧ on the rest. What is the average rate on ⟦4⟧ dollars, in percent?
+4674|First differences are ⟦1⟧. What is the fifth output if the first output is ⟦2⟧?
+4675|The next difference is ⟦1⟧: ⟦2⟧
+4676|On a graph of speed against time, a horizontal line above the axis means that the car
+4677|The output is speed, and it does not change
+4678|moves at a constant speed
+4679|speeds up
+4680|comes back
+4681|is stopped
+4682|A pool drains ⟦1⟧ L to ⟦2⟧ L in ⟦3⟧ min: rate (L/min, signed)
+4683|A curve that steepens has a rate that is:
+4684|Outputs ⟦1⟧: the rate is:
+4685|In that plan, \$30 is the:
+4686|A constant rate looks like:
+4687|a straight line
+4688|equal first differences
+4689|a curve
+4690|a horizontal jump
+4691|A horizontal graph has a rate of change of:
+4692|\$180 over ⟦1⟧ h: rate (\$/h)
+4693|constant ⟦1⟧ (linear)
+4694|A horizontal graph has a zero rate of change
+4695|⟦1⟧ has a constant ratio (exponential)
+4696|⟦1⟧ L in ⟦2⟧ min: rate (L/min)
+4697|A straight sloped line has a ___ rate of change
+4698|Car A: straight line; car B: curves up. Compare:
+4699|A constant, B accelerating
+4700|both constant
+4701|both accelerating
+4702|A accelerating
+4703|A constant rate of change gives a:
+4704|straight line
+4705|curve
+4706|circle
+4707|flat line only
+4708|Which have a rate of change of zero?
+4709|a horizontal graph
+4710|a constant value
+4711|a rising line
+4712|a flat table
+4713|constant ⟦1⟧
+4714|A phone plan \$30 + \$0.05/min. Rate of change of cost:
+4715|⟦1⟧: the rate of change
+4716|The units of a rate are:
+4717|output per input
+4718|input per output
+4719|just a number
+4720|square units
+4721|A tank fills ⟦1⟧ L in ⟦2⟧ min. Rate:
+4722|Equal first differences in a table mean:
+4723|a constant rate (linear)
+4724|a changing rate
+4725|Rate of change ⟦1⟧
+4726|Which tables show a changing rate?
+4727|⟦1⟧ km in ⟦2⟧ h: speed (km/h)
+4728|⟦1⟧ km in ⟦2⟧ h at steady speed:
+4729|Earnings \$0 to \$225 over ⟦1⟧ h:
+4730|\$225 over ⟦1⟧ h: rate (\$/h)
+4731|changing (exponential)
+4732|first differences ⟦1⟧
+4733|constant rate
+4734|Which describe a rate of change?
+4735|km per hour
+4736|dollars per year
+4737|litres per minute
+4738|square metres
+4739|Rate of change is:
+4740|output ⟦1⟧ input
+4741|input ⟦1⟧ output
+4742|A constant rate gives a straight line
+4743|A rate needs no units
+4744|Rate of change equals the slope between two points
+4745|A base fee \$30 is the plan's ___ cost
+#1.6 bank·answer
+4746|base
+#1.6 bank
+4747|⟦1⟧ has a constant first difference
+4748|First differences are ⟦1⟧
+#1.7 title
+546|Choosing a Model: Linear, Quadratic, or Exponential
+#1.7 lesson·svg
+547|linear
+548|quadratic
+549|exponential
+#1.7 lesson
+550|🧩 Choosing a Model: Linear, Quadratic, or Exponential
+551|<strong>Overview.</strong> Given data, which relation fits — a line, a parabola, or an exponential curve? Each has a fingerprint. This lesson uses <strong>first and second differences</strong> and <strong>ratios</strong> to recognize the pattern, then selects a model to represent the data graphically and algebraically
+552|The Fingerprints
+553|<strong>Linear:</strong> constant <em>first differences</em> (adds the same amount each step). Model ⟦1⟧
+554|<strong>Quadratic:</strong> constant <em>second differences</em> (the differences of the differences). Model ⟦1⟧
+555|<strong>Exponential:</strong> constant <em>ratio</em> between successive outputs (multiplies by the same factor). Model ⟦1⟧
+556|Three tables, three fingerprints: same difference, differences that grow by the same amount, same ratio
+557|Linear vs Exponential in Words
+558|A linear model means a constant <strong>amount</strong> of change per step; an exponential model means a constant <strong>percentage</strong> of change per step. "Adds ⟦1⟧ a month" is linear; "grows ⟦2⟧ a month" is exponential
+559|The exponential curve starts slowly but passes the others
+560|Try a line, a parabola and an exponential curve on the same data. Which leaves the smallest gaps?
+561|Change the rule and watch the first and second differences
+#1.7 lesson·svg
+562|months
+#1.7 lesson
+563|Spotting linear
+564|For ⟦1⟧, ⟦2⟧. Which model fits?
+565|Same difference each time
+566|<strong>First differences:</strong> ⟦1⟧ — constant
+567|<strong>Model:</strong> starts at ⟦1⟧, adds ⟦2⟧: ⟦3⟧
+568|linear, ⟦1⟧
+569|Spotting exponential
+570|Same ratio each time
+571|<strong>Ratios:</strong> ⟦1⟧ — constant
+572|<strong>Model:</strong> starts at ⟦1⟧, multiplies by ⟦2⟧: ⟦3⟧
+573|exponential, ⟦1⟧
+574|Spotting quadratic
+575|The differences grow by ⟦1⟧
+576|<strong>First differences:</strong> ⟦1⟧ — not constant
+577|<strong>Second differences:</strong> ⟦1⟧ — constant
+578|quadratic; in fact ⟦1⟧ (the perfect squares)
+579|Choosing from a description
+580|Account A adds ⟦1⟧/month; account B grows ⟦2⟧/month. Which is linear and which is exponential?
+581|Both accounts start here with ⟦1⟧ dollars. B overtakes A
+582|<strong>A:</strong> constant dollar amount added ⟦1⟧ linear
+583|<strong>B:</strong> constant percentage ⟦1⟧ exponential
+584|A is linear, B is exponential. ✓ (Over time, B eventually outgrows A.)
+585|Building the model
+586|A colony is ⟦1⟧ at ⟦2⟧ and triples each step. Write the model and predict ⟦3⟧
+587|Four steps of ⟦1⟧
+588|<strong>Constant ratio ⟦1⟧:</strong> ⟦2⟧
+589|<strong>Predict:</strong> ⟦1⟧
+590|⟦1⟧; ⟦2⟧ at ⟦3⟧
+591|⟦1⟧ at ⟦2⟧. Model?
+592|First differences ⟦1⟧ — linear ⟦2⟧. <em>Answer: linear.</em>
+593|⟦1⟧. Model?
+594|Ratio ⟦1⟧ — exponential ⟦2⟧. <em>Answer: exponential.</em>
+595|⟦1⟧ at ⟦2⟧. Linear, quadratic, or exponential?
+596|First differences ⟦1⟧; second differences ⟦2⟧ — quadratic. <em>Answer: quadratic.</em>
+597|Write the model for data starting at ⟦1⟧ and dropping ⟦2⟧ each step
+598|Constant ratio ⟦1⟧ — ⟦2⟧. <em>Answer: exponential decay.</em>
+599|⟦1⟧. Identify the model and give its equation
+600|First differences ⟦1⟧; second differences ⟦2⟧ — quadratic. Fits ⟦3⟧ (check ⟦4⟧). <em>Answer: quadratic, ⟦5⟧.</em>
+601|Checking only first differences and missing a quadratic (check second differences too)
+602|Confusing a constant difference (linear) with a constant ratio (exponential)
+603|Assuming any increasing data is exponential — many rising patterns are linear or quadratic
+604|Forgetting the starting value ⟦1⟧ when writing ⟦2⟧
+605|How do I tell linear from exponential?
+606|Linear has a constant difference; exponential has a constant ratio between outputs
+607|When is it quadratic?
+608|When the second differences are constant while the first differences are not
+609|Constant amount or constant percent?
+610|Constant amount per step is linear; constant percent per step is exponential
+611|A model from messy data
+612|A streaming service counts ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ and ⟦5⟧ thousand members at the end of years ⟦6⟧ to ⟦7⟧. Show which model fits best, write it, and predict year ⟦8⟧
+613|First differences: ⟦1⟧. They grow, so the model is not linear
+614|Second differences: ⟦1⟧. They are not constant
+615|Ratios: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧. They are almost equal
+616|Exponential model: ⟦1⟧
+617|Year ⟦1⟧: ⟦2⟧ thousand members
+618|⟦1⟧; about ⟦2⟧ million members
+619|Find the quadratic rule
+620|A table has ⟦1⟧ for ⟦2⟧. Show that it is quadratic and find ⟦3⟧, ⟦4⟧ and ⟦5⟧ in ⟦6⟧
+621|First differences: ⟦1⟧. Second differences: ⟦2⟧. The model is quadratic
+622|The second difference is ⟦1⟧: ⟦2⟧, so ⟦3⟧
+623|At ⟦1⟧, ⟦2⟧, so ⟦3⟧
+624|At ⟦1⟧: ⟦2⟧, so ⟦3⟧
+625|Check at ⟦1⟧: ⟦2⟧
+#1.7 practice
+626|which model
+627|The values ⟦1⟧ belong to which model?
+628|none of these
+629|Divide each value by the one before it
+630|⟦1⟧, ⟦2⟧ and ⟦3⟧
+631|A constant ratio means an exponential model
+632|The values ⟦1⟧ follow a quadratic model. What is the next value?
+633|Find the second difference
+634|First differences: ⟦1⟧. The second difference is ⟦2⟧
+635|Next difference: ⟦1⟧, and ⟦2⟧
+636|overtaking
+637|Plan A gives ⟦1⟧ dollars plus ⟦2⟧ dollars each year. Plan B gives ⟦3⟧ dollars and grows ⟦4⟧ a year. After how many whole years is B first ahead?
+638|Make a table of both plans
+639|Year ⟦1⟧: A has ⟦2⟧ and B has ⟦3⟧. B is behind
+640|Year ⟦1⟧: A has ⟦2⟧ and B has ⟦3⟧. B is still behind
+641|Year ⟦1⟧: A has ⟦2⟧ and B has ⟦3⟧
+#1.7 ws
+2659|Constant first differences signal a linear model; constant second differences a quadratic; a constant ratio an exponential. A constant \emph{amount} of change is linear; a constant \emph{percentage} is exponential
+2660|Linear: constant first difference
+2661|Quadratic: constant second difference
+2662|Exponential: constant ratio
+2663|The fingerprints
+2664|Constant first difference ⟦1⟧ linear; constant second difference ⟦2⟧ quadratic; constant ratio ⟦3⟧ exponential
+2665|Amount vs percent
+2666|A constant \emph{amount} of change per step is linear; a constant \emph{percentage} per step is exponential
+2667|Write the model
+2668|Read the starting value and the step (add for linear, multiply for exponential) to build ⟦1⟧ or ⟦2⟧
+2669|Spot linear
+2670|⟦1⟧ at ⟦2⟧. Which model?
+2671|Spot exponential
+2672|⟦1⟧. Which model?
+2673|Spot quadratic
+2674|From a description
+2675|Account A adds \$100/month; account B grows ⟦1⟧/month. Which is which?
+2676|Build the model
+2677|A colony is ⟦1⟧ at ⟦2⟧ and triples each step. Write the model; predict ⟦3⟧
+2678|Decay model
+2679|Data start at ⟦1⟧ and drop ⟦2⟧ each step. Write the model
+2680|Linear model
+2681|⟦1⟧. Write the model
+2682|Quadratic build
+2683|⟦1⟧. Identify and give the equation
+2684|Compare growth
+2685|A adds \$50/week from \$0; B doubles from \$1/week. Which is larger after ⟦1⟧ weeks?
+#1.7 ws·svg
+2686|weeks
+#1.7 ws
+2687|⟦1⟧. Linear, quadratic, or exponential?
+2688|Write the model: starts at ⟦1⟧, drops ⟦2⟧ each step
+2689|⟦1⟧. Which model, and its equation?
+2690|⟦1⟧. Model and equation?
+2691|A savings account grows ⟦1⟧/month. Linear or exponential?
+2692|A phone plan adds \$40/month. Linear or exponential?
+2693|Write the model: starts at ⟦1⟧, triples each step
+2694|Constant amount per step vs constant percent per step — which is which?
+2695|⟦1⟧. Linear or exponential? (Give the ratio.)
+2696|quadratic (2nd diff ⟦1⟧)
+2697|quadratic, ⟦1⟧
+2698|amount ⟦1⟧ linear; percent ⟦2⟧ exponential
+2699|exponential, ratio ⟦1⟧
+2700|quadratic; ⟦1⟧
+2701|Three offers
+2702|A summer job lasts ⟦1⟧ weeks. Offer 1 pays ⟦2⟧ dollars every week. Offer 2 pays ⟦3⟧ dollars in week ⟦4⟧ and ⟦5⟧ dollars more each week. Offer 3 pays ⟦6⟧ dollar in week ⟦7⟧ and doubles every week. Name the model for the weekly pay in each offer and find which pays the most in total
+2703|Offer 1 is constant: ⟦1⟧ dollars
+2704|Offer 2 is linear. Week ⟦1⟧ pays ⟦2⟧ dollars
+2705|The total is ⟦1⟧ times the average of the first and last week: ⟦2⟧ dollars
+2706|Offer 3 is exponential: week ⟦1⟧ pays ⟦2⟧ dollars, and the total is ⟦3⟧ dollars
+2707|Check for Offer 3 with ⟦1⟧ weeks: ⟦2⟧
+2708|Offer 1 pays the most, ⟦1⟧ dollars
+#1.7 ws·svg
+2709|week
+#1.7 ws
+2710|A thrown ball
+2711|A ball's height is ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ and ⟦5⟧ m at ⟦6⟧ (in half seconds). Which model fits? Find the rule in the form ⟦7⟧ and predict the height at ⟦8⟧
+2712|⟦1⟧ gives ⟦2⟧. At ⟦3⟧ the height is ⟦4⟧, so ⟦5⟧
+2713|Rule: ⟦1⟧. At ⟦2⟧: ⟦3⟧ m
+2714|Name the model and write the equation: ⟦1⟧ gives ⟦2⟧
+2715|second difference ⟦1⟧; quadratic, ⟦2⟧
+2716|The ⟦1⟧-values in this table go up by ⟦2⟧: ⟦3⟧ and ⟦4⟧. Find the model in the form ⟦5⟧
+2717|⟦1⟧, so ⟦2⟧: ⟦3⟧
+2718|Match each graph with a story: (a) a taxi fare, (b) the area of a growing square, (c) a balance at compound interest. Then name each model
+2719|(a) I, linear; (b) II, quadratic (starts at ⟦1⟧); (c) III, exponential (starts above ⟦2⟧)
+2720|Data for ⟦1⟧ is ⟦2⟧. Ava says exponential and Ben says quadratic. Show that both rules can fit, and say which extra value would decide
+2721|⟦1⟧ and ⟦2⟧; at ⟦3⟧ they give ⟦4⟧ and ⟦5⟧
+#1.7 asg
+3950|State the 'fingerprint' of a linear pattern
+3951|State the fingerprint of an exponential pattern
+3952|State the fingerprint of a quadratic pattern
+3953|Classify ⟦1⟧ as linear, quadratic, or exponential
+3954|For ⟦1⟧, name the model and write its equation
+3955|For ⟦1⟧, use differences to identify the model
+3956|Explain how a constant ratio distinguishes exponential from linear data
+3957|Explain why exponential growth eventually overtakes linear growth
+3958|Explain why a quadratic has a constant second difference rather than a constant first difference
+3959|The table shows the number of squares in a growing pattern. Use differences to name the model, find its rule, and predict the number of squares in figure ⟦1⟧. Explain how you know that the model is not exponential
+3960|Squares in each figure
+3961|The graph shows the value of two collections, A and B. Read three points from each graph, name each model with a reason, write both equations, and find the first whole year in which B is worth more than A
+3962|Two collections
+#1.7 asg·svg
+3963|figure
+3964|squares
+#1.7 bank
+4749|The data ⟦1⟧ is quadratic. What is the constant second difference?
+4750|First differences: ⟦1⟧. Each is ⟦2⟧ more than the last
+4751|Which rule fits ⟦1⟧ and ⟦2⟧?
+4752|At ⟦1⟧: ⟦2⟧. At ⟦3⟧: ⟦4⟧
+4753|An exponential model has ⟦1⟧ at ⟦2⟧ and ⟦3⟧ at ⟦4⟧. What is its value at ⟦5⟧?
+4754|The points are on a line. What is the value at ⟦1⟧?
+4755|The ratios of successive values are ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧. The best model is
+4756|A ratio near ⟦1⟧ means growth of about ⟦2⟧ each step
+4757|linear, adding ⟦1⟧ per step
+4758|exponential, with ⟦1⟧ growth per step
+4759|The table is quadratic. What is the missing value?
+4760|First differences: ⟦1⟧. The second difference is ⟦2⟧, so the next is ⟦3⟧: ⟦4⟧
+4761|A linear model has ⟦1⟧ at ⟦2⟧ and loses ⟦3⟧ per step. An exponential model has ⟦4⟧ and loses ⟦5⟧ per step. How much higher is the exponential value at ⟦6⟧? Round to one decimal place
+4762|Linear: ⟦1⟧. Exponential: ⟦2⟧
+4763|If the second differences of a table are all ⟦1⟧, the model is linear
+4764|Zero second differences mean that the first differences are constant
+4765|The graph is quadratic with vertex ⟦1⟧ and passes through ⟦2⟧. What is ⟦3⟧ in ⟦4⟧?
+4766|Which stories are linear?
+4767|A constant amount per step is linear. The area of a circle is quadratic
+4768|A candle burns ⟦1⟧ cm an hour
+4769|A van loses ⟦1⟧ of its value a year
+4770|Rent of ⟦1⟧ dollars a day plus ⟦2⟧ dollars
+4771|The area of a circle as its radius grows
+4772|In ⟦1⟧, ⟦2⟧ at ⟦3⟧ and ⟦4⟧ at ⟦5⟧. What is ⟦6⟧?
+4773|Plan A: ⟦1⟧ dollars plus ⟦2⟧ dollars a week. Plan B: ⟦3⟧ dollars, growing ⟦4⟧ a week. After how many whole weeks is B first ahead?
+4774|Make a table. Week ⟦1⟧: ⟦2⟧ and ⟦3⟧. Week ⟦4⟧: ⟦5⟧ and ⟦6⟧. Week ⟦7⟧: ⟦8⟧ and ⟦9⟧
+4775|The first differences of a table are ⟦1⟧. The model is
+4776|The differences double, so the values also grow by a factor of ⟦1⟧ each step (plus a constant)
+4777|impossible to tell
+4778|A pattern has ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧ dots. How many dots are in figure ⟦5⟧?
+4779|The rule is ⟦1⟧, and ⟦2⟧
+4780|The values ⟦1⟧ continue with the same ratio. What is the next value?
+4781|Braking distance is ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧ m at ⟦5⟧, ⟦6⟧, ⟦7⟧ and ⟦8⟧ km/h. The model is
+4782|First differences: ⟦1⟧. Second differences: ⟦2⟧
+4783|⟦1⟧ gives the first difference ⟦2⟧ from ⟦3⟧ to ⟦4⟧. What is ⟦5⟧?
+4784|At ⟦1⟧, ⟦2⟧; at ⟦3⟧, ⟦4⟧. The difference is ⟦5⟧
+4785|An exponential model passes through ⟦1⟧ and ⟦2⟧. By what percent does it fall each step?
+4786|⟦1⟧ gives ⟦2⟧, a fall of ⟦3⟧
+4787|A linear model with a large slope always stays above an exponential growth model
+4788|Any exponential growth passes any line in the end
+4789|The graph shows an exponential model. What is its value at ⟦1⟧?
+4790|It starts at ⟦1⟧ and doubles: ⟦2⟧
+4791|⟦1⟧: model and equation
+4792|linear ⟦1⟧
+4793|⟦1⟧: model
+4794|quadratic (⟦1⟧)
+4795|exponential ⟦1⟧
+4796|A constant second difference means a ___ model
+4797|⟦1⟧: the constant second difference
+4798|A constant percentage each step is:
+4799|A constant dollar amount per year is linear
+4800|A constant ratio means a ___ model
+4801|⟦1⟧: the common difference
+4802|⟦1⟧ is:
+4803|Which are exponential (constant ratio)?
+4804|ratio ⟦1⟧
+4805|Which are linear (constant difference)?
+4806|Constant percent per step ⟦1⟧ ___ model
+4807|Start at ⟦1⟧, drop ⟦2⟧ each step:
+4808|A constant first difference means a(n) ___ model
+4809|Constant amount per step ⟦1⟧ ___ model
+4810|A constant ratio means a(n) ___ model
+4811|exponential (⟦1⟧)
+4812|A constant first difference signals a linear model
+4813|Which are quadratic (constant 2nd difference)?
+4814|⟦1⟧: the common ratio
+4815|⟦1⟧ at ⟦2⟧
+4816|Any increasing data is exponential
+4817|It may be linear or quadratic
+4818|The fingerprints are:
+4819|linear: 1st diff
+4820|quadratic: 2nd diff
+4821|exponential: ratio
+4822|all: 3rd diff
+4823|A constant percentage change per step is linear
+4824|It is exponential
+4825|A constant first difference means a ___ model
+4826|⟦1⟧: equation
+4827|⟦1⟧ has constant second differences
+4828|A constant amount added each step is:
+4829|none
+4830|Account A adds \$100/mo; B grows ⟦1⟧/mo. Which is A?
+4831|A constant ratio signals an exponential model
+#1.8 title
+642|Powers, Roots & Working with Formulas
+#1.8 lesson·svg
+643|cube
+#1.8 lesson
+644|Powers, Roots &amp; Working with Formulas
+645|<strong>Overview.</strong> Real formulas mix powers and roots — the volume of a sphere, the interest formula, the side of a square. This lesson solves equations of the form ⟦1⟧, finds a variable raised to a power, and rearranges and evaluates formulas that arise in applications
+646|Solving ⟦1⟧
+647|To undo a power, take the matching root: ⟦1⟧. For an <strong>even</strong> ⟦2⟧ with ⟦3⟧ there are two real answers, ⟦4⟧; for an <strong>odd</strong> ⟦5⟧ there is one. In measurement problems, keep only the positive root
+648|An even power reaches the height twice; an odd power reaches it once
+649|Rearranging Formulas
+650|To isolate a variable, undo the operations around it in reverse order, treating the other letters as constants. A power is undone with a root; a root is undone with a power
+651|To get ⟦1⟧ back from ⟦2⟧, undo the last operation first
+652|Choose a formula and undo it one operation at a time
+#1.8 formulaRearrange
+653|Sphere volume
+654|multiply by 3 and divide by ⟦1⟧
+655|take the cube root of both sides
+656|divide both sides by ⟦1⟧
+657|Falling object
+658|divide both sides by 4.9
+659|take the positive square root
+#1.8 lesson
+660|Change the equation and see when there are two roots, one or none
+661|A cube root
+662|A cube with volume ⟦1⟧ has edge ⟦2⟧
+663|<strong>Cube root:</strong> ⟦1⟧
+664|⟦1⟧ (odd power, one real root)
+665|An even power
+666|The parabola reaches ⟦1⟧ on both sides
+667|<strong>Square root:</strong> ⟦1⟧
+668|⟦1⟧ or ⟦2⟧ (even power, two roots)
+669|The radius of a sphere
+670|A sphere has volume ⟦1⟧. Find the radius
+671|Volume ⟦1⟧ cm⟦2⟧
+672|<strong>Isolate ⟦1⟧:</strong> ⟦2⟧
+673|about ⟦1⟧ cm (positive root only)
+674|Rearranging a formula
+675|Solve ⟦1⟧ for ⟦2⟧
+676|Undo ⟦1⟧ first, then the square
+677|<strong>Square root:</strong> ⟦1⟧ (positive, since ⟦2⟧ is a length)
+678|Connecting a formula to a relation
+679|The compound-interest formula is ⟦1⟧. If ⟦2⟧ and ⟦3⟧ are fixed, what kind of relation is ⟦4⟧ as a function of ⟦5⟧? If ⟦6⟧ and ⟦7⟧ are fixed, what kind is ⟦8⟧ as a function of ⟦9⟧?
+680|Against ⟦1⟧ the graph curves; against ⟦2⟧ it is a line
+681|<strong>Vary ⟦1⟧:</strong> ⟦2⟧ has ⟦3⟧ in the exponent ⟦4⟧ <strong>exponential</strong> in ⟦5⟧
+682|<strong>Vary ⟦1⟧:</strong> ⟦2⟧ is a constant times ⟦3⟧ ⟦4⟧ <strong>linear</strong> in ⟦5⟧
+683|exponential in ⟦1⟧, linear in ⟦2⟧
+684|A cube has volume ⟦1⟧. Find the side length
+685|⟦1⟧. <em>Answer: ⟦2⟧ cm.</em>
+686|A square has area ⟦1⟧. Find its side to one decimal place, and explain why only the positive root is used
+687|⟦1⟧; a length cannot be negative, so reject ⟦2⟧. <em>Answer: ⟦3⟧ cm.</em>
+688|Giving only one answer to ⟦1⟧ — an even power has ⟦2⟧ roots (unless a length forces the positive one)
+689|Taking the root before isolating the power (isolate ⟦1⟧ first, then cube-root)
+690|Undoing operations in the wrong order when rearranging a formula
+691|Keeping a negative root for a physical measurement
+692|How do I solve ⟦1⟧?
+693|Take the ⟦1⟧th root: ⟦2⟧. Even ⟦3⟧ gives ⟦4⟧; odd ⟦5⟧ gives one root
+694|How do I isolate a variable inside a power?
+695|Undo everything around it, then take the matching root of both sides
+696|When do I keep only the positive root?
+697|Whenever the variable is a physical measurement like a length or radius
+698|Finding an interest rate
+699|An investment of ⟦1⟧ dollars grew to ⟦2⟧ dollars in ⟦3⟧ years with yearly compounding. Rearrange ⟦4⟧ for ⟦5⟧ and find the rate
+700|Divide by ⟦1⟧: ⟦2⟧
+701|Take the ⟦1⟧th root: ⟦2⟧, so ⟦3⟧
+702|Substitute: ⟦1⟧
+703|⟦1⟧ a year
+704|The height of a cone-shaped pile
+705|Sand falls into a cone whose height always equals its radius, so ⟦1⟧. Solve for ⟦2⟧. How tall is a pile of ⟦3⟧ m⟦4⟧? How much must be added to make it ⟦5⟧ m taller?
+706|Multiply by ⟦1⟧ and divide by ⟦2⟧: ⟦3⟧
+707|Cube root: ⟦1⟧
+708|For ⟦1⟧: ⟦2⟧ m, and the height is the same
+709|One metre taller: ⟦1⟧ m and ⟦2⟧ m⟦3⟧
+710|Extra sand: about ⟦1⟧ m⟦2⟧, more than the whole first pile
+711|about ⟦1⟧ m; about ⟦2⟧ m⟦3⟧ more
+#1.8 practice
+712|a coefficient first
+713|Divide before you take the cube root
+714|speed from a skid
+715|The skid length of a car is ⟦1⟧, with ⟦2⟧ in metres and ⟦3⟧ in km/h. A skid is ⟦4⟧ m long. How fast was the car, in km/h?
+716|Isolate v squared
+717|scaling
+718|The volume of a ball is multiplied by ⟦1⟧. By what factor is its radius multiplied?
+719|Volume depends on the cube of the radius
+#1.8 ws
+2722|Undo a power with a root: ⟦1⟧ (even ⟦2⟧ gives ⟦3⟧). Rearrange formulas by undoing operations in reverse; keep only positive roots for measurements
+2723|⟦1⟧; even ⟦2⟧ gives ⟦3⟧
+2724|Isolate, then take the matching root
+2725|Physical lengths use the positive root
+2726|Undo a power with a root: ⟦1⟧. An even ⟦2⟧ (with ⟦3⟧) gives ⟦4⟧; an odd ⟦5⟧ gives one root
+2727|Rearranging formulas
+2728|Isolate a variable by undoing operations in reverse, treating the other letters as constants; a power is undone by a root
+2729|Physical roots
+2730|For a length or radius, keep only the positive root
+2731|Cube root
+2732|Even power
+2733|Radius of a sphere
+2734|⟦1⟧. Find ⟦2⟧
+2735|Rearrange for a radius
+2736|Formula as a relation
+2737|In ⟦1⟧ with ⟦2⟧ fixed, what relation is ⟦3⟧ vs ⟦4⟧?
+2738|Side of a cube
+2739|Rearrange a box
+2740|Square root of an area
+2741|A square has area ⟦1⟧ cm⟦2⟧. Find its side (1 dp)
+2742|Fifth power
+2743|A cube has volume ⟦1⟧ cm⟦2⟧. Find the side
+2744|A square has area ⟦1⟧ cm⟦2⟧. Find its side
+2745|Solve ⟦1⟧ for ⟦2⟧ (positive)
+2746|A sphere has ⟦1⟧. Find ⟦2⟧
+2747|A square patio has area ⟦1⟧ cm⟦2⟧. Find its side to one decimal, and explain why only the positive root is used
+2748|⟦1⟧ cm; a length cannot be negative
+2749|Swing of a pendulum
+2750|The period of a pendulum is ⟦1⟧, with ⟦2⟧ in seconds and ⟦3⟧ in metres. Solve for ⟦4⟧. How long is a pendulum with a period of ⟦5⟧ s? Does a pendulum twice as long take twice as long to swing?
+2751|Square both sides: ⟦1⟧
+2752|Multiply by ⟦1⟧: ⟦2⟧
+2753|For ⟦1⟧: ⟦2⟧ m
+2754|If ⟦1⟧ doubles, ⟦2⟧ is multiplied by ⟦3⟧, not by ⟦4⟧
+2755|⟦1⟧; about ⟦2⟧ m; no, ⟦3⟧ times as long
+2756|A tank with a known shape
+2757|A cylindrical tank is twice as tall as it is wide, so ⟦1⟧. It must hold ⟦2⟧ L. Write ⟦3⟧ in terms of ⟦4⟧, solve for ⟦5⟧, and give the radius and the height to the nearest centimetre
+2758|Substitute ⟦1⟧ in ⟦2⟧: ⟦3⟧
+2759|Solve for ⟦1⟧: ⟦2⟧ and ⟦3⟧
+2760|⟦1⟧ L is ⟦2⟧ m⟦3⟧: ⟦4⟧ m
+2761|Solve ⟦1⟧ for every real solution
+2762|Solve ⟦1⟧ for ⟦2⟧ (positive). Find ⟦3⟧ when ⟦4⟧ and ⟦5⟧
+2763|A cube-shaped tank holds ⟦1⟧ L. Find its edge in centimetres
+2764|⟦1⟧ dollars doubled in ⟦2⟧ years with yearly compounding. Find the rate to one decimal place of a percent
+2765|Jo solves ⟦1⟧ like this: ⟦2⟧, so ⟦3⟧. What is missing?
+2766|the negative root: ⟦1⟧, so ⟦2⟧ or ⟦3⟧
+#1.8 asg
+3965|State how to undo a cube on a variable
+3966|How many real solutions does ⟦1⟧ have?
+3967|A cube has volume ⟦1⟧ cm⟦2⟧ — find its side length
+3968|Rearrange ⟦1⟧ to isolate ⟦2⟧
+3969|A sphere has volume ⟦1⟧ cm⟦2⟧ — find its radius
+3970|Explain why ⟦1⟧ (with ⟦2⟧) has two solutions but ⟦3⟧ has only one
+3971|Explain why only the positive root is kept when solving for a length
+3972|Explain why a power must be isolated before you take a root
+3973|The surface area of a ball is ⟦1⟧ and its volume is ⟦2⟧. A ball uses ⟦3⟧ cm⟦4⟧ of leather. Solve the first formula for ⟦5⟧, find ⟦6⟧ to one decimal place, and use it to find the volume of air inside
+3974|A ball with radius r
+3975|A falling stone drops ⟦1⟧ metres in ⟦2⟧ seconds. Solve the formula for ⟦3⟧. Use the graph and the new formula to find how long the stone takes to fall ⟦4⟧ m, and explain why the graph of ⟦5⟧ against ⟦6⟧ gets flatter
+3976|Time to fall d metres
+#1.8 bank
+4832|What is the positive solution of ⟦1⟧?
+4833|Multiply by ⟦1⟧, divide by ⟦2⟧, then take the square root
+4834|A ball has volume ⟦1⟧ cm⟦2⟧. What is its radius, in cm?
+4835|A price rose from ⟦1⟧ to ⟦2⟧ dollars in ⟦3⟧ years at a constant yearly rate. What is the rate, in percent?
+4836|The square has area ⟦1⟧ cm⟦2⟧. How long is its diagonal, in cm?
+4837|The equation ⟦1⟧ has two real solutions
+4838|A fourth power is never negative, so there is no real solution
+4839|In ⟦1⟧ with ⟦2⟧ fixed, ⟦3⟧ is doubled. What happens to ⟦4⟧?
+4840|⟦1⟧ and ⟦2⟧ becomes ⟦3⟧ times as large
+4841|It is doubled
+4842|It is divided by ⟦1⟧
+4843|It does not change
+4844|The distance to the horizon is ⟦1⟧ km from a height of ⟦2⟧ m. From what height, to the nearest metre, can you see ⟦3⟧ km?
+4845|The graph shows ⟦1⟧. For which ⟦2⟧ is ⟦3⟧?
+4846|Which equations have exactly one real solution?
+4847|Odd powers give one root and ⟦1⟧ gives only ⟦2⟧. ⟦3⟧ gives two
+4848|Body mass index is ⟦1⟧. For ⟦2⟧ kg the index is ⟦3⟧. What is the height ⟦4⟧, in metres?
+4849|A cube of volume ⟦1⟧ cm⟦2⟧ is cut into cubes with ⟦3⟧ cm edges. How many small cubes are there?
+4850|The edge is ⟦1⟧ cm, so ⟦2⟧
+4851|Solve ⟦1⟧ for ⟦2⟧ (⟦3⟧)
+4852|Subtract ⟦1⟧, multiply by ⟦2⟧, divide by ⟦3⟧, then take the root
+4853|The kinetic energy ⟦1⟧ of a car is multiplied by ⟦2⟧. By what factor is its speed multiplied?
+4854|⟦1⟧ depends on ⟦2⟧, and ⟦3⟧
+4855|The volume of the cylinder is ⟦1⟧ cm⟦2⟧. What is its radius, in cm, to one decimal place?
+4856|⟦1⟧ gives ⟦2⟧ or ⟦3⟧
+4857|The time for one orbit is ⟦1⟧. For ⟦2⟧, what is ⟦3⟧?
+4858|A square with area ⟦1⟧: the side
+4859|Correct rearrangements of ⟦1⟧?
+4860|The positive solution of ⟦1⟧
+4861|Which are cube roots?
+4862|A cube has ⟦1⟧. Side length?
+4863|For a radius, only the positive root is kept
+4864|In ⟦1⟧ with ⟦2⟧ fixed, ⟦3⟧ vs ⟦4⟧ is:
+4865|A cube with ⟦1⟧ cm⟦2⟧: the side
+4866|A length can be a negative root
+4867|Lengths are positive
+#1.8 bank·answer
+4868|wh
+#1.8 bank
+4869|To undo ⟦1⟧, take the:
+4870|square root
+4871|⟦1⟧: the positive solution is ___
+4872|A square has area ⟦1⟧ cm⟦2⟧. Side (1 dp)?
+4873|⟦1⟧ gives ⟦2⟧ ___
+4874|⟦1⟧ has two real solutions
+4875|To isolate a variable, you:
+4876|undo operations in reverse
+4877|take the matching root of a power
+4878|treat other letters as constants
+4879|guess
+4880|A power is undone with a root
+4881|An even power ⟦1⟧ (⟦2⟧) has:
+4882|two roots ⟦1⟧
+4883|one root
+4884|no root
+4885|three roots

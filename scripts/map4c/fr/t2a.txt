@@ -1,0 +1,425 @@
+720|Intérêt simple et intérêt composé
+722|1 an
+723|2 ans
+724|3 ans
+725|composé
+726|simple
+727|💰 Intérêt simple et intérêt composé
+728|<strong>Aperçu.</strong> L'intérêt est le prix de l'argent — ce que tu paies pour emprunter ou ce que tu gagnes en épargnant. Dans cette leçon, tu calcules l'<strong>intérêt simple</strong> (sur le montant initial seulement) et l'<strong>intérêt composé</strong> (sur le solde qui grandit), et tu vois pourquoi l'intérêt composé prend de l'avance avec le temps
+729|Intérêt simple
+730|L'intérêt simple est {1} : capital {2}, taux annuel {3} (en décimale), temps {4} en années. Le montant total est {5} — une croissance <strong>linéaire</strong>
+731|L'intérêt simple ajoute le même montant {1} chaque année, car il est toujours calculé sur {2}
+732|Intérêt composé
+733|L'intérêt composé ajoute l'intérêt de chaque période au solde, donc l'intérêt futur est gagné sur l'intérêt : {1}, où {2} est le taux <em>par période de composition</em> et {3} est le nombre de périodes. Si un taux est composé {4} fois par an pendant {5} ans, alors {6} et {7}
+734|Au même taux, {1}, la courbe de l'intérêt composé s'éloigne de la droite de l'intérêt simple
+735|Change le taux et le temps. Quand l'écart entre les deux devient-il grand?
+736|Change la fréquence de composition. De combien le montant final change-t-il?
+737|trimestre
+738|solde
+739|Intérêt simple
+740|Trouve l'intérêt et le montant pour {1} à {2} par an d'intérêt simple pendant {3} ans
+741|Trois versements d'intérêt égaux de {1} dollars
+742|<strong>Intérêt :</strong> {1}
+743|<strong>Montant :</strong> {1}
+744|{1} d'intérêt; {2} au total
+745|Trouve le montant pour {1} à {2} par an composé annuellement pendant {3} ans
+746|Chaque année, le solde entier est multiplié par {1}
+747|<strong>Évalue :</strong> {1}, donc {2}
+748|{1} — {2} de plus que l'intérêt simple
+749|Simple ou composé avec le temps
+750|Compare {1} à {2} par an pendant {3} ans, avec un intérêt simple et avec un intérêt composé annuellement
+751|Après {1} ans, l'écart est d'environ {2} dollars
+752|<strong>Simple :</strong> {1}
+753|<strong>Composé :</strong> {1}
+754|l'intérêt composé rapporte environ {1} de plus en {2} ans
+755|Composer plus souvent
+756|Trouve le montant pour {1} à {2} par an composé trimestriellement pendant {3} ans
+757|Huit trimestres, chacun multiplié par {1}
+758|<strong>Taux et périodes :</strong> {1}, {2}
+759|{1}. ✓ (Composer plus souvent rapporte un peu plus.)
+760|Revenir en arrière pour trouver le capital
+761|Combien faut-il placer maintenant à {1} par an composé annuellement pour avoir {2} dans {3} ans?
+762|Avance avec {1} et recule avec {2}
+763|<strong>Transforme :</strong> {1}
+764|environ {1} aujourd'hui
+765|Intérêt simple sur {1} à {2} par an pendant {3} ans
+766|Montant pour {1} à {2} par an composé annuellement pendant {3} ans
+767|{1} à {2} par an composé semestriellement pendant {3} ans — trouve le montant
+768|{1} : {2}. <em>Réponse : {3}.</em>
+769|Quelle somme placée maintenant à {1} par an composé annuellement donne {2} dans {3} ans?
+770|{1} à {2} par an pendant {3} ans : combien la composition mensuelle rapporte-t-elle DE PLUS que l'intérêt simple?
+771|Simple : {1}. Mensuel : {2}. Différence {3}. <em>Réponse : environ {4} de plus.</em>
+772|Utiliser le taux annuel comme {1} quand on compose plus souvent — divise par le nombre de périodes : {2}
+773|Oublier d'adapter {1} à la composition : {2}, pas seulement {3}
+774|Écrire le taux en pourcentage au lieu d'une décimale ({1})
+775|Traiter l'intérêt composé comme linéaire — il multiplie, il n'ajoute pas
+776|Quelle est la différence entre l'intérêt simple et l'intérêt composé?
+777|L'intérêt simple est calculé sur le capital seulement; l'intérêt composé est calculé sur le solde qui grandit
+778|Que faire avec une composition trimestrielle ou mensuelle?
+779|Utilise {1} et {2}, où {3} est le nombre de périodes par an
+780|Comment trouver le capital à partir d'un montant futur?
+781|Divise par le facteur de croissance : {1}
+782|dollars (l'échelle commence à 9500)
+783|Quel compte est le meilleur?
+784|Tu as {1} dollars pour {2} ans. La banque A paie {3} par an composé mensuellement, la banque B paie {4} composé semestriellement et la banque C paie {5} composé annuellement. Laquelle est la meilleure, et de combien?
+785|Utilise {1} pour chaque banque. A : {2} et {3}
+786|A : {1} dollars
+787|B : {1} et {2} : {3} dollars
+788|C : {1} et {2} : {3} dollars
+789|C dépasse B de {1} dollars. Ici, le taux plus élevé compte plus que le nombre de périodes de composition
+790|la banque C, de {1} dollars de plus que B
+791|Le prix de l'attente
+792|Un ami te doit {1} dollars, à remettre dans {2} ans. Trouve la valeur de cette dette aujourd'hui à {3} par an composé trimestriellement, puis à {4} d'intérêt simple. Pourquoi les réponses sont-elles différentes?
+793|Composé : {1} et {2}
+795|Simple : {1}, donc {2} dollars
+796|L'intérêt composé croît plus vite, donc un plus petit montant aujourd'hui suffit pour atteindre {1} dollars
+797|{1} dollars avec l'intérêt composé et {2} dollars avec l'intérêt simple
+798|intérêt simple, trouver le taux
+799|{1} dollars rapportent {2} dollars d'intérêt simple en {3} ans. Quel est le taux annuel, en pourcentage?
+800|Isole r dans I = Prt
+801|En pourcentage, {1}
+802|trimestriel
+803|Trouve le montant, au cent près, pour {1} dollars à {2} par an composé trimestriellement pendant {3} ans
+804|Divise le taux par 4 et multiplie les années par 4
+805|des mois, pas des années
+806|Trouve l'intérêt simple sur {1} dollars à {2} par an pendant {3} mois, en dollars
+807|Écris 8 mois comme une fraction d'année
+808|{1} d'année
+2767|Finances personnelles
+2768|L'intérêt simple est calculé sur le capital seulement ({1}); l'intérêt composé est calculé sur le solde qui grandit ({2}). Pour une composition {3} fois par an, utilise {4} et {5}
+2769|Simple : {1}, {2}
+2770|Composé : {1}
+2771|Simple ou composé
+2772|L'intérêt simple {1} est calculé sur le capital seulement; l'intérêt composé {2} est calculé sur le solde qui grandit
+2773|Adapter la période
+2774|Pour une composition {1} fois par an, utilise {2} et {3}
+2775|Trouver le capital
+2776|Transforme en {1} pour trouver combien placer aujourd'hui
+2777|Trouve l'intérêt et le montant pour {1} à {2} par an d'intérêt simple pendant {3} ans
+2778|Composition annuelle
+2779|Montant pour {1} à {2} par an composé annuellement, {3} ans
+2780|Composition trimestrielle
+2781|{1} à {2} par an composé trimestriellement, {3} ans
+2782|Semestrielle
+2783|{1} à {2} par an composé semestriellement, {3} ans
+2784|semestres
+2785|Quelle somme maintenant à {1} par an composé annuellement donne {2} dans {3} ans?
+2786|Intérêt simple, montant
+2787|Montant pour {1} à {2} par an d'intérêt simple pendant {3} ans
+2788|Composition mensuelle
+2789|{1} à {2} par an composé mensuellement, {3} ans
+2790|Comparer les fréquences
+2791|{1} à {2} par an composé mensuellement, {3} an
+2792|Montant total pour {1} à {2} par an d'intérêt simple pendant {3} ans
+2793|Combien d'intérêt {1} rapportent-ils à {2} par an composé annuellement en {3} ans?
+2794|simple {1}; mensuel {2}; en plus {3}
+2795|Deux offres pour une voiture
+2796|Tu as besoin de {1} dollars pendant {2} ans. Le prêteur A demande {3} par an composé semestriellement. Le prêteur B demande {4} d'intérêt simple. Tu rembourses tout à la fin. Lequel coûte le moins, et de combien?
+2797|Prêteur A : {1} et {2}
+2798|Prêteur B : {1} dollars
+2799|Différence : {1} dollars. B coûte moins cher même si son taux est plus élevé
+2800|l'intérêt est de {1} dollars pour A et de {2} dollars pour B
+2801|Le prêteur B, de {1} dollars
+2802|Un dépôt au milieu
+2803|Tu places {1} dollars à {2} par an. Après {3} ans, tu ajoutes {4} dollars, et le taux passe à {5} par an. Les deux taux sont composés annuellement. Combien as-tu {6} ans après le début, et quelle partie est de l'intérêt?
+2804|Les {1} premières années : {2} dollars
+2805|Ajoute le dépôt : {1} dollars
+2806|Les {1} dernières années : {2} dollars
+2807|Vérifie chaque partie seule : {1}
+2808|{1} dollars, dont {2} dollars d'intérêt
+2809|4% pendant 2 ans, puis 5% pendant 3 ans
+2810|Combien dois-tu placer maintenant à {1} par an composé trimestriellement pour avoir {2} dollars dans {3} ans?
+2811|Une carte de crédit demande {1} par an composé mensuellement. Combien doit-on sur {2} dollars après {3} mois sans paiement?
+2812|{1} dollars sont placés pendant {2} ans à {3} par an composé annuellement. Combien rapportent-ils de plus qu'avec un intérêt simple au même taux?
+2813|Une somme double avec un intérêt simple en {1} ans. Trouve le taux. En combien de temps triple-t-elle à ce taux?
+2814|{1} : {2}; {3} ans
+2815|Les bandes montrent un placement dont l'intérêt est ajouté une fois par an. Trouve le taux annuel et le solde après {1} ans
+2816|{1} : {2}; {3} dollars
+3977|Énonce la formule de l'intérêt simple
+3978|Énonce la formule du montant à intérêt composé
+3979|\$500 à {1} par an d'intérêt simple pendant 3 ans — trouve l'intérêt
+3980|Pour {1} par an composé mensuellement, donne le taux par période
+3981|\$2000 à {1} par an composé annuellement pendant 3 ans — trouve le montant
+3982|\$3000 à {1} par an composé trimestriellement pendant 2 ans — trouve le montant
+3983|\$4000 deviennent \$5000 en 4 ans à intérêt simple — trouve le taux annuel
+3984|Explique pourquoi l'intérêt composé dépasse l'intérêt simple sur plusieurs années
+3985|Explique comment une composition plus fréquente augmente l'intérêt total
+3986|Explique comment répondre à une question sur le temps de doublement à partir d'un tableau de valeurs de {1}
+3987|Lis le graphique de deux placements du même capital. Quelle ligne montre l'intérêt simple et laquelle montre l'intérêt composé? Trouve le capital, trouve les deux taux annuels au dixième de pour cent près et explique ce qui se passe au point où elles se croisent
+3988|Deux placements
+3989|Une personne aux études a besoin de {1} dollars dans {2} ans. Le tableau montre trois comptes. Pour chacun, trouve la somme à placer aujourd'hui. Classe les comptes du meilleur au moins bon pour cette personne et explique l'ordre
+3990|Trois comptes
+3991|compte
+3992|taux annuel
+3993|composition
+3994|mensuelle
+3995|semestrielle
+3996|intérêt simple
+4886|{1} dollars sont placés à {2} par an composé semestriellement pendant {3} ans. Quel est le montant, au dollar près?
+4888|Un prêt de {1} dollars à intérêt simple est remboursé avec {2} dollars après {3} mois. Quel est le taux annuel, en pourcentage?
+4889|Quel capital, au dollar près, devient {1} dollars en {2} ans à {3} par an composé mensuellement?
+4890|La chaîne montre un solde à la fin de chaque année. Quel est le taux annuel, en pourcentage?
+4891|Lequel donne le plus grand montant après un an?
+4892|{1}, plus que {2} et {3}
+4893|{1} composé semestriellement
+4894|{1} composé mensuellement
+4895|{1} d'intérêt simple
+4896|{1} composé annuellement
+4897|Un placement rapporte {1} chaque trimestre. De quel pourcentage augmente-t-il en un an, à deux décimales près?
+4898|{1}, une hausse de {2}
+4899|L'intérêt simple sur {1} dollars à {2} par an pendant {3} ans est de {4} dollars. Que vaut {5}?
+4900|La droite montre un intérêt simple. Quel est le taux annuel, en pourcentage?
+4901|L'intérêt est de {1} dollars en {2} ans, soit {3} par an, et {4}
+4902|Après combien d'années entières {1} dollars à {2} par an composé annuellement dépassent-ils {3} dollars pour la première fois?
+4903|{1} et {2}; le facteur cherché est {3}
+4904|Au même taux, deux ans d'intérêt simple et deux ans d'intérêt composé donnent le même montant
+4905|La deuxième année, l'intérêt composé est aussi gagné sur l'intérêt de la première année
+4906|{1} dollars sont placés pendant {2} ans à {3}, puis {4} ans à {5}, les deux composés annuellement. Quel est le montant final, au dollar près?
+4907|Combien de périodes de composition y a-t-il en {1} ans avec une composition mensuelle?
+4908|Un taux est de {1} par an composé trimestriellement pendant {2} ans. Quelle expression donne le montant pour {3} dollars?
+4909|Les deux placements commencent avec {1} dollars à {2}. Quel est l'écart entre eux après {3} ans, en dollars?
+4910|Composé : {1}. Simple : {2}
+4911|Combien d'intérêt, au cent près, est demandé en un mois sur {1} dollars à {2} par an?
+4912|Quels changements augmentent le montant futur {1} quand {2}?
+4913|Seul un taux plus bas réduit le montant
+4914|un {1} plus grand
+4915|un temps plus long
+4916|un taux plus bas
+4917|une composition plus fréquente au même taux annuel
+4918|Un placement triple, de {1} à {2} dollars, avec un intérêt simple de {3} par an. En combien d'années?
+4919|L'intérêt est de {1} dollars : {2}
+4920|La croissance annuelle effective de {1} par an composé mensuellement est de quel pourcentage, à une décimale près?
+4921|Après {1} ans à un taux annuel constant, {2} dollars sont devenus {3} dollars. Quel est le taux, en pourcentage?
+4922|Tu dois {1} dollars à {2} par mois composé mensuellement et tu ne paies rien pendant un an. Combien d'intérêt s'ajoute, au dollar près?
+4923|{1}, donc l'intérêt est d'environ {2} dollars
+4924|\$5000 à {1} par an composé annuellement, 10 ans :
+4925|Pour {1} par an composé trimestriellement, le taux par période est :
+4926|L'intérêt composé rapporte de l'intérêt seulement sur le capital
+4927|Il en rapporte aussi sur l'intérêt accumulé
+4928|Lequel croît plus vite en 20 ans : {1} simple ou {2} composé?
+4930|aucun ne croît
+4931|Pour {1} par an composé trimestriellement, {2} ___ (décimale)
+4933|nombre de périodes de composition
+4934|\$2000 à {1} par an composé annuellement, 3 ans :
+4935|\$1500 à {1} par an composé mensuellement, 3 ans {2} \$___ (2 décimales)
+4936|Formule de l'intérêt simple :
+4937|\$1000 à {1} par an simple, 2 ans : intérêt (dollars)
+4938|\$2500 à {1} par an simple, 6 ans : montant total :
+4939|\$1200 à {1} par an simple, 4 ans : intérêt :
+4940|La formule de l'intérêt simple est {1}___
+4941|\$500 à {1} par an simple pendant 3 ans rapportent :
+4942|\$1000 à {1} par an composé annuellement, 2 ans (dollars, 2 décimales)
+4943|Formule du montant à intérêt composé :
+4944|taux par période
+4945|nombre d'années
+4946|Pour {1} par an composé semestriellement pendant 4 ans, {2}
+4947|\$800 à {1} par an simple, 5 ans : intérêt (dollars)
+4948|\$500 à {1} par an simple, 3 ans : intérêt (dollars)
+4949|Un taux annuel de {1} composé mensuellement donne :
+4950|L'intérêt composé croît de façon exponentielle
+4951|\$2000 à {1} par an composé annuellement, 3 ans (dollars, 2 décimales)
+4952|Lesquelles donnent plus d'intérêt que l'intérêt simple?
+4953|la composition annuelle
+4954|la composition mensuelle
+4955|la composition trimestrielle
+4956|\$1000 à {1} par an composé annuellement, 2 ans :
+4957|\$3000 à {1} par an composé trimestriellement, 2 ans :
+4958|L'intérêt simple croît de façon linéaire
+4959|L'intérêt composé rapporte de l'intérêt sur :
+4960|le capital et l'intérêt passé
+4961|le capital seulement
+4962|Quels énoncés sont vrais pour l'intérêt simple?
+4963|l'intérêt est constant chaque année
+4964|l'intérêt est composé
+4965|croissance linéaire
+4966|\$1500 à {1} par an composé mensuellement, 3 ans :
+4967|Pour {1} par an composé mensuellement, {2}
+4968|Pour \$1000 à {1} par an composé annuellement, 2 ans, lesquels sont vrais?
+4969|intérêt de \$102.50
+4970|Pour {1} par an composé mensuellement, {2} ___ (décimale)
+4971|\$1000 à {1} par an composé annuellement pendant 2 ans donnent \$1102.50
+4972|\$1200 à {1} par an simple, 4 ans : intérêt (dollars)
+4973|Lesquels décrivent l'intérêt composé?
+4974|de l'intérêt sur l'intérêt
+4975|un intérêt constant
+4976|\$500 à {1} par an simple, 3 ans : montant total (dollars)
+4977|Une composition plus fréquente rapporte plus d'intérêt
+4978|\$5000 à {1} par an composé annuellement, 10 ans (dollars)
+4979|\$800 à {1} par an simple pendant 5 ans rapportent :
+809|Annuités : valeur future
+810|additionne les quatre versements avec leur intérêt
+811|dépôts
+812|intérêt
+813|valeur future
+814|🏦 Annuités : valeur future
+815|<strong>Aperçu.</strong> Une <strong>annuité</strong> est une suite de versements égaux et réguliers — cotisations à un REER, plan d'épargne, remboursements d'un prêt. Dans cette leçon, tu trouves la <strong>valeur future</strong> : ce que devient une série de dépôts à la fin, quand chaque dépôt a gagné de l'intérêt composé
+816|La formule de la valeur future
+817|Pour une <em>annuité simple de fin de période</em> (versements à la fin de chaque période, période de composition égale à la période de versement), la valeur future est⏎\[ FV=R\cdot\dfrac{(1+i)^{n}-1}{i}, \]⏎où {1} est le versement régulier, {2} le taux d'intérêt par période et {3} le nombre de versements
+818|Chaque versement est déplacé à la fin de la dernière période. Le dernier ne gagne pas d'intérêt
+819|Lire les conditions
+820|Adapte {1} et {2} au calendrier des versements : des versements mensuels à un taux annuel {3} utilisent {4} et {5}. Des versements plus grands, des taux plus élevés ou des dépôts plus fréquents augmentent tous la valeur future
+821|{1} dollars par mois pendant {2} ans à {3} : la plus grande partie de la valeur finale est de l'intérêt
+822|Change le versement, le taux et le nombre de versements. Quelles bandes grandissent le plus, les premières ou les dernières?
+823|Vois quelle partie d'un solde est de l'intérêt après plusieurs années
+824|30 ans
+825|40 ans
+826|Dépôts annuels
+827|Tu déposes {1} à la fin de chaque année dans un compte qui rapporte {2} par an. Trouve la valeur après {3} ans
+828|Dix dépôts, tous déplacés à l'année {1}
+829|<strong>Valeurs :</strong> {1}
+830|<strong>Facteur :</strong> {1}
+831|<strong>Valeur future :</strong> {1}
+832|environ {1} (tu as déposé {2}; l'intérêt a ajouté {3})
+833|Dépôts mensuels
+834|Tu épargnes {1} à la fin de chaque mois à {2} par an composé mensuellement pendant {3} ans
+835|L'écart entre la courbe et la droite est l'intérêt
+836|Doubler le versement
+837|Dans l'exemple 1, qu'arrive-t-il à la valeur future si tu déposes {1} par an au lieu de {2}?
+838|Deux fois le versement donne deux fois la valeur
+839|<strong>Le facteur ne change pas;</strong> seul {1} double
+840|<strong>Nouvelle valeur future :</strong> {1} — exactement le double
+841|doubler le versement double la valeur future
+842|L'avantage de commencer tôt
+843|Compare des dépôts de {1} par mois à {2} par an composé mensuellement pendant {3} ans et pendant {4} ans
+844|Dix ans de plus doublent presque la valeur
+845|<strong>40 ans ({1}) :</strong> {2}
+846|<strong>30 ans ({1}) :</strong> {2}
+847|dix ans de plus <strong>doublent</strong> presque le résultat — commencer tôt compte énormément
+848|Un plan court
+849|Dépose {1} à la fin de chaque année à {2} par an pendant {3} ans
+850|Chaque dépôt avec son intérêt
+851|{1} par an à {2} par an pendant {3} ans — trouve la valeur future
+852|{1} par mois à {2} par an composé mensuellement pendant {3} ans
+853|Quel total as-tu déposé à la question 2, et quelle partie est de l'intérêt?
+854|Dépôts {1}; intérêt {2}. <em>Réponse : {3} d'intérêt.</em>
+855|{1} par an à {2} par an pendant {3} ans — valeur future?
+856|Explique, avec la formule, pourquoi un dépôt mensuel de {1} à {2} par an pendant {3} ans donne beaucoup plus que {4}
+857|{1}. Le facteur {2} est énorme parce que les premiers dépôts rapportent un intérêt composé pendant des décennies. <em>Réponse : environ {3} — l'intérêt composé sur les premiers dépôts.</em>
+858|Utiliser le taux annuel pour {1} avec des versements mensuels — utilise {2} et {3}
+859|Confondre la valeur future (ce que deviennent les dépôts) et la valeur actuelle (un seul montant équivalent aujourd'hui)
+860|Multiplier le versement par {1} — cela ignore l'intérêt gagné
+861|Arrondir {1} trop tôt, ce qui fausse le grand facteur
+862|Que signifie valeur future?
+863|Le total que vaut une annuité à la fin, quand chaque dépôt a gagné de l'intérêt composé
+864|Qu'est-ce qu'une annuité simple de fin de période?
+865|Des versements à la fin de chaque période, avec une période de composition égale à la période de versement
+866|Pourquoi commencer tôt?
+867|Les premiers dépôts rapportent plus longtemps, donc les premiers dollars contribuent le plus
+870|Trouver le dépôt
+871|Tu veux {1} dollars pour une mise de fonds dans {2} ans. Un compte paie {3} par an composé mensuellement. Quel dépôt faut-il à la fin de chaque mois? Quelle partie des {4} dollars est de l'intérêt?
+872|Valeurs : {1}, {2}, {3}
+873|Isole {2} dans {1} : {3}
+874|Dépôts : {1} dollars
+875|Intérêt : {1} dollars
+876|environ {1} dollars par mois; {2} dollars d'intérêt
+877|Arrêter tôt ou commencer tard
+878|Ana dépose {1} dollars à la fin de chaque année pendant {2} ans, puis elle arrête et laisse l'argent {3} ans de plus. Ben dépose {4} dollars par an seulement pendant ces {5} dernières années. Les deux gagnent {6} par an. Qui a le plus à la fin?
+879|Ana après {1} ans : {2} dollars
+880|Puis {1} ans d'intérêt composé : {2} dollars
+881|Ben : {1} dollars
+882|Ana a déposé {1} dollars et Ben a déposé {2} dollars, mais Ana a environ {3} dollars de plus. Son argent a eu plus de temps
+883|Ana, d'environ {1} dollars, avec la moitié des dépôts
+884|dépôts trimestriels
+885|Trouve la valeur future, au dollar près, de {1} dollars à la fin de chaque trimestre pendant {2} ans à {3} par an composé trimestriellement
+886|i = 0.015 et n = 20
+887|nombre de dépôts
+888|À {1} d'intérêt, il faut combien de mois à {2} dollars par mois pour atteindre {3} dollars?
+889|Sans intérêt, la valeur est simplement R fois n
+890|l'intérêt seulement
+891|{1} dollars par mois pendant {2} ans à {3} par an composé mensuellement. Combien d'intérêt gagne-t-on, au dollar près?
+892|Trouve la valeur future, puis soustrais les dépôts
+893|Dépôts : {1}. Intérêt : {2}
+2817|Une annuité est une suite de versements égaux et réguliers. Sa valeur future — ce que deviennent les dépôts — est {1}, avec un versement {2}, un taux par période {3} et {4} versements
+2818|Mensuel : {1}, {2} ans
+2819|Commencer tôt augmente beaucoup la valeur future
+2820|Valeur future
+2821|La valeur future d'une annuité est {1}, où {2} est le versement, {3} le taux par période, {4} le nombre de versements
+2822|Lire le calendrier
+2823|Des versements mensuels à un taux annuel {1} utilisent {2} et {3}
+2824|Commencer tôt
+2825|Les premiers dépôts rapportent le plus longtemps, donc commencer plus tôt augmente beaucoup la valeur future
+2826|{1} à la fin de chaque année à {2} par an pendant {3} ans
+2827|Comment change la valeur future de l'exemple 1 avec {1} par an?
+2828|Commencer tôt
+2829|{1} par mois à {2} par an composé mensuellement : {3} ans ou {4} ans
+2830|Plan court
+2831|{1} par an à {2} par an pendant {3} ans
+2832|Plan de huit ans
+2833|Dépôts et intérêt
+2834|Pour l'exemple 2, combien as-tu déposé et quelle partie est de l'intérêt?
+2835|12 000 de dépôts
+2836|Mensuel, long terme
+2837|Annuel, taux plus élevé
+2838|{1} par an à {2} par an pendant {3} ans — valeur future
+2839|Quel total a été déposé à la question précédente, et quelle partie est de l'intérêt?
+2840|Doubler le versement double-t-il la valeur future? Explique
+2841|{1} par mois à {2} par an composé mensuellement pendant {3} an
+2842|Un dépôt de {1} par mois à {2} par an pendant {3} ans — pourquoi donne-t-il beaucoup plus que {4}?
+2843|dépôts {1}; intérêt {2}
+2844|oui — le facteur ne change pas, donc {1} est proportionnelle à {2}
+2845|{1} — les premiers dépôts rapportent un intérêt composé pendant des décennies
+2846|Un cadeau et un plan d'épargne
+2847|Tu reçois {1} dollars et tu les mets dans un compte à {2} par an composé mensuellement. Tu ajoutes aussi {3} dollars à la fin de chaque mois. Combien y a-t-il dans le compte après {4} ans? Quelle partie est de l'intérêt?
+2848|Valeurs : {1} et {2}
+2849|Le cadeau grandit avec l'intérêt composé : {1} dollars
+2850|Les dépôts forment une annuité : {1} dollars
+2851|Total : {1} dollars
+2852|Argent versé : {1} dollars. Intérêt : {2} dollars
+2853|sans intérêt, il y aurait {1} dollars, donc le total doit être un peu plus grand
+2854|Le vrai coût de l'attente
+2855|Mia veut {1} dollars à l'âge de {2} ans. Elle peut gagner {3} par an composé annuellement. Trouve le dépôt annuel si elle commence à {4} ans, et si elle commence à {5} ans. Combien doit-elle déposer de plus au total si elle attend?
+2856|De {1} à {2} ans, il y a {3} dépôts : {4} dollars
+2857|Totaux : {1} et {2} dollars
+2858|Attendre coûte {1} dollars de plus
+2859|le plan plus court laisse moins de temps à l'intérêt, donc les dépôts doivent couvrir une plus grande partie des {1} dollars
+2860|{1} ou {2} dollars par an; {3} dollars de plus
+2861|début à 25 ans
+2862|début à 33 ans
+2863|total des dépôts
+2864|Trouve la valeur future de {1} dollars à la fin de chaque mois pendant {2} ans à {3} par an composé mensuellement. Quelle partie est de l'intérêt?
+2865|{1} dollars; {2} dollars
+2866|Tu as besoin de {1} dollars dans {2} ans. Un compte paie {3} par an composé mensuellement. Quel dépôt mensuel faut-il?
+2867|Copie la ligne du temps et écris la valeur à l'année {1} au-dessus de chaque versement, à {2} par an. Additionne-les, puis vérifie avec la formule
+2868|Sam dépose {1} dollars par an pendant {2} ans à {3}. Kim dépose {4} dollars chaque semestre pendant {5} ans à {6} composé semestriellement. Qui a le plus? Explique sans calculatrice
+2869|Kim : le total déposé est le même, mais la moitié arrive plus tôt ({1} contre {2} dollars)
+2870|Un élève utilise {1} pour des dépôts mensuels pendant {2} ans. Quelle est l'erreur, et par quel facteur environ le total des dépôts est-il faux?
+2871|{1} compte les versements : {2}; les dépôts sont {3} fois plus grands
+3997|Définis une annuité
+3998|Énonce la formule de la valeur future d'une annuité
+3999|Pour \$100 par mois à {1} par an composé mensuellement, donne {2} et {3} pour 2 ans
+4000|Nomme la variable {1} dans la formule
+4001|\$100 par mois à {1} par an composé mensuellement pendant 2 ans — trouve la valeur future
+4002|\$1000 par an à {1} par an pendant 10 ans — trouve la valeur future
+4003|\$300 par mois à {1} par an composé mensuellement pendant 5 ans — trouve le total déposé et l'intérêt gagné
+4004|Explique pourquoi la valeur future est proportionnelle au versement régulier {1}
+4005|Explique pourquoi l'intérêt gagné est égal à la valeur future moins le total des dépôts
+4006|Explique l'effet de doubler le versement (taux et durée fixes) sur la valeur future
+4007|La ligne du temps montre un plan d'épargne à {1} par an composé annuellement, avec un versement manqué. Trouve la valeur à l'année {2} en déplaçant chaque versement vers l'avant. Combien a-t-on perdu à l'année {3} à cause du versement manqué? Montre que cette perte est un versement avec son intérêt
+4008|Un plan avec un versement manqué
+4009|Une famille veut {1} dollars pour un voyage dans {2} ans. Les bandes montrent le total de ses dépôts dans deux plans qui atteignent tous les deux {3} dollars. Trouve le dépôt mensuel de chaque plan, trouve l'intérêt gagné dans chacun et décide quel plan a le taux le plus élevé. Explique
+4010|Deux plans d'épargne
+4011|plan A
+4012|plan B
+4013|total de 36 dépôts
+4980|Trouve la valeur future de {1} dollars à la fin de chaque année pendant {2} ans à {3} par an, au dollar près
+4981|Quel dépôt annuel donne {1} dollars en {2} ans à {3} par an? Arrondis au dollar près
+4982|La ligne du temps montre trois versements annuels à {1} par an. Quelle est leur valeur à l'année {2}, en dollars?
+4983|{1} dollars par an pendant {2} ans à {3} par an. Combien d'intérêt gagne-t-on, au dollar près?
+4984|{1} et les dépôts sont de {2} dollars, donc {3}
+4985|Des dépôts de {1} dollars atteignent {2} dollars. Avec le même taux et la même durée, des dépôts de {3} atteignent
+4986|La valeur future est proportionnelle à {1} : {2}
+4987|il faut plus d'information
+4988|Combien de versements y a-t-il dans une annuité avec un versement tous les deux mois pendant {1} ans?
+4989|Il y a {1} versements par an : {2}
+4990|La bande montre la valeur future de {1} dépôts mensuels égaux. Quel est le dépôt mensuel, en dollars?
+4991|Les dépôts sont de {1} dollars : {2}
+4992|Un compte contient {1} dollars au départ, et on ajoute {2} dollars à la fin de chacune des {3} années à {4} par an. Quelle est la valeur après {5} ans, au dollar près?
+4993|Dans une annuité avec des versements à la fin de chaque année, le premier versement gagne de l'intérêt pendant {1} ans
+4994|Le premier versement est fait après un an, donc il gagne de l'intérêt pendant {1} ans
+4995|Des dépôts de {1} dollars par semaine pendant {2} ans à {3} par an composé chaque semaine donnent environ {4} dollars. Quelle partie est de l'intérêt, au dollar près?
+4996|Les dépôts sont de {1} dollars, et {2}
+4997|Quelle expression donne la valeur future de {1} dollars par mois pendant {2} ans à {3} par an composé mensuellement?
+4998|Un facteur d'annuité {1} est {2}. Quel versement donne une valeur future de {3} dollars?
+4999|La courbe montre la valeur d'un plan d'épargne et la droite montre les dépôts. Environ combien d'intérêt a-t-on gagné à {1} ans, en dollars?
+5000|La courbe est à environ {1} et la droite est à {2}
+5001|Léo épargne {1} dollars chaque trimestre à {2} par trimestre pendant {3} trimestres. Quelle est la valeur, au dollar près?

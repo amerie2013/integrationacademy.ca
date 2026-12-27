@@ -1,0 +1,499 @@
+1656|Tableau : {1} donne {2}, {3} donne {4}, {5} donne {6}, {7} donne {8} cm{9}
+1657|Au demi-centimètre près, {1} cm est le meilleur, avec {2} cm
+1658|Règle exacte : si {1}, alors {2}, donc {3} cm et {4} cm
+1659|Les deux réponses concordent : la courbe est presque plate près de son point le plus bas
+1660|{1} cm et {2} cm; environ {3} cm{4}
+1661|Une boîte sans couvercle
+1662|Une boîte ouverte a une base carrée de côté {1} et doit contenir {2} cm{3}. Trouve les dimensions qui utilisent le moins de carton. Est-ce un cube?
+1663|Hauteur : {1}
+1664|Carton : une base et quatre côtés : {1}
+1665|Le minimum est {1} cm{2} avec {3} cm et {4} cm
+1666|Ce n'est pas un cube. Sans couvercle, une grande base ne compte qu'une fois, donc la meilleure boîte est deux fois moins haute que large
+1667|boîte de conserve minimale
+1668|Une boîte de conserve contient {1} cm{2}. Trouve le rayon qui utilise le moins de matériel, à une décimale près, en cm
+1669|Utilise h = 2r, donc V = 2πr³
+1670|plus grand volume
+1671|Une boîte fermée utilise {1} cm{2} de carton. Quel est son plus grand volume, en cm{3}?
+1672|La meilleure boîte est un cube : 6s² = 384
+1673|matériel gaspillé
+1674|On remplace une boîte de {1} cm par un cube de même volume, {2} cm{3}. Combien de carton économise-t-on, au cm{4} près? (L'arête du cube est de {5} cm.)
+1675|Trouve les deux aires totales
+1676|Boîte : {1}. Cube : {2}
+3364|Pour un volume fixe, le prisme à base rectangulaire de plus petite aire totale est un cube; un cylindre est le meilleur quand {1}. Utilise un tableau de dimensions qui ont le bon volume et lis l'aire totale minimale
+3365|Volume fixe {1} la plus petite aire totale est un cube
+3366|Cylindre le meilleur quand {1}
+3367|Plus petite aire totale {1} moins de matériel
+3368|La règle du cube
+3369|Pour un volume fixe, la plus petite aire totale est un cube; pour un cylindre, c'est quand {1} (hauteur égale au diamètre)
+3370|Utiliser un tableau
+3371|Fais la liste de dimensions possibles qui ont le bon volume et lis la plus petite aire totale
+3372|La plus petite aire totale signifie le moins de matériel — de vraies économies d'emballage
+3373|Le moins de matériel pour un volume
+3374|Une boîte contient {1} cm{2}. Parmi {3}, {4}, {5}, laquelle utilise le moins de matériel?
+3375|Vérifier le cube
+3376|Vérifie l'aire totale du cube ci-dessus
+3377|Boîte de {1} cm{2} avec le moins de matériel, et son aire totale?
+3378|Un produit de {1} cm{2} est expédié dans une boîte de {3} ou un cube. Carton économisé par le cube?
+3379|Cube pour 125
+3380|Boîte de {1} cm{2} avec le moins de matériel
+3381|Cube pour 216
+3382|Une boîte longue
+3383|Aire totale d'une boîte de {1} (volume {2})
+3384|Comparer des formes
+3385|Pour {1} cm{2} : compare {3} et {4}
+3386|Boîte de {1} cm{2} avec le moins de matériel — dimensions et aire totale?
+3387|Boîte de {1} cm{2} avec le moins de matériel — dimensions?
+3388|Boîte de {1} cm{2} avec le moins de matériel — aire totale?
+3389|Laquelle utilise le moins de matériel pour {1} cm{2} : {3} ou {4}?
+3390|Quelle forme de cylindre utilise le moins de matériel pour un volume fixe?
+3391|Pourquoi un cube utilise-t-il le moins de matériel?
+3392|Compare l'aire totale d'une boîte de {1} avec celle du cube pour les mêmes {2} cm{3}
+3393|cube de {1}, {2}
+3394|cube de {1}
+3395|le cube de {1} ({2} contre {3})
+3396|celui avec {1}
+3397|c'est la forme la plus équilibrée, donc ses faces sont les plus petites pour ce volume
+3398|{1}; cube {2} — la boîte longue en utilise {3} de plus
+3399|Découper les coins
+3400|On découpe des carrés de côté {1} dans les coins d'une feuille de {2} cm sur {3} cm et on plie les côtés pour faire une boîte ouverte. Quel nombre entier {4} donne le plus grand volume?
+3401|La base mesure {1} de chaque côté et la hauteur est {2} : {3}
+3402|Le plus grand volume est {1} cm{2} avec {3} cm
+3403|la boîte est {1}, et {2}
+3404|Boîte ou boîte de conserve?
+3405|Une entreprise a besoin d'un contenant pour {1} cm{2} de soupe. Compare la meilleure boîte fermée et la meilleure boîte de conserve. Quel pourcentage de matériel la boîte de conserve économise-t-elle?
+3406|Meilleure boîte : un cube avec {1} cm et {2} cm{3}
+3407|Meilleure boîte de conserve : {1}, donc {2} et {3} cm
+3408|Économie : {1}, soit environ {2}
+3409|une sphère demanderait seulement environ {1} cm{2}. Les formes rondes demandent moins de matériel, mais elles sont difficiles à empiler
+3410|{1} contre environ {2} cm{3}; environ {4} de moins
+3411|conserve
+3413|aire totale (cm²)
+3414|Une boîte fermée à base carrée de côté {1} contient {2} cm{3}. Complète un tableau de l'aire totale pour {4} et {5}. Laquelle est la plus petite?
+3415|{1}; {2} cm (un cube)
+3416|Trouve le meilleur rayon et la meilleure hauteur pour un pot de peinture de {1} cm{2}, à une décimale près
+3417|On place douze cubes d'arête {1} pour former une boîte. Donne les quatre boîtes possibles et trouve celle qui a la plus petite aire totale
+3418|On découpe des carrés de côté {1} dans les coins d'une feuille carrée de {2} cm pour faire une boîte ouverte. Quel nombre entier {3} est le meilleur?
+3419|La chaleur quitte un immeuble par sa surface. Deux immeubles ont un volume de {1} m{2} : l'un est un cube, l'autre mesure {3} m. Lequel perd le moins de chaleur, et de quel pourcentage (compte les six faces)?
+3420|le cube : {1} contre {2} m{3}; environ {4} de moins
+4136|Pour un volume fixe, quelle boîte a la plus petite aire totale?
+4137|Pour une aire totale fixe, quelle boîte a le plus grand volume?
+4138|Un cube de volume {1} — trouve son arête
+4139|Un cube d'arête {1} — trouve son aire totale
+4140|Trouve l'aire totale minimale d'une boîte fermée de volume {1}
+4141|Une boîte de conserve cylindrique doit contenir {1} cm{2} — trouve le rayon qui utilise le moins de matériel
+4142|Un cube a une aire totale de {1} — trouve son volume
+4143|Explique pourquoi, parmi les boîtes rectangulaires, un cube a la plus petite aire totale pour un volume fixe
+4144|Explique comment la hauteur d'une boîte de conserve qui utilise le moins de matériel se compare à son diamètre
+4145|Explique l'effet d'un agrandissement de facteur {1} sur le volume et l'aire totale d'un cube
+4146|Le graphique montre l'aire totale d'une boîte fermée à base carrée de côté {1} qui contient {2} cm{3}. Trouve le meilleur côté et l'aire totale minimale. Trouve ensuite la hauteur de la boîte et explique quelle est sa forme. Qu'arrive-t-il à la boîte quand {4} est très petit, et quand il est très grand?
+4147|Aire totale d'une boîte
+4148|Six boîtes de conserve de rayon {1} cm et de hauteur {2} cm sont emballées dans une boîte fermée. Compare l'emballage de l'image ({3} sur {4}) avec une seule rangée de six. Trouve le carton nécessaire pour chacun. Trouve ensuite un troisième emballage, sur deux étages, et décide lequel est le meilleur
+5925|Quelle est la plus petite aire totale d'une boîte fermée de volume {1} cm{2}, en cm{3}?
+5926|Quel rayon utilise le moins de matériel pour une boîte de conserve de {1} cm{2}, à une décimale près?
+5927|La courbe montre l'aire totale d'une boîte à base carrée. Quel côté de base {1} est le meilleur?
+5928|Une boîte de conserve a un rayon de {1} cm. Quelle hauteur la rend la plus économique pour son volume, en cm?
+5929|La meilleure hauteur est le diamètre : {1}
+5930|Quelle boîte de {1} cm{2} utilise le moins de matériel?
+5931|{1} est la plus proche d'un cube : {2} contre {3}, {4} et {5} cm{6}
+5932|On fait une boîte ouverte avec la feuille en découpant des coins de côté {1} cm. Quel est son volume, en cm{2}?
+5933|La base est {1} cm : {2}
+5934|Une boîte de {1} et un cube ont le même volume. De combien l'aire totale de la boîte longue est-elle plus grande?
+5935|Si le volume d'un cube est multiplié par {1}, son aire totale est aussi multipliée par {2}
+5936|L'arête double, donc l'aire est multipliée par {1}
+5937|Le carton coûte {1} dollars pour {2} cm{3}. Une boîte demande {4} cm{5} et une meilleure en demande {6} cm{7}. Combien économise-t-on sur {8} boîtes, en dollars?
+5938|{1} cm{2} économisent {3} dollars, et {4}
+5939|Une boîte ouverte a une base carrée de côté {1} cm et un volume de {2} cm{3}. Combien de carton utilise-t-elle, en cm{4}?
+5940|Pourquoi la plupart des boîtes de conserve ne sont-elles pas faites avec exactement {1}?
+5941|Utiliser le moins de matériel n'est qu'un des buts d'une conception
+5942|Les boîtes de conserve n'ont pas d'aire totale
+5943|Une boîte haute utilise toujours moins de métal
+5944|La règle {1} est fausse
+5945|D'autres raisons comptent aussi, comme la prise en main et l'empilage
+5946|Le tableau donne l'aire totale de boîtes de volume {1}. Quelle est la valeur manquante?
+5947|boîte
+5948|On place vingt-quatre cubes unités pour former une boîte. Quelle est la plus petite aire totale possible?
+5949|L'aire totale d'une boîte de conserve avec {1} est {2}. Combien vaut-elle pour {3}, au cm{4} près?
+5950|Deux boîtes fermées ont le même volume de {1} cm{2}. Quels énoncés sont vrais?
+5951|Une boîte longue et mince utilise plus de matériel
+5952|La plus petite aire totale est {1} cm{2}
+5953|Leurs aires totales peuvent être différentes
+5954|Une boîte plus longue et plus mince utilise moins de matériel
+5955|Un cube est la meilleure forme
+5956|Un réservoir en forme de cube doit contenir {1} L. Quelle est son arête, en mètres? ({2} m{3} L)
+5957|Une boîte à base carrée de côté {1} cm a une aire totale de {2} cm{3}. Quelle est sa hauteur, en cm?
+5958|Une boîte fermée mesure {1} cm sur {2} cm sur {3} cm. Un cube a la même aire totale. Quelle est l'arête du cube, à une décimale près?
+5959|On trace l'aire totale d'une boîte de conserve de volume fixe selon son rayon. À quoi ressemble la courbe?
+5960|Une boîte très mince a un long côté, et une boîte très large a de grands bouts
+5961|C'est une ligne droite
+5962|Elle descend, atteint un point minimal, puis remonte
+5963|Elle descend toujours
+5964|Elle monte toujours
+5965|Un cube d'arête {1} a une aire totale de :
+5966|Aire totale d'un cube de volume {1}
+5967|Un cube de volume {1} a une arête de ___
+5968|Arête d'un cube de volume {1}
+5969|Raisons de réduire l'aire totale au minimum :
+5970|économiser du matériel
+5971|réduire le coût
+5972|perdre moins de chaleur
+5973|gaspiller du matériel
+5974|Pour une boîte de conserve (cylindre) de volume fixe, le moins de matériel demande une hauteur d'environ :
+5975|égale au diamètre
+5976|deux fois le diamètre
+5977|la moitié du rayon
+5978|Une boîte fermée de volume {1} a une aire totale minimale de {2} (un cube de {3})
+5979|Un cube de volume {1} a une aire totale de :
+5980|Un cube d'aire totale {1} a un volume de :
+5981|Le moins d'emballage pour un volume fixe mène à une forme proche :
+5982|d'une crêpe
+5983|d'une tige
+5984|d'une étoile
+5985|Pour un volume fixe, la boîte d'aire totale minimale est un ___
+5986|Quels cubes sont bien associés (arête, aire totale)?
+5987|Une boîte fermée de volume {1} d'aire totale minimale a :
+5988|une arête de {1}
+5989|la forme d'un cube
+5990|Parmi les boîtes, un cube a la plus petite aire totale pour un volume fixe
+5991|Un cube de volume {1} a une arête de :
+5992|Pour un volume fixe, la boîte (prisme à base rectangulaire) de plus petite aire totale est :
+5993|une boîte haute et mince
+5994|une boîte plate
+5995|Une boîte de {1} (V {2}), par rapport à un cube de V {3}, utilise :
+5996|plus de matériel que le cube
+5997|moins de matériel
+5999|aucun matériel
+6000|Une boîte haute et mince utilise moins de matériel qu'un cube de même volume
+6001|Un cube en utilise le moins
+6002|Un cube est optimal pour :
+6003|une aire totale minimale, un volume fixe
+6004|un volume maximal, une aire totale fixe
+6005|un emballage efficace
+6006|Une boîte fermée de volume {1} a une aire totale minimale de ___
+6007|Pour une aire totale minimale avec un volume fixe :
+6008|utilise un cube
+6009|dimensions égales
+6010|évite long ou plat
+6011|fais-en une tige
+6012|Un cube d'arête {1} a un volume de :
+6013|Un cube de volume {1} a une arête de {2}
+6014|Pour une aire totale fixe, la boîte de plus grand volume est :
+6015|une boîte longue
+6017|Aire totale minimale d'une boîte fermée de volume {1}
+6018|Volume d'un cube d'arête {1}
+6019|Un cube donne le volume maximal pour une aire totale fixe
+6020|Cette aire totale minimale est :
+6021|Une boîte fermée de volume {1} a une aire totale minimale quand elle mesure :
+6022|Volume d'un cube d'aire totale {1}
+6023|Un cube d'aire totale {1} a un volume de {2}
+6024|Un cube d'arête {1} a une aire totale de {2}; pour {3}, c'est ___
+1677|Trigonométrie du triangle rectangle
+1681|tu connais
+1682|tu cherches
+1683|utilise
+1684|angle, hyp
+1685|opp
+1686|adj
+1687|angle, adj
+1689|angle
+1690|📐 Trigonométrie du triangle rectangle
+1691|<strong>Aperçu.</strong> Les rapports trigonométriques de base relient les côtés et les angles d'un triangle rectangle, ce qui permet de trouver des hauteurs et des distances qu'on ne peut pas mesurer directement. Dans cette leçon, tu utilises le <strong>sinus, le cosinus et la tangente</strong> (SOH-CAH-TOA) pour trouver des côtés et des angles inconnus
+1692|Les trois rapports
+1693|hyp
+1694|Par rapport à un angle aigu : {1}, {2}, {3}. Nomme d'abord les côtés, puis choisis le rapport qui utilise ce que tu connais et ce que tu cherches
+1695|Le nom des deux cathètes dépend de l'angle {1}. L'hypoténuse est toujours opposée à l'angle droit
+1696|Trouver un côté ou un angle
+1697|Pour trouver un <strong>côté</strong>, écris un rapport et résous. Pour trouver un <strong>angle</strong>, utilise le rapport inverse ({1}). Les angles d'<strong>élévation</strong> (vers le haut) et de <strong>dépression</strong> (vers le bas) à partir de l'horizontale forment ces triangles
+1698|Nomme le côté connu et le côté inconnu; le rapport qui contient les deux est celui à utiliser
+1699|Change la distance et l'angle. Comment la hauteur change-t-elle?
+1700|Choisis d'abord le rapport, puis compare ta réponse
+1701|Trouver le côté opposé
+1702|Un triangle rectangle a une hypoténuse de {1} et un angle de {2}. Trouve le côté opposé
+1703|Opposé et hypoténuse : sinus
+1704|<strong>Choisis le sinus :</strong> {1}
+1706|Le côté opposé à un angle de {1} mesure {2}. Trouve l'hypoténuse
+1707|L'inconnue est au dénominateur
+1708|<strong>Sinus :</strong> {1}
+1709|Trouver un angle
+1710|Un triangle rectangle a un côté opposé de {1} et un côté adjacent de {2}. Trouve l'angle
+1711|Opposé et adjacent : tangente
+1712|<strong>Tangente :</strong> {1}
+1713|<strong>Inverse :</strong> {1}
+1715|À {1} m de distance, l'angle d'élévation du sommet d'un immeuble est de {2}. Trouve la hauteur de l'immeuble
+1716|La hauteur est opposée à l'angle d'élévation
+1717|environ {1} m de haut
+1718|Trouver le côté adjacent
+1719|Une rampe de {1} m fait un angle de {2} avec le sol. Quelle distance horizontale couvre-t-elle?
+1720|Adjacent et hypoténuse : cosinus
+1721|<strong>Cosinus :</strong> {1}
+1722|environ {1} m à l'horizontale
+1723|Hypoténuse {1}, angle {2} — trouve le côté opposé
+1724|Hypoténuse {1}, angle {2} — trouve le côté adjacent
+1725|Opposé {1}, adjacent {2} — trouve l'angle
+1726|Côté {1} opposé à un angle de {2} — trouve l'hypoténuse
+1727|Du haut d'une falaise de {1} m, l'angle de dépression vers un bateau est de {2}. À quelle distance de la base se trouve le bateau?
+1728|{1}. <em>Réponse : environ {2} m.</em>
+1729|Mal nommer l'opposé et l'adjacent — ils dépendent de l'angle utilisé
+1730|Oublier de mettre la calculatrice en mode degrés
+1731|Utiliser le rapport inverse pour trouver un côté, ou un rapport direct pour trouver un angle
+1732|Mesurer un angle de dépression à partir de la verticale — il part de l'horizontale
+1733|Comment choisir le rapport?
+1734|Choisis celui qui utilise le côté connu et le côté cherché, avec SOH-CAH-TOA
+1735|Comment trouver un angle?
+1736|Forme le rapport à partir de deux côtés, puis applique la fonction inverse
+1737|Qu'est-ce qu'un angle d'élévation?
+1738|L'angle vers le haut entre l'horizontale et la ligne de visée
+1739|Deux angles depuis une fenêtre
+1740|D'une fenêtre, l'angle d'élévation du sommet d'une tour située à {1} m est de {2}. L'angle de dépression de son pied est de {3}. Trouve la hauteur de la tour
+1741|L'horizontale qui part de la fenêtre coupe la tour en deux parties. Chaque partie est une cathète d'un triangle rectangle dont le côté adjacent mesure {1} m
+1742|Partie du haut : {1}, donc {2} m
+1743|Partie du bas : {1}, donc {2} m
+1745|En marchant vers une tour
+1746|Du point {1}, l'angle d'élévation du sommet d'une tour est de {2}. Du point {3}, {4} m plus près, il est de {5}. Trouve la hauteur de la tour
+1747|Soit {1} la hauteur et {2} la distance de {3} à la tour
+1748|De {1} : {2}, et {3}, donc {4}
+1749|De {1} : {2}, donc {3}
+1751|{1}, donc {2} m
+1752|triangle isocèle
+1753|Un triangle isocèle a deux côtés de {1} cm et des angles à la base de {2}. Trouve la longueur de la base, à une décimale près
+1754|La hauteur coupe la base en deux
+1755|La moitié de la base : {1}
+1756|Base : {1}
+1757|échelle sécuritaire
+1758|Une échelle de {1} m est la plus sécuritaire à {2} avec le sol. À quelle distance du mur faut-il placer son pied, à deux décimales près?
+1760|rampe la plus raide
+1761|Une rampe pour fauteuil roulant peut monter d'au plus {1} m pour chaque {2} m au sol. Quel est le plus grand angle, à une décimale près?
+1762|Utilise la tangente inverse
+3421|Dans un triangle rectangle : {1}, {2}, {3} (SOH-CAH-TOA). Trouve un côté avec un rapport; trouve un angle avec un rapport inverse
+3422|Côté : écrire un rapport et résoudre
+3423|Angle : utiliser {1}
+3424|Les trois rapports
+3425|Côtés et angles
+3426|Pour un côté, écris un rapport et résous; pour un angle, utilise un rapport inverse ({1}, etc.)
+3427|Élévation et dépression
+3428|Les angles vers le haut ou vers le bas à partir de l'horizontale forment le triangle dans les problèmes réels
+3429|Trouver l'opposé
+3430|Hypoténuse {1}, angle {2}. Trouve le côté opposé
+3431|Côté {1} opposé à un angle de {2}. Trouve l'hypoténuse
+3432|Opposé {1}, adjacent {2}. Trouve l'angle
+3433|À {1} m de distance, l'élévation du sommet d'un immeuble est de {2}. Trouve la hauteur
+3434|Trouver l'adjacent
+3435|Une rampe de {1} m fait {2} avec le sol. Distance horizontale?
+3436|Côté opposé
+3437|Trouver un angle 2
+3438|Hauteur 2
+3439|À {1} m, élévation de {2} jusqu'au sommet d'une tour. Hauteur?
+3440|Adjacent 2
+3441|Hypoténuse {1}, angle {2}. Trouve le côté adjacent
+3442|À {1} m, élévation de {2} jusqu'à un toit — trouve sa hauteur
+3443|Une rampe de {1} m à {2} — trouve la distance horizontale
+3444|Deux bateaux
+3445|Du haut d'un phare de {1} m, les angles de dépression vers deux bateaux dans la même direction sont de {2} et {3}. Quelle est la distance entre les bateaux?
+3446|Chaque angle de dépression est égal à l'angle d'élévation au bateau, car les deux horizontales sont parallèles
+3447|Bateau proche : {1}, donc {2} m
+3448|Bateau éloigné : {1}, donc {2} m
+3449|Distance : {1} m
+3450|le plus petit angle appartient au bateau le plus éloigné
+3451|Un toit
+3452|Un toit est symétrique. La maison a {1} m de large, et chaque côté du toit fait un angle de {2} avec l'horizontale. Trouve la hauteur du toit et la longueur de chaque pente. La maison a {3} m de long. Trouve l'aire du toit entier
+3453|La hauteur coupe la largeur en deux : {1} m
+3454|Hauteur : {1}, donc {2} m
+3455|Pente : {1}, donc {2} m
+3456|Aire : deux rectangles de {1} m sur {2} m : {3} m{4}
+3457|{1} m; {2} m; environ {3} m{4}
+3458|La corde d'un cerf-volant mesure {1} m et fait un angle de {2} avec le sol. La main est à {3} m du sol. À quelle hauteur est le cerf-volant?
+3459|La base d'un rectangle mesure {1} cm. Une diagonale fait un angle de {2} avec la base. Trouve la diagonale et l'aire
+3460|Un panneau routier indique {1}. De combien une voiture s'élève-t-elle quand elle parcourt {2} m en montant la côte? Quelle est la pente en pourcentage?
+3461|À {1} m de distance, les angles d'élévation du bas et du haut d'une enseigne sur un immeuble sont de {2} et {3}. Quelle est la hauteur de l'enseigne?
+3462|Un élève trouve {1} pour une cathète d'un triangle rectangle d'hypoténuse {2}. Comment sais-tu tout de suite que c'est faux?
+3463|une cathète est toujours plus courte que l'hypoténuse; il ne faut pas utiliser l'angle de {1} comme {2}
+4150|Énonce les trois rapports trigonométriques de base (SOH-CAH-TOA)
+4152|Trouve l'hypoténuse d'un triangle rectangle de cathètes {1} et {2}
+4153|Dis comment trouver un angle inconnu à partir de deux côtés connus
+4154|Trouve le côté opposé à l'aide de {1}
+4155|Une échelle de {1} pi a son pied à {2} pi d'un mur — trouve l'angle qu'elle fait avec le sol
+4156|Un arbre projette une ombre de {1} m avec un angle d'élévation de {2} — trouve la hauteur de l'arbre
+4157|Explique la différence entre un angle d'élévation et un angle de dépression
+4158|Explique pourquoi le sinus d'un angle est égal au cosinus de son complément
+4159|Explique comment décider quel rapport trigonométrique utiliser dans un problème donné
+4160|Un drone vole au-dessus d'un point {1} d'un sol plat. De deux points situés de part et d'autre de {2}, les angles d'élévation sont de {3} et {4}. Le point le plus proche est à {5} m de {6}. Trouve la hauteur du drone et la distance entre les deux points
+4161|Un drone au-dessus d'un sol plat
+4162|Une rampe pour fauteuil roulant doit monter de {1} m et peut monter d'au plus {2} m pour chaque {3} m au sol. Trouve la plus petite longueur au sol, la longueur de la rampe et l'angle. L'espace devant l'immeuble a seulement {4} m de long. Dessine un plan avec un virage qui y entre et donne toutes ses longueurs
+4163|Une rampe (pas à l'échelle)
+6025|Un arbre projette une ombre de {1} m quand le soleil est à {2} au-dessus de l'horizon. Quelle est la hauteur de l'arbre, au mètre près?
+6026|Trouve {1} dans le triangle, à une décimale près
+6027|Un triangle rectangle a des cathètes de {1} et {2}. Quel est son plus petit angle, à une décimale près?
+6028|Un avion monte à {1}. Quelle est son altitude après {2} m mesurés au sol, au mètre près?
+6029|Trouve l'angle {1}, à une décimale près
+6030|Quelle équation donne la distance {1} entre un bateau et une falaise de {2} m avec un angle de dépression de {3}?
+6031|Une personne dont les yeux sont à {1} m du sol voit le sommet d'un arbre situé à {2} m sous un angle de {3}. Quelle est la hauteur de l'arbre, à une décimale près?
+6032|Les côtés d'un triangle isocèle mesurent {1}, {2} et {3}. Combien mesure chaque angle à la base, à une décimale près?
+6033|Si un angle double, son sinus double
+6034|Un hauban de {1} m fait un angle de {2} avec le sol. À quelle distance du poteau est-il fixé, à une décimale près?
+6035|Dans un triangle rectangle, {1}. Que vaut {2}, à trois décimales près?
+6036|Le côté adjacent mesure {1}, donc {2}
+6037|Une boîte mesure {1} cm de long et {2} cm de large, avec une hauteur de {3} cm. Quel angle sa plus longue diagonale intérieure fait-elle avec la base, au degré près?
+6038|La diagonale de la base mesure {1}, et {2}
+6039|Une glissade a {1} m de haut et {2} m de long. Quel calcul donne son angle avec le sol?
+6040|La hauteur est opposée à l'angle, et la glissade est l'hypoténuse
+6041|Deux immeubles sont à {1} m l'un de l'autre. Du toit du plus bas, le sommet de l'autre est à une élévation de {2}. Le plus bas a {3} m de haut. Quelle est la hauteur de l'autre, au mètre près?
+6042|Un triangle rectangle a une hypoténuse de {1} et un angle de {2}. Quelle est son aire, à une décimale près?
+6043|Les cathètes mesurent {1} et {2} : {3}
+6044|Une rampe monte de {1} m à {2}. Quelle est la longueur de la rampe, à une décimale près?
+6045|Le triangle {1} a un angle droit en {2}. Quels énoncés sont vrais?
+6046|Le côté opposé à {1} est adjacent à {2}. {3} seulement quand les deux angles mesurent {4}
+6047|{1} toujours
+6048|Un pentagone régulier a un côté de {1} cm. La distance de son centre à un côté est {2}. Quelle est son aire, au cm{3} près?
+6049|On déplace une échelle de {1} pi de {2} à {3} avec le sol. De combien de pieds son sommet descend-il, à une décimale près?
+6050|On voit une tour à {1} d'un point et à {2} d'un point situé {3} m plus loin. À quelle distance de la tour est le point le plus proche, au mètre près?
+6051|La distance est égale à la hauteur {1}, et {2} donne {3}
+6052|Les rapports trigonométriques de base sont :
+6057|Pour trouver un angle inconnu à partir de deux côtés, utilise :
+6058|un rapporteur seulement
+6059|Côté opposé : {1} (2 décimales) :
+6060|Dans SOH-CAH-TOA, {1}
+6061|opp/hyp
+6062|adj/hyp
+6063|opp/adj
+6064|hyp/opp
+6065|Pour trouver un côté, tu multiplies par :
+6066|un sinus
+6067|un cosinus
+6068|une tangente
+6069|un rapport inverse
+6071|{1} (2 décimales)
+6072|Un triangle {1}-{2}-{3} a une hypoténuse de :
+6073|{1} ___ degrés (2 décimales)
+6074|Dans un triangle rectangle :
+6075|l'hypoténuse est le plus long côté
+6077|tous les côtés sont égaux
+6078|L'angle d'élévation avec opposé {1}, à l'aide de {2}, adjacent {3}... plus simplement : {4} (2 décimales) :
+6079|Hypoténuse d'un triangle rectangle {1}-{2}-{3}
+6080|Le plus petit côté d'un triangle {1}-{2}-{3} est opposé à :
+6081|l'angle de {1}
+6082|Un triangle {1}-{2}-{3} est un triangle rectangle
+6083|Une rampe monte avec {1} sur {2} m : hauteur (2 décimales) :
+6084|Un triangle {1}-{2}-{3} : l'hypoténuse est :
+6085|Angle : {1} (2 décimales) :
+6086|Dans un triangle {1}-{2}-{3}, l'hypoténuse est ___
+6087|adj/opp
+6088|hyp/adj
+6089|Cathète manquante si l'hypoténuse est {1} et une cathète {2}
+6090|{1} ___ (2 décimales)
+6091|{1} opposé sur hypoténuse
+6092|{1} ___/hyp (opp/adj)
+6093|Côté adjacent : {1} (2 décimales) :
+6094|{1} en degrés (2 décimales)
+6095|Hypoténuse d'un triangle rectangle de cathètes {1} et {2}
+6096|Hypoténuse : {1} (2 décimales) :
+6097|Une échelle de {1} pi, pied à {2} pi du mur. Angle avec le sol {3} (2 décimales) :
+6100|à côté de l'angle droit
+6102|Selon Pythagore, {1}
+6103|{1} signifie :
+6104|opp {1}, adj {2}
+6105|angle {1}
+6106|utilise la tangente inverse
+6107|hyp {1}
+6108|{1} adjacent sur opposé
+6109|C'est opposé sur adjacent
+1763|La loi des sinus et la loi des cosinus
+1764|🔺 La loi des sinus et la loi des cosinus
+1765|<strong>Aperçu.</strong> Les triangles n'ont pas tous un angle droit. La <strong>loi des sinus</strong> et la <strong>loi des cosinus</strong> résolvent les triangles <em>quelconques</em> qu'on rencontre en arpentage et en navigation, et elles fonctionnent aussi avec des angles obtus
+1766|Les deux lois
+1767|<strong>Loi des sinus :</strong> {1} — utilise-la avec une paire côté–angle opposé connue. <strong>Loi des cosinus :</strong> {2} — utilise-la avec deux côtés et l'angle compris (CAC) ou les trois côtés (CCC)
+1768|Le côté {1} est opposé à l'angle {2}, le côté {3} est opposé à {4} et le côté {5} est opposé à {6}
+1769|Angles obtus
+1770|Pour un angle obtus, le cosinus est <strong>négatif</strong> (p. ex. {1}), alors que le sinus reste positif ({2}). La loi des cosinus traite directement les triangles obtusangles
+1771|Les deux mêmes côtés : avec un angle obtus entre eux, le troisième côté est plus long
+1772|Choisis ce qui est connu. Quelle loi convient, et pourquoi?
+1773|Fais passer l'angle au-delà de {1}. Qu'arrive-t-il au terme de correction {2}?
+1774|Loi des sinus, trouver un côté
+1775|Dans un triangle, {1}, {2} et {3}. Trouve {4}
+1776|La paire {1} et {2} est complète
+1777|<strong>Loi des sinus :</strong> {1}
+1778|Loi des sinus, trouver un angle
+1779|{1}, {2} et {3}. Trouve {4}
+1780|Deux côtés et un angle opposé à l'un d'eux
+1781|<strong>Loi des sinus :</strong> {1}, donc {2}
+1782|Loi des cosinus, trouver un côté
+1783|{1}, {2} et l'angle compris {3}. Trouve {4}
+1784|Deux côtés et l'angle entre eux
+1785|<strong>Loi des cosinus :</strong> {1}
+1786|<strong>Racine :</strong> {1}
+1787|Loi des cosinus, trouver un angle
+1788|Un triangle a des côtés de {1}. Trouve le plus grand angle (opposé au côté {2})
+1789|On connaît les trois côtés
+1790|un angle droit — le triangle {1} est rectangle
+1791|Un triangle obtusangle
+1792|L'angle obtus est entre les deux côtés connus
+1793|environ {1} (le cosinus négatif a allongé le côté)
+1794|{1}, {2}, {3} — trouve {4}
+1795|{1}, {2}, angle compris {3} — trouve {4}
+1796|Côtés {1} — trouve le plus grand angle (opposé à {2})
+1797|Deux routes quittent une ville avec un angle de {1} entre elles. Après {2} km et {3} km, quelle distance sépare les voitures?
+1798|Utiliser la loi des sinus sans une paire côté–angle opposé
+1799|Oublier le signe négatif du cosinus d'un angle obtus
+1800|Oublier le terme {1} dans la loi des cosinus
+1801|Laisser la calculatrice en mode radians
+1802|Quand utiliser chaque loi?
+1803|La loi des sinus avec une paire côté–angle opposé; la loi des cosinus avec CAC ou CCC
+1804|Qu'est-ce qu'un angle obtus a de spécial?
+1805|Son cosinus est négatif, ce qui allonge le côté opposé dans la loi des cosinus
+1806|Comment trouver un angle à partir de trois côtés?
+1807|Transforme la loi des cosinus et prends le cosinus inverse
+1808|virage
+1810|Une rivière qu'on ne peut pas traverser
+1811|Deux points {1} et {2} sont à {3} m l'un de l'autre sur une rive. Un arbre {4} est sur l'autre rive. {5} et {6}. Trouve {7}, puis la largeur de la rivière
+1812|Troisième angle : {1}. La paire {2} et {3} est complète
+1813|L'inconnue d'abord : {1}
+1814|{1} m, c'est-à-dire {2}
+1815|La largeur est la hauteur de {1} à la droite {2}, dans un triangle rectangle d'hypoténuse {3}
+1816|{1} m; largeur de {2} m
+1817|Un navire change de cap
+1818|Un navire parcourt {1} km, tourne, puis parcourt {2} km. L'angle entre les deux trajets est de {3}. À quelle distance est-il du départ? Quel angle avec son premier trajet aurait-il dû suivre pour y aller tout droit?
+1819|Deux côtés et l'angle entre eux : utilise la loi des cosinus
+1820|Utilise maintenant la loi des sinus pour l'angle {1} au départ, opposé à {2} km : {3}
+1821|environ {1} km, à {2} du premier trajet
+1822|un côté par la loi des sinus
+1823|Dans {1}, {2}, {3} et {4}. Trouve {5}, à une décimale près
+1824|Trouve d'abord l'angle C
+1825|angle obtus
+1826|Un triangle a des côtés de {1}, {2} et {3}. Trouve son plus grand angle, au degré près
+1827|Le plus grand angle est opposé à 16
+1828|les aiguilles d'une horloge
+1829|Les aiguilles d'une horloge mesurent {1} cm et {2} cm. Quelle distance sépare leurs pointes à {3} heures, à une décimale près?
+1830|À 5 heures, l'angle est 5 × 30°
+1831|Angle : {1}
+3464|Loi des sinus {1} (paire côté–angle opposé); loi des cosinus {2} (CAC ou CCC). Un angle obtus a un cosinus négatif
+3465|Loi des sinus : paire complète
+3466|Loi des cosinus : CAC ou CCC
+3467|Angle obtus {1} cosinus négatif
+3468|Deux lois
+3469|Loi des sinus {1} (paire complète); loi des cosinus {2} (CAC ou CCC)
+3470|Angles obtus
+3471|Un angle obtus a un cosinus négatif, ce qui allonge le côté opposé dans la loi des cosinus
+3472|Choisir la loi
+3473|Utilise la loi des sinus avec un côté et son angle opposé; sinon, commence par la loi des cosinus
+3474|Loi des sinus, côté
+3475|{1}, {2}, {3}. Trouve {4}
+3476|Loi des sinus, angle
+3477|Loi des cosinus, côté
+3478|{1}, {2}, angle compris {3}. Trouve {4}
+3479|Loi des cosinus, angle
+3480|Côtés {1}. Trouve le plus grand angle (opposé à {2})
+3481|Triangle obtusangle
+3482|Loi des sinus, côté 2
+3483|Loi des cosinus, côté 2
+3484|Plus grand angle
+3485|Deux routes
+3486|Deux routes quittent une ville avec un angle de {1}; des voitures parcourent {2} km et {3} km. Distance entre elles?
+3487|ville
+3488|Côtés {1} — trouve le plus petit angle (opposé à {2})
+3489|Quand utilise-t-on la loi des cosinus?
+3490|Qu'est-ce que le cosinus d'un angle obtus a de spécial?
+3491|Côtés {1} — trouve le plus grand angle
+3492|Une arpenteuse voit les points {1} ({2} m) et {3} ({4} m) avec {5}. Trouve {6}
+3493|avec CAC (deux côtés + angle compris) ou CCC (trois côtés)
+3494|il est négatif
+3495|{1} (opposé à {2})
+3496|Une tour sur une colline
+3497|Du point {1}, l'angle d'élévation du sommet {2} d'une montagne est de {3}. De {4}, {5} m plus près sur un sol plat, il est de {6}. Utilise la loi des sinus pour trouver {7}, puis trouve la hauteur de la montagne au-dessus du sol

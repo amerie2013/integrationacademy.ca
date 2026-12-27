@@ -1,0 +1,413 @@
+#2.1
+@1
+>To solve this, use the simple interest form $I=Prt$. Define the variables: $P=2000$ dollars is the principal, $r=0.05$ is the yearly rate as a decimal and $t=3$ is the time in years.||Pour résoudre ce problème, utilise la formule d'intérêt simple $I=Prt$. Définis les variables : $P=2000$ dollars est le capital, $r=0.05$ est le taux annuel en nombre décimal et $t=3$ est la durée en années.
+>Substitute all the values at once.||Substitue toutes les valeurs en même temps.
+=I &= Prt \\ I &= 2000(0.05)(3) \\ &= 300
+>The amount is the principal plus the interest: $A=P+I$.||Le montant est le capital plus l'intérêt : $A=P+I$.
+=A &= 2000+300 \\ &= 2300
+?One year earns $5\%$ of $2000$, which is $100$ dollars. Three years earn $300$ dollars.||Une année rapporte $5\%$ de $2000$, soit $100$ dollars. Trois années rapportent $300$ dollars.
+!interest $300$ dollars; amount $2300$ dollars||intérêt de $300$ dollars; montant de $2300$ dollars
+@2
+>To solve this, use the compound interest form $A=P(1+i)^n$. Define the variables: $P=2000$ dollars, $i=0.05$ for each period and $n=3$ periods.||Pour résoudre ce problème, utilise la formule d'intérêt composé $A=P(1+i)^n$. Définis les variables : $P=2000$ dollars, $i=0.05$ par période et $n=3$ périodes.
+>Substitute all the values at once.
+=A &= P(1+i)^n \\ A &= 2000(1+0.05)^3 \\ &= 2000(1.05)^3 \\ &= 2000(1.157625) \\ &= 2315.25
+?Go year by year: $2000*1.05=2100$, $2100*1.05=2205$ and $2205*1.05=2315.25$.||Avance année par année : $2000*1.05=2100$, $2100*1.05=2205$ et $2205*1.05=2315.25$.
+!$2315.25$ dollars||$2315.25$ dollars
+@3
+>Define the variables for both plans: $P=1000$ dollars, the rate is $0.06$ a year and the time is $10$ years. Use $A=P(1+rt)$ for simple interest and $A=P(1+i)^n$ for compound interest.||Définis les variables des deux options : $P=1000$ dollars, le taux est $0.06$ par an et la durée est de $10$ ans. Utilise $A=P(1+rt)$ pour l'intérêt simple et $A=P(1+i)^n$ pour l'intérêt composé.
+>Simple interest:||Intérêt simple :
+=1000(1+0.06*10) &= 1000(1.6) \\ &= 1600
+>Compound interest:||Intérêt composé :
+=1000(1.06)^{10} &\approx 1000(1.790848) \\ &\approx 1790.85
+>Subtract to compare.||Soustrais pour comparer.
+=1790.85-1600 &= 190.85
+!simple $1600$ dollars, compound $1790.85$ dollars: compound earns $190.85$ dollars more||simple $1600$ dollars, composé $1790.85$ dollars : l'intérêt composé rapporte $190.85$ dollars de plus
+@4
+>To solve this, use the compound interest form $A=P(1+i)^n$. The rate is for a year, but the interest is added $4$ times a year, so change the rate and the time first.||Pour résoudre ce problème, utilise la formule d'intérêt composé $A=P(1+i)^n$. Le taux est annuel, mais l'intérêt est ajouté $4$ fois par an, alors transforme d'abord le taux et la durée.
+=i &= \f{0.08}{4} = 0.02 \\ n &= 4*2 = 8
+>Substitute $P=5000$ and these values at once.||Substitue $P=5000$ et ces valeurs en même temps.
+=A &= P(1+i)^n \\ A &= 5000(1+0.02)^8 \\ &= 5000(1.02)^8 \\ &\approx 5000(1.171659) \\ &\approx 5858.30
+?With yearly compounding the amount would be $5000(1.08)^2=5832$ dollars. Compounding four times a year gives a little more.||Avec une capitalisation annuelle, le montant serait de $5000(1.08)^2=5832$ dollars. Quatre capitalisations par an donnent un peu plus.
+!$5858.30$ dollars||$5858.30$ dollars
+@5
+>To solve this, use the compound interest form $A=P(1+i)^n$. The rate is for a year, but the interest is added $2$ times a year, so change the rate and the time first.
+=i &= \f{0.05}{2} = 0.025 \\ n &= 2*5 = 10
+>Substitute $P=6000$ and these values at once.
+=A &= P(1+i)^n \\ A &= 6000(1+0.025)^{10} \\ &= 6000(1.025)^{10} \\ &\approx 6000(1.280085) \\ &\approx 7680.51
+?Simple interest would give $6000+5(300)=7500$ dollars. Compound interest gives a little more.||L'intérêt simple donnerait $6000+5(300)=7500$ dollars. L'intérêt composé donne un peu plus.
+!$7680.51$ dollars
+@6
+>The unknown is the principal. To solve this, put $A=P(1+i)^n$ in the form $P=\f{A}{(1+i)^n}$. Define the variables: $A=3000$ dollars, $i=0.05$ and $n=4$.||L'inconnue est le capital. Pour résoudre ce problème, mets $A=P(1+i)^n$ sous la forme $P=\f{A}{(1+i)^n}$. Définis les variables : $A=3000$ dollars, $i=0.05$ et $n=4$.
+>Substitute all the values at once.
+=P &= \f{A}{(1+i)^n} \\ P &= \f{3000}{(1+0.05)^4} \\ &= \f{3000}{(1.05)^4} \\ &\approx \f{3000}{1.215506} \\ &\approx 2468.11
+?Grow the answer for $4$ years.||Fais croître la réponse pendant $4$ ans.
+=2468.11(1.05)^4 &\approx 3000\ok
+!$2468.11$ dollars||$2468.11$ dollars
+@7
+>To solve this, use the simple interest form $I=Prt$. Define the variables: $P=3000$ dollars is the principal, $r=0.04$ is the yearly rate as a decimal and $t=5$ is the time in years.
+>Substitute all the values at once.
+=I &= Prt \\ I &= 3000(0.04)(5) \\ &= 600
+>The amount is the principal plus the interest: $A=P+I$.
+=A &= 3000+600 \\ &= 3600
+?One year earns $4\%$ of $3000$, which is $120$ dollars. Five years earn $600$ dollars.||Une année rapporte $4\%$ de $3000$, soit $120$ dollars. Cinq années rapportent $600$ dollars.
+!$3600$ dollars||$3600$ dollars
+@8
+>To solve this, use the compound interest form $A=P(1+i)^n$. The rate is for a year, but the interest is added $12$ times a year, so change the rate and the time first.
+=i &= \f{0.06}{12} = 0.005 \\ n &= 12*5 = 60
+>Substitute $P=1000$ and these values at once.
+=A &= P(1+i)^n \\ A &= 1000(1+0.005)^{60} \\ &= 1000(1.005)^{60} \\ &\approx 1000(1.348850) \\ &\approx 1348.85
+?Simple interest would give $1000+5(60)=1300$ dollars. Compound interest gives a little more.
+!$1348.85$ dollars
+@9
+>To solve this, use the compound interest form $A=P(1+i)^n$. Define the variables: $P=2500$ dollars, $i=0.06$ for each period and $n=4$ periods.
+>Substitute all the values at once.
+=A &= P(1+i)^n \\ A &= 2500(1+0.06)^4 \\ &= 2500(1.06)^4 \\ &\approx 2500(1.262477) \\ &\approx 3156.19
+?Simple interest would give $2500+4(150)=3100$ dollars. Compound interest gives a little more.
+!$3156.19$ dollars
+#2.2
+@1
+>Equal deposits at the end of each year form an annuity. To solve this, use the future value form $FV=R\cdot\f{(1+i)^n-1}{i}$. Define the variables: $R=500$ dollars, $i=0.06$ and $n=10$ payments.||Des dépôts égaux à la fin de chaque année forment une annuité. Pour résoudre ce problème, utilise la formule de la valeur future $FV=R\cdot\f{(1+i)^n-1}{i}$. Définis les variables : $R=500$ dollars, $i=0.06$ et $n=10$ versements.
+>Substitute all the values at once.
+~=FV &= R\cdot\f{(1+i)^n-1}{i} \\ FV &= 500\cdot\f{(1+0.06)^{10}-1}{0.06}
+>Work out the power first, then the top, then divide.||Calcule la puissance d'abord, puis le numérateur, puis divise.
+=500*\f{(1.06)^{10}-1}{0.06} &\approx 500*\f{0.790848}{0.06} \\ &\approx 500(13.1808) \\ &\approx 6590.40
+?The deposits add up to $10*500=5000$ dollars, so $1590.40$ dollars is interest. The value must be above $5000$, and it is.||Les dépôts totalisent $10*500=5000$ dollars, donc $1590.40$ dollars sont de l'intérêt. La valeur doit dépasser $5000$, et c'est le cas.
+!about $6590.40$ dollars||environ $6590.40$ dollars
+@2
+>Use the future value form $FV=R\cdot\f{(1+i)^n-1}{i}$ with $R=200$ dollars. The deposits are monthly, so change the rate and the time to months.||Utilise la formule de la valeur future $FV=R\cdot\f{(1+i)^n-1}{i}$ avec $R=200$ dollars. Les dépôts sont mensuels, alors transforme le taux et la durée en mois.
+=i &= \f{0.06}{12} = 0.005 \\ n &= 12*5 = 60
+>Substitute all the values at once.
+~=FV &= R\cdot\f{(1+i)^n-1}{i} \\ FV &= 200\cdot\f{(1+0.005)^{60}-1}{0.005}
+>Work out the power first, then the top, then divide.
+=200*\f{(1.005)^{60}-1}{0.005} &\approx 200*\f{0.3488502}{0.005} \\ &\approx 200(69.77003) \\ &\approx 13\,954.01
+?The deposits add up to $60*200=12\,000$ dollars, so the value must be above that.||Les dépôts totalisent $60*200=12\,000$ dollars, donc la valeur doit dépasser ce montant.
+!about $13\,954.01$ dollars||environ $13\,954.01$ dollars
+@3
+>In $FV=R\cdot\f{(1+i)^n-1}{i}$ only $R$ changes. The rate and the time are the same, so the factor stays $13.1808$.||Dans $FV=R\cdot\f{(1+i)^n-1}{i}$, seul $R$ change. Le taux et la durée sont les mêmes, donc le facteur reste $13.1808$.
+>Multiply the factor by the new payment.||Multiplie le facteur par le nouveau versement.
+=1000(13.1808) &= 13\,180.80
+>Compare the new value with the old one.||Compare la nouvelle valeur avec l'ancienne.
+=\f{13\,180.80}{6590.40} &= 2
+!it doubles, to $13\,180.80$ dollars||elle double : $13\,180.80$ dollars
+@4
+>Both plans have $R=100$ dollars and $i=\f{0.06}{12}=0.005$. Only the number of payments is different.||Les deux plans ont $R=100$ dollars et $i=\f{0.06}{12}=0.005$. Seul le nombre de versements est différent.
+=12*40 &= 480 \\ 12*30 &= 360
+>Substitute $n=480$ in the future value form.||Substitue $n=480$ dans la formule de la valeur future.
+=100*\f{(1.005)^{480}-1}{0.005} &\approx 100(1991.49) \\ &\approx 199\,149
+>Substitute $n=360$ in the future value form.
+=100*\f{(1.005)^{360}-1}{0.005} &\approx 100(1004.515) \\ &\approx 100\,452
+?The extra $10$ years add only $120*100=12\,000$ dollars of deposits, but almost $100\,000$ dollars of value. The rest is interest on the early deposits.||Les $10$ années de plus ajoutent seulement $120*100=12\,000$ dollars de dépôts, mais presque $100\,000$ dollars de valeur. Le reste est l'intérêt sur les premiers dépôts.
+!about $199\,149$ dollars against $100\,452$ dollars||environ $199\,149$ dollars contre $100\,452$ dollars
+@5
+>Equal deposits at the end of each year form an annuity. To solve this, use the future value form $FV=R\cdot\f{(1+i)^n-1}{i}$. Define the variables: $R=1000$ dollars, $i=0.05$ and $n=3$ payments.
+>Substitute all the values at once.
+~=FV &= R\cdot\f{(1+i)^n-1}{i} \\ FV &= 1000\cdot\f{(1+0.05)^3-1}{0.05}
+>Work out the power first, then the top, then divide.
+=1000*\f{(1.05)^3-1}{0.05} &= 1000*\f{0.157625}{0.05} \\ &= 1000(3.1525) \\ &= 3152.50
+?Move each deposit to year $3$ and add.||Déplace chaque dépôt jusqu'à l'année $3$ et additionne.
+=1000(1.05)^2+1000(1.05)+1000 &= 1102.50+1050+1000 \\ &= 3152.50\ok
+!$3152.50$ dollars||$3152.50$ dollars
+@6
+>Equal deposits at the end of each year form an annuity. To solve this, use the future value form $FV=R\cdot\f{(1+i)^n-1}{i}$. Define the variables: $R=250$ dollars, $i=0.05$ and $n=8$ payments.
+>Substitute all the values at once.
+~=FV &= R\cdot\f{(1+i)^n-1}{i} \\ FV &= 250\cdot\f{(1+0.05)^8-1}{0.05}
+>Work out the power first, then the top, then divide.
+=250*\f{(1.05)^8-1}{0.05} &\approx 250*\f{0.4774554}{0.05} \\ &\approx 250(9.549109) \\ &\approx 2387.28
+?The deposits add up to $8*250=2000$ dollars, so the value must be above that.
+!about $2387.28$ dollars||environ $2387.28$ dollars
+@7
+>The deposits are the number of payments times the payment. There are $60$ payments of $200$ dollars.||Les dépôts sont le nombre de versements fois le versement. Il y a $60$ versements de $200$ dollars.
+=200*60 &= 12\,000
+>Everything above the deposits is interest. Subtract from the future value, $13\,954.01$ dollars.||Tout ce qui dépasse les dépôts est de l'intérêt. Soustrais-les de la valeur future, $13\,954.01$ dollars.
+=13\,954.01-12\,000 &= 1954.01
+?The two parts add up to the whole value: $12\,000+1954.01=13\,954.01$.||Les deux parties donnent la valeur totale : $12\,000+1954.01=13\,954.01$.
+!deposits $12\,000$ dollars; interest about $1954$ dollars||dépôts de $12\,000$ dollars; intérêt d'environ $1954$ dollars
+@8
+>Use the future value form $FV=R\cdot\f{(1+i)^n-1}{i}$ with $R=100$ dollars. The deposits are monthly, so change the rate and the time to months.
+=i &= \f{0.06}{12} = 0.005 \\ n &= 12*5 = 60
+>Substitute all the values at once.
+~=FV &= R\cdot\f{(1+i)^n-1}{i} \\ FV &= 100\cdot\f{(1+0.005)^{60}-1}{0.005}
+>Work out the power first, then the top, then divide.
+=100*\f{(1.005)^{60}-1}{0.005} &\approx 100*\f{0.3488502}{0.005} \\ &\approx 100(69.77003) \\ &\approx 6977.00
+?The payment is half of $200$ dollars, so the value is half of $13\,954.01$ dollars.||Le versement est la moitié de $200$ dollars, donc la valeur est la moitié de $13\,954.01$ dollars.
+!about $6977.00$ dollars||environ $6977.00$ dollars
+@9
+>Equal deposits at the end of each year form an annuity. To solve this, use the future value form $FV=R\cdot\f{(1+i)^n-1}{i}$. Define the variables: $R=300$ dollars, $i=0.04$ and $n=6$ payments.
+>Substitute all the values at once.
+~=FV &= R\cdot\f{(1+i)^n-1}{i} \\ FV &= 300\cdot\f{(1+0.04)^6-1}{0.04}
+>Work out the power first, then the top, then divide.
+=300*\f{(1.04)^6-1}{0.04} &\approx 300*\f{0.265319}{0.04} \\ &\approx 300(6.632975) \\ &\approx 1989.89
+?The deposits add up to $6*300=1800$ dollars, so the value must be above that.
+!about $1989.89$ dollars||environ $1989.89$ dollars
+#2.3
+@1
+>The question asks for the value today of equal future payments. To solve this, use the present value form $PV=R\cdot\f{1-(1+i)^{-n}}{i}$. Define the variables: $R=500$ dollars, $i=0.06$ and $n=10$ payments.||On cherche la valeur aujourd'hui de versements futurs égaux. Pour résoudre ce problème, utilise la formule de la valeur actuelle $PV=R\cdot\f{1-(1+i)^{-n}}{i}$. Définis les variables : $R=500$ dollars, $i=0.06$ et $n=10$ versements.
+>Substitute all the values at once. The exponent is negative.||Substitue toutes les valeurs en même temps. L'exposant est négatif.
+~=PV &= R\cdot\f{1-(1+i)^{-n}}{i} \\ PV &= 500\cdot\f{1-(1+0.06)^{-10}}{0.06}
+>Work out the power first, then the top, then divide.
+=500*\f{1-(1.06)^{-10}}{0.06} &\approx 500*\f{1-0.5583948}{0.06} \\ &\approx 500(7.360087) \\ &\approx 3680.04
+?The payments add up to $10*500=5000$ dollars. Their value today must be less than that, and it is.||Les versements totalisent $10*500=5000$ dollars. Leur valeur aujourd'hui doit être inférieure, et c'est le cas.
+!about $3680.04$ dollars||environ $3680.04$ dollars
+@2
+>A loan is worth the present value of its payments: $PV=R\cdot\f{1-(1+i)^{-n}}{i}$ with $R=300$ dollars. The payments are monthly, so change the rate and the time to months.||Un prêt vaut la valeur actuelle de ses versements : $PV=R\cdot\f{1-(1+i)^{-n}}{i}$ avec $R=300$ dollars. Les versements sont mensuels, alors transforme le taux et la durée en mois.
+=i &= \f{0.09}{12} = 0.0075 \\ n &= 12*4 = 48
+>Substitute all the values at once. The exponent is negative.
+~=PV &= R\cdot\f{1-(1+i)^{-n}}{i} \\ PV &= 300\cdot\f{1-(1+0.0075)^{-48}}{0.0075}
+>Work out the power first, then the top, then divide.
+=300*\f{1-(1.0075)^{-48}}{0.0075} &\approx 300*\f{1-0.6986141}{0.0075} \\ &\approx 300(40.18479) \\ &\approx 12\,055.43
+?The payments add up to $48*300=14\,400$ dollars. The difference, about $2345$ dollars, is the interest.||Les versements totalisent $48*300=14\,400$ dollars. La différence, environ $2345$ dollars, est l'intérêt.
+!about $12\,055.43$ dollars||environ $12\,055.43$ dollars
+@3
+>The loan is a present value and the unknown is the payment. Put the formula in the form $R=\f{PV\cdot i}{1-(1+i)^{-n}}$. Change the rate and the time to months.||Le prêt est une valeur actuelle et l'inconnue est le versement. Mets la formule sous la forme $R=\f{PV\cdot i}{1-(1+i)^{-n}}$. Transforme le taux et la durée en mois.
+=i &= \f{0.08}{12} \approx 0.006667 \\ n &= 12*2 = 24
+>Substitute $PV=10\,000$ and these values at once. Keep all the decimals of $i$ in your calculator.||Substitue $PV=10\,000$ et ces valeurs en même temps. Garde toutes les décimales de $i$ dans ta calculatrice.
+~=R &= \f{PV\cdot i}{1-(1+i)^{-n}} \\ R &= \f{10\,000(0.006667)}{1-(1.006667)^{-24}} \approx \f{66.6667}{0.1474036} \approx 452.27
+>The total interest is what is paid minus what was borrowed.||L'intérêt total est ce qui est payé moins ce qui a été emprunté.
+=24(452.27)-10\,000 &= 10\,854.48-10\,000 \\ &= 854.48
+>The exact payment is $452.2729$ dollars, so the interest without rounding is $854.55$ dollars.||Le versement exact est $452.2729$ dollars, donc l'intérêt sans arrondir est $854.55$ dollars.
+?With no interest the payment would be $\f{10\,000}{24}\approx416.67$ dollars, so $452.27$ is reasonable.||Sans intérêt, le versement serait de $\f{10\,000}{24}\approx416.67$ dollars, donc $452.27$ est raisonnable.
+!$452.27$ dollars a month; about $854.55$ dollars of interest||$452.27$ dollars par mois; environ $854.55$ dollars d'intérêt
+@4
+>Think of one payment. Present value asks what it is worth today, before it has earned anything, so it is divided by $(1+i)$ for each period.||Pense à un seul versement. La valeur actuelle demande ce qu'il vaut aujourd'hui, avant d'avoir rapporté quoi que ce soit, donc on le divise par $(1+i)$ pour chaque période.
+>Future value asks what it is worth at the end, after earning interest, so it is multiplied by $(1+i)$ for each period.||La valeur future demande ce qu'il vaut à la fin, après avoir rapporté de l'intérêt, donc on le multiplie par $(1+i)$ pour chaque période.
+>Dividing by a number above $1$ makes a payment smaller, and multiplying makes it larger. The sum of the payments is between the two.||Diviser par un nombre supérieur à $1$ rend le versement plus petit, et multiplier le rend plus grand. La somme des versements est entre les deux.
+?Test with $3$ payments of $1000$ dollars at $5\%$: $PV\approx2723.25$, the sum is $3000$ and $FV=3152.50$.||Vérifie avec $3$ versements de $1000$ dollars à $5\%$ : $PV\approx2723.25$, la somme est $3000$ et $FV=3152.50$.
+!PV discounts each payment back to today, FV grows each one forward: PV is less than the deposits, and the deposits are less than FV||la valeur actuelle ramène chaque versement à aujourd'hui, la valeur future le fait croître : valeur actuelle, puis somme des versements, puis valeur future, en ordre croissant
+@5
+>The question asks for the value today of equal future payments. To solve this, use the present value form $PV=R\cdot\f{1-(1+i)^{-n}}{i}$. Define the variables: $R=1000$ dollars, $i=0.05$ and $n=3$ payments.
+>Substitute all the values at once. The exponent is negative.
+~=PV &= R\cdot\f{1-(1+i)^{-n}}{i} \\ PV &= 1000\cdot\f{1-(1+0.05)^{-3}}{0.05}
+>Work out the power first, then the top, then divide.
+=1000*\f{1-(1.05)^{-3}}{0.05} &\approx 1000*\f{1-0.8638376}{0.05} \\ &\approx 1000(2.723248) \\ &\approx 2723.25
+?Bring each payment back to today and add.||Ramène chaque versement à aujourd'hui et additionne.
+=\f{1000}{1.05}+\f{1000}{1.05^2}+\f{1000}{1.05^3} &\approx 952.38+907.03+863.84 \\ &= 2723.25\ok
+!about $2723.25$ dollars||environ $2723.25$ dollars
+@6
+>The question asks for the value today of equal future payments. To solve this, use the present value form $PV=R\cdot\f{1-(1+i)^{-n}}{i}$. Define the variables: $R=250$ dollars, $i=0.05$ and $n=10$ payments.
+>Substitute all the values at once. The exponent is negative.
+~=PV &= R\cdot\f{1-(1+i)^{-n}}{i} \\ PV &= 250\cdot\f{1-(1+0.05)^{-10}}{0.05}
+>Work out the power first, then the top, then divide.
+=250*\f{1-(1.05)^{-10}}{0.05} &\approx 250*\f{1-0.6139133}{0.05} \\ &\approx 250(7.721735) \\ &\approx 1930.43
+?The payments add up to $10*250=2500$ dollars. Their value today must be less than that, and it is.
+!about $1930.43$ dollars||environ $1930.43$ dollars
+@7
+>The question asks for the value today of equal future payments. To solve this, use the present value form $PV=R\cdot\f{1-(1+i)^{-n}}{i}$. Define the variables: $R=500$ dollars, $i=0.06$ and $n=4$ payments.
+>Substitute all the values at once. The exponent is negative.
+~=PV &= R\cdot\f{1-(1+i)^{-n}}{i} \\ PV &= 500\cdot\f{1-(1+0.06)^{-4}}{0.06}
+>Work out the power first, then the top, then divide.
+=500*\f{1-(1.06)^{-4}}{0.06} &\approx 500*\f{1-0.7920937}{0.06} \\ &\approx 500(3.465106) \\ &\approx 1732.55
+?The payments add up to $4*500=2000$ dollars. Their value today must be less than that, and it is.
+!about $1732.55$ dollars||environ $1732.55$ dollars
+@8
+>The loan is a present value and the unknown is the payment. Put the formula in the form $R=\f{PV\cdot i}{1-(1+i)^{-n}}$. Change the rate and the time to months.
+=i &= \f{0.07}{12} \approx 0.005833 \\ n &= 12*3 = 36
+>Substitute $PV=8000$ and these values at once. Keep all the decimals of $i$ in your calculator.
+~=R &= \f{PV\cdot i}{1-(1+i)^{-n}} \\ R &= \f{8000(0.005833)}{1-(1.005833)^{-36}} \approx \f{46.6667}{0.1889215} \approx 247.02
+?With no interest the payment would be $\f{8000}{36}\approx222.22$ dollars, so $247.02$ is reasonable.
+!about $247.02$ dollars a month||environ $247.02$ dollars par mois
+@9
+>The two offers come at different times, so compare them today. The cash is already worth $13\,000$ dollars today. Find the present value of the payments: $R=1000$, $i=0.05$ and $n=20$.||Les deux offres arrivent à des moments différents, alors compare-les aujourd'hui. L'argent comptant vaut déjà $13\,000$ dollars aujourd'hui. Trouve la valeur actuelle des versements : $R=1000$, $i=0.05$ et $n=20$.
+=1000*\f{1-(1.05)^{-20}}{0.05} &\approx 1000*\f{1-0.3768895}{0.05} \\ &\approx 1000(12.46221) \\ &\approx 12\,462.21
+>Compare: $13\,000$ is more than $12\,462.21$.||Compare : $13\,000$ dépasse $12\,462.21$.
+=13\,000-12\,462.21 &= 537.79
+?The payments total $20\,000$ dollars, but most of them come late, so they are worth much less today.||Les versements totalisent $20\,000$ dollars, mais la plupart arrivent tard, donc ils valent beaucoup moins aujourd'hui.
+!$13\,000$ dollars now, by about $538$ dollars||$13\,000$ dollars maintenant, par environ $538$ dollars
+#2.4
+@1
+>A mortgage is a loan, so it equals the present value of its payments. The unknown is the payment: use $R=\f{PV\cdot i}{1-(1+i)^{-n}}$. Define the variables: $PV=200\,000$ dollars, $i=0.005$ a month and $n=300$ payments.||Une hypothèque est un prêt, donc elle est égale à la valeur actuelle de ses versements. L'inconnue est le versement : utilise $R=\f{PV\cdot i}{1-(1+i)^{-n}}$. Définis les variables : $PV=200\,000$ dollars, $i=0.005$ par mois et $n=300$ versements.
+>Substitute all the values at once.
+~=R &= \f{PV\cdot i}{1-(1+i)^{-n}} \\ R &= \f{200\,000(0.005)}{1-(1+0.005)^{-300}}
+>Work out the top and the bottom, then divide.||Calcule le numérateur et le dénominateur, puis divise.
+=\f{200\,000(0.005)}{1-(1.005)^{-300}} &\approx \f{1000}{0.7760343} \\ &\approx 1288.60
+?The first month's interest is $1000$ dollars. The payment must be larger than that, or the loan would never shrink.||L'intérêt du premier mois est de $1000$ dollars. Le versement doit être plus grand, sinon le prêt ne diminuerait jamais.
+!about $1288.60$ dollars a month||environ $1288.60$ dollars par mois
+@2
+>Every payment pays the interest first. The interest is the balance times the monthly rate.||Chaque versement paie d'abord l'intérêt. L'intérêt est le solde fois le taux mensuel.
+=200\,000(0.005) &= 1000
+>The rest of the payment reduces the loan. This part is the principal.||Le reste du versement réduit le prêt. Cette partie est le capital remboursé.
+=1288.60-1000 &= 288.60
+>Subtract only the principal part from the balance.||Soustrais seulement le capital remboursé du solde.
+=200\,000-288.60 &= 199\,711.40
+?The two parts add up to the payment: $1000+288.60=1288.60$.||Les deux parties donnent le versement : $1000+288.60=1288.60$.
+!interest $1000$ dollars; principal $288.60$ dollars; balance $199\,711.40$ dollars||intérêt de $1000$ dollars; capital de $288.60$ dollars; solde de $199\,711.40$ dollars
+@3
+>Total paid $=$ payment times number of payments. There are $300$ payments of $1288.60$ dollars.||Total payé $=$ versement fois nombre de versements. Il y a $300$ versements de $1288.60$ dollars.
+=300(1288.60) &= 386\,580
+>The interest is everything paid above the loan.||L'intérêt est tout ce qui est payé en plus du prêt.
+=386\,580-200\,000 &= 186\,580
+?Compare with the loan: $\f{186\,580}{200\,000}\approx0.93$. The interest is about $93\%$ of the amount borrowed, which is normal for $25$ years at $6\%$.||Compare avec le prêt : $\f{186\,580}{200\,000}\approx0.93$. L'intérêt est environ $93\%$ du montant emprunté, ce qui est normal pour $25$ ans à $6\%$.
+!total $386\,580$ dollars; interest about $186\,580$ dollars||total de $386\,580$ dollars; intérêt d'environ $186\,580$ dollars
+@4
+>Only the number of payments changes. Use $R=\f{PV\cdot i}{1-(1+i)^{-n}}$ with $PV=200\,000$, $i=0.005$ and $n=240$.||Seul le nombre de versements change. Utilise $R=\f{PV\cdot i}{1-(1+i)^{-n}}$ avec $PV=200\,000$, $i=0.005$ et $n=240$.
+=\f{200\,000(0.005)}{1-(1.005)^{-240}} &\approx \f{1000}{0.6979039} \\ &\approx 1432.86
+>Find the total paid, then subtract the loan.||Trouve le total payé, puis soustrais le prêt.
+=240(1432.86) &= 343\,886.40 \\ 343\,886.40-200\,000 &= 143\,886.40
+>Compare with the $25$-year mortgage: interest of $186\,580$ dollars.||Compare avec l'hypothèque de $25$ ans : intérêt de $186\,580$ dollars.
+=186\,580-143\,886.40 &= 42\,693.60
+?The payment is $144.26$ dollars higher, but the loan lasts $60$ months less.||Le versement est plus élevé de $144.26$ dollars, mais le prêt dure $60$ mois de moins.
+!$1432.86$ dollars a month; about $143\,886$ dollars of interest, $42\,694$ dollars less||$1432.86$ dollars par mois; environ $143\,886$ dollars d'intérêt, soit $42\,694$ dollars de moins
+@5
+>The down payment is paid from the buyer's own money on the first day. The mortgage covers the rest: mortgage $=$ price $-$ down payment.||La mise de fonds est payée avec l'argent de l'acheteur le premier jour. L'hypothèque couvre le reste : hypothèque $=$ prix $-$ mise de fonds.
+>Subtract.||Soustrais.
+=250\,000-25\,000 &= 225\,000
+?The down payment is $\f{25\,000}{250\,000}=0.10$ of the price, so the mortgage must be $90\%$ of it.||La mise de fonds est $\f{25\,000}{250\,000}=0.10$ du prix, donc l'hypothèque doit en être $90\%$.
+=0.90(250\,000) &= 225\,000\ok
+!$225\,000$ dollars||$225\,000$ dollars
+@6
+>A mortgage is a loan, so it equals the present value of its payments. The unknown is the payment: use $R=\f{PV\cdot i}{1-(1+i)^{-n}}$. Define the variables: $PV=250\,000$ dollars, $i=0.005$ a month and $n=300$ payments.
+>Substitute all the values at once.
+~=R &= \f{PV\cdot i}{1-(1+i)^{-n}} \\ R &= \f{250\,000(0.005)}{1-(1+0.005)^{-300}}
+>Work out the top and the bottom, then divide.
+=\f{250\,000(0.005)}{1-(1.005)^{-300}} &\approx \f{1250}{0.7760343} \\ &\approx 1610.75
+?The loan is $1.25$ times as large as $200\,000$ dollars, so the payment is $1.25(1288.60)=1610.75$ dollars.||Le prêt est $1.25$ fois plus grand que $200\,000$ dollars, donc le versement est de $1.25(1288.60)=1610.75$ dollars.
+!about $1610.75$ dollars a month||environ $1610.75$ dollars par mois
+@7
+>A mortgage is a loan, so it equals the present value of its payments. The unknown is the payment: use $R=\f{PV\cdot i}{1-(1+i)^{-n}}$. Define the variables: $PV=300\,000$ dollars, $i=0.004$ a month and $n=300$ payments.
+>Substitute all the values at once.
+~=R &= \f{PV\cdot i}{1-(1+i)^{-n}} \\ R &= \f{300\,000(0.004)}{1-(1+0.004)^{-300}}
+>Work out the top and the bottom, then divide.
+=\f{300\,000(0.004)}{1-(1.004)^{-300}} &\approx \f{1200}{0.6980835} \\ &\approx 1718.99
+?The first month's interest is $1200$ dollars. The payment must be larger than that, or the loan would never shrink.
+!about $1718.99$ dollars a month||environ $1718.99$ dollars par mois
+@8
+>The interest for one month is the balance times the monthly rate. Define the variables: the balance is $B=180\,000$ dollars and $i=0.005$.||L'intérêt d'un mois est le solde fois le taux mensuel. Définis les variables : le solde est $B=180\,000$ dollars et $i=0.005$.
+>Substitute and multiply.||Substitue et multiplie.
+=180\,000(0.005) &= 900
+?Half a percent of $180\,000$: one percent is $1800$, and half of it is $900$.||Un demi pour cent de $180\,000$ : un pour cent fait $1800$, et la moitié fait $900$.
+!$900$ dollars||$900$ dollars
+@9
+>Start from the new balance, $199\,711.40$ dollars. The interest is this balance times the monthly rate.||Pars du nouveau solde, $199\,711.40$ dollars. L'intérêt est ce solde fois le taux mensuel.
+=199\,711.40(0.005) &\approx 998.56
+>The rest of the payment reduces the loan. This part is the principal.
+=1288.60-998.56 &= 290.04
+>Subtract only the principal part from the balance.
+=199\,711.40-290.04 &= 199\,421.36
+?The interest is lower than $1000$ and the principal is higher than $288.60$, as it should be when the balance falls.||L'intérêt est inférieur à $1000$ et le capital remboursé est supérieur à $288.60$, comme prévu quand le solde baisse.
+!interest $998.56$ dollars; principal $290.04$ dollars||intérêt de $998.56$ dollars; capital de $290.04$ dollars
+#2.5
+@1
+>List every cost that the owner pays each month: mortgage, property tax, insurance and maintenance. They are all for one month, so they can be added.||Note chaque coût que le propriétaire paie chaque mois : hypothèque, impôt foncier, assurance et entretien. Ils sont tous pour un mois, donc on peut les additionner.
+=1288.60+250+100+150 &= 1788.60
+>The mortgage is only a part of the cost. Find the share of the other costs.||L'hypothèque n'est qu'une partie du coût. Trouve la part des autres coûts.
+=250+100+150 &= 500
+?Subtract them from the total: $1788.60-500=1288.60$, the mortgage payment.||Soustrais-les du total : $1788.60-500=1288.60$, le versement hypothécaire.
+!$1788.60$ dollars a month||$1788.60$ dollars par mois
+@2
+>List what a tenant pays each month: the rent and the tenant insurance.||Note ce qu'un locataire paie chaque mois : le loyer et l'assurance locataire.
+=1400+30 &= 1430
+>Property tax and repairs are paid by the landlord, so they are not in the list.||L'impôt foncier et les réparations sont payés par le propriétaire de l'immeuble, donc ils ne sont pas dans la liste.
+!$1430$ dollars a month||$1430$ dollars par mois
+@3
+>The $30\%$ guideline says that housing should cost at most $30\%$ of the gross monthly income. Change the yearly income to a monthly income.||La règle de $30\%$ dit que le logement devrait coûter au plus $30\%$ du revenu brut mensuel. Transforme le revenu annuel en revenu mensuel.
+=\f{60\,000}{12} &= 5000
+>Find $30\%$ of it.||Calcule $30\%$ de ce revenu.
+=0.30(5000) &= 1500
+>Compare the cost with the limit.||Compare le coût avec la limite.
+=1789 > 1500
+?As a percent of the income: $\f{1789}{5000}\approx0.358$, or about $36\%$, more than $30\%$.||En pourcentage du revenu : $\f{1789}{5000}\approx0.358$, soit environ $36\%$, plus que $30\%$.
+!no, it is $289$ dollars over the limit of $1500$ dollars||non, il dépasse la limite de $1500$ dollars de $289$ dollars
+@4
+>Find the difference for one month.||Trouve la différence pour un mois.
+=1788.60-1430 &= 358.60
+>Multiply by the $12$ months of a year.||Multiplie par les $12$ mois d'une année.
+=12(358.60) &= 4303.20
+?Work with yearly totals instead.||Calcule plutôt avec les totaux annuels.
+=12(1788.60)-12(1430) &= 21\,463.20-17\,160 \\ &= 4303.20\ok
+!about $4303$ dollars more a year||environ $4303$ dollars de plus par an
+@5
+>A financial reason must be about money. Part of each mortgage payment reduces the loan, so the owner's share of the home grows. This share is called equity.||Une raison financière doit concerner l'argent. Une partie de chaque versement hypothécaire réduit le prêt, donc la part de la maison qui appartient au propriétaire augmente. Cette part s'appelle la valeur nette.
+>A non-financial reason is about the way you live. An owner can renovate, paint or keep a pet without asking a landlord.||Une raison non financière concerne la façon de vivre. Un propriétaire peut rénover, peindre ou avoir un animal sans demander la permission.
+>A fair answer names the other side as well: the owner pays for all the repairs.||Une réponse juste nomme aussi l'autre côté : le propriétaire paie toutes les réparations.
+!financial: builds equity; non-financial: freedom to renovate||raison financière : augmenter sa valeur nette; raison non financière : liberté de rénover
+@6
+>A fixed cost is the same every month. A variable cost changes with how much you use.||Un coût fixe est le même chaque mois. Un coût variable change selon l'utilisation.
+>Test each one. Property tax is set for the whole year, so it does not change with use: fixed.||Vérifie chacun. L'impôt foncier est établi pour toute l'année, donc il ne change pas selon l'utilisation : fixe.
+>Utilities such as heat, water and electricity cost more when you use more: variable.||Les services publics comme le chauffage, l'eau et l'électricité coûtent plus cher quand tu en utilises plus : variable.
+!utilities||les services publics
+@7
+>The $30\%$ guideline says that housing should cost at most $30\%$ of the gross monthly income. Change the yearly income to a monthly income.
+=\f{48\,000}{12} &= 4000
+>Find $30\%$ of it.
+=0.30(4000) &= 1200
+?Take $30\%$ of the yearly income first: $0.30(48\,000)=14\,400$, and $\f{14\,400}{12}=1200$.||Calcule d'abord $30\%$ du revenu annuel : $0.30(48\,000)=14\,400$, et $\f{14\,400}{12}=1200$.
+!$1200$ dollars a month||$1200$ dollars par mois
+@8
+>Add all the housing costs of the tenant.||Additionne tous les coûts de logement du locataire.
+=1350+25 &= 1375
+>Compare the cost with the limit.
+=1375 > 1200
+>Find how far over the limit it is.||Trouve de combien la limite est dépassée.
+=1375-1200 &= 175
+!no, it is $175$ dollars over||non, le coût dépasse la limite de $175$ dollars
+@9
+>Split the monthly cost into two parts. The part that reduces the loan stays with the owner as equity. The rest is gone.||Sépare le coût mensuel en deux parties. La partie qui réduit le prêt reste au propriétaire comme valeur nette. Le reste est dépensé.
+>Subtract the equity part.||Soustrais la partie qui augmente la valeur nette.
+=1789-289 &= 1500
+?The two parts add up to the full cost: $1500+289=1789$.||Les deux parties donnent le coût total : $1500+289=1789$.
+!$1500$ dollars a month||$1500$ dollars par mois
+#2.6
+@1
+>A budget is balanced when the expenses, savings included, are not more than the income. Add all the expenses.||Un budget est équilibré quand les dépenses, y compris l'épargne, ne dépassent pas le revenu. Additionne toutes les dépenses.
+=1100+450+300+160+60+80+200+300 &= 2650
+>Subtract from the income.||Soustrais-les du revenu.
+=3200-2650 &= 550
+>The result is positive, so money is left over: a surplus.||Le résultat est positif, donc il reste de l'argent : un surplus.
+?Add back: $2650+550=3200$, the income.||Additionne pour vérifier : $2650+550=3200$, le revenu.
+!yes, with a surplus of $550$ dollars||oui, avec un surplus de $550$ dollars
+@2
+>Sort the expenses. Fixed ones are the same every month: rent, phone and insurance.||Classe les dépenses. Les dépenses fixes sont les mêmes chaque mois : loyer, téléphone et assurance.
+=1100+60+80 &= 1240
+>Variable ones change with use: food, transport, utilities and entertainment.||Les dépenses variables changent selon l'utilisation : nourriture, transport, services publics et divertissement.
+=450+300+160+200 &= 1110
+?With the savings of $300$ dollars, the parts must give the total of the budget.||Avec l'épargne de $300$ dollars, les parties doivent donner le total du budget.
+=1240+1110+300 &= 2650\ok
+!fixed $1240$ dollars; variable $1110$ dollars||fixes : $1240$ dollars; variables : $1110$ dollars
+@3
+>Change the time to months.||Transforme la durée en mois.
+=2*12 &= 24
+>Share the goal equally among the months.||Partage l'objectif également entre les mois.
+=\f{6000}{24} &= 250
+?Multiply back.||Multiplie pour vérifier.
+=24(250) &= 6000\ok
+!$250$ dollars a month||$250$ dollars par mois
+@4
+>Find the new surplus with the same expenses, $2650$ dollars.||Trouve le nouveau surplus avec les mêmes dépenses, $2650$ dollars.
+=2800-2650 &= 150
+>The budget still balances, but $150$ dollars is a small margin. Look at the variable expenses first, because fixed ones are hard to change.||Le budget est encore équilibré, mais $150$ dollars est une petite marge. Regarde d'abord les dépenses variables, car les dépenses fixes sont difficiles à changer.
+>For example, cut entertainment from $200$ to $100$ dollars and food from $450$ to $400$ dollars.||Par exemple, réduis le divertissement de $200$ à $100$ dollars et la nourriture de $450$ à $400$ dollars.
+=100+50 &= 150
+>Add the cuts to the surplus.||Ajoute les réductions au surplus.
+=150+150 &= 300
+!surplus $150$ dollars; trimming $150$ dollars of variable spending raises it to $300$ dollars||surplus de $150$ dollars; réduire les dépenses variables de $150$ dollars le porte à $300$ dollars
+@5
+>To solve this, divide the part by the whole, then multiply by $100$. The part is the rent, $1100$ dollars. The whole is the income, $3200$ dollars.||Pour résoudre ce problème, divise la partie par le tout, puis multiplie par $100$. La partie est le loyer, $1100$ dollars. Le tout est le revenu, $3200$ dollars.
+=\f{1100}{3200} &= 0.34375
+>Multiply by $100$ and round.||Multiplie par $100$ et arrondis.
+=0.34375*100 &= 34.375 \\ &\approx 34.4
+?$30\%$ of $3200$ is $960$ dollars. The rent is higher, so the percent must be above $30$.||$30\%$ de $3200$ font $960$ dollars. Le loyer est plus élevé, donc le pourcentage doit dépasser $30$.
+!about $34.4\%$||environ $34.4\%$
+@6
+>Surplus $=$ income $-$ expenses.||Surplus $=$ revenu $-$ dépenses.
+=2500-2150 &= 350
+>The result is positive, so it is a surplus and not a deficit.||Le résultat est positif, donc c'est un surplus et non un déficit.
+?Add back: $2150+350=2500$, the income.
+!$350$ dollars||$350$ dollars
+@7
+>A fixed cost is the same every month. A variable cost changes with how much you use.
+>The grocery bill is not the same each month. It depends on what you buy and on the prices.||La facture d'épicerie n'est pas la même chaque mois. Elle dépend de ce que tu achètes et des prix.
+>So groceries are variable, although they are a need. Fixed or variable is about change, not about importance.||L'épicerie est donc une dépense variable, même si c'est un besoin. Fixe ou variable concerne le changement, pas l'importance.
+!variable||variable
+@8
+>The time is already in months, $16$. Share the goal equally among the months.||La durée est déjà en mois, $16$. Partage l'objectif également entre les mois.
+=\f{4800}{16} &= 300
+>This amount goes into the budget every month, like a bill.||Ce montant entre dans le budget chaque mois, comme une facture.
+?Multiply back.
+=16(300) &= 4800\ok
+!$300$ dollars a month||$300$ dollars par mois
+@9
+>To solve this, divide the part by the whole, then multiply by $100$. The part is the rent, $900$ dollars. The whole is the income, $3000$ dollars.
+=\f{900}{3000} &= 0.30
+>Multiply by $100$.||Multiplie par $100$.
+=0.30*100 &= 30
+?$10\%$ of $3000$ is $300$ dollars, and three times that is $900$ dollars.||$10\%$ de $3000$ font $300$ dollars, et trois fois ce montant font $900$ dollars.
+!$30\%$

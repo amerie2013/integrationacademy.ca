@@ -1,0 +1,1650 @@
+#2.1 title
+649|Polynomial Expressions & Functions
+#2.1 lesson·svg
+650|expression
+651|as a power
+652|polynomial?
+653|yes
+654|no
+655|x is the exponent
+#2.1 lesson
+656|Polynomial Expressions &amp; Functions
+657|<strong>Overview.</strong> A <strong>polynomial</strong> is a sum of terms, each a real coefficient times a power of ⟦1⟧ with a <strong>whole-number</strong> exponent — like ⟦2⟧. This lesson names their parts: degree, leading coefficient, and standard form, and treats familiar lines and parabolas as low-degree polynomials
+658|What Counts as a Polynomial
+659|Exponents must be non-negative integers. So ⟦1⟧ (variable exponent), ⟦2⟧ (fractional), and ⟦3⟧ (negative) are <strong>not</strong> polynomials
+660|Look only at the exponents of ⟦1⟧: they must be ⟦2⟧
+661|Degree, Leading Coefficient, Standard Form
+662|The <strong>degree</strong> is the highest exponent; the <strong>leading coefficient</strong> multiplies that term. <strong>Standard form</strong> lists terms from highest to lowest degree. Lines are degree 1; parabolas are degree 2
+663|Standard form: the first term ⟦1⟧ gives the degree ⟦2⟧ and the leading coefficient ⟦3⟧. The last term is the constant
+664|Change the power and the coefficient. Compare even and odd powers before you meet longer polynomials
+#2.1 lesson·svg
+665|exponents of x
+666|term
+667|exponent
+668|coefficient
+669|degree
+670|name
+671|linear
+672|quadratic
+673|cubic
+674|quartic
+675|quintic
+#2.1 lesson
+676|Identify polynomials
+677|Which are polynomials? (a) ⟦1⟧; (b) ⟦2⟧; (c) ⟦3⟧; (d) ⟦4⟧
+678|One exponent that is not a whole number is enough to rule an expression out
+679|<strong>(a)</strong> whole-number exponents — yes
+680|<strong>(b)</strong> variable exponent — no. <strong>(c)</strong> ⟦1⟧ — no. <strong>(d)</strong> ⟦2⟧ — no
+681|only (a) is a polynomial
+682|Degree and leading coefficient
+683|State the degree and leading coefficient of ⟦1⟧
+684|The row with the highest exponent gives both answers
+685|<strong>Highest power:</strong> ⟦1⟧, so degree ⟦2⟧
+686|<strong>Its coefficient:</strong> ⟦1⟧
+687|degree ⟦1⟧, leading coefficient ⟦2⟧
+688|Evaluating with function notation
+689|For ⟦1⟧, find ⟦2⟧ and ⟦3⟧
+690|⟦1⟧ is the height of the graph at ⟦2⟧
+691|Standard form
+692|Write ⟦1⟧ in standard form
+693|One place for each power of ⟦1⟧. A missing power has the coefficient ⟦2⟧
+694|<strong>Order by degree:</strong> ⟦1⟧
+695|Classify
+696|Classify ⟦1⟧ by degree and number of terms
+697|The degree gives the family name
+698|<strong>Degree 3:</strong> cubic. <strong>Three terms:</strong> trinomial
+699|a cubic trinomial
+700|Is ⟦1⟧ a polynomial?
+701|⟦1⟧. <em>Answer: no.</em>
+702|Degree and leading coefficient of ⟦1⟧?
+703|For ⟦1⟧, find ⟦2⟧
+704|Calling ⟦1⟧ or ⟦2⟧ polynomial terms — the exponents aren't whole numbers
+705|Confusing degree (highest exponent) with the number of terms
+706|Sign errors when evaluating negative inputs in odd powers
+707|Leaving standard form out of order
+708|What makes an expression a polynomial?
+709|Whole-number exponents and real coefficients only
+710|What is the degree?
+711|The highest exponent on the variable
+712|What is standard form?
+713|Terms written from highest to lowest degree
+714|Two missing coefficients
+715|For ⟦1⟧ you know that ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧
+716|Substitute ⟦1⟧: ⟦2⟧, so ⟦3⟧
+717|Substitute ⟦1⟧: ⟦2⟧, so ⟦3⟧, or ⟦4⟧
+718|Subtract the first equation from the second: ⟦1⟧
+719|Then ⟦1⟧
+720|A block with a square channel
+721|A steel block is ⟦1⟧ cm long, ⟦2⟧ cm wide and ⟦3⟧ cm high. A square channel ⟦4⟧ cm by ⟦5⟧ cm runs through its full height. Write the volume of steel as a polynomial in standard form and evaluate it at ⟦6⟧
+722|Area of the top without the channel: ⟦1⟧
+723|Multiply by the height: ⟦1⟧
+724|Collect like terms: ⟦1⟧, a cubic with leading coefficient ⟦2⟧
+725|At ⟦1⟧: ⟦2⟧ cm⟦3⟧. Check: ⟦4⟧
+#2.1 practice
+726|one unknown
+727|For ⟦1⟧, ⟦2⟧. What is ⟦3⟧?
+728|Substitute x = −2 carefully
+729|degree of a product
+730|⟦1⟧ has degree ⟦2⟧ and ⟦3⟧ has degree ⟦4⟧. What is the degree of ⟦5⟧?
+731|Add the degrees of all the factors
+732|⟦1⟧ has degree ⟦2⟧
+733|degree of a sum
+734|What is the degree of ⟦1⟧?
+735|Simplify first
+736|⟦1⟧ and ⟦2⟧ cancel
+#2.1 ws
+2658|Polynomial Functions
+2659|A polynomial has real coefficients and whole-number exponents. The \emph{degree} is the highest exponent, the \emph{leading coefficient} multiplies it, and \emph{standard form} lists terms from highest to lowest degree
+2660|Whole-number exponents only (no ⟦1⟧, no ⟦2⟧)
+2661|Degree ⟦1⟧ highest exponent; leading coefficient multiplies it
+2662|Evaluate with function notation ⟦1⟧
+2663|What counts as a polynomial
+2664|A \textbf{polynomial} uses only whole-number exponents and real coefficients — no variables under roots or in denominators
+2665|The \textbf{degree} is the highest exponent and the \textbf{leading coefficient} multiplies it; together they set much of the function's behaviour
+2666|Evaluating
+2667|Function notation ⟦1⟧ means substitute ⟦2⟧ — the basis for the remainder and factor theorems later in this unit
+2668|Which are polynomials: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧?
+2669|Classify ⟦1⟧
+2670|Evaluate a quartic
+2671|Not a polynomial
+2672|Is ⟦1⟧ a polynomial? Why?
+2673|Degree of a product
+2674|Constant and coefficient
+2675|For ⟦1⟧, give the degree, leading coefficient, and constant term
+2676|Degree of ⟦1⟧?
+2677|Leading coefficient of ⟦1⟧?
+2678|no (⟦1⟧)
+2679|degree ⟦1⟧, LC ⟦2⟧
+2680|quadratic binomial
+2681|quartic (4 terms)
+2682|What degree fits the table?
+2683|A sensor gives the values ⟦1⟧ at ⟦2⟧. Use differences to find the degree of the polynomial and its leading coefficient
+2684|First differences: ⟦1⟧
+2685|Second differences: ⟦1⟧
+2686|Third differences: ⟦1⟧. They are constant, so the degree is ⟦2⟧
+2687|For a cubic, the constant third difference is ⟦1⟧: ⟦2⟧, so ⟦3⟧
+2688|Profit as a polynomial
+2689|Making ⟦1⟧ hundred parts costs ⟦2⟧ dollars and brings in ⟦3⟧ dollars. Write the profit in standard form and find it for ⟦4⟧, ⟦5⟧ and ⟦6⟧
+2690|Profit ⟦1⟧
+2691|Change every sign: ⟦1⟧
+2692|⟦1⟧, a loss. More is not always better
+#2.1 ws·svg
+2693|profit
+#2.1 ws
+2694|Simplify ⟦1⟧ and state its degree
+2695|⟦1⟧, degree ⟦2⟧
+2696|For ⟦1⟧, ⟦2⟧ and ⟦3⟧. Find ⟦4⟧ and ⟦5⟧
+2697|For ⟦1⟧, expand ⟦2⟧
+2698|Use the graph of ⟦1⟧ to find ⟦2⟧, ⟦3⟧ and ⟦4⟧. For which ⟦5⟧ is ⟦6⟧?
+2699|⟦1⟧, ⟦2⟧, ⟦3⟧; ⟦4⟧ and ⟦5⟧
+#2.1 asg
+3857|For ⟦1⟧ with ⟦2⟧, find ⟦3⟧
+3858|Find the degree of ⟦1⟧
+3859|For ⟦1⟧, simplify ⟦2⟧
+3860|Explain why a variable exponent (as in ⟦1⟧) disqualifies an expression from being a polynomial
+3861|Explain why ⟦1⟧ can be less than ⟦2⟧
+3862|Explain why ⟦1⟧ equals the sum of the coefficients
+3863|A crate is ⟦1⟧ dm long, ⟦2⟧ dm wide and ⟦3⟧ dm high. (a) Write its volume as a polynomial in standard form. (b) State the degree and the leading coefficient. (c) Find the volume at ⟦4⟧ in two ways. (d) Write a polynomial for the area of cardboard needed for all ⟦5⟧ faces and state its degree
+3864|A shipping crate
+3865|The table shows a polynomial ⟦1⟧. (a) Use differences to find its degree and leading coefficient. (b) Its equation is ⟦2⟧. Find ⟦3⟧ and ⟦4⟧. (c) Predict ⟦5⟧ and check it by extending the difference table
+3866|Find the polynomial
+#2.1 bank
+4570|Simplify ⟦1⟧. What kind of polynomial is it?
+4571|The ⟦1⟧ terms cancel, leaving ⟦2⟧
+4572|Use the graph of ⟦1⟧. What is ⟦2⟧?
+4573|⟦1⟧ and ⟦2⟧, so the difference is ⟦3⟧
+4574|A cubic has constant third differences of ⟦1⟧ when ⟦2⟧ goes up by ⟦3⟧. What is its leading coefficient?
+4575|The third difference of a cubic is ⟦1⟧, so ⟦2⟧
+4576|Which expression is not a polynomial?
+4577|⟦1⟧ has a negative exponent. Irrational or fractional coefficients are allowed
+4578|What is the constant term of ⟦1⟧ after expanding?
+4579|Multiply the constants: ⟦1⟧
+4580|What is the leading coefficient of ⟦1⟧?
+4581|Multiply the coefficients of ⟦1⟧: ⟦2⟧
+4582|The sum of two cubic polynomials is always a cubic polynomial
+4583|The ⟦1⟧ terms can cancel, for example ⟦2⟧
+4584|The volume of the box is written as a polynomial in standard form. What is the coefficient of ⟦1⟧?
+4585|What is the sum of the coefficients of ⟦1⟧ after expanding?
+4586|The sum of the coefficients is ⟦1⟧
+4587|The profit from ⟦1⟧ thousand switches is ⟦2⟧ thousand dollars. What is it for ⟦3⟧?
+4588|Which have degree ⟦1⟧?
+4589|The table shows a quadratic polynomial. What is the missing value?
+4590|First differences ⟦1⟧ go up by ⟦2⟧, so the next is ⟦3⟧ and ⟦4⟧
+4591|How is ⟦1⟧ classified?
+4592|The highest exponent is ⟦1⟧ and there are two terms
+4593|cubic trinomial
+4594|cubic binomial
+4595|quintic binomial
+4596|For ⟦1⟧, what is ⟦2⟧?
+4597|The curve is ⟦1⟧ with ⟦2⟧. What is ⟦3⟧?
+4598|⟦1⟧, the ⟦2⟧-intercept, which is ⟦3⟧
+4599|⟦1⟧ gives ⟦2⟧ and ⟦3⟧. Then ⟦4⟧
+4600|Which are polynomials?
+4601|The degree of ⟦1⟧ is 5
+4602|⟦1⟧; find ⟦2⟧
+4603|the sum of coefficients
+4604|Leading coefficient of ⟦1⟧ is ___
+4605|Which are NOT polynomials?
+4606|⟦1⟧ equals the sum of the coefficients of ⟦2⟧
+4607|Degree of ⟦1⟧
+4608|Which have degree 3?
+4609|Number of terms in the standard form of ⟦1⟧?
+4610|Standard form of ⟦1⟧?
+4611|⟦1⟧ has degree 3
+4612|The degree of a nonzero constant is 0
+4613|⟦1⟧ is a polynomial
+4614|It has a fractional exponent
+4615|For ⟦1⟧, ⟦2⟧
+4616|Constant term of ⟦1⟧?
+4617|It has a variable exponent
+4618|Number of terms in ⟦1⟧?
+4619|True about ⟦1⟧?
+4620|degree 3
+4621|leading coeff ⟦1⟧
+4622|constant ⟦1⟧
+4623|4 terms
+4624|Which is degree 4?
+4625|Which is a polynomial?
+4626|Constant term of ⟦1⟧
+4627|Standard-form leading term of ⟦1⟧ is ___
+#2.2 title
+737|Graphs of Polynomial Functions
+#2.2 lesson·svg
+738|odd, +
+739|odd, −
+740|even, +
+741|even, −
+#2.2 lesson
+742|📉 Graphs of Polynomial Functions
+743|<strong>Overview.</strong> Before plotting a single point you can predict a polynomial's <strong>end behaviour</strong> from its degree (even or odd) and the sign of its leading coefficient — and bound how many times it can cross the ⟦1⟧-axis or turn
+744|End Behaviour
+745|<strong>Even degree:</strong> both ends go the <em>same</em> way — up if the leading coefficient is ⟦1⟧, down if ⟦2⟧
+746|<strong>Odd degree:</strong> ends go <em>opposite</em> ways — up-right/down-left if ⟦1⟧; reversed if ⟦2⟧
+747|Odd degree: the ends go opposite ways. A negative leading coefficient flips the picture
+748|Even degree: both ends go the same way, up for a positive leading coefficient and down for a negative one
+749|Intercepts and Turning Points
+750|A degree-⟦1⟧ polynomial has at most ⟦2⟧ real ⟦3⟧-intercepts and at most ⟦4⟧ turning points
+751|A quartic with the most features it can have: ⟦1⟧ ⟦2⟧-intercepts (red) and ⟦3⟧ turning points (green)
+752|Change one coefficient at a time. Which changes move the ends, and which only change the middle of the graph?
+#2.2 lesson·graph
+753|A cubic (odd degree, + leading): down-left, up-right
+#2.2 lesson
+754|Odd degree, positive leading coefficient
+755|Describe the end behaviour of ⟦1⟧
+756|<strong>Odd degree, ⟦1⟧ leading:</strong> falls to the left, rises to the right
+757|down-left, up-right
+758|Even degree, negative leading coefficient
+759|Both ends point down, whatever happens in the middle
+760|<strong>Even degree, ⟦1⟧ leading:</strong> both ends point down
+761|down on both ends
+762|Counting intercepts and turns
+763|What is the maximum number of ⟦1⟧-intercepts and turning points of a quartic?
+764|Four crossings and three turns: the largest numbers possible for degree ⟦1⟧
+765|<strong>Degree 4:</strong> up to ⟦1⟧ ⟦2⟧-intercepts and up to ⟦3⟧ turning points
+766|at most ⟦1⟧ intercepts, ⟦2⟧ turns
+767|Reason from the graph
+768|A polynomial rises on <em>both</em> ends. What can you conclude about its degree and leading coefficient?
+769|Both ends up means an even degree and a positive leading coefficient
+770|<strong>Both ends same way (up):</strong> even degree, positive leading coefficient
+771|even degree, ⟦1⟧ leading coefficient
+772|Degree 5, negative leading coefficient
+773|High on the left, low on the right
+774|<strong>Odd degree, ⟦1⟧ leading:</strong> rises to the left, falls to the right
+775|up-left, down-right
+776|End behaviour of ⟦1⟧?
+777|up on both ends
+778|Max number of ⟦1⟧-intercepts of a cubic?
+779|A graph falls on both ends. Degree and leading sign?
+780|even degree, negative leading coefficient
+781|Max turning points of a degree-6 polynomial?
+782|Mixing up even/odd end behaviour — even degree matches ends, odd degree opposes them
+783|Ignoring the sign of the leading coefficient
+784|Claiming a degree-⟦1⟧ graph must have ⟦2⟧ intercepts — that's the maximum, not a requirement
+785|Confusing turning points with intercepts
+786|What sets end behaviour?
+787|Degree parity and the leading coefficient's sign
+788|How many intercepts can there be?
+789|At most the degree
+790|How many turning points?
+791|At most one less than the degree
+792|Sketch without a table of values
+793|Sketch ⟦1⟧ from its features: end behaviour, intercepts and turning points
+794|Degree ⟦1⟧ and leading coefficient ⟦2⟧: both ends point down
+795|⟦1⟧-intercepts: ⟦2⟧, so ⟦3⟧ and ⟦4⟧
+796|Four crossings with both ends down force one hill between ⟦1⟧ and ⟦2⟧, a valley at ⟦3⟧ and one hill between ⟦4⟧ and ⟦5⟧
+797|Only even powers appear, so the graph is symmetric in the ⟦1⟧-axis. At ⟦2⟧ the height is ⟦3⟧
+798|an upside-down W through ⟦1⟧, ⟦2⟧ and ⟦3⟧
+799|The window hides the truth
+800|On a calculator screen from ⟦1⟧ to ⟦2⟧, the graph of ⟦3⟧ looks like a parabola that opens down. Explain what is missing and how many ⟦4⟧-intercepts there really are
+801|The degree is ⟦1⟧ and the leading coefficient is positive, so the right end must rise in the end
+802|Test larger values: ⟦1⟧ and ⟦2⟧
+803|Farther out the graph turns up: ⟦1⟧
+804|Signs: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, so there are three sign changes
+805|A cubic can have at most ⟦1⟧ ⟦2⟧-intercepts, so there are exactly ⟦3⟧
+806|the second turn and the third ⟦1⟧-intercept; there are ⟦2⟧
+#2.2 practice
+807|least degree
+808|A graph has ⟦1⟧ turning points, falls to the left and rises to the right. What is the least possible degree?
+809|Turning points are at most the degree minus 1
+810|Opposite ends need an odd degree, and ⟦1⟧ is odd
+811|count the turns
+812|What is the largest possible number of turning points of ⟦1⟧?
+813|Find the degree first
+814|The degree is ⟦1⟧
+815|match
+816|A graph is high on the left, low on the right and crosses the ⟦1⟧-axis at ⟦2⟧. Which equation fits?
+817|Check the degree, the sign and the constant
+818|Opposite ends with the left end up: odd degree, negative leading coefficient
+819|The constant must be ⟦1⟧: ⟦2⟧
+#2.2 ws
+2700|Degree parity and the leading coefficient's sign set the \emph{end behaviour}; a degree-⟦1⟧ polynomial has at most ⟦2⟧ ⟦3⟧-intercepts and ⟦4⟧ turning points
+2701|Even degree: ends match; odd degree: ends oppose
+2702|⟦1⟧ leading rises right; ⟦2⟧ leading falls right
+2703|At most ⟦1⟧ intercepts, ⟦2⟧ turns
+2704|End behaviour
+2705|The degree's parity and the leading coefficient's sign fix the ends: even degrees send both ends the same way, odd degrees send them opposite ways
+2706|Intercepts and turns
+2707|A degree-⟦1⟧ polynomial has at most ⟦2⟧ ⟦3⟧-intercepts and ⟦4⟧ turning points, so the degree caps the graph's complexity
+2708|Zeros and multiplicity
+2709|At a zero of odd multiplicity the graph crosses the axis; at even multiplicity it touches and turns back
+2710|Odd, positive
+2711|Even, negative
+2712|Count features
+2713|Max ⟦1⟧-intercepts and turning points of a quartic?
+2714|Reason from graph
+2715|A graph rises on both ends. Degree and leading sign?
+2716|Odd, negative
+2717|Cubic ends
+2718|Quartic ends
+2719|Turning points
+2720|Falls both ends
+2721|A graph falls on both ends. Degree and sign?
+2722|Max ⟦1⟧-intercepts of a cubic?
+2723|A graph falls both ends — degree and leading sign?
+2724|Max ⟦1⟧-intercepts of a quartic?
+2725|A graph rises both ends — degree parity?
+2726|Max turning points of a cubic?
+2727|A degree-5 graph with negative leading coefficient — describe its ends
+2728|up both ends
+2729|even degree, negative LC
+2730|down both ends
+2731|even
+2732|Which graph is which?
+2733|The graphs belong to ⟦1⟧ and ⟦2⟧. Match them, and state the number of ⟦3⟧-intercepts and turning points of each
+2734|⟦1⟧ has even degree and a positive leading coefficient, so both ends rise: graph B
+2735|⟦1⟧ has odd degree and a negative leading coefficient, so it is high on the left and low on the right: graph A
+2736|Graph A crosses the ⟦1⟧-axis ⟦2⟧ times and has ⟦3⟧ turning points, the most a cubic can have
+2737|Graph B crosses the ⟦1⟧-axis ⟦2⟧ times and has ⟦3⟧ turning points, the most a quartic can have
+2738|both equations give ⟦1⟧ at ⟦2⟧, and both graphs cross the ⟦3⟧-axis at ⟦4⟧
+2739|A is ⟦1⟧, B is ⟦2⟧
+2740|The highest point may be at the end
+2741|The water in a tank is ⟦1⟧ litres for ⟦2⟧ hours. Make a table of values, name the turning points, and find the largest and smallest amounts in this time
+2742|Table: ⟦1⟧, ⟦2⟧, ⟦3⟧, ⟦4⟧, ⟦5⟧, ⟦6⟧, ⟦7⟧
+2743|The graph turns down near ⟦1⟧ (height ⟦2⟧) and up near ⟦3⟧ (height ⟦4⟧)
+2744|A cubic has at most ⟦1⟧ turning points, so these are all of them
+2745|The largest amount is at the end of the time: ⟦1⟧ L at ⟦2⟧, not at the turning point
+2746|The smallest amount is at the start: ⟦1⟧ L
+2747|largest ⟦1⟧ L at ⟦2⟧, smallest ⟦3⟧ L at ⟦4⟧
+#2.2 ws·svg
+2748|litres
+#2.2 ws
+2749|For ⟦1⟧, state the degree, the end behaviour, the largest possible number of turning points and the ⟦2⟧-intercept
+2750|⟦1⟧; down on both ends; ⟦2⟧; ⟦3⟧
+2751|State the least possible degree and the sign of the leading coefficient of this graph. Explain
+2752|degree ⟦1⟧ (four turning points, opposite ends), positive
+2753|Explain why a cubic cannot have exactly one turning point
+2754|its ends go opposite ways, so after turning once it must turn again (or never turn)
+2755|Give the equation of a quartic with exactly ⟦1⟧ ⟦2⟧-intercepts and ⟦3⟧ turning points, and sketch it
+2756|for example ⟦1⟧
+2757|A student says that changing ⟦1⟧ to ⟦2⟧ in ⟦3⟧ changes the end behaviour. Is that right?
+2758|no; for very large ⟦1⟧ the term ⟦2⟧ still decides the ends
+#2.2 asg
+3867|State the end behaviour of ⟦1⟧
+3868|State the maximum number of ⟦1⟧-intercepts of a quartic
+3869|State the maximum number of turning points of a degree-⟦1⟧ polynomial
+3870|A graph rises on both ends with 4 distinct ⟦1⟧-intercepts — state the least possible degree and leading sign
+3871|Describe the shape of ⟦1⟧ near each zero
+3872|Explain why odd-degree polynomials must cross the ⟦1⟧-axis at least once
+3873|Explain why even multiplicity makes the graph touch rather than cross
+3874|Explain the relationship between degree and the maximum number of turning points
+3875|The graph shows the height of a roller coaster track for ⟦1⟧ (in tens of metres). (a) State the least possible degree and the sign of the leading coefficient. (b) How many turning points are shown? (c) Where is the track highest and lowest on this interval? (d) Explain why a polynomial is a poor model for ⟦2⟧
+3876|A coaster track
+3877|Complete the table without graphing. Then graph the last function with technology and check your predictions. Can a graph have fewer turning points than your table says? Give an example
+3878|Predict from the equation
+#2.2 asg·svg
+3879|height
+3880|function
+3881|ends
+3882|most turning points
+#2.2 bank
+4628|The degree is ⟦1⟧, so there are at most ⟦2⟧
+4629|What can you say about the polynomial in the graph?
+4630|Both ends point down
+4631|Odd degree, negative leading coefficient
+4632|Even degree, positive leading coefficient
+4633|What is the ⟦1⟧-intercept of ⟦2⟧?
+4634|Which graphs are high on the left and low on the right?
+4635|They have odd degree and a negative leading coefficient. The large ⟦1⟧ does not decide the ends
+4636|What is the least possible degree of the polynomial in the graph?
+4637|There are ⟦1⟧ turning points, so the degree is at least ⟦2⟧, and the ends are opposite
+4638|What happens to ⟦1⟧ as ⟦2⟧ becomes a very large negative number?
+4639|⟦1⟧ decides: a negative number to the 5th power is negative, times ⟦2⟧ is positive
+4640|⟦1⟧ becomes very large and positive
+4641|⟦1⟧ approaches ⟦2⟧
+4642|⟦1⟧ becomes very large and negative
+4643|How many ⟦1⟧-intercepts does ⟦2⟧ have?
+4644|A square plus ⟦1⟧ is at least ⟦2⟧, so the graph never reaches the axis
+4645|A polynomial of degree ⟦1⟧ can have no ⟦2⟧-intercepts
+4646|For example ⟦1⟧ stays above the axis
+4647|Which equation fits the graph?
+4648|High left and low right needs a negative odd-degree term, and the ⟦1⟧-intercept is ⟦2⟧
+4649|How many real zeros does ⟦1⟧ have?
+4650|⟦1⟧, and ⟦2⟧ is never ⟦3⟧
+4651|The graph shows a volume in litres for ⟦1⟧. What is the largest volume in this time?
+4652|The end point ⟦1⟧ is higher than the turning point ⟦2⟧
+4653|Which graph is symmetric in the ⟦1⟧-axis?
+4654|Only even powers of ⟦1⟧ (and a constant) give the same value at ⟦2⟧ and ⟦3⟧
+4655|What is the smallest number of ⟦1⟧-intercepts a polynomial of degree ⟦2⟧ can have?
+4656|Its ends are on opposite sides of the axis, so it crosses at least once
+4657|The graph of ⟦1⟧ turns at ⟦2⟧ and ⟦3⟧. How many ⟦4⟧-intercepts does ⟦5⟧ have?
+4658|Moving up ⟦1⟧ puts the turning points at heights ⟦2⟧ and ⟦3⟧, both above the axis, so there is one crossing
+4659|The graph of ⟦1⟧ turns at ⟦2⟧ and ⟦3⟧. For which positive ⟦4⟧ does ⟦5⟧ just touch the ⟦6⟧-axis?
+4660|The low turning point must move from ⟦1⟧ to ⟦2⟧
+4661|The constant is ⟦1⟧, so the graph passes through the origin
+4662|It has at most ⟦1⟧ turning points
+4663|It has at least one ⟦1⟧-intercept
+4664|Its ⟦1⟧-intercept is ⟦2⟧
+4665|A polynomial graph rises on both ends and has exactly one turning point. What can its degree be?
+4666|⟦1⟧, ⟦2⟧, ⟦3⟧ and so on all have one turning point
+4667|Any even number
+4668|Only ⟦1⟧
+4669|Only ⟦1⟧ or ⟦2⟧
+4670|Any odd number
+4671|⟦1⟧, so both ends point down
+4672|The graph shows ⟦1⟧ and the line ⟦2⟧. How many solutions does ⟦3⟧ have?
+4673|The line meets the curve at ⟦1⟧ points
+4674|For ⟦1⟧ and ⟦2⟧, what is ⟦3⟧ to the nearest whole number?
+4675|For large ⟦1⟧ the leading term ⟦2⟧ dominates: the ratio is about ⟦3⟧
+4676|Max turning points for degree 7
+4677|⟦1⟧ ends point ___ (up/down) on both sides
+#2.2 bank·answer
+4678|down
+#2.2 bank
+4679|Max real zeros for degree 5
+4680|Odd-degree polynomials have opposite end behaviours
+4681|Max ⟦1⟧-intercepts of ⟦2⟧
+4682|⟦1⟧ goes up-left, down-right
+4683|A cubic always has at least one real zero
+4684|A cubic with positive leading coefficient:
+4685|up both
+4686|down both
+4687|Odd-degree polynomial — ends:
+4688|opposite directions
+4689|same direction
+4690|both up
+4691|both down
+4692|opposite
+4693|A degree-⟦1⟧ polynomial has at most ___ turning points (in terms of ⟦2⟧)
+4694|Even degree, positive leading coefficient — ends:
+4695|one up, one down
+4696|True for polynomials?
+4697|degree ⟦1⟧ has ⟦2⟧ zeros
+4698|⟦1⟧ turning points
+4699|continuous and smooth
+4700|always symmetric
+4701|Minimum degree with 4 turning points
+4702|Max turning points of a degree-5 polynomial
+4703|⟦1⟧ touches the axis at:
+4704|both
+4705|neither
+4706|A quartic can have 4 turning points
+4707|At most 3
+4708|Which have ends in opposite directions?
+4709|A graph rises on both ends. Then it is:
+4710|even degree, ⟦1⟧LC
+4711|odd degree
+4712|even, ⟦1⟧LC
+4713|odd, ⟦1⟧LC
+4714|Max turning points of a cubic
+4715|The degree of a polynomial with 3 turning points is at least:
+4716|Which have even degree?
+4717|A graph falls on both ends. Then it is:
+4718|A degree-5 polynomial has at most how many real zeros?
+4719|Which open up on both ends?
+4720|Max turning points of a quartic?
+4721|⟦1⟧ falls on both ends
+4722|Max real zeros of a quartic
+4723|Max ⟦1⟧-intercepts of a degree-6 polynomial
+4724|A graph with ends up-left and down-right has ___ degree (odd/even)
+#2.2 bank·answer
+4725|odd
+#2.2 bank
+4726|Which fall on the left and rise on the right?
+4727|⟦1⟧ rises on ___ ends (both/one)
+4728|A degree-4 graph must have an even number of turning points
+4729|It can have 1 or 3
+#2.3 title
+820|Factored Form & Zeros
+#2.3 lesson·svg
+821|cross
+822|touch
+823|zero
+824|multiplicity
+825|graph
+826|crosses
+827|touches
+828|crosses, flat
+#2.3 lesson
+829|✖️ Factored Form &amp; Zeros
+830|<strong>Overview.</strong> Factored form is the most graph-friendly way to write a polynomial: each factor ⟦1⟧ names a <strong>zero</strong> (an ⟦2⟧-intercept), and the exponent on that factor — its <strong>multiplicity</strong> — tells you whether the graph crosses or just touches
+831|Factors, Zeros, Multiplicity
+832|⟦1⟧ a factor ⟦2⟧ ⟦3⟧ is a zero. <strong>Odd</strong> multiplicity ⟦4⟧ the graph <em>crosses</em> the axis; <strong>even</strong> multiplicity ⟦5⟧ it <em>touches</em> and turns back. Higher odd multiplicity flattens as it crosses
+833|The graph of ⟦1⟧. At ⟦2⟧ the factor appears once and the graph crosses. At ⟦3⟧ it appears twice and the graph touches and turns back
+834|Read the zero from the factor and the shape from the exponent
+835|Move the zeros and change the multiplicities. What does ⟦1⟧ change, and what does it leave alone?
+#2.3 lesson·svg
+836|flat cross
+#2.3 lesson·graph
+837|y = (x−1)²(x+2): touches at x = 1 (even), crosses at x = −2 (odd)
+#2.3 lesson
+838|Read the zeros
+839|State the zeros of ⟦1⟧
+840|Three factors, three crossings
+841|<strong>Set each factor to 0:</strong> ⟦1⟧
+842|zeros at ⟦1⟧
+843|Multiplicity
+844|Describe the behaviour of ⟦1⟧ at each zero
+845|An odd exponent crosses, an even exponent touches
+846|<strong>⟦1⟧, multiplicity 2 (even):</strong> the graph touches and turns
+847|<strong>⟦1⟧, multiplicity 1 (odd):</strong> the graph crosses
+848|touch at ⟦1⟧, cross at ⟦2⟧
+849|Build from zeros
+850|Write a cubic with zeros ⟦1⟧
+851|Every value of ⟦1⟧ gives a curve through the same three zeros
+852|<strong>One factor per zero:</strong> ⟦1⟧
+853|⟦1⟧ for any ⟦2⟧
+854|Find the leading coefficient
+855|The cubic above passes through ⟦1⟧. Find ⟦2⟧
+856|The extra point ⟦1⟧ picks out one curve: ⟦2⟧
+857|<strong>Substitute ⟦1⟧:</strong> ⟦2⟧
+858|A triple root
+859|Describe ⟦1⟧ at each zero
+860|The triple zero crosses, but almost lies on the axis there
+861|<strong>⟦1⟧, multiplicity 1:</strong> crosses normally
+862|<strong>⟦1⟧, multiplicity 3 (odd):</strong> crosses but <em>flattens</em> through the axis
+863|cross at ⟦1⟧; flatten-and-cross at ⟦2⟧
+864|Zeros of ⟦1⟧?
+865|At ⟦1⟧, does ⟦2⟧ cross or touch?
+866|Even multiplicity. <em>Answer: touches.</em>
+867|Write a quadratic with zeros ⟦1⟧ and ⟦2⟧
+868|A cubic has zeros ⟦1⟧ and passes ⟦2⟧. Find ⟦3⟧
+869|How does ⟦1⟧ behave at ⟦2⟧?
+870|Even multiplicity 4. <em>Answer: touches (and flattens) — does not cross.</em>
+871|Reading the zero of ⟦1⟧ as ⟦2⟧ instead of ⟦3⟧
+872|Assuming every zero is a crossing — even multiplicity means a touch
+873|Forgetting the leading coefficient ⟦1⟧ when building an equation
+874|Miscounting multiplicity from the exponent on a factor
+875|How do factors relate to zeros?
+876|⟦1⟧ means ⟦2⟧ is a zero (an ⟦3⟧-intercept)
+877|Cross or touch?
+878|Odd multiplicity crosses; even multiplicity touches
+879|How do I find ⟦1⟧?
+880|Substitute a known point into the factored form and solve
+881|From the graph to the equation
+882|The cubic in the graph touches the ⟦1⟧-axis at ⟦2⟧, crosses it at ⟦3⟧ and has ⟦4⟧-intercept ⟦5⟧. Find its equation in factored form
+883|Touching at ⟦1⟧ means the factor ⟦2⟧. Crossing at ⟦3⟧ means the factor ⟦4⟧
+884|Use ⟦1⟧: ⟦2⟧
+885|Check the ends: the leading coefficient is negative, so the graph falls on the right, as shown
+886|Where is the graph below the axis?
+887|For which values of ⟦1⟧ is ⟦2⟧ negative?
+888|The zeros ⟦1⟧, ⟦2⟧ and ⟦3⟧ cut the ⟦4⟧-axis into four intervals
+889|⟦1⟧: ⟦2⟧, negative
+890|⟦1⟧: ⟦2⟧, positive
+891|⟦1⟧: ⟦2⟧, negative. ⟦3⟧: ⟦4⟧, positive
+892|All the zeros are simple, so the sign changes at each one
+#2.3 practice
+893|The quartic ⟦1⟧ passes through ⟦2⟧. What is ⟦3⟧?
+894|Substitute the point
+895|add the zeros
+896|Count each zero as often as its multiplicity. What is the sum of the zeros of ⟦1⟧?
+897|The factor 2x + 3 gives x = −1.5
+898|Zeros: ⟦1⟧
+899|Sum: ⟦1⟧
+900|A cubic graph touches the axis at ⟦1⟧, crosses it at ⟦2⟧, falls on the left and rises on the right. Which equation fits?
+901|The squared factor belongs to the touching point
+902|Touch at ⟦1⟧: ⟦2⟧. Cross at ⟦3⟧: ⟦4⟧
+903|Rising on the right needs ⟦1⟧
+#2.3 ws
+2759|Each factor ⟦1⟧ names a zero at ⟦2⟧. Odd multiplicity crosses the axis; even multiplicity touches. Build an equation with one factor per zero and a leading coefficient ⟦3⟧
+2760|⟦1⟧ ⟦2⟧ zero at ⟦3⟧
+2761|Odd multiplicity crosses; even touches
+2762|Find ⟦1⟧ by substituting a known point
+2763|Factors reveal zeros
+2764|In ⟦1⟧, each factor ⟦2⟧ marks a zero at ⟦3⟧ — the values that make the polynomial ⟦4⟧
+2765|Multiplicity and shape
+2766|A repeated factor gives a repeated zero: odd multiplicity crosses the axis, even multiplicity only touches it
+2767|Fixing the leading coefficient
+2768|One extra known point determines ⟦1⟧, pinning down the exact polynomial through those zeros
+2769|Behaviour of ⟦1⟧ at each zero
+2770|Find ⟦1⟧
+2771|The cubic above passes ⟦1⟧. Find ⟦2⟧
+2772|Triple root
+2773|Behaviour of ⟦1⟧ at ⟦2⟧
+2774|Zeros with a quadratic factor
+2775|Quartic zeros
+2776|Write with a double
+2777|Write a cubic with a double zero at ⟦1⟧ and a zero at ⟦2⟧
+2778|Find ⟦1⟧ from a point
+2779|A cubic with zeros ⟦1⟧ passes ⟦2⟧. Find ⟦3⟧
+2780|Behaviour of ⟦1⟧ at ⟦2⟧?
+2781|A quadratic with zeros ⟦1⟧ passes ⟦2⟧. Find ⟦3⟧
+2782|touches (flattens)
+2783|crosses (flattens)
+2784|⟦1⟧ (double), ⟦2⟧
+2785|A quartic from its graph
+2786|The graph crosses the ⟦1⟧-axis at ⟦2⟧ and ⟦3⟧, touches it at ⟦4⟧ and passes through ⟦5⟧. Find the equation in factored form and calculate the height at ⟦6⟧
+2787|Factors: ⟦1⟧, ⟦2⟧ and ⟦3⟧, so ⟦4⟧
+2788|degree ⟦1⟧ with a negative leading coefficient, so both ends point down, as in the graph
+2789|⟦1⟧; height ⟦2⟧
+2790|A water slide
+2791|The side view of a water slide has height ⟦1⟧ metres, where ⟦2⟧ is the distance in metres from the start of the ramp. It is ⟦3⟧ m high at ⟦4⟧. Find ⟦5⟧, then the height at ⟦6⟧, and explain why riders leave the slide smoothly at ⟦7⟧
+2792|Substitute ⟦1⟧: ⟦2⟧
+2793|So ⟦1⟧ and ⟦2⟧
+2794|At ⟦1⟧: ⟦2⟧ m
+2795|⟦1⟧ is a double zero, so the curve touches the ground level and is flat there
+2796|⟦1⟧; ⟦2⟧ m; a double zero
+2797|Write a cubic with integer coefficients, zeros ⟦1⟧, ⟦2⟧ and ⟦3⟧, and ⟦4⟧-intercept ⟦5⟧
+2798|Find the equation of the cubic in the graph
+2799|For ⟦1⟧, state the degree, the end behaviour and the behaviour at each zero
+2800|degree ⟦1⟧, down on both ends; flat cross at ⟦2⟧, touch at ⟦3⟧, cross at ⟦4⟧
+2801|For which ⟦1⟧ is ⟦2⟧?
+2802|⟦1⟧ (the squared factor is never negative)
+2803|A quartic has a double zero at ⟦1⟧ and zeros ⟦2⟧. It passes through ⟦3⟧. Find its equation and expand it
+#2.3 asg
+3883|Describe the graph's behaviour at a double zero
+3884|State the zero of ⟦1⟧
+3885|A cubic with zeros ⟦1⟧ passes ⟦2⟧; find ⟦3⟧
+3886|A quartic ⟦1⟧ — list all real zeros
+3887|Explain how factor multiplicity determines whether the graph crosses or touches
+3888|Explain how a known point determines the leading coefficient ⟦1⟧
+3889|Explain why the product of the zeros of ⟦1⟧ is ⟦2⟧
+3890|The graph is a polynomial of least degree. (a) State each zero and its multiplicity. (b) Find the equation in factored form using the marked point. (c) For which ⟦1⟧ is the graph below the axis? (d) Expand the equation and check the ⟦2⟧-intercept
+3891|Zeros and one point
+3892|A track section must touch the ground at ⟦1⟧ and at ⟦2⟧ and be ⟦3⟧ m high at ⟦4⟧. (a) Explain why ⟦5⟧ is a good form and find ⟦6⟧. (b) Find the height at ⟦7⟧ and at ⟦8⟧ and explain the answers. (c) Change the equation so that the top is ⟦9⟧ m high
+3893|A track section
+#2.3 bank
+4730|The cubic ⟦1⟧ passes through ⟦2⟧. What is ⟦3⟧?
+4731|The graph crosses at ⟦1⟧, touches at ⟦2⟧ and rises on the right
+4732|What is the largest zero of ⟦1⟧?
+4733|The zeros are ⟦1⟧, ⟦2⟧ and ⟦3⟧
+4734|The graph shows ⟦1⟧. What is ⟦2⟧?
+4735|A polynomial has the factors ⟦1⟧, ⟦2⟧ and ⟦3⟧, and no others with ⟦4⟧. What is its degree?
+4736|How does ⟦1⟧ behave at its zeros?
+4737|Odd multiplicity crosses, even multiplicity touches
+4738|It touches at both
+4739|It crosses at both
+4740|It touches at ⟦1⟧ and crosses at ⟦2⟧
+4741|It crosses at ⟦1⟧ and touches at ⟦2⟧
+4742|For how many whole numbers ⟦1⟧ is ⟦2⟧ negative with ⟦3⟧?
+4743|The graph is below the axis for ⟦1⟧: ⟦2⟧ and ⟦3⟧
+4744|The graphs of ⟦1⟧ and ⟦2⟧ have the same ⟦3⟧-intercepts
+4745|The factor ⟦1⟧ stretches the graph vertically and leaves the zeros where they are
+4746|A cubic has zeros ⟦1⟧, ⟦2⟧ and ⟦3⟧ and passes through ⟦4⟧. What is its leading coefficient?
+4747|Which polynomial has a double zero at ⟦1⟧?
+4748|⟦1⟧ gives ⟦2⟧, and the factor is squared
+4749|The graph is a quartic of the form ⟦1⟧. What is ⟦2⟧?
+4750|Which are zeros of ⟦1⟧?
+4751|The sign table is for ⟦1⟧ with ⟦2⟧. What is ⟦3⟧?
+4752|The sign does not change at a double zero, and that happens at ⟦1⟧
+#2.3 bank·svg
+4753|sign of y
+#2.3 bank
+4754|A box has volume ⟦1⟧. What is the largest value of ⟦2⟧ that still makes sense (the volume becomes ⟦3⟧ there)?
+4755|All sides must be positive: ⟦1⟧ comes before ⟦2⟧
+4756|Expand ⟦1⟧ into standard form
+4757|A quartic graph crosses the ⟦1⟧-axis at ⟦2⟧ and at ⟦3⟧ and nowhere else. Which can be its equation?
+4758|⟦1⟧ is never ⟦2⟧, and the simple factors make the graph cross
+4759|How far apart are the outer zeros of ⟦1⟧?
+4760|From ⟦1⟧ to ⟦2⟧ is ⟦3⟧
+4761|A skate ramp is ⟦1⟧ metres high. How high is it at ⟦2⟧, in metres?
+4762|The point ⟦1⟧ is on ⟦2⟧. What is ⟦3⟧?
+4763|Which have a zero at ⟦1⟧?
+4764|The zero of ⟦1⟧ is:
+4765|⟦1⟧ gives a zero at ⟦2⟧ ___
+4766|A cubic with zeros ⟦1⟧:
+4767|⟦1⟧ at ⟦2⟧: the graph ___ (touches/crosses)
+4768|⟦1⟧ gives a zero at ⟦2⟧
+4769|Which have zeros ⟦1⟧?
+4770|A cubic with zeros ⟦1⟧ through ⟦2⟧ has ⟦3⟧
+4771|The positive zero of ⟦1⟧
+4772|Number of zeros with multiplicity of ⟦1⟧
+4773|How many zeros (with multiplicity) does ⟦1⟧ have?
+4774|⟦1⟧ gives a zero at:
+4775|Multiplicity of the zero at ⟦1⟧ in ⟦2⟧
+4776|At ⟦1⟧
+4777|Build a cubic with zeros ⟦1⟧:
+4778|Zero of ⟦1⟧?
+4779|Which have a double zero?
+4780|⟦1⟧ crosses the axis at ⟦2⟧
+4781|It touches
+4782|A quadratic with zeros ⟦1⟧ passes ⟦2⟧. Then ⟦3⟧
+4783|A cubic with a double zero at ⟦1⟧ and a zero at 4: ⟦2⟧ ___⟦3⟧
+4784|Behaviour of ⟦1⟧ at ⟦2⟧:
+4785|crosses, flattening
+4786|jumps
+4787|is vertical
+4788|⟦1⟧ (double)
+4789|A quadratic with zeros 2 and ⟦1⟧:
+4790|A cubic with a double zero at 2 and a zero at ⟦1⟧:
+4791|Number of distinct zeros of ⟦1⟧
+4792|Even multiplicity means the graph touches the axis
+4793|touches at 2
+4794|crosses at ⟦1⟧
+4795|zero at 5
+4796|A double factor ⟦1⟧ means the graph:
+4797|touches at 3
+4798|crosses at 3
+4799|misses 3
+4800|is vertical at 3
+4801|At ⟦1⟧, ⟦2⟧:
+4802|has an asymptote
+4803|is undefined
+4804|⟦1⟧ has a zero of multiplicity ___ at ⟦2⟧
+4805|A cubic can have 3 real zeros
+4806|Zero of ⟦1⟧
+#2.4 title
+904|Dividing Polynomials
+#2.4 lesson
+905|➗ Dividing Polynomials
+906|<strong>Overview.</strong> Dividing rewrites a polynomial as ⟦1⟧: divisor times quotient plus remainder. <strong>Long division</strong> works for any divisor; <strong>synthetic division</strong> is a fast shortcut when the divisor is ⟦2⟧
+907|Synthetic Division (divisor ⟦1⟧)
+908|Write the coefficients (including zeros for missing terms), bring down the first, then repeatedly multiply by ⟦1⟧ and add. The last number is the remainder; the rest are the quotient's coefficients
+909|Synthetic division of ⟦1⟧ by ⟦2⟧. The ⟦3⟧ holds the place of the missing ⟦4⟧. The boxed number is the remainder ⟦5⟧; the others give the quotient ⟦6⟧
+910|The same division as an area: ⟦1⟧, and the remainder ⟦2⟧ is what is left over
+911|Run the division one step at a time. Then change the divisor and watch the last number
+912|Long division
+913|Divide ⟦1⟧
+914|The area model runs the division backward: divisor on one side, quotient on the other, and the products add up to ⟦1⟧
+915|<strong>Divide term by term:</strong> ⟦1⟧; subtract to get ⟦2⟧; then ⟦3⟧; then ⟦4⟧
+916|<strong>Result:</strong> quotient ⟦1⟧, remainder ⟦2⟧
+917|⟦1⟧, R ⟦2⟧ (so ⟦3⟧ is a factor)
+918|Synthetic division (same problem)
+919|Redo ⟦1⟧ synthetically
+920|Bring down, multiply by ⟦1⟧, add, repeat
+921|<strong>Use ⟦1⟧ on ⟦2⟧:</strong> bring ⟦3⟧; ⟦4⟧; last add ⟦5⟧
+922|<strong>Read off:</strong> quotient ⟦1⟧, remainder ⟦2⟧
+923|matches the long division
+924|A non-zero remainder
+925|The divisor ⟦1⟧ means ⟦2⟧. The ⟦3⟧ fills in for the missing ⟦4⟧ term
+926|<strong>Coefficients (fill the missing ⟦1⟧):</strong> ⟦2⟧, with ⟦3⟧
+927|<strong>Synthetic:</strong> ⟦1⟧ — quotient ⟦2⟧, remainder ⟦3⟧
+928|Dividing to find a factor
+929|The remainder is ⟦1⟧, so ⟦2⟧ is a factor
+930|<strong>Coefficients:</strong> ⟦1⟧, ⟦2⟧
+931|Write the identity
+932|Using Example 3, write ⟦1⟧ in the form ⟦2⟧
+933|Divisor times quotient, plus the remainder
+934|<strong>Assemble:</strong> ⟦1⟧
+935|verified identity
+936|Coefficients ⟦1⟧, ⟦2⟧. <em>Answer: ⟦3⟧, R ⟦4⟧.</em>
+937|⟦1⟧. <em>Answer: ⟦2⟧, R ⟦3⟧.</em>
+938|⟦1⟧, ⟦2⟧: ⟦3⟧. <em>Answer: ⟦4⟧, R ⟦5⟧.</em>
+939|Forgetting to insert ⟦1⟧ coefficients for missing terms
+940|Using ⟦1⟧ with the wrong sign — for ⟦2⟧, use ⟦3⟧
+941|Misreading the last synthetic number as a quotient coefficient instead of the remainder
+942|Dropping the quotient's degree by one — it is one less than ⟦1⟧
+943|What does division produce?
+944|When can I use synthetic division?
+945|When the divisor is ⟦1⟧ (linear, leading coefficient 1)
+946|Where is the remainder?
+947|The last number in the synthetic row
+948|The missing side of a tank
+949|A tank has volume ⟦1⟧ and height ⟦2⟧. Find the area of its base as a product of two factors, then the dimensions at ⟦3⟧
+950|Base area ⟦1⟧. Use ⟦2⟧ on ⟦3⟧
+951|The bottom row is ⟦1⟧, so the base area is ⟦2⟧
+952|Factor: ⟦1⟧
+953|At ⟦1⟧: height ⟦2⟧, sides ⟦3⟧ and ⟦4⟧
+954|⟦1⟧; ⟦2⟧ by ⟦3⟧ by ⟦4⟧
+955|Two unknown coefficients
+956|When ⟦1⟧ is divided by ⟦2⟧, the quotient is ⟦3⟧. Find ⟦4⟧, ⟦5⟧ and the remainder
+957|Use the identity ⟦1⟧
+958|Expand the product: ⟦1⟧
+959|Match the ⟦1⟧ terms: ⟦2⟧. Match the ⟦3⟧ terms: ⟦4⟧
+960|Match the constants: ⟦1⟧, so ⟦2⟧
+961|⟦1⟧, ⟦2⟧, remainder ⟦3⟧
+#2.4 practice
+962|remainder
+963|What is the remainder of ⟦1⟧?
+964|Fill in 0 for the missing x³ and use a = −2
+965|Row: ⟦1⟧
+966|The last number is the remainder
+967|constant of the quotient
+968|What is the constant term of the quotient ⟦1⟧?
+969|Use 1, 0, 0, −27
+970|The quotient is ⟦1⟧
+971|non-monic divisor
+972|⟦1⟧ gives which quotient?
+973|Check by multiplying back
+#2.4 ws
+2804|Division gives ⟦1⟧. Synthetic division (for divisor ⟦2⟧): write coefficients (zeros for missing terms), bring down, then multiply-by-⟦3⟧ and add
+2805|Synthetic division for ⟦1⟧
+2806|Insert ⟦1⟧ for missing terms
+2807|The division statement
+2808|Dividing gives ⟦1⟧, where the remainder ⟦2⟧ has a lower degree than the divisor ⟦3⟧
+2809|Synthetic division
+2810|For a divisor ⟦1⟧, synthetic division is a fast shortcut: bring down, multiply by ⟦2⟧, add, and repeat
+2811|Watch the gaps
+2812|Insert a ⟦1⟧ coefficient for any missing power so the columns stay aligned throughout the division
+2813|Divide out a factor
+2814|Non-zero remainder
+2815|Find a factor
+2816|Difference of cubes
+2817|Higher degree
+2818|Quadratic dividend
+2819|Missing term
+2820|Write ⟦1⟧ using its division by ⟦2⟧
+2821|Simple factor
+2822|Divide by a quadratic
+2823|Divide ⟦1⟧ by ⟦2⟧ with long division and write the identity
+2824|⟦1⟧. Multiply: ⟦2⟧
+2825|Subtract: ⟦1⟧
+2826|Subtract: ⟦1⟧. Its degree is less than ⟦2⟧, so stop
+2827|Check at ⟦1⟧: left ⟦2⟧; right ⟦3⟧
+2828|Rebuild a smudged division
+2829|Some numbers in this synthetic division are smudged. Find the divisor, all the missing numbers, the quotient and the remainder
+2830|The first column brings down ⟦1⟧. In the second column ⟦2⟧, so ⟦3⟧ and the divisor is ⟦4⟧
+2831|Third column: ⟦1⟧
+2832|Last column: ⟦1⟧
+2833|The bottom row is ⟦1⟧: quotient ⟦2⟧, remainder ⟦3⟧
+2834|Check by substitution: ⟦1⟧
+2835|divisor ⟦1⟧; quotient ⟦2⟧; remainder ⟦3⟧
+2836|Divide ⟦1⟧ by ⟦2⟧ with synthetic division and write the identity
+2837|row ⟦1⟧; ⟦2⟧
+2838|Divide ⟦1⟧ by ⟦2⟧ with long division
+2839|⟦1⟧, remainder ⟦2⟧
+2840|The area of a panel is ⟦1⟧ and its width is ⟦2⟧. Find its length, and the perimeter at ⟦3⟧
+2841|Dividing ⟦1⟧ by ⟦2⟧ gives the quotient ⟦3⟧ and the remainder ⟦4⟧. Find ⟦5⟧ and ⟦6⟧
+2842|Find ⟦1⟧ so that ⟦2⟧ divides ⟦3⟧ evenly
+#2.4 asg
+3894|State the division identity ⟦1⟧
+3895|State the degree of the remainder relative to the divisor
+3896|A polynomial divided by ⟦1⟧ gives quotient ⟦2⟧ and remainder 3; reconstruct the polynomial
+3897|Explain how synthetic division works for a divisor ⟦1⟧
+3898|Explain why the remainder must have lower degree than the divisor
+3899|Explain why inserting 0 for missing terms keeps the columns aligned
+3900|A box has volume ⟦1⟧ and length ⟦2⟧. (a) Use synthetic division to find a polynomial for the area of the shaded end. (b) Factor it to find the width and the height. (c) Find the three dimensions when the volume is ⟦3⟧ (try whole numbers for ⟦4⟧)
+3901|Volume and length are known
+3902|A student divided ⟦1⟧ by ⟦2⟧ as shown and got a remainder of ⟦3⟧. Find the mistake, redo the division, and write the correct identity. Explain what the correct remainder tells you
+3903|One column is missing
+#2.4 bank
+4807|What number replaces the question mark?
+4808|Which row belongs to ⟦1⟧?
+4809|The coefficients are ⟦1⟧ with ⟦2⟧
+4810|⟦1⟧. What is ⟦2⟧?
+4811|The first product is ⟦1⟧ at ⟦2⟧, so only the remainder is left
+4812|What is the coefficient of ⟦1⟧ in the quotient ⟦2⟧?
+4813|Row: ⟦1⟧. The quotient is ⟦2⟧
+4814|The rectangle has area ⟦1⟧ and width ⟦2⟧. What is the length of the other side when ⟦3⟧?
+4815|The quotient is ⟦1⟧, and ⟦2⟧
+4816|Dividing a polynomial of degree ⟦1⟧ by a polynomial of degree ⟦2⟧ gives a quotient of what degree?
+4817|If the remainder of ⟦1⟧ is ⟦2⟧, then ⟦3⟧
+4818|For which ⟦1⟧ is ⟦2⟧ exact?
+4819|What is the quotient of ⟦1⟧?
+4820|Which division does the table show?
+4821|The number on the left is ⟦1⟧, so the divisor is ⟦2⟧
+4822|Synthetic division gives the bottom row ⟦1⟧ for the divisor ⟦2⟧. What is ⟦3⟧?
+4823|Which divisions have remainder ⟦1⟧?
+4824|⟦1⟧, so the third one leaves a remainder
+4825|What is the remainder when ⟦1⟧ is divided by ⟦2⟧, evaluated at ⟦3⟧?
+4826|⟦1⟧, and the remainder at ⟦2⟧ is ⟦3⟧
+4827|What number is missing in the area model?
+4828|⟦1⟧, and the diagonal terms add to the coefficients of the product
+4829|Why is a ⟦1⟧ written for a missing power in synthetic division?
+4830|Without the ⟦1⟧, numbers from different powers would be added
+4831|It changes the divisor
+4832|It is only decoration
+4833|Each column stands for one power of ⟦1⟧
+4834|It makes the remainder ⟦1⟧
+4835|A box of volume ⟦1⟧ has the height ⟦2⟧. What is the area of the base at ⟦3⟧?
+4836|When ⟦1⟧ is divided by ⟦2⟧, the quotient is ⟦3⟧. What is ⟦4⟧?
+4837|In the second column ⟦1⟧, so ⟦2⟧
+4838|Degree of the quotient when dividing degree 4 by degree 1:
+4839|⟦1⟧ remainder
+4840|⟦1⟧: its coefficient
+4841|Constant term of the quotient ⟦1⟧
+4842|True about polynomial division?
+4843|synthetic works for ⟦1⟧
+4844|⟦1⟧ can exceed ⟦2⟧
+4845|⟦1⟧ has remainder 3
+4846|⟦1⟧: constant of the quotient
+4847|The divisor in ⟦1⟧ is:
+4848|In ⟦1⟧, ⟦2⟧ is the:
+4849|dividend
+4850|⟦1⟧: constant term of the quotient
+4851|Which divide evenly by ⟦1⟧?
+4852|Which quotients are correct for ⟦1⟧?
+4853|In ⟦1⟧, the letter for the quotient is ___
+4854|⟦1⟧ remainder:
+4855|Synthetic division works for a divisor ⟦1⟧
+4856|The remainder can have higher degree than the divisor
+4857|It must be lower
+4858|For ⟦1⟧, which are factors?
+4859|Which have remainder 0 on ⟦1⟧?
+#2.5 title
+974|The Remainder Theorem
+#2.5 lesson
+975|🧾 The Remainder Theorem
+976|<strong>Overview.</strong> The <strong>Remainder Theorem</strong> says the remainder when ⟦1⟧ is divided by ⟦2⟧ is simply ⟦3⟧. That turns division into a single substitution — perfect for checking factors and finding unknown coefficients
+977|The Theorem
+978|Remainder of ⟦1⟧ equals ⟦2⟧. (For a divisor ⟦3⟧, evaluate at ⟦4⟧.)
+979|Dividing ⟦1⟧ by ⟦2⟧ leaves ⟦3⟧, and the graph of ⟦4⟧ has the height ⟦5⟧ at ⟦6⟧. It is the same number
+980|Choose a divisor ⟦1⟧ and run the division. Compare the last number with ⟦2⟧
+#2.5 lesson·svg
+981|substitute
+982|collect
+#2.5 lesson
+983|Remainder by substitution
+984|Find the remainder of ⟦1⟧
+985|The remainder is the height of the graph at ⟦1⟧
+986|<strong>Evaluate ⟦1⟧:</strong> ⟦2⟧
+987|remainder ⟦1⟧
+988|A negative divisor value
+989|The divisor ⟦1⟧ is ⟦2⟧, so look at ⟦3⟧
+990|Find an unknown coefficient
+991|When ⟦1⟧ is divided by ⟦2⟧, the remainder is ⟦3⟧. Find ⟦4⟧
+992|The remainder gives an equation in ⟦1⟧
+993|<strong>Set ⟦1⟧:</strong> ⟦2⟧
+994|A linear divisor ⟦1⟧
+995|⟦1⟧ at ⟦2⟧, so the remainder is the height there
+996|<strong>Evaluate at ⟦1⟧:</strong> ⟦2⟧
+997|Fast evaluation
+998|Use the theorem to evaluate ⟦1⟧ for ⟦2⟧
+999|The division gives the same ⟦1⟧ as the substitution
+1000|⟦1⟧ (the remainder on dividing by ⟦2⟧)
+1001|Remainder of ⟦1⟧?
+1002|⟦1⟧ leaves remainder ⟦2⟧ on ⟦3⟧. Find ⟦4⟧
+1003|⟦1⟧: ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+1004|Using ⟦1⟧ with the wrong sign — for ⟦2⟧, evaluate at ⟦3⟧
+1005|Forgetting to divide by the leading coefficient for divisors like ⟦1⟧ (use ⟦2⟧)
+1006|Confusing the remainder with the quotient
+1007|Arithmetic slips in high powers of negatives
+1008|What is the remainder on ⟦1⟧?
+1009|How do I find an unknown coefficient?
+1010|Set ⟦1⟧ equal to the given remainder and solve
+1011|What about ⟦1⟧?
+1012|Evaluate at ⟦1⟧
+1013|Two remainders, two unknowns
+1014|When ⟦1⟧ is divided by ⟦2⟧ the remainder is ⟦3⟧, and when it is divided by ⟦4⟧ the remainder is ⟦5⟧. Find ⟦6⟧ and ⟦7⟧
+1015|⟦1⟧: ⟦2⟧, so ⟦3⟧
+1016|⟦1⟧: ⟦2⟧, so ⟦3⟧, or ⟦4⟧
+1017|Add the two equations: ⟦1⟧, so ⟦2⟧
+1018|The remainder of a quadratic divisor
+1019|⟦1⟧ leaves the remainder ⟦2⟧ on division by ⟦3⟧ and ⟦4⟧ on division by ⟦5⟧. What is the remainder of ⟦6⟧?
+1020|The divisor has degree ⟦1⟧, so the remainder has the form ⟦2⟧: ⟦3⟧
+1021|At ⟦1⟧ the first part is ⟦2⟧: ⟦3⟧
+1022|At ⟦1⟧ it is ⟦2⟧ again: ⟦3⟧
+1023|Subtract: ⟦1⟧, so ⟦2⟧
+1024|The remainder is the line through ⟦1⟧ and ⟦2⟧ on the graph
+#2.5 practice
+1025|a large power
+1026|Substitute x = −1. Even powers give 1, odd powers give −1
+1027|divisor 2x − 1
+1028|Substitute x = 1/2
+1029|find k
+1030|⟦1⟧ leaves the remainder ⟦2⟧ on division by ⟦3⟧. What is ⟦4⟧?
+1031|Set P(−2) equal to 9
+#2.5 ws
+2843|The remainder of ⟦1⟧ is ⟦2⟧ — one substitution instead of a full division. For a divisor ⟦3⟧, evaluate at ⟦4⟧
+2844|Remainder ⟦1⟧
+2845|Set ⟦1⟧ equal to a given remainder to find an unknown
+2846|For ⟦1⟧, use ⟦2⟧
+2847|A shortcut for remainders
+2848|The \textbf{remainder theorem} says the remainder of ⟦1⟧ is simply ⟦2⟧ — one substitution instead of a full division
+2849|Finding unknowns
+2850|Setting ⟦1⟧ equal to a given remainder produces an equation you can solve for an unknown coefficient
+2851|Divisors like ⟦1⟧
+2852|For a divisor ⟦1⟧, evaluate at ⟦2⟧ to obtain the remainder
+2853|By substitution
+2854|Remainder of ⟦1⟧
+2855|Negative value
+2856|Find a coefficient
+2857|⟦1⟧ has remainder ⟦2⟧ on ⟦3⟧. Find ⟦4⟧
+2858|Divisor ⟦1⟧
+2859|Evaluate ⟦1⟧ for ⟦2⟧
+2860|Zero remainder
+2861|Small case
+2862|Another coefficient
+2863|Quartic remainder
+2864|The same remainder twice
+2865|For which ⟦1⟧ does ⟦2⟧ leave the same remainder on division by ⟦3⟧ and by ⟦4⟧? What is that remainder?
+2866|Set them equal: ⟦1⟧, so ⟦2⟧ and ⟦3⟧
+2867|The remainder is ⟦1⟧
+2868|A divisor with a coefficient
+2869|⟦1⟧ leaves the remainder ⟦2⟧ on division by ⟦3⟧ and ⟦4⟧ on division by ⟦5⟧. Find ⟦6⟧ and ⟦7⟧
+2870|⟦1⟧, so ⟦2⟧, or ⟦3⟧
+2871|Subtract: ⟦1⟧, so ⟦2⟧ and ⟦3⟧
+#2.5 ws·svg
+2872|divisor
+2873|x used
+#2.5 ws
+2874|Find the remainder of ⟦1⟧. What does it tell you?
+2875|⟦1⟧; ⟦2⟧ is a factor
+2876|at ⟦1⟧: ⟦2⟧
+2877|Use the graph of ⟦1⟧ to state the remainders of ⟦2⟧, ⟦3⟧ and ⟦4⟧. Which divisor is a factor?
+2878|⟦1⟧ has the remainder ⟦2⟧. Find the remainder of ⟦3⟧ and explain
+2879|⟦1⟧: evaluate at ⟦2⟧
+#2.5 asg
+3904|State the remainder theorem
+3905|For a divisor ⟦1⟧, at what value do you evaluate ⟦2⟧?
+3906|⟦1⟧ has remainder 4 on ⟦2⟧; find ⟦3⟧
+3907|⟦1⟧ has remainder 13 on ⟦2⟧; find ⟦3⟧
+3908|Explain why the remainder of ⟦1⟧ equals ⟦2⟧
+3909|Explain the link between a zero remainder and a factor
+3910|Explain why ⟦1⟧ has remainder 0
+3911|The graph shows a cubic ⟦1⟧. (a) Read the remainders of ⟦2⟧ on division by ⟦3⟧, ⟦4⟧ and ⟦5⟧. (b) Which linear divisors leave the remainder ⟦6⟧? (c) Write ⟦7⟧ in the form ⟦8⟧, if ⟦9⟧. (d) Explain the link between part (c) and the graph
+3912|Remainders on a graph
+3913|The level in a tank is ⟦1⟧ litres. Dividing ⟦2⟧ by ⟦3⟧ leaves ⟦4⟧, and dividing by ⟦5⟧ leaves ⟦6⟧. (a) What do these two remainders say about the tank? (b) Find ⟦7⟧ and ⟦8⟧. (c) Complete the table and describe what happens in the first ⟦9⟧ hours
+3914|Level in a tank
+#2.5 bank
+4860|What is the remainder of ⟦1⟧? Give a decimal
+4861|⟦1⟧ leaves the remainder ⟦2⟧ on division by ⟦3⟧. What is ⟦4⟧? Give a decimal
+4862|Use the graph of ⟦1⟧. What is the remainder of ⟦2⟧?
+4863|The remainder is ⟦1⟧, the height of the graph at ⟦2⟧, which is ⟦3⟧
+4864|Which value of ⟦1⟧ gives the remainder for the divisor ⟦2⟧?
+4865|For which ⟦1⟧ does ⟦2⟧ leave the same remainder on division by ⟦3⟧ and by ⟦4⟧?
+4866|If ⟦1⟧, then ⟦2⟧ has the remainder ⟦3⟧
+4867|The divisor ⟦1⟧ is ⟦2⟧, so its remainder is ⟦3⟧
+4868|⟦1⟧ leaves the remainder ⟦2⟧ on division by ⟦3⟧ and ⟦4⟧ on division by ⟦5⟧. What is ⟦6⟧?
+4869|⟦1⟧ and ⟦2⟧, so ⟦3⟧ and ⟦4⟧
+4870|⟦1⟧ and ⟦2⟧. The remainder of ⟦3⟧ is ⟦4⟧. What is ⟦5⟧?
+4871|⟦1⟧ and ⟦2⟧ give ⟦3⟧ and ⟦4⟧
+4872|The last number of this division is hidden. What is ⟦1⟧?
+4873|⟦1⟧, and the remainder is ⟦2⟧
+4874|Which divisor leaves the remainder ⟦1⟧ for ⟦2⟧?
+4875|⟦1⟧. The others give ⟦2⟧, ⟦3⟧ and ⟦4⟧
+4876|The remainder of ⟦1⟧ is ⟦2⟧. What is the remainder of ⟦3⟧?
+4877|Evaluate at ⟦1⟧: ⟦2⟧
+4878|The table shows values of ⟦1⟧. Which divisor is a factor of ⟦2⟧?
+4879|⟦1⟧, so the remainder for ⟦2⟧ is ⟦3⟧
+4880|Which divisions leave the remainder ⟦1⟧?
+4881|A height is modelled by ⟦1⟧ metres. What remainder does ⟦2⟧ leave?
+4882|It is the height at ⟦1⟧: ⟦2⟧
+4883|The marked point is on ⟦1⟧. What is the remainder of ⟦2⟧?
+4884|⟦1⟧ at ⟦2⟧, so the remainder is ⟦3⟧
+4885|The remainder of ⟦1⟧ equals ⟦2⟧
+4886|Remainder of ⟦1⟧:
+4887|For the remainder of ⟦1⟧, which are correct?
+4888|evaluate ⟦1⟧
+4889|synthetic with ⟦1⟧
+4890|If ⟦1⟧ has remainder 0 on ⟦2⟧, then ⟦3⟧
+4891|Which give remainder 0 on ⟦1⟧?
+4892|The remainder of ⟦1⟧ is:
+4893|To find the remainder on ⟦1⟧, compute:
+4894|Remainder of ⟦1⟧ is 0
+4895|Which give remainder 0?
+4896|The remainder theorem says:
+4897|substitute ⟦1⟧
+4898|one evaluation, no long division
+4899|⟦1⟧ always
+4900|Remainder of ⟦1⟧ is 1
+4901|The remainder theorem avoids full long division
+4902|For ⟦1⟧, evaluate ⟦2⟧ ___⟦3⟧
+4903|remainder of ⟦1⟧
+4904|Remainder of ⟦1⟧ is ___
+4905|Remainder of ⟦1⟧ is 2
+4906|If ⟦1⟧ has remainder 8 on ⟦2⟧, then ⟦3⟧
+4907|To divide by ⟦1⟧, evaluate ⟦2⟧
+#2.6 title
+1032|The Factor Theorem
+#2.6 lesson·svg
+1033|step
+1034|what to do
+1035|list the ± factors of the constant
+1036|test them until P(a) = 0
+1037|divide by x − a
+1038|factor the quadratic that is left
+#2.6 lesson
+1039|🔑 The Factor Theorem
+1040|<strong>Overview.</strong> The <strong>Factor Theorem</strong> is the special case of the Remainder Theorem where the remainder is zero: ⟦1⟧ is a factor of ⟦2⟧ exactly when ⟦3⟧. Test the divisors of the constant term to find a first factor, then divide to factor completely
+1041|The Theorem &amp; the Search
+1042|⟦1⟧ is a factor ⟦2⟧. Possible integer zeros are the factors of the constant term (⟦3⟧). Find one, divide it out, and factor the leftover quadratic
+1043|Three ⟦1⟧-intercepts, three factors: ⟦2⟧ means that ⟦3⟧, ⟦4⟧ and ⟦5⟧ are factors
+1044|The four steps for factoring a cubic
+1045|Test candidates until one gives ⟦1⟧. Then watch the quadratic that is left
+1046|Test a factor
+1047|Is ⟦1⟧ a factor of ⟦2⟧?
+1048|The graph meets the axis at ⟦1⟧, so ⟦2⟧ is a factor
+1049|yes, ⟦1⟧ is a factor
+1050|Factor completely
+1051|Fully factor ⟦1⟧
+1052|The factor ⟦1⟧ appears twice, and the graph touches the axis there
+1053|<strong>Divide by ⟦1⟧:</strong> quotient ⟦2⟧
+1054|<strong>Factor the quadratic:</strong> ⟦1⟧
+1055|Find the first zero, then factor
+1056|Factor ⟦1⟧
+1057|The three zeros of the finished answer
+1058|<strong>Test ⟦1⟧:</strong> ⟦2⟧ — factor ⟦3⟧
+1059|<strong>Divide:</strong> quotient ⟦1⟧
+1060|List and test candidates
+1061|Of the eight candidates, only ⟦1⟧, ⟦2⟧ and ⟦3⟧ are zeros
+1062|<strong>Candidates:</strong> ⟦1⟧. Test ⟦2⟧: ⟦3⟧ — factor ⟦4⟧
+1063|A quartic
+1064|Only two zeros: ⟦1⟧ never gives ⟦2⟧
+1065|<strong>Difference of squares:</strong> ⟦1⟧
+1066|<strong>Factor again:</strong> ⟦1⟧ (the last is irreducible over the reals)
+1067|⟦1⟧. <em>Answer: yes.</em>
+1068|⟦1⟧ works; quotient ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+1069|Factor ⟦1⟧ given ⟦2⟧ is a zero
+1070|Divide by ⟦1⟧: quotient ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+1071|Concluding ⟦1⟧ is a factor when ⟦2⟧
+1072|Testing only positive candidates — try the negatives too
+1073|Stopping after one factor instead of factoring completely
+1074|Trying to factor ⟦1⟧ over the reals (it doesn't)
+1075|When is ⟦1⟧ a factor?
+1076|When ⟦1⟧
+1077|Where do candidate zeros come from?
+1078|The factors of the constant term
+1079|What after finding one factor?
+1080|Divide it out and factor the remaining quadratic
+1081|A quartic with four factors
+1082|Factor ⟦1⟧ completely
+1083|Candidates: ⟦1⟧ Test ⟦2⟧: ⟦3⟧, so ⟦4⟧ is a factor
+1084|Divide: the bottom row is ⟦1⟧, which leaves ⟦2⟧
+1085|Test ⟦1⟧ in the cubic: ⟦2⟧, so ⟦3⟧ is a factor
+1086|Divide again: ⟦1⟧, which leaves ⟦2⟧
+1087|Check the constant: ⟦1⟧
+1088|Find the coefficient, then the box
+1089|A box has volume ⟦1⟧, and one side is ⟦2⟧. Find ⟦3⟧, the other two sides, and the volume at ⟦4⟧
+1090|⟦1⟧ is a factor, so ⟦2⟧: ⟦3⟧
+1091|Then ⟦1⟧ and ⟦2⟧
+1092|Divide ⟦1⟧ by ⟦2⟧: the row is ⟦3⟧, so the quotient is ⟦4⟧
+1093|At ⟦1⟧ the sides are ⟦2⟧, ⟦3⟧ and ⟦4⟧, so ⟦5⟧. Check: ⟦6⟧
+1094|⟦1⟧; sides ⟦2⟧ and ⟦3⟧; ⟦4⟧
+#2.6 practice
+1095|⟦1⟧ is a factor of ⟦2⟧. What is ⟦3⟧?
+1096|Set P(4) equal to 0
+1097|count the zeros
+1098|How many of the candidates ⟦1⟧ are zeros of ⟦2⟧?
+1099|Find one zero, divide, then factor
+1100|⟦1⟧ and the quotient is ⟦2⟧
+1101|Zeros: ⟦1⟧, ⟦2⟧ and ⟦3⟧
+1102|a factor with a coefficient
+1103|Which is a factor of ⟦1⟧?
+1104|Test the zero of each factor
+1105|So ⟦1⟧ is a factor. The others do not give ⟦2⟧
+#2.6 ws
+2880|⟦1⟧ is a factor of ⟦2⟧ exactly when ⟦3⟧. Test the factors of the constant term to find a first zero, divide it out, then factor the leftover quadratic
+2881|⟦1⟧ a factor ⟦2⟧
+2882|Candidate zeros are factors of the constant term
+2883|Divide, then factor completely
+2884|Zero remainder means a factor
+2885|⟦1⟧ is a factor of ⟦2⟧ exactly when ⟦3⟧ — the factor theorem is the remainder theorem with remainder zero
+2886|Finding a first factor
+2887|Test the factors of the constant term as candidate zeros; a value giving ⟦1⟧ hands you a factor to divide out
+2888|Factoring completely
+2889|After dividing out one factor, factor the leftover quotient — often a quadratic — to finish the job
+2890|Find a zero, factor
+2891|Candidates
+2892|Quartic
+2893|Another cubic
+2894|Repeated factor
+2895|Non-monic
+2896|Factor ⟦1⟧ (given ⟦2⟧ is a zero)
+2897|A leading coefficient of 3
+2898|Divide with ⟦1⟧: the row is ⟦2⟧, so the quotient is ⟦3⟧
+2899|Factor the quadratic: ⟦1⟧
+2900|So the factors are ⟦1⟧
+2901|Two known factors
+2902|⟦1⟧ and ⟦2⟧ are factors of ⟦3⟧. Find ⟦4⟧ and ⟦5⟧ and the third factor
+2903|Add: ⟦1⟧, so ⟦2⟧ and ⟦3⟧
+2904|The constants multiply to ⟦1⟧: ⟦2⟧, so ⟦3⟧ and the third factor is ⟦4⟧
+2905|⟦1⟧, ⟦2⟧; third factor ⟦3⟧
+2906|Is ⟦1⟧ a factor of ⟦2⟧? Of ⟦3⟧? Explain without dividing
+2907|yes, ⟦1⟧; no, ⟦2⟧
+2908|Use the graph to factor ⟦1⟧, then check your answer by expanding
+2909|A box has volume ⟦1⟧ and height ⟦2⟧. Find the other two sides and the volume at ⟦3⟧
+2910|⟦1⟧ and ⟦2⟧; ⟦3⟧
+#2.6 asg
+3915|State the factor theorem
+3916|List the candidate integer zeros for a polynomial with constant term 6
+3917|Find ⟦1⟧ so that ⟦2⟧ is a factor of ⟦3⟧
+3918|Explain how the factor theorem follows from the remainder theorem
+3919|Explain why candidate rational zeros come from factors of the constant term
+3920|Explain why some quartics keep an irreducible quadratic factor over the reals
+3921|A storage bin has volume ⟦1⟧ and one side is ⟦2⟧. (a) Prove with the factor theorem that ⟦3⟧ is a factor. (b) Find the other two sides. (c) For which values of ⟦4⟧ do all three sides make sense? (d) Find the sides and the volume at ⟦5⟧ and check with the original polynomial
+3922|A storage bin
+3923|The graph shows ⟦1⟧. (a) Read the zeros and write the factored form. (b) Confirm one factor with synthetic division. (c) Find ⟦2⟧ so that ⟦3⟧ is a factor of ⟦4⟧. (d) Explain what adding a constant does to the graph and to the factors
+3924|Zeros and factors
+#2.6 bank
+4908|⟦1⟧, and the quotient is ⟦2⟧
+4909|The graph shows ⟦1⟧ with two zeros marked. The third factor is ⟦2⟧. What is ⟦3⟧?
+4910|The third zero is ⟦1⟧: ⟦2⟧ has the constant ⟦3⟧
+4911|Which numbers are possible integer zeros of ⟦1⟧ according to the constant term?
+4912|Integer zeros must divide ⟦1⟧, and ⟦2⟧ does not
+4913|If the coefficients of a polynomial add up to ⟦1⟧, then ⟦2⟧ is a factor
+4914|Which factors ⟦1⟧?
+4915|⟦1⟧, and multiplying back gives ⟦2⟧
+4916|What is the smallest positive zero of ⟦1⟧?
+4917|⟦1⟧ and the quotient is ⟦2⟧, so the zeros are ⟦3⟧, ⟦4⟧ and ⟦5⟧
+4918|⟦1⟧ is a factor of ⟦2⟧. What is the other (quadratic) factor?
+4919|The division shows that ⟦1⟧ is a zero. What is the sum of the other two zeros?
+4920|⟦1⟧ has the zeros ⟦2⟧ and ⟦3⟧, with sum ⟦4⟧
+4921|How many different linear factors does ⟦1⟧ have?
+4922|Which is not a factor of ⟦1⟧?
+4923|The box has volume ⟦1⟧. The third side is ⟦2⟧. What is ⟦3⟧?
+4924|The constants multiply to ⟦1⟧: ⟦2⟧
+4925|⟦1⟧ is a factor of ⟦2⟧ and ⟦3⟧. What is ⟦4⟧?
+4926|A cubic with leading coefficient ⟦1⟧ has ⟦2⟧, ⟦3⟧ and ⟦4⟧. What is its third zero?
+4927|⟦1⟧ gives ⟦2⟧ and ⟦3⟧, a double zero
+4928|⟦1⟧ has a factor of the form ⟦2⟧ with ⟦3⟧ a real number
+4929|⟦1⟧ is at least ⟦2⟧, so it is never ⟦3⟧
+4930|The graph shows ⟦1⟧. How many times does the factor ⟦2⟧ appear?
+4931|The graph touches the axis at ⟦1⟧: ⟦2⟧
+4932|Dividing a cubic by ⟦1⟧ gives ⟦2⟧ with remainder ⟦3⟧. What is the complete factorization?
+4933|What is the sum of the zeros of ⟦1⟧?
+4934|⟦1⟧ has the zeros ⟦2⟧, ⟦3⟧ and ⟦4⟧
+4935|Is ⟦1⟧ a factor of ⟦2⟧? (1/0)
+4936|Factor ⟦1⟧:
+4937|⟦1⟧ is a factor of ⟦2⟧
+4938|Which factor ⟦1⟧?
+4939|Which are factors of ⟦1⟧?
+4940|For a polynomial with constant term 6, candidate integer zeros include:
+4941|⟦1⟧ only
+4942|none
+4943|⟦1⟧ ___⟦2⟧: the blank
+4944|Candidate rational zeros come from the constant term's factors
+4945|If ⟦1⟧, a factor is ⟦2⟧ ___⟦3⟧
+4946|If ⟦1⟧, then ⟦2⟧ is a factor
+4947|⟦1⟧ is a factor of ⟦2⟧ if and only if:
+4948|only if ⟦1⟧
+4949|cannot tell
+4950|True about the factor theorem?
+4951|test factors of the constant
+4952|⟦1⟧ factor
+4953|divide, then factor the rest
+4954|If ⟦1⟧ is a factor and ⟦2⟧, then ⟦3⟧
+4955|The three zeros of ⟦1⟧ (1,2,3) sum to:
+4956|no info
+4957|The zero making ⟦1⟧ a factor
+4958|Is ⟦1⟧ a factor of ⟦2⟧? (1 = yes, 0 = no)
+4959|If ⟦1⟧, a factor is:
+4960|⟦1⟧ a factor of ⟦2⟧? (yes/no)
+4961|Product of zeros of ⟦1⟧ (0,1,⟦2⟧)
+4962|only sometimes
+4963|Which have ⟦1⟧ as a factor?
+#2.7 title
+1106|Solving Polynomial Equations
+#2.7 lesson·svg
+1107|bring everything to one side
+1108|take out common factors
+1109|factor completely
+1110|set each factor equal to 0
+1111|check in the original equation
+#2.7 lesson
+1112|🎯 Solving Polynomial Equations
+1113|<strong>Overview.</strong> To solve a polynomial equation, set it to zero, factor completely (degree four or less), and apply the <strong>zero-product property</strong>: a product is zero only when a factor is zero. Each factor gives a real root, and repeated factors give repeated roots
+1114|The Strategy
+1115|Move everything to one side; take out a common factor; use the Factor Theorem for a first zero; factor the leftover; then read the roots. Watch for a hidden "quadratic in ⟦1⟧."
+1116|Solving ⟦1⟧ means finding where the graph meets the ⟦2⟧-axis
+1117|The routine for every equation in this lesson
+1118|Change the equation and compare the factors with the points on the axis
+#2.7 lesson·svg
+1119|2 (twice)
+#2.7 lesson
+1120|Repeated root
+1121|The double root is the point where the graph only touches
+1122|<strong>Factor:</strong> ⟦1⟧
+1123|<strong>Zero-product:</strong> ⟦1⟧ (double) or ⟦2⟧
+1124|Three distinct roots
+1125|Three crossings, three roots
+1126|Quadratic in ⟦1⟧
+1127|Only even powers, so the roots come in pairs ⟦1⟧
+1128|<strong>Factor as a quadratic:</strong> ⟦1⟧
+1129|<strong>Solve each:</strong> ⟦1⟧ or ⟦2⟧
+1130|Factor by grouping
+1131|One of the roots is a fraction, because one factor is ⟦1⟧
+1132|<strong>Group:</strong> ⟦1⟧
+1133|<strong>Factor and solve:</strong> ⟦1⟧
+1134|Common factor first
+1135|The root ⟦1⟧ comes from the common factor ⟦2⟧
+1136|<strong>Common factor:</strong> ⟦1⟧
+1137|Solve ⟦1⟧ by grouping
+1138|Solving without moving everything to one side first
+1139|Cancelling a variable factor and losing the root ⟦1⟧
+1140|Forgetting the ⟦1⟧ when solving ⟦2⟧
+1141|Stopping at a quadratic factor instead of finding all real roots
+1142|What is the zero-product property?
+1143|A product is zero only when a factor is zero
+1144|How do repeated factors show up?
+1145|As repeated (double, triple) roots
+1146|What is a "quadratic in ⟦1⟧"?
+1147|An equation like ⟦1⟧ that factors like a quadratic in ⟦2⟧
+#2.7 lesson·svg
+1148|left
+#2.7 lesson
+1149|Terms on both sides
+1150|Move everything to one side: ⟦1⟧
+1151|Test ⟦1⟧: ⟦2⟧, so ⟦3⟧ is a factor
+1152|Divide: the row is ⟦1⟧, so the quotient is ⟦2⟧
+1153|Each factor equal to ⟦1⟧: ⟦2⟧, ⟦3⟧ or ⟦4⟧
+1154|Check ⟦1⟧: left ⟦2⟧, right ⟦3⟧
+1155|⟦1⟧, ⟦2⟧ or ⟦3⟧
+1156|Roots that are not whole numbers
+1157|Solve ⟦1⟧ exactly, then to two decimals
+1158|Candidates: ⟦1⟧. ⟦2⟧, so ⟦3⟧ is a factor
+1159|This quadratic does not factor with whole numbers. Use the formula: ⟦1⟧
+1160|Decimals: ⟦1⟧ and ⟦2⟧
+1161|The graph confirms one root near ⟦1⟧ and one near ⟦2⟧
+#2.7 practice
+1162|quadratic in x²
+1163|Let u = x²
+1164|⟦1⟧ has no real solution, and ⟦2⟧ gives ⟦3⟧
+1165|count the solutions
+1166|How many different real solutions does ⟦1⟧ have?
+1167|Look at each factor on its own
+1168|⟦1⟧ is never ⟦2⟧
+1169|⟦1⟧ (twice) and ⟦2⟧: two different solutions
+1170|do not lose a root
+1171|What are the solutions of ⟦1⟧?
+1172|only ⟦1⟧
+1173|Move everything to one side first
+1174|⟦1⟧ (double) or ⟦2⟧
+#2.7 ws
+2911|Set the equation to zero, factor completely, and use the zero-product property: a product is zero only when a factor is. Repeated factors give repeated roots; watch for a quadratic in ⟦1⟧
+2912|Move to one side, then factor
+2913|Zero-product property gives the roots
+2914|Quadratic-in-⟦1⟧ and grouping tricks
+2915|Set to zero, then factor
+2916|Move everything to one side, factor completely, and apply the zero-product property: a product is ⟦1⟧ only when a factor is
+2917|Repeated and hidden roots
+2918|A repeated factor gives a repeated root, while an equation that is quadratic in ⟦1⟧ yields to a substitution
+2919|Real roots only
+2920|Some factors are irreducible over the reals, so a degree-⟦1⟧ equation can have fewer than ⟦2⟧ real solutions
+2921|Three roots
+2922|Grouping
+2923|Common factor
+2924|Simple product
+2925|Cube factor
+2926|Biquadratic
+2927|Group and factor
+#2.7 ws·math
+2928|double
+#2.7 ws
+2929|A quartic equation
+2930|Test ⟦1⟧: ⟦2⟧, so ⟦3⟧ is a factor. The row is ⟦4⟧
+2931|The quotient is ⟦1⟧. Test ⟦2⟧: ⟦3⟧. The row is ⟦4⟧
+2932|Roots: ⟦1⟧, ⟦2⟧, ⟦3⟧ and ⟦4⟧
+2933|Where do two curves meet?
+2934|Find all points where ⟦1⟧ meets ⟦2⟧
+2935|Set the heights equal: ⟦1⟧
+2936|One side ⟦1⟧: ⟦2⟧
+2937|Common factor, then the quadratic: ⟦1⟧
+2938|So ⟦1⟧, ⟦2⟧ or ⟦3⟧. Put each into ⟦4⟧: ⟦5⟧, ⟦6⟧ and ⟦7⟧
+2939|Check in the cubic: ⟦1⟧ and ⟦2⟧
+2940|Solve ⟦1⟧. How many real solutions are there, and why?
+2941|⟦1⟧; only ⟦2⟧, since the quadratic has discriminant ⟦3⟧
+2942|Three consecutive whole numbers ⟦1⟧, ⟦2⟧, ⟦3⟧ have the product ⟦4⟧. Write an equation in standard form and solve it
+2943|The graph shows ⟦1⟧ and the line ⟦2⟧. Read the solutions of ⟦3⟧, then confirm them by factoring
+2944|⟦1⟧: ⟦2⟧, ⟦3⟧ (double)
+#2.7 asg
+3925|State the zero-product property
+3926|Explain why setting the equation to 0 is the first step
+3927|Explain how a repeated factor produces a repeated root
+3928|Explain how a quartic that is quadratic in ⟦1⟧ is solved by substitution
+3929|The graphs of ⟦1⟧ and ⟦2⟧ are shown. (a) Estimate the ⟦3⟧-coordinates of the points where they meet. (b) Write one equation with ⟦4⟧ on the right and solve it by grouping. (c) Find the exact coordinates of the points. (d) For which ⟦5⟧ is the cubic above the line?
+3930|A cubic and a line
+3931|A student solves ⟦1⟧ as shown. (a) Which solution is missing, and which step lost it? (b) Solve the equation correctly. (c) Solve ⟦2⟧ and say how many real solutions it has
+3932|A lost solution
+#2.7 asg·svg
+3933|square root
+#2.7 bank
+4964|What is the largest solution of ⟦1⟧?
+4965|⟦1⟧ gives ⟦2⟧ or ⟦3⟧
+4966|What is the smallest positive solution of ⟦1⟧?
+4967|The equation says ⟦1⟧, and the line meets the curve ⟦2⟧ times
+4968|Which equation has the solutions ⟦1⟧, ⟦2⟧ and ⟦3⟧?
+4969|What is the solution of ⟦1⟧ that is not a whole number?
+4970|What is the smallest solution of ⟦1⟧?
+4971|Dividing both sides of ⟦1⟧ by ⟦2⟧ gives all the solutions
+4972|It loses ⟦1⟧. Factor instead: ⟦2⟧
+4973|Two solutions of ⟦1⟧ are ⟦2⟧ and ⟦3⟧. What is the third?
+4974|⟦1⟧ has the constant ⟦2⟧
+4975|What is the positive solution of ⟦1⟧, to two decimals?
+4976|How many real solutions does ⟦1⟧ have?
+4977|⟦1⟧, and only ⟦2⟧ is possible: ⟦3⟧
+4978|Which are solutions of ⟦1⟧?
+4979|The product of three consecutive whole numbers is ⟦1⟧. What is the smallest of them?
+4980|What is the best first step for ⟦1⟧?
+4981|Both groups contain ⟦1⟧, so the left side is ⟦2⟧
+4982|Group: ⟦1⟧
+4983|Divide by ⟦1⟧
+4984|Take the cube root
+4985|Use the quadratic formula
+4986|The curves ⟦1⟧ and ⟦2⟧ are shown. What is the largest ⟦3⟧ where they meet?
+4987|What is the larger real solution of ⟦1⟧?
+4988|⟦1⟧ is a solution of ⟦2⟧. What is ⟦3⟧?
+4989|The table shows a polynomial. At least how many solutions of ⟦1⟧ lie between ⟦2⟧ and ⟦3⟧?
+4990|The sign changes between ⟦1⟧ and ⟦2⟧ and again between ⟦3⟧ and ⟦4⟧
+4991|The line ⟦1⟧ meets the curve in the graph exactly twice. Which ⟦2⟧ is possible?
+4992|The line must touch at a turning point: ⟦1⟧ or ⟦2⟧
+4993|Solve ⟦1⟧:
+4994|Sum of solutions of ⟦1⟧ (roots 1,2,⟦2⟧)
+4995|The largest solution of ⟦1⟧ (roots ⟦2⟧)
+4996|⟦1⟧ has solutions ⟦2⟧ and ⟦3⟧ ___
+4997|⟦1⟧ gives ⟦2⟧ ___
+4998|Number of real solutions of ⟦1⟧
+4999|Steps to solve a polynomial equation:
+5000|move to one side
+5001|zero-product
+5002|guess randomly
+5003|A product is 0 when at least one factor is 0
+5004|The double root of ⟦1⟧
+5005|⟦1⟧ has solutions ⟦2⟧
+5006|⟦1⟧ gives ⟦2⟧ only
+5007|Also ⟦1⟧
+5008|To solve, first set the equation to 0
+5009|The zero-product property: a product is 0 when:
+5010|a factor is 0
+5011|all factors are 0
+5012|the sum is 0
+5013|never
+5014|⟦1⟧ is quadratic in ⟦2⟧
+5015|Positive solution of ⟦1⟧
+5016|Number of solutions of ⟦1⟧
+5017|⟦1⟧: the positive solutions are ⟦2⟧ and ___
+#2.8 title
+1175|Applications of Polynomial Functions
+#2.8 lesson·svg
+1176|base
+#2.8 lesson
+1177|🏗️ Applications of Polynomial Functions
+1178|<strong>Overview.</strong> Boxes, projectiles, profit, and beams all lead to polynomial equations. The workflow is: build a model from the situation, set up the equation, solve by factoring, and keep only solutions that make physical sense
+1179|The Modelling Cycle
+1180|Translate the words into a polynomial (often a volume or height), set it equal to a target, solve, and check each root against the domain (e.g. lengths must be positive)
+1181|Cut a square of side ⟦1⟧ from each corner and fold. Each cut takes ⟦2⟧ from both ends of a side, so the base measures ⟦3⟧
+1182|The model only makes sense for ⟦1⟧. Inside that domain the graph shows every possible box
+1183|Set the height line and read between which times the ball is above it
+1184|Open-top box
+1185|Squares of side ⟦1⟧ are cut from the corners of a ⟦2⟧ sheet and the sides folded up. For what ⟦3⟧ is the volume ⟦4⟧?
+1186|Cutting ⟦1⟧ cm squares gives a base of ⟦2⟧ by ⟦3⟧ and a height of ⟦4⟧
+1187|<strong>Model:</strong> ⟦1⟧, with ⟦2⟧
+1188|<strong>Test ⟦1⟧:</strong> ⟦2⟧
+1189|⟦1⟧ cm gives a ⟦2⟧ box of volume ⟦3⟧
+1190|Projectile
+1191|A ball's height is ⟦1⟧ metres. When does it hit the ground?
+1192|The ball leaves the ground at ⟦1⟧ and comes back at ⟦2⟧
+1193|<strong>Solve:</strong> ⟦1⟧ (launch) or ⟦2⟧
+1194|it lands at ⟦1⟧ s
+1195|Volume from factored form
+1196|A box has volume ⟦1⟧ cm³. Factor it and find ⟦2⟧ at ⟦3⟧
+1197|The three factors are the three sides. At ⟦1⟧ they are ⟦2⟧, ⟦3⟧ and ⟦4⟧
+1198|<strong>Factor:</strong> ⟦1⟧ — the three dimensions
+1199|dimensions ⟦1⟧; ⟦2⟧ cm³ at ⟦3⟧
+1200|Break-even (cubic model)
+1201|A profit model gives ⟦1⟧ (in thousands of units). Find the positive break-even value
+1202|Only the crossing on the positive side fits the situation
+1203|<strong>Factor:</strong> test ⟦1⟧: ⟦2⟧; ⟦3⟧
+1204|<strong>Roots:</strong> ⟦1⟧; only ⟦2⟧ is positive
+1205|break-even at ⟦1⟧ (thousand units)
+1206|Beam deflection
+1207|A beam's deflection is ⟦1⟧. Where is the deflection zero?
+1208|The beam is level at the support ⟦1⟧ and again near ⟦2⟧
+1209|<strong>Solve:</strong> ⟦1⟧ or ⟦2⟧
+1210|⟦1⟧ and ⟦2⟧ (positive length)
+1211|A ball's height is ⟦1⟧. When does it land?
+1212|⟦1⟧. <em>Answer: ⟦2⟧ s.</em>
+1213|A box has volume ⟦1⟧. Find ⟦2⟧ at ⟦3⟧
+1214|Solve the design equation ⟦1⟧ (positive length)
+1215|Cut ⟦1⟧ from a ⟦2⟧ sheet: is ⟦3⟧ satisfied by ⟦4⟧?
+1216|⟦1⟧. Try ⟦2⟧ — check ⟦3⟧ fails. <em>Answer: no (⟦4⟧ at ⟦5⟧).</em>
+1217|Solve the model ⟦1⟧ (from Lesson 2.4) for its positive roots
+1218|⟦1⟧. <em>Answer: positive roots ⟦2⟧.</em>
+1219|Keeping negative or out-of-range roots that make no physical sense
+1220|Forgetting the domain restriction (e.g. ⟦1⟧ for the box)
+1221|Dropping the ⟦1⟧ or ⟦2⟧ root when it is physically meaningful (or not)
+1222|Setting up the volume/height model with the wrong dimensions
+1223|How do I start an application?
+1224|Translate the situation into a polynomial model, then set up an equation
+1225|Which roots do I keep?
+1226|Only those satisfying the physical domain (e.g. positive lengths)
+1227|What is a common box model?
+#2.8 lesson·math
+1228|length
+1229|width
+#2.8 lesson
+1230|⟦1⟧ for cut-and-fold boxes
+1231|Two boxes with the same volume
+1232|Squares of side ⟦1⟧ are cut from the corners of a ⟦2⟧ cm by ⟦3⟧ cm sheet, which is folded into an open box. For which values of ⟦4⟧ is the volume ⟦5⟧ cm⟦6⟧?
+1233|Model: ⟦1⟧ with ⟦2⟧
+1234|Set ⟦1⟧ and expand: ⟦2⟧. Divide by ⟦3⟧: ⟦4⟧
+1235|Test ⟦1⟧: ⟦2⟧. The quotient is ⟦3⟧
+1236|Quadratic formula: ⟦1⟧, so ⟦2⟧ or ⟦3⟧
+1237|⟦1⟧ is outside the domain. Check ⟦2⟧: ⟦3⟧
+1238|⟦1⟧ cm or ⟦2⟧ cm
+1239|Walls with thickness
+1240|A closed cube-shaped safe has outer edge ⟦1⟧ dm and steel walls ⟦2⟧ dm thick on all sides. It contains ⟦3⟧ dm⟦4⟧ of steel. Find the outer edge and the inside volume
+1241|The inner edge is ⟦1⟧, because a wall is lost at both ends
+1242|Steel: ⟦1⟧
+1243|So ⟦1⟧, or ⟦2⟧
+1244|Only ⟦1⟧ makes sense. Inside: ⟦2⟧ dm⟦3⟧. Check: ⟦4⟧
+1245|outer edge ⟦1⟧ dm; inside volume ⟦2⟧ dm⟦3⟧
+#2.8 practice
+1246|find the size
+1247|A box measures ⟦1⟧ by ⟦2⟧ by ⟦3⟧ dm and holds ⟦4⟧ dm⟦5⟧. What is ⟦6⟧?
+1248|Write the equation, then test whole numbers
+1249|launch from a roof
+1250|A ball's height is ⟦1⟧ metres. After how many seconds does it land?
+1251|Set h = 0 and divide by −5
+1252|⟦1⟧, and only ⟦2⟧ makes sense
+1253|the domain
+1254|An open box is folded from a ⟦1⟧ by ⟦2⟧ sheet with corner squares of side ⟦3⟧. Which values of ⟦4⟧ are possible?
+1255|Both sides of the base must stay positive
+1256|⟦1⟧ gives ⟦2⟧; ⟦3⟧ gives ⟦4⟧
+1257|Both must hold, so ⟦1⟧
+#2.8 ws
+2945|Model a situation with a polynomial (usually a volume or height), set the equation, solve by factoring, and keep only physically sensible roots (positive lengths)
+2946|Translate the context into a polynomial
+2947|Solve by factoring
+2948|Discard out-of-range roots
+2949|Modelling with polynomials
+2950|Volumes, projectile heights, and design quantities often form a polynomial; define the variable and write the relation
+2951|Solving in context
+2952|Factor and solve, then keep only the physically sensible roots — lengths and times must be positive
+2953|Interpreting the answer
+2954|Match the question to the feature: a maximum points to a turning point, a landing or break-even to a zero
+2955|Open box
+2956|Squares of side ⟦1⟧ are cut from a ⟦2⟧ sheet. For what ⟦3⟧ is the volume ⟦4⟧?
+2957|⟦1⟧. When does it land?
+2958|Volume from factors
+2959|⟦1⟧; factor and find ⟦2⟧ at ⟦3⟧
+2960|Break-even
+2961|Solve ⟦1⟧ for the positive root
+2962|⟦1⟧. Where is ⟦2⟧?
+2963|Landing time
+2964|Box dimensions
+2965|A box has volume ⟦1⟧; find ⟦2⟧ at ⟦3⟧
+2966|Design equation
+2967|Solve ⟦1⟧ for the positive length
+2968|Profit roots
+2969|Solve ⟦1⟧; give the positive roots
+2970|A box ⟦1⟧; find ⟦2⟧ at ⟦3⟧
+2971|Solve ⟦1⟧ (positive length)
+2972|⟦1⟧; is ⟦2⟧ at ⟦3⟧?
+2973|Solve ⟦1⟧; positive roots?
+2974|⟦1⟧; find ⟦2⟧ at ⟦3⟧
+2975|A box ⟦1⟧; check ⟦2⟧
+2976|⟦1⟧; where is ⟦2⟧ (positive)?
+2977|A ⟦1⟧ sheet, cut ⟦2⟧: is ⟦3⟧ at ⟦4⟧?
+2978|⟦1⟧: no
+2979|A shipping carton
+2980|A carton is ⟦1⟧ dm longer than it is wide, and its height is ⟦2⟧ dm less than its width. Its volume is ⟦3⟧ dm⟦4⟧. Find the dimensions
+2981|Let the width be ⟦1⟧. Then the length is ⟦2⟧ and the height is ⟦3⟧
+2982|Volume: ⟦1⟧, so ⟦2⟧
+2983|Test ⟦1⟧: ⟦2⟧. The row is ⟦3⟧
+2984|⟦1⟧ has discriminant ⟦2⟧, so there is no other real solution
+2985|⟦1⟧ dm wide, ⟦2⟧ dm long and ⟦3⟧ dm high
+2986|Break-even points
+2987|The profit on ⟦1⟧ hundred sensors is ⟦2⟧ thousand dollars. For which production levels does the company break even, and what is the profit at ⟦3⟧ sensors?
+2988|Break even: ⟦1⟧, or ⟦2⟧
+2989|Roots: ⟦1⟧, ⟦2⟧ and ⟦3⟧. A negative number of sensors makes no sense
+2990|Profit at ⟦1⟧: ⟦2⟧ thousand dollars
+2991|Check with the factors: ⟦1⟧
+2992|⟦1⟧ and ⟦2⟧ sensors; ⟦3⟧ dollars
+2993|An open box is folded from a ⟦1⟧ cm by ⟦2⟧ cm sheet. Show that its volume is ⟦3⟧ cm⟦4⟧ for only one cut size ⟦5⟧
+2994|⟦1⟧; ⟦2⟧ (⟦3⟧ is outside ⟦4⟧)
+2995|A rocket's height is ⟦1⟧ metres. When does it land, and what is its greatest height?
+2996|⟦1⟧ s; ⟦2⟧ m at ⟦3⟧ s
+2997|Three consecutive even numbers have the product ⟦1⟧. Find them with an equation
+2998|A cylinder is ⟦1⟧ cm taller than its radius and holds ⟦2⟧ cm⟦3⟧. Find the radius
+2999|Read from the graph the largest volume of the box and the cut ⟦1⟧ that gives it. Then find both values of ⟦2⟧ (one decimal) with volume ⟦3⟧
+3000|about ⟦1⟧ cm⟦2⟧ at ⟦3⟧; about ⟦4⟧ and ⟦5⟧ cm
+#2.8 asg
+3934|A box has ⟦1⟧; write its volume
+3935|⟦1⟧ — find when it lands
+3936|Write the volume of a cube of side ⟦1⟧
+3937|Why must a length root be positive?
+3938|Squares of side ⟦1⟧ are cut from a ⟦2⟧ sheet; write ⟦3⟧ and find ⟦4⟧ giving ⟦5⟧
+3939|⟦1⟧ — find ⟦2⟧ at ⟦3⟧
+3940|⟦1⟧ — find the landing time and the maximum height
+3941|Explain the domain restriction ⟦1⟧ for the open-box model ⟦2⟧
+3942|Explain why the maximum height of ⟦1⟧ occurs at the vertex
+3943|Explain why ⟦1⟧ has no solution with ⟦2⟧
+3944|An open tray is folded from a ⟦1⟧ cm by ⟦2⟧ cm sheet of metal with corner squares of side ⟦3⟧. (a) Write ⟦4⟧ and its domain. (b) Make a table for ⟦5⟧. (c) Solve ⟦6⟧ exactly for one value and to two decimals for the other. (d) Which cut would you recommend for the largest tray? Justify
+3945|Sheet for the tray
+3946|A drone drops a package. The height of the drone was ⟦1⟧ metres until the drop at ⟦2⟧ s, and the package then falls ⟦3⟧ metres below its height at the drop. (a) How high was the drone at the drop? (b) Use the graph to find its greatest height. (c) When does the package land, to one decimal?
+3947|Height of the drone
+#2.8 bank
+5018|An open box is folded from a ⟦1⟧ by ⟦2⟧ sheet with corner squares of side ⟦3⟧. What is its volume?
+5019|A box measures ⟦1⟧ by ⟦2⟧ by ⟦3⟧ and has volume ⟦4⟧. What is ⟦5⟧?
+5020|What is the domain of ⟦1⟧ for an open box?
+5021|⟦1⟧ gives ⟦2⟧, which is stricter than ⟦3⟧
+5022|The graph shows the volume of an open box made from an ⟦1⟧ by ⟦2⟧ sheet. Which cut ⟦3⟧ gives the largest box?
+5023|The highest point in the domain ⟦1⟧ is at ⟦2⟧
+5024|A ball is thrown from a roof: ⟦1⟧. After how many seconds does it land?
+5025|What is the greatest height, in metres, of ⟦1⟧?
+5026|The vertex is at ⟦1⟧: ⟦2⟧
+5027|When the edge of a cube grows by ⟦1⟧ cm, its volume grows by ⟦2⟧ cm⟦3⟧. What was the edge?
+5028|The can has volume ⟦1⟧ cm⟦2⟧. What is its radius ⟦3⟧, in cm?
+5029|The equation for an open box from a ⟦1⟧ by ⟦2⟧ sheet has the solutions ⟦3⟧, ⟦4⟧ and ⟦5⟧. Which must be rejected?
+5030|The domain is ⟦1⟧
+5031|None of them
+5032|An equation for the volume of an open box can have two acceptable solutions
+5033|The volume rises to a maximum and falls again, so most values below the maximum are reached twice
+5034|The profit from ⟦1⟧ thousand filters is ⟦2⟧ thousand dollars. What is the profit for ⟦3⟧ thousand filters, in thousands of dollars?
+5035|Revenue is ⟦1⟧ and cost is ⟦2⟧, with ⟦3⟧ in hundreds. For which positive ⟦4⟧ do they balance?
+5036|A crate is twice as long as it is wide, and its height is ⟦1⟧ less than its width ⟦2⟧. Which model gives its volume?
+5037|A crate has volume ⟦1⟧ m⟦2⟧. What is ⟦3⟧, in metres?
+5038|A shelf sags by ⟦1⟧ cm at ⟦2⟧ dm from the wall. How much does it sag at ⟦3⟧?
+5039|For how many seconds is the ball above ⟦1⟧ m?
+5040|⟦1⟧ gives ⟦2⟧ and ⟦3⟧, so it is above ⟦4⟧ m for ⟦5⟧ s
+5041|The table is for ⟦1⟧. What is the missing value?
+5042|The product of three consecutive whole numbers is ⟦1⟧. What is the middle one?
+5043|Which are sensible checks for a solution of a volume problem?
+5044|A correct length does not have to be a whole number
+5045|All lengths are positive
+5046|The value is inside the domain
+5047|The volume comes out right when you substitute
+5048|The solution is a whole number
+5049|For which edge length ⟦1⟧, in cm, does a cube have as many cm⟦2⟧ of volume as cm⟦3⟧ of surface?
+5050|⟦1⟧ gives ⟦2⟧, and ⟦3⟧ is no cube
+5051|A length must be positive
+5052|A box ⟦1⟧ at ⟦2⟧:
+5053|⟦1⟧ is zero at ⟦2⟧
+5054|Volume of a cube of side ⟦1⟧:
+5055|⟦1⟧ at ⟦2⟧:
+5056|Solve ⟦1⟧ for the positive root:
+5057|lands at 6 s
+5058|vertex at 3 s
+5059|starts at 0
+5060|max at ⟦1⟧
+5061|⟦1⟧; landing time (s)
+5062|Area ⟦1⟧ at ⟦2⟧
+5063|A projectile ⟦1⟧ lands at ⟦2⟧
+5064|⟦1⟧ requires ⟦2⟧
+5065|The volume of a cube with side ⟦1⟧ is ⟦2⟧
+5066|⟦1⟧ at ⟦2⟧ equals 30
+5067|⟦1⟧ lands at ⟦2⟧
+5068|Which model a volume?
+5069|⟦1⟧ lands at ⟦2⟧ ___
+5070|⟦1⟧ lands at ⟦2⟧ ___ s
+5071|Which are reasonable (positive) side lengths?
+5072|A rectangular area ⟦1⟧ at ⟦2⟧:
+5073|Negative roots are always valid dimensions
+5074|Lengths must be positive
+5075|Positive root of ⟦1⟧
+5076|⟦1⟧ at ⟦2⟧ is ___
+5077|For ⟦1⟧, at ⟦2⟧:
+5078|Squares of side ⟦1⟧ are cut from a ⟦2⟧ sheet. The box volume is:
+5079|The positive root of ⟦1⟧:
+5080|lands at ⟦1⟧
+5081|reaches a max in between
+5082|never returns
+5083|A box ⟦1⟧ has volume ⟦2⟧ raised to the power ___
+5084|The vertex time of ⟦1⟧:
+5085|A cube of side 3 has volume
+5086|⟦1⟧ lands at:
+5087|If ⟦1⟧, then at ⟦2⟧, ⟦3⟧
+5088|Which give ⟦1⟧ for ⟦2⟧?
+5089|⟦1⟧ at positive ⟦2⟧:
+5090|A box has volume ⟦1⟧. If ⟦2⟧, then ⟦3⟧
+5091|⟦1⟧; the time at the maximum height (vertex):

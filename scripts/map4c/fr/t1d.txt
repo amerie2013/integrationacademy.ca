@@ -1,0 +1,464 @@
+4704|une ligne droite
+4705|une courbe
+4707|une ligne plate seulement
+4708|Lesquels ont un taux de variation nul?
+4709|un graphique horizontal
+4710|une valeur constante
+4711|une droite qui monte
+4712|un tableau de valeurs égales
+4713|constant {1}
+4714|Forfait de téléphone de \$30 + \$0.05 par minute. Taux de variation du coût :
+4715|{1} : le taux de variation
+4716|Les unités d'un taux sont :
+4717|sortie par entrée
+4718|entrée par sortie
+4719|juste un nombre
+4721|Un réservoir reçoit {1} L en {2} min. Taux :
+4722|Des premières différences égales dans un tableau signifient :
+4723|un taux constant (linéaire)
+4724|un taux variable
+4725|Taux de variation {1}
+4726|Quels tableaux montrent un taux variable?
+4727|{1} km en {2} h : vitesse (km/h)
+4728|{1} km en {2} h à vitesse constante :
+4729|Gains de \$0 à \$225 en {1} h :
+4730|\$225 en {1} h : taux (\$/h)
+4731|variable (exponentiel)
+4732|premières différences {1}
+4733|taux constant
+4734|Lesquels décrivent un taux de variation?
+4735|km par heure
+4736|dollars par an
+4737|litres par minute
+4738|mètres carrés
+4739|Le taux de variation est :
+4740|sortie {1} entrée
+4741|entrée {1} sortie
+4742|Un taux constant donne une ligne droite
+4743|Un taux n'a pas besoin d'unités
+4744|Le taux de variation est égal à la pente entre deux points
+4745|Des frais de base de \$30 sont le coût ___ du forfait
+4747|{1} a une première différence constante
+4748|Les premières différences sont {1}
+546|Choisir un modèle : linéaire, du second degré ou exponentiel
+549|exponentiel
+550|🧩 Choisir un modèle : linéaire, du second degré ou exponentiel
+551|<strong>Aperçu.</strong> Avec des données, quelle relation convient — une droite, une parabole ou une courbe exponentielle? Chacune a son empreinte. Cette leçon utilise les <strong>premières et deuxièmes différences</strong> et les <strong>rapports</strong> pour reconnaître la régularité, puis choisit un modèle pour représenter les données par un graphique et par une équation
+552|Les empreintes
+553|<strong>Linéaire :</strong> <em>premières différences</em> constantes (on ajoute la même quantité à chaque pas). Modèle {1}
+554|<strong>Second degré :</strong> <em>deuxièmes différences</em> constantes (les différences des différences). Modèle {1}
+555|<strong>Exponentiel :</strong> <em>rapport</em> constant entre les sorties successives (on multiplie par le même facteur). Modèle {1}
+556|Trois tableaux, trois empreintes : même différence, différences qui augmentent de la même quantité, même rapport
+557|Linéaire ou exponentiel, en mots
+558|Un modèle linéaire signifie une <strong>quantité</strong> de changement constante par pas; un modèle exponentiel signifie un <strong>pourcentage</strong> de changement constant par pas. « Ajoute {1} par mois » est linéaire; « croît de {2} par mois » est exponentiel
+559|La courbe exponentielle commence lentement, mais dépasse les autres
+560|Essaie une droite, une parabole et une courbe exponentielle sur les mêmes données. Laquelle laisse les plus petits écarts?
+561|Change la règle et observe les premières et deuxièmes différences
+563|Reconnaître un modèle linéaire
+564|Pour {1}, {2}. Quel modèle convient?
+565|La même différence chaque fois
+566|<strong>Premières différences :</strong> {1} — constantes
+567|<strong>Modèle :</strong> commence à {1}, ajoute {2} : {3}
+568|linéaire, {1}
+569|Reconnaître un modèle exponentiel
+570|Le même rapport chaque fois
+571|<strong>Rapports :</strong> {1} — constants
+572|<strong>Modèle :</strong> commence à {1}, multiplie par {2} : {3}
+573|exponentiel, {1}
+574|Reconnaître un modèle du second degré
+575|Les différences augmentent de {1}
+576|<strong>Premières différences :</strong> {1} — pas constantes
+577|<strong>Deuxièmes différences :</strong> {1} — constantes
+578|second degré; en fait, {1} (les carrés parfaits)
+579|Choisir à partir d'une description
+580|Le compte A ajoute {1} par mois; le compte B croît de {2} par mois. Lequel est linéaire et lequel est exponentiel?
+581|Ici, les deux comptes commencent avec {1} dollars. B dépasse A
+582|<strong>A :</strong> montant constant ajouté {1} linéaire
+583|<strong>B :</strong> pourcentage constant {1} exponentiel
+584|A est linéaire, B est exponentiel. ✓ (Avec le temps, B finit par dépasser A.)
+585|Construire le modèle
+586|Une colonie est {1} à {2} et triple à chaque pas. Écris le modèle et prédis {3}
+587|Quatre pas de {1}
+588|<strong>Rapport constant {1} :</strong> {2}
+589|<strong>Prédis :</strong> {1}
+590|{1}; {2} à {3}
+591|{1} à {2}. Modèle?
+592|Premières différences {1} — linéaire {2}. <em>Réponse : linéaire.</em>
+593|{1}. Modèle?
+594|Rapport {1} — exponentiel {2}. <em>Réponse : exponentiel.</em>
+595|{1} à {2}. Linéaire, second degré ou exponentiel?
+596|Premières différences {1}; deuxièmes différences {2} — second degré. <em>Réponse : second degré.</em>
+597|Écris le modèle pour des données qui commencent à {1} et diminuent de {2} à chaque pas
+598|Rapport constant {1} — {2}. <em>Réponse : décroissance exponentielle.</em>
+599|{1}. Nomme le modèle et donne son équation
+600|Premières différences {1}; deuxièmes différences {2} — second degré. Convient à {3} (vérification {4}). <em>Réponse : second degré, {5}.</em>
+601|Vérifier seulement les premières différences et manquer un modèle du second degré (vérifie aussi les deuxièmes différences)
+602|Confondre une différence constante (linéaire) et un rapport constant (exponentiel)
+603|Supposer que toutes les données croissantes sont exponentielles — beaucoup sont linéaires ou du second degré
+604|Oublier la valeur de départ {1} en écrivant {2}
+605|Comment distinguer linéaire et exponentiel?
+606|Un modèle linéaire a une différence constante; un modèle exponentiel a un rapport constant entre les sorties
+607|Quand est-ce du second degré?
+608|Quand les deuxièmes différences sont constantes, mais pas les premières
+609|Quantité constante ou pourcentage constant?
+610|Une quantité constante par pas est linéaire; un pourcentage constant par pas est exponentiel
+611|Un modèle pour des données réelles
+612|Un service de diffusion compte {1}, {2}, {3}, {4} et {5} mille membres à la fin des années {6} à {7}. Montre quel modèle convient le mieux, écris-le et prédis l'année {8}
+613|Premières différences : {1}. Elles augmentent, donc le modèle n'est pas linéaire
+614|Deuxièmes différences : {1}. Elles ne sont pas constantes
+615|Rapports : {1}, {2}, {3}, {4}. Ils sont presque égaux
+616|Modèle exponentiel : {1}
+617|Année {1} : {2} mille membres
+618|{1}; environ {2} million de membres
+619|Trouver la règle du second degré
+620|Un tableau a {1} pour {2}. Montre qu'il est du second degré et trouve {3}, {4} et {5} dans {6}
+621|Premières différences : {1}. Deuxièmes différences : {2}. Le modèle est du second degré
+622|La deuxième différence est {1} : {2}, donc {3}
+623|À {1}, {2}, donc {3}
+626|quel modèle
+627|À quel modèle appartiennent les valeurs {1}?
+628|aucun de ceux-ci
+629|Divise chaque valeur par la précédente
+631|Un rapport constant signifie un modèle exponentiel
+632|Les valeurs {1} suivent un modèle du second degré. Quelle est la valeur suivante?
+633|Trouve la deuxième différence
+634|Premières différences : {1}. La deuxième différence est {2}
+635|Différence suivante : {1}, et {2}
+636|dépassement
+637|Le plan A donne {1} dollars plus {2} dollars chaque année. Le plan B donne {3} dollars et croît de {4} par an. Après combien d'années entières B est-il en avance pour la première fois?
+638|Fais un tableau des deux plans
+639|Année {1} : A a {2} et B a {3}. B est en retard
+640|Année {1} : A a {2} et B a {3}. B est encore en retard
+641|Année {1} : A a {2} et B a {3}
+2659|Des premières différences constantes indiquent un modèle linéaire; des deuxièmes différences constantes, un modèle du second degré; un rapport constant, un modèle exponentiel. Une \emph{quantité} constante de changement est linéaire; un \emph{pourcentage} constant est exponentiel
+2660|Linéaire : première différence constante
+2661|Second degré : deuxième différence constante
+2662|Exponentiel : rapport constant
+2663|Les empreintes
+2664|Première différence constante {1} linéaire; deuxième différence constante {2} second degré; rapport constant {3} exponentiel
+2665|Quantité ou pourcentage
+2666|Une \emph{quantité} constante de changement par pas est linéaire; un \emph{pourcentage} constant par pas est exponentiel
+2667|Écrire le modèle
+2668|Lis la valeur de départ et le pas (ajoute pour un modèle linéaire, multiplie pour un modèle exponentiel) pour construire {1} ou {2}
+2669|Reconnaître linéaire
+2670|{1} à {2}. Quel modèle?
+2671|Reconnaître exponentiel
+2672|{1}. Quel modèle?
+2673|Reconnaître second degré
+2674|À partir d'une description
+2675|Le compte A ajoute \$100 par mois; le compte B croît de {1} par mois. Lequel est lequel?
+2676|Construire le modèle
+2677|Une colonie est {1} à {2} et triple à chaque pas. Écris le modèle; prédis {3}
+2678|Modèle de décroissance
+2679|Des données commencent à {1} et diminuent de {2} à chaque pas. Écris le modèle
+2680|Modèle linéaire
+2681|{1}. Écris le modèle
+2682|Construire un modèle du second degré
+2683|{1}. Nomme le modèle et donne l'équation
+2684|Comparer la croissance
+2685|A ajoute \$50 par semaine à partir de \$0; B double à partir de \$1 par semaine. Lequel est le plus grand après {1} semaines?
+2687|{1}. Linéaire, second degré ou exponentiel?
+2688|Écris le modèle : commence à {1}, diminue de {2} à chaque pas
+2689|{1}. Quel modèle, et quelle équation?
+2690|{1}. Modèle et équation?
+2691|Un compte d'épargne croît de {1} par mois. Linéaire ou exponentiel?
+2692|Un forfait de téléphone ajoute \$40 par mois. Linéaire ou exponentiel?
+2693|Écris le modèle : commence à {1}, triple à chaque pas
+2694|Quantité constante par pas ou pourcentage constant par pas — lequel est lequel?
+2695|{1}. Linéaire ou exponentiel? (Donne le rapport.)
+2696|second degré (2e diff. {1})
+2697|second degré, {1}
+2698|quantité {1} linéaire; pourcentage {2} exponentiel
+2699|exponentiel, rapport {1}
+2700|second degré; {1}
+2701|Trois offres
+2702|Un emploi d'été dure {1} semaines. L'offre 1 paie {2} dollars chaque semaine. L'offre 2 paie {3} dollars la semaine {4} et {5} dollars de plus chaque semaine. L'offre 3 paie {6} dollar la semaine {7} et double chaque semaine. Nomme le modèle de la paie hebdomadaire de chaque offre et trouve laquelle paie le plus au total
+2703|L'offre 1 est constante : {1} dollars
+2704|L'offre 2 est linéaire. La semaine {1} paie {2} dollars
+2705|Le total est {1} fois la moyenne de la première et de la dernière semaine : {2} dollars
+2706|L'offre 3 est exponentielle : la semaine {1} paie {2} dollars, et le total est de {3} dollars
+2707|Vérifie l'offre 3 avec {1} semaines : {2}
+2708|L'offre 1 paie le plus, {1} dollars
+2710|Une balle lancée
+2711|La hauteur d'une balle est de {1}, {2}, {3}, {4} et {5} m à {6} (en demi-secondes). Quel modèle convient? Trouve la règle sous la forme {7} et prédis la hauteur à {8}
+2712|{1} donne {2}. À {3}, la hauteur est {4}, donc {5}
+2713|Règle : {1}. À {2} : {3} m
+2714|Nomme le modèle et écris l'équation : {1} donne {2}
+2715|deuxième différence {1}; second degré, {2}
+2716|Dans ce tableau, les valeurs de {1} augmentent de {2} : {3} et {4}. Trouve le modèle sous la forme {5}
+2717|{1}, donc {2} : {3}
+2718|Associe chaque graphique à une histoire : (a) le prix d'une course en taxi, (b) l'aire d'un carré qui grandit, (c) un solde à intérêt composé. Nomme ensuite chaque modèle
+2719|(a) I, linéaire; (b) II, second degré (commence à {1}); (c) III, exponentiel (commence au-dessus de {2})
+2720|Les données pour {1} sont {2}. Ava dit exponentiel et Ben dit second degré. Montre que les deux règles peuvent convenir, et dis quelle valeur de plus permettrait de décider
+2721|{1} et {2}; à {3}, elles donnent {4} et {5}
+3950|Énonce l'« empreinte » d'une régularité linéaire
+3951|Énonce l'empreinte d'une régularité exponentielle
+3952|Énonce l'empreinte d'une régularité du second degré
+3953|Classe {1} : linéaire, second degré ou exponentiel
+3954|Pour {1}, nomme le modèle et écris son équation
+3955|Pour {1}, utilise les différences pour nommer le modèle
+3956|Explique comment un rapport constant distingue des données exponentielles de données linéaires
+3957|Explique pourquoi la croissance exponentielle finit par dépasser la croissance linéaire
+3958|Explique pourquoi un modèle du second degré a une deuxième différence constante plutôt qu'une première différence constante
+3959|Le tableau montre le nombre de carrés dans une suite de figures. Utilise les différences pour nommer le modèle, trouve sa règle et prédis le nombre de carrés de la figure {1}. Explique comment tu sais que le modèle n'est pas exponentiel
+3960|Carrés dans chaque figure
+3961|Le graphique montre la valeur de deux collections, A et B. Lis trois points sur chaque graphique, nomme chaque modèle avec une justification, écris les deux équations et trouve la première année entière où B vaut plus que A
+3962|Deux collections
+3963|figure
+3964|carrés
+4749|Les données {1} sont du second degré. Quelle est la deuxième différence constante?
+4750|Premières différences : {1}. Chacune vaut {2} de plus que la précédente
+4752|À {1} : {2}. À {3} : {4}
+4753|Un modèle exponentiel vaut {1} à {2} et {3} à {4}. Quelle est sa valeur à {5}?
+4754|Les points sont sur une droite. Quelle est la valeur à {1}?
+4755|Les rapports des valeurs successives sont {1}, {2}, {3} et {4}. Le meilleur modèle est
+4756|Un rapport proche de {1} signifie une croissance d'environ {2} à chaque pas
+4757|linéaire, on ajoute {1} par pas
+4758|exponentiel, avec une croissance de {1} par pas
+4759|Le tableau est du second degré. Quelle est la valeur manquante?
+4760|Premières différences : {1}. La deuxième différence est {2}, donc la suivante est {3} : {4}
+4761|Un modèle linéaire vaut {1} à {2} et perd {3} par pas. Un modèle exponentiel vaut {4} et perd {5} par pas. De combien la valeur exponentielle est-elle plus haute à {6}? Arrondis à une décimale
+4762|Linéaire : {1}. Exponentiel : {2}
+4763|Si les deuxièmes différences d'un tableau valent toutes {1}, le modèle est linéaire
+4764|Des deuxièmes différences nulles signifient que les premières différences sont constantes
+4765|Le graphique est une parabole de sommet {1} qui passe par {2}. Que vaut {3} dans {4}?
+4766|Quelles histoires sont linéaires?
+4767|Une quantité constante par pas est linéaire. L'aire d'un cercle est du second degré
+4768|Une bougie brûle de {1} cm par heure
+4769|Une fourgonnette perd {1} de sa valeur par an
+4770|Une location à {1} dollars par jour plus {2} dollars
+4771|L'aire d'un cercle dont le rayon grandit
+4772|Dans {1}, {2} à {3} et {4} à {5}. Que vaut {6}?
+4773|Plan A : {1} dollars plus {2} dollars par semaine. Plan B : {3} dollars, avec une croissance de {4} par semaine. Après combien de semaines entières B est-il en avance pour la première fois?
+4774|Fais un tableau. Semaine {1} : {2} et {3}. Semaine {4} : {5} et {6}. Semaine {7} : {8} et {9}
+4775|Les premières différences d'un tableau sont {1}. Le modèle est
+4776|Les différences doublent, donc les valeurs croissent aussi d'un facteur de {1} à chaque pas (plus une constante)
+4777|impossible à dire
+4778|Une suite a {1}, {2}, {3}, {4} points. Combien de points y a-t-il dans la figure {5}?
+4779|La règle est {1}, et {2}
+4780|Les valeurs {1} continuent avec le même rapport. Quelle est la valeur suivante?
+4781|La distance de freinage est de {1}, {2}, {3} et {4} m à {5}, {6}, {7} et {8} km/h. Le modèle est
+4783|{1} donne la première différence {2} de {3} à {4}. Que vaut {5}?
+4784|À {1}, {2}; à {3}, {4}. La différence est {5}
+4785|Un modèle exponentiel passe par {1} et {2}. De quel pourcentage diminue-t-il à chaque pas?
+4786|{1} donne {2}, une baisse de {3}
+4787|Un modèle linéaire de grande pente reste toujours au-dessus d'un modèle de croissance exponentielle
+4788|Toute croissance exponentielle finit par dépasser n'importe quelle droite
+4789|Le graphique montre un modèle exponentiel. Quelle est sa valeur à {1}?
+4790|Il commence à {1} et double : {2}
+4791|{1} : modèle et équation
+4792|linéaire {1}
+4793|{1} : modèle
+4794|second degré ({1})
+4795|exponentiel {1}
+4796|Une deuxième différence constante signifie un modèle ___
+4797|{1} : la deuxième différence constante
+4798|Un pourcentage constant à chaque pas est :
+4799|Un montant constant en dollars par an est linéaire
+4800|Un rapport constant signifie un modèle ___
+4801|{1} : la différence commune
+4803|Lesquelles sont exponentielles (rapport constant)?
+4805|Lesquelles sont linéaires (différence constante)?
+4806|Pourcentage constant par pas {1} modèle ___
+4807|Commence à {1}, diminue de {2} à chaque pas :
+4808|Une première différence constante signifie un modèle ___
+4809|Quantité constante par pas {1} modèle ___
+4810|Un rapport constant signifie un modèle ___
+4811|exponentiel ({1})
+4812|Une première différence constante indique un modèle linéaire
+4813|Lesquelles sont du second degré (2e différence constante)?
+4814|{1} : le rapport commun
+4815|{1} à {2}
+4816|Toutes les données croissantes sont exponentielles
+4817|Elles peuvent être linéaires ou du second degré
+4818|Les empreintes sont :
+4819|linéaire : 1re diff.
+4820|second degré : 2e diff.
+4821|exponentiel : rapport
+4822|tous : 3e diff.
+4823|Un changement en pourcentage constant par pas est linéaire
+4824|Il est exponentiel
+4825|Une première différence constante signifie un modèle ___
+4826|{1} : équation
+4827|{1} a des deuxièmes différences constantes
+4828|Une quantité constante ajoutée à chaque pas est :
+4830|Le compte A ajoute \$100 par mois; B croît de {1} par mois. Quel modèle est A?
+4831|Un rapport constant indique un modèle exponentiel
+642|Puissances, racines et travail avec des formules
+644|Puissances, racines et travail avec des formules
+645|<strong>Aperçu.</strong> Les vraies formules mélangent des puissances et des racines — le volume d'une sphère, la formule de l'intérêt, le côté d'un carré. Dans cette leçon, tu résous des équations de la forme {1}, tu trouves une variable élevée à une puissance, et tu transformes et évalues des formules tirées d'applications
+646|Résoudre {1}
+647|Pour défaire une puissance, prends la racine correspondante : {1}. Pour un {2} <strong>pair</strong> avec {3}, il y a deux réponses réelles, {4}; pour un {5} <strong>impair</strong>, il y en a une. Dans les problèmes de mesure, garde seulement la racine positive
+648|Une puissance paire atteint la hauteur deux fois; une puissance impaire l'atteint une fois
+650|Pour isoler une variable, défais les opérations autour d'elle dans l'ordre inverse, en traitant les autres lettres comme des constantes. Une puissance se défait avec une racine; une racine se défait avec une puissance
+651|Pour retrouver {1} à partir de {2}, défais d'abord la dernière opération
+652|Choisis une formule et défais-la une opération à la fois
+653|Volume d'une sphère
+654|multiplie par 3 et divise par {1}
+655|prends la racine cubique des deux membres
+657|Objet qui tombe
+658|divise les deux membres par 4.9
+659|prends la racine carrée positive
+660|Change l'équation et vois quand il y a deux racines, une seule ou aucune
+661|Une racine cubique
+662|Un cube de volume {1} a une arête de {2}
+663|<strong>Racine cubique :</strong> {1}
+664|{1} (puissance impaire, une racine réelle)
+665|Une puissance paire
+666|La parabole atteint {1} des deux côtés
+667|<strong>Racine carrée :</strong> {1}
+668|{1} ou {2} (puissance paire, deux racines)
+669|Le rayon d'une sphère
+670|Une sphère a un volume de {1}. Trouve le rayon
+671|Volume de {1} cm{2}
+672|<strong>Isole {1} :</strong> {2}
+673|environ {1} cm (racine positive seulement)
+674|Transformer une formule
+676|Défais d'abord {1}, puis le carré
+677|<strong>Racine carrée :</strong> {1} (positive, car {2} est une longueur)
+678|Relier une formule à une relation
+679|La formule de l'intérêt composé est {1}. Si {2} et {3} sont fixes, quelle sorte de relation est {4} en fonction de {5}? Si {6} et {7} sont fixes, quelle sorte de relation est {8} en fonction de {9}?
+680|Selon {1}, le graphique se courbe; selon {2}, c'est une droite
+681|<strong>Fais varier {1} :</strong> {2} a {3} en exposant {4} <strong>exponentielle</strong> en {5}
+682|<strong>Fais varier {1} :</strong> {2} est une constante multipliée par {3} {4} <strong>linéaire</strong> en {5}
+683|exponentielle en {1}, linéaire en {2}
+684|Un cube a un volume de {1}. Trouve la longueur de l'arête
+686|Un carré a une aire de {1}. Trouve son côté à une décimale près et explique pourquoi on utilise seulement la racine positive
+687|{1}; une longueur ne peut pas être négative, donc on rejette {2}. <em>Réponse : {3} cm.</em>
+688|Donner une seule réponse à {1} — une puissance paire a {2} racines (sauf si une longueur impose la positive)
+689|Prendre la racine avant d'isoler la puissance (isole d'abord {1}, puis prends la racine cubique)
+690|Défaire les opérations dans le mauvais ordre en transformant une formule
+691|Garder une racine négative pour une mesure physique
+692|Comment résoudre {1}?
+693|Prends la racine d'indice {1} : {2}. Un {3} pair donne {4}; un {5} impair donne une seule racine
+694|Comment isoler une variable à l'intérieur d'une puissance?
+695|Défais tout ce qui l'entoure, puis prends la racine correspondante des deux membres
+696|Quand garder seulement la racine positive?
+697|Chaque fois que la variable est une mesure physique, comme une longueur ou un rayon
+698|Trouver un taux d'intérêt
+699|Un placement de {1} dollars est passé à {2} dollars en {3} ans avec un intérêt composé annuellement. Transforme {4} pour isoler {5} et trouve le taux
+701|Prends la racine d'indice {1} : {2}, donc {3}
+703|{1} par an
+704|La hauteur d'un tas en forme de cône
+705|Du sable tombe en formant un cône dont la hauteur est toujours égale au rayon, donc {1}. Isole {2}. Quelle est la hauteur d'un tas de {3} m{4}? Combien faut-il en ajouter pour qu'il soit {5} m plus haut?
+706|Multiplie par {1} et divise par {2} : {3}
+707|Racine cubique : {1}
+708|Pour {1} : {2} m, et la hauteur est la même
+709|Un mètre de plus : {1} m et {2} m{3}
+710|Sable à ajouter : environ {1} m{2}, plus que tout le premier tas
+711|environ {1} m; environ {2} m{3} de plus
+712|d'abord un coefficient
+713|Divise avant de prendre la racine cubique
+714|la vitesse d'après une trace de freinage
+715|La longueur de la trace de freinage d'une voiture est {1}, où {2} est en mètres et {3} en km/h. Une trace mesure {4} m. À quelle vitesse la voiture roulait-elle, en km/h?
+716|Isole v au carré
+717|changement d'échelle
+718|Le volume d'une balle est multiplié par {1}. Par quel facteur son rayon est-il multiplié?
+719|Le volume dépend du cube du rayon
+2722|Défais une puissance avec une racine : {1} (un {2} pair donne {3}). Transforme une formule en défaisant les opérations dans l'ordre inverse; garde seulement les racines positives pour des mesures
+2723|{1}; un {2} pair donne {3}
+2724|Isoler, puis prendre la racine correspondante
+2725|Les longueurs utilisent la racine positive
+2726|Défais une puissance avec une racine : {1}. Un {2} pair (avec {3}) donne {4}; un {5} impair donne une seule racine
+2727|Transformer des formules
+2728|Isole une variable en défaisant les opérations dans l'ordre inverse, en traitant les autres lettres comme des constantes; une puissance se défait avec une racine
+2729|Racines pour des mesures
+2730|Pour une longueur ou un rayon, garde seulement la racine positive
+2731|Racine cubique
+2732|Puissance paire
+2733|Rayon d'une sphère
+2734|{1}. Trouve {2}
+2735|Isoler un rayon
+2736|Une formule vue comme une relation
+2737|Dans {1} avec {2} fixe, quelle relation y a-t-il entre {3} et {4}?
+2738|Arête d'un cube
+2739|Transformer la formule d'une boîte
+2740|Racine carrée d'une aire
+2741|Un carré a une aire de {1} cm{2}. Trouve son côté (1 décimale)
+2742|Puissance cinquième
+2743|Un cube a un volume de {1} cm{2}. Trouve l'arête
+2744|Un carré a une aire de {1} cm{2}. Trouve son côté
+2745|Isole {2} dans {1} (positif)
+2747|Une terrasse carrée a une aire de {1} cm{2}. Trouve son côté à une décimale près et explique pourquoi on utilise seulement la racine positive
+2748|{1} cm; une longueur ne peut pas être négative
+2749|Le balancement d'un pendule
+2750|La période d'un pendule est {1}, où {2} est en secondes et {3} en mètres. Isole {4}. Quelle est la longueur d'un pendule dont la période est de {5} s? Un pendule deux fois plus long prend-il deux fois plus de temps?
+2751|Mets les deux membres au carré : {1}
+2753|Pour {1} : {2} m
+2754|Si {1} double, {2} est multipliée par {3}, pas par {4}
+2755|{1}; environ {2} m; non, {3} fois plus de temps
+2756|Un réservoir de forme connue
+2757|Un réservoir cylindrique est deux fois plus haut que large, donc {1}. Il doit contenir {2} L. Écris {3} en fonction de {4}, isole {5} et donne le rayon et la hauteur au centimètre près
+2758|Substitue {1} dans {2} : {3}
+2759|Isole {1} : {2} et {3}
+2760|{1} L font {2} m{3} : {4} m
+2761|Résous {1} : donne toutes les solutions réelles
+2762|Isole {2} dans {1} (positif). Trouve {3} quand {4} et {5}
+2763|Un réservoir en forme de cube contient {1} L. Trouve son arête en centimètres
+2764|{1} dollars ont doublé en {2} ans avec un intérêt composé annuellement. Trouve le taux au dixième de pour cent près
+2765|Jo résout {1} ainsi : {2}, donc {3}. Que manque-t-il?
+2766|la racine négative : {1}, donc {2} ou {3}
+3965|Dis comment défaire le cube d'une variable
+3966|Combien de solutions réelles {1} a-t-elle?
+3967|Un cube a un volume de {1} cm{2} — trouve la longueur de son arête
+3968|Transforme {1} pour isoler {2}
+3969|Une sphère a un volume de {1} cm{2} — trouve son rayon
+3970|Explique pourquoi {1} (avec {2}) a deux solutions, mais {3} n'en a qu'une
+3971|Explique pourquoi on garde seulement la racine positive quand on cherche une longueur
+3972|Explique pourquoi il faut isoler une puissance avant de prendre une racine
+3973|L'aire d'un ballon est {1} et son volume est {2}. Un ballon utilise {3} cm{4} de cuir. Isole {5} dans la première formule, trouve {6} à une décimale près et utilise-le pour trouver le volume d'air à l'intérieur
+3974|Un ballon de rayon r
+3975|Une pierre qui tombe parcourt {1} mètres en {2} secondes. Isole {3} dans la formule. Utilise le graphique et la nouvelle formule pour trouver combien de temps la pierre met à tomber de {4} m, et explique pourquoi le graphique de {5} selon {6} devient plus plat
+3976|Temps pour tomber de d mètres
+4832|Quelle est la solution positive de {1}?
+4833|Multiplie par {1}, divise par {2}, puis prends la racine carrée
+4834|Une balle a un volume de {1} cm{2}. Quel est son rayon, en cm?
+4835|Un prix est passé de {1} à {2} dollars en {3} ans à un taux annuel constant. Quel est ce taux, en pourcentage?
+4836|Le carré a une aire de {1} cm{2}. Quelle est la longueur de sa diagonale, en cm?
+4837|L'équation {1} a deux solutions réelles
+4838|Une puissance quatrième n'est jamais négative, donc il n'y a pas de solution réelle
+4839|Dans {1} avec {2} fixe, on double {3}. Qu'arrive-t-il à {4}?
+4840|{1} et {2} devient {3} fois plus grand
+4841|La valeur double
+4842|La valeur est divisée par {1}
+4843|La valeur ne change pas
+4844|La distance à l'horizon est de {1} km à une hauteur de {2} m. De quelle hauteur, au mètre près, peut-on voir à {3} km?
+4845|Le graphique montre {1}. Pour quel {2} a-t-on {3}?
+4846|Quelles équations ont exactement une solution réelle?
+4847|Les puissances impaires donnent une racine et {1} donne seulement {2}. {3} en donne deux
+4848|L'indice de masse corporelle est {1}. Pour {2} kg, l'indice est {3}. Quelle est la taille {4}, en mètres?
+4849|Un cube de volume {1} cm{2} est découpé en cubes d'arête {3} cm. Combien de petits cubes y a-t-il?
+4850|L'arête est de {1} cm, donc {2}
+4851|Résous {1} pour {2} ({3})
+4852|Soustrais {1}, multiplie par {2}, divise par {3}, puis prends la racine
+4853|L'énergie cinétique {1} d'une voiture est multipliée par {2}. Par quel facteur sa vitesse est-elle multipliée?
+4854|{1} dépend de {2}, et {3}
+4855|Le volume du cylindre est de {1} cm{2}. Quel est son rayon, en cm, à une décimale près?
+4857|Le temps d'une orbite est {1}. Pour {2}, que vaut {3}?
+4858|Un carré d'aire {1} : le côté
+4859|Transformations correctes de {1}?
+4860|La solution positive de {1}
+4861|Lesquelles sont des racines cubiques?
+4862|Un cube a {1}. Longueur de l'arête?
+4863|Pour un rayon, on garde seulement la racine positive
+4864|Dans {1} avec {2} fixe, {3} selon {4} est :
+4865|Un cube de {1} cm{2} : l'arête
+4866|Une longueur peut être une racine négative
+4867|Les longueurs sont positives
+4868|wh
+4869|Pour défaire {1}, prends la :
+4870|racine carrée
+4871|{1} : la solution positive est ___
+4872|Un carré a une aire de {1} cm{2}. Côté (1 décimale)?
+4873|{1} donne {2} ___
+4874|{1} a deux solutions réelles
+4875|Pour isoler une variable :
+4876|on défait les opérations dans l'ordre inverse
+4877|on prend la racine correspondante d'une puissance
+4878|on traite les autres lettres comme des constantes
+4880|Une puissance se défait avec une racine
+4881|Une puissance paire {1} ({2}) a :
+4882|deux racines {1}
+4883|une racine
+4884|aucune racine
+4885|trois racines

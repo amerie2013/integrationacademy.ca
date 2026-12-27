@@ -3,10 +3,11 @@
 //   node scripts/mfm2p/build.mjs            check.mjs, ws.mjs and publish.mjs read out/en.json
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
 import { fitSvg } from "../mcf3m/fit.mjs";
+import { EX, parts9, body9, problems } from "./ex.mjs";
 const D = new URL("./", import.meta.url);
 const base = JSON.parse(readFileSync(new URL("base.json", D), "utf8"));
 const U = {}; for (const n of [1, 2, 3, 4, 5, 6, 7]) if (existsSync(new URL(`u${n}.mjs`, D))) Object.assign(U, (await import(`./u${n}.mjs`)).U);
-const bad = []; const fail = (m) => bad.push(m);
+const bad = problems.map((x) => "ex/: " + x); const fail = (m) => bad.push(m);
 const htmlMath = (s) => s.replace(/\$([^$]+)\$/g, (_, m) => `\\(${m}\\)`).replace(/<(?=[^a-z/])/g, "&lt;");
 const wrap = (svg, cap) => { const f = fitSvg(svg), w = f.match(/\swidth="([\d.]+)"/)[1]; return `<div class="fig" style="text-align:center;margin:14px 0;">${f.replace(` width="${w}"`, ` width="${w}" style="display:block;margin:0 auto;max-width:100%;height:auto;"`)}${cap ? `<div style="font-size:13.5px;color:#475569;margin-top:4px;">${htmlMath(cap)}</div>` : ""}</div>`; };
 // old text wrote \\$60, which students saw with the backslash; the bank shows money in words (a bare $ would start math)
@@ -38,7 +39,7 @@ for (const l of base.lessons.sort((a, b) => a.position - b.position)) {
   // ---- worksheet
   const w = base.worksheets.find((x) => x.code === code), c = structuredClone(w.content);
   const fx = (f, i) => { if (typeof f === "string" && /^ex\d$/.test(f)) return u.ex?.[f[2]]?.[0] ?? (fail(`${code}: ws example ${i} -> ${f}`), null); return f; };
-  c.examples = c.examples.map((e, i) => { const f = fx(u.wx?.[i + 1], i + 1); if (!f && !/\\plot|\\rtri|\\gtri|tikz/.test(e.body)) fail(`${code}: worksheet example ${i + 1} has no figure`); return f ? { ...e, fig: fitSvg(f) } : e; });
+  c.examples = c.examples.map((e, i) => { const f = fx(u.wx?.[i + 1], i + 1); if (!f && !/\\plot|\\rtri|\\gtri|tikz/.test(e.body)) fail(`${code}: worksheet example ${i + 1} has no figure`); const { q, plot } = parts9(e.body), full = { ...e, body: body9(q, plot, EX[code][i], "en"), q, plot }; return f ? { ...full, fig: fitSvg(f) } : full; });
   c.figs = u.see.map(([, svg, cap]) => ({ svg: fitSvg(svg), cap }));
   c.hardExamples = u.wh.map(([t, q, steps, ans, svg]) => ({ t, q, steps, ans, ...(svg ? { fig: fitSvg(svg) } : {}) }));
   c.hardQuestions = u.wq.map(([ask, ans, sp, svg]) => ({ ask, ans, ws: `${sp}cm`, ...(svg ? { fig: fitSvg(svg) } : {}) }));

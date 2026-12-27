@@ -1,0 +1,464 @@
+447|Trouve la variation en 6 ans
+448|La variation en {1} ans est de {2} ML
+449|Six ans de plus : {1} ML
+450|lire une affirmation
+451|Les ventes sont passées de {1} à {2}, puis à {3} en trois ans. Quel énoncé est vrai?
+452|Les ventes augmentent de plus en plus vite
+453|Les ventes augmentent, mais plus lentement
+454|Les ventes diminuent
+455|Compare les deux augmentations
+456|Les augmentations sont {1}, puis {2}
+457|Les deux sont positives, mais la deuxième est plus petite
+2511|Lis un graphique pour décrire le lien entre deux quantités, reconnaître la tendance et faire des prédictions — toujours avec les bonnes unités et les hypothèses énoncées
+2512|Décrire la direction : monte, descend, reste stable, change de sens
+2513|Tendance {1} direction générale; extrapoler pour prédire
+2514|Noter les maximums, les minimums et les coordonnées à l'origine
+2515|Décrire la relation
+2516|Dis comment la sortie change quand l'entrée augmente — elle augmente, diminue ou se stabilise — avec les bonnes quantités et unités
+2517|Tendances et prédictions
+2518|Prolonge une tendance pour prédire, et énonce toujours l'hypothèse qu'elle continue
+2519|Points spéciaux
+2520|Note les maximums, les minimums et les coordonnées à l'origine, et sois prudent quand tu extrapoles loin une tendance courbe
+2521|Distance-temps
+2522|Un graphique distance-temps est une ligne droite de {1} à {2} (km, h). Décris-le
+2523|Se stabiliser
+2524|Un graphique de refroidissement descend vite, puis s'aplatit. Décris la tendance
+2525|Prédiction linéaire
+2526|Les ventes (en milliers de \$) sont {1} pour les années {2} à {3}. Prédis l'année {4}
+2527|Un graphique du profit atteint un sommet à {1}. Interprète ce sommet
+2528|Tendance exponentielle
+2529|Le nombre d'utilisateurs est {1} sur quatre mois. Prédis le mois {2}
+2530|mois plus tard
+2531|utilisateurs
+2532|Sens du taux
+2533|Un graphique de température descend et s'aplatit. La grandeur du taux augmente-t-elle ou diminue-t-elle?
+2534|Un graphique du record du monde descend, mais s'aplatit. Pourquoi une prédiction pour {1} est-elle risquée?
+2535|Sens de l'ordonnée à l'origine
+2536|Un graphique du coût coupe l'axe vertical à \$20. Que représente cette valeur?
+2537|utilisation
+2538|Comparer deux graphiques
+2539|Le graphique A est une ligne droite; le graphique B se courbe vers le haut. Compare leurs tendances
+2540|Un graphique monte, puis reste plat. Décris la tendance
+2541|Une ligne distance-temps va de {1} à {2}. Trouve la vitesse avec ses unités
+2542|Un graphique descend et s'aplatit. La grandeur du taux de variation augmente-t-elle ou diminue-t-elle?
+2543|Un graphique du profit atteint un sommet à {1}. Que signifie ce sommet?
+2544|Les ventes augmentent de \$5000 par an à partir de \$25\,000. Prédis leur valeur après {1} ans de plus
+2545|Pourquoi faut-il traiter avec prudence une prédiction loin des données?
+2546|Un graphique du coût coupe l'axe vertical à \$15. Interprète cette valeur
+2547|Un graphique de population se courbe vers un plafond. Que suggère ce plafond?
+2548|Données {1}. Tendance linéaire ou exponentielle?
+2549|Un graphique est horizontal à {1}. Quel est son taux de variation?
+2550|Nomme deux éléments que doit contenir une bonne description de graphique
+2551|Le nombre d'utilisateurs d'une application monte vite, puis se courbe vers {1}. Fais une prédiction prudente et explique pourquoi l'extrapolation linéaire de la partie raide échoue
+2552|augmente, puis reste constant
+2553|{1}, exponentielle (doublement)
+2555|valeur maximale {1} à {2}
+2556|la tendance peut ne pas continuer (limites, nouveaux facteurs)
+2557|un coût de départ fixe de \$15
+2558|une limite de saturation (taille maximale)
+2559|exponentielle (rapport constant {1})
+2561|direction ou tendance, quantités avec unités, points spéciaux
+2562|la croissance ralentit près du plafond, donc l'extrapolation linéaire donne trop; le nombre s'approche de la limite {1}
+2563|L'histoire d'une baignoire
+2564|Le volume d'eau dans une baignoire passe par {1}, {2}, {3}, {4} et {5}, en minutes et en litres. Donne le taux de chaque partie et raconte l'histoire avec une phrase par partie
+2565|De {1} à {2} min : {3} L/min. Le robinet est ouvert
+2566|De {1} à {2} min : {3} L/min. Le robinet est fermé et quelqu'un prend son bain
+2567|De {1} à {2} min : {3} L/min. Le robinet est ouvert de nouveau, au même débit
+2568|De {1} à {2} min : {3} L/min. Le bouchon est enlevé et la baignoire se vide
+2569|la baignoire gagne {1} L et perd {2} L, donc elle finit vide
+2570|{1}, {2}, {3} et {4} L/min
+2571|Quand le lac aura-t-il disparu?
+2572|Un lac couvrait {1}, {2}, {3} et {4} km{5} en {6}, {7}, {8} et {9}. Une journaliste dit : « Il perd environ {10} km{11} tous les {12} ans, donc il aura disparu en {13}. » Trouve la vraie régularité, prédis {14} et juge l'affirmation
+2573|Différences : {1}. Elles ne sont pas égales, donc la tendance n'est pas linéaire
+2574|Rapports : {1}, donc la tendance est exponentielle
+2575|Prédis {1} : {2} km{3}
+2576|Avec cette régularité, le lac continue de rétrécir, mais de plus en plus lentement. L'affirmation en ligne droite ne correspond pas aux données. Les deux prédictions supposent que rien d'autre ne change
+2577|environ {1} km{2} en {3}; l'affirmation ne suit pas la régularité
+2578|décennies
+2579|Le graphique montre la distance d'une coureuse par rapport au départ. Trouve la vitesse dans chaque partie et la vitesse moyenne pour les {1} minutes, en km/h
+2580|{1} km/h, {2}, {3} km/h; {4} km en {5} h font {6} km/h
+2581|Trace un graphique de la température selon le temps pour une soupe qu'on chauffe rapidement, qu'on garde à {1}C pendant {2} minutes, puis qu'on laisse refroidir dans une pièce à {3}C. Indique les points spéciaux
+2582|montée raide, plat à {1}, puis une courbe qui descend et se stabilise à {2}
+2583|Les ventes étaient de {1}, {2}, {3} et {4} mille dollars pour les années {5} à {6}. Trouve la régularité et prédis l'année {7}
+2584|rapport {1}; {2} mille dollars
+2585|Donne un graphique pour lequel l'interpolation est sûre, mais pas l'extrapolation. Explique avec un exemple
+2586|p. ex. la taille d'un enfant : les valeurs entre deux âges sont sûres, mais la croissance s'arrête
+2587|Une pile est à {1} à 8 h, à {2} à 10 h et à {3} à 12 h. Quand la tendance prédit-elle {4}? Quelle hypothèse faut-il faire?
+2588|{1} par heure; {2} h, donc à 18 h, si l'utilisation reste la même
+3919|Dis ce que représente un graphique distance-temps droit qui passe par l'origine
+3920|Définis le mot « tendance » pour un graphique
+3921|Distingue l'interpolation de l'extrapolation
+3922|Dis si {1} est une régularité linéaire ou exponentielle
+3923|Les ventes sont {1} sur quatre ans; prédis l'année 6 et énonce ton hypothèse
+3924|Le nombre d'utilisateurs croît ainsi : {1}; prédis la valeur suivante et décris la régularité
+3925|Un graphique de refroidissement descend vite, puis s'aplatit — décris la tendance en mots
+3926|Explique pourquoi on prédit trop quand on extrapole en ligne droite une courbe qui s'aplatit
+3927|Explique ce que signifie une limite de saturation pour un graphique de croissance
+3928|Explique pourquoi une prédiction doit énoncer l'hypothèse que la tendance continue
+3929|Le graphique montre le coût d'un voyage scolaire en autobus. Explique ce que signifie la hauteur du graphique à {1} élèves, trouve le coût par élève et prédis le coût pour {2} élèves. L'autobus a {3} places : explique pourquoi la prédiction pour {4} n'est pas fiable
+3930|Coût d'un voyage
+3931|Les bandes montrent le nombre de visiteurs d'un parc. Une gestionnaire dit que le parc n'aura plus aucun visiteur dans dix ans. Décris la tendance, prédis le mois {1} avec une justification et explique ce qui ne va pas dans l'affirmation de la gestionnaire
+3932|Visiteurs par mois
+3933|visiteurs
+4498|Le graphique montre un trajet. Quelle est la vitesse dans la première partie, en km/h?
+4499|Une voiture roule {1} km en {2} h, s'arrête {3} min et roule {4} km en {5} h. Quelle est sa vitesse moyenne pour le trajet entier, en km/h? Arrondis à une décimale
+4500|Un graphique monte, et chaque pas vers le haut est plus petit que le précédent. Quelle situation convient le mieux?
+4501|La quantité augmente, mais le taux de variation diminue
+4502|Une voiture à vitesse constante
+4503|De l'argent à intérêt composé
+4504|Une tasse remplie par un robinet qu'on ferme lentement
+4505|Une balle qu'on laisse tomber
+4506|Les ventes sont de {1}, {2} et {3} unités pour les semaines {4} à {5}. Si la tendance continue, quelle semaine les ventes atteignent-elles {6} unités?
+4507|Elles augmentent de {1} par semaine : {2} donne {3}
+4508|Les valeurs sont {1}, {2}, {3}. Si la tendance continue, quelle est la cinquième valeur? Arrondis au nombre entier près
+4509|Le rapport est {1} : {2}
+4510|Le graphique montre le profit d'un kiosque. Quel prix donne le plus grand profit, en dollars?
+4511|Les zéros sont {1} et {2}, donc le sommet est à mi-chemin, à {3}
+4512|prix
+4513|Si un graphique de la distance à la maison descend, la personne ralentit
+4514|Il descend parce que la personne revient. Une pente constante signifie une vitesse constante
+4515|Une droite de tendance s'ajuste aux données des années {1} à {2}. Quelle prédiction est la plus fiable?
+4516|L'année hors des données la plus proche dépend le moins de la continuation de la tendance
+4517|pour {1}
+4518|Une droite passe par {1} et {2}. Quelle valeur prédit-elle à {3}?
+4519|Le taux est {1}, et {2}
+4520|Les bandes montrent le nombre de membres d'un club. Si la régularité continue, combien de membres y a-t-il à l'année {1}?
+4521|Chaque bande vaut {1} fois la précédente : {2}
+4522|Quels faits peut-on lire sur un graphique distance-temps?
+4523|Les parties plates, les pentes et le point le plus haut montrent les trois premiers
+4524|où l'objet est arrêté
+4525|la vitesse moyenne
+4526|la distance la plus grande
+4527|la masse de l'objet
+4528|Un réservoir contient {1} L. Il se vide à {2} L/min pendant {3} min, puis à {4} L/min. Après combien de minutes en tout est-il vide?
+4529|{1} et {2}, donc {3} min
+4530|Une courbe se stabilise à {1} et ne dépasse jamais cette valeur. Le {2} est
+4531|Le graphique se rapproche de la droite {1}, comme une population près de sa taille maximale
+4532|une valeur minimale
+4533|une valeur de départ
+4534|une valeur limite
+4535|un taux de variation
+4536|Deux randonneurs partent à {1} km l'un de l'autre et marchent l'un vers l'autre à {2} km/h et {3} km/h. Après combien d'heures se rencontrent-ils?
+4537|L'écart diminue de {1} km/h : {2}
+4538|Le graphique montre deux amis. Combien de minutes après le départ B rattrape-t-il A?
+4539|Les droites se croisent à {1} min
+4540|Une plante mesure {1} cm et grandit de {2} cm par semaine. Une autre mesure {3} cm et grandit de {4} cm par semaine. Après combien de semaines ont-elles la même hauteur?
+4541|Utilisateurs : {1}, {2}, {3} et {4} centaines. Un blogue prédit {5} centaines d'utilisateurs après quatre mois de plus dans une ville de {6} personnes. Le meilleur commentaire est
+4542|{1} centaines font {2} personnes, beaucoup plus que la ville
+4543|La prédiction est sûre
+4544|La régularité est juste, mais la ville est trop petite
+4545|La prédiction est une interpolation
+4546|La régularité devrait être linéaire
+4547|La pile d'un téléphone passe de {1} à {2} en {3} h à un taux constant. Combien d'heures après la première lecture atteint-elle {4}?
+4548|Elle perd {1} par heure, et {2}
+4549|Dans un graphique de refroidissement, l'écart avec la température de la pièce est de {1}, {2}, {3} degrés à {4}, {5} et {6} min. La pièce est à {7}C. Quelle est la température à {8} min, en {9}C?
+4550|Le rapport est {1} : {2} degrés de plus que la pièce, donc {3}
+4551|écart
+4552|Quel changement rend un graphique linéaire plus raide sans changer les données?
+4553|La pente sur le papier dépend des échelles, alors lis toujours les nombres sur les axes
+4554|Étirer l'échelle verticale
+4555|Ajouter des points sur la droite
+4556|Commencer l'axe du temps plus tard
+4557|Ajouter un titre
+4558|Un graphique du coût coupe l'axe des {1} à \$20. C'est :
+4559|les frais de base
+4562|Droite distance-temps jusqu'à {1} : vitesse (km/h)
+4563|{1} est une régularité exponentielle (doublement)
+4564|La tendance d'un graphique est :
+4565|la direction générale
+4567|la pente en un point
+4568|Un graphique qui monte avec une pente qui diminue est :
+4569|croissant, mais de plus en plus lentement
+4570|Ventes {1} : prédis la valeur suivante
+4571|Un graphique plat et horizontal a un taux de variation de ___
+4572|Un graphique qui monte, puis s'aplatit est :
+4573|croissant, puis constant
+4574|toujours décroissant
+4575|Une distance de {1} km en {2} h à vitesse constante donne :
+4576|Une tendance est la direction générale d'un graphique
+4577|Utilisateurs {1} : la valeur suivante
+4578|Le sommet d'un graphique peut être un maximum
+4579|Le sommet d'un graphique du profit est :
+4580|le profit maximal
+4583|Une régularité avec un rapport constant est dite ___
+4584|Un graphique distance-temps droit passant par l'origine signifie :
+4585|une vitesse constante
+4586|une accélération
+4587|un arrêt
+4588|aucun mouvement
+4589|Données {1} : prédis la valeur suivante
+4590|Une droite jusqu'à {1} : vitesse (km/h)
+4591|Une bonne description comprend :
+4592|la direction
+4593|les points spéciaux
+4594|la couleur du papier
+4595|Prolonger une tendance au-delà des données, c'est :
+4596|arrondir
+4598|Utilisateurs {1}. Prédis la valeur suivante
+4599|L'extrapolation suppose que la tendance continue
+4600|Un graphique du profit atteint un sommet à {1}. Meilleur niveau de ventes :
+4602|Les données {1} sont :
+4603|\$25000 avec une hausse de \$5000 par an, après 3 ans
+4604|Pour les ventes {1}, lesquels sont vrais?
+4605|tendance linéaire
+4606|hausse de \$4 par an
+4607|l'année 6 donne \$40
+4608|Ventes {1} : prédis l'année 5
+4609|Ventes {1} chaque année. Prédis l'année 6
+4610|Une description n'a pas besoin d'unités
+4611|Les unités sont essentielles
+4612|Le taux de variation d'un graphique horizontal
+4613|{1} : la valeur suivante est ___
+4614|Prolonger une tendance au-delà des données s'appelle ___
+4615|Lesquelles sont des tendances?
+4616|à la hausse
+4617|à la baisse
+4618|qui se stabilise
+4619|les étiquettes des axes
+4620|Le maximum d'un graphique est son point le plus haut
+4621|Une prédiction devrait énoncer :
+4622|l'hypothèse que la tendance continue
+4623|la valeur
+4624|rien de plus
+4625|Les ventes augmentent de \$5000 par an à partir de \$25000. Après 3 ans :
+4626|Un graphique de refroidissement descend vite, puis s'aplatit. C'est :
+4627|une décroissance exponentielle vers une limite
+4629|Un graphique horizontal montre un taux de variation de :
+4631|l'infini
+4632|Un graphique descend et s'aplatit. La grandeur du taux :
+4634|Lesquelles se courbent au lieu de rester droites?
+4635|une croissance exponentielle
+4636|une relation du second degré
+4637|un coût linéaire
+4638|une parabole
+458|Taux de variation à partir de graphiques et de tableaux
+460|variation 8
+461|📊 Taux de variation à partir de graphiques et de tableaux
+462|<strong>Aperçu.</strong> Le <strong>taux de variation</strong> mesure à quelle vitesse une quantité change par rapport à une autre — kilomètres par heure, dollars par an, litres par minute. Dans cette leçon, tu lis le taux de variation sur des graphiques et des tableaux, tu y ajoutes les bonnes unités et tu classes une relation selon que son taux est <strong>nul, constant ou variable</strong>
+463|Calculer un taux de variation
+464|variation de la sortie
+465|variation de l'entrée
+466|Entre deux points, le taux de variation est {1} — c'est la pente. Ses unités sont l'unité de la sortie « par » l'unité de l'entrée (p. ex. {2})
+467|Variation de la sortie {1} sur variation de l'entrée {2} : le taux est {3}
+468|Nul, constant ou variable
+469|Un taux <strong>constant</strong> donne une ligne droite (premières différences égales dans un tableau) — une relation linéaire. Un taux <strong>nul</strong> donne un graphique plat, horizontal. Un taux <strong>variable</strong> courbe le graphique (premières différences inégales) — relations du second degré ou exponentielles
+470|Taux nul, taux constant, taux variable
+471|Change le déplacement vertical et le déplacement horizontal. Lis la pente comme un taux : sortie par entrée
+472|Déplace-toi le long du trajet. La vitesse est le taux de variation de la distance
+473|Le taux à partir de deux points
+474|Une voiture parcourt {1} km en {2} h à vitesse constante. Trouve le taux de variation de la distance par rapport au temps
+475|Une montée de {1} km pour un déplacement de {2} h
+476|<strong>Calcule :</strong> {1}
+477|{1} km/h — un taux constant
+478|Les unités d'un taux
+479|Avec un emploi à temps partiel, les gains passent de {1} à {2} en {3} heures. Donne le taux et ses unités
+480|La pente est le salaire horaire
+481|{1} par heure
+482|Constant ou variable (un tableau)
+483|Pour {1}, les sorties sont {2}. Le taux est-il constant?
+484|Des pas égaux
+485|<strong>Premières différences :</strong> {1} — toutes égales
+486|taux constant de {1} par pas — une relation linéaire
+487|Un taux variable
+488|Pour {1}, les sorties sont {2}. Décris le taux de variation
+489|Les pas deviennent plus grands
+490|<strong>Premières différences :</strong> {1} — inégales, donc le taux est variable
+491|<strong>Regarde de plus près :</strong> chaque sortie vaut {1} la précédente (un rapport constant), donc c'est exponentiel, pas linéaire
+492|un taux variable et croissant — une croissance exponentielle
+493|Comparer deux graphiques
+494|Le graphique distance-temps de la voiture A est une ligne droite; celui de la voiture B se courbe vers le haut. Compare leurs taux de variation
+495|La voiture B a une courbe de plus en plus raide
+496|<strong>Voiture A :</strong> ligne droite {1} vitesse constante
+497|<strong>Voiture B :</strong> courbe de plus en plus raide {1} vitesse croissante (elle accélère)
+498|A avance à un taux constant; le taux de B augmente avec le temps
+499|Un réservoir reçoit {1} L en {2} min. Trouve le taux avec ses unités
+501|Sorties {1} à {2}. Constant ou variable?
+502|Les différences valent toutes {1}. <em>Réponse : constant (linéaire).</em>
+503|Sorties {1}. Taux constant ou variable?
+504|Différences {1} — variable (second degré). <em>Réponse : variable.</em>
+505|Un graphique horizontal à {1}. Quel est le taux de variation?
+506|La sortie ne change pas. <em>Réponse : zéro.</em>
+507|Un forfait de téléphone coûte {1} de base plus {2}/min. Quel est le taux de variation du coût par rapport aux minutes, et que représente le {3}?
+508|Taux {1}/min (la pente); {2} est le coût de départ fixe (l'ordonnée à l'origine). <em>Réponse : {3}/min; {4} représente les frais de base.</em>
+509|Oublier les unités — un taux n'a pas de sens sans « sortie par entrée »
+510|Confondre une <em>valeur</em> constante (graphique plat, taux nul) avec un <em>taux</em> constant (ligne droite inclinée)
+511|Dire qu'une relation variable est linéaire parce qu'elle augmente — vérifie que les premières différences sont égales
+512|Mélanger la quantité d'entrée (dénominateur) et la quantité de sortie
+513|Comment calculer un taux de variation?
+514|La variation de la sortie divisée par la variation de l'entrée, entre deux points
+515|À quoi ressemble un taux constant?
+516|Une ligne droite, avec des premières différences égales dans un tableau
+517|Que signifie un taux variable?
+518|Le graphique se courbe; la relation est du second degré ou exponentielle, pas linéaire
+519|Le taux moyen sur une courbe
+520|La hauteur d'un drone est de {1} mètres après {2} secondes. Trouve le taux moyen de montée de {3} à {4} et de {5} à {6}. Que disent les deux réponses sur le mouvement?
+521|Hauteurs : {1} et {2}
+522|Premier taux : {1} m/s
+523|Deuxième taux : {1} m/s
+524|Le deuxième taux est trois fois le premier, donc le drone accélère
+525|{1} m/s, puis {2} m/s : le drone monte de plus en plus vite
+526|Un tarif à deux taux
+527|L'électricité coûte {1} cents par kWh pour les {2} premiers kWh du mois et {3} cents par kWh ensuite. Trouve la facture pour {4} kWh et le taux moyen par kWh. Décris le graphique du coût selon l'utilisation
+528|Les {1} premiers kWh : {2} dollars
+529|Les {1} kWh suivants : {2} dollars
+530|Facture : {1} dollars
+531|Moyenne : {1} dollar, soit {2} cents par kWh
+532|Le graphique est formé de deux segments. Il devient plus raide à {1} kWh, là où le taux change
+533|{1} dollars; {2} cents par kWh en moyenne
+534|valeur manquante
+535|Un tableau a un taux de variation constant. À {1}, la valeur est {2} et à {3}, elle est {4}. Quelle est la valeur à {5}?
+537|{1} par pas
+539|Une piscine se vide à {1} L/min et un tuyau la remplit en même temps à {2} L/min. Elle contient {3} L au départ. Après combien de minutes est-elle vide?
+540|Combine les deux taux
+541|Le taux net est de {1} L/min
+542|taux moyen
+543|Un prix passe de {1} dollars à {2} dollars en {3} mois. Quelle est la variation moyenne en dollars par mois?
+544|La variation divisée par le nombre de mois
+545|{1} dollars par mois
+2589|Taux de variation {1} — la pente, avec les unités \emph{sortie par entrée}. Des premières différences égales signifient un taux constant; une courbe signifie un taux variable
+2590|sortie
+2591|entrée
+2592|Taux {1}, avec les unités
+2593|Constant (droite) ou variable (courbe)
+2594|Taux nul {1} graphique horizontal
+2596|Entre deux points, taux de variation {1} — la pente, avec les unités « sortie par entrée »
+2597|Constant ou variable
+2598|Des premières différences égales (ligne droite) signifient un taux constant; des différences inégales (une courbe) signifient un taux variable
+2599|Taux nul
+2600|Un graphique plat, horizontal, a un taux de variation de zéro
+2601|Une voiture parcourt {1} km en {2} h à vitesse constante. Trouve le taux
+2602|Unités d'un taux
+2603|Les gains passent de \$0 à \$180 en {1} h. Donne le taux
+2604|Constant (tableau)
+2605|Sorties {1} à {2}. Taux constant?
+2606|Variable (tableau)
+2607|Sorties {1}. Décris le taux
+2608|Comparer des graphiques
+2609|Le graphique de la voiture A est une droite; celui de la voiture B se courbe vers le haut. Compare les taux
+2610|Taux de remplissage
+2611|Un réservoir reçoit {1} L en {2} min. Trouve le taux
+2612|Différences du second degré
+2613|Sorties {1}. Taux constant?
+2614|Un graphique reste à {1} pour tout {2}. Taux de variation?
+2615|Interpréter l'ordonnée à l'origine
+2616|Un forfait coûte \$20 plus \$0.10 par minute. Quel est le taux et que signifie le \$20?
+2617|Un réservoir reçoit {1} L en {2} min. Taux avec unités?
+2618|Un graphique horizontal à {1}. Taux de variation?
+2619|Une voiture parcourt {1} km en {2} h. Vitesse avec unités?
+2620|Sorties {1}. Constant, variable (second degré) ou exponentiel?
+2621|Gains de \$0 à \$225 en {1} h. Taux?
+2622|Sorties {1}. Taux de variation?
+2623|Une courbe devient plus raide quand {1} augmente. Taux constant ou variable?
+2624|Forfait de téléphone : \$30 de base plus \$0.05 par minute. Quel est le taux de variation du coût?
+2625|Dans ce forfait, que représente le \$30?
+2626|Sorties {1}. Taux constant, du second degré ou exponentiel?
+2627|Une piscine passe de {1} L à {2} L en {3} min. Trouve le taux de variation (avec le signe et les unités)
+2628|constant (linéaire)
+2629|variable (second degré)
+2630|exponentiel (rapport {1})
+2631|constant, {1} par pas
+2632|variable
+2633|des frais de base fixes
+2634|variable (second degré; deuxièmes différences {1})
+2635|Louer une fourgonnette
+2636|L'entreprise P demande {1} dollars plus {2} dollar par km. L'entreprise Q demande {3} dollars plus {4} dollar par km. Donne le taux de variation et le coût de départ de chacune. Pour quelle distance coûtent-elles le même prix, et laquelle est la moins chère pour {5} km?
+2637|P : taux de {1} dollar par km, départ à {2} dollars. Q : taux de {3} dollar par km, départ à {4} dollars
+2638|P commence {1} dollars plus bas, mais rattrape Q de {2} dollar par km
+2639|Même coût quand {1} km
+2640|À {1} km : P coûte {2} dollars et Q coûte {3} dollars
+2641|Vérifie à {1} km : {2} et {3}
+2642|{1} km; Q est moins chère à {2} km, de {3} dollars
+2643|Lire un taux variable
+2644|Le tableau montre la profondeur de l'eau dans un verre en forme de cône rempli à un débit constant de {1} mL par seconde. Trouve le taux de variation de la profondeur pour chaque intervalle et explique pourquoi il diminue
+2645|De {1} à {2} s : {3} cm/s
+2646|Le verre s'élargit vers le haut. La même quantité d'eau s'étale sur un plus grand cercle, donc la profondeur augmente plus lentement
+2647|{1}, la profondeur finale
+2648|{1}, {2} et {3} cm/s : le verre s'élargit
+2649|profondeur (cm)
+2650|Les points {1} et {2} sont sur une droite dont le taux de variation est {3}. Trouve {4}
+2651|Utilise le graphique pour trouver le taux de variation de A à B, de B à C et de A à C. Explique pourquoi le dernier n'est pas la moyenne des deux premiers
+2652|{1}, {2} et {3}; les intervalles n'ont pas la même longueur
+2653|Une travailleuse gagne {1} dollars l'heure pour les {2} premières heures de la semaine et {3} fois plus pour chaque heure supplémentaire. Trouve la paie pour {4} heures et le taux horaire moyen
+2654|{1} dollars; environ {2} dollars l'heure
+2655|Les sorties à {1} sont {2}. Le taux est-il constant? Décris la tendance et prédis la valeur à {3}
+2656|Différences {1} : la baisse est de plus en plus rapide; ensuite {2}, donc {3}
+2657|Léo dit : « Le graphique est plat, donc ma vitesse est constante et j'avance. » Le graphique montre la distance à la maison. Corrige-le
+2658|un graphique plat a un taux de {1} : il ne s'éloigne pas et ne revient pas, donc il est arrêté
+3934|Énonce la formule du taux de variation entre deux points
+3935|Que t'apprend un graphique horizontal sur le taux de variation?
+3936|Pour les sorties {1}, donne le taux de variation
+3937|Donne les unités d'un taux pour la distance selon le temps
+3938|Une piscine passe de 200 L à 50 L en 30 min — trouve le taux de variation avec son signe
+3939|Un forfait de téléphone coûte \$30 plus \$0.05 par minute — donne le taux de variation du coût et interprète-le
+3940|Pour le tableau {1}, décide si le modèle est linéaire ou du second degré et justifie avec les différences
+3941|Explique comment des premières différences égales indiquent un taux de variation constant
+3942|Explique pourquoi un réservoir qui se vide a un taux de variation négatif
+3943|Explique comment la raideur d'une courbe montre si le taux de variation augmente ou diminue
+3944|Le graphique montre la quantité de carburant dans un camion. Trouve le taux de variation de chaque partie, avec les unités. Explique ce qui s'est passé à {1} heures, et trouve combien de temps le camion peut rouler après l'heure {2} au dernier taux
+3945|Le carburant d'un camion
+3946|Un cube de glace fond. On mesure son arête toutes les {1} minutes. Complète le tableau avec le volume, trouve le taux de variation de l'arête et du volume pour chaque intervalle, et décide lequel des deux taux est constant
+3947|Un cube de glace qui fond
+3948|arête (cm)
+4639|Une droite passe par {1} et {2}. Quel est le taux de variation?
+4640|Quel est le taux de variation moyen de {1} de {2} à {3}?
+4641|Quel est le taux de variation moyen de {1} de {2} à {3}? Arrondis à deux décimales
+4642|Le graphique montre l'eau dans un baril. Quel est le taux dans la dernière partie, en L/min?
+4643|On verse de l'eau à débit constant dans un vase qui rétrécit vers le haut. Le graphique de la profondeur selon le temps
+4644|Moins d'espace vers le haut fait monter plus vite la même quantité d'eau
+4645|devient plus plat
+4646|est une ligne droite
+4647|devient plus raide
+4648|est horizontal
+4649|Le stationnement coûte {1} dollars pour la première heure et {2} dollars pour chaque demi-heure de plus. Combien coûtent {3} heures, en dollars?
+4650|Trois heures de plus font {1} demi-heures : {2}
+4651|Le taux de variation est constant. Quelle est la valeur manquante?
+4652|De {1} à {2}, la valeur augmente de {3}, soit {4} par pas, et {5}
+4653|Une voiture consomme {1} L aux {2} km. Quelle distance peut-elle parcourir avec {3} L, en km?
+4654|Si les premières différences sont {1}, le taux de variation est constant
+4655|Toutes les premières différences doivent être égales
+4656|La neige tombe à {1} cm/h et fond en même temps à {2} cm/h. Quelle est son épaisseur après {3} h si elle est de {4} cm au départ?
+4657|Une facture est de {1} dollars pour {2} min et de {3} dollars pour {4} min. Quel est le coût fixe, en dollars?
+4658|Le taux est de {1} par min, et {2}
+4659|Quels tableaux ont un taux de variation négatif à chaque pas?
+4660|Dans le deuxième tableau, un pas est {1}, et dans le dernier, un pas est {2}
+4661|Les bandes montrent les économies par semaine. Quelle est la variation moyenne par semaine de la semaine {1} à la semaine {2}, en dollars?
+4662|Un avion descend de {1} m à {2} m en {3} min. Quel est le taux, en m/min?
+4663|Quelle partie du graphique a la plus grande vitesse? Donne cette vitesse, en m/s
+4664|Les taux sont {1}, {2} et {3}
+4665|Deux forfaits ont le même taux de variation, mais des coûts de départ différents. Leurs graphiques sont
+4666|Des pentes égales donnent des droites parallèles
+4669|des courbes
+4670|des droites qui se croisent une fois
+4671|Un orage est à {1} km à 14 h et à {2} km à 14 h 40. Dans combien de minutes de plus arrivera-t-il, à ce rythme?
+4672|Il parcourt {1} km en {2} min, donc {3} km prennent {4} min
+4673|Un impôt est de {1} sur les {2} premiers dollars et de {3} sur le reste. Quel est le taux moyen sur {4} dollars, en pourcentage?
+4674|Les premières différences sont {1}. Quelle est la cinquième sortie si la première sortie est {2}?
+4675|La différence suivante est {1} : {2}
+4676|Sur un graphique de la vitesse selon le temps, une droite horizontale au-dessus de l'axe signifie que la voiture
+4677|La sortie est la vitesse, et elle ne change pas
+4678|roule à vitesse constante
+4679|accélère
+4680|revient
+4681|est arrêtée
+4682|Une piscine passe de {1} L à {2} L en {3} min : taux (L/min, avec signe)
+4683|Une courbe de plus en plus raide a un taux :
+4684|Sorties {1} : le taux est :
+4685|Dans ce forfait, le \$30 représente :
+4686|Un taux constant se reconnaît à :
+4687|une ligne droite
+4688|des premières différences égales
+4689|une courbe
+4690|un saut horizontal
+4691|Un graphique horizontal a un taux de variation de :
+4692|\$180 en {1} h : taux (\$/h)
+4693|constant {1} (linéaire)
+4694|Un graphique horizontal a un taux de variation nul
+4695|{1} a un rapport constant (exponentiel)
+4696|{1} L en {2} min : taux (L/min)
+4697|Une ligne droite inclinée a un taux de variation ___
+4698|Voiture A : ligne droite; voiture B : courbe vers le haut. Compare :
+4699|A constante, B accélère
+4700|les deux constantes
+4701|les deux accélèrent
+4702|A accélère
+4703|Un taux de variation constant donne :

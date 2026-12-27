@@ -1,0 +1,423 @@
+2175|Aire totale et volume
+2176|📦 Aire totale et volume
+2177|<strong>Aperçu.</strong> Les prismes, les cylindres et les sphères ont des formules pour le <strong>volume</strong> (l'espace à l'intérieur) et l'<strong>aire totale</strong> (la surface à l'extérieur). Tout est de savoir quelle formule convient — et d'utiliser le rayon, pas le diamètre
+2178|Les formules
+2180|périmètre de la base
+2181|<strong>Prisme droit :</strong> {1}; {2}
+2182|<strong>Cylindre :</strong> {1}; {2}
+2183|<strong>Sphère :</strong> {1}; {2}
+2184|Le cône a la même base et la même hauteur que le cylindre, mais seulement le tiers de son volume. Son apothème {1} est l'hypoténuse du triangle de cathètes {2} et {3}
+2185|Remplis le solide et compare-le à un cône ou à une pyramide de même base
+2186|Déplie le solide. Chaque face du développement compte pour l'aire totale
+2188|Trouve le volume et l'aire totale d'un cylindre de rayon {1} et de hauteur {2}
+2189|Deux cercles et un côté qui se déroule en rectangle
+2192|Sphère
+2193|Trouve le volume et l'aire totale d'une sphère de rayon {1}
+2194|Pour une sphère, seul le rayon est nécessaire
+2197|Trois faces différentes, chacune deux fois
+2199|La base d'un prisme est un triangle rectangle de cathètes {1} et {2} (hypoténuse {3}), et sa longueur est {4}. Trouve le volume et l'aire totale
+2200|La base est le triangle rectangle, et la longueur est {1}
+2201|<strong>Aire de la base :</strong> {1}. <strong>Volume :</strong> {2}
+2202|La capacité d'un réservoir
+2203|Un réservoir cylindrique a {1} m de rayon et {2} m de hauteur. Quelle est sa capacité (son volume)?
+2204|La capacité est le volume qui tient à l'intérieur
+2205|<strong>Volume :</strong> {1} m³
+2206|Volume d'un cylindre, rayon {1}, hauteur {2}?
+2207|Aire d'une sphère, rayon {1}?
+2208|Volume d'une boîte de {1}?
+2209|Volume d'une sphère, rayon {1}?
+2210|Aire totale d'un cylindre, rayon {1}, hauteur {2}?
+2211|Utiliser le diamètre pour {1} dans {2} ou {3}
+2212|Oublier les deux bases circulaires dans l'aire totale d'un cylindre
+2213|Mal calculer le cube dans le volume de la sphère
+2214|Mélanger les unités de volume (cubes) et d'aire (carrés)
+2216|Volume et aire de la sphère?
+2217|Volume d'un prisme?
+2219|Un réservoir qui n'est pas plein
+2220|Un réservoir a la forme d'un cône posé sur sa pointe. Il a {1} m de profondeur et {2} m de rayon en haut. L'eau a {3} m de profondeur. Combien d'eau contient-il, et quel pourcentage du réservoir est rempli?
+2221|L'eau forme un cône semblable plus petit : {1}, donc {2} m
+2222|Eau : {1} m³
+2223|Réservoir plein : {1} m³
+2224|Pourcentage : {1}, environ {2}
+2225|la profondeur est {1} de la profondeur totale, et {2}
+2226|{1} m³; environ {2}
+2227|Quelle boîte demande le moins de métal?
+2228|Une boîte de conserve doit contenir {1} cm³. Compare l'aire totale d'une boîte de {2} cm de rayon et celle d'une boîte de {3} cm de rayon
+2229|Hauteur d'après {1} : {2}
+2230|Pour {1} : {2} cm. Pour {3} : {4} cm
+2231|La boîte la plus large économise environ {1} cm², un dixième. Vérifie : les deux volumes, {2} et {3}, sont d'environ {4}
+2232|la boîte avec {1} cm : {2} cm² contre {3} cm²
+2233|du volume au rayon
+2234|Une sphère a le volume {1} cm³. Quel est son rayon, en cm?
+2235|Isole r au cube
+2236|de l'aire au volume
+2237|Un cube a une aire totale de {1} cm². Quel est son volume, en cm³?
+2238|Une seule face d'abord
+2239|Une face : {1} cm², donc l'arête est de {2} cm
+2240|changer la forme
+2241|On double le rayon d'un cylindre et on divise sa hauteur par deux. Qu'arrive-t-il à son volume?
+2244|Il devient {1} fois plus grand
+2245|Il est divisé par deux
+2246|Mets 2r et h/2 dans la formule
+3645|Volume d'un prisme ou d'un cylindre {1}; d'une pyramide ou d'un cône {2}; d'une sphère {3}. Aire totale : cylindre {4}, cône {5}, sphère {6}
+3646|Prismes et cylindres : base {1}; cônes et pyramides : {2} de cela
+3647|Sphère {1}, {2}
+3648|Apothème du cône {1}
+3649|Volume des solides usuels
+3650|Les prismes et les cylindres contiennent (aire de la base){1}hauteur; les cônes et les pyramides en contiennent le tiers; une sphère contient {2}
+3652|Additionne toutes les faces extérieures : un cylindre fermé a {1}, un cône {2} et une sphère {3}
+3654|L'apothème d'un cône vient de son rayon et de sa hauteur, {1}, et sert à calculer l'aire latérale
+3655|Rayon {1}, hauteur {2} : volume et aire totale
+3656|Cône
+3657|Rayon {1}, hauteur {2} (apothème {3}) : volume et aire totale
+3658|Rayon {1} : volume et aire totale
+3659|{1} : volume et aire totale
+3660|Pyramide à base carrée
+3661|Base {1}, hauteur {2}, apothème {3} : volume et aire totale
+3662|Volume d'un cylindre
+3663|Rayon {1}, hauteur {2} : volume
+3664|Un cône plus grand
+3666|Trouver d'abord l'apothème
+3667|Un cône a le rayon {1} et la hauteur {2}. Trouve l'apothème
+3668|Volume d'un cylindre, rayon {1}, hauteur {2} (en fonction de {3})?
+3669|Volume d'une sphère, rayon {1} (en fonction de {2})?
+3670|Volume d'un cône, rayon {1}, hauteur {2} (en fonction de {3})?
+3671|Aire totale d'un cube, arête {1}?
+3672|Volume d'un prisme de {1}?
+3673|Aire d'une sphère, rayon {1} (en fonction de {2})?
+3674|Aire totale d'un cylindre fermé, rayon {1}, hauteur {2} (en fonction de {3})?
+3675|Volume d'une pyramide à base carrée, base {1}, hauteur {2}?
+3676|Aire totale d'un cône, rayon {1}, apothème {2} (en fonction de {3})?
+3677|Volume d'une demi-sphère, rayon {1} (en fonction de {2})?
+3678|Un cône a le rayon {1} et la hauteur {2}. Trouve son apothème, son volume et son aire totale
+3679|Un toit en pyramide
+3680|Une tour carrée a un toit en forme de pyramide. Le côté de la base est de {1} m et la hauteur de {2} m. Trouve l'aire à couvrir de bardeaux, le nombre de paquets si un paquet couvre {3} m², et le volume du grenier
+3681|Apothème : {1} m, car le milieu d'un côté est à {2} m du centre
+3682|Quatre triangles : {1} m²
+3683|Paquets : {1}
+3684|l'aire du toit doit être plus grande que celle du plancher, {1}
+3685|{1} m²; {2} paquets; {3} m³
+3686|Fondre et couler
+3687|On fait fondre une boule de métal pleine de {1} cm de rayon et on la coule dans des moules en forme de cône de {2} cm de rayon et de {3} cm de hauteur. Combien de cônes peut-on faire, et l'aire totale augmente-t-elle?
+3688|Boule : {1} cm³
+3689|Un cône : {1} cm³
+3690|Nombre : {1} cônes
+3691|Aire de la boule : {1} cm². Apothème d'un cône : {2} cm
+3692|Douze cônes : {1} cm². L'aire est presque triplée, le volume reste le même
+3693|{1} cônes; oui, d'environ {2} à {3} cm²
+3694|Un cône a le volume {1} cm³ et {2} cm de rayon. Trouve sa hauteur, son apothème et son aire totale
+3695|Un prisme a {1} cm de long. Sa base est un triangle rectangle de cathètes {2} cm et {3} cm. Trouve son volume et son aire totale
+3696|Trouve l'aire totale d'une demi-sphère pleine de {1} cm de rayon
+3697|La boîte n'a pas de couvercle. Combien de carton faut-il, et combien de litres contient-elle?
+3698|Une balle a l'aire {1} cm². Trouve son volume
+4104|Énonce le volume d'une sphère
+4105|Énonce le volume d'un cône
+4106|Trouve l'aire totale d'un cube d'arête 5
+4107|Trouve le volume d'un cylindre de rayon 3 et de hauteur 7 (en fonction de {1})
+4108|Un cône a le rayon 9 et la hauteur 12 — trouve son apothème, son volume et son aire totale
+4109|Trouve le volume et l'aire d'une sphère de rayon 6 (en fonction de {1})
+4110|Trouve l'aire totale d'un cylindre fermé de rayon 5 et de hauteur 8 (en fonction de {1})
+4111|Explique pourquoi le volume d'un cône est le tiers de celui d'un cylindre de même base et de même hauteur
+4112|Explique le lien entre l'apothème d'un cône, son rayon et sa hauteur
+4113|Explique pourquoi l'aire varie comme le carré de la longueur, et le volume comme son cube
+4114|Une agricultrice a besoin d'un réservoir fermé pour {1} m³ d'eau. (a) On lui offre un cylindre de {2} m de rayon. Quelle doit être sa hauteur? (b) Combien de tôle faut-il? (c) On lui offre aussi un réservoir en forme de cube de même volume. Trouve son arête et son aire totale. (d) Quel réservoir demande le moins de métal, et de combien pour cent? (e) Le métal coûte {3} dollars le m². Quelle est la différence de prix?
+4115|Deux réservoirs de 20 m³
+4116|Un cylindre, une demi-sphère et un cône ont tous {1} cm de rayon et {2} cm de hauteur. (a) Calcule les trois volumes en fonction de {3}. (b) Écris-les sous la forme d'un rapport simplifié. (c) Quel est le lien entre les trois volumes? (d) Calcule l'aire totale de chaque solide. (e) Quel solide a la plus grande aire pour chaque cm³ de volume?
+4117|Même rayon, même hauteur
+6070|Un cylindre de hauteur {1} a le volume {2}. Quel est son rayon?
+6071|Quel est l'apothème du cône?
+6072|Un cube a un volume de {1} cm³. Quelle est son aire totale, en cm²?
+6073|L'arête est {1}, et {2}
+6074|Une sphère a une aire de {1}. Quel est son rayon?
+6075|La pyramide a une base carrée. Quelle est sa hauteur?
+6076|{1}, car le milieu d'un côté est à {2} du centre
+6077|La base du prisme est un triangle rectangle. Quel est son volume?
+6078|La base d'un prisme est un triangle rectangle de cathètes {1} et {2}, et sa longueur est {3}. Quelle est son aire totale?
+6079|Une casserole sans couvercle a le rayon {1} et la hauteur {2}. Son aire est {3}. Que vaut {4}?
+6080|Une sphère entre exactement dans un cylindre. Quelle fraction du cylindre remplit-elle?
+6081|{1} comparé à {2}
+6082|Une maquette a un volume de {1} cm³. On triple toutes ses longueurs. Quel est le nouveau volume, en cm³?
+6083|Un réservoir cylindrique de {1} m de rayon et de {2} m de hauteur est à moitié plein. Combien de mètres cubes d'eau contient-il, à une décimale?
+6084|Un cône a un volume de {1} cm³. Quel est le volume du cylindre de même base et de même hauteur, en cm³?
+6085|On dépose une pierre dans un bassin dont la base mesure {1} cm sur {2} cm. L'eau monte de {3} cm. Quel est le volume de la pierre, en cm³?
+6086|Si on double le rayon d'une sphère, son aire est doublée
+6087|Le côté courbe du cône a l'aire {1}. Que vaut {2}?
+6088|Une demi-sphère pleine a le rayon {1}. Son aire totale est {2}. Que vaut {3}?
+6089|Un cylindre a la circonférence {1} et la hauteur {2}. Son volume est {3}. Que vaut {4}?
+6090|Quels solides ont un volume de {1}?
+6091|Le cône a {1}
+6093|pyramide à base carrée, côté de la base {1}, hauteur {2}
+6094|prisme de longueur {1}, base : triangle rectangle de cathètes {2} et {3}
+6095|cône d'aire de base {1} et de hauteur {2}
+6096|L'étiquette couvre tout le côté courbe de la boîte. Son aire est {1}. Que vaut {2}?
+6097|On remplit une piscine de {1} m sur {2} m sur {3} m à raison de {4} m³ par minute. Combien de minutes faut-il?
+6098|Volume d'une pyramide à base carrée base 6, hauteur 4 :
+6099|Aire totale d'un cube d'arête 5 :
+6100|Pour un prisme de {1}, lesquels donnent 120?
+6101|base {1} hauteur 6
+6102|Le volume d'un cône est le tiers de celui d'un cylindre de même base et de même hauteur
+6103|Volume d'un cube d'arête 4
+6104|Volume d'une sphère {1} (nombre décimal, 1 décimale)
+6105|Le volume d'une sphère de rayon 3 est ___{1} (coefficient)
+6106|Lesquelles sont des formules de volume?
+6110|Volume d'un cylindre {1} (en fonction de {2}) :
+6111|Lesquelles demandent un apothème?
+6112|aire totale d'un cône
+6113|aire totale d'une pyramide
+6116|Volume d'un cône :
+6117|Aire totale d'un cube d'arête 5
+6118|Volume d'un cube d'arête {1} :
+6119|Volume d'un cône {1} (en fonction de {2}; coefficient)
+6120|Aire d'une sphère :
+6121|Volume d'un cylindre rayon 3, hauteur 7 (en fonction de {1}; coefficient)
+6122|Volume d'une sphère {1} (en fonction de {2}) :
+6123|Le volume d'un cylindre {1} est {2}
+6124|Volume d'une sphère :
+6125|Le volume d'un cube d'arête {1} est {2} élevé à la puissance ___
+6126|Le volume d'un cube d'arête {1} est {2}
+6127|Volume d'un cône {1} (en fonction de {2}) :
+6128|Volume d'une demi-sphère {1} (en fonction de {2}) :
+6129|L'apothème d'un cône {1}
+6130|Volume d'un cylindre :
+6131|Aire totale d'un cône {1}, apothème 5 (en fonction de {2}) :
+6132|Aire d'une sphère {1} (en fonction de {2}; coefficient)
+6134|L'aire d'une sphère est {1}
+6135|L'aire d'une sphère {1} est {2}
+6136|L'apothème d'un cône {1} :
+6137|Le volume d'un cylindre rayon 5 hauteur 10 est ___{1}
+6138|Le volume d'un cône {1} est ___{2}
+6139|Volume d'un prisme rectangulaire :
+6140|Le volume d'une sphère est {1}
+6141|Aire totale d'un cylindre fermé {1} (en fonction de {2}) :
+6142|Pour un cône {1}, lesquels sont vrais?
+6143|apothème 5
+6144|Volume d'une pyramide à base carrée base 8, hauteur 9 :
+6145|Aire d'une sphère {1} (en fonction de {2}) :
+6146|Pour un cylindre {1}, lesquels sont vrais?
+2247|Solides composés
+2248|🏭 Solides composés
+2249|<strong>Aperçu.</strong> Les objets réels — un silo à grain, une pièce de machine, une capsule — sont des combinaisons de prismes, de cylindres et de sphères. Trouve le volume total en additionnant les parties, et l'aire totale en additionnant seulement les faces <strong>exposées</strong> (une face commune ou intérieure ne compte pas)
+2250|La démarche
+2251|Décompose le solide en parties usuelles. Pour le volume, additionne (ou soustrais un trou). Pour l'aire totale, additionne chaque surface exposée et enlève toute face où deux parties se joignent
+2252|À gauche : additionne un cylindre et une demi-sphère. À droite : soustrais un cylindre d'une boîte
+2253|Démonte le solide. Quelles faces sont cachées quand les parties sont jointes?
+2254|Volume d'un silo (cylindre + demi-sphère)
+2255|Un silo est un cylindre de rayon {1} et de hauteur {2} surmonté d'une demi-sphère de rayon {3}. Trouve le volume
+2256|Un cylindre surmonté d'une demi-sphère, tous deux de rayon {1}
+2258|<strong>Demi-sphère :</strong> {1}
+2259|Aire totale d'un silo
+2260|Pour le même silo, trouve l'aire totale (côté courbe du cylindre + dôme + base plate; le dessus du cylindre est couvert par le dôme)
+2261|De l'extérieur, on voit le côté, le dôme et le plancher plat. Le cercle entre le cylindre et le dôme est caché
+2262|<strong>Côté du cylindre :</strong> {1}. <strong>Cercle de la base :</strong> {2}
+2263|<strong>Dôme :</strong> {1} (la moitié de l'aire d'une sphère)
+2264|Un prisme percé (soustraction)
+2265|On perce un trou cylindrique de rayon {2} sur toute la longueur d'un bloc de {1}. Trouve le volume qui reste
+2266|Le trou est un cylindre aussi long que le bloc
+2267|<strong>Bloc :</strong> {1}. <strong>Trou :</strong> {2}
+2268|Une capsule (cylindre + deux demi-sphères)
+2269|Une capsule est un cylindre de rayon {1} et de hauteur {2}, avec une demi-sphère de rayon {3} à chaque extrémité. Trouve le volume
+2270|Les deux demi-sphères font ensemble une sphère entière
+2271|<strong>Cylindre :</strong> {1}. <strong>Deux demi-sphères {2} une sphère :</strong> {3}
+2272|Une boîte avec un dôme
+2273|Un prisme rectangulaire de {1} est surmonté d'une demi-sphère de rayon {2}. Trouve le volume total
+2274|Le dôme repose sur le dessus carré
+2275|<strong>Prisme :</strong> {1}. <strong>Demi-sphère :</strong> {2}
+2276|Volume d'un cylindre (r {1}, h {2}) surmonté d'une demi-sphère (r {3})?
+2277|Volume d'un cube de {1} dont on enlève une demi-sphère (r {2}) sur le dessus?
+2278|Volume d'un prisme de {1} avec un trou cylindrique (r {2}) sur toute sa longueur?
+2279|Aire totale d'un cylindre (r {1}, h {2}) surmonté d'une demi-sphère (r {3}) (base + côté + dôme)?
+2280|Un réservoir est un cylindre (r {1}, h {2}) avec une demi-sphère (r {3}) à chaque extrémité. Trouve son volume total
+2281|Cylindre {1} + sphère {2}; total {3}. <em>Réponse : {4}.</em>
+2282|Compter la face couverte (p. ex. le dessus du cylindre sous un dôme) dans l'aire totale
+2283|Utiliser l'aire d'une sphère entière pour un dôme (c'est {1}, plus son cercle plat s'il est exposé)
+2284|Additionner un trou percé au lieu de le soustraire
+2285|Oublier que deux demi-sphères font une sphère entière
+2286|Comment trouver le volume d'un solide composé?
+2287|Additionne les parties usuelles (soustrais tout trou)
+2288|Et l'aire totale?
+2289|Additionne seulement les faces exposées; enlève les faces communes ou intérieures
+2290|L'aire courbe d'un dôme?
+2291|{1} (la moitié d'une sphère)
+2292|Peindre la tour d'entreposage
+2293|Une tour est un cylindre de {1} m de rayon et de {2} m de hauteur avec un toit en cône de {3} m de haut. Trouve son volume. Trouve ensuite l'aire à peindre, sans le plancher
+2294|Cylindre : {1} m³. Cône : {2} m³
+2295|Volume : {1} m³
+2296|Apothème du toit : {1} m
+2297|Côté : {1}. Toit : {2}. Ensemble : {3} m²
+2298|le cercle sous le toit est caché, donc il n'est pas dans la somme. Le toit {1} est un peu plus grand que le cercle {2} au-dessous, comme il se doit
+2299|Une serre
+2300|Une serre a {1} m de long. Sa façade est un rectangle de {2} m de large et de {3} m de haut surmonté d'un demi-cercle. Trouve son volume et l'aire de plastique pour les murs, les deux bouts et le toit
+2301|Façade : {1} m²
+2302|Les deux bouts : {1} m². Les deux murs de côté : {2} m²
+2303|Toit : la moitié du côté courbe d'un cylindre, {1} m²
+2304|Total : {1} m². Vérifie : la façade entre dans un rectangle de {2}, et {3}
+2305|un trou carré
+2306|Un trou carré de {1} cm sur {2} cm traverse de part en part un cube de {3} cm d'arête. Quel volume reste-t-il, en cm³?
+2307|Le trou est aussi long que le cube
+2308|son aire
+2309|Quelle est l'aire totale de ce cube percé, en cm²? Compte aussi l'intérieur du trou
+2310|Deux faces perdent un carré; quatre nouvelles parois apparaissent
+2311|Extérieur : {1}
+2312|Intérieur : {1}. Total : {2}
+2313|faces cachées
+2314|Un cône repose sur un cylindre de même rayon {1}. Quelle aire ne faut-il PAS compter dans la surface extérieure?
+2315|les deux cercles {1} où ils se touchent
+2316|le cercle du bas du cylindre
+2317|Quelles faces personne ne peut-il voir ni toucher?
+2318|La base du cône et le dessus du cylindre sont l'un sur l'autre
+2319|Les deux cercles sont à l'intérieur du solide
+3699|Solides composés
+3700|Décompose un solide en parties usuelles, calcule chaque volume et additionne — ou soustrais un trou. Combinaisons courantes : cylindre {1} demi-sphère (silo, capsule), cône {2} cylindre, ou un prisme percé d'un trou
+3701|Additionne les volumes des parties (ou soustrais un trou)
+3703|Un trou percé soustrait un cylindre {1}
+3704|Des solides faits de parties
+3705|Les objets réels combinent des solides — un silo est un cylindre plus une demi-sphère, un bloc usiné est un prisme percé d'un trou
+3706|Additionner ou soustraire des volumes
+3707|Additionne les volumes des parties, ou soustrais le volume d'un trou; une demi-sphère apporte {1}
+3708|Attention aux faces communes
+3709|Quand des solides se joignent, ignore les faces intérieures où ils se touchent — seules les surfaces extérieures comptent dans l'aire totale
+3710|Cylindre + demi-sphère
+3711|Un cylindre ({1}) surmonté d'une demi-sphère ({2}). Volume?
+3712|Un cône sur un cylindre
+3713|Un cône ({1}) sur un cylindre ({2}). Volume?
+3714|Bloc percé
+3715|Une boîte de {1} avec un trou cylindrique ({2}) percé sur la hauteur {3}. Volume?
+3716|Un dôme sur un cylindre
+3717|Une demi-sphère ({1}) sur un cylindre ({2}). Volume?
+3718|Capsule
+3719|Un cylindre ({1}) avec une demi-sphère à chaque extrémité. Volume?
+3720|Deux prismes
+3721|Une boîte de {1} empilée sur une boîte de {2}. Volume?
+3722|Cornet de crème glacée
+3723|Un cône ({1}) rempli et surmonté d'une demi-sphère ({2}). Volume?
+3724|Bloc avec un alésage
+3725|Une boîte de {1} avec un trou cylindrique ({2}) sur la hauteur {3}. Volume?
+3726|Silo
+3727|Un silo à grain : cylindre ({1}) avec un dessus en demi-sphère ({2}). Volume?
+3728|Un cylindre ({1}) surmonté d'un cône ({2}) — volume (en fonction de {3})?
+3729|Une demi-sphère ({1}) sur un cylindre ({2}) — volume (en fonction de {3})?
+3730|Une boîte de {1} avec un trou cylindrique ({2}) sur la hauteur {3} — volume?
+3731|Un cône ({1}) sur un cylindre ({2}) — volume (en fonction de {3})?
+3732|Deux boîtes : {1} et {2} empilées — volume?
+3733|Une capsule : cylindre ({1}) avec une demi-sphère à chaque bout — volume (nombre décimal)?
+3734|Un cône ({1}) surmonté d'une demi-sphère ({2}) — volume (en fonction de {3})?
+3735|Un cylindre ({1}) coiffé d'une demi-sphère ({2}) — volume (en fonction de {3})?
+3736|Une dalle de {1} avec un trou cylindrique ({2}) sur la hauteur {3} — volume (nombre décimal)?
+3737|Une boîte de {1} avec un trou ({2}) percé sur la hauteur {3} — volume (nombre décimal)?
+3738|Un silo est un cylindre ({1}) avec un dessus en demi-sphère ({2}). Trouve son volume total
+3739|Quelle est la masse du tuyau?
+3740|Un tuyau de béton a {1} m de long. Son rayon extérieur est de {2} cm et son rayon intérieur de {3} cm. Un mètre cube de béton a une masse de {4} kg. Trouve la masse du tuyau
+3741|Utilise des mètres : {1}, {2}, longueur {3}
+3743|Masse : {1} kg
+3744|un tuyau plein aurait {1} m³; {2} de cela donne {3}
+3746|Est-ce que ça va déborder?
+3747|Un cornet de {1} cm de rayon et de {2} cm de hauteur porte une boule complète de crème glacée de {3} cm de rayon. Toute la crème glacée fond dans le cornet vide. Est-ce qu'il déborde, et de combien?
+3748|Crème glacée : {1} cm³
+3749|Cône : {1} cm³
+3750|{1}, donc il déborde
+3751|Quantité : {1} cm³
+3752|un cône de {1} cm de hauteur contiendrait {2}, exactement assez
+3753|oui, de {1} cm³
+3754|Une boîte de base {1} et de hauteur {2} porte une pyramide de même base et de hauteur {3}. Trouve le volume et l'aire totale, avec le plancher
+3755|Un réservoir de gaz est un cylindre avec une demi-sphère à chaque extrémité. Il a {1} m de long en tout et un diamètre de {2} m. Trouve son volume
+3756|Une balle de {1} cm de rayon est dans une boîte cubique de {2} cm d'arête. Combien d'espace vide reste-t-il?
+3757|Trouve le volume du tuyau
+3758|Une rondelle a un rayon extérieur de {1} cm, un rayon intérieur de {2} cm et une épaisseur de {3} cm. Quel volume d'acier faut-il pour {4} rondelles?
+4118|Énonce le volume d'une demi-sphère
+4119|Comment trouve-t-on le volume d'un bloc percé?
+4120|Trouve le volume de deux boîtes empilées de {1} et {2}
+4121|Quels deux solides forment une capsule?
+4122|Trouve le volume d'un silo à grain : un cylindre (rayon 4, hauteur 15) avec un dessus en demi-sphère (rayon 4)
+4123|Trouve le volume d'une boîte de {1} avec un trou cylindrique (rayon 2) percé sur sa hauteur
+4124|Trouve le volume d'un cylindre (rayon 5, hauteur 12) coiffé d'une demi-sphère (rayon 5)
+4125|Explique pourquoi on ignore les faces communes en étudiant un solide composé
+4126|Explique quand il faut soustraire une partie plutôt que l'additionner
+4127|Explique comment vérifier que les unités et l'ordre de grandeur d'une réponse sont raisonnables pour un solide composé
+4128|Un réservoir de propane est un cylindre avec une demi-sphère à chaque extrémité. (a) Trouve le volume du réservoir en m³ et en litres. (b) On ne peut le remplir qu'à {1}. Combien de litres sont permis? (c) Trouve l'aire de la surface extérieure. (d) La peinture coûte {2} dollars le m². Combien coûtent deux couches? (e) Explique pourquoi les bouts de ces réservoirs sont ronds et non plats
+4129|Réservoir de propane
+4130|On fabrique une pièce de machine à partir du bloc de la figure. (a) Trouve le volume de la pièce finie. (b) Un cm³ d'aluminium a une masse de {1} g. Trouve la masse de la pièce. (c) Quel pourcentage du bloc a-t-on enlevé en perçant? (d) On peint toute la pièce, y compris la paroi du trou. Trouve l'aire. (e) On perce un deuxième trou de même taille à côté du premier. Sans calcul complet, dis comment le volume et l'aire peinte changent
+4131|Pièce de machine
+6147|Le volume du solide est {1}. Que vaut {2}?
+6148|Un trou carré traverse le bloc de part en part. Quel volume reste-t-il?
+6149|Une demi-sphère ferme le dessus d'un cône. Le volume est {1}. Que vaut {2}?
+6150|On découpe une pyramide de base {1} et de hauteur {2} dans un cube d'arête {3}. Quel volume reste-t-il?
+6151|Une capsule a {1} mm de long en tout et {2} mm de rayon. Quelle est la longueur de sa partie cylindrique, en mm?
+6152|Trois balles de rayon {1} remplissent un tube de rayon {2} et de hauteur {3}. L'espace vide est {4}. Que vaut {5}?
+6153|On colle deux cubes d'arête {1} par une face. Quelle est l'aire totale du nouveau solide?
+6154|L'aire totale de deux solides collés est la somme de leurs aires totales
+6155|Les deux faces qui se touchent sont cachées et il ne faut pas les compter
+6156|Le volume du tuyau est {1}. Que vaut {2}?
+6157|Une demi-sphère de rayon {1} repose sur un cube d'arête {2}. Quelle est l'aire totale, à une décimale?
+6158|Quel est le volume de la grange, en m³?
+6159|On coupe les {1} cm du haut d'un cône de {2} cm de hauteur et de {3} cm de rayon. Le reste a le volume {4}. Que vaut {5}?
+6160|Le petit cône a le rayon {1} : {2}
+6161|Un dôme de rayon {1} ferme une tour ronde. Quelle aire du dôme voit-on de l'extérieur?
+6162|La moitié de l'aire d'une sphère {1}, sans le cercle plat
+6163|Une pièce d'acier a un volume de {1} cm³. Un cm³ a une masse de {2} g. Quelle est la masse, en grammes?
+6164|On creuse une demi-sphère de rayon {1} dans un cylindre de rayon {2} et de hauteur {3}. Le reste a le volume {4}. Que vaut {5}?
+6165|Trois marches de béton ont chacune {1} m de haut et {2} m de profondeur. L'escalier a {3} m de large et il est plein. Quel est le volume, en m³?
+6166|Un aquarium de {1} cm sur {2} cm sur {3} cm contient des roches dont le volume total est de {4} L. Combien de litres d'eau le remplissent?
+6167|{1} cm³ {2} L, et {3}
+6168|Pour quels solides soustrait-on un volume?
+6169|Le silo est une somme de deux parties
+6170|un tuyau
+6171|un bloc percé d'un trou
+6172|un bol creusé dans une demi-sphère
+6173|un silo avec un dôme
+6174|Un cône est à l'intérieur d'un cylindre de même rayon {1} et de même hauteur {2}. L'espace autour du cône est {3}. Que vaut {4}?
+6175|Un solide est un cylindre surmonté d'un cône, tous deux de rayon {1}. Le cylindre est aussi haut que le cône, {2}. Quel est le volume?
+6176|Deux boîtes empilées de {1} et {2} ont le volume :
+6177|Pour un cône ({1}) sur un cylindre ({2}), lesquels sont vrais?
+6179|Deux boîtes de {1} et {2} empilées (volume)
+6180|Un bloc percé d'un trou a le volume :
+6181|bloc {1} cylindre
+6182|cylindre seulement
+6183|Une demi-sphère a le volume :
+6185|Un cône ({1}) sur un cylindre ({2}) : volume (en fonction de {3}) :
+6186|Une demi-sphère a le volume {1} élevé à la puissance ___
+6187|Le volume d'un bloc percé est le bloc moins le cylindre
+6188|Le volume d'un solide composé est le produit de ses parties
+6189|C'est la somme, ou une différence pour les trous
+6190|Une boîte de {1} avec un trou ({2}, sur 6) : volume (1 décimale)
+6191|Un cylindre ({1}) + une demi-sphère ({2}) a le volume {3}
+6192|Une capsule est un cylindre avec une demi-sphère à chaque extrémité
+6193|Volume d'une demi-sphère {1} (en fonction de {2}; coefficient)
+6194|Une boîte de {1} avec un trou cylindrique ({2}) sur la hauteur 6 (1 décimale) :
+6195|Une demi-sphère ({1}) sur un cylindre ({2}) : volume (en fonction de {3}) :
+6196|Un cylindre surmonté d'une demi-sphère a le volume :
+6197|cylindre {1} demi-sphère
+6198|demi-sphère seulement
+6199|Une boîte de {1} avec un trou cylindrique ({2}) sur la hauteur 5 (1 décimale) :
+6200|Volume d'une demi-sphère :
+6201|Pour un cylindre ({1}) + une demi-sphère ({2}), lesquels sont vrais?
+6203|Un cylindre ({1}) + une demi-sphère ({2}) : volume (nombre décimal, 1 décimale)
+6204|Un cylindre ({1}) surmonté d'un cône ({2}) (en fonction de {3}) :
+6205|Pour trouver le volume d'un solide composé, tu dois :
+6206|additionner les parties (ou soustraire les trous)
+6207|multiplier les parties
+6208|additionner seulement
+6209|prendre une racine
+6210|Une boîte de {1} moins un trou cylindrique ({2}, sur 6) a le volume {3}
+6211|Un cylindre ({1}) coiffé d'une demi-sphère ({2}) : volume (nombre décimal, 1 décimale) :
+6212|Un cône ({1}) sur un cylindre ({2}) a le volume ___{3} (coefficient)
+6213|Un cylindre {1} (en fonction de {2}; coefficient)
+6214|Une capsule (cylindre {1} + une demi-sphère à chaque bout) : volume (1 décimale) :
+6215|Un cylindre ({1}) surmonté d'une demi-sphère ({2}) : volume (en fonction de {3}) :
+6216|Le volume d'un bloc percé est le bloc ___ le cylindre (plus/moins)
+6217|moins
+6218|Une boîte de {1} moins un trou cylindrique ({2}, sur 5) {3} ___ (1 décimale)
+6219|Un cône ({1}) sur un cylindre ({2}) : volume (en fonction de {3}; coefficient)
+6220|Un cône {1} (en fonction de {2}; coefficient)
+6223|cône + cylindre
+6224|bloc − trou cylindrique
+6226|Pour trouver le volume d'un solide composé :
+6227|décomposer en solides usuels
+6228|additionner les volumes
+6230|additionner les aires
+6231|Une demi-sphère a le volume {1}
+6232|Une capsule est un cylindre plus :
+6233|deux demi-sphères
+6234|un cône
+6236|une pyramide
+6237|Un cône ({1}) surmonté d'une demi-sphère ({2}) : volume (en fonction de {3}) :
+6238|Une demi-sphère ({1}) sur un cylindre ({2}) : volume (en fonction de {3}; coefficient)

@@ -1,0 +1,441 @@
+2024|Aires de figures planes composées
+2025|🧩 Aires de figures planes composées
+2026|<strong>Aperçu.</strong> Une région complexe n'est qu'une combinaison de figures familières. <strong>Décompose</strong>-la en rectangles, triangles, trapèzes et cercles, trouve chaque aire, puis additionne (ou soustrais une partie découpée)
+2027|Les aires usuelles
+2028|Rectangle {1}; triangle {2}; trapèze {3}; cercle {4}
+2029|Additionne les parties qui appartiennent à la figure. Soustrais les parties découpées
+2030|Double chaque longueur. Qu'arrive-t-il au périmètre, et qu'arrive-t-il à l'aire?
+2031|Rectangle et demi-cercle
+2032|Une fenêtre est un rectangle de {1} surmonté d'un demi-cercle de rayon {2}. Trouve l'aire totale
+2033|Le côté droit du demi-cercle est un côté du rectangle
+2037|Une forme en L (soustraction)
+2038|On enlève un rectangle de {2} d'un coin d'un rectangle de {1}. Trouve l'aire
+2039|Le rectangle complet moins le coin manquant
+2041|Trapèze
+2042|Trouve l'aire d'un trapèze de côtés parallèles {1} et {2} et de hauteur {3}
+2043|La hauteur se mesure tout droit vers le haut, et non le long du côté oblique
+2045|Triangle et rectangle
+2046|Une région en forme de maison est un rectangle de {1} avec un toit triangulaire de base {2} et de hauteur {3}. Trouve l'aire
+2047|Le bas du toit est aussi long que le mur
+2048|<strong>Rectangle :</strong> {1}. <strong>Triangle :</strong> {2}
+2049|Un anneau
+2050|Trouve l'aire entre deux cercles de rayon extérieur {1} et de rayon intérieur {2}
+2051|Le grand cercle moins le petit cercle
+2052|<strong>Soustrais :</strong> {1}
+2053|Aire d'un rectangle de {1} plus un triangle de base {2} et de hauteur {3}?
+2054|Trapèze de côtés parallèles {1} et de hauteur {2}?
+2055|Un carré de {1} dont on enlève un carré de {2}?
+2056|Un cercle complet de rayon {1} moins un demi-cercle de rayon {2}?
+2057|Une piste de course est un rectangle de {1} avec un demi-cercle (rayon {2}) à chaque petit côté. Trouve l'aire totale
+2058|Rectangle {1} + deux demi-cercles {2}. <em>Réponse : {3}.</em>
+2059|Utiliser le diamètre au lieu du rayon dans {1}
+2060|Oublier de diviser par deux pour un demi-cercle ou un triangle
+2061|Additionner une partie découpée au lieu de la soustraire
+2062|Mélanger les unités (cm et m)
+2063|Comment traiter une région composée?
+2064|Décompose-la en figures usuelles et additionne les aires (soustrais les parties découpées)
+2065|Aire d'un trapèze?
+2066|Aire d'un anneau?
+2067|Cercle extérieur moins cercle intérieur : {1}
+2068|L'étoile aux bords courbes
+2069|On découpe un quart de cercle de rayon {1} cm à chaque coin d'un carré de {2} cm de côté. Trouve l'aire et le périmètre de la partie qui reste
+2070|Quatre quarts de cercle font un cercle entier de rayon {1}
+2071|Aire : {1} cm²
+2072|Les quarts de cercle se rejoignent au milieu de chaque côté, donc il ne reste aucun bord droit
+2073|Périmètre : une circonférence entière, {1} cm
+2074|le cercle couvre environ {1} du carré, et il reste {2}
+2075|Une plaque de machine
+2076|Une plaque d'acier est un trapèze de côtés parallèles {1} cm et {2} cm et de hauteur {3} cm. Elle a un trou rond de rayon {4} cm et une fente de {5} cm sur {6} cm. Trouve l'aire d'acier. Quelle est la masse de la plaque si {7} cm² ont une masse de {8} g?
+2077|Trapèze : {1} cm²
+2078|Trou : {1} cm². Fente : {2} cm²
+2079|Acier : {1} cm²
+2080|Masse : {1} g
+2081|les deux parties découpées font ensemble environ {1} cm², à peu près un cinquième de la plaque, ce qui convient à la figure
+2082|{1} cm²; environ {2} g
+2083|une bordure
+2084|Une piscine mesure {1} m sur {2} m. Une allée de {3} m de large en fait tout le tour. Quelle est l'aire de l'allée, en m²?
+2085|L'allée ajoute 2 m des deux côtés
+2086|Rectangle extérieur : {1}
+2087|trouver le trou
+2088|Un anneau a un rayon extérieur de {1} cm et une aire de {2} cm². Quel est le rayon intérieur, en cm?
+2089|Écris l'aire comme une différence
+2090|un agrandissement
+2091|On multiplie par {1} chaque longueur d'un plan de maison. Par quel facteur l'aire augmente-t-elle?
+2092|Une aire utilise deux longueurs
+3534|Aires de figures planes composées
+3535|Décompose une région composée en rectangles, triangles, trapèzes et cercles; additionne les parties, ou soustrais une partie découpée. Aires clés : rectangle {1}, triangle {2}, trapèze {3}, cercle {4}
+3536|Décompose en figures usuelles
+3537|Additionne les parties ou soustrais les trous
+3538|Demi-cercle {1}; anneau {2}
+3539|Décomposer la région
+3540|Décompose une figure complexe en rectangles, triangles, trapèzes et cercles, puis additionne les parties — ou soustrais une partie découpée
+3541|Des formules à garder sous la main
+3542|Rectangle {1}, triangle {2}, trapèze {3} et cercle {4} suffisent pour la plupart des régions composées
+3543|Additionner ou soustraire
+3544|On soustrait les parties enlevées ou creuses, tandis qu'on additionne une extrémité en demi-cercle ou un triangle ajouté
+3546|Un rectangle de {1} dont on enlève un coin de {2}. Aire?
+3548|Un rectangle de {1} surmonté d'un demi-cercle de diamètre {2}. Aire?
+3549|Côtés parallèles {1} et {2}, hauteur {3}. Aire?
+3550|Anneau
+3551|Région entre des cercles de rayons {1} et {2}. Aire?
+3552|Stade (piste)
+3553|Un rectangle de {1} avec un demi-cercle à chaque petit côté ({2}). Aire?
+3555|Base {1}, hauteur {2}. Aire?
+3556|Deux rectangles
+3557|Un rectangle de {1} joint à un rectangle de {2}. Aire?
+3558|Parallélogramme
+3559|Carré moins cercle
+3560|Un carré de côté {1} dont on enlève le cercle inscrit ({2}). Aire?
+3561|Aire d'un rectangle de {1}?
+3562|Aire d'un triangle, base {1}, hauteur {2}?
+3563|Aire d'un cercle, rayon {1} (laisse en fonction de {2})?
+3564|Aire d'un trapèze, côtés parallèles {1}, hauteur {2}?
+3565|Forme en L : {1} dont on enlève un coin de {2} — aire?
+3566|Anneau entre les rayons {1} et {2} (laisse en fonction de {3})?
+3567|Un rectangle de {1} avec un demi-cercle ({2}) à une extrémité — aire?
+3568|Aire d'un parallélogramme, base {1}, hauteur {2}?
+3569|Un carré de côté {1} dont on enlève le cercle inscrit — aire?
+3570|Figure composée : un rectangle de {1} surmonté d'un triangle (base {2}, hauteur {3}) — aire?
+3571|Aire d'un cercle, rayon {1} (à 1 décimale)?
+3572|Une piste de course : un rectangle de {1} avec une extrémité en demi-cercle à chaque petit côté ({2}). Trouve l'aire totale
+3573|Un écrou hexagonal
+3574|Un écrou plat est un hexagone régulier de {1} mm de côté avec un trou rond de {2} mm de rayon. Trouve l'aire de la face de métal
+3575|L'hexagone est fait de {1} triangles équilatéraux de côté {2}
+3576|Un triangle : {1} mm²
+3577|Hexagone : {1} mm²
+3578|Trou : {1} mm²
+3579|Métal : {1} mm². Vérifie : l'hexagone est plus petit que le cercle qui passe par ses sommets, {2} mm²
+3580|Quelle est la largeur de la fenêtre?
+3581|Une fenêtre est un rectangle de {1} m de haut surmonté d'un demi-cercle. Son aire doit être de {2} m². Trouve sa largeur {3}
+3582|Le demi-cercle a le rayon {1}, donc son aire est {2}
+3583|Aire totale : {1}, donc {2}
+3584|La largeur est positive : {1} m
+3585|On découpe un quart de cercle de rayon {1} dans un coin d'un rectangle de {2}. Trouve l'aire qui reste
+3586|Une piste de {1} m de large entoure un terrain : un rectangle de {2} m sur {3} m avec un demi-cercle sur chaque côté de {4} m. Trouve l'aire de la piste
+3587|Un jardin triangulaire a des côtés de {1} m et {2} m avec {3} entre eux. Un cabanon couvre {4} m sur {5} m. Trouve l'aire libre
+3588|Trouve l'aire de la figure
+3589|Un mur mesure {1} m sur {2} m. Il a une porte de {3} m sur {4} m et une fenêtre ronde de {5} m de rayon. Combien de litres de peinture faut-il pour deux couches si {6} L couvrent {7} m²?
+3590|{1} m²; {2} m² pour deux couches; environ {3} L
+4076|Énonce l'aire d'un triangle
+4077|Énonce l'aire d'un cercle
+4078|Trouve l'aire d'un trapèze de côtés parallèles 8 et 14 et de hauteur 6
+4079|Comment trouve-t-on l'aire d'une forme en L?
+4080|Trouve l'aire d'un rectangle de {1} surmonté d'un demi-cercle de diamètre 7
+4081|Trouve l'aire de la région entre des cercles de rayons 6 et 4
+4082|Trouve l'aire totale d'une piste de course : un rectangle de {1} avec une extrémité en demi-cercle (rayon 10) à chaque petit côté
+4083|Explique comment décider s'il faut additionner ou soustraire une partie
+4084|Explique pourquoi deux demi-cercles de même rayon forment un cercle complet
+4085|Explique comment la décomposition permet de calculer toute région composée
+4086|La figure montre le plan d'un appartement, en mètres. (a) Trouve l'aire totale du plancher de deux façons : une fois en additionnant et une fois en soustrayant. (b) On pose du carrelage dans la partie ronde pour {1} dollars le m². Combien cela coûte-t-il? (c) Le reste reçoit un plancher de bois à {2} dollars le m². Combien cela coûte-t-il? (d) On construit une maquette de l'appartement à l'échelle {3}. Trouve l'aire du plancher de la maquette en cm²
+4087|Plan d'étage (m)
+4088|On découpe un joint dans une feuille carrée de caoutchouc. (a) Calcule l'aire du joint. (b) Quel pourcentage de la feuille est perdu? (c) Calcule la longueur totale de tous les bords à découper à l'intérieur de la feuille. (d) Conçois, à partir de la même feuille, un joint qui en gaspille moins de {1}, et prouve-le
+4089|Joint (cm)
+5895|Un carré a ses sommets sur un cercle de rayon {1}. Quelle est l'aire du carré?
+5896|La diagonale est {1}, donc l'aire est {2}
+5897|Quelle est l'aire ombrée, à une décimale?
+5898|On découpe un coin de {1} d'un rectangle de {2}. Quelle aire reste-t-il?
+5899|Quelle est l'aire ombrée?
+5900|Un anneau a un diamètre extérieur de {1} et un diamètre intérieur de {2}. Son aire est {3}. Que vaut {4}?
+5901|Une figure a une aire de {1} cm². On triple toutes ses longueurs. Quelle est la nouvelle aire, en cm²?
+5902|Quelle est l'aire d'un demi-cercle de diamètre {1}?
+5903|On découpe un cercle de rayon {1} dans un triangle rectangle de cathètes {2} et {3}. Quelle aire reste-t-il, à une décimale?
+5904|Quelle est l'aire de la terrasse autour de la piscine, en m²?
+5905|Quel est le périmètre d'un demi-cercle de rayon {1}, avec son côté droit? Donne une décimale
+5906|Un parallélogramme a les côtés {1} et {2} avec un angle de {3} entre eux. Quelle est son aire?
+5907|La hauteur est {1}, donc l'aire est {2}
+5908|Découper un petit rectangle dans un coin d'un rectangle ne change pas le périmètre
+5909|Les deux nouveaux bords remplacent deux anciens bords de même longueur
+5910|Un triangle a l'aire {1} et la base {2}. Quelle est sa hauteur?
+5911|Un stade est un rectangle de longueur {1} et de largeur {2} avec un demi-cercle à chaque extrémité. Quelle est son aire?
+5912|Rectangle {1} plus deux demi-cercles, qui font un cercle
+5913|La croix est faite de carrés égaux. Quelle est son aire?
+5914|{1} carrés de {2} donnent {3}
+5915|Un plancher de {1} m sur {2} m a un comptoir fixe de {3} m sur {4} m. Un carreau couvre {5} m². Combien de carreaux couvrent le plancher libre?
+5916|Un trapèze a l'aire {1} et les côtés parallèles {2} et {3}. Quelle est sa hauteur?
+5917|Quelles figures ont une aire de {1}?
+5918|Le triangle n'a que {1}
+5919|triangle, base {1}, hauteur {2}
+5920|parallélogramme, base {1}, hauteur {2}
+5921|trapèze, côtés parallèles {1} et {2}, hauteur {3}
+5922|losange de diagonales {1} et {2}
+5923|Quelle est l'aire entre l'arc et la ligne droite, à une décimale?
+5924|Une cour de {1} m² a une plate-bande de {2} m². Le gazon pour le reste coûte {3} dollars le m². Combien coûte-t-il, en dollars?
+5925|On trouve l'aire d'une figure composée en :
+5926|additionnant ou soustrayant des parties
+5927|multipliant
+5928|additionnant seulement
+5930|Pour un anneau de rayons 10 et 6, lesquels sont vrais?
+5933|Un trapèze, côtés parallèles 8 et 14, hauteur 6 :
+5934|L'aire d'un rectangle est son périmètre
+5935|L'aire est {1}
+5936|Un carré de côté 7 dont on enlève le cercle inscrit (1 décimale) :
+5937|Forme en L : {1} moins un coin de {2} :
+5938|Lesquels ont l'aire 12?
+5939|rectangle de {1}
+5940|triangle base 6 hauteur 4
+5941|triangle base 3 hauteur 4
+5942|Un trapèze, côtés parallèles 8 et 14, hauteur 6, a l'aire ___
+5943|Pour trouver l'aire d'une forme en L :
+5944|décomposer en rectangles
+5947|prendre une racine carrée
+5948|L'aire d'un rectangle de {1} est ___
+5950|Aire d'un triangle base 12 hauteur 7
+5951|Un demi-cercle a l'aire {1}
+5953|Anneau entre les rayons 6 et 4 (en fonction de {1}) :
+5954|Un rectangle de {1} + un demi-cercle {2} (1 décimale)
+5955|Aire d'un cercle :
+5956|Forme en L : {1} moins un coin de {2} (aire)
+5957|Un rectangle de {1} avec un demi-cercle ({2}) à une extrémité (1 décimale) :
+5958|Aire d'un triangle :
+5959|Aire d'un trapèze, côtés parallèles 6 et 10, hauteur 5
+5960|Aire d'un cercle de rayon 3 (en fonction de {1}) :
+5961|Lesquelles sont des formules d'aire?
+5966|L'aire d'un cercle est {1}
+5967|Un stade : rectangle de {1} + deux extrémités en demi-cercle ({2}) (1 décimale) :
+5968|Aire d'un triangle base 10, hauteur 6 :
+5969|Aire d'un rectangle de {1} :
+5970|Anneau entre les rayons 10 et 6 (en fonction de {1}; coefficient)
+5971|Un rectangle de {1} surmonté d'un demi-cercle ({2}) a l'aire {3}
+5973|Aire d'un trapèze, côtés parallèles 5 et 11, hauteur 4
+5974|Un carré de côté 10 dont on enlève le cercle inscrit ({1}) (1 décimale) :
+5975|Un rectangle de {1} surmonté d'un demi-cercle (diamètre 7) (1 décimale) :
+5976|Un carré de côté 10 moins le cercle inscrit ({1}) {2} ___ (1 décimale)
+5977|Aire d'un parallélogramme base 8 hauteur 6
+5978|Quelles aires composées demandent de soustraire une région?
+5979|carré moins cercle
+5980|forme en L (moins un coin)
+5981|anneau
+5982|rectangle + triangle
+5983|Figure composée : un rectangle de {1} + un triangle (base 8, hauteur 4) :
+5984|Un anneau entre les rayons 6 et 4 a l'aire {1}
+5985|L'aire d'un cercle de rayon 8 est ___{1}
+2093|Les propriétés des cercles
+2094|arc
+2095|⭕ Les propriétés des cercles
+2096|<strong>Aperçu.</strong> Les cercles obéissent à des relations précises entre angles et cordes qui résolvent des problèmes de conception. Les faits clés : un <strong>angle au centre est le double de l'angle inscrit</strong> qui intercepte le même arc, un <strong>angle inscrit dans un demi-cercle mesure {1}</strong>, une <strong>tangente est perpendiculaire au rayon</strong>, et la <strong>perpendiculaire menée du centre coupe une corde en son milieu</strong>
+2097|Relations entre les angles
+2098|Angle au centre {1} angle inscrit (même arc)
+2099|Angle inscrit dans un demi-cercle {1}
+2100|Une tangente rencontre le rayon au point de contact à {1}
+2101|Même arc : l'angle au centre est le double de l'angle sur le cercle. Sur un diamètre, l'angle au centre est {1}, donc l'angle sur le cercle est {2}
+2102|Longueur d'arc et aire d'un secteur
+2103|Longueur d'arc {1}; aire du secteur {2}
+2104|Un secteur est la fraction {1} du cercle entier : la même fraction de la circonférence et de l'aire
+2105|Déplace les points sur le cercle. Quels angles changent, et lesquels restent égaux?
+2106|diamètre
+2108|Angle au centre et angle inscrit
+2109|Un angle au centre intercepte un arc de {1}. Trouve l'angle inscrit qui intercepte le même arc
+2110|Les deux angles interceptent le même arc de {1}
+2111|<strong>La moitié de l'angle au centre :</strong> {1}
+2112|Angle dans un demi-cercle
+2113|Un triangle est inscrit dans un cercle et un de ses côtés est un diamètre. Quel est l'angle opposé au diamètre?
+2114|Le centre est sur le côté opposé à l'angle inconnu
+2115|<strong>Règle du demi-cercle :</strong> l'angle inscrit qui s'appuie sur un diamètre est un angle droit
+2116|Tangente et rayon
+2117|Une tangente touche un cercle en {1}. Quel est l'angle entre la tangente et le rayon {2}?
+2118|Le rayon au point de contact et la tangente forment un angle droit
+2119|<strong>Propriété tangente-rayon :</strong> ils sont perpendiculaires
+2120|Corde et perpendiculaire menée du centre
+2121|On trace une corde de longueur {1} dans un cercle de rayon {2}. À quelle distance du centre est-elle?
+2122|La demi-corde, la distance {1} et le rayon forment un triangle rectangle
+2123|<strong>La perpendiculaire coupe la corde en son milieu :</strong> demi-corde {1}
+2124|<strong>Triangle rectangle :</strong> {1}
+2125|{1} unités du centre
+2126|Aire d'un secteur et longueur d'arc
+2127|Un secteur a le rayon {1} et l'angle au centre {2}. Trouve sa longueur d'arc et son aire
+2128|{1} est un sixième du cercle
+2129|<strong>Longueur d'arc :</strong> {1}
+2130|<strong>Aire du secteur :</strong> {1}
+2131|arc {1}, aire {2}
+2132|Angle inscrit pour un angle au centre de {1}?
+2133|Angle au centre si un angle inscrit mesure {1}?
+2134|Distance du centre à une corde de longueur {1} dans un cercle de rayon {2}?
+2135|Demi-corde {1}; {2}. <em>Réponse : {3}.</em>
+2136|Longueur d'arc pour le rayon {1} et l'angle au centre {2}?
+2137|Aire du secteur pour le rayon {1} et l'angle au centre {2}?
+2138|Inverser la relation entre l'angle au centre et l'angle inscrit (l'angle au centre est le <em>plus grand</em>, {1})
+2139|Oublier que la perpendiculaire menée du centre <strong>coupe la corde en son milieu</strong>
+2140|Utiliser {1} pour un secteur sans la fraction {2}
+2141|Confondre la longueur d'arc (avec {1}) et l'aire du secteur (avec {2})
+2142|Angle au centre ou angle inscrit?
+2143|Angle au centre {1} angle inscrit qui intercepte le même arc
+2144|Angle dans un demi-cercle?
+2145|Toujours {1}
+2146|Longueur d'arc ou aire du secteur?
+2147|{1} et {2}
+2148|Deux tangentes et un secteur
+2149|D'un point {1}, situé à {2} cm du centre d'un cercle de {3} cm de rayon, on mène deux tangentes au cercle. Trouve la longueur de chaque tangente et l'aire entre les tangentes et le cercle
+2150|Chaque tangente est à angle droit avec le rayon : {1} cm
+2151|Les deux triangles rectangles ont ensemble l'aire {1} cm²
+2152|Angle au centre dans un triangle : {1}, donc le secteur a {2}
+2153|Secteur : {1} cm²
+2154|Aire entre les deux : {1} cm². Vérifie : {2} et {3}
+2155|{1} cm chacune; {2} cm²
+2156|De l'eau dans un tuyau rond
+2157|Il y a de l'eau dans un tuyau horizontal de {1} cm de rayon. La surface de l'eau a {2} cm de large, et le tuyau est rempli à moins de la moitié. Trouve la profondeur de l'eau et l'aire de l'eau dans la coupe transversale
+2158|La demi-corde est de {1} cm. Distance du centre à la surface : {2} cm
+2159|Profondeur : {1} cm
+2160|La moitié de l'angle au centre : {1}, donc le secteur a {2}
+2161|Secteur : {1} cm². Triangle : {2} cm²
+2162|Eau : {1} cm². Vérifie : un rectangle de {2} cm² serait plus grand
+2163|distance à une corde
+2164|On trace une corde de longueur {1} dans un cercle de rayon {2}. À quelle distance du centre est-elle?
+2165|Utilise la moitié de la corde
+2166|trouver le rayon
+2167|Un arc de {1} mesure {2} cm de long. Quel est le rayon, en cm?
+2168|Quelle fraction du cercle est-ce?
+2170|un arc et son angle
+2171|Un arc est {1} d'un cercle. Combien mesure un angle inscrit qui l'intercepte?
+2172|Trouve d'abord l'angle au centre
+2173|Angle au centre : {1}
+2174|Angle inscrit : la moitié, {1}
+3591|Pour un angle au centre {1} (degrés) : longueur d'arc {2} et aire du secteur {3}. Un angle inscrit est la moitié de l'angle au centre qui intercepte le même arc
+3592|Arc {1}
+3593|Aire du secteur {1}
+3594|Angle inscrit {1} angle au centre
+3595|Arcs et secteurs
+3596|Pour un angle au centre {1} (degrés), la longueur d'arc est {2} et l'aire du secteur est {3} — des fractions du cercle entier
+3597|Angles inscrits
+3598|Un angle inscrit est la moitié de l'angle au centre qui intercepte le même arc, donc un angle inscrit dans un demi-cercle mesure {1}
+3599|Les bases du cercle entier
+3600|La circonférence {1} et l'aire {2} sont la base de tout calcul d'arc et de secteur
+3601|Longueur d'arc
+3602|Arc d'un secteur de {1}, rayon {2}
+3603|Aire d'un secteur
+3604|Aire de ce secteur de {1}
+3605|Un angle plus grand
+3606|Petit secteur
+3607|Aire d'un secteur de {1}, rayon {2}
+3608|Cercle entier
+3609|Circonférence et aire pour le rayon {1}
+3610|Quart de cercle
+3611|Secteur à angle rentrant
+3612|Angle inscrit
+3613|Un angle au centre mesure {1}; trouve l'angle inscrit qui intercepte le même arc
+3614|De l'angle inscrit à l'angle au centre
+3615|Un angle inscrit mesure {1}; trouve l'angle au centre
+3616|Circonférence d'un cercle, rayon {1} (en fonction de {2})?
+3617|Aire d'un cercle, rayon {1} (en fonction de {2})?
+3618|Arc d'un secteur de {1}, rayon {2} (en fonction de {3})?
+3619|Aire d'un secteur de {1}, rayon {2} (en fonction de {3})?
+3620|Angle inscrit si l'angle au centre est {1}?
+3621|Aire d'un demi-cercle, rayon {1} (en fonction de {2})?
+3622|Angle au centre si l'angle inscrit est {1}?
+3623|Un secteur de rayon {1} a la longueur d'arc {2}. Trouve son angle au centre et son aire
+3624|{1}; aire {2}
+3625|Courroie et poulies
+3626|Une courroie est tendue autour de deux poulies de {1} cm de rayon chacune. Leurs centres sont distants de {2} cm. Quelle est la longueur de la courroie? À quelle vitesse se déplace-t-elle, en mètres par minute, si les poulies font {3} tours par minute?
+3627|Chacune des deux parties droites est aussi longue que la distance entre les centres : {1} cm
+3628|Sur chaque poulie, la courroie couvre la moitié du cercle, ensemble une circonférence : {1} cm
+3629|Un tour déplace la courroie de {1} cm, donc par minute de {2} cm, environ {3} m
+3630|{1} cm font environ un demi-mètre, et {2} demi-mètres font {3} m
+3631|{1} cm; {2} m par minute
+3632|Un essuie-glace
+3633|Le bras d'un essuie-glace a {1} cm de long. La lame de caoutchouc en couvre les {2} cm extérieurs. Le bras tourne de {3}. Trouve l'aire essuyée
+3634|L'aire essuyée est un grand secteur moins un petit, de rayons {1} et {2} cm
+3635|Grand secteur : {1} cm²
+3636|Petit secteur : {1} cm²
+3637|Aire essuyée : {1} cm²
+3638|Vérifie en une étape : {1}
+3639|environ {1} cm²
+3640|Un secteur de {1} a l'aire {2} cm². Trouve son rayon et sa longueur d'arc
+3641|Une corde correspond à un angle au centre de {1} dans un cercle de {2} cm de rayon. Quelle est sa longueur?
+3642|Un point est à {1} cm du centre d'un cercle de {2} cm de rayon. Quelle est la longueur de la tangente du point au cercle?
+3643|{1} est un diamètre. Trouve l'angle en {2} et la longueur {3} si {4} cm
+3644|L'aiguille des minutes d'une horloge a {1} cm de long. Quelle distance sa pointe parcourt-elle en {2} minutes, et quelle aire l'aiguille balaie-t-elle?
+4090|Énonce la formule de la longueur d'arc pour un angle au centre {1}
+4091|Énonce la formule de l'aire d'un secteur
+4092|Énonce la relation de l'angle inscrit
+4093|Trouve la circonférence d'un cercle de rayon 5 (en fonction de {1})
+4094|Trouve la longueur d'arc et l'aire d'un secteur de {1} et de rayon 10 (en fonction de {2})
+4095|Un secteur de rayon 12 a la longueur d'arc {1} — trouve son angle au centre et son aire
+4096|Trouve le périmètre d'un secteur de {1} et de rayon 10
+4097|Explique pourquoi un angle inscrit est la moitié de son angle au centre
+4098|Explique pourquoi un angle inscrit dans un demi-cercle mesure {1}
+4099|Explique comment la fraction {1} s'applique aux formules du cercle entier
+4100|Un arroseur est au coin d'une pelouse et a une portée de {1} m. Il tourne de {2}. (a) Quelle aire arrose-t-il? (b) Quelle est la longueur du bord courbe de la zone arrosée? (c) La pelouse est un carré de {3} m de côté. Quel pourcentage reste sec? (d) On place un deuxième arroseur de même portée au coin opposé. Quelle aire est arrosée par les deux? (Indice : deux segments circulaires.)
+4101|Un arroseur dans un coin
+4102|Un tunnel a la forme d'un cercle avec une route plate en bas. Le rayon est de {1} m et la route a {2} m de large. (a) À quelle distance la route est-elle sous le centre? (b) Quelle est la hauteur du tunnel au milieu? (c) Trouve l'angle au centre qui correspond à la route. (d) Trouve l'aire de la coupe libre au-dessus de la route. (e) Un camion de {3} m de large et de {4} m de haut peut-il passer au milieu?
+4103|Coupe d'un tunnel
+5986|Un angle au centre mesure {1}. Combien mesure un angle inscrit qui intercepte le même arc, en degrés?
+5987|Combien mesure l'angle marqué d'un point d'interrogation, en degrés?
+5988|Il intercepte le grand arc de {1}, et la moitié est {2}
+5989|Un secteur a le rayon {1} et l'angle {2}. Quel est son périmètre, à une décimale?
+5990|Arc {1}, plus deux rayons : {2}
+5991|Dans un secteur, l'arc est exactement aussi long que le rayon. Quel est l'angle, en degrés, à une décimale?
+5992|Quelle est la longueur de la corde?
+5993|Quelle est la longueur de la tangente?
+5994|Un secteur de {1} a l'aire {2}. Quel est son rayon?
+5995|On double le rayon d'un secteur sans changer l'angle. Qu'arrive-t-il à son aire?
+5996|L'aire contient {1}, et {2}
+5997|Deux cordes de même longueur dans un même cercle sont à la même distance du centre
+5998|Les deux forment le même triangle rectangle avec le rayon
+5999|Quelle est l'aire entre une corde et son arc dans un cercle de rayon {1}, si l'angle au centre est {2}? Donne une décimale
+6000|Une roue a un diamètre de {1} cm. Combien de mètres parcourt-elle en {2} tours, à une décimale?
+6001|Un secteur couvre {1} d'un cercle. Quel est son angle, en degrés?
+6002|{1} est un diamètre de longueur {2} et {3}. Quelle est la longueur de {4}?
+6003|L'angle en {1} est {2} : {3}
+6004|Deux tangentes touchent un cercle en {1} et {2}. L'angle au centre {3} est {4}. Quel est l'angle entre les tangentes?
+6005|Dans le quadrilatère : {1}
+6006|Un arc de longueur {1} appartient à un cercle de rayon {2}. Quel est son angle au centre, en degrés?
+6007|Seul un diamètre est une corde qui passe par le centre
+6008|Une tangente rencontre son rayon à {1}
+6009|Des angles inscrits qui interceptent le même arc sont égaux
+6010|Toute corde passe par le centre
+6011|La perpendiculaire menée du centre coupe une corde en son milieu
+6012|Un chien est attaché au coin extérieur d'un grand cabanon avec une corde de {1} m. Il peut atteindre une aire de {2} m². Que vaut {3}?
+6014|Pour quel rayon un cercle a-t-il le même nombre pour son aire et sa circonférence?
+6015|Une corde est aussi longue que le rayon. Combien mesure un angle inscrit situé du côté du grand arc et qui s'appuie sur cette corde, en degrés?
+6016|L'angle au centre est {1} (triangle équilatéral), et la moitié est {2}
+6017|L'arc marqué a la longueur {1}. Que vaut {2}?
+6018|L'aire d'un demi-cercle de rayon 8 (en fonction de {1}) :
+6019|Circonférence pour le rayon 5 (en fonction de {1}) :
+6020|La circonférence pour le rayon 5 est ___{1}
+6021|Arc d'un secteur de {1}, rayon 9 (en fonction de {2}; coefficient)
+6022|Arc d'un secteur de {1}, rayon 12 (en fonction de {2}) :
+6023|Aire d'un secteur de {1}, rayon 12 (en fonction de {2}; coefficient)
+6024|Arc d'un secteur de {1}, rayon 6 (en fonction de {2}) :
+6025|Aire pour le rayon 9 (en fonction de {1}; coefficient)
+6026|L'aire d'un cercle est {1}
+6027|Lesquelles sont des formules du cercle?
+6028|circonférence {1}
+6029|arc {1}
+6030|volume {1}
+6031|Circonférence {1}
+6032|Longueur d'arc pour un angle au centre {1} :
+6033|Aire d'un secteur de {1}, rayon 5 (en fonction de {2}) :
+6034|Aire d'un secteur de {1}, rayon 8 (en fonction de {2}) :
+6035|L'arc d'un secteur de {1}, rayon 4, est ___{2}
+6036|Aire d'un secteur de {1}, rayon 10 (en fonction de {2}) :
+6037|L'aire d'un secteur de {1}, rayon 5, est ___{2}
+6038|L'aire pour le rayon 8 est ___{1}
+6039|Circonférence pour le rayon 7 (en fonction de {1}; coefficient)
+6040|Circonférence et aire pour le rayon 7 (en fonction de {1}) :
+6041|Angle au centre si l'angle inscrit est {1} (degrés)
+6042|Pour un secteur de {1}, rayon 10, lesquels sont vrais?
+6043|secteur {1}
+6044|Aire pour le rayon 9 (en fonction de {1}) :
+6045|Arc d'un secteur de {1}, rayon 4 (en fonction de {2}) :
+6046|Arc d'un secteur de {1}, rayon 10 (en fonction de {2}; coefficient)
+6047|Par rapport à l'angle au centre, un angle inscrit est ___ :
+6048|la moitié
+6050|égal
+6051|le triple
+6052|Aire d'un secteur de {1}, rayon 6 (en fonction de {2}; coefficient)
+6053|Pour un cercle complet ({1}), lesquels sont vrais?
+6054|Lesquels expriment la relation de l'angle inscrit?
+6055|angle inscrit {1} angle au centre
+6056|angle au centre {1} angle inscrit
+6057|même arc
+6058|Angle inscrit si l'angle au centre est {1} (degrés)
+6059|arc de {1} rayon 12
+6060|arc de {1} rayon 9
+6061|arc de {1} rayon 18
+6062|secteur de {1} rayon 12
+6063|C'est la longueur d'arc; l'aire utilise {1}
+6064|Circonférence d'un cercle :
+6065|L'aire d'un secteur de {1}, rayon 8, est {2}
+6066|Aire du secteur pour un angle au centre {1} :
+6067|Arc d'un secteur de {1}, rayon 10 (en fonction de {2}) :
+6068|L'arc d'un secteur de {1}, rayon 10, est {2}
+6069|Un angle inscrit est la moitié de l'angle au centre qui intercepte le même arc

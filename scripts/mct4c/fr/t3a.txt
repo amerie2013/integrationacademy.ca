@@ -1,0 +1,576 @@
+1258|Les rapports trigonométriques jusqu'à 360°
+1259|📐 Les rapports trigonométriques jusqu'à 360°
+1260|<strong>Aperçu.</strong> Le sinus, le cosinus et la tangente sont définis pour <em>tous</em> les angles, pas seulement ceux d'un triangle rectangle. Avec la <strong>règle CAST</strong> et un <strong>angle de référence</strong>, tu peux trouver n'importe quel rapport dans {1} et trouver tous les angles qui donnent un rapport donné
+1261|La règle CAST et les angles de référence
+1262|L'<strong>angle de référence</strong> est l'angle aigu avec l'axe des {1}. La règle <strong>CAST</strong> (à partir du quadrant IV, dans le sens antihoraire) indique quel rapport est positif : <strong>A</strong> : tous dans QI, <strong>S</strong> : sinus dans QII, <strong>T</strong> : tangente dans QIII, <strong>C</strong> : cosinus dans QIV
+1263|L'angle de référence (rouge) se mesure toujours à partir de l'axe des {1} : {2} et {3}
+1264|Angles particuliers
+1265|{1}, et ainsi de suite — combine ces valeurs avec un angle de référence pour tout multiple
+1266|Les deux triangles particuliers contiennent toutes les valeurs exactes dont tu as besoin
+1267|Fais tourner le côté terminal dans les quatre quadrants. Quand chaque rapport change-t-il de signe?
+1268|Lis les valeurs exactes dans le triangle, puis ajoute le signe donné par CAST
+1269|Les trois rapports de {1}
+1270|Trouve {1} de {2}
+1271|Quadrant II : seul le sinus est positif
+1272|<strong>Quadrant II, référence {1} :</strong> le sinus est positif; le cosinus et la tangente sont négatifs
+1274|Un cosinus dans QIII
+1275|Quadrant III : seule la tangente est positive, donc le cosinus est négatif
+1276|<strong>Quadrant III, référence {1} :</strong> le cosinus est négatif
+1277|Trouver tous les angles (sinus)
+1279|Deux côtés terminaux ont la même hauteur, donc ils ont le même sinus
+1280|<strong>Angle de référence :</strong> {1}
+1281|<strong>Sinus positif :</strong> quadrants I et II
+1282|Trouver tous les angles (cosinus)
+1283|Deux côtés terminaux vont aussi loin vers la gauche, donc ils ont le même cosinus
+1284|<strong>Cosinus négatif :</strong> quadrants II et III
+1285|Trouver tous les angles (tangente)
+1286|Deux côtés terminaux opposés sont sur une même droite et ont la même tangente
+1287|<strong>Tangente positive :</strong> quadrants I et III
+1288|QIII, réf. {1}, sinus négatif. <em>Réponse : {2}.</em>
+1289|QII, réf. {1}, cosinus négatif. <em>Réponse : {2}.</em>
+1290|Résous {1} dans {2}
+1291|Réf. {1}; sinus négatif (QIII, QIV). <em>Réponse : {2}.</em>
+1292|Réf. {1}; cosinus positif (QI, QIV). <em>Réponse : {2}.</em>
+1293|Réf. {1}; tangente négative (QII, QIV). <em>Réponse : {2}.</em>
+1294|Donner une seule solution quand deux angles ont le même angle de référence
+1295|Se tromper de signe — vérifie le quadrant avec CAST
+1296|Confondre l'angle de référence et l'angle lui-même
+1297|Oublier que {1} est positive dans QI et QIII
+1298|Qu'est-ce qu'un angle de référence?
+1299|L'angle aigu entre le côté terminal et l'axe des {1}
+1300|Comment trouver le signe?
+1301|CAST : tous, sinus, tangente, cosinus positifs dans QI, QII, QIII, QIV
+1302|Pourquoi deux réponses?
+1303|Pour un signe donné du rapport, deux quadrants ont le même angle de référence
+1304|Une équation sans angles particuliers
+1305|Résous {1} pour {2}, à une décimale
+1306|Isole le rapport : {1}
+1307|Angle de référence : utilise la valeur positive, {1}
+1308|Le sinus est négatif dans les quadrants III et IV
+1309|D'un point à un angle
+1310|Le point {1} est sur le côté terminal de {2}. Trouve exactement les trois rapports, puis {3} à une décimale
+1311|Distance à l'origine : {1}
+1312|Les deux coordonnées sont négatives, donc le côté terminal est dans le quadrant III
+1313|Angle de référence : {1}
+1314|{1}. Vérifie : {2} et {3}
+1315|angle dans QIII
+1316|{1} et {2}. Que vaut {3}, à une décimale?
+1317|Tangente positive et sinus négatif : quel quadrant?
+1318|Quadrant III. Angle de référence : {1}
+1319|additionner les solutions
+1320|Quelle est la somme des deux solutions de {1} pour {2}?
+1321|Ce sont θ et 360° − θ
+1322|Les solutions sont {1} et {2}
+1323|Leur somme est {1}, peu importe {2}
+1324|même valeur
+1326|L'angle de référence d'abord, puis le signe
+1327|Le sinus est négatif dans le quadrant III
+3001|Fonctions trigonométriques
+3002|Utilise \emph{CAST} pour les signes selon le quadrant et l'\emph{angle de référence} (l'angle aigu avec l'axe des {1}) pour ramener tout angle à un angle particulier. Les valeurs exactes viennent des triangles {2}-{3}-{4} et {5}-{6}-{7}
+3003|CAST : quel rapport parmi {1} est positif dans chaque quadrant
+3004|L'angle de référence avec l'axe des {1} ramène à un angle particulier
+3005|Résous une équation en combinant l'angle de référence et les quadrants
+3006|Des angles sur tout le tour
+3007|Les rapports trigonométriques dépassent {1} grâce à un \textbf{angle de référence} ramené à une valeur particulière et à un signe donné par le quadrant
+3008|La règle CAST
+3009|\textbf{CAST} montre quel rapport est positif, et où : tous dans QI, le sinus dans QII, la tangente dans QIII, le cosinus dans QIV
+3010|Trouver des angles
+3011|Pour résoudre {1}, trouve l'angle de référence, puis donne l'angle de chaque quadrant où le signe convient
+3012|Angles de référence
+3013|Trouve l'angle de référence de {1}, {2}, {3}
+3015|quadrant
+3016|angle de référence
+3017|Signes selon le quadrant
+3018|Dans quels quadrants a-t-on {1}?
+3019|Valeur exacte
+3020|Trouve exactement {1}, {2}, {3}
+3021|À partir d'un rapport
+3022|{1} avec {2} dans QII. Trouve {3}
+3023|D'autres valeurs exactes
+3024|Trouve {1} et {2}
+3025|Résoudre une équation avec le sinus
+3026|Résoudre une équation avec le cosinus
+3027|Résoudre une équation avec la tangente
+3028|À partir d'un rapport, QIII
+3029|{1} avec {2} dans QIII. Trouve {3}
+3030|Angle de référence de {1}?
+3031|Trouve exactement {1}
+3032|Si {1} dans QIV, trouve {2}
+3033|Signe de {1} dans QII?
+3034|Si {1} dans QIII, trouve {2} et {3}
+3035|QIII, QIV
+3037|L'extrémité d'un bras robotisé
+3038|Un bras robotisé de {1} cm de long tourne autour de l'origine jusqu'à {2}. Trouve les coordonnées de son extrémité à une décimale. À quel autre angle l'extrémité est-elle à la même hauteur?
+3039|L'angle de référence est {1}. La même hauteur signifie le même sinus
+3040|Le sinus est aussi négatif dans le quadrant IV : {1}
+3041|{1}, proche de {2}
+3042|Une équation du second degré en cosinus
+3043|Pose {1} : {2}
+3044|{1} : référence {2}, quadrants II et III : {3} et {4}
+3045|{1} avec {2} dans QIV. Trouve exactement {3} et {4}
+3046|Calcule exactement {1}
+3047|Le point {1} est sur le côté terminal de {2}. Trouve {3} à une décimale
+3948|Trouve l'angle de référence de {1}
+3949|Donne la valeur exacte de {1}
+3950|Si {1} et que {2} est dans QII, trouve {3} et {4}
+3951|Explique comment la règle CAST détermine le signe de chaque rapport
+3952|Explique pourquoi {1} n'a pas de solution
+3953|Explique comment un angle de référence ramène tout angle à un angle particulier
+3954|Une manivelle de {1} cm de long tourne autour d'un axe. La hauteur de son extrémité au-dessus de l'axe est {2}. (a) Trouve exactement {3} en {4}, {5}, {6} et {7}. (b) À quels angles {8} cm? (c) À quels angles, à une décimale, {9} cm? (d) Explique pourquoi il y a deux réponses chaque fois
+3955|Une manivelle
+3956|Recopie et remplis le tableau sans calculatrice. Donne ensuite un autre angle qui a la même tangente que {1} et explique ton choix
+3957|Valeurs exactes
+5092|Quel est l'angle de référence de {1}, en degrés?
+5093|Résous {1} pour {2}. Quelle est la plus petite solution, à une décimale?
+5094|Quelle est la valeur exacte de {1}?
+5095|L'angle de référence est {1}, et la tangente est positive dans le quadrant III
+5096|Le point marqué est sur le côté terminal. Que vaut {1}? Donne un nombre décimal
+5097|L'angle de référence est marqué. Que vaut {1}, en degrés?
+5098|Quadrant III : {1}
+5099|Combien de solutions {1} a-t-elle pour {2}?
+5100|La tangente est négative dans les quadrants II et IV, donc il y a {1} solutions
+5102|{1} est dans le quadrant IV, où le cosinus est positif
+5103|{1} et {2}. Que vaut {3}, en degrés?
+5104|Les deux sont négatifs dans le quadrant III : {1}
+5105|{1} a l'angle de référence {2}, et le sinus est positif dans le quadrant II
+5106|Quelle est la plus grande solution de {1} pour {2}, à une décimale?
+5107|{1} et {2}. Où est le côté terminal?
+5108|Dans le quadrant III, seule la tangente est positive
+5109|Quadrant III
+5110|Quadrant II
+5111|Quadrant IV
+5112|Quadrant I
+5113|{1} avec {2} dans le quadrant II. Que vaut {3}? Donne un nombre décimal
+5114|Utilise {1}, {2}, {3} : {4}
+5115|{1} donne {2} : {3} solutions
+5116|Le point marqué est sur le côté terminal. Que vaut {1}, en degrés?
+5117|L'angle de référence est {1} et le côté terminal est dans le quadrant III : {2}
+5118|Quels angles entre {1} et {2} vérifient {3}?
+5119|Le côté terminal doit pointer directement vers la gauche
+5120|Les solutions sont {1} et {2}, de somme {3}
+5121|Une flèche de grue mesure {1} m de long. À quelle hauteur au-dessus du pivot est son extrémité, en mètres à une décimale?
+5122|{1} avec {2} dans le quadrant IV. Que vaut {3}, à deux décimales?
+5123|Quel rapport (sin, cos ou tan) a la même valeur pour {1} et {2}?
+5124|{1} est dans le quadrant IV et a l'angle de référence {2}; le cosinus y est positif. La réponse est cos
+5125|cosinus
+5126|Angle de référence de {1}
+5127|Résous {1} dans {2} : la plus petite solution
+5128|Résous {1} pour {2} :
+5129|Résous {1} dans {2} :
+5130|{1} en nombre décimal (3 décimales)
+5131|Résous {1} dans {2} : la solution dans QI (degrés)
+5132|Lesquels sont positifs dans le quadrant I?
+5133|Dans quel quadrant se trouve {1}?
+5135|0° à 90°
+5136|90° à 180°
+5137|180° à 270°
+5138|270° à 360°
+5139|Dans quels quadrants {1} est-il positif?
+5140|I et II
+5141|III et IV
+5142|I et IV
+5143|II et III
+5144|La valeur de {1}
+5145|{1} ___ (comme -1/2)
+5146|Angle de référence de {1} (degrés)
+5147|CAST : dans le quadrant II, seul ___ est positif (sin/cos/tan)
+5148|Si {1} avec {2} dans QII, alors {3}
+5149|Le sinus est négatif dans les quadrants III et IV
+5150|L'angle de référence de {1} est ___{2}
+5151|L'angle de référence est toujours aigu
+5152|Si {1} dans QIV, alors {2} ___ (nombre décimal)
+5153|Lesquels sont des solutions de {1} dans {2}?
+5154|Lesquels ont l'angle de référence {1}?
+5155|Résous {1} : les solutions sont {2} et ___{3}
+1328|La loi des sinus et le cas ambigu
+1329|🔺 La loi des sinus et le cas ambigu
+1330|<strong>Aperçu.</strong> La <strong>loi des sinus</strong> relie chaque côté d'un triangle au sinus de son angle opposé. Elle permet de résoudre un triangle quand tu connais un angle et son côté opposé — mais la situation <strong>CCA</strong> peut donner zéro, un ou <em>deux</em> triangles
+1331|La loi des sinus
+1332|{1}. Utilise des paires côté-angle pour trouver un côté ou un angle manquant
+1333|Chaque côté forme une paire avec l'angle d'en face : {1} avec {2}, {3} avec {4}, {5} avec {6}
+1334|Le cas ambigu (CCA)
+1335|Avec deux côtés et un angle qui n'est pas entre eux, compare {1} à la hauteur {2} : si {3}, aucun triangle; si {4}, un triangle (rectangle); si {5}, <strong>deux</strong> triangles; si {6}, un triangle
+1336|Le côté {1} pend du coin supérieur. S'il est plus long que la hauteur {2} mais plus court que {3}, il peut rencontrer la base à deux endroits (trait plein et pointillé)
+1337|Raccourcis et allonge le côté {1}. Pour quelles longueurs y a-t-il deux triangles, un triangle ou aucun?
+1338|Une même hauteur, écrite de deux façons, prouve la loi
+1340|Trouver un côté
+1341|Dans {1}, {2}. Trouve {3}
+1342|La paire complète est {1} avec {2}
+1344|Trouver un angle (un triangle)
+1345|Le côté en face de l'angle connu est le plus long, donc un seul triangle convient
+1346|<strong>Comme {1}, seul l'angle aigu {2} :</strong> {3}
+1347|Le cas ambigu — deux triangles
+1348|{1}. Combien de triangles? Trouve {2}
+1349|La hauteur est {1}. Comme {2}, le côté de {3} atteint la base deux fois
+1350|<strong>Hauteur :</strong> {1}. Comme {2} ({3}) : <strong>deux</strong> triangles
+1351|<strong>Les deux angles :</strong> {1} ou {2}
+1352|deux triangles, {1} ou {2}
+1353|Aucun triangle
+1354|{1}. Combien de triangles?
+1355|Le côté de {1} est plus court que la hauteur {2} et n'atteint jamais la base
+1356|<strong>Hauteur :</strong> {1}. Comme {2} : le côté est trop court pour atteindre la base
+1357|aucun triangle n'existe
+1358|Application — arpentage
+1359|De deux points distants de {1} m, on voit un arbre à des angles de {2} et {3} par rapport à la ligne de base. Trouve la distance entre l'arbre et le premier point
+1360|La distance {1} est en face de l'angle de {2}
+1361|<strong>Troisième angle :</strong> {1}
+1363|{1} — combien de triangles? ({2})
+1364|{1}; {2}. <em>Réponse : deux triangles.</em>
+1365|{1} — combien de triangles?
+1366|{1}. <em>Réponse : aucun.</em>
+1367|{1}. Trouve {2} et {3}
+1368|{1} (un triangle, {2}); {3}. <em>Réponse : {4}.</em>
+1369|Ignorer le deuxième angle (obtus) du cas ambigu quand il est valide
+1370|Annoncer deux triangles quand {1} (il n'y en a qu'un)
+1371|Utiliser la loi des sinus avec CAC ou CCC (utilise la loi des cosinus)
+1372|Calculatrice en mode radians au lieu de degrés
+1373|Quand la loi des sinus s'applique-t-elle?
+1374|Quand tu as un côté et son angle opposé (AAC, ACA ou CCA)
+1375|Quand y a-t-il deux triangles?
+1376|CCA avec {1} (où {2})
+1377|Comment trouver l'angle obtus possible?
+1378|Soustrais l'angle aigu de {1}
+1379|Résoudre les deux triangles
+1380|Dans {1}, {2}, {3} et {4}. Trouve toutes les valeurs possibles de {5}, {6} et {7}
+1382|Cas 1 : {1} et {2}
+1383|Cas 2 : {1} et {2}
+1384|Les deux sommes d'angles sont possibles, et {1} est inférieur à {2}, donc il y a deux triangles
+1385|{1}, {2}, {3} ou {4}, {5}, {6}
+1386|La largeur d'une rivière
+1387|De deux poteaux {1} et {2} sur une rive, distants de {3} m, on voit un rocher {4} sur l'autre rive à {5} et {6} par rapport à la rive. Quelle est la largeur de la rivière?
+1388|Troisième angle : {1}
+1389|Côté {1} : {2}, donc {3} m
+1390|La largeur est la hauteur issue de {1} : {2} m
+1391|Vérifie de l'autre côté : {1} et {2}
+1394|Dans {1}, {2}, {3} et {4}. Quel est le périmètre, à une décimale?
+1395|Trouve C, puis b et c
+1396|plus petit côté possible
+1397|{1} et {2}. Quelle est la plus petite longueur {3} pour laquelle un triangle existe?
+1398|Compare a avec la hauteur
+1399|Le côté {1} doit mesurer au moins {2}
+1400|compter les triangles
+1401|Combien de triangles ont {1}, {2} et {3}?
+1403|Trouve d'abord la hauteur
+1404|{1}, donc il y a deux triangles
+3048|{1} fonctionne avec toute paire côté-angle opposé. Avec deux côtés et un angle qui n'est pas entre eux (CCA), il peut y avoir \emph{deux} triangles, un seul ou aucun
+3049|Utilise une paire formée d'un côté et de son angle opposé
+3050|CCA : cherche un deuxième angle ({1})
+3051|Si {1}, aucun triangle n'existe
+3052|Une loi pour tout triangle
+3053|La \textbf{loi des sinus} {1} relie chaque côté au sinus de son angle opposé
+3054|Quand l'utiliser
+3055|Elle s'applique quand tu connais un côté et son angle opposé, plus un autre renseignement
+3056|Le cas ambigu
+3057|Avec deux côtés et un angle qui n'est pas entre eux, il peut y avoir zéro, un ou deux triangles — vérifie toujours s'il y a un deuxième angle
+3058|Trouver le troisième côté
+3059|Suite : {1}, trouve {2}
+3061|Cas ambigu — deux triangles
+3062|Un triangle ({1})
+3063|Troisième angle
+3064|D'après l'exemple 3, trouve {1}
+3065|L'aire ensuite
+3066|Pour le triangle de l'exemple 1, trouve l'aire ({1})
+3067|Former une paire
+3068|{1}. Trouve les deux valeurs possibles de {2}
+3069|Dans {1}, {2}. Un ou deux triangles?
+3070|{1}. Trouve {2} (trouve d'abord {3})
+3071|{1}. Trouve les deux {2} possibles
+3072|{1} : trouve {2}, puis {3}, puis {4}
+3073|{1} : aucun
+3074|un ({1})
+3075|Une flèche et son câble
+3076|Une flèche de {1} m de long fait un angle de {2} avec le sol. Un câble de {3} m va de son extrémité à un ancrage au sol. À quelle distance du pied de la flèche l'ancrage peut-il être?
+3077|Dans le triangle, {1}, {2} et {3}. Hauteur : {4}. Comme {5}, il y a deux positions
+3078|Ancrage éloigné : {1}, {2} m
+3079|Ancrage rapproché : {1}, {2} m
+3080|le point sous l'extrémité est à {1} m, à mi-chemin entre {2} et {3}
+3081|environ {1} m ou {2} m
+3082|Deux triangles avec un côté commun
+3083|Dans la figure, {1} m. Utilise les angles marqués pour trouver {2}, puis {3}
+3084|Dans {1}, {2} est en face de l'angle de {3} en {4}, et {5} en face de {6}
+3085|Vérifie l'ordre : {1} et {2}
+3086|Dans {1}, {2}, {3} et {4} cm. Trouve le plus long côté
+3087|{1}, {2}, {3}. Trouve toutes les longueurs possibles de {4}
+3088|{1} et {2}. Pour quelles longueurs {3} y a-t-il exactement deux triangles?
+3089|Les deux chevrons d'un toit sont égaux et se rencontrent à {1}. Trouve la longueur d'un chevron
+3090|Dans {1}, {2}, {3} et {4}. Trouve {5}, puis l'aire
+3091|{1}, donc {2}; aire {3}
+3959|Dans {1}, {2}; trouve {3}
+3960|Quand le cas CCA ne donne-t-il aucun triangle?
+3961|{1} — trouve {2}
+3962|{1} — trouve les deux valeurs possibles de {2}
+3963|Explique pourquoi le cas CCA peut donner 0, 1 ou 2 triangles
+3964|Explique pourquoi {1} signifie qu'aucun triangle n'existe
+3965|Explique pourquoi {1} garantit un seul triangle dans le cas CCA
+3966|Deux tours de guet {1} et {2} sont distantes de {3} km. On voit de la fumée en {4} à {5} depuis {6} et à {7} depuis {8}. (a) Trouve l'angle en {9}. (b) Trouve les deux distances jusqu'à la fumée. (c) À quelle distance de la route {10} est la fumée? (d) Un camion qui roule à {11} km/h va de {12} directement à la fumée. Combien de temps lui faut-il?
+3967|Deux tours de guet
+3968|Dans {1}, {2} et {3} cm. (a) Calcule la hauteur {4}. (b) Remplis le tableau. (c) Pour {5}, trouve les deux valeurs de {6} et de {7}. (d) Décris en mots comment le nombre de triangles change quand {8} passe de {9} à {10}
+3969|Combien de triangles?
+3970|triangles
+5156|{1}, {2}, {3}. Quelle est la valeur obtuse de {4}, à une décimale?
+5157|{1}, ce qui est plus long que {2}, donc il y en a {3}
+5158|L'angle est obtus et {1}, donc il y en a exactement {2}
+5159|Avec quels renseignements ne peux-tu pas commencer par la loi des sinus?
+5160|Deux côtés et l'angle entre eux ne donnent aucune paire complète
+5161|Deux angles et un côté quelconque
+5162|Deux côtés et l'angle en face du plus long
+5163|Deux côtés et l'angle en face du plus court
+5164|Trouve le côté marqué {1}, à une décimale
+5165|Troisième angle {1} : {2}
+5166|{1}, {2}, {3}. Que vaut {4}, en degrés?
+5167|Dans un triangle, {1}, {2} et {3}. Que vaut {4}?
+5168|Si {1} dans un triangle, alors {2}
+5169|D'après la loi des sinus, {1}
+5170|{1} et {2}. Quel est le plus petit nombre entier {3} qui donne un triangle?
+5171|{1}, donc {2} est le premier nombre entier qui atteint la base
+5172|Dans un triangle, chaque rapport {1} vaut {2}. Que vaut {3} si {4}?
+5173|À quelle distance de {2} se trouve la tour {1}, en mètres à une décimale?
+5174|Angle en {1} : {2}. La distance est en face de {3} : {4}
+5175|De deux points distants de {1} m sur un rivage droit, on voit une bouée à {2} et {3} par rapport au rivage. À quelle distance du rivage est la bouée, en mètres à une décimale?
+5176|{1}, {2}, {3}. Dans le triangle où {4} est obtus, que vaut {5}, à une décimale?
+5177|Dans {1}, {2}, {3}, {4}. Lesquels sont vrais?
+5178|{1}, et non {2}
+5179|Il n'y a qu'un triangle
+5180|Pour quelle longueur {1} le côté suspendu touche-t-il tout juste la base, de sorte qu'il y ait exactement un triangle, avec un angle droit?
+5181|Les deux côtés égaux du triangle mesurent {1} cm. Quelle est la longueur de la base, en cm à une décimale?
+5182|Angle du haut {1} : {2}
+5183|Quel code de trois lettres nomme le cas ambigu?
+5184|Deux côtés et un angle qui n'est pas entre eux : CCA
+5185|{1}, donc {2} (un seul, puisque {3})
+5186|{1} : trouve {2}
+5187|{1} : trouve {2} (1 décimale)
+5188|Le cas CCA peut donner :
+5189|0, 1 ou 2 triangles
+5190|exactement 1
+5191|toujours 2
+5192|Dans tout triangle, la somme des angles est :
+5193|{1} : {2} ___ (1 décimale)
+5194|Si {1}, alors il y a :
+5195|aucun triangle
+5196|un triangle
+5197|deux triangles
+5198|un angle droit
+5199|Vrai au sujet des triangles?
+5200|la somme des angles est {1}
+5201|plus grand côté ↔ plus grand angle
+5202|la loi des sinus demande une paire côté-angle
+5203|tous les angles sont égaux
+5204|La loi des sinus : {1} ___
+5205|La loi des sinus est :
+5206|Le plus grand côté est opposé :
+5207|au plus petit angle
+5208|à l'angle droit
+5209|au premier angle
+5210|Lesquels sont des rapports valides de la loi des sinus?
+5211|Lesquels donnent un seul triangle (CCA avec {1})?
+5212|Quand le cas ambigu peut-il se produire?
+5213|2 côtés + un angle qui n'est pas entre eux
+5214|quand on connaît {1}
+5215|quand on connaît trois angles
+5216|la situation CCA
+5217|Pour utiliser la loi des sinus, il te faut :
+5218|un côté et son angle opposé
+5219|3 côtés
+5220|3 angles
+5221|2 côtés seulement
+5222|{1} : trouve d'abord {2}
+5223|Si {1}, trouve {2} (degrés)
+5224|CCA donne toujours exactement un triangle
+5225|Il peut y en avoir 0, 1 ou 2
+5226|La somme des angles d'un triangle est {1}
+5227|La loi des sinus relie chaque côté au sinus de son angle opposé
+5228|Si {1}, alors {2} ___{3}
+1405|La loi des cosinus
+1406|🔻 La loi des cosinus
+1407|<strong>Aperçu.</strong> Quand la loi des sinus ne peut pas commencer — tu as deux côtés et l'angle <em>compris</em> (<strong>CAC</strong>) ou les trois côtés (<strong>CCC</strong>) — la <strong>loi des cosinus</strong> donne le côté ou l'angle manquant
+1408|{1}. Réarrangée pour un angle : {2}
+1409|À gauche : deux côtés et l'angle entre eux (CAC) donnent le troisième côté. À droite : trois côtés (CCC) donnent n'importe quel angle
+1410|Ouvre l'angle de {1} à {2}. À quel angle le terme de correction est-il {3}?
+1411|Vois d'où vient le terme supplémentaire
+1412|CAC — trouver le troisième côté
+1413|Le côté inconnu est en face de l'angle de {1}
+1415|CCC — trouver le plus grand angle
+1416|Un triangle a les côtés {1}. Trouve son plus grand angle
+1417|Le plus grand angle est en face du plus long côté
+1418|<strong>Le plus grand angle est opposé à {1} :</strong> {2}
+1419|CAC avec un angle obtus
+1420|L'angle est obtus, donc {1} est plus long que ce que donnerait Pythagore
+1421|CCC — un triangle rectangle déguisé
+1422|Trouve l'angle opposé au côté {1} dans un triangle de côtés {2}
+1423|Le cosinus vaut {1}, ce qui signifie un angle droit
+1424|{1} (un triangle rectangle)
+1425|Application — distance d'un bout à l'autre d'un lac
+1426|Deux sentiers de {1} m et {2} m se rencontrent à un angle de {3}. Quelle distance sépare leurs extrémités éloignées?
+1429|Côtés {1} : trouve l'angle opposé à {2}
+1430|Utiliser {1} au lieu de {2}
+1431|Associer le mauvais angle au mauvais côté — {1} est opposé à {2}
+1432|Oublier de prendre la racine carrée pour trouver le côté
+1433|Se tromper de signe quand {1} est négatif (angle obtus)
+1434|Quand utiliser la loi des cosinus?
+1435|Pour CAC (trouver un côté) ou CCC (trouver un angle)
+1437|Comment savoir si un angle est obtus?
+1438|Son cosinus est négatif
+1439|Les trois angles
+1440|Une plaque triangulaire a des côtés de {1} cm, {2} cm et {3} cm. Trouve les trois angles à une décimale
+1441|Le plus grand angle d'abord, en face de {1} : {2}
+1442|{1}. Le cosinus négatif signifie qu'il est obtus
+1443|En face de {1} : {2}, donc {3}
+1444|Troisième angle, en face de {1} : {2}
+1445|Vérifie avec la loi des cosinus : {1}, ce qui donne environ {2}. Le petit écart vient de l'arrondi
+1446|environ {1}, {2} et {3}
+1447|Les aiguilles d'une horloge
+1448|Les aiguilles d'une horloge mesurent {1} cm et {2} cm. Quelle distance sépare leurs extrémités à 4:00? Et à 4:30?
+1449|Chaque heure représente {1}. À 4:00, l'angle est {2}
+1450|{1}, donc {2} cm
+1451|À 4:30, l'aiguille des minutes est à {1} et celle des heures a avancé à {2}. L'angle est {3}
+1452|un angle plus petit donne une distance plus petite, et les deux sont entre {1} et {2}
+1453|environ {1} cm; environ {2} cm
+1454|trouver un côté
+1455|Dans {1}, {2}, {3} et {4}. Que vaut {5}?
+1456|Place les nombres dans c² = a² + b² − 2ab cos C
+1457|{1}, et seul {2} est une longueur
+1458|plus grand angle
+1459|Trouve le plus grand angle d'un triangle de côtés {1}, {2} et {3}, à une décimale
+1460|Il est en face de 10
+1461|quelle est l'erreur?
+1462|Pour les côtés {1}, {2} et {3}, la formule donne {4}. Qu'est-ce que cela signifie?
+1463|L'angle est obtus
+1464|L'angle est rentrant
+1465|Un tel triangle n'existe pas
+1466|Le triangle a un angle droit
+1467|Quelles valeurs un cosinus peut-il prendre?
+1468|Un cosinus n'est jamais inférieur à {1}
+1469|En effet, {1} : les deux côtés courts ne peuvent pas se rejoindre
+3092|{1} donne le troisième côté à partir de CAC et, réarrangée, {2} donne un angle à partir de CCC. Utilise-la chaque fois que tu n'as pas la paire nécessaire à la loi des sinus
+3093|CAC {1} trouve le côté opposé
+3094|CCC {1} trouve n'importe quel angle
+3095|Trouve d'abord le plus grand angle (opposé au plus long côté)
+3096|Pythagore généralisé
+3097|La \textbf{loi des cosinus} {1} traite les triangles que la loi des sinus ne peut pas commencer, et se réduit à Pythagore en {2}
+3098|Deux situations
+3099|Utilise-la avec deux côtés et l'angle compris (CAC) pour trouver le troisième côté, ou avec les trois côtés (CCC) pour trouver un angle
+3100|Le plus grand angle d'abord
+3101|Dans un cas CCC, trouve d'abord le plus grand angle (opposé au plus long côté) pour simplifier la suite
+3102|Un côté avec CAC
+3103|Un autre CAC
+3104|Vérifier un angle droit avec CCC
+3105|Un angle avec CCC
+3107|{1}. Trouve le plus grand angle
+3108|CAC avec un angle obtus
+3109|Triangle rectangle à partir de CCC
+3111|Quelle loi pour {1}?
+3112|Diagonale d'un parallélogramme
+3113|Côtés {1} avec un angle de {2} entre eux. Trouve la petite diagonale
+3114|{1}. Trouve le plus petit angle
+3115|Quelle loi pour CCC?
+3116|Côtés {1}, angle compris {2} — petite diagonale?
+3117|{1} : trouve le plus grand angle, puis un deuxième angle avec la loi des sinus
+3118|opposé à {1} : {2}
+3119|opposé à {1} : {2}; puis {3}
+3120|Les deux diagonales d'un parallélogramme
+3121|Un parallélogramme a des côtés de {1} cm et {2} cm, et une diagonale de {3} cm. Trouve ses angles et l'autre diagonale
+3122|L'angle en face de la diagonale de {1} cm : {2}
+3123|{1}, donc l'autre angle est {2}
+3124|Autre diagonale : {1}
+3125|Comme {1}, {2} et {3} cm
+3126|dans un parallélogramme, la somme des carrés des diagonales est {1}, et {2}
+3127|{1} et {2}; environ {3} cm
+3128|Un renfort jusqu'au point milieu
+3129|Un cadre triangulaire a des côtés de {1} dm, {2} dm et {3} dm. Un renfort va de {4} au point milieu {5} de {6}. Quelle est sa longueur?
+3130|Angle en {1} dans le grand triangle : {2}, donc {3}
+3131|Dans {1} : {2}, {3} et {4} (CAC)
+3132|le renfort est plus court que {1} et que {2}
+3133|environ {1} dm
+3134|{1}, {2}, {3}. Trouve {4} à une décimale
+3135|Un triangle a les côtés {1}, {2} et {3}. Trouve son plus grand angle
+3136|Trouve le plus grand angle, puis l'aire, d'un triangle dont les côtés mesurent {1}, {2} et {3} m
+3137|Trois disques de rayon {1}, {2} et {3} cm se touchent. Leurs centres forment le triangle de la figure. Trouve l'angle au centre du plus petit disque
+3138|{1}, {2} et {3}. Trouve {4} en résolvant une équation du second degré
+3971|Énonce la loi des cosinus pour le côté {1}
+3972|Pour trois côtés, donne la formule de {1}
+3973|Pourquoi le plus grand angle est-il opposé au plus long côté?
+3974|{1} — trouve le plus grand angle
+3975|Explique comment la loi des cosinus se réduit à Pythagore quand {1}
+3976|Explique pourquoi un cosinus négatif indique un angle obtus
+3977|Explique quand choisir la loi des cosinus plutôt que la loi des sinus
+3978|Une grue a un mât vertical de {1} m et une flèche de {2} m. Un câble relie {3} et {4}. (a) Trouve la longueur du câble quand l'angle entre le mât et la flèche est {5}. (b) Remplis le tableau. (c) Le câble peut mesurer au plus {6} m. Quel est le plus grand angle possible? (d) Pour quel angle le câble mesurerait-il {7} m?
+3979|Mât, flèche et câble
+3980|Une plaque de métal triangulaire a des côtés de {1} cm, {2} cm et {3} cm. (a) Quel angle est le plus grand, et pourquoi? (b) Trouve les trois angles. (c) Trouve l'aire de la plaque. (d) Une deuxième plaque aurait des côtés de {4} cm, {5} cm et {6} cm. Explique par un calcul pourquoi on ne peut pas la fabriquer
+3981|Une plaque de métal
+3982|câble (m)
+5229|Quel est le plus grand angle d'un triangle de côtés {1}, {2} et {3}, à une décimale?
+5230|Quel est l'angle marqué {1}, en degrés?
+5231|Quelle sorte de triangle a les côtés {1}, {2} et {3}?
+5232|{1}, donc le plus grand angle a un cosinus négatif
+5233|Acutangle
+5234|Rectangle
+5235|Il n'existe pas
+5236|Obtusangle
+5237|Deux côtés de {1} cm forment un angle de {2}. Quelle est la longueur du troisième côté, en cm à une décimale?
+5238|{1}, {2}, {3}. Que vaut {4}?
+5239|Quel est le plus petit angle d'un triangle de côtés {1}, {2} et {3}, à une décimale?
+5240|La loi des cosinus donne aussi la bonne hypoténuse d'un triangle rectangle
+5241|{1}, et il reste Pythagore
+5242|Quelle distance sépare les deux drones, en mètres à une décimale?
+5243|La formule donne {1}. Que peut-on conclure?
+5244|Un cosinus négatif entre {1} et {2} correspond à un angle obtus
+5245|Aucun triangle n'existe
+5246|{1}, {2}, {3}. Quel est le périmètre, à une décimale?
+5247|Pour quelles données as-tu d'abord besoin de la loi des cosinus?
+5248|Les deux dernières contiennent un côté avec son angle opposé ou deux angles, donc la loi des sinus fonctionne
+5249|Les côtés {1} et {2} avec {3} entre eux
+5250|Les côtés {1}, {2} et {3}
+5251|Les angles {1} et {2} et un côté de {3}
+5252|Un côté de {1} en face de {2} et un côté de {3}
+5253|Quelle est la longueur de la diagonale marquée du losange, en cm à une décimale?
+5254|Un support a des côtés de {1}, {2} et {3} mm. Quel est l'angle en face du côté de {4} mm, à une décimale?
+5255|Dans un triangle, {1}. Que vaut {2}, en degrés?
+5256|Les aiguilles d'une horloge mesurent {1} cm et {2} cm. Quelle distance sépare leurs extrémités à 2:00, en cm à une décimale?
+5257|L'angle est {1} : {2}, donc {3}
+5258|Tu as besoin de tous les angles d'un triangle de côtés {1}, {2} et {3}. Quel angle trouves-tu d'abord?
+5259|Si un angle est obtus, c'est celui-là, et la loi des cosinus le montre. Les deux autres sont alors aigus
+5260|Celui en face de {1}
+5261|Cela n'a jamais d'importance
+5262|Un triangle isocèle a les côtés {1}, {2} et {3}. Quel est l'angle entre les côtés égaux, à une décimale?
+5263|Les côtés d'un triangle sont dans le rapport {1}. Quel est le plus grand angle, à une décimale?
+5264|{1}, donc la loi des cosinus devient Pythagore
+5265|Dans {1} avec {2}, le dernier terme est ___
+5266|La loi des cosinus fonctionne pour CAC
+5267|{1} : trouve le plus grand angle
+5268|Pour trouver le plus grand angle, que faut-il utiliser?
+5269|l'angle opposé au plus long côté
+5270|{1} de cet angle
+5271|{1} dans {2} si {3} est le plus grand
+5273|{1} : trouve {2} ___{3} (1 décimale)
+5274|Quand utilise-t-on la loi des cosinus?
+5275|deux côtés + l'angle compris
+5276|{1} : l'angle opposé à 15 est ___{2}
+5277|{1} : le plus grand angle (1 décimale)
+5278|La loi des cosinus est :
+5279|triangle rectangle
+5280|l'angle opposé à 10 est {1}
+5282|La loi des cosinus fonctionne pour CCC
+5283|Utilise la loi des cosinus quand on donne :
+5284|CAC ou CCC
+5285|une paire côté-angle opposé
+5286|{1} en nombre décimal
+5287|Quelles formes sont correctes?
+5288|La loi des cosinus demande une paire côté-angle opposé
+5289|C'est la loi des sinus
+5290|Avec {1}, {2} devient :
+5291|Lesquels utilisent directement la loi des cosinus?
+5292|3 côtés pour le plus grand angle
+5293|{1} est un triangle rectangle
+5294|La loi des cosinus pour {1} : {2} ___
+5295|Le plus long côté est opposé au ___ angle
+5296|plus grand
+5297|Pour trouver un angle à partir de 3 côtés, utilise :
+5300|Pour les côtés 3, 4, 5, l'angle opposé à 5 est ___{1}
+5301|La petite diagonale d'un parallélogramme de côtés 6 et 10 avec {1} entre eux :
+5302|Si {1}, le triangle est :
+5303|rectangle
+5304|isocèle
+5306|Le plus grand angle est opposé :
+5307|au plus long côté
+5308|au premier côté
+5309|à n'importe quel côté

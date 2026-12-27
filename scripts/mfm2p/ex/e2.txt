@@ -1,0 +1,411 @@
+#2.1
+@1
+>Label the points: $(x_1,y_1)=(1,2)$ and $(x_2,y_2)=(4,8)$.||Nomme les points : $(x_1,y_1)=(1,2)$ et $(x_2,y_2)=(4,8)$.
+>Slope is rise over run. Write the whole formula, substitute all the values at once, then simplify.||La pente est le déplacement vertical divisé par le déplacement horizontal. Écris la formule complète, substitue toutes les valeurs en même temps, puis simplifie.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{8-2}{4-1} \\ &= \f{6}{3} \\ &= 2
+?The slope is positive, and the line on the graph rises from left to right: up $2$ for every $1$ to the right.||La pente est positive, et la droite du graphique monte de gauche à droite : $2$ vers le haut pour chaque $1$ vers la droite.
+!$m=2$
+@2
+>Label the points: $(x_1,y_1)=(-2,5)$ and $(x_2,y_2)=(2,-3)$.
+>Slope is rise over run. Write the whole formula, substitute all the values at once, then simplify.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{-3-5}{2-(-2)} \\ &= \f{-8}{4} \\ &= -2
+?The slope is negative, and the line falls from left to right: down $2$ for every $1$ to the right.||La pente est négative, et la droite descend de gauche à droite : $2$ vers le bas pour chaque $1$ vers la droite.
+!$m=-2$
+@3
+>Find the change in $x$ and the change in $y$ from each column to the next.||Trouve la variation de $x$ et la variation de $y$ d'une colonne à la suivante.
+=\begin{array}{c|cccc} x & 0 & 1 & 2 & 3 \\[2pt] \hline y & 1 & 4 & 7 & 10 \end{array}
+=\Delta x &= 1-0 = 2-1 = 3-2 = 1 \\ \Delta y &= 4-1 = 7-4 = 10-7 = 3
+>The changes are constant, so the relation is linear. Divide them.||Les variations sont constantes, donc la relation est linéaire. Divise-les.
+=m &= \f{\Delta y}{\Delta x} \\ &= \f{3}{1} \\ &= 3
+?Use the first and last columns.||Utilise la première et la dernière colonne.
+=\f{10-1}{3-0} &= \f{9}{3} = 3\ok
+!The rate of change is $3$.||Le taux de variation est $3$.
+@4
+>Label the points: $(x_1,y_1)=(1,4)$ and $(x_2,y_2)=(5,4)$.
+>Slope is rise over run. Write the whole formula, substitute all the values at once, then simplify.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{4-4}{5-1} \\ &= \f{0}{4} \\ &= 0
+?Both points have the same height, $y=4$, so the line is horizontal. A horizontal line has slope $0$.||Les deux points sont à la même hauteur, $y=4$, donc la droite est horizontale. Une droite horizontale a une pente de $0$.
+!$m=0$ (horizontal line)||$m=0$ (droite horizontale)
+@5
+>Write the facts as two points (time, height): $(0,20)$ and $(4,8)$.||Écris les données sous forme de deux points (temps, hauteur) : $(0,20)$ et $(4,8)$.
+>The rate of change is the slope: change in height over change in time.||Le taux de variation est la pente : variation de la hauteur sur variation du temps.
+=m &= \f{h_2-h_1}{t_2-t_1} \\ &= \f{8-20}{4-0} \\ &= \f{-12}{4} \\ &= -3
+>Read the meaning. The units are cm per hour, and the negative sign says the height goes down.||Interprète le résultat. Les unités sont des cm par heure, et le signe négatif indique que la hauteur diminue.
+?Start at $20$ cm and lose $3$ cm each hour for $4$ hours.||Pars de $20$ cm et enlève $3$ cm chaque heure pendant $4$ heures.
+=20-3(4) &= 8\ok
+!$-3$ cm/h: the candle gets $3$ cm shorter each hour.||$-3$ cm/h : la bougie raccourcit de $3$ cm chaque heure.
+@6
+>Label the points: $(x_1,y_1)=(0,1)$ and $(x_2,y_2)=(3,7)$.
+>Slope is rise over run. Write the whole formula, substitute all the values at once, then simplify.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{7-1}{3-0} \\ &= \f{6}{3} \\ &= 2
+?Start at $(0,1)$ and go up $2$ for every $1$ to the right.||Pars de $(0,1)$ et monte de $2$ pour chaque $1$ vers la droite.
+=(0,1)\to(1,3)\to(2,5)\to(3,7)\ok
+!$m=2$
+@7
+>Label the points: $(x_1,y_1)=(3,2)$ and $(x_2,y_2)=(3,9)$.
+>Write the whole formula and substitute all the values at once.||Écris la formule complète et substitue toutes les valeurs en même temps.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{9-2}{3-3} \\ &= \f{7}{0}
+>The run is $0$, and we cannot divide by $0$. The slope has no value.||Le déplacement horizontal est $0$, et on ne peut pas diviser par $0$. La pente n'a pas de valeur.
+?Both points have $x=3$, so the line goes straight up. A vertical line has an undefined slope.||Les deux points ont $x=3$, donc la droite monte tout droit. Une droite verticale a une pente non définie.
+!The slope is undefined (vertical line $x=3$).||La pente est non définie (droite verticale $x=3$).
+@8
+>Write the facts as two points (time, volume): $(0,30)$ and $(8,150)$.||Écris les données sous forme de deux points (temps, volume) : $(0,30)$ et $(8,150)$.
+>The rate of change is the slope: change in volume over change in time.||Le taux de variation est la pente : variation du volume sur variation du temps.
+=m &= \f{V_2-V_1}{t_2-t_1} \\ &= \f{150-30}{8-0} \\ &= \f{120}{8} \\ &= 15
+?Start at $30$ L and add $15$ L each minute for $8$ minutes.||Pars de $30$ L et ajoute $15$ L chaque minute pendant $8$ minutes.
+=30+15(8) &= 150\ok
+!The pool fills at $15$ L/min.||La piscine se remplit à $15$ L/min.
+@9
+>Label the points: $(x_1,y_1)=(-4,3)$ and $(x_2,y_2)=(2,0)$. Put brackets around the negative value.||Nomme les points : $(x_1,y_1)=(-4,3)$ et $(x_2,y_2)=(2,0)$. Mets la valeur négative entre parenthèses.
+>Slope is rise over run. Write the whole formula, substitute all the values at once, then simplify.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{0-3}{2-(-4)} \\ &= \f{-3}{6} \\ &= -\tfrac12
+?The line on the graph falls $1$ for every $2$ to the right: from $(-4,3)$, three such moves reach $(2,0)$.\ok||La droite du graphique descend de $1$ pour chaque $2$ vers la droite : à partir de $(-4,3)$, trois de ces déplacements mènent à $(2,0)$.\ok
+!$m=-\tfrac12$
+#2.2
+@1
+>Compare with the two forms. Direct variation is $y=kx$; partial variation is $y=mx+b$ with $b$ not $0$.||Compare avec les deux formes. Une variation directe est $y=kx$; une variation partielle est $y=mx+b$ avec $b$ différent de $0$.
+>The equation $y=4x$ has no constant term, so it fits $y=kx$ with $k=4$.||L'équation $y=4x$ n'a pas de terme constant, donc elle a la forme $y=kx$ avec $k=4$.
+?A direct variation passes through the origin. At $x=0$:||Une variation directe passe par l'origine. À $x=0$ :
+=y &= 4(0) = 0\ok
+!Direct variation, $k=4$||Variation directe, $k=4$
+@2
+>Compare with the two forms. Direct variation is $y=kx$; partial variation is $y=mx+b$ with $b$ not $0$.
+>The equation $y=3x+5$ has a constant term, so it fits $y=mx+b$ with $m=3$ and $b=5$.||L'équation $y=3x+5$ a un terme constant, donc elle a la forme $y=mx+b$ avec $m=3$ et $b=5$.
+?At $x=0$ the graph is at $5$, not at the origin:||À $x=0$, le graphique est à $5$, pas à l'origine :
+=y &= 3(0)+5 = 5
+!Partial variation, starting value $5$||Variation partielle, valeur de départ $5$
+@3
+>"Varies directly" tells us the form $y=kx$.||« Varie directement » nous donne la forme $y=kx$.
+>Substitute $x=3$ and $y=12$, then solve for $k$: divide both sides by $3$.||Substitue $x=3$ et $y=12$, puis isole $k$ : divise les deux côtés par $3$.
+=y &= kx \\ 12 &= k(3) \\ \f{12}{3} &= k \\ 4 &= k
+>Write the equation with this value of $k$.||Écris l'équation avec cette valeur de $k$.
+=y &= 4x
+?At $x=3$:||À $x=3$ :
+=4(3) &= 12\ok
+!$k=4$, so $y=4x$||$k=4$, donc $y=4x$
+@4
+>Define the variables: let $v$ be the number of visits and $C$ the total cost in dollars.||Définis les variables : soit $v$ le nombre de visites et $C$ le coût total en dollars.
+>Find the two parts. The $20$ dollars is paid once, so it is the fixed part $b$. The $5$ dollars is paid for each visit, so it is the rate $m$.||Trouve les deux parties. Les $20$ dollars sont payés une seule fois, donc c'est la partie fixe $b$. Les $5$ dollars sont payés à chaque visite, donc c'est le taux $m$.
+>Put them in the form $C=mv+b$.||Place-les dans la forme $C=mv+b$.
+=C &= 5v+20
+?For $2$ visits, adding by hand gives $20+5+5=30$ dollars.||Pour $2$ visites, l'addition à la main donne $20+5+5=30$ dollars.
+=5(2)+20 &= 30\ok
+!$C=5v+20$ (partial variation)||$C=5v+20$ (variation partielle)
+@5
+>Name each relation: $y=2x$ is direct (it starts at $0$) and $y=x+10$ is partial (it starts at $10$).||Nomme chaque relation : $y=2x$ est directe (elle part de $0$) et $y=x+10$ est partielle (elle part de $10$).
+>Substitute $x=5$ into each equation.||Substitue $x=5$ dans chaque équation.
+=2(5) &= 10 \\ 5+10 &= 15
+>Compare: $10$ is less than $15$, so the direct relation is lower at $x=5$.||Compare : $10$ est plus petit que $15$, donc la relation directe est plus basse à $x=5$.
+?On the graph the two lines meet at $(10,20)$. To the left of $x=10$ the direct line is below the partial line.||Sur le graphique, les deux droites se coupent en $(10,20)$. À gauche de $x=10$, la droite directe est sous la droite partielle.
+!At $x=5$ the direct relation gives $10$ and the partial relation gives $15$: direct is cheaper.||À $x=5$, la relation directe donne $10$ et la relation partielle donne $15$ : la directe est moins chère.
+@6
+>"Varies directly" tells us the form $C=kL$, where $L$ is the number of litres.||« Varie directement » nous donne la forme $C=kL$, où $L$ est le nombre de litres.
+>Substitute $L=10$ and $C=25$ to find $k$, the price of one litre.||Substitue $L=10$ et $C=25$ pour trouver $k$, le prix d'un litre.
+=25 &= k(10) \\ \f{25}{10} &= k \\ 2.5 &= k
+>Use $C=2.5L$ with $L=16$.||Utilise $C=2.5L$ avec $L=16$.
+=C &= 2.5(16) \\ &= 40
+?The price per litre must be the same: $\f{40}{16}=2.5$.\ok||Le prix par litre doit être le même : $\f{40}{16}=2.5$.\ok
+!$16$ L cost $40$ dollars.||$16$ L coûtent $40$ dollars.
+@7
+>Compare $C=4n+8$ with the form $C=mn+b$.||Compare $C=4n+8$ avec la forme $C=mn+b$.
+>The constant $b=8$ does not depend on $n$, so it is the fixed cost. The coefficient $m=4$ is added for every unit, so it is the rate.||La constante $b=8$ ne dépend pas de $n$, donc c'est le coût fixe. Le coefficient $m=4$ est ajouté pour chaque unité, donc c'est le taux.
+?At $n=0$ only the fixed cost is left. From $n=0$ to $n=1$ the cost goes up by the rate.||À $n=0$, il reste seulement le coût fixe. De $n=0$ à $n=1$, le coût augmente du taux.
+=4(0)+8 &= 8 \\ 4(1)+8 &= 12 = 8+4\ok
+!Fixed cost $8$, rate $4$ per unit||Coût fixe de $8$, taux de $4$ par unité
+@8
+>The origin is the point $(0,0)$. Substitute $x=0$ and see whether $y$ is $0$.||L'origine est le point $(0,0)$. Substitue $x=0$ et regarde si $y$ est $0$.
+=y &= 2(0)-1 \\ &= 0-1 \\ &= -1
+>The line is at $(0,-1)$ when $x=0$, so it misses the origin.||La droite est en $(0,-1)$ quand $x=0$, donc elle ne passe pas par l'origine.
+?The equation has the form $y=mx+b$ with $b=-1$, which is not $0$. This is a partial variation.||L'équation a la forme $y=mx+b$ avec $b=-1$, qui n'est pas $0$. C'est une variation partielle.
+!No, it crosses the $y$-axis at $-1$.||Non, elle coupe l'axe des $y$ à $-1$.
+@9
+>Define the variables: let $n$ be the number of pages and $C$ the total cost in dollars.||Définis les variables : soit $n$ le nombre de pages et $C$ le coût total en dollars.
+>The fixed part is $60$ and the rate is $0.10$ per page. Use the form $C=mn+b$.||La partie fixe est $60$ et le taux est $0.10$ par page. Utilise la forme $C=mn+b$.
+=C &= 0.10n+60
+>Substitute $n=300$ and simplify.||Substitue $n=300$ et simplifie.
+=C &= 0.10(300)+60 \\ &= 30+60 \\ &= 90
+?Work backwards: $90-60=30$ dollars for pages, and $30\div0.10=300$ pages.\ok||Fais le chemin inverse : $90-60=30$ dollars pour les pages, et $30\div0.10=300$ pages.\ok
+!$300$ pages cost $90$ dollars.||$300$ pages coûtent $90$ dollars.
+#2.3
+@1
+>Compare with the form $y=mx+b$: $m$ is the coefficient of $x$ and $b$ is the constant.||Compare avec la forme $y=mx+b$ : $m$ est le coefficient de $x$ et $b$ est la constante.
+=y &= mx+b \\ y &= -3x+5
+>Read the values, keeping the signs.||Lis les valeurs en gardant les signes.
+=m &= -3 \\ b &= 5
+?The $y$-intercept is where $x=0$:||L'ordonnée à l'origine est la valeur à $x=0$ :
+=-3(0)+5 &= 5\ok
+!Slope $-3$, $y$-intercept $5$||Pente $-3$, ordonnée à l'origine $5$
+@2
+>We know the slope $m=4$ and the $y$-intercept $b=-2$, so use the form $y=mx+b$.||On connaît la pente $m=4$ et l'ordonnée à l'origine $b=-2$, donc utilise la forme $y=mx+b$.
+>Substitute both values. Adding $-2$ is the same as subtracting $2$.||Substitue les deux valeurs. Ajouter $-2$ revient à soustraire $2$.
+=y &= 4x+(-2) \\ y &= 4x-2
+?At $x=0$ the line is at $-2$, and one step right it is $4$ higher.||À $x=0$, la droite est à $-2$, et un pas vers la droite elle est $4$ plus haut.
+=4(0)-2 &= -2 \\ 4(1)-2 &= 2 = -2+4\ok
+!$y=4x-2$
+@3
+>To read the slope we need the form $y=mx+b$, so isolate $y$. Subtract $2x$ from both sides.||Pour lire la pente, il faut la forme $y=mx+b$, donc isole $y$. Soustrais $2x$ des deux côtés.
+=2x+y &= 5 \\ 2x-2x+y &= 5-2x \\ y &= -2x+5
+>Read the values: $m=-2$ and $b=5$.||Lis les valeurs : $m=-2$ et $b=5$.
+?Take the point $(1,3)$ on the new line: $-2(1)+5=3$. It must fit the original equation.||Prends le point $(1,3)$ sur la nouvelle droite : $-2(1)+5=3$. Il doit vérifier l'équation de départ.
+=2(1)+3 &= 5\ok
+!$y=-2x+5$ (slope $-2$, $y$-intercept $5$)||$y=-2x+5$ (pente $-2$, ordonnée à l'origine $5$)
+@4
+>We need the form $y=mx+b$, so isolate $y$. Subtract $4x$ from both sides.||Il faut la forme $y=mx+b$, donc isole $y$. Soustrais $4x$ des deux côtés.
+=4x-2y &= 6 \\ -2y &= -4x+6
+>Divide every term by $-2$, the constant too.||Divise chaque terme par $-2$, la constante aussi.
+=y &= \f{-4x}{-2}+\f{6}{-2} \\ y &= 2x-3
+?Take the point $(2,1)$ on the new line: $2(2)-3=1$. It must fit the original equation.
+=4(2)-2(1) &= 6\ok
+!$y=2x-3$
+@5
+>Compare $C=0.10t+15$ with the form $y=mx+b$: here $m=0.10$ and $b=15$.||Compare $C=0.10t+15$ avec la forme $y=mx+b$ : ici, $m=0.10$ et $b=15$.
+>The slope multiplies $t$, so it is the cost added for each minute. The intercept is the cost when $t=0$, so it is paid even with no calls.||La pente multiplie $t$, donc c'est le coût ajouté pour chaque minute. L'ordonnée à l'origine est le coût quand $t=0$, donc on la paie même sans appel.
+?Compare $0$ minutes and $1$ minute.||Compare $0$ minute et $1$ minute.
+=0.10(0)+15 &= 15 \\ 0.10(1)+15 &= 15.10\ok
+!$0.10$ dollars is the cost per minute; $15$ dollars is the fixed monthly fee.||$0.10$ dollar est le coût par minute; $15$ dollars sont les frais fixes par mois.
+@6
+>We know the slope $m=\tfrac12$ and the $y$-intercept $b=-4$, so use the form $y=mx+b$.
+>Substitute both values. Adding $-4$ is the same as subtracting $4$.
+=y &= \tfrac12x+(-4) \\ y &= \tfrac12x-4
+?At $x=0$ the line is at $-4$. Two steps right it is $1$ higher.||À $x=0$, la droite est à $-4$. Deux pas vers la droite, elle est $1$ plus haut.
+=\tfrac12(0)-4 &= -4 \\ \tfrac12(2)-4 &= -3 = -4+1\ok
+!$y=\tfrac12x-4$
+@7
+>We need the form $y=mx+b$, so isolate $y$. Subtract $6x$ from both sides.
+=6x-3y &= 9 \\ -3y &= -6x+9
+>Divide every term by $-3$, the constant too.
+=y &= \f{-6x}{-3}+\f{9}{-3} \\ y &= 2x-3
+?Take the point $(3,3)$ on the new line: $2(3)-3=3$. It must fit the original equation.
+=6(3)-3(3) &= 9\ok
+!$y=2x-3$
+@8
+>The equation gives $y$ for any $x$. Replace $x$ by $3$, in brackets.||L'équation donne $y$ pour n'importe quel $x$. Remplace $x$ par $3$, entre parenthèses.
+=y &= 2x-4 \\ y &= 2(3)-4
+>Multiply first, then subtract.||Multiplie d'abord, puis soustrais.
+=y &= 6-4 \\ &= 2
+?Start at the $y$-intercept $-4$ and go up $2$ three times: $-4+2+2+2=2$.\ok||Pars de l'ordonnée à l'origine $-4$ et monte de $2$ trois fois : $-4+2+2+2=2$.\ok
+!$y=2$, so the point $(3,2)$ is on the line.||$y=2$, donc le point $(3,2)$ est sur la droite.
+@9
+>The line crosses the $y$-axis at $(0,4)$, so $b=4$.||La droite coupe l'axe des $y$ en $(0,4)$, donc $b=4$.
+>It falls $1$ (rise $-1$) for every $2$ to the right (run $2$).||Elle descend de $1$ (déplacement vertical $-1$) pour chaque $2$ vers la droite (déplacement horizontal $2$).
+=m &= \f{-1}{2} \\ &= -\tfrac12
+>Substitute into $y=mx+b$.||Substitue dans $y=mx+b$.
+=y &= -\tfrac12x+4
+?The graph also shows the point $(8,0)$.||Le graphique montre aussi le point $(8,0)$.
+=-\tfrac12(8)+4 &= -4+4 = 0\ok
+!$y=-\tfrac12x+4$
+#2.4
+@1
+>The equation is in the form $y=mx+b$. Read $b=-3$ and $m=2=\f21$.||L'équation est sous la forme $y=mx+b$. Lis $b=-3$ et $m=2=\f21$.
+>Plot the $y$-intercept $(0,-3)$. From there, go up $2$ and right $1$ to get the next points.||Place l'ordonnée à l'origine $(0,-3)$. À partir de là, monte de $2$ et avance de $1$ vers la droite pour obtenir les points suivants.
+=(0,-3)\to(1,-1)\to(2,1)
+>Draw the line through the points and extend it both ways.||Trace la droite qui passe par les points et prolonge-la des deux côtés.
+?Test the point $(2,1)$ in the equation.||Vérifie le point $(2,1)$ dans l'équation.
+=2(2)-3 &= 1\ok
+!A line through $(0,-3)$ and $(1,-1)$ with slope $2$||Une droite qui passe par $(0,-3)$ et $(1,-1)$, de pente $2$
+@2
+>The equation is in the form $y=mx+b$. Read $b=4$ and $m=-1=\f{-1}{1}$.
+>Plot the $y$-intercept $(0,4)$. From there, go down $1$ and right $1$ to get the next points.||Place l'ordonnée à l'origine $(0,4)$. À partir de là, descends de $1$ et avance de $1$ vers la droite pour obtenir les points suivants.
+=(0,4)\to(1,3)\to(2,2)
+>Draw the line through the points and extend it both ways.
+?Test the point $(4,0)$ in the equation.
+=-(4)+4 &= 0\ok
+!A line through $(0,4)$ and $(4,0)$ with slope $-1$
+@3
+>In standard form the intercepts are quick to find. For the $y$-intercept, let $x=0$.||Sous la forme générale, les coordonnées à l'origine se trouvent vite. Pour le point sur l'axe des $y$, pose $x=0$.
+=2(0)+3y &= 6 \\ 3y &= 6 \\ y &= 2
+>For the $x$-intercept, let $y=0$.||Pour le point sur l'axe des $x$, pose $y=0$.
+=2x+3(0) &= 6 \\ 2x &= 6 \\ x &= 3
+>Plot $(0,2)$ and $(3,0)$, then draw the line through them.||Place $(0,2)$ et $(3,0)$, puis trace la droite qui passe par ces points.
+?Test a third point on the line, $(-3,4)$.||Vérifie un troisième point de la droite, $(-3,4)$.
+=2(-3)+3(4) &= -6+12 = 6\ok
+!The line crosses the axes at $(0,2)$ and $(3,0)$.||La droite coupe les axes en $(0,2)$ et $(3,0)$.
+@4
+>In $y=3$ there is no $x$: every point has height $3$, whatever $x$ is. Points: $(-1,3)$, $(0,3)$, $(4,3)$.||Dans $y=3$, il n'y a pas de $x$ : chaque point est à la hauteur $3$, peu importe $x$. Points : $(-1,3)$, $(0,3)$, $(4,3)$.
+>In $x=-2$ there is no $y$: every point is $2$ to the left of the $y$-axis. Points: $(-2,-1)$, $(-2,0)$, $(-2,5)$.||Dans $x=-2$, il n'y a pas de $y$ : chaque point est à $2$ à gauche de l'axe des $y$. Points : $(-2,-1)$, $(-2,0)$, $(-2,5)$.
+?The first line has rise $0$, so its slope is $0$. The second has run $0$, so its slope is undefined. They cross at $(-2,3)$.||La première droite a un déplacement vertical de $0$, donc sa pente est $0$. La deuxième a un déplacement horizontal de $0$, donc sa pente est non définie. Elles se coupent en $(-2,3)$.
+!$y=3$ is horizontal and $x=-2$ is vertical.||$y=3$ est horizontale et $x=-2$ est verticale.
+@5
+>The equation is in the form $y=mx+b$. Read $b=-1$ and $m=\tfrac23$: rise $2$, run $3$.||L'équation est sous la forme $y=mx+b$. Lis $b=-1$ et $m=\tfrac23$ : déplacement vertical $2$, déplacement horizontal $3$.
+>Plot the $y$-intercept $(0,-1)$. From there, go up $2$ and right $3$ to get the next points.
+=(0,-1)\to(3,1)\to(6,3)
+>Draw the line through the points and extend it both ways.
+?Test the point $(3,1)$ in the equation.
+=\tfrac23(3)-1 &= 2-1 = 1\ok
+!A line through $(0,-1)$ and $(3,1)$ with slope $\tfrac23$
+@6
+>Plot $(0,1)$ and $(2,5)$ and draw the line through them. To name the line, find its slope.||Place $(0,1)$ et $(2,5)$ et trace la droite qui passe par ces points. Pour nommer la droite, trouve sa pente.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{5-1}{2-0} \\ &= \f42 \\ &= 2
+>The point $(0,1)$ is on the $y$-axis, so $b=1$. Substitute into $y=mx+b$.||Le point $(0,1)$ est sur l'axe des $y$, donc $b=1$. Substitue dans $y=mx+b$.
+=y &= 2x+1
+?Test the other point, $(2,5)$.||Vérifie l'autre point, $(2,5)$.
+=2(2)+1 &= 5\ok
+!$y=2x+1$
+@7
+>For the $x$-intercept, let $y=0$.
+=3x-4(0) &= 12 \\ 3x &= 12 \\ x &= 4
+>For the $y$-intercept, let $x=0$. Keep the negative sign with the $4$.||Pour le point sur l'axe des $y$, pose $x=0$. Garde le signe négatif avec le $4$.
+=3(0)-4y &= 12 \\ -4y &= 12 \\ y &= -3
+?Both points must fit the equation.||Les deux points doivent vérifier l'équation.
+=3(4)-4(0) &= 12 \\ 3(0)-4(-3) &= 12\ok
+!$(4,0)$ and $(0,-3)$||$(4,0)$ et $(0,-3)$
+@8
+>The equation is in the form $y=mx+b$. Read $b=1$ and $m=-2=\f{-2}{1}$.
+>Plot the $y$-intercept $(0,1)$. From there, go down $2$ and right $1$ to get the next points.
+=(0,1)\to(1,-1)\to(2,-3)
+>Draw the line through the points and extend it both ways.
+?Test the point $(2,-3)$ in the equation.
+=-2(2)+1 &= -3\ok
+!A line through $(0,1)$ and $(1,-1)$ with slope $-2$
+@9
+>For the $x$-intercept, let $y=0$.
+=x-2(0) &= 4 \\ x &= 4
+>For the $y$-intercept, let $x=0$.||Pour le point sur l'axe des $y$, pose $x=0$.
+=0-2y &= 4 \\ y &= \f{4}{-2} \\ y &= -2
+>Plot $(4,0)$ and $(0,-2)$, then draw the line through them.
+?Test a third point on the line, $(2,-1)$.
+=2-2(-1) &= 2+2 = 4\ok
+!The line crosses the axes at $(4,0)$ and $(0,-2)$.
+#2.5
+@1
+>Use the form $y=mx+b$. The slope is given: $m=4$.||Utilise la forme $y=mx+b$. La pente est donnée : $m=4$.
+>The point $(0,-2)$ has $x=0$, so it is the $y$-intercept: $b=-2$.||Le point $(0,-2)$ a $x=0$, donc il est sur l'axe des $y$ : $b=-2$.
+>Substitute both values.||Substitue les deux valeurs.
+=y &= 4x+(-2) \\ y &= 4x-2
+?Test the point $(0,-2)$ in the equation.
+=4(0)-2 &= -2\ok
+!$y=4x-2$
+@2
+>Use the form $y=mx+b$. The slope is given: $m=-2$. We still need $b$.||Utilise la forme $y=mx+b$. La pente est donnée : $m=-2$. Il manque encore $b$.
+>The point $(3,1)$ is on the line, so substitute $x=3$ and $y=1$ and solve for $b$.||Le point $(3,1)$ est sur la droite, donc substitue $x=3$ et $y=1$ et isole $b$.
+=y &= mx+b \\ 1 &= -2(3)+b \\ 1 &= -6+b \\ 1+6 &= b \\ 7 &= b
+>Write the equation with $m=-2$ and $b=7$.||Écris l'équation avec $m=-2$ et $b=7$.
+=y &= -2x+7
+?Test the point $(3,1)$ in the equation.
+=-2(3)+7 &= 1\ok
+!$y=-2x+7$
+@3
+>Use the form $y=mx+b$. Find the slope first.||Utilise la forme $y=mx+b$. Trouve d'abord la pente.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{8-2}{3-1} \\ &= \f62 \\ &= 3
+>Substitute $m=3$ and the point $(1,2)$, then solve for $b$.||Substitue $m=3$ et le point $(1,2)$, puis isole $b$.
+=y &= mx+b \\ 2 &= 3(1)+b \\ 2-3 &= b \\ -1 &= b
+>Write the equation with $m=3$ and $b=-1$.
+=y &= 3x-1
+?Test the other point, $(3,8)$.
+=3(3)-1 &= 8\ok
+!$y=3x-1$
+@4
+>Use the form $y=mx+b$. The line crosses the $y$-axis at $(0,4)$, so $b=4$.||Utilise la forme $y=mx+b$. La droite coupe l'axe des $y$ en $(0,4)$, donc $b=4$.
+>It falls $1$ (rise $-1$) for every $2$ to the right (run $2$).
+=m &= \f{-1}{2} \\ &= -\tfrac12
+>Write the equation with $m=-\tfrac12$ and $b=4$.
+=y &= -\tfrac12x+4
+?Go $2$ to the right of $(0,4)$: the line must be $1$ lower, at $(2,3)$.||Avance de $2$ vers la droite à partir de $(0,4)$ : la droite doit être $1$ plus bas, en $(2,3)$.
+=-\tfrac12(2)+4 &= 3\ok
+!$y=-\tfrac12x+4$
+@5
+>Define the variables: let $t$ be the time in hours and $h$ the height in centimetres.||Définis les variables : soit $t$ le temps en heures et $h$ la hauteur en centimètres.
+>The height at the start is $20$, so $b=20$. The candle loses $3$ cm each hour, so $m=-3$.||La hauteur au départ est $20$, donc $b=20$. La bougie perd $3$ cm chaque heure, donc $m=-3$.
+>Put them in the form $h=mt+b$.||Place-les dans la forme $h=mt+b$.
+=h &= -3t+20
+?After $2$ hours the candle has lost $6$ cm, so it is $14$ cm tall.||Après $2$ heures, la bougie a perdu $6$ cm, donc elle mesure $14$ cm.
+=-3(2)+20 &= 14\ok
+!$h=-3t+20$
+@6
+>Use the form $y=mx+b$. Find the slope first.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{-7-2}{2-(-1)} \\ &= \f{-9}{3} \\ &= -3
+>Substitute $m=-3$ and the point $(-1,2)$, then solve for $b$.
+=y &= mx+b \\ 2 &= -3(-1)+b \\ 2 &= 3+b \\ -1 &= b
+>Write the equation with $m=-3$ and $b=-1$.
+=y &= -3x-1
+?Test the other point, $(2,-7)$.
+=-3(2)-1 &= -7\ok
+!$y=-3x-1$
+@7
+>Use the form $y=mx+b$. Find the slope first.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{4-4}{3-1} \\ &= \f02 \\ &= 0
+>The slope is $0$, so the line is horizontal and $y$ never changes. Both points have $y=4$, so $b=4$.||La pente est $0$, donc la droite est horizontale et $y$ ne change jamais. Les deux points ont $y=4$, donc $b=4$.
+=y &= 0x+4 \\ y &= 4
+?Both points, $(1,4)$ and $(3,4)$, have $y=4$.\ok||Les deux points, $(1,4)$ et $(3,4)$, ont $y=4$.\ok
+!$y=4$
+@8
+>Use the form $y=mx+b$. The slope is given: $m=\tfrac23$. We still need $b$.
+>The point $(3,0)$ is on the line, so substitute $x=3$ and $y=0$ and solve for $b$.
+=y &= mx+b \\ 0 &= \tfrac23(3)+b \\ 0 &= 2+b \\ -2 &= b
+>Write the equation with $m=\tfrac23$ and $b=-2$.
+=y &= \tfrac23x-2
+?Test the point $(3,0)$ in the equation.
+=\tfrac23(3)-2 &= 0\ok
+!$y=\tfrac23x-2$
+@9
+>Use the form $y=mx+b$. Find the slope first.
+=m &= \f{y_2-y_1}{x_2-x_1} \\ &= \f{13-5}{6-2} \\ &= \f84 \\ &= 2
+>Substitute $m=2$ and the point $(2,5)$, then solve for $b$.
+=y &= mx+b \\ 5 &= 2(2)+b \\ 5-4 &= b \\ 1 &= b
+>Write the equation with $m=2$ and $b=1$.
+=y &= 2x+1
+?Test the other point, $(6,13)$.
+=2(6)+1 &= 13\ok
+!$y=2x+1$
+#2.6
+@1
+>Compare $V=-20t+500$ with the form $y=mx+b$: here $m=-20$ and $b=500$.
+>The slope is the change in $V$ (litres) for each minute. It is negative, so the pool loses water.||La pente est la variation de $V$ (en litres) pour chaque minute. Elle est négative, donc la piscine perd de l'eau.
+>The intercept is the volume when $t=0$, at the start.||L'ordonnée à l'origine est le volume quand $t=0$, au départ.
+?Compare the start with one minute later.||Compare le départ avec une minute plus tard.
+=-20(0)+500 &= 500 \\ -20(1)+500 &= 480 = 500-20\ok
+!$-20$: the pool loses $20$ L/min. $500$: it holds $500$ L at the start.||$-20$ : la piscine perd $20$ L/min. $500$ : elle contient $500$ L au départ.
+@2
+>We know the distance $d=10$ and want the cost $C$. Substitute into the whole formula.||On connaît la distance $d=10$ et on cherche le coût $C$. Substitue dans la formule complète.
+=C &= 2d+3 \\ &= 2(10)+3 \\ &= 20+3 \\ &= 23
+?Build it by hand: $10$ km at $2$ dollars is $20$ dollars, plus the fixed $3$ dollars, is $23$ dollars.\ok||Calcule à la main : $10$ km à $2$ dollars font $20$ dollars, plus les $3$ dollars fixes, soit $23$ dollars.\ok
+!The trip costs $23$ dollars.||Le trajet coûte $23$ dollars.
+@3
+>This time we know the cost $C=15$ and want the distance $d$. Substitute into the whole formula.||Cette fois, on connaît le coût $C=15$ et on cherche la distance $d$. Substitue dans la formule complète.
+=C &= 2d+3 \\ 15 &= 2d+3
+>Solve: subtract $3$ from both sides, then divide by $2$.
+=15-3 &= 2d \\ 12 &= 2d \\ 6 &= d
+?Put $d=6$ back into the original equation.
+=2(6)+3 &= 15\ok
+!The distance is $6$ km.
+@4
+>"At $0$ minutes" means $t=0$. Substitute into the whole formula.||« À $0$ minute » veut dire $t=0$. Substitue dans la formule complète.
+=C &= 0.05t+20 \\ &= 0.05(0)+20 \\ &= 20
+>This is the value of $b$ in $y=mx+b$: the amount paid before using any minutes.||C'est la valeur de $b$ dans $y=mx+b$ : le montant payé avant d'utiliser des minutes.
+?On a graph this is the point $(0,20)$, where the line crosses the vertical axis.||Sur un graphique, c'est le point $(0,20)$, où la droite coupe l'axe vertical.
+!$20$ dollars, the fixed fee||$20$ dollars, les frais fixes
+@5
+>Substitute $t=100$ into each model.||Substitue $t=100$ dans chaque modèle.
+=A &= 0.10(100)+10 \\ &= 10+10 \\ &= 20
+=B &= 0.05(100)+20 \\ &= 5+20 \\ &= 25
+>Compare: $20$ is less than $25$, so Plan A is cheaper.||Compare : $20$ est plus petit que $25$, donc le forfait A est moins cher.
+?Plan A starts $10$ dollars lower and costs only $0.05$ dollars more per minute, which is $5$ dollars more in $100$ minutes. It is still $5$ dollars cheaper.\ok||Le forfait A part $10$ dollars plus bas et coûte seulement $0.05$ dollar de plus par minute, soit $5$ dollars de plus en $100$ minutes. Il coûte encore $5$ dollars de moins.\ok
+!Plan A, by $5$ dollars||Le forfait A, de $5$ dollars
+@6
+>"Empty" means the volume is $0$, so let $V=0$.||« Vide » veut dire que le volume est $0$, donc pose $V=0$.
+=0 &= -5t+60
+>Add $5t$ to both sides, then divide by $5$.||Ajoute $5t$ des deux côtés, puis divise par $5$.
+=5t &= 60 \\ t &= \f{60}{5} \\ t &= 12
+?Put $t=12$ back into the original equation.
+=-5(12)+60 &= -60+60 = 0\ok
+!It is empty at $t=12$.||C'est vide à $t=12$.
+@7
+>In $h=-3t+20$, the number $-3$ is the slope: the change in height for each unit of time.||Dans $h=-3t+20$, le nombre $-3$ est la pente : la variation de la hauteur pour chaque unité de temps.
+>Attach the units: $h$ is in cm and $t$ is in hours, so the rate is in cm per hour. Negative means the height goes down.||Ajoute les unités : $h$ est en cm et $t$ est en heures, donc le taux est en cm par heure. Négatif veut dire que la hauteur diminue.
+?Compare the heights at $t=0$ and $t=1$.||Compare les hauteurs à $t=0$ et à $t=1$.
+=-3(0)+20 &= 20 \\ -3(1)+20 &= 17 = 20-3\ok
+!The candle burns down $3$ cm every hour.||La bougie raccourcit de $3$ cm chaque heure.
+@8
+>"Starting" means at time $0$, so substitute $t=0$.||« Au départ » veut dire au temps $0$, donc substitue $t=0$.
+=h &= -5t+25 \\ &= -5(0)+25 \\ &= 25
+>This is the constant $b$ in the form $h=mt+b$. You can read it without calculating.||C'est la constante $b$ dans la forme $h=mt+b$. Tu peux la lire sans calculer.
+?On a graph this is the point $(0,25)$, where the line crosses the vertical axis.
+!The starting height is $25$.||La hauteur de départ est $25$.
+@9
+>"Equal" means both plans have the same cost, so set the two expressions equal.||« Égaux » veut dire que les deux forfaits ont le même coût, donc pose l'égalité des deux expressions.
+=0.10t+10 &= 0.05t+20
+>Subtract $0.05t$ and $10$ from both sides, then divide by $0.05$.||Soustrais $0.05t$ et $10$ des deux côtés, puis divise par $0.05$.
+=0.05t &= 10 \\ t &= \f{10}{0.05} \\ t &= 200
+?Put $t=200$ into each plan; the two costs must match.||Remplace $t=200$ dans chaque forfait; les deux coûts doivent être égaux.
+=0.10(200)+10 &= 30 \\ 0.05(200)+20 &= 30\ok
+!The plans are equal at $200$ minutes ($30$ dollars each).||Les forfaits sont égaux à $200$ minutes ($30$ dollars chacun).

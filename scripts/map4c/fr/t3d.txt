@@ -1,0 +1,129 @@
+3498|Dans {1}, l'angle en {2} est de {3} et l'angle en {4} est de {5}
+3499|Dans le triangle rectangle qui contient {1} : {2} m
+3500|de {1}, la distance est de {2} m, et {3}
+3501|{1} m; hauteur de {2} m
+3502|Un terrain triangulaire
+3503|Deux côtés d'un terrain mesurent {1} m et {2} m, et l'angle entre eux est de {3}. Trouve la longueur du troisième côté, la clôture nécessaire pour tout le terrain et son aire
+3504|Clôture : {1} m
+3505|Hauteur sur le côté de {1} m : {2} m. Aire : {3} m{4}
+3506|l'angle est inférieur à {1}, donc {2} doit être inférieur à {3} m
+3507|{1} m; {2} m de clôture; environ {3} m{4}
+3508|Résous le triangle : trouve tous ses angles, à une décimale près
+3509|Dans {1}, {2}, {3} et {4}. Trouve {5} et {6}, au degré près
+3510|Deux avions quittent un aéroport en même temps. L'angle entre leurs trajets est de {1}. Après un moment, ils sont à {2} km et à {3} km. Quelle distance les sépare?
+3511|De deux stations distantes de {1} m, les angles vers un feu sont de {2} et {3}. À quelle distance est le feu de la station dont l'angle est de {4}?
+3512|troisième angle {1}; {2} m
+3513|Un élève utilise la loi des sinus dans un triangle de côtés {1}, {2} et {3}, sans angle. Explique pourquoi cela échoue et nomme la bonne première étape
+3514|aucune paire complète; utilise d'abord la loi des cosinus pour trouver un angle
+4164|Énonce la loi des sinus
+4165|Énonce la loi des cosinus
+4166|Quelle loi utilise-t-on avec deux côtés et l'angle compris?
+4167|Donne la somme des angles intérieurs d'un triangle
+4168|Dans un triangle, {1}, {2}, {3} — trouve le côté {4}
+4169|Dans un triangle, {1}, {2} et l'angle compris {3} — trouve le côté {4}
+4170|Un terrain triangulaire a des côtés de {1}, {2} et {3} — trouve son plus grand angle
+4171|Explique comment la loi des cosinus généralise le théorème de Pythagore
+4172|Explique comment choisir entre la loi des sinus et la loi des cosinus pour un triangle donné
+4173|Explique pourquoi la loi des sinus peut parfois donner deux angles possibles (le cas ambigu)
+4174|Une randonneuse marche {1} m de {2} à {3}, tourne et marche {4} m jusqu'à {5}. L'angle en {6} est de {7}. Trouve la distance directe {8} et l'angle en {9}. Explique ensuite deux façons de trouver l'angle en {10}
+4175|Une randonnée
+4176|Un panneau solaire est soutenu par un support. Le panneau fait un angle de {1} avec le toit et le support fait un angle de {2}. Le support mesure {3} dm. Trouve la longueur du panneau de la charnière au support, et la distance entre les deux pieds sur le toit. Quelle loi as-tu utilisée, et pourquoi l'autre loi ne fonctionne-t-elle pas en premier?
+4177|Un panneau solaire vu de côté
+4179|panneau
+6110|Dans {1}, {2}, {3} et {4}. Que vaut {5}, à une décimale près?
+6111|Trouve {1}, à une décimale près
+6112|Un triangle a des côtés de {1}, {2} et {3}. Quel est son plus grand angle, au degré près?
+6114|équilatéral
+6116|obtusangle
+6117|acutangle
+6118|Trouve l'angle {1}, au degré près
+6119|Un triangle a deux côtés de {1} cm avec un angle de {2} entre eux. Combien mesure le troisième côté, à une décimale près?
+6120|Deux cordes partent du haut d'un poteau et touchent le sol de part et d'autre, à {1} m l'une de l'autre. Leurs angles avec le sol sont de {2} et {3}. Quelle est la longueur de la corde dont l'angle est de {4}, à une décimale près?
+6121|Le troisième angle est de {1}, et cette corde est opposée à {2} : {3}
+6122|La loi des cosinus donne un troisième côté plus court quand on agrandit l'angle entre les deux côtés
+6123|Un angle plus grand a un cosinus plus petit, donc on soustrait moins et le côté est plus long
+6124|Quelle est l'aire du triangle, à une décimale près?
+6125|La hauteur sur le côté de {1} est {2} : {3}
+6126|Tu connais {1}, {2} et {3}. Quelle est la première étape?
+6127|L'angle est entre les côtés connus, donc aucune paire n'est encore complète
+6128|Trouver {1} avec {2}
+6129|Trouver {1} avec la loi des cosinus
+6130|Trouver {1} avec le théorème de Pythagore
+6131|Trouver {1} avec la loi des sinus
+6132|Deux bateaux quittent un quai avec un angle de {1} entre eux. L'un parcourt {2} m et l'autre {3} m. Quelle distance les sépare, au mètre près?
+6133|Les côtés d'un triangle mesurent {1}, {2} et {3}. Quel est l'angle opposé à {4}, au degré près?
+6134|Un triangle a des angles de {1} et {2}. Le côté opposé à {3} mesure {4}. Combien mesure le côté opposé à {5}, à une décimale près?
+6135|Pour quels triangles faut-il d'abord utiliser la loi des cosinus?
+6136|Les deux derniers ont une paire complète {1} et {2}, donc la loi des sinus fonctionne
+6137|Dans {1}, {2}, {3} et {4}. La loi des sinus donne {5}. Quelle est l'autre valeur possible de {6}, à une décimale près?
+6138|{1}, car les deux angles ont le même sinus
+6139|Un parallélogramme a des côtés de {1} cm et {2} cm et un angle de {3}. Combien mesure sa plus courte diagonale, en cm?
+6140|Dans un triangle, {1}, {2} et {3}. Que vaut {4}, à une décimale près?
+6141|La loi des cosinus donne {1}. Qu'est-ce que cela t'apprend?
+6142|Le cosinus d'un angle entre {1} et {2} est négatif
+6143|Il y a une erreur
+6144|{1} est un angle droit
+6145|{1} est obtus
+6146|{1} est aigu
+6147|Un triangle équilatéral et un triangle de côtés {1}, {2} avec un angle de {3} entre eux ont tous les deux deux côtés de {4}. De combien le troisième côté du deuxième triangle est-il plus long, à une décimale près?
+6148|Loi des cosinus (angles) : {1}, {2}, {3}. Trouve {4} (2 décimales) :
+6149|La loi des cosinus peut donner :
+6150|un troisième côté (CAC)
+6151|un angle (CCC)
+6152|{1} à partir de {2}
+6153|une aire directement
+6154|Quelle loi donne un côté à partir de deux côtés et de l'angle compris?
+6155|loi des cosinus
+6156|loi des sinus
+6157|Pythagore seulement
+6158|La loi des cosinus : {1} ___
+6159|Quelle loi donne un côté à partir d'un angle, de son côté opposé et d'un autre angle?
+6160|Pythagore
+6161|On utilise la loi des cosinus quand on connaît :
+6162|deux côtés et l'angle entre eux
+6163|trois angles
+6164|un seul côté
+6165|Loi des sinus : {1}, {2}, {3}. Trouve {4} (2 décimales) :
+6166|La loi des sinus relie les côtés aux sinus des angles opposés
+6167|La loi des sinus fonctionne seulement dans les triangles rectangles
+6168|Elle fonctionne dans tout triangle
+6169|La loi des sinus dit :
+6170|La somme des angles d'un triangle est {1}
+6171|Loi des sinus : {1} pour {2}, {3}, {4} est ___ (2 décimales)
+6172|La somme des angles de tout triangle est :
+6173|Si deux angles mesurent {1} et {2}, le troisième mesure ___ degrés
+6174|Aire d'un triangle {1} : {2}, {3}, {4} (2 décimales) :
+6175|Pour {1}, {2}, {3}, angle {4}
+6176|On utilise la loi des sinus avec :
+6177|un angle et son côté opposé
+6178|l'angle droit seulement
+6179|aucun angle
+6180|deux angles droits
+6181|Utilise la loi des sinus quand tu connais :
+6182|un côté et son angle opposé
+6183|Pour {1}, {2}, {3}, côté {4}
+6184|Loi des cosinus : {1} pour {2}, {3}, {4} est ___ (2 décimales)
+6185|Si un triangle a un angle droit, la loi des cosinus devient :
+6186|la loi des sinus
+6187|Loi des cosinus : {1} pour {2}, {3}, {4} (2 décimales)
+6188|Ces lois fonctionnent dans :
+6189|tout triangle
+6190|les triangles rectangles seulement
+6191|les cercles
+6192|Loi des cosinus : {1}, {2}, {3}. Trouve {4} (2 décimales) :
+6193|Loi des sinus : {1} (2 décimales)
+6194|Pour {1}, {2}, {3} (loi des sinus) :
+6195|troisième angle {1}
+6196|La somme des angles d'un triangle est de ___ degrés
+6197|Utilise la loi des cosinus quand tu connais :
+6198|deux côtés et l'angle compris
+6199|Loi des cosinus : angle {1} pour {2}, {3}, {4} en degrés (2 décimales)
+6200|Loi des cosinus (angle) : {1}, {2}, {3}. Trouve {4} (2 décimales) :
+6201|Aire d'un triangle {1} (2 décimales)
+6202|Ces lois s'appliquent :
+6203|aux triangles acutangles
+6204|aux triangles obtusangles
+6205|seulement aux triangles rectangles
+6206|Loi des sinus (angle) : {1}, {2}, {3}. Trouve {4} (2 décimales) :
+6207|La loi des cosinus dit :
+6208|La loi des cosinus généralise le théorème de Pythagore

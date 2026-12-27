@@ -1,0 +1,483 @@
+1470|Résoudre des problèmes de triangles quelconques
+1472|code
+1473|commence par
+1474|deux angles et un côté
+1476|deux côtés et un angle qui n'est pas entre eux
+1477|loi des sinus (vérifie deux cas)
+1478|deux côtés et l'angle entre eux
+1480|trois côtés
+1481|🧭 Résoudre des problèmes de triangles quelconques
+1482|<strong>Aperçu.</strong> Les problèmes réels d'arpentage, de navigation et de construction mènent à des triangles sans angle droit. L'habileté consiste à choisir le bon outil : la <strong>loi des sinus</strong> quand tu as une paire côté-angle, et la <strong>loi des cosinus</strong> pour CAC ou CCC — parfois les deux dans un même problème
+1483|Choisir une loi
+1484|<strong>Loi des sinus :</strong> AAC, ACA ou CCA (un côté et son angle opposé)
+1485|<strong>Loi des cosinus :</strong> CAC (deux côtés + l'angle compris) ou CCC (trois côtés)
+1486|Esquisse le triangle, marque ce que tu sais, puis lis la ligne qui convient
+1487|Déplace les lignes de visée. Quelle loi donne la distance?
+1488|Choisis la loi avant de voir la réponse
+1489|données
+1490|loi
+1493|Choisir l'outil
+1494|Quelle loi : (a) on connaît {1}; (b) on connaît {2}; (c) on connaît {3}?
+1495|La sorte de renseignements décide de la loi
+1496|<strong>(a)</strong> côté + angle opposé → loi des sinus
+1497|<strong>(b)</strong> CAC → loi des cosinus
+1498|<strong>(c)</strong> CCC → loi des cosinus
+1499|sinus, cosinus, cosinus
+1500|Navigation
+1501|Un navire parcourt {1} km selon un azimut, tourne de {2} et parcourt {3} km. À quelle distance du départ est-il?
+1502|Le virage de {1} est à l'extérieur du triangle. L'angle intérieur est {2}
+1503|<strong>Angle compris :</strong> l'angle intérieur est {1}
+1504|Hauteur d'une tour
+1505|De deux points distants de {1} m, alignés avec une tour, les angles d'élévation du sommet sont {2} et {3}. Trouve la hauteur de la tour. (Utilise le triangle formé par les deux lignes de visée.)
+1506|Le triangle étroit à gauche donne le côté oblique; le triangle rectangle donne la hauteur
+1507|<strong>Angles intérieurs :</strong> les angles de visée donnent un triangle dont les angles sont {1}
+1508|<strong>Loi des sinus pour le côté oblique {1} :</strong> {2}
+1509|<strong>Hauteur :</strong> {1}
+1510|Arpenter un terrain
+1511|Un terrain triangulaire a des côtés de {1} m et {2} m qui se rencontrent à {3}. Trouve le troisième côté
+1512|Deux côtés et l'angle entre eux : loi des cosinus
+1513|<strong>CAC → loi des cosinus :</strong> {1}
+1514|Problème en deux étapes
+1515|Dans {1}, {2}. Trouve l'angle {3}
+1516|Trois côtés : loi des cosinus. L'angle {1} est en face de {2}
+1517|<strong>CCC → loi des cosinus pour {1} :</strong> {2}
+1518|Quelle loi si on connaît {1} et un côté?
+1519|Deux routes de {1} km et {2} km se rencontrent à {3}. Trouve la distance directe
+1521|Côtés {1} : trouve le plus petit angle
+1522|Opposé à {1} : {2}. <em>Réponse : {3}.</em>
+1523|Deux observateurs distants de {1} m voient un ballon à des angles d'élévation de {2} et {3} (le ballon est entre eux, dans un plan vertical). Trouve sa hauteur. (Angles du triangle : {4}.)
+1524|{1}; {2}. <em>Réponse : {3} m.</em>
+1525|Choisir la loi des cosinus quand la loi des sinus est plus simple (paire côté-angle connue)
+1526|Utiliser directement l'azimut au lieu de l'angle intérieur du triangle
+1527|Oublier de convertir une distance oblique en hauteur verticale
+1528|Ne pas d'abord esquisser le triangle
+1529|Comment choisir une loi?
+1530|Paire côté-angle → loi des sinus; CAC ou CCC → loi des cosinus
+1531|Quelle est la première étape?
+1532|Trace et nomme le triangle, en marquant ce qui est connu
+1533|Que faire avec les azimuts?
+1534|Convertis-les en angles intérieurs du triangle
+1535|Un voyage en deux étapes
+1536|Un navire parcourt {1} km selon un azimut de {2}, puis {3} km selon un azimut de {4}. À quelle distance du port est-il, et selon quel azimut se trouve-t-il par rapport au port?
+1537|La direction change de {1}, donc l'angle à l'intérieur du triangle est {2}
+1538|Loi des cosinus : {1}, donc {2} km
+1539|Angle au port, en face de {1} km : {2}, donc {3} et {4}
+1540|L'azimut depuis le port est {1}
+1541|la réponse est entre les deux directions {1} et {2}, plus près de l'étape la plus longue
+1542|environ {1} km selon un azimut de {2}
+1543|Une tour à flanc de colline
+1544|Une tour se dresse sur une colline inclinée à {1}. D'un point situé {2} m plus bas sur la pente, on voit le sommet de la tour à {3} au-dessus de l'horizontale. Quelle est la hauteur de la tour?
+1545|Angle chez l'observateur entre la pente et la ligne de visée : {1}
+1546|La tour est verticale. Entre la tour et la direction de la descente, l'angle est {1}
+1547|Angle au sommet : {1}
+1548|Loi des sinus : {1}, donc {2} m
+1549|Vérifie avec des triangles rectangles : à {1} m à l'horizontale, et {2} m
+1550|angle entre deux azimuts
+1551|Depuis {1}, le point {2} est à un azimut de {3} et le point {4} à un azimut de {5}. Que vaut {6}, en degrés?
+1552|Les deux azimuts partent du nord
+1553|l'aire à partir de trois côtés
+1554|Un terrain a des côtés de {1} m, {2} m et {3} m. Quelle est son aire, au m{4} le plus proche?
+1555|Trouve d'abord un angle avec la loi des cosinus
+1556|angle intérieur
+1557|Un avion vole selon un azimut de {1}, puis tourne à {2}. Quel est l'angle intérieur du triangle au virage?
+1558|Le changement de direction est à l'extérieur du triangle
+1559|Changement de direction : {1}
+1560|À l'intérieur : {1}
+3139|Les problèmes réels (arpentage, navigation, structures) se ramènent à un triangle : esquisse-le, nomme les parties données, choisis la loi des sinus ou des cosinus, puis réponds à la question. Un azimut se mesure dans le sens horaire à partir du nord
+3140|Esquisse et nomme avant de calculer
+3141|CAC/CCC {1} loi des cosinus; paire côté-angle {2} loi des sinus
+3142|Convertis les azimuts et les angles d'élévation en angles intérieurs
+3143|Des mots au triangle
+3144|Les problèmes d'arpentage et de navigation deviennent des triangles quelconques : esquisse, nomme les parties connues, puis choisis la loi des sinus ou des cosinus
+3145|Azimuts et élévations
+3146|Convertis un azimut (sens horaire à partir du nord) ou un angle d'élévation en un angle intérieur du triangle
+3147|L'aire à partir de deux côtés
+3148|L'aire de tout triangle, à partir de deux côtés et de l'angle compris, est {1}
+3149|Deux navires
+3150|Deux navires quittent le port avec un angle de {1} entre leurs directions et parcourent {2} km et {3} km. Quelle distance les sépare?
+3151|port
+3152|Arpenter une distance
+3153|De deux points distants de {1} m, on voit un rocher à {2} et {3}. Trouve sa distance au premier point
+3154|rocher
+3155|Un poteau penché
+3156|Un poteau de {1} m est penché; un câble de {2} m partant de son sommet touche le sol à {3} m de la base. Trouve l'angle que le poteau fait avec le sol
+3157|Un terrain triangulaire
+3158|Un terrain a des côtés de {1} m et {2} m avec un angle de {3} entre eux. Trouve le troisième côté
+3159|Une hauteur à partir d'angles
+3160|De deux points distants de {1} m sur un sol plat, on voit le sommet d'une tour à {2} et {3}. Trouve la distance oblique entre la tour et le point le plus proche
+3161|Un problème d'azimut
+3162|Un avion vole {1} km, tourne en formant un angle intérieur de {2} et vole {3} km. Distance du départ?
+3165|L'aire d'un terrain
+3166|Trouve l'aire d'un terrain triangulaire de côtés {1} et d'angle compris {2}
+3167|Des haubans
+3168|Deux haubans atteignent le sommet d'une tour à partir de points distants de {1} m, à {2} et {3}. Trouve le hauban le plus long
+3169|D'un bout à l'autre d'un lac
+3170|D'un même point, deux repères sont à {1} m et {2} m, avec un angle de {3} entre eux. Trouve la distance entre les repères
+3171|Deux routes quittent une ville à {1}; des voitures parcourent {2} km et {3} km. Quelle distance les sépare?
+3172|Un champ triangulaire a des côtés de {1} m et {2} m, angle compris {3} — trouve le troisième côté
+3173|De deux points distants de {1} m, on voit une tour à {2} et {3}. Distance du point le plus proche?
+3174|Trouve l'aire d'un terrain dont deux côtés mesurent {1} m et {2} m, avec un angle de {3} entre eux
+3175|Deux navires quittent le port avec un angle de {1} et parcourent {2} km et {3} km. Distance entre eux?
+3176|Une échelle de {1} m et une autre de {2} m atteignent le même point à partir de pieds distants de {3} m. Trouve l'angle entre elles au sommet, si le triangle a les côtés {4}
+3177|Un avion vole {1} km, tourne avec un angle intérieur de {2} et vole {3} km. Distance du départ?
+3178|Un triangle a les côtés {1} — trouve son plus grand angle
+3179|Deux observateurs distants de {1} m voient un ballon entre eux à des angles de {2} (le premier) et {3} (le deuxième) par rapport à la ligne qui les joint. Trouve la distance entre le ballon et le premier observateur
+3180|Trouve l'aire d'un triangle de côtés {1} et d'angle compris {2}
+3181|Un parallélogramme a les côtés {1} avec un angle de {2} — trouve la grande diagonale
+3182|Deux sentiers s'écartent à {1}; des randonneurs parcourent {2} km et {3} km. Quelle distance les sépare?
+3183|Un arpenteur en {1} voit {2} (250 m) et {3} (310 m) avec {4}. Trouve {5}, puis {6}
+3184|angle {1} : {2} m
+3185|troisième angle {1} : {2} m
+3187|L'aire d'un terrain à quatre côtés
+3188|Un terrain {1} a {2} m, {3} m, {4} m, {5} m et {6}. Trouve son aire
+3189|Diagonale {1} d'après {2} : {3}, donc {4} m
+3190|Angle {1} d'après les trois côtés de {2} : {3}, donc {4}
+3191|Aire de {1} : {2} m{3}
+3192|Total : {1} m{2}. Vérifie : un rectangle de {3} m sur {4} m a {5} m{6}, un ordre de grandeur semblable
+3194|L'altitude d'un avion
+3195|Deux stations radar distantes de {1} km voient un avion situé entre elles à des angles d'élévation de {2} et {3}. À quelle distance de la première station est-il, et à quelle altitude?
+3196|Angle à l'avion : {1}
+3197|Distance de la première station, en face de {1} : {2} km
+3198|Hauteur dans le triangle rectangle sous l'avion : {1} km
+3199|Vérifie depuis la deuxième station : {1} et {2}
+3200|environ {1} km; environ {2} km d'altitude
+3201|Une randonneuse marche {1} km selon un azimut de {2}, puis {3} km selon un azimut de {4}. À quelle distance du départ est-elle?
+3202|angle {1}; {2} km
+3203|De deux points distants de {1} m du même côté d'un mât, on voit son sommet à {2} et {3}. Trouve sa hauteur
+3204|Trouve l'aire d'une voile triangulaire dont les côtés mesurent {1} m, {2} m et {3} m
+3205|{1}; environ {2} m{3}
+3206|Trouve la longueur du câble, puis l'angle qu'il fait avec le mât
+3207|{1} m; environ {2}
+3208|mât 5 m
+3209|flèche 9 m
+3210|câble
+3211|Le poste de guet {1} est à {2} km directement à l'est du poste {3}. Un feu se trouve à un azimut de {4} depuis {5} et de {6} depuis {7}. À quelle distance de {8} est-il?
+3212|angles {1}, {2}, {3}; {4} km
+3983|Comment mesure-t-on un azimut?
+3984|Énonce la formule de l'aire d'un triangle {1}
+3985|Quelle loi résout un problème CAC?
+3986|Si deux angles mesurent {1} et {2}, trouve le troisième
+3987|Deux navires quittent le port avec {1} entre leurs directions et parcourent 20 et 30 km — trouve la distance entre eux
+3988|De deux points distants de 100 m, on voit un rocher à {1} et {2} — trouve sa distance au premier point
+3989|Trouve l'aire d'un terrain triangulaire de côtés 40 m et 55 m et d'angle compris {1}
+3990|Explique comment choisir entre la loi des sinus et la loi des cosinus dans un problème écrit
+3991|Explique comment on convertit un azimut en angle intérieur d'un triangle
+3992|Explique pourquoi un schéma clair et bien nommé évite des erreurs de départ
+3993|Un drone part de {1}, vole {2} km selon un azimut de {3} jusqu'à {4}, puis {5} km selon un azimut de {6} jusqu'à {7}. (a) Explique pourquoi {8}. (b) Trouve la distance {9}. (c) Trouve l'azimut selon lequel il doit rentrer depuis {10}. (d) Sa batterie dure {11} km. Est-ce assez pour tout le trajet?
+3994|Le vol d'un drone
+3995|Deux élèves cherchent la hauteur d'un immeuble. Depuis {1}, on voit le sommet à {2}; {3} m plus près, en {4}, à {5}. (a) Recopie le schéma et marque tous les angles que tu peux calculer. (b) Trouve la distance oblique de {6} au sommet. (c) Trouve la hauteur de l'immeuble. (d) Leurs yeux sont à {7} m du sol. Comment cela change-t-il la réponse?
+3996|Hauteur d'un immeuble
+5310|Un bateau parcourt {1} km selon un azimut de {2}, puis {3} km selon un azimut de {4}. À quelle distance du départ est-il, en km?
+5311|La direction change de {1} : {2}
+5312|À quelle distance du port est le navire après les deux étapes, en km à une décimale?
+5313|Angle intérieur {1} : {2}, donc {3}
+5314|Trouve la hauteur {1} de la tour, en mètres à une décimale
+5315|Côté oblique {1}, et {2}
+5316|Tu connais deux angles et un côté d'un triangle. Que fais-tu d'abord?
+5317|Avec les trois angles, le côté connu a son angle opposé
+5318|Le troisième angle, puis la loi des sinus
+5319|La loi des cosinus
+5320|La formule de l'aire
+5321|{1}, {2}, {3}. Quelle est l'aire, au nombre entier le plus proche?
+5322|Un poteau penché de {1} m de long fait un angle de {2} avec le sol du côté de son ombre. Le soleil est à {3} au-dessus de l'horizon. Quelle est la longueur de l'ombre, en mètres à une décimale?
+5323|Angle au sommet {1} : {2}
+5324|ombre = ?
+5325|Un terrain a des côtés de {1}, {2} et {3} m. Quel est son plus grand angle, à une décimale?
+5326|Si l'azimut de {1} vers {2} est {3}, alors l'azimut de {4} vers {5} est {6}
+5327|Revenir, c'est tourner de {1} : {2}
+5328|Un navire part selon un azimut de {1}. Selon quel azimut doit-il revenir, en degrés?
+5329|Un pentagone régulier a des côtés de {1} cm et des angles de {2}. Quelle est la longueur d'une diagonale, en cm à une décimale?
+5330|Quelle est la longueur de l'étang, au mètre le plus proche?
+5332|Un navire va plein nord, puis tourne à un azimut de {1}. Quel est l'angle intérieur au virage?
+5333|Un ballon flotte au-dessus de la ligne entre deux observateurs distants de {1} m, qui le voient à {2} et {3}. À quelle hauteur est-il, en mètres à une décimale?
+5334|Une plate-bande triangulaire a des côtés de {1} m et {2} m avec {3} entre eux. Le gazon coûte {4} dollars le m{5}. Combien cela coûte-t-il, au dollar le plus proche?
+5335|Aire {1} m{2}, donc environ {3} dollars
+5336|Quels problèmes commencent par la loi des cosinus?
+5337|CAC et CCC demandent la loi des cosinus. Dans les deux autres, on a un côté avec son angle opposé
+5338|Deux routes quittent une ville à {1}; les voitures parcourent {2} et {3} km
+5339|On connaît les trois côtés d'un terrain; trouver un angle
+5340|Deux tours à une distance connue voient un feu à des angles connus
+5341|On connaît un côté et son angle opposé, et un deuxième angle
+5342|Une tablette de {1} cm de profondeur fait un angle de {2} avec le mur. Un support relie son bord avant à un point du mur situé à {3} cm. Quelle est la longueur du support, en cm à une décimale?
+5343|Deux avions quittent un aéroport selon des azimuts de {1} et {2} et parcourent {3} km et {4} km. Quelle distance les sépare, au km le plus proche?
+5344|Quel azimut pointe vers le sud-ouest?
+5345|À mi-chemin entre le sud ({1}) et l'ouest ({2})
+5346|Un navire suit un azimut de {1} et tourne de {2} vers la droite. Quel est son nouvel azimut, en degrés?
+5347|Un parallélogramme a des côtés de {1} m et {2} m et un angle de {3}. Quelle est son aire, en m{4} à une décimale?
+5348|Deux triangles égaux : {1}
+5349|Deux routes à {1}, 80 et 110 km : distance entre elles (1 décimale)
+5350|Aire d'un terrain de côtés 30 et 45 avec {1} entre eux :
+5351|Un problème CAC utilise :
+5352|la loi des cosinus
+5354|aucune loi
+5355|Aire {1} ___ (nombre entier)
+5356|L'aire d'un terrain de côtés 40 et 55 et d'angle {1} est de {2} m²
+5357|Aire du triangle {1} ___
+5358|Deux navires, 20 et 30 km à {1} : distance entre eux (1 décimale)
+5359|Deux navires quittent le port avec un angle entre eux — trouve la distance avec :
+5360|toujours Pythagore
+5361|Deux routes à {1}; des voitures parcourent 80 et 110 km. Distance entre elles :
+5362|Lesquels utilisent la loi des cosinus?
+5363|la distance d'un bout à l'autre d'un lac (CAC)
+5364|Un azimut se mesure :
+5365|dans le sens horaire à partir du nord
+5366|dans le sens antihoraire
+5367|à partir de l'est
+5368|à partir du sud
+5369|L'aire {1} demande :
+5371|l'angle compris
+5372|les trois angles
+5373|la hauteur seulement
+5374|De deux points distants de 200 m, on voit une tour à {1} et {2}. Distance du point le plus proche :
+5375|Aire d'un triangle de côtés 9 et 12, angle compris {1} (nombre entier)
+5376|Deux côtés de 20 et 30 avec un angle de {1} : {2} ___
+5377|Deux navires à {1} parcourent 15 et 22 km : distance entre eux
+5378|Lesquelles sont de bonnes premières étapes?
+5379|esquisser le triangle
+5380|nommer les parties données
+5381|choisir une loi
+5382|calculer au hasard
+5383|Un angle d'élévation se mesure à partir de :
+5384|l'horizontale, vers le haut
+5385|la verticale
+5386|le sol, vers le bas
+5387|le nord
+5388|Une paire côté-angle opposé suggère :
+5389|la formule de l'aire
+5390|Deux navires quittent le port avec {1} entre eux et parcourent 20 et 30 km. Distance entre eux :
+5391|Un terrain triangulaire a des côtés de 40 et 55 avec {1} entre eux. Troisième côté :
+5392|Un problème CCC utilise la loi des cosinus
+5393|Pour deux navires, 20 et 30 km à {1}, lesquels sont vrais?
+5394|distance {1}
+5395|utiliser la loi des cosinus
+5396|utiliser la loi des sinus
+5397|Un triangle dont les cathètes mesurent 6 et 8 (angle droit) a une hypoténuse de ___
+5398|Un champ triangulaire, côtés 60 et 80, angle {1} : troisième côté
+5399|Si deux angles sont {1} et {2}, le troisième est ___{3}
+5400|De deux points distants de 100 m, on voit un rocher à {1} et {2}. Distance du premier point :
+5401|Aire d'un triangle de côtés 9 et 12, angle compris {1} :
+5403|Aire du triangle {1} ___ (la lettre de l'angle compris)
+5404|Terrain triangulaire de côtés 40 et 55, angle {1} : troisième côté (1 décimale)
+5405|Un champ de côtés 60 et 80 avec {1} entre eux a un troisième côté de {2} ___ m (1 décimale)
+5406|Deux navires, 20 et 30 km à {1}, sont à {2} km l'un de l'autre
+5407|Un azimut se mesure à partir de l'est
+5408|À partir du nord, dans le sens horaire
+5409|Pour résoudre un vrai problème de triangle, il faut d'abord :
+5410|esquisser et nommer
+5412|mesurer
+5413|passer au suivant
+5414|L'aire d'un triangle de côtés {1} et d'angle compris {2} :
+5415|Un schéma aide à organiser un problème de triangle
+5416|Aire d'un terrain de côtés 40 et 55 et d'angle {1} :
+5417|Un azimut se mesure dans le sens horaire à partir du ___ (direction)
+5418|Lesquels demandent la loi des cosinus?
+5419|côtés 40, 55 + {1}
+5420|deux navires à {1}
+5421|champ 60, 80, {1}
+5422|La formule de l'aire {1} demande deux côtés et l'angle compris
+1561|Les graphiques des fonctions sinusoïdales
+1562|une période
+1563|🌊 Les graphiques des fonctions sinusoïdales
+1564|<strong>Aperçu.</strong> Les graphiques de {1} et de {2} sont des ondes lisses qui se répètent. Lire leur <strong>amplitude</strong>, leur <strong>période</strong> et leur <strong>axe médian</strong> est la base de tout modèle sinusoïdal
+1565|Les ondes de base
+1566|Sur {1} : {2} commence à {3}, atteint son maximum en {4}, revient à {5} en {6} et atteint son minimum en {7}. {8} commence à son maximum {9}. Les deux ont l'amplitude {10}, la période {11} et l'axe médian {12}
+1567|Même onde, points de départ différents : le sinus commence sur l'axe médian, le cosinus commence en haut
+1568|Amplitude, période, axe médian
+1569|<strong>Amplitude</strong> {1}; <strong>axe médian</strong> {2}; la <strong>période</strong> est la longueur d'un cycle complet
+1570|Axe médian {1}, amplitude {2}, période {3}
+1571|Suis le point autour du cercle. Sa hauteur trace l'onde du sinus
+1572|Caractéristiques de la fonction de base
+1573|Donne l'amplitude, la période, le maximum et le minimum de {1}
+1574|Un cycle complet de l'onde de base
+1575|<strong>Amplitude :</strong> {1}. <strong>Période :</strong> {2}
+1576|Max. {1} en {2}; min. {3} en {4}
+1577|amplitude {1}, période {2}, image {3}
+1579|Donne l'amplitude et l'image de {1}
+1580|Les mêmes zéros, mais trois fois la hauteur
+1581|<strong>Coefficient {1} :</strong> amplitude {2}
+1582|amplitude {1}, image {2}
+1583|Points clés du cosinus
+1584|Donne les points clés de {1} sur un cycle
+1585|Cinq points clés, distants chacun d'un quart de période
+1586|<strong>Points :</strong> {1}
+1587|le cosinus commence en haut, descend à {1}, puis revient
+1588|Amplitude et axe médian ensemble
+1589|Trouve l'amplitude, l'axe médian et l'image de {1}
+1590|L'axe médian en pointillé est {1}. L'onde va {2} au-dessus et {3} au-dessous
+1591|<strong>Amplitude :</strong> {1}. <strong>Axe médian :</strong> {2}
+1592|<strong>Image :</strong> {1}, c.-à-d. {2}
+1593|amplitude {1}, axe médian {2}, image {3}
+1594|La période d'après un facteur horizontal
+1595|Trouve la période de {1}
+1596|Deux cycles tiennent là où l'onde de base en a un
+1597|<strong>Période :</strong> {1}
+1598|période {1} (l'onde se répète deux fois plus vite)
+1599|Amplitude de {1}?
+1600|Image de {1}?
+1601|Axe médian {1}, amplitude {2}. <em>Réponse : {3}.</em>
+1602|Période de {1}?
+1603|Axe médian et amplitude de {1}?
+1604|axe médian {1}, amplitude {2}
+1605|Maximum et minimum de {1}?
+1606|Axe médian {1}. <em>Réponse : max. {2}, min. {3}.</em>
+1607|Confondre l'amplitude (la moitié de la hauteur) avec l'étendue complète
+1608|Utiliser {1} pour la période au lieu de {2}
+1609|Oublier le déplacement vertical en cherchant le maximum et le minimum
+1610|Confondre le point de départ du sinus et celui du cosinus
+1611|Qu'est-ce que l'amplitude?
+1612|La moitié de la distance entre le maximum et le minimum : {1}
+1613|Quelle est la période de {1}?
+1614|Qu'est-ce que l'axe médian?
+1615|La droite horizontale du milieu, {1}
+1616|Lire l'équation sur le graphique
+1617|L'onde de la figure traverse son axe médian en montant en {1}. Son premier maximum est {2} et son premier minimum est {3}. Trouve son équation
+1618|Axe médian : {1}. Amplitude : {2}
+1619|Du maximum au minimum, il y a une demi-période : {1}, donc la période est {2}
+1620|L'onde commence sur l'axe médian et monte, donc utilise le sinus : {1}
+1621|en {1}, {2}; en {3}, {4}
+1622|Combien de fois l'onde atteint-elle une hauteur?
+1623|Combien de fois {1} atteint-elle la hauteur {2} pour {3}? Trouve les deux premières valeurs de {4} à une décimale
+1624|La période est {1}, donc il y a {2} cycles dans {3}
+1625|Comme {1} est entre {2} et {3}, chaque cycle l'atteint deux fois : {4} fois
+1626|{1} donne {2}, avec l'angle de référence {3}
+1627|Divise par {1} : {2} ou {3}. Vérifie : ils sont à la même distance du maximum en {4}
+1628|{1} fois; {2} et {3}
+1629|d'un sommet à l'autre
+1630|Une onde de la forme {1} a un maximum en {2} et le suivant en {3}. Que vaut {4}?
+1631|D'un sommet au suivant, il y a une période
+1632|La période est {1}, donc {2}
+1633|une valeur sur l'onde
+1634|{1} a le maximum {2} et le minimum {3}, avec {4}. Que vaut {5} en {6}?
+1635|Trouve d'abord a et c
+1636|comparer des ondes
+1637|Quelle onde complète le plus de cycles entre {1} et {2}?
+1638|Un seul nombre compte ici
+1639|Le nombre de cycles dans {1} est {2}
+1640|Les valeurs sont {1}, {2}, {3} et {4}
+3213|Pour {1} (ou {2}) : amplitude {3}, période {4}, axe médian {5}, maximum {6}, minimum {7}. Un coefficient {8} devant {9} change la période à {10}
+3214|Max. {1}, min. {2}
+3215|La forme de l'onde
+3216|Les graphiques du sinus et du cosinus sont des ondes lisses qui se répètent; décris chacune par son \textbf{amplitude}, sa \textbf{période} et son \textbf{axe médian}
+3217|Lire les nombres
+3218|Dans {1}, l'amplitude est {2}, l'axe médian est {3} et, en degrés, la période de base est {4}
+3219|Effet d'un coefficient
+3220|Un coefficient {1} devant {2} change la période à {3} — plus {4} est grand, plus les ondes sont courtes
+3221|Sinus de base
+3222|Donne l'amplitude, la période, le maximum et le minimum de {1}
+3223|Déplacement vertical
+3224|Pour {1}, donne l'axe médian, le maximum et le minimum
+3225|Période modifiée
+3226|Petit {1}
+3227|Réflexion
+3228|Combinaison
+3229|Pour {1}, donne le maximum et le minimum
+3230|La période seulement
+3231|Lire les deux
+3232|Amplitude et période de {1}
+3233|Point clé
+3234|Pour {1}, où est le premier maximum?
+3235|Amplitude et période de {1}?
+3236|Axe médian, max. et min. de {1}?
+3237|Pour {1}, le premier maximum est à quel {2}?
+3238|Axe médian de {1}?
+3239|Maximum de {1}?
+3240|Pour {1} : amplitude, période, axe médian, max., min
+3241|axe médian {1}, max. {2}, min. {3}
+3242|amplitude {1}, période {2}, axe médian {3}, max. {4}, min. {5}
+3243|Un tableau de points clés
+3244|Construis un tableau de cinq points clés pour un cycle de {1}, à partir de {2}, et donne l'image
+3245|Période : {1}, donc les points clés sont distants de {2}
+3247|En {1} : {2}. En {3} : {4}. En {5} : {6}
+3248|Comme {1} est négatif, l'onde descend d'abord
+3249|Image : de {1} à {2}. Vérifie : {3} donne {4} et {5}
+3250|La tension à la maison
+3251|La tension d'une prise est {1}, où {2} est en secondes et l'angle en degrés. Trouve la période, le nombre de cycles par seconde et la tension à {3} s
+3252|Période : {1} s, environ {2} millisecondes
+3253|Cycles par seconde : {1}
+3254|En {1}, l'angle est {2}
+3255|{1} volts
+3256|{1} s représente {2} d'une période, et {3} de {4} donne {5}
+3257|{1} s; {2} cycles par seconde; {3} V
+3258|t (ms)
+3259|Donne l'amplitude, la période, l'axe médian et l'image de {1}
+3260|{1} a le maximum {2} en {3} et son minimum suivant {4} en {5}. Trouve {6}, {7} et {8}
+3261|{1}, {2}, période {3}, {4}
+3262|Combien de fois {1} atteint-elle la hauteur {2} pour {3}?
+3263|{1} cycles, deux fois chacun : {2}
+3264|Écris l'équation de l'onde
+3265|Esquisse un cycle de {1} et nomme cinq points clés
+3997|Donne l'amplitude et la période de {1}
+3998|Donne la période de {1}
+3999|Donne le maximum et le minimum de {1}
+4000|Donne l'axe médian de {1}
+4001|Pour {1}, donne l'amplitude, la période, l'axe médian, le maximum et le minimum
+4002|Une fonction sinusoïdale a un maximum de 8 et un minimum de 2 — trouve son amplitude et son axe médian
+4003|Explique comment le coefficient {1} change la période
+4004|Explique pourquoi l'amplitude est toujours positive
+4005|Explique comment on trouve le maximum et le minimum à partir de l'amplitude et de l'axe médian
+4006|L'écran d'un oscilloscope montre cette onde. (a) Lis le maximum, le minimum et la longueur d'un cycle. (b) Trouve l'amplitude, l'axe médian et {1}. (c) Écris une équation. (d) Calcule la hauteur en {2} et vérifie-la sur le graphique. (e) Combien de cycles tiennent dans {3}?
+4007|Écran d'oscilloscope
+4008|Remplis le tableau. Esquisse ensuite les deux premières ondes sur un même quadrillage pour {1} et marque chaque point où elles se rencontrent
+4009|Comparer quatre ondes
+4010|onde
+4011|amplitude
+4012|axe médian
+5423|Quelle est la période de {1}, en degrés?
+5424|L'onde a la forme {1}. Que vaut {2}?
+5425|Un cycle prend {1}, donc {2}
+5426|Quel est le maximum de {1}?
+5427|Axe médian plus amplitude : {1}
+5428|Quelle équation convient à l'onde?
+5429|L'axe médian est {1} et l'onde descend d'abord
+5430|Combien de cycles complets {1} fait-elle entre {2} et {3}?
+5431|La période est {1} et {2}
+5432|{1} a le maximum {2} et le minimum {3}. Que vaut {4}?
+5433|{1} et {2} ont la même image
+5434|Les deux vont de {1} à {2}. La réflexion change seulement l'ordre
+5435|Quel est le plus petit {1} positif, en degrés, où {2} a un maximum?
+5436|Quel est le minimum de {1}?
+5437|Quelle est la période de l'onde, en degrés?
+5438|D'un maximum au suivant, il y a {1}
+5439|Quel est le plus petit {1} positif, en degrés, où {2} a un minimum?
+5440|Une prise européenne donne {1} cycles par seconde. Combien de temps dure un cycle, en millisecondes?
+5441|{1} ms
+5442|Combien d'abscisses à l'origine {2} a-t-elle pour {3}, les deux extrémités comprises?
+5443|Ce sont {1}, ce qui fait {2}
+5444|Quelles ondes passent par l'origine?
+5445|{1}, donc {2} donne {3}, mais {4} donne {5}
+5446|Le graphique montre {1} et la droite {2}. Combien de solutions {3} a-t-elle pour {4}?
+5447|La droite rencontre chacun des deux cycles deux fois : {1} points
+5448|Pour quel {1} est-ce que {2} touche tout juste l'axe des {3}?
+5449|Le maximum {1} doit être {2}, donc {3}
+5450|Une onde a la période {1}. Combien de degrés séparent un maximum du minimum suivant?
+5451|Une demi-période : {1}
+5452|Quelle onde a l'image {1}?
+5453|L'axe médian {1} et l'amplitude {2} donnent {3} et {4}
+5454|La période de {1} est ___{2}
+5455|Minimum de {1} :
+5456|{1} a le minimum {2}
+5457|Lesquelles ont la période {1}?
+5458|Amplitude de {1} :
+5459|Amplitude de {1}
+5460|{1} a la période {2}
+5461|Maximum de {1}
+5462|Maximum de {1} :
+5463|axe médian {1}
+5464|amplitude 5
+5465|Lesquelles ont l'amplitude 2?
+5466|L'amplitude peut être négative
+5467|L'amplitude est {1}
+5468|Minimum de {1}
+5469|amplitude 3
+5470|période {1}
+5471|Période de {1} (degrés)
+5472|L'axe médian de {1} est {2} ___
+5473|Axe médian de {1} :
+5474|Période de {1} (degrés) :
+5475|Amplitude et période de {1} :
+5476|L'amplitude de {1} est 5
+5477|L'axe médian de {1} est {2}
+5478|Période de {1} :
+5479|Pour {1}, le premier maximum est en {2}
+5480|Pour {1}, le maximum est :
+5481|L'amplitude de {1} est ___

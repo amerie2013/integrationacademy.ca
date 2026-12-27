@@ -1,0 +1,545 @@
+#1.1
+@1
+>To simplify this, write it as one power of $x$. The bases are the same, so start with the top and use the product law $a^m\cdot a^n=a^{m+n}$.||Pour simplifier, écris le tout comme une seule puissance de $x$. Les bases sont identiques, alors commence par le numérateur avec la loi du produit $a^m\cdot a^n=a^{m+n}$.
+=\f{x^5\cdot x^2}{x^3} &= \f{x^{5+2}}{x^3} \\ &= \f{x^{7}}{x^3}
+>Now use the quotient law $\f{a^m}{a^n}=a^{m-n}$: subtract the exponents.||Utilise maintenant la loi du quotient $\f{a^m}{a^n}=a^{m-n}$ : soustrais les exposants.
+=\f{x^{7}}{x^3} &= x^{7-3} \\ &= x^4
+?Try $x=2$ in both forms.||Essaie $x=2$ dans les deux formes.
+=\f{2^5*2^2}{2^3} &= \f{128}{8} = 16 \\ 2^4 &= 16\ok
+!$x^4$
+@2
+>Clear the bracket first. The exponent $4$ applies to every factor, the number $2$ included: $(ab)^n=a^nb^n$.||Élimine d'abord les parenthèses. L'exposant $4$ s'applique à chaque facteur, y compris au nombre $2$ : $(ab)^n=a^nb^n$.
+=(2x^3)^4 &= 2^4*x^{3*4} \\ &= 16x^{12}
+>Multiply by $x^{-5}$: same base, so add the exponents.||Multiplie par $x^{-5}$ : même base, donc additionne les exposants.
+=16x^{12}*x^{-5} &= 16x^{12+(-5)} \\ &= 16x^{7}
+?Try $x=2$ in both forms.
+=(2*2^3)^4*2^{-5} &= \f{65536}{32} = 2048 \\ 16*2^7 &= 2048\ok
+!$16x^7$
+@3
+>Put it in the root form $a^{m/n}=(\sqrt[n]{a})^m$. The bottom of the exponent, $3$, is the root; the top, $2$, is the power.||Mets la puissance sous la forme $a^{m/n}=(\sqrt[n]{a})^m$. Le dénominateur de l'exposant, $3$, est l'indice de la racine; le numérateur, $2$, est la puissance.
+=27^{2/3} &= (\sqrt[3]{27})^2
+>Take the root first, to keep the numbers small. $3*3*3=27$, so the root is $3$.||Calcule la racine d'abord pour garder de petits nombres. $3*3*3=27$, donc la racine est $3$.
+=(\sqrt[3]{27})^2 &= 3^2 \\ &= 9
+?Square first and take the root last: $27^2=729$ and $9*9*9=729$. The answer is the same.||Élève au carré d'abord et prends la racine en dernier : $27^2=729$ et $9*9*9=729$. La réponse est la même.
+!$27^{2/3}=9$
+@4
+>The exponent is negative, so take the reciprocal first: $a^{-n}=\f{1}{a^n}$.||L'exposant est négatif, alors prends d'abord l'inverse : $a^{-n}=\f{1}{a^n}$.
+=16^{-3/4} &= \f{1}{16^{3/4}}
+>Put the bottom in root form. The root is $4$ and the power is $3$.||Mets le dénominateur sous forme de racine. L'indice est $4$ et la puissance est $3$.
+=\f{1}{16^{3/4}} &= \f{1}{(\sqrt[4]{16})^3}
+>$2*2*2*2=16$, so the fourth root is $2$.||$2*2*2*2=16$, donc la racine quatrième est $2$.
+=\f{1}{(\sqrt[4]{16})^3} &= \f{1}{2^3} \\ &= \f{1}{8}
+?A negative exponent on a number above $1$ must give a positive answer below $1$, and $\f{1}{8}$ is.||Un exposant négatif sur un nombre supérieur à $1$ doit donner une réponse positive inférieure à $1$, et c'est le cas de $\f{1}{8}$.
+!$16^{-3/4}=\f{1}{8}$
+@5
+>The exponent $-1$ applies to every factor. Multiply each exponent by $-1$.||L'exposant $-1$ s'applique à chaque facteur. Multiplie chaque exposant par $-1$.
+=(4x^{-2}y^5)^{-1} &= 4^{-1}*x^{(-2)(-1)}*y^{5(-1)} \\ &= 4^{-1}x^{2}y^{-5}
+>A factor with a negative exponent moves to the bottom and its exponent becomes positive. Here $4$ and $y$ move.||Un facteur dont l'exposant est négatif passe au dénominateur et son exposant devient positif. Ici, $4$ et $y$ passent au dénominateur.
+=4^{-1}x^{2}y^{-5} &= \f{x^2}{4y^5}
+?Try $x=2$ and $y=1$ in both forms.||Essaie $x=2$ et $y=1$ dans les deux formes.
+=(4*2^{-2}*1)^{-1} &= 1^{-1} = 1 \\ \f{2^2}{4*1} &= 1\ok
+!$\f{x^2}{4y^5}$
+@6
+>Put it in the root form $a^{m/n}=(\sqrt[n]{a})^m$. The bottom of the exponent, $5$, is the root; the top, $3$, is the power.
+=32^{3/5} &= (\sqrt[5]{32})^3
+>$2*2*2*2*2=32$, so the fifth root is $2$.||$2*2*2*2*2=32$, donc la racine cinquième est $2$.
+=(\sqrt[5]{32})^3 &= 2^3 \\ &= 8
+?Write $32$ as $2^5$ and multiply the exponents: $5*\f{3}{5}=3$, and $2^3=8$.||Écris $32$ sous la forme $2^5$ et multiplie les exposants : $5*\f{3}{5}=3$, et $2^3=8$.
+!$32^{3/5}=8$
+@7
+>Split the fraction into a number part, an $a$ part and a $b$ part.||Sépare la fraction en une partie numérique, une partie en $a$ et une partie en $b$.
+=\f{6a^5b^2}{2a^2b^5} &= \f{6}{2}*\f{a^5}{a^2}*\f{b^2}{b^5}
+>Divide the numbers and subtract the exponents of each letter.||Divise les nombres et soustrais les exposants de chaque lettre.
+=\f{6}{2}*\f{a^5}{a^2}*\f{b^2}{b^5} &= 3a^{5-2}b^{2-5} \\ &= 3a^{3}b^{-3}
+>Move $b^{-3}$ to the bottom to make its exponent positive.||Fais passer $b^{-3}$ au dénominateur pour rendre son exposant positif.
+=3a^{3}b^{-3} &= \f{3a^3}{b^3}
+?Try $a=1$ and $b=2$ in both forms.||Essaie $a=1$ et $b=2$ dans les deux formes.
+=\f{6*1*4}{2*1*32} &= \f{24}{64} = \f{3}{8} \\ \f{3*1}{2^3} &= \f{3}{8}\ok
+!$\f{3a^3}{b^3}$
+@8
+>The bases are the same, $1.05$, and the powers are multiplied. Use $a^m\cdot a^n=a^{m+n}$.||Les bases sont identiques, $1.05$, et les puissances sont multipliées. Utilise $a^m\cdot a^n=a^{m+n}$.
+=(1.05)^2*(1.05)^3 &= (1.05)^{2+3} \\ &= (1.05)^5
+>Read the factor: $1.05=1+0.05$, so each multiplication adds $5\%$. Five of them model five years of growth at $5\%$ a year.||Interprète le facteur : $1.05=1+0.05$, donc chaque multiplication ajoute $5\%$. Cinq multiplications modélisent cinq ans de croissance à $5\%$ par an.
+?Compare the values.||Compare les valeurs.
+=1.05^2*1.05^3 &= 1.1025*1.157625 \approx 1.2763 \\ 1.05^5 &\approx 1.2763\ok
+!$(1.05)^5$: five years of growth at $5\%$ a year||$(1.05)^5$ : cinq ans de croissance à $5\%$ par an
+@9
+>Work out each power by itself. For the first, take the cube root, then square.||Calcule chaque puissance séparément. Pour la première, prends la racine cubique, puis élève au carré.
+=8^{2/3} &= (\sqrt[3]{8})^2 \\ &= 2^2 = 4
+>For the second, the negative sign means a reciprocal and the $\f{1}{2}$ means a square root.||Pour la deuxième, le signe négatif indique un inverse et le $\f{1}{2}$ indique une racine carrée.
+=9^{-1/2} &= \f{1}{\sqrt{9}} \\ &= \f{1}{3}
+>Multiply the two results.||Multiplie les deux résultats.
+=8^{2/3}*9^{-1/2} &= 4*\f{1}{3} \\ &= \f{4}{3}
+!$\f{4}{3}$
+#1.2
+@1
+>To solve this, put it in the form $b^M=b^N$, with the same base on both sides. Then $M=N$.||Pour résoudre cette équation, mets-la sous la forme $b^M=b^N$, avec la même base des deux côtés. Alors $M=N$.
+=32 &= 2*2*2*2*2 = 2^5
+>Rewrite the equation with base $2$ on both sides.||Réécris l'équation avec la base $2$ des deux côtés.
+=2^x &= 2^5
+>The bases are equal, so the exponents are equal.||Les bases sont égales, donc les exposants sont égaux.
+=x &= 5
+?Substitute $x=5$.||Substitue $x=5$.
+=2^5 &= 32\ok
+!$x=5$
+@2
+>To solve this, put it in the form $b^M=b^N$, with the same base on both sides. Then $M=N$.
+=9 &= 3^2 \\ 27 &= 3^3
+>Replace each number by its power. Multiply the exponents on the left.||Remplace chaque nombre par sa puissance. Multiplie les exposants à gauche.
+=(3^2)^x &= 3^3 \\ 3^{2x} &= 3^3
+>The bases are equal, so the exponents are equal. Solve for $x$.||Les bases sont égales, donc les exposants sont égaux. Isole $x$.
+=2x &= 3 \\ x &= \f{3}{2}
+?Substitute $x=\f{3}{2}$.
+=9^{3/2} &= (\sqrt{9})^3 = 27\ok
+!$x=\f{3}{2}$
+@3
+>To solve this, put it in the form $b^M=b^N$, with the same base on both sides. Then $M=N$.
+=8 &= 2^3 \\ 16 &= 2^4
+>Replace each number by its power. The $3$ multiplies the whole exponent, so use brackets.||Remplace chaque nombre par sa puissance. Le $3$ multiplie tout l'exposant, alors utilise des parenthèses.
+=(2^3)^{x-1} &= 2^4 \\ 2^{3(x-1)} &= 2^4
+>The bases are equal, so the exponents are equal. Expand, then solve for $x$.||Les bases sont égales, donc les exposants sont égaux. Développe, puis isole $x$.
+=3(x-1) &= 4 \\ 3x-3 &= 4 \\ 3x &= 7 \\ x &= \f{7}{3}
+?Substitute $x=\f{7}{3}$ in the exponent.||Substitue $x=\f{7}{3}$ dans l'exposant.
+=8^{7/3-1} &= 8^{4/3} \\ &= (\sqrt[3]{8})^4 = 16\ok
+!$x=\f{7}{3}$
+@4
+>To solve this, put it in the form $b^M=b^N$, with the same base on both sides. Then $M=N$.
+=\f{1}{4} &= \f{1}{2^2} = 2^{-2} \\ 8 &= 2^3
+>Replace each number by its power. Multiply the exponents on the left.
+=(2^{-2})^x &= 2^3 \\ 2^{-2x} &= 2^3
+>The bases are equal, so the exponents are equal. Solve for $x$.
+=-2x &= 3 \\ x &= -\f{3}{2}
+?Substitute $x=-\f{3}{2}$. The negative exponent flips the fraction.||Substitue $x=-\f{3}{2}$. L'exposant négatif inverse la fraction.
+=(\f{1}{4})^{-3/2} &= 4^{3/2} \\ &= (\sqrt{4})^3 = 8\ok
+!$x=-\f{3}{2}$
+@5
+>To solve this, put it in the form $b^M=b^N$, with the same base on both sides. Then $M=N$.
+=4 &= 2^2 \\ 8 &= 2^3
+>Replace each number by its power and multiply the exponents.||Remplace chaque nombre par sa puissance et multiplie les exposants.
+=(2^2)^{x+1} &= (2^3)^{x-1} \\ 2^{2(x+1)} &= 2^{3(x-1)}
+>The bases are equal, so the exponents are equal. Expand, then solve for $x$.
+=2(x+1) &= 3(x-1) \\ 2x+2 &= 3x-3 \\ 2+3 &= 3x-2x \\ x &= 5
+?Substitute $x=5$ on each side.||Substitue $x=5$ de chaque côté.
+=4^{5+1} &= 4^6 = 4096 \\ 8^{5-1} &= 8^4 = 4096\ok
+!$x=5$
+@6
+>To solve this, put it in the form $b^M=b^N$, with the same base on both sides. Then $M=N$.
+=25 &= 5^2 \\ 125 &= 5^3
+>Replace each number by its power. Multiply the exponents on the left.
+=(5^2)^x &= 5^3 \\ 5^{2x} &= 5^3
+>The bases are equal, so the exponents are equal. Solve for $x$.
+=2x &= 3 \\ x &= \f{3}{2}
+?Substitute $x=\f{3}{2}$.
+=25^{3/2} &= (\sqrt{25})^3 = 125\ok
+!$x=\f{3}{2}$
+@7
+>To solve this, put it in the form $b^M=b^N$, with the same base on both sides. Then $M=N$.
+=\f{1}{9} &= \f{1}{3^2} = 3^{-2} \\ 27 &= 3^3
+>Replace each number by its power. Multiply the exponents on the left.
+=(3^{-2})^x &= 3^3 \\ 3^{-2x} &= 3^3
+>The bases are equal, so the exponents are equal. Solve for $x$.
+=-2x &= 3 \\ x &= -\f{3}{2}
+?Substitute $x=-\f{3}{2}$. The negative exponent flips the fraction.
+=(\f{1}{9})^{-3/2} &= 9^{3/2} \\ &= (\sqrt{9})^3 = 27\ok
+!$x=-\f{3}{2}$
+@8
+>To solve this, put it in the form $b^M=b^N$, with the same base on both sides. Then $M=N$.
+=32 &= 2^5
+>Rewrite the equation with base $2$ on both sides.
+=2^{3x} &= 2^5
+>The bases are equal, so the exponents are equal. Solve for $x$.
+=3x &= 5 \\ x &= \f{5}{3}
+?Substitute $x=\f{5}{3}$.
+=2^{3(5/3)} &= 2^5 = 32\ok
+!$x=\f{5}{3}$
+@9
+>To solve this, put it in the form $b^M=b^N$, with the same base on both sides. Then $M=N$.
+=27 &= 3^3 \\ 9 &= 3^2
+>Replace each number by its power and multiply the exponents.
+=(3^3)^{x-1} &= (3^2)^{2x+1} \\ 3^{3(x-1)} &= 3^{2(2x+1)}
+>The bases are equal, so the exponents are equal. Expand, then solve for $x$.
+=3(x-1) &= 2(2x+1) \\ 3x-3 &= 4x+2 \\ -3-2 &= 4x-3x \\ x &= -5
+?Substitute $x=-5$. Compare the powers of $3$ on the two sides.||Substitue $x=-5$. Compare les exposants de $3$ des deux côtés.
+=3(-5-1) &= -18 \\ 2(2(-5)+1) &= 2(-9) = -18\ok
+!$x=-5$
+#1.3
+@1
+>The left side is the height of the curve $y=2^x$. The question asks where that height is $8$, so draw the line $y=8$.||Le côté gauche est la hauteur de la courbe $y=2^x$. On cherche où cette hauteur est $8$, alors trace la droite $y=8$.
+>Follow the line to the curve, then go straight down to the $x$-axis. You land on $3$.||Suis la droite jusqu'à la courbe, puis descends tout droit jusqu'à l'axe des $x$. Tu arrives à $3$.
+?Substitute $x=3$.
+=2^3 &= 2*2*2 = 8\ok
+!$x=3$
+@2
+>Calculate powers of $3$ until one is too small and the next is too big. The target is $5$.||Calcule des puissances de $3$ jusqu'à ce que l'une soit trop petite et la suivante trop grande. La cible est $5$.
+=3^1 &= 3 \\ 3^2 &= 9
+>Compare with the target.||Compare avec la cible.
+=3 < 5 < 9
+>The curve $y=3^x$ always rises, so it passes $5$ between $x=1$ and $x=2$.||La courbe $y=3^x$ monte toujours, donc elle passe par $5$ entre $x=1$ et $x=2$.
+!between $1$ and $2$||entre $1$ et $2$
+@3
+>The solution is between $1$ and $2$, because $3^1=3$ and $3^2=9$. Test values with one decimal place.||La solution est entre $1$ et $2$, car $3^1=3$ et $3^2=9$. Essaie des valeurs à une décimale.
+=3^{1.4} &\approx 4.66 \\ 3^{1.5} &\approx 5.20
+>The target $5$ is between these values, so $x$ is between $1.4$ and $1.5$. To choose, test the middle, $1.45$.||La cible $5$ est entre ces valeurs, donc $x$ est entre $1.4$ et $1.5$. Pour choisir, essaie le milieu, $1.45$.
+=3^{1.45} &\approx 4.92
+>$4.92$ is still below $5$, so $x$ is greater than $1.45$ and rounds to $1.5$.||$4.92$ est encore sous $5$, donc $x$ est supérieur à $1.45$ et s'arrondit à $1.5$.
+?A closer look gives $3^{1.465}\approx5.00$, and $1.465$ rounds to $1.5$.||Un calcul plus précis donne $3^{1.465}\approx5.00$, et $1.465$ s'arrondit à $1.5$.
+!$x\approx1.5$
+@4
+>Here $1.05$ is the growth factor for one year and $x$ is the number of years. Make a table.||Ici, $1.05$ est le facteur de croissance d'une année et $x$ est le nombre d'années. Fais une table.
+=1.05^3 &\approx 1.158 \\ 1.05^4 &\approx 1.216 \\ 1.05^5 &\approx 1.276
+>The target $1.276$ appears at $x=5$.||La cible $1.276$ apparaît à $x=5$.
+?Growth of $5\%$ for $5$ years with no compounding would be $25\%$. With compounding it is a little more, $27.6\%$, so the answer makes sense.||Une croissance de $5\%$ pendant $5$ ans sans intérêts composés donnerait $25\%$. Avec les intérêts composés, c'est un peu plus, $27.6\%$, donc la réponse a du sens.
+!$x=5$ years||$x=5$ ans
+@5
+>Let $t$ be the time in hours. Half remains when $R=0.5$, so solve $0.8^t=0.5$ with a table.||Soit $t$ le temps en heures. Il reste la moitié quand $R=0.5$, alors résous $0.8^t=0.5$ avec une table.
+=0.8^3 &= 0.512 \\ 0.8^4 &= 0.4096
+>The curve falls, and $0.5$ is between these values, so $t$ is between $3$ and $4$, much closer to $3$. Zoom in.||La courbe descend, et $0.5$ est entre ces valeurs, donc $t$ est entre $3$ et $4$, bien plus près de $3$. Précise la valeur.
+=0.8^{3.1} &\approx 0.5007 \\ 0.8^{3.2} &\approx 0.4897
+>$0.5007$ is closer to $0.5$.||$0.5007$ est plus près de $0.5$.
+!$t\approx3.1$ h
+@6
+>The curves are equal where their heights match: $2^x=3x+4$. No common base helps, so compare the two sides in a table.||Les courbes sont égales là où leurs hauteurs sont les mêmes : $2^x=3x+4$. Aucune base commune n'aide, alors compare les deux côtés dans une table.
+=\begin{array}{c|cccc} x & 2 & 3 & 4 & 5 \\ \hline y=2^x & 4 & 8 & 16 & 32 \\ y=3x+4 & 10 & 13 & 16 & 19 \end{array}
+>The two rows agree at $x=4$. Before it the line is higher; after it the curve is higher.||Les deux lignes de la table concordent à $x=4$. Avant, la droite est plus haute; après, la courbe est plus haute.
+?Substitute $x=4$ in both rules.||Substitue $x=4$ dans les deux règles.
+=2^4 &= 16 \\ 3(4)+4 &= 16\ok
+!$x=4$, at the point $(4,16)$||$x=4$, au point $(4,16)$
+@7
+>Doubling means that the factor reaches $2$. The factor for $x$ years at $8\%$ is $1.08^x$. Make a table.||Doubler signifie que le facteur atteint $2$. Le facteur pour $x$ ans à $8\%$ est $1.08^x$. Fais une table.
+=1.08^8 &\approx 1.851 \\ 1.08^9 &\approx 1.999 \\ 1.08^{10} &\approx 2.159
+>$1.999$ is the closest to $2$, so the doubling time is about $9$ years.||$1.999$ est la valeur la plus proche de $2$, donc le temps de doublement est d'environ $9$ ans.
+?Try it with $1000$ dollars.||Essaie avec $1000$ dollars.
+=1000*1.08^9 &\approx 1999.00\ok
+!about $9$ years||environ $9$ ans
+@8
+>Find two whole numbers around the solution.||Trouve deux nombres entiers autour de la solution.
+=2^3 &= 8 \\ 2^4 &= 16
+>$10$ is between $8$ and $16$, so $x$ is between $3$ and $4$, closer to $3$. Test one decimal place.||$10$ est entre $8$ et $16$, donc $x$ est entre $3$ et $4$, plus près de $3$. Essaie des valeurs à une décimale.
+=2^{3.3} &\approx 9.85 \\ 2^{3.4} &\approx 10.56
+>$9.85$ is closer to $10$ than $10.56$ is.||$9.85$ est plus près de $10$ que $10.56$.
+!$x\approx3.3$
+@9
+>Isolate the power first: divide both sides by $200$.||Isole d'abord la puissance : divise les deux côtés par $200$.
+=200(1.06)^t &= 1000 \\ 1.06^t &= \f{1000}{200} = 5
+>Bracket the solution with whole years.||Encadre la solution avec des années entières.
+=1.06^{27} &\approx 4.822 \\ 1.06^{28} &\approx 5.112
+>The target $5$ is between them. Zoom in to one decimal place.||La cible $5$ est entre les deux. Précise à une décimale.
+=1.06^{27.6} &\approx 4.994 \\ 1.06^{27.7} &\approx 5.023
+>$4.994$ is closer to $5$.||$4.994$ est plus près de $5$.
+?Substitute in the original equation.||Substitue dans l'équation de départ.
+=200(1.06)^{27.6} &\approx 999\ok
+!about $27.6$ years||environ $27.6$ ans
+#1.4
+@1
+>To solve this, put it in the growth form $P=P_0(1+r)^t$. Define the variables: $P_0=5000$ is the starting population, $r=0.03$ is the yearly rate and $t=10$ is the number of years.||Pour résoudre ce problème, utilise la forme de croissance $P=P_0(1+r)^t$. Définis les variables : $P_0=5000$ est la population initiale, $r=0.03$ est le taux annuel et $t=10$ est le nombre d'années.
+>Substitute all the values at once, then simplify.||Substitue toutes les valeurs en même temps, puis simplifie.
+=P &= P_0(1+r)^t \\ P &= 5000(1+0.03)^{10} \\ &= 5000(1.03)^{10} \\ &\approx 5000(1.343916) \\ &\approx 6719.6
+?Without compounding, $3\%$ of $5000$ is $150$ a year, or $1500$ in $10$ years. The answer is a little above $6500$, as it should be.||Sans croissance composée, $3\%$ de $5000$ font $150$ par an, soit $1500$ en $10$ ans. La réponse dépasse un peu $6500$, comme prévu.
+!about $6720$ people||environ $6720$ personnes
+@2
+>To solve this, put it in the half-life form $A=A_0(\f{1}{2})^{t/h}$. Define the variables: $A_0=80$ mg is the starting amount, $h=6$ h is the half-life and $t=18$ h is the time.||Pour résoudre ce problème, utilise la forme de demi-vie $A=A_0(\f{1}{2})^{t/h}$. Définis les variables : $A_0=80$ mg est la quantité initiale, $h=6$ h est la demi-vie et $t=18$ h est le temps.
+>Substitute all the values at once, then simplify.
+=A &= A_0(\f{1}{2})^{t/h} \\ A &= 80(\f{1}{2})^{18/6} \\ &= 80(\f{1}{2})^3 \\ &= 80(\f{1}{8}) \\ &= 10
+?Halve step by step: $80$, $40$, $20$, $10$. That is three halvings.||Divise par deux étape par étape : $80$, $40$, $20$, $10$. Cela fait trois demi-vies.
+!$10$ mg||$10$ mg
+@3
+>To solve this, put it in the decay form $V=V_0(1-r)^t$. Define the variables: $V_0=30\,000$ dollars is the starting value, $r=0.12$ is the yearly loss and $t=4$ is the number of years.||Pour résoudre ce problème, utilise la forme de décroissance $V=V_0(1-r)^t$. Définis les variables : $V_0=30\,000$ dollars est la valeur initiale, $r=0.12$ est la perte annuelle et $t=4$ est le nombre d'années.
+>Substitute all the values at once, then simplify.
+=V &= V_0(1-r)^t \\ V &= 30\,000(1-0.12)^4 \\ &= 30\,000(0.88)^4 \\ &\approx 30\,000(0.599695) \\ &\approx 17\,990.86
+?The car keeps $88\%$ each year, so after $4$ years it keeps about $60\%$, and $60\%$ of $30\,000$ is $18\,000$.||L'auto conserve $88\%$ de sa valeur chaque année, donc après $4$ ans elle en conserve environ $60\%$, et $60\%$ de $30\,000$ font $18\,000$.
+!about $17\,991$ dollars||environ $17\,991$ dollars
+@4
+>To solve this, put it in the compound interest form $A=P(1+i)^n$. Define the variables: $P=2000$ dollars is the principal, $i=0.04$ is the rate for each year and $n=5$ is the number of years.||Pour résoudre ce problème, utilise la forme d'intérêt composé $A=P(1+i)^n$. Définis les variables : $P=2000$ dollars est le capital, $i=0.04$ est le taux par année et $n=5$ est le nombre d'années.
+>Substitute all the values at once, then simplify.
+=A &= P(1+i)^n \\ A &= 2000(1+0.04)^5 \\ &= 2000(1.04)^5 \\ &\approx 2000(1.2166529) \\ &\approx 2433.31
+?Simple interest would give $2000+5(80)=2400$ dollars. Compound interest gives a little more.||L'intérêt simple donnerait $2000+5(80)=2400$ dollars. L'intérêt composé donne un peu plus.
+!$2433.31$ dollars||$2433.31$ dollars
+@5
+>The value is multiplied by $1.06$ each year. It has doubled when the factor is $2$, so solve $1.06^t=2$ with a table.||La valeur est multipliée par $1.06$ chaque année. Elle a doublé quand le facteur est $2$, alors résous $1.06^t=2$ avec une table.
+=1.06^{11} &\approx 1.898 \\ 1.06^{12} &\approx 2.012
+>$2$ is between these values, very close to the second. Zoom in.||$2$ est entre ces valeurs, très près de la deuxième. Précise la valeur.
+=1.06^{11.9} &\approx 2.0005
+>The factor reaches $2$ at about $11.9$ years.||Le facteur atteint $2$ à environ $11.9$ ans.
+?The starting amount does not matter: $500$ dollars becomes $500(1.06)^{11.9}\approx1000$ dollars.||Le montant initial n'a pas d'importance : $500$ dollars deviennent $500(1.06)^{11.9}\approx1000$ dollars.
+!about $11.9$ years||environ $11.9$ ans
+@6
+>Read the model $A=800(1.02)^t$: the starting amount is $800$ and it grows $2\%$ a year. The time is $t=15$ years.||Interprète le modèle $A=800(1.02)^t$ : la quantité initiale est $800$ et elle augmente de $2\%$ par an. Le temps est $t=15$ ans.
+>Substitute $t=15$, then simplify.||Substitue $t=15$, puis simplifie.
+=A &= 800(1.02)^{15} \\ &\approx 800(1.345868) \\ &\approx 1076.69
+?$2\%$ of $800$ is $16$ a year, or $240$ in $15$ years, which gives $1040$. With compounding the answer is a little higher.||$2\%$ de $800$ font $16$ par an, soit $240$ en $15$ ans, ce qui donne $1040$. Avec la croissance composée, la réponse est un peu plus élevée.
+!about $1077$||environ $1077$
+@7
+>To solve this, put it in the half-life form $A=A_0(\f{1}{2})^{t/h}$. Define the variables: $A_0=60$ mg is the starting amount, $h=4$ h is the half-life and $t=12$ h is the time.
+>Substitute all the values at once, then simplify.
+=A &= A_0(\f{1}{2})^{t/h} \\ A &= 60(\f{1}{2})^{12/4} \\ &= 60(\f{1}{2})^3 \\ &= 60(\f{1}{8}) \\ &= 7.5
+?Halve step by step: $60$, $30$, $15$, $7.5$. That is three halvings.
+!$7.5$ mg
+@8
+>When $25\%$ is left, the amount is $0.25A_0$. Substitute it and divide both sides by $A_0$.||Quand il reste $25\%$, la quantité est $0.25A_0$. Substitue-la et divise les deux côtés par $A_0$.
+~=0.25A_0 &= A_0(0.85)^t \\ 0.25 &= 0.85^t
+>Bracket the solution with whole years.
+=0.85^8 &\approx 0.272 \\ 0.85^9 &\approx 0.232
+>The target $0.25$ is about halfway between them. Test the middle.||La cible $0.25$ est environ à mi-chemin entre les deux. Essaie le milieu.
+=0.85^{8.5} &\approx 0.251
+?The result does not depend on $A_0$: any starting amount falls to a quarter in the same time.||Le résultat ne dépend pas de $A_0$ : toute quantité initiale est réduite au quart dans le même temps.
+!about $8.5$ years||environ $8.5$ ans
+@9
+>To solve this, put it in the compound interest form $A=P(1+i)^n$. Define the variables: $P=1500$ dollars is the principal, $i=0.05$ is the rate for each year and $n=4$ is the number of years.
+>Substitute all the values at once, then simplify.
+=A &= P(1+i)^n \\ A &= 1500(1+0.05)^4 \\ &= 1500(1.05)^4 \\ &= 1500(1.21550625) \\ &\approx 1823.26
+?Simple interest would give $1500+4(75)=1800$ dollars. Compound interest gives a little more.
+!$1823.26$ dollars
+#1.5
+@1
+>Name the axes: the input is the time in hours and the output is the distance in kilometres. The graph is a straight line, so the distance grows by the same amount every hour.||Nomme les axes : l'entrée est le temps en heures et la sortie est la distance en kilomètres. Le graphique est une droite, donc la distance augmente de la même quantité chaque heure.
+>Find the rate from the two points: change in distance over change in time.||Trouve le taux à partir des deux points : variation de la distance divisée par variation du temps.
+=\f{120-0}{2-0} &= \f{120}{2} \\ &= 60
+>The units are kilometres per hour, so the rate is a speed.||Les unités sont des kilomètres par heure, donc le taux est une vitesse.
+?At $60$ km/h, two hours give $60*2=120$ km, the last point.||À $60$ km/h, deux heures donnent $60*2=120$ km, le dernier point.
+!constant speed of $60$ km/h||vitesse constante de $60$ km/h
+@2
+>Read the graph from left to right. At first it drops steeply: the temperature falls fast because the object is much hotter than the room.||Lis le graphique de gauche à droite. Au début, il descend fortement : la température baisse vite, car l'objet est beaucoup plus chaud que la pièce.
+>Later the graph is almost flat: the temperature still falls, but by less and less each minute.||Plus tard, le graphique est presque horizontal : la température baisse encore, mais de moins en moins chaque minute.
+>It levels off at the room temperature. The object cannot get colder than the room, so this value is a limit.||Il se stabilise à la température de la pièce. L'objet ne peut pas devenir plus froid que la pièce, donc cette valeur est une limite.
+!decreasing, fast then slow, and levelling off at room temperature||décroissante, vite puis lentement, et se stabilise à la température de la pièce
+@3
+>Check the pattern: subtract each value from the next. The sales are in thousands of dollars.||Vérifie la régularité : soustrais chaque valeur de la suivante. Les ventes sont en milliers de dollars.
+=24-20 &= 4 \\ 28-24 &= 4 \\ 32-28 &= 4
+>The differences are equal, so the trend is linear: $4$ thousand dollars more each year. Go from year $4$ to year $6$, which is $2$ steps.||Les différences sont égales, donc la tendance est linéaire : $4$ mille dollars de plus chaque année. Passe de l'année $4$ à l'année $6$, soit $2$ pas.
+=32+2(4) &= 40
+>Year $6$ is outside the data, so this is an extrapolation. It is right only if the trend continues.||L'année $6$ est hors des données, donc c'est une extrapolation. Elle est juste seulement si la tendance se maintient.
+!$40$ thousand dollars, if the trend continues||$40$ mille dollars, si la tendance se maintient
+@4
+>Read each coordinate with its axis. The first, $50$, is the number of units sold. The second, $900$, is the profit in dollars.||Lis chaque coordonnée avec son axe. La première, $50$, est le nombre d'unités vendues. La deuxième, $900$, est le profit en dollars.
+>The peak is the highest point, so $900$ dollars is the maximum profit. No other number of units earns more.||Le sommet est le point le plus haut, donc $900$ dollars est le profit maximal. Aucun autre nombre d'unités ne rapporte plus.
+>Describe both sides: the profit rises up to $50$ units and falls after it.||Décris les deux côtés : le profit monte jusqu'à $50$ unités et baisse ensuite.
+!maximum profit of $900$ dollars at $50$ units||profit maximal de $900$ dollars pour $50$ unités
+@5
+>Check the pattern. The differences are $10$, $20$, $40$, so it is not linear. Divide each value by the one before it.||Vérifie la régularité. Les différences sont $10$, $20$, $40$, donc ce n'est pas linéaire. Divise chaque valeur par la précédente.
+=\f{20}{10} &= 2 \\ \f{40}{20} &= 2 \\ \f{80}{40} &= 2
+>The ratio is constant, so the trend is exponential: the number of users doubles every month. Multiply the last value by $2$.||Le rapport est constant, donc la tendance est exponentielle : le nombre d'utilisateurs double chaque mois. Multiplie la dernière valeur par $2$.
+=80*2 &= 160
+?Start from month $1$: four doublings give $10*2^4=160$.||Pars du mois $1$ : quatre doublements donnent $10*2^4=160$.
+!$160$ users, if the doubling continues||$160$ utilisateurs, si le doublement se maintient
+@6
+>The steepness of the graph shows the size of the rate. Compare the start with the end.||L'inclinaison du graphique montre la grandeur du taux. Compare le début avec la fin.
+>At the start the graph is steep: the temperature drops many degrees each hour. At the end it is nearly flat: it drops very little each hour.||Au début, le graphique est très incliné : la température baisse de plusieurs degrés par heure. À la fin, il est presque horizontal : elle baisse très peu chaque heure.
+>So the size of the rate gets smaller, although the temperature keeps falling.||Donc la grandeur du taux diminue, même si la température continue de baisser.
+!decreasing: the drop slows down||elle diminue : la baisse ralentit
+@7
+>Describe the trend: the record times go down, but each improvement is smaller than the last. The graph flattens.||Décris la tendance : les temps records baissent, mais chaque amélioration est plus petite que la précédente. Le graphique s'aplatit.
+>A prediction for $2100$ is far outside the data. This is an extrapolation, and it assumes that the trend continues.||Une prédiction pour $2100$ est loin des données. C'est une extrapolation, et elle suppose que la tendance se maintient.
+>A straight line drawn through the old data keeps going down. It would reach times that no person can run, and in the end even $0$ seconds.||Une droite tracée à partir des anciennes données continue de descendre. Elle atteindrait des temps qu'aucune personne ne peut courir, et finalement même $0$ seconde.
+!the improvements shrink, so extending the trend far ahead can give impossible times||les améliorations diminuent, donc prolonger la tendance très loin peut donner des temps impossibles
+@8
+>On the vertical axis the input is $0$. Here the input is the usage, so nothing has been used yet.||Sur l'axe vertical, l'entrée est $0$. Ici, l'entrée est l'utilisation, donc rien n'a encore été utilisé.
+>The output there is $20$ dollars. This amount is paid before any usage, so it is a fixed cost, or base fee.||La sortie à cet endroit est $20$ dollars. Ce montant est payé avant toute utilisation, donc c'est un coût fixe, ou frais de base.
+?Every bill contains these $20$ dollars, and the usage is added to them.||Chaque facture contient ces $20$ dollars, et l'utilisation s'y ajoute.
+!a fixed starting cost of $20$ dollars||un coût fixe de départ de $20$ dollars
+@9
+>Graph A is a straight line. Its slope never changes, so A grows by the same amount in every step.||Le graphique A est une droite. Sa pente ne change jamais, donc A augmente de la même quantité à chaque pas.
+>Graph B curves upward. It gets steeper from left to right, so each step adds more than the step before.||Le graphique B se courbe vers le haut. Il devient plus incliné de gauche à droite, donc chaque pas ajoute plus que le précédent.
+>In the long run B passes A, even if B starts lower.||À long terme, B dépasse A, même si B commence plus bas.
+!A: constant rate; B: increasing rate||A : taux constant; B : taux croissant
+#1.6
+@1
+>To solve this, use the form rate $=\f{\Delta y}{\Delta x}$: the change in output over the change in input. The output is the distance, $90$ km. The input is the time, $1.5$ h.||Pour résoudre ce problème, utilise la forme taux $=\f{\Delta y}{\Delta x}$ : la variation de la sortie divisée par la variation de l'entrée. La sortie est la distance, $90$ km. L'entrée est le temps, $1.5$ h.
+>Substitute and divide.||Substitue et divise.
+=\f{90}{1.5} &= 60
+>The units come from the division: kilometres per hour.||Les unités viennent de la division : kilomètres par heure.
+?In $1.5$ h at $60$ km/h the car travels $60*1.5=90$ km.||En $1.5$ h à $60$ km/h, l'auto parcourt $60*1.5=90$ km.
+!$60$ km/h
+@2
+>To solve this, use the form rate $=\f{\Delta y}{\Delta x}$: the change in output over the change in input. The output is the money, from $0$ to $180$ dollars. The input is the time, $12$ h.||Pour résoudre ce problème, utilise la forme taux $=\f{\Delta y}{\Delta x}$ : la variation de la sortie divisée par la variation de l'entrée. La sortie est l'argent, de $0$ à $180$ dollars. L'entrée est le temps, $12$ h.
+>Substitute and divide.
+=\f{180-0}{12} &= \f{180}{12} \\ &= 15
+>The units come from the division: dollars per hour. This is an hourly wage.||Les unités viennent de la division : dollars par heure. C'est un salaire horaire.
+?$12$ hours at $15$ dollars give $12*15=180$ dollars.||$12$ heures à $15$ dollars donnent $12*15=180$ dollars.
+!$15$ dollars per hour||$15$ dollars par heure
+@3
+>The $x$-values go up by $1$ each time, so the rate for each step is the first difference. Subtract each output from the next.||Les valeurs de $x$ augmentent de $1$ chaque fois, donc le taux de chaque pas est la première différence. Soustrais chaque sortie de la suivante.
+=5-2 &= 3 \\ 8-5 &= 3 \\ 11-8 &= 3
+>The first differences are all equal, so the rate of change is constant and the relation is linear.||Les premières différences sont toutes égales, donc le taux de variation est constant et la relation est linéaire.
+?Start at $2$ and add $3$ three times: $2+3(3)=11$, the last output.||Pars de $2$ et ajoute $3$ trois fois : $2+3(3)=11$, la dernière sortie.
+!yes, a constant rate of $3$||oui, un taux constant de $3$
+@4
+>Subtract each output from the next to find the rate for each step.||Soustrais chaque sortie de la suivante pour trouver le taux de chaque pas.
+=6-3 &= 3 \\ 12-6 &= 6 \\ 24-12 &= 12
+>The differences are not equal, so the rate is changing. It gets larger. Look for a constant ratio.||Les différences ne sont pas égales, donc le taux varie. Il augmente. Cherche un rapport constant.
+=\f{6}{3} &= 2 \\ \f{12}{6} &= 2 \\ \f{24}{12} &= 2
+>Each output is twice the one before it, so the growth is exponential.||Chaque sortie est le double de la précédente, donc la croissance est exponentielle.
+!changing rate, with a constant ratio of $2$||taux variable, avec un rapport constant de $2$
+@5
+>On a distance–time graph the rate of change is the speed, and the steepness shows it.||Sur un graphique distance-temps, le taux de variation est la vitesse, et l'inclinaison la montre.
+>Car A's graph is a line. A line has the same steepness everywhere, so the speed of A is constant.||Le graphique de l'auto A est une droite. Une droite a la même inclinaison partout, donc la vitesse de A est constante.
+>Car B's graph curves up. It gets steeper, so B covers more distance in each second: B speeds up.||Le graphique de l'auto B se courbe vers le haut. Il devient plus incliné, donc B parcourt plus de distance à chaque seconde : B accélère.
+!A has a constant speed; B has an increasing speed||A a une vitesse constante; B a une vitesse croissante
+@6
+>To solve this, use the form rate $=\f{\Delta y}{\Delta x}$: the change in output over the change in input. The output is the volume, $40$ L. The input is the time, $8$ min.||Pour résoudre ce problème, utilise la forme taux $=\f{\Delta y}{\Delta x}$ : la variation de la sortie divisée par la variation de l'entrée. La sortie est le volume, $40$ L. L'entrée est le temps, $8$ min.
+>Substitute and divide.
+=\f{40}{8} &= 5
+?In $8$ min at $5$ L/min the tank gets $5*8=40$ L.||En $8$ min à $5$ L/min, le réservoir reçoit $5*8=40$ L.
+!$5$ L/min||$5$ L/min
+@7
+>Subtract each output from the next to find the rate for each step.
+=4-1 &= 3 \\ 9-4 &= 5 \\ 16-9 &= 7
+>The first differences $3$, $5$, $7$ are not equal, so the rate is not constant. Subtract again.||Les premières différences $3$, $5$, $7$ ne sont pas égales, donc le taux n'est pas constant. Soustrais de nouveau.
+=5-3 &= 2 \\ 7-5 &= 2
+>The second differences are equal, so the relation is quadratic.||Les deuxièmes différences sont égales, donc la relation est du second degré.
+!no, the rate is changing (quadratic)||non, le taux varie (second degré)
+@8
+>The output is $25$ for every $x$. Choose any two inputs, such as $x_1=1$ and $x_2=6$, and find the change in output.||La sortie est $25$ pour chaque $x$. Choisis deux entrées, par exemple $x_1=1$ et $x_2=6$, et trouve la variation de la sortie.
+=25-25 &= 0
+>Divide by the change in input.||Divise par la variation de l'entrée.
+=\f{25-25}{6-1} &= \f{0}{5} \\ &= 0
+?A horizontal graph neither rises nor falls, so its rate must be $0$.||Un graphique horizontal ne monte pas et ne descend pas, donc son taux doit être $0$.
+!$0$
+@9
+>Put the plan in the form $C=mx+b$, where $C$ is the cost in dollars and $x$ is the number of minutes. Each minute adds $0.10$ dollars, so $m=0.10$. The amount paid at the start is $b=20$.||Mets le forfait sous la forme $C=mx+b$, où $C$ est le coût en dollars et $x$ est le nombre de minutes. Chaque minute ajoute $0.10$ dollar, donc $m=0.10$. Le montant payé au départ est $b=20$.
+>The rate of change is $m$: the cost rises $0.10$ dollars per minute.||Le taux de variation est $m$ : le coût augmente de $0.10$ dollar par minute.
+>The $20$ dollars are the value at $x=0$: a fixed base fee that you pay even with no calls.||Les $20$ dollars sont la valeur à $x=0$ : des frais de base fixes que tu paies même sans appel.
+?For $100$ minutes the cost is $0.10(100)+20=30$ dollars: $10$ dollars for the minutes and $20$ dollars for the base fee.||Pour $100$ minutes, le coût est de $0.10(100)+20=30$ dollars : $10$ dollars pour les minutes et $20$ dollars pour les frais de base.
+!rate $0.10$ dollars per minute; $20$ dollars is the base fee||taux de $0.10$ dollar par minute; $20$ dollars sont les frais de base
+#1.7
+@1
+>Test the first differences.||Vérifie les premières différences.
+=10-7 &= 3 \\ 13-10 &= 3 \\ 16-13 &= 3
+>They are constant, so the model is linear. Put it in the form $y=mx+b$. The difference gives $m=3$, and the value at $x=0$ gives $b=7$.||Elles sont constantes, donc le modèle est linéaire. Mets-le sous la forme $y=mx+b$. La différence donne $m=3$, et la valeur à $x=0$ donne $b=7$.
+?Test the rule $3x+7$ at $x=3$.||Vérifie la règle $3x+7$ à $x=3$.
+=3(3)+7 &= 16\ok
+!linear, $y=3x+7$||linéaire, $y=3x+7$
+@2
+>Test the first differences.
+=10-5 &= 5 \\ 20-10 &= 10 \\ 40-20 &= 20
+>They are not constant. Test the ratios.||Elles ne sont pas constantes. Vérifie les rapports.
+=\f{10}{5} &= 2 \\ \f{20}{10} &= 2 \\ \f{40}{20} &= 2
+>The ratio is constant, so the model is exponential. Put it in the form $y=ab^x$. The value at $x=0$ gives $a=5$, and the ratio gives $b=2$.||Le rapport est constant, donc le modèle est exponentiel. Mets-le sous la forme $y=ab^x$. La valeur à $x=0$ donne $a=5$, et le rapport donne $b=2$.
+?Test the rule $5*2^x$ at $x=3$.
+=5*2^3 &= 40\ok
+!exponential, $y=5*2^x$||exponentiel, $y=5*2^x$
+@3
+>Test the first differences.
+=4-1 &= 3 \\ 9-4 &= 5 \\ 16-9 &= 7
+>They are not constant. Test the second differences.||Elles ne sont pas constantes. Vérifie les deuxièmes différences.
+=5-3 &= 2 \\ 7-5 &= 2
+>The second difference is constant, so the model is quadratic. The outputs are the squares of $1$, $2$, $3$ and $4$, so for these inputs the rule is $y=x^2$.||La deuxième différence est constante, donc le modèle est du second degré. Les sorties sont les carrés de $1$, $2$, $3$ et $4$, donc pour ces entrées la règle est $y=x^2$.
+?The ratios $\f{4}{1}=4$ and $\f{9}{4}=2.25$ are different, so the model is not exponential.||Les rapports $\f{4}{1}=4$ et $\f{9}{4}=2.25$ sont différents, donc le modèle n'est pas exponentiel.
+!quadratic, $y=x^2$||second degré, $y=x^2$
+@4
+>Ask what stays the same in each step. Account A adds $100$ dollars every month. A constant amount means a constant first difference, so A is linear.||Demande-toi ce qui reste pareil à chaque pas. Le compte A ajoute $100$ dollars chaque mois. Une quantité constante donne une première différence constante, donc A est linéaire.
+>Account B grows $4\%$ every month. A constant percent means that each value is multiplied by the same number.||Le compte B augmente de $4\%$ chaque mois. Un pourcentage constant signifie que chaque valeur est multipliée par le même nombre.
+=1+0.04 &= 1.04
+>A constant ratio means that B is exponential.||Un rapport constant signifie que B est exponentiel.
+?Start both with $1000$ dollars: A gives $1100$, $1200$, $1300$; B gives $1040$, $1081.60$, $1124.86$. The increases of B grow each month.||Commence les deux avec $1000$ dollars : A donne $1100$, $1200$, $1300$; B donne $1040$, $1081.60$, $1124.86$. Les augmentations de B grandissent chaque mois.
+!A is linear; B is exponential||A est linéaire; B est exponentiel
+@5
+>Tripling means multiplying by $3$ in each step, so the model is exponential. Put it in the form $y=ab^x$, with start $a=3$ and ratio $b=3$.||Tripler signifie multiplier par $3$ à chaque pas, donc le modèle est exponentiel. Mets-le sous la forme $y=ab^x$, avec la valeur initiale $a=3$ et le rapport $b=3$.
+~=y &= 3*3^x
+>Substitute $x=4$. Work out the power first.||Substitue $x=4$. Calcule la puissance d'abord.
+=y &= 3*3^4 \\ &= 3*81 \\ &= 243
+?Triple step by step: $3$, $9$, $27$, $81$, $243$.||Triple étape par étape : $3$, $9$, $27$, $81$, $243$.
+!$y=3*3^x$; $243$ at $x=4$||$y=3*3^x$; $243$ à $x=4$
+@6
+>A drop of $20\%$ leaves $80\%$ of the value.||Une baisse de $20\%$ laisse $80\%$ de la valeur.
+=1-0.20 &= 0.80
+>Every step multiplies by the same number, so the model is exponential. Put it in the form $y=ab^x$, with start $a=100$ and ratio $b=0.8$.||Chaque pas multiplie par le même nombre, donc le modèle est exponentiel. Mets-le sous la forme $y=ab^x$, avec la valeur initiale $a=100$ et le rapport $b=0.8$.
+?Compare two steps: $20\%$ off $100$ is $80$, and $20\%$ off $80$ is $64$. The model gives the same value.||Compare deux pas : $100$ moins $20\%$ font $80$, et $80$ moins $20\%$ font $64$. Le modèle donne la même valeur.
+=100(0.8)^2 &= 64\ok
+!$y=100(0.8)^x$
+@7
+>Test the first differences.
+=6-2 &= 4 \\ 10-6 &= 4 \\ 14-10 &= 4
+>They are constant, so the model is linear. Put it in the form $y=mx+b$. The difference gives $m=4$, and the value at $x=0$ gives $b=2$.
+?Test the rule $4x+2$ at $x=3$.
+=4(3)+2 &= 14\ok
+!$y=4x+2$
+@8
+>Test the first differences.
+=8-5 &= 3 \\ 13-8 &= 5 \\ 20-13 &= 7 \\ 29-20 &= 9
+>They are not constant. Test the second differences.
+=5-3 &= 2 \\ 7-5 &= 2 \\ 9-7 &= 2
+>The second difference is constant, so the model is quadratic. Put it in the form $y=ax^2+bx+c$. The second difference is always $2a$.||La deuxième différence est constante, donc le modèle est du second degré. Mets-le sous la forme $y=ax^2+bx+c$. La deuxième différence est toujours $2a$.
+=2a &= 2 \\ a &= 1
+>The value at $x=0$ gives $c=5$. Use the value at $x=1$, which is $8$, to find $b$.||La valeur à $x=0$ donne $c=5$. Utilise la valeur à $x=1$, qui est $8$, pour trouver $b$.
+=1(1)^2+b(1)+5 &= 8 \\ b+6 &= 8 \\ b &= 2
+?Test the rule $x^2+2x+5$ at $x=4$.
+=4^2+2(4)+5 &= 29\ok
+!quadratic, $y=x^2+2x+5$||second degré, $y=x^2+2x+5$
+@9
+>Let $w$ be the number of weeks. A adds a constant amount, so it is linear. B doubles, so it is exponential.||Soit $w$ le nombre de semaines. A ajoute une quantité constante, donc c'est linéaire. B double, donc c'est exponentiel.
+~=A &= 50w \\ B &= 1*2^w
+>Substitute $w=10$ in both models.||Substitue $w=10$ dans les deux modèles.
+=50(10) &= 500 \\ 2^{10} &= 1024
+>Compare: $1024$ is greater than $500$.||Compare : $1024$ est plus grand que $500$.
+?At $w=8$, A has $50(8)=400$ dollars and B has $2^8=256$ dollars, so A was still ahead. Exponential growth starts slowly, then passes the line.||À $w=8$, A a $50(8)=400$ dollars et B a $2^8=256$ dollars, donc A était encore en avance. La croissance exponentielle commence lentement, puis dépasse la droite.
+!B is larger: $1024$ dollars against $500$ dollars||B est plus grand : $1024$ dollars contre $500$ dollars
+#1.8
+@1
+>The operation on $x$ is a cube. Undo it with a cube root on both sides.||L'opération appliquée à $x$ est un cube. Annule-la avec une racine cubique des deux côtés.
+=x^3 &= 64 \\ x &= \sqrt[3]{64}
+>Which number used three times as a factor gives $64$? $4*4*4=64$. An odd power has only one real root.||Quel nombre multiplié trois fois par lui-même donne $64$ ? $4*4*4=64$. Une puissance impaire a une seule racine réelle.
+=x &= 4
+?Substitute $x=4$.
+=4^3 &= 64\ok
+!$x=4$
+@2
+>The operation on $x$ is a square. Undo it with a square root on both sides. An even power has two roots, so write $\pm$.||L'opération appliquée à $x$ est un carré. Annule-la avec une racine carrée des deux côtés. Une puissance paire a deux racines, alors écris $\pm$.
+~=x^2 &= 49 \\ x &= \pm\sqrt{49} \\ x &= \pm7
+?Substitute both values.||Substitue les deux valeurs.
+=7^2 &= 49 \\ (-7)^2 &= 49\ok
+>Nothing in the question says that $x$ is a length, so keep both answers.||Rien dans la question ne dit que $x$ est une longueur, alors garde les deux réponses.
+!$x=\pm7$
+@3
+>To solve this, put it in the form $r^3=\ldots$ first. The volume of a sphere is $V=\f{4\pi r^3}{3}$, and $V=1000$ cm$^3$.||Pour résoudre ce problème, mets d'abord l'équation sous la forme $r^3=\ldots$ Le volume d'une sphère est $V=\f{4\pi r^3}{3}$, et $V=1000$ cm$^3$.
+~=1000 &= \f{4\pi r^3}{3}
+>Multiply both sides by $3$, then divide by $4\pi$.||Multiplie les deux côtés par $3$, puis divise par $4\pi$.
+~=3000 &= 4\pi r^3 \\ r^3 &= \f{3000}{4\pi} \approx 238.73
+>Undo the cube with a cube root.||Annule le cube avec une racine cubique.
+=r &= \sqrt[3]{238.73} \\ &\approx 6.203
+?Substitute $r=6.2$ in the formula.||Substitue $r=6.2$ dans la formule.
+~=\f{4\pi(6.2)^3}{3} &\approx 998, \text{ close to } 1000\ok
+!$r\approx6.2$ cm
+@4
+>The operations on $r$ are: square, then multiply by $\pi$. Undo them in reverse order. Divide both sides by $\pi$.||Les opérations appliquées à $r$ sont : le carré, puis la multiplication par $\pi$. Annule-les dans l'ordre inverse. Divise les deux côtés par $\pi$.
+=A &= \pi r^2 \\ \f{A}{\pi} &= r^2
+>Take the square root of both sides. A radius is a length, so keep only the positive root.||Prends la racine carrée des deux côtés. Un rayon est une longueur, alors garde seulement la racine positive.
+=r &= \sqrt{\f{A}{\pi}}
+?Test with $r=2$: the area is $4\pi$, and $\sqrt{\f{4\pi}{\pi}}=\sqrt{4}=2$.||Vérifie avec $r=2$ : l'aire est $4\pi$, et $\sqrt{\f{4\pi}{\pi}}=\sqrt{4}=2$.
+!$r=\sqrt{\f{A}{\pi}}$
+@5
+>Mark what is fixed. $P$ and $i$ are numbers that do not change, so $P$ is a constant $a$ and $1+i$ is a constant $b$.||Repère ce qui est fixe. $P$ et $i$ sont des nombres qui ne changent pas, donc $P$ est une constante $a$ et $1+i$ est une constante $b$.
+>Compare the forms: $A=P(1+i)^n$ has the form $y=ab^x$. The variable $n$ is in the exponent.||Compare les formes : $A=P(1+i)^n$ a la forme $y=ab^x$. La variable $n$ est dans l'exposant.
+>A variable in the exponent means an exponential relation.||Une variable dans l'exposant signifie une relation exponentielle.
+?Test with $P=100$ and $i=0.10$: $n=0,1,2$ gives $100$, $110$, $121$. The ratio is always $1.1$.||Vérifie avec $P=100$ et $i=0.10$ : $n=0,1,2$ donne $100$, $110$, $121$. Le rapport est toujours $1.1$.
+!exponential||exponentielle
+@6
+>Let $s$ be the length of the side. The operation on $s$ is a cube, so undo it with a cube root.||Soit $s$ la longueur de l'arête. L'opération appliquée à $s$ est un cube, alors annule-la avec une racine cubique.
+=s^3 &= 216 \\ s &= \sqrt[3]{216}
+>$6*6*6=216$, so the root is $6$.||$6*6*6=216$, donc la racine est $6$.
+=s &= 6
+?Substitute $s=6$.
+=6^3 &= 216\ok
+!$s=6$
+@7
+>The letter $h$ is multiplied by $l$ and by $w$. Undo both with one division: divide both sides by $lw$.||La lettre $h$ est multipliée par $l$ et par $w$. Annule les deux avec une seule division : divise les deux côtés par $lw$.
+=V &= lwh \\ \f{V}{lw} &= \f{lwh}{lw}
+>The factors $l$ and $w$ cancel on the right.||Les facteurs $l$ et $w$ se simplifient à droite.
+=h &= \f{V}{lw}
+?Test with a box $2$ by $3$ by $5$: the volume is $30$, and $\f{30}{2*3}=5$, the height.||Vérifie avec une boîte de $2$ sur $3$ sur $5$ : le volume est $30$, et $\f{30}{2*3}=5$, la hauteur.
+!$h=\f{V}{lw}$
+@8
+>Let $s$ be the side in centimetres. The area of a square is $s^2$.||Soit $s$ le côté en centimètres. L'aire d'un carré est $s^2$.
+=s^2 &= 200
+>Take the square root. A side is a length, so keep only the positive root.||Prends la racine carrée. Un côté est une longueur, alors garde seulement la racine positive.
+=s &= \sqrt{200} \\ &\approx 14.142
+>Round to one decimal place at the end.||Arrondis à une décimale à la fin.
+?$14.1^2=198.81$ and $14.2^2=201.64$, so $14.1$ is the better value.||$14.1^2=198.81$ et $14.2^2=201.64$, donc $14.1$ est la meilleure valeur.
+!$s\approx14.1$ cm
+@9
+>The operation on $x$ is a fifth power. Undo it with a fifth root on both sides.||L'opération appliquée à $x$ est une puissance cinquième. Annule-la avec une racine cinquième des deux côtés.
+=x^5 &= 32 \\ x &= \sqrt[5]{32}
+>$2*2*2*2*2=32$, and an odd power has only one real root.||$2*2*2*2*2=32$, et une puissance impaire a une seule racine réelle.
+=x &= 2
+?Substitute $x=2$.
+=2^5 &= 32\ok
+!$x=2$

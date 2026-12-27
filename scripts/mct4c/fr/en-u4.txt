@@ -1,0 +1,1648 @@
+#4.1 title
+1791|Introduction to Vectors
+#4.1 lesson·svg
+1792|5 N east
+#4.1 lesson
+1793|➡️ Introduction to Vectors
+1794|<strong>Overview.</strong> A <strong>vector</strong> has both <strong>magnitude</strong> (size) and <strong>direction</strong> — velocity, force, and displacement are vectors, while speed, mass, and distance are <strong>scalars</strong> (magnitude only). This lesson sets up the language and the tools for finding a vector's magnitude and direction
+1795|Vectors vs. Scalars
+1796|A <strong>scalar</strong> is a plain number (with units). A <strong>vector</strong> also points somewhere; we draw it as an arrow whose length is the magnitude, written ⟦1⟧ with magnitude ⟦2⟧
+1797|An arrow shows both facts: its length is the magnitude, and it points in the direction
+1798|Equal, Opposite, Parallel
+1799|Two vectors are <strong>equal</strong> if they have the same magnitude and direction (position doesn't matter). ⟦1⟧ has the same magnitude but the opposite direction. <strong>Parallel</strong> vectors point the same or opposite way
+1800|Equal vectors, an opposite vector and a parallel vector
+1801|Turn and stretch the vector, then move it. Moving it does not change the vector
+1802|Watch the two components as the angle grows. When are they equal?
+#4.1 lesson·svg
+1803|60 km/h north
+1804|10 N down
+#4.1 lesson
+1805|Scalar or vector?
+1806|Classify: (a) a speed of ⟦1⟧ km/h; (b) a velocity of ⟦2⟧ km/h north; (c) a mass of ⟦3⟧ kg; (d) a force of ⟦4⟧ N downward
+1807|Velocity and force need an arrow. Speed and mass are only numbers
+1808|<strong>(a)</strong> scalar (no direction). <strong>(b)</strong> vector
+1809|<strong>(c)</strong> scalar. <strong>(d)</strong> vector
+1810|scalar, vector, scalar, vector
+1811|Magnitude and direction
+1812|Describe the vector "⟦1⟧ units at ⟦2⟧ above the horizontal."
+1813|Length ⟦1⟧, turned ⟦2⟧ up from the horizontal
+1814|<strong>Magnitude:</strong> ⟦1⟧. <strong>Direction:</strong> ⟦2⟧ above horizontal
+1815|⟦1⟧, direction ⟦2⟧
+1816|Magnitude of a displacement
+1817|A hiker walks ⟦1⟧ km east then ⟦2⟧ km north. Find the magnitude of the displacement
+1818|The direct route is the hypotenuse
+1819|<strong>Perpendicular legs → Pythagoras:</strong> ⟦1⟧
+1820|Direction as a bearing
+1821|For that displacement (⟦1⟧ km E, ⟦2⟧ km N), find the direction as an angle east of north
+1822|The angle is measured from north towards east
+1823|<strong>Angle east of north:</strong> ⟦1⟧
+1824|about ⟦1⟧
+1825|Equal and opposite
+1826|⟦1⟧ is ⟦2⟧ units east. Describe ⟦3⟧ and ⟦4⟧
+1827|Same length each time; only ⟦1⟧ is turned around
+1828|<strong>⟦1⟧:</strong> ⟦2⟧ units east (same magnitude and direction)
+1829|<strong>⟦1⟧:</strong> ⟦2⟧ units west (same magnitude, opposite direction)
+1830|equal points east; the negative points west
+1831|Is "temperature ⟦1⟧" a scalar or vector?
+1832|scalar
+1833|Magnitude of a displacement ⟦1⟧ m east and ⟦2⟧ m north?
+1834|⟦1⟧. <em>Answer: ⟦2⟧ m.</em>
+1835|Direction (east of north) for ⟦1⟧ m E, ⟦2⟧ m N?
+1836|Describe ⟦1⟧ if ⟦2⟧ is ⟦3⟧ units north
+1837|⟦1⟧ units south
+1838|A plane flies ⟦1⟧ km east and ⟦2⟧ km south. Find its distance from the start and direction (south of east)
+1839|⟦1⟧; ⟦2⟧. <em>Answer: ⟦3⟧ km, ⟦4⟧.</em>
+1840|Treating speed/distance (scalars) as vectors, or dropping direction from a vector answer
+1841|Confusing a vector's position with its identity — equal vectors can start anywhere
+1842|Getting the reference direction wrong (east of north vs. north of east)
+1843|Forgetting the negative reverses direction, not just sign
+1844|Scalar vs. vector?
+1845|A scalar has magnitude only; a vector has magnitude and direction
+1846|How do I find a displacement's magnitude?
+1847|Pythagoras on the perpendicular components
+1848|What is ⟦1⟧?
+1849|Same magnitude, opposite direction
+1850|From a bearing to components
+1851|A drone flies ⟦1⟧ km on a bearing of ⟦2⟧. How far east and how far north of its start is it?
+1852|A bearing is measured clockwise from north, so the angle from east is ⟦1⟧
+1853|East: ⟦1⟧ km
+1854|North: ⟦1⟧ km
+1855|The negative sign means ⟦1⟧ km south
+1856|⟦1⟧ km east and ⟦2⟧ km south
+1857|One component is missing
+1858|The vector ⟦1⟧ has magnitude ⟦2⟧ and points into quadrant III. Find ⟦3⟧, the direction angle and the unit vector of ⟦4⟧
+1859|⟦1⟧, so ⟦2⟧ and ⟦3⟧
+1860|In quadrant III both components are negative: ⟦1⟧
+1861|Direction: ⟦1⟧
+1862|Unit vector: ⟦1⟧. Check: ⟦2⟧
+#4.1 practice
+1863|the other component
+1864|A vector has magnitude ⟦1⟧, its ⟦2⟧-component is ⟦3⟧, and it points upward. What is its ⟦4⟧-component?
+1865|Use the Pythagorean theorem
+1866|direction
+1867|What is the direction angle of ⟦1⟧, in degrees from the positive ⟦2⟧-axis?
+1868|Which quadrant?
+1869|Reference angle ⟦1⟧, quadrant III: ⟦2⟧
+1870|unit vector, other way
+1871|Which is the unit vector opposite to ⟦1⟧?
+1872|Divide by the magnitude, then change both signs
+1873|Unit vector ⟦1⟧; the opposite changes both signs
+#4.1 ws
+3375|Vectors & Geometry
+3376|A vector has \emph{magnitude} and \emph{direction}. From components ⟦1⟧: magnitude ⟦2⟧ and direction is the angle to the positive ⟦3⟧-axis. From a magnitude ⟦4⟧ at angle ⟦5⟧: components ⟦6⟧
+3377|Magnitude ⟦1⟧
+3378|Components ⟦1⟧
+3379|Opposite vector negates both components; a unit vector has magnitude ⟦1⟧
+3380|Size and direction
+3381|A \textbf{vector} carries both a magnitude and a direction, unlike a plain number (a scalar). Displacement, velocity, and force are all vectors
+3382|Magnitude and components
+3383|From components ⟦1⟧ the magnitude is ⟦2⟧; from a magnitude ⟦3⟧ at angle ⟦4⟧ the components are ⟦5⟧
+3384|Direction and unit vectors
+3385|The direction is the angle to the positive ⟦1⟧-axis, and dividing a vector by its magnitude gives a \textbf{unit vector} that keeps only direction
+3386|Find the magnitude and direction of ⟦1⟧
+3387|A 3-4-5 relative
+3388|Resolve into components
+3389|A vector has magnitude ⟦1⟧ at ⟦2⟧. Find its components
+3390|Larger magnitude
+3391|Components of magnitude ⟦1⟧ at ⟦2⟧?
+3392|Opposite vector
+3393|Write the opposite of ⟦1⟧ and its magnitude
+3394|Scalar multiple
+3395|Find ⟦1⟧ and its magnitude
+3396|Unit vector
+3397|Find the unit vector in the direction of ⟦1⟧
+3398|Another magnitude
+3399|Direction in QII
+3400|Find the direction of ⟦1⟧
+3401|Direction of ⟦1⟧?
+3402|Write the opposite of ⟦1⟧
+3403|Unit vector of ⟦1⟧?
+3404|Resolve a ⟦1⟧ N force at ⟦2⟧ above the horizontal into components
+3405|⟦1⟧, mag ⟦2⟧
+3406|Pulling a crate
+3407|A worker pulls a crate that weighs ⟦1⟧ N with a rope. The rope makes an angle of ⟦2⟧ with the floor and the pull is ⟦3⟧ N. How large is the forward pull, and how hard does the crate still press on the floor?
+3408|Forward part: ⟦1⟧ N
+3409|Upward part: ⟦1⟧ N
+3410|The upward part takes some weight off the floor: ⟦1⟧ N
+3411|⟦1⟧ N forward; ⟦2⟧ N on the floor
+#4.1 ws·svg
+3412|forward
+3413|up
+#4.1 ws
+3414|Between two points
+3415|Find the vector from ⟦1⟧ to ⟦2⟧, its magnitude and its direction. Then find the vector of magnitude ⟦3⟧ in the same direction
+3416|End minus start: ⟦1⟧
+3417|Magnitude: ⟦1⟧
+3418|Reference angle ⟦1⟧ in quadrant IV: ⟦2⟧
+3419|Unit vector: ⟦1⟧
+3420|Magnitude ⟦1⟧: ⟦2⟧. Check: ⟦3⟧
+3421|Find the components of a vector of magnitude ⟦1⟧ with direction angle ⟦2⟧
+3422|Find the magnitude and the direction angle of ⟦1⟧
+3423|⟦1⟧ has magnitude ⟦2⟧ and the opposite direction to ⟦3⟧. Find ⟦4⟧ and the vector
+3424|Read the components of the vector in the figure. Find its magnitude and direction angle
+3425|A hiker ends ⟦1⟧ km west and ⟦2⟧ km north of camp. How far away is the hiker, and on which bearing from camp?
+#4.1 asg
+4039|Find the magnitude of ⟦1⟧
+4040|State the magnitude formula ⟦1⟧
+4041|Write the components of a vector of magnitude ⟦1⟧ at angle ⟦2⟧
+4042|Resolve a 25 N force at ⟦1⟧ into horizontal and vertical components
+4043|Explain the difference between a vector and a scalar
+4044|Explain why the direction of ⟦1⟧ lies in the second quadrant
+4045|Explain how a unit vector encodes direction only
+4046|The figure shows three vectors on a grid of ⟦1⟧ cm squares. (a) Write the components of each vector. (b) Calculate each magnitude. (c) Calculate each direction angle. (d) Which two vectors are parallel, and how can you prove it with a multiplier? (e) Write the unit vector of ⟦2⟧
+4047|Vectors on a grid
+4048|A cart that weighs ⟦1⟧ N stands on a ramp of ⟦2⟧. (a) Copy the figure and split the weight into one part along the ramp and one part at right angles to it. (b) Explain why the angle between the weight and the second part is also ⟦3⟧. (c) Calculate both parts. (d) At what ramp angle would the part along the ramp be half the weight?
+4049|A cart on a ramp
+#4.1 bank
+5658|What is the direction angle of ⟦1⟧, in degrees?
+5659|Reference angle ⟦1⟧ in quadrant III: ⟦2⟧
+5660|What is the ⟦1⟧-component of a vector of magnitude ⟦2⟧ with direction angle ⟦3⟧?
+5661|What is the magnitude of the vector ⟦1⟧?
+5662|⟦1⟧ and ⟦2⟧. What is ⟦3⟧?
+5663|A force of ⟦1⟧ N points ⟦2⟧ below the horizontal. What is its vertical component, in newtons? (Up is positive.)
+5664|What is the direction angle of ⟦1⟧?
+5665|What is the ⟦1⟧-component of the unit vector in the direction of ⟦2⟧?
+5666|The magnitude is ⟦1⟧ and ⟦2⟧
+5667|For every number ⟦1⟧, ⟦2⟧
+5668|For negative ⟦1⟧ this would give a negative length. The correct factor is ⟦2⟧
+5669|A boat sails ⟦1⟧ km on a bearing of ⟦2⟧. How far east of its start is it, in km?
+5670|⟦1⟧ has magnitude ⟦2⟧ and ⟦3⟧. What is ⟦4⟧?
+5671|On a map ⟦1⟧ is east and ⟦2⟧ is north. What is the bearing of ⟦3⟧?
+5672|South-west is ⟦1⟧ clockwise from north
+5673|Which are unit vectors?
+5674|How long is the vector from ⟦1⟧ to ⟦2⟧?
+5675|⟦1⟧ has magnitude ⟦2⟧
+5676|The horizontal part of a force at ⟦1⟧ to the horizontal is ⟦2⟧ N. How large is the force, in newtons?
+5677|What is the angle ⟦1⟧, in degrees, to one decimal?
+5678|What is the opposite of a velocity of ⟦1⟧ km/h on a bearing of ⟦2⟧?
+5679|The length stays; the direction turns by ⟦1⟧
+5680|⟦1⟧ km/h on a bearing of ⟦2⟧
+5681|A vector of magnitude ⟦1⟧ has the same direction as ⟦2⟧. What is its ⟦3⟧-component?
+5682|The unit vector is ⟦1⟧ and ⟦2⟧
+5683|A plane climbs as shown. How fast does its height increase, in km/h, to one decimal?
+5684|Which vector has the same direction as ⟦1⟧?
+5685|⟦1⟧ with a positive multiplier
+5686|Components of magnitude 16 at ⟦1⟧ are ⟦2⟧ ___⟦3⟧
+5687|The opposite of ⟦1⟧ is ⟦2⟧
+5688|The ⟦1⟧-component of magnitude 10 at ⟦2⟧ (1 dp)
+5689|⟦1⟧ (magnitude)
+5690|Magnitude of ⟦1⟧?
+5691|A vector has magnitude and direction
+5692|A vector has:
+5693|magnitude and direction
+5694|only size
+5695|only direction
+5696|Direction of ⟦1⟧ (nearest ⟦2⟧):
+5697|Which give magnitude 13?
+5698|The magnitude ⟦1⟧
+5699|Direction of ⟦1⟧:
+5700|A 25 N force at ⟦1⟧ has components ⟦2⟧
+5701|The ⟦1⟧-component of magnitude 20 at ⟦2⟧ (1 dp)
+5702|Which have magnitude 5?
+5703|The unit vector of ⟦1⟧ is ⟦2⟧
+5704|magnitude 5
+5705|direction ⟦1⟧
+5706|unit vector ⟦1⟧
+5707|magnitude 7
+5708|The opposite of ⟦1⟧ is ⟦2⟧ ___⟦3⟧
+5709|What does a vector have?
+5710|magnitude
+5711|a colour
+5712|a fixed position
+5713|Components of magnitude ⟦1⟧ at angle ⟦2⟧:
+5714|Components of magnitude 10 at ⟦1⟧:
+5715|The opposite of ⟦1⟧:
+5716|Unit vector of ⟦1⟧:
+5717|The unit vector of ⟦1⟧ is ⟦2⟧ ___⟦3⟧
+5718|Direction of ⟦1⟧ (degrees)
+5719|Components of magnitude 20 at ⟦1⟧:
+5720|It is 5
+5721|opposite of ⟦1⟧
+5722|The direction of ⟦1⟧ is about ⟦2⟧
+#4.2 title
+1874|Adding & Subtracting Vectors
+#4.2 lesson
+1875|🔗 Adding &amp; Subtracting Vectors
+1876|<strong>Overview.</strong> Vectors combine <strong>tip-to-tail</strong>: the <strong>resultant</strong> runs from the start of the first to the tip of the last. When the vectors aren't perpendicular, find the resultant's magnitude with the cosine law and its direction with the sine law
+1877|Methods
+1878|<strong>Triangle:</strong> place vectors tip-to-tail; the resultant closes the triangle. <strong>Parallelogram:</strong> draw both from a common start; the diagonal is the resultant. <strong>Subtraction:</strong> ⟦1⟧
+1879|Tip-to-tail on the left, parallelogram on the right. Both give the same resultant
+1880|Resultant Magnitude
+1881|For vectors of magnitudes ⟦1⟧ with angle ⟦2⟧ between them, ⟦3⟧ (parallelogram rule)
+1882|In the triangle, the angle opposite ⟦1⟧ is ⟦2⟧. That is why the cosine law turns into ⟦3⟧
+1883|Drag both vectors. When is the resultant longest, and when is it shortest?
+#4.2 lesson·svg
+1884|−b = 4 west
+#4.2 lesson
+1885|Perpendicular vectors
+1886|Add ⟦1⟧ (east) and ⟦2⟧ (north). Find the resultant's magnitude and direction
+1887|Go east, then north. The resultant joins start and finish
+1888|<strong>Magnitude:</strong> ⟦1⟧
+1889|<strong>Direction:</strong> ⟦1⟧ east of north
+1890|⟦1⟧ units, ⟦2⟧
+1891|Vectors at ⟦1⟧
+1892|Find the magnitude of the resultant of ⟦1⟧ and ⟦2⟧ with ⟦3⟧ between them
+1893|The resultant is the diagonal of the parallelogram
+1894|<strong>Parallelogram rule:</strong> ⟦1⟧
+1895|Direction of the resultant
+1896|For Example 2, find the angle between ⟦1⟧ and the ⟦2⟧-vector
+1897|⟦1⟧ lies opposite the side ⟦2⟧
+1898|<strong>Sine law in the triangle (angle ⟦1⟧ opposite ⟦2⟧):</strong> ⟦3⟧
+1899|⟦1⟧ is about ⟦2⟧ from the ⟦3⟧-vector
+1900|Subtraction
+1901|If ⟦1⟧ is ⟦2⟧ east and ⟦3⟧ is ⟦4⟧ east, find ⟦5⟧
+1902|Subtracting ⟦1⟧ is the same as adding its opposite
+1903|<strong>Add the opposite:</strong> ⟦1⟧ east ⟦2⟧ west
+1904|⟦1⟧ units east
+1905|Obtuse angle between
+1906|Find the resultant magnitude of ⟦1⟧ and ⟦2⟧ with ⟦3⟧ between them
+1907|With an obtuse angle the vectors partly work against each other, so the resultant is shorter than ⟦1⟧
+1908|Resultant of ⟦1⟧ east and ⟦2⟧ north (magnitude)?
+1909|Resultant magnitude of ⟦1⟧ and ⟦2⟧ at ⟦3⟧?
+1910|⟦1⟧ north, ⟦2⟧ north. Find ⟦3⟧
+1911|⟦1⟧ north
+1912|Adding magnitudes directly (⟦1⟧) instead of using the resultant rule
+1913|Using ⟦1⟧ (cosine law for a side) when the parallelogram rule needs ⟦2⟧
+1914|Forgetting to reverse a vector when subtracting
+1915|Reporting only a magnitude when direction is asked
+1916|How do vectors add?
+1917|Tip-to-tail; the resultant closes the triangle
+1918|What is the resultant magnitude?
+1919|⟦1⟧ for angle ⟦2⟧ between them
+1920|How do I subtract?
+1921|Add the opposite: ⟦1⟧
+1922|Three legs
+1923|A delivery robot drives ⟦1⟧ km east, then ⟦2⟧ km in the direction ⟦3⟧ north of east, then ⟦4⟧ km north. Find its displacement
+1924|Write every leg in components: ⟦1⟧, ⟦2⟧ and ⟦3⟧
+1925|Add: ⟦1⟧ and ⟦2⟧
+1926|Magnitude: ⟦1⟧ km
+1927|Direction: ⟦1⟧ north of east
+1928|⟦1⟧ km is shorter than the driven ⟦2⟧ km
+1929|⟦1⟧ km, ⟦2⟧ north of east
+1930|Find the angle between them
+1931|Two vectors have magnitudes ⟦1⟧ and ⟦2⟧. Their resultant has magnitude ⟦3⟧. Find the angle between them
+1932|at ⟦1⟧ the resultant would be ⟦2⟧. A smaller angle gives a longer resultant
+#4.2 practice
+1933|the shortest resultant
+1934|⟦1⟧ and ⟦2⟧. What is the smallest possible value of ⟦3⟧?
+1935|Let them work against each other
+1936|Opposite directions: ⟦1⟧
+1937|a combination
+1938|Work out both components first
+1939|equal lengths
+1940|Two vectors of equal length have a resultant of the same length. What is the angle between them?
+1941|The tip-to-tail triangle has three equal sides
+1942|The triangle is equilateral, with angles of ⟦1⟧
+1943|The angle between the vectors is ⟦1⟧
+#4.2 ws
+3426|Add or subtract vectors component-by-component, then take the magnitude. For two vectors with angle ⟦1⟧ between them, the resultant magnitude is ⟦2⟧
+3427|Add/subtract components, then find magnitude
+3428|Resultant ⟦1⟧
+3429|Perpendicular vectors (⟦1⟧) reduce to ⟦2⟧
+3430|Combining component-wise
+3431|Add or subtract vectors by combining their ⟦1⟧- and ⟦2⟧-components separately, then take the magnitude of the result
+3432|The resultant
+3433|Geometrically, vectors join tip-to-tail; the single vector from start to finish is the \textbf{resultant}
+3434|Angle between them
+3435|For two vectors at angle ⟦1⟧, the resultant magnitude is ⟦2⟧ — largest when they are parallel
+3436|Add components
+3437|Subtract components
+3438|Resultant at 60°
+3439|Two vectors, magnitudes ⟦1⟧ and ⟦2⟧, have ⟦3⟧ between them. Find the resultant
+3440|Resultant at 120°
+3441|Same magnitudes but ⟦1⟧ apart
+3442|Perpendicular
+3443|Resultant of magnitudes ⟦1⟧ and ⟦2⟧ at right angles
+3444|Linear combination
+3445|With ⟦1⟧, find ⟦2⟧ and its magnitude
+3446|Difference vector
+3447|Sum in different quadrants
+3448|Equal magnitudes, right angle
+3449|Resultant of two magnitude-⟦1⟧ vectors at ⟦2⟧
+3450|Resultant of magnitudes ⟦1⟧ and ⟦2⟧ at right angles?
+3451|Resultant of magnitudes ⟦1⟧ and ⟦2⟧ at ⟦3⟧?
+3452|Find ⟦1⟧ where ⟦2⟧
+3453|Two forces ⟦1⟧ N and ⟦2⟧ N have ⟦3⟧ between them — find the resultant magnitude
+3454|Back to the start
+3455|A robot arm moves by ⟦1⟧, then by ⟦2⟧, then by ⟦3⟧, in centimetres. Which single move brings it back to the start, and how long is that move?
+3456|Add the three moves: ⟦1⟧ and ⟦2⟧
+3457|The arm is at ⟦1⟧ from its start
+3458|To return, use the opposite vector: ⟦1⟧
+3459|Length: ⟦1⟧ cm
+3460|Magnitude and direction without components
+3461|Forces of ⟦1⟧ N and ⟦2⟧ N act with ⟦3⟧ between them. Find the magnitude of the resultant and its angle to the ⟦4⟧ N force
+3462|In the triangle, the angle opposite ⟦1⟧ is ⟦2⟧
+3463|Sine law: ⟦1⟧, so ⟦2⟧
+3464|Check with the other angle: ⟦1⟧ gives ⟦2⟧, and ⟦3⟧
+3465|⟦1⟧ N at ⟦2⟧ to the ⟦3⟧ N force
+3466|⟦1⟧ and ⟦2⟧. Find ⟦3⟧ and its magnitude
+3467|⟦1⟧ and ⟦2⟧. Find ⟦3⟧ and ⟦4⟧
+3468|Read ⟦1⟧ and ⟦2⟧ from the grid. Draw ⟦3⟧ and find its magnitude
+3469|Vectors of magnitudes ⟦1⟧ and ⟦2⟧ have a resultant of magnitude ⟦3⟧. Find the angle between them
+#4.2 asg
+4050|State the resultant-magnitude formula for two vectors at angle ⟦1⟧
+4051|Find the resultant of magnitudes 6 and 8 at right angles
+4052|Find the magnitude of the resultant of 8 and 5 at ⟦1⟧
+4053|Find the resultant of 10 N and 14 N at ⟦1⟧ between
+4054|With ⟦1⟧, find ⟦2⟧
+4055|Explain why you add components, not magnitudes
+4056|Explain why the resultant is largest when the vectors are parallel
+4057|Explain the tip-to-tail and parallelogram methods for addition
+4058|A drone makes the flight in the figure. (a) Write each leg as a vector in components. (b) Add them to find its displacement. (c) How far from the start does it land, and in which direction? (d) Compare this with the total distance flown. (e) The order of the legs is changed. Show with a sketch that it lands at the same place
+4059|A flight with three legs (km)
+4060|Two vectors have magnitudes ⟦1⟧ and ⟦2⟧. (a) Complete the table. (b) Plot ⟦3⟧ against ⟦4⟧ and join the points. (c) Describe how the resultant changes and explain why, using arrows. (d) For which angle is ⟦5⟧?
+4061|Resultant and angle
+#4.2 bank
+5723|⟦1⟧ and ⟦2⟧. What is the ⟦3⟧-component of ⟦4⟧?
+5724|Vectors of magnitudes ⟦1⟧ and ⟦2⟧ have ⟦3⟧ between them. What is the magnitude of the resultant?
+5725|What is the magnitude of ⟦1⟧, to one decimal?
+5726|⟦1⟧ and ⟦2⟧. What is the largest possible ⟦3⟧?
+5727|In the same direction: ⟦1⟧
+5728|⟦1⟧ and ⟦2⟧. What is the smallest possible ⟦3⟧?
+5729|In the same direction the difference is ⟦1⟧
+5730|Vectors of magnitudes ⟦1⟧ and ⟦2⟧ have a resultant of magnitude ⟦3⟧. What is the angle between them, in degrees?
+5731|⟦1⟧ holds only when nonzero ⟦2⟧ and ⟦3⟧ have the same direction
+5732|In every other case the tip-to-tail triangle has a shorter third side
+5733|⟦1⟧ and ⟦2⟧ start at the same point. From where to where does ⟦3⟧ point?
+5734|⟦1⟧, so it leads from the tip of ⟦2⟧ to the tip of ⟦3⟧
+5735|From the common start to the middle
+5736|From the tip of ⟦1⟧ to the tip of ⟦2⟧
+5737|From the tip of ⟦1⟧ to the start
+5738|What is the ⟦1⟧-component of ⟦2⟧?
+5739|Adding both gives ⟦1⟧
+5740|A courier goes ⟦1⟧ km east, ⟦2⟧ km south and ⟦3⟧ km west. How far from the start is the courier, in km?
+5741|East and west cancel, which leaves ⟦1⟧ km south
+5742|Which vector added to ⟦1⟧ gives ⟦2⟧?
+5743|The opposite vector changes both signs
+5744|Which resultants have magnitude ⟦1⟧?
+5745|At ⟦1⟧ the magnitudes ⟦2⟧ and ⟦3⟧ give only ⟦4⟧
+5746|magnitudes ⟦1⟧ and ⟦2⟧ at ⟦3⟧
+5747|magnitudes ⟦1⟧ and ⟦2⟧ in opposite directions
+5748|What is the magnitude of the resultant?
+5749|Two vectors have ⟦1⟧ between them. What is the angle between them inside the tip-to-tail triangle, in degrees?
+5750|The sum is ⟦1⟧, straight down
+5751|⟦1⟧. What is ⟦2⟧, to two decimals?
+5752|⟦1⟧ and ⟦2⟧. How long is ⟦3⟧?
+5753|⟦1⟧, with magnitude ⟦2⟧
+5754|⟦1⟧ (2 dp)
+5755|The magnitude of ⟦1⟧
+5756|Which are correct sums?
+5757|⟦1⟧ (2 dp):
+5758|The zero vector is:
+5759|To add vectors you can:
+5760|add components
+5761|use the parallelogram rule
+5762|use tip-to-tail
+5763|multiply magnitudes
+5764|The ⟦1⟧-component of ⟦2⟧
+5765|⟦1⟧ for ⟦2⟧ is ___
+5766|Which resultants use ⟦1⟧ (perpendicular)?
+5767|5 & 5 at ⟦1⟧
+5768|To add vectors, add:
+5769|their components
+5770|their magnitudes
+5771|their directions
+5772|their angles
+5773|Resultant of 5 and 5 at ⟦1⟧ (2 dp):
+5774|To add vectors, add their components
+5775|To add vectors, add their magnitudes
+5776|Add components, not magnitudes
+5777|Resultant of magnitudes 5 and 5 at ⟦1⟧ (2 dp)
+5778|The resultant of 6 and 8 at ⟦1⟧ is 10
+5779|Resultant of 7 and 24 at right angles:
+5780|sum ⟦1⟧
+5781|magnitude ⟦1⟧
+5782|Resultant of magnitudes 12 and 5 at right angles
+5783|Resultant of magnitudes 9 and 12 at ⟦1⟧:
+5784|Resultant of magnitudes 6 and 8 at right angles:
+5785|⟦1⟧ for ⟦2⟧ (2 dp):
+5786|With ⟦1⟧, ⟦2⟧
+5787|The resultant of 3 and 4 at right angles is ___
+5788|Resultant of 10 and 10 at ⟦1⟧ (1 dp):
+#4.3 title
+1944|Vector Applications
+#4.3 lesson·svg
+1945|plane
+1946|wind
+1947|ground
+#4.3 lesson
+1948|🛩️ Vector Applications
+1949|<strong>Overview.</strong> A plane in a crosswind, a boat against a current, forces on a bracket — each combines vectors. Add the vectors to find a <strong>resultant</strong> velocity or force, and use the opposite to find a <strong>balancing</strong> (equilibrium) vector
+1950|Common Setups
+1951|<strong>Navigation:</strong> ground velocity ⟦1⟧ heading ⟦2⟧ wind/current
+1952|<strong>Statics:</strong> for equilibrium, the resultant of all forces is zero
+1953|Left: heading plus wind gives the path over the ground. Right: an equilibrant ⟦1⟧ balances the resultant ⟦2⟧
+1954|Change the wind and watch the path over the ground
+1955|Now combine two forces. Which single force would balance them?
+1956|Plane and wind
+1957|A plane flies ⟦1⟧ km/h north; a ⟦2⟧ km/h wind blows east. Find the ground speed and direction
+1958|The wind pushes the plane off its heading
+1959|<strong>Perpendicular → Pythagoras:</strong> ⟦1⟧
+1960|⟦1⟧ km/h at ⟦2⟧
+1961|Boat and current
+1962|A boat heads north at ⟦1⟧ m/s across a river; the current flows east at ⟦2⟧ m/s. Find the actual speed and direction
+1963|The boat points north but moves north-east
+1964|<strong>Magnitude:</strong> ⟦1⟧ m/s
+1965|⟦1⟧ m/s at ⟦2⟧
+1966|Two forces
+1967|Forces of ⟦1⟧ N and ⟦2⟧ N act at ⟦3⟧ to each other. Find the resultant force
+1968|The resultant is the diagonal
+1969|Equilibrium
+1970|Two forces give a resultant of ⟦1⟧ N in some direction. What single force keeps the object in equilibrium?
+1971|Two opposite arrows of the same length: the object stays at rest
+1972|<strong>Equilibrant:</strong> equal magnitude, opposite direction to the resultant
+1973|⟦1⟧ N in the exactly opposite direction
+1974|Orienteering
+1975|A runner goes ⟦1⟧ km east, then ⟦2⟧ km north. Find the straight-line distance and bearing from start
+1976|The bearing is the angle between north and the dashed line
+1977|<strong>Distance:</strong> ⟦1⟧ km
+1978|<strong>Bearing:</strong> ⟦1⟧ east of north
+1979|⟦1⟧ km at ⟦2⟧
+1980|A plane flies ⟦1⟧ km/h north with a ⟦2⟧ km/h east wind. Ground speed?
+1981|⟦1⟧. <em>Answer: ⟦2⟧ km/h.</em>
+1982|A swimmer at ⟦1⟧ m/s north, current ⟦2⟧ m/s east. Actual speed?
+1983|⟦1⟧. <em>Answer: ⟦2⟧ m/s.</em>
+1984|Forces ⟦1⟧ N and ⟦2⟧ N at ⟦3⟧. Resultant?
+1985|⟦1⟧. <em>Answer: ⟦2⟧ N.</em>
+1986|Two ⟦1⟧ N forces at ⟦2⟧. Resultant?
+1987|A boat heads ⟦1⟧ m/s at ⟦2⟧... simplify: it heads north at ⟦3⟧ m/s, current ⟦4⟧ m/s west. Find the resultant speed
+1988|Perpendicular: ⟦1⟧. <em>Answer: ⟦2⟧ m/s.</em>
+1989|Adding speeds arithmetically when the motions are perpendicular
+1990|Confusing the equilibrant (opposite) with the resultant
+1991|Mixing up which component is which when stating a bearing
+1992|Forgetting to report direction in a navigation answer
+1993|How do I find ground velocity?
+1994|Add the heading vector and the wind/current vector
+1995|What is the equilibrant?
+1996|The vector equal and opposite to the resultant (produces equilibrium)
+1997|Perpendicular vectors?
+1998|Use Pythagoras for magnitude and ⟦1⟧ for direction
+1999|Steer into the wind
+2000|A pilot wants to fly due north. The plane flies ⟦1⟧ km/h in still air, and a ⟦2⟧ km/h wind blows from the west. Which heading must the pilot choose, and what is the ground speed?
+2001|The wind pushes the plane east, so the pilot must aim west of north
+2002|The sideways part must cancel the wind: ⟦1⟧
+2003|The rest points north: ⟦1⟧ km/h
+2004|⟦1⟧ west of north; ⟦2⟧ km/h
+2005|A sign on two cables
+2006|A sign weighs ⟦1⟧ N. Its two cables make angles of ⟦2⟧ and ⟦3⟧ with the ceiling. Find the tension in each cable
+2007|Let ⟦1⟧ and ⟦2⟧ be the tensions, with ⟦3⟧ at ⟦4⟧ and ⟦5⟧ at ⟦6⟧
+2008|Left and right balance: ⟦1⟧, so ⟦2⟧
+2009|Up balances down: ⟦1⟧
+2010|Substitute: ⟦1⟧, so ⟦2⟧ and ⟦3⟧ N
+2011|⟦1⟧ N. Check: ⟦2⟧
+2012|⟦1⟧ N and ⟦2⟧ N
+#4.3 practice
+2013|straight across
+2014|A boat travels ⟦1⟧ km/h in still water. It crosses a river with a ⟦2⟧ km/h current and lands exactly opposite. What is its speed across the river, in km/h?
+2015|The boat's own speed is the hypotenuse
+2016|lifting with two ropes
+2017|Two ropes each pull with ⟦1⟧ N at ⟦2⟧ above the horizontal, one to the left and one to the right. What is the total upward force, to one decimal?
+2018|Only the vertical parts add
+2019|three forces
+2020|Forces of ⟦1⟧ N, ⟦2⟧ N and ⟦3⟧ N hold a ring at rest. What is the angle between the ⟦4⟧ N and the ⟦5⟧ N force?
+2021|The resultant of two forces must balance the third
+2022|The resultant of ⟦1⟧ N and ⟦2⟧ N must be ⟦3⟧ N
+2023|⟦1⟧, so they are at right angles
+#4.3 ws
+3470|Applications of Vectors
+#4.3 ws·math
+3471|main
+#4.3 ws
+3472|Forces and velocities add as vectors. Resolve into components or use the resultant law; perpendicular cases (crosswinds, currents) use ⟦1⟧ with direction ⟦2⟧
+3473|Velocities/forces combine as vectors
+3474|Crosswind/current: ⟦1⟧ and a drift angle
+3475|Two equal forces at angle ⟦1⟧: resultant ⟦2⟧ along the bisector
+3476|Forces and velocities
+3477|Real problems combine vectors: a plane's velocity plus a wind, or several forces on an object, add to a single resultant
+3478|Perpendicular components
+3479|Crosswinds and currents meet the main motion at right angles, so the resultant speed is ⟦1⟧ with drift angle ⟦2⟧
+3480|When forces balance, their resultant is zero; the \textbf{equilibrant} is the single force that produces that balance
+3481|Crosswind
+3482|A plane heads at ⟦1⟧ km/h with a ⟦2⟧ km/h perpendicular crosswind. Find the ground speed and drift
+3483|Perpendicular forces
+3484|Two forces ⟦1⟧ N and ⟦2⟧ N act at right angles. Find the resultant
+3485|Forces at 60°
+3486|Forces ⟦1⟧ N and ⟦2⟧ N have ⟦3⟧ between. Resultant?
+3487|River crossing
+3488|A boat rows ⟦1⟧ km/h straight across; the current is ⟦2⟧ km/h. Find the actual speed and angle
+3489|Wind from the side
+3490|A plane flies ⟦1⟧ km/h north into a ⟦2⟧ km/h east wind. Ground speed?
+3491|Resolve a force
+3492|Resolve a ⟦1⟧ N force at ⟦2⟧ into horizontal and vertical parts
+3493|Two tugboats
+3494|Two tugboats each pull ⟦1⟧ N, at ⟦2⟧ on either side of a barge's axis. Find the forward pull
+3495|Equilibrant
+3496|If a resultant is ⟦1⟧ N at ⟦2⟧, what is the equilibrant?
+3497|Two equal forces
+3498|Two ⟦1⟧ N forces have ⟦2⟧ between. Resultant?
+3499|A plane heads ⟦1⟧ km/h with a ⟦2⟧ km/h perpendicular crosswind — ground speed?
+3500|Two forces ⟦1⟧ N and ⟦2⟧ N at right angles — resultant?
+3501|Two forces ⟦1⟧ N and ⟦2⟧ N at ⟦3⟧ — resultant?
+3502|A boat crosses at ⟦1⟧ km/h with a ⟦2⟧ km/h current — actual speed and angle?
+3503|A plane flies ⟦1⟧ km/h north with a ⟦2⟧ km/h east wind — ground speed?
+3504|Two ⟦1⟧ N forces at ⟦2⟧ apart — resultant?
+3505|Horizontal component of a ⟦1⟧ N force at ⟦2⟧?
+3506|Two tugs pull ⟦1⟧ N each, ⟦2⟧ apart — forward pull?
+3507|A plane heads ⟦1⟧ km/h with a ⟦2⟧ km/h crosswind — ground speed?
+3508|Vertical component of a ⟦1⟧ N force at ⟦2⟧?
+3509|A swimmer crosses a ⟦1⟧ m river at ⟦2⟧ m/s; the current is ⟦3⟧ m/s. Find the resultant speed and how far downstream they land
+3510|⟦1⟧ m/s; cross time ⟦2⟧ s, downstream ⟦3⟧ m
+3511|Will the crate slide?
+3512|A crate that weighs ⟦1⟧ N is on a ramp of ⟦2⟧. Friction can hold up to ⟦3⟧ of the force that presses the crate against the ramp. Does the crate slide?
+3513|Part along the ramp: ⟦1⟧ N
+3514|Part pressing on the ramp: ⟦1⟧ N
+3515|Largest friction: ⟦1⟧ N
+3516|⟦1⟧, so the crate slides. The force left over is ⟦2⟧ N
+3517|yes, with ⟦1⟧ N left over
+#4.3 ws·svg
+3518|along
+#4.3 ws
+3519|Heading and wind at any angle
+3520|A plane heads on a bearing of ⟦1⟧ at ⟦2⟧ km/h. A wind of ⟦3⟧ km/h blows from the north. Find the ground speed and the actual bearing
+3521|Plane: ⟦1⟧ and ⟦2⟧
+3522|Wind from the north pushes south: ⟦1⟧
+3523|Ground speed: ⟦1⟧ km/h
+3524|Bearing: ⟦1⟧. Check: the wind blows south, so the path must turn away from north
+3525|about ⟦1⟧ km/h on a bearing of ⟦2⟧
+3526|A lamp that weighs ⟦1⟧ N hangs from two equal cables. Each makes an angle of ⟦2⟧ with the ceiling. Find the tension in each cable
+3527|A river is ⟦1⟧ m wide. A boat heads straight across at ⟦2⟧ m/s, and the current is ⟦3⟧ m/s. How far downstream does it land?
+3528|Forces of ⟦1⟧ N east, ⟦2⟧ N north and ⟦3⟧ N west act on a point. Find the resultant
+3529|⟦1⟧: ⟦2⟧ N, ⟦3⟧ north of east
+3530|Find the resultant force and the equilibrant
+3531|⟦1⟧ N; equilibrant ⟦2⟧ N the opposite way
+3532|A plane flies ⟦1⟧ km/h in still air. A ⟦2⟧ km/h wind blows from the east. Find the heading for a flight due south and the ground speed
+3533|⟦1⟧ east of south; ⟦2⟧ km/h
+#4.3 asg
+4062|Find the resultant of two perpendicular forces 3 and 4
+4063|How is a bearing measured?
+4064|What is the equilibrant of a resultant?
+4065|How does a perpendicular crosswind change a plane's ground speed?
+4066|A plane heads 400 km/h with a 60 km/h perpendicular crosswind — find the ground speed and drift angle
+4067|Two tugboats each pull 5000 N at ⟦1⟧ on either side of a barge's axis — find the forward pull
+4068|A swimmer crosses a 60 m river at 2 m/s with a 1.5 m/s current — find the resultant speed and the distance carried downstream
+4069|Explain how forces in equilibrium sum to zero
+4070|Explain why two equal forces ⟦1⟧ apart give a resultant of ⟦2⟧
+4071|Explain how a crosswind produces a drift angle
+4072|A boat crosses a river ⟦1⟧ m wide. It moves ⟦2⟧ m/s in still water, and the current is ⟦3⟧ m/s. (a) The boat points straight across. Find its actual speed, the crossing time and how far downstream it lands. (b) It must land exactly opposite. Find the angle at which it must point upstream and the new crossing time. (c) Draw a vector diagram for each case. (d) Which crossing is faster, and why?
+4073|Crossing a river
+4074|Three ropes pull on a ring. (a) Write every force in components. (b) Find the resultant. (c) Which fourth force keeps the ring at rest? State its magnitude and direction. (d) Draw the four forces tip to tail. What do you notice?
+4075|Three ropes on a ring
+#4.3 bank
+5789|A plane flies ⟦1⟧ km/h in still air and heads north. A ⟦2⟧ km/h wind blows from the north. What is its ground speed, in km/h?
+5790|A headwind is subtracted: ⟦1⟧
+5791|A boat goes ⟦1⟧ km/h in still water. The current is ⟦2⟧ km/h. At what speed can it travel straight across, in km/h?
+5792|A river is ⟦1⟧ m wide. A boat heads straight across at ⟦2⟧ m/s while the current is ⟦3⟧ m/s. How many metres downstream does it land?
+5793|⟦1⟧ s and ⟦2⟧ m
+5794|What is the magnitude of the resultant force, in newtons?
+5795|A ⟦1⟧ N pull acts at ⟦2⟧ above the horizontal. How large is its horizontal part, in newtons?
+5796|A resultant points on a bearing of ⟦1⟧. On which bearing does the equilibrant point, in degrees?
+5797|Three forces are in equilibrium. What do they look like when drawn tip to tail?
+5798|The sum is zero, so the last tip meets the first tail
+5799|An open path
+5800|Three parallel arrows
+5801|A closed triangle
+5802|A right angle in every case
+5803|Two forces of ⟦1⟧ N act with ⟦2⟧ between them. What is the magnitude of the resultant, in newtons?
+5804|How large is the part of the weight along the ramp, in newtons?
+5805|Two forces of ⟦1⟧ N each can have a resultant of ⟦2⟧ N
+5806|The resultant can be anything from ⟦1⟧ to ⟦2⟧ N, depending on the angle
+5807|A river is ⟦1⟧ m wide. A swimmer heads straight across at ⟦2⟧ m/s; the current is ⟦3⟧ m/s. How many seconds does the crossing take?
+5808|Only the part across counts: ⟦1⟧
+5809|Where must a boat point to land exactly opposite its start?
+5810|The upstream part cancels the current
+5811|Partly upstream
+5812|Straight across
+5813|Straight upstream
+5814|Partly downstream
+5815|Forces of ⟦1⟧ N east, ⟦2⟧ N west and ⟦3⟧ N north act on a point. What is the resultant, in newtons?
+5816|Which could be the resultant of an ⟦1⟧ N and a ⟦2⟧ N force?
+5817|The resultant lies between ⟦1⟧ N and ⟦2⟧ N
+5818|What is the tension in each cable, in newtons, to one decimal?
+5819|A plane flies at ⟦1⟧ km/h with a ⟦2⟧ km/h wind at right angles to its heading. What is the drift angle, in degrees, to one decimal?
+5820|A ship heads at ⟦1⟧ km/h, and a ⟦2⟧ km/h current flows at right angles to it. What is its actual speed, in km/h?
+5821|A mower is pushed with ⟦1⟧ N along a handle at ⟦2⟧ to the ground. Which part moves it forward?
+5822|The forward part is next to the ⟦1⟧ angle
+5823|Three equal forces act on a point with ⟦1⟧ between neighbours. What is the magnitude of the resultant?
+5824|Tip to tail they form an equilateral triangle, so the sum is ⟦1⟧
+5825|A boat goes ⟦1⟧ km/h in still water, with the current of ⟦2⟧ km/h. How many hours does it need for ⟦3⟧ km downstream?
+5826|The drift angle for that plane (1 dp):
+5827|Two forces 10 N and 15 N at right angles: resultant (1 dp):
+5828|Two 20 N forces at ⟦1⟧ apart: resultant (1 dp):
+5829|A plane heading north into an east wind drifts:
+5830|east
+5831|west
+5832|south
+5833|The boat's angle downstream (1 dp):
+5834|A river current perpendicular to a boat's path uses:
+5835|A plane heads 400 km/h with a 60 km/h perpendicular crosswind: ground speed (1 dp):
+5836|A perpendicular crosswind increases the ground speed
+5837|The drift angle for a 400 km/h plane with a 60 km/h crosswind ⟦1⟧ ___⟦2⟧ (1 dp)
+5838|A 400 km/h plane with a 60 km/h crosswind has ground speed ⟦1⟧ km/h
+5839|Ground speed with a perpendicular wind ⟦1⟧ ___⟦2⟧
+5840|A bearing is measured clockwise from north
+5841|The resultant of two forces depends on:
+5842|the angle between them
+5843|their colours
+5844|A boat rows 8 km/h across; current 3 km/h: actual speed (1 dp):
+5845|A plane 300 km/h N with 50 km/h E wind has ground speed ⟦1⟧ ___ km/h (1 dp)
+5846|Two perpendicular forces 6 and 8 give a resultant of ___
+5847|A crosswind perpendicular to a plane's heading changes:
+5848|ground speed and direction
+5849|nothing
+5850|only altitude
+5851|only fuel
+5852|The vertical component of a 60 N force at ⟦1⟧ (1 dp):
+5853|For a plane 400 km/h + 60 km/h crosswind, which are true?
+5854|ground speed ⟦1⟧
+5855|drift ⟦1⟧
+5856|use Pythagoras
+5857|ground speed 460
+5858|A boat 8 km/h across with 3 km/h current moves ⟦1⟧ km/h
+5859|Which combine as vectors?
+5860|forces
+5861|velocities
+5862|displacements
+5863|temperatures
+5864|A plane 300 km/h north, 50 km/h east wind: ground speed (1 dp):
+5865|Two perpendicular forces 5 and 12: resultant = ___
+5866|The equilibrant is:
+5867|opposite to the resultant
+5868|equal to the resultant
+5869|the largest force
+5870|Plane 400 km/h + 60 km/h crosswind: ground speed (1 dp)
+5871|Forces 12 and 18 at ⟦1⟧: resultant (1 dp)
+5872|A boat 8 km/h across, 3 km/h current: actual speed (1 dp)
+5873|For a perpendicular crosswind, which are true?
+5874|Velocities add as vectors
+5875|Which are perpendicular-resultant problems?
+5876|10 & 15 at ⟦1⟧
+5877|boat across + current
+5878|plane N + wind E
+5879|12 & 18 at ⟦1⟧
+5880|Forces 10 and 15 at right angles: resultant (1 dp)
+5881|The equilibrant is ___ to the resultant (opposite/equal)
+5882|Forces and velocities combine as:
+5883|vectors
+5884|scalars
+5885|numbers only
+5886|The equilibrant equals the resultant
+5887|It is opposite
+5888|Two perpendicular forces 9 and 40 give a resultant of ___
+5889|A plane 3 km/h into a 4 km/h crosswind: ground speed = ___ km/h
+5890|Two perpendicular forces 3 and 4 give resultant:
+5891|The horizontal component of a 50 N force at ⟦1⟧:
+5892|A bearing is measured:
+5893|from the boat
+5894|Forces 12 N and 18 N at ⟦1⟧ between: resultant (1 dp):
+#4.4 title
+2024|Areas of Composite 2-D Shapes
+#4.4 lesson
+2025|🧩 Areas of Composite 2-D Shapes
+2026|<strong>Overview.</strong> A complex region is just a combination of familiar shapes. <strong>Decompose</strong> it into rectangles, triangles, trapezoids, and circles, find each area, and add (or subtract a cut-out)
+2027|The Standard Areas
+2028|Rectangle ⟦1⟧; triangle ⟦2⟧; trapezoid ⟦3⟧; circle ⟦4⟧
+2029|Add pieces that belong to the shape. Subtract pieces that were cut out
+2030|Double every length. What happens to the perimeter, and what happens to the area?
+2031|Rectangle plus semicircle
+2032|A window is a ⟦1⟧ rectangle topped by a semicircle of radius ⟦2⟧. Find the total area
+2033|The straight side of the semicircle is one side of the rectangle
+2034|<strong>Rectangle:</strong> ⟦1⟧
+2035|<strong>Semicircle:</strong> ⟦1⟧
+2036|⟦1⟧ square units
+2037|An L-shape (subtraction)
+2038|A ⟦1⟧ rectangle has a ⟦2⟧ rectangle removed from one corner. Find the area
+2039|Whole rectangle minus the missing corner
+2040|<strong>Whole minus cut-out:</strong> ⟦1⟧
+2041|Trapezoid
+2042|Find the area of a trapezoid with parallel sides ⟦1⟧ and ⟦2⟧ and height ⟦3⟧
+2043|The height is measured straight up, not along the slanted side
+2044|<strong>Formula:</strong> ⟦1⟧
+2045|Triangle plus rectangle
+2046|A house-shaped region is a ⟦1⟧ rectangle with a triangular roof of base ⟦2⟧ and height ⟦3⟧. Find the area
+2047|The bottom of the roof is as long as the wall
+2048|<strong>Rectangle:</strong> ⟦1⟧. <strong>Triangle:</strong> ⟦2⟧
+2049|An annulus (ring)
+2050|Find the area between two circles with outer radius ⟦1⟧ and inner radius ⟦2⟧
+2051|Large circle minus small circle
+2052|<strong>Subtract:</strong> ⟦1⟧
+2053|Area of a ⟦1⟧ rectangle plus a triangle base ⟦2⟧, height ⟦3⟧?
+2054|Trapezoid with parallel sides ⟦1⟧ and height ⟦2⟧?
+2055|A ⟦1⟧ square with a ⟦2⟧ square removed?
+2056|Full circle radius ⟦1⟧ minus a semicircle radius ⟦2⟧?
+2057|A running track is a ⟦1⟧ rectangle with a semicircle (radius ⟦2⟧) on each short end. Find the total area
+2058|Rectangle ⟦1⟧ + two semicircles ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+2059|Using diameter instead of radius in ⟦1⟧
+2060|Forgetting to halve for a semicircle or a triangle
+2061|Adding a cut-out region instead of subtracting it
+2062|Mismatching units (mixing cm and m)
+2063|How do I handle a composite region?
+2064|Split into standard shapes, add areas (subtract cut-outs)
+2065|Area of a trapezoid?
+2066|Area of a ring?
+2067|Outer circle minus inner circle: ⟦1⟧
+2068|The curved star
+2069|A quarter circle of radius ⟦1⟧ cm is cut from every corner of a square with side ⟦2⟧ cm. Find the area and the perimeter of the piece that is left
+2070|Four quarter circles make one whole circle of radius ⟦1⟧
+2071|Area: ⟦1⟧ cm²
+2072|The quarter circles meet in the middle of each side, so no straight edge is left
+2073|Perimeter: one whole circumference, ⟦1⟧ cm
+2074|the circle covers about ⟦1⟧ of the square, and ⟦2⟧ is left
+2075|A machine plate
+2076|A steel plate is a trapezoid with parallel sides ⟦1⟧ cm and ⟦2⟧ cm and height ⟦3⟧ cm. It has a round hole of radius ⟦4⟧ cm and a slot of ⟦5⟧ cm by ⟦6⟧ cm. Find the area of steel. How much does the plate weigh if ⟦7⟧ cm² weighs ⟦8⟧ g?
+2077|Trapezoid: ⟦1⟧ cm²
+2078|Hole: ⟦1⟧ cm². Slot: ⟦2⟧ cm²
+2079|Steel: ⟦1⟧ cm²
+2080|Weight: ⟦1⟧ g
+2081|both cut-outs together are about ⟦1⟧ cm², roughly a fifth of the plate, which fits the figure
+2082|⟦1⟧ cm²; about ⟦2⟧ g
+#4.4 practice
+2083|a border
+2084|A pool measures ⟦1⟧ m by ⟦2⟧ m. A path ⟦3⟧ m wide runs all the way round it. What is the area of the path, in m²?
+2085|The path adds 2 m on both sides
+2086|Outer rectangle: ⟦1⟧
+2087|find the hole
+2088|A ring has outer radius ⟦1⟧ cm and area ⟦2⟧ cm². What is the inner radius, in cm?
+2089|Write the area as a difference
+2090|scale it up
+2091|Every length in a floor plan is multiplied by ⟦1⟧. By what factor does the area grow?
+2092|Area uses two lengths
+#4.4 ws
+3534|Composite Two-Dimensional Areas
+3535|Break a composite region into rectangles, triangles, trapezoids, and circles; add the pieces, or subtract a cut-out. Key areas: rectangle ⟦1⟧, triangle ⟦2⟧, trapezoid ⟦3⟧, circle ⟦4⟧
+3536|Decompose into standard shapes
+3537|Add pieces or subtract holes
+3538|Semicircle ⟦1⟧; annulus ⟦2⟧
+3539|Decompose the region
+3540|Break a complex shape into rectangles, triangles, trapezoids, and circles, then add the pieces — or subtract a cut-out
+3541|Formulas to keep handy
+3542|Rectangle ⟦1⟧, triangle ⟦2⟧, trapezoid ⟦3⟧, and circle ⟦4⟧ cover most composite regions
+3543|Add or subtract
+3544|Removed or hollow parts are subtracted, while a semicircular end or an attached triangle is added
+3545|L-shape (subtract)
+3546|A ⟦1⟧ rectangle with a ⟦2⟧ corner removed. Area?
+3547|Rectangle + semicircle
+3548|A ⟦1⟧ rectangle capped by a semicircle of diameter ⟦2⟧. Area?
+3549|Parallel sides ⟦1⟧ and ⟦2⟧, height ⟦3⟧. Area?
+3550|Annulus
+3551|Region between circles of radius ⟦1⟧ and ⟦2⟧. Area?
+3552|Stadium (track)
+3553|A ⟦1⟧ rectangle with a semicircle on each short end (⟦2⟧). Area?
+3554|Triangle
+3555|Base ⟦1⟧, height ⟦2⟧. Area?
+3556|Two rectangles
+3557|A ⟦1⟧ rectangle joined to a ⟦2⟧ rectangle. Area?
+3558|Parallelogram
+3559|Square minus circle
+3560|A square of side ⟦1⟧ with an inscribed circle (⟦2⟧) removed. Area?
+3561|Area of a ⟦1⟧ rectangle?
+3562|Area of a triangle, base ⟦1⟧, height ⟦2⟧?
+3563|Area of a circle, radius ⟦1⟧ (leave in ⟦2⟧)?
+3564|Area of a trapezoid, parallel sides ⟦1⟧, height ⟦2⟧?
+3565|L-shape: ⟦1⟧ with a ⟦2⟧ corner removed — area?
+3566|Annulus between radii ⟦1⟧ and ⟦2⟧ (leave in ⟦3⟧)?
+3567|A ⟦1⟧ rectangle with a semicircle (⟦2⟧) on one end — area?
+3568|Area of a parallelogram, base ⟦1⟧, height ⟦2⟧?
+3569|A square of side ⟦1⟧ with an inscribed circle removed — area?
+3570|Composite: an ⟦1⟧ rectangle with a triangle (base ⟦2⟧, height ⟦3⟧) on top — area?
+3571|Area of a circle, radius ⟦1⟧ (to 1 decimal)?
+3572|A running track: a ⟦1⟧ rectangle with a semicircular end on each short side (⟦2⟧). Find the total area
+3573|A hexagonal nut
+3574|A flat nut is a regular hexagon with side ⟦1⟧ mm and a round hole of radius ⟦2⟧ mm. Find the area of the metal face
+3575|The hexagon is made of ⟦1⟧ equilateral triangles with side ⟦2⟧
+3576|One triangle: ⟦1⟧ mm²
+3577|Hexagon: ⟦1⟧ mm²
+3578|Hole: ⟦1⟧ mm²
+3579|Metal: ⟦1⟧ mm². Check: the hexagon is smaller than the circle through its corners, ⟦2⟧ mm²
+3580|How wide is the window?
+3581|A window is a rectangle ⟦1⟧ m high with a semicircle on top. Its area is to be ⟦2⟧ m². Find its width ⟦3⟧
+3582|The semicircle has radius ⟦1⟧, so its area is ⟦2⟧
+3583|Total area: ⟦1⟧, so ⟦2⟧
+3584|The width is positive: ⟦1⟧ m
+3585|A quarter circle of radius ⟦1⟧ is cut from one corner of a ⟦2⟧ rectangle. Find the remaining area
+3586|A track ⟦1⟧ m wide surrounds a field: a ⟦2⟧ m by ⟦3⟧ m rectangle with a semicircle on each ⟦4⟧ m side. Find the area of the track
+3587|A triangular garden has sides of ⟦1⟧ m and ⟦2⟧ m with ⟦3⟧ between them. A shed covers ⟦4⟧ m by ⟦5⟧ m. Find the free area
+3588|Find the area of the shape
+3589|A wall is ⟦1⟧ m by ⟦2⟧ m. It has a door of ⟦3⟧ m by ⟦4⟧ m and a round window of radius ⟦5⟧ m. How many litres of paint are needed for two coats if ⟦6⟧ L covers ⟦7⟧ m²?
+3590|⟦1⟧ m²; ⟦2⟧ m² for two coats; about ⟦3⟧ L
+#4.4 asg
+4076|State the area of a triangle
+4077|State the area of a circle
+4078|Find the area of a trapezoid with parallel sides 8 and 14 and height 6
+4079|How do you find an L-shape's area?
+4080|Find the area of a ⟦1⟧ rectangle capped by a semicircle of diameter 7
+4081|Find the area of the region between circles of radius 6 and 4
+4082|Find the total area of a running track: a ⟦1⟧ rectangle with a semicircular end (radius 10) on each short side
+4083|Explain how to decide whether to add or subtract a piece
+4084|Explain why two semicircles of equal radius combine to a full circle
+4085|Explain how decomposition makes any composite region computable
+4086|The figure shows the floor plan of an apartment in metres. (a) Find the total floor area in two different ways: once by adding and once by subtracting. (b) The round part is tiled for ⟦1⟧ dollars per m². What does it cost? (c) The rest gets wood flooring for ⟦2⟧ dollars per m². What does it cost? (d) A model of the apartment is built at the scale ⟦3⟧. Find the floor area of the model in cm²
+4087|Floor plan (m)
+4088|A gasket is cut from a square sheet of rubber. (a) Calculate the area of the gasket. (b) What percent of the sheet is wasted? (c) Calculate the total length of all the edges that have to be cut inside the sheet. (d) Design a gasket from the same sheet that wastes less than ⟦1⟧, and prove it
+4089|Gasket (cm)
+#4.4 bank
+5895|A square has its corners on a circle of radius ⟦1⟧. What is the area of the square?
+5896|The diagonal is ⟦1⟧, so the area is ⟦2⟧
+5897|What is the shaded area, to one decimal?
+5898|A ⟦1⟧ corner is cut from a ⟦2⟧ rectangle. What area is left?
+5899|What is the shaded area?
+5900|A ring has an outer diameter of ⟦1⟧ and an inner diameter of ⟦2⟧. Its area is ⟦3⟧. What is ⟦4⟧?
+5901|A shape has an area of ⟦1⟧ cm². All its lengths are tripled. What is the new area, in cm²?
+5902|What is the area of a semicircle with diameter ⟦1⟧?
+5903|A circle of radius ⟦1⟧ is cut from a right triangle with legs ⟦2⟧ and ⟦3⟧. What area is left, to one decimal?
+5904|What is the area of the deck around the pool, in m²?
+5905|What is the perimeter of a semicircle of radius ⟦1⟧, with its straight side? Give one decimal
+5906|A parallelogram has sides ⟦1⟧ and ⟦2⟧ with an angle of ⟦3⟧ between them. What is its area?
+5907|The height is ⟦1⟧, so the area is ⟦2⟧
+5908|Cutting a small rectangle out of a corner of a rectangle does not change the perimeter
+5909|The two new edges replace two old edges of the same length
+5910|A triangle has area ⟦1⟧ and base ⟦2⟧. What is its height?
+5911|A stadium shape is a rectangle of length ⟦1⟧ and width ⟦2⟧ with a semicircle on each end. What is its area?
+5912|Rectangle ⟦1⟧ plus two semicircles, which make one circle
+5913|The cross is made of equal squares. What is its area?
+5914|⟦1⟧ squares of ⟦2⟧ give ⟦3⟧
+5915|A floor of ⟦1⟧ m by ⟦2⟧ m has a fixed counter of ⟦3⟧ m by ⟦4⟧ m. One tile covers ⟦5⟧ m². How many tiles cover the free floor?
+5916|A trapezoid has area ⟦1⟧ and parallel sides ⟦2⟧ and ⟦3⟧. What is its height?
+5917|Which shapes have an area of ⟦1⟧?
+5918|The triangle has only ⟦1⟧
+5919|triangle, base ⟦1⟧, height ⟦2⟧
+5920|parallelogram, base ⟦1⟧, height ⟦2⟧
+5921|trapezoid, parallel sides ⟦1⟧ and ⟦2⟧, height ⟦3⟧
+5922|rhombus with diagonals ⟦1⟧ and ⟦2⟧
+5923|What is the area between the arc and the straight line, to one decimal?
+5924|A yard of ⟦1⟧ m² has a flower bed of ⟦2⟧ m². Grass for the rest costs ⟦3⟧ dollars per m². What does it cost, in dollars?
+5925|A composite area is found by:
+5926|adding/subtracting parts
+5927|multiplying
+5928|only adding
+5929|guessing
+5930|For an annulus radii 10 and 6, which are true?
+5931|area ⟦1⟧
+5932|use ⟦1⟧
+5933|A trapezoid, parallel sides 8, 14, height 6:
+5934|The area of a rectangle is its perimeter
+5935|Area is ⟦1⟧
+5936|A square side 7 with an inscribed circle removed (1 dp):
+5937|L-shape: ⟦1⟧ minus a ⟦2⟧ corner:
+5938|Which have area 12?
+5939|⟦1⟧ rectangle
+5940|triangle base 6 height 4
+5941|triangle base 3 height 4
+5942|A trapezoid, parallel sides 8, 14, height 6, has area ___
+5943|To find an L-shape area:
+5944|split into rectangles
+5945|subtract a corner
+5946|add pieces
+5947|take a square root
+5948|Area of a ⟦1⟧ rectangle is ___
+5949|Area of a ⟦1⟧ rectangle
+5950|Area of a triangle base 12 height 7
+5951|A semicircle has area ⟦1⟧
+5952|A triangle's area is ⟦1⟧
+5953|Annulus between radii 6 and 4 (in ⟦1⟧):
+5954|A ⟦1⟧ rectangle + semicircle ⟦2⟧ (1 dp)
+5955|Area of a circle:
+5956|L-shape ⟦1⟧ minus a ⟦2⟧ corner (area)
+5957|A ⟦1⟧ rectangle with a semicircle (⟦2⟧) on one end (1 dp):
+5958|Area of a triangle:
+5959|Area of a trapezoid, parallel sides 6, 10, height 5
+5960|Area of a circle radius 3 (in ⟦1⟧):
+5961|Which are area formulas?
+5962|rectangle ⟦1⟧
+5963|triangle ⟦1⟧
+5964|circle ⟦1⟧
+5965|perimeter ⟦1⟧
+5966|The area of a circle is ⟦1⟧
+5967|A stadium: ⟦1⟧ rectangle + two semicircle ends (⟦2⟧) (1 dp):
+5968|Area of a triangle base 10, height 6:
+5969|Area of a ⟦1⟧ rectangle:
+5970|Annulus between radii 10 and 6 (in ⟦1⟧; coefficient)
+5971|A ⟦1⟧ rectangle capped by a semicircle (⟦2⟧) has area ⟦3⟧
+5972|Area of a rectangle ⟦1⟧:
+5973|Area of a trapezoid parallel sides 5, 11, height 4
+5974|A square side 10 with an inscribed circle (⟦1⟧) removed (1 dp):
+5975|A ⟦1⟧ rectangle with a semicircle (diameter 7) on top (1 dp):
+5976|A square side 10 minus an inscribed circle (⟦1⟧) ⟦2⟧ ___ (1 dp)
+5977|Area of a parallelogram base 8 height 6
+5978|Which composite areas subtract a region?
+5979|square minus circle
+5980|L-shape (minus corner)
+5981|annulus
+5982|rectangle + triangle
+5983|Composite: an ⟦1⟧ rectangle + a triangle (base 8, height 4):
+5984|An annulus between radii 6 and 4 has area ⟦1⟧
+5985|Area of a circle radius 8 is ___⟦1⟧
+#4.5 title
+2093|Properties of Circles
+#4.5 lesson·svg
+2094|arc
+#4.5 lesson
+2095|⭕ Properties of Circles
+2096|<strong>Overview.</strong> Circles obey precise angle and chord relationships that solve design problems. The key facts: a <strong>central angle is twice the inscribed angle</strong> on the same arc, an <strong>angle in a semicircle is ⟦1⟧</strong>, a <strong>tangent is perpendicular to the radius</strong>, and a <strong>perpendicular from the centre bisects a chord</strong>
+2097|Angle Relationships
+2098|Central angle ⟦1⟧ inscribed angle (same arc)
+2099|Angle inscribed in a semicircle ⟦1⟧
+2100|A tangent meets the radius at the point of contact at ⟦1⟧
+2101|Same arc: the angle at the centre is twice the angle on the circle. On a diameter the centre angle is ⟦1⟧, so the angle on the circle is ⟦2⟧
+2102|Arc Length and Sector Area
+2103|Arc length ⟦1⟧; sector area ⟦2⟧
+2104|A sector is the fraction ⟦1⟧ of the whole circle: the same fraction of the circumference and of the area
+2105|Move the points on the circle. Which angles change, and which stay equal?
+#4.5 lesson·svg
+2106|diameter
+2107|tangent
+#4.5 lesson
+2108|Central and inscribed angles
+2109|A central angle subtends an arc of ⟦1⟧. Find the inscribed angle on the same arc
+2110|Both angles stand on the same arc of ⟦1⟧
+2111|<strong>Half the central angle:</strong> ⟦1⟧
+2112|Angle in a semicircle
+2113|A triangle is inscribed in a circle with one side a diameter. What is the angle opposite the diameter?
+2114|The centre lies on the side opposite the unknown angle
+2115|<strong>Semicircle rule:</strong> the inscribed angle on a diameter is a right angle
+2116|Tangent and radius
+2117|A tangent line touches a circle at ⟦1⟧. What is the angle between the tangent and the radius ⟦2⟧?
+2118|The radius to the point of contact and the tangent form a right angle
+2119|<strong>Tangent–radius property:</strong> they are perpendicular
+2120|Chord and the perpendicular from the centre
+2121|A chord of length ⟦1⟧ is drawn in a circle of radius ⟦2⟧. How far is the chord from the centre?
+2122|Half the chord, the distance ⟦1⟧ and the radius form a right triangle
+2123|<strong>The perpendicular bisects the chord:</strong> half-chord ⟦1⟧
+2124|<strong>Right triangle:</strong> ⟦1⟧
+2125|⟦1⟧ units from the centre
+2126|Sector area and arc length
+2127|A sector has radius ⟦1⟧ and central angle ⟦2⟧. Find its arc length and area
+2128|⟦1⟧ is one sixth of the circle
+2129|<strong>Arc length:</strong> ⟦1⟧
+2130|<strong>Sector area:</strong> ⟦1⟧
+2131|arc ⟦1⟧, area ⟦2⟧
+2132|Inscribed angle for a central angle of ⟦1⟧?
+2133|Central angle if an inscribed angle is ⟦1⟧?
+2134|Distance from centre to a chord of length ⟦1⟧ in a circle of radius ⟦2⟧?
+2135|Half-chord ⟦1⟧; ⟦2⟧. <em>Answer: ⟦3⟧.</em>
+2136|Arc length for radius ⟦1⟧, central angle ⟦2⟧?
+2137|Sector area for radius ⟦1⟧, central angle ⟦2⟧?
+2138|Swapping the central/inscribed relationship (central is the <em>bigger</em> one, ⟦1⟧)
+2139|Forgetting the perpendicular from the centre <strong>bisects</strong> the chord
+2140|Using ⟦1⟧ for a sector without the ⟦2⟧ fraction
+2141|Mixing arc length (uses ⟦1⟧) with sector area (uses ⟦2⟧)
+2142|Central vs. inscribed angle?
+2143|Central ⟦1⟧ inscribed on the same arc
+2144|Angle in a semicircle?
+2145|Always ⟦1⟧
+2146|Arc length vs. sector area?
+2147|⟦1⟧ vs. ⟦2⟧
+2148|Two tangents and a sector
+2149|From a point ⟦1⟧, ⟦2⟧ cm from the centre of a circle of radius ⟦3⟧ cm, two tangents touch the circle. Find the length of each tangent and the area between the tangents and the circle
+2150|Each tangent is at right angles to the radius: ⟦1⟧ cm
+2151|The two right triangles together have the area ⟦1⟧ cm²
+2152|Angle at the centre in one triangle: ⟦1⟧, so the sector has ⟦2⟧
+2153|Sector: ⟦1⟧ cm²
+2154|Area between: ⟦1⟧ cm². Check: ⟦2⟧ and ⟦3⟧
+2155|⟦1⟧ cm each; ⟦2⟧ cm²
+2156|Water in a round pipe
+2157|Water lies in a horizontal pipe of radius ⟦1⟧ cm. The surface of the water is ⟦2⟧ cm wide, and the pipe is less than half full. Find the depth of the water and the area of the water in the cross-section
+2158|Half the chord is ⟦1⟧ cm. Distance from centre to surface: ⟦2⟧ cm
+2159|Depth: ⟦1⟧ cm
+2160|Half the centre angle: ⟦1⟧, so the sector has ⟦2⟧
+2161|Sector: ⟦1⟧ cm². Triangle: ⟦2⟧ cm²
+2162|Water: ⟦1⟧ cm². Check: a rectangle ⟦2⟧ cm² would be larger
+#4.5 practice
+2163|distance to a chord
+2164|A chord of length ⟦1⟧ is drawn in a circle of radius ⟦2⟧. How far is it from the centre?
+2165|Use half of the chord
+2166|find the radius
+2167|An arc of ⟦1⟧ is ⟦2⟧ cm long. What is the radius, in cm?
+2168|Which fraction of the circle is it?
+2169|⟦1⟧ gives ⟦2⟧
+2170|an arc and its angle
+2171|An arc is ⟦1⟧ of a circle. How large is an inscribed angle that stands on it?
+2172|Find the central angle first
+2173|Central angle: ⟦1⟧
+2174|Inscribed angle: half of it, ⟦1⟧
+#4.5 ws
+3591|For a central angle ⟦1⟧ (degrees): arc length ⟦2⟧ and sector area ⟦3⟧. An inscribed angle is half the central angle on the same arc
+3592|Arc ⟦1⟧
+3593|Sector area ⟦1⟧
+3594|Inscribed angle ⟦1⟧ central angle
+3595|Arcs and sectors
+3596|For a central angle ⟦1⟧ (degrees), the arc length is ⟦2⟧ and the sector area is ⟦3⟧ — fractions of the whole circle
+3597|Inscribed angles
+3598|An inscribed angle is half its central angle on the same arc, so an angle inscribed in a semicircle is ⟦1⟧
+3599|Whole-circle basics
+3600|Circumference ⟦1⟧ and area ⟦2⟧ anchor every arc and sector calculation
+3601|Arc length
+3602|Arc of a ⟦1⟧ sector, radius ⟦2⟧
+3603|Sector area
+3604|Area of that ⟦1⟧ sector
+3605|Bigger angle
+3606|Small sector
+3607|Area of a ⟦1⟧ sector, radius ⟦2⟧
+3608|Whole circle
+3609|Circumference and area for radius ⟦1⟧
+3610|Quarter arc
+3611|Reflex sector
+3612|Inscribed angle
+3613|A central angle is ⟦1⟧; find the inscribed angle on the same arc
+3614|From inscribed to central
+3615|An inscribed angle is ⟦1⟧; find the central angle
+3616|Circumference of a circle, radius ⟦1⟧ (in ⟦2⟧)?
+3617|Area of a circle, radius ⟦1⟧ (in ⟦2⟧)?
+3618|Arc of a ⟦1⟧ sector, radius ⟦2⟧ (in ⟦3⟧)?
+3619|Area of a ⟦1⟧ sector, radius ⟦2⟧ (in ⟦3⟧)?
+3620|Inscribed angle if the central angle is ⟦1⟧?
+3621|Area of a semicircle, radius ⟦1⟧ (in ⟦2⟧)?
+3622|Central angle if the inscribed angle is ⟦1⟧?
+3623|A sector of radius ⟦1⟧ has arc length ⟦2⟧. Find its central angle and area
+3624|⟦1⟧; area ⟦2⟧
+3625|Belt and pulleys
+3626|A belt runs tightly round two pulleys, each with radius ⟦1⟧ cm. Their centres are ⟦2⟧ cm apart. How long is the belt? How fast does it move, in metres per minute, if the pulleys turn ⟦3⟧ times per minute?
+3627|The two straight parts are each as long as the distance between the centres: ⟦1⟧ cm
+3628|At each pulley the belt covers half the circle, together one circumference: ⟦1⟧ cm
+3629|One turn moves the belt ⟦1⟧ cm, so per minute ⟦2⟧ cm, about ⟦3⟧ m
+3630|⟦1⟧ cm is about half a metre, and ⟦2⟧ half metres are ⟦3⟧ m
+3631|⟦1⟧ cm; ⟦2⟧ m per minute
+3632|A windshield wiper
+3633|A wiper arm is ⟦1⟧ cm long. The rubber blade covers the outer ⟦2⟧ cm of it. The arm turns through ⟦3⟧. Find the area it wipes
+3634|The wiped area is a large sector minus a small one, with radii ⟦1⟧ and ⟦2⟧ cm
+3635|Large sector: ⟦1⟧ cm²
+3636|Small sector: ⟦1⟧ cm²
+3637|Wiped area: ⟦1⟧ cm²
+3638|Check in one step: ⟦1⟧
+3639|about ⟦1⟧ cm²
+3640|A sector of ⟦1⟧ has the area ⟦2⟧ cm². Find its radius and its arc length
+3641|A chord belongs to a central angle of ⟦1⟧ in a circle of radius ⟦2⟧ cm. How long is the chord?
+3642|A point is ⟦1⟧ cm from the centre of a circle of radius ⟦2⟧ cm. How long is the tangent from the point to the circle?
+3643|⟦1⟧ is a diameter. Find the angle at ⟦2⟧ and the length ⟦3⟧ if ⟦4⟧ cm
+3644|The minute hand of a clock is ⟦1⟧ cm long. How far does its tip move in ⟦2⟧ minutes, and what area does the hand sweep over?
+#4.5 asg
+4090|State the arc-length formula for a central angle ⟦1⟧
+4091|State the sector-area formula
+4092|State the inscribed-angle relationship
+4093|Find the circumference of a circle of radius 5 (in ⟦1⟧)
+4094|Find the arc length and sector area of a ⟦1⟧ sector of radius 10 (in ⟦2⟧)
+4095|A sector of radius 12 has arc length ⟦1⟧ — find its central angle and area
+4096|Find the perimeter of a ⟦1⟧ sector of radius 10
+4097|Explain why an inscribed angle is half its central angle
+4098|Explain why an angle inscribed in a semicircle is ⟦1⟧
+4099|Explain how the fraction ⟦1⟧ scales the whole-circle formulas
+4100|A sprinkler stands in the corner of a lawn and reaches ⟦1⟧ m. It turns through ⟦2⟧. (a) What area does it water? (b) How long is the curved edge of the watered area? (c) The lawn is a square with side ⟦3⟧ m. What percent stays dry? (d) A second sprinkler with the same reach is placed in the opposite corner. What area is watered by both sprinklers? (Hint: two circular segments.)
+4101|Sprinkler in a corner
+4102|A tunnel has the shape of a circle with a flat road at the bottom. The radius is ⟦1⟧ m and the road is ⟦2⟧ m wide. (a) How far is the road below the centre? (b) How high is the tunnel in the middle? (c) Find the angle at the centre that belongs to the road. (d) Find the area of the open cross-section above the road. (e) Can a truck ⟦3⟧ m wide and ⟦4⟧ m high drive through the middle?
+4103|Cross-section of a tunnel
+#4.5 bank
+5986|A central angle is ⟦1⟧. How large is an inscribed angle on the same arc, in degrees?
+5987|What is the size of the angle marked with a question mark, in degrees?
+5988|It stands on the long arc of ⟦1⟧, and half of that is ⟦2⟧
+5989|A sector has radius ⟦1⟧ and angle ⟦2⟧. What is its perimeter, to one decimal?
+5990|Arc ⟦1⟧, plus two radii: ⟦2⟧
+5991|In a sector the arc is exactly as long as the radius. What is the angle, in degrees, to one decimal?
+5992|How long is the chord?
+5993|How long is the tangent?
+5994|A sector of ⟦1⟧ has the area ⟦2⟧. What is its radius?
+5995|The radius of a sector is doubled and the angle stays the same. What happens to its area?
+5996|The area contains ⟦1⟧, and ⟦2⟧
+5997|Two chords of the same length in one circle have the same distance from the centre
+5998|Both form the same right triangle with the radius
+5999|What is the area between a chord and its arc in a circle of radius ⟦1⟧, if the central angle is ⟦2⟧? Give one decimal
+6000|A wheel has a diameter of ⟦1⟧ cm. How many metres does it roll in ⟦2⟧ turns, to one decimal?
+6001|A sector covers ⟦1⟧ of a circle. What is its angle, in degrees?
+6002|⟦1⟧ is a diameter of length ⟦2⟧ and ⟦3⟧. How long is ⟦4⟧?
+6003|The angle at ⟦1⟧ is ⟦2⟧: ⟦3⟧
+6004|Two tangents touch a circle at ⟦1⟧ and ⟦2⟧. The central angle ⟦3⟧ is ⟦4⟧. What is the angle between the tangents?
+6005|In the quadrilateral: ⟦1⟧
+6006|An arc of length ⟦1⟧ belongs to a circle of radius ⟦2⟧. What is its central angle, in degrees?
+6007|Only a diameter is a chord through the centre
+6008|A tangent meets its radius at ⟦1⟧
+6009|Inscribed angles on the same arc are equal
+6010|Every chord passes through the centre
+6011|The perpendicular from the centre bisects a chord
+6012|A dog is tied to the outside corner of a large shed with a ⟦1⟧ m rope. It can reach an area of ⟦2⟧ m². What is ⟦3⟧?
+6013|Three quarters of a circle: ⟦1⟧
+6014|For which radius does a circle have the same number for its area and its circumference?
+6015|A chord is as long as the radius. How large is an inscribed angle on the longer arc side, standing on this chord, in degrees?
+6016|The central angle is ⟦1⟧ (equilateral triangle), and half of it is ⟦2⟧
+6017|The marked arc has the length ⟦1⟧. What is ⟦2⟧?
+6018|The area of a semicircle radius 8 (in ⟦1⟧):
+6019|Circumference of radius 5 (in ⟦1⟧):
+6020|Circumference of radius 5 is ___⟦1⟧
+6021|Arc of a ⟦1⟧ sector radius 9 (in ⟦2⟧; coefficient)
+6022|Arc of a ⟦1⟧ sector, radius 12 (in ⟦2⟧):
+6023|Sector area of a ⟦1⟧ sector radius 12 (in ⟦2⟧; coefficient)
+6024|Arc of a ⟦1⟧ sector, radius 6 (in ⟦2⟧):
+6025|Area of radius 9 (in ⟦1⟧; coefficient)
+6026|Area of a circle is ⟦1⟧
+6027|Which are circle formulas?
+6028|circumference ⟦1⟧
+6029|arc ⟦1⟧
+6030|volume ⟦1⟧
+6031|Circumference ⟦1⟧
+6032|Arc length for central angle ⟦1⟧:
+6033|Sector area of a ⟦1⟧ sector, radius 5 (in ⟦2⟧):
+6034|Sector area of a ⟦1⟧ sector, radius 8 (in ⟦2⟧):
+6035|Arc of a ⟦1⟧ sector radius 4 is ___⟦2⟧
+6036|Sector area of a ⟦1⟧ sector, radius 10 (in ⟦2⟧):
+6037|Sector area of a ⟦1⟧ sector radius 5 is ___⟦2⟧
+6038|Area of radius 8 is ___⟦1⟧
+6039|Circumference of radius 7 (in ⟦1⟧; coefficient)
+6040|Circumference and area for radius 7 (in ⟦1⟧):
+6041|Central angle if the inscribed angle is ⟦1⟧ (degrees)
+6042|For a ⟦1⟧ sector radius 10, which are true?
+6043|sector ⟦1⟧
+6044|Area of radius 9 (in ⟦1⟧):
+6045|Arc of a ⟦1⟧ sector, radius 4 (in ⟦2⟧):
+6046|Arc of a ⟦1⟧ sector radius 10 (in ⟦2⟧; coefficient)
+6047|An inscribed angle is ___ the central angle:
+6048|half
+6049|twice
+6050|equal to
+6051|triple
+6052|Sector area of a ⟦1⟧ sector radius 6 (in ⟦2⟧; coefficient)
+6053|For a full circle (⟦1⟧), which hold?
+6054|Which express the inscribed-angle relationship?
+6055|inscribed ⟦1⟧ central
+6056|central ⟦1⟧ inscribed
+6057|same arc
+6058|Inscribed angle if the central angle is ⟦1⟧ (degrees)
+6059|arc of ⟦1⟧ radius 12
+6060|arc of ⟦1⟧ radius 9
+6061|arc of ⟦1⟧ radius 18
+6062|sector of ⟦1⟧ radius 12
+6063|That is arc length; area uses ⟦1⟧
+6064|Circumference of a circle:
+6065|The sector area of a ⟦1⟧ sector radius 8 is ⟦2⟧
+6066|Sector area for central angle ⟦1⟧:
+6067|Arc of a ⟦1⟧ sector, radius 10 (in ⟦2⟧):
+6068|The arc of a ⟦1⟧ sector radius 10 is ⟦2⟧
+6069|An inscribed angle is half the central angle on the same arc
+#4.6 title
+2175|Surface Area & Volume
+#4.6 lesson
+2176|📦 Surface Area &amp; Volume
+2177|<strong>Overview.</strong> Prisms, cylinders, and spheres have set formulas for <strong>volume</strong> (space inside) and <strong>surface area</strong> (skin outside). Knowing which formula fits — and using the radius, not the diameter — is the whole game
+2178|The Formulas
+#4.6 lesson·math
+2179|base area
+2180|base perimeter
+#4.6 lesson
+2181|<strong>Right prism:</strong> ⟦1⟧; ⟦2⟧
+2182|<strong>Cylinder:</strong> ⟦1⟧; ⟦2⟧
+2183|<strong>Sphere:</strong> ⟦1⟧; ⟦2⟧
+2184|The cone has the same base and height as the cylinder but only one third of its volume. Its slant height ⟦1⟧ is the hypotenuse of the triangle with legs ⟦2⟧ and ⟦3⟧
+2185|Fill the solid and compare it with a cone or pyramid on the same base
+2186|Unfold the solid. Every face of the net counts for the surface area
+2187|Cylinder
+2188|Find the volume and surface area of a cylinder with radius ⟦1⟧ and height ⟦2⟧
+2189|Two circles and one side that unrolls to a rectangle
+2190|<strong>Volume:</strong> ⟦1⟧
+2191|<strong>Surface area:</strong> ⟦1⟧
+2192|Sphere
+2193|Find the volume and surface area of a sphere of radius ⟦1⟧
+2194|For a sphere only the radius is needed
+2195|Rectangular prism
+2196|Find the volume and surface area of a ⟦1⟧ box
+2197|Three different faces, each of them twice
+2198|Triangular prism
+2199|A prism has a right-triangular cross-section with legs ⟦1⟧ and ⟦2⟧ (hypotenuse ⟦3⟧) and length ⟦4⟧. Find the volume and surface area
+2200|The base is the right triangle, and the length is ⟦1⟧
+2201|<strong>Base area:</strong> ⟦1⟧. <strong>Volume:</strong> ⟦2⟧
+2202|A tank's capacity
+2203|A cylindrical tank has radius ⟦1⟧ m and height ⟦2⟧ m. What is its capacity (volume)?
+2204|Capacity is the volume that fits inside
+2205|<strong>Volume:</strong> ⟦1⟧ m³
+2206|Volume of a cylinder, radius ⟦1⟧, height ⟦2⟧?
+2207|Surface area of a sphere, radius ⟦1⟧?
+2208|Volume of a ⟦1⟧ box?
+2209|Volume of a sphere, radius ⟦1⟧?
+2210|Surface area of a cylinder, radius ⟦1⟧, height ⟦2⟧?
+2211|Using diameter for ⟦1⟧ in ⟦2⟧ or ⟦3⟧
+2212|Forgetting the two circular ends when finding a cylinder's surface area
+2213|Cubing incorrectly in the sphere volume
+2214|Mixing volume (cubic) and surface-area (square) units
+2215|Cylinder volume?
+2216|Sphere volume and surface area?
+2217|Prism volume?
+2218|Base area times height
+2219|A tank that is not full
+2220|A tank has the shape of a cone standing on its tip. It is ⟦1⟧ m deep and has radius ⟦2⟧ m at the top. The water is ⟦3⟧ m deep. How much water is in it, and what percent of the tank is filled?
+2221|The water is a smaller, similar cone: ⟦1⟧, so ⟦2⟧ m
+2222|Water: ⟦1⟧ m³
+2223|Full tank: ⟦1⟧ m³
+2224|Percent: ⟦1⟧, about ⟦2⟧
+2225|the depth is ⟦1⟧ of the full depth, and ⟦2⟧
+2226|⟦1⟧ m³; about ⟦2⟧
+2227|Which can needs less metal?
+2228|A can must hold ⟦1⟧ cm³. Compare the surface areas of a can with radius ⟦2⟧ cm and a can with radius ⟦3⟧ cm
+2229|Height from ⟦1⟧: ⟦2⟧
+2230|For ⟦1⟧: ⟦2⟧ cm. For ⟦3⟧: ⟦4⟧ cm
+2231|The wider can saves about ⟦1⟧ cm², one tenth. Check: both volumes, ⟦2⟧ and ⟦3⟧, are about ⟦4⟧
+2232|the can with ⟦1⟧ cm: ⟦2⟧ cm² against ⟦3⟧ cm²
+#4.6 practice
+2233|from volume to radius
+2234|A sphere has the volume ⟦1⟧ cm³. What is its radius, in cm?
+2235|Solve for r cubed
+2236|from surface to volume
+2237|A cube has a surface area of ⟦1⟧ cm². What is its volume, in cm³?
+2238|One face first
+2239|One face: ⟦1⟧ cm², so the side is ⟦2⟧ cm
+2240|change the shape
+2241|The radius of a cylinder is doubled and its height is halved. What happens to its volume?
+2242|It stays the same
+2243|It doubles
+2244|It becomes ⟦1⟧ times as large
+2245|It is halved
+2246|Put 2r and h/2 into the formula
+#4.6 ws
+3645|Prism/cylinder volume ⟦1⟧; pyramid/cone ⟦2⟧; sphere ⟦3⟧. Cylinder ⟦4⟧, cone ⟦5⟧, sphere ⟦6⟧
+3646|Prisms/cylinders: base ⟦1⟧; cones/pyramids: ⟦2⟧ of that
+3647|Sphere ⟦1⟧, ⟦2⟧
+3648|Cone slant ⟦1⟧
+3649|Volume of common solids
+3650|Prisms and cylinders hold (base area)⟦1⟧height; cones and pyramids hold one-third of that; a sphere holds ⟦2⟧
+3651|Surface area
+3652|Add every outer face: a closed cylinder is ⟦1⟧, a cone is ⟦2⟧, and a sphere is ⟦3⟧
+3653|Slant height
+3654|A cone's slant height comes from its radius and height, ⟦1⟧, and is needed for the lateral surface
+3655|Radius ⟦1⟧, height ⟦2⟧: volume and surface area
+3656|Cone
+3657|Radius ⟦1⟧, height ⟦2⟧ (slant ⟦3⟧): volume and surface area
+3658|Radius ⟦1⟧: volume and surface area
+3659|⟦1⟧: volume and surface area
+3660|Square pyramid
+3661|Base ⟦1⟧, height ⟦2⟧, slant height ⟦3⟧: volume and surface area
+3662|Cylinder volume
+3663|Radius ⟦1⟧, height ⟦2⟧: volume
+3664|Larger cone
+3665|Small sphere
+3666|Find slant first
+3667|A cone has radius ⟦1⟧, height ⟦2⟧. Find slant height
+3668|Volume of a cylinder, radius ⟦1⟧, height ⟦2⟧ (in ⟦3⟧)?
+3669|Volume of a sphere, radius ⟦1⟧ (in ⟦2⟧)?
+3670|Volume of a cone, radius ⟦1⟧, height ⟦2⟧ (in ⟦3⟧)?
+3671|Surface area of a cube, side ⟦1⟧?
+3672|Volume of a ⟦1⟧ prism?
+3673|Surface area of a sphere, radius ⟦1⟧ (in ⟦2⟧)?
+3674|Surface area of a closed cylinder, radius ⟦1⟧, height ⟦2⟧ (in ⟦3⟧)?
+3675|Volume of a square pyramid, base ⟦1⟧, height ⟦2⟧?
+3676|Surface area of a cone, radius ⟦1⟧, slant ⟦2⟧ (in ⟦3⟧)?
+3677|Volume of a hemisphere, radius ⟦1⟧ (in ⟦2⟧)?
+3678|A cone has radius ⟦1⟧ and height ⟦2⟧. Find slant height, volume, and total surface area
+3679|A pyramid roof
+3680|A square tower has a pyramid as its roof. The base side is ⟦1⟧ m and the height ⟦2⟧ m. Find the area to be shingled, the number of packs if one pack covers ⟦3⟧ m², and the volume of the attic
+3681|Slant height: ⟦1⟧ m, since the middle of a side is ⟦2⟧ m from the centre
+3682|Four triangles: ⟦1⟧ m²
+3683|Packs: ⟦1⟧
+3684|the roof area must be larger than the floor, ⟦1⟧
+3685|⟦1⟧ m²; ⟦2⟧ packs; ⟦3⟧ m³
+3686|Melt and pour
+3687|A solid metal ball of radius ⟦1⟧ cm is melted and poured into cone-shaped moulds with radius ⟦2⟧ cm and height ⟦3⟧ cm. How many cones can be made, and does the total surface area grow?
+3688|Ball: ⟦1⟧ cm³
+3689|One cone: ⟦1⟧ cm³
+3690|Number: ⟦1⟧ cones
+3691|Ball surface: ⟦1⟧ cm². Slant height of a cone: ⟦2⟧ cm
+3692|Twelve cones: ⟦1⟧ cm². The surface grows almost three times, the volume stays the same
+3693|⟦1⟧ cones; yes, from about ⟦2⟧ to ⟦3⟧ cm²
+3694|A cone has the volume ⟦1⟧ cm³ and radius ⟦2⟧ cm. Find its height, slant height and surface area
+3695|A prism is ⟦1⟧ cm long. Its base is a right triangle with legs ⟦2⟧ cm and ⟦3⟧ cm. Find its volume and surface area
+3696|Find the total surface area of a solid hemisphere of radius ⟦1⟧ cm
+3697|The box has no lid. How much cardboard does it need, and how many litres does it hold?
+3698|A ball has the surface area ⟦1⟧ cm². Find its volume
+#4.6 asg
+4104|State the volume of a sphere
+4105|State the volume of a cone
+4106|Find the surface area of a cube of side 5
+4107|Find the volume of a cylinder of radius 3 and height 7 (in ⟦1⟧)
+4108|A cone has radius 9 and height 12 — find its slant height, volume, and total surface area
+4109|Find the volume and surface area of a sphere of radius 6 (in ⟦1⟧)
+4110|Find the surface area of a closed cylinder of radius 5 and height 8 (in ⟦1⟧)
+4111|Explain why a cone's volume is one-third that of a cylinder with the same base and height
+4112|Explain how the slant height relates to the radius and height of a cone
+4113|Explain why surface area scales with the square, and volume with the cube, of length
+4114|A farmer needs a closed tank for ⟦1⟧ m³ of water. (a) A cylinder of radius ⟦2⟧ m is offered. How high must it be? (b) How much sheet metal does it need? (c) A cube-shaped tank for the same volume is offered too. Find its side and its surface area. (d) Which tank needs less metal, and by how many percent? (e) Metal costs ⟦3⟧ dollars per m². What is the difference in price?
+4115|Two tanks for 20 m³
+4116|A cylinder, a hemisphere and a cone all have radius ⟦1⟧ cm and height ⟦2⟧ cm. (a) Calculate the three volumes in terms of ⟦3⟧. (b) Write them as a ratio in lowest terms. (c) How are the three volumes related? (d) Calculate the total surface area of each solid. (e) Which solid has the largest surface area for each cm³ of volume?
+4117|Same radius, same height
+#4.6 bank
+6070|A cylinder with height ⟦1⟧ has the volume ⟦2⟧. What is its radius?
+6071|What is the slant height of the cone?
+6072|A cube has a volume of ⟦1⟧ cm³. What is its surface area, in cm²?
+6073|The side is ⟦1⟧, and ⟦2⟧
+6074|A sphere has a surface area of ⟦1⟧. What is its radius?
+6075|The pyramid has a square base. What is its height?
+6076|⟦1⟧, because the middle of a side is ⟦2⟧ from the centre
+6077|The base of the prism is a right triangle. What is its volume?
+6078|A prism has a right triangle with legs ⟦1⟧ and ⟦2⟧ as its base and is ⟦3⟧ long. What is its surface area?
+6079|A pot without a lid has radius ⟦1⟧ and height ⟦2⟧. Its surface area is ⟦3⟧. What is ⟦4⟧?
+6080|A sphere fits exactly into a cylinder. What fraction of the cylinder does it fill?
+6081|⟦1⟧ compared with ⟦2⟧
+6082|A model has a volume of ⟦1⟧ cm³. All its lengths are tripled. What is the new volume, in cm³?
+6083|A cylindrical tank with radius ⟦1⟧ m and height ⟦2⟧ m is half full. How many cubic metres of water are in it, to one decimal?
+6084|A cone has a volume of ⟦1⟧ cm³. What is the volume of the cylinder with the same base and height, in cm³?
+6085|A stone is dropped into a tank with a base of ⟦1⟧ cm by ⟦2⟧ cm. The water rises by ⟦3⟧ cm. What is the volume of the stone, in cm³?
+6086|If the radius of a sphere is doubled, its surface area is doubled
+6087|The curved side of the cone has the area ⟦1⟧. What is ⟦2⟧?
+6088|A solid hemisphere has radius ⟦1⟧. Its total surface area is ⟦2⟧. What is ⟦3⟧?
+6089|A cylinder has the circumference ⟦1⟧ and height ⟦2⟧. Its volume is ⟦3⟧. What is ⟦4⟧?
+6090|Which solids have a volume of ⟦1⟧?
+6091|The cone has ⟦1⟧
+6092|box ⟦1⟧
+6093|square pyramid, base side ⟦1⟧, height ⟦2⟧
+6094|prism ⟦1⟧ long, base a right triangle with legs ⟦2⟧ and ⟦3⟧
+6095|cone with base area ⟦1⟧ and height ⟦2⟧
+6096|The label covers the whole curved side of the can. Its area is ⟦1⟧. What is ⟦2⟧?
+6097|A pool of ⟦1⟧ m by ⟦2⟧ m by ⟦3⟧ m is filled at ⟦4⟧ m³ per minute. How many minutes does it take?
+6098|Volume of a square pyramid base 6, height 4:
+6099|Surface area of a cube side 5:
+6100|For a ⟦1⟧ prism, which give 120?
+6101|base ⟦1⟧ height 6
+6102|A cone's volume is one-third that of a cylinder with the same base and height
+6103|Volume of a cube side 4
+6104|Volume of a sphere ⟦1⟧ (decimal, 1 dp)
+6105|Volume of a sphere radius 3 is ___⟦1⟧ (coefficient)
+6106|Which are volume formulas?
+6107|cylinder ⟦1⟧
+6108|cone ⟦1⟧
+6109|sphere ⟦1⟧
+6110|Volume of a cylinder ⟦1⟧ (in ⟦2⟧):
+6111|Which need a slant height?
+6112|cone surface area
+6113|pyramid surface area
+6114|cylinder volume
+6115|sphere volume
+6116|Volume of a cone:
+6117|Surface area of a cube side 5
+6118|Volume of a cube side ⟦1⟧:
+6119|Volume of a cone ⟦1⟧ (in ⟦2⟧; coefficient)
+6120|Surface area of a sphere:
+6121|Volume of a cylinder radius 3, height 7 (in ⟦1⟧; coefficient)
+6122|Volume of a sphere ⟦1⟧ (in ⟦2⟧):
+6123|Volume of a cylinder ⟦1⟧ is ⟦2⟧
+6124|Volume of a sphere:
+6125|Volume of a cube side ⟦1⟧ is ⟦2⟧ raised to the power ___
+6126|Volume of a cube side ⟦1⟧ is ⟦2⟧
+6127|Volume of a cone ⟦1⟧ (in ⟦2⟧):
+6128|Volume of a hemisphere ⟦1⟧ (in ⟦2⟧):
+6129|The slant height of a cone ⟦1⟧
+6130|Volume of a cylinder:
+6131|Surface area of a cone ⟦1⟧, slant 5 (in ⟦2⟧):
+6132|Surface area of a sphere ⟦1⟧ (in ⟦2⟧; coefficient)
+6133|Volume of a ⟦1⟧ prism
+6134|Surface area of a sphere is ⟦1⟧
+6135|Surface area of a sphere ⟦1⟧ is ⟦2⟧
+6136|The slant height of a cone ⟦1⟧:
+6137|Volume of a cylinder radius 5 height 10 is ___⟦1⟧
+6138|Volume of a cone ⟦1⟧ is ___⟦2⟧
+6139|Volume of a rectangular prism:
+6140|Volume of a sphere is ⟦1⟧
+6141|Surface area of a closed cylinder ⟦1⟧ (in ⟦2⟧):
+6142|For a cone ⟦1⟧, which are true?
+6143|slant 5
+6144|Volume of a square pyramid base 8, height 9:
+6145|Surface area of a sphere ⟦1⟧ (in ⟦2⟧):
+6146|For a cylinder ⟦1⟧, which are true?
+#4.7 title
+2247|Composite Figures
+#4.7 lesson
+2248|🏭 Composite Figures
+2249|<strong>Overview.</strong> Real objects — a grain silo, a machine part, a capsule — are combinations of prisms, cylinders, and spheres. Find the total volume by adding the pieces, and the surface area by adding only the <strong>exposed</strong> faces (a shared/internal face doesn't count)
+2250|The Approach
+2251|Split the solid into standard pieces. For volume, add (or subtract a hole). For surface area, add each exposed surface and drop any face where two pieces join
+2252|Left: add a cylinder and a half sphere. Right: subtract a cylinder from a box
+2253|Take the solid apart. Which faces are hidden when the pieces are joined?
+2254|Silo volume (cylinder + hemisphere)
+2255|A silo is a cylinder of radius ⟦1⟧ and height ⟦2⟧ topped by a hemisphere of radius ⟦3⟧. Find the volume
+2256|A cylinder with half a sphere on it, both with radius ⟦1⟧
+2257|<strong>Cylinder:</strong> ⟦1⟧
+2258|<strong>Hemisphere:</strong> ⟦1⟧
+2259|Silo surface area
+2260|For the same silo, find the surface area (curved cylinder + hemisphere dome + flat base; the top of the cylinder is covered by the dome)
+2261|Outside you see the side, the dome and the flat floor. The circle between cylinder and dome is hidden
+2262|<strong>Cylinder side:</strong> ⟦1⟧. <strong>Base circle:</strong> ⟦2⟧
+2263|<strong>Hemisphere dome:</strong> ⟦1⟧ (half a sphere's area)
+2264|A prism with a hole (subtraction)
+2265|A ⟦1⟧ block has a cylindrical hole of radius ⟦2⟧ drilled through its length. Find the remaining volume
+2266|The hole is a cylinder as long as the block
+2267|<strong>Block:</strong> ⟦1⟧. <strong>Hole:</strong> ⟦2⟧
+2268|A capsule (cylinder + two hemispheres)
+2269|A capsule is a cylinder of radius ⟦1⟧, height ⟦2⟧, with a hemisphere of radius ⟦3⟧ on each end. Find the volume
+2270|The two half spheres together make one whole sphere
+2271|<strong>Cylinder:</strong> ⟦1⟧. <strong>Two hemispheres ⟦2⟧ one sphere:</strong> ⟦3⟧
+2272|Box with a dome
+2273|A ⟦1⟧ rectangular prism has a hemisphere of radius ⟦2⟧ sitting on top. Find the total volume
+2274|The dome sits on the square top
+2275|<strong>Prism:</strong> ⟦1⟧. <strong>Hemisphere:</strong> ⟦2⟧
+2276|Volume of a cylinder (r ⟦1⟧, h ⟦2⟧) with a hemisphere (r ⟦3⟧) on top?
+2277|Volume of a ⟦1⟧ cube with a hemisphere (r ⟦2⟧) removed from the top?
+2278|Volume of a ⟦1⟧ prism with a cylindrical hole (r ⟦2⟧) through its length?
+2279|Surface area of a cylinder (r ⟦1⟧, h ⟦2⟧) with a hemisphere (r ⟦3⟧) on top (base + side + dome)?
+2280|A tank is a cylinder (r ⟦1⟧, h ⟦2⟧) with a hemisphere (r ⟦3⟧) on each end. Find its total volume
+2281|Cylinder ⟦1⟧ + sphere ⟦2⟧; total ⟦3⟧. <em>Answer: ⟦4⟧.</em>
+2282|Counting the covered face (e.g. the cylinder's top under a dome) in surface area
+2283|Using a full sphere's area for a hemisphere dome (it's ⟦1⟧, plus its flat circle if exposed)
+2284|Adding a drilled hole instead of subtracting it
+2285|Forgetting that two hemispheres make one whole sphere
+2286|How do I find a composite volume?
+2287|Add the standard pieces (subtract any hole)
+2288|What about surface area?
+2289|Add only the exposed faces; drop shared/internal ones
+2290|A hemisphere dome's curved area?
+2291|⟦1⟧ (half a sphere)
+2292|Paint the storage tower
+2293|A tower is a cylinder of radius ⟦1⟧ m and height ⟦2⟧ m with a cone roof ⟦3⟧ m high. Find its volume. Then find the area to paint, without the floor
+2294|Cylinder: ⟦1⟧ m³. Cone: ⟦2⟧ m³
+2295|Volume: ⟦1⟧ m³
+2296|Slant height of the roof: ⟦1⟧ m
+2297|Side: ⟦1⟧. Roof: ⟦2⟧. Together: ⟦3⟧ m²
+2298|the circle under the roof is hidden, so it is not in the sum. The roof ⟦1⟧ is a little larger than the circle ⟦2⟧ below it, as it must be
+2299|A greenhouse
+2300|A greenhouse is ⟦1⟧ m long. Its front is a rectangle ⟦2⟧ m wide and ⟦3⟧ m high with a semicircle on top. Find its volume and the area of plastic for the walls, both ends and the roof
+2301|Front: ⟦1⟧ m²
+2302|Two ends: ⟦1⟧ m². Two side walls: ⟦2⟧ m²
+2303|Roof: half the curved side of a cylinder, ⟦1⟧ m²
+2304|Total: ⟦1⟧ m². Check: the front fits into a ⟦2⟧ rectangle, and ⟦3⟧
+#4.7 practice
+2305|a square hole
+2306|A square hole of ⟦1⟧ cm by ⟦2⟧ cm goes straight through a cube with side ⟦3⟧ cm. What volume is left, in cm³?
+2307|The hole is as long as the cube
+2308|its surface
+2309|What is the total surface area of that cube with the hole, in cm²? Count the inside of the hole too
+2310|Two faces lose a square; four new walls appear
+2311|Outside: ⟦1⟧
+2312|Inside: ⟦1⟧. Total: ⟦2⟧
+2313|hidden faces
+2314|A cone stands on a cylinder with the same radius ⟦1⟧. Which area must NOT be counted for the outside surface?
+2315|the two circles ⟦1⟧ where they meet
+2316|the bottom circle of the cylinder
+2317|Which faces can nobody see or touch?
+2318|The base of the cone and the top of the cylinder lie on each other
+2319|Both circles are inside the solid
+#4.7 ws
+3699|Composite Three-Dimensional Figures
+3700|Split a solid into standard pieces, compute each volume, and add — or subtract a hole. Common combos: cylinder ⟦1⟧ hemisphere (silo/capsule), cone ⟦2⟧ cylinder, or a prism with a drilled hole
+3701|Add the piece volumes (or subtract a hole)
+3702|Hemisphere ⟦1⟧
+3703|Drilled hole subtracts a cylinder ⟦1⟧
+3704|Solids built from parts
+3705|Real objects combine solids — a silo is a cylinder plus a hemisphere, a machined block a prism with a drilled hole
+3706|Add or subtract volumes
+3707|Total the parts' volumes, or subtract the volume of a hole; a hemisphere contributes ⟦1⟧
+3708|Mind the shared faces
+3709|When solids join, ignore the internal faces where they meet — only outer surfaces count toward surface area
+3710|Cylinder + hemisphere
+3711|A cylinder (⟦1⟧) topped by a hemisphere (⟦2⟧). Volume?
+3712|Cone on a cylinder
+3713|A cone (⟦1⟧) on a cylinder (⟦2⟧). Volume?
+3714|Drilled block
+3715|A ⟦1⟧ box with a cylindrical hole (⟦2⟧) drilled through the height ⟦3⟧. Volume?
+3716|Dome on a cylinder
+3717|A hemisphere (⟦1⟧) on a cylinder (⟦2⟧). Volume?
+3718|Capsule
+3719|A cylinder (⟦1⟧) with a hemisphere on each end. Volume?
+3720|Two prisms
+3721|A ⟦1⟧ box stacked on a ⟦2⟧ box. Volume?
+3722|Ice-cream cone
+3723|A cone (⟦1⟧) filled and topped by a hemisphere (⟦2⟧). Volume?
+3724|Block with a bore
+3725|A ⟦1⟧ box with a cylindrical hole (⟦2⟧) through the height ⟦3⟧. Volume?
+3726|Silo
+3727|A grain silo: cylinder (⟦1⟧) with a hemispherical top (⟦2⟧). Volume?
+3728|A cylinder (⟦1⟧) with a cone (⟦2⟧) on top — volume (in ⟦3⟧)?
+3729|A hemisphere (⟦1⟧) on a cylinder (⟦2⟧) — volume (in ⟦3⟧)?
+3730|A ⟦1⟧ box with a cylindrical hole (⟦2⟧) through height ⟦3⟧ — volume?
+3731|A cone (⟦1⟧) on a cylinder (⟦2⟧) — volume (in ⟦3⟧)?
+3732|Two boxes: ⟦1⟧ and ⟦2⟧ stacked — volume?
+3733|A capsule: cylinder (⟦1⟧) with a hemisphere each end — volume (decimal)?
+3734|A cone (⟦1⟧) topped by a hemisphere (⟦2⟧) — volume (in ⟦3⟧)?
+3735|A cylinder (⟦1⟧) with a hemispherical cap (⟦2⟧) — volume (in ⟦3⟧)?
+3736|A ⟦1⟧ slab with a cylindrical hole (⟦2⟧) through height ⟦3⟧ — volume (decimal)?
+3737|A ⟦1⟧ box with a hole (⟦2⟧) drilled through height ⟦3⟧ — volume (decimal)?
+3738|A silo is a cylinder (⟦1⟧) with a hemispherical top (⟦2⟧). Find its total volume
+3739|How heavy is the pipe?
+3740|A concrete pipe is ⟦1⟧ m long. Its outer radius is ⟦2⟧ cm and its inner radius ⟦3⟧ cm. One cubic metre of concrete has a mass of ⟦4⟧ kg. Find the mass of the pipe
+3741|Use metres: ⟦1⟧, ⟦2⟧, length ⟦3⟧
+3742|Volume: ⟦1⟧
+3743|Mass: ⟦1⟧ kg
+3744|a solid pipe would have ⟦1⟧ m³; ⟦2⟧ of that is ⟦3⟧
+3745|about ⟦1⟧ kg
+3746|Will it overflow?
+3747|A cone of radius ⟦1⟧ cm and height ⟦2⟧ cm carries a full ball of ice cream of radius ⟦3⟧ cm. All the ice cream melts into the empty cone. Does it overflow, and by how much?
+3748|Ice cream: ⟦1⟧ cm³
+3749|Cone: ⟦1⟧ cm³
+3750|⟦1⟧, so it overflows
+3751|Amount: ⟦1⟧ cm³
+3752|a cone of height ⟦1⟧ cm would hold ⟦2⟧, exactly enough
+3753|yes, by ⟦1⟧ cm³
+3754|A box with an ⟦1⟧ base and height ⟦2⟧ carries a pyramid with the same base and height ⟦3⟧. Find the volume and the total surface area, with the floor
+3755|A gas tank is a cylinder with a hemisphere at each end. It is ⟦1⟧ m long in total and has a diameter of ⟦2⟧ m. Find its volume
+3756|A ball of radius ⟦1⟧ cm lies in a cube-shaped box with side ⟦2⟧ cm. How much empty space is left?
+3757|Find the volume of the pipe
+3758|A washer has outer radius ⟦1⟧ cm, inner radius ⟦2⟧ cm and thickness ⟦3⟧ cm. What volume of steel is needed for ⟦4⟧ washers?
+#4.7 asg
+4118|State the volume of a hemisphere
+4119|How do you find the volume of a drilled block?
+4120|Find the volume of two stacked boxes ⟦1⟧ and ⟦2⟧
+4121|What two solids make up a capsule?
+4122|Find the volume of a grain silo: a cylinder (radius 4, height 15) with a hemispherical top (radius 4)
+4123|Find the volume of a ⟦1⟧ box with a cylindrical hole (radius 2) drilled through its height
+4124|Find the volume of a cylinder (radius 5, height 12) topped by a hemispherical cap (radius 5)
+4125|Explain why shared faces are ignored when finding a composite volume
+4126|Explain when to subtract rather than add a component
+4127|Explain how to check that a composite answer's units and scale are reasonable
+4128|A propane tank is a cylinder with a hemisphere at each end. (a) Find the volume of the tank in m³ and in litres. (b) It may only be filled to ⟦1⟧. How many litres are allowed? (c) Find the outside surface area. (d) Paint costs ⟦2⟧ dollars per m². What do two coats cost? (e) Explain why the ends of such tanks are round and not flat
+4129|Propane tank
+4130|A machine part is made from the block in the figure. (a) Find the volume of the finished part. (b) One cm³ of aluminum has a mass of ⟦1⟧ g. Find the mass of the part. (c) What percent of the block is drilled away? (d) The whole part, with the wall of the hole, is painted. Find the area. (e) A second hole of the same size is drilled beside the first. Without a full calculation, say how the volume and the painted area change
+4131|Machine part
+#4.7 bank
+6147|The volume of the solid is ⟦1⟧. What is ⟦2⟧?
+6148|A square hole goes straight through the block. What volume is left?
+6149|A half sphere closes the top of a cone. The volume is ⟦1⟧. What is ⟦2⟧?
+6150|A pyramid with a ⟦1⟧ base and height ⟦2⟧ is cut out of a cube with side ⟦3⟧. What volume is left?
+6151|A capsule is ⟦1⟧ mm long in total and has radius ⟦2⟧ mm. How long is its cylinder part, in mm?
+6152|Three balls of radius ⟦1⟧ fill a tube of radius ⟦2⟧ and height ⟦3⟧. The empty space is ⟦4⟧. What is ⟦5⟧?
+6153|Two cubes with side ⟦1⟧ are glued together at one face. What is the surface area of the new solid?
+6154|The surface area of two glued solids is the sum of their surface areas
+6155|The two faces that touch are hidden and must be left out
+6156|The volume of the pipe is ⟦1⟧. What is ⟦2⟧?
+6157|A half sphere of radius ⟦1⟧ sits on top of a cube with side ⟦2⟧. What is the total surface area, to one decimal?
+6158|What is the volume of the barn, in m³?
+6159|The top ⟦1⟧ cm are cut from a cone with height ⟦2⟧ cm and radius ⟦3⟧ cm. The rest has the volume ⟦4⟧. What is ⟦5⟧?
+6160|The small cone has radius ⟦1⟧: ⟦2⟧
+6161|A dome of radius ⟦1⟧ closes a round tower. How much dome area can be seen from outside?
+6162|Half of a sphere's surface ⟦1⟧, without the flat circle
+6163|A steel part has a volume of ⟦1⟧ cm³. One cm³ has a mass of ⟦2⟧ g. What is the mass, in grams?
+6164|A half sphere of radius ⟦1⟧ is hollowed out of a cylinder with radius ⟦2⟧ and height ⟦3⟧. The rest has the volume ⟦4⟧. What is ⟦5⟧?
+6165|Three concrete steps are each ⟦1⟧ m high and ⟦2⟧ m deep. The stairs are ⟦3⟧ m wide and solid. What is the volume, in m³?
+6166|An aquarium of ⟦1⟧ cm by ⟦2⟧ cm by ⟦3⟧ cm holds rocks of ⟦4⟧ L in total. How many litres of water fill it?
+6167|⟦1⟧ cm³ ⟦2⟧ L, and ⟦3⟧
+6168|For which solids do you subtract a volume?
+6169|The silo is a sum of two pieces
+6170|a pipe
+6171|a block with a drilled hole
+6172|a bowl cut from a half sphere
+6173|a silo with a dome
+6174|A cone stands inside a cylinder with the same radius ⟦1⟧ and height ⟦2⟧. The space around the cone is ⟦3⟧. What is ⟦4⟧?
+6175|A solid is a cylinder with a cone on top, both with radius ⟦1⟧. The cylinder is as high as the cone, ⟦2⟧. What is the volume?
+6176|Two stacked boxes ⟦1⟧ and ⟦2⟧ have volume:
+6177|For a cone (⟦1⟧) on a cylinder (⟦2⟧), which are true?
+6178|total ⟦1⟧
+6179|Two boxes ⟦1⟧ and ⟦2⟧ stacked (volume)
+6180|A block with a drilled hole has volume:
+6181|block ⟦1⟧ cylinder
+6182|cylinder only
+6183|A hemisphere has volume:
+6184|half a sphere
+6185|A cone (⟦1⟧) on a cylinder (⟦2⟧): volume (in ⟦3⟧):
+6186|A hemisphere has volume ⟦1⟧ raised to the power ___
+6187|A drilled block's volume is block minus cylinder
+6188|A composite volume is the product of its parts
+6189|It is the sum, or a difference for holes
+6190|A ⟦1⟧ box with a hole (⟦2⟧, through 6): volume (1 dp)
+6191|A cylinder (⟦1⟧) + hemisphere (⟦2⟧) has volume ⟦3⟧
+6192|A capsule is a cylinder with a hemisphere on each end
+6193|Volume of a hemisphere ⟦1⟧ (in ⟦2⟧; coefficient)
+6194|A ⟦1⟧ box with a cylindrical hole (⟦2⟧) through height 6 (1 dp):
+6195|A hemisphere (⟦1⟧) on a cylinder (⟦2⟧): volume (in ⟦3⟧):
+6196|A cylinder with a hemisphere on top has volume:
+6197|cylinder ⟦1⟧ hemisphere
+6198|hemisphere only
+6199|A ⟦1⟧ box with a cylindrical hole (⟦2⟧) through height 5 (1 dp):
+6200|Volume of a hemisphere:
+6201|For a cylinder (⟦1⟧) + hemisphere (⟦2⟧), which are true?
+6202|hemisphere ⟦1⟧
+6203|A cylinder (⟦1⟧) + hemisphere (⟦2⟧): volume (decimal, 1 dp)
+6204|A cylinder (⟦1⟧) with a cone (⟦2⟧) on top (in ⟦3⟧):
+6205|To find a composite volume, you:
+6206|add the parts (or subtract holes)
+6207|multiply the parts
+6208|only add
+6209|take a root
+6210|A ⟦1⟧ box minus a cylindrical hole (⟦2⟧, through 6) has volume ⟦3⟧
+6211|A cylinder (⟦1⟧) with a hemispherical cap (⟦2⟧): volume (decimal, 1 dp):
+6212|A cone (⟦1⟧) on a cylinder (⟦2⟧) has volume ___⟦3⟧ (coefficient)
+6213|A cylinder ⟦1⟧ (in ⟦2⟧; coefficient)
+6214|A capsule (cylinder ⟦1⟧ + a hemisphere each end): volume (1 dp):
+6215|A cylinder (⟦1⟧) topped by a hemisphere (⟦2⟧): volume (in ⟦3⟧):
+6216|A drilled block's volume is block ___ cylinder (plus/minus)
+#4.7 bank·answer
+6217|minus
+#4.7 bank
+6218|A ⟦1⟧ box minus a cylinder hole (⟦2⟧, through 5) ⟦3⟧ ___ (1 dp)
+6219|A cone (⟦1⟧) on a cylinder (⟦2⟧): volume (in ⟦3⟧; coefficient)
+6220|A cone ⟦1⟧ (in ⟦2⟧; coefficient)
+6221|Which are composite solids?
+6222|cylinder + hemisphere
+6223|cone + cylinder
+6224|block − cylinder hole
+6225|a plain cube
+6226|To find a composite volume:
+6227|split into standard solids
+6228|add the volumes
+6229|subtract holes
+6230|add surface areas
+6231|A hemisphere has volume ⟦1⟧
+6232|A capsule is a cylinder plus:
+6233|two hemispheres
+6234|one cone
+6235|a cube
+6236|a pyramid
+6237|A cone (⟦1⟧) topped by a hemisphere (⟦2⟧): volume (in ⟦3⟧):
+6238|A hemisphere (⟦1⟧) on a cylinder (⟦2⟧): volume (in ⟦3⟧; coefficient)

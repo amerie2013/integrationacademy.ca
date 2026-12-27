@@ -1,0 +1,443 @@
+0|Lois des exposants et exposants rationnels
+1|puissance
+3|racine cubique
+5|🔢 Lois des exposants et exposants rationnels
+6|<strong>Aperçu.</strong> Tous les modèles exponentiels de ce cours — intérêts, populations, décroissance — reposent sur des puissances; les lois des exposants doivent donc devenir automatiques. Cette leçon revoit les lois pour une <strong>base commune</strong>, les étend aux exposants <strong>zéro, négatifs et rationnels</strong>, et montre comment évaluer à la main des puissances délicates comme {1}. Une seule règle explique tout : une loi ne s'applique que si les puissances ont la <strong>même base</strong>
+7|Les lois de base (même base)
+8|<strong>Produit :</strong> {1} — on multiplie les puissances, on <em>additionne</em> les exposants
+9|<strong>Quotient :</strong> {1} — on divise, on <em>soustrait</em> les exposants
+10|<strong>Puissance d'une puissance :</strong> {1} — on <em>multiplie</em> les exposants
+11|<strong>Puissance d'un produit :</strong> {1}, et {2}
+12|Multiplier des puissances met les facteurs sur une même rangée : {1} a {2} facteurs, donc c'est {3}
+13|Exposants zéro et négatifs
+14|{1} pour toute base non nulle, et {2}. Un exposant négatif signifie un <strong>inverse</strong>, pas une valeur négative : {3}, qui est positif. Pour éliminer un exposant négatif, fais passer le facteur de l'autre côté de la barre de fraction et change le signe de son exposant
+15|Chaque pas vers le bas divise par la base. La régularité donne {1}, puis les inverses
+16|Les exposants rationnels sont des racines
+17|{1} et {2}. Le <strong>dénominateur est la racine</strong> et le <strong>numérateur est la puissance</strong>. Prends d'abord la racine pour garder de petits nombres : {3}
+18|{1} : le dénominateur {2} est la racine et le numérateur {3} est la puissance
+20|Descends l'échelle et choisis d'autres bases. Que se passe-t-il à l'exposant {1} et en dessous?
+22|Change la base, la puissance et la racine. Quels choix donnent un nombre entier?
+23|additionner 5 + 2
+24|soustraire 3
+25|partie
+26|exposant 4
+27|racine
+29|facteur
+30|exposant −1
+32|Combiner des puissances
+34|La loi du produit en haut, puis la loi du quotient
+35|<strong>Loi du produit (en haut) :</strong> {1}
+36|<strong>Loi du quotient :</strong> {1}
+37|La puissance d'un produit
+38|L'exposant extérieur s'applique au coefficient et à la variable
+39|<strong>Puissance d'un produit :</strong> {1}
+40|<strong>Loi du produit :</strong> {1}
+41|{1}. ✓ (N'oublie pas l'exposant du coefficient : {2}.)
+42|Des puissances rationnelles à la main
+43|Évalue sans calculatrice : (a) {1}; (b) {2}; (c) {3}
+44|D'abord la racine, puis la puissance
+45|<strong>(a)</strong> D'abord la racine : {1}
+46|<strong>(b)</strong> Négatif {1} inverse : {2}
+47|Exposants négatifs avec des variables
+48|Simplifie avec des exposants positifs : {1}
+49|Chaque exposant est multiplié par {1}
+50|<strong>Applique la puissance extérieure :</strong> {1}
+51|<strong>Élimine les exposants négatifs :</strong> {1}
+52|Une formule d'intérêt déguisée
+53|Un taux écrit comme facteur de croissance est {1}. Montre que trois années de croissance, {2}, forment une seule puissance, et estime sa valeur
+54|Trois années de croissance : trois multiplications par {1}
+55|<strong>Signification :</strong> {1} — le solde est multiplié par {2} trois fois
+56|<strong>Estimation :</strong> {1}, puis {2}
+57|{1}, une augmentation totale de {2} en trois ans
+61|Évalue {1} sans calculatrice
+63|{1}; {2}; {3}. Produit {4}. <em>Réponse : {5}.</em>
+65|Combiner des puissances de bases <strong>différentes</strong> — les lois exigent une base commune
+66|Lire {1} comme un nombre négatif; c'est l'<strong>inverse</strong> {2}
+67|Oublier l'exposant du coefficient : {1}, pas {2}
+68|Pour {1}, mettre au carré avant de prendre la racine et se battre avec de grands nombres — prends d'abord la racine
+70|Quand puis-je additionner les exposants?
+71|Seulement quand les bases sont les mêmes et que les puissances sont multipliées : {1}
+72|Que signifie un exposant fractionnaire?
+73|Une racine : {1}. Le bas est la racine, le haut est la puissance
+74|Est-ce que {1} vaut vraiment {2}?
+75|Oui, pour toute base non nulle — la loi du quotient reste ainsi cohérente, puisque {1}
+78|quotient
+82|La croissance d'un cube
+83|Un bloc en forme de cube a un volume de {1} cm{2}. Montre que son aire totale est {3}, puis trouve l'aire totale quand {4} et quand {5}
+85|L'arête est la racine cubique du volume : {1}
+86|Une face a une aire de {1}, et il y a {2} faces, donc {3}
+87|Pour {1} : {2} cm{3}
+88|Le volume est {1} fois plus grand, mais l'aire n'est que {2} fois plus grande
+89|{1} cm{2} et {3} cm{4}
+90|Plusieurs lois dans une expression
+91|Simplifie {1} et écris la réponse avec des exposants positifs
+92|En haut : {1}, {2} et {3}, donc le haut est {4}
+93|En bas : {1}, {2}, donc le bas est {3}
+94|Divise les nombres : {1}
+95|Soustrais les exposants : {1} et {2}
+96|Fais passer {1} en bas
+98|puissance fractionnaire négative
+99|Évalue {1} sous forme de fraction
+100|Inverse d'abord la fraction, puis prends la racine quatrième
+101|Racines quatrièmes : {1}
+102|trouve l'exposant
+103|Pour quelle valeur de {1} a-t-on {2}?
+104|Écris le membre de gauche sous forme d'une seule puissance de x
+105|Le membre de gauche est {1}
+107|avec une valeur
+109|Écris les deux termes avec 3 exposant x
+2304|Modèles mathématiques
+2305|Les puissances de même base se combinent en additionnant, en soustrayant ou en multipliant les exposants. Un exposant négatif est un inverse ({1}); un exposant rationnel est une racine ({2})
+2306|Lois du produit, du quotient et de la puissance (même base)
+2307|{1} — d'abord la racine
+2308|Les puissances et les lois
+2309|Les puissances de même base se combinent : {1}, {2}, {3}; de plus, {4} et {5}
+2310|Exposants rationnels
+2311|Un exposant fractionnaire est une racine : {1}. Prends d'abord la racine — {2}
+2312|Travaille par étapes
+2313|Applique une loi à la fois et élimine les exposants négatifs à la fin en faisant passer le facteur de l'autre côté de la barre de fraction
+2314|Combiner des bases identiques
+2315|Puissance d'un produit
+2316|Évaluer une puissance rationnelle
+2317|Puissance rationnelle négative
+2318|racine 4e
+2319|inverse
+2320|Exposants négatifs, variables
+2321|Puissance avec racine cinquième
+2322|racine 5e
+2323|Quotient avec variables
+2324|Un facteur de croissance
+2325|Écris {1} sous forme d'une seule puissance et dis ce qu'elle modélise
+2326|Évaluation mixte
+2327|Simplifie {1} avec des exposants positifs
+2328|Une souris et un éléphant
+2329|Un animal de masse {1} kg utilise environ {2} Calories par jour au repos. Compare un chien de {3} kg et un poney de {4} kg. Combien de fois le poney est-il plus lourd, et combien de fois plus d'énergie utilise-t-il?
+2330|Chien : {1}, donc il utilise {2} Calories
+2331|Poney : {1}, donc il utilise {2} Calories
+2332|Masse : {1} fois plus lourd
+2333|Énergie : {1} fois plus
+2334|Vérifie avec les lois : {1}
+2335|{1} fois plus lourd, mais seulement {2} fois l'énergie
+2336|chien
+2337|poney
+2338|Calories par jour
+2339|Un exposant inconnu
+2340|Trouve {1} pour que {2} pour tout {3} positif
+2341|Puissance d'une puissance en haut : {1}
+2342|Loi du produit, puis loi du quotient : {1}
+2343|Les bases sont identiques, donc les exposants sont égaux : {1}
+2345|Sans calculatrice, place {1}, {2}, {3} et {4} en ordre croissant
+2346|Un élève écrit {1}. Teste {2} pour montrer l'erreur, puis additionne correctement les deux termes pour {3}
+2348|La formule des planètes {1} donne la durée d'une année en années terrestres, où {2} est la distance au Soleil comparée à celle de la Terre. Trouve {3} pour {4}, {5} et {6}
+2349|{1}, {2} et {3} ans
+2350|Écris {1} sous forme d'un seul nombre
+3866|Écris {1} avec un exposant positif
+3867|Énonce la loi pour {1}
+3869|Si {1}, trouve la valeur de {2}
+3871|Explique pourquoi {1} pour {2}
+3872|Explique pourquoi {1} plutôt que {2} pour tout {3} réel
+3873|Un élève écrit {1}. Explique l'erreur et donne le développement correct
+3875|L'aire d'une face d'un cube est {1}, où {2} est son volume. Trouve {3} pour {4}, {5} et {6} sans calculatrice. Une entreprise de livraison facture selon l'aire de la face. Si le volume d'une boîte est multiplié par {7}, par quel facteur le coût augmente-t-il? Justifie avec une loi des exposants
+3876|Un cube d'arête s
+3877|Le tableau montre des puissances d'une base inconnue {1}. Trouve {2}, puis complète les valeurs manquantes et explique comment la régularité montre que {3}
+3878|Puissances de b
+4266|Inverse pour obtenir {1}
+4267|Le haut est {1}. Divise : {2}
+4269|La chaîne montre comment évaluer {1}. Quel nombre va dans la dernière case?
+4270|puissance 4
+4271|Quelle expression est égale à {1}?
+4273|{1} et {2}, donc {3}
+4275|{1} et {2}, mais {3}
+4276|Le volume du cube est de {1} cm{2}. L'aire d'une face est {3}. Trouve-la, en cm{4}
+4277|Pour {1}, la valeur de {2} est négative
+4278|{1}, ce qui est positif
+4279|Le tableau donne des puissances de la même base. Quelle est la valeur manquante?
+4280|La base est {1}, donc chaque pas divise par {2} : {3}
+4282|{1}, donc le quotient est {2}
+4284|La valeur d'une voiture est multipliée par {1} chaque année. Par quelle puissance unique est-elle multipliée de l'année {2} à l'année {3}?
+4285|Évalue {1} à deux décimales près
+4286|Le rectangle a une aire de {1} et une largeur de {2}. Quel est l'exposant de {3} dans sa longueur?
+4287|longueur = ?
+4289|Le coefficient {1} n'a pas été mis au cube
+4292|Il faut additionner les exposants
+4293|Un plan d'épargne multiplie l'argent par {1} chaque trimestre. Après {2} trimestres, le facteur est {3}. Que vaut {4} après {5} ans?
+4294|Il y a {1} trimestres par an : {2}
+4295|Les bandes montrent {1}, {2} et {3}. Quelle est la hauteur de la bande suivante, {4}?
+4296|Chaque demi-pas multiplie par {1} : {2}
+4297|exposant de 4
+4299|Dans {1}, le coefficient numérique est ___
+4301|On additionne les exposants seulement quand on multiplie des puissances
+4305|Évalue {1} sous forme décimale
+110|Résoudre des équations exponentielles avec une base commune
+111|base 2
+112|base 3
+113|base 5
+114|<strong>Aperçu.</strong> Si les deux membres d'une équation exponentielle peuvent s'écrire comme des puissances de la <strong>même base</strong>, alors les exposants doivent être égaux — l'équation exponentielle devient une simple équation linéaire. Cette leçon montre comment repérer les puissances cachées ({1}, {2}, {3}) et les utiliser pour résoudre de façon exacte
+115|L'idée clé
+116|Si {1} (même base {2}), alors {3}. Le plan est donc : écrire chaque membre comme une puissance d'une base commune, égaler les exposants et résoudre
+117|La courbe {1} ne repasse jamais par la même hauteur, donc des puissances égales ont des exposants égaux
+118|Repérer les puissances cachées
+119|Écris chaque nombre comme une puissance de la plus petite base possible : {1}; {2}; {3}. Les fractions donnent des exposants négatifs : {4}, {5}
+120|Une liste de puissances cachées à connaître
+121|Construis les puissances d'une base et cherche les nombres qui appartiennent à plus d'une base, comme {1}
+122|Exerce-toi aux lois qu'il faut pour réduire chaque membre à une seule puissance
+124|Une seule puissance
+126|La courbe {1} atteint la hauteur {2} à {3}
+127|<strong>Base commune :</strong> {1}, donc {2}
+128|<strong>Égale les exposants :</strong> {1}
+129|{1}. ✓ (Vérification : {2}.)
+130|Récrire un membre
+131|Une seule base, puis une équation linéaire
+132|<strong>Base 3 :</strong> {1} et {2}, donc {3}
+133|<strong>Égale :</strong> {1}
+134|Une expression en exposant
+135|La droite {1} rencontre {2} à {3}
+136|<strong>Base 2 :</strong> {1}
+137|<strong>Égale et résous :</strong> {1}
+138|Une base fractionnaire
+139|Une base inférieure à {1} donne une courbe décroissante, donc la solution est négative
+140|<strong>Base 2 :</strong> {1} et {2}, donc {3}
+141|Des puissances des deux côtés
+142|Les deux membres sont égaux à {1}
+143|<strong>Résous :</strong> {1}
+144|Égaler les exposants avant que les bases soient identiques — récris d'abord avec une base commune
+145|Oublier de distribuer une puissance sur une expression en exposant : {1}, pas {2}
+146|Mal traiter une base fractionnaire — {1}, donc l'exposant prend un signe négatif
+147|Utiliser cette méthode quand il n'y a pas de base commune (p. ex. {1}) — ce cas demande un graphique ou un tableau
+148|Pourquoi puis-je égaler les exposants?
+149|Parce qu'une fonction exponentielle est injective : {1} impose {2} pour une base fixe {3}
+150|Comment choisir la base commune?
+151|Prends la plus petite base qui exprime chaque nombre comme une puissance — souvent {1}, {2} ou {3}
+152|Et s'il n'y a pas de base commune?
+153|Alors on résout graphiquement ou avec un tableau de valeurs (prochaine leçon)
+155|nombre
+156|égale
+157|Des bactéries dans deux boîtes
+158|La boîte A commence avec {1} bactéries et quadruple chaque heure : {2}. La boîte B commence avec {3} et double chaque heure : {4}. Quand les deux nombres sont-ils égaux, et combien y a-t-il alors de bactéries?
+160|Écris chaque nombre en base {1} : {2}
+161|Loi du produit de chaque côté : {1}
+162|Bases égales, donc {1} et {2}
+163|Nombre : {1}. Vérification : {2}
+164|après {1} heures, avec {2} bactéries dans chaque boîte
+165|Un quotient de puissances
+166|Écris chaque partie en base {1} : {2} et {3}
+167|Loi du quotient : {1}
+168|Égale les exposants : {1}
+169|Résous : {1}, donc {2}
+171|une racine d'un côté
+173|Écris 4 et la racine de 32 en base 2
+174|deux puissances multipliées
+175|Mets tout en base 5 et additionne les exposants
+176|un facteur caché
+177|Divise par 3 avant de chercher une base commune
+2351|Si les deux membres s'écrivent comme des puissances de la même base, les exposants doivent être égaux. Surveille les puissances cachées : {1}, {2}, {3}
+2352|Récrire chaque membre avec une base commune
+2353|Égaler les exposants et résoudre
+2354|Distribuer une puissance sur une expression en exposant
+2355|Trouver la même base
+2356|Si les deux membres s'écrivent comme des puissances d'une même base, les exposants doivent être égaux : {1}
+2357|Puissances cachées
+2358|Récris d'abord les nombres comme des puissances — {1}, {2}, {3} — puis égale les exposants et résous
+2359|Distribuer avec soin
+2360|Distribue une puissance sur une expression en exposant : {1}, pas {2}
+2361|Une seule puissance
+2362|Expression en exposant
+2363|Base fractionnaire
+2364|Des puissances des deux côtés
+2365|Base 5
+2366|Solution négative
+2367|Coefficient dans l'exposant
+2368|Puissances dans les deux membres
+2369|Une feuille pliée
+2370|Une feuille de papier a une épaisseur de {1} mm. Chaque pli double l'épaisseur : {2}. Après combien de plis a-t-elle {3} mm d'épaisseur? Une deuxième pile commence à {4} mm et double aussi. Combien de plis de retard la première feuille a-t-elle?
+2371|Égale le modèle à la cible : {1}
+2372|Base commune : {1}, donc {2} plis
+2373|La deuxième pile est {1} fois plus épaisse au départ
+2374|La première feuille a donc besoin de {1} plis de plus pour la rattraper
+2375|{1} plis; elle a {2} plis de retard
+2376|plis
+2377|Deux bases et une fraction
+2378|Base {1} pour chaque partie : {2}, {3}, {4}
+2379|Membre de gauche : {1}. Membre de droite : {2}
+2380|Regroupe les termes : {1}, donc {2}
+2381|Vérifie les exposants : {1} et {2}
+2382|Une culture de cellules est modélisée par {1}, où {2} est en heures. Quand atteint-elle {3} cellules?
+2383|Kayla résout {1} en écrivant {2}. Explique l'erreur et résous l'équation
+2384|Les bases sont différentes. {1} donne {2}
+3880|Écris 8, 16 et 32 comme des puissances de 2
+3881|Explique la stratégie de la base commune pour résoudre {1}
+3882|Explique pourquoi {1} pour toute valeur de {2}
+3883|Explique pourquoi {1} ne peut pas être résolue de façon exacte avec une base commune
+3884|Deux messages en chaîne se propagent. Le message A atteint {1} personnes après {2} jours et le message B atteint {3} personnes. Utilise une base commune pour trouver le jour où ils ont atteint le même nombre de personnes, et combien de personnes cela représente. Quel message est en avance au jour {4}? Montre comment tu le sais
+3885|Les messages A et B
+3886|Le tableau montre des valeurs de {1}. Trouve {2} à partir du tableau. Résous ensuite {3} de façon exacte et vérifie la réponse par substitution
+3887|Valeurs de y = b exposant x
+4307|Les courbes {1} et {2} se croisent une fois. Quelle est la coordonnée {3} du point de rencontre?
+4308|Quelle équation a la même solution que {1}?
+4309|Quelles équations peut-on résoudre avec une base commune?
+4310|{1} et {2} sont des puissances de {3}; {4} et {5}, de {6}; {7} et {8}, de {9}. {10} n'est pas une puissance de {11}
+4311|Il reste {1} équipes après {2} rondes. Après combien de rondes reste-t-il une seule équipe?
+4312|ronde
+4313|équipes
+4315|L'équation {1} a la solution {2}
+4316|{1}. Une puissance de {2} n'est jamais négative, donc il n'y a pas de solution
+4317|Le graphique montre {1}. Utilise-le pour trouver {2}, puis résous {3}. Que vaut {4}?
+4318|Le point {1} donne {2}, et {3}
+4320|Une population de {1} double tous les {2} ans : {3}. Après combien d'années est-elle de {4}?
+4321|Un élève récrit {1} en base {2}. Laquelle est correcte?
+4322|Lesquels sont des puissances de {1}?
+4324|Résous {1} : {2} ___ (nombre décimal)
+4325|aucune sol.
+4326|Lesquels mènent à une solution de {1}?
+4327|Résous {1} (sous forme décimale)
+4328|Lesquelles écrivent {1} sous forme de puissance?
+4329|Pour résoudre {1}, écris les deux comme des puissances de {2}
+4330|Résous {1} (2 décimales)
+178|Résoudre graphiquement des équations exponentielles
+179|📈 Résoudre graphiquement des équations exponentielles
+180|<strong>Aperçu.</strong> Beaucoup d'équations exponentielles réelles — comme {1} — n'ont pas de base commune, donc on ne peut pas les résoudre en comparant des puissances. On les résout plutôt <strong>graphiquement</strong> ou avec un <strong>tableau de valeurs</strong> : la solution est l'endroit où la courbe atteint la valeur cible, ou l'endroit où deux courbes se croisent
+181|L'idée de l'intersection
+182|Pour résoudre {1}, trace {2} et la droite horizontale {3}. La coordonnée {4} de leur intersection est la solution. De même, dans un tableau de valeurs, cherche la ligne dont la sortie est {5}
+183|Avance à la hauteur {1} jusqu'à la courbe, puis lis juste en dessous
+184|Resserrer avec un tableau
+185|Un tableau permet de coincer la réponse entre deux valeurs de {1}, puis de zoomer. Si {2} et {3}, la solution de {4} se situe entre {5} et {6}; tester {7} et {8} la resserre davantage
+186|Entre {1} et {2}, la valeur dépasse {3}, donc {4} ou {5}
+187|Fixe une cible et observe où la courbe l'atteint. Change ensuite le taux de croissance
+188|Compare une droite, une parabole et une courbe exponentielle. Où se croisent-elles?
+189|années
+190|dollars
+191|5 ans
+192|Lire une solution sur un graphique
+193|Utilise le graphique de {1} pour résoudre {2}
+194|Avance à {1}, puis descends à {2}
+195|<strong>Trace la droite :</strong> ajoute {1} au graphique de {2}
+196|<strong>Lis l'intersection :</strong> la courbe atteint {1} à {2} (puisque {3})
+197|{1}. ✓ (Ici, une base commune fonctionne aussi — une vérification utile.)
+198|Coincer une solution non entière
+199|Estime la solution de {1} à partir d'un tableau de valeurs
+200|Le croisement est un peu à gauche de {1}
+201|<strong>Encadre-la :</strong> {1} (trop petit), {2} (trop grand), donc {3}
+202|<strong>Zoome :</strong> {1}, {2}, donc {3}
+203|<strong>Précise :</strong> {1}
+204|Une question d'intérêt
+205|{1} est multiplié par {2} après {3} ans. Quand atteint-il {4}? Résous {5}
+206|Le solde atteint la cible à environ {1} ans
+207|<strong>Tableau :</strong> {1}, {2}
+208|<strong>Correspondance :</strong> la sortie vaut {1} à {2}
+209|environ {1} ans
+210|Un modèle de décroissance
+211|Un médicament dans le sang suit {1} (fraction restante après {2} heures). Estime quand il en reste la moitié, {3}
+212|Il reste la moitié du médicament là où la courbe rencontre {1}
+213|<strong>Encadre :</strong> {1}, {2}, donc {3}
+214|<strong>Zoome :</strong> {1}
+215|environ {1} heures (la demi-vie)
+216|Deux courbes qui se croisent
+217|Deux colonies croissent selon {1} et {2}. Estime où l'exponentielle dépasse la droite pour {3}
+218|Après {1}, la courbe reste au-dessus de la droite
+219|<strong>Tableau :</strong> à {1}, {2} contre {3} (la droite est devant); à {4}, {5} contre {6} (égalité)
+220|<strong>Lis le croisement :</strong> elles sont égales à {1}, et l'exponentielle est plus grande ensuite
+221|les courbes se croisent à {1}; {2} dépasse la droite au-delà de {3}
+222|Utilise {1} pour résoudre {2}
+223|La courbe atteint {1} à {2}. <em>Réponse : {3}.</em>
+224|Entre quels deux nombres entiers se situe la solution de {1}?
+225|{1}, {2}, donc {3}. <em>Réponse : entre {4} et {5}.</em>
+226|Estime la solution de {1} à une décimale près
+227|{1}, {2}. <em>Réponse : {3}.</em>
+228|{1} modélise un doublement à {2} par an. Estime {3} à l'année près
+229|{1}. <em>Réponse : environ {2} ans.</em>
+230|Estime quand {1} (une décroissance de {2} par pas qui atteint la moitié)
+231|{1}, {2}; {3}. <em>Réponse : environ {4} pas.</em>
+232|Lire la coordonnée {1} de l'intersection au lieu de la coordonnée {2} — la solution est {3}
+233|S'arrêter à un encadrement comme {1} quand la question demande une estimation décimale — zoome
+234|Supposer qu'une solution graphique est exacte; c'est une estimation, donc indique la précision
+235|Essayer une base commune pour une équation comme {1} — aucune base simple n'existe, alors trace ou fais un tableau
+236|Quand dois-je tracer au lieu d'utiliser une base commune?
+237|Quand les nombres ne sont pas des puissances simples d'une même base — la plupart des problèmes réels d'intérêt et de décroissance
+238|Comment obtenir plus de décimales?
+239|Coince la solution entre deux valeurs de {1}, puis teste des valeurs entre elles jusqu'à ce que la sortie soit assez proche
+240|Que représente l'intersection?
+241|L'entrée {1} pour laquelle l'expression exponentielle est égale à la valeur cible
+243|Quelle ville est la plus grande?
+244|La ville A a {1} habitants et croît de {2} par an. La ville B a {3} habitants et croît de {4} par an. Utilise un tableau pour estimer, au dixième d'année près, quand les villes ont la même taille
+245|Modèles : {1} et {2}
+246|À {1} : {2} et {3}, donc B est encore plus grande
+247|À {1} : {2} et {3}, donc A est plus grande. La solution est entre {4} et {5}
+248|À {1} : {2} et {3}. À {4} : {5} et {6}
+249|Le croisement est entre {1} et {2}, plus près de {3}
+250|Deux réponses sur un graphique
+251|Utilise un tableau pour trouver toutes les solutions de {1}, à une décimale près
+252|Trace les deux membres : une courbe croissante et une droite peuvent se croiser deux fois
+253|Côté droit du graphique : à {1}, {2}; à {3}, {4}. Une solution est donc entre {5} et {6}
+254|Zoome : {1} et {2}; {3} et {4}. À {5} : {6} contre {7}, donc {8}
+255|Côté gauche : à {1}, {2}; à {3}, {4}. Donc {5}
+256|une décimale
+257|4 au carré donne 16 et 4 au cube donne 64. Essaie 2.4 et 2.5
+258|{1}, un peu moins que {2}, donc la solution est juste au-dessus de {3}
+259|temps pour tripler
+260|Un placement croît de {1} par an. Après combien d'années entières a-t-il plus que triplé pour la première fois?
+261|Trouve où 1.09 exposant t dépasse 3
+262|{1}, donc {2} ans
+263|un croisement
+264|La courbe {1} et la droite {2} se croisent deux fois. Combien de ces croisements ont une valeur entière de {3}?
+265|Fais un tableau de x = 0 à x = 5
+266|{1} : {2} et {3}; {4} : {5} et {6}, donc un croisement se situe entre {7} et {8}
+267|{1} : {2} et {3}. Seul ce croisement a une valeur entière
+2385|Quand aucune base commune ne convient, résous {1} avec un graphique ou un tableau : la solution est l'endroit où {2} atteint {3}. Encadre-la entre deux valeurs de {4}, puis zoome
+2386|Trace {1} et {2}; lis l'intersection
+2387|Coincer la solution, puis préciser avec un tableau
+2388|Donner une estimation avec le nombre de décimales demandé
+2389|Aucune base commune
+2390|Quand les nombres ne sont pas des puissances simples d'une même base, résous {1} en traçant {2} et {3} et en lisant la valeur de {4} à l'intersection
+2391|Coincer avec un tableau
+2392|Encadre la solution entre deux valeurs de {1} dont les sorties sont de part et d'autre de {2}, puis zoome pour obtenir plus de décimales
+2393|Indiquer la précision
+2394|Une solution graphique est une estimation, donc donne-la avec le nombre de décimales demandé
+2395|Lire une solution exacte
+2396|Encadrer une solution
+2397|Entre quels nombres entiers se situe la solution de {1}?
+2398|Zoomer
+2399|Estime la solution de {1} à une décimale
+2400|Question d'intérêt
+2401|Quand a-t-on {1}?
+2402|Décroissance jusqu'à la moitié
+2403|Un médicament suit {1}. Estime quand il en reste la moitié, {2}
+2404|Deux courbes
+2405|{1} et {2}. Où sont-elles égales pour {3}?
+2406|Temps de doublement
+2407|9 ans
+2408|Estimer à une décimale
+2409|Estime la solution de {1}
+2410|Cible de croissance
+2411|Quand a-t-on {1}? (Donc {2}.)
+2412|27.6 ans
+2413|Entre quels deux nombres entiers se situe la solution de {1}?
+2414|Quand a-t-on {1} (à l'année près)?
+2415|Estime quand {1} (une décroissance de {2} par pas)
+2416|Un dépôt de {1} croît selon {2}. Quand atteint-il {3}? ({4}.)
+2417|Résous {1} (un cas simple)
+2418|Estime quand un placement de {1} à {2} par an triple : {3}
+2419|entre {1} et {2}
+2420|environ {1} pas
+2421|environ {1} ans ({2})
+2422|Refroidir au congélateur
+2423|Des aliments à {1}C sont placés dans un congélateur à {2}C. Leur température est {3} après {4} minutes. Estime, à la minute près, quand elle atteint {5}C et quand elle atteint {6}C
+2424|Pour {1}C : {2}, donc {3}
+2425|Tableau : {1} et {2}; {3}, donc environ {4} minutes
+2426|Tableau : {1} et {2}; donc environ {3} minutes
+2427|{1}, donc le temps devrait être trois fois {2}, soit {3}
+2428|environ {1} min et environ {2} min
+2429|Une dette qui grandit
+2430|Une facture impayée de {1} dollars augmente de {2} chaque mois. Après combien de mois entiers doit-on plus de {3} dollars? Combien doit-on alors?
+2432|Cible : {1}
+2433|Tableau : {1} et {2}
+2434|Donc {1} est le premier mois entier au-dessus de la cible
+2435|Montant : {1} dollars
+2436|à {1} mois, c'est {2}, encore moins que {3}
+2437|{1} mois; environ {2} dollars
+2438|Estime la solution de {1} à une décimale près. Montre le tableau que tu utilises
+2439|Une ville de {1} habitants diminue de {2} par an. Quand passe-t-elle sous {3}? Donne la première année entière
+2440|{1}, {2}; {3} ans
+2441|Utilise un tableau pour trouver où {1} rencontre {2}, à une décimale près
+2442|{1} est sous {2}; {3} est juste au-dessus de {4}; {5}
+2443|Explique, sans tableau, pourquoi {1} n'a pas de solution et pourquoi {2} a une solution négative
+2444|{1} est toujours positif; {2}, donc une valeur inférieure à {3} demande {4}

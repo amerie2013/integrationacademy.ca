@@ -181,17 +181,18 @@ export function LawChooser({ init = "aas" as Case }: { init?: Case }) {
 /* ---------------------------------------------------------------- 7.4 triangulation */
 
 export function SurveyLab({ init = [200, 62, 54] }: { init?: [number, number, number] }) {
+  const tr = useT();
   const [base, setBase] = useState(init[0]), [al, setAl] = useState(init[1]), [be, setBe] = useState(init[2]);
   const ga = 180 - al - be, AC = (base * sin(be)) / sin(ga), BC = (base * sin(al)) / sin(ga);
   const Cpt: P = [AC * cos(al), AC * sin(al)], width = AC * sin(al);
   return (
-    <WidgetCard title="Measuring across a river" subtitle="a baseline and two angles fix the third point — then the sine law gives the distances">
+    <WidgetCard title={tr("Measuring across a river", "Mesurer la largeur d'une rivière")} subtitle={tr("a baseline and two angles fix the third point — then the sine law gives the distances", "une ligne de base et deux angles fixent le troisième point — la loi des sinus donne ensuite les distances")}>
       <Row gap={10}>
-        <Slider label="baseline AB (m)" value={base} min={50} max={400} step={10} onChange={setBase} color={C.blue} />
-        <Slider label="angle at A" value={al} min={35} max={85} onChange={(v) => setAl(Math.min(v, 170 - be))} color={C.amber} format={(v) => `${v}°`} />
-        <Slider label="angle at B" value={be} min={35} max={85} onChange={(v) => setBe(Math.min(v, 170 - al))} color={C.amber} format={(v) => `${v}°`} />
+        <Slider label={tr("baseline AB (m)", "ligne de base AB (m)")} value={base} min={50} max={400} step={10} onChange={setBase} color={C.blue} />
+        <Slider label={tr("angle at A", "angle en A")} value={al} min={35} max={85} onChange={(v) => setAl(Math.min(v, 170 - be))} color={C.amber} format={(v) => `${v}°`} />
+        <Slider label={tr("angle at B", "angle en B")} value={be} min={35} max={85} onChange={(v) => setBe(Math.min(v, 170 - al))} color={C.amber} format={(v) => `${v}°`} />
       </Row>
-      <Scene pts={[[0, 0], [base, 0], Cpt, [0, width * 1.05], [base, -width * 0.12]]} label="Triangulation across a river" h={280}>
+      <Scene pts={[[0, 0], [base, 0], Cpt, [0, width * 1.05], [base, -width * 0.12]]} label={tr("Triangulation across a river", "Triangulation d'une rive à l'autre")} h={280}>
         {(X) => (
           <>
             <rect x={0} y={X([0, width * 0.92])[1]} width={460} height={X([0, width * 0.15])[1] - X([0, width * 0.92])[1]} fill="#dbeafe" />
@@ -199,16 +200,16 @@ export function SurveyLab({ init = [200, 62, 54] }: { init?: [number, number, nu
             {line(X, Cpt, [Cpt[0], 0], C.red, 2, "6 4")}
             {arcAt(X, [0, 0], [base, 0], Cpt, C.amber, `${al}°`)}{arcAt(X, [base, 0], Cpt, [0, 0], C.amber, `${be}°`)}{arcAt(X, Cpt, [0, 0], [base, 0], C.violet, `${ga}°`)}
             <circle cx={X(Cpt)[0]} cy={X(Cpt)[1]} r={7} fill={C.green} />
-            {label(X, [0, 0], "A", C.ink, -12, 14)}{label(X, [base, 0], "B", C.ink, 12, 14)}{label(X, Cpt, "C (tree)", C.green, 0, -12)}
+            {label(X, [0, 0], "A", C.ink, -12, 14)}{label(X, [base, 0], "B", C.ink, 12, 14)}{label(X, Cpt, tr("C (tree)", "C (arbre)"), C.green, 0, -12)}
             {label(X, [base / 2, 0], `${base} m`, C.blue, 0, 20)}
-            {label(X, [Cpt[0], width / 2], "width", C.red, 26, 0)}
+            {label(X, [Cpt[0], width / 2], tr("width", "largeur"), C.red, 26, 0)}
           </>
         )}
       </Scene>
       <Readout tone="green">
-        <MathText block html={`Third angle: \\(\\angle C=180^\\circ-${al}^\\circ-${be}^\\circ=${ga}^\\circ\\).`} />
-        <MathText block html={`Sine law: \\(AC=\\dfrac{${base}\\sin${be}^\\circ}{\\sin${ga}^\\circ}\\approx${r2(AC, 1)}\\) m and \\(BC=\\dfrac{${base}\\sin${al}^\\circ}{\\sin${ga}^\\circ}\\approx${r2(BC, 1)}\\) m.`} />
-        <MathText block html={`Width of the river (perpendicular from C): \\(AC\\sin${al}^\\circ\\approx${r2(width, 1)}\\) m.`} />
+        <MathText block html={`${tr("Third angle:", "Troisième angle :")} \\(\\angle C=180^\\circ-${al}^\\circ-${be}^\\circ=${ga}^\\circ\\).`} />
+        <MathText block html={`${tr("Sine law:", "Loi des sinus :")} \\(AC=\\dfrac{${base}\\sin${be}^\\circ}{\\sin${ga}^\\circ}\\approx${r2(AC, 1)}\\) m ${tr("and", "et")} \\(BC=\\dfrac{${base}\\sin${al}^\\circ}{\\sin${ga}^\\circ}\\approx${r2(BC, 1)}\\) m.`} />
+        <MathText block html={`${tr("Width of the river (perpendicular from C):", "Largeur de la rivière (perpendiculaire menée de C) :")} \\(AC\\sin${al}^\\circ\\approx${r2(width, 1)}\\) m.`} />
       </Readout>
     </WidgetCard>
   );

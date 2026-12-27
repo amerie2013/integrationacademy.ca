@@ -1,0 +1,299 @@
+#4.1
+@1
+>To solve this, use the form: mean = sum of the values divided by the number of values. There are $5$ values.||Pour résoudre ce problème, utilise la formule : moyenne = somme des valeurs divisée par le nombre de valeurs. Il y a $5$ valeurs.
+>Add all the values, then divide.||Additionne toutes les valeurs, puis divise.
+=\f{12+15+15+18+20}{5} &= \f{80}{5} \\ &= 16
+?The distances from the mean balance: $4+1+1=6$ below and $2+4=6$ above.||Les écarts à la moyenne s'équilibrent : $4+1+1=6$ en dessous et $2+4=6$ au-dessus.
+!mean $16$||moyenne de $16$
+@2
+>The median is the middle value of the ordered data. First write the values in order: $3,\ 5,\ 7,\ 9,\ 11$.||La médiane est la valeur du milieu des données ordonnées. Écris d'abord les valeurs en ordre : $3,\ 5,\ 7,\ 9,\ 11$.
+>There are $5$ values, so the median is in this position:||Il y a $5$ valeurs, donc la médiane est à cette position :
+=\f{5+1}{2} &= 3
+>The value in position $3$ is $7$.||La valeur à la position $3$ est $7$.
+?Two values are below $7$ and two values are above it.||Deux valeurs sont en dessous de $7$ et deux valeurs sont au-dessus.
+!median $7$||médiane de $7$
+@3
+>The median is the middle value of the ordered data. The values are already in order: $4,\ 8,\ 10,\ 14$.||La médiane est la valeur du milieu des données ordonnées. Les valeurs sont déjà en ordre : $4,\ 8,\ 10,\ 14$.
+>There are $4$ values, an even number, so there are two middle values: $8$ and $10$. The median is their mean.||Il y a $4$ valeurs, un nombre pair, donc il y a deux valeurs au milieu : $8$ et $10$. La médiane est leur moyenne.
+=\f{8+10}{2} &= \f{18}{2} \\ &= 9
+?Two values are below $9$ and two values are above it. The median does not have to be one of the data values.||Deux valeurs sont en dessous de $9$ et deux valeurs sont au-dessus. La médiane n'est pas forcément une des données.
+!median $9$
+@4
+>The mode is the value that appears most often. Here $8$ appears $3$ times, and every other value appears once.||Le mode est la valeur qui apparaît le plus souvent. Ici, $8$ apparaît $3$ fois et chaque autre valeur apparaît une fois.
+>The range is the largest value minus the smallest value.||L'étendue est la plus grande valeur moins la plus petite valeur.
+=12-5 &= 7
+?The range uses only two values, $12$ and $5$. It says nothing about the values between them.||L'étendue n'utilise que deux valeurs, $12$ et $5$. Elle ne dit rien des valeurs entre elles.
+!mode $8$; range $7$||mode de $8$; étendue de $7$
+@5
+>Ask one question for each data set: are the data categories or numbers?||Pose une question pour chaque ensemble de données : s'agit-il de catégories ou de nombres?
+>Favourite sports are categories, such as soccer and hockey. A bar graph compares the counts, and a circle graph shows the parts of the whole.||Les sports préférés sont des catégories, comme le soccer et le hockey. Un diagramme à bandes compare les effectifs, et un diagramme circulaire montre les parties du tout.
+>Test scores are numbers that are grouped into intervals. A histogram shows their shape: where they are centred and how they spread.||Les résultats d'un test sont des nombres regroupés en intervalles. Un histogramme montre leur forme : où ils sont centrés et comment ils sont dispersés.
+?The bars of a bar graph have gaps, because the categories are separate. The bars of a histogram touch, because the intervals follow each other.||Les bandes d'un diagramme à bandes sont séparées, car les catégories sont distinctes. Celles d'un histogramme se touchent, car les intervalles se suivent.
+!(a) bar graph or circle graph; (b) histogram||(a) diagramme à bandes ou diagramme circulaire; (b) histogramme
+@6
+>To solve this, use the form: mean = sum of the values divided by the number of values. There are $5$ values.
+>Add all the values, then divide.
+=\f{3+6+9+12+15}{5} &= \f{45}{5} \\ &= 9
+?The values are evenly spaced, so the mean equals the middle value, $9$.||Les valeurs sont espacées également, donc la moyenne est égale à la valeur du milieu, $9$.
+!mean $9$
+@7
+>The median is the middle value of the ordered data. The values are already in order: $2,\ 4,\ 6,\ 8,\ 10,\ 12$.
+>There are $6$ values, an even number, so there are two middle values: $6$ and $8$. The median is their mean.
+=\f{6+8}{2} &= \f{14}{2} \\ &= 7
+?Three values are below $7$ and three values are above it.||Trois valeurs sont en dessous de $7$ et trois valeurs sont au-dessus.
+!median $7$
+@8
+>The mode is the value that appears most often. Count each value.||Le mode est la valeur qui apparaît le plus souvent. Compte chaque valeur.
+>The value $4$ appears $2$ times, $7$ appears $1$ time and $9$ appears $3$ times.||La valeur $4$ apparaît $2$ fois, $7$ apparaît $1$ fois et $9$ apparaît $3$ fois.
+>The largest count is $3$, so the mode is $9$.||Le plus grand effectif est $3$, donc le mode est $9$.
+?The counts add to the number of values: $2+1+3=6$.||La somme des effectifs est égale au nombre de valeurs : $2+1+3=6$.
+!mode $9$||mode de $9$
+@9
+>Find the mean: add the $5$ values, then divide by $5$.||Trouve la moyenne : additionne les $5$ valeurs, puis divise par $5$.
+=\f{4+5+6+7+100}{5} &= \f{122}{5} \\ &= 24.4
+>Find the median. The values are in order, and the middle one is in position $3$, so the median is $6$.||Trouve la médiane. Les valeurs sont en ordre et celle du milieu est à la position $3$, donc la médiane est $6$.
+>Compare. Four of the five values are $7$ or less, so $24.4$ does not describe them. The outlier $100$ pulls the mean up.||Compare. Quatre des cinq valeurs sont inférieures ou égales à $7$, donc $24.4$ ne les décrit pas. La valeur aberrante $100$ tire la moyenne vers le haut.
+?Without $100$, the mean is $\f{4+5+6+7}{4}=5.5$, which is close to the median.||Sans $100$, la moyenne est $\f{4+5+6+7}{4}=5.5$, ce qui est proche de la médiane.
+!mean $24.4$, median $6$; the median is more typical||moyenne de $24.4$, médiane de $6$; la médiane est plus représentative
+#4.2
+@1
+>Define the two words. The population is the whole group that you want to know about. The sample is the part that is really asked.||Définis les deux mots. La population est le groupe entier que tu veux connaître. L'échantillon est la partie qui est vraiment interrogée.
+>The question is about all the students of the school, so the population is the $1200$ students. Only $100$ of them answer, so they are the sample.||La question porte sur tous les élèves de l'école, donc la population est formée des $1200$ élèves. Seulement $100$ d'entre eux répondent; ils forment donc l'échantillon.
+>Find what part of the population the sample is.||Trouve quelle partie de la population l'échantillon représente.
+=\f{100}{1200} &\approx 0.083
+?The sample must be a part of the population, and about $8\%$ is.||L'échantillon doit être une partie de la population, et environ $8\%$ en est bien une.
+!population: the $1200$ students; sample: the $100$ students surveyed||population : les $1200$ élèves; échantillon : les $100$ élèves interrogés
+@2
+>Name the population: it is all the students in the school.||Nomme la population : ce sont tous les élèves de l'école.
+>Name the sample: it is only the students in the band class.||Nomme l'échantillon : ce sont seulement les élèves du cours de musique.
+>Compare them. Students who chose band like music more than most, and they may prefer certain styles. The other students have no chance of being asked.||Compare-les. Les élèves qui ont choisi la musique l'aiment plus que la moyenne et préfèrent peut-être certains styles. Les autres élèves n'ont aucune chance d'être interrogés.
+?A better plan is to choose names at random from the full list of students.||Un meilleur plan est de choisir des noms au hasard dans la liste complète des élèves.
+!no; the sample is biased, because it does not represent the whole school||non; l'échantillon est biaisé, car il ne représente pas toute l'école
+@3
+>Look for words that push toward one answer. "Don't you agree" expects a yes, and "great" already gives an opinion.||Cherche les mots qui poussent vers une réponse. « N'es-tu pas d'accord » attend un oui, et « excellente » donne déjà une opinion.
+>People who disagree may still say yes to be polite. This is response bias: the answers do not show what people really think.||Les gens qui ne sont pas d'accord diront peut-être oui par politesse. C'est un biais de réponse : les réponses ne montrent pas ce que les gens pensent vraiment.
+>Rewrite the question with neutral words: "Should the cafeteria close at the same time as now, or later?"||Réécris la question avec des mots neutres : « La cafétéria devrait-elle fermer à la même heure que maintenant ou plus tard? »
+?The new question names both choices and praises neither of them.||La nouvelle question nomme les deux choix et n'en vante aucun.
+!it is a leading question, which causes response bias||c'est une question tendancieuse, qui cause un biais de réponse
+@4
+>Change the percent to a number of people.||Transforme le pourcentage en nombre de personnes.
+=0.80(5) &= 4
+>Test how much one person changes the result. If one more person says no, only $3$ of the $5$ prefer the brand.||Vérifie de combien une seule personne change le résultat. Si une personne de plus dit non, seulement $3$ des $5$ préfèrent la marque.
+=\f{3}{5} &= 0.60
+>One answer moves the result from $80\%$ to $60\%$, so the percent is not reliable.||Une seule réponse fait passer le résultat de $80\%$ à $60\%$, donc le pourcentage n'est pas fiable.
+?In a sample of $500$ people, one answer changes the result by only $\f{1}{500}=0.002$, or $0.2\%$.||Dans un échantillon de $500$ personnes, une réponse ne change le résultat que de $\f{1}{500}=0.002$, soit $0.2\%$.
+!the sample is far too small: $80\%$ is only $4$ people||l'échantillon est beaucoup trop petit : $80\%$ ne représente que $4$ personnes
+@5
+>Start with the population: all the students in the school, in every grade.||Commence par la population : tous les élèves de l'école, de chaque niveau.
+>Choose at random. Use the full list of students and a random number generator, so that everyone has the same chance.||Choisis au hasard. Utilise la liste complète des élèves et un générateur de nombres aléatoires, pour que chacun ait la même chance.
+>Include every grade in proportion to its size, and ask enough students, for example $10\%$ of each grade.||Inclus chaque niveau proportionnellement à sa taille et interroge assez d'élèves, par exemple $10\%$ de chaque niveau.
+>Ask a neutral question, such as "Which lunch do you prefer?", with the choices in random order.||Pose une question neutre, comme « Quel repas du midi préfères-tu? », avec les choix dans un ordre aléatoire.
+?Compare with a poor plan: asking students who are in line for pizza would leave out everyone who brings a lunch.||Compare avec un mauvais plan : interroger les élèves qui font la file pour la pizza oublierait tous ceux qui apportent leur repas.
+!a random sample from all grades, large enough, with a neutral question||un échantillon aléatoire de tous les niveaux, assez grand, avec une question neutre
+@6
+>Define the two words. The population is the whole group that you want to know about. The sample is the part that is really asked.
+>The poll is about all the voters of the city, so the population is the $50\,000$ voters. The sample is the $800$ voters who are asked.||Le sondage porte sur tous les électeurs de la ville, donc la population est formée des $50\,000$ électeurs. L'échantillon est formé des $800$ électeurs interrogés.
+>Find what part of the population the sample is.
+=\f{800}{50000} &= 0.016
+?A sample of only $1.6\%$ can still be good, if it is chosen at random. How it is chosen matters more than the percent.||Un échantillon de seulement $1.6\%$ peut quand même être bon s'il est choisi au hasard. La façon de le choisir compte plus que le pourcentage.
+!population: the $50\,000$ voters; sample: the $800$ voters asked||population : les $50\,000$ électeurs; échantillon : les $800$ électeurs interrogés
+@7
+>Name the population: it is all shoppers.||Nomme la population : ce sont tous les consommateurs.
+>Name the sample: it is only the people who are in a luxury store.||Nomme l'échantillon : ce sont seulement les gens qui se trouvent dans un magasin de luxe.
+>Compare them. These people usually have more money to spend, so the average would be too high.||Compare-les. Ces gens ont en général plus d'argent à dépenser, donc la moyenne serait trop élevée.
+?Asking in several kinds of stores, at different times, would include more kinds of shoppers.||Interroger des gens dans plusieurs types de magasins, à différentes heures, inclurait plus de types de consommateurs.
+!yes, it is biased; it does not represent all shoppers||oui, c'est biaisé; cela ne représente pas tous les consommateurs
+@8
+>A good sample must look like the population, only smaller. Three features help.||Un bon échantillon doit ressembler à la population, mais en plus petit. Trois caractéristiques aident.
+>It is random: everyone has the same chance of being chosen.||Il est aléatoire : chacun a la même chance d'être choisi.
+>It is representative: every important group is included.||Il est représentatif : chaque groupe important est inclus.
+>It is large enough: one answer does not change the result much.||Il est assez grand : une seule réponse ne change pas beaucoup le résultat.
+?Size alone is not enough. A large sample from one group is still biased.||La taille seule ne suffit pas. Un grand échantillon pris dans un seul groupe reste biaisé.
+!any one of these: random, representative, or large enough||une de ces réponses : aléatoire, représentatif ou assez grand
+@9
+>Compare the heights of the bars above the start of the axis, $90$.||Compare les hauteurs des bandes au-dessus du début de l'axe, $90$.
+=92-90 &= 2 \\ 96-90 &= 6
+>The second bar looks $3$ times as tall as the first one.||La deuxième bande paraît $3$ fois plus haute que la première.
+=\f{6}{2} &= 3
+>Find the real change.||Trouve le vrai changement.
+=\f{96-92}{92} &= \f{4}{92} \\ &\approx 0.043
+?If the axis started at $0$, the ratio of the heights would be $\f{96}{92}\approx1.04$, and the bars would look almost equal.||Si l'axe commençait à $0$, le rapport des hauteurs serait $\f{96}{92}\approx1.04$, et les bandes paraîtraient presque égales.
+!a misleading, truncated axis; the real increase is only about $4.3\%$||un axe tronqué, qui est trompeur; la vraie augmentation n'est que d'environ $4.3\%$
+#4.3
+@1
+>Define the words. The independent variable is the cause or the input. The dependent variable is the result.||Définis les mots. La variable indépendante est la cause ou l'entrée. La variable dépendante est le résultat.
+>Put the two variables in the sentence "… depends on …": the test score depends on the hours studied.||Place les deux variables dans la phrase « … dépend de … » : le résultat du test dépend des heures d'étude.
+>The variable at the end of the sentence is independent, so it goes on the horizontal axis.||La variable à la fin de la phrase est indépendante, donc elle va sur l'axe horizontal.
+?The other order makes no sense: a score that comes later cannot change the hours studied before it.||L'ordre inverse n'a pas de sens : un résultat obtenu plus tard ne peut pas changer les heures d'étude qui le précèdent.
+!hours studied, on the horizontal axis||les heures d'étude, sur l'axe horizontal
+@2
+>Read the points from left to right and look at the second numbers: $55,\ 60,\ 68,\ 75,\ 82$.||Lis les points de gauche à droite et observe les deuxièmes nombres : $55,\ 60,\ 68,\ 75,\ 82$.
+>Find the changes.||Trouve les variations.
+=60-55 &= 5 \\ 68-60 &= 8 \\ 75-68 &= 7 \\ 82-75 &= 7
+>All the changes are positive, so the points rise from left to right.||Toutes les variations sont positives, donc les points montent de gauche à droite.
+?The changes are similar, between $5$ and $8$, so the points are close to a line.||Les variations sont semblables, entre $5$ et $8$, donc les points sont proches d'une droite.
+!a positive pattern: more hours go with a higher score||une tendance positive : plus d'heures vont avec un meilleur résultat
+@3
+>Read the points from left to right and look at the second numbers: $100,\ 80,\ 65,\ 45$.
+>Find the changes.
+=80-100 &= -20 \\ 65-80 &= -15 \\ 45-65 &= -20
+>All the changes are negative, so the points fall from left to right.||Toutes les variations sont négatives, donc les points descendent de gauche à droite.
+?It makes sense: a battery loses charge when it is used, about $\f{100-45}{6}\approx9.2$ percent per hour.||C'est logique : une pile se décharge quand on l'utilise, d'environ $\f{100-45}{6}\approx9.2$ pour cent par heure.
+!a negative pattern: more hours of use go with less battery||une tendance négative : plus d'heures d'utilisation vont avec moins de charge
+@4
+>Look for a direction. If the points rose or fell from left to right, there would be a pattern.||Cherche une direction. Si les points montaient ou descendaient de gauche à droite, il y aurait une tendance.
+>In a scattered cloud, a small shoe size goes with low, middle and high marks. So does a large shoe size.||Dans un nuage dispersé, une petite pointure va avec des notes faibles, moyennes et élevées. Une grande pointure aussi.
+>Knowing the shoe size does not help to predict the mark.||Connaître la pointure n'aide pas à prédire la note.
+?It makes sense: the size of a foot has nothing to do with learning mathematics.||C'est logique : la taille d'un pied n'a rien à voir avec l'apprentissage des mathématiques.
+!there is no relationship between the two variables||il n'y a aucune relation entre les deux variables
+@5
+>A point has the form (independent value, dependent value). Here the order is (height, weight).||Un point a la forme (valeur indépendante, valeur dépendante). Ici, l'ordre est (taille, masse).
+>The first number, $170$, is read on the horizontal axis: the height in centimetres.||Le premier nombre, $170$, se lit sur l'axe horizontal : c'est la taille en centimètres.
+>The second number, $68$, is read on the vertical axis: the weight in kilograms.||Le deuxième nombre, $68$, se lit sur l'axe vertical : c'est la masse en kilogrammes.
+?The other order would give a person $68$ cm tall who weighs $170$ kg, which is impossible.||L'ordre inverse donnerait une personne de $68$ cm qui pèse $170$ kg, ce qui est impossible.
+!one person who is $170$ cm tall and weighs $68$ kg||une personne qui mesure $170$ cm et pèse $68$ kg
+@6
+>Define the words. The independent variable is the cause or the input. The dependent variable is the result.
+>Put the two variables in the sentence "… depends on …": the sales depend on the temperature.||Place les deux variables dans la phrase « … dépend de … » : les ventes dépendent de la température.
+>The variable at the start of the sentence is dependent, so it goes on the vertical axis.||La variable au début de la phrase est dépendante, donc elle va sur l'axe vertical.
+?The other order makes no sense: selling ice cream does not make the day warmer.||L'ordre inverse n'a pas de sens : vendre de la crème glacée ne réchauffe pas la journée.
+!ice-cream sales, on the vertical axis||les ventes de crème glacée, sur l'axe vertical
+@7
+>Read the points from left to right and look at the second numbers: $3,\ 5,\ 7,\ 9$.
+>Find the changes.
+=5-3 &= 2 \\ 7-5 &= 2 \\ 9-7 &= 2
+>All the changes are positive and equal, so the points rise along a line.||Toutes les variations sont positives et égales, donc les points montent le long d'une droite.
+?The line $y=2x+1$ passes through all of them. For the last point, $2(4)+1=9$.||La droite $y=2x+1$ passe par tous les points. Pour le dernier, $2(4)+1=9$.
+!a perfect positive trend: $y$ rises by $2$ for each unit of $x$||une tendance positive parfaite : $y$ augmente de $2$ pour chaque unité de $x$
+@8
+>Read the points from left to right and look at the second numbers: $20,\ 16,\ 12,\ 8$.
+>Find the changes.
+=16-20 &= -4 \\ 12-16 &= -4 \\ 8-12 &= -4
+>All the changes are negative and equal, so the points fall along a line.||Toutes les variations sont négatives et égales, donc les points descendent le long d'une droite.
+?The line $y=-4x+24$ passes through all of them. For the last point, $-4(4)+24=8$.
+!a perfect negative trend: $y$ falls by $4$ for each unit of $x$||une tendance négative parfaite : $y$ diminue de $4$ pour chaque unité de $x$
+@9
+>Compare the direction first. In both plots the points rise, so both patterns are positive.||Compare d'abord la direction. Dans les deux graphiques, les points montent, donc les deux tendances sont positives.
+>Compare the distance from a line. In the first plot the points stay close to a line. In the second plot they are spread out.||Compare la distance à une droite. Dans le premier graphique, les points restent près d'une droite. Dans le deuxième, ils sont dispersés.
+>The closer the points are to a line, the stronger the relationship and the better the predictions.||Plus les points sont près d'une droite, plus la relation est forte et plus les prédictions sont bonnes.
+?Direction and strength are two separate ideas: a weak pattern can still be positive.||La direction et la force sont deux idées distinctes : une tendance faible peut quand même être positive.
+!the strength: the first is strong and the second is weak||la force : la première est forte et la deuxième est faible
+#4.4
+@1
+>To describe a correlation, give its direction and its strength.||Pour décrire une corrélation, donne sa direction et sa force.
+>Direction: the points go up from left to right, so it is positive.||Direction : les points montent de gauche à droite, donc elle est positive.
+>Strength: the trend is clear, with the points close to a line, so it is strong.||Force : la tendance est claire et les points sont près d'une droite, donc elle est forte.
+?It makes sense: people buy more ice cream on hotter days. The value of $r$ would be close to $1$.||C'est logique : les gens achètent plus de crème glacée quand il fait chaud. La valeur de $r$ serait proche de $1$.
+!strong positive correlation||corrélation positive forte
+@2
+>To describe a correlation, give its direction and its strength.
+>Direction: the points go down from left to right, so it is negative.||Direction : les points descendent de gauche à droite, donc elle est négative.
+>Strength: the points are loose, far from a line, so it is weak.||Force : les points sont dispersés, loin d'une droite, donc elle est faible.
+?A weak correlation has exceptions: some students who watch a lot of TV still score high.||Une corrélation faible a des exceptions : certains élèves qui regardent beaucoup la télévision ont quand même de bons résultats.
+!weak negative correlation||corrélation négative faible
+@3
+>Define the variables: $x$ is the number of hours and $y$ is the score. The line is $y=2x+3$, and $x=10$.||Définis les variables : $x$ est le nombre d'heures et $y$ est le résultat. La droite est $y=2x+3$ et $x=10$.
+>Substitute the value.||Substitue la valeur.
+=y &= 2x+3 \\ y &= 2(10)+3 \\ &= 20+3 \\ &= 23
+?Work backward: $\f{23-3}{2}=10$ hours.||Reviens en arrière : $\f{23-3}{2}=10$ heures.
+!a score of $23$||un résultat de $23$
+@4
+>Compare each value with the data, which go from $0$ to $8$ hours.||Compare chaque valeur avec les données, qui vont de $0$ à $8$ heures.
+>The value $5$ is between $0$ and $8$, so the prediction is an interpolation. The data around it support it.||La valeur $5$ est entre $0$ et $8$, donc la prédiction est une interpolation. Les données autour l'appuient.
+>The value $40$ is far outside, so the prediction is an extrapolation. Nobody knows if the pattern continues there.||La valeur $40$ est loin à l'extérieur, donc la prédiction est une extrapolation. Personne ne sait si la tendance continue jusque-là.
+?The value $40$ is $\f{40}{8}=5$ times the largest value in the data.||La valeur $40$ est $\f{40}{8}=5$ fois la plus grande valeur des données.
+!at $5$ hours; it is an interpolation||à $5$ heures; c'est une interpolation
+@5
+>Separate two ideas. A correlation says that two quantities rise together. A cause says that one makes the other happen.||Sépare deux idées. Une corrélation dit que deux quantités augmentent ensemble. Une cause dit que l'une provoque l'autre.
+>Look for a third variable that acts on both. On hot days, people buy more ice cream. On hot days, more people also swim.||Cherche une troisième variable qui agit sur les deux. Quand il fait chaud, les gens achètent plus de crème glacée. Quand il fait chaud, plus de gens se baignent aussi.
+>More swimmers means more accidents in the water. The hot weather explains both rises.||Plus de baigneurs signifie plus d'accidents dans l'eau. La chaleur explique les deux augmentations.
+?Test the idea: if ice cream were banned on a hot day, people would still swim, and the risk would not change.||Vérifie l'idée : si la crème glacée était interdite un jour de chaleur, les gens se baigneraient quand même et le risque ne changerait pas.
+!no; hot weather is a hidden variable that drives both||non; la chaleur est une variable cachée qui influence les deux
+@6
+>The line is $y=1.5x+2$, and the given value is $x=8$.||La droite est $y=1.5x+2$ et la valeur donnée est $x=8$.
+>Substitute the value.
+=y &= 1.5x+2 \\ y &= 1.5(8)+2 \\ &= 12+2 \\ &= 14
+?Work backward: $\f{14-2}{1.5}=8$.||Reviens en arrière : $\f{14-2}{1.5}=8$.
+!$y=14$
+@7
+>To describe a correlation, give its direction and its strength.
+>Direction: the points go down from left to right, so it is negative.
+>Strength: the points are tight along a line, so it is strong.||Force : les points sont serrés le long d'une droite, donc elle est forte.
+?The value of $r$ would be close to $-1$. The minus sign shows the direction, not a weak pattern.||La valeur de $r$ serait proche de $-1$. Le signe moins montre la direction, pas une tendance faible.
+!strong negative correlation||corrélation négative forte
+@8
+>To describe a correlation, give its direction and its strength.
+>Direction: the points do not go up and do not go down as a group.||Direction : l'ensemble des points ne monte pas et ne descend pas.
+>Strength: no line fits better than another, so there is nothing to measure.||Force : aucune droite ne convient mieux qu'une autre, donc il n'y a rien à mesurer.
+?The value of $r$ would be close to $0$. A line of best fit would not help to predict anything.||La valeur de $r$ serait proche de $0$. Une droite la mieux ajustée n'aiderait à rien prédire.
+!no correlation||aucune corrélation
+@9
+>Define the variables: $x$ is the number of hours and $y$ is the score. The line is $y=8x+40$, and $x=12$.
+>Substitute the value.
+=y &= 8x+40 \\ y &= 8(12)+40 \\ &= 96+40 \\ &= 136
+>Compare with the real situation. A score cannot be more than $100$, so $136$ is impossible.||Compare avec la situation réelle. Un résultat ne peut pas dépasser $100$, donc $136$ est impossible.
+?Find where the line reaches $100$: $\f{100-40}{8}=7.5$ hours. The line cannot be used after that.||Trouve où la droite atteint $100$ : $\f{100-40}{8}=7.5$ heures. La droite ne peut plus servir après.
+!the line gives $136$, which is impossible; the extrapolation is not reliable||la droite donne $136$, ce qui est impossible; l'extrapolation n'est pas fiable
+#4.5
+@1
+>To solve this, use the form $P=\f{f}{n}$. Define the variables: $n=6$ is the number of equally likely results and $f$ is the number of favourable ones.||Pour résoudre ce problème, utilise la formule $P=\f{f}{n}$. Définis les variables : $n=6$ est le nombre de résultats équiprobables et $f$ est le nombre de résultats favorables.
+>List the favourable results: $2,\ 4,\ 6$. So $f=3$.||Énumère les résultats favorables : $2,\ 4,\ 6$. Donc $f=3$.
+>Substitute all the values at once.||Substitue toutes les valeurs en même temps.
+=P &= \f{f}{n} \\ P &= \f{3}{6} \\ &= \f12
+?Half of the numbers on a die are even and half are odd.||La moitié des nombres d'un dé sont pairs et l'autre moitié sont impairs.
+!$\f12$
+@2
+>To solve this, use the form $P=\f{f}{n}$. Two dice have $n=6*6=36$ equally likely results.||Pour résoudre ce problème, utilise la formule $P=\f{f}{n}$. Deux dés donnent $n=6*6=36$ résultats équiprobables.
+>List the favourable results: $(1,6)$, $(2,5)$, $(3,4)$, $(4,3)$, $(5,2)$, $(6,1)$. So $f=6$.||Énumère les résultats favorables : $(1,6)$, $(2,5)$, $(3,4)$, $(4,3)$, $(5,2)$, $(6,1)$. Donc $f=6$.
+>Substitute all the values at once.
+=P &= \f{f}{n} \\ P &= \f{6}{36} \\ &= \f16
+?For every result of the first die, exactly one result of the second die gives the sum $7$. That is $1$ of $6$.||Pour chaque résultat du premier dé, un seul résultat du deuxième dé donne la somme $7$. C'est $1$ sur $6$.
+!$\f16$
+@3
+>To solve this, use the form $P=\f{f}{n}$. Define the variables: a deck has $n=52$ cards, and $f=13$ of them are hearts.||Pour résoudre ce problème, utilise la formule $P=\f{f}{n}$. Définis les variables : un jeu contient $n=52$ cartes, dont $f=13$ sont des cœurs.
+>Substitute all the values at once.
+=P &= \f{f}{n} \\ P &= \f{13}{52} \\ &= \f14
+?The deck has $4$ suits of the same size, so each suit has $1$ chance in $4$.||Le jeu a $4$ couleurs de même taille, donc chaque couleur a $1$ chance sur $4$.
+!$\f14$
+@4
+>Experimental probability uses what really happened: the number of heads divided by the number of flips.||La probabilité expérimentale utilise ce qui s'est vraiment produit : le nombre de faces divisé par le nombre de lancers.
+=\f{12}{20} &= 0.6
+>Theoretical probability uses equally likely results: one of the two sides is heads.||La probabilité théorique utilise des résultats équiprobables : un des deux côtés est face.
+=\f12 &= 0.5
+>Compare. The expected number of heads is $0.5(20)=10$, and the real number is $12$, only $2$ more.||Compare. Le nombre de faces attendu est $0.5(20)=10$ et le nombre réel est $12$, seulement $2$ de plus.
+?A small difference is normal in $20$ flips. With more flips, the experimental value usually gets closer to $0.5$.||Un petit écart est normal en $20$ lancers. Avec plus de lancers, la valeur expérimentale se rapproche habituellement de $0.5$.
+!experimental $0.6$; theoretical $0.5$||expérimentale : $0.6$; théorique : $0.5$
+@5
+>Compare the average win with the cost. The expected win is the prize times its probability.||Compare le gain moyen avec le coût. Le gain espéré est le prix multiplié par sa probabilité.
+=\f16(10) &= \f{10}{6} \\ &\approx 1.67
+>Subtract the cost of $2$ dollars.||Soustrais le coût de $2$ dollars.
+=1.67-2 &= -0.33
+>The result is negative, so a player loses money on average.||Le résultat est négatif, donc un joueur perd de l'argent en moyenne.
+?In $600$ games the cost is $2(600)=1200$ dollars, and the expected wins are $100(10)=1000$ dollars, a loss of $200$ dollars.||En $600$ parties, le coût est de $2(600)=1200$ dollars et les gains espérés sont de $100(10)=1000$ dollars, soit une perte de $200$ dollars.
+!no; the average loss is about $0.33$ dollars per game||non; la perte moyenne est d'environ $0.33$ dollar par partie
+@6
+>To solve this, use the form $P=\f{f}{n}$. Define the variables: $n=6$ is the number of equally likely results and $f$ is the number of favourable ones.
+>Only one face shows a $5$, so $f=1$.||Une seule face montre un $5$, donc $f=1$.
+>Substitute all the values at once.
+=P &= \f{f}{n} \\ P &= \f16 \\ &\approx 0.167
+?All six faces have the same probability, and $6*\f16=1$.||Les six faces ont la même probabilité, et $6*\f16=1$.
+!$\f16$
+@7
+>To solve this, use the form $P=\f{f}{n}$. A deck has $n=52$ cards. The red cards are the $13$ hearts and the $13$ diamonds, so $f=26$.||Pour résoudre ce problème, utilise la formule $P=\f{f}{n}$. Un jeu contient $n=52$ cartes. Les cartes rouges sont les $13$ cœurs et les $13$ carreaux, donc $f=26$.
+>Substitute all the values at once.
+=P &= \f{f}{n} \\ P &= \f{26}{52} \\ &= \f12
+?Half of the suits are red: $2$ of $4$.||La moitié des couleurs sont rouges : $2$ sur $4$.
+!$\f12$
+@8
+>The word NOT suggests the complement form: $1$ minus the probability of the event.||Le mot NE PAS suggère le complément : $1$ moins la probabilité de l'événement.
+>The probability of rolling a $6$ is $\f16$. Subtract it from $1$.||La probabilité d'obtenir un $6$ est $\f16$. Soustrais-la de $1$.
+=1-\f16 &= \f66-\f16 \\ &= \f56
+?Count directly: the five results $1$, $2$, $3$, $4$, $5$ are favourable, so the probability is $5$ out of $6$.||Compte directement : les cinq résultats $1$, $2$, $3$, $4$, $5$ sont favorables, donc la probabilité est de $5$ sur $6$.
+!$\f56$
+@9
+>To solve this, use the form $P=\f{f}{n}$. Two dice have $n=6*6=36$ equally likely results.
+>List the favourable results: $(2,6)$, $(3,5)$, $(4,4)$, $(5,3)$, $(6,2)$. So $f=5$.||Énumère les résultats favorables : $(2,6)$, $(3,5)$, $(4,4)$, $(5,3)$, $(6,2)$. Donc $f=5$.
+>Substitute all the values at once.
+=P &= \f{f}{n} \\ P &= \f{5}{36} \\ &\approx 0.139
+?The pair $(4,4)$ counts once, because both dice show the same number. The sum $8$ is a little less likely than $7$.||La paire $(4,4)$ compte une seule fois, car les deux dés montrent le même nombre. La somme $8$ est un peu moins probable que $7$.
+!$\f{5}{36}$

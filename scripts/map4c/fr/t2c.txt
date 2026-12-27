@@ -1,0 +1,482 @@
+2970|Différence : {1} dollars par mois
+2971|Sur {1} versements : {2} dollars
+2972|Les deux prêts remboursent les mêmes {1} dollars, donc toute la différence est de l'intérêt
+2973|l'intérêt total est de {1} et de {2} dollars
+2974|{1} et {2} dollars; {3} dollars par mois; environ {4} dollars d'intérêt
+2975|Un tableau d'amortissement
+2976|Un prêt hypothécaire de {1} dollars à {2} par mois a {3} ans de versements de {4} dollars. Complète les trois premières lignes du tableau. De combien la partie capital augmente-t-elle chaque mois?
+2977|Ligne {1} : intérêt {2}; capital {3}; solde {4}
+2978|La partie capital passe de {1} à {2}, puis à {3} : elle est multipliée par {4} chaque mois
+2979|soldes {1}, {2} et {3}; la partie capital augmente de {4} par mois
+2980|ligne
+2981|Trouve le versement mensuel et l'intérêt total pour {1} dollars à {2} par an composé mensuellement sur {3} ans
+2982|Un couple peut payer {1} dollars par mois. À {2} par an composé mensuellement sur {3} ans, quel prêt hypothécaire peut-il rembourser?
+2983|{1} : environ {2} dollars
+2984|Le versement d'un prêt hypothécaire est de {1} dollars avec {2}. Combien doit-on encore quand il reste {3} ans de versements?
+2985|Le premier versement d'un prêt hypothécaire est de {1} dollars, dont {2} dollars de capital. Le taux est de {3} par mois. De combien est le prêt?
+2986|intérêt {1}; {2} dollars
+2987|Explique pourquoi un versement de {1} dollars par mois ne peut jamais rembourser un prêt de {2} dollars à {3} par mois
+2988|Le premier intérêt est de {1} dollars, plus que le versement, donc le solde augmente
+4028|Définis l'amortissement
+4029|Énonce la formule du versement hypothécaire
+4030|Pour un prêt hypothécaire mensuel de 25 ans, donne {1}
+4031|Une maison de \$250000 avec une mise de fonds de \$50000 — donne le montant financé
+4032|\$200000 à {1} par an composé mensuellement sur 25 ans — trouve le versement mensuel
+4033|Pour ce prêt, trouve l'intérêt total sur toute la durée
+4034|Trouve la partie intérêt et la partie capital du premier versement de \$1288.60 pour \$200000 à {1} par mois
+4035|Explique pourquoi les premiers versements sont surtout de l'intérêt
+4036|Explique pourquoi un amortissement plus long réduit le versement mais augmente l'intérêt total
+4037|Explique comment une plus grande mise de fonds réduit à la fois le versement et l'intérêt total
+4038|Le graphique montre le solde d'un prêt hypothécaire selon deux plans, A et B, au même taux. Lis le solde de chaque plan après {1} ans. Quel plan a le versement le plus élevé et lequel a l'intérêt total le plus élevé? Explique à l'aide de la forme des courbes
+4039|Deux plans pour le même prêt
+4040|On montre une partie d'un tableau d'amortissement. Trouve le taux mensuel, le versement et les nombres manquants. Prédis ensuite la partie capital du versement {1} sans calculer le solde
+4041|Un prêt hypothécaire de 120 000 dollars
+5188|Trouve le versement mensuel pour {1} dollars à {2} par an composé mensuellement sur {3} ans, au dollar près
+5189|La courbe montre le solde d'un prêt hypothécaire. Combien de capital est remboursé dans les {1} premières années, en dollars?
+5190|Un prêt hypothécaire a des versements de {1} dollars pendant {2} ans. Le montant emprunté était de {3} dollars. Quel est l'intérêt total, en dollars?
+5191|Le premier intérêt payé est de {1} dollars sur un solde de {2} dollars. Quel est le taux mensuel, en pourcentage?
+5192|Quel changement réduit le plus l'intérêt total pour le même prêt et le même taux?
+5193|Le solde baisse plus vite, donc on demande moins d'intérêt
+5194|le même versement pendant plus longtemps
+5195|sauter un versement chaque année
+5196|un amortissement plus long avec un versement plus bas
+5197|un amortissement plus court avec un versement plus élevé
+5198|Un versement de {1} dollars contient {2} dollars d'intérêt. Le solde avant ce versement était de {3} dollars. Quel est le solde après, en dollars?
+5199|La partie capital est {1} : {2}
+5200|intérêt 660
+5201|capital 340
+5202|Quel prêt hypothécaire un versement de {1} dollars peut-il rembourser à {2} par mois sur {3} ans, au dollar près?
+5203|Un acheteur verse une mise de fonds de {1} dollars, soit {2} du prix. Quel est le prix, en dollars?
+5204|Doubler la période d'amortissement réduit le versement mensuel de moitié
+5205|Le versement baisse de moins de la moitié, car on paie de l'intérêt plus longtemps
+5206|Le tableau montre une ligne d'un calendrier de remboursement. Quel est l'intérêt de la ligne suivante, au cent près?
+5207|Le versement pour {1} dollars est de {2} dollars. Au même taux et pour la même durée, quel est le versement pour {3} dollars?
+5208|Le versement est proportionnel au prêt : {1}
+5209|On paie {3} dollars par mois pour un prêt hypothécaire de {1} dollars à {2} par an. Qu'arrive-t-il au solde?
+5210|L'intérêt est exactement de {1} dollars, donc il ne reste rien pour le capital
+5211|Il atteint {1} après {2} mois
+5212|Il augmente chaque mois
+5213|Il ne change jamais
+5214|Il baisse de plus en plus vite
+5215|Lesquels augmentent l'intérêt total d'un prêt hypothécaire?
+5216|Une plus grande mise de fonds et des versements supplémentaires réduisent tous les deux le solde
+5217|un amortissement plus long
+5218|une plus grande mise de fonds
+5219|des versements supplémentaires
+5220|Les bandes montrent l'intérêt total pour deux durées. Combien la durée plus courte fait-elle économiser, en dollars?
+5221|Les parties capital des versements augmentent du facteur {1} chaque mois. La première est de {2} dollars. Quelle est celle du versement {3}, au dollar près?
+5222|Une maison coûte {1} dollars, avec une mise de fonds de {2} et des frais de clôture de {3} du prix. Combien d'argent faut-il au départ, en dollars?
+5223|Un prêteur exige que le versement soit d'au plus {1} du revenu mensuel brut. Quel revenu annuel faut-il pour un versement de {2} dollars, en dollars?
+5224|{1} par mois, soit {2} par an
+5225|Après {1} versements sur {2}, comment trouve-t-on le solde?
+5226|Le solde est toujours la valeur actuelle des versements qui restent
+5227|la valeur actuelle des {1} derniers versements
+5228|un cinquième du prêt
+5229|la valeur future de {1} versements
+5230|le prêt moins {1} versements
+5231|300 versements
+5232|240 qui restent
+5233|Deux versements de {1} dollars par mois remplacent un versement de {2} dollars. Si une année compte {3} versements de {4} dollars, combien paie-t-on de plus en un an qu'avec {5} versements mensuels de {6} dollars?
+5234|Un amortissement plus long réduit le versement mais augmente l'intérêt total
+5235|Prêt hypothécaire de 20 ans payé chaque mois : nombre de versements
+5236|Une plus grande mise de fonds augmente le montant emprunté
+5237|Elle le réduit
+5238|Un amortissement plus long signifie :
+5239|des versements plus bas, plus d'intérêt total
+5240|des versements plus élevés
+5241|aucun intérêt
+5242|un remboursement plus rapide
+5243|\$200000 à {1} par an composé mensuellement sur 25 ans. Versement mensuel :
+5244|La période d'amortissement est :
+5245|le temps pour tout rembourser
+5246|le taux d'intérêt
+5247|des frais mensuels
+5248|Intérêt total de ce prêt {1}
+5249|Doubler le prêt (même taux, même durée) change le versement ainsi :
+5250|aucun changement
+5251|\$100000 à {1} par an composé mensuellement sur 20 ans. Versement mensuel :
+5252|Chaque versement couvre :
+5253|une partie d'intérêt
+5254|une partie de capital
+5255|tout le prêt d'un coup
+5256|une partie du solde
+5257|Pour \$200000 à {1}, 25 ans, lesquels sont vrais?
+5258|versement {1}
+5259|\$300000 à {1} par an composé mensuellement, 30 ans {2} \$___ par mois (nombre entier)
+5260|\$250000 à {1} par an composé mensuellement sur 25 ans. Versement mensuel :
+5261|Lesquels font partie d'un prêt hypothécaire?
+5262|la période d'amortissement
+5263|le nom de l'agent immobilier
+5264|\$200000 à {1} sur 25 ans coûtent environ \$1288.60 par mois
+5265|Un amortissement plus court (même prêt, même taux) :
+5266|augmente le versement
+5267|réduit l'intérêt total
+5268|accélère le remboursement
+5269|réduit le versement
+5270|Une plus grande mise de fonds :
+5271|réduit le prêt
+5272|réduit les versements
+5273|augmente le prêt
+5274|Une maison de \$300000 avec une mise de fonds de \$60000. Montant financé :
+5275|\$200000 à {1} sur 25 ans : total des 300 versements {2}
+5276|\$100000 à {1} par an composé mensuellement, 20 ans : versement mensuel (dollars, 2 décimales)
+5277|Prêt hypothécaire de 30 ans payé chaque mois : nombre de versements
+5278|Une mise de fonds est payée :
+5279|au départ, ce qui réduit le prêt
+5280|comme intérêt
+5281|\$250000 à {1} par an composé mensuellement, 25 ans : versement mensuel (dollars, 2 décimales)
+5282|Une maison de \$300000 avec une mise de fonds de \$60000 est financée à \$240000
+5283|\$200000 à {1} par an composé mensuellement, 25 ans : versement mensuel (dollars, 2 décimales)
+5284|Une maison de \$250000 avec une mise de fonds de \$50000 : montant emprunté (dollars)
+5285|\$150000 à {1} par an composé mensuellement sur 25 ans. Versement mensuel :
+5286|L'amortissement, c'est :
+5287|rembourser un prêt par des versements réguliers
+5288|gagner de l'intérêt
+5289|une mise de fonds
+5290|un impôt
+5291|Combien de versements compte un prêt hypothécaire de 25 ans payé chaque mois?
+5292|\$300000 à {1} par an composé mensuellement sur 30 ans. Versement mensuel :
+5293|\$150000 à {1} par an composé mensuellement, 25 ans : versement mensuel (dollars, 2 décimales)
+5294|Les premiers versements sont surtout de l'intérêt
+5295|L'amortissement répartit un prêt sur des versements réguliers
+5296|Pour un prêt hypothécaire mensuel de 25 ans à {1} par an, {2} et {3} sont :
+5297|Les premiers versements hypothécaires sont surtout :
+5298|des impôts
+5299|des frais
+5300|Un prêt hypothécaire mensuel de 25 ans compte ___ versements
+5301|Pour un prêt hypothécaire mensuel de 30 ans, {1} ___
+5302|La formule du versement hypothécaire est :
+5303|Un prêt hypothécaire est :
+5304|un prêt pour acheter une propriété
+5305|une sorte d'épargne
+5306|un paiement unique
+5307|une carte de crédit
+5308|Rembourser un prêt par des versements réguliers s'appelle l'___
+5309|amortissement
+1066|Louer ou être propriétaire
+1067|hypothèque
+1068|taxe
+1069|assurance
+1070|entretien
+1071|dollars par mois
+1073|30% logement
+1074|70% tout le reste
+1075|🔑 Louer ou être propriétaire
+1076|<strong>Aperçu.</strong> Le logement est la plus grande dépense de la plupart des gens. Dans cette leçon, tu compares les coûts <strong>fixes</strong> et <strong>variables</strong> de la location et de la propriété, tu vérifies l'<strong>abordabilité</strong> et tu évalues les avantages et inconvénients, financiers ou non, de chaque choix
+1077|Coûts fixes et coûts variables
+1078|Les coûts <strong>fixes</strong> restent à peu près les mêmes chaque mois (hypothèque ou loyer, assurance, impôt foncier); les coûts <strong>variables</strong> changent avec l'utilisation (services publics, entretien). Être propriétaire ajoute des coûts qu'un locataire évite — impôt foncier et réparations — mais bâtit une <em>valeur nette</em>
+1079|Être propriétaire entraîne plusieurs coûts mensuels, pas seulement l'hypothèque
+1080|Abordabilité
+1081|Une règle courante : le coût total du logement devrait être d'au plus environ {1} du revenu brut (avant impôt). Compare le coût mensuel complet de chaque option à cette limite et à ton budget
+1082|La règle de {1} compare le logement au revenu mensuel brut
+1083|Quelle partie du prêt hypothécaire a été remboursée après {1} ans? Cette partie est la valeur nette
+1084|Choisis une croissance et vois comment la valeur d'une maison pourrait changer
+1085|propriété
+1086|acheter
+1087|louer
+1088|limite
+1089|coût en plus
+1090|choix
+1091|pour
+1093|valeur nette, liberté
+1094|réparations
+1095|petit coût initial
+1096|pas de valeur nette
+1097|Coût mensuel de la propriété
+1098|Hypothèque {1}, impôt foncier {2}, assurance habitation {3}, entretien {4}. Trouve le coût mensuel
+1099|Les quatre coûts côte à côte
+1100|<strong>Additionne :</strong> {1}
+1101|environ {1} par mois pour être propriétaire
+1102|Coût mensuel de la location
+1103|Loyer {1} plus assurance locataire {2}. Trouve le coût mensuel
+1104|La location coûte {1} dollars de moins par mois
+1105|{1} par mois pour louer — environ {2} de moins que la propriété ici
+1106|Vérifier l'abordabilité
+1107|Le revenu brut est de {1} par an. Le coût de propriété de {2} respecte-t-il la règle de {3}?
+1108|Seule la location est sous la limite
+1109|<strong>Revenu mensuel :</strong> {1}
+1110|<strong>Limite :</strong> {1}
+1111|{1}, donc la propriété dépasse la règle; la location à {2} la respecte
+1112|Coût sur un an
+1113|Combien la propriété coûte-t-elle de plus que la location sur un an ici?
+1114|Le coût en plus de la propriété s'accumule de {1} dollars par mois
+1115|<strong>Différence :</strong> {1} par mois
+1116|<strong>Par an :</strong> {1}
+1117|environ {1} de plus par an pour être propriétaire — mais une partie de l'hypothèque bâtit la valeur nette
+1118|Peser le pour et le contre
+1119|Donne une raison financière et une raison non financière pour chaque choix
+1120|Les deux choix ont deux côtés
+1121|<strong>Propriété :</strong> bâtit une valeur nette (financier); liberté de rénover (non financier), mais les réparations sont à ta charge
+1122|<strong>Location :</strong> coût initial plus bas et pas de factures de réparation (financier); liberté de déménager (non financier), mais pas de valeur nette
+1123|le « meilleur » choix dépend des finances, de la stabilité et des buts
+1124|Propriété : hypothèque {1}, impôt foncier {2}, assurance {3}, entretien {4}. Coût mensuel?
+1125|Lequel est un coût variable : l'impôt foncier, le loyer ou les services publics?
+1126|Les services publics changent avec l'utilisation. <em>Réponse : les services publics.</em>
+1127|Revenu brut de {1} par an. Quel coût mensuel de logement correspond à la limite de {2}?
+1128|Loyer {1} + assurance {2}. Est-ce dans la limite de {3} de la question 3?
+1129|{1} — au-dessus de la limite. <em>Réponse : non, cela dépasse {2}.</em>
+1130|La propriété coûte {1} par mois, dont {2} du premier versement réduisent l'hypothèque (valeur nette). Par rapport à une location à {3}, quel est le « vrai » coût en plus, sans la valeur nette?
+1131|Coût de propriété sans la valeur nette {1}; par rapport au loyer de {2}, {3} de plus par mois (la partie valeur nette est de l'épargne, pas une dépense). <em>Réponse : environ {4} par mois.</em>
+1132|Comparer le loyer seulement au versement hypothécaire — la propriété ajoute l'impôt foncier, l'assurance et les réparations
+1133|Oublier qu'une partie du versement hypothécaire bâtit la valeur nette (elle n'est pas toute « dépensée »)
+1134|Utiliser le revenu net (après impôt) pour la règle de {1} — elle utilise le revenu brut
+1135|Oublier les coûts uniques de la propriété (mise de fonds, frais de clôture, déménagement)
+1136|Qu'est-ce qu'un coût fixe, et un coût variable?
+1137|Les coûts fixes restent à peu près les mêmes chaque mois; les coûts variables changent avec l'utilisation
+1138|Quelle est la règle de {1}?
+1139|Garder le coût total du logement à environ {1} ou moins du revenu mensuel brut
+1140|Pourquoi la propriété peut-elle être « moins chère » qu'elle ne paraît?
+1141|La partie capital du versement bâtit la valeur nette — c'est de l'épargne, pas une dépense
+1142|par mois
+1143|année 9
+1144|Cinq ans plus tard
+1145|Une maison coûte {1} dollars. Un acheteur verse une mise de fonds de {2} dollars, puis {3} dollars par mois. Après {4} ans, le solde hypothécaire est de {5} dollars. La maison gagne {6} de valeur par an. Trouve la valeur nette du propriétaire après {7} ans
+1146|La valeur nette est la valeur de la maison moins ce qu'on doit encore
+1147|Valeur : {1} dollars
+1148|Valeur nette : {1} dollars
+1149|Argent versé : {1} dollars, plus l'impôt foncier et les réparations
+1150|La plus grande partie de l'argent versé, mais pas la totalité, est donc encore là sous forme de valeur nette
+1151|environ {1} dollars
+1152|Un loyer qui augmente
+1153|Le loyer est de {1} dollars par mois et augmente de {2} chaque année. La propriété coûte {3} dollars par mois et reste la même. En quelle année le loyer dépasse-t-il le coût de la propriété pour la première fois? Combien de loyer paie-t-on dans les {4} premières années?
+1154|Loyer mensuel à l'année {1} : {2}
+1155|Année {1} : {2}. Année {3} : {4} dollars
+1156|Donc le loyer dépasse {1} dollars pour la première fois à l'année {2}
+1157|Loyer pour {1} ans : {2} dollars
+1158|année {1}; {2} dollars
+1159|revenu nécessaire
+1160|Le logement coûte {1} dollars par mois. Quel revenu annuel brut fait que ce coût est exactement {2} du revenu, en dollars?
+1161|Divise par 0.30, puis multiplie par 12
+1162|{1} par mois
+1163|coût sans la valeur nette
+1164|Une propriétaire paie {1} dollars par mois. La partie hypothèque est de {2} dollars, dont {3} de capital. Quelle partie des {4} dollars ne bâtit pas de valeur nette?
+1165|Trouve d'abord la partie capital
+1167|Acheter coûte {1} dollars de plus au départ, mais économise {2} dollars par mois par rapport à la location. Après combien de mois le coût en plus est-il récupéré?
+1168|Divise le coût en plus par l'économie mensuelle
+2989|Compare les coûts fixes et variables de la location et de la propriété, vérifie l'abordabilité avec la règle d'environ {1} du revenu brut, et pèse les avantages et inconvénients, financiers ou non
+2990|Coûts fixes et variables du logement
+2991|Abordable {1} environ {2} du revenu brut
+2992|La propriété bâtit une valeur nette; la location donne de la flexibilité
+2993|Les coûts fixes (loyer ou hypothèque, assurance, impôt foncier) restent stables; les coûts variables (services publics, réparations) changent avec l'utilisation
+2994|Une règle courante : coût total du logement {1} environ {2} du revenu mensuel brut
+2995|Le pour et le contre
+2996|La propriété bâtit une valeur nette, mais ajoute l'impôt foncier et les réparations; la location coûte moins au départ, mais n'en bâtit pas
+2997|Coût de la propriété
+2998|Hypothèque {1}, impôt foncier {2}, assurance {3}, entretien {4}. Coût mensuel?
+2999|Coût de la location
+3000|Loyer {1} plus assurance locataire {2}. Coût mensuel?
+3001|location
+3002|loyer 1400
+3003|Revenu brut de {1} par an. {2} respecte-t-il la règle de {3}?
+3004|Combien la propriété ({1}) coûte-t-elle de plus que la location ({2}) par an?
+3005|Donne une raison financière et une raison non financière d'être propriétaire
+3006|Coût variable
+3007|Lequel est variable : l'impôt foncier ou les services publics?
+3008|janv.
+3009|avr.
+3010|juill.
+3011|oct.
+3012|services publics
+3013|Limite d'abordabilité
+3014|Revenu brut de {1} par an. Quelle est la limite mensuelle de {2}?
+3015|Sous la limite?
+3016|Loyer {1} + assurance {2} — sous la limite de {3}?
+3017|loyer + assurance
+3018|Tenir compte de la valeur nette
+3019|La propriété coûte {1} par mois, dont {2} bâtissent la valeur nette. Quel est le coût sans la valeur nette?
+3020|289 v. nette
+3021|coût 1500
+3022|Lequel est un coût variable : le loyer, l'impôt foncier ou les services publics?
+3023|Revenu brut de {1} par an. Quel coût mensuel est la limite de {2}?
+3024|Loyer {1} + assurance {2} — sous une limite de {3}?
+3025|Propriété à {1} par mois, location à {2} par mois — différence par an?
+3026|Nomme un avantage financier de la propriété
+3027|Nomme un avantage de la location
+3028|Revenu brut de {1} par an — la limite mensuelle de {2} pour le logement?
+3029|Une mise de fonds est-elle un coût mensuel fixe?
+3030|Loyer {1} + assurance {2} par mois — total par an?
+3031|Pourquoi la propriété peut-elle être « moins chère » que le prix affiché ne le suggère?
+3032|La propriété coûte {1} par mois ({2} bâtissent la valeur nette); la location coûte {3}. Compare le « vrai » coût en plus, sans la valeur nette
+3033|{1} — oui
+3034|elle bâtit une valeur nette
+3035|la liberté de déménager (pas de réparations, coût initial plus bas)
+3036|non — c'est un coût unique payé au départ
+3037|une partie du versement hypothécaire bâtit la valeur nette (de l'épargne, pas une dépense)
+3038|propriété sans la valeur nette {1}; par rapport au loyer {2}, environ {3} de moins par mois
+3039|Louer et investir
+3040|Dana peut louer pour {1} dollars par mois ou être propriétaire pour {2} dollars par mois. En louant, Dana place la différence à la fin de chaque mois à {3} par an composé mensuellement. Combien a Dana après {4} ans? Un propriétaire gagnerait {5} dollars de valeur nette pendant ce temps. Compare
+3041|C'est une annuité avec {1} et {2}
+3042|Le propriétaire est en avance de {1} dollars
+3043|Mais le propriétaire a aussi eu besoin d'une mise de fonds au départ. Si Dana plaçait aussi cet argent, son total serait plus grand, donc une comparaison juste doit en tenir compte
+3044|environ {1} dollars; la propriété est en avance de {2} dollars avant de compter la mise de fonds
+3045|louer + investir
+3046|valeur nette
+3047|Que peuvent-ils se permettre?
+3048|Un couple gagne {1} dollars par an avant impôt. Il suit la règle de {2}. L'impôt foncier, l'assurance et l'entretien coûtent {3} dollars par mois. Les prêts hypothécaires sont à {4} par an composé mensuellement sur {5} ans. Quel prêt peut-il rembourser?
+3049|Revenu mensuel : {1} dollars
+3050|Limite pour le logement : {1} dollars
+3051|Reste pour le versement hypothécaire : {1} dollars
+3052|Valeur actuelle avec {1} et {2} : {3} dollars
+3053|le versement pour {1} dollars est de {2} dollars
+3054|1620 hypothèque
+3055|480 autre
+3056|Le loyer est de {1} dollars par mois et augmente de {2} au début de chaque nouvelle année. Trouve le loyer total pour {3} ans
+3057|Un condo coûte {1} dollars par mois, dont {2} dollars de capital. Un condo semblable se loue {3} dollars. Lequel a le coût le plus bas sans la valeur nette, et de combien par an?
+3058|la propriété : {1} dollars; {2} dollars de moins par an
+3059|Le graphique montre le coût total de la location et de l'achat. Quand sont-ils égaux, et que signifie la hauteur de départ de la droite de l'achat?
+3060|après {1} ans; l'argent payé au départ (mise de fonds et frais)
+3061|acheter
+3062|Une maison de {1} dollars gagne {2} par an. Après {3} ans, le propriétaire doit {4} dollars et paie {5} du prix de vente en frais. Combien d'argent reste-t-il après une vente?
+3063|Donne une situation où la location est le meilleur choix même si la propriété coûte moins chaque mois. Utilise des nombres
+3064|p. ex. un séjour de {1} an : économiser {2} dollars par mois donne {3}, mais les frais d'achat et de vente sont beaucoup plus élevés
+4042|Nomme deux coûts de la propriété qu'un locataire ne paie pas directement
+4043|Nomme deux coûts de la location
+4044|Définis la valeur nette d'une maison
+4045|Donne l'argent nécessaire pour une mise de fonds de {1} sur une maison de \$350000
+4046|Compare une location à \$1400 par mois avec une propriété à \$1900 par mois (dont \$400 bâtissent la valeur nette) sur 5 ans — trouve l'argent payé en plus pour être propriétaire
+4047|Une maison de \$400000 demande une mise de fonds de {1} plus \$8000 de frais de clôture — trouve l'argent nécessaire au départ
+4048|Une maison de \$300000 prend {1} de valeur par an — trouve sa valeur après 3 ans
+4049|Explique pourquoi la propriété peut bâtir une richesse que la location ne bâtit pas
+4050|Explique pourquoi une comparaison juste entre louer et acheter doit utiliser la même période
+4051|Explique comment la durée du séjour et la hausse des prix déterminent le seuil de rentabilité
+4052|Le tableau compare deux logements pour un an. Trouve le coût annuel total de chacun. Trouve ensuite le coût de la propriété sans la partie qui bâtit la valeur nette. Quelle option est la moins chère selon chaque mesure, et quelle mesure utiliserais-tu pour un séjour d'un an? Explique
+4053|Coûts par mois en dollars
+4054|Le graphique montre la valeur d'une maison et le solde hypothécaire, en milliers de dollars. Lis la valeur nette au départ et après {1} ans. Quelles deux choses font augmenter la valeur nette? Qu'arriverait-il à la valeur nette si la valeur de la maison restait à son niveau de départ?
+4055|Valeur et solde d'une maison
+4056|impôt foncier
+4057|partie capital
+5310|Un loyer de {1} dollars par mois augmente de {2} chaque année. Quel est le loyer mensuel après {3} augmentations, au dollar près?
+5311|Une propriétaire paie {1} dollars par mois, dont {2} dollars de capital. Combien coûte la propriété en un an sans la partie valeur nette, en dollars?
+5312|465 v. nette
+5313|Une maison qui vaut {1} dollars a un solde hypothécaire de {2} dollars. Quelle est la valeur nette, en dollars?
+5314|Le revenu brut est de {1} dollars par an. Quelle est la limite mensuelle de {2} pour le logement, en dollars?
+5315|Les droites montrent le coût total de la location et de l'achat. Après combien d'années l'achat devient-il moins cher?
+5316|Les droites se croisent à {1} ans
+5317|Une personne prévoit déménager dans un an. La raison la plus forte de louer est que
+5318|Des frais de plusieurs milliers de dollars ne peuvent pas être récupérés en un an
+5319|les locataires bâtissent une valeur nette
+5320|le loyer n'augmente jamais
+5321|les frais d'achat et de vente sont répartis sur une période très courte
+5322|les propriétaires ne paient pas d'impôt
+5323|Acheter coûte {1} dollars au départ et {2} dollars par mois. Louer coûte {3} dollars par mois. Après combien de mois les totaux sont-ils égaux?
+5324|Un locataire paie {1} dollars par mois plus {2} dollars d'assurance et {3} dollars de services publics. Quel pourcentage d'un revenu mensuel brut de {4} dollars cela représente-t-il, à une décimale près?
+5325|Si le prix des maisons baisse, la valeur nette d'un propriétaire peut devenir négative
+5326|La valeur nette est la valeur moins le solde, donc elle est négative quand le solde est plus grand
+5327|Une maison achetée {1} dollars prend {2} de valeur par an pendant {3} ans. Combien de valeur gagne-t-elle, au dollar près?
+5328|Les bandes montrent le loyer annuel. De quel pourcentage le loyer augmente-t-il chaque année?
+5329|Un locataire économise {1} dollars par mois par rapport à un propriétaire et les place à {2} par an composé mensuellement. Combien cela vaut-il après {3} ans, au dollar près?
+5330|Quels coûts sont payés par un propriétaire, mais en général pas directement par un locataire?
+5331|Un locataire paie un loyer, et le propriétaire paie les trois autres
+5332|réparations du toit
+5333|intérêt hypothécaire
+5334|L'impôt foncier est de {1} de la valeur évaluée par an. Quel est l'impôt mensuel sur {2} dollars, en dollars?
+5335|Deux options coûtent {1} dollars par mois. L'option A bâtit {2} dollars de valeur nette par mois. Après {3} ans, l'option A est en avance d'environ
+5336|La mise de fonds de {1} dollars aurait rapporté {2} par an dans un placement. Quel revenu perd-on la première année, en dollars?
+5337|Quelle est la valeur nette du propriétaire à l'année {1} sur le graphique, en milliers de dollars?
+5338|valeur 410
+5339|solde 220
+5340|Un loyer de {1} dollars par mois augmente de {2} chaque année. Quel est le loyer total pour {3} ans, au dollar près?
+5341|Un toit coûte {1} dollars et dure {2} ans. Combien un propriétaire devrait-il mettre de côté chaque mois pour le toit, en dollars?
+5342|Quelle comparaison entre location et propriété est juste?
+5343|La période doit être la même, et il faut compter tous les coûts et tous les gains
+5344|la première année de propriété et {1} ans de loyer
+5345|un mois de loyer et le prix de la maison
+5346|les deux sur le même nombre d'années, avec tous les coûts et la valeur nette
+5347|le loyer et le versement hypothécaire seulement
+5348|Loyer de \$1400 par mois ou propriété avec \$1600 par mois d'hypothèque + \$300 par mois d'impôt foncier et d'entretien. Coût mensuel de la propriété :
+5349|Pour comparer louer et acheter, il faut inclure :
+5350|le versement hypothécaire
+5351|l'entretien
+5352|le nom du vendeur
+5353|La propriété peut bâtir une valeur nette avec le temps
+5354|Bâtir une valeur nette signifie :
+5355|gagner une part de la valeur de la maison
+5356|payer un loyer
+5357|perdre de l'argent
+5358|payer de l'impôt
+5359|Un bail est une entente pour :
+5360|louer pendant une durée fixe
+5361|acheter une maison
+5362|obtenir un prêt hypothécaire
+5363|payer de l'impôt
+5364|La propriété peut bâtir une richesse grâce à :
+5365|la valeur nette et la hausse de valeur
+5366|Une mise de fonds de 5\% sur une maison de \$300000 (dollars)
+5367|Capital du prêt après une mise de fonds de 20\% sur \$350000 (dollars)
+5368|Un condo a \$1500 d'hypothèque + \$350 de frais + \$250 d'impôt foncier par mois. Total :
+5369|condo
+5370|La propriété coûte \$1900 par mois, dont \$400 bâtissent la valeur nette. Coût « perdu » par mois :
+5371|400 v. nette
+5372|Mise de fonds de 20\% sur une maison de \$350000 (dollars)
+5373|Les coûts de la location comprennent :
+5374|le loyer mensuel
+5375|l'assurance locataire
+5376|un dépôt de garantie
+5377|Louer à \$1500 par mois pendant 2 ans coûte au total \$___
+5378|Une mise de fonds de 20\% sur \$350000 est de \$70000
+5379|Le loyer de \$1200 par mois augmente de 3\%. Nouveau loyer mensuel :
+5380|Il faut une mise de fonds pour acheter, pas pour louer
+5381|Avantages de la propriété :
+5382|bâtir une valeur nette
+5383|une hausse de valeur possible
+5384|la liberté de rénover
+5385|aucun coût de réparation
+5386|Pour cet achat, le capital du prêt hypothécaire est :
+5387|Loyer de \$1200 par mois qui augmente de 3\% : nouveau loyer mensuel (dollars)
+5388|Un coût de la propriété (pas de la location) est :
+5389|un cosignataire
+5390|Une mise de fonds de 10\% sur une maison de \$400000 (dollars)
+5391|Coût de propriété de \$1900 par mois moins \$400 de valeur nette = \$___ « perdus » par mois
+5392|La partie de la maison qui appartient au propriétaire s'appelle la ___
+5393|valeur nette
+5394|Il faut une mise de fonds pour :
+5395|louer un appartement
+5396|signer un bail
+5397|payer les services publics
+5398|Loyer de \$1500 par mois : loyer annuel (dollars)
+5399|Qu'est-ce qui est en général moins cher à court terme (1 à 2 ans)?
+5400|toujours égal
+5401|toujours acheter
+5402|En général, les locataires ne paient PAS :
+5403|les grosses réparations
+5404|leur propre épicerie
+5405|Le loyer total sur 3 ans à \$1400 par mois est de \$50400
+5406|Pour comparer deux options de façon juste, il faut :
+5407|la même période
+5409|le même agent immobilier
+5410|la même police de caractères
+5411|Les coûts de la propriété comprennent :
+5412|les versements hypothécaires
+5413|le profit d'un propriétaire-bailleur
+5414|Louer à \$1400 par mois pendant 3 ans, total :
+5415|Raisons pour lesquelles louer peut convenir :
+5416|la liberté de déménager
+5417|un coût initial plus bas
+5418|Loyer de \$1400 par mois pendant 3 ans : total (dollars)
+5419|Les propriétaires paient l'impôt foncier; les locataires ne le paient généralement pas directement
+5420|Une maison de \$350000, 20\% de mise de fonds. Mise de fonds :
+5421|Un loyer de \$1000 par mois pendant un an coûte au total \$___
+5422|Les locataires sont responsables des grosses réparations de structure
+5423|Ce sont les propriétaires
+5424|Qu'est-ce qui peut être mieux à long terme si les prix montent?
+5426|toujours louer
+5427|Un coût de la location est :
+5428|une hypothèque
+5429|l'assurance habitation de l'immeuble
+5430|Loyer de \$1200 par mois : loyer annuel (dollars)
+1169|Établir un budget
+1170|dépenses
+1171|reste 550
+1172|besoins
+1173|envies
+1174|épargne
+1175|📋 Établir un budget
+1176|<strong>Aperçu.</strong> Un <strong>budget</strong> compare les revenus et les dépenses pour que tu puisses vivre selon tes moyens et atteindre tes buts. Dans cette leçon, tu établis et justifies un budget mensuel, tu construis un <strong>plan d'épargne</strong> vers un but et tu <strong>ajustes</strong> un budget quand la situation change
+1177|Revenus et dépenses
+1178|Fais la liste de tous les <strong>revenus</strong>, puis de toutes les <strong>dépenses</strong>, séparées en <strong>fixes</strong> (loyer, assurance, téléphone) et <strong>variables</strong> (nourriture, transport, loisirs). Un budget est <em>équilibré</em> quand les dépenses plus l'épargne ne dépassent pas les revenus; ce qui reste est un <strong>surplus</strong>
+1179|Un surplus est la partie du revenu qui reste après toutes les dépenses
+1180|Plans d'épargne et ajustements
+1181|but
+1182|Pour atteindre un but, divise la somme visée par le nombre de mois : épargne mensuelle {1}. Quand les revenus ou les coûts changent, coupe d'abord les dépenses non essentielles (variables) pour garder le budget équilibré
+1183|La règle {1} pour le revenu net
+1184|Choisis un revenu et déplace les dépenses jusqu'à ce que le budget soit équilibré

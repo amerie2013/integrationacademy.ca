@@ -1,0 +1,490 @@
+#3.1
+@1
+>The reference angle is the acute angle between the arm and the horizontal axis. First find the quadrant of each angle.||L'angle de référence est l'angle aigu entre le côté terminal et l'axe horizontal. Trouve d'abord le quadrant de chaque angle.
+>$150^\circ$ is in quadrant II, $210^\circ$ in quadrant III and $300^\circ$ in quadrant IV. Measure from $180^\circ$ or from $360^\circ$, whichever lies on the horizontal axis nearby.||$150^\circ$ est dans le quadrant II, $210^\circ$ dans le quadrant III et $300^\circ$ dans le quadrant IV. Mesure à partir de $180^\circ$ ou de $360^\circ$, selon la partie de l'axe horizontal la plus proche.
+=180\d-150\d &= 30\d \\ 210\d-180\d &= 30\d \\ 360\d-300\d &= 60\d
+?A reference angle must be between $0^\circ$ and $90^\circ$. All three are.||Un angle de référence doit être entre $0^\circ$ et $90^\circ$. C'est le cas des trois.
+!$30^\circ$, $30^\circ$ and $60^\circ$||$30^\circ$, $30^\circ$ et $60^\circ$
+@2
+>On a circle around the origin $\cos\theta=\f{x}{r}$, and the radius $r$ is always positive. So the sign of the cosine is the sign of $x$.||Sur un cercle centré à l'origine, $\cos\theta=\f{x}{r}$, et le rayon $r$ est toujours positif. Donc le signe du cosinus est le signe de $x$.
+>The value of $x$ is negative to the left of the vertical axis. That is quadrants II and III.||La valeur de $x$ est négative à gauche de l'axe vertical. Ce sont les quadrants II et III.
+?Try one angle from each quadrant.||Essaie un angle de chaque quadrant.
+=\cos150\d &\approx -0.866 \\ \cos210\d &\approx -0.866\ok
+!quadrants II and III||quadrants II et III
+@3
+>Put it in the reference-angle form. $150^\circ$ is in quadrant II, so the reference angle is $180^\circ-150^\circ=30^\circ$.||Utilise l'angle de référence. $150^\circ$ est dans le quadrant II, donc l'angle de référence est $180^\circ-150^\circ=30^\circ$.
+>In quadrant II only the sine is positive (letter S in CAST). Use the special triangle with $30^\circ$.||Dans le quadrant II, seul le sinus est positif (lettre S dans CAST). Utilise le triangle particulier de $30^\circ$.
+=\sin150\d &= +\sin30\d = \f12 \\ \cos150\d &= -\cos30\d = -\f{\sqrt3}{2} \\ \tan150\d &= -\tan30\d = -\f{\sqrt3}{3}
+?The tangent must be the sine divided by the cosine.||La tangente doit être le sinus divisé par le cosinus.
+=\f12\div\left(-\f{\sqrt3}{2}\right) &= -\f{1}{\sqrt3} = -\f{\sqrt3}{3}\ok
+!$\f12$, $-\f{\sqrt3}{2}$ and $-\f{\sqrt3}{3}$||$\f12$, $-\f{\sqrt3}{2}$ et $-\f{\sqrt3}{3}$
+@4
+>Define the sides: $\sin\theta=\f{y}{r}=\f35$, so $y=3$ and $r=5$.||Définis les côtés : $\sin\theta=\f{y}{r}=\f35$, donc $y=3$ et $r=5$.
+>Find $x$ with $x^2+y^2=r^2$.||Trouve $x$ avec $x^2+y^2=r^2$.
+=x^2+3^2 &= 5^2 \\ x^2 &= 25-9 \\ x^2 &= 16
+>So $x$ is $4$ or $-4$. In quadrant II it is negative: $x=-4$. Substitute.||Donc $x$ vaut $4$ ou $-4$. Dans le quadrant II, il est négatif : $x=-4$. Remplace.
+=\cos\theta &= \f{x}{r} = \f{-4}{5} = -\f45 \\ \tan\theta &= \f{y}{x} = \f{3}{-4} = -\f34
+?The squares of the sine and the cosine must add up to $1$.||La somme des carrés du sinus et du cosinus doit être $1$.
+=\left(\f35\right)^2+\left(-\f45\right)^2 &= \f{9}{25}+\f{16}{25} = 1\ok
+!$\cos\theta=-\f45$, $\tan\theta=-\f34$
+@5
+>$225^\circ$ is in quadrant III, so the reference angle is $225^\circ-180^\circ=45^\circ$. There the cosine is negative.||$225^\circ$ est dans le quadrant III, donc l'angle de référence est $225^\circ-180^\circ=45^\circ$. Le cosinus y est négatif.
+=\cos225\d &= -\cos45\d \\ &= -\f{\sqrt2}{2}
+>$300^\circ$ is in quadrant IV, so the reference angle is $360^\circ-300^\circ=60^\circ$. There the sine is negative.||$300^\circ$ est dans le quadrant IV, donc l'angle de référence est $360^\circ-300^\circ=60^\circ$. Le sinus y est négatif.
+=\sin300\d &= -\sin60\d \\ &= -\f{\sqrt3}{2}
+?Compare with the calculator.||Compare avec la calculatrice.
+=\cos225\d &\approx -0.707 \\ \sin300\d &\approx -0.866\ok
+!$-\f{\sqrt2}{2}$ and $-\f{\sqrt3}{2}$||$-\f{\sqrt2}{2}$ et $-\f{\sqrt3}{2}$
+@6
+>Find the reference angle from the positive value.||Trouve l'angle de référence à partir de la valeur positive.
+=\sin^{-1}\left(\f12\right) &= 30\d
+>The sine is positive in quadrants I and II (letters A and S).||Le sinus est positif dans les quadrants I et II (lettres A et S).
+>In quadrant I the angle is the reference angle itself. In quadrant II subtract it from $180^\circ$.||Dans le quadrant I, l'angle est l'angle de référence lui-même. Dans le quadrant II, soustrais-le de $180^\circ$.
+=180\d-30\d &= 150\d
+?Substitute both angles.||Remplace par les deux angles.
+=\sin30\d &= 0.5 \\ \sin150\d &= 0.5\ok
+!$30^\circ$ and $150^\circ$||$30^\circ$ et $150^\circ$
+@7
+>Find the reference angle from the positive value. The sign is used later, for the quadrant.||Trouve l'angle de référence à partir de la valeur positive. Le signe sert ensuite à choisir le quadrant.
+=\cos^{-1}\left(\f12\right) &= 60\d
+>The cosine is negative in quadrants II and III.||Le cosinus est négatif dans les quadrants II et III.
+>In quadrant II subtract the reference angle from $180^\circ$. In quadrant III add it to $180^\circ$.||Dans le quadrant II, soustrais l'angle de référence de $180^\circ$. Dans le quadrant III, additionne-le à $180^\circ$.
+=180\d-60\d &= 120\d \\ 180\d+60\d &= 240\d
+?Substitute both angles.
+=\cos120\d &= -0.5 \\ \cos240\d &= -0.5\ok
+!$120^\circ$ and $240^\circ$
+@8
+>Find the reference angle from the positive value.
+=\tan^{-1}(1) &= 45\d
+>The tangent is positive in quadrants I and III (letters A and T).||La tangente est positive dans les quadrants I et III (lettres A et T).
+>In quadrant I the angle is the reference angle itself. In quadrant III add it to $180^\circ$.||Dans le quadrant I, l'angle est l'angle de référence lui-même. Dans le quadrant III, additionne-le à $180^\circ$.
+=180\d+45\d &= 225\d
+?Substitute both angles.
+=\tan45\d &= 1 \\ \tan225\d &= 1\ok
+!$45^\circ$ and $225^\circ$
+@9
+>Define the sides: $\cos\theta=\f{x}{r}=-\f{5}{13}$. The radius is positive, so $x=-5$ and $r=13$.||Définis les côtés : $\cos\theta=\f{x}{r}=-\f{5}{13}$. Le rayon est positif, donc $x=-5$ et $r=13$.
+>Find $y$ with $x^2+y^2=r^2$.||Trouve $y$ avec $x^2+y^2=r^2$.
+=(-5)^2+y^2 &= 13^2 \\ y^2 &= 169-25 \\ y^2 &= 144
+>So $y$ is $12$ or $-12$. In quadrant III it is negative: $y=-12$. Substitute.||Donc $y$ vaut $12$ ou $-12$. Dans le quadrant III, il est négatif : $y=-12$. Remplace.
+=\sin\theta &= \f{y}{r} = \f{-12}{13} = -\f{12}{13} \\ \tan\theta &= \f{y}{x} = \f{-12}{-5} = \f{12}{5}
+?In quadrant III only the tangent is positive (letter T), and that is what we found.||Dans le quadrant III, seule la tangente est positive (lettre T), et c'est bien ce que nous avons trouvé.
+!$\sin\theta=-\f{12}{13}$, $\tan\theta=\f{12}{5}$
+#3.2
+@1
+>Two angles and a side are known, so use the sine law. Write the pair with the unknown side first: $\f{b}{\sin B}=\f{a}{\sin A}$.||Deux angles et un côté sont connus, donc utilise la loi des sinus. Écris d'abord la paire qui contient le côté inconnu : $\f{b}{\sin B}=\f{a}{\sin A}$.
+>Isolate $b$, then substitute $a=10$, $A=40^\circ$ and $B=60^\circ$.||Isole $b$, puis remplace par $a=10$, $A=40^\circ$ et $B=60^\circ$.
+=b &= \f{a\sin B}{\sin A} \\ b &= \f{10\sin60\d}{\sin40\d} \\ b &\approx \f{8.660}{0.6428} \\ b &\approx 13.5
+?The larger angle must face the longer side: $60^\circ>40^\circ$ and $13.5>10$.||Le plus grand angle doit faire face au plus grand côté : $60^\circ>40^\circ$ et $13.5>10$.
+!$b\approx13.5$
+@2
+>Find the third angle first. The angles add up to $180^\circ$.||Trouve d'abord le troisième angle. La somme des angles est $180^\circ$.
+=C &= 180\d-40\d-60\d \\ &= 80\d
+>Two angles and a side are known, so use the sine law. Write the pair with the unknown side first: $\f{c}{\sin C}=\f{a}{\sin A}$.
+>Isolate $c$, then substitute $a=10$, $A=40^\circ$ and $C=80^\circ$.
+=c &= \f{a\sin C}{\sin A} \\ c &= \f{10\sin80\d}{\sin40\d} \\ c &\approx \f{9.848}{0.6428} \\ c &\approx 15.3
+?The angle $80^\circ$ is the largest, so $15.3$ must be the longest side. The others are $10$ and $13.5$.||L'angle $80^\circ$ est le plus grand, donc $15.3$ doit être le plus grand côté. Les autres sont $10$ et $13.5$.
+!$c\approx15.3$
+@3
+>Two sides and the angle opposite one of them are known, so use the sine law. The unknown is an angle, so write its sine first: $\f{\sin B}{b}=\f{\sin A}{a}$.||Deux côtés et l'angle opposé à l'un d'eux sont connus, donc utilise la loi des sinus. L'inconnue est un angle, alors écris d'abord son sinus : $\f{\sin B}{b}=\f{\sin A}{a}$.
+>Isolate $\sin B$, then substitute $a=8$, $b=6$ and $A=50^\circ$.||Isole $\sin B$, puis remplace par $a=8$, $b=6$ et $A=50^\circ$.
+=\sin B &= \f{b\sin A}{a} \\ \sin B &= \f{6\sin50\d}{8} \\ \sin B &\approx 0.5745 \\ B &\approx 35.1\d
+>Test the second angle with the same sine.||Vérifie le deuxième angle qui a le même sinus.
+=180\d-35.1\d &= 144.9\d
+>With $A=50^\circ$ the sum would be $194.9^\circ$, more than $180^\circ$. So there is only one triangle.||Avec $A=50^\circ$, la somme serait $194.9^\circ$, plus que $180^\circ$. Il n'y a donc qu'un seul triangle.
+?The shorter side must face the smaller angle: $6<8$ and $35.1^\circ<50^\circ$.||Le plus petit côté doit faire face au plus petit angle : $6<8$ et $35.1^\circ<50^\circ$.
+!$B\approx35.1^\circ$
+@4
+>Two sides and the angle opposite one of them are known, so use the sine law. The unknown is an angle, so write its sine first: $\f{\sin B}{b}=\f{\sin A}{a}$.
+>Isolate $\sin B$, then substitute $a=7$, $b=10$ and $A=40^\circ$.
+=\sin B &= \f{b\sin A}{a} \\ \sin B &= \f{10\sin40\d}{7} \\ \sin B &\approx 0.9183 \\ B &\approx 66.7\d
+>Test the second angle with the same sine.
+=180\d-66.7\d &= 113.3\d
+>Check both sums with $A=40^\circ$. Both are below $180^\circ$, so both triangles exist.||Vérifie les deux sommes avec $A=40^\circ$. Les deux sont inférieures à $180^\circ$, donc les deux triangles existent.
+=40\d+66.7\d &= 106.7\d \\ 40\d+113.3\d &= 153.3\d
+?Compare with the height $b\sin A$. Two triangles need a height below $7$ and $7<10$.||Compare avec la hauteur $b\sin A$. Pour avoir deux triangles, il faut une hauteur inférieure à $7$ et $7<10$.
+=10\sin40\d &\approx 6.43\ok
+!$B\approx66.7^\circ$ or $B\approx113.3^\circ$||$B\approx66.7^\circ$ ou $B\approx113.3^\circ$
+@5
+>Two sides and the angle opposite one of them are known, so use the sine law. The unknown is an angle, so write its sine first: $\f{\sin B}{b}=\f{\sin A}{a}$.
+>Isolate $\sin B$, then substitute $a=5$, $b=10$ and $A=70^\circ$.
+=\sin B &= \f{b\sin A}{a} \\ \sin B &= \f{10\sin70\d}{5} \\ \sin B &\approx 1.88
+>A sine is never greater than $1$. No angle $B$ fits, so there is no such triangle.||Un sinus n'est jamais supérieur à $1$. Aucun angle $B$ ne convient, donc ce triangle n'existe pas.
+?Compare with the height $b\sin A$. The side $a=5$ is too short to reach the base.||Compare avec la hauteur $b\sin A$. Le côté $a=5$ est trop court pour atteindre la base.
+=10\sin70\d &\approx 9.40\ok
+!no triangle||aucun triangle
+@6
+>Two sides and the angle opposite one of them are known, so use the sine law. The unknown is an angle, so write its sine first: $\f{\sin B}{b}=\f{\sin A}{a}$.
+>Isolate $\sin B$, then substitute $a=12$, $b=8$ and $A=55^\circ$.
+=\sin B &= \f{b\sin A}{a} \\ \sin B &= \f{8\sin55\d}{12} \\ \sin B &\approx 0.5461 \\ B &\approx 33.1\d
+>Test the second angle with the same sine.
+=180\d-33.1\d &= 146.9\d
+>With $A=55^\circ$ the sum would be $201.9^\circ$, more than $180^\circ$. So there is only one triangle.
+?The side opposite the given angle is the longer one, $12>8$. In that case there is always exactly one triangle.||Le côté opposé à l'angle donné est le plus grand, $12>8$. Dans ce cas, il y a toujours exactement un triangle.
+!$B\approx33.1^\circ$
+@7
+>The angles of a triangle add up to $180^\circ$. From Example 3, $A=50^\circ$ and $B\approx35.1^\circ$.||La somme des angles d'un triangle est $180^\circ$. D'après l'exemple 3, $A=50^\circ$ et $B\approx35.1^\circ$.
+=C &= 180\d-A-B
+>Substitute and subtract.||Remplace et soustrais.
+=C &\approx 180\d-50\d-35.1\d \\ &\approx 94.9\d
+?Add all three angles.||Additionne les trois angles.
+=50\d+35.1\d+94.9\d &= 180\d\ok
+!$C\approx94.9^\circ$
+@8
+>Two sides and the angle between them are known, so use the area formula $K=\f12ab\sin C$, where $K$ is the area.||Deux côtés et l'angle compris entre eux sont connus, donc utilise la formule de l'aire $K=\f12ab\sin C$, où $K$ est l'aire.
+>Substitute $a=10$, $b\approx13.5$ and $C=80^\circ$.||Remplace par $a=10$, $b\approx13.5$ et $C=80^\circ$.
+=K &\approx \f12(10)(13.5)\sin80\d \\ &\approx 67.5(0.9848) \\ &\approx 66.5
+?A right angle would give the largest area, $\f12(10)(13.5)=67.5$. With $80^\circ$ the area must be a little smaller.||Un angle droit donnerait la plus grande aire, $\f12(10)(13.5)=67.5$. Avec $80^\circ$, l'aire doit être un peu plus petite.
+!about $66.5$ square units||environ $66.5$ unités carrées
+@9
+>Two angles and a side are known, so use the sine law. Write the pair with the unknown side first: $\f{a}{\sin A}=\f{c}{\sin C}$.
+>Isolate $a$, then substitute $c=15$, $A=25^\circ$ and $C=100^\circ$.
+=a &= \f{c\sin A}{\sin C} \\ a &= \f{15\sin25\d}{\sin100\d} \\ a &\approx \f{6.339}{0.9848} \\ a &\approx 6.4
+?The larger angle must face the longer side: $100^\circ>25^\circ$ and $15>6.4$.
+!$a\approx6.4$
+#3.3
+@1
+>Two sides and the angle between them are known, so use the cosine law: $a^2=b^2+c^2-2bc\cos A$.||Deux côtés et l'angle compris entre eux sont connus, donc utilise la loi des cosinus : $a^2=b^2+c^2-2bc\cos A$.
+>Substitute $b=7$, $c=9$ and $A=60^\circ$ all at once.||Remplace par $b=7$, $c=9$ et $A=60^\circ$ en une seule fois.
+=a^2 &= 7^2+9^2-2(7)(9)\cos60\d \\ a^2 &= 49+81-126(0.5) \\ a^2 &= 67
+>Take the square root.||Prends la racine carrée.
+=a &= \sqrt{67} \\ a &\approx 8.2
+?At $90^\circ$ the side would be $\sqrt{130}\approx11.4$. An angle below $90^\circ$ must give a shorter side.||À $90^\circ$, le côté serait $\sqrt{130}\approx11.4$. Un angle inférieur à $90^\circ$ doit donner un côté plus court.
+!$a\approx8.2$
+@2
+>Two sides and the angle between them are known, so use the cosine law: $a^2=b^2+c^2-2bc\cos A$.
+>Substitute $b=5$, $c=8$ and $A=40^\circ$ all at once.
+=a^2 &= 5^2+8^2-2(5)(8)\cos40\d \\ a^2 &\approx 25+64-80(0.7660) \\ a^2 &\approx 27.72
+>Take the square root.
+=a &\approx \sqrt{27.72} \\ a &\approx 5.3
+?The side must be longer than the difference $8-5=3$ and shorter than the sum $8+5=13$.||Le côté doit être plus long que la différence $8-5=3$ et plus court que la somme $8+5=13$.
+!$a\approx5.3$
+@3
+>Three sides are known, so use the cosine law in the form for an angle: $\cos A=\f{b^2+c^2-a^2}{2bc}$.||Trois côtés sont connus, donc utilise la loi des cosinus sous la forme qui donne un angle : $\cos A=\f{b^2+c^2-a^2}{2bc}$.
+>Substitute $a=6$, $b=8$ and $c=10$ all at once.||Remplace par $a=6$, $b=8$ et $c=10$ en une seule fois.
+=\cos A &= \f{8^2+10^2-6^2}{2(8)(10)} \\ \cos A &= \f{128}{160} \\ \cos A &= 0.8
+>Use the inverse cosine.||Utilise le cosinus inverse.
+=A &= \cos^{-1}(0.8) \\ A &\approx 36.9\d
+?$6^2+8^2=36+64=100=10^2$, so this is a right triangle. Then $\sin A=\f{6}{10}$ must give the same angle.||$6^2+8^2=36+64=100=10^2$, donc c'est un triangle rectangle. Alors $\sin A=\f{6}{10}$ doit donner le même angle.
+=\sin^{-1}(0.6) &\approx 36.9\d\ok
+!$A\approx36.9^\circ$
+@4
+>Three sides are known, so use the cosine law in the form for an angle: $\cos A=\f{b^2+c^2-a^2}{2bc}$.
+>Substitute $a=8$, $b=5$ and $c=7$ all at once.
+=\cos A &= \f{5^2+7^2-8^2}{2(5)(7)} \\ \cos A &= \f{10}{70} \\ \cos A &\approx 0.1429
+>Use the inverse cosine.
+=A &\approx \cos^{-1}(0.1429) \\ A &\approx 81.8\d
+?The side $8$ is the longest, so its angle must be larger than $60^\circ$.||Le côté $8$ est le plus long, donc son angle doit être supérieur à $60^\circ$.
+!$A\approx81.8^\circ$
+@5
+>The largest angle is opposite the longest side, $c=7$. So find $C$.||Le plus grand angle est opposé au plus grand côté, $c=7$. Trouve donc $C$.
+>Three sides are known, so use the cosine law in the form for an angle: $\cos C=\f{a^2+b^2-c^2}{2ab}$.
+>Substitute $a=5$, $b=6$ and $c=7$ all at once.
+=\cos C &= \f{5^2+6^2-7^2}{2(5)(6)} \\ \cos C &= \f{12}{60} \\ \cos C &= 0.2
+>Use the inverse cosine.
+=C &= \cos^{-1}(0.2) \\ C &\approx 78.5\d
+?The cosine is positive, so even the largest angle is acute. That fits: $5^2+6^2=61$ is more than $7^2=49$.||Le cosinus est positif, donc même le plus grand angle est aigu. C'est logique : $5^2+6^2=61$ est plus grand que $7^2=49$.
+!$C\approx78.5^\circ$
+@6
+>Two sides and the angle between them are known, so use the cosine law: $a^2=b^2+c^2-2bc\cos A$.
+>Substitute $b=8$, $c=11$ and $A=95^\circ$ all at once. The cosine of an obtuse angle is negative.||Remplace par $b=8$, $c=11$ et $A=95^\circ$ en une seule fois. Le cosinus d'un angle obtus est négatif.
+=a^2 &= 8^2+11^2-2(8)(11)\cos95\d \\ a^2 &\approx 64+121-176(-0.08716) \\ a^2 &\approx 200.3
+>Take the square root.
+=a &\approx \sqrt{200.3} \\ a &\approx 14.2
+?At $90^\circ$ the side would be $\sqrt{185}\approx13.6$. An angle above $90^\circ$ must give a longer side.||À $90^\circ$, le côté serait $\sqrt{185}\approx13.6$. Un angle supérieur à $90^\circ$ doit donner un côté plus long.
+!$a\approx14.2$
+@7
+>Three sides are known, so use the cosine law in the form for an angle: $\cos C=\f{a^2+b^2-c^2}{2ab}$.
+>Substitute $a=9$, $b=12$ and $c=15$ all at once.
+=\cos C &= \f{9^2+12^2-15^2}{2(9)(12)} \\ \cos C &= \f{0}{216} \\ \cos C &= 0
+>Use the inverse cosine.
+=C &= \cos^{-1}(0) \\ C &= 90\d
+?The Pythagorean theorem holds: $81+144=225$, and $15^2=225$.||Le théorème de Pythagore est vérifié : $81+144=225$, et $15^2=225$.
+!$C=90^\circ$
+@8
+>List what is known: two sides, $12$ and $15$, and the angle $50^\circ$ between them (SAS). No side has a known opposite angle, so the sine law cannot start. Use the cosine law: $a^2=b^2+c^2-2bc\cos A$.||Énumère ce qui est connu : deux côtés, $12$ et $15$, et l'angle de $50^\circ$ compris entre eux (CAC). Aucun côté n'a d'angle opposé connu, donc on ne peut pas commencer par la loi des sinus. Utilise la loi des cosinus : $a^2=b^2+c^2-2bc\cos A$.
+>Substitute $b=12$, $c=15$ and $A=50^\circ$ all at once.
+=a^2 &= 12^2+15^2-2(12)(15)\cos50\d \\ a^2 &\approx 144+225-360(0.6428) \\ a^2 &\approx 137.6
+>Take the square root.
+=a &\approx \sqrt{137.6} \\ a &\approx 11.7
+?The side must be longer than the difference $15-12=3$ and shorter than the sum $15+12=27$.
+!cosine law; $a\approx11.7$||loi des cosinus; $a\approx11.7$
+@9
+>The shorter diagonal lies opposite the smaller angle of the parallelogram, $70^\circ$. With the sides $6$ and $10$ it forms a triangle. Call it $d$.||La plus petite diagonale est opposée au plus petit angle du parallélogramme, $70^\circ$. Avec les côtés $6$ et $10$, elle forme un triangle. Appelle-la $d$.
+>Two sides and the angle between them are known, so use the cosine law. Substitute all values at once.||Deux côtés et l'angle compris entre eux sont connus, donc utilise la loi des cosinus. Remplace toutes les valeurs en une seule fois.
+=d^2 &= 6^2+10^2-2(6)(10)\cos70\d \\ d^2 &\approx 36+100-120(0.3420) \\ d^2 &\approx 94.96
+>Take the square root.
+=d &\approx \sqrt{94.96} \\ d &\approx 9.7
+?The other diagonal is opposite $110^\circ$ and must be longer.||L'autre diagonale est opposée à $110^\circ$ et doit être plus longue.
+=\sqrt{136-120\cos110\d} &\approx 13.3\ok
+!$d\approx9.7$
+#3.4
+@1
+>Draw the triangle: the port and the two ships. The sides from the port are $20$ km and $30$ km with $60^\circ$ between them, and $d$ is the distance between the ships.||Dessine le triangle : le port et les deux navires. Les côtés issus du port mesurent $20$ km et $30$ km, avec $60^\circ$ entre eux, et $d$ est la distance entre les navires.
+>Two sides and the angle between them are known, so use the cosine law. Substitute all values at once.
+=d^2 &= 20^2+30^2-2(20)(30)\cos60\d \\ d^2 &= 400+900-1200(0.5) \\ d^2 &= 700
+>Take the square root.
+=d &= \sqrt{700} \\ d &\approx 26.5
+?The distance must be between $30-20=10$ and $30+20=50$ km.||La distance doit être entre $30-20=10$ et $30+20=50$ km.
+!about $26.5$ km||environ $26.5$ km
+@2
+>Draw the triangle: the two points, $100$ m apart, and the rock. Find the angle at the rock first.||Dessine le triangle : les deux points, distants de $100$ m, et le rocher. Trouve d'abord l'angle au rocher.
+=180\d-40\d-75\d &= 65\d
+>The distance $d$ from the first point is opposite the $75^\circ$ angle, and $100$ m is opposite $65^\circ$. Write the pair with the unknown side first.||La distance $d$ depuis le premier point est opposée à l'angle de $75^\circ$, et $100$ m est opposé à $65^\circ$. Écris d'abord la paire qui contient le côté inconnu.
+=\f{d}{\sin75\d} &= \f{100}{\sin65\d} \\ d &= \f{100\sin75\d}{\sin65\d} \\ d &\approx \f{96.59}{0.9063} \\ d &\approx 106.6
+?The angle $75^\circ$ is larger than $65^\circ$, so $d$ must be longer than $100$ m.||L'angle de $75^\circ$ est plus grand que $65^\circ$, donc $d$ doit être plus long que $100$ m.
+!about $106.6$ m||environ $106.6$ m
+@3
+>Draw the triangle: the pole is $12$ m, the ground distance is $9$ m, and the wire, $16$ m, is opposite the angle $\theta$ between pole and ground.||Dessine le triangle : le poteau mesure $12$ m, la distance au sol est de $9$ m, et le câble, de $16$ m, est opposé à l'angle $\theta$ entre le poteau et le sol.
+>Three sides are known, so use the cosine law in the form for an angle. Substitute all values at once.||Trois côtés sont connus, donc utilise la loi des cosinus sous la forme qui donne un angle. Remplace toutes les valeurs en une seule fois.
+=\cos\theta &= \f{12^2+9^2-16^2}{2(12)(9)} \\ \cos\theta &= \f{144+81-256}{216} \\ \cos\theta &= \f{-31}{216} \\ \cos\theta &\approx -0.1435
+>Use the inverse cosine. The negative value gives an obtuse angle.||Utilise le cosinus inverse. La valeur négative donne un angle obtus.
+=\cos^{-1}(-0.1435) &\approx 98.3\d
+?With a right angle the wire would be $\sqrt{144+81}=15$ m. It is longer, $16$ m, so the angle must be larger than $90^\circ$: the pole leans away from the wire.||Avec un angle droit, le câble mesurerait $\sqrt{144+81}=15$ m. Il est plus long, $16$ m, donc l'angle doit être supérieur à $90^\circ$ : le poteau penche du côté opposé au câble.
+!about $98.3^\circ$||environ $98.3^\circ$
+@4
+>Define the variable: $c$ is the third side. The sides $40$ m and $55$ m have the angle $80^\circ$ between them.||Définis la variable : $c$ est le troisième côté. Les côtés de $40$ m et de $55$ m ont entre eux l'angle de $80^\circ$.
+>Two sides and the angle between them are known, so use the cosine law. Substitute all values at once.
+=c^2 &= 40^2+55^2-2(40)(55)\cos80\d \\ c^2 &\approx 1600+3025-4400(0.17365) \\ c^2 &\approx 3860.9
+>Take the square root.
+=c &\approx \sqrt{3860.9} \\ c &\approx 62.1
+?At $90^\circ$ the side would be $\sqrt{4625}\approx68.0$. An angle below $90^\circ$ must give a shorter side.
+!about $62.1$ m
+@5
+>Draw the triangle of the two points and the tower top. Inside it, the angle at the nearer point is $180^\circ-50^\circ=130^\circ$. Find the angle at the top.||Dessine le triangle formé par les deux points et le sommet de la tour. À l'intérieur, l'angle au point le plus proche est $180^\circ-50^\circ=130^\circ$. Trouve l'angle au sommet.
+=180\d-30\d-130\d &= 20\d
+>The slant distance $d$ from the nearer point is opposite $30^\circ$, and $50$ m is opposite $20^\circ$. Write the pair with the unknown side first.||La distance oblique $d$ depuis le point le plus proche est opposée à $30^\circ$, et $50$ m est opposé à $20^\circ$. Écris d'abord la paire qui contient le côté inconnu.
+=\f{d}{\sin30\d} &= \f{50}{\sin20\d} \\ d &= \f{50\sin30\d}{\sin20\d} \\ d &\approx \f{25}{0.3420} \\ d &\approx 73.1
+?Calculate the height of the tower from both points. The results must agree.||Calcule la hauteur de la tour à partir des deux points. Les résultats doivent être pareils.
+=73.1\sin50\d &\approx 56.0 \\ \f{50\sin130\d}{\sin20\d}*\sin30\d &\approx 56.0\ok
+!about $73.1$ m
+@6
+>Draw the triangle: $200$ km and $150$ km with the interior angle $110^\circ$ between them. The distance $d$ from the start is opposite that angle.||Dessine le triangle : $200$ km et $150$ km, avec l'angle intérieur de $110^\circ$ entre eux. La distance $d$ depuis le départ est opposée à cet angle.
+>Two sides and the angle between them are known, so use the cosine law. Substitute all values at once.
+=d^2 &= 200^2+150^2-2(200)(150)\cos110\d \\ d^2 &\approx 40000+22500-60000(-0.34202) \\ d^2 &\approx 83021
+>Take the square root.
+=d &\approx \sqrt{83021} \\ d &\approx 288
+?At $90^\circ$ the distance would be $\sqrt{62500}=250$ km. The angle is obtuse, so the distance must be longer.||À $90^\circ$, la distance serait $\sqrt{62500}=250$ km. L'angle est obtus, donc la distance doit être plus longue.
+!about $288$ km
+@7
+>Two sides and the angle between them are known, so use the area formula $K=\f12ab\sin C$, where $K$ is the area.
+>Substitute $a=40$, $b=55$ and $C=80^\circ$.||Remplace par $a=40$, $b=55$ et $C=80^\circ$.
+=K &= \f12(40)(55)\sin80\d \\ &\approx 1100(0.98481) \\ &\approx 1083
+?A right angle would give the largest area, $\f12(40)(55)=1100$. With $80^\circ$ the area must be a little smaller.
+!about $1083\u{m}^2$||environ $1083\u{m}^2$
+@8
+>Draw the triangle: the two ground points, $30$ m apart, and the tower top. Find the angle at the top first.||Dessine le triangle : les deux points au sol, distants de $30$ m, et le sommet de la tour. Trouve d'abord l'angle au sommet.
+=180\d-58\d-49\d &= 73\d
+>The longer wire is opposite the larger ground angle, $58^\circ$. Call it $w$ and write the pair with the unknown side first.||Le câble le plus long est opposé au plus grand angle au sol, $58^\circ$. Appelle-le $w$ et écris d'abord la paire qui contient le côté inconnu.
+=\f{w}{\sin58\d} &= \f{30}{\sin73\d} \\ w &= \f{30\sin58\d}{\sin73\d} \\ w &\approx \f{25.44}{0.9563} \\ w &\approx 26.6
+?The other wire is opposite $49^\circ$ and must be shorter.||L'autre câble est opposé à $49^\circ$ et doit être plus court.
+=\f{30\sin49\d}{\sin73\d} &\approx 23.7\ok
+!about $26.6$ m
+@9
+>Define the variable: $d$ is the distance between the landmarks. The sides $500$ m and $650$ m have the angle $72^\circ$ between them.||Définis la variable : $d$ est la distance entre les points de repère. Les côtés de $500$ m et de $650$ m ont entre eux l'angle de $72^\circ$.
+>Two sides and the angle between them are known, so use the cosine law. Substitute all values at once.
+=d^2 &= 500^2+650^2-2(500)(650)\cos72\d \\ d^2 &\approx 250000+422500-650000(0.30902) \\ d^2 &\approx 471637
+>Take the square root.
+=d &\approx \sqrt{471637} \\ d &\approx 686.8
+?The distance must be between $650-500=150$ and $650+500=1150$ m.||La distance doit être entre $650-500=150$ et $650+500=1150$ m.
+!about $686.8$ m
+#3.5
+@1
+>Put it in the form $y=a\sin(kx)+c$ and read the letters: $a=3$, $k=1$ and $c=0$.||Mets la fonction sous la forme $y=a\sin(kx)+c$ et lis les lettres : $a=3$, $k=1$ et $c=0$.
+>The amplitude is the size of $a$, which is $3$. The period is $\f{360^\circ}{k}$.||L'amplitude est la grandeur de $a$, soit $3$. La période est $\f{360^\circ}{k}$.
+=\f{360\d}{1} &= 360\d
+>The midline is $y=0$. Go up and down by the amplitude.||L'axe médian est $y=0$. Monte et descends de l'amplitude.
+=0+3 &= 3 \\ 0-3 &= -3
+?Calculate the maximum directly, at $x=90^\circ$.||Calcule le maximum directement, en $x=90^\circ$.
+=3\sin90\d &= 3(1) = 3\ok
+!amplitude $3$, period $360^\circ$, maximum $3$, minimum $-3$||amplitude $3$, période $360^\circ$, maximum $3$, minimum $-3$
+@2
+>Put it in the form $y=a\sin(kx)+c$ and read the letters: $a=2$, $k=1$ and $c=5$.
+>The midline is $y=c$, so it is $y=5$. Go up and down by the amplitude $2$.||L'axe médian est $y=c$, donc c'est $y=5$. Monte et descends de l'amplitude $2$.
+=5+2 &= 7 \\ 5-2 &= 3
+?The midline must lie exactly halfway between the maximum and the minimum.||L'axe médian doit être exactement à mi-chemin entre le maximum et le minimum.
+=\f{7+3}{2} &= 5\ok
+!midline $y=5$, maximum $7$, minimum $3$||axe médian $y=5$, maximum $7$, minimum $3$
+@3
+>Put it in the form $y=a\cos(kx)+c$ and read the letters: $a=4$, $k=2$ and $c=0$.
+>Substitute $k=2$ into the period formula $\f{360^\circ}{k}$.||Remplace par $k=2$ dans la formule de la période $\f{360^\circ}{k}$.
+=\f{360\d}{2} &= 180\d
+?One full cycle later the value must be the same. Compare $x=0^\circ$ and $x=180^\circ$.||Un cycle complet plus loin, la valeur doit être la même. Compare $x=0^\circ$ et $x=180^\circ$.
+=4\cos(2*0\d) &= 4 \\ 4\cos(2*180\d) &= 4\ok
+!period $180^\circ$ (and amplitude $4$)||période $180^\circ$ (et amplitude $4$)
+@4
+>Put it in the form $y=a\sin(kx)+c$ and read the letters: $a=1$, $k=0.5$ and $c=0$.
+>Substitute $k=0.5$ into the period formula $\f{360^\circ}{k}$.
+=\f{360\d}{0.5} &= 720\d
+?A value of $k$ below $1$ stretches the wave, so the period must be longer than $360^\circ$.||Une valeur de $k$ inférieure à $1$ étire la courbe, donc la période doit être plus longue que $360^\circ$.
+!$720^\circ$
+@5
+>Put it in the form $y=a\sin(kx)+c$ and read the letters: $a=-3$, $k=1$ and $c=0$.
+>The amplitude is the size of $a$ without its sign. The minus sign reflects the wave in the $x$-axis: it goes down first.||L'amplitude est la grandeur de $a$ sans son signe. Le signe moins réfléchit la courbe par rapport à l'axe des $x$ : elle descend d'abord.
+=|-3| &= 3
+?At $x=90^\circ$ the wave $y=3\sin x$ has its maximum. The reflected wave must have its minimum there.||En $x=90^\circ$, la courbe $y=3\sin x$ a son maximum. La courbe réfléchie doit y avoir son minimum.
+=-3\sin90\d &= -3\ok
+!amplitude $3$, period $360^\circ$, reflected in the $x$-axis||amplitude $3$, période $360^\circ$, réflexion par rapport à l'axe des $x$
+@6
+>Put it in the form $y=a\cos(kx)+c$ and read the letters: $a=5$, $k=1$ and $c=-2$.
+>The midline is $y=c$, so it is $y=-2$. Go up and down by the amplitude $5$.
+=-2+5 &= 3 \\ -2-5 &= -7
+?The midline must lie exactly halfway between the maximum and the minimum.
+=\f{3+(-7)}{2} &= -2\ok
+!maximum $3$, minimum $-7$||maximum $3$, minimum $-7$
+@7
+>Put it in the form $y=a\cos(kx)+c$ and read the letters: $a=1$, $k=3$ and $c=0$.
+>Substitute $k=3$ into the period formula $\f{360^\circ}{k}$.
+=\f{360\d}{3} &= 120\d
+?The value of $k$ tells how many cycles fit into $360^\circ$. Multiply back.||La valeur de $k$ indique combien de cycles entrent dans $360^\circ$. Multiplie pour vérifier.
+=3*120\d &= 360\d\ok
+!$120^\circ$
+@8
+>Put it in the form $y=a\sin(kx)+c$ and read the letters: $a=6$, $k=4$ and $c=0$.
+>The amplitude is $6$. Substitute $k=4$ into the period formula $\f{360^\circ}{k}$.||L'amplitude est $6$. Remplace par $k=4$ dans la formule de la période $\f{360^\circ}{k}$.
+=\f{360\d}{4} &= 90\d
+?The value of $k$ tells how many cycles fit into $360^\circ$. Multiply back.
+=4*90\d &= 360\d\ok
+!amplitude $6$, period $90^\circ$||amplitude $6$, période $90^\circ$
+@9
+>The cosine has its largest value, $1$, at $0^\circ$. Nothing is shifted here, so start at $x=0^\circ$.||Le cosinus a sa plus grande valeur, $1$, en $0^\circ$. Rien n'est déplacé ici, donc commence en $x=0^\circ$.
+>Substitute it into the function.||Remplace dans la fonction.
+=2\cos0\d &= 2(1) \\ &= 2
+?The amplitude is $2$ and the midline is $y=0$, so no value can be larger than $2$.||L'amplitude est $2$ et l'axe médian est $y=0$, donc aucune valeur ne peut être supérieure à $2$.
+!at $x=0^\circ$, where $y=2$||en $x=0^\circ$, où $y=2$
+#3.6
+@1
+>Compare with the form $y=a\sin(k(x-d))+c$ and read the letters: $a=2$, $k=1$, $d=30^\circ$ and $c=1$.||Compare avec la forme $y=a\sin(k(x-d))+c$ et lis les lettres : $a=2$, $k=1$, $d=30^\circ$ et $c=1$.
+>Each letter does one thing: $a$ gives the amplitude $2$, $d$ moves the wave $30^\circ$ to the right, and $c$ moves it $1$ up, so the midline is $y=1$.||Chaque lettre a un rôle : $a$ donne l'amplitude $2$, $d$ déplace la courbe de $30^\circ$ vers la droite, et $c$ la déplace de $1$ vers le haut, donc l'axe médian est $y=1$.
+?The point $(0^\circ,0)$ of $y=\sin x$ must move to $(30^\circ,1)$.||Le point $(0^\circ,0)$ de $y=\sin x$ doit se déplacer en $(30^\circ,1)$.
+=2\sin(30\d-30\d)+1 &= 0+1 = 1\ok
+!amplitude $2$, right $30^\circ$, up $1$; midline $y=1$||amplitude $2$, $30^\circ$ vers la droite, $1$ vers le haut; axe médian $y=1$
+@2
+>Compare with the form $y=a\cos(k(x-d))+c$ and read the letters: $a=3$, $k=2$, $d=45^\circ$ and $c=0$.
+>The number $d$ is the phase shift: $45^\circ$ to the right. Substitute $k=2$ into the period formula $\f{360^\circ}{k}$.||Le nombre $d$ est le déphasage : $45^\circ$ vers la droite. Remplace par $k=2$ dans la formule de la période $\f{360^\circ}{k}$.
+=\f{360\d}{2} &= 180\d
+?A cosine starts at its maximum, so there must be a maximum at $x=45^\circ$.||Un cosinus commence à son maximum, donc il doit y avoir un maximum en $x=45^\circ$.
+=3\cos(2(45\d-45\d)) &= 3\cos0\d = 3\ok
+!right $45^\circ$; period $180^\circ$||$45^\circ$ vers la droite; période $180^\circ$
+@3
+>Compare with the form $y=a\sin(k(x-d))+c$ and read the letters: $a=-1$, $k=1$, $d=0^\circ$ and $c=4$.
+>The amplitude is $1$. The minus sign reflects the wave in its midline, and $c$ moves the midline up to $y=4$.||L'amplitude est $1$. Le signe moins réfléchit la courbe par rapport à son axe médian, et $c$ déplace l'axe médian vers le haut jusqu'à $y=4$.
+?At $x=90^\circ$ a reflected sine must be at its minimum, $4-1=3$.||En $x=90^\circ$, un sinus réfléchi doit être à son minimum, $4-1=3$.
+=-\sin90\d+4 &= -1+4 = 3\ok
+!amplitude $1$, reflected, midline $y=4$||amplitude $1$, réflexion, axe médian $y=4$
+@4
+>Compare with the form $y=a\sin(k(x-d))+c$ and read the letters: $a=4$, $k=3$, $d=0^\circ$ and $c=-2$.
+>The amplitude is $4$ and the midline is $y=-2$. Substitute $k=3$ into the period formula $\f{360^\circ}{k}$.||L'amplitude est $4$ et l'axe médian est $y=-2$. Remplace par $k=3$ dans la formule de la période $\f{360^\circ}{k}$.
+=\f{360\d}{3} &= 120\d
+>Go up and down from the midline by the amplitude.||Monte et descends de l'amplitude à partir de l'axe médian.
+=-2+4 &= 2 \\ -2-4 &= -6
+?The maximum must appear after a quarter of a period, at $x=30^\circ$.||Le maximum doit apparaître après un quart de période, en $x=30^\circ$.
+=4\sin(3*30\d)-2 &= 4-2 = 2\ok
+!amplitude $4$, period $120^\circ$, midline $y=-2$, maximum $2$, minimum $-6$||amplitude $4$, période $120^\circ$, axe médian $y=-2$, maximum $2$, minimum $-6$
+@5
+>Compare with the form $y=a\cos(k(x-d))+c$. Write $x+60^\circ$ as $x-(-60^\circ)$, so $d=-60^\circ$. Also $a=2$, $k=1$ and $c=0$.||Compare avec la forme $y=a\cos(k(x-d))+c$. Écris $x+60^\circ$ sous la forme $x-(-60^\circ)$, donc $d=-60^\circ$. De plus, $a=2$, $k=1$ et $c=0$.
+>A negative $d$ moves the wave to the left, here by $60^\circ$. The amplitude is $2$, and the period stays $360^\circ$.||Un $d$ négatif déplace la courbe vers la gauche, ici de $60^\circ$. L'amplitude est $2$, et la période reste $360^\circ$.
+?The maximum of the cosine must move from $0^\circ$ to $-60^\circ$.||Le maximum du cosinus doit se déplacer de $0^\circ$ à $-60^\circ$.
+=2\cos(-60\d+60\d) &= 2\cos0\d = 2\ok
+!amplitude $2$, left $60^\circ$||amplitude $2$, $60^\circ$ vers la gauche
+@6
+>Compare with the form $y=a\sin(k(x-d))+c$ and read the letters: $a=-4$, $k=2$, $d=0^\circ$ and $c=1$.
+>The amplitude is $4$, without the sign. Go up and down from the midline $y=1$.||L'amplitude est $4$, sans le signe. Monte et descends à partir de l'axe médian $y=1$.
+=1+4 &= 5 \\ 1-4 &= -3
+?Because $a$ is negative, the minimum must come first, at a quarter of the period $180^\circ$, so at $45^\circ$.||Comme $a$ est négatif, le minimum doit venir en premier, à un quart de la période de $180^\circ$, donc en $45^\circ$.
+=-4\sin(2*45\d)+1 &= -4+1 = -3\ok
+!maximum $5$, minimum $-3$||maximum $5$, minimum $-3$
+@7
+>Compare with the form $y=a\sin(k(x-d))+c$ and read the letters: $a=1$, $k=2$, $d=90^\circ$ and $c=0$.
+>The factor $2$ is already outside the bracket, so $d$ can be read directly: $90^\circ$ to the right.||Le facteur $2$ est déjà à l'extérieur de la parenthèse, donc on peut lire $d$ directement : $90^\circ$ vers la droite.
+?The cycle must start on the midline at $x=90^\circ$ and reach its maximum $45^\circ$ later, at $135^\circ$.||Le cycle doit commencer sur l'axe médian en $x=90^\circ$ et atteindre son maximum $45^\circ$ plus loin, en $135^\circ$.
+=\sin(2(90\d-90\d)) &= 0 \\ \sin(2(135\d-90\d)) &= 1\ok
+!right $90^\circ$||$90^\circ$ vers la droite
+@8
+>Use the form $y=a\sin(kx)+c$. The amplitude gives $a=3$ and the midline gives $c=2$.||Utilise la forme $y=a\sin(kx)+c$. L'amplitude donne $a=3$ et l'axe médian donne $c=2$.
+>Find $k$ from the period $180^\circ$.||Trouve $k$ à partir de la période de $180^\circ$.
+=k &= \f{360\d}{180\d} \\ k &= 2
+>Put the three numbers into the form.||Remplace les trois nombres dans la forme.
+?The maximum $2+3=5$ must appear at a quarter of the period, $45^\circ$.||Le maximum $2+3=5$ doit apparaître à un quart de la période, en $45^\circ$.
+=3\sin(2*45\d)+2 &= 3+2 = 5\ok
+!$y=3\sin(2x)+2$
+@9
+>Read the letters $a=5$ and $c=-1$. The midline is $y=-1$ and the amplitude is $5$.||Lis les lettres $a=5$ et $c=-1$. L'axe médian est $y=-1$ et l'amplitude est $5$.
+>Go up and down from the midline by the amplitude.
+=-1+5 &= 4 \\ -1-5 &= -6
+?The distance from the minimum to the maximum must be twice the amplitude.||La distance entre le minimum et le maximum doit être deux fois l'amplitude.
+=4-(-6) &= 10 = 2*5\ok
+!$-6\le y\le4$
+#3.7
+@1
+>Define the variables: $h$ is the height in metres and $t$ the time in seconds. The centre is the midline, so $c=12$, and the radius is the amplitude, $10$.||Définis les variables : $h$ est la hauteur en mètres et $t$ le temps en secondes. Le centre est l'axe médian, donc $c=12$, et le rayon est l'amplitude, $10$.
+>One turn takes $60$ s. Find $k$.||Un tour dure $60$ s. Trouve $k$.
+=k &= \f{360}{60} \\ k &= 6
+>The ride starts at the bottom, which is a minimum. The form $-a\cos(kt)+c$ starts at a minimum, so no shift is needed.||Le tour commence en bas, ce qui est un minimum. La forme $-a\cos(kt)+c$ commence à un minimum, donc aucun déplacement n'est nécessaire.
+=h &= 12-10\cos(6t)
+?Try the start and half a turn, $30$ s. The rider must be at the bottom, $2$ m, and at the top, $22$ m.||Essaie le départ et un demi-tour, $30$ s. Le passager doit être en bas, à $2$ m, puis en haut, à $22$ m.
+=12-10\cos0\d &= 2 \\ 12-10\cos180\d &= 22\ok
+!$h=12-10\cos(6t)$
+@2
+>Start from the model of Example 1 and substitute $t=15$. The angle is $6(15)=90$ degrees.||Pars du modèle de l'exemple 1 et remplace par $t=15$. L'angle est $6(15)=90$ degrés.
+=h(15) &= 12-10\cos90\d
+>The cosine of $90^\circ$ is $0$.||Le cosinus de $90^\circ$ est $0$.
+=12-10\cos90\d &= 12-10(0) \\ &= 12
+?$15$ s is a quarter of the turn of $60$ s. After a quarter turn the rider is level with the centre, $12$ m up.||$15$ s font un quart du tour de $60$ s. Après un quart de tour, le passager est au niveau du centre, à $12$ m de hauteur.
+!$12$ m||$12$ m
+@3
+>The centre is $12$ m up and the radius is $10$ m. The highest point is one radius above the centre, the lowest one radius below.||Le centre est à $12$ m de hauteur et le rayon est de $10$ m. Le point le plus haut est à un rayon au-dessus du centre, le plus bas à un rayon au-dessous.
+=12+10 &= 22 \\ 12-10 &= 2
+>In the model the same numbers appear when the cosine is $-1$ and $1$.||Dans le modèle, on obtient les mêmes nombres quand le cosinus vaut $-1$ et $1$.
+=12-10(-1) &= 22 \\ 12-10(1) &= 2
+?The distance between them must be the diameter, $20$ m.||La distance entre les deux doit être le diamètre, $20$ m.
+=22-2 &= 20\ok
+!maximum $22$ m, minimum $2$ m||maximum $22$ m, minimum $2$ m
+@4
+>The midline is the average of the highest and the lowest value.||L'axe médian est la moyenne de la plus grande et de la plus petite valeur.
+=\f{8+2}{2} &= 5
+>The amplitude is half of the difference.||L'amplitude est la moitié de la différence.
+=\f{8-2}{2} &= 3
+?Go up and down from the midline by the amplitude.
+=5+3 &= 8 \\ 5-3 &= 2\ok
+!amplitude $3$ m, midline $5$ m||amplitude $3$ m, axe médian $5$ m
+@5
+>One cycle is $360$ degrees and takes $12$ h.||Un cycle correspond à $360$ degrés et dure $12$ h.
+>Divide to find the number of degrees per hour.||Divise pour trouver le nombre de degrés par heure.
+=k &= \f{360}{12} \\ k &= 30
+?After $6$ h, half a cycle, the angle must be $180$ degrees.||Après $6$ h, un demi-cycle, l'angle doit être de $180$ degrés.
+=30(6) &= 180\ok
+!$k=30$ degrees per hour||$k=30$ degrés par heure
+@6
+>The midline is the average of the highest and the lowest value.
+=\f{25+5}{2} &= 15
+>The amplitude is half of the difference.
+=\f{25-5}{2} &= 10
+?Go up and down from the midline by the amplitude.
+=15+10 &= 25 \\ 15-10 &= 5\ok
+!amplitude $10^\circ$, midline $15^\circ$||amplitude $10^\circ$, axe médian $15^\circ$
+@7
+>Find the midline and the amplitude from the maximum $8$ and the minimum $2$.||Trouve l'axe médian et l'amplitude à partir du maximum $8$ et du minimum $2$.
+=\f{8+2}{2} &= 5 \\ \f{8-2}{2} &= 3
+>Find $k$ from the period of $12$ h.||Trouve $k$ à partir de la période de $12$ h.
+=k &= \f{360}{12} \\ k &= 30
+>High tide is a maximum. The cosine starts at a maximum, so use $h=a\cos(kt)+c$ without a shift.||La marée haute est un maximum. Le cosinus commence à un maximum, donc utilise $h=a\cos(kt)+c$ sans déplacement.
+?Try $t=0$ and $t=6$. They must give high tide and low tide.||Essaie $t=0$ et $t=6$. On doit obtenir la marée haute et la marée basse.
+=5+3\cos0\d &= 8 \\ 5+3\cos180\d &= 2\ok
+!$h=5+3\cos(30t)$
+@8
+>Find the midline and the amplitude from the maximum $8$ and the minimum $2$.
+=\f{8+2}{2} &= 5 \\ \f{8-2}{2} &= 3
+>Find $k$ from the period of $4$ s.||Trouve $k$ à partir de la période de $4$ s.
+=k &= \f{360}{4} \\ k &= 90
+>The quantity starts at its minimum. A cosine with a minus sign starts at a minimum, so use $y=-a\cos(kt)+c$.||La quantité commence à son minimum. Un cosinus précédé du signe moins commence à un minimum, donc utilise $y=-a\cos(kt)+c$.
+?Try $t=0$ and $t=2$. They must give the minimum and the maximum.||Essaie $t=0$ et $t=2$. On doit obtenir le minimum et le maximum.
+=5-3\cos0\d &= 2 \\ 5-3\cos180\d &= 8\ok
+!$y=5-3\cos(90t)$
+@9
+>The height is smallest when the cosine is as small as possible, and that is $-1$.||La hauteur est la plus petite quand le cosinus est le plus petit possible, c'est-à-dire $-1$.
+>The first angle with the cosine $-1$ is $180^\circ$. Set the angle $30t$ equal to it.||Le premier angle dont le cosinus est $-1$ est $180^\circ$. Pose l'angle $30t$ égal à cette valeur.
+=30t &= 180 \\ t &= 6
+?Substitute the time. The result must be the lowest height, $5-3=2$.||Remplace par ce temps. Le résultat doit être la plus petite hauteur, $5-3=2$.
+=5+3\cos180\d &= 5-3 = 2\ok
+!after $6$ h||après $6$ h

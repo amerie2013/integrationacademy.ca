@@ -33,9 +33,9 @@ async function put(table, id, row, live, baseRow, extra = {}) {
   await must(() => live ? db.from(table).update(row).eq("id", id).eq("course_id", CID).select("id") : db.from(table).insert({ id, course_id: CID, ...extra, ...row }).select("id"));
   keys[id] = hash(row);
 }
-// compositeSolid (4.6) is new code: until it is deployed the live page would show "Unknown widget", so its two blocks are
-// held back. After the push run:  node scripts/mfm2p/load.mjs 4.6 --only=lessons --deployed --apply   (and again with --fr)
-const HOLD = args.includes("--deployed") || PREVIEW ? [] : ["compositeSolid"];
+// widgets whose code is not deployed yet can be listed here; their lesson blocks are then held back so the live page never
+// shows "Unknown widget". Empty since compositeSolid (4.6) went live.
+const HOLD = [];
 const live = (blocks) => blocks.filter((b, i) => !HOLD.includes(b.widget) && !HOLD.includes(blocks[i + 1]?.widget));
 const byId = (xs) => new Map(xs.map((x) => [x.id, x])), codeOf = (t) => t.match(/\d\.\d/)[0];
 if (PREVIEW) fs.mkdirSync(PV, { recursive: true });
@@ -54,7 +54,7 @@ if (want("bank")) { const L = byId(await all("bank_questions", "id,topic,difficu
 if (want("worksheets") && !PREVIEW) { const L = byId(await all("worksheets", "id,code,title,content,worksheet_url,worksheet_name")), B = byId(base.worksheets);
   await pool(src.worksheets.filter((w) => ok(w.code)), 5, async (w) => { const pdf = fs.readFileSync(path.join(D, "out", FR ? "ws-fr" : "ws", w.code + ".pdf")), key = `${CID}/${slug}_${w.code}_worksheet.pdf`, c = w.content;
     // the site's worksheet editor knows examples/questions/answers: the hard part is appended there (figures live in the PDF only)
-    const content = { ...c, examples: [...c.examples.map(({ fig, ...e }) => e), ...c.hardExamples.map((e) => ({ t: `${FR ? "Niveau difficile" : "Hard level"}: ${e.t}`, body: `${e.q}\\soln ${e.steps.join("\\\\ ")}\\\\ \\textbf{${FR ? "Réponse :" : "Answer:"}} ${e.ans}` }))], questions: [...c.questions, ...c.hardQuestions.map((q) => ({ ask: q.ask, ws: q.ws, grid: false, challenge: true }))], answers: [...c.answers, ...c.hardQuestions.map((q) => q.ans)] };
+    const content = { ...c, examples: [...c.examples.map(({ fig, q, plot, ...e }) => e), ...c.hardExamples.map((e) => ({ t: `${FR ? "Niveau difficile" : "Hard level"}: ${e.t}`, body: `${e.q}\\soln ${e.steps.join("\\\\ ")}\\\\ \\textbf{${FR ? "Réponse :" : "Answer:"}} ${e.ans}` }))], questions: [...c.questions, ...c.hardQuestions.map((q) => ({ ask: q.ask, ws: q.ws, grid: false, challenge: true }))], answers: [...c.answers, ...c.hardQuestions.map((q) => q.ans)] };
     delete content.figs; delete content.hardExamples; delete content.hardQuestions;
     const url = (await up("worksheets", key, pdf, "application/pdf")) + "?v=" + hash(content).slice(0, 6) + crypto.createHash("sha1").update(fs.readFileSync(path.join(D, "out", FR ? "ws-fr" : "ws", w.code + ".tex"))).digest("hex").slice(0, 6);
     await put("worksheets", w.id, { title: w.title, content, worksheet_url: url, worksheet_name: `${w.code} worksheet.pdf`.replace("worksheet", FR ? "fiche" : "worksheet") }, L.get(w.id), B.get(w.id), { code: w.code, position: w.position, published: true, free_preview: w.free_preview ?? false }); }); }

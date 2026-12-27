@@ -1,0 +1,1310 @@
+#1.1 title
+0|Exponent Laws
+#1.1 lesson
+5|🔢 Exponent Laws
+6|<strong>Overview.</strong> Exponential and polynomial work — the heart of MCT4C — rests on fluent algebra with powers. This lesson consolidates the laws of exponents and extends them to <strong>zero, negative, and rational</strong> exponents, so you can simplify any expression to a single power form and evaluate awkward powers like {1} by hand. The single rule behind everything: a law only applies when the powers share the <strong>same base</strong>
+8|For any base {1} and integers/rationals {2}:
+12|<strong>Power of a product/quotient:</strong> {1}, {2}
+13|Multiplying puts all the factors in one row: {1} has {2} factors, so it is {3}
+14|Zero and Negative Exponents
+15|{1} (any non-zero base), and {2}. A negative exponent means <strong>reciprocal</strong>, not a negative value: {3}, which is positive. To clear negatives, move the factor across the fraction bar and flip the sign of its exponent
+16|Each step down divides by the base, so {1} and the negative exponents are reciprocals, never negative numbers
+17|Rational Exponents = Roots
+18|{1} and {2}. The denominator is the <strong>root</strong>; the numerator is the <strong>power</strong>. Take the root <em>first</em> to keep the numbers small: {3}
+21|Choose a law and change the exponents. Count the factors to see why the law works
+#1.1 lesson~s
+29|to the −2
+30|times a⁵b⁻¹
+34|inside
+35|to the 6th
+#1.1 lesson
+37|Multi-variable simplification
+39|Work on one kind of factor at a time: numbers, then {1}, then {2}
+40|<strong>Step 1 — power of a product:</strong> {1} and {2}
+41|<strong>Step 2 — multiply the numerator:</strong> {1}
+42|<strong>Step 3 — quotient law:</strong> {1}
+43|Negative and zero exponents
+44|Simplify and write with positive exponents: {1}
+45|The outer exponent {1} reaches every factor in the bracket
+46|<strong>Step 1 — distribute the outer {1}:</strong> {2}
+47|<strong>Step 2 — multiply by {1}:</strong> {2}
+48|<strong>Step 3 — clear the negative exponent:</strong> {1}
+49|{1}. ✓ (The negative exponent made a reciprocal, not a negative.)
+50|Evaluating rational powers by hand
+52|Root first, then the power. A negative exponent flips the number
+55|<strong>(c)</strong> Negative flips the fraction: {1}
+56|Rational exponents with variables
+58|The {1} part of the question, one law at a time
+59|<strong>Step 1 — power of a power:</strong> {1} and {2}, so the top is {3}
+60|<strong>Step 2 — quotient law:</strong> {1}
+61|<strong>Step 3 — positive exponents:</strong> {1}
+62|Simplify, then evaluate
+63|Simplify {1}, then evaluate at {2}
+64|Only the exponents change: subtract inside the bracket, then multiply by {1}
+65|<strong>Step 1 — simplify inside (quotient law):</strong> {1}
+66|<strong>Step 2 — apply the outer power:</strong> {1}
+67|<strong>Step 3 — evaluate:</strong> {1}
+68|{1}, which equals {2} here
+72|Top: {1}; divide: {2}. <em>Answer: {3}.</em>
+77|Adding exponents for <strong>different</strong> bases — the laws only apply with a common base
+78|Reading {1} as negative. It is the <strong>reciprocal</strong> {2}, which stays positive for {3}
+79|Writing {1}. A power does <strong>not</strong> distribute over a sum
+80|For {1}, squaring before rooting and fighting huge numbers — take the {2}th root first
+83|How do I combine {1}?
+84|Same base, so add the exponents: {1}
+85|What does a negative exponent do?
+86|It takes the reciprocal: {1}. Move the factor across the fraction bar and flip the sign
+87|How do I evaluate {1} by hand?
+88|Take the {1}th root, then raise to the {2}th power (root first keeps the arithmetic small)
+92|Storm drain pipes
+93|The flow in a storm drain is {1} litres per minute, where {2} is the inside diameter in cm. Without a calculator for the powers, find the flow for {3} and {4}. How many times as large is the second flow?
+95|Take the cube root first: {1}
+96|Flow in the small pipe: {1} L/min
+97|Flow in the large pipe: {1} L/min
+98|Compare: {1}. The pipe is only {2} times as wide
+99|{1} L/min and {2} L/min, about {3} times as large
+100|A root inside a root
+101|Write {1} as a single power of {2}, then evaluate it at {3}
+102|The inner root is {1}, so {2}
+103|A cube root is the power {1}: {2}
+104|Multiply by {1}: the exponent is {2}
+105|The expression is {1}, so at {2} its value is {3}
+106|{1}, which is {2} at {3}
+#1.1 practice
+110|Flip the fraction first, then take the square root
+111|Square root: {1}
+112|Cube: {1}
+115|Write the left side as one power of y
+120|Write both terms with 2 to the x
+#1.1 ws
+2320|Exponential Functions
+2321|Same base: multiply {1} add exponents; divide {2} subtract; power of a power {3} multiply. A negative exponent is a reciprocal ({4}); a rational exponent is a root ({5})
+2322|Product/quotient/power laws (same base only)
+2323|{1} — take the root first
+2324|Powers as shorthand
+2325|A power packs repeated multiplication into one symbol: {1} means {2} used as a factor {3} times. The exponent laws let you combine such powers without expanding them
+2326|The core rules
+2327|For a shared base: multiply by adding exponents ({1}), divide by subtracting ({2}), and raise a power by multiplying ({3})
+2328|Zero, negative, fractional
+2329|Three special cases finish the toolkit: {1}, {2}, and {3} — a root written as an exponent
+2330|Negative exponents
+2333|Evaluate {1}, {2}, {3}
+2334|Rational exponents, variables
+2335|Quotient raised to a power
+2337|Reciprocal of a product
+2339|Power then product
+2341|From surface to volume
+2342|A closed cube-shaped tank has total surface area {1} m{2}. Show that its volume is {3}, then find {4} for {5} and for {6}
+2343|A cube has {1} equal faces, so one face is {2} and the edge is {3}
+2344|The volume is {1}, so {2} by the power of a power law
+2345|For {1}: {2} m{3}
+2346|{1} times the surface gives {2} times the volume, and {3}
+2348|Two unknown exponents
+2349|Find {1} and {2} so that {3} for all positive {4} and {5}
+2350|Power of a product on top: {1}
+2351|Collect each base: the left side is {1}
+2352|Match the exponents of {1}: {2}, so {3}
+#1.1 ws~s
+2353|right side
+#1.1 ws
+2355|Use the triangle to show that {1} is not equal to {2}. Which law did a student who wrote {3} misuse?
+2356|{1} but {2}; the power of a product law does not work for a sum
+2357|Water leaves a weir at {1} litres per second, where {2} is the depth in cm. Find {3} for {4}, {5} and {6}
+2358|{1}, {2} and {3} L/s
+#1.1 asg
+3766|Explain why {1} rather than {2}
+3769|The wind speed a small turbine needs to make {1} kilowatts is {2} metres per second. Complete the table without a calculator. By what factor must the power grow for the wind speed to double? Justify with an exponent law
+3770|Wind speed and power
+3771|Each arrow in the diagram changes the expression as marked. Fill in the two missing boxes, name the law used at each arrow, and evaluate the last box for {1} and {2}
+3772|One law per arrow
+#1.1 asg~s
+3773|P (kW)
+#1.1 bank
+4135|{1} and {2}, so the sum is {3}
+#1.1 bank~s
+4137|6th root
+4138|5th power
+#1.1 bank
+4142|{1}, {2} and {3}, but {4}
+4143|The volume of the cube is {1} cm{2}. Its total surface area is {3}. Find it, in cm{4}
+4145|{1}. An odd power of a negative number is negative
+4147|The base is {1}, so each step down divides by {2}: {3}
+4150|A machine part loses value by the factor {1} each year. By what single power is the value multiplied from year {2} to year {3}?
+4154|{1}, a reciprocal, not a negative number
+4158|The negative exponent was read as a negative sign
+4159|Simplify {1} to a single term
+4160|The top is {1} and {2}
+#1.1 bank~s
+4163|exponent of 9
+#1.1 bank
+4172|Which statements are true?
+#1.2 title
+121|Exponential Functions & Their Graphs
+#1.2 lesson
+122|📈 Exponential Functions &amp; Their Graphs
+123|<strong>Overview.</strong> An <strong>exponential function</strong> {1} multiplies by the constant factor {2} every time {3} increases by {4} — the signature of populations, radioactive decay, and compound interest. This lesson reads the graph: the base {5} sets growth versus decay, {6} sets the {7}-intercept, and every such curve hugs a <strong>horizontal asymptote</strong>
+124|The Form {1}
+125|The <strong>base</strong> {1} is the multiplier per unit step; the <strong>coefficient</strong> {2} is the value at {3} (the {4}-intercept {5}). When {6} the curve <strong>grows</strong>; when {7} it <strong>decays</strong>
+126|A base above {1} climbs and a base between {2} and {3} falls. Each curve starts from its own {4} on the {5}-axis
+127|Key Features
+128|<strong>{1}-intercept:</strong> {2}, since {3}
+129|<strong>Horizontal asymptote:</strong> {1} (the curve approaches but never reaches it)
+130|<strong>Domain:</strong> all real numbers; <strong>range:</strong> {1} when {2}
+131|Equal steps in {1} multiply {2} by the base. To the left the curve gets close to {3} without touching it
+132|Compare adding the same amount with multiplying by the same factor. Where does the exponential overtake the line?
+133|Change the starting value and the base. Watch the {1}-intercept and the asymptote
+#1.2 lesson·graph
+135|y = 3·2ˣ — growth, y-intercept (0,3), asymptote y = 0
+#1.2 lesson
+136|Reading the features
+137|For {1}, state the {2}-intercept, asymptote, and whether it grows or decays
+138|<strong>{1}-intercept:</strong> at {2}, {3}, so {4}
+139|<strong>Asymptote:</strong> {1}
+140|<strong>Base {1}:</strong> the function grows (doubles each step)
+141|{1}, asymptote {2}, exponential growth
+142|Growth vs. decay
+144|The two curves are mirror images in the {1}-axis
+145|<strong>{1}:</strong> base {2} — grows to the right
+146|<strong>{1}:</strong> base {2} — decays; it is the reflection of {3} in the {4}-axis
+147|<strong>Shared:</strong> both pass {1} with asymptote {2}
+148|same intercept and asymptote; opposite direction (mirror images)
+149|Table of values and shape
+150|Build a table for {1} at {2} and describe the trend
+151|Every step to the right halves the height
+152|<strong>Values:</strong> {1} — each output is <em>half</em> the previous
+153|<strong>Feature check:</strong> {1}-intercept {2}; asymptote {3}; decay
+154|a halving (decay) curve from {1} toward {2}
+155|Find the equation
+156|An exponential function has {1}-intercept {2} and passes through {3}. Find {4}
+157|Two steps of the factor {1} take {2} to {3}, so {4}
+158|<strong>Use the intercept:</strong> {1}
+159|<strong>Use the point:</strong> {1}
+160|Domain, range, asymptote
+161|State the domain, range, and asymptote of {1}, and evaluate {2} at {3}
+162|The curve covers every height above {1} and none at or below it
+163|<strong>Domain:</strong> all real {1}. <strong>Range:</strong> {2}. <strong>Asymptote:</strong> {3}
+164|<strong>At {1}:</strong> {2}
+165|domain {1}, range {2}, asymptote {3}; {4}
+166|State the {1}-intercept and asymptote of {2}
+167|{1}; asymptote {2}. <em>Answer: {3}.</em>
+168|Does {1} grow or decay?
+169|Base {1}. <em>Answer: decay.</em>
+170|Evaluate {1} at {2} and {3}
+171|{1}; {2}. <em>Answer: {3} and {4}.</em>
+172|An exponential passes through {1} and {2}. Find its equation
+174|A function passes through {1} and {2}. Find {3}
+175|Divide: {1}; then {2}. <em>Answer: {3}.</em>
+176|Confusing {1} with {2} — the coefficient {3} is <strong>not</strong> inside the power
+177|Thinking the curve reaches {1}. It only approaches the asymptote
+178|Calling {1} "negative growth" — it is <strong>decay</strong>; the outputs stay positive
+179|Reading the {1}-intercept as {2} instead of {3}
+180|Growth or decay?
+181|Base {1} grows; {2} decays
+182|Where is the {1}-intercept?
+183|At {1}, because {2}
+184|What is the asymptote of {1}?
+185|{1} (until a vertical shift moves it)
+188|Two rival phone companies
+189|Company A has {1} thousand customers and triples every year. Company B has {2} thousand customers and grows by the factor {3} every year. Write both models, build a table for {4} to {5} years, and decide in which year A passes B
+190|A starts at {1} and triples: {2}. B starts at {3}: {4}, both in thousands
+191|After {1} years A is still behind ({2} and {3}). After {4} years A is ahead ({5} and {6})
+192|So A passes B during the fourth year. The larger base wins in the end, even with a start that is {1} times smaller
+193|during the fourth year, between {1} and {2}
+194|A curve through two points off the axis
+195|An exponential curve {1} passes through {2} and {3}. Find {4} and {5}, and say whether it grows or decays
+196|Write both points in the formula: {1} and {2}
+197|Divide the second by the first: {1}
+199|Then {1}, so {2}
+200|The base is below {1}, so the curve decays
+201|{1}, a decay curve
+#1.2 practice
+202|find the base
+203|An exponential function has {1} and {2}. What is its base?
+204|Divide the two values and take a cube root
+205|work backward
+206|A curve {1} has {2} and {3}. What is {4}?
+207|Find the factor for one step, then step back
+208|From {1} back to {2} divide by {3} three times: {4}
+209|which table?
+210|Which table can come from an exponential function? A: {1}. B: {2}. C: {3}
+211|only A
+212|only B
+213|B and C
+214|all three
+215|Look at the ratio of neighbours
+216|A adds {1} each time, so it is linear
+217|B multiplies by {1} each time
+218|C has ratios {1}, which are not equal
+#1.2 ws
+2360|An exponential function {1} multiplies by {2} each unit step. It has {3}-intercept {4}, horizontal asymptote {5}, and grows if {6} or decays if {7}
+2361|Form {1}; {2}-intercept {3}
+2362|Horizontal asymptote {1}; range {2} (for {3})
+2363|A constant multiplier
+2364|Where a line adds the same amount each step, an \textbf{exponential function} {1} \emph{multiplies} by {2} each step, giving rapid growth or decay
+2366|Every such curve passes through {1} and hugs the horizontal asymptote {2} without ever crossing it
+2367|Growth or decay
+2368|A base {1} makes the curve climb; a base {2} makes it fall. The further {3} sits from {4}, the steeper the change
+2370|For {1}, give the {2}-intercept, asymptote, and behaviour
+2371|Table and trend
+2372|Tabulate {1} at {2}
+2373|{1} has {2}-intercept {3} and passes {4}. Find it
+2375|State the domain, range, asymptote of {1} and find {2}
+2377|A function passes {1} and {2}. Find {3}
+2378|Evaluate
+2379|Decay factor
+2380|A quantity halves each step from {1}. Write the model and give the value after 3 steps
+2381|Compare bases
+2382|Which grows faster: {1} or {2}? Compare at {3}
+2384|An exponential passes {1} and {2}. Find it
+2385|Is {1} growth or decay?
+2386|A quantity triples from {1} each step. Write the model
+2387|decay
+2389|At the surface of a lake the light meter reads {1} units. Each metre of water lets through {2} of the light. Write the model, find the reading at {3} m, and explain what {4} would mean
+2390|Start value {1} and factor {2} per metre: {3}
+2391|At {1} m: {2}, so {3}
+2393|That is a point {1} m above the surface. There is no water there, so the model does not apply
+2394|Check with steps: {1}
+2395|{1}; about {2} units at {3} m
+#1.2 ws~s
+2396|light
+#1.2 ws
+2397|Reading the equation from a graph
+2398|The curve shows the number of bacteria {1} (thousands) after {2} hours. Find the equation {3} from the marked points, then find {4} after {5} hours
+2399|The curve crosses the vertical axis at {1}, so {2}
+2400|At {1}: {2}, so {3} and {4}
+2402|At {1}: {2} thousand
+2403|two more doublings after {1} give {2} and {3}
+2404|{1}, and {2} thousand after {3} hours
+2405|A curve {1} passes through {2} and {3}. Find {4} and {5}
+2406|Which table is exponential, which is linear, and which is neither? Give the rule for the exponential one
+2407|P is linear ({1}), Q is exponential ({2}), R is neither
+2408|A photo is enlarged by {1} each time a button is pressed. It starts {2} cm wide. Write the model and find the width after {3} presses
+2409|Explain why the curves {1} and {2} meet at exactly one point, and name it
+2410|at {1} both equal {2}; for {3} the base {4} gives more, for {5} it gives less: {6}
+2411|Use the graph to find {1} and {2} in {3}, then find {4} at {5}
+2412|{1}, {2}, and {3}
+#1.2 asg
+3775|State the range of {1} for {2}
+3776|Find {1} passing through {2} and {3}
+3777|A function passes {1} and {2}; find its equation
+3778|Compare {1} and {2} at {3} and state which grows faster
+3779|Explain why an exponential {1} ({2}) never has an {3}-intercept
+3780|Explain how the base {1} determines growth versus decay
+3781|Explain why {1} is constant for {2}
+3782|The graph shows the value of a laser cutter (thousands of dollars) after {1} years. (a) Find the equation {2}. (b) By what percent does the value fall each year? (c) What is it worth after {3} years? (d) Will the model ever reach {4}? Explain with the asymptote
+3783|Value of a laser cutter
+3784|A town council compares two plans for a park of {1} trees: Plan L adds {2} trees a year, Plan E increases the trees by {3} a year. Extend the table to year {4}, write both rules, and find the first year in which Plan E has more trees than Plan L
+3785|Two growth plans
+#1.2 asg~s
+3786|Plan L
+3787|Plan E
+#1.2 bank
+4174|An exponential curve {1} passes through {2} and {3}. What is {4}?
+4175|{1}, so {2}. Then {3} gives {4}
+4176|The graph shows {1}. What is the base {2}?
+4177|{1} from the {2}-intercept, and {3} gives {4} and {5}
+4178|Which rule fits the table?
+4179|The start value is {1} and each step multiplies by {2}
+4180|For {1}, {2} and {3}. What is {4}?
+4181|One step multiplies by {1}, so {2}
+4182|For every exponential function {1} with {2}, the ratio {3} equals {4}
+4183|Both ratios equal {1}: equal steps in {2} give equal factors
+4184|The rule {1} can be written {2}. What is {3}?
+4185|Curve A is {1} and curve B is {2}. Which statement is true?
+4187|A is higher at {1} and B is higher at {2}
+4188|They are the same curve
+4189|B is higher at both
+4190|A is higher at both
+4191|A ball bounces to {1} of its last height. It is dropped from {2} cm. How high is the third bounce, in cm?
+4192|Which functions decay?
+4193|{1} and {2} have bases below {3}. The small {4} is only the start value
+4194|At what whole-number {1} does {2} first pass {3}?
+4195|The two curves meet at the marked point. What is its {1}-coordinate?
+4196|At {1}: {2} and {3}, so the curves meet at height {4}
+4197|A sheet of paper {1} mm thick is folded in half {2} times. How thick is it, in cm?
+4198|{1} mm, which is {2} cm
+4199|The number of members is {1}, with {2} in years. What does {3} estimate?
+4200|A negative {1} goes back in time; the value stays positive
+4201|The number of members {1} years earlier
+4202|A negative number of members
+4203|The number after half a year
+4204|A loss of {1} members
+4205|What value of {1} completes the exponential pattern?
+4206|{1}, so {2} and the missing value is {3}
+4207|The range of {1} is {2}
+4208|{1} is always positive, so {2} is always negative and never reaches {3}
+4209|A drug level is {1} mg after {2} half-lives. After how many whole half-lives is it first below {3} mg?
+4210|{1}: the fifth value after the start is {2}
+4211|A curve {1} with {2} passes through {3} and {4}. Which is its {5}-intercept?
+4212|The bars show a value that grows by the same factor each year. What is the height in year {1}?
+4213|The factor is {1}, so the next bars are {2} and {3}
+4214|Which change turns the graph of {1} into the graph of {2}?
+4215|Replacing {1} by {2} swaps left and right
+4216|A reflection in the {1}-axis
+4217|A shift down
+4218|For {1}, {2}. What is {3}, if {4}?
+4219|A quantity triples from {1} each step. Model:
+4220|{1} and {2} have the same {3}-intercept
+4221|They are {1} and {2}
+4222|A function passes {1} and {2}. It is:
+4223|{1} at {2} (2 dp)
+4225|{1} has {2}-intercept {3} and passes {4}. Then {5}
+4226|{1} only if...
+4227|If {1} passes {2} and {3}, then {4} ___
+4228|True for {1} with {2}?
+4229|passes {1}
+4230|asymptote {1}
+4232|has {1}-intercept
+4233|A function passes {1} and {2}. Find its base {3}
+4234|{1} at {2} is:
+4235|The range of {1} is:
+4236|all reals
+4237|{1} at {2} equals ___
+4238|{1} passes through:
+4239|An exponential function {1} ({2}) has an {3}-intercept
+4240|It never touches the {1}-axis
+4241|Which is growth?
+4244|The horizontal asymptote of {1} is:
+4246|Which grows faster for large {1}?
+4250|A function passes {1} and {2}. Its base is:
+4251|The base of {1} is {2}
+4252|The base is {1}; {2} is the coefficient
+4253|Which are exponential-growth functions?
+4254|The asymptote of {1} is {2} ___
+4255|An exponential passes {1} and {2}. It is:
+4256|{1} is decay
+4257|Which have {1}-intercept {2}?
+4258|{1} equals {2} when {3} ___
+4259|If {1} passes {2} and {3}, then {4}
+4260|{1} has range {2}
+#1.3 title
+219|Transformations of Exponential Functions
+#1.3 lesson~s
+220|letter
+221|job
+222|stretch, flip if a &lt; 0
+223|width, mirror if k &lt; 0
+224|move right d
+225|move up c, asymptote y = c
+#1.3 lesson
+226|🔧 Transformations of Exponential Functions
+227|<strong>Overview.</strong> Every exponential model is the parent {1} stretched, reflected, and shifted. In {2}, each constant plays a fixed role — and the vertical shift {3} is special because it <strong>moves the asymptote</strong> to {4}
+228|The Roles of {1}
+229|<strong>{1}:</strong> vertical stretch by {2}; reflect in the {3}-axis if {4}
+230|<strong>{1}:</strong> horizontal stretch/compression by {2}; reflect in the {3}-axis if {4}
+231|<strong>{1}:</strong> horizontal shift right by {2}
+232|<strong>{1}:</strong> vertical shift up by {2} — the <strong>asymptote becomes {3}</strong>
+233|Moving right {1} and up {2} takes the point {3} to {4} and the asymptote {5} to {6}
+235|Move one slider at a time. Which letter moves the dashed asymptote?
+#1.3 lesson~s
+236|stretch 2
+237|reflect
+#1.3 lesson·graph
+239|y = 2^(x−3) + 1 — shifted right 3, up 1; asymptote y = 1
+#1.3 lesson
+240|Describe the transformations
+241|Describe how {1} comes from {2}, and give its asymptote
+242|<strong>{1}:</strong> shift right {2}
+243|<strong>{1}:</strong> shift up {2}, so the asymptote moves to {3}
+244|right {1}, up {2}; asymptote {3}
+245|Reflection and vertical shift
+246|Find the {1}-intercept and asymptote of {2}
+247|The curve falls away below the asymptote {1} and crosses the {2}-axis at {3}
+248|<strong>{1}-intercept:</strong> {2}, so {3}
+249|<strong>{1}:</strong> reflected down and stretched by {2}
+250|<strong>{1}:</strong> asymptote {2}; the curve sits <em>below</em> it and falls away
+251|intercept {1}; asymptote {2}
+252|Graph by transformations
+253|Graph {1} by transforming {2}
+254|The point {1} moves to {2} and the asymptote drops to {3}
+255|<strong>{1}:</strong> shift left {2}
+256|<strong>{1}:</strong> shift down {2}; asymptote {3}
+257|<strong>Anchor:</strong> {1} after the shifts; {2}-intercept is {3}
+258|left {1}, down {2}; asymptote {3}, {4}-intercept {5}
+259|Write the equation
+260|{1} is stretched vertically by {2}, reflected in the {3}-axis, and shifted up {4}. Write the new equation and its asymptote
+261|Apply the stretch and the reflection first, then the shift
+262|<strong>Stretch {1}, reflect:</strong> {2}
+263|<strong>Up {1}:</strong> {2}
+264|{1}; asymptote {2}
+265|Range from the transformation
+267|The whole curve lies below the dashed line {1}
+268|<strong>{1}:</strong> outputs sit below the asymptote and decrease without bound
+270|Describe the transformations in {1}
+271|Shift right {1}. <em>Answer: right 4.</em>
+272|Give the asymptote of {1}
+274|Write the equation for {1} shifted left {2} and down {3}
+275|Asymptote {1}, {2} above it. <em>Answer: {3}.</em>
+276|Shifting the asymptote for a horizontal move — only {1} (the vertical shift) moves the asymptote
+277|Reading {1} as a shift <em>left</em>; {2} shifts <strong>right</strong> {3}
+278|Forgetting a reflection when {1}
+279|Stating the range as {1} after a vertical shift — the boundary is {2}
+280|What moves the asymptote?
+281|Only the vertical shift {1}; the asymptote becomes {2}
+282|Which way does {1} shift?
+283|Right by {1} (subtracting inside shifts right)
+285|Reflects the curve in the {1}-axis (it opens downward from the asymptote)
+286|A mapping table with four letters
+287|Graph {1} from {2}. Use the mapping {3} on the points {4}, then state the asymptote, the range and the {5}-intercept
+288|Compare with {1}: {2}, {3}, {4}
+290|The asymptote {1} becomes {2}
+291|Because {1}, the curve lies below it, so the range is {2}
+293|asymptote {1}, range {2}, {3}-intercept {4}
+294|Cooling metal
+295|A part leaves an oven at {1}C in a {2}C workshop. Its temperature is {3}, with {4} in minutes. Find {5} and {6}, then find {7} after {8}, {9} and {10} minutes
+296|In the end the part reaches room temperature, so the asymptote is {1}
+297|At {1} the power is {2}: {3}, so {4}
+298|After {1} min: {2}
+299|After {1} min: {2}. After {3} min: {4}
+300|The gap above the room halves every {1} minutes: {2}
+301|{1}; {2}, {3} and {4}C
+#1.3 practice
+303|The curve {1} passes through {2}. What is {3}?
+304|Put the point in and solve
+306|Where does {1} cross the {2}-axis?
+307|Set y equal to 0 and use powers of 2
+308|same curve?
+309|Which equation gives the same graph as {1}?
+310|Write 4 as a power of 2
+311|A stretch by {1} is the same as a shift left {2} for this base
+#1.3 ws
+2413|In {1}: {2} stretches/reflects, {3} stretches horizontally, {4} shifts right, and {5} shifts up — moving the asymptote to {6}
+2414|{1}: vertical stretch ({2} reflects)
+2415|{1}: right shift; {2}: up shift (asymptote {3})
+2416|{1}-intercept: substitute {2}
+2417|Moving the base curve
+2418|Writing {1} shows how the standard exponential is shifted and stretched; the {2} lifts the asymptote to {3}
+2419|Each letter's job
+2420|{1} scales height (and flips the curve if negative), {2} scales width, and {3} slides it sideways — recall {4} moves it right
+2421|Intercepts and range
+2422|Substitute {1} for the {2}-intercept; the range is {3} when {4} and {5} when {6}
+2423|Describe the shifts
+2424|Reflection + shift
+2425|Graph features
+2426|For {1}, give the asymptote and {2}-intercept
+2427|{1} is stretched by {2}, reflected in the {3}-axis, shifted up {4}. Write it
+2428|Range
+2429|Left shift
+2430|Down shift range
+2432|Intercept after shift
+2433|Combine
+2434|Describe {1} fully
+2435|Asymptote of {1}?
+2436|{1}-intercept of {2}?
+2437|Write {1} shifted left {2} and down {3}
+2438|Write {1} reflected in the {2}-axis and up {3}
+2439|right {1}
+2440|left {1}, up {2}; asymptote {3}
+2441|The curve has the form {1}. The dashed line is its asymptote. Use the two marked points to find the equation and the range
+2442|The asymptote is {1}, so {2}
+2445|Since {1}, the curve lies above its asymptote: the range is {2}
+2446|{1}, range {2}
+2447|A charging battery
+2448|A drill battery charges according to {1} percent, with {2} in minutes. Find the charge at the start, after {3} min and after {4} min. Explain why the model never shows {5}
+2449|Written in standard form: {1}, so {2} and {3}
+2450|Start: {1} percent
+2451|After {1} min: {2} percent
+2452|The power is never {1}, so {2} stays below its asymptote {3}
+2453|Complete a mapping table for {1} from {2} at {3}. State the asymptote
+2454|The curve has the form {1}. Find {2} and {3}
+2455|Show that {1} is a horizontal shift of {2}. How far and in which direction?
+2456|{1}: left {2}
+2457|Soup at {1}C cools in a {2}C kitchen: {3}. Find {4} and {5} and the temperature after {6} min
+2458|Find the {1}-intercept of {2} exactly
+#1.3 asg
+3788|State the asymptote of {1}
+3789|Write {1} after a vertical stretch by 2, a reflection in the {2}-axis, and a shift up 6
+3790|Find where {1} crosses the {2}-axis
+3791|State the domain, range, and asymptote of {1}
+3792|Explain how adding a constant {1} changes the horizontal asymptote
+3793|Explain the difference between {1} and {2}
+3794|Explain why {1} has range {2} when {3} and {4} when {5}
+3795|The graph shows {1} with its asymptote. (a) Find {2} and {3}. (b) State the domain and the range. (c) Find the exact {4}-intercept. (d) Describe the transformations from {5} in the right order
+3796|A cup of tea is poured at {1}C in a room at {2}C. The gap to room temperature halves every {3} minutes. Write {4} as a transformed exponential function, complete the table, and use the table to estimate when the tea reaches {5}C
+3797|Cooling tea
+#1.3 asg~s
+3798|gap
+#1.3 bank
+4263|The graph shows {1} with its asymptote. What is {2}?
+4264|The asymptote gives {1} and {2} gives {3}
+4265|The mapping {1} takes {2} to which curve?
+4266|{1} means left {2}, written {3} in the exponent. The stretch is {4} and the shift is down {5}
+4268|The asymptote is {1} and {2} puts the curve below it
+4269|The point {1} is on {2}. After the changes in {3}, what is its new {4}-coordinate?
+4270|{1}, at {2}
+4271|The graph of {1} can also be obtained by shifting {2} horizontally
+4272|A horizontal shift keeps the asymptote {1}, but this curve has asymptote {2}
+4273|Write {1} as {2}. What is {3}?
+4274|{1}, a shift right {2}
+4275|A bearing cools: {1}, in degrees Celsius. What temperature does it approach in the long run?
+4276|The power goes to {1}, so {2} approaches the asymptote {3}
+4277|The table is for {1}. What is {2}?
+4278|The differences {1} double, so {2} and {3} gives {4}
+4279|Which curve has an {1}-intercept?
+4280|A curve crosses the axis only when it starts on the other side of {1} from where it goes: {2} has a solution
+4281|What is the {1}-intercept value of {2}?
+4283|The range is set by the asymptote and the sign of {1}: {2}
+4284|The asymptote is {1}
+4285|The curve is below its asymptote
+4286|The curve moved right {1}
+4287|The range is {1}
+4288|The curve {1} is compressed horizontally by the factor {2}. What is the new {3}-value at {4}?
+4289|The rule becomes {1} and {2}
+4291|The curve falls away below the asymptote {1}, so {2} and {3}
+4292|A tank fills with {1} litres after {2} hours. How many litres are in it after {3} hours?
+4293|The curve {1} passes through the origin. What is {2}?
+4294|Two students describe {1}. Ana says "left {2}". Ben says "vertical stretch by {3}". Who is right?
+4295|{1}, so both changes give the same graph
+4296|Both
+4297|Only Ana
+4298|Neither
+4299|Only Ben
+4300|Point {1} on {2} goes to the marked point {3} on {4}. What is the {5}-coordinate of {6}?
+4301|Undo the changes: {1}, and {2} gives {3}
+4302|The value of a truck in thousands of dollars is {1}, where {2} is the scrap value. What was the truck worth when new, in thousands of dollars?
+4303|Which have range {1}?
+4304|{1} stretched by {2}, reflected in the {3}-axis, up {4}:
+4305|The asymptote of {1}
+4306|{1} has asymptote {2} ___
+4307|Which reflect {1}?
+4308|{1} opens downward (reflected)
+4309|Adding a constant moves the horizontal asymptote
+4310|{1} has range {2} ___
+4311|Which has {1}-intercept {2}?
+4313|{1} is shifted:
+4315|down {1}
+4316|The {1}-intercept value of {2}
+4317|{1} is {2} shifted:
+4318|{1} has asymptote {2}
+4319|{1} shifts ___ 5 (left/right)
+4320|{1} shifts left {2}
+4321|It shifts right {1}
+4323|reflected in the {1}-axis
+4324|shifted down
+4325|stretched
+4326|The asymptote of {1} is:
+4327|The {1}-intercept of {2} (i.e. value at {3})
+4328|reflected
+4329|{1} describes:
+4330|left 2, up 3
+4332|left 2, down 3
+4333|up 2, left 3
+4334|{1} has {2}-intercept:
+4335|The asymptote of {1} is {2} ___ 
+4336|In {1}, the {2} is a:
+4337|vertical stretch
+4338|shift up
+4339|shift right
+4340|reflection
+4341|stretch 2, right 1, up 4
+4342|stretch 2, left 1, up 4
+4343|stretch 3, right 1
+4344|right 1, down 4
+4346|Which shift {1} up?
+4347|Which have asymptote {1}?
+#1.4 lesson
+316|🟰 Solving Exponential Equations by Common Bases
+317|<strong>Overview.</strong> If both sides of an exponential equation can be written as powers of the <strong>same base</strong>, then the exponents must be equal. This turns an exponential equation into a simple linear one — no logarithms needed
+319|To solve {1}: rewrite each side to a common base, then set {2} and solve. Always look for the small primes {3} hiding inside {4}
+320|An exponential curve never repeats a height, so equal powers of one base must have equal exponents. The table lists hidden powers worth knowing
+321|Walk up and down the ladder and choose other bases. Look for numbers such as {1} that sit on more than one ladder
+323|Same base already
+328|Rewrite both sides
+330|<strong>Base 3:</strong> {1}
+332|Exponent expressions
+337|Variable on both sides
+341|Equating exponents when the bases are <strong>different</strong> — rewrite to a common base first
+342|Forgetting to distribute the power over an exponent expression: {1}, not {2}
+343|Dropping the negative on a reciprocal base: {1}
+344|Not checking the solution by substitution
+345|When can I equate exponents?
+346|Only after both sides share the same base
+347|How do I handle {1}?
+348|Write them as powers of a prime: {1}
+349|What if no common base exists?
+350|Use logarithms (Lesson 1.7)
+351|A hidden quadratic
+352|Since {1}, let {2}. The equation becomes {3}
+354|Go back to {1}: {2} gives {3}, and {4} gives {5}
+355|Check {1}: {2}. Check {3}: {4}
+356|{1} or {2}
+357|Two filters in a row
+358|Filter A lets through {1} of the particles per layer, filter B lets through {2} per layer. A stack of {3} layers of A and {4} layers of B lets through {5} of the particles. How many layers are there in all?
+359|Multiply the fractions: {1}
+363|Layers: {1} of A and {2} of B, {3} in all. Check: {4}
+364|{1} layers: {2} of A and {3} of B
+#1.4 practice
+365|roots as powers
+366|Write the root as a power of 3
+367|product on the left
+368|Combine the left side into one power of 2
+369|quadratic exponent
+370|Find the positive solution of {1}
+371|Match the exponents, then factor
+372|{1}, so {2} or {3}
+#1.4 ws
+2459|If both sides can be written as powers of the same base, set the exponents equal. Watch for hidden powers: {1}
+2460|Rewrite each side with a common base
+2462|Distribute powers over exponent expressions
+2463|Matching the bases
+2464|If both sides can be written as powers of the \emph{same} base, their exponents must be equal — turning an exponential equation into a linear one
+2465|Spot the hidden powers
+2466|Rewrite numbers as powers first: {1}, {2}, {3}. Then equate the exponents and solve
+2467|When it applies
+2468|This works only when a common base exists; otherwise logarithms are needed, which come up next
+2469|Same base
+2473|Variable both sides
+2478|Two printers
+2479|Printer A's queue holds {1} pages after {2} hours. Printer B's queue holds {3} pages. When are the queues equal, and how long are they then?
+2481|Base {1}: {2}
+2482|Equal bases, equal exponents: {1}, so {2}
+2483|Pages: {1}
+2484|after {1} hours, with {2} pages each
+2485|Substitute and factor
+2486|{1}, so with {2} the equation is {3}
+2487|Check {1}: {2}
+2488|{1} or {2}: {3} or {4}
+2489|Read from the graph where {1}, then solve the equation to confirm it
+2490|{1}, {2} (both sides {3})
+#1.4 asg
+3801|Explain why {1} for all {2}
+3802|Explain why the substitution {1} turns {2} into a quadratic, and why {3}
+3803|Two data centres archive files. Centre A stores {1} terabytes and Centre B stores {2} terabytes after {3} months. (a) Use the graph to estimate when they hold the same amount. (b) Solve the equation exactly with a common base. (c) How much does each hold then? (d) Which is larger after {4} months, and by what factor?
+3804|Two data centres
+3805|A student solved {1} as shown. Find the mistake, correct it, and check your solution by substitution
+3806|One step is wrong
+#1.4 bank
+4350|The curves {1} and {2} meet at one point. What is its {3}-coordinate?
+4351|{1} gives {2}, where both are {3}
+4352|Find the larger solution of {1}
+4353|With {1}: {2}, so {3} or {4}
+4354|Which equation cannot be solved with a common base?
+4356|Solve {1} for its positive solution
+4357|{1} gives {2}, so {3} or {4}
+4358|A culture grows as {1} cells after {2} hours. After how many hours are there {3} cells? Give a decimal
+4360|A power of {1} is always positive; {2}
+4361|The boxes show the steps of a solution. What is {1}?
+4362|{1}. The others all have exponent {2} in base {3}
+4363|A signal keeps {1} of its strength at each repeater. After how many repeaters is {2} left?
+4364|What is the first correct step for {1} ?
+4365|The power must stand alone before both sides are written in base {1}: {2}
+4366|Write {1}
+4367|Take the square root
+4368|Divide by {1} to get {2}
+4370|{1}. Only {2} is a power of {3}, so {4} is the only solution
+4371|The table compares two powers. For which {1} are they equal?
+4372|{1} and {2} are equal when {3}, so {4}
+#1.4 bank~s
+4373|same
+#1.5 title
+373|Introduction to Logarithms
+#1.5 lesson
+374|🔁 Introduction to Logarithms
+375|<strong>Overview.</strong> A <strong>logarithm answers the question "what exponent?"</strong> It is the inverse of an exponential: {1} means exactly {2}. Fluently switching between the two forms is the whole skill
+376|The Definition
+377|{1}, for base {2} and {3}. The base-10 logarithm is written {4}, and the natural logarithm (base {5}) is {6}
+378|The logarithm undoes the power: {1} on {2} becomes {3} on {4}. The curves are mirror images in {5}
+379|Reading a Logarithm
+380|{1} because {2}. {3} because {4}. And {5} always, since {6}
+381|Read the table as "which power of {1} gives {2}?" Numbers between {3} and {4} have negative logarithms
+382|Change the base and move the curve. Where is the vertical asymptote, and which {1} always gives {2}?
+#1.5 lesson~s
+383|same fact
+384|question
+#1.5 lesson
+385|Switching forms
+386|Rewrite {1} in logarithmic form, and {2} in exponential form
+387|The base stays the base. The exponent becomes the value of the logarithm
+388|<strong>Exponential {1} log:</strong> {2}
+389|<strong>Log {1} exponential:</strong> {2}
+390|Evaluating logarithms
+391|Evaluate (a) {1}; (b) {2}; (c) {3}; (d) {4}
+392|Each value is the exponent in the middle column
+393|<strong>(c)</strong> base 10: {1}
+394|Solve for the argument
+395|The curve reaches the height {1} at {2}
+396|<strong>Exponential form:</strong> {1}
+397|Solve for the base
+398|{1} asks for the edge of a cube of volume {2}
+400|A fractional value
+401|{1} lies between {2} and {3}, so the logarithm is between {4} and {5}
+402|<strong>Set up:</strong> {1}
+403|Rewrite {1} in log form
+404|Taking the log of a negative number or zero — the argument must be positive
+405|Confusing {1} with {2}; a log is an <strong>exponent</strong>
+406|Forgetting that {1} means base {2} and {3} means base {4}
+407|Mixing up which number is the base when converting forms
+408|What is a logarithm?
+409|The exponent: {1} means {2}
+410|Why must {1}?
+411|A positive base to any power is positive, so only positive arguments have logs
+412|What are {1} and {2}?
+413|{1} is base {2}; {3} is base {4}
+414|Earthquakes on a log scale
+415|The magnitude of an earthquake is {1}, where {2} is the shaking compared with a tiny standard quake. A quake in Ontario has {3} and one in British Columbia has {4}. Find {5} for each and compare the shaking
+416|Exponential form of {1} is {2}
+417|Ontario: {1}
+418|British Columbia: {1}
+419|Compare by dividing: {1}
+420|The magnitudes differ by only {1}, but the shaking is about {2} times as strong
+421|{1} and about {2}; about {3} times as strong
+422|A logarithm inside a logarithm
+423|Solve {1} and check the solution
+424|Peel off the outer logarithm: {1}
+425|Peel off the inner one: {1}
+426|So {1}
+427|Check from the inside: {1} and {2}
+#1.5 practice
+428|fraction argument
+429|Write 4 and 32 as powers of 2
+432|Write it in exponential form
+433|between which integers
+434|Between which two whole numbers does {1} lie?
+436|List the powers of 3
+437|{1} is between them, so the logarithm is between {2} and {3}
+#1.5 ws
+2491|A logarithm is an exponent: {1} means {2} (with {3}). {4} is base {5}; {6} is base {7}
+2492|Evaluate by asking "what exponent?"
+2493|A logarithm is an exponent
+2494|{1} answers \emph{to what power must {2} be raised to give {3}?} So {4} because {5}
+2495|The statements {1} and {2} say the same thing; moving fluently between them is the key skill
+2496|Common and natural logs
+2497|{1} means base {2} and {3} means base {4} — the two logarithms a calculator gives directly
+2498|Switch forms
+2499|Rewrite {1} in log form; {2} in exponential form
+2500|Evaluate several
+2501|Solve for argument
+2502|Solve for base
+2503|Fractional value
+2504|Base 10
+2505|Negative log
+2506|Solve for base again
+#1.5 ws~s
+2507|power form
+#1.5 ws
+2509|Root value
+2510|Loudness in decibels
+2511|The loudness of a sound is {1} decibels, where {2} compares its intensity with the quietest sound you can hear. Find {3} for a shop with {4}, and find {5} for a saw at {6} dB. How many times as intense is the saw?
+2512|Shop: {1}, so {2} dB
+2513|Saw: {1}, so {2}
+2514|Compare: {1}
+2515|{1} dB; {2}, about {3} times as intense
+#1.5 ws~s
+2516|shop
+2517|saw
+#1.5 ws
+2518|Where is it defined?
+2519|For {1}, find the values of {2} that are allowed, the {3}-intercept, and the {4} that gives {5}
+2520|The argument must be positive: {1}, so {2}
+2521|{1}-intercept: {2}, so {3}
+2522|For {1}: {2}, so {3}
+2523|{1}; {2}-intercept {3}; {4}
+2525|The pH of a liquid is {1}. Find the pH for {2} (vinegar) and for {3} (sea water). How many times as large is {4} for vinegar?
+2526|{1} and {2}; {3} times
+2527|Order {1}, {2}, {3} and {4} from least to greatest without a calculator
+2528|The graph shows {1}. Find {2} and the value of {3} at {4}
+#1.5 asg
+3808|Rewrite {1} in logarithmic form
+3809|State the meaning of {1}
+3810|Explain why {1} is undefined for {2}
+3811|Explain why {1} for any valid base
+3812|Explain how a logarithm is the inverse of an exponential
+3813|Complete the table of values for {1} and use it to write a table for {2}. Plot both curves on one grid. State the domain, range and asymptote of each, and explain how the two graphs are related
+3814|Start from the powers
+3815|Star brightness: a difference of {1} magnitude means a factor of {2} in brightness. (a) Write the exponential equation {3} in logarithmic form and solve it for {4}. (b) One star is {5} times as bright as another. What is the difference in magnitude? (c) What factor corresponds to a difference of {6} magnitudes?
+3816|Magnitude and brightness
+#1.5 bank
+4384|Evaluate {1}. Give a decimal
+4385|Solve {1} for the base
+4386|The curve is {1}. What is {2}?
+4387|Which values of {1} are allowed in {2}?
+4388|The argument must be positive: {1} gives {2}
+4389|The power and the logarithm with the same base undo each other
+4390|The point {1} is on the graph of {2}
+4391|A sound has intensity {1} on the scale {2}. How many decibels is it?
+4392|The table shows {1}. What is the missing value? Give a decimal
+4393|{1}, so the value is {2}
+4394|Which expressions are undefined?
+4395|The argument must be positive and the base cannot be {1}. {2} is fine
+4396|Two liquids have pH {1} and pH {2}, with pH {3}. How many times as large is {4} for the first liquid?
+#1.5 bank~s
+4397|liquid
+#1.5 bank
+4400|Which is the largest?
+4401|The smaller the base, the larger the exponent needed to reach {1}
+4402|The two curves are inverses. The point {1} is on {2}. What is the {3}-coordinate of its partner on {4}?
+4403|The coordinates swap: {1} becomes {2}
+4404|Solve {1} for the positive solution
+4405|The asymptote is {1} and the curve crosses the {2}-axis at {3}, where the argument is {4}
+4406|Magnitude is {1}. A quake of magnitude {2} is followed by one that shakes {3} times as much. What is the second magnitude?
+4407|Ten times the shaking adds {1} to the magnitude
+4408|Which equal a negative number?
+4409|{1} means {2}
+4410|Evaluate {1} (decimal)
+4411|{1} ___ (decimal)
+4412|Evaluate {1} (base 10)
+4413|Rewrite {1}: {2} ___
+4414|{1} (base 10)
+4415|{1} in log form is:
+4417|Which convert {1} correctly?
+4418|{1} for any valid base
+#1.6 title
+438|Laws of Logarithms
+#1.6 lesson~s
+439|change base
+#1.6 lesson
+442|📜 Laws of Logarithms
+443|<strong>Overview.</strong> Because logarithms are exponents, the exponent laws become <strong>logarithm laws</strong>: products turn into sums, quotients into differences, and powers into multipliers. These let you expand, condense, and evaluate logarithmic expressions — and the change-of-base rule lets your calculator handle any base
+444|The Three Laws
+445|<strong>Product:</strong> {1}
+446|<strong>Quotient:</strong> {1}
+447|<strong>Power:</strong> {1}
+448|Multiplying the numbers adds their logarithms: {1}
+449|Change of Base
+450|{1}. Use it to evaluate {2} or any base your calculator lacks
+451|The new base may be {1} or {2}, as long as the top and the bottom use the same one
+452|Choose a law and two numbers. The two sides always agree. Then try the false rule {1} yourself with a calculator
+#1.6 lesson~s
+453|product, power
+454|product, quotient
+#1.6 lesson
+455|Expand
+456|Expand {1} into separate logarithms
+457|Quotient first, then product, then power
+458|<strong>Product then power:</strong> {1}
+459|Condense
+460|Write {1} as a single logarithm
+461|Condensing runs the laws backward
+462|<strong>Power law:</strong> {1}
+463|<strong>Product/quotient:</strong> {1}
+464|Evaluate with the product law
+465|The two lengths together are exactly {1}
+466|<strong>Combine:</strong> {1}
+468|Power law shortcut
+469|Four copies of {1}
+470|Change of base
+471|Evaluate {1} to three decimals
+472|{1} and {2}, so {3} must lie between {4} and {5}
+473|<strong>Change base:</strong> {1}
+475|Condense {1}
+476|Writing {1}. The product law is for {2}, not a sum
+477|Applying the power law to a coefficient: {1}, not {2}
+478|Forgetting the change-of-base denominator: {1}
+479|Splitting {1} as {2} — it is {3}
+480|How does a product behave?
+481|How does a power behave?
+482|It comes out front: {1}
+483|How do I evaluate an unusual base?
+484|Change of base: {1}
+#1.6 lesson~s
+485|left side
+486|1 saw
+487|2 saws
+488|10 saws
+489|decibels
+#1.6 lesson
+490|An equation with two logarithms
+491|Solve {1}. Reject any value that is not allowed
+492|Product law: {1}
+493|Exponential form: {1}
+494|Put it in standard form: {1}
+495|{1} makes {2} undefined, so reject it. Check {3}: {4}
+496|Two machines at once
+497|One saw makes {1} dB, where {2}. Use the laws of logarithms to find the loudness of two identical saws running together, then of ten
+498|One saw: {1}
+499|Two saws double the intensity: {1}
+500|Product law: {1} dB
+501|Ten saws: {1} dB
+502|Doubling the sound adds only about {1} dB. The loudness does not double
+503|about {1} dB for two saws, {2} dB for ten
+#1.6 practice
+504|use given values
+506|Write 50 with the factors 2 and 5
+507|fraction coefficients
+508|Move each coefficient inside as a power
+509|Use the quotient law, then exponential form
+510|Both arguments are positive at {1}
+#1.6 ws
+2529|Products become sums, quotients become differences, powers become multipliers: {1}, {2}, {3}. Change base with {4}
+2530|Product/quotient/power laws
+2531|Expand or condense expressions
+2532|Change of base for any calculator
+2533|Products, quotients, powers
+2534|Logarithms turn multiplication into addition: {1}, {2}, and {3}
+2535|Expanding and condensing
+2536|Read the laws left-to-right to \emph{expand} one log into several, or right-to-left to \emph{condense} several into one
+2537|Any logarithm evaluates on a calculator through {1}
+2538|Write {1} as one log
+2539|Evaluate a sum
+2540|Power law
+2541|Evaluate {1} to 3 decimals
+2542|Evaluate a difference
+2543|Expand a root
+#1.6 ws~s
+2544|root as power
+2545|power law
+#1.6 ws
+2546|Condense with coefficient
+2547|Change of base 2
+2548|Which root is allowed?
+2549|Expand and collect: {1}
+2550|At {1} both arguments are negative, so reject it. Check {2}: {3}
+2551|Expand, then evaluate
+2552|Given {1}, {2} and {3}, evaluate {4}
+2553|Expand completely: {1}
+2554|Substitute all the values: {1}
+2555|Calculate each product: {1}
+2557|Check the sign of the third term: {1} is in the denominator, and {2} is negative, so it adds
+2560|Expand {1} completely
+2561|Write {1} as one logarithm
+2562|{1}; {2} ({3} rejected)
+2563|Use change of base to evaluate {1} exactly
+2564|A student writes {1}. Use the table to show the mistake and give the correct value to {2} decimals
+2565|the quotient law is for {1}; the quotient is {2}
+#1.6 asg
+3817|State the change-of-base formula
+3818|If {1} and {2}, express {3} in terms of {4} and {5}
+3819|Explain why {1}
+3821|Sound levels follow {1}. The table gives the loudness of one machine of each type. (a) Show with a law of logarithms that doubling {2} adds about {3} dB. (b) Find the loudness of {4} grinders and of {5} grinders. (c) How many grinders give {6} dB?
+3822|Loudness of one machine
+3823|The diagram shows the steps for solving {1}. Name the law or idea used at each arrow, finish the last box, and explain why one of the two values must be rejected
+3824|Name each step
+#1.6 asg~s
+3825|machine
+3826|fan
+3827|grinder
+3828|press
+#1.6 bank
+4419|The root is the power {1} and the denominator is subtracted
+4420|{1} gives {2}. Only {3} is allowed
+4421|The product is {1}
+4422|For all positive {1}, {2}
+4423|{1}. A coefficient in front comes from a power, {2}
+4424|One pump makes {1} dB with {2}. How loud are {3} such pumps together, in dB?
+4425|The bar shows {1} split into two parts. What is the length of the first part?
+4426|{1}, so the parts are {2} and {3}
+4427|{1}, and adding logarithms multiplies
+4428|{1}. The others give the argument {2}
+4429|{1} gives {2} and {3}, and {4} is not allowed
+4430|The graph shows the left side of {1} and the line {2}. What is the solution?
+4431|{1} gives {2}, and only {3} is allowed
+4432|Use {1} and {2}. What is {3}?
+4433|The table shows sound levels. How many decibels does multiplying the intensity by {1} add? Round to the nearest whole number
+4434|{1}, and {2} in the table
+#1.6 bank~s
+4435|intensity
+4436|dB
+#1.6 bank
+4437|There is no sum-inside rule
+4438|Which correctly expand {1}?
+4440|{1} is the:
+4441|change-of-base rule
+4442|product rule
+4443|power rule
+4444|quotient rule
+4445|Which are true log laws?
+4446|Evaluate {1} (3 dp)
+4447|{1} (a product)
+#1.6 bank·answer
+4448|ab
+#1.6 bank
+4449|Which expand {1}?
+4450|correct product rule
+#1.7 title
+511|Solving Exponential Equations Using Logarithms
+#1.7 lesson~s
+512|take logs
+#1.7 lesson
+513|<strong>Overview.</strong> When both sides can't be written with a common base, take the <strong>logarithm of both sides</strong>. The power law then drops the variable out of the exponent, leaving a linear equation to solve
+514|To solve {1}: isolate the power, take {2} (or {3}) of both sides, apply {4}, then divide. So {5}
+515|{1} is not a power of {2}, so there is no common base. Taking logarithms brings the exponent down to the ground
+516|Choose a base and a target. Estimate the solution from the graph first, then compare it with {1}
+518|Basic solve
+519|Solve {1} to three decimals
+520|{1} and {2}, so {3} is between {4} and {5}
+521|<strong>Take logs:</strong> {1}
+523|Shifted exponent
+524|The curve {1} reaches {2} before {3}
+525|<strong>Isolate:</strong> {1}
+526|Isolate the power first
+527|Isolate the power before you take logarithms
+528|Base 10 and base {1}
+529|The natural logarithm undoes the power of {1}
+530|<strong>Take {1}:</strong> {2}
+531|An applied equation
+532|An investment grows as {1}. When does it reach {2}?
+533|The balance doubles a little after {1} years
+535|A colony {1} reaches {2}. Find {3}
+536|Taking logs before isolating the power — clear coefficients first
+537|Writing {1}. Division of logs is <strong>not</strong> a quotient law
+538|Forgetting to undo a shift after solving for the exponent expression
+539|Rounding too early — keep decimals until the final step
+540|Why take logs?
+541|The power law drops the variable out of the exponent
+542|Base 10 or base {1}?
+543|Either works; use {1} when the base is {2}
+544|Is {1} a quotient law?
+545|No — it is the result of dividing, not {1}
+546|The unknown in both exponents
+547|Solve {1} to {2} decimals
+548|Take logarithms of both sides: {1}
+550|Collect the terms in {1}: {2}
+552|{1} and {2}, equal up to rounding
+553|When do two savings plans meet?
+554|Plan A starts at {1} dollars and grows {2} a year. Plan B starts at {3} dollars and grows {4} a year. After how many years are they equal?
+555|Set the models equal: {1}
+556|Collect the powers: {1}
+557|Take logarithms: {1}
+#1.7 practice
+559|isolate twice
+560|Add 15, then divide by 6
+561|natural exponential
+562|Isolate the power and take ln
+563|quadratic in disguise
+564|Let u = 2 to the x
+565|Only {1} is possible, so {2}
+#1.7 ws
+2566|When no common base works, take {1} of both sides and use {2}: so {3}. Isolate the power first
+2567|Take {1} (or {2}) of both sides
+2568|Bring the exponent down with the power law
+2569|Isolate coefficients before taking logs
+2570|When bases will not match
+2571|With no common base available, take the logarithm of both sides; the power law then brings the exponent down as a multiplier
+2572|The key step
+2573|From {1} you get {2}, so {3}. Isolate the power before taking logs
+2574|Applied equations
+2575|Interest and growth equations such as {1} are solved this way once the exponential term stands alone
+2576|Solve {1} (3 decimals)
+2578|Base {1}
+2579|Applied
+2581|Shift both sides
+2582|Natural log
+2583|Growth to target
+2584|Different bases on the two sides
+2585|Solve {1} to {2} decimals and check it
+2586|Calculate: {1}
+2587|Cooling a casting
+2588|A casting cools as {1} degrees Celsius after {2} minutes. When can it be handled at {3}C?
+2590|Isolate the power: {1}
+2591|Take natural logarithms: {1}
+2592|Divide: {1} minutes
+2593|after about {1} minutes
+2594|Solve {1} to {2} decimal
+2595|Explain why {1} has no solution. Use the graph
+2596|{1} is impossible; the curve stays above its asymptote {2}
+2597|A photocopier sheet is reduced to {1} each time. After how many reductions is it below half its size?
+#1.7 asg
+3829|State how to bring an exponent down using logarithms
+3830|Explain why {1} cannot be solved by common bases
+3831|Explain how taking logs of both sides linearizes an exponential equation
+3832|Explain why {1} has only one real solution
+3833|Two solar farms start in the same year. Farm A makes {1} MWh and grows {2} a year. Farm B makes {3} MWh and grows {4} a year. (a) Write both models. (b) Estimate from the graph when they are equal. (c) Find the time algebraically to one decimal. (d) How much does each make then?
+3834|Two solar farms
+3835|A student solves {1} as shown. Find the mistake, correct it, and check your answer by substitution
+3836|Find the wrong step
+#1.7 asg~s
+3837|MWh
+#1.7 bank
+4451|Solve {1} to two decimals
+4452|What is the exact solution of {1}?
+4453|{1}, then divide by {2}
+4454|The curve and the line meet at the marked point. Find {1} to two decimals
+4455|Solve {1} for the positive solution, to two decimals
+4456|{1} or {2}. The second gives {3}
+4457|Money grows by {1} each year. After how many whole years has it first more than tripled?
+4458|{1}, so {2} whole years
+4459|Solve {1} to one decimal
+4460|The equation {1} has no real solution
+4461|A power with base {1} is always positive
+4462|Which are correct ways to write the solution of {1}?
+4463|The quotient of two logarithms is not the logarithm of a quotient
+4464|A metal rod cools as {1}. After how many minutes is it at {2}C? Round to one decimal
+4465|Which first step is best for {1}?
+4466|The power must stand alone before the power law is used
+4467|Divide both sides by {1}
+4468|Subtract {1}
+4469|Take {1} of {2}
+4470|Between which whole numbers does the solution of {1} lie? Give the smaller one
+4471|Two populations are {1} and {2}. After how many years are they equal? Round to one decimal
+4472|If {1}, what is {2}, to two decimals?
+4473|The table brackets the solution of {1}. Between which tenths does it lie? Give the smaller tenth
+4474|How long does it take a value to fall to {1} if it loses {2} a year? Round to one decimal
+4475|Which are exact solutions? {1}
+4476|Solve {1} (3 dp)
+4477|To solve {1}, take:
+4478|{1} of both sides
+4480|derivative
+4481|{1} has {2}
+4482|Which are exact for {1}?
+4483|You can solve {1} by common bases
+4484|{1} is not a power of {2}; use logs
+4485|Which are correct first steps for {1}?
+4486|take {1} both sides
+4487|divide by 5
+4489|{1} requires isolating {2} first
+4490|Which equal {1} for {2}?
+#1.8 title
+566|Growth, Decay & Compound Interest
+#1.8 lesson
+569|💹 Growth, Decay &amp; Compound Interest
+570|<strong>Overview.</strong> Exponentials are the mathematics of anything that changes by a fixed <em>percentage</em> per period — populations, radioactive samples, and money. Build a model {1}, read off doubling time and half-life, and compute compound interest
+571|Growth and Decay Models
+572|{1}, where {2} is the initial amount and {3} is the per-period factor: {4} for growth at rate {5}, and {6} for decay. <strong>Half-life</strong> uses {7}; <strong>doubling</strong> uses {8}
+573|A half-life of {1} hours: equal steps of {2} hours always halve the amount, wherever you start
+575|{1}, where {2} is the principal, {3} the interest rate per compounding period, and {4} the number of periods
+576|Compound interest at {1}: each year the interest is worked out on the new, larger amount
+577|Switch between growth, decay, doubling and half-life. Read the equation under each graph
+578|Change the rate and the time. How large is the gap between simple and compound interest?
+583|A town of {1} grows {2} per year: {3}. Find the population after {4} years
+584|Slow growth looks almost straight at first
+589|A {1} mg sample has a half-life of {2} hours. Model it and find the amount after {3} hours
+590|Three half-lives fit into {1} hours
+592|{1} mg remain
+594|{1} is invested at {2} per year, compounded annually, for {3} years. Find the amount
+595|The balance after each year, multiplied by {1} every time
+597|Money grows at {1} per year. How long to double?
+598|The growth factor reaches {1} just before year {2}
+599|Decay to a target
+600|A substance decays {1} per year: {2}. When is {3} left?
+601|Half is left after about {1} years
+603|A {1} mg sample, half-life {2} h — how much after {3} h?
+604|{1}. <em>Answer: {2} mg.</em>
+606|Money at {1}/yr — how long to double?
+607|{1}. <em>Answer: {2} years.</em>
+608|A car worth {1} depreciates {2}/yr. When is it worth {3}?
+610|Confusing the number of periods with years when compounding is not annual
+611|For half-life, forgetting the exponent is {1}, not {2}
+612|Reading a {1} <em>decline</em> as {2} instead of {3}
+613|Growth vs. decay factor?
+614|{1} grows; {2} decays
+615|How do I find doubling time / half-life?
+616|Set the model equal to {1} or {2} and solve with logs
+617|What is compound interest?
+618|{1}, with {2} per period and {3} periods
+#1.8 lesson~s
+619|interest added
+621|yearly
+#1.8 lesson
+624|Dating an old canoe
+625|Carbon-14 has a half-life of {1} years. A piece of a canoe has {2} of the carbon-14 of living wood. How old is it? If the lab reading could be off by {3} percentage point, what range of ages is possible?
+627|So {1} years
+628|With {1}: {2}. With {3}: {4}
+629|A small error in the reading changes the age by more than {1} years
+630|about {1} years, between about {2} and {3}
+631|How often is interest added?
+632|{1} dollars is invested for {2} years at {3} a year. Compare the final amounts when interest is added once a year, {4} times a year and {5} times a year
+633|Use {1} with {2} the rate per period and {3} the number of periods
+634|Yearly: {1}, {2}: {3}
+635|Quarterly: {1}, {2}: {3}
+636|Monthly: {1}, {2}: {3}
+637|More frequent interest helps, but each change adds less than the one before: about {1} dollars, then about {2}
+638|{1}, {2} and {3} dollars
+#1.8 practice
+639|find the rate
+640|A town grew from {1} to {2} people in {3} years. What was the average growth rate per year, in percent, to {4} decimals?
+641|Take the 8th root of the growth factor
+642|The rate is about {1}
+643|find the half-life
+644|A {1} mg sample falls to {2} mg in {3} hours. What is its half-life, in hours, to {4} decimals?
+645|Solve for the exponent 10/h first
+647|How many dollars must be invested now at {1} a year, compounded annually, to have {2} dollars in {3} years? Round to the nearest dollar
+648|Solve the compound interest formula for P
+#1.8 ws
+2602|Percentage change over time
+2603|Repeated percentage change follows {1}: use {2} for growth and {3} for decay
+2605|A half-life model uses {1} and a doubling model uses {2} — each tracking change over a fixed interval
+2606|Interest that compounds grows by {1}; solving for the number of periods {2} calls for logarithms
+2607|{1}; find {2} after 10 years
+2608|{1} mg, half-life {2} h. Model it; find the amount after {3} h
+2609|\$2000 at {1}/yr, compounded annually, {2} years
+2610|At {1}/yr, how long to double?
+2614|{1}; find after {2} years
+2618|A \$30\,000 car depreciates {1}/yr. When worth \$15\,000?
+2620|\$1500 at {1}/yr, {2} years
+2621|\$1000 at {1}/yr compounded annually for {2} years — find the amount
+2623|{1} — when is {2} left?
+2625|A \$20\,000 car depreciates {1}/yr — value after {2} years?
+2626|A colony {1} — reaches what after {2} h?
+2627|Money at {1}/yr — how long to reach {2}?
+2630|A substance decays {1}/yr. When is {2} left?
+2633|Caffeine through the day
+2634|A cup of coffee has {1} mg of caffeine, which has a half-life of {2} hours in the body. You drink one cup at 8:00 and another at 13:00. How much caffeine is in your body at 18:00, and when does it fall to {3} mg?
+2635|Just before 13:00, one half-life has passed: {1} mg. The second cup brings it to {2} mg
+2636|At 18:00, another half-life later: {1} mg
+2637|From 13:00 the model is {1}. Set {2}: {3}
+2638|Take logarithms: {1}, so {2} h
+2639|That is about 01:55 the next night. Check: {1}
+2640|{1} mg at 18:00; {2} mg about {3} h after 13:00
+#1.8 ws~s
+2641|hours after 8:00
+#1.8 ws
+2642|Which offer is better?
+2643|Bank A pays {1} a year compounded monthly. Bank B pays {2} a year compounded annually. Compare the growth of {3} dollar in one year, and find how long {4} dollars takes to reach {5} in the better account
+2644|A: {1}, so the yearly factor is {2}
+2645|B: the yearly factor is {1}. Bank A is slightly better
+2646|In A: {1}, so {2}
+2647|Take logarithms: {1} months
+2648|So {1} months, or {2} years. Check: {3}
+2649|Bank A; {1} months
+#1.8 ws~s
+2650|bank
+2651|factor in 1 year
+#1.8 ws
+2652|A {1} mg dose falls to {2} mg in {3} hours. Find the half-life to one decimal
+2653|A machine is bought for {1} dollars and is worth {2} after {3} years. Find the yearly rate of depreciation to one decimal
+2654|How much must be invested now at {1} compounded monthly to have {2} dollars in {3} years?
+2656|The graph shows a decay. Find the half-life and write the model, then find the amount at {1}
+2657|Bacteria double every {1} minutes. How long do they need to grow to {2} times the starting number?
+#1.8 asg
+3844|At {1}/yr, how long until an investment doubles?
+3845|A substance decays {1}/yr — when is {2} left?
+3848|Explain how a doubling-time problem is solved with logarithms
+3849|A hospital uses a tracer with a half-life of {1} minutes. A dose of {2} units is prepared at 9:00. (a) Write the model. (b) Use the graph to estimate, then calculate, the amount at 12:00. (c) The scan needs at least {3} units. What is the latest time it can start?
+3850|A medical tracer
+3851|The table compares simple and compound interest on {1} dollars at {2} a year. Complete it, write both formulas, find how long each takes to double the money, and explain why the gap keeps growing
+3852|Two kinds of interest
+#1.8 asg~s
+3853|minutes after 9:00
+#1.8 bank
+4491|A sample falls from {1} mg to {2} mg in {3} hours. What is its half-life, in hours?
+4492|{1} is {2} half-lives, and {3}
+4493|The graph shows a decay. What is the half-life, in days?
+4494|The amount goes from {1} to {2} in {3} days
+4496|{1} dollars is invested at {2} a year, compounded monthly, for {3} years. What is the amount, to the nearest cent?
+4497|A population grew from {1} to {2} in {3} years at a steady rate. What was the yearly rate, in percent?
+4498|Which model describes a quantity that triples every {1} days?
+4499|The exponent counts how many blocks of {1} days have passed
+4500|How many years does it take money to double at {1} a year, compounded annually? Round to one decimal
+4501|A computer worth {1} dollars loses {2} of its value each year. What is it worth after {3} years, in dollars?
+4502|How many dollars must be invested now at {1} a year, compounded annually, to have {2} in {3} years? Round to the nearest dollar
+4503|A {1} increase followed by a {2} decrease brings a value back to where it started
+4504|{1}, a loss of {2}
+4505|Bacteria double every {1} minutes. There are {2} after {3} hours. How many were there at the start?
+4506|{1} hours is {2} doublings: {3}
+4507|Read the table. By what percent does the amount fall each year?
+4508|{1} and {2}, a decrease of {3}
+4509|{1} dollars is invested at {2} a year, compounded quarterly, for {3} years. Which expression is the amount?
+4510|{1} per quarter and {2} quarters
+4511|A lake loses {1} of a pollutant each month. After how many whole months is less than {2} left?
+4512|{1}, so after {2} months
+4513|A drug has a half-life of {1} hours. What percent is left after {2} hours? Round to one decimal
+4514|{1}, about {2}
+4515|Which quantities are worth more after {1} years than after {2}?
+4516|A base above {1} grows, however slowly
+4517|A town of {1} grows {2} a year. In how many years does it reach {3}? Round to one decimal
+4518|The bars show a balance at the end of each year. How many dollars of interest are earned in year {1}?
+4519|The factor is {1}: year {2} ends at {3}, and {4}
+4520|Sample A has half-life {1} h, sample B has half-life {2} h. Both start at {3} mg. How do they compare after {4} h?
+4521|A: {1} half-lives, {2}. B: {3} half-lives, {4}
+4522|A has {1} mg and B has {2} mg
+4523|Both have {1} mg
+4524|Money grows from {1} to {2} dollars in {3} years. What is the yearly rate, in percent?
+4525|Two medicines are given together, {1} mg each. The curves show the amounts left. How many hours after the start does the slower one reach the level the faster one has at {2} hours?
+4526|The faster one is at {1} mg after {2} h (half-life {3} h). The slower one, with half-life {4} h, reaches {5} mg after {6} h
+#1.8 bank~s
+4527|fast
+4528|slow
+#1.8 bank
+4545|Which model growth/decay?
+4547|A \$20000 car at {1}/yr depreciation: after 3 yr, factor is {2} ___ (3 dp)
+4559|Which are correct half-life expressions for {1} mg, {2}?

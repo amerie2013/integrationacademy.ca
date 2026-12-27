@@ -1,0 +1,584 @@
+#1.1
+@1
+>Clear the brackets first. Each outside exponent applies to every factor inside: $(ab)^n=a^nb^n$ and $(a^m)^n=a^{mn}$.||Élimine d'abord les parenthèses. Chaque exposant extérieur s'applique à tous les facteurs à l'intérieur : $(ab)^n=a^nb^n$ et $(a^m)^n=a^{mn}$.
+=(3x^2y^3)^2 &= 3^2x^{2*2}y^{3*2} = 9x^4y^6 \\ (2xy^4)^3 &= 2^3x^3y^{4*3} = 8x^3y^{12}
+>Multiply the two results: numbers with numbers, and add the exponents of equal bases.||Multiplie les deux résultats : les nombres ensemble, et additionne les exposants des bases identiques.
+=9x^4y^6*8x^3y^{12} &= 72x^{4+3}y^{6+12} \\ &= 72x^7y^{18}
+>Divide: numbers by numbers, and subtract the exponents of equal bases.||Divise : les nombres entre eux, et soustrais les exposants des bases identiques.
+=\f{72x^7y^{18}}{6x^3y^5} &= 12x^{7-3}y^{18-5} \\ &= 12x^4y^{13}
+?Try $x=2$ and $y=1$ in both forms.||Essaie $x=2$ et $y=1$ dans les deux formes.
+=\f{(12)^2(4)^3}{6(8)} &= \f{9216}{48} = 192 \\ 12*2^4 &= 192\ok
+!$12x^4y^{13}$
+@2
+>Clear the bracket first. The exponent $-2$ applies to every factor, the number $2$ included.||Élimine d'abord les parenthèses. L'exposant $-2$ s'applique à chaque facteur, y compris au nombre $2$.
+=(2a^{-3}b^2)^{-2} &= 2^{-2}a^{(-3)(-2)}b^{2(-2)} \\ &= \f14a^6b^{-4}
+>Multiply by the second part: add the exponents of equal bases.||Multiplie par la deuxième partie : additionne les exposants des bases identiques.
+=\f14a^6b^{-4}*a^5b^{-1} &= \f14a^{6+5}b^{-4+(-1)} \\ &= \f14a^{11}b^{-5}
+>A factor with a negative exponent moves to the bottom, and its exponent becomes positive.||Un facteur dont l'exposant est négatif passe au dénominateur, et son exposant devient positif.
+=\f14a^{11}b^{-5} &= \f{a^{11}}{4b^5}
+?Try $a=1$ and $b=2$ in both forms.||Essaie $a=1$ et $b=2$ dans les deux formes.
+=(2*4)^{-2}*2^{-1} &= \f{1}{64}*\f12 = \f{1}{128} \\ \f{1}{4*2^5} &= \f{1}{128}\ok
+!$\f{a^{11}}{4b^5}$
+@3
+>Use the root form $a^{m/n}=(\sqrt[n]{a})^m$. The bottom of the exponent is the root, and the top is the power.||Utilise la forme avec racine $a^{m/n}=(\sqrt[n]{a})^m$. Le dénominateur de l'exposant est l'indice de la racine, et le numérateur est la puissance.
+=27^{2/3} &= (\sqrt[3]{27})^2 = 3^2 = 9
+>For a negative exponent, take the reciprocal first: $a^{-n}=\f{1}{a^n}$.||Si l'exposant est négatif, prends d'abord l'inverse : $a^{-n}=\f{1}{a^n}$.
+=16^{-3/4} &= \f{1}{16^{3/4}} \\ &= \f{1}{(\sqrt[4]{16})^3} \\ &= \f{1}{2^3} = \f18
+>The reciprocal of a fraction is the fraction turned over. Then take the root of the top and of the bottom.||L'inverse d'une fraction s'obtient en la retournant. Prends ensuite la racine du numérateur et celle du dénominateur.
+=\left(\f{8}{27}\right)^{-2/3} &= \left(\f{27}{8}\right)^{2/3} \\ &= \left(\f{3}{2}\right)^2 \\ &= \f94
+?Undo each power. The numbers must return to the bases.||Annule chaque puissance. On doit retrouver les bases.
+=9^{3/2} &= 27 \\ \left(\f18\right)^{-4/3} &= 16 \\ \left(\f94\right)^{-3/2} &= \f{8}{27}\ok
+!$9$, $\f18$ and $\f94$||$9$, $\f18$ et $\f94$
+@4
+>Clear the bracket on top. Multiply each exponent by $4$.||Élimine les parenthèses du numérateur. Multiplie chaque exposant par $4$.
+=(x^{1/2}y^{-2})^4 &= x^{(1/2)*4}y^{(-2)*4} \\ &= x^2y^{-8}
+>Divide: subtract the exponents of equal bases. Subtracting $-5$ means adding $5$.||Divise : soustrais les exposants des bases identiques. Soustraire $-5$ revient à additionner $5$.
+=\f{x^2y^{-8}}{x^3y^{-5}} &= x^{2-3}y^{-8-(-5)} \\ &= x^{-1}y^{-3}
+>Write the answer with positive exponents. Both factors move to the bottom.||Écris la réponse avec des exposants positifs. Les deux facteurs passent au dénominateur.
+=x^{-1}y^{-3} &= \f{1}{xy^3}
+?Try $x=4$ and $y=1$ in both forms.||Essaie $x=4$ et $y=1$ dans les deux formes.
+=\f{(4^{1/2})^4}{4^3} &= \f{16}{64} = \f14 \\ \f{1}{4*1} &= \f14\ok
+!$\f{1}{xy^3}$
+@5
+>Work inside the bracket first. Subtract the exponents of equal bases.||Travaille d'abord à l'intérieur des parenthèses. Soustrais les exposants des bases identiques.
+=\f{a^{2/3}b^{-1/2}}{a^{-1/3}b^{1/2}} &= a^{2/3-(-1/3)}b^{-1/2-1/2} \\ &= a^{1}b^{-1}
+>Now apply the outside exponent $6$ to both factors.||Applique maintenant l'exposant extérieur $6$ aux deux facteurs.
+=(a^{1}b^{-1})^6 &= a^{6}b^{-6}
+>Move $b^{-6}$ to the bottom to make its exponent positive.||Fais passer $b^{-6}$ au dénominateur pour rendre son exposant positif.
+=a^6b^{-6} &= \f{a^6}{b^6}
+?Try $a=1$ and $b=4$ in both forms.
+=\left(\f{4^{-1/2}}{4^{1/2}}\right)^6 &= \left(\f14\right)^6 = \f{1}{4096} \\ \f{1^6}{4^6} &= \f{1}{4096}\ok
+!$\f{a^6}{b^6}$
+@6
+>Evaluate each power by itself. Start with the root form $a^{m/n}=(\sqrt[n]{a})^m$.||Calcule chaque puissance séparément. Commence par la forme avec racine $a^{m/n}=(\sqrt[n]{a})^m$.
+=8^{2/3} &= (\sqrt[3]{8})^2 = 2^2 = 4
+>The negative exponent gives a reciprocal, and the exponent $\f12$ is a square root.||L'exposant négatif donne un inverse, et l'exposant $\f12$ est une racine carrée.
+=9^{-1/2} &= \f{1}{\sqrt{9}} = \f13
+>Every nonzero base to the power $0$ is $1$. Multiply the three values.||Toute base non nulle à la puissance $0$ donne $1$. Multiplie les trois valeurs.
+=8^{2/3}*9^{-1/2}*5^{0} &= 4*\f13*1 \\ &= \f43
+?Undo one step: multiply the answer by $3$. This must give $8^{2/3}=4$.||Annule une étape : multiplie la réponse par $3$. On doit obtenir $8^{2/3}=4$.
+=\f43*3 &= 4\ok
+!$\f43$
+@7
+>The exponent $-1$ applies to every factor. Multiply each exponent by $-1$.||L'exposant $-1$ s'applique à chaque facteur. Multiplie chaque exposant par $-1$.
+=(4x^{-2}y^5)^{-1} &= 4^{-1}x^{(-2)(-1)}y^{5(-1)} \\ &= 4^{-1}x^{2}y^{-5}
+>A factor with a negative exponent moves to the bottom, and its exponent becomes positive.
+=4^{-1}x^{2}y^{-5} &= \f{x^2}{4y^5}
+?Try $x=2$ and $y=1$ in both forms.
+=(4*2^{-2})^{-1} &= 1^{-1} = 1 \\ \f{2^2}{4*1} &= 1\ok
+!$\f{x^2}{4y^5}$
+@8
+>Clear the bracket first. The exponent $4$ applies to every factor, the number $2$ included.
+=(2x^3)^4 &= 2^4x^{3*4} \\ &= 16x^{12}
+>Multiply by $x^{-5}$: the bases are the same, so add the exponents.||Multiplie par $x^{-5}$ : les bases sont identiques, donc additionne les exposants.
+=16x^{12}*x^{-5} &= 16x^{12+(-5)} \\ &= 16x^7
+?Try $x=2$ in both forms.||Essaie $x=2$ dans les deux formes.
+=(2*2^3)^4*2^{-5} &= \f{65536}{32} = 2048 \\ 16*2^7 &= 2048\ok
+!$16x^7$
+@9
+>Combine the top first. Add the exponents of equal bases.||Combine d'abord le numérateur. Additionne les exposants des bases identiques.
+=a^5b^2*a^2b^4 &= a^{5+2}b^{2+4} \\ &= a^7b^6
+>Divide: subtract the exponents of equal bases. Remember that $b=b^1$.||Divise : soustrais les exposants des bases identiques. Rappelle-toi que $b=b^1$.
+=\f{a^7b^6}{a^3b} &= a^{7-3}b^{6-1} \\ &= a^4b^5
+?Try $a=2$ and $b=1$ in both forms.
+=\f{2^5*2^2}{2^3} &= \f{128}{8} = 16 \\ 2^4 &= 16\ok
+!$a^4b^5$
+#1.2
+@1
+>Put it in the form $y=ab^x$ and read the two numbers: $a=3$ is the starting value and $b=2$ is the factor.||Mets la fonction sous la forme $y=ab^x$ et lis les deux nombres : $a=3$ est la valeur initiale et $b=2$ est le facteur.
+>The $y$-intercept is the value at $x=0$, and $b^0=1$.||L'ordonnée à l'origine est la valeur en $x=0$, et $b^0=1$.
+=3*2^0 &= 3*1 = 3
+>Going left, the power gets close to $0$ but never reaches it, so the asymptote is the line $y=0$. The factor $2$ is greater than $1$, so the curve grows.||Vers la gauche, la puissance s'approche de $0$ sans jamais l'atteindre, donc l'asymptote est la droite $y=0$. Le facteur $2$ est supérieur à $1$, donc la courbe est croissante.
+?Two points show the growth and the approach to the asymptote.||Deux points montrent la croissance et l'approche de l'asymptote.
+=3*2^3 &= 24 \\ 3*2^{-3} &= 0.375\ok
+!$y$-intercept $(0,3)$; asymptote $y=0$; growth||ordonnée à l'origine : $(0,3)$; asymptote : $y=0$; croissance
+@2
+>Compare the bases in the form $y=ab^x$. In the first function $b=2$, and in the second $b=\f12$. Both have $a=1$.||Compare les bases dans la forme $y=ab^x$. Dans la première fonction $b=2$, et dans la deuxième $b=\f12$. Les deux ont $a=1$.
+>At $x=0$ both powers are $1$, so both curves pass through $(0,1)$. Neither power can be $0$, so both have the asymptote $y=0$.||En $x=0$, les deux puissances valent $1$, donc les deux courbes passent par $(0,1)$. Aucune puissance ne peut valoir $0$, donc les deux ont l'asymptote $y=0$.
+>A base above $1$ grows, and a base between $0$ and $1$ decays. Rewrite the second base to see the connection.||Une base supérieure à $1$ donne une croissance, et une base entre $0$ et $1$ donne une décroissance. Récris la deuxième base pour voir le lien.
+=\left(\f12\right)^x &= (2^{-1})^x = 2^{-x}
+?The value of the second function at $3$ must equal the value of the first at $-3$.||La valeur de la deuxième fonction en $3$ doit être égale à celle de la première en $-3$.
+=\left(\f12\right)^3 &= \f18 \\ 2^{-3} &= \f18\ok
+!Same intercept and asymptote; $y=2^x$ grows and $y=\left(\f12\right)^x$ decays. They are mirror images in the $y$-axis.||Même ordonnée à l'origine et même asymptote; $y=2^x$ est croissante et $y=\left(\f12\right)^x$ est décroissante. Elles sont symétriques par rapport à l'axe des $y$.
+@3
+>Substitute each value of $x$ into the function.||Remplace $x$ par chaque valeur dans la fonction.
+=x=0: \quad 4\left(\f12\right)^0 &= 4(1) = 4 \\ x=1: \quad 4\left(\f12\right)^1 &= 4\left(\f12\right) = 2 \\ x=2: \quad 4\left(\f12\right)^2 &= 4\left(\f14\right) = 1 \\ x=3: \quad 4\left(\f12\right)^3 &= 4\left(\f18\right) = \f12
+>Read the trend. Each step to the right multiplies the value by $\f12$, so this is decay, and the first value $4$ is the $y$-intercept.||Lis la tendance. Chaque pas vers la droite multiplie la valeur par $\f12$, donc c'est une décroissance, et la première valeur, $4$, est l'ordonnée à l'origine.
+?Divide neighbours. The ratio must always be the same.||Divise les valeurs voisines. Le rapport doit toujours être le même.
+=\f24 &= \f12 \\ \f{1/2}{1} &= \f12\ok
+!$4,\ 2,\ 1,\ \f12$: decay with $y$-intercept $(0,4)$||$4,\ 2,\ 1,\ \f12$ : décroissance, ordonnée à l'origine $(0,4)$
+@4
+>In the form $y=ab^x$, the number $a$ is the $y$-intercept, because $b^0=1$. So $a=5$.||Dans la forme $y=ab^x$, le nombre $a$ est l'ordonnée à l'origine, car $b^0=1$. Donc $a=5$.
+>Substitute the point $(2,45)$ and solve for $b$.||Remplace par le point $(2,45)$ et isole $b$.
+=45 &= 5b^2 \\ 9 &= b^2 \\ b &= 3
+>The base of an exponential function is positive, so only $b=3$ is possible. Write the equation.||La base d'une fonction exponentielle est positive, donc seul $b=3$ est possible. Écris l'équation.
+?Substitute the point again.||Remplace de nouveau par le point.
+=5*3^2 &= 5*9 = 45\ok
+!$y=5\cdot3^x$
+@5
+>Any number may be put in for $x$, so the domain is all real numbers.||On peut remplacer $x$ par n'importe quel nombre, donc le domaine est l'ensemble des nombres réels.
+>A power of $3$ is always positive, and so is $5$ times that power. The values come close to $0$ but never reach it: the range is $y>0$, and the asymptote is $y=0$.||Une puissance de $3$ est toujours positive, et $5$ fois cette puissance aussi. Les valeurs s'approchent de $0$ sans l'atteindre : l'image est $y>0$, et l'asymptote est $y=0$.
+>Substitute $x=-1$. The negative exponent gives a reciprocal.||Remplace par $x=-1$. L'exposant négatif donne un inverse.
+=y(-1) &= 5*3^{-1} \\ &= 5*\f13 \\ &= \f53
+?One step to the right multiplies by $3$, so $3$ times this value must be the $y$-intercept $5$.||Un pas vers la droite multiplie par $3$, donc $3$ fois cette valeur doit donner l'ordonnée à l'origine, $5$.
+=3*\f53 &= 5\ok
+!domain: all real numbers; range $y>0$; asymptote $y=0$; $y(-1)=\f53$||domaine : tous les nombres réels; image : $y>0$; asymptote : $y=0$; $y(-1)=\f53$
+@6
+>Put both points into the form $y=ab^x$.||Remplace par les deux points dans la forme $y=ab^x$.
+=12 &= ab^1 \\ 48 &= ab^3
+>Divide the second equation by the first. The $a$ cancels.||Divise la deuxième équation par la première. Le $a$ disparaît.
+=\f{48}{12} &= \f{ab^3}{ab^1} \\ 4 &= b^2 \\ b &= 2
+>Substitute $b=2$ into the first equation to find $a$.||Remplace $b=2$ dans la première équation pour trouver $a$.
+=12 &= a(2) \\ a &= 6
+?Use the second point.||Utilise le deuxième point.
+=6*2^3 &= 6*8 = 48\ok
+!$y=6\cdot2^x$
+@7
+>Substitute $x=2$. Do the power before the multiplication.||Remplace par $x=2$. Calcule la puissance avant la multiplication.
+=2*5^2 &= 2*25 \\ &= 50
+>Substitute $x=-1$. The negative exponent gives a reciprocal.
+=2*5^{-1} &= 2*\f15 \\ &= \f25
+?From $x=-1$ to $x=2$ are $3$ steps, each multiplying by $5$.||De $x=-1$ à $x=2$, il y a $3$ pas, et chacun multiplie par $5$.
+=\f25*5^3 &= \f25*125 = 50\ok
+!$50$ and $\f25$||$50$ et $\f25$
+@8
+>Use the form $y=ab^x$. The start is $a=80$, and halving means $b=\f12$.||Utilise la forme $y=ab^x$. La valeur initiale est $a=80$, et diviser par deux signifie $b=\f12$.
+=y &= 80\left(\f12\right)^x
+>Substitute $x=3$ steps.||Remplace par $x=3$ pas.
+=80\left(\f12\right)^3 &= 80*\f18 \\ &= 10
+?Halve step by step: $80$, $40$, $20$, $10$.||Divise par deux pas à pas : $80$, $40$, $20$, $10$.
+!$y=80\left(\f12\right)^x$; $10$ after $3$ steps||$y=80\left(\f12\right)^x$; $10$ après $3$ pas
+@9
+>Substitute $x=3$ into both functions.||Remplace par $x=3$ dans les deux fonctions.
+=2^3 &= 2*2*2 = 8 \\ 3^3 &= 3*3*3 = 27
+>Each step to the right multiplies the first value by $2$ but the second by $3$. The larger base grows faster.||Chaque pas vers la droite multiplie la première valeur par $2$, mais la deuxième par $3$. La plus grande base croît plus vite.
+?The gap must keep widening at the next step: $16$ against $81$.||L'écart doit continuer de grandir au pas suivant : $16$ contre $81$.
+=2^4 &= 16 \\ 3^4 &= 81\ok
+!$y=3^x$ grows faster; at $x=3$ it is $27$ against $8$||$y=3^x$ croît plus vite; en $x=3$, elle vaut $27$ contre $8$
+#1.3
+@1
+>Compare with the form $y=a\cdot b^{x-d}+c$. Here $a=1$, $b=2$, $d=3$ and $c=1$.||Compare avec la forme $y=a\cdot b^{x-d}+c$. Ici, $a=1$, $b=2$, $d=3$ et $c=1$.
+>The number $d$ moves the curve sideways and $c$ moves it up or down: $3$ to the right and $1$ up. The asymptote moves up with the curve, from $y=0$ to $y=1$.||Le nombre $d$ déplace la courbe horizontalement et $c$ la déplace verticalement : $3$ vers la droite et $1$ vers le haut. L'asymptote monte avec la courbe, de $y=0$ à $y=1$.
+?The point $(0,1)$ of $y=2^x$ must move to $(3,2)$. Substitute $x=3$.||Le point $(0,1)$ de $y=2^x$ doit se déplacer en $(3,2)$. Remplace par $x=3$.
+=2^{3-3}+1 &= 1+1 = 2\ok
+!right $3$, up $1$; asymptote $y=1$||$3$ vers la droite, $1$ vers le haut; asymptote $y=1$
+@2
+>The $y$-intercept is the value at $x=0$. Substitute it, and use $2^0=1$.||L'ordonnée à l'origine est la valeur en $x=0$. Remplace, et utilise $2^0=1$.
+=-3*2^0+4 &= -3(1)+4 \\ &= 1
+>The asymptote is $y=c$, and here $c=4$. The factor $-3$ is negative, so the curve lies below its asymptote.||L'asymptote est $y=c$, et ici $c=4$. Le facteur $-3$ est négatif, donc la courbe est sous son asymptote.
+?Far to the left the values must come close to $4$ from below. Try $x=-10$.||Loin vers la gauche, les valeurs doivent s'approcher de $4$ par le bas. Essaie $x=-10$.
+=-3*2^{-10}+4 &\approx 3.997\ok
+!$y$-intercept $(0,1)$; asymptote $y=4$||ordonnée à l'origine : $(0,1)$; asymptote : $y=4$
+@3
+>The asymptote is $y=c$, and here $c=-3$.||L'asymptote est $y=c$, et ici $c=-3$.
+>The $y$-intercept is the value at $x=0$. The exponent becomes $0+1=1$.||L'ordonnée à l'origine est la valeur en $x=0$. L'exposant devient $0+1=1$.
+=2^{0+1}-3 &= 2-3 \\ &= -1
+?The factor in front is positive, so the curve must lie above its asymptote, and $-1>-3$.||Le facteur devant est positif, donc la courbe doit être au-dessus de son asymptote, et $-1>-3$.
+!asymptote $y=-3$; $y$-intercept $(0,-1)$||asymptote : $y=-3$; ordonnée à l'origine : $(0,-1)$
+@4
+>Use the form $y=a\cdot b^{x-d}+c$ with $b=3$. A stretch by $2$ and a reflection in the $x$-axis together give $a=-2$.||Utilise la forme $y=a\cdot b^{x-d}+c$ avec $b=3$. Un étirement de facteur $2$ et une réflexion par rapport à l'axe des $x$ donnent ensemble $a=-2$.
+>There is no sideways shift, so $d=0$. The shift up gives $c=5$, which is also the height of the asymptote.||Il n'y a pas de déplacement horizontal, donc $d=0$. Le déplacement vers le haut donne $c=5$, qui est aussi la hauteur de l'asymptote.
+=y &= -2*3^x+5
+?The point $(0,1)$ becomes $2$, then $-2$, then $3$. Substitute $x=0$.||Le point $(0,1)$ devient $2$, puis $-2$, puis $3$. Remplace par $x=0$.
+=-2*3^0+5 &= -2+5 = 3\ok
+!$y=-2\cdot3^x+5$; asymptote $y=5$||$y=-2\cdot3^x+5$; asymptote : $y=5$
+@5
+>The asymptote is $y=c$, so it is the line $y=10$.||L'asymptote est $y=c$, donc c'est la droite $y=10$.
+>A power of $2$ is always positive. Multiplied by $-4$ it is always negative, so $10$ is always made smaller: every value lies below $10$.||Une puissance de $2$ est toujours positive. Multipliée par $-4$, elle est toujours négative, donc $10$ est toujours diminué : chaque valeur est inférieure à $10$.
+?Try two values, one far to the left and one to the right.||Essaie deux valeurs, une loin à gauche et une à droite.
+=-4*2^{-5}+10 &= 9.875 \\ -4*2^3+10 &= -22\ok
+!$y<10$
+@6
+>Compare with the form $y=b^{x-d}+c$. Write $x+2$ as $x-(-2)$, so $d=-2$.||Compare avec la forme $y=b^{x-d}+c$. Écris $x+2$ sous la forme $x-(-2)$, donc $d=-2$.
+>A negative $d$ moves the curve to the left, here by $2$. Nothing is added, so $c=0$ and the asymptote stays $y=0$.||Un $d$ négatif déplace la courbe vers la gauche, ici de $2$. Rien n'est ajouté, donc $c=0$ et l'asymptote reste $y=0$.
+?The point $(0,1)$ of $y=5^x$ must move to $(-2,1)$.||Le point $(0,1)$ de $y=5^x$ doit se déplacer en $(-2,1)$.
+=5^{-2+2} &= 5^0 = 1\ok
+!left $2$; asymptote $y=0$||$2$ vers la gauche; asymptote $y=0$
+@7
+>The asymptote is $y=c$, so it is the line $y=-6$.
+>A power of $2$ is always positive, and so is $3$ times that power. So $-6$ is always made larger: every value lies above $-6$. The shift of $1$ to the right does not change the range.||Une puissance de $2$ est toujours positive, et $3$ fois cette puissance aussi. Donc $-6$ est toujours augmenté : chaque valeur est supérieure à $-6$. Le déplacement de $1$ vers la droite ne change pas l'image.
+?Try two values, one far to the left and one to the right.
+=3*2^{-4-1}-6 &= -5.90625 \\ 3*2^{3-1}-6 &= 6\ok
+!$y>-6$
+@8
+>The $y$-intercept is the value at $x=0$. Substitute it, and use $4^0=1$.
+=-2*4^0+9 &= -2(1)+9 \\ &= 7
+>Write it as a point: $x=0$ and $y=7$.||Écris-la sous forme de point : $x=0$ et $y=7$.
+?The asymptote is $y=9$ and the factor $-2$ is negative, so the intercept must lie below $9$. It does: $7<9$.||L'asymptote est $y=9$ et le facteur $-2$ est négatif, donc l'ordonnée à l'origine doit être inférieure à $9$. C'est le cas : $7<9$.
+!$(0,7)$
+@9
+>Compare with the form $y=a\cdot b^{x-d}+c$. Here $a=2$, $b=3$, $d=1$ and $c=4$.
+>Read each letter: $a=2$ is a vertical stretch, $d=1$ moves the curve to the right and $c=4$ moves it up. The asymptote is $y=4$.||Lis chaque lettre : $a=2$ est un étirement vertical, $d=1$ déplace la courbe vers la droite et $c=4$ la déplace vers le haut. L'asymptote est $y=4$.
+?Follow the point $(0,1)$ of $y=3^x$: stretched to $(0,2)$, then moved to $(1,6)$.||Suis le point $(0,1)$ de $y=3^x$ : il est étiré en $(0,2)$, puis déplacé en $(1,6)$.
+=2*3^{1-1}+4 &= 2+4 = 6\ok
+!stretch by $2$, right $1$, up $4$; asymptote $y=4$||étirement de facteur $2$, $1$ vers la droite, $4$ vers le haut; asymptote $y=4$
+#1.4
+@1
+>To solve this, put it in the form $b^m=b^n$. Write $32$ as a power of $2$.||Pour résoudre, mets l'équation sous la forme $b^m=b^n$. Écris $32$ comme une puissance de $2$.
+=2^x &= 32 \\ 2^x &= 2^5
+>The bases are the same, so the exponents must be equal.||Les bases sont identiques, donc les exposants doivent être égaux.
+=x &= 5
+?Substitute the solution into the equation.||Remplace par la solution dans l'équation.
+=2^5 &= 32\ok
+!$x=5$
+@2
+>To solve this, put it in the form $b^m=b^n$. Both numbers are powers of $3$: $9=3^2$ and $27=3^3$.||Pour résoudre, mets l'équation sous la forme $b^m=b^n$. Les deux nombres sont des puissances de $3$ : $9=3^2$ et $27=3^3$.
+=9^x &= 27 \\ (3^2)^x &= 3^3 \\ 3^{2x} &= 3^3
+>The bases are the same, so the exponents must be equal.
+=2x &= 3 \\ x &= \f32
+?Substitute the solution into the equation.
+=9^{3/2} &= (\sqrt{9})^3 = 3^3 = 27\ok
+!$x=\f32$
+@3
+>To solve this, put it in the form $b^m=b^n$. Both numbers are powers of $2$: $8=2^3$ and $16=2^4$.
+=8^{x-1} &= 16 \\ (2^3)^{x-1} &= 2^4 \\ 2^{3(x-1)} &= 2^4
+>The bases are the same, so the exponents must be equal. Expand the bracket and solve.||Les bases sont identiques, donc les exposants doivent être égaux. Développe la parenthèse et résous.
+=3(x-1) &= 4 \\ 3x-3 &= 4 \\ 3x &= 7 \\ x &= \f73
+?Substitute the solution into the equation.
+=8^{7/3-1} &= 8^{4/3} = 2^4 = 16\ok
+!$x=\f73$
+@4
+>To solve this, put it in the form $b^m=b^n$. Both numbers are powers of $2$: $\f14=2^{-2}$ and $8=2^3$.
+=\left(\f14\right)^x &= 8 \\ (2^{-2})^x &= 2^3 \\ 2^{-2x} &= 2^3
+>The bases are the same, so the exponents must be equal.
+=-2x &= 3 \\ x &= -\f32
+?Substitute the solution into the equation. The negative exponent turns the fraction over.||Remplace par la solution dans l'équation. L'exposant négatif retourne la fraction.
+=\left(\f14\right)^{-3/2} &= 4^{3/2} = 2^3 = 8\ok
+!$x=-\f32$
+@5
+>To solve this, put it in the form $b^m=b^n$. Both bases are powers of $2$: $4=2^2$ and $8=2^3$.||Pour résoudre, mets l'équation sous la forme $b^m=b^n$. Les deux bases sont des puissances de $2$ : $4=2^2$ et $8=2^3$.
+=4^{x+1} &= 8^{x-1} \\ (2^2)^{x+1} &= (2^3)^{x-1} \\ 2^{2x+2} &= 2^{3x-3}
+>The bases are the same, so the exponents must be equal. Collect the $x$-terms on one side.||Les bases sont identiques, donc les exposants doivent être égaux. Regroupe les termes en $x$ d'un même côté.
+=2x+2 &= 3x-3 \\ 2+3 &= 3x-2x \\ 5 &= x
+?Substitute the solution into both sides.||Remplace par la solution dans les deux membres.
+=4^{5+1} &= 4096 \\ 8^{5-1} &= 4096\ok
+!$x=5$
+@6
+>To solve this, put it in the form $b^m=b^n$. Both numbers are powers of $5$: $25=5^2$ and $125=5^3$.
+=25^x &= 125 \\ (5^2)^x &= 5^3 \\ 5^{2x} &= 5^3
+>The bases are the same, so the exponents must be equal.
+=2x &= 3 \\ x &= \f32
+?Substitute the solution into the equation.
+=25^{3/2} &= (\sqrt{25})^3 = 5^3 = 125\ok
+!$x=\f32$
+@7
+>To solve this, put it in the form $b^m=b^n$. Both numbers are powers of $3$: $\f19=3^{-2}$ and $27=3^3$.
+=\left(\f19\right)^x &= 27 \\ (3^{-2})^x &= 3^3 \\ 3^{-2x} &= 3^3
+>The bases are the same, so the exponents must be equal.
+=-2x &= 3 \\ x &= -\f32
+?Substitute the solution into the equation. The negative exponent turns the fraction over.
+=\left(\f19\right)^{-3/2} &= 9^{3/2} = 3^3 = 27\ok
+!$x=-\f32$
+@8
+>To solve this, put it in the form $b^m=b^n$. Write $32$ as a power of $2$.
+=2^{3x} &= 32 \\ 2^{3x} &= 2^5
+>The bases are the same, so the exponents must be equal.
+=3x &= 5 \\ x &= \f53
+?Substitute the solution into the equation.
+=2^{3(5/3)} &= 2^5 = 32\ok
+!$x=\f53$
+@9
+>To solve this, put it in the form $b^m=b^n$. Both bases are powers of $3$: $27=3^3$ and $9=3^2$.
+=27^{x-1} &= 9^{2x+1} \\ (3^3)^{x-1} &= (3^2)^{2x+1} \\ 3^{3x-3} &= 3^{4x+2}
+>The bases are the same, so the exponents must be equal. Collect the $x$-terms on one side.
+=3x-3 &= 4x+2 \\ -3-2 &= 4x-3x \\ -5 &= x
+?Substitute the solution into both exponents of $3$. They must be equal.||Remplace par la solution dans les deux exposants de $3$. Ils doivent être égaux.
+=3(-5)-3 &= -18 \\ 4(-5)+2 &= -18\ok
+!$x=-5$
+#1.5
+@1
+>A logarithm is an exponent: $\log_b y=x$ means the same as $b^x=y$. The base stays the base.||Un logarithme est un exposant : $\log_b y=x$ signifie la même chose que $b^x=y$. La base reste la base.
+>In $2^5=32$ the base is $2$ and the exponent is $5$. The exponent is the value of the logarithm.||Dans $2^5=32$, la base est $2$ et l'exposant est $5$. L'exposant est la valeur du logarithme.
+=\log_2 32 &= 5
+>In $\log_3 81=4$ the base is $3$ and the exponent is $4$.||Dans $\log_3 81=4$, la base est $3$ et l'exposant est $4$.
+=3^4 &= 81
+?Calculate both powers: $2*2*2*2*2=32$ and $3*3*3*3=81$.||Calcule les deux puissances : $2*2*2*2*2=32$ et $3*3*3*3=81$.
+!$\log_2 32=5$ and $3^4=81$||$\log_2 32=5$ et $3^4=81$
+@2
+>For each logarithm, ask which exponent the base needs. Write every number as a power of its base.||Pour chaque logarithme, demande-toi de quel exposant la base a besoin. Écris chaque nombre comme une puissance de sa base.
+=16 &= 2^4 \\ \f{1}{25} &= 5^{-2} \\ 1000 &= 10^3 \\ 3 &= 9^{1/2}
+>The exponents are the values. When no base is written, the base is $10$.||Les exposants sont les valeurs. Quand aucune base n'est écrite, la base est $10$.
+=\log_2 16 &= 4 \\ \log_5\f{1}{25} &= -2 \\ \log 1000 &= 3 \\ \log_9 3 &= \f12
+?The signs make sense: numbers above $1$ give positive values, and $\f{1}{25}$, which is below $1$, gives a negative one.||Les signes sont logiques : les nombres supérieurs à $1$ donnent des valeurs positives, et $\f{1}{25}$, inférieur à $1$, donne une valeur négative.
+!$4$, $-2$, $3$ and $\f12$||$4$, $-2$, $3$ et $\f12$
+@3
+>To solve this, put it in the exponential form: $\log_b y=x$ means $b^x=y$. The base is $2$ and the exponent is $5$.||Pour résoudre, mets l'équation sous forme exponentielle : $\log_b y=x$ signifie $b^x=y$. La base est $2$ et l'exposant est $5$.
+=\log_2 x &= 5 \\ x &= 2^5
+>Calculate the power.||Calcule la puissance.
+=x &= 32
+?Substitute the solution into the logarithm.||Remplace par la solution dans le logarithme.
+=\log_2 32 &= 5\ok
+!$x=32$
+@4
+>To solve this, put it in the exponential form: $\log_b y=x$ means $b^x=y$. The unknown is the base, and the exponent is $3$.||Pour résoudre, mets l'équation sous forme exponentielle : $\log_b y=x$ signifie $b^x=y$. L'inconnue est la base, et l'exposant est $3$.
+=\log_x 64 &= 3 \\ x^3 &= 64
+>Take the root that undoes the exponent.||Prends la racine qui annule l'exposant.
+=x &= \sqrt[3]{64} \\ x &= 4
+?Substitute the solution. The power must give the number in the logarithm.||Remplace par la solution. La puissance doit donner le nombre qui est dans le logarithme.
+=4^3 &= 64\ok
+!$x=4$
+@5
+>Call the value $y$ and put it in the exponential form.||Appelle la valeur $y$ et mets l'équation sous forme exponentielle.
+=\log_4 8 &= y \\ 4^y &= 8
+>Write both sides as powers of $2$, then set the exponents equal.||Écris les deux membres comme des puissances de $2$, puis pose l'égalité des exposants.
+=2^{2y} &= 2^3 \\ 2y &= 3 \\ y &= \f32
+?Calculate the power.
+=4^{3/2} &= (\sqrt4)^3 = 2^3 = 8\ok
+!$\log_4 8=\f32$
+@6
+>No base is written, so the base is $10$. Write the number as a power of $10$ by counting its zeros.||Aucune base n'est écrite, donc la base est $10$. Écris le nombre comme une puissance de $10$ en comptant ses zéros.
+=100000 &= 10^5
+>The exponent is the value of the logarithm.||L'exposant est la valeur du logarithme.
+=\log 100000 &= 5
+?The number lies far above $\log 1000=3$: two more zeros, so the value is $2$ larger.||Le nombre est bien plus grand que dans $\log 1000=3$ : deux zéros de plus, donc la valeur augmente de $2$.
+!$5$
+@7
+>Write the number as a power of $3$. A reciprocal needs a negative exponent.||Écris le nombre comme une puissance de $3$. Un inverse demande un exposant négatif.
+=\f{1}{27} &= \f{1}{3^3} = 3^{-3}
+>The exponent is the value of the logarithm.
+=\log_3\f{1}{27} &= -3
+?Without the reciprocal, $\log_3 27=3$. The reciprocal only changes the sign.||Sans l'inverse, $\log_3 27=3$. L'inverse change seulement le signe.
+!$-3$
+@8
+>To solve this, put it in the exponential form: $\log_b y=x$ means $b^x=y$. The unknown is the base, and the exponent is $4$.
+=\log_x 81 &= 4 \\ x^4 &= 81
+>Take the root that undoes the exponent. A base must be positive.||Prends la racine qui annule l'exposant. Une base doit être positive.
+=x &= \sqrt[4]{81} \\ x &= 3
+?Substitute the solution. The power must give the number in the logarithm.
+=3^4 &= 81\ok
+!$x=3$
+@9
+>Call the value $y$ and put it in the exponential form.
+=\log_8 32 &= y \\ 8^y &= 32
+>Write both sides as powers of $2$, then set the exponents equal.
+=2^{3y} &= 2^5 \\ 3y &= 5 \\ y &= \f53
+?Calculate the power.
+=8^{5/3} &= (\sqrt[3]{8})^5 = 2^5 = 32\ok
+!$\log_8 32=\f53$
+#1.6
+@1
+>Start with the division. The quotient law turns it into a difference: $\log\f{M}{N}=\log M-\log N$.||Commence par la division. La loi du quotient la transforme en différence : $\log\f{M}{N}=\log M-\log N$.
+=\log\left(\f{x^2y}{z}\right) &= \log(x^2y)-\log z
+>The product law turns the multiplication into a sum: $\log(MN)=\log M+\log N$.||La loi du produit transforme la multiplication en somme : $\log(MN)=\log M+\log N$.
+=\log(x^2y)-\log z &= \log x^2+\log y-\log z
+>The power law brings the exponent to the front: $\log(M^k)=k\log M$.||La loi de la puissance fait passer l'exposant devant : $\log(M^k)=k\log M$.
+=\log x^2+\log y-\log z &= 2\log x+\log y-\log z
+?Try $x=10$, $y=10$ and $z=100$. The logarithms are then $1$, $1$ and $2$.||Essaie $x=10$, $y=10$ et $z=100$. Les logarithmes valent alors $1$, $1$ et $2$.
+=\log\left(\f{100*10}{100}\right) &= 1 \\ 2(1)+1-2 &= 1\ok
+!$2\log x+\log y-\log z$
+@2
+>First use the power law $k\log M=\log(M^k)$ to move the numbers in front into the exponents.||Utilise d'abord la loi de la puissance $k\log M=\log(M^k)$ pour faire passer les coefficients dans les exposants.
+=2\log a+\log b-3\log c &= \log a^2+\log b-\log c^3
+>A sum of logarithms becomes a product, and a difference becomes a quotient.||Une somme de logarithmes devient un produit, et une différence devient un quotient.
+=\log a^2+\log b-\log c^3 &= \log(a^2b)-\log c^3 \\ &= \log\left(\f{a^2b}{c^3}\right)
+?Try $a=100$, $b=10$ and $c=10$. The logarithms are then $2$, $1$ and $1$.
+=2(2)+1-3(1) &= 2 \\ \log\left(\f{10000*10}{1000}\right) &= \log 100 = 2\ok
+!$\log\left(\f{a^2b}{c^3}\right)$
+@3
+>The bases are the same, so the product law applies: add the logarithms by multiplying the numbers.||Les bases sont identiques, donc la loi du produit s'applique : additionne les logarithmes en multipliant les nombres.
+=\log_6 9+\log_6 4 &= \log_6(9*4) \\ &= \log_6 36
+>Write $36$ as a power of $6$. The exponent is the value.||Écris $36$ comme une puissance de $6$. L'exposant est la valeur.
+=\log_6 6^2 &= 2
+?Use decimals.||Utilise des valeurs décimales.
+=1.226+0.774 &= 2.000\ok
+!$2$
+@4
+>The power law brings the exponent to the front: $\log(M^k)=k\log M$.
+=\log_2 8^4 &= 4\log_2 8
+>Evaluate the logarithm: $8=2^3$, so its value is $3$.||Calcule le logarithme : $8=2^3$, donc sa valeur est $3$.
+=4\log_2 8 &= 4*3 \\ &= 12
+?Write the whole number as a power of $2$.||Écris le nombre entier comme une puissance de $2$.
+=8^4 &= (2^3)^4 = 2^{12}\ok
+!$12$
+@5
+>A calculator has no key for base $2$ in most cases. Put it in the change-of-base form $\log_b M=\f{\log M}{\log b}$.||La plupart des calculatrices n'ont pas de touche pour la base $2$. Utilise la formule de changement de base $\log_b M=\f{\log M}{\log b}$.
+=\log_2 10 &= \f{\log 10}{\log 2}
+>Substitute the values and divide.||Remplace par les valeurs et divise.
+=\f{\log 10}{\log 2} &\approx \f{1}{0.30103} \\ &\approx 3.322
+?The value must lie between $3$ and $4$, because $2^3=8$ and $2^4=16$.||La valeur doit être entre $3$ et $4$, car $2^3=8$ et $2^4=16$.
+!$\approx3.322$
+@6
+>The bases are the same, so the quotient law applies: subtract the logarithms by dividing the numbers.||Les bases sont identiques, donc la loi du quotient s'applique : soustrais les logarithmes en divisant les nombres.
+=\log_5 100-\log_5 4 &= \log_5\f{100}{4} \\ &= \log_5 25
+>Write $25$ as a power of $5$. The exponent is the value.
+=\log_5 5^2 &= 2
+?Use decimals.
+=2.861-0.861 &= 2.000\ok
+!$2$
+@7
+>Write the square root as a power: $\sqrt{x}=x^{1/2}$.||Écris la racine carrée comme une puissance : $\sqrt{x}=x^{1/2}$.
+=\log\sqrt{x} &= \log x^{1/2}
+>The power law brings the exponent to the front: $\log(M^k)=k\log M$.
+=\log x^{1/2} &= \f12\log x
+?Try $x=100$.||Essaie $x=100$.
+=\log\sqrt{100} &= \log 10 = 1 \\ \f12\log 100 &= \f12(2) = 1\ok
+!$\f12\log x$
+@8
+>First use the power law $k\log M=\log(M^k)$ to move the number in front into the exponent.||Utilise d'abord la loi de la puissance $k\log M=\log(M^k)$ pour faire passer le coefficient dans l'exposant.
+=3\log x-\log y &= \log x^3-\log y
+>A difference of logarithms becomes the logarithm of a quotient.||Une différence de logarithmes devient le logarithme d'un quotient.
+=\log x^3-\log y &= \log\left(\f{x^3}{y}\right)
+?Try $x=10$ and $y=100$. The logarithms are then $1$ and $2$.||Essaie $x=10$ et $y=100$. Les logarithmes valent alors $1$ et $2$.
+=3(1)-2 &= 1 \\ \log\left(\f{1000}{100}\right) &= 1\ok
+!$\log\left(\f{x^3}{y}\right)$
+@9
+>A calculator has no key for base $3$ in most cases. Put it in the change-of-base form $\log_b M=\f{\log M}{\log b}$.
+=\log_3 20 &= \f{\log 20}{\log 3}
+>Substitute the values and divide.
+=\f{\log 20}{\log 3} &\approx \f{1.30103}{0.47712} \\ &\approx 2.727
+?The value must lie between $2$ and $3$, because $3^2=9$ and $3^3=27$.
+!$\approx2.727$
+#1.7
+@1
+>The number $20$ is not a power of $3$, so take the logarithm of both sides.||Le nombre $20$ n'est pas une puissance de $3$, donc prends le logarithme des deux membres.
+=3^x &= 20 \\ \log 3^x &= \log 20
+>The power law brings the unknown down from the exponent.||La loi de la puissance fait descendre l'inconnue de l'exposant.
+=x\log 3 &= \log 20
+>Divide both sides by $\log 3$ and calculate.||Divise les deux membres par $\log 3$ et calcule.
+=x &= \f{\log 20}{\log 3} \\ x &\approx 2.727
+?Substitute the solution into the equation. It is rounded, so the result is only close.||Remplace par la solution dans l'équation. Elle est arrondie, donc le résultat est seulement proche.
+=3^{2.727} &\approx 20.0\ok
+!$x\approx2.727$
+@2
+>The number $7$ is not a power of $2$, so take the logarithm of both sides.
+=2^{x+1} &= 7 \\ \log 2^{x+1} &= \log 7
+>The power law brings the whole exponent down. Keep it in a bracket.||La loi de la puissance fait descendre tout l'exposant. Garde-le entre parenthèses.
+=(x+1)\log 2 &= \log 7
+>Divide both sides by $\log 2$, then subtract $1$.||Divise les deux membres par $\log 2$, puis soustrais $1$.
+=x+1 &= \f{\log 7}{\log 2} \\ x+1 &\approx 2.807 \\ x &\approx 1.807
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=2^{1.807+1} &\approx 7.0\ok
+!$x\approx1.807$
+@3
+>Isolate the power first. Divide both sides by $4$.||Isole d'abord la puissance. Divise les deux membres par $4$.
+=4*3^x &= 100 \\ 3^x &= 25
+>Take the logarithm of both sides and bring the unknown down with the power law.||Prends le logarithme des deux membres et fais descendre l'inconnue avec la loi de la puissance.
+=\log 3^x &= \log 25 \\ x\log 3 &= \log 25
+>Divide both sides by $\log 3$ and calculate.
+=x &= \f{\log 25}{\log 3} \\ x &\approx 2.930
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=4*3^{2.930} &\approx 100\ok
+!$x\approx2.930$
+@4
+>The base is $e$, so take the natural logarithm of both sides. It undoes the power: $\ln e^{u}=u$.||La base est $e$, donc prends le logarithme naturel des deux membres. Il annule la puissance : $\ln e^{u}=u$.
+=e^{2x} &= 15 \\ \ln e^{2x} &= \ln 15 \\ 2x &= \ln 15
+>Calculate and divide by $2$.||Calcule et divise par $2$.
+=2x &\approx 2.708 \\ x &\approx 1.354
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=e^{2(1.354)} &\approx 15.0\ok
+!$x\approx1.354$
+@5
+>Isolate the power first. Divide both sides by $1000$.
+=1000(1.05)^t &= 2000 \\ (1.05)^t &= 2
+>Take the logarithm of both sides and bring the unknown down with the power law.
+=\log(1.05)^t &= \log 2 \\ t\log 1.05 &= \log 2
+>Divide both sides by $\log 1.05$ and calculate.
+=t &= \f{\log 2}{\log 1.05} \\ t &\approx 14.2
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=1000(1.05)^{14.2} &\approx 1999\ok
+!$t\approx14.2$
+@6
+>The number $200$ is not a power of $5$, so take the logarithm of both sides.
+=5^x &= 200 \\ \log 5^x &= \log 200
+>The power law brings the unknown down from the exponent.
+=x\log 5 &= \log 200
+>Divide both sides by $\log 5$ and calculate.
+=x &= \f{\log 200}{\log 5} \\ x &\approx 3.292
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=5^{3.292} &\approx 200\ok
+!$x\approx3.292$
+@7
+>The number $50$ is not a power of $3$, so take the logarithm of both sides.
+=3^{x-2} &= 50 \\ \log 3^{x-2} &= \log 50
+>The power law brings the whole exponent down. Keep it in a bracket.
+=(x-2)\log 3 &= \log 50
+>Divide both sides by $\log 3$, then add $2$.||Divise les deux membres par $\log 3$, puis additionne $2$.
+=x-2 &= \f{\log 50}{\log 3} \\ x-2 &\approx 3.561 \\ x &\approx 5.561
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=3^{5.561-2} &\approx 50.0\ok
+!$x\approx5.561$
+@8
+>The base is $e$, so take the natural logarithm of both sides. It undoes the power: $\ln e^{u}=u$.
+=e^x &= 8 \\ \ln e^x &= \ln 8 \\ x &= \ln 8
+>Calculate the value.||Calcule la valeur.
+=x &\approx 2.079
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=e^{2.079} &\approx 8.0\ok
+!$x\approx2.079$
+@9
+>Isolate the power first. Divide both sides by $200$.
+=200(1.08)^t &= 1000 \\ (1.08)^t &= 5
+>Take the logarithm of both sides and bring the unknown down with the power law.
+=\log(1.08)^t &= \log 5 \\ t\log 1.08 &= \log 5
+>Divide both sides by $\log 1.08$ and calculate.
+=t &= \f{\log 5}{\log 1.08} \\ t &\approx 20.9
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=200(1.08)^{20.9} &\approx 999\ok
+!$t\approx20.9$
+#1.8
+@1
+>Define the variables: $P$ is the population after $t$ years. The start is $500$ and the yearly factor is $1.03$, a growth of $3\%$.||Définis les variables : $P$ est la population après $t$ années. La valeur initiale est $500$ et le facteur annuel est $1.03$, soit une croissance de $3\%$.
+>Substitute $t=10$ into the formula. Do the power first.||Remplace par $t=10$ dans la formule. Calcule d'abord la puissance.
+=P &= 500(1.03)^{10} \\ &\approx 500(1.34392) \\ &\approx 672
+?Without compounding, $3\%$ of $500$ is $15$ per year, or $150$ in $10$ years. That gives $650$, and compounding must give a little more.||Sans composition, $3\%$ de $500$ font $15$ par année, soit $150$ en $10$ ans. Cela donne $650$, et la composition doit donner un peu plus.
+!about $672$||environ $672$
+@2
+>Define the variables: $A$ is the amount in mg after $t$ hours. The start is $80$ mg, and it is halved every $6$ h, so $\f{t}{6}$ counts the half-lives.||Définis les variables : $A$ est la quantité en mg après $t$ heures. La valeur initiale est $80$ mg, et elle est divisée par deux toutes les $6$ h, donc $\f{t}{6}$ compte les demi-vies.
+=A &= 80\left(\f12\right)^{t/6}
+>Substitute $t=18$. That is $18\div6=3$ half-lives.||Remplace par $t=18$. Cela fait $18\div6=3$ demi-vies.
+=A &= 80\left(\f12\right)^{3} \\ &= 80*\f18 \\ &= 10
+?Halve step by step: $80$, $40$, $20$, $10$.
+!$A=80\left(\f12\right)^{t/6}$; $10$ mg after $18$ h||$A=80\left(\f12\right)^{t/6}$; $10$ mg après $18$ h
+@3
+>Define the variables in $A=P(1+i)^n$: $P=2000$ is the principal, $i=0.04$ the rate per year and $n=5$ the number of years.||Définis les variables dans $A=P(1+i)^n$ : $P=2000$ est le capital, $i=0.04$ le taux annuel et $n=5$ le nombre d'années.
+=A &= P(1+i)^n \\ &= 2000(1+0.04)^5 \\ &= 2000(1.04)^5
+>Do the power first, then multiply.||Calcule d'abord la puissance, puis multiplie.
+=2000(1.04)^5 &\approx 2000(1.2166529) \\ &\approx 2433.31
+?Simple interest would be $5(80)=400$ dollars. Compound interest, $433.31$ dollars, must be a little more.||L'intérêt simple serait de $5(80)=400$ dollars. L'intérêt composé, $433.31$ dollars, doit être un peu plus élevé.
+!$2433.31$ dollars||$2433.31$ dollars
+@4
+>Doubling means the factor $2$, whatever the start is. The yearly factor is $1.06$, and $t$ is the number of years.||Doubler signifie le facteur $2$, quelle que soit la valeur initiale. Le facteur annuel est $1.06$, et $t$ est le nombre d'années.
+=(1.06)^t &= 2
+>Take the logarithm of both sides and bring the unknown down with the power law.
+=t\log 1.06 &= \log 2 \\ t &= \f{\log 2}{\log 1.06} \\ t &\approx 11.9
+?The rule of $72$ gives a quick estimate: $72\div6=12$ years.||La règle de $72$ donne une estimation rapide : $72\div6=12$ ans.
+=(1.06)^{11.9} &\approx 2.00\ok
+!about $11.9$ years||environ $11.9$ ans
+@5
+>Half is left, so the amount is $0.5A_0$. Divide both sides by the start $A_0$.||Il reste la moitié, donc la quantité est $0.5A_0$. Divise les deux membres par la valeur initiale $A_0$.
+=(0.95)^t &= 0.5
+>Take the logarithm of both sides and bring the unknown down with the power law.
+=t\log 0.95 &= \log 0.5 \\ t &= \f{\log 0.5}{\log 0.95} \\ t &\approx 13.5
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=(0.95)^{13.5} &\approx 0.50\ok
+!about $13.5$ years||environ $13.5$ ans
+@6
+>Define the variables: the start is $800$, the yearly factor is $1.02$ and $t=15$ years.||Définis les variables : la valeur initiale est $800$, le facteur annuel est $1.02$ et $t=15$ ans.
+>Substitute and do the power first.||Remplace et calcule d'abord la puissance.
+=800(1.02)^{15} &\approx 800(1.34587) \\ &\approx 1077
+?Without compounding, $15$ years of $16$ give $240$, so $1040$. Compounding must give a little more.||Sans composition, $15$ années à $16$ donnent $240$, donc $1040$. La composition doit donner un peu plus.
+!about $1077$
+@7
+>Count the half-lives: the total time divided by the half-life of $4$ h.||Compte les demi-vies : le temps total divisé par la demi-vie de $4$ h.
+=\f{12}{4} &= 3
+>Halve the start $60$ mg three times.||Divise par deux, trois fois, la valeur initiale de $60$ mg.
+=60\left(\f12\right)^3 &= 60*\f18 \\ &= 7.5
+?Step by step: $60$, $30$, $15$, $7.5$.||Pas à pas : $60$, $30$, $15$, $7.5$.
+!$7.5$ mg||$7.5$ mg
+@8
+>Losing $12\%$ leaves $88\%$, so the yearly factor is $1-0.12=0.88$. Write the equation and isolate the power.||Une perte de $12\%$ laisse $88\%$, donc le facteur annuel est $1-0.12=0.88$. Écris l'équation et isole la puissance.
+=30000(0.88)^t &= 15000 \\ (0.88)^t &= 0.5
+>Take the logarithm of both sides and bring the unknown down with the power law.
+=t\log 0.88 &= \log 0.5 \\ t &= \f{\log 0.5}{\log 0.88} \\ t &\approx 5.4
+?Substitute the solution into the equation. It is rounded, so the result is only close.
+=30000(0.88)^{5.4} &\approx 15043\ok
+!about $5.4$ years||environ $5.4$ ans
+@9
+>Define the variables in $A=P(1+i)^n$: $P=1500$ is the principal, $i=0.05$ the rate per year and $n=4$ the number of years.
+=A &= P(1+i)^n \\ &= 1500(1+0.05)^4 \\ &= 1500(1.05)^4
+>Do the power first, then multiply.
+=1500(1.05)^4 &\approx 1500(1.21550625) \\ &\approx 1823.26
+>Subtract the principal to see the interest that was earned.||Soustrais le capital pour voir l'intérêt gagné.
+=1823.26-1500 &= 323.26
+?Simple interest would be $4(75)=300$ dollars. Compound interest, $323.26$ dollars, must be a little more.
+!$1823.26$ dollars, of which $323.26$ dollars is interest||$1823.26$ dollars, dont $323.26$ dollars d'intérêt
