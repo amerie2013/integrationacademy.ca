@@ -1,6 +1,7 @@
 "use client";
 
-// Self-serve practice quiz for students: pick a course (and optionally a topic),
+// Self-serve practice quiz for students: pick a course (and optionally a topic or
+// a whole chapter),
 // get questions drawn from the bank, answer them, and get instant marks with the
 // correct answers. Questions come from /api/practice without answers; grading
 // happens server-side, so the bank stays private.
@@ -10,6 +11,7 @@ import { supabase } from "../../lib/supabase";
 import { SiteHeader } from "../../components/SiteHeader";
 import { QuestionView, CorrectAnswer, PromptText } from "../../components/QuestionView";
 import type { Question, GradeResult } from "../../lib/quiz";
+import { chapterOf } from "../../lib/chapterTest";
 
 type Course = { id: string; code: string | null; title: string };
 type TopicStat = { topic: string; total: number; correct: number; percent: number };
@@ -18,6 +20,9 @@ type Stats = { answered: number; correct: number; sets: number; streak: number; 
 // A topic needs a few answers behind it before calling it "weak" — one unlucky
 // question shouldn't brand a topic red.
 const MIN_FOR_WEAK = 3;
+
+type Mode = "practice" | "chapter" | "exam";
+const CHAPTER_COUNTS = [10, 15, 20, 25, 30, 40];
 
 export default function PracticePageWrapper() {
   return (
@@ -43,7 +48,13 @@ function PracticePage() {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [stats, setStats] = useState<Stats | null>(null);
-  const [exam, setExam] = useState(false);          // mock-exam mode selected
+  const [mode, setMode] = useState<Mode>(params.get("chapter") != null ? "chapter" : "practice");
+  const exam = mode === "exam";
+  const [chapter, setChapter] = useState<number | null>(null);
+  const [chapterCount, setChapterCount] = useState(20);
+  const [quizChapter, setQuizChapter] = useState<number | null>(null); // chapter of the set on screen, if it's a chapter quiz
+  const [preview, setPreview] = useState(false);    // free preview: only topic 1.1 is open
+  const [topicsReady, setTopicsReady] = useState(false);
   const [examCount, setExamCount] = useState(30);
   const [examTopics, setExamTopics] = useState<Record<string, string>>({}); // questionId -> topic
   const [deadline, setDeadline] = useState<number | null>(null);
@@ -74,16 +85,33 @@ function PracticePage() {
   // Topics for the chosen course. A ?topic= from a lesson's "Practise this
   // topic" link is honoured once the list confirms the topic exists.
   const wantTopic = params.get("topic") ?? "";
+  // ?chapter= from a course page's "Chapter quiz" row works the same way.
+  const wantChapter = params.get("chapter");
   useEffect(() => {
-    if (!courseId || !token) { setTopics([]); return; }
+    let stale = false; // a slower reply for the previous course must not win
+    setTopics([]); setChapter(null); setPreview(false); setTopicsReady(false);
+    if (!courseId || !token) return;
     api({ action: "meta", courseId })
       .then((j) => {
+        if (stale) return;
         const list: string[] = j.topics ?? [];
+        const chs = chapterList(list);
         setTopics(list);
         setTopic(list.includes(wantTopic) ? wantTopic : "");
+        setChapter(chs.find((c) => String(c) === wantChapter) ?? chs[0] ?? null);
+        setPreview(!!j.preview);
+        setTopicsReady(true);
       })
-      .catch(() => setTopics([]));
-  }, [courseId, token, api, wantTopic]);
+      .catch((e: any) => { if (!stale) setErr(e.message); });
+    return () => { stale = true; };
+  }, [courseId, token, api, wantTopic, wantChapter]);
+
+  const chapters = chapterList(topics);
+  const chapterTopics = topics.filter((t) => chapter != null && chapterOf(t) === chapter);
+  // Only offer sizes big enough to include every topic in the chapter.
+  const chapterSizes = CHAPTER_COUNTS.filter((n) => n >= chapterTopics.length);
+  const chapterSize = Math.max(chapterCount, chapterSizes[0] ?? 0);
+  const chapterBlocked = mode === "chapter" && (chapter == null || preview);
 
   // practice history for the chosen course (refreshed after every set)
   const loadStats = useCallback(() => {
@@ -94,20 +122,22 @@ function PracticePage() {
   }, [courseId, token, api]);
   useEffect(() => { loadStats(); }, [loadStats]);
 
-  async function start(mode?: "mistakes" | "exam", forceTopic?: string) {
-    const useTopic = mode === "exam" ? "" : forceTopic !== undefined ? forceTopic : topic;
-    if (forceTopic !== undefined) setTopic(forceTopic);
+  async function start(kind?: "mistakes" | "exam" | "chapter", forceTopic?: string) {
+    const useTopic = kind === "exam" || kind === "chapter" ? "" : forceTopic !== undefined ? forceTopic : topic;
+    if (forceTopic !== undefined) { setTopic(forceTopic); setMode("practice"); }
     setErr(""); setBusy(true); setResult(null); setGraded([]); setAnswers({}); setDeadline(null); setExamTopics({});
     try {
       const j = await api({
-        action: "start", courseId, mode,
+        action: "start", courseId, mode: kind,
         topic: useTopic || undefined,
-        count: mode === "exam" ? examCount : count,
+        chapter: kind === "chapter" ? chapter : undefined,
+        count: kind === "exam" ? examCount : kind === "chapter" ? chapterSize : count,
       });
       const qs = j.questions ?? [];
       setQuestions(qs);
+      setQuizChapter(kind === "chapter" ? chapter : null);
       // Exams are timed: 2 minutes a question, the usual Ontario rule of thumb.
-      if (mode === "exam" && qs.length) setDeadline(Date.now() + qs.length * 2 * 60_000);
+      if (kind === "exam" && qs.length) setDeadline(Date.now() + qs.length * 2 * 60_000);
       window.scrollTo({ top: 0, behavior: "smooth" });
     } catch (e: any) { setErr(e.message); }
     setBusy(false);
@@ -116,7 +146,11 @@ function PracticePage() {
   async function submit() {
     setErr(""); setBusy(true); setDeadline(null);
     try {
-      const j = await api({ action: "grade", courseId, answers });
+      // A chapter quiz is marked out of every question, so blanks go in as wrong
+      // ("" is graded but not written to the practice history).
+      const sent = quizChapter == null ? answers
+        : Object.fromEntries((questions ?? []).map((q) => [q.id, answers[q.id] ?? ""]));
+      const j = await api({ action: "grade", courseId, answers: sent });
       setResult(j.result); setGraded(j.questions ?? []); setExamTopics(j.topics ?? {});
       loadStats(); // the set just answered now counts toward streak/weak topics
       window.scrollTo({ top: 0, behavior: "smooth" });
@@ -163,18 +197,28 @@ function PracticePage() {
         {/* setup */}
         <div style={card}>
           <div style={{ display: "flex", gap: 6, marginBottom: 14 }}>
-            <button onClick={() => setExam(false)} style={segBtn(!exam)}>Practice</button>
-            <button onClick={() => setExam(true)} style={segBtn(exam)}>Mock exam</button>
+            <button onClick={() => setMode("practice")} style={segBtn(mode === "practice")}>Practice</button>
+            <button onClick={() => setMode("chapter")} style={segBtn(mode === "chapter")}>Chapter quiz</button>
+            <button onClick={() => setMode("exam")} style={segBtn(exam)}>Mock exam</button>
           </div>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap", alignItems: "flex-end" }}>
             <label style={{ flex: "1 1 200px", display: "grid", gap: 5 }}>
               <span style={lbl}>Course</span>
-              <select value={courseId} onChange={(e) => { setCourseId(e.target.value); setQuestions(null); setResult(null); }} style={sel}>
+              <select value={courseId} onChange={(e) => { setCourseId(e.target.value); setQuestions(null); setResult(null); setDeadline(null); setErr(""); }} style={sel}>
                 <option value="">Choose a course…</option>
                 {courses.map((c) => <option key={c.id} value={c.id}>{c.code ? `${c.code} — ${c.title}` : c.title}</option>)}
               </select>
             </label>
-            {!exam && (
+            {mode === "chapter" && (
+            <label style={{ flex: "1 1 200px", display: "grid", gap: 5 }}>
+              <span style={lbl}>Chapter</span>
+              <select value={chapter ?? ""} onChange={(e) => setChapter(Number(e.target.value))} disabled={!chapters.length || preview} style={sel}>
+                {!chapters.length && <option value="">Choose a chapter…</option>}
+                {chapters.map((c) => <option key={c} value={c}>Chapter {c}</option>)}
+              </select>
+            </label>
+            )}
+            {mode === "practice" && (
             <label style={{ flex: "1 1 200px", display: "grid", gap: 5 }}>
               <span style={lbl}>Topic (optional)</span>
               <select value={topic} onChange={(e) => setTopic(e.target.value)} disabled={!topics.length} style={sel}>
@@ -189,16 +233,20 @@ function PracticePage() {
                 <select value={examCount} onChange={(e) => setExamCount(Number(e.target.value))} style={{ ...sel, minWidth: 90 }}>
                   {[20, 30, 40].map((n) => <option key={n} value={n}>{n}</option>)}
                 </select>
+              ) : mode === "chapter" ? (
+                <select value={chapterSize} onChange={(e) => setChapterCount(Number(e.target.value))} style={{ ...sel, minWidth: 90 }}>
+                  {chapterSizes.map((n) => <option key={n} value={n}>{n}</option>)}
+                </select>
               ) : (
                 <select value={count} onChange={(e) => setCount(Number(e.target.value))} style={{ ...sel, minWidth: 90 }}>
                   {[5, 10, 15, 20, 25].map((n) => <option key={n} value={n}>{n}</option>)}
                 </select>
               )}
             </label>
-            <button onClick={() => start(exam ? "exam" : undefined)} disabled={!courseId || busy} style={{ ...primaryBtn, opacity: !courseId || busy ? 0.5 : 1 }}>
-              {busy && !questions ? "Loading…" : exam ? `Start ${examCount * 2}-min exam` : questions ? "New set" : "Start practice"}
+            <button onClick={() => start(mode === "practice" ? undefined : mode)} disabled={!courseId || busy || chapterBlocked} style={{ ...primaryBtn, opacity: !courseId || busy || chapterBlocked ? 0.5 : 1 }}>
+              {busy && !questions ? "Loading…" : exam ? `Start ${examCount * 2}-min exam` : mode === "chapter" ? "Start chapter quiz" : questions ? "New set" : "Start practice"}
             </button>
-            {!exam && !!stats?.mistakes && (
+            {mode === "practice" && !!stats?.mistakes && (
               <button onClick={() => start("mistakes")} disabled={busy} title="Only questions you last got wrong" style={ghostBtn}>
                 ↺ Redo my mistakes ({stats.mistakes})
               </button>
@@ -207,6 +255,13 @@ function PracticePage() {
           {exam && (
             <p style={{ fontSize: 13, color: "#64748b", margin: "12px 0 0" }}>
               Every topic in the course, evenly sampled and timed at 2 minutes a question — the paper hands itself in when the clock runs out.
+            </p>
+          )}
+          {mode === "chapter" && topicsReady && (
+            <p style={{ fontSize: 13, color: "#64748b", margin: "12px 0 0", lineHeight: 1.6 }}>
+              {preview ? "The free preview opens topic 1.1 only. Chapter quizzes come with full access to the course."
+                : !chapters.length ? "This course has no quiz questions yet."
+                : <>Questions from every topic in the chapter, not timed: {chapterTopics.join(" · ")}</>}
             </p>
           )}
           {err && <div style={{ color: "#dc2626", fontSize: 14, marginTop: 10, fontWeight: 600 }}>{err}</div>}
@@ -265,7 +320,7 @@ function PracticePage() {
         {/* score */}
         {result && (
           <div style={{ ...card, background: result.percent >= 50 ? "#ecfdf5" : "#fef2f2", border: `1px solid ${result.percent >= 50 ? "#a7f3d0" : "#fecaca"}` }}>
-            <div style={{ fontSize: 30, fontWeight: 800, color: result.percent >= 50 ? "#065f46" : "#b91c1c" }}>{result.percent}%</div>
+            <div style={{ fontSize: 30, fontWeight: 800, color: result.percent >= 50 ? "#065f46" : "#b91c1c" }}>{quizChapter != null && `Chapter ${quizChapter}: `}{result.percent}%</div>
             <div style={{ color: "#475569", fontWeight: 600 }}>{result.score} / {result.maxScore} points · {Object.values(result.perQuestion).filter((p) => p.correct).length} of {graded.length} correct</div>
 
             {/* Exam report: where the marks went, topic by topic. */}
@@ -297,7 +352,7 @@ function PracticePage() {
                 </div>
               );
             })()}
-            <button onClick={() => start()} disabled={busy} style={{ ...primaryBtn, marginTop: 12 }}>Practise another set →</button>
+            <button onClick={() => start(mode === "chapter" ? "chapter" : undefined)} disabled={busy || chapterBlocked} style={{ ...primaryBtn, marginTop: 12 }}>{mode === "chapter" ? "Take another chapter quiz →" : "Practise another set →"}</button>
           </div>
         )}
 
@@ -342,6 +397,10 @@ function Stat({ label, value }: { label: string; value: string }) {
     </div>
   );
 }
+
+/** chapter numbers found in the topic names ("3.2 …" -> 3), in order */
+const chapterList = (topics: string[]) =>
+  [...new Set(topics.map((t) => chapterOf(t)).filter((c): c is number => c != null))].sort((a, b) => a - b);
 
 const barColor = (p: number) => (p >= 80 ? "#059669" : p >= 60 ? "#ca8a04" : "#dc2626");
 

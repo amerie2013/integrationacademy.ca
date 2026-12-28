@@ -142,6 +142,7 @@
     "worksheetBadge": "Exercices",
     "assignmentBadge": "Devoir",
     "quizBadge": "Quiz",
+    "chapterQuiz": "Quiz du chapitre {n} (tout le chapitre)",
     "semester": "Semestre",
     "schoolYear": "Année scolaire",
     "allAccess": "Accès complet — tous les cours",

@@ -10,6 +10,7 @@ import { useLevelLabel } from "../../../lib/useLevelLabel";
 import { getSubscriptionInfo, PLAN_PRICES, TRIAL_DAYS, type SubscriptionPlan } from "../../../lib/subscription";
 import { accentFor } from "../../../lib/courseAccent";
 import { courseNotice } from "../../../lib/courseNotice";
+import { chapterOf } from "../../../lib/chapterTest";
 
 type Course = { id: string; code: string | null; title: string; description: string | null; level: string | null; published?: boolean };
 type Lesson = { id: string; title: string; position: number };
@@ -36,6 +37,7 @@ export default function StudentCoursePage() {
   const [bestScores, setBestScores] = useState<Record<string, number>>({});
   const [worksheets, setWorksheets] = useState<WorksheetRow[]>([]);
   const [announcements, setAnnouncements] = useState<Announcement[]>([]);
+  const [quizChapters, setQuizChapters] = useState<number[]>([]); // chapters with bank questions behind them
   const [busy, setBusy] = useState(false);
   const [buying, setBuying] = useState<string | null>(null);
 
@@ -156,6 +158,22 @@ export default function StudentCoursePage() {
       setAccess(isAdmin || hasGrant || inClassNow);
       await loadContent(uid);
       setLoading(false);
+
+      // Whole-chapter quizzes, one per chapter in the question bank. Loaded last
+      // so the page never waits on it; on failure the rows just don't appear.
+      if (session && (isAdmin || hasGrant || inClassNow)) {
+        try {
+          const res = await fetch("/api/practice", {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Authorization: `Bearer ${session.access_token}` },
+            body: JSON.stringify({ action: "meta", courseId }),
+          });
+          if (res.ok) {
+            const { topics } = (await res.json()) as { topics?: string[] };
+            setQuizChapters([...new Set((topics ?? []).map((x) => chapterOf(x)).filter((n): n is number => n != null))]);
+          }
+        } catch { /* optional rows */ }
+      }
     })();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [courseId]);
@@ -211,12 +229,14 @@ export default function StudentCoursePage() {
   // Interleave lessons / worksheets / assignments by topic code (1.1, 1.2, …),
   // showing them in the order lesson → worksheet → assignment within each topic.
   const codeOf = (s: string): [number, number] => { const m = String(s).match(/(\d+)\.(\d+)/); return m ? [+m[1], +m[2]] : [999, 999]; };
-  const KIND = { lesson: 0, worksheet: 1, assignment: 2, quiz: 3 } as const;
+  const KIND = { lesson: 0, worksheet: 1, assignment: 2, quiz: 3, chapterQuiz: 4 } as const;
   const content = [
     ...lessons.map((l) => ({ id: l.id, kind: "lesson" as const, code: codeOf(l.title), title: l.title, href: `/lessons/${l.id}`, due: null as string | null })),
     ...worksheets.map((w) => ({ id: w.id, kind: "worksheet" as const, code: codeOf(w.code), title: `${w.code} ${w.title}`, href: `/worksheets/${w.id}`, due: null as string | null })),
     ...assignments.map((a) => ({ id: a.id, kind: "assignment" as const, code: codeOf(a.title), title: a.title, href: `/assignments/${a.id}`, due: (a.due_date ?? null) as string | null })),
     ...quizzes.map((q) => ({ id: q.id, kind: "quiz" as const, code: codeOf(q.title), title: q.title, href: `/quizzes/${q.id}`, due: (q.due_date ?? null) as string | null })),
+    // sorts after everything else in its chapter
+    ...quizChapters.map((n) => ({ id: String(n), kind: "chapterQuiz" as const, code: [n, 1000] as [number, number], title: t("chapterQuiz", { n }), href: `/practice?course=${courseId}&chapter=${n}`, due: null as string | null })),
   ].sort((x, y) => x.code[0] - y.code[0] || x.code[1] - y.code[1] || KIND[x.kind] - KIND[y.kind]);
 
   // Per-course accent — keyed by course code (e.g. ALG1 = Florida orange 🍊).
@@ -305,7 +325,7 @@ export default function StudentCoursePage() {
               {content.map((it) => (
                 <Link key={it.kind + it.id} href={it.href} style={rowLink}>
                   <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                    <span style={it.kind === "lesson" ? badgeBase(accent.soft, accent.dark) : badgeStyle[it.kind]}>{t(`${it.kind}Badge` as any)}</span>
+                    <span style={it.kind === "lesson" ? badgeBase(accent.soft, accent.dark) : badgeStyle[it.kind]}>{t(it.kind === "chapterQuiz" ? "quizBadge" : (`${it.kind}Badge` as any))}</span>
                     <span>{it.title}</span>
                   </span>
                   <span style={{ color: accent.primary, fontWeight: 700, fontSize: 14 }}>
@@ -353,7 +373,7 @@ export default function StudentCoursePage() {
               {content.length === 0 ? <Empty>{t("noContent")}</Empty> : content.map((it) => (
                 <Link key={it.kind + it.id} href={it.href} style={rowLink}>
                   <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                    <span style={it.kind === "lesson" ? badgeBase(accent.soft, accent.dark) : badgeStyle[it.kind]}>{t(`${it.kind}Badge` as any)}</span>
+                    <span style={it.kind === "lesson" ? badgeBase(accent.soft, accent.dark) : badgeStyle[it.kind]}>{t(it.kind === "chapterQuiz" ? "quizBadge" : (`${it.kind}Badge` as any))}</span>
                     <span>{it.title}</span>
                   </span>
                   <span style={{ display: "flex", gap: 12, alignItems: "center" }}>
@@ -363,7 +383,7 @@ export default function StudentCoursePage() {
                       <span style={{ fontSize: 13, fontWeight: 700, color: "#059669", background: "#ecfdf5", padding: "3px 9px", borderRadius: 999 }}>{t("best", { pct: bestScores[it.id] })}</span>
                     )}
                     <span style={{ color: accent.primary, fontWeight: 700, fontSize: 14 }}>
-                      {it.kind === "worksheet" ? t("openWorksheet") : it.kind === "assignment" ? t("open") : it.kind === "quiz" ? (bestScores[it.id] != null ? t("review") : t("start")) : t("read")}
+                      {it.kind === "worksheet" ? t("openWorksheet") : it.kind === "assignment" ? t("open") : it.kind === "chapterQuiz" ? t("start") : it.kind === "quiz" ? (bestScores[it.id] != null ? t("review") : t("start")) : t("read")}
                     </span>
                   </span>
                 </Link>
@@ -401,11 +421,12 @@ const priceOf = (plan: NonNullable<SubscriptionPlan>) => PLAN_PRICES[plan].price
 const buyNote: React.CSSProperties = { fontSize: 12.5, color: "#7c2d12", marginTop: 10, lineHeight: 1.45 };
 const buyLabel: React.CSSProperties = { fontSize: 12, fontWeight: 800, color: "#9a3412", textTransform: "uppercase", letterSpacing: "0.04em", marginBottom: 10 };
 const badgeBase = (bg: string, fg: string): React.CSSProperties => ({ fontSize: 10.5, fontWeight: 800, textTransform: "uppercase", letterSpacing: "0.04em", color: fg, background: bg, padding: "3px 8px", borderRadius: 999, whiteSpace: "nowrap", minWidth: 78, textAlign: "center" });
-const badgeStyle: Record<"lesson" | "worksheet" | "assignment" | "quiz", React.CSSProperties> = {
+const badgeStyle: Record<"lesson" | "worksheet" | "assignment" | "quiz" | "chapterQuiz", React.CSSProperties> = {
   lesson: badgeBase("#e7f6ec", "#0d5c30"),
   worksheet: badgeBase("#ecfdf5", "#0d9488"),
   assignment: badgeBase("#fff7ed", "#b45309"),
   quiz: badgeBase("#f5f3ff", "#6d28d9"),
+  chapterQuiz: badgeBase("#f5f3ff", "#6d28d9"),
 };
 const rowLink: React.CSSProperties = {
   display: "flex",

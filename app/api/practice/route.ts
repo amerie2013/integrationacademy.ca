@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createClient } from "@supabase/supabase-js";
 import { gradeAttempt, shuffle, type Question } from "../../../lib/quiz";
+import { chapterOf } from "../../../lib/chapterTest";
 
 // Self-serve practice quizzes generated from the question bank.
 //
@@ -14,8 +15,8 @@ const MAX_COUNT = 25;
 const EXAM_MAX = 40;
 
 /**
- * Round-robin across topics so a mock exam covers the whole course instead of
- * clustering wherever the bank happens to be densest.
+ * Round-robin across topics so a mock exam covers the whole course (or a chapter
+ * quiz the whole chapter) instead of clustering wherever the bank happens to be densest.
  */
 function stratify(rows: { id: string; topic: string | null }[], n: number) {
   const byTopic = new Map<string, string[]>();
@@ -83,7 +84,7 @@ async function allBank(select: string, courseId: string, topic?: string, freeOnl
   const out: any[] = [];
   for (let from = 0; from < 10000; from += PAGE) {
     // long_answer questions need a teacher to mark them, so self-practice never draws them
-    let q = admin.from("bank_questions").select(select).eq("course_id", courseId).neq("kind", "long_answer").range(from, from + PAGE - 1);
+    let q = admin.from("bank_questions").select(select).eq("course_id", courseId).neq("kind", "long_answer").order("id").range(from, from + PAGE - 1);
     if (topic) q = q.eq("topic", topic);
     if (freeOnly) q = q.like("topic", `${FREE_TOPIC_PREFIX}%`);
     const { data, error } = await q;
@@ -158,7 +159,7 @@ export async function POST(req: NextRequest) {
     // Topics + question count, for the picker.
     if (action === "meta") {
       const rows = await allBank("topic", courseId, undefined, freeOnly);
-      const topics = [...new Set(rows.map((r: any) => r.topic).filter(Boolean))].sort();
+      const topics = [...new Set(rows.map((r: any) => r.topic).filter(Boolean))].sort((a, b) => String(a).localeCompare(String(b), "en", { numeric: true }));
       return NextResponse.json({ topics, total: rows.length, preview: freeOnly });
     }
 
@@ -189,13 +190,21 @@ export async function POST(req: NextRequest) {
     // Build an attempt: sample N ids, then fetch those rows (answers stripped).
     if (action === "start") {
       const mode = String(body?.mode ?? "");
-      const count = Math.min(mode === "exam" ? EXAM_MAX : MAX_COUNT, Math.max(1, Number(body?.count) || 10));
+      const count = Math.min(mode === "exam" || mode === "chapter" ? EXAM_MAX : MAX_COUNT, Math.max(1, Number(body?.count) || 10));
       const topic = body?.topic ? String(body.topic) : "";
       let picked: string[];
       if (mode === "exam") {
         // Cumulative: every topic in the course is eligible, evenly sampled.
         const rows = await allBank("id, topic", courseId, undefined, freeOnly);
         picked = stratify(rows as any[], count);
+      } else if (mode === "chapter") {
+        // Every topic in one chapter, evenly sampled. The free preview only
+        // opens topic 1.1, so it can't offer a whole chapter.
+        if (freeOnly) return NextResponse.json({ error: "Chapter quizzes need full access to this course." }, { status: 403 });
+        const chapter = typeof body?.chapter === "number" ? body.chapter : NaN; // chapter 0 is valid
+        if (!Number.isInteger(chapter)) return NextResponse.json({ error: "Pick a chapter." }, { status: 400 });
+        const rows = (await allBank("id, topic", courseId)).filter((r) => chapterOf(r.topic) === chapter);
+        picked = stratify(rows, count);
       } else if (mode === "mistakes") {
         // Only questions whose most recent verdict was wrong — get one right
         // and it drops out of the pool for good.
